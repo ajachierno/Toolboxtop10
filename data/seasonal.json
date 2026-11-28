@@ -3,7 +3,7 @@
  "black_friday": {
   "enabled": true,
   "link_from": "2026-11-20",
-  "link_until": "2026-12-01",
+  "link_until": "2026-12-06",
   "slug": "black-friday-tool-deals",
   "logo_note": "Happy Black Friday! May your cart be full and your budget survive.",
   "year": 2026,
@@ -29,7 +29,18 @@
     "q": "Is it better to buy tools on Black Friday or Cyber Monday?",
     "a": "For tools, Black Friday week usually has the widest selection of discounts. Cyber Monday often repeats the same prices and sometimes adds a few new ones. If your pick hits a price you're happy with before either day, buy it — popular kits can sell out."
    }
-  ]
+  ],
+  "phase": {
+   "from": "2026-11-29T23:59",
+   "theme": "cyber-monday",
+   "label": "Cyber Monday Tool Deals 2026",
+   "title": "Cyber Monday Tool Deals 2026: The Picks Worth Buying",
+   "subtitle": "Our Best Overall and Best Budget in every category, with the price it usually sells for, so you can tell a real Cyber Monday deal from a fake one.",
+   "intro": "Cyber Monday is today, Monday, November 30, 2026. Many Black Friday tool prices on Amazon carried over, and some deals run all week, so this page stays up through Saturday, December 5. The trick is knowing what a tool normally costs, so below is every one of our top picks with its typical price from our checks before the early deals, and the latest price we saw. If today's price is below the typical price, it's a real deal. If it isn't, wait or buy something else.",
+   "logo_note": "Happy Cyber Monday! Same tools, fewer parking lots.",
+   "deal_name": "Cyber Monday",
+   "faq_heading": "Cyber Monday tool questions"
+  }
  },
  "gifts": [
   {

@@ -793,7 +793,7 @@ def page(site, title, body, is_home=False, description=None, canonical=None,
   <p class="footlinks"><a href="about.html">About &amp; how we rank</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="price-tracker.html">Price tracker</a> &middot; <a href="mailto:{esc(site.get('contact_email', ''))}">Contact</a>{storefront_link}</p>
   <p class="muted">{home_link} &nbsp; Last updated on {esc(updated or site['updated'])}. Rankings and prices are updated several times a week and can change as new data comes in. Not affiliated with Amazon or any manufacturer.</p>
 </footer>
-{REVEAL_JS + chr(10) if 'data-show-from' in body or 'data-hide-from' in body else ''}</body>
+{REVEAL_JS + chr(10) if 'data-show-from' in body or 'data-hide-from' in body or 'data-phase-from' in body else ''}</body>
 </html>"""
 
 
@@ -1432,8 +1432,52 @@ def holiday_configs():
                                   {"label": "Cyber Monday", "date": bf["cyber_monday"]}],
                     "dates_note": "Early deals usually start the week before.",
                     "deal_name": "Black Friday", "faq_heading": "Black Friday tool questions"})
-    out += [h for h in SEASONAL.get("holidays", []) if h.get("enabled")]
+    out += [dict(h) for h in SEASONAL.get("holidays", []) if h.get("enabled")]
+    for h in out:  # a phase that has started replaces the fields it names; one still ahead waits
+        ph = h.get("phase")
+        h["_phase_pending"] = ph if ph and NOW < when(ph["from"]) else None
+        if ph and not h["_phase_pending"]:
+            h.update({k: v for k, v in ph.items() if k != "from"})
     return out
+
+
+NOW = datetime.datetime.now()  # local time; phases switch on the minute
+
+
+def when(s):
+    """datetime from 'YYYY-MM-DD' (midnight) or 'YYYY-MM-DDTHH:MM'."""
+    return datetime.datetime.fromisoformat(s if "T" in s else s + "T00:00")
+
+
+def phase_attrs(cfg, text=None, cls=None, doc=None):
+    """data-phase-* attributes for an element that changes when cfg's pending phase starts."""
+    ph = cfg.get("_phase_pending")
+    if not ph:
+        return ""
+    out = f' data-phase-from="{esc(ph["from"])}"'
+    if text is not None:
+        out += f' data-phase-text="{esc(text)}"'
+    if cls is not None:
+        out += f' data-phase-cls="{esc(cls)}"'
+    if doc is not None:
+        out += f' data-phase-doc="{esc(doc)}"'
+    return out
+
+
+def phase_value(cfg, key):
+    """What cfg[key] becomes once its pending phase starts."""
+    ph = cfg.get("_phase_pending") or {}
+    return ph.get(key, cfg.get(key))
+
+
+def link_phase_attrs(slug, arrow=False, themed=False):
+    """Phase attributes for a link to a holiday page: new label (and theme class for strip buttons)."""
+    for h in holiday_configs():
+        if h.get("slug") == slug and h["_phase_pending"]:
+            nh = {**h, **h["_phase_pending"]}
+            label = nh["label"] + (" \u2192" if arrow else "")
+            return phase_attrs(h, text=label, cls=f" hol hol-{holiday_theme(nh)}" if themed else None)
+    return ""
 
 
 
@@ -1508,7 +1552,7 @@ HOLIDAY_LOGO = {
 }
 
 HOL_HEAD_JS = ("<script>(function(){var L=%s,n=new Date(),a=null;"
-               "function d(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2]);}"
+               "function d(s){var p=s.split(/[-T:]/);return new Date(+p[0],p[1]-1,+p[2],+(p[3]||0),+(p[4]||0));}"
                "L.forEach(function(x){if(n>=d(x[0])&&n<d(x[1]))a=x;});"
                "var h=document.currentScript.parentNode;"
                "h.className=h.className.replace(/\\s*hol-\\S+/g,'');if(a)h.className+=' hol-head hol-'+a[2];"
@@ -1524,10 +1568,19 @@ def hol_head():
     if _HOL_HEAD is not None:
         return _HOL_HEAD
     today = datetime.date.today()
-    items = sorted((h["link_from"], h["link_until"], holiday_theme(h), h.get("logo_note", ""))
-                   for h in holiday_configs()
-                   if h.get("link_from") and h.get("link_until")
-                   and today < datetime.date.fromisoformat(h["link_until"]))
+    items = []
+    for h in holiday_configs():
+        if not (h.get("link_from") and h.get("link_until")
+                and today < datetime.date.fromisoformat(h["link_until"])):
+            continue
+        ph = h["_phase_pending"]
+        if ph:  # split the window at the phase start so the header flips on that minute
+            items.append((h["link_from"], ph["from"], holiday_theme(h), h.get("logo_note", "")))
+            items.append((ph["from"], h["link_until"], holiday_theme({**h, **ph}),
+                          ph.get("logo_note", h.get("logo_note", ""))))
+        else:
+            items.append((h["link_from"], h["link_until"], holiday_theme(h), h.get("logo_note", "")))
+    items.sort()
     for lf, lu, th, note in items:
         if not note:
             print(f"  WARNING: holiday window {lf}..{lu} ({th}) has no logo_note; every holiday "
@@ -1537,7 +1590,7 @@ def hol_head():
         return _HOL_HEAD
     active = None
     for it in items:
-        if datetime.date.fromisoformat(it[0]) <= today:
+        if when(it[0]) <= NOW:
             active = it
     cls = f" hol-head hol-{active[2]}" if active else ""
     notes = "".join(f'<p class="hol-note" data-hol-from="{esc(lf)}"{"" if active and lf == active[0] else " hidden"}>{esc(note)}</p>'
@@ -1577,12 +1630,24 @@ def reveal_attr(window):
     return out
 
 
-REVEAL_JS = ("<script>function d(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2]);}"
+# A holiday "phase" (seasonal.json: "phase": {"from": "YYYY-MM-DDTHH:MM", theme, label, title,
+# subtitle, intro, logo_note, deal_name, faq_heading}) swaps a holiday page's look and wording at
+# that minute, e.g. Black Friday -> Cyber Monday. A build after "from" renders the phase plainly;
+# pages built before it carry data-phase-* attributes and PHASE_JS flips them in the browser.
+PHASE_JS = ("document.querySelectorAll('[data-phase-from]').forEach(function(e){"
+            "if(n<d(e.getAttribute('data-phase-from')))return;"
+            "var c=e.getAttribute('data-phase-cls');"
+            "if(c!==null)e.className=e.className.replace(/(^|\\s)hol(-\\S+)?(?=\\s|$)/g,'')+c;"
+            "var t=e.getAttribute('data-phase-text');"
+            "if(t!==null){var f=e.firstChild;if(f&&f.nodeType==3&&e.children.length)f.nodeValue=t+' ';else e.textContent=t;}"
+            "var x=e.getAttribute('data-phase-doc');if(x)document.title=x;});")
+
+REVEAL_JS = ("<script>function d(s){var p=s.split(/[-T:]/);return new Date(+p[0],p[1]-1,+p[2],+(p[3]||0),+(p[4]||0));}"
              "var n=new Date();"
              "document.querySelectorAll('[data-show-from]').forEach(function(e){"
              "if(n>=d(e.getAttribute('data-show-from')))e.hidden=false;});"
              "document.querySelectorAll('[data-hide-from]').forEach(function(e){"
-             "if(n>=d(e.getAttribute('data-hide-from')))e.hidden=true;});</script>")
+             "if(n>=d(e.getAttribute('data-hide-from')))e.hidden=true;});" + PHASE_JS + "</script>")
 
 
 def gift_pick(cat, lo, hi):
@@ -1644,7 +1709,7 @@ def _grouped(site, by_slug, pick, order=None):
 
 
 def _seasonal_related(current):
-    links = "".join(f'<li{reveal_attr(lf)}><a href="{s}.html">{esc(t)}</a></li>'
+    links = "".join(f'<li{reveal_attr(lf)}><a href="{s}.html"{link_phase_attrs(s)}>{esc(t)}</a></li>'
                     for s, t, lf in seasonal_pages() if s != current)
     return f'<section class="guide"><h2>More holiday guides</h2><ul class="vs-related">{links}</ul></section>' if links else ""
 
@@ -1773,9 +1838,9 @@ def build_holiday(site, cfg, by_slug):
     body = f"""
   {render_quicknav(nav_groups_from_site(site), compact=True, back_home=True)}
   <section class="lead">
-    <h1>{esc(cfg['title'])}</h1>
-    <p class="sub">{esc(cfg['subtitle'])}</p>
-    <p class="intro">{esc(cfg['intro'])}</p>
+    <h1{phase_attrs(cfg, text=phase_value(cfg, 'title'), doc=f"{phase_value(cfg, 'title')} — {site['brand']}")}>{esc(cfg['title'])}</h1>
+    <p class="sub"{phase_attrs(cfg, text=phase_value(cfg, 'subtitle'))}>{esc(cfg['subtitle'])}</p>
+    <p class="intro"{phase_attrs(cfg, text=phase_value(cfg, 'intro'))}>{esc(cfg['intro'])}</p>
   </section>
   <section class="deals">
     <h2>Key dates</h2>
@@ -1790,11 +1855,11 @@ def build_holiday(site, cfg, by_slug):
       <th>Best Budget</th><th>Typical</th></tr>{table_rows}</table></div>
     <p class="tiny muted">"Typical" is the middle of our Amazon price checks in the {TYPICAL_DAYS} days
     before {_day(before)}, before the early deals. The cards show the latest price we saw
-    ({esc(min(dates))} to {esc(max(dates))}). If the {esc(cfg['deal_name'])} price is at or above
+    ({esc(min(dates))} to {esc(max(dates))}). If the <span{phase_attrs(cfg, text=phase_value(cfg, 'deal_name'))}>{esc(cfg['deal_name'])}</span> price is at or above
     the typical price, it isn't a deal.{star}</p>
   </section>
   {groups}
-  <section class="guide"><h2>{esc(cfg['faq_heading'])}</h2>{render_guide(cfg.get('faq', []))}</section>
+  <section class="guide"><h2{phase_attrs(cfg, text=phase_value(cfg, 'faq_heading'))}>{esc(cfg['faq_heading'])}</h2>{render_guide(cfg.get('faq', []))}</section>
   {_seasonal_related(cfg['slug'])}"""
     return _write_hub(site, cfg, body, dates)
 
@@ -1876,7 +1941,7 @@ def render_seasonal_strip():
     pages = seasonal_pages()
     if not pages:
         return ""
-    links = "".join(f'<a class="btn{seasonal_theme_class(s)}" href="{s}.html"{reveal_attr(lf)}>{esc(t)} &rarr;</a>' for s, t, lf in pages)
+    links = "".join(f'<a class="btn{seasonal_theme_class(s)}" href="{s}.html"{reveal_attr(lf)}{link_phase_attrs(s, arrow=True, themed=True)}>{esc(t)} &rarr;</a>' for s, t, lf in pages)
     return f"""
   <section class="deals seasonal-strip">
     <h2>Holiday gift guides</h2>
@@ -1999,7 +2064,7 @@ def build_brand_page(site, cfg, by_slug):
                 f'Here are the best picks from any brand:</p><ul class="vs-related brand-missing">{links}</ul></section>')
     others = [b for b in BRANDS if b["slug"] != cfg["slug"]]
     related = "".join(f'<li><a href="{b["slug"]}.html">Best {esc(b["brand"])} tools</a></li>' for b in others)
-    related += "".join(f'<li{reveal_attr(lf)}><a href="{s}.html">{esc(t)}</a></li>' for s, t, lf in seasonal_pages())
+    related += "".join(f'<li{reveal_attr(lf)}><a href="{s}.html"{link_phase_attrs(s)}>{esc(t)}</a></li>' for s, t, lf in seasonal_pages())
     related_html = f'<section class="guide"><h2>More guides</h2><ul class="vs-related">{related}</ul></section>' if related else ""
     body = f"""
   {render_quicknav(nav_groups_from_site(site), compact=True, back_home=True)}
