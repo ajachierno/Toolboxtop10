@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Miter Saws",
   "subtitle": "Battery-powered miter saws from 6-1/2 to 12 inches, sliding and fixed, ranked from live Amazon data.",
   "intro": "We ranked 10 cordless miter saws from Amazon's miter saw search results on rating, review volume, and five features: sliding rails, dual bevel, a brushless motor, a cut-line guide, and a battery in the box. Most name-brand saws are sold as bare tools for people who already own the batteries. Prices run from $165 for the RYOBI P553 to $1,139 for the Makita XSL06PT kit.",
-  "data_captured": "2026-11-28",
-  "audited": "2026-09-29",
+  "data_captured": "2026-11-29",
+  "audited": "2026-11-29",
   "changelog": [
+    {"date": "2026-11-29", "note": "Full audit. Removed the DEWALT DCS361B and DCS361M1, which Amazon lists as unavailable, and added the Baikemon BM10A 8-1/4-inch slider for DEWALT 20V batteries ($199.97) and the SEESII 8-inch slider kit with two batteries ($215.99). The RYOBI PBT01B rose from $220.48 to $238.99."},
     {"date": "2026-11-28", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Biggest price moves: the RYOBI PBT01B rose from $220.48 to $238.99."},
     {"date": "2026-11-27", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCS361M1 rose from $395.99 to $489.98; the RYOBI P553 rose from $150 to $174.35."},
     {"date": "2026-11-26", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI P553 dropped from $175 to $150."},
@@ -89,89 +90,38 @@
   ],
   "products": [
     {
-      "asin": "B00YEWX4SK",
-      "name": "DEWALT 20V MAX 7-1/4-Inch Sliding Miter Saw, Tool Only (DCS361B)",
-      "brand": "DEWALT",
-      "model": "DCS361B",
-      "image": "https://m.media-amazon.com/images/I/61jWi-6lW7L._AC_SL1500_.jpg",
-      "price_checked": "2026-11-25",
-      "price": 296.65,
-      "rating": 4.8,
-      "reviews_count": 3112,
-      "bought": "500+/mo",
-      "specs": {
-        "blade": "7-1/4\"",
-        "voltage": "20V MAX",
-        "type": "Sliding compound",
-        "bevel": null,
-        "crosscut": null,
-        "speed": null,
-        "weight": "30 lb",
-        "battery": "Tool only"
-      },
-      "features": {
-        "sliding": true,
-        "dual_bevel": false,
-        "brushless": false,
-        "cut_guide": true,
-        "kit": false
-      },
-      "verdict": "The best-selling cordless miter saw on Amazon by a wide margin, with 3,112 ratings at 4.8 stars. A 7-1/4-inch slider for anyone already on DEWALT 20V batteries.",
-      "best_for": "DEWALT 20V MAX owners: the best-selling cordless miter saw.",
-      "skip_if": "You cut tall stock; a 7-1/4 in blade limits height.",
-      "pros": [
-        "3,112 ratings at 4.8 stars, and 800+ bought in the past month",
-        "DEWALT rates it at about 183 cuts of 2x4 pine per charge",
-        "Cut-line system lights the blade path with nothing to calibrate",
-        "Cuts 3-5/8\" nested crown and 3-1/2\" base standing up"
-      ],
-      "cons": [
-        "Tool only: battery and charger cost extra",
-        "The listing's spec table calls the motor brushed",
-        "7-1/4\" blade limits crosscut height compared with a 10\" or 12\" saw"
-      ]
+      "asin": "B0H9KFCP88",
+      "name": "Baikemon 8-1/4\" Brushless Cordless Sliding Miter Saw for DEWALT 20V Batteries, Laser Guide, 2 Blades (BM10A)",
+      "brand": "Baikemon", "model": "BM10A",
+      "image": "https://m.media-amazon.com/images/I/718xHIbUDzL._AC_SL1500_.jpg",
+      "price": 199.97,
+      "rating": 4.2,
+      "reviews_count": 8,
+      "bought": null,
+      "specs": {"blade": "8-1/4\"", "voltage": "DEWALT 20V MAX-fit", "type": "Sliding compound", "bevel": "0-45° single", "crosscut": "2.56 x 12.20 in", "speed": "4,100 rpm", "weight": "27 lb", "battery": "Tool only, 2 blades"},
+      "features": {"sliding": true, "dual_bevel": false, "brushless": true, "cut_guide": true, "kit": false},
+      "verdict": "An 8-1/4-inch brushless slider that runs on DEWALT 20V MAX batteries, with a laser guide, two 40-tooth TCT blades and a 12.2-inch crosscut. It is new, with only a handful of ratings so far.",
+      "best_for": "DEWALT 20V owners who want a brushless slider for less than DEWALT's own.",
+      "skip_if": "You want a long track record; the listing has few ratings yet.",
+      "pros": ["Uses DEWALT 20V MAX batteries you may already own", "Brushless motor, laser guide, two TCT blades", "Crosscuts 12.2 in wide; miters 47° left and right"],
+      "cons": ["Tool only: battery and charger not included", "Single bevel", "Only 8 ratings at 4.2 stars so far"]
     },
     {
-      "asin": "B00X52TZYM",
-      "name": "DEWALT 20V MAX 7-1/4-Inch Sliding Miter Saw Kit with 4.0Ah Battery (DCS361M1)",
-      "brand": "DEWALT",
-      "model": "DCS361M1",
-      "image": "https://m.media-amazon.com/images/I/61sSoaHSlvL._AC_SL1000_.jpg",
-      "price_checked": "2026-11-27",
-      "price": 489.98,
-      "rating": 4.7,
-      "reviews_count": 835,
-      "bought": "100+/mo",
-      "specs": {
-        "blade": "7-1/4\"",
-        "voltage": "20V MAX",
-        "type": "Sliding compound",
-        "bevel": null,
-        "crosscut": null,
-        "speed": null,
-        "weight": "31.6 lb",
-        "battery": "4.0Ah battery + charger"
-      },
-      "features": {
-        "sliding": true,
-        "dual_bevel": false,
-        "brushless": false,
-        "cut_guide": true,
-        "kit": true
-      },
-      "verdict": "The same DCS361 saw as the bare tool, packaged with a 4.0Ah battery and charger. For about $193 more than the tool alone, it's the cheapest way into a name-brand cordless miter saw if you own no DEWALT packs.",
-      "best_for": "Getting into a cordless miter saw with no DEWALT packs.",
-      "skip_if": "You frame all day; one 4.0Ah battery won't last.",
-      "pros": [
-        "Battery (DCB204) and charger included, so it cuts out of the box",
-        "About $83 more than the bare tool",
-        "11 positive miter stops on a stainless detent plate",
-        "Cut-line blade positioning for trim work"
-      ],
-      "cons": [
-        "One 4.0Ah pack: expect to stop and recharge on a full day of framing",
-        "The listing's spec table says brushless and 16 ounces; the DEWALT bullets and the bare-tool listing say otherwise, so ignore that table"
-      ]
+      "asin": "B0F296QZPS",
+      "name": "SEESII 8-Inch Cordless Sliding Compound Miter Saw, 21V Brushless, 2 x 5000mAh Batteries, 24T TCT Blade, Laser Guide",
+      "brand": "SEESII", "model": "8 in sliding kit",
+      "image": "https://m.media-amazon.com/images/I/712npvF0hJL._AC_SL1500_.jpg",
+      "price": 215.99,
+      "rating": 4.1,
+      "reviews_count": 39,
+      "bought": null,
+      "specs": {"blade": "8\"", "voltage": "21V", "type": "Sliding compound", "bevel": "0-45° single", "crosscut": "2.5 x 12 in", "speed": "4,200 rpm", "weight": "25 lb (saw only)", "battery": "2 x 5.0Ah batteries"},
+      "features": {"sliding": true, "dual_bevel": false, "brushless": true, "cut_guide": true, "kit": true},
+      "verdict": "A brushless 8-inch slider sold with two 5.0Ah batteries, a 12-inch rail, a laser and an LED work light. It weighs 25 lb without batteries, and the box list names no charger.",
+      "best_for": "A first cordless miter saw with batteries in the box, for trim and flooring.",
+      "skip_if": "You already own a pro battery platform; these packs fit only SEESII tools.",
+      "pros": ["Two 5.0Ah batteries included", "12-inch sliding rail, laser guide and LED light", "9 miter detents and a two-hand start switch"],
+      "cons": ["Proprietary 21V batteries", "The package contents list no charger; check before buying", "4.1 stars on 39 ratings"]
     },
     {
       "asin": "B004HASE0W",
@@ -257,7 +207,7 @@
       "cons": [
         "No slide: crosscut tops out at 6\" wide",
         "Tool only, $299 before a battery",
-        "Costs more than the sliding DCS361"
+        "Costs more than the sliding RYOBI PBT01B"
       ]
     },
     {
@@ -396,7 +346,7 @@
       "model": "PBT01B",
       "image": "https://m.media-amazon.com/images/I/61rE0aaz+nL._AC_SL1500_.jpg",
       "price_checked": "2026-11-29",
-      "price": 220.48,
+      "price": 238.99,
       "rating": 4.7,
       "reviews_count": 92,
       "bought": "50+/mo",
@@ -417,7 +367,7 @@
         "cut_guide": false,
         "kit": false
       },
-      "verdict": "The cheapest name-brand slider here, and it crosscuts a 2x10. If you already own RYOBI ONE+ batteries, it does most of what the DEWALT DCS361 does for about $58 less.",
+      "verdict": "The cheapest name-brand slider here, and it crosscuts a 2x10. If you already own RYOBI ONE+ batteries, it costs about $60 less than DEWALT's non-sliding DCS714B.",
       "best_for": "RYOBI ONE+ owners who want a slider that cuts a 2x10.",
       "skip_if": "You bevel to the right.",
       "pros": [
@@ -529,7 +479,7 @@
       "price_checked": "2026-11-29",
       "price": 201.36,
       "rating": 4.4,
-      "reviews_count": 174,
+      "reviews_count": 175,
       "flag": "Proprietary 18.5V battery of unstated size; sold for metal with a 24T blade",
       "verdict": "It's a best-seller and the cheapest complete kit in the search, but the battery fits nothing else, the listing never says how big it is, and it markets a 24-tooth wood blade for metal. The RYOBI PBT01B costs about the same and runs on a battery platform with hundreds of tools.",
       "reasons": [
@@ -543,11 +493,11 @@
   "buyers_guide": [
     {
       "q": "Is a cordless miter saw powerful enough?",
-      "a": "For trim, flooring, and most 2x framing, yes. DEWALT rates the 7-1/4\" DCS361 at about 183 cuts of 2x4 pine per charge, and the 12\" DCS785 cuts 14 inches wide. Where a cordless saw falls short is all-day production cutting on one or two batteries. If the saw lives on a bench next to an outlet, a corded saw costs less for the same capacity."
+      "a": "For trim, flooring, and most 2x framing, yes. DEWALT rates the 10\" DCS714 at up to 311 cuts of 2x4 per charge, and the 12\" DCS785 cuts 14 inches wide. Where a cordless saw falls short is all-day production cutting on one or two batteries. If the saw lives on a bench next to an outlet, a corded saw costs less for the same capacity."
     },
     {
       "q": "Should I buy the kit or the bare tool?",
-      "a": "Buy the bare tool if you already own batteries on that platform. The saw is the expensive part, and a pack you already have works fine. If you're starting from zero, a kit like the DEWALT DCS361M1 adds a 4.0Ah battery and charger for about $83 over the bare tool."
+      "a": "Buy the bare tool if you already own batteries on that platform. The saw is the expensive part, and a pack you already have works fine. If you're starting from zero, a kit such as the Makita XSL06PT comes with two 5.0Ah batteries and a charger, and the SEESII 8-inch slider includes two 5.0Ah batteries."
     },
     {
       "q": "What blade size do I need?",

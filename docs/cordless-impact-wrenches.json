@@ -6,8 +6,8 @@
  "title": "The 10 Best Cordless Impact Wrenches",
  "subtitle": "Battery-powered impact wrenches ranked from live Amazon data — for lug nuts, suspension bolts, and rusted hardware.",
  "intro": "These are the best-selling cordless impact wrenches on Amazon right now, scored on rating, review volume, and a few features that matter on this tool: a complete kit, a hog ring anvil for quick socket changes, and selectable speed modes. The list splits into two camps: DEWALT and Milwaukee tools with up to 1,400 ft-lbs of breakaway torque, and $70-100 kits that include batteries but lock you into their own battery. Torque figures on the budget listings are the maker's own claims, not independent tests.",
- "data_captured": "2026-11-28",
- "audited": "2026-11-07",
+ "data_captured": "2026-11-29",
+ "audited": "2026-11-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -82,7 +82,7 @@
    "price": 229.95,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2721,
+   "reviews_count": 2720,
    "score": 90,
    "award": null,
    "best_for": "DEWALT 20V MAX owners who want the strongest wrench here.",
@@ -120,10 +120,10 @@
    "name": "Milwaukee M18 FUEL 3/8\" Compact Impact Wrench with Friction Ring, Tool Only (2854-20)",
    "brand": "Milwaukee",
    "model": "2854-20",
-   "price": 142.0,
+   "price": 142.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2060,
+   "reviews_count": 2061,
    "score": 90,
    "award": null,
    "best_for": "Engine bays and under-dash work, with a mode that stops at 20 ft-lbs.",
@@ -162,14 +162,14 @@
    "name": "DEWALT ATOMIC 20V MAX 1/2\" Compact Impact Wrench with Hog Ring Anvil, Tool Only (DCF921B)",
    "brand": "DEWALT",
    "model": "DCF921B",
-   "price": 165.0,
+   "price": 155.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1085,
    "score": 90,
    "award": null,
    "best_for": "Tight engine bays and suspension work on DEWALT 20V MAX.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A compact 1/2-inch wrench for tight engine bays, suspension work, and general assembly. At 300 ft-lbs it is not a lug-nut breaker for trucks, but it fits where the full-size tools don't.",
    "pros": [
     "Compact and light (2.8 lb listed) for tight spaces",
@@ -283,10 +283,10 @@
    "name": "Milwaukee M18 FUEL 1/2\" High Torque Impact Wrench with Friction Ring, Tool Only (2967-20)",
    "brand": "Milwaukee",
    "model": "2967-20",
-   "price": 269.99,
+   "price": 259.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1966,
+   "reviews_count": 1976,
    "score": 89,
    "award": "Money No Object",
    "best_for": "Milwaukee M18 owners who need full-size torque.",
@@ -331,7 +331,7 @@
    "score": 89,
    "award": null,
    "best_for": "A light, complete kit with reverse auto-stop for about $90.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A light, complete kit at about $90: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.",
    "pros": [
     "3.74 lb with battery",
@@ -360,44 +360,44 @@
   },
   {
    "rank": 9,
-   "asin": "B0HCC7S3K4",
-   "name": "SOARFLY 1/2\" Brushless Cordless Impact Wrench, 1,106 ft-lbs, 3 Speeds, Reverse Auto-Stop, 2 x 4.0Ah Batteries",
-   "brand": "SOARFLY",
-   "model": "1500Nm 1/2\" wrench",
-   "price": 94.99,
+   "asin": "B0FDVXVJCN",
+   "name": "Coranex 1/2\" Cordless Impact Wrench Kit, 960 ft-lbs (1,300 N·m), 4 Modes, 2 x 4.0Ah Batteries, Fast Charger, 10 Sockets",
+   "brand": "Coranex",
+   "model": "21V 1/2\" kit",
+   "price": 63.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 40,
-   "score": 84,
+   "reviews_count": 307,
+   "score": 89,
    "award": null,
-   "best_for": "Lug nuts and rusted bolts, with a spare battery in the kit.",
-   "bought_last_month": "100+/mo",
-   "verdict": "A brushless 1/2-inch wrench with two 4.0Ah batteries, three speeds (2,000, 2,500 and 3,000 rpm) and a reverse auto-stop that slows the anvil once a nut breaks loose, for about $100.",
+   "best_for": "Tire rotations and lug nuts at home, with everything needed in one case.",
+   "bought_last_month": "200+/mo",
+   "verdict": "A 1/2-inch kit with two 4.0Ah batteries, a fast charger, ten sockets, an extension and a case, rated at 960 ft-lbs. It has four modes and a reverse brake stop that keeps loosened nuts from spinning off.",
    "pros": [
-    "Two 4.0Ah batteries included",
-    "Three speeds plus reverse auto-stop",
-    "4.5 stars"
+    "Two 4.0Ah batteries, charger, 10 sockets and a case for $63.99",
+    "Four modes plus a reverse brake stop",
+    "4.5 stars, 200+ bought last month"
    ],
    "cons": [
-    "Listing quotes two different torque figures",
-    "Proprietary battery; voltage not listed",
-    "Charger not named in the box contents"
+    "Proprietary 21V battery",
+    "The listing's spec table is thin (placeholder model number, 16 oz weight), so rely on the bullets",
+    "No hog ring or friction-ring detail given"
    ],
    "specs": {
-    "voltage": null,
+    "voltage": "21V",
     "drive": "1/2 in",
-    "torque": "1,106 ft-lbs (1,500 N·m) breakaway; spec table says 1,360 N·m",
-    "battery": "2 x 4.0Ah",
-    "modes": "3 speeds + reverse auto-stop"
+    "torque": "960 ft-lbs (1,300 N·m)",
+    "battery": "2 x 4.0Ah + fast charger + 10 sockets + case",
+    "modes": "4 modes + reverse brake stop"
    },
    "features": {
     "kit": true,
     "hog_ring": false,
     "multi_mode": true
    },
-   "image": "https://m.media-amazon.com/images/I/81CvwxsZ0jL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0HCC7S3K4?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-impact-wrenches.html#B0HCC7S3K4"
+   "image": "https://m.media-amazon.com/images/I/81TD3e2DL9L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FDVXVJCN?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-impact-wrenches.html#B0FDVXVJCN"
   },
   {
    "rank": 10,
@@ -408,7 +408,7 @@
    "price": 70.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 3274,
+   "reviews_count": 3231,
    "score": 83,
    "award": null,
    "best_for": "Rotating tires and yard equipment with a two-battery kit.",
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "note": "Full audit. Replaced the SOARFLY 1,106 ft-lb wrench, which has dropped out of Amazon's best-sellers, with the Coranex 960 ft-lb kit ($63.99, two 4.0Ah batteries and 10 sockets). The other nine picks were re-checked and kept."
+  },
   {
    "date": "2026-11-29",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CloudDream Ratchet-7 rose from $18.41 to $19.99."

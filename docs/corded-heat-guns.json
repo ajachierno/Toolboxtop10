@@ -6,8 +6,8 @@
  "title": "The 10 Best Corded Heat Guns",
  "subtitle": "Plug-in heat guns ranked from live Amazon data: paint stripping, shrink tubing, and PVC bending for the least money.",
  "intro": "A heat gun strips paint, softens adhesive, shrinks tubing and wrap, bends PVC, and thaws frozen pipes. The best-sellers run 1,200 to 2,000 watts and range from $18 two-setting guns to digital kits that set temperature in 50°F steps. We ranked 10 full-size corded guns on rating, review volume, and features (variable temperature, a digital readout, separate fan speeds, and included nozzles), and left the small 300-watt craft guns off the list.",
- "data_captured": "2026-11-27",
- "audited": "2026-09-24",
+ "data_captured": "2026-11-29",
+ "audited": "2026-11-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "name": "Makita HG6530VK Variable Temperature Heat Gun Kit with LCD Digital Display",
    "brand": "Makita",
    "model": "HG6530VK",
-   "price": 162.5,
+   "price": 164.26,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 485,
@@ -87,7 +87,7 @@
    "score": 96,
    "award": null,
    "best_for": "Most people: repeatable digital temperature settings and a 3-year warranty.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "The pick for most people: 12 push-button temperature settings from 150 to 1,200°F on an LED screen, two fan speeds, and a cool-down mode, for about $54. ETL listed, sold by Amazon, and covered by a 3-year warranty.",
    "pros": [
     "Push-button temperature settings you can repeat exactly, with a readout",
@@ -124,7 +124,7 @@
    "price": 113.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2305,
+   "reviews_count": 2306,
    "score": 94,
    "award": null,
    "best_for": "Precise work where an LCD and 50°F steps matter, with a hard case.",
@@ -165,7 +165,7 @@
    "price": 24.64,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 38593,
+   "reviews_count": 38594,
    "score": 92,
    "award": "Best Budget",
    "best_for": "A temperature dial and two airflow modes for about $26.",
@@ -287,7 +287,7 @@
    "price": 15.34,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 17552,
+   "reviews_count": 17551,
    "score": 81,
    "award": null,
    "best_for": "Paint stripping, shrink tubing and thawing pipes on a budget.",
@@ -321,47 +321,6 @@
   },
   {
    "rank": 8,
-   "asin": "B00004TUCV",
-   "name": "Wagner Spraytech HT1000 Dual-Temperature Heat Gun, Low 750°F, High 1000°F",
-   "brand": "Wagner",
-   "model": "HT1000 (0503008)",
-   "price": 29.0,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 14771,
-   "score": 81,
-   "award": null,
-   "best_for": "A proven basic gun with two fan speeds, sold by Amazon.",
-   "bought_last_month": "200+/mo",
-   "verdict": "The long-running basic heat gun: 750°F and 1,000°F settings, two fan speeds, an integrated stand, and a hanging hook. ETL listed and sold by Amazon for about $33.",
-   "pros": [
-    "4.7 stars across nearly 15,000 ratings",
-    "Two fan speeds on top of the two heats",
-    "ETL listed, 2-year home-use warranty"
-   ],
-   "cons": [
-    "Lowest wattage of the guns here (1,200 W)",
-    "No nozzles in the box (a separate HT1000 kit adds three)"
-   ],
-   "specs": {
-    "watts": "1,200 W",
-    "temp": "750°F / 1,000°F",
-    "controls": "2 heats, 2 fan speeds",
-    "weight": null,
-    "warranty": "2 years"
-   },
-   "features": {
-    "variable_temp": false,
-    "digital_display": false,
-    "two_speed_fan": true,
-    "kit": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51ZavH8GxTL._AC_SX425_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B00004TUCV?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-heat-guns.html#B00004TUCV"
-  },
-  {
-   "rank": 9,
    "asin": "B0BRK5TFNB",
    "name": "AcmyslaT Heat Gun, Dual Temperature 572°F~932°F, 4 Nozzles",
    "brand": "AcmyslaT",
@@ -369,7 +328,7 @@
    "price": 16.1,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 4539,
+   "reviews_count": 4538,
    "score": 81,
    "award": null,
    "best_for": "Shrink tubing, resin and crafts for about $19.",
@@ -402,6 +361,47 @@
    "page_url": "https://toolboxtop10.com/corded-heat-guns.html#B0BRK5TFNB"
   },
   {
+   "rank": 9,
+   "asin": "B08RHDWTW1",
+   "name": "Wagner Spraytech HT1000 Kit Dual-Temperature Heat Gun with 3 Nozzles, 750°F and 1000°F",
+   "brand": "Wagner",
+   "model": "HT1000 Kit (2417344)",
+   "price": 20.0,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 2876,
+   "score": 81,
+   "award": null,
+   "best_for": "Paint stripping, heat shrink and thawing pipes on a tight budget.",
+   "bought_last_month": "2K+/mo",
+   "verdict": "Wagner's HT1000 sold with three nozzles: an edge protector, a flare nozzle and a concentrator. It has 750°F and 1,000°F settings, a built-in stand, and is sold by Amazon for $20.",
+   "pros": [
+    "Three nozzles in the box",
+    "2,000+ bought last month, 4.6 stars",
+    "ETL listed, 2-year limited warranty"
+   ],
+   "cons": [
+    "1,200 W, lower than most guns here",
+    "Only two heat settings"
+   ],
+   "specs": {
+    "watts": "1,200 W",
+    "temp": "750°F / 1,000°F",
+    "controls": "2-setting switch",
+    "weight": null,
+    "warranty": "2 years"
+   },
+   "features": {
+    "variable_temp": false,
+    "digital_display": false,
+    "two_speed_fan": false,
+    "kit": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71pR-zhpS+L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B08RHDWTW1?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-heat-guns.html#B08RHDWTW1"
+  },
+  {
    "rank": 10,
    "asin": "B004NDX7O6",
    "name": "BLACK+DECKER Heat Gun, Corded, Dual Heat Settings up to 1000 Degrees, 1350 Watt (HG1300)",
@@ -410,11 +410,11 @@
    "price": 26.47,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 10932,
+   "reviews_count": 10935,
    "score": 78,
    "award": null,
    "best_for": "A light, simple gun for paint and adhesive removal.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "A light, simple two-heat gun with a 3-position side handle and a built-in stand. Rated 4.8 across more than 10,000 reviews, so it's a safe buy for paint and adhesive removal around the house.",
    "pros": [
     "4.8 stars across 10,000+ ratings",
@@ -458,7 +458,7 @@
    "reasons": [
     "It's rated at 350 watts. The corded guns on this list run 1,200 to 2,000 watts, so this one moves far less heat and is slow at paint stripping and other large-surface jobs, which is most of what a heat gun gets bought for.",
     "It isn't a DeWALT tool. It fits DeWALT 20V batteries, but DeWALT doesn't make or support it, and the listing gives no warranty term or runtime.",
-    "At $39.99 with no battery, it costs more than the Genesis ($18.05), Wagner HT1000 ($33.49), and SEEKONE ($26.99), which have 3.5 to 5 times the wattage.",
+    "At $39.99 with no battery, it costs more than the Genesis ($15.34), Wagner HT1000 kit ($20), and SEEKONE ($24.64), which have 3.5 to 5 times the wattage.",
     "The listing reads like a generic import ('Dapted to DeWALT 20v max battery'), and at 4.1 stars it's the lowest-rated gun we considered for this page."
    ],
    "bought_last_month": null,
@@ -494,6 +494,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "note": "Full audit. Replaced the plain Wagner HT1000, which has dropped out of the best-sellers, with the HT1000 kit that adds three nozzles ($20, 2,000+ bought last month). The other nine picks were re-checked and kept."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT D26960K rose from $99 to $113.99."
