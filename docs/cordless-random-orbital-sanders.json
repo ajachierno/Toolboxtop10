@@ -6,7 +6,7 @@
  "title": "The 10 Best Cordless Random Orbital Sanders",
  "subtitle": "Battery-powered 5-inch random orbit sanders ranked from live Amazon data — swirl-free finishes with no cord to drag around.",
  "intro": "A cordless random orbital sander trades a little runtime for the freedom to sand a car hood, a stair rail, or a ladder-top window frame without hunting for an outlet. This list covers bare tools for buyers already on a battery platform (DeWalt, Milwaukee, Makita, Craftsman, Metabo HPT) alongside complete kits that include a battery and charger, sorted by what varies most: variable speed, dust collection, and whether it ships ready to use.",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-11-29",
  "audited": "2026-11-16",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -81,17 +81,17 @@
    "name": "DEWALT 20V MAX Orbital Sander, Tool Only (DCW210B)",
    "brand": "DEWALT",
    "model": "DCW210B",
-   "price": 89.95,
+   "price": 91.49,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 14081,
+   "reviews_count": 14085,
    "score": 92,
    "award": null,
    "best_for": "DEWALT 20V MAX owners: the best-selling cordless sander.",
    "bought_last_month": "3K+/mo",
    "verdict": "The best-selling cordless sander on Amazon by a wide margin — nearly 14,000 reviews at 4.7 stars. It's the bare-tool version of the kit above: same brushless motor, same 8,000–12,000 OPM dial, same dust-sealed switch. The obvious buy if you already own a DEWALT 20V battery.",
    "pros": [
-    "14,081 reviews at 4.7 stars, the most-reviewed sander in this category",
+    "14,085 reviews at 4.7 stars, the most-reviewed sander in this category",
     "Brushless motor with variable-speed control",
     "Low-profile design gets close to the work surface"
    ],
@@ -125,12 +125,12 @@
    "model": "20V ROS",
    "price": 49.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 652,
-   "score": 86,
+   "rating": 4.4,
+   "reviews_count": 654,
+   "score": 85,
    "award": "Best Budget",
    "best_for": "The cheapest complete cordless sanding kit here, with 30 sandpapers included.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "The budget pick, and the cheapest complete kit on this list. It comes with a 20V 2.0Ah battery, a charger, and 30 sandpapers across three grits, so there's nothing else to buy. Six speed settings from 7,000 to 11,000 RPM cover most light sanding jobs around the house.",
    "pros": [
     "Cheapest full kit (battery + charger) on this list",
@@ -333,10 +333,10 @@
    "name": "DEWALT 20V MAX XR 5 in. Random Orbital Sander, Cordless, Tool Only (DCW211B)",
    "brand": "DEWALT",
    "model": "DCW211B",
-   "price": 124.14,
+   "price": 120.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 44,
+   "reviews_count": 46,
    "score": 79,
    "award": null,
    "best_for": "DEWALT 20V owners who sand for long stretches and want low vibration.",
@@ -349,7 +349,7 @@
     "3-year limited warranty"
    ],
    "cons": [
-    "$124.14 for the bare tool",
+    "$120.99 for the bare tool",
     "Wireless vacuum start needs a compatible DEWALT extractor and a Tool Connect chip, both sold separately",
     "Sold by a third-party seller when we checked, not Amazon.com"
    ],
@@ -377,7 +377,7 @@
    "name": "RYOBI 18V ONE+ 5\" Random Orbit Sander Cordless",
    "brand": "RYOBI",
    "model": "P411",
-   "price": 53.35,
+   "price": 55.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 146,
@@ -419,7 +419,7 @@
    "name": "RYOBI ONE+ 18V Cordless 5 in. Random Orbit Sander, Tool Only (PCL406B)",
    "brand": "RYOBI",
    "model": "PCL406B",
-   "price": 51.58,
+   "price": 52.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 873,
@@ -427,11 +427,11 @@
    "award": null,
    "best_for": "RYOBI ONE+ owners who want a low-cost bare sander.",
    "bought_last_month": "600+/mo",
-   "verdict": "RYOBI's 18V ONE+ 5-inch random orbit sander, sold as a bare tool for $51.58. It runs on any RYOBI ONE+ battery.",
+   "verdict": "RYOBI's 18V ONE+ 5-inch random orbit sander, sold as a bare tool for $52. It runs on any RYOBI ONE+ battery.",
    "pros": [
     "600+ bought last month, 4.6 stars across 873 reviews",
     "Runs on any RYOBI ONE+ 18V battery",
-    "$51.58 for the bare tool"
+    "$52 for the bare tool"
    ],
    "cons": [
     "Sold by a third-party seller; the listing shows a 30-day warranty",
@@ -508,6 +508,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-11-29",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL406B rose from $47.59 to $51.58."

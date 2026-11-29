@@ -6,7 +6,7 @@
  "title": "The 10 Best Cordless Screwdrivers",
  "subtitle": "Rechargeable 4V to 8V power screwdrivers for furniture, outlets and small repairs, ranked from live Amazon data.",
  "intro": "A cordless screwdriver is a small, light power driver for the jobs where a drill is overkill: flat-pack furniture, switch plates, cabinet hinges, battery covers. Most run on a built-in 4V battery that charges over USB. We ranked 10 best-sellers on rating, review volume and features (adjustable torque, an LED, a pivoting or two-position grip and a bit set in the box). They run from about $20 to $140 for Milwaukee's M4 kit. For heavier driving, see our impact driver list.",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-11-29",
  "audited": "2026-11-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -42,11 +42,11 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1944,
+   "reviews_count": 1950,
    "score": 97,
    "award": "Best Overall",
    "best_for": "The most complete 4V kit: pivoting head, torque settings and 28 bits.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "The best-rated screwdriver here and the one with every feature we score: a head that pivots and locks at 0, 22.5 and 45 degrees, three torque settings, an LED, USB-C charging and 28 bits in a case.",
    "pros": [
     "4.7 stars, the best rating here",
@@ -85,11 +85,11 @@
    "price": 35.69,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 5746,
+   "reviews_count": 5748,
    "score": 94,
    "award": null,
    "best_for": "Wood screws and light drilling, with more than double the torque of the 4V drivers.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "The most powerful screwdriver here: an 8V driver with 88 in-lb, a 21-position clutch plus drill mode, a handle that switches between in-line and pistol grip, and 82 accessories in a case.",
    "pros": [
     "88 in-lb, the most here",
@@ -127,11 +127,11 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2931,
+   "reviews_count": 2938,
    "score": 92,
    "award": "Best Budget",
    "best_for": "Mixed jobs, from electronics to furniture, with 7 torque settings.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "A 4V driver with the most torque settings among the 4V picks (seven), a magnetic quick-release chuck, a safety switch and a battery gauge, sold with 30 accessories.",
    "pros": [
     "7 torque settings",
@@ -169,11 +169,11 @@
    "price": 28.48,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2706,
+   "reviews_count": 2725,
    "score": 92,
    "award": null,
    "best_for": "Furniture and gadget repairs with 25 bits, including Torx and tri-wing.",
-   "bought_last_month": "10K+/mo",
+   "bought_last_month": "20K+/mo",
    "verdict": "The best seller on the page by far, with 10,000+ sold last month: a pen-style driver with three torque settings, a shadowless ring light and 25 hardened bits in a magnetic case. A popular gift.",
    "pros": [
     "10,000+ bought in the past month",
@@ -211,7 +211,7 @@
    "price": 24.97,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4874,
+   "reviews_count": 4885,
    "score": 91,
    "award": null,
    "best_for": "Tight spots: a slim stick driver with torque settings for about $25.",
@@ -253,7 +253,7 @@
    "price": 82.12,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2400,
+   "reviews_count": 2410,
    "score": 91,
    "award": null,
    "best_for": "Trades use: a screwdriver-shaped power driver with 6 torque stages and a 3-year warranty.",
@@ -296,14 +296,14 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 15144,
+   "reviews_count": 15146,
    "score": 84,
    "award": null,
    "best_for": "Awkward angles: the handle pivots to three positions and has a built-in light.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "One of the two most-reviewed screwdrivers on the page: a 4V driver whose handle pivots into three positions and doubles as a flashlight. Only two bits in the box.",
    "pros": [
-    "15,144 reviews, the most here",
+    "15,146 reviews, the most here",
     "3-position pivoting handle",
     "Doubles as a flashlight; 2-year warranty"
    ],
@@ -382,15 +382,15 @@
    "price": 16.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 16306,
+   "reviews_count": 16318,
    "score": 81,
    "award": null,
    "best_for": "Occasional flat-pack assembly on the smallest budget.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "5K+/mo",
    "verdict": "The cheapest driver here and one of the most-reviewed: a 0.7 lb, 3.6V pistol-grip screwdriver with 23 bits for furniture assembly and small household jobs. One speed at 180 rpm and no clutch, and the maker says it's for driving screws only, not drilling.",
    "pros": [
     "$16.99 with 23 bits",
-    "16,306 reviews at 4.4 stars",
+    "16,318 reviews at 4.4 stars",
     "Light at 0.7 lb"
    ],
    "cons": [
@@ -425,7 +425,7 @@
    "price": 150.45,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 680,
+   "reviews_count": 683,
    "score": 77,
    "award": "Money No Object",
    "best_for": "Pros already on Milwaukee who want a pro-grade compact screwdriver.",
@@ -468,7 +468,7 @@
    "price": 15.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2111,
+   "reviews_count": 2114,
    "flag": "Listing names a different brand and contradicts its own specs",
    "verdict": "A budget kit whose listing can't keep its own name or numbers straight. The Amazon Basics by SKIL driver costs about $5 more, comes from a known maker and has three torque settings.",
    "reasons": [
@@ -506,6 +506,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-11-27",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DWHT66719 dropped from $89.80 to $82.12."

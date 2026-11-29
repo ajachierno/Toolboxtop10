@@ -3,9 +3,10 @@
   "title": "The 10 Best Electric Pressure Washers",
   "subtitle": "Corded electric pressure washers for cars, decks, siding and driveways, ranked from live Amazon data.",
   "intro": "An electric pressure washer plugs into the wall: no gas, no oil, and it starts with a button. We ranked 10 best-sellers from Westinghouse, Greenworks, Sun Joe, CRAFTSMAN and A-iPower on rating, review volume and features (independently rated performance, an onboard soap tank, a 25-foot or longer hose and an induction or brushless motor). Compare rated PSI and GPM, not the bigger max numbers on the box.",
-  "data_captured": "2026-11-25",
+  "data_captured": "2026-11-29",
   "audited": "2026-11-12",
   "changelog": [
+    {"date": "2026-11-29", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."},
     {"date": "2026-11-27", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Westinghouse ePX3500 dropped from $169 to $143.65."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-11-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Sun Joe SPX3000 dropped from $169 to $143.65; the Greenworks GPW3002A dropped from $349 to $296.91."},
@@ -82,8 +83,8 @@
       "price_checked": "2026-11-29",
       "price": 143.65,
       "rating": 4.6,
-      "reviews_count": 8319,
-      "bought": "5K+/mo",
+      "reviews_count": 8356,
+      "bought": "4K+/mo",
       "specs": {
         "psi": "2,500 max / 2,000 rated",
         "gpm": "1.76 max / 1.2 rated",
@@ -101,7 +102,7 @@
       "best_for": "Most homes: cars, patio furniture, siding, fences and small decks.",
       "skip_if": "You clean big driveways often; the 3,000 PSI models are faster.",
       "pros": [
-        "9,000+ sold last month; 8,319 reviews",
+        "9,000+ sold last month; 8,356 reviews",
         "25 ft hose and onboard soap tank",
         "Compact, 19 lb"
       ],
@@ -119,7 +120,7 @@
       "price_checked": "2026-11-29",
       "price": 279.00,
       "rating": 4.6,
-      "reviews_count": 1426,
+      "reviews_count": 1442,
       "bought": "1K+/mo",
       "specs": {
         "psi": "3,000 max / 2,600 rated",
@@ -156,7 +157,7 @@
       "price_checked": "2026-11-29",
       "price": 139.00,
       "rating": 4.5,
-      "reviews_count": 7586,
+      "reviews_count": 7598,
       "bought": "1K+/mo",
       "specs": {
         "psi": "2,300 max / 1,900 rated",
@@ -175,7 +176,7 @@
       "best_for": "Cars, bikes, grills and patio furniture on a tighter budget.",
       "skip_if": "You can stretch to the ePX3500 for 100 more rated PSI.",
       "pros": [
-        "7,586 reviews",
+        "7,598 reviews",
         "25 ft hose, soap tank, 5 nozzles",
         "Compact anti-tip design"
       ],
@@ -230,7 +231,7 @@
       "price_checked": "2026-11-29",
       "price": 375.00,
       "rating": 4.4,
-      "reviews_count": 887,
+      "reviews_count": 894,
       "bought": "600+/mo",
       "specs": {
         "psi": "3,400 max / 3,000 rated",
@@ -267,7 +268,7 @@
       "price_checked": "2026-11-29",
       "price": 143.65,
       "rating": 4.4,
-      "reviews_count": 64732,
+      "reviews_count": 64727,
       "bought": "1K+/mo",
       "specs": {
         "psi": "2,030 working (2,500 max)",
@@ -282,11 +283,11 @@
         "long_hose": false,
         "premium_motor": false
       },
-      "verdict": "The most-reviewed pressure washer here by far, with 64,732 reviews. It has two onboard detergent tanks, five tips and a 34-inch stainless lance.",
+      "verdict": "The most-reviewed pressure washer here by far, with 64,727 reviews. It has two onboard detergent tanks, five tips and a 34-inch stainless lance.",
       "best_for": "Homeowners who want the most proven electric washer and two soap tanks.",
       "skip_if": "You want a longer reach; the hose is 20 feet.",
       "pros": [
-        "64,732 reviews",
+        "64,727 reviews",
         "Two detergent tanks",
         "Stainless lance with brass fittings"
       ],
@@ -304,8 +305,8 @@
       "price_checked": "2026-11-29",
       "price": 142.49,
       "rating": 4.5,
-      "reviews_count": 382,
-      "bought": "400+/mo",
+      "reviews_count": 388,
+      "bought": "700+/mo",
       "specs": {
         "psi": "2,100",
         "gpm": "1.2",
@@ -329,7 +330,7 @@
       ],
       "cons": [
         "Hose length listed two ways",
-        "Only 382 reviews"
+        "Only 388 reviews"
       ]
     },
     {
@@ -338,7 +339,7 @@
       "brand": "Westinghouse", "model": "ePX3100s",
       "image": "https://m.media-amazon.com/images/I/71VUG7uB3+L._AC_SL1500_.jpg",
       "price_checked": "2026-11-29",
-      "price": 99.99, "rating": 4.7, "reviews_count": 439, "bought": "4K+/mo",
+      "price": 99.99, "rating": 4.7, "reviews_count": 467, "bought": "4K+/mo",
       "specs": { "psi": "2,100 max / 1,800 rated", "gpm": "1.76 max / 1.2 rated", "motor": "Not specified", "hose": "20 ft", "extras": "Foam cannon, turbo nozzle, 35 ft GFCI cord" },
       "features": { "certified": false, "onboard_soap": false, "long_hose": false, "premium_motor": false },
       "verdict": "Westinghouse's compact washer: 2,100 max PSI and 1.76 max GPM, a foam cannon and turbo nozzle in the box, a 35 ft GFCI cord and onboard holders for the gun, lance and nozzles.",
@@ -356,7 +357,7 @@
       "price_checked": "2026-11-29",
       "price": 119.00,
       "rating": 4.3,
-      "reviews_count": 3586,
+      "reviews_count": 3587,
       "bought": "300+/mo",
       "specs": {
         "psi": "1,700 max",
@@ -376,7 +377,7 @@
       "skip_if": "You want more power; most others here have more PSI for similar money.",
       "pros": [
         "Compact with onboard storage",
-        "3,586 reviews"
+        "3,587 reviews"
       ],
       "cons": [
         "1,700 max PSI",
@@ -393,8 +394,8 @@
       "price_checked": "2026-11-29",
       "price": 149.99,
       "rating": 4.5,
-      "reviews_count": 987,
-      "bought": "100+/mo",
+      "reviews_count": 988,
+      "bought": "50+/mo",
       "specs": {
         "psi": "2,800 max / 2,000 rated",
         "gpm": "1.7 max / 1.2 rated",
@@ -417,7 +418,7 @@
         "4.5 stars"
       ],
       "cons": [
-        "Only 987 reviews",
+        "Only 988 reviews",
         "No soap tank listed"
       ]
     }

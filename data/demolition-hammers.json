@@ -3,9 +3,10 @@
   "title": "The 10 Best Electric Demolition Hammers",
   "subtitle": "Electric demolition and jack hammers for tile removal, chipping and breaking concrete, ranked from live Amazon data.",
   "intro": "An electric demolition hammer chisels without drilling: light ones strip tile and mortar, heavy ones break slabs. We ranked 10 best-sellers from Berserker, VEVOR, XtremepowerUS, ENEACRO, Makita and Bosch on rating, review volume and features (a listed impact energy, vibration control, chisels and a case in the box). Wattage claims on this category run high, so compare amps and joules instead.",
-  "data_captured": "2026-11-25",
+  "data_captured": "2026-11-29",
   "audited": "2026-11-13",
   "changelog": [
+    {"date": "2026-11-29", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-11-28", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 3500W 1900 BPM dropped from $169 to $149.99."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the VEVOR 1400W 2900 BPM dropped from $82.90 to $70.46."},
     {"date": "2026-11-25", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 3500W 1900 BPM dropped from $199 to $169; the Berserker 45HM dropped from $109.79 to $93.32; the Berserker 45HMC dropped from $119.79 to $101.82."},
@@ -83,9 +84,9 @@
       "image": "https://m.media-amazon.com/images/I/71T+S7HjcjL._AC_SL1254_.jpg",
       "price_checked": "2026-11-29",
       "price": 149.95,
-      "rating": 4.6,
+      "rating": 4.5,
       "reviews_count": 4714,
-      "bought": "300+/mo",
+      "bought": "200+/mo",
       "specs": {
         "impact": null,
         "bpm": "1,900",
@@ -193,8 +194,8 @@
       "image": "https://m.media-amazon.com/images/I/71FTVo9-4fL._AC_SL1500_.jpg",
       "price_checked": "2026-11-29",
       "price": 212.32,
-      "rating": 4.6,
-      "reviews_count": 277,
+      "rating": 4.7,
+      "reviews_count": 278,
       "bought": "100+/mo",
       "specs": {
         "impact": "55 J (40.6 ft-lb)",
@@ -215,7 +216,7 @@
       "pros": [
         "55 J impact energy",
         "Anti-vibration design",
-        "4.6 stars"
+        "4.7 stars"
       ],
       "cons": [
         "31 lb",
@@ -231,7 +232,7 @@
       "price_checked": "2026-11-29",
       "price": 205.90,
       "rating": 4.4,
-      "reviews_count": 378,
+      "reviews_count": 380,
       "bought": "300+/mo",
       "specs": {"impact": "Listed 66 J", "bpm": "1,350", "weight": null, "shank": "1-1/8 in hex", "motor": "Listed 2,200 W max"},
       "features": {"listed_impact": true, "vibration_control": false, "bits_included": true, "case": true},
@@ -250,8 +251,8 @@
       "price_checked": "2026-11-29",
       "price": 109.95,
       "rating": 4.7,
-      "reviews_count": 371,
-      "bought": "100+/mo",
+      "reviews_count": 372,
+      "bought": "50+/mo",
       "specs": {
         "impact": "15.7 J (11.6 ft-lb)",
         "bpm": "4,100",
@@ -305,7 +306,7 @@
       "model": "HM0870C",
       "image": "https://m.media-amazon.com/images/I/51RkyUhUSmL._AC_SL1500_.jpg",
       "price_checked": "2026-11-29",
-      "price": 444.50,
+      "price": 444.70,
       "rating": 4.7,
       "reviews_count": 164,
       "specs": {
@@ -330,7 +331,7 @@
         "Tool case included"
       ],
       "cons": [
-        "$444.50, the second most expensive here",
+        "$444.70, the second most expensive here",
         "Lower impact energy than the cheap breakers claim"
       ]
     },
@@ -378,14 +379,14 @@
       "image": "https://m.media-amazon.com/images/I/51rFUhGhcBL._AC_SL1000_.jpg",
       "price_checked": "2026-11-29",
       "price": 779.00,
-      "rating": 4.7,
-      "reviews_count": 261,
+      "rating": 4.8,
+      "reviews_count": 262,
       "specs": {"impact": "12.4 ft-lb", "bpm": "900-1,890, variable", "weight": "23 lb", "shank": "SDS-Max", "motor": "14 A"},
       "features": {"listed_impact": true, "vibration_control": true, "bits_included": false, "case": false},
       "verdict": "A contractor-grade 23 lb SDS-Max hammer with soft start, constant speed under load, a variable speed dial, a padded shock-absorbing rear handle and a service light.",
       "best_for": "Contractors who run a demo hammer for hours at a time.",
       "skip_if": "You have a weekend tile job; the cheaper breakers here will do it.",
-      "pros": ["Soft start and constant-speed electronics", "Variable speed dial", "4.7 stars across 261 reviews"],
+      "pros": ["Soft start and constant-speed electronics", "Variable speed dial", "4.8 stars across 262 reviews"],
       "cons": ["$779, no chisels or case listed", "23 lb"]
     }
   ],
@@ -399,7 +400,7 @@
       "price_checked": "2026-11-29",
       "price": 149.99,
       "rating": 4.4,
-      "reviews_count": 391,
+      "reviews_count": 392,
       "flag": "Claims 3,500 W; its own spec table says 13 A",
       "verdict": "The listing advertises a 3,500 W motor and 60 J, but its own spec table lists 13 amps at 110 V, about 1,430 W.",
       "reasons": [

@@ -6,7 +6,7 @@
  "title": "The 10 Best Digital Calipers",
  "subtitle": "6-inch digital calipers for woodworking, 3D printing, machining and DIY, ranked from live Amazon data.",
  "intro": "A digital caliper measures outside, inside, depth and step dimensions to a thousandth of an inch: bolt diameters, board thickness, 3D-print tolerances and drill bits. We ranked 10 best-sellers on rating, review volume and features (a stainless steel body, IP54 shop-dust and coolant protection, fraction readout and a data output port). The big divide is material: stainless steel calipers are accurate to about ±0.001 inch, while plastic ones read to ±0.01 inch, ten times coarser. They run from about $9 for Adoric's plastic caliper to $140 for Starrett's.",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-11-29",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -42,7 +42,7 @@
    "price": 21.45,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 8898,
+   "reviews_count": 8897,
    "score": 96,
    "award": "Best Overall",
    "best_for": "Getting every feature for the lowest price.",
@@ -83,11 +83,11 @@
    "price": 30.39,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3360,
+   "reviews_count": 3364,
    "score": 92,
    "award": null,
    "best_for": "Woodworking and machining where shop dust and oil are everywhere.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "The best all-round caliper for the money: hardened stainless steel, ±0.001-inch accuracy with 0.0005-inch resolution, an extra-large display, fraction readout and IP54 protection against shop dust and coolant.",
    "pros": [
     "IP54 sealed",
@@ -124,7 +124,7 @@
    "price": 38.21,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1908,
+   "reviews_count": 1909,
    "score": 92,
    "award": null,
    "best_for": "Machinists and anyone logging measurements.",
@@ -206,14 +206,14 @@
    "price": 18.79,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 12074,
+   "reviews_count": 12087,
    "score": 87,
    "award": null,
    "best_for": "3D printing, woodworking and general shop use on a budget.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "A widely reviewed steel caliper: polished stainless steel, ±0.001-inch accuracy, three units including fractions, and spare batteries and a case in the box, for about $24.",
    "pros": [
-    "12,074 reviews at 4.6 stars",
+    "12,087 reviews at 4.6 stars",
     "Stainless steel, ±0.001 in",
     "Spare batteries and case"
    ],
@@ -247,14 +247,14 @@
    "price": 21.24,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 23183,
+   "reviews_count": 23189,
    "score": 86,
    "award": null,
    "best_for": "A proven steel caliper with a case.",
    "bought_last_month": null,
-   "verdict": "A long-time best seller with 23,183 reviews: stainless steel, a knurled thumb roller, three units including fractions and a case.",
+   "verdict": "A long-time best seller with 23,189 reviews: stainless steel, a knurled thumb roller, three units including fractions and a case.",
    "pros": [
-    "23,183 reviews",
+    "23,189 reviews",
     "Inch, fraction and mm",
     "Case included"
    ],
@@ -288,11 +288,11 @@
    "price": 15.18,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 9010,
+   "reviews_count": 9022,
    "score": 86,
    "award": null,
    "best_for": "General shop measuring.",
-   "bought_last_month": "6K+/mo",
+   "bought_last_month": "9K+/mo",
    "verdict": "One of the best-selling steel calipers: stainless body, fraction readout and four measuring modes.",
    "pros": [
     "8,000+ sold last month",
@@ -370,11 +370,11 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 387,
+   "reviews_count": 390,
    "score": 82,
    "award": "Money No Object",
    "best_for": "Machinists who want Starrett on the bench.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "Starrett's electronic caliper: hardened stainless measuring surfaces, a fine-adjustment thumbwheel and 0.0005-inch resolution from the best-known name in American precision tools.",
    "pros": [
     "Starrett build quality",
@@ -411,7 +411,7 @@
    "price": 7.64,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 38313,
+   "reviews_count": 38326,
    "score": 76,
    "award": "Best Budget",
    "best_for": "Household measuring, crafts and a junk drawer.",
@@ -419,7 +419,7 @@
    "verdict": "The most-reviewed caliper here, for under $10, and fine for rough household measuring. It's plastic and reads only to ±0.01 inch, ten times coarser than a steel caliper.",
    "pros": [
     "$7.64",
-    "38,313 reviews; 8,000+ sold last month",
+    "38,326 reviews; 8,000+ sold last month",
     "Measures inside, outside, depth and step"
    ],
    "cons": [
@@ -453,7 +453,7 @@
    "price": 5.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 674,
+   "reviews_count": 676,
    "flag": "Sold as carbon fiber; reads only to ±0.01 in",
    "verdict": "A $6 caliper sold as carbon fiber with plastic-caliper accuracy. If you want a cheap one, the Adoric is $3 more with 60 times the reviews; if you need precision, buy steel.",
    "reasons": [
@@ -490,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the iGAGING Absolute Origin dropped from $47.77 to $38.21."

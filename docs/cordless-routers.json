@@ -6,7 +6,7 @@
  "title": "The 10 Best Cordless Routers",
  "subtitle": "Battery-powered compact and plunge routers for edges, hinges and laminate, ranked from live Amazon data.",
  "intro": "A cordless router is usually a compact (trim) router on a tool battery: perfect for edge profiles, hinge mortises, laminate and quick jobs away from an outlet. Most of the best sellers are bare tools for people already on a platform. We ranked 10 on rating, review volume and features (brushless motor, variable speed, soft start, LED and a battery in the box). They run from about $68 for RYOBI's ONE+ compact to $274 for DEWALT's 2-1/4 HP plunge router.",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-11-29",
  "audited": "2026-11-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -43,14 +43,14 @@
    "price": 113.49,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 10835,
+   "reviews_count": 10883,
    "score": 93,
    "award": null,
    "best_for": "DEWALT 20V MAX owners: the cordless compact router to own.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "The best-selling cordless router by a wide margin: brushless, with variable speed, soft start, electronic feedback that holds speed in the cut, an electric brake and dual LEDs. Bare tool for DEWALT 20V owners.",
    "pros": [
-    "10,835 reviews at 4.8 stars; 3,000+ sold last month",
+    "10,883 reviews at 4.8 stars; 3,000+ sold last month",
     "Brushless with soft start and constant-speed feedback",
     "Electric brake and dual LEDs"
    ],
@@ -89,7 +89,7 @@
    "score": 89,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners who want a brushless router under $100.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A brushless V20 router with variable speed, an LED and an edge guide and dust port in the box, for about $34 less than the DEWALT.",
    "pros": [
     "Brushless, variable speed, LED",
@@ -166,11 +166,11 @@
    "name": "Makita XTR01Z 18V LXT Brushless Cordless Compact Router, Tool Only",
    "brand": "Makita",
    "model": "XTR01Z",
-   "price": 155.09,
+   "price": 149.12,
    "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 2192,
-   "score": 87,
+   "rating": 4.7,
+   "reviews_count": 2200,
+   "score": 86,
    "award": null,
    "best_for": "Makita LXT owners who want a brushless router with a wide speed range.",
    "bought_last_month": "500+/mo",
@@ -208,14 +208,14 @@
    "name": "RYOBI ONE+ 18V Cordless Compact Fixed Base Router, Tool Only (PCL424B)",
    "brand": "RYOBI",
    "model": "PCL424B",
-   "price": 61.53,
+   "price": 63.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 644,
    "score": 84,
    "award": null,
    "best_for": "RYOBI ONE+ owners doing occasional edge work.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "The cheapest brand-name cordless router: a 3.2 lb ONE+ compact with a speed dial, micro depth dial, LED and dust port.",
    "pros": [
     "3.2 lbs",
@@ -254,7 +254,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 79,
+   "reviews_count": 80,
    "score": 84,
    "award": "Best Budget",
    "best_for": "Starting from nothing: a brushless router with batteries and bits.",
@@ -293,10 +293,10 @@
    "name": "DEWALT 20V MAX XR 2-1/4 Peak HP Plunge Router, Tool Only (DCW620B)",
    "brand": "DEWALT",
    "model": "DCW620B",
-   "price": 274.0,
+   "price": 295.34,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 183,
+   "reviews_count": 184,
    "score": 83,
    "award": "Money No Object",
    "best_for": "Plunge cuts, mortises and big bits with no cord.",
@@ -308,7 +308,7 @@
     "AIRLOCK dust collection"
    ],
    "cons": [
-    "$274 for the bare tool",
+    "$295.34 for the bare tool",
     "Needs a big DEWALT battery for full output"
    ],
    "specs": {
@@ -335,17 +335,17 @@
    "name": "Milwaukee M18 FUEL Cordless Compact Router, Tool Only (2723-20)",
    "brand": "Milwaukee",
    "model": "2723-20",
-   "price": 176.85,
+   "price": 188.97,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 4319,
+   "reviews_count": 4322,
    "score": 78,
    "award": null,
    "best_for": "Milwaukee M18 owners who want a top-rated compact router.",
    "bought_last_month": "600+/mo",
    "verdict": "Milwaukee's M18 compact router, tied for the best rating among the established routers here and tied for second on sales. The Amazon listing is nearly empty: it gives 1.25 HP and nothing about speed control, so check Milwaukee's site for features.",
    "pros": [
-    "4.8 stars across 4,319 reviews",
+    "4.8 stars across 4,322 reviews",
     "1.25 HP listed",
     "Runs on any M18 battery"
    ],
@@ -380,7 +380,7 @@
    "price": 57.75,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 36,
+   "reviews_count": 37,
    "score": 74,
    "award": null,
    "best_for": "M18 battery owners who rout edges now and then and don't want to pay for the Milwaukee router.",
@@ -506,6 +506,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-11-25",
    "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."

@@ -6,7 +6,7 @@
  "title": "The 10 Best Hacksaws",
  "subtitle": "High-tension, compact and mini hacksaws for cutting metal, PVC and bolts, ranked from live Amazon data.",
  "intro": "A hacksaw holds a thin blade under tension for clean, controlled cuts in metal, pipe and bolts. We ranked 10 best-sellers from LENOX, Milwaukee, CRAFTSMAN, Klein Tools and value brands on rating, review volume and features (high-tension frames, flush-cut blade angles, spare blades and blade storage).",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-11-29",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -81,14 +81,14 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 4822,
+   "reviews_count": 4825,
    "score": 87,
    "award": "Best Budget",
    "best_for": "Homeowners who want one good hacksaw.",
    "bought_last_month": "1K+/mo",
    "verdict": "The most-reviewed hacksaw here: a solid metal frame that tensions the blade to 225 lb, with 90- and 180-degree blade positions for flush cuts, for about $10.",
    "pros": [
-    "4.6 stars; 4,822 reviews",
+    "4.6 stars; 4,825 reviews",
     "About $10",
     "Flush-cut blade angle"
    ],
@@ -124,7 +124,7 @@
    "score": 87,
    "award": null,
    "best_for": "Trades who want a pro saw for less than the LENOX.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "Milwaukee's high-tension hacksaw with a reinforced frame, an easy high-leverage tension knob and storage for six spare blades.",
    "pros": [
     "Stores 6 blades",
@@ -159,7 +159,7 @@
    "price": 13.8,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 796,
+   "reviews_count": 798,
    "score": 86,
    "award": null,
    "best_for": "DIYers who go through blades.",
@@ -237,7 +237,7 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 538,
+   "reviews_count": 539,
    "score": 85,
    "award": null,
    "best_for": "Stocking a shop or garage with every size at once.",
@@ -281,7 +281,7 @@
    "score": 82,
    "award": null,
    "best_for": "A cheap spare for the garage.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A basic high-tension steel frame with a top-mounted knob, the cheapest full-size saw here.",
    "pros": [
     "Under $10",
@@ -354,7 +354,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2042,
+   "reviews_count": 2047,
    "score": 80,
    "award": null,
    "best_for": "Light jobs and tight spaces.",
@@ -398,7 +398,7 @@
    "score": 76,
    "award": null,
    "best_for": "Cutting in cabinets, crawlspaces and tight runs.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A compact Milwaukee saw for tight spots, with tool-free blade changes Milwaukee says are up to 10 times faster.",
    "pros": [
     "Compact",
@@ -435,7 +435,7 @@
    "price": 16.13,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2500,
+   "reviews_count": 2502,
    "flag": "No frame to tension a hacksaw blade",
    "verdict": "A handle that clamps short blades, sold as a hacksaw, though it has no frame to hold a blade in tension.",
    "reasons": [
@@ -472,6 +472,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-11-27",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 48-22-0012 dropped from $17.97 to $11.51."

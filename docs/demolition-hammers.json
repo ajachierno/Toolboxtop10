@@ -6,7 +6,7 @@
  "title": "The 10 Best Electric Demolition Hammers",
  "subtitle": "Electric demolition and jack hammers for tile removal, chipping and breaking concrete, ranked from live Amazon data.",
  "intro": "An electric demolition hammer chisels without drilling: light ones strip tile and mortar, heavy ones break slabs. We ranked 10 best-sellers from Berserker, VEVOR, XtremepowerUS, ENEACRO, Makita and Bosch on rating, review volume and features (a listed impact energy, vibration control, chisels and a case in the box). Wattage claims on this category run high, so compare amps and joules instead.",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-11-29",
  "audited": "2026-11-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -165,7 +165,7 @@
    "price": 205.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 378,
+   "reviews_count": 380,
    "score": 90,
    "award": null,
    "best_for": "Breaking slabs and digging hard ground with one kit.",
@@ -205,9 +205,9 @@
    "model": "11316EVS",
    "price": 779.0,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 261,
-   "score": 88,
+   "rating": 4.8,
+   "reviews_count": 262,
+   "score": 89,
    "award": null,
    "best_for": "Contractors who run a demo hammer for hours at a time.",
    "bought_last_month": null,
@@ -215,7 +215,7 @@
    "pros": [
     "Soft start and constant-speed electronics",
     "Variable speed dial",
-    "4.7 stars across 261 reviews"
+    "4.8 stars across 262 reviews"
    ],
    "cons": [
     "$779, no chisels or case listed",
@@ -246,9 +246,9 @@
    "model": "65F",
    "price": 212.32,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 277,
-   "score": 87,
+   "rating": 4.7,
+   "reviews_count": 278,
+   "score": 88,
    "award": null,
    "best_for": "Breaking concrete slabs, driveways and footings.",
    "bought_last_month": "100+/mo",
@@ -256,7 +256,7 @@
    "pros": [
     "55 J impact energy",
     "Anti-vibration design",
-    "4.6 stars"
+    "4.7 stars"
    ],
    "cons": [
     "31 lb",
@@ -326,7 +326,7 @@
    "name": "Makita HM0870C 11-Pound Demolition Hammer, SDS-Max",
    "brand": "Makita",
    "model": "HM0870C",
-   "price": 444.5,
+   "price": 444.7,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 164,
@@ -341,7 +341,7 @@
     "Tool case included"
    ],
    "cons": [
-    "$444.50, the second most expensive here",
+    "$444.70, the second most expensive here",
     "Lower impact energy than the cheap breakers claim"
    ],
    "specs": {
@@ -369,12 +369,12 @@
    "model": "61108-XP",
    "price": 149.95,
    "currency": "USD",
-   "rating": 4.6,
+   "rating": 4.5,
    "reviews_count": 4714,
-   "score": 85,
+   "score": 84,
    "award": null,
    "best_for": "Breaking up a patio, sidewalk or footing on a budget.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The best-selling and most-reviewed jack hammer here, sold with 16-inch point and flat chisels, gloves, goggles and a carrying case. It lists a 20-amp draw, more than a standard 15-amp household circuit is meant to supply.",
    "pros": [
     "4,714 reviews",
@@ -411,11 +411,11 @@
    "price": 109.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 371,
+   "reviews_count": 372,
    "score": 83,
    "award": null,
    "best_for": "Tile, mortar and light chipping.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A light SDS-Max chipping hammer like the Berserker 45HM, with an anti-scald front housing and 4.7 stars, tied for the highest-rated breaker here.",
    "pros": [
     "4.7 stars, highest here",
@@ -453,7 +453,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 391,
+   "reviews_count": 392,
    "flag": "Claims 3,500 W; its own spec table says 13 A",
    "verdict": "The listing advertises a 3,500 W motor and 60 J, but its own spec table lists 13 amps at 110 V, about 1,430 W.",
    "reasons": [
@@ -490,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 3500W 1900 BPM dropped from $169 to $149.99."
