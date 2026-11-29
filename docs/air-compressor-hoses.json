@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B07TV2F4YC",
-  "best_budget": "B08R1HY6G2",
+  "best_budget": "B08TZV5FWC",
   "money_no_object": "B001C6NC7O"
  },
  "products": [
@@ -40,7 +40,7 @@
    "name": "YOTOO Air Hose 3/8 in x 50 ft, Hybrid, with 1/4-Inch Industrial Quick Coupler",
    "brand": "YOTOO",
    "model": "3/8 x 50 coupler",
-   "price": 29.99,
+   "price": 23.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2467,
@@ -86,7 +86,7 @@
    "rating": 4.7,
    "reviews_count": 1743,
    "score": 94,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "General air tool use.",
    "bought_last_month": "1K+/mo",
    "verdict": "The best-selling hose here: YOTOO's 3/8-inch hybrid with brass fittings and bend restrictors at both ends.",
@@ -292,7 +292,7 @@
    "rating": 4.7,
    "reviews_count": 949,
    "score": 91,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Nailers and inflators.",
    "bought_last_month": "200+/mo",
    "verdict": "A 1/4-inch hybrid hose with a coupler and plug already on, rated to -40°F.",
@@ -496,6 +496,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the YOTOO 3/8 x 50 coupler dropped from $29.99 to $23.99."
+  },
   {
    "date": "2026-11-27",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the YOTOO 1/4 x 25 recoil dropped from $19.99 to $15.99."

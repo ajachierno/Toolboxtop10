@@ -40,7 +40,7 @@
    "name": "DEWALT DCS367B 20V MAX XR Brushless Reciprocating Saw (tool only)",
    "brand": "DEWALT",
    "model": "DCS367B",
-   "price": 199.0,
+   "price": 229.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 10900,
@@ -422,7 +422,7 @@
    "name": "RYOBI ONE+ 18V Cordless Reciprocating Saw (tool only)",
    "brand": "RYOBI",
    "model": "PCL515B",
-   "price": 54.72,
+   "price": 55.89,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1711,
@@ -508,6 +508,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCS367B rose from $199 to $229."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCS367B rose from $152.14 to $199; the Milwaukee 2719-20 rose from $119 to $139.99."

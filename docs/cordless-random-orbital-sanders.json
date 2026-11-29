@@ -333,7 +333,7 @@
    "name": "DEWALT 20V MAX XR 5 in. Random Orbital Sander, Cordless, Tool Only (DCW211B)",
    "brand": "DEWALT",
    "model": "DCW211B",
-   "price": 124.17,
+   "price": 124.14,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 44,
@@ -349,7 +349,7 @@
     "3-year limited warranty"
    ],
    "cons": [
-    "$124.17 for the bare tool",
+    "$124.14 for the bare tool",
     "Wireless vacuum start needs a compatible DEWALT extractor and a Tool Connect chip, both sold separately",
     "Sold by a third-party seller when we checked, not Amazon.com"
    ],
@@ -377,7 +377,7 @@
    "name": "RYOBI 18V ONE+ 5\" Random Orbit Sander Cordless",
    "brand": "RYOBI",
    "model": "P411",
-   "price": 52.35,
+   "price": 53.35,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 146,
@@ -419,7 +419,7 @@
    "name": "RYOBI ONE+ 18V Cordless 5 in. Random Orbit Sander, Tool Only (PCL406B)",
    "brand": "RYOBI",
    "model": "PCL406B",
-   "price": 47.59,
+   "price": 51.58,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 873,
@@ -427,11 +427,11 @@
    "award": null,
    "best_for": "RYOBI ONE+ owners who want a low-cost bare sander.",
    "bought_last_month": "600+/mo",
-   "verdict": "RYOBI's 18V ONE+ 5-inch random orbit sander, sold as a bare tool for $47.59. It runs on any RYOBI ONE+ battery.",
+   "verdict": "RYOBI's 18V ONE+ 5-inch random orbit sander, sold as a bare tool for $51.58. It runs on any RYOBI ONE+ battery.",
    "pros": [
     "600+ bought last month, 4.6 stars across 873 reviews",
     "Runs on any RYOBI ONE+ 18V battery",
-    "$47.59 for the bare tool"
+    "$51.58 for the bare tool"
    ],
    "cons": [
     "Sold by a third-party seller; the listing shows a 30-day warranty",
@@ -508,6 +508,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL406B rose from $47.59 to $51.58."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL406B dropped from $52 to $47.59."

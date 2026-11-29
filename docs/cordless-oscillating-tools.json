@@ -124,7 +124,7 @@
    "name": "DEWALT DCS356B 20V MAX XR Brushless Oscillating Tool (tool only)",
    "brand": "DEWALT",
    "model": "DCS356B",
-   "price": 91.82,
+   "price": 92.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 14562,
@@ -166,7 +166,7 @@
    "name": "Milwaukee M12 FUEL Brushless Oscillating Tool (tool only)",
    "brand": "Milwaukee",
    "model": "2526-20",
-   "price": 119.0,
+   "price": 119.65,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 372,
@@ -378,7 +378,7 @@
    "name": "Milwaukee 2626-20 M18 Cordless Multi-Tool (tool only)",
    "brand": "Milwaukee",
    "model": "2626-20",
-   "price": 130.52,
+   "price": 114.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 5708,
@@ -504,6 +504,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2626-20 dropped from $130.52 to $114."
+  },
   {
    "date": "2026-11-26",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2626-20 rose from $114 to $124."

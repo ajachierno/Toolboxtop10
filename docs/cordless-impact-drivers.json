@@ -40,7 +40,7 @@
    "name": "Milwaukee 3453-20 M12 FUEL 1/4\" Hex Impact Driver (tool only)",
    "brand": "Milwaukee",
    "model": "3453-20",
-   "price": 94.39,
+   "price": 88.87,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1767,
@@ -57,7 +57,7 @@
    "cons": [
     "Tool only — no battery or charger",
     "M12 batteries don't fit Milwaukee's M18 tools",
-    "$94.39 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)"
+    "$88.87 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)"
    ],
    "specs": {
     "voltage": "12V",
@@ -86,7 +86,7 @@
    "name": "DEWALT DCF845B 20V MAX XR 3-Speed Impact Driver (tool only)",
    "brand": "DEWALT",
    "model": "DCF845B",
-   "price": 116.4,
+   "price": 114.95,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3303,
@@ -225,7 +225,7 @@
    "name": "DEWALT ATOMIC DCF809B 20V MAX Brushless Impact Driver (tool only)",
    "brand": "DEWALT",
    "model": "DCF809B",
-   "price": 99.0,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3359,
@@ -317,7 +317,7 @@
    "name": "DEWALT DCF870B 20V MAX Hydraulic Impact Driver (tool only)",
    "brand": "DEWALT",
    "model": "DCF870B",
-   "price": 173.7,
+   "price": 169.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 930,
@@ -409,7 +409,7 @@
    "name": "Milwaukee 2953-20 M18 1/4\" Hex Impact Driver (tool only)",
    "brand": "Milwaukee",
    "model": "2953-20",
-   "price": 128.0,
+   "price": 123.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 424,
@@ -425,7 +425,7 @@
    ],
    "cons": [
     "Tool only — no battery or charger",
-    "$128, more than the M12 FUEL 3453-20 ($94.39)",
+    "$123, more than the M12 FUEL 3453-20 ($88.87)",
     "The listing doesn't say whether the motor is brushless"
    ],
    "specs": {
@@ -544,6 +544,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCF809B dropped from $99 to $89.99."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the AVID POWER Impact Kit dropped from $54.99 to $39.99; the DEWALT DCF809B rose from $89.99 to $99."
