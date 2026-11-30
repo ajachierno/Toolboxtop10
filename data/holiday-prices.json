@@ -31,6 +31,7 @@
  },
  "B00002N5KQ": {
   "checked": "2026-11-30",
+  "list_price": 16.39,
   "price": 12.97,
   "rating": 4.7,
   "reviews_count": 8249
@@ -67,6 +68,7 @@
  },
  "B00005RHPD": {
   "checked": "2026-11-30",
+  "list_price": 289.0,
   "price": 212.42,
   "rating": 4.7,
   "reviews_count": 5009
@@ -121,6 +123,7 @@
  },
  "B000BQKXLE": {
   "checked": "2026-11-30",
+  "list_price": 9.99,
   "price": 7.59,
   "rating": 4.7,
   "reviews_count": 17129
@@ -175,7 +178,7 @@
  },
  "B000OCHCIW": {
   "checked": "2026-11-30",
-  "price": 478.28,
+  "price": 477.9,
   "rating": 4.5,
   "reviews_count": 926
  },
@@ -192,14 +195,14 @@
   "reviews_count": 1021
  },
  "B0010DHFTK": {
-  "checked": "2026-11-28",
-  "price": 124.0,
+  "checked": "2026-11-30",
+  "price": 114.08,
   "rating": 4.8,
   "reviews_count": 3974
  },
  "B00140X8W2": {
   "checked": "2026-11-30",
-  "price": 147.6,
+  "price": 145.59,
   "rating": 4.7,
   "reviews_count": 162
  },
@@ -235,12 +238,13 @@
  },
  "B001QFYD2E": {
   "checked": "2026-11-30",
-  "price": 139.0,
+  "price": 129.99,
   "rating": 4.7,
   "reviews_count": 837
  },
  "B001XBI1E2": {
   "checked": "2026-11-30",
+  "list_price": 14.99,
   "price": 6.83,
   "rating": 4.5,
   "reviews_count": 1357
@@ -295,6 +299,7 @@
  },
  "B004GIO0F8": {
   "checked": "2026-11-30",
+  "list_price": 32.98,
   "price": 26.97,
   "rating": 4.8,
   "reviews_count": 29169
@@ -307,6 +312,7 @@
  },
  "B005DI0XM4": {
   "checked": "2026-11-30",
+  "list_price": 69.95,
   "price": 49.95,
   "rating": 4.7,
   "reviews_count": 10068
@@ -367,7 +373,7 @@
  },
  "B007QUZ16A": {
   "checked": "2026-11-30",
-  "price": 143.99,
+  "price": 146.21,
   "rating": 4.8,
   "reviews_count": 5230
  },
@@ -379,6 +385,7 @@
  },
  "B007SWZ7EC": {
   "checked": "2026-11-30",
+  "list_price": 104.99,
   "price": 91.13,
   "rating": 4.6,
   "reviews_count": 891
@@ -482,6 +489,7 @@
  },
  "B00DRBBRU6": {
   "checked": "2026-11-30",
+  "list_price": 299.99,
   "price": 159.99,
   "rating": 4.4,
   "reviews_count": 6227
@@ -542,6 +550,7 @@
  },
  "B00HH4K4HQ": {
   "checked": "2026-11-30",
+  "list_price": 99.99,
   "price": 79.0,
   "rating": 4.4,
   "reviews_count": 9779
@@ -632,19 +641,21 @@
  },
  "B00OJ72L84": {
   "checked": "2026-11-30",
+  "list_price": 41.99,
   "price": 38.38,
   "rating": 4.6,
   "reviews_count": 9185
  },
  "B00OW5AJTG": {
   "checked": "2026-11-30",
+  "list_price": 54.99,
   "price": 42.44,
   "rating": 4.5,
   "reviews_count": 8008
  },
  "B00P888CCM": {
   "checked": "2026-11-30",
-  "price": 159.33,
+  "price": 158.33,
   "rating": 4.7,
   "reviews_count": 963
  },
@@ -740,6 +751,7 @@
  },
  "B015W3BAW6": {
   "checked": "2026-11-30",
+  "list_price": 17.72,
   "price": 15.53,
   "rating": 4.4,
   "reviews_count": 14650
@@ -758,7 +770,7 @@
  },
  "B016ERLYE8": {
   "checked": "2026-11-30",
-  "price": 418.95,
+  "price": 379.0,
   "rating": 4.7,
   "reviews_count": 841
  },
@@ -776,6 +788,7 @@
  },
  "B017SODKZ2": {
   "checked": "2026-11-30",
+  "list_price": 29.99,
   "price": 24.69,
   "rating": 4.7,
   "reviews_count": 16995
@@ -812,18 +825,21 @@
  },
  "B01BD81BLO": {
   "checked": "2026-11-30",
+  "list_price": 69.99,
   "price": 59.0,
   "rating": 4.6,
   "reviews_count": 14254
  },
  "B01BHJE0J4": {
   "checked": "2026-11-30",
+  "list_price": 289.99,
   "price": 159.98,
   "rating": 4.8,
   "reviews_count": 8076
  },
  "B01BJ2YRPQ": {
   "checked": "2026-11-30",
+  "list_price": 49.97,
   "price": 36.78,
   "rating": 4.4,
   "reviews_count": 3250
@@ -842,7 +858,7 @@
  },
  "B01FHOWQQO": {
   "checked": "2026-11-30",
-  "price": 156.85,
+  "price": 156.8,
   "rating": 4.7,
   "reviews_count": 4655
  },
@@ -878,6 +894,7 @@
  },
  "B01JYCVU2Q": {
   "checked": "2026-11-30",
+  "list_price": 11.99,
   "price": 8.49,
   "rating": 4.5,
   "reviews_count": 14055
@@ -896,12 +913,14 @@
  },
  "B06WLJH9TB": {
   "checked": "2026-11-30",
-  "price": 69.82,
+  "list_price": 87.99,
+  "price": 69.83,
   "rating": 4.6,
   "reviews_count": 2485
  },
  "B06XF8KV58": {
   "checked": "2026-11-30",
+  "list_price": 395.97,
   "price": 359.0,
   "rating": 4.7,
   "reviews_count": 3445
@@ -932,12 +951,14 @@
  },
  "B0733NWRCS": {
   "checked": "2026-11-30",
+  "list_price": 5.99,
   "price": 4.99,
   "rating": 4.5,
   "reviews_count": 3813
  },
  "B073XKQQQW": {
   "checked": "2026-11-30",
+  "list_price": 34.99,
   "price": 27.18,
   "rating": 4.5,
   "reviews_count": 24559
@@ -986,6 +1007,7 @@
  },
  "B076HPKK19": {
   "checked": "2026-11-30",
+  "list_price": 89.99,
   "price": 69.99,
   "rating": 4.6,
   "reviews_count": 10095
@@ -1044,8 +1066,15 @@
   "rating": 4.6,
   "reviews_count": 3804
  },
+ "B078S1X5TW": {
+  "checked": "2026-11-30",
+  "price": 75.99,
+  "rating": 4.4,
+  "reviews_count": 416
+ },
  "B078S5QMFG": {
   "checked": "2026-11-30",
+  "list_price": 28.99,
   "price": 24.64,
   "rating": 4.6,
   "reviews_count": 38599
@@ -1070,6 +1099,7 @@
  },
  "B07CQK4ZL4": {
   "checked": "2026-11-30",
+  "list_price": 79.99,
   "price": 63.99,
   "rating": 4.4,
   "reviews_count": 4272
@@ -1094,6 +1124,7 @@
  },
  "B07DFFYCXS": {
   "checked": "2026-11-30",
+  "list_price": 9.49,
   "price": 7.64,
   "rating": 4.5,
   "reviews_count": 38328
@@ -1118,6 +1149,7 @@
  },
  "B07FV12KP7": {
   "checked": "2026-11-30",
+  "list_price": 149.99,
   "price": 84.99,
   "rating": 4.0,
   "reviews_count": 1272
@@ -1154,6 +1186,7 @@
  },
  "B07H39S9JQ": {
   "checked": "2026-11-30",
+  "list_price": 179.0,
   "price": 127.0,
   "rating": 4.6,
   "reviews_count": 18768
@@ -1166,6 +1199,7 @@
  },
  "B07HNRQF2Z": {
   "checked": "2026-11-30",
+  "list_price": 189.99,
   "price": 165.98,
   "rating": 4.7,
   "reviews_count": 490
@@ -1178,6 +1212,7 @@
  },
  "B07JY2MWLF": {
   "checked": "2026-11-30",
+  "list_price": 279.0,
   "price": 187.99,
   "rating": 4.6,
   "reviews_count": 485
@@ -1202,6 +1237,7 @@
  },
  "B07KHG79Z8": {
   "checked": "2026-11-30",
+  "list_price": 17.07,
   "price": 8.98,
   "rating": 4.7,
   "reviews_count": 3032
@@ -1238,6 +1274,7 @@
  },
  "B07M62L77L": {
   "checked": "2026-11-30",
+  "list_price": 189.0,
   "price": 129.0,
   "rating": 4.7,
   "reviews_count": 2293
@@ -1268,7 +1305,8 @@
  },
  "B07MHZJVM4": {
   "checked": "2026-11-30",
-  "price": 95.0,
+  "list_price": 139.0,
+  "price": 95.39,
   "rating": 4.6,
   "reviews_count": 1360
  },
@@ -1286,6 +1324,7 @@
  },
  "B07MXB85S3": {
   "checked": "2026-11-30",
+  "list_price": 189.99,
   "price": 126.94,
   "rating": 4.8,
   "reviews_count": 5661
@@ -1304,6 +1343,7 @@
  },
  "B07P5D6M4V": {
   "checked": "2026-11-30",
+  "list_price": 45.99,
   "price": 36.53,
   "rating": 4.5,
   "reviews_count": 6316
@@ -1322,7 +1362,7 @@
  },
  "B07QH3MBQ2": {
   "checked": "2026-11-30",
-  "price": 129.0,
+  "price": 126.92,
   "rating": 4.6,
   "reviews_count": 721
  },
@@ -1364,6 +1404,7 @@
  },
  "B07R92S9YZ": {
   "checked": "2026-11-30",
+  "list_price": 16.98,
   "price": 9.99,
   "rating": 4.6,
   "reviews_count": 4824
@@ -1478,6 +1519,7 @@
  },
  "B07VTPJXH9": {
   "checked": "2026-11-30",
+  "list_price": 24.99,
   "price": 18.75,
   "rating": 4.6,
   "reviews_count": 11261
@@ -1490,6 +1532,7 @@
  },
  "B07W46BX31": {
   "checked": "2026-11-30",
+  "list_price": 39.95,
   "price": 23.77,
   "rating": 4.4,
   "reviews_count": 64386
@@ -1532,6 +1575,7 @@
  },
  "B07Z481NJM": {
   "checked": "2026-11-30",
+  "list_price": 349.99,
   "price": 255.52,
   "rating": 4.4,
   "reviews_count": 4324
@@ -1556,13 +1600,14 @@
  },
  "B082R1PJTD": {
   "checked": "2026-11-30",
+  "list_price": 16.99,
   "price": 13.99,
   "rating": 4.2,
   "reviews_count": 15840
  },
  "B082VBWGTZ": {
   "checked": "2026-11-30",
-  "price": 22.76,
+  "price": 38.99,
   "rating": 4.6,
   "reviews_count": 13433
  },
@@ -1586,7 +1631,7 @@
  },
  "B085B253MD": {
   "checked": "2026-11-30",
-  "price": 144.0,
+  "price": 141.32,
   "rating": 4.8,
   "reviews_count": 12727
  },
@@ -1598,6 +1643,7 @@
  },
  "B085NX87K3": {
   "checked": "2026-11-30",
+  "list_price": 39.99,
   "price": 28.99,
   "rating": 4.5,
   "reviews_count": 9840
@@ -1622,18 +1668,21 @@
  },
  "B0875RW1Y6": {
   "checked": "2026-11-30",
+  "list_price": 21.99,
   "price": 18.69,
   "rating": 4.7,
   "reviews_count": 5849
  },
  "B087BP39S5": {
   "checked": "2026-11-30",
+  "list_price": 29.99,
   "price": 23.99,
   "rating": 4.5,
   "reviews_count": 6935
  },
  "B087CN1ZDJ": {
   "checked": "2026-11-30",
+  "list_price": 29.99,
   "price": 22.78,
   "rating": 4.6,
   "reviews_count": 2233
@@ -1652,6 +1701,7 @@
  },
  "B089N83CWF": {
   "checked": "2026-11-30",
+  "list_price": 129.99,
   "price": 102.44,
   "rating": 4.7,
   "reviews_count": 1913
@@ -1688,6 +1738,7 @@
  },
  "B08CX9W7G3": {
   "checked": "2026-11-30",
+  "list_price": 17.49,
   "price": 11.19,
   "rating": 4.5,
   "reviews_count": 25529
@@ -1700,12 +1751,14 @@
  },
  "B08F9RFJ2K": {
   "checked": "2026-11-30",
+  "list_price": 329.99,
   "price": 279.0,
   "rating": 4.5,
   "reviews_count": 3093
  },
  "B08FR1PDR9": {
   "checked": "2026-11-30",
+  "list_price": 39.99,
   "price": 27.97,
   "rating": 4.5,
   "reviews_count": 11179
@@ -1778,12 +1831,14 @@
  },
  "B08NTW1613": {
   "checked": "2026-11-30",
+  "list_price": 87.99,
   "price": 31.99,
   "rating": 4.4,
   "reviews_count": 740
  },
  "B08NWXBCX5": {
   "checked": "2026-11-30",
+  "list_price": 17.99,
   "price": 14.21,
   "rating": 4.4,
   "reviews_count": 8311
@@ -1820,6 +1875,7 @@
  },
  "B08T6KW58N": {
   "checked": "2026-11-30",
+  "list_price": 58.99,
   "price": 42.99,
   "rating": 4.7,
   "reviews_count": 2159
@@ -1832,6 +1888,7 @@
  },
  "B08VHYX96W": {
   "checked": "2026-11-30",
+  "list_price": 29.99,
   "price": 20.99,
   "rating": 4.3,
   "reviews_count": 13333
@@ -1862,7 +1919,7 @@
  },
  "B08XF7BWQ4": {
   "checked": "2026-11-30",
-  "price": 89.99,
+  "price": 99.0,
   "rating": 4.7,
   "reviews_count": 661
  },
@@ -1940,13 +1997,14 @@
  },
  "B097SXK3FG": {
   "checked": "2026-11-30",
+  "list_price": 11.99,
   "price": 9.48,
   "rating": 4.8,
   "reviews_count": 11712
  },
  "B0989YML7R": {
   "checked": "2026-11-30",
-  "price": 100.13,
+  "price": 107.0,
   "rating": 4.8,
   "reviews_count": 8516
  },
@@ -1958,6 +2016,7 @@
  },
  "B09BYWBHRT": {
   "checked": "2026-11-30",
+  "list_price": 29.99,
   "price": 25.48,
   "rating": 4.6,
   "reviews_count": 1425
@@ -1970,12 +2029,14 @@
  },
  "B09F92S5VB": {
   "checked": "2026-11-30",
+  "list_price": 15.99,
   "price": 13.29,
   "rating": 4.6,
   "reviews_count": 2369
  },
  "B09FFCGLHK": {
   "checked": "2026-11-30",
+  "list_price": 9.99,
   "price": 8.49,
   "rating": 4.7,
   "reviews_count": 28279
@@ -2032,6 +2093,7 @@
  },
  "B09QPQN84R": {
   "checked": "2026-11-30",
+  "list_price": 89.99,
   "price": 63.15,
   "rating": 4.4,
   "reviews_count": 664
@@ -2062,6 +2124,7 @@
  },
  "B09SY912MK": {
   "checked": "2026-11-30",
+  "list_price": 699.99,
   "price": 427.0,
   "rating": 4.4,
   "reviews_count": 693
@@ -2080,6 +2143,7 @@
  },
  "B09YYJ58R6": {
   "checked": "2026-11-30",
+  "list_price": 7.99,
   "price": 5.2,
   "rating": 4.7,
   "reviews_count": 6434
@@ -2302,6 +2366,7 @@
  },
  "B0BT8XB4MK": {
   "checked": "2026-11-30",
+  "list_price": 63.99,
   "price": 51.99,
   "rating": 4.3,
   "reviews_count": 1675
@@ -2314,12 +2379,14 @@
  },
  "B0BTP57RHQ": {
   "checked": "2026-11-30",
+  "list_price": 39.99,
   "price": 29.99,
   "rating": 4.6,
   "reviews_count": 931
  },
  "B0BV17VLYG": {
   "checked": "2026-11-30",
+  "list_price": 179.0,
   "price": 98.99,
   "rating": 4.8,
   "reviews_count": 1857
@@ -2344,6 +2411,7 @@
  },
  "B0BVBQ2BMM": {
   "checked": "2026-11-30",
+  "list_price": 36.99,
   "price": 31.99,
   "rating": 4.3,
   "reviews_count": 1138
@@ -2368,6 +2436,7 @@
  },
  "B0BWSPLN9S": {
   "checked": "2026-11-30",
+  "list_price": 89.98,
   "price": 82.96,
   "rating": 4.8,
   "reviews_count": 706
@@ -2386,18 +2455,21 @@
  },
  "B0BZ3NRD2C": {
   "checked": "2026-11-30",
+  "list_price": 42.99,
   "price": 34.39,
   "rating": 4.3,
   "reviews_count": 190
  },
  "B0BZ3VDDBL": {
   "checked": "2026-11-30",
+  "list_price": 379.0,
   "price": 358.82,
   "rating": 4.4,
   "reviews_count": 417
  },
  "B0BZS2BY8T": {
   "checked": "2026-11-30",
+  "list_price": 59.99,
   "price": 47.49,
   "rating": 4.6,
   "reviews_count": 386
@@ -2411,12 +2483,14 @@
  },
  "B0BZTVNRMQ": {
   "checked": "2026-11-30",
+  "list_price": 99.99,
   "price": 84.99,
   "rating": 4.4,
   "reviews_count": 286
  },
  "B0BZTYWZ6F": {
   "checked": "2026-11-30",
+  "list_price": 71.9,
   "price": 57.94,
   "rating": 4.5,
   "reviews_count": 545
@@ -2436,6 +2510,7 @@
  },
  "B0C27CF6JC": {
   "checked": "2026-11-30",
+  "list_price": 129.99,
   "price": 99.99,
   "rating": 4.5,
   "reviews_count": 672
@@ -2448,12 +2523,13 @@
  },
  "B0C2JRG2MZ": {
   "checked": "2026-11-30",
-  "price": 229.0,
+  "price": 239.99,
   "rating": 4.5,
   "reviews_count": 194
  },
  "B0C37548K6": {
   "checked": "2026-11-30",
+  "list_price": 83.9,
   "price": 63.92,
   "rating": 4.4,
   "reviews_count": 1414
@@ -2466,24 +2542,28 @@
  },
  "B0C3TGRLLM": {
   "checked": "2026-11-30",
+  "list_price": 179.0,
   "price": 99.0,
   "rating": 4.8,
   "reviews_count": 2513
  },
  "B0C42Y5TPD": {
   "checked": "2026-11-30",
+  "list_price": 93.98,
   "price": 51.29,
   "rating": 4.6,
   "reviews_count": 6853
  },
  "B0C4GH9Y2P": {
   "checked": "2026-11-30",
+  "list_price": 79.98,
   "price": 56.99,
   "rating": 4.4,
   "reviews_count": 561
  },
  "B0C4KQGQ92": {
   "checked": "2026-11-30",
+  "list_price": 59.99,
   "price": 48.37,
   "rating": 4.7,
   "reviews_count": 1436
@@ -2502,6 +2582,7 @@
  },
  "B0C8B2NWKK": {
   "checked": "2026-11-30",
+  "list_price": 32.99,
   "price": 25.42,
   "rating": 4.6,
   "reviews_count": 1859
@@ -2514,6 +2595,7 @@
  },
  "B0CB8NGFCR": {
   "checked": "2026-11-30",
+  "list_price": 69.9,
   "price": 54.9,
   "rating": 4.5,
   "reviews_count": 818
@@ -2526,6 +2608,7 @@
  },
  "B0CC1Z35Y7": {
   "checked": "2026-11-30",
+  "list_price": 49.99,
   "price": 39.99,
   "rating": 4.8,
   "reviews_count": 1430
@@ -2544,6 +2627,7 @@
  },
  "B0CFF83CWW": {
   "checked": "2026-11-30",
+  "list_price": 49.97,
   "price": 33.2,
   "rating": 4.5,
   "reviews_count": 1183
@@ -2563,6 +2647,7 @@
  },
  "B0CGLPL4PS": {
   "checked": "2026-11-30",
+  "list_price": 44.99,
   "price": 34.99,
   "rating": 4.7,
   "reviews_count": 1952
@@ -2623,6 +2708,7 @@
  },
  "B0CRRKRJ2S": {
   "checked": "2026-11-30",
+  "list_price": 146.99,
   "price": 102.59,
   "rating": 4.6,
   "reviews_count": 6374
@@ -2635,6 +2721,7 @@
  },
  "B0CS3B7MD8": {
   "checked": "2026-11-30",
+  "list_price": 39.99,
   "price": 21.83,
   "rating": 4.3,
   "reviews_count": 21534
@@ -2671,6 +2758,7 @@
  },
  "B0CZ99CNY1": {
   "checked": "2026-11-30",
+  "list_price": 97.88,
   "price": 74.38,
   "rating": 4.7,
   "reviews_count": 578
@@ -2683,6 +2771,7 @@
  },
  "B0D17S7D1B": {
   "checked": "2026-11-30",
+  "list_price": 64.99,
   "price": 49.99,
   "rating": 4.4,
   "reviews_count": 654
@@ -2713,6 +2802,7 @@
  },
  "B0D3GTFJRM": {
   "checked": "2026-11-30",
+  "list_price": 99.99,
   "price": 69.99,
   "rating": 4.3,
   "reviews_count": 186
@@ -2779,12 +2869,14 @@
  },
  "B0D91VSS5P": {
   "checked": "2026-11-30",
+  "list_price": 109.99,
   "price": 82.49,
   "rating": 4.4,
   "reviews_count": 5861
  },
  "B0D948DG53": {
   "checked": "2026-11-30",
+  "list_price": 77.9,
   "price": 66.22,
   "rating": 4.6,
   "reviews_count": 591
@@ -2803,6 +2895,7 @@
  },
  "B0DCNWJKZX": {
   "checked": "2026-11-30",
+  "list_price": 14.99,
   "price": 9.48,
   "rating": 4.7,
   "reviews_count": 1059
@@ -2834,6 +2927,7 @@
  },
  "B0DJCTVC9R": {
   "checked": "2026-11-30",
+  "list_price": 39.99,
   "price": 31.99,
   "rating": 4.5,
   "reviews_count": 254
@@ -2846,18 +2940,21 @@
  },
  "B0DKF7B8VK": {
   "checked": "2026-11-30",
+  "list_price": 22.9,
   "price": 18.39,
   "rating": 4.6,
   "reviews_count": 276
  },
  "B0DKHCFZXV": {
   "checked": "2026-11-30",
+  "list_price": 624.99,
   "price": 474.97,
   "rating": 4.7,
   "reviews_count": 200
  },
  "B0DL5N42M9": {
   "checked": "2026-11-30",
+  "list_price": 59.97,
   "price": 56.97,
   "rating": 4.5,
   "reviews_count": 256
@@ -2888,12 +2985,14 @@
  },
  "B0DLNNJ6MC": {
   "checked": "2026-11-30",
+  "list_price": 9.99,
   "price": 7.99,
   "rating": 4.7,
   "reviews_count": 997
  },
  "B0DLVSJ9KY": {
   "checked": "2026-11-30",
+  "list_price": 84.99,
   "price": 71.98,
   "rating": 4.4,
   "reviews_count": 588
@@ -2918,6 +3017,7 @@
  },
  "B0DPW3VYX5": {
   "checked": "2026-11-30",
+  "list_price": 69.99,
   "price": 59.99,
   "rating": 4.5,
   "reviews_count": 821
@@ -2960,6 +3060,7 @@
  },
  "B0DSK5PHZ7": {
   "checked": "2026-11-30",
+  "list_price": 12.99,
   "price": 8.53,
   "rating": 4.6,
   "reviews_count": 6467
@@ -2972,6 +3073,7 @@
  },
  "B0DV6M6Y6F": {
   "checked": "2026-11-30",
+  "list_price": 479.0,
   "price": 359.0,
   "rating": 4.3,
   "reviews_count": 102
@@ -2990,6 +3092,7 @@
  },
  "B0F18SDY67": {
   "checked": "2026-11-30",
+  "list_price": 129.99,
   "price": 104.49,
   "rating": 4.5,
   "reviews_count": 447
@@ -3008,6 +3111,7 @@
  },
  "B0F296QZPS": {
   "checked": "2026-11-30",
+  "list_price": 269.99,
   "price": 215.99,
   "rating": 4.1,
   "reviews_count": 39
@@ -3032,6 +3136,7 @@
  },
  "B0F59R37B9": {
   "checked": "2026-11-30",
+  "list_price": 49.99,
   "price": 32.99,
   "rating": 4.2,
   "reviews_count": 321
@@ -3045,6 +3150,7 @@
  },
  "B0F626NYWM": {
   "checked": "2026-11-30",
+  "list_price": 69.99,
   "price": 53.14,
   "rating": 4.3,
   "reviews_count": 873
@@ -3075,18 +3181,21 @@
  },
  "B0F91652KM": {
   "checked": "2026-11-30",
+  "list_price": 199.99,
   "price": 119.99,
   "rating": 4.6,
   "reviews_count": 224
  },
  "B0F9PKQBJ2": {
   "checked": "2026-11-30",
+  "list_price": 75.99,
   "price": 60.79,
   "rating": 4.5,
   "reviews_count": 510
  },
  "B0FBPB1MJ8": {
   "checked": "2026-11-30",
+  "list_price": 179.0,
   "price": 111.94,
   "rating": 4.6,
   "reviews_count": 774
@@ -3099,6 +3208,7 @@
  },
  "B0FCZRMWYF": {
   "checked": "2026-11-30",
+  "list_price": 79.99,
   "price": 72.0,
   "rating": 4.1,
   "reviews_count": 136
@@ -3117,6 +3227,7 @@
  },
  "B0FH4MDXK1": {
   "checked": "2026-11-30",
+  "list_price": 129.99,
   "price": 108.29,
   "rating": 4.4,
   "reviews_count": 5331
@@ -3141,6 +3252,7 @@
  },
  "B0FKHGHLZZ": {
   "checked": "2026-11-30",
+  "list_price": 575.0,
   "price": 475.0,
   "rating": 4.5,
   "reviews_count": 204
@@ -3159,6 +3271,7 @@
  },
  "B0FLCR3GDS": {
   "checked": "2026-11-30",
+  "list_price": 29.99,
   "price": 25.44,
   "rating": 4.8,
   "reviews_count": 94
@@ -3171,6 +3284,7 @@
  },
  "B0FM87ZKTT": {
   "checked": "2026-11-30",
+  "list_price": 62.99,
   "price": 57.7,
   "rating": 4.6,
   "reviews_count": 206
@@ -3243,12 +3357,14 @@
  },
  "B0G64CMJJQ": {
   "checked": "2026-11-30",
+  "list_price": 64.99,
   "price": 55.24,
   "rating": 4.7,
   "reviews_count": 561
  },
  "B0G6CRNHH5": {
   "checked": "2026-11-30",
+  "list_price": 139.99,
   "price": 111.99,
   "rating": 4.3,
   "reviews_count": 50
@@ -3261,6 +3377,7 @@
  },
  "B0G7DY678V": {
   "checked": "2026-11-30",
+  "list_price": 59.99,
   "price": 47.48,
   "rating": 4.4,
   "reviews_count": 4267
@@ -3301,6 +3418,13 @@
   "rating": 4.8,
   "reviews_count": 67
  },
+ "B0GJZ1G942": {
+  "checked": "2026-11-30",
+  "list_price": 209.99,
+  "price": 159.99,
+  "rating": 4.4,
+  "reviews_count": 773
+ },
  "B0GKZPL1JY": {
   "checked": "2026-11-30",
   "price": 89.99,
@@ -3315,12 +3439,14 @@
  },
  "B0GR1K5HK1": {
   "checked": "2026-11-30",
+  "list_price": 399.0,
   "price": 269.0,
   "rating": 4.8,
   "reviews_count": 956
  },
  "B0GR4HLXV8": {
   "checked": "2026-11-30",
+  "list_price": 99.99,
   "price": 89.99,
   "rating": 4.3,
   "reviews_count": 62
@@ -3339,12 +3465,14 @@
  },
  "B0GTJ85MYG": {
   "checked": "2026-11-30",
+  "list_price": 129.99,
   "price": 103.99,
   "rating": 4.6,
   "reviews_count": 191
  },
  "B0GTRV9FTK": {
   "checked": "2026-11-30",
+  "list_price": 17.99,
   "price": 14.27,
   "rating": 4.8,
   "reviews_count": 6530
@@ -3357,6 +3485,7 @@
  },
  "B0GTYM1QHG": {
   "checked": "2026-11-30",
+  "list_price": 49.99,
   "price": 35.9,
   "rating": 4.6,
   "reviews_count": 125
@@ -3374,7 +3503,8 @@
   "reviews_count": 82
  },
  "B0GXG3D93Z": {
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
+  "list_price": 79.99,
   "price": 59.99,
   "rating": 4.8,
   "reviews_count": 62
@@ -3393,6 +3523,7 @@
  },
  "B0H9DJPGDS": {
   "checked": "2026-11-30",
+  "list_price": 56.9,
   "price": 48.36,
   "rating": 4.5,
   "reviews_count": 209
@@ -3417,6 +3548,7 @@
  },
  "B0HJ1C59F9": {
   "checked": "2026-11-30",
+  "list_price": 229.99,
   "price": 195.49,
   "rating": 4.3,
   "reviews_count": 1129
@@ -3429,12 +3561,14 @@
  },
  "B0HKW8FWSS": {
   "checked": "2026-11-30",
+  "list_price": 159.99,
   "price": 94.99,
   "rating": 4.4,
   "reviews_count": 372
  },
  "B0HL861DDW": {
   "checked": "2026-11-30",
+  "list_price": 62.99,
   "price": 37.99,
   "rating": 4.3,
   "reviews_count": 5791
