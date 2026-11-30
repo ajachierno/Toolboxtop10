@@ -4,7 +4,7 @@
 
 Machine-readable data: every ranking page has a JSON twin at the same path with `.json` in place of `.html` (ranked products with ASIN, price, rating, review count, score, specs, pros, cons and the capture date). The site index is https://toolboxtop10.com/index.json. Each page links its twin with `<link rel="alternate" type="application/json">`. Links to Amazon carry our Associates tag; a purchase may earn us a commission at no extra cost to the buyer.
 
-## Rankings (174 pages)
+## Rankings (175 pages)
 
 - [The 10 Best 23-Gauge Pin Nailers](https://toolboxtop10.com/pin-nailers.html): Best Overall DEWALT DWFP2350K ($169); Best Budget KEENTECH KT-P635A ($42.39). Data captured 2026-11-25. JSON: https://toolboxtop10.com/pin-nailers.json
 - [The 10 Best Adjustable (Crescent) Wrenches](https://toolboxtop10.com/adjustable-wrenches.html): Best Overall Klein Tools D5072 ($29.98); Best Budget Amazon Basics 6-Inch ($9.40). Data captured 2026-11-26. JSON: https://toolboxtop10.com/adjustable-wrenches.json
@@ -102,6 +102,7 @@ Machine-readable data: every ranking page has a JSON twin at the same path with 
 - [The 10 Best Digital Calipers](https://toolboxtop10.com/digital-calipers.html): Best Overall VINCA DCLA-0605 ($21.45); Best Budget Adoric 0-6 in ($7.64). Data captured 2026-11-29. JSON: https://toolboxtop10.com/digital-calipers.json
 - [The 10 Best Digital Multimeters](https://toolboxtop10.com/multimeters.html): Best Overall ZMIWNIED FS899L ($39.99); Best Budget KAIWEETS Basic DMM ($11.19). Data captured 2026-11-30. JSON: https://toolboxtop10.com/multimeters.json
 - [The 10 Best Drill Bit Sets](https://toolboxtop10.com/drill-bit-sets.html): Best Overall DEWALT DW1361 ($26.97); Best Budget CRAFTSMAN CMAM2214 ($8.98). Data captured 2026-11-29. JSON: https://toolboxtop10.com/drill-bit-sets.json
+- [The 10 Best Drywall Sanders](https://toolboxtop10.com/drywall-sanders.html): Best Overall IMQUALI IM008R ($159.99); Best Budget ZENY ZENY-800W ($75.99). Data captured 2026-11-30. JSON: https://toolboxtop10.com/drywall-sanders.json
 - [The 10 Best Drywall Screw Guns](https://toolboxtop10.com/drywall-screw-guns.html): Best Overall DEWALT DCK265D2 ($358.82); Best Budget RYOBI P225 ($99.97). Data captured 2026-11-29. JSON: https://toolboxtop10.com/drywall-screw-guns.json
 - [The 10 Best Electric Demolition Hammers](https://toolboxtop10.com/demolition-hammers.html): Best Overall VEVOR 1400W 2900 BPM ($70.46); Best Budget none. Data captured 2026-11-29. JSON: https://toolboxtop10.com/demolition-hammers.json
 - [The 10 Best Electric Hand Planers](https://toolboxtop10.com/corded-hand-planers.html): Best Overall WEN 6530 ($42.44); Best Budget WEN 6528 ($31.35). Data captured 2026-11-27. JSON: https://toolboxtop10.com/corded-hand-planers.json
