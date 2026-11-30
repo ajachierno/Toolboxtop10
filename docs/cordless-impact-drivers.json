@@ -6,8 +6,8 @@
  "title": "The 10 Best Cordless Impact Drivers",
  "subtitle": "Ranked from live Amazon data — the tool that drives long screws and lag bolts a drill can't.",
  "intro": "An impact driver is the tool you reach for when a drill starts to stall: it adds rotational hammer blows to power long screws, deck fasteners, and lag bolts with almost no arm strain, all through a quick-change 1/4-inch hex. DEWALT dominates this category on Amazon, so the list leans that way, but there are strong value picks too. One thing to watch, and the biggest gotcha here: many impact drivers sell as a bare tool (no battery), which is great if you already own a battery platform and a trap if you don't. Each pick below says which it is.",
- "data_captured": "2026-11-28",
- "audited": "2026-11-10",
+ "data_captured": "2026-11-30",
+ "audited": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -40,10 +40,10 @@
    "name": "Milwaukee 3453-20 M12 FUEL 1/4\" Hex Impact Driver (tool only)",
    "brand": "Milwaukee",
    "model": "3453-20",
-   "price": 88.87,
+   "price": 86.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1767,
+   "reviews_count": 1768,
    "score": 95,
    "award": null,
    "best_for": "M12 owners who want a small, light driver for cabinets and overhead work.",
@@ -57,7 +57,7 @@
    "cons": [
     "Tool only — no battery or charger",
     "M12 batteries don't fit Milwaukee's M18 tools",
-    "$88.87 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)"
+    "$86.99 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)"
    ],
    "specs": {
     "voltage": "12V",
@@ -86,14 +86,14 @@
    "name": "DEWALT DCF845B 20V MAX XR 3-Speed Impact Driver (tool only)",
    "brand": "DEWALT",
    "model": "DCF845B",
-   "price": 116.23,
+   "price": 116.46,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3303,
    "score": 94,
    "award": null,
    "best_for": "DEWALT 20V MAX owners who want the most torque and 3 speed settings.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "The one pros pick: XR brushless, 1,825 in-lbs, and a 3-speed selector. Just remember it's bare — you'll need a 20V battery.",
    "pros": [
     "1,825 in-lbs with a 3-speed selector for control",
@@ -135,11 +135,11 @@
    "price": 98.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1854,
+   "reviews_count": 1857,
    "score": 94,
    "award": "Best Overall",
    "best_for": "Starting fresh: a brushless DEWALT driver with battery and charger.",
-   "bought_last_month": "7K+/mo",
+   "bought_last_month": "10K+/mo",
    "verdict": "The one to buy if you're starting fresh. Brushless DEWALT power, 4.8 stars, and it comes with a battery and charger so you can work the day it arrives.",
    "pros": [
     "4.8 stars over 1,700+ reviews, tied for the top rating here",
@@ -181,11 +181,11 @@
    "price": 55.76,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 353,
+   "reviews_count": 356,
    "score": 94,
    "award": "Best Budget",
    "best_for": "A cheap kit with two big batteries for occasional driving and light bolt work.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A brushless 21V kit with two 4.0Ah batteries, a charger, 14 sockets and 10 bits for under $70. The listing claims 2,655 in-lbs but gives only 1,400 rpm, so treat the torque figure as a sales number.",
    "pros": [
     "Two 4.0Ah batteries and a charger for $55.76",
@@ -221,52 +221,6 @@
   },
   {
    "rank": 5,
-   "asin": "B07QJ96V1S",
-   "name": "DEWALT ATOMIC DCF809B 20V MAX Brushless Impact Driver (tool only)",
-   "brand": "DEWALT",
-   "model": "DCF809B",
-   "price": 89.69,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 3359,
-   "score": 92,
-   "award": null,
-   "best_for": "Tight spaces between studs and joists, on DEWALT 20V MAX.",
-   "bought_last_month": "600+/mo",
-   "verdict": "The compact favorite. ATOMIC is DEWALT's short, light brushless line — 1,700 in-lbs in a body that fits between studs. Bare tool for people already on the 20V platform.",
-   "pros": [
-    "Compact, light brushless design for tight spaces",
-    "1,700 in-lbs and 3,300+ reviews at 4.7 stars",
-    "Cheaper than the full-size DEWALTs"
-   ],
-   "cons": [
-    "Tool only — no battery or charger",
-    "No multi-speed selector",
-    "Max speed not published by DEWALT for this model"
-   ],
-   "specs": {
-    "voltage": "20V MAX",
-    "chuck": "1/4 in hex",
-    "max_rpm": null,
-    "speeds": null,
-    "torque": "1,700 in-lbs",
-    "clutch": null,
-    "battery": "Tool only — battery sold separately",
-    "weight": null
-   },
-   "features": {
-    "brushless": true,
-    "two_speed": false,
-    "led": true,
-    "dual_battery": false,
-    "kit": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61tdBC08qdL._AC_SX425_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B07QJ96V1S?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-impact-drivers.html#B07QJ96V1S"
-  },
-  {
-   "rank": 6,
    "asin": "B0FQNW74FL",
    "name": "AVID POWER 20V Brushless Impact Driver Kit",
    "brand": "AVID POWER",
@@ -274,7 +228,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1888,
+   "reviews_count": 1889,
    "score": 92,
    "award": null,
    "best_for": "A brushless, two-speed kit for about $40 with sockets included.",
@@ -312,15 +266,15 @@
    "page_url": "https://toolboxtop10.com/cordless-impact-drivers.html#B0FQNW74FL"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B0DQYPZLMR",
    "name": "DEWALT DCF870B 20V MAX Hydraulic Impact Driver (tool only)",
    "brand": "DEWALT",
    "model": "DCF870B",
-   "price": 169.99,
+   "price": 174.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 930,
+   "reviews_count": 931,
    "score": 91,
    "award": "Money No Object",
    "best_for": "Indoor or late-night driving where noise matters.",
@@ -358,7 +312,7 @@
    "page_url": "https://toolboxtop10.com/cordless-impact-drivers.html#B0DQYPZLMR"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B07ZK6PM4N",
    "name": "CRAFTSMAN CMCF800C1 20V MAX Impact Driver Kit",
    "brand": "CRAFTSMAN",
@@ -366,7 +320,7 @@
    "price": 59.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2404,
+   "reviews_count": 2406,
    "score": 90,
    "award": null,
    "best_for": "Weekend DIY on CRAFTSMAN V20 with the battery included.",
@@ -404,7 +358,7 @@
    "page_url": "https://toolboxtop10.com/cordless-impact-drivers.html#B07ZK6PM4N"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0BZSWTVCV",
    "name": "Milwaukee 2953-20 M18 1/4\" Hex Impact Driver (tool only)",
    "brand": "Milwaukee",
@@ -412,7 +366,7 @@
    "price": 123.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 424,
+   "reviews_count": 427,
    "score": 90,
    "award": null,
    "best_for": "M18 owners who want 2,000 in-lbs and four drive modes.",
@@ -425,7 +379,7 @@
    ],
    "cons": [
     "Tool only — no battery or charger",
-    "$123, more than the M12 FUEL 3453-20 ($88.87)",
+    "$123, more than the M12 FUEL 3453-20 ($86.99)",
     "The listing doesn't say whether the motor is brushless"
    ],
    "specs": {
@@ -450,7 +404,7 @@
    "page_url": "https://toolboxtop10.com/cordless-impact-drivers.html#B0BZSWTVCV"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B0GNBFKYBD",
    "name": "CRAFTSMAN V20 Cordless 1/4 in Impact Driver Kit with 2Ah Battery, Charger and LED Light, 2900 RPM (CMCF801D1)",
    "brand": "CRAFTSMAN",
@@ -495,6 +449,51 @@
    "image": "https://m.media-amazon.com/images/I/71aWDtB3wML._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0GNBFKYBD?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/cordless-impact-drivers.html#B0GNBFKYBD"
+  },
+  {
+   "rank": 10,
+   "asin": "B00JJ3QY9A",
+   "name": "BLACK+DECKER 20V MAX POWERCONNECT 1/4 in. Cordless Impact Driver Kit (BDCI20C)",
+   "brand": "BLACK+DECKER",
+   "model": "BDCI20C",
+   "price": 54.99,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 5449,
+   "score": 88,
+   "award": null,
+   "best_for": "Driving deck and lag screws around the house without buying into a pro platform.",
+   "bought_last_month": "500+/mo",
+   "verdict": "A homeowner impact driver kit: 1,375 in-lbs, 3,000 rpm and 3,900 ipm, sold with a 1.5Ah POWERCONNECT battery, a charger and one bit. The battery fits the rest of BLACK+DECKER's 20V MAX tools.",
+   "pros": [
+    "Battery and charger included at $54.99",
+    "4.7 stars on 5,400+ reviews",
+    "2-year limited warranty"
+   ],
+   "cons": [
+    "Brushed motor, one speed",
+    "1.5Ah battery runs down quickly on long jobs"
+   ],
+   "specs": {
+    "voltage": "20V MAX",
+    "chuck": "1/4 in hex",
+    "max_rpm": 3000,
+    "speeds": "1-speed",
+    "torque": "1,375 in-lbs",
+    "clutch": null,
+    "battery": "1.5Ah battery and charger included",
+    "weight": null
+   },
+   "features": {
+    "brushless": false,
+    "two_speed": false,
+    "led": false,
+    "dual_battery": false,
+    "kit": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61AlGxg3DdL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00JJ3QY9A?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-impact-drivers.html#B00JJ3QY9A"
   }
  ],
  "avoid": [
@@ -544,6 +543,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Removed the DEWALT ATOMIC DCF809B, which has dropped out of Amazon's top impact driver results and now shows only a future availability date. Added the BLACK+DECKER BDCI20C kit ($54.99, 4.7 stars). Other picks kept; prices and ratings re-checked."
+  },
   {
    "date": "2026-11-29",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCF809B dropped from $99 to $89.99."

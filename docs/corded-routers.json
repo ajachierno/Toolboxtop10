@@ -6,8 +6,8 @@
  "title": "The 10 Best Corded Routers",
  "subtitle": "Compact, fixed-base and plunge routers for edges, dados and joinery, ranked from live Amazon data.",
  "intro": "A router spins a shaped bit at high speed to round over edges, cut grooves and dados, trim laminate and copy templates. Compact (palm) routers with 1/4-inch collets handle edge work; full-size 2+ HP routers with 1/2-inch collets drive big bits and live in router tables. We ranked 10 best-sellers on rating, review volume and features (variable speed, soft start, a plunge base, fine depth adjustment and bits or guides in the box). They run from about $50 for a WEN trim router to $230 for Bosch's plunge-and-fixed kit.",
- "data_captured": "2026-11-27",
- "audited": "2026-10-10",
+ "data_captured": "2026-11-30",
+ "audited": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -47,7 +47,7 @@
    "score": 97,
    "award": "Best Overall",
    "best_for": "One router for everything: edges, plunge cuts, templates and a router table.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.",
    "pros": [
     "5,009 reviews, the most here",
@@ -172,11 +172,11 @@
    "price": 139.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2005,
+   "reviews_count": 2006,
    "score": 90,
    "award": null,
    "best_for": "Big bits and plunge cuts at a lower price than the Bosch combo.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "The most powerful router here at 14 amps, with both bases and an LCD that suggests a speed for your bit and material. Electronic feedback holds speed under load.",
    "pros": [
     "14 A, 2.5 HP, the most power here",
@@ -215,7 +215,7 @@
    "price": 89.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1346,
+   "reviews_count": 1348,
    "score": 90,
    "award": null,
    "best_for": "A full-size router with 1/2 in bits for around $100.",
@@ -301,16 +301,16 @@
    "price": 63.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4273,
+   "reviews_count": 4272,
    "score": 87,
    "award": "Best Budget",
    "best_for": "A first router with bits and guides in the box for under $70.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A complete compact-router starter kit for under $70: 1.25 HP, six speeds, rack-and-pinion depth, twin LEDs, five bits, edge and roller guides and a dust hood.",
    "pros": [
     "Five bits, edge guide, roller guide and dust hood",
     "Rack-and-pinion depth; twin LEDs",
-    "4,273 reviews"
+    "4,272 reviews"
    ],
    "cons": [
     "No soft start listed",
@@ -511,6 +511,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "All 10 picks kept; every one is still in Amazon's top corded router results. Prices and ratings re-checked."
+  },
   {
    "date": "2026-11-27",
    "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the AKYPACH woodblue7817D375AA rose from $26.99 to $29.99."

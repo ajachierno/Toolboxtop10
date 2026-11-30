@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded Impact Wrenches",
   "subtitle": "Wired impact wrenches ranked from live Amazon data — the corded impact tool for lug nuts and bolts.",
   "intro": "Quick note on names: there is no such thing as a corded impact driver — the impact-driver format (1/4-inch hex, for screws) is inherently cordless. The corded impact tool that actually exists is the impact wrench: a 1/2-inch square drive that spins sockets to break loose and tighten lug nuts, suspension bolts, and rusted hardware. This list covers electric corded impact wrenches — the ones that plug into a wall outlet (120V) or a car's 12V socket. If you want to drive screws, you want an impact driver from the cordless list; if you want to wrench on a car without an air compressor, you're in the right place.",
-  "data_captured": "2026-11-27",
-  "audited": "2026-11-10",
+  "data_captured": "2026-11-30",
+  "audited": "2026-11-30",
   "changelog": [
+    {"date": "2026-11-30", "note": "Removed the Hyperion 12V wrench and the generic 12V 400 N·m wrench, which Amazon lists as currently unavailable. Added the Makita TW0350 120V shop wrench and the Performance Tool W50099 12V trunk kit. Other prices and ratings re-checked."},
     {"date": "2026-11-28", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Wagan EL2257 rose from $62.99 to $82.79."},
     {"date": "2026-11-27", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -82,8 +83,8 @@
       "price_checked": "2026-11-30",
       "price": 42.99,
       "rating": 4.2,
-      "reviews_count": 1220,
-      "bought": "200+/mo",
+      "reviews_count": 1221,
+      "bought": "100+/mo",
       "specs": {
         "type": "Corded (AC)",
         "power": "7.5 amp / 800W",
@@ -116,7 +117,7 @@
       "model": "CMEF901",
       "image": "https://m.media-amazon.com/images/I/61qQQXonwDL._AC_SX425_.jpg",
       "price_checked": "2026-11-30",
-      "price": 128.35,
+      "price": 129.00,
       "rating": 4.6,
       "reviews_count": 721,
       "bought": "100+/mo",
@@ -182,41 +183,41 @@
       ]
     },
     {
-      "asin": "B07PGDNP9J",
-      "name": "12-Volt 1/2\" Car Impact Wrench (400 N·m claimed)",
-      "brand": "Generic",
-      "model": "12V 400Nm",
-      "image": "https://m.media-amazon.com/images/I/61BFmZCTfRL._AC_SX425_.jpg",
-      "price_checked": "2026-11-29",
-      "price": 46.99,
-      "rating": 4.0,
-      "reviews_count": 593,
-      "bought": "100+/mo",
-      "specs": {
-        "type": "Corded (12V DC)",
-        "power": "12V DC",
-        "drive": "1/2 in",
-        "torque": "400 N·m claimed",
-        "max_rpm": null
+        "asin": "B08QVD5SQX",
+        "name": "Performance Tool W50099 12V DC 1/2 in. Drive Impact Wrench Kit",
+        "brand": "Performance Tool",
+        "model": "W50099",
+        "image": "https://m.media-amazon.com/images/I/71ZCEvpXTEL._AC_SL1500_.jpg",
+        "price": 81.29,
+        "rating": 4.0,
+        "reviews_count": 1,
+        "bought": null,
+        "specs": {
+          "type": "Corded (12V DC)",
+          "power": "12V DC",
+          "drive": "1/2 in",
+          "torque": "250 ft-lbs",
+          "max_rpm": null
+        },
+        "features": {
+          "kit": true,
+          "heavy_duty": false,
+          "forward_reverse": false
+        },
+        "verdict": "A trunk wrench that plugs into the car's 12V outlet, rated at 250 ft-lbs, with a 12 ft cord that reaches all four wheels and an in-line fuse. It comes with four impact sockets for common lug nuts, a case and a spare fuse.",
+        "best_for": "A flat-tire kit for the trunk with the lug sockets already included.",
+        "skip_if": "You need a shop tool; the maker says it is for personal use only.",
+        "pros": [
+          "12 ft cord reaches every wheel",
+          "Four impact sockets: 17, 19, 21 and 23 mm",
+          "In-line fuse plus a spare"
+        ],
+        "cons": [
+          "12V only, no wall plug",
+          "Only one rating on Amazon so far",
+          "Not for commercial use"
+        ]
       },
-      "features": {
-        "kit": true,
-        "heavy_duty": false,
-        "forward_reverse": true
-      },
-      "verdict": "Another 12V roadside wrench, with a bold 400 N·m / 300 ft-lb claim. Treat that number with skepticism — a 12V socket can't feed that in the real world — but as a spare-tire tool it's fine.",
-      "best_for": "A cheap spare-tire tool that runs off your car's 12V socket.",
-      "skip_if": "You believe the 400 N·m claim; a 12V socket can't deliver it.",
-      "pros": [
-        "Cheap 12V trunk tool",
-        "Includes sockets for lug nuts",
-        "593 reviews"
-      ],
-      "cons": [
-        "Torque claim is optimistic for 12V",
-        "Light-duty only"
-      ]
-    },
     {
       "asin": "B0CLFJG2ZH",
       "name": "WEN 7.5-Amp Two-Direction Corded Impact Wrench",
@@ -397,20 +398,41 @@
       ]
     },
     {
-      "asin": "B08KGQSGLT",
-      "name": "Hyperion Lift-Assist 12V Portable Impact Wrench, 12 Volt Electric Lug Nut Wrench by Deltran (043-1003-HY-WH)",
-      "brand": "Hyperion", "model": "043-1003-HY-WH",
-      "image": "https://m.media-amazon.com/images/I/51T3YFsG8mL._AC_SL1000_.jpg",
-      "price_checked": "2026-11-27",
-      "price": 59.95, "rating": 4.0, "reviews_count": 27, "bought": null,
-      "specs": { "type": "Corded (12V DC)", "power": "12V DC, 100 W", "drive": "1/2 in", "torque": "250 ft-lbs (340 N·m)", "max_rpm": null },
-      "features": { "kit": true, "heavy_duty": false, "forward_reverse": false },
-      "verdict": "A roadside lug-nut wrench that runs off the car: it plugs into the 12V socket or clamps to the battery. The hard case holds two reversible lug sockets, an LED work light and a spare fuse.",
-      "best_for": "Keeping in the trunk for a flat tire away from home.",
-      "skip_if": "You want a shop wrench that runs on wall power.",
-      "pros": ["Cigarette-lighter cable and battery clamps both included", "250 ft-lbs rated torque", "Hard case, two reversible sockets, LED light", "Takes standard 1/2 in sockets"],
-      "cons": ["12V only, no wall plug", "Forward/reverse control not described on the listing", "No speed rating listed"]
-    }
+        "asin": "B000140B5O",
+        "name": "Makita TW0350 1/2\" Impact Wrench w/Detent Pin Anvil",
+        "brand": "Makita",
+        "model": "TW0350",
+        "image": "https://m.media-amazon.com/images/I/61Tz5n6LD3L._AC_SL1181_.jpg",
+        "price": 299.0,
+        "rating": 3.9,
+        "reviews_count": 70,
+        "bought": null,
+        "specs": {
+          "type": "Corded (120V AC)",
+          "power": "120V AC",
+          "drive": "1/2 in",
+          "torque": null,
+          "max_rpm": 2000
+        },
+        "features": {
+          "kit": false,
+          "heavy_duty": true,
+          "forward_reverse": false
+        },
+        "verdict": "Makita's 120V shop impact wrench: 2,000 rpm, a detent pin anvil, ball and needle bearings, and brushes you can change from outside the housing. It weighs 6.6 lb and comes with a belt clip and tool case.",
+        "best_for": "Shop use where you want a long-lived wall-powered wrench with replaceable brushes.",
+        "skip_if": "You want sockets in the box or a published torque figure; the listing gives neither.",
+        "pros": [
+          "Externally accessible brushes",
+          "Ball and needle bearing gearing",
+          "Belt clip and tool case included"
+        ],
+        "cons": [
+          "$299, the most expensive wrench here",
+          "3.9 stars",
+          "No torque figure on the listing"
+        ]
+      }
   ],
   "avoid": [
     {
