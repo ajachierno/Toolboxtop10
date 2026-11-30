@@ -39,7 +39,7 @@
    "name": "DEWALT 20V MAX XR Brushless Drywall Screw Gun and Cut-Out Tool Combo Kit (DCK265D2)",
    "brand": "DEWALT",
    "model": "DCK265D2",
-   "price": 359.0,
+   "price": 358.82,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 417,
@@ -78,7 +78,7 @@
    "name": "Milwaukee M18 FUEL Drywall Screw Gun, Tool Only (2866-20)",
    "brand": "Milwaukee",
    "model": "2866-20",
-   "price": 164.0,
+   "price": 192.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1455,
@@ -117,7 +117,7 @@
    "name": "DEWALT 20V MAX XR Brushless Drywall Screwgun, Tool Only (DCF630B)",
    "brand": "DEWALT",
    "model": "DCF630B",
-   "price": 126.25,
+   "price": 125.5,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2249,
@@ -156,7 +156,7 @@
    "name": "DEWALT 20V MAX Drywall Screw Gun Kit with Battery and Charger (DCF630E1)",
    "brand": "DEWALT",
    "model": "DCF630E1",
-   "price": 295.21,
+   "price": 294.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 68,
@@ -196,7 +196,7 @@
    "name": "RYOBI ONE+ 18V Cordless Brushless Drywall Screw Gun, Tool Only (P225)",
    "brand": "RYOBI",
    "model": "P225",
-   "price": 97.11,
+   "price": 99.97,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 366,
@@ -236,7 +236,7 @@
    "name": "DEWALT VSR Versa-Clutch Screw Gun, 6.5-Amp (DW268)",
    "brand": "DEWALT",
    "model": "DW268",
-   "price": 194.99,
+   "price": 197.85,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 180,
@@ -316,7 +316,7 @@
    "name": "DEWALT Drywall Screw Gun, Variable Speed Reversible, 6.5-Amp (DW276)",
    "brand": "DEWALT",
    "model": "DW276",
-   "price": 183.99,
+   "price": 179.98,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 162,
@@ -475,6 +475,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2866-20 rose from $164 to $192."
+  },
   {
    "date": "2026-11-29",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

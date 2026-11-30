@@ -162,7 +162,7 @@
    "name": "VEVOR Oscillating Belt and Spindle Sander, 2400RPM, 5 Sleeves & 24\" x 3.86\" Belt",
    "brand": "VEVOR",
    "model": "Belt and spindle",
-   "price": 151.9,
+   "price": 106.81,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 86,
@@ -326,7 +326,7 @@
    "name": "RIDGID EB4424 Oscillating Edge Belt / Spindle Sander",
    "brand": "RIDGID",
    "model": "EB4424",
-   "price": 296.0,
+   "price": 294.01,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 78,
@@ -341,7 +341,7 @@
     "5A motor"
    ],
    "cons": [
-    "$296",
+    "$294.01",
     "3.9 stars, sparse listing"
    ],
    "specs": {
@@ -408,7 +408,7 @@
    "name": "Woodskil Variable Speed Oscillating Spindle Sander for Wood, 4A (OSM-1V)",
    "brand": "Woodskil",
    "model": "OSM-1V",
-   "price": 136.0,
+   "price": 150.0,
    "currency": "USD",
    "rating": 3.8,
    "reviews_count": 27,
@@ -490,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR Belt and spindle dropped from $151.90 to $106.81; the Woodskil OSM-1V rose from $136 to $150."
+  },
   {
    "date": "2026-11-28",
    "note": "Replaced the Triton TSPS450, which Amazon lists as currently unavailable, with the WEN 6524 belt and spindle sander ($188.49, 4.4 stars on 1,438 reviews). The other 9 picks and the avoid pick were kept after a best-seller check."

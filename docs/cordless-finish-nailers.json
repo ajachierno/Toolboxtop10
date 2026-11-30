@@ -39,7 +39,7 @@
    "name": "DEWALT 20V MAX XR Finish Nailer, Angled, 16GA, Kit (DCN660D1)",
    "brand": "DEWALT",
    "model": "DCN660D1",
-   "price": 418.95,
+   "price": 379.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 841,
@@ -54,7 +54,7 @@
     "Brushless, selectable trigger"
    ],
    "cons": [
-    "$418.95",
+    "$379",
     "One 2.0Ah battery"
    ],
    "specs": {
@@ -80,7 +80,7 @@
    "name": "DEWALT 20V MAX Finish Nailer, Angled, 16GA, Tool Only (DCN660B)",
    "brand": "DEWALT",
    "model": "DCN660B",
-   "price": 349.0,
+   "price": 349.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1915,
@@ -326,7 +326,7 @@
    "name": "Milwaukee 3020-20 M18 FUEL Gen II 16-Gauge Straight Finish Nailer (Tool Only)",
    "brand": "Milwaukee",
    "model": "3020-20",
-   "price": 374.98,
+   "price": 379.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 45,
@@ -341,7 +341,7 @@
     "700 nails per 2.0Ah charge"
    ],
    "cons": [
-    "$374.98 bare tool",
+    "$379 bare tool",
     "45 reviews"
    ],
    "specs": {
@@ -367,7 +367,7 @@
    "name": "Makita XNB02Z 18V LXT Straight Finish Nailer, 16 Gauge, 2-1/2\"",
    "brand": "Makita",
    "model": "XNB02Z",
-   "price": 259.99,
+   "price": 268.67,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 985,
@@ -490,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DCN660D1 dropped from $418.95 to $379."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%."

@@ -120,7 +120,7 @@
    "name": "Milwaukee M18 FUEL 3/8\" Compact Impact Wrench with Friction Ring, Tool Only (2854-20)",
    "brand": "Milwaukee",
    "model": "2854-20",
-   "price": 142.99,
+   "price": 142.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2061,
@@ -162,7 +162,7 @@
    "name": "DEWALT ATOMIC 20V MAX 1/2\" Compact Impact Wrench with Hog Ring Anvil, Tool Only (DCF921B)",
    "brand": "DEWALT",
    "model": "DCF921B",
-   "price": 155.99,
+   "price": 165.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1085,
@@ -203,7 +203,7 @@
    "name": "MAGSEN 1/2\" Cordless Impact Wrench, 900 ft-lbs, Brushless, 3 Speeds, 2x 4.0Ah Batteries, 5 Sockets",
    "brand": "MAGSEN",
    "model": "21V 1/2\" kit",
-   "price": 76.9,
+   "price": 76.49,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 798,
@@ -283,7 +283,7 @@
    "name": "Milwaukee M18 FUEL 1/2\" High Torque Impact Wrench with Friction Ring, Tool Only (2967-20)",
    "brand": "Milwaukee",
    "model": "2967-20",
-   "price": 259.97,
+   "price": 269.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1976,
@@ -446,7 +446,7 @@
    "name": "CloudDream 1/2\" Cordless Impact Wrench Compatible with DeWalt Battery, 369 ft-lbs, 2-Speed, No Battery",
    "brand": "CloudDream",
    "model": "Ratchet-7",
-   "price": 19.99,
+   "price": 17.99,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 60,
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CloudDream Ratchet-7 dropped from $19.99 to $17.99."
+  },
   {
    "date": "2026-11-29",
    "note": "Full audit. Replaced the SOARFLY 1,106 ft-lb wrench, which has dropped out of Amazon's best-sellers, with the Coranex 960 ft-lb kit ($63.99, two 4.0Ah batteries and 10 sockets). The other nine picks were re-checked and kept."

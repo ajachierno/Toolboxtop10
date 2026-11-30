@@ -163,7 +163,7 @@
    "name": "Flexzilla Air Compressor Hose, 3/8 in x 50 ft, 1/4 in MNPT Fittings, 300 PSI",
    "brand": "Flexzilla",
    "model": "3/8 x 50",
-   "price": 38.89,
+   "price": 38.33,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 5985,
@@ -371,7 +371,7 @@
    "name": "Flexzilla Air Compressor Hose, 1/4 in x 50 ft, 1/4 in MNPT Fittings, 300 PSI",
    "brand": "Flexzilla",
    "model": "1/4 x 50",
-   "price": 28.9,
+   "price": 23.3,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3270,
@@ -496,6 +496,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Flexzilla 1/4 x 50 dropped from $28.90 to $23.30."
+  },
   {
    "date": "2026-11-29",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the YOTOO 3/8 x 50 coupler dropped from $29.99 to $23.99."

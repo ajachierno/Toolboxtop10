@@ -121,7 +121,7 @@
    "name": "Ingersoll Rand 109XPA 3/8\" Drive Air Ratchet Wrench",
    "brand": "Ingersoll Rand",
    "model": "109XPA",
-   "price": 214.29,
+   "price": 212.18,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 628,
@@ -136,7 +136,7 @@
     "Extended reach"
    ],
    "cons": [
-    "$214.29",
+    "$212.18",
     "3.1 lbs"
    ],
    "specs": {
@@ -326,7 +326,7 @@
    "name": "AIRCAT 807 3/8\" Mini Palm Ratchet",
    "brand": "AIRCAT",
    "model": "807",
-   "price": 85.66,
+   "price": 94.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 286,
@@ -342,7 +342,7 @@
    ],
    "cons": [
     "35 ft-lb",
-    "$85.66 for a specialty tool"
+    "$94 for a specialty tool"
    ],
    "specs": {
     "drive": "3/8 in",
@@ -490,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the AIRCAT 807 rose from $85.66 to $94."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Astro Pneumatic 1111A dropped from $55.97 to $45.99."

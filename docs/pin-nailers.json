@@ -80,7 +80,7 @@
    "name": "Metabo HPT 23 Gauge Pin Nailer Kit with Aluminum Magazine (NP50A)",
    "brand": "Metabo HPT",
    "model": "NP50A",
-   "price": 151.56,
+   "price": 129.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 370,
@@ -121,7 +121,7 @@
    "name": "Metabo HPT 23 Gauge Pneumatic Pin Nailer, Lightweight (NP35A)",
    "brand": "Metabo HPT",
    "model": "NP35A",
-   "price": 118.31,
+   "price": 117.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1848,
@@ -487,6 +487,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Metabo HPT NP50A dropped from $151.56 to $129."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Metabo HPT NP50A rose from $128.90 to $154."

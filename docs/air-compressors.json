@@ -40,7 +40,7 @@
    "name": "Klutch 20-Gallon Air Compressor, 2 HP, 120V",
    "brand": "Klutch",
    "model": "20-gal 2 HP",
-   "price": 279.99,
+   "price": 249.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 801,
@@ -299,7 +299,7 @@
    "name": "DEWALT 2.5 Gallon Portable Electric Air Compressor, 200 PSI Max, Quiet Operation (DWFP55130)",
    "brand": "DEWALT",
    "model": "DWFP55130",
-   "price": 267.42,
+   "price": 266.47,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 921,
@@ -514,6 +514,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the Klutch 20-gal 2 HP dropped from $279.99 to $249.99."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the VEVOR DOF1500-50V-I dropped from $269.90 to $200.52; the Limodot 6-gal 150 PSI quiet rose from $159.99 to $199.99."
