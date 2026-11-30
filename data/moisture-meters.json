@@ -3,9 +3,10 @@
   "title": "The 10 Best Moisture Meters",
   "subtitle": "Pin and pinless moisture meters for firewood, lumber, drywall and leak detection, ranked from live Amazon data.",
   "intro": "A moisture meter tells you how wet wood, drywall or flooring is, to find leaks, check firewood or know when lumber is ready to use. We ranked 10 best-sellers from General Tools, Klein, Tramex, LASELION and others on rating, review volume and features (pinless scanning, pins, wood species settings and room temperature or humidity readings).",
-  "data_captured": "2026-11-25",
+  "data_captured": "2026-11-30",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-11-30", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-11-27", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the TopTes TS-630 dropped from $31.99 to $25.59."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-11-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the coczow PM6811A dropped from $17.99 to $14.39; the LASELION MS03 dropped from $29.99 to $23.99; the General Tools MM8 rose from $41.57 to $44.99."},
@@ -79,7 +80,7 @@
       "price_checked": "2026-11-30",
       "price": 39.98,
       "rating": 4.5,
-      "reviews_count": 15304,
+      "reviews_count": 15308,
       "bought": "7K+/mo",
       "specs": {
         "type": "Pin",
@@ -97,7 +98,7 @@
       "best_for": "Checking firewood, lumber and drywall after a leak.",
       "skip_if": "You can't put holes in the surface; use a pinless meter.",
       "pros": [
-        "15,304 reviews; 8,000+ sold last month",
+        "15,308 reviews; 8,000+ sold last month",
         "Calibration-check cap",
         "Spare pins"
       ],
@@ -115,8 +116,8 @@
       "price_checked": "2026-11-30",
       "price": 49.97,
       "rating": 4.5,
-      "reviews_count": 6328,
-      "bought": "3K+/mo",
+      "reviews_count": 6337,
+      "bought": "2K+/mo",
       "specs": {
         "type": "Pinless",
         "depth": "Up to 3/4 in",
@@ -151,7 +152,7 @@
       "price_checked": "2026-11-30",
       "price": 48.95,
       "rating": 4.4,
-      "reviews_count": 4155,
+      "reviews_count": 4157,
       "bought": "1K+/mo",
       "specs": {
         "type": "Pinless",
@@ -171,7 +172,7 @@
       "pros": [
         "Pinless, 3/4 in",
         "Audible alert",
-        "4,155 reviews"
+        "4,157 reviews"
       ],
       "cons": [
         "4.4 stars"
@@ -186,8 +187,8 @@
       "price_checked": "2026-11-30",
       "price": 24.64,
       "rating": 4.5,
-      "reviews_count": 4067,
-      "bought": "700+/mo",
+      "reviews_count": 4077,
+      "bought": "600+/mo",
       "specs": {
         "type": "Pinless",
         "depth": null,
@@ -221,7 +222,7 @@
       "price_checked": "2026-11-30",
       "price": 23.99,
       "rating": 4.6,
-      "reviews_count": 596,
+      "reviews_count": 600,
       "bought": "1K+/mo",
       "specs": {
         "type": "Pin + pinless",
@@ -244,7 +245,7 @@
         "Low price"
       ],
       "cons": [
-        "596 reviews",
+        "600 reviews",
         "4.6 stars"
       ]
     },
@@ -257,7 +258,7 @@
       "price_checked": "2026-11-30",
       "price": 25.59,
       "rating": 4.6,
-      "reviews_count": 1893,
+      "reviews_count": 1898,
       "bought": "1K+/mo",
       "specs": {
         "type": "Pin",
@@ -277,7 +278,7 @@
       "pros": [
         "7 calibration scales",
         "Color-coded backlight",
-        "1,893 reviews"
+        "1,898 reviews"
       ],
       "cons": [
         "Pin only"
@@ -293,7 +294,7 @@
       "price": 44.99,
       "rating": 4.4,
       "reviews_count": 915,
-      "bought": "500+/mo",
+      "bought": "400+/mo",
       "specs": {
         "type": "Pinless",
         "depth": "Up to 3/4 in",
@@ -328,7 +329,7 @@
       "price": 111.86,
       "rating": 4.0,
       "reviews_count": 657,
-      "bought": "200+/mo",
+      "bought": "100+/mo",
       "specs": {
         "type": "Pin + pinless",
         "depth": null,
@@ -363,7 +364,7 @@
       "price_checked": "2026-11-30",
       "price": 19.23,
       "rating": 4.4,
-      "reviews_count": 5803,
+      "reviews_count": 5816,
       "bought": "2K+/mo",
       "specs": {
         "type": "Pin",
@@ -383,7 +384,7 @@
       "pros": [
         "Lowest price here",
         "Replaceable pins",
-        "5,803 reviews"
+        "5,816 reviews"
       ],
       "cons": [
         "4.4 stars",
@@ -400,7 +401,7 @@
       "price_checked": "2026-11-30",
       "price": 630.00,
       "rating": 4.5,
-      "reviews_count": 132,
+      "reviews_count": 131,
       "bought": "100+/mo",
       "specs": {
         "type": "Pinless, dual depth",
@@ -437,7 +438,7 @@
       "price_checked": "2026-11-30",
       "price": 14.39,
       "rating": 4.5,
-      "reviews_count": 3164,
+      "reviews_count": 3203,
       "flag": "Names a different brand; claims 'no power supply required'",
       "verdict": "A pin meter whose listing names two different brands and claims an electronic meter needs no power supply.",
       "reasons": [

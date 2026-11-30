@@ -3,9 +3,10 @@
   "title": "The 10 Best Hole Saw Kits",
   "subtitle": "Hole saw sets for wood, drywall and metal, ranked from live Amazon data.",
   "intro": "A hole saw kit cuts clean round holes for door locks, recessed lights, pipes and wiring. We ranked 10 best-selling kits from Diablo, Milwaukee, Lenox, Bosch, Amazon Basics and value brands on rating, review volume and features: bi-metal or carbide teeth that can cut metal, sizes up to 4 in or more, a quick-change arbor, and a case. Carbon steel kits are cheap and cover big sizes but only cut wood, drywall and plastic. Prices run from $21.69 for KATA's 25-piece kit to $169 for Milwaukee's 28-piece contractor kit.",
-  "data_captured": "2026-11-25",
+  "data_captured": "2026-11-30",
   "audited": "2026-11-04",
   "changelog": [
+    {"date": "2026-11-30", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-11-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Bosch HSBIM9 dropped from $47.49 to $31.99; the ANGELSWORD 24-piece dropped from $23.99 to $19.19; the KATA 25-piece dropped from $21.69 to $18.23."},
     {"date": "2026-11-16", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Amazon Basics 9-piece rose from $24.45 to $33.83; the Lenox 1786647 dropped from $89.98 to $81.66."},
@@ -81,7 +82,7 @@
       "price": 101.99,
       "rating": 4.8,
       "reviews_count": 1037,
-      "bought": "300+/mo",
+      "bought": "200+/mo",
       "specs": {
         "pieces": "14",
         "sizes": "7/8 to 2-9/16 in",
@@ -116,8 +117,8 @@
       "image": "https://m.media-amazon.com/images/I/61wTZnNXkhL._AC_SL1125_.jpg",
       "price_checked": "2026-11-30",
       "price": 169.00,
-      "rating": 4.6,
-      "reviews_count": 888,
+      "rating": 4.5,
+      "reviews_count": 889,
       "bought": "100+/mo",
       "specs": {
         "pieces": "28",
@@ -226,10 +227,10 @@
       "model": "17-piece",
       "image": "https://m.media-amazon.com/images/I/81KYHPjaxqL._SL1500_.jpg",
       "price_checked": "2026-11-30",
-      "price": 38.49,
+      "price": 35.99,
       "rating": 4.5,
       "reviews_count": 1574,
-      "bought": "700+/mo",
+      "bought": "500+/mo",
       "specs": {
         "pieces": "17",
         "sizes": "3/4 to 2-11/16 in (19-68 mm)",
@@ -266,7 +267,7 @@
       "price": 31.99,
       "rating": 4.4,
       "reviews_count": 740,
-      "bought": "200+/mo",
+      "bought": "500+/mo",
       "specs": {
         "pieces": "9",
         "sizes": null,
@@ -303,7 +304,7 @@
       "price": 51.99,
       "rating": 4.4,
       "reviews_count": 587,
-      "bought": "300+/mo",
+      "bought": "400+/mo",
       "specs": {
         "pieces": "14",
         "sizes": "9/16 to 2-1/8 in",
@@ -340,7 +341,7 @@
       "price": 33.36,
       "rating": 4.4,
       "reviews_count": 578,
-      "bought": "300+/mo",
+      "bought": "200+/mo",
       "specs": {
         "pieces": "9",
         "sizes": "25/32 to 2-11/16 in",
@@ -376,7 +377,7 @@
       "price_checked": "2026-11-30",
       "price": 18.23,
       "rating": 4.3,
-      "reviews_count": 3510,
+      "reviews_count": 3516,
       "bought": "1K+/mo",
       "specs": {
         "pieces": "25",
@@ -395,7 +396,7 @@
       "best_for": "Recessed lights, speaker holes and drywall cutouts.",
       "skip_if": "You need to cut metal; it isn't rated for it.",
       "pros": [
-        "Most reviewed set here: 3,510 reviews",
+        "Most reviewed set here: 3,516 reviews",
         "Sizes up to 6 in",
         "Case with a slot for every piece"
       ],
@@ -413,8 +414,8 @@
       "price_checked": "2026-11-30",
       "price": 19.19,
       "rating": 4.4,
-      "reviews_count": 173,
-      "bought": "1K+/mo",
+      "reviews_count": 176,
+      "bought": "900+/mo",
       "specs": {
         "pieces": "24",
         "sizes": "3/4 to 6 in",
@@ -452,7 +453,7 @@
       "price_checked": "2026-11-30",
       "price": 18.99,
       "rating": 4.2,
-      "reviews_count": 3265,
+      "reviews_count": 3268,
       "flag": "Sold as a metal kit, not rated for metal",
       "verdict": "The title calls it a \"Metal Hole Saw Kit\", but the listing's own bullets say the saws are carbon steel, not suitable for hard metal, and meant for softwood, plastic, drywall and thin PVC.",
       "reasons": [

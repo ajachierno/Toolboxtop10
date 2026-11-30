@@ -3,9 +3,10 @@
   "title": "The 10 Best Motorcycle Lifts",
   "subtitle": "Scissor jacks, hydraulic lifts, and lift tables for motorcycles and ATVs, ranked from live Amazon data.",
   "intro": "A motorcycle lift gets both wheels off the ground for tire, chain, and suspension work. Amazon sells three kinds: crank scissor jacks around $55 to $70, foot-pedal hydraulic jacks from $125 to $450, and full lift tables near $1,600 that raise the bike to standing height. We ranked 10 on star rating, review volume, and features (hydraulic lift, included tie-downs, casters, and a lift height of 15.5 inches or more).",
-  "data_captured": "2026-11-25",
+  "data_captured": "2026-11-30",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-11-30", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-11-28", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VIVOHOME 1,100 lb Scissor Jack dropped from $79.99 to $63.99."},
     {"date": "2026-11-26", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VIVOHOME 1,500 lb Hydraulic Jack dropped from $149.99 to $127.99."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -115,7 +116,7 @@
       "price_checked": "2026-11-30",
       "price": 63.99,
       "rating": 4.6,
-      "reviews_count": 2630,
+      "reviews_count": 2634,
       "bought": "200+/mo",
       "specs": {
         "type": "Scissor jack",
@@ -151,7 +152,7 @@
       "price_checked": "2026-11-30",
       "price": 48.37,
       "rating": 4.7,
-      "reviews_count": 1431,
+      "reviews_count": 1436,
       "bought": "1K+/mo",
       "specs": {
         "type": "Scissor jack",
@@ -187,7 +188,7 @@
       "price_checked": "2026-11-30",
       "price": 110.42,
       "rating": 4.2,
-      "reviews_count": 2170,
+      "reviews_count": 2173,
       "bought": "500+/mo",
       "specs": {
         "type": "Hydraulic jack",
@@ -223,7 +224,7 @@
       "price_checked": "2026-11-30",
       "price": 127.99,
       "rating": 4.3,
-      "reviews_count": 1911,
+      "reviews_count": 1912,
       "bought": "100+/mo",
       "specs": {
         "type": "Hydraulic jack",
@@ -328,7 +329,7 @@
       "model": "1545",
       "image": "https://m.media-amazon.com/images/I/51Eng7FKt+L._AC_SX425_.jpg",
       "price_checked": "2026-11-30",
-      "price": 477.90,
+      "price": 478.28,
       "rating": 4.5,
       "reviews_count": 926,
       "specs": {
@@ -400,8 +401,8 @@
       "price_checked": "2026-11-30",
       "price": 123.47,
       "rating": 4.3,
-      "reviews_count": 1633,
-      "bought": "600+/mo",
+      "reviews_count": 1646,
+      "bought": "1K+/mo",
       "specs": {
         "type": "Dirt bike lift",
         "capacity": "350 lb",

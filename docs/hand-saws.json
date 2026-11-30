@@ -6,7 +6,7 @@
  "title": "The 10 Best Hand Saws",
  "subtitle": "Carpenter saws, Japanese pull saws, flush-cut and coping saws for wood, ranked from live Amazon data.",
  "intro": "A hand saw is still the quickest way to make one cut without dragging out a power tool. We ranked 10 best-sellers from IRWIN, SUIZAN, JORGENSEN and value brands on rating, review volume and features (triple-ground teeth, double-edge blades and replaceable blades). The list mixes push-stroke Western saws for lumber with Japanese pull saws for joinery and flush trimming, plus a coping saw for curves, from about $9 to $43.",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-11-30",
  "audited": "2026-11-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -41,7 +41,7 @@
    "price": 21.24,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1002,
+   "reviews_count": 1007,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Woodworkers who want one pull saw for both rip cuts and crosscuts in boards.",
@@ -53,7 +53,7 @@
     "Long enough to cut through dimensional lumber"
    ],
    "cons": [
-    "Its 1,002 reviews are shared with JORGENSEN's 5- and 7-inch pull saws",
+    "Its 1,007 reviews are shared with JORGENSEN's 5- and 7-inch pull saws",
     "Plastic handle"
    ],
    "specs": {
@@ -122,11 +122,11 @@
    "price": 32.53,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 334,
+   "reviews_count": 337,
    "score": 90,
    "award": "Money No Object",
    "best_for": "Furniture makers and joiners who want a Japanese-made Ryoba they can re-blade.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A made-in-Japan 9.5-inch Ryoba with a 9 TPI rip edge and a 15 TPI crosscut edge on a 0.5 mm blade that leaves a 0.8 mm kerf. When the teeth wear, a replacement blade slides in and locks with one screw.",
    "pros": [
     "Japanese-made blade with a narrow 0.8 mm kerf",
@@ -135,7 +135,7 @@
    ],
    "cons": [
     "Most expensive saw here",
-    "334 reviews, far fewer than the smaller SUIZAN"
+    "337 reviews, far fewer than the smaller SUIZAN"
    ],
    "specs": {
     "blade": "9.5 in",
@@ -203,11 +203,11 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 410,
+   "reviews_count": 400,
    "score": 85,
    "award": null,
    "best_for": "Fast rough cuts in framing lumber, posts and yard work.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "A 15-inch, 8 TPI rough-cut saw with triple-ground SK5 teeth and a Teflon-coated blade that cuts friction and buildup. A plastic edge protector comes in the box.",
    "pros": [
     "SK5 high-carbon steel blade with Teflon coating",
@@ -244,16 +244,16 @@
    "price": 15.05,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 7222,
+   "reviews_count": 7223,
    "score": 84,
    "award": null,
    "best_for": "Trimming dowels, plugs and edging flush with a finished surface.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A made-in-Japan 5-inch flush-cut saw with no-set teeth, so it trims dowels, plugs and tenons flush without scratching the surface. Two edges: 17 TPI and 25 TPI.",
    "pros": [
     "No-set teeth won't mar the surface around the cut",
     "Thin 0.3 mm blade leaves a narrow kerf",
-    "7,222 reviews, the most on this page"
+    "7,223 reviews, the most on this page"
    ],
    "cons": [
     "Blade is fixed to the handle and not replaceable, per the listing",
@@ -284,7 +284,7 @@
    "price": 8.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5236,
+   "reviews_count": 5239,
    "score": 82,
    "award": null,
    "best_for": "Coping baseboard and crown molding, and cutting curves in thin stock.",
@@ -293,7 +293,7 @@
    "pros": [
     "Cuts tight curves no straight saw can follow",
     "Standard pinned blades are easy to replace",
-    "5,236 reviews and about 900 bought in the past month"
+    "5,239 reviews and about 900 bought in the past month"
    ],
    "cons": [
     "5-1/2 in frame depth limits how far from an edge it can cut",
@@ -324,7 +324,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1508,
+   "reviews_count": 1512,
    "score": 82,
    "award": null,
    "best_for": "A low-cost saw for the garage or truck that handles wood, PVC and drywall.",
@@ -365,7 +365,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1463,
+   "reviews_count": 1465,
    "score": 82,
    "award": null,
    "best_for": "Hobby woodworkers who want a flush-cut saw and a small Ryoba for the price of one.",
@@ -405,7 +405,7 @@
    "price": 8.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1407,
+   "reviews_count": 1410,
    "score": 82,
    "award": null,
    "best_for": "Crosscutting boards, laminate flooring and trim on a tight budget.",
@@ -487,6 +487,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-11-29",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2011201 rose from $18.89 to $20.99."

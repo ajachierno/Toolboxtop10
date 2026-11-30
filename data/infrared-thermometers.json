@@ -3,9 +3,10 @@
   "title": "The 10 Best Infrared Thermometers",
   "subtitle": "Infrared temperature guns for HVAC, electrical, automotive and cooking, ranked from live Amazon data.",
   "intro": "An infrared thermometer reads surface temperature instantly from a distance, for anything from a breaker panel to a pizza stone. We ranked 10 best-sellers from Fluke, Klein Tools, Etekcity, TempPro and value brands on rating, review volume and features (adjustable emissivity, 12:1 or better distance-to-spot, a range over 1,000°F and max/min readings).",
-  "data_captured": "2026-11-25",
+  "data_captured": "2026-11-30",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-11-30", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-11-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Fluke 62 Max dropped from $129.54 to $102.34; the KNINE OUTDOORS TG-2024-OG dropped from $17.97 to $14.37; the SURPEER IR-1796 dropped from $39.99 to $31.99."},
     {"date": "2026-11-16", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Etekcity Lasergrip 1080 rose from $22.49 to $24.99."},
@@ -79,7 +80,7 @@
       "price_checked": "2026-11-30",
       "price": 15.99,
       "rating": 4.6,
-      "reviews_count": 48990,
+      "reviews_count": 48997,
       "bought": "10K+/mo",
       "specs": {
         "range": "-58 to 842°F",
@@ -97,7 +98,7 @@
       "best_for": "Checking griddles, ovens, AC vents and engines at home.",
       "skip_if": "You measure shiny metal; emissivity isn't adjustable.",
       "pros": [
-        "48,990 reviews; 10,000+ sold last month",
+        "48,997 reviews; 10,000+ sold last month",
         "Under $20",
         "12:1"
       ],
@@ -115,7 +116,7 @@
       "price_checked": "2026-11-30",
       "price": 21.24,
       "rating": 4.6,
-      "reviews_count": 37690,
+      "reviews_count": 37692,
       "bought": "2K+/mo",
       "specs": {
         "range": "-58 to 1130°F",
@@ -135,7 +136,7 @@
       "pros": [
         "Adjustable emissivity",
         "Up to 1130°F",
-        "37,690 reviews"
+        "37,692 reviews"
       ],
       "cons": [
         "Reviews shared with the Lasergrip 800"
@@ -150,8 +151,8 @@
       "price_checked": "2026-11-30",
       "price": 18.75,
       "rating": 4.6,
-      "reviews_count": 11230,
-      "bought": "8K+/mo",
+      "reviews_count": 11261,
+      "bought": "10K+/mo",
       "specs": {
         "range": "-58 to 1022°F",
         "ds": "12:1",
@@ -164,7 +165,7 @@
         "wide_range": true,
         "max_min": true
       },
-      "verdict": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,230 reviews.",
+      "verdict": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,261 reviews.",
       "best_for": "Pizza oven and griddle cooks who also check HVAC vents.",
       "skip_if": "You need over 1,022°F.",
       "pros": [
@@ -185,8 +186,8 @@
       "price_checked": "2026-11-30",
       "price": 39.98,
       "rating": 4.6,
-      "reviews_count": 3723,
-      "bought": "3K+/mo",
+      "reviews_count": 3729,
+      "bought": "2K+/mo",
       "specs": {
         "range": "-4 to 752°F",
         "ds": "10:1",
@@ -221,7 +222,7 @@
       "price_checked": "2026-11-30",
       "price": 8.98,
       "rating": 4.6,
-      "reviews_count": 6734,
+      "reviews_count": 6749,
       "bought": "7K+/mo",
       "specs": {
         "range": "-58 to 932°F",
@@ -235,7 +236,7 @@
         "wide_range": false,
         "max_min": false
       },
-      "verdict": "A basic IR thermometer with a backlight and data hold for under $10, with 6,734 reviews.",
+      "verdict": "A basic IR thermometer with a backlight and data hold for under $10, with 6,749 reviews.",
       "best_for": "Occasional kitchen or garage checks on a tight budget.",
       "skip_if": "You want the distance-to-spot ratio stated.",
       "pros": [
@@ -257,7 +258,7 @@
       "price_checked": "2026-11-30",
       "price": 14.37,
       "rating": 4.6,
-      "reviews_count": 2499,
+      "reviews_count": 2505,
       "bought": "3K+/mo",
       "specs": {
         "range": "-58 to 1112°F",
@@ -292,8 +293,8 @@
       "price_checked": "2026-11-30",
       "price": 28.49,
       "rating": 4.6,
-      "reviews_count": 11236,
-      "bought": "1K+/mo",
+      "reviews_count": 11261,
+      "bought": "2K+/mo",
       "specs": {
         "range": "Up to 1022°F",
         "ds": "16:1",
@@ -325,7 +326,7 @@
       "model": "IR5",
       "image": "https://m.media-amazon.com/images/I/61lFUAGbN2L._SL1000_.jpg",
       "price_checked": "2026-11-30",
-      "price": 64.63,
+      "price": 64.79,
       "rating": 4.6,
       "reviews_count": 1313,
       "bought": "600+/mo",
@@ -399,7 +400,7 @@
       "price": 102.34,
       "rating": 4.7,
       "reviews_count": 2104,
-      "bought": "600+/mo",
+      "bought": "700+/mo",
       "specs": {
         "range": "-22 to 932°F",
         "ds": "10:1",

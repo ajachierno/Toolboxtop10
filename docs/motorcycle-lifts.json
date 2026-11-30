@@ -6,7 +6,7 @@
  "title": "The 10 Best Motorcycle Lifts",
  "subtitle": "Scissor jacks, hydraulic lifts, and lift tables for motorcycles and ATVs, ranked from live Amazon data.",
  "intro": "A motorcycle lift gets both wheels off the ground for tire, chain, and suspension work. Amazon sells three kinds: crank scissor jacks around $55 to $70, foot-pedal hydraulic jacks from $125 to $450, and full lift tables near $1,600 that raise the bike to standing height. We ranked 10 on star rating, review volume, and features (hydraulic lift, included tie-downs, casters, and a lift height of 15.5 inches or more).",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-11-30",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -39,7 +39,7 @@
    "name": "OTC 1545 Ultra Low Profile Motorcycle and ATV Lift, 1,500 lb",
    "brand": "OTC",
    "model": "1545",
-   "price": 477.9,
+   "price": 478.28,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 926,
@@ -121,11 +121,11 @@
    "price": 123.47,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1633,
+   "reviews_count": 1646,
    "score": 90,
    "award": null,
    "best_for": "Dirt bikes and small ATVs you want to work on standing up.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The dirt-bike pick. It lifts a 350 lb off-road bike from 13.8 to 36 inches with a foot pedal, so you can work on it standing up.",
    "pros": [
     "Lifts to 36 in., the highest of any jack here",
@@ -161,7 +161,7 @@
    "price": 127.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1911,
+   "reviews_count": 1912,
    "score": 89,
    "award": null,
    "best_for": "Hydraulic lifting with straps, if your bike clears 4.5 in.",
@@ -201,7 +201,7 @@
    "price": 110.42,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2170,
+   "reviews_count": 2173,
    "score": 88,
    "award": null,
    "best_for": "Foot-pedal lifting with straps and casters included.",
@@ -281,7 +281,7 @@
    "price": 48.37,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1431,
+   "reviews_count": 1436,
    "score": 77,
    "award": "Best Budget",
    "best_for": "The best-rated scissor jack at the lowest price here.",
@@ -402,7 +402,7 @@
    "price": 63.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2630,
+   "reviews_count": 2634,
    "score": 76,
    "award": null,
    "best_for": "Uneven garage floors, thanks to adjustable leveling feet.",
@@ -480,6 +480,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VIVOHOME 1,100 lb Scissor Jack dropped from $79.99 to $63.99."

@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "page_count": 174,
@@ -2114,7 +2114,7 @@
    "title": "The 10 Best Digital Multimeters",
    "url": "https://toolboxtop10.com/multimeters.html",
    "json": "https://toolboxtop10.com/multimeters.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-11-09",
    "products": 10,
    "best_overall": {
@@ -2354,7 +2354,7 @@
    "title": "The 10 Best Hand Saws",
    "url": "https://toolboxtop10.com/hand-saws.html",
    "json": "https://toolboxtop10.com/hand-saws.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-11-11",
    "products": 10,
    "best_overall": {
@@ -2378,7 +2378,7 @@
    "title": "The 10 Best Hole Saw Kits",
    "url": "https://toolboxtop10.com/hole-saw-kits.html",
    "json": "https://toolboxtop10.com/hole-saw-kits.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-11-04",
    "products": 10,
    "best_overall": {
@@ -2398,7 +2398,7 @@
    "title": "The 10 Best Hot Glue Guns",
    "url": "https://toolboxtop10.com/hot-glue-guns.html",
    "json": "https://toolboxtop10.com/hot-glue-guns.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2422,7 +2422,7 @@
    "title": "The 10 Best HVLP and LVLP Spray Guns",
    "url": "https://toolboxtop10.com/hvlp-air-spray-guns.html",
    "json": "https://toolboxtop10.com/hvlp-air-spray-guns.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2446,7 +2446,7 @@
    "title": "The 10 Best HVLP Paint Sprayers",
    "url": "https://toolboxtop10.com/hvlp-paint-sprayers.html",
    "json": "https://toolboxtop10.com/hvlp-paint-sprayers.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-11-13",
    "products": 10,
    "best_overall": {
@@ -2466,7 +2466,7 @@
    "title": "The 10 Best Impact Driver Bit Sets",
    "url": "https://toolboxtop10.com/impact-driver-bit-sets.html",
    "json": "https://toolboxtop10.com/impact-driver-bit-sets.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-11-06",
    "products": 10,
    "best_overall": {
@@ -2486,7 +2486,7 @@
    "title": "The 10 Best Impact Socket Sets",
    "url": "https://toolboxtop10.com/impact-socket-sets.html",
    "json": "https://toolboxtop10.com/impact-socket-sets.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2506,7 +2506,7 @@
    "title": "The 10 Best Infrared Thermometers",
    "url": "https://toolboxtop10.com/infrared-thermometers.html",
    "json": "https://toolboxtop10.com/infrared-thermometers.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2526,7 +2526,7 @@
    "title": "The 10 Best Jack Stands",
    "url": "https://toolboxtop10.com/jack-stands.html",
    "json": "https://toolboxtop10.com/jack-stands.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -2550,7 +2550,7 @@
    "title": "The 10 Best Jobsite Radios",
    "url": "https://toolboxtop10.com/jobsite-radios.html",
    "json": "https://toolboxtop10.com/jobsite-radios.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2570,7 +2570,7 @@
    "title": "The 10 Best Jump Starters",
    "url": "https://toolboxtop10.com/jump-starters.html",
    "json": "https://toolboxtop10.com/jump-starters.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-11-14",
    "products": 10,
    "best_overall": {
@@ -2594,7 +2594,7 @@
    "title": "The 10 Best Laser Distance Measures",
    "url": "https://toolboxtop10.com/laser-distance-measures.html",
    "json": "https://toolboxtop10.com/laser-distance-measures.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-11-08",
    "products": 10,
    "best_overall": {
@@ -2610,7 +2610,7 @@
    "money_no_object": {
     "asin": "B07L8LWXZB",
     "name": "Bosch GLM400C",
-    "price": 271.9
+    "price": 271.88
    }
   },
   {
@@ -2642,7 +2642,7 @@
    "title": "The 10 Best Locking Pliers Sets",
    "url": "https://toolboxtop10.com/locking-pliers.html",
    "json": "https://toolboxtop10.com/locking-pliers.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2666,7 +2666,7 @@
    "title": "The 10 Best Mechanic Creepers",
    "url": "https://toolboxtop10.com/mechanic-creepers.html",
    "json": "https://toolboxtop10.com/mechanic-creepers.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2690,18 +2690,18 @@
    "title": "The 10 Best Mechanic Stools",
    "url": "https://toolboxtop10.com/mechanic-stools.html",
    "json": "https://toolboxtop10.com/mechanic-stools.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
     "asin": "B077VW227N",
     "name": "MaxWorks 80771",
-    "price": 49.82
+    "price": 49.86
    },
    "best_budget": {
-    "asin": "B0BZTT3M68",
-    "name": "VEVOR creeper seat",
-    "price": 21.2
+    "asin": "B0FLCR3GDS",
+    "name": "BIG RED TR63002",
+    "price": 25.44
    },
    "money_no_object": {
     "asin": "B0D1BHQD2T",
@@ -2714,7 +2714,7 @@
    "title": "The 10 Best MIG Welders",
    "url": "https://toolboxtop10.com/mig-welders.html",
    "json": "https://toolboxtop10.com/mig-welders.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2734,7 +2734,7 @@
    "title": "The 10 Best Mini Chainsaws",
    "url": "https://toolboxtop10.com/mini-chainsaws.html",
    "json": "https://toolboxtop10.com/mini-chainsaws.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2758,7 +2758,7 @@
    "title": "The 10 Best Moisture Meters",
    "url": "https://toolboxtop10.com/moisture-meters.html",
    "json": "https://toolboxtop10.com/moisture-meters.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2782,13 +2782,13 @@
    "title": "The 10 Best Motorcycle Lifts",
    "url": "https://toolboxtop10.com/motorcycle-lifts.html",
    "json": "https://toolboxtop10.com/motorcycle-lifts.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
     "asin": "B000OCHCIW",
     "name": "OTC 1545",
-    "price": 477.9
+    "price": 478.28
    },
    "best_budget": {
     "asin": "B0C4KQGQ92",
@@ -2806,7 +2806,7 @@
    "title": "The 10 Best Multi-Tools",
    "url": "https://toolboxtop10.com/multitools.html",
    "json": "https://toolboxtop10.com/multitools.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2830,13 +2830,13 @@
    "title": "The 10 Best Narrow Crown Staplers",
    "url": "https://toolboxtop10.com/narrow-crown-staplers.html",
    "json": "https://toolboxtop10.com/narrow-crown-staplers.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
     "asin": "B001QFYD2E",
     "name": "BOSTITCH SX1838K",
-    "price": 129.99
+    "price": 139.0
    },
    "best_budget": {
     "asin": "B0BFC2KGDR",
@@ -2850,7 +2850,7 @@
    "title": "The 10 Best Needle-Nose Pliers",
    "url": "https://toolboxtop10.com/needle-nose-pliers.html",
    "json": "https://toolboxtop10.com/needle-nose-pliers.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-15",
    "products": 10,
    "best_overall": {
@@ -2898,7 +2898,7 @@
    "title": "The 10 Best OBD2 Scanners",
    "url": "https://toolboxtop10.com/obd2-scanners.html",
    "json": "https://toolboxtop10.com/obd2-scanners.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2918,7 +2918,7 @@
    "title": "The 10 Best Oil Drain Pans",
    "url": "https://toolboxtop10.com/oil-drain-pans.html",
    "json": "https://toolboxtop10.com/oil-drain-pans.json",
-   "data_captured": "2026-11-25",
+   "data_captured": "2026-11-30",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {

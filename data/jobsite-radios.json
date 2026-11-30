@@ -3,9 +3,10 @@
   "title": "The 10 Best Jobsite Radios",
   "subtitle": "Battery and plug-in jobsite radios and Bluetooth speakers for the garage, shop and jobsite, ranked from live Amazon data.",
   "intro": "A jobsite radio is built to take drops and dust and to run on the same batteries as your tools. We ranked 10 best-sellers from DEWALT, Milwaukee, Bosch, Makita, RYOBI and Sangean on rating, review volume and features (Bluetooth, AC power, charging your tool batteries and a weather rating). Start with the battery platform you already own.",
-  "data_captured": "2026-11-25",
+  "data_captured": "2026-11-30",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-11-30", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-11-28", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2950-20 rose from $322.57 to $349."},
     {"date": "2026-11-26", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2951-20 rose from $134.99 to $148.21."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI PCL600B rose from $45 to $50.98; the Milwaukee 2951-20 dropped from $148.29 to $134.99."},
@@ -81,8 +82,8 @@
       "price_checked": "2026-11-30",
       "price": 156.97,
       "rating": 4.7,
-      "reviews_count": 4271,
-      "bought": "800+/mo",
+      "reviews_count": 4274,
+      "bought": "1K+/mo",
       "specs": {
         "power": "DEWALT 12V, 20V MAX, FLEXVOLT or AC cord",
         "bluetooth_range": "Up to 100 ft",
@@ -99,7 +100,7 @@
       "best_for": "DEWALT owners who want a tough, good-sounding radio for the shop or jobsite.",
       "skip_if": "You want it to charge your batteries; the DCR025 does that.",
       "pros": [
-        "800+ sold last month; 4,271 reviews",
+        "800+ sold last month; 4,274 reviews",
         "Runs on 12V, 20V, FLEXVOLT or AC",
         "Roll cage and USB charging port"
       ],
@@ -117,7 +118,7 @@
       "price_checked": "2026-11-30",
       "price": 129.00,
       "rating": 4.6,
-      "reviews_count": 262,
+      "reviews_count": 264,
       "bought": "500+/mo",
       "specs": {
         "power": "Milwaukee M18 or AC adapter",
@@ -187,7 +188,7 @@
       "model": "2951-20",
       "image": "https://m.media-amazon.com/images/I/41NFa-9n2yL._AC_SX425_.jpg",
       "price_checked": "2026-11-30",
-      "price": 137.78,
+      "price": 134.99,
       "rating": 4.7,
       "reviews_count": 1379,
       "bought": "200+/mo",
@@ -260,7 +261,7 @@
       "model": "GPB18V-5CN",
       "image": "https://m.media-amazon.com/images/I/61MJPuomvML._AC_SL1000_.jpg",
       "price_checked": "2026-11-30",
-      "price": 222.01,
+      "price": 222.00,
       "rating": 4.6,
       "reviews_count": 397,
       "specs": {
@@ -297,7 +298,7 @@
       "price_checked": "2026-11-30",
       "price": 92.31,
       "rating": 4.6,
-      "reviews_count": 2352,
+      "reviews_count": 2353,
       "bought": "100+/mo",
       "specs": {
         "power": "AC cord",
@@ -317,7 +318,7 @@
       "pros": [
         "Works with no tool batteries at all",
         "Water and dust resistant",
-        "2,352 reviews"
+        "2,353 reviews"
       ],
       "cons": [
         "No Bluetooth",
@@ -331,9 +332,9 @@
       "model": "GPB18V-2CN",
       "image": "https://m.media-amazon.com/images/I/515QWvWYejL._AC_SL1000_.jpg",
       "price_checked": "2026-11-30",
-      "price": 172.88,
+      "price": 170.00,
       "rating": 4.3,
-      "reviews_count": 300,
+      "reviews_count": 301,
       "specs": {
         "power": "Bosch 18V or AC/DC adapter",
         "bluetooth_range": "Up to 100 ft (Bluetooth 5.0)",
@@ -401,7 +402,7 @@
       "brand": "RYOBI",
       "model": "PCL600B",
       "image": "https://m.media-amazon.com/images/I/51daOtAAS0L._AC_SL1000_.jpg",
-      "price": 50.98,
+      "price": 50.59,
       "rating": 4.0,
       "reviews_count": 151,
       "bought": "100+/mo",

@@ -6,7 +6,7 @@
  "title": "The 10 Best Locking Pliers Sets",
  "subtitle": "Vise-grip style locking pliers and sets, curved, straight and long nose, ranked from live Amazon data.",
  "intro": "Locking pliers clamp down and stay put, so they hold work for welding, grip stripped bolts and act as a third hand. We ranked 10 best-sellers from IRWIN, Crescent, Klein Tools, SK, Amazon Basics and value brands on rating, review volume and features (4 or more pieces, a long-nose plier, a wire cutter and cushioned grips).",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-11-30",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -42,7 +42,7 @@
    "price": 26.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 862,
+   "reviews_count": 867,
    "score": 96,
    "award": "Best Overall",
    "best_for": "DIYers who want a full brand-name set without IRWIN prices.",
@@ -121,7 +121,7 @@
    "price": 18.39,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 275,
+   "reviews_count": 276,
    "score": 91,
    "award": "Best Budget",
    "best_for": "Welders and woodworkers who want a C-clamp in the set.",
@@ -133,7 +133,7 @@
     "700+ sold last month"
    ],
    "cons": [
-    "Only 275 reviews"
+    "Only 276 reviews"
    ],
    "specs": {
     "pieces": "6",
@@ -199,11 +199,11 @@
    "price": 19.94,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1214,
+   "reviews_count": 1219,
    "score": 87,
    "award": null,
    "best_for": "Stocking a home toolbox cheaply.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "Five locking pliers from 5 to 10 inches with wire cutters and a carrying case, for about $20.",
    "pros": [
     "About $20 for 5 pliers",
@@ -239,7 +239,7 @@
    "price": 46.89,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 444,
+   "reviews_count": 443,
    "score": 87,
    "award": null,
    "best_for": "Anyone who wants IRWIN's most useful three.",
@@ -278,11 +278,11 @@
    "price": 38.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 169,
+   "reviews_count": 172,
    "score": 87,
    "award": null,
    "best_for": "Electricians and anyone who's been pinched by a release lever.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "Klein's three-piece set with molded grips and a lever-less release that won't pinch your hand, rated 4.8 stars.",
    "pros": [
     "Pinch-free release",
@@ -291,7 +291,7 @@
    ],
    "cons": [
     "3 pieces",
-    "Only 169 reviews"
+    "Only 172 reviews"
    ],
    "specs": {
     "pieces": "3",
@@ -318,14 +318,14 @@
    "price": 18.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 4173,
+   "reviews_count": 4172,
    "score": 85,
    "award": null,
    "best_for": "A cheap starter set for home repairs.",
-   "bought_last_month": "300+/mo",
-   "verdict": "A three-piece set with rubberized grips for under $20, with 4,173 reviews.",
+   "bought_last_month": "200+/mo",
+   "verdict": "A three-piece set with rubberized grips for under $20, with 4,172 reviews.",
    "pros": [
-    "4,173 reviews",
+    "4,172 reviews",
     "Under $20",
     "Rubberized grips"
    ],
@@ -357,11 +357,11 @@
    "price": 58.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 105,
+   "reviews_count": 107,
    "score": 85,
    "award": null,
    "best_for": "Mechanics who want a pouch to keep the set together.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "SK's five-piece set in nickel-plated CR-V steel with a trigger release and a rolling pouch.",
    "pros": [
     "Rolling pouch",
@@ -370,7 +370,7 @@
    ],
    "cons": [
     "Expensive",
-    "Only 105 reviews"
+    "Only 107 reviews"
    ],
    "specs": {
     "pieces": "5",
@@ -438,7 +438,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1296,
+   "reviews_count": 1301,
    "flag": "Placeholder model number; specs don't match the set",
    "verdict": "A six-piece set whose listing uses a French placeholder for its model number and lists specs that can't fit the tools.",
    "reasons": [
@@ -475,6 +475,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-11-25",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

@@ -6,7 +6,7 @@
  "title": "The 10 Best Moisture Meters",
  "subtitle": "Pin and pinless moisture meters for firewood, lumber, drywall and leak detection, ranked from live Amazon data.",
  "intro": "A moisture meter tells you how wet wood, drywall or flooring is, to find leaks, check firewood or know when lumber is ready to use. We ranked 10 best-sellers from General Tools, Klein, Tramex, LASELION and others on rating, review volume and features (pinless scanning, pins, wood species settings and room temperature or humidity readings).",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-11-30",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -42,7 +42,7 @@
    "price": 23.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 596,
+   "reviews_count": 600,
    "score": 92,
    "award": "Best Overall",
    "best_for": "DIYers who want both meter types for about $30.",
@@ -54,7 +54,7 @@
     "Low price"
    ],
    "cons": [
-    "596 reviews",
+    "600 reviews",
     "4.6 stars"
    ],
    "specs": {
@@ -86,7 +86,7 @@
    "score": 87,
    "award": null,
    "best_for": "Mold and water-damage inspections where room humidity matters.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "An inspector-style combo meter with pin and pinless sensors and a second display for room temperature and relative humidity.",
    "pros": [
     "Pin and pinless",
@@ -122,7 +122,7 @@
    "price": 25.59,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1893,
+   "reviews_count": 1898,
    "score": 85,
    "award": null,
    "best_for": "Firewood and woodworking where species matters.",
@@ -131,7 +131,7 @@
    "pros": [
     "7 calibration scales",
     "Color-coded backlight",
-    "1,893 reviews"
+    "1,898 reviews"
    ],
    "cons": [
     "Pin only"
@@ -161,7 +161,7 @@
    "price": 630.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 132,
+   "reviews_count": 131,
    "score": 83,
    "award": "Money No Object",
    "best_for": "Flooring installers and restoration pros.",
@@ -200,11 +200,11 @@
    "price": 49.97,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 6328,
+   "reviews_count": 6337,
    "score": 82,
    "award": null,
    "best_for": "Homeowners and inspectors tracing leaks in finished walls and floors.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "A pinless meter that scans up to 3/4 inch into drywall and building materials without making holes, for finding where a leak has spread.",
    "pros": [
     "No holes",
@@ -240,11 +240,11 @@
    "price": 24.64,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 4067,
+   "reviews_count": 4077,
    "score": 82,
    "award": null,
    "best_for": "Home inspections on a budget.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A budget pinless meter with a built-in flashlight for crawl spaces, attics and under-sink cabinets.",
    "pros": [
     "Low price",
@@ -279,7 +279,7 @@
    "price": 48.95,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4155,
+   "reviews_count": 4157,
    "score": 81,
    "award": null,
    "best_for": "Scanning floors and walls without damage.",
@@ -288,7 +288,7 @@
    "pros": [
     "Pinless, 3/4 in",
     "Audible alert",
-    "4,155 reviews"
+    "4,157 reviews"
    ],
    "cons": [
     "4.4 stars"
@@ -322,7 +322,7 @@
    "score": 81,
    "award": null,
    "best_for": "Contractors who want a big, easy-to-read pinless display.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A step up from the MMD7NP with large 2-inch backlit digits and a three-color bar graph, reading 3/4 inch into wood and construction materials.",
    "pros": [
     "Large 2 in digits",
@@ -357,14 +357,14 @@
    "price": 39.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 15304,
+   "reviews_count": 15308,
    "score": 80,
    "award": null,
    "best_for": "Checking firewood, lumber and drywall after a leak.",
    "bought_last_month": "7K+/mo",
    "verdict": "The best-selling and most-reviewed moisture meter here: a pin meter with a backlit display, spare 8 mm pins and a cap that checks calibration.",
    "pros": [
-    "15,304 reviews; 8,000+ sold last month",
+    "15,308 reviews; 8,000+ sold last month",
     "Calibration-check cap",
     "Spare pins"
    ],
@@ -397,7 +397,7 @@
    "price": 19.23,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 5803,
+   "reviews_count": 5816,
    "score": 80,
    "award": "Best Budget",
    "best_for": "Checking firewood before burning.",
@@ -406,7 +406,7 @@
    "pros": [
     "Lowest price here",
     "Replaceable pins",
-    "5,803 reviews"
+    "5,816 reviews"
    ],
    "cons": [
     "4.4 stars",
@@ -438,7 +438,7 @@
    "price": 14.39,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 3164,
+   "reviews_count": 3203,
    "flag": "Names a different brand; claims 'no power supply required'",
    "verdict": "A pin meter whose listing names two different brands and claims an electronic meter needs no power supply.",
    "reasons": [
@@ -475,6 +475,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-11-27",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the TopTes TS-630 dropped from $31.99 to $25.59."

@@ -3,9 +3,10 @@
   "title": "The 10 Best Mechanic Creepers",
   "subtitle": "Under-car creepers, Z creeper seats and topside creepers for home garages, ranked from live Amazon data.",
   "intro": "A mechanic creeper lets you roll under a car on your back instead of dragging yourself across the floor. We ranked 10 best-sellers from Pro-LifT, M-AUTO, DNA MOTORING, Lisle, Traxion and others on rating, review volume and features (converting to a seat, a 330 lb or higher capacity, 3-inch casters and tool trays).",
-  "data_captured": "2026-11-25",
+  "data_captured": "2026-11-30",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-11-30", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-11-30", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Pro-LifT C-2036DG dropped from $61.85 to $49.99."},
     {"date": "2026-11-28", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Pro-LifT C-2036DG rose from $45.51 to $66.91."},
     {"date": "2026-11-27", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the M-AUTO A03-CP-003-36 dropped from $45.99 to $39.99."},
@@ -86,8 +87,8 @@
       "price_checked": "2026-11-30",
       "price": 49.99,
       "rating": 4.4,
-      "reviews_count": 28493,
-      "bought": "900+/mo",
+      "reviews_count": 28496,
+      "bought": "1K+/mo",
       "specs": {
         "type": "Padded, converts to seat",
         "capacity": "300 lb",
@@ -101,11 +102,11 @@
         "big_casters": false,
         "tool_trays": false
       },
-      "verdict": "The most-reviewed creeper here by far, with 28,493 reviews: a padded steel creeper that folds into a rolling seat for brake and wheel work.",
+      "verdict": "The most-reviewed creeper here by far, with 28,496 reviews: a padded steel creeper that folds into a rolling seat for brake and wheel work.",
       "best_for": "Home mechanics who want a creeper and a low stool in one.",
       "skip_if": "You need the lowest possible profile; a one-piece plastic creeper sits lower.",
       "pros": [
-        "28,493 reviews",
+        "28,496 reviews",
         "Converts to a seat",
         "Padded"
       ],
@@ -123,8 +124,8 @@
       "price_checked": "2026-11-30",
       "price": 39.99,
       "rating": 4.1,
-      "reviews_count": 2067,
-      "bought": "600+/mo",
+      "reviews_count": 2070,
+      "bought": "900+/mo",
       "specs": {
         "type": "Z-fold, converts to seat",
         "capacity": "330 lb",
@@ -160,8 +161,8 @@
       "price_checked": "2026-11-30",
       "price": 42.99,
       "rating": 4.4,
-      "reviews_count": 1458,
-      "bought": "500+/mo",
+      "reviews_count": 1461,
+      "bought": "400+/mo",
       "specs": {
         "type": "One-piece plastic, low profile",
         "capacity": "350 lb",
@@ -233,7 +234,7 @@
       "price": 33.99,
       "rating": 4.4,
       "reviews_count": 325,
-      "bought": "100+/mo",
+      "bought": "200+/mo",
       "specs": {
         "type": "One-piece plastic, low profile",
         "capacity": "350 lb",
@@ -267,8 +268,8 @@
       "price_checked": "2026-11-30",
       "price": 33.42,
       "rating": 4.3,
-      "reviews_count": 1646,
-      "bought": "300+/mo",
+      "reviews_count": 1650,
+      "bought": "1K+/mo",
       "specs": {
         "type": "Z-fold, converts to stool",
         "capacity": "300 lb",
@@ -288,7 +289,7 @@
       "pros": [
         "Converts to a stool",
         "Thick cushion",
-        "1,646 reviews"
+        "1,650 reviews"
       ],
       "cons": [
         "300 lb",
@@ -304,8 +305,8 @@
       "price_checked": "2026-11-30",
       "price": 34.84,
       "rating": 4.6,
-      "reviews_count": 296,
-      "bought": "300+/mo",
+      "reviews_count": 297,
+      "bought": "600+/mo",
       "specs": {
         "type": "One-piece PVC, low profile",
         "capacity": "300 lb",
@@ -342,7 +343,7 @@
       "price": 57.16,
       "rating": 4.6,
       "reviews_count": 1645,
-      "bought": "100+/mo",
+      "bought": "200+/mo",
       "specs": {
         "type": "Padded steel frame",
         "capacity": "250 lb",
@@ -415,7 +416,7 @@
       "price": 260.99,
       "rating": 4.6,
       "reviews_count": 1516,
-      "bought": "100+/mo",
+      "bought": "200+/mo",
       "specs": {
         "type": "Topside (over the engine)",
         "capacity": null,
@@ -453,7 +454,7 @@
       "price_checked": "2026-11-30",
       "price": 29.99,
       "rating": 4.4,
-      "reviews_count": 190,
+      "reviews_count": 193,
       "flag": "Called a rolling creeper; it has no wheels",
       "verdict": "It's titled a 'Rolling Creeper', but the listing itself says it has no wheels: you push yourself along on a mat.",
       "reasons": [

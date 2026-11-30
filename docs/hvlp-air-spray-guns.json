@@ -6,7 +6,7 @@
  "title": "The 10 Best HVLP and LVLP Spray Guns",
  "subtitle": "Gravity-feed HVLP and LVLP air spray guns for auto paint, furniture and cabinets, ranked from live Amazon data.",
  "intro": "A gravity-feed spray gun atomizes paint finely for a smooth finish on cars, cabinets and furniture. We ranked 10 best-sellers from AEROPRO, InoKraft, TCP Global, REFINE, NEIKO and value brands on rating, review volume and features (multiple nozzles, an included regulator, stated air use and two-gun sets).",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-11-30",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -42,7 +42,7 @@
    "price": 55.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1214,
+   "reviews_count": 1215,
    "score": 92,
    "award": "Best Overall",
    "best_for": "Car and furniture painters with a small or mid-size compressor.",
@@ -75,46 +75,6 @@
   },
   {
    "rank": 2,
-   "asin": "B0C77G52JM",
-   "name": "REFINE HVLP Air Spray Gun Set, 2 Guns, 1.0/1.4/1.7 mm Nozzles and Regulator (RF601AG/RF602AG)",
-   "brand": "REFINE",
-   "model": "RF601AG/RF602AG",
-   "price": 71.81,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 244,
-   "score": 91,
-   "award": null,
-   "best_for": "Painters who want a detail gun and a full-size gun.",
-   "bought_last_month": "100+/mo",
-   "verdict": "Two die-cast aluminum HVLP guns with brass air caps, three nozzles and a regulator, rated 4.6 stars.",
-   "pros": [
-    "Two guns",
-    "Three nozzles",
-    "4.6 stars"
-   ],
-   "cons": [
-    "Only 244 reviews"
-   ],
-   "specs": {
-    "type": "HVLP, two guns",
-    "nozzles": "1.0, 1.4 and 1.7 mm",
-    "cup": null,
-    "air": null,
-    "extras": "Die-cast aluminum bodies, brass air caps, 360° adjustable nozzle, regulator"
-   },
-   "features": {
-    "multi_nozzle": true,
-    "regulator": true,
-    "air_specs": false,
-    "two_guns": true
-   },
-   "image": "https://m.media-amazon.com/images/I/710y8q7mi9L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0C77G52JM?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/hvlp-air-spray-guns.html#B0C77G52JM"
-  },
-  {
-   "rank": 3,
    "asin": "B08JGGDLYN",
    "name": "Hotorda HVLP Air Gravity Spray Gun Set, 2 Guns, 0.8 mm 150 ml and 1.4 mm 600 ml, with Regulator",
    "brand": "Hotorda",
@@ -122,7 +82,7 @@
    "price": 34.3,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1255,
+   "reviews_count": 1256,
    "score": 90,
    "award": "Best Budget",
    "best_for": "Touch-ups and small panels on a budget.",
@@ -154,6 +114,46 @@
    "page_url": "https://toolboxtop10.com/hvlp-air-spray-guns.html#B08JGGDLYN"
   },
   {
+   "rank": 3,
+   "asin": "B0C77G52JM",
+   "name": "REFINE HVLP Air Spray Gun Set, 2 Guns, 1.0/1.4/1.7 mm Nozzles and Regulator (RF601AG/RF602AG)",
+   "brand": "REFINE",
+   "model": "RF601AG/RF602AG",
+   "price": 71.81,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 246,
+   "score": 90,
+   "award": null,
+   "best_for": "Painters who want a detail gun and a full-size gun.",
+   "bought_last_month": "100+/mo",
+   "verdict": "Two die-cast aluminum HVLP guns with brass air caps, three nozzles and a regulator, rated 4.5 stars.",
+   "pros": [
+    "Two guns",
+    "Three nozzles",
+    "4.5 stars"
+   ],
+   "cons": [
+    "Only 246 reviews"
+   ],
+   "specs": {
+    "type": "HVLP, two guns",
+    "nozzles": "1.0, 1.4 and 1.7 mm",
+    "cup": null,
+    "air": null,
+    "extras": "Die-cast aluminum bodies, brass air caps, 360° adjustable nozzle, regulator"
+   },
+   "features": {
+    "multi_nozzle": true,
+    "regulator": true,
+    "air_specs": false,
+    "two_guns": true
+   },
+   "image": "https://m.media-amazon.com/images/I/710y8q7mi9L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0C77G52JM?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/hvlp-air-spray-guns.html#B0C77G52JM"
+  },
+  {
    "rank": 4,
    "asin": "B0CD1RNPWK",
    "name": "InoKraft D1 Drizzle LVLP Air Spray Gun Premium Kit",
@@ -162,11 +162,11 @@
    "price": 87.59,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1267,
+   "reviews_count": 1272,
    "score": 87,
    "award": "Money No Object",
    "best_for": "Beginners who want everything to start spraying.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "The best-selling gun here and tied for the best rating: an LVLP kit with regulators, oil-water separators and spare nozzles, plus marked scales and videos for first-time painters.",
    "pros": [
     "4.6 stars; 800+ sold last month",
@@ -203,7 +203,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 746,
+   "reviews_count": 749,
    "score": 81,
    "award": null,
    "best_for": "Budget painters and first projects.",
@@ -243,14 +243,14 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2300,
+   "reviews_count": 2299,
    "score": 80,
    "award": null,
    "best_for": "Primer and single-stage paint on car panels.",
    "bought_last_month": "50+/mo",
    "verdict": "The most-reviewed gun here: a 2.0 mm HVLP gun with a 1-liter cup and full adjustment, suited to primer and single-stage paint.",
    "pros": [
-    "2,300 reviews",
+    "2,299 reviews",
     "1 L cup",
     "Full adjustment"
    ],
@@ -284,16 +284,16 @@
    "price": 31.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1732,
+   "reviews_count": 1733,
    "score": 80,
    "award": null,
    "best_for": "DIY auto painters who want a big cup.",
    "bought_last_month": "200+/mo",
-   "verdict": "An HVLP gun with three nozzles from clearcoat to primer and a 1-liter aluminum cup, with 1,732 reviews.",
+   "verdict": "An HVLP gun with three nozzles from clearcoat to primer and a 1-liter aluminum cup, with 1,733 reviews.",
    "pros": [
     "Three nozzles",
     "1 L aluminum cup",
-    "1,732 reviews"
+    "1,733 reviews"
    ],
    "cons": [
     "4.3 stars"
@@ -317,46 +317,6 @@
   },
   {
    "rank": 8,
-   "asin": "B0CPL2QX9L",
-   "name": "Zeinlenx HVLP Gravity Feed Spray Gun Kit, 1.4/1.7/2.0/2.5 mm Nozzles",
-   "brand": "Zeinlenx",
-   "model": "827-4 nozzle",
-   "price": 35.19,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 178,
-   "score": 79,
-   "award": null,
-   "best_for": "Painters who want every common tip size.",
-   "bought_last_month": null,
-   "verdict": "An HVLP gun with four nozzles and a 1-liter aluminum cup.",
-   "pros": [
-    "Four nozzles",
-    "1 L cup"
-   ],
-   "cons": [
-    "4.3 stars",
-    "Only 178 reviews"
-   ],
-   "specs": {
-    "type": "HVLP, gravity feed",
-    "nozzles": "1.4, 1.7, 2.0 and 2.5 mm",
-    "cup": "1000 cc aluminum",
-    "air": null,
-    "extras": "Aluminum alloy body"
-   },
-   "features": {
-    "multi_nozzle": true,
-    "regulator": false,
-    "air_specs": false,
-    "two_guns": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71yXv1BpcJL._AC_SL1280_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CPL2QX9L?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/hvlp-air-spray-guns.html#B0CPL2QX9L"
-  },
-  {
-   "rank": 9,
    "asin": "B0GVSSFZKC",
    "name": "KCNKCN HVLP Air Spray Gun Kit with 5 Nozzles, 1000 cc Cup and Regulator (H827)",
    "brand": "KCNKCN",
@@ -364,8 +324,8 @@
    "price": 31.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 31,
-   "score": 79,
+   "reviews_count": 32,
+   "score": 80,
    "award": null,
    "best_for": "Thick primers and high-build coatings.",
    "bought_last_month": "50+/mo",
@@ -377,7 +337,7 @@
    ],
    "cons": [
     "4.0 stars",
-    "Only 31 reviews"
+    "Only 32 reviews"
    ],
    "specs": {
     "type": "HVLP, gravity feed",
@@ -395,6 +355,46 @@
    "image": "https://m.media-amazon.com/images/I/71M-OBCLl5L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0GVSSFZKC?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/hvlp-air-spray-guns.html#B0GVSSFZKC"
+  },
+  {
+   "rank": 9,
+   "asin": "B0CPL2QX9L",
+   "name": "Zeinlenx HVLP Gravity Feed Spray Gun Kit, 1.4/1.7/2.0/2.5 mm Nozzles",
+   "brand": "Zeinlenx",
+   "model": "827-4 nozzle",
+   "price": 35.19,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 179,
+   "score": 79,
+   "award": null,
+   "best_for": "Painters who want every common tip size.",
+   "bought_last_month": null,
+   "verdict": "An HVLP gun with four nozzles and a 1-liter aluminum cup.",
+   "pros": [
+    "Four nozzles",
+    "1 L cup"
+   ],
+   "cons": [
+    "4.3 stars",
+    "Only 179 reviews"
+   ],
+   "specs": {
+    "type": "HVLP, gravity feed",
+    "nozzles": "1.4, 1.7, 2.0 and 2.5 mm",
+    "cup": "1000 cc aluminum",
+    "air": null,
+    "extras": "Aluminum alloy body"
+   },
+   "features": {
+    "multi_nozzle": true,
+    "regulator": false,
+    "air_specs": false,
+    "two_guns": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71yXv1BpcJL._AC_SL1280_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CPL2QX9L?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/hvlp-air-spray-guns.html#B0CPL2QX9L"
   },
   {
    "rank": 10,
@@ -446,13 +446,13 @@
    "price": 30.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 117,
+   "reviews_count": 119,
    "flag": "Sold as HVLP with LVLP air specs copied from another brand",
    "verdict": "A gun sold as HVLP whose air specs say 'low air volume' and match another brand's LVLP gun word for word.",
    "reasons": [
     "It calls itself 'HVLP (High Volume Low Pressure)', but lists 'low air volume (3.0-3.9 cfm)' at 2.0 to 3.5 bar, the exact figures AEROPRO gives for its LVLP R500.",
     "The model number field reads 'Gravity Feed Air Paint Gun', a description rather than a model.",
-    "It's rated 4.6 stars on 117 reviews. If you want a low-air gun, the AEROPRO R500 is a real LVLP gun with a regulator and 1,176 reviews."
+    "It's rated 4.6 stars on 119 reviews. If you want a low-air gun, the AEROPRO R500 is a real LVLP gun with a regulator and 1,176 reviews."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/71J9t0JhXxL._AC_SL1500_.jpg",
@@ -483,6 +483,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-30",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the KCNKCN H827 dropped from $39.99 to $31.99."
