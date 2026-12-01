@@ -3,9 +3,10 @@
   "title": "The 10 Best Spirit Levels",
   "subtitle": "Torpedo, 24-inch and long spirit levels and level sets, ranked from live Amazon data.",
   "intro": "A level tells you when something is truly flat or plumb, from a picture frame to a deck ledger. We ranked 10 best-sellers from STABILA, CRAFTSMAN, ARROW, Franklin Sensors, Amazon Basics and value brands on rating, review volume and features (a magnetic edge, an aluminum frame, a 45-degree vial, 24 inches or longer and a stated accuracy).",
-  "data_captured": "2026-11-25",
+  "data_captured": "2026-12-01",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-01", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-01", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Firecore FSL230PC rose from $4.79 to $5.99; the WORKPRO W062071AE rose from $7.99 to $9.99; the PREXISO P1P20 rose from $31.99 to $39.99."},
     {"date": "2026-11-27", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W062071AE dropped from $9.99 to $7.99."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -86,7 +87,7 @@
       "price_checked": "2026-12-01",
       "price": 8.98,
       "rating": 4.7,
-      "reviews_count": 7947,
+      "reviews_count": 7960,
       "bought": "3K+/mo",
       "specs": {
         "length": "9 in",
@@ -106,7 +107,7 @@
       "best_for": "Everyday jobs: hanging pictures and shelves, setting appliances, checking pipe.",
       "skip_if": "You need to level anything longer than a shelf.",
       "pros": [
-        "7,947 reviews; 4.7 stars",
+        "7,960 reviews; 4.7 stars",
         "Accuracy stated",
         "Built-in ruler"
       ],
@@ -123,8 +124,8 @@
       "price_checked": "2026-12-01",
       "price": 5.99,
       "rating": 4.7,
-      "reviews_count": 2767,
-      "bought": "6K+/mo",
+      "reviews_count": 2776,
+      "bought": "7K+/mo",
       "specs": {
         "length": "9 in",
         "vials": "3: level, plumb, 45°",
@@ -161,7 +162,7 @@
       "price_checked": "2026-12-01",
       "price": 9.99,
       "rating": 4.7,
-      "reviews_count": 2210,
+      "reviews_count": 2216,
       "bought": "3K+/mo",
       "specs": {
         "length": "12 in",
@@ -198,7 +199,7 @@
       "price_checked": "2026-12-01",
       "price": 9.98,
       "rating": 4.7,
-      "reviews_count": 1879,
+      "reviews_count": 1882,
       "bought": "1K+/mo",
       "specs": {
         "length": "9 in",
@@ -214,7 +215,7 @@
         "long_24": false,
         "accuracy_listed": false
       },
-      "verdict": "A brand-name 9-inch aluminum torpedo level rated 4.7 stars on 1,879 reviews. The listing gives almost no detail.",
+      "verdict": "A brand-name 9-inch aluminum torpedo level rated 4.7 stars on 1,882 reviews. The listing gives almost no detail.",
       "best_for": "Anyone who wants a CRAFTSMAN in the toolbox.",
       "skip_if": "You want vial and accuracy specs; the listing has none.",
       "pros": [
@@ -235,7 +236,7 @@
       "price_checked": "2026-12-01",
       "price": 24.99,
       "rating": 4.8,
-      "reviews_count": 2592,
+      "reviews_count": 2600,
       "bought": "4K+/mo",
       "specs": {
         "length": "12 in",
@@ -257,7 +258,7 @@
       "pros": [
         "Turns green at level",
         "Readable in the dark",
-        "4.8 stars; 2,592 reviews"
+        "4.8 stars; 2,600 reviews"
       ],
       "cons": [
         "Needs batteries"
@@ -273,8 +274,8 @@
       "price_checked": "2026-12-01",
       "price": 69.99,
       "rating": 4.8,
-      "reviews_count": 225,
-      "bought": "200+/mo",
+      "reviews_count": 227,
+      "bought": "300+/mo",
       "specs": {
         "length": "9, 16 and 48 in",
         "vials": "3 per level",
@@ -299,7 +300,7 @@
       ],
       "cons": [
         "Most expensive here",
-        "Only 225 reviews"
+        "Only 227 reviews"
       ]
     },
     {
@@ -311,7 +312,7 @@
       "price_checked": "2026-12-01",
       "price": 27.90,
       "rating": 4.7,
-      "reviews_count": 838,
+      "reviews_count": 840,
       "specs": {
         "length": "16 in (40 cm)",
         "vials": null,
@@ -348,7 +349,7 @@
       "price": 17.39,
       "rating": 4.7,
       "reviews_count": 131,
-      "bought": "400+/mo",
+      "bought": "300+/mo",
       "specs": {
         "length": "24 in",
         "vials": "3",
@@ -385,7 +386,7 @@
       "price_checked": "2026-12-01",
       "price": 39.99,
       "rating": 4.6,
-      "reviews_count": 2755,
+      "reviews_count": 2756,
       "bought": "1K+/mo",
       "specs": {
         "length": "12 in",
@@ -407,7 +408,7 @@
       "pros": [
         "Laser point and line",
         "Lit vials",
-        "2,755 reviews"
+        "2,756 reviews"
       ],
       "cons": [
         "Not a distance measure"
@@ -422,8 +423,8 @@
       "price_checked": "2026-12-01",
       "price": 9.99,
       "rating": 4.5,
-      "reviews_count": 1436,
-      "bought": "200+/mo",
+      "reviews_count": 1446,
+      "bought": "300+/mo",
       "specs": {
         "length": "12 in",
         "vials": "3: level, plumb, 45°",
@@ -461,13 +462,13 @@
       "price_checked": "2026-12-01",
       "price": 65.99,
       "rating": 4.4,
-      "reviews_count": 200,
+      "reviews_count": 202,
       "flag": "Claims accuracy 12 times better than STABILA's",
       "verdict": "A five-level set that claims an accuracy no ordinary bubble level reaches.",
       "reasons": [
         "It claims 'maximum accuracy of 0.0005-inch/ft', about 0.04 mm per meter. STABILA, which builds some of the most accurate levels sold, certifies its Pro levels to 0.5 mm per meter.",
         "The same claim appears word for word on URASISTO's 3-piece set, so it reads as copy, not a measured spec.",
-        "It's rated 4.4 stars on 200 reviews. The ARROW 3-piece set costs less and doesn't oversell its accuracy."
+        "It's rated 4.4 stars on 202 reviews. The ARROW 3-piece set costs less and doesn't oversell its accuracy."
       ]
     }
   ],

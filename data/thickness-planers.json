@@ -3,9 +3,10 @@
   "title": "The 10 Best Benchtop Thickness Planers",
   "subtitle": "Benchtop planers for milling rough lumber to thickness, ranked from live Amazon data.",
   "intro": "A benchtop thickness planer turns rough or uneven boards into flat, parallel stock at the exact thickness you want. We ranked 10 best-sellers from DEWALT, WEN, CRAFTSMAN, JET, RIKON and Cutech on rating, review volume and features (a helical cutterhead, two feed speeds, snipe control and 13-inch capacity). The DEWALT DW735X is the long-running favorite; helical heads cost more but cut quieter and smoother.",
-  "data_captured": "2026-11-25",
+  "data_captured": "2026-12-01",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-01", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-11-28", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Cutech 40700H dropped from $499.99 to $395.24."},
     {"date": "2026-11-27", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DW735X dropped from $754.99 to $649."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -79,7 +80,7 @@
       "price_checked": "2026-12-01",
       "price": 649.00,
       "rating": 4.7,
-      "reviews_count": 7537,
+      "reviews_count": 7539,
       "bought": "300+/mo",
       "specs": {
         "width": "13 in",
@@ -97,7 +98,7 @@
       "best_for": "Serious hobby shops that mill rough lumber regularly.",
       "skip_if": "You want a helical head; this uses straight knives.",
       "pros": [
-        "7,537 reviews; 500+ sold last month",
+        "7,539 reviews; 500+ sold last month",
         "Tables and spare knives included",
         "Automatic carriage lock, 3-year warranty"
       ],
@@ -152,7 +153,7 @@
       "price": 384.00,
       "rating": 4.6,
       "reviews_count": 1521,
-      "bought": "100+/mo",
+      "bought": "50+/mo",
       "specs": {
         "width": "12.25 in",
         "cutterhead": "2 knives",
@@ -256,7 +257,7 @@
       "price_checked": "2026-12-01",
       "price": 769.00,
       "rating": 4.7,
-      "reviews_count": 2227,
+      "reviews_count": 2229,
       "specs": {
         "width": "13 in",
         "cutterhead": "3 knives",
@@ -274,7 +275,7 @@
       "skip_if": "The DW735X is the same price; it includes more.",
       "pros": [
         "Same planer as the DW735X",
-        "2,227 reviews"
+        "2,229 reviews"
       ],
       "cons": [
         "No tables or spare knives",
@@ -290,7 +291,7 @@
       "price_checked": "2026-12-01",
       "price": 604.99,
       "rating": 4.5,
-      "reviews_count": 95,
+      "reviews_count": 94,
       "specs": {
         "width": "13 in",
         "cutterhead": "Spiral, 26 HSS inserts",
@@ -311,7 +312,7 @@
         "13 in width"
       ],
       "cons": [
-        "95 reviews",
+        "94 reviews",
         "HSS inserts"
       ]
     },
@@ -392,8 +393,8 @@
       "image": "https://m.media-amazon.com/images/I/61Xt9IqRp7L._AC_SL1500_.jpg",
       "price_checked": "2026-12-01",
       "price": 403.74,
-      "rating": 4.4,
-      "reviews_count": 43,
+      "rating": 4.8,
+      "reviews_count": 29,
       "specs": {
         "width": "12-1/2 in",
         "cutterhead": "Spiral, carbide inserts",
@@ -412,10 +413,10 @@
       "pros": [
         "Carbide inserts",
         "Snipe minimizer",
-        "4.4 stars"
+        "4.8 stars"
       ],
       "cons": [
-        "Only 43 reviews",
+        "Only 29 reviews",
         "Single speed, 12-1/2 in"
       ]
     }
@@ -429,14 +430,14 @@
       "image": "https://m.media-amazon.com/images/I/71RkUs5yB7L._AC_SL1500_.jpg",
       "price_checked": "2026-12-01",
       "price": 319.99,
-      "rating": 4.2,
-      "reviews_count": 61,
+      "rating": 4.1,
+      "reviews_count": 66,
       "flag": "2,000 W from a 15 A motor; '4 blades' is 2 plus spares",
-      "verdict": "The listing's power and blade claims don't add up, and it rates 4.2 stars on 61 reviews. The WEN PL1252 and CRAFTSMAN CMEW320 cost about the same with hundreds more reviews.",
+      "verdict": "The listing's power and blade claims don't add up, and it rates 4.1 stars on 66 reviews. The WEN PL1252 and CRAFTSMAN CMEW320 cost about the same with hundreds more reviews.",
       "reasons": [
         "It claims a '15-AMP 2000W' motor. On a 120V outlet, 15 amps is 1,800 watts, so the 2,000 W figure can't be a continuous rating.",
         "The title says '4 HSS Blades', but the bullets describe a 'dual-blade system' and the included-parts list shows 2 spare blades: it's a two-knife planer with a spare set, not a four-knife head.",
-        "It has 61 reviews, far fewer than the similarly priced WEN and CRAFTSMAN planers."
+        "It has 66 reviews, far fewer than the similarly priced WEN and CRAFTSMAN planers."
       ]
     }
   ],

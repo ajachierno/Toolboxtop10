@@ -6,7 +6,7 @@
  "title": "The 10 Best Tire Bead Seaters",
  "subtitle": "Tank and handheld bead blasters for seating stubborn tubeless tires, ranked from live Amazon data.",
  "intro": "A bead seater stores a tank of compressed air and dumps it into the gap between a tubeless tire and the rim in one blast, snapping the bead into place when an air chuck can't. Amazon's best-sellers are 5-gallon tanks and handheld blasters from about $55 to $110, with pro tools from TSI and LAUCO above $200. We ranked 10 on star rating, review volume, and features (pressure gauge, safety valve, a CE or ASME-certified tank, and a push-button trigger).",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-12-01",
  "audited": "2026-11-15",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -82,11 +82,11 @@
    "price": 59.23,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 809,
+   "reviews_count": 819,
    "score": 90,
    "award": "Best Budget",
    "best_for": "Car and light-truck tires, aimed one-handed with a push button.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "A handheld bead blaster with a push-button trigger: you hold it like a rifle and aim the duck-bill barrel between bead and rim. Good for car and light-truck tires.",
    "pros": [
     "Push-button trigger and non-slip grip, easier to aim one-handed",
@@ -122,7 +122,7 @@
    "price": 59.31,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 809,
+   "reviews_count": 819,
    "score": 86,
    "award": null,
    "best_for": "Tires up to 24.5 in., with a lighter aluminum tank.",
@@ -235,46 +235,6 @@
   },
   {
    "rank": 6,
-   "asin": "B0D84J33T2",
-   "name": "XtremepowerUS Heavy Duty Handheld Tire Bead Seater, 3.2 Gal / 12L, Push Button",
-   "brand": "XtremepowerUS",
-   "model": "12L Handheld",
-   "price": 109.95,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 725,
-   "score": 80,
-   "award": null,
-   "best_for": "A push-button handheld with more air than the 2.1 gal models.",
-   "bought_last_month": "300+/mo",
-   "verdict": "A larger handheld blaster: 12 liters with a push-button trigger and a long neck that keeps your hands away from the rim.",
-   "pros": [
-    "More air than the 2.1 gal handhelds",
-    "Push-button trigger; long neck for distance",
-    "300+ sold a month"
-   ],
-   "cons": [
-    "4.1 stars, among the lowest here",
-    "116 psi max is the lowest of the steel tanks"
-   ],
-   "specs": {
-    "tank": "3.2 gal, steel",
-    "max_psi": "116 psi",
-    "operating": "87 to 116 psi",
-    "tires": "Up to 22.5 in."
-   },
-   "features": {
-    "gauge": true,
-    "safety_valve": false,
-    "certified_tank": false,
-    "push_button": true
-   },
-   "image": "https://m.media-amazon.com/images/I/516EOORTrzL._AC_SX425_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D84J33T2?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/tire-bead-seaters.html#B0D84J33T2"
-  },
-  {
-   "rank": 7,
    "asin": "B075431DKH",
    "name": "Mallofusa 5 Gallon Air Tire Bead Seater Blaster Tool, Heavy Duty",
    "brand": "Mallofusa",
@@ -312,6 +272,46 @@
    "image": "https://m.media-amazon.com/images/I/51RktTLl8GL._AC_SX425_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B075431DKH?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/tire-bead-seaters.html#B075431DKH"
+  },
+  {
+   "rank": 7,
+   "asin": "B0D84J33T2",
+   "name": "XtremepowerUS Heavy Duty Handheld Tire Bead Seater, 3.2 Gal / 12L, Push Button",
+   "brand": "XtremepowerUS",
+   "model": "12L Handheld",
+   "price": 109.95,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 726,
+   "score": 79,
+   "award": null,
+   "best_for": "A push-button handheld with more air than the 2.1 gal models.",
+   "bought_last_month": "400+/mo",
+   "verdict": "A larger handheld blaster: 12 liters with a push-button trigger and a long neck that keeps your hands away from the rim.",
+   "pros": [
+    "More air than the 2.1 gal handhelds",
+    "Push-button trigger; long neck for distance",
+    "300+ sold a month"
+   ],
+   "cons": [
+    "4.0 stars, among the lowest here",
+    "116 psi max is the lowest of the steel tanks"
+   ],
+   "specs": {
+    "tank": "3.2 gal, steel",
+    "max_psi": "116 psi",
+    "operating": "87 to 116 psi",
+    "tires": "Up to 22.5 in."
+   },
+   "features": {
+    "gauge": true,
+    "safety_valve": false,
+    "certified_tank": false,
+    "push_button": true
+   },
+   "image": "https://m.media-amazon.com/images/I/516EOORTrzL._AC_SX425_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D84J33T2?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/tire-bead-seaters.html#B0D84J33T2"
   },
   {
    "rank": 8,
@@ -362,12 +362,12 @@
    "price": 55.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 89,
+   "reviews_count": 90,
    "score": 72,
    "award": null,
    "best_for": "Occasional bead seating on cars, light trucks and ATVs.",
    "bought_last_month": "50+/mo",
-   "verdict": "A compact 8-liter steel bead seater you hold in one hand and fire with a trigger. Runs at 89 to 116 PSI.",
+   "verdict": "A compact 8-liter steel bead seater you hold in one hand and fire with a trigger. Runs at 90 to 116 PSI.",
    "pros": [
     "$55.99, one of the cheapest picks here",
     "Trigger release",
@@ -482,6 +482,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the XtremepowerUS 12L Handheld rose from $87.96 to $109.95."

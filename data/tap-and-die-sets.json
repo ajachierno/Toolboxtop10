@@ -3,9 +3,10 @@
   "title": "The 10 Best Tap and Die Sets",
   "subtitle": "SAE and metric tap and die sets for cutting and repairing threads, ranked from live Amazon data.",
   "intro": "A tap and die set cuts new threads and cleans up damaged ones on bolts and holes. We ranked 10 best-sellers from GEARWRENCH, OMT, EFFICERE and value brands on rating, review volume and features (metric and SAE sizes, ratcheting handles, a thread pitch gauge and sizes past 1/2 inch).",
-  "data_captured": "2026-11-25",
+  "data_captured": "2026-12-01",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-01", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-01", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Anfrere 80-piece rose from $47.99 to $62.99; the toolant 127-piece rose from $153.42 to $189.99; the EFFICERE 40-piece rose from $25.45 to $29.99."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-11-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Anfrere 80-piece dropped from $62.99 to $47.99; the EFFICERE 60-piece dropped from $49.99 to $39.85; the VEVOR 116-piece dropped from $88.90 to $74.32."},
@@ -84,7 +85,7 @@
       "price_checked": "2026-12-01",
       "price": 169.00,
       "rating": 4.7,
-      "reviews_count": 4663,
+      "reviews_count": 4664,
       "bought": "300+/mo",
       "specs": {
         "pieces": "77",
@@ -103,7 +104,7 @@
       "best_for": "Mechanics who cut and chase threads often.",
       "skip_if": "You need a thread pitch gauge in the box.",
       "pros": [
-        "4.7 stars; 4,663 reviews",
+        "4.7 stars; 4,664 reviews",
         "Ratcheting handles",
         "Die guide keeps threads straight"
       ],
@@ -122,7 +123,7 @@
       "price": 39.85,
       "rating": 4.5,
       "reviews_count": 4093,
-      "bought": "800+/mo",
+      "bought": "700+/mo",
       "specs": {
         "pieces": "60",
         "sizes": "#4 to 1/2 in, M3 to M12, coarse and fine",
@@ -157,7 +158,7 @@
       "price_checked": "2026-12-01",
       "price": 56.99,
       "rating": 4.4,
-      "reviews_count": 2231,
+      "reviews_count": 2233,
       "bought": "1K+/mo",
       "specs": {
         "pieces": "80 (68 taps and dies)",
@@ -193,7 +194,7 @@
       "price_checked": "2026-12-01",
       "price": 29.99,
       "rating": 4.5,
-      "reviews_count": 4789,
+      "reviews_count": 4788,
       "bought": "200+/mo",
       "specs": {
         "pieces": "40",
@@ -212,7 +213,7 @@
       "best_for": "Anyone working on American-made equipment.",
       "skip_if": "You need metric.",
       "pros": [
-        "4,789 reviews",
+        "4,788 reviews",
         "Includes NPT",
         "Meets ANSI/ASME B1.1"
       ],
@@ -230,8 +231,8 @@
       "price_checked": "2026-12-01",
       "price": 189.99,
       "rating": 4.5,
-      "reviews_count": 821,
-      "bought": "600+/mo",
+      "reviews_count": 825,
+      "bought": "700+/mo",
       "specs": {
         "pieces": "127",
         "sizes": "SAE and metric",
@@ -303,8 +304,8 @@
       "price_checked": "2026-12-01",
       "price": 62.99,
       "rating": 4.4,
-      "reviews_count": 1076,
-      "bought": "300+/mo",
+      "reviews_count": 1080,
+      "bought": "400+/mo",
       "specs": {
         "pieces": "80",
         "sizes": "M3 to M12 and SAE",
@@ -324,7 +325,7 @@
       "pros": [
         "Two pitch gauges",
         "Two of each wrench",
-        "1,076 reviews"
+        "1,080 reviews"
       ],
       "cons": [
         "4.4 stars"
@@ -340,7 +341,7 @@
       "price": 39.99,
       "rating": 4.3,
       "reviews_count": 505,
-      "bought": "200+/mo",
+      "bought": "100+/mo",
       "specs": {
         "pieces": "66 (54 taps and dies)",
         "sizes": "SAE and metric",
@@ -375,7 +376,7 @@
       "price_checked": "2026-12-01",
       "price": 29.99,
       "rating": 4.4,
-      "reviews_count": 1137,
+      "reviews_count": 1138,
       "bought": "50+/mo",
       "specs": {
         "pieces": "39 (34 taps and dies)",
