@@ -118,7 +118,7 @@
    "name": "Milwaukee M12 FUEL 1/4\" Right Angle Die Grinder Kit with 2 Batteries (3485-22)",
    "brand": "Milwaukee",
    "model": "3485-22",
-   "price": 293.86,
+   "price": 293.79,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 88,
@@ -316,7 +316,7 @@
    "name": "SEESII 1/4\" Brushless Right Angle Die Grinder Kit with 2 Batteries and 23 Accessories (DG21 Pro)",
    "brand": "SEESII",
    "model": "DG21 Pro",
-   "price": 104.49,
+   "price": 109.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 71,
@@ -356,7 +356,7 @@
    "name": "PropeLannt Cordless Die Grinder for DEWALT 20V MAX Battery, 1/4 in Collet, 25,000 RPM, Brushless, 4 Speeds (DG460ES)",
    "brand": "PropeLannt",
    "model": "DG460ES",
-   "price": 55.99,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 95,
@@ -396,7 +396,7 @@
    "name": "Makita XDG01Z 18V LXT 1/4\" Die Grinder, Tool Only",
    "brand": "Makita",
    "model": "XDG01Z",
-   "price": 231.81,
+   "price": 215.08,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 265,
@@ -476,6 +476,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the PropeLannt DG460ES rose from $55.99 to $69.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2486-20 dropped from $194.65 to $178."

@@ -28,7 +28,7 @@
  },
  "picks": {
   "best_overall": "B0B9T821KC",
-  "best_budget": "B0F8NYXVJP",
+  "best_budget": "B0FDVXVJCN",
   "money_no_object": "B0CLF1DHHW"
  },
  "products": [
@@ -38,7 +38,7 @@
    "name": "DEWALT 20V MAX XR Brushless High Torque 1/2\" Impact Wrench Kit with Hog Ring Anvil, Battery, Charger and Bag (DCF900P1)",
    "brand": "DEWALT",
    "model": "DCF900P1",
-   "price": 244.0,
+   "price": 255.92,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2838,
@@ -54,7 +54,7 @@
     "2,700+ reviews at 4.8 stars"
    ],
    "cons": [
-    "$244 is about three times the price of the value kits",
+    "$255.92 is about three times the price of the value kits",
     "Overkill for rotating tires on a car"
    ],
    "specs": {
@@ -162,7 +162,7 @@
    "name": "DEWALT ATOMIC 20V MAX 1/2\" Compact Impact Wrench with Hog Ring Anvil, Tool Only (DCF921B)",
    "brand": "DEWALT",
    "model": "DCF921B",
-   "price": 165.0,
+   "price": 164.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1085,
@@ -203,12 +203,12 @@
    "name": "MAGSEN 1/2\" Cordless Impact Wrench, 900 ft-lbs, Brushless, 3 Speeds, 2x 4.0Ah Batteries, 5 Sockets",
    "brand": "MAGSEN",
    "model": "21V 1/2\" kit",
-   "price": 76.49,
+   "price": 80.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 798,
    "score": 90,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "A car-tire kit with sockets, case and two batteries.",
    "bought_last_month": "500+/mo",
    "verdict": "A complete car-tire kit: brushless 1/2-inch wrench, two 4Ah batteries, a fast charger, five metric impact sockets, an extension and a hard case. Over 1,000 sold last month. The 900 ft-lb figure is the seller's claim, not an independent test.",
@@ -243,7 +243,7 @@
    "name": "JESIMAIK 1/2\" Brushless Cordless Impact Wrench, 900 ft-lbs, 4 Impact Modes, 2 x 4.0Ah Batteries, 5 Sockets and Case (Z1320)",
    "brand": "JESIMAIK",
    "model": "Z1320",
-   "price": 80.73,
+   "price": 84.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 279,
@@ -324,7 +324,7 @@
    "name": "Robustrue 1/2\" Brushless Cordless Impact Wrench, 590 ft-lbs, 2x 4.0Ah Batteries, Charger, 4 Sockets (RT800B)",
    "brand": "Robustrue",
    "model": "RT800B",
-   "price": 66.47,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1456,
@@ -369,7 +369,7 @@
    "rating": 4.5,
    "reviews_count": 307,
    "score": 89,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Tire rotations and lug nuts at home, with everything needed in one case.",
    "bought_last_month": "200+/mo",
    "verdict": "A 1/2-inch kit with two 4.0Ah batteries, a fast charger, ten sockets, an extension and a case, rated at 960 ft-lbs. It has four modes and a reverse brake stop that keeps loosened nuts from spinning off.",
@@ -405,7 +405,7 @@
    "name": "Seesii 1/2\" Cordless Impact Wrench, 665 ft-lbs, 21V, 2x 4.0Ah Batteries, 6 Sockets and Case (WH9 Pro)",
    "brand": "Seesii",
    "model": "WH9 Pro",
-   "price": 70.98,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 3231,
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Seesii WH9 Pro rose from $70.98 to $99.99; the Robustrue RT800B rose from $66.47 to $89.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CloudDream Ratchet-7 dropped from $19.99 to $17.99."

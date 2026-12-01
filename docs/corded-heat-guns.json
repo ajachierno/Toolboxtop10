@@ -39,7 +39,7 @@
    "name": "Makita HG6530VK Variable Temperature Heat Gun Kit with LCD Digital Display",
    "brand": "Makita",
    "model": "HG6530VK",
-   "price": 162.26,
+   "price": 162.5,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 485,
@@ -162,7 +162,7 @@
    "name": "SEEKONE 1800W Heat Gun, Variable Temp 122°F–1202°F, 4 Nozzles",
    "brand": "SEEKONE",
    "model": "SDL-2816",
-   "price": 24.64,
+   "price": 28.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 38594,
@@ -203,7 +203,7 @@
    "name": "PORTER-CABLE Heat Gun, 1500 Watt, Variable Temperature, Corded (PC1500HG)",
    "brand": "PORTER-CABLE",
    "model": "PC1500HG",
-   "price": 30.12,
+   "price": 35.45,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 5628,
@@ -284,7 +284,7 @@
    "name": "Genesis GHG1500A Dual Temperature Heat Gun Kit, 572°F/1000°F, with 4 Nozzles",
    "brand": "Genesis",
    "model": "GHG1500A",
-   "price": 15.34,
+   "price": 18.05,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 17551,
@@ -325,7 +325,7 @@
    "name": "AcmyslaT Heat Gun, Dual Temperature 572°F~932°F, 4 Nozzles",
    "brand": "AcmyslaT",
    "model": "R003",
-   "price": 16.1,
+   "price": 18.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 4538,
@@ -366,7 +366,7 @@
    "name": "Wagner Spraytech HT1000 Kit Dual-Temperature Heat Gun with 3 Nozzles, 750°F and 1000°F",
    "brand": "Wagner",
    "model": "HT1000 Kit (2417344)",
-   "price": 20.0,
+   "price": 27.5,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2876,
@@ -374,7 +374,7 @@
    "award": null,
    "best_for": "Paint stripping, heat shrink and thawing pipes on a tight budget.",
    "bought_last_month": "2K+/mo",
-   "verdict": "Wagner's HT1000 sold with three nozzles: an edge protector, a flare nozzle and a concentrator. It has 750°F and 1,000°F settings, a built-in stand, and is sold by Amazon for $20.",
+   "verdict": "Wagner's HT1000 sold with three nozzles: an edge protector, a flare nozzle and a concentrator. It has 750°F and 1,000°F settings, a built-in stand, and is sold by Amazon for $27.50.",
    "pros": [
     "Three nozzles in the box",
     "2,000+ bought last month, 4.6 stars",
@@ -407,7 +407,7 @@
    "name": "BLACK+DECKER Heat Gun, Corded, Dual Heat Settings up to 1000 Degrees, 1350 Watt (HG1300)",
    "brand": "BLACK+DECKER",
    "model": "HG1300",
-   "price": 26.47,
+   "price": 26.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 10935,
@@ -494,6 +494,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Wagner HT1000 Kit (2417344) rose from $20 to $27.50; the AcmyslaT R003 rose from $16.10 to $18.99; the PORTER-CABLE PC1500HG rose from $30.12 to $35.45."
+  },
   {
    "date": "2026-11-29",
    "note": "Full audit. Replaced the plain Wagner HT1000, which has dropped out of the best-sellers, with the HT1000 kit that adds three nozzles ($20, 2,000+ bought last month). The other nine picks were re-checked and kept."

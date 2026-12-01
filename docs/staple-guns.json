@@ -29,7 +29,7 @@
  },
  "picks": {
   "best_overall": "B087BP39S5",
-  "best_budget": "B082R1PJTD",
+  "best_budget": "B0F5W651XJ",
   "money_no_object": "B077Y9NSQF"
  },
  "products": [
@@ -39,7 +39,7 @@
    "name": "WORKPRO 6-in-1 Staple Gun, Manual Brad Nailer with 4000 Staples (W023035)",
    "brand": "WORKPRO",
    "model": "W023035",
-   "price": 23.99,
+   "price": 25.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 6928,
@@ -54,7 +54,7 @@
     "6,928 reviews at 4.5 stars"
    ],
    "cons": [
-    "$23.99",
+    "$25.99",
     "Warranty not listed"
    ],
    "specs": {
@@ -80,12 +80,12 @@
    "name": "YEAHOME 4-in-1 Heavy Duty Upholstery Staple Gun with 4000 Staples (ST12)",
    "brand": "YEAHOME",
    "model": "ST12",
-   "price": 13.99,
+   "price": 16.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 15823,
    "score": 88,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Upholstery and DIY on a budget.",
    "bought_last_month": "7K+/mo",
    "verdict": "The most-reviewed staple gun here: a steel gun with adjustable power that takes four fastener types, including small brad-style pins, with 4,000 in the box.",
@@ -162,7 +162,7 @@
    "name": "NEU MASTER Staple Gun with Staple Remover, Upholstery Staple Gun (NHT0050)",
    "brand": "NEU MASTER",
    "model": "NHT0050",
-   "price": 15.29,
+   "price": 17.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 4082,
@@ -244,7 +244,7 @@
    "name": "Arrow T50 Heavy Duty Staple Gun Kit with 3750 Pieces T50 Staples",
    "brand": "Arrow",
    "model": "T50 kit",
-   "price": 25.49,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1692,
@@ -285,17 +285,17 @@
    "name": "HAUSHOF Light Duty Staple Gun with 800 JT21 Staples and Remover (HH25006)",
    "brand": "HAUSHOF",
    "model": "HH25006",
-   "price": 8.07,
+   "price": 8.67,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 7388,
    "score": 80,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Crafts, fabric, screens and shelf lining.",
    "bought_last_month": "100+/mo",
    "verdict": "The cheapest gun here: a light-duty JT21 stapler with an ergonomic rubber grip, quick-release bottom loading, 800 staples and a remover.",
    "pros": [
-    "$8.07",
+    "$8.67",
     "7,388 reviews at 4.5 stars",
     "Staples and remover included"
    ],
@@ -408,7 +408,7 @@
    "name": "CRAFTSMAN Heavy Duty Reverse Squeeze Stapler (CMHT82643)",
    "brand": "CRAFTSMAN",
    "model": "CMHT82643",
-   "price": 28.94,
+   "price": 28.79,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1351,
@@ -420,7 +420,7 @@
    "pros": [
     "Less kickback",
     "Bottom load, locks closed",
-    "$28.94"
+    "$28.79"
    ],
    "cons": [
     "Staple sizes not listed",
@@ -450,7 +450,7 @@
    "name": "PHITRIC 4-in-1 Heavy Duty Upholstery Staple Gun with 1200 Staples (PTHT-010)",
    "brand": "PHITRIC",
    "model": "PTHT-010",
-   "price": 12.74,
+   "price": 14.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 3273,
@@ -490,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the YEAHOME ST12 rose from $13.99 to $16.99; the PHITRIC PTHT-010 rose from $12.74 to $14.99; the NEU MASTER NHT0050 rose from $15.29 to $17.99."
+  },
   {
    "date": "2026-11-27",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DWHTTR510 rose from $29.99 to $32.45."

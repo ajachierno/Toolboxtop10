@@ -121,7 +121,7 @@
    "name": "BIG RED T43002A Torin Steel Jack Stands: Double Locking, 3 Ton (6,000 lb), 1 Pair",
    "brand": "BIG RED",
    "model": "T43002A",
-   "price": 56.89,
+   "price": 59.01,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3089,
@@ -162,7 +162,7 @@
    "name": "YELLOW JACKET Car Jack Stands 3 Ton with Double Locking and Large Foot Base, 6600 lb, 1 Pair",
    "brand": "YELLOW JACKET",
    "model": "AS43001C",
-   "price": 35.99,
+   "price": 44.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 643,
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the YELLOW JACKET AS43001C rose from $35.99 to $44.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

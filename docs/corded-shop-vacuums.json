@@ -123,7 +123,7 @@
    "name": "DEWALT DXV06P 6 Gallon 4 Peak HP Poly Wet/Dry Vacuum with Blower",
    "brand": "DEWALT",
    "model": "DXV06P",
-   "price": 108.02,
+   "price": 109.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 5772,
@@ -207,7 +207,7 @@
    "name": "STANLEY SL18116P Wet/Dry Vacuum, 6 Gallon, 4 Peak HP",
    "brand": "STANLEY",
    "model": "SL18116P",
-   "price": 57.39,
+   "price": 54.52,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 14631,
@@ -291,7 +291,7 @@
    "name": "Armor All AA255W 2.5 Gal 2 Peak HP Wet/Dry Utility Vac",
    "brand": "Armor All",
    "model": "AA255W",
-   "price": 61.08,
+   "price": 75.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 3537,
@@ -333,7 +333,7 @@
    "name": "Vacmaster VBVB611PF 1101 6 Gal 5 Peak HP Wet/Dry Vac with Detachable Blower",
    "brand": "Vacmaster",
    "model": "VBVB611PF 1101",
-   "price": 74.99,
+   "price": 78.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2300,
@@ -375,7 +375,7 @@
    "name": "Vacmaster VOC508S 1101 5-Gal 4 Peak HP Stainless Steel Wet/Dry Vac",
    "brand": "Vacmaster",
    "model": "VOC508S 1101",
-   "price": 62.99,
+   "price": 74.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 3067,
@@ -501,6 +501,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Armor All AA255W rose from $61.08 to $75.99; the Vacmaster VOC508S 1101 rose from $62.99 to $74.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMXEVBE17595 dropped from $144.99 to $124.99."

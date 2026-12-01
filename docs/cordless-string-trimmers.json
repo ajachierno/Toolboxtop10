@@ -236,7 +236,7 @@
    "name": "WORX 20V 12\" 3-in-1 Cordless String Trimmer, Edger and Mini Mower (WG170)",
    "brand": "WORX",
    "model": "WG170",
-   "price": 94.19,
+   "price": 110.81,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 6437,
@@ -354,7 +354,7 @@
    "name": "WORX 20V 12\" 2-in-1 Cordless String Trimmer and Edger (WG163)",
    "brand": "WORX",
    "model": "WG163",
-   "price": 75.99,
+   "price": 149.52,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 28758,
@@ -394,7 +394,7 @@
    "name": "Greenworks 60V 16 in Cordless String Trimmer, 4.0Ah Battery and Charger (ST60L413)",
    "brand": "Greenworks",
    "model": "ST60L413",
-   "price": 182.49,
+   "price": 193.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1281,
@@ -435,7 +435,7 @@
    "name": "Cordless Weed Wacker Compatible with DEWALT 20V Max Battery, Tool Only",
    "brand": "Houselife",
    "model": "HL-DST30A-0DB",
-   "price": 33.24,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 689,
@@ -475,6 +475,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG163 rose from $75.99 to $149.52; the Houselife HL-DST30A-0DB rose from $33.24 to $49.99; the WORX WG170 rose from $94.19 to $110.81."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO ST1623T dropped from $229 to $199."

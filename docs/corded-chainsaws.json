@@ -359,7 +359,7 @@
    "name": "Makita UC4051A Electric Chain Saw, 16 in. Bar",
    "brand": "Makita",
    "model": "UC4051A",
-   "price": 339.0,
+   "price": 336.01,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 861,
@@ -400,7 +400,7 @@
    "name": "SENIX Electric Chainsaw, 16\" Corded Chain Saw, 12 Amp (CSE12-M)",
    "brand": "SENIX",
    "model": "CSE12-M",
-   "price": 40.8,
+   "price": 47.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 135,
@@ -408,9 +408,9 @@
    "award": null,
    "best_for": "Occasional cleanup when price matters most.",
    "bought_last_month": "100+/mo",
-   "verdict": "The cheapest saw on the page at $40.80: a 12 A, 16-inch saw with a kickback brake, trigger lockout and a 3-year warranty.",
+   "verdict": "The cheapest saw on the page at $47.99: a 12 A, 16-inch saw with a kickback brake, trigger lockout and a 3-year warranty.",
    "pros": [
-    "$40.80",
+    "$47.99",
     "3-year warranty",
     "Kickback brake and trigger lockout"
    ],
@@ -487,6 +487,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SENIX CSE12-M rose from $40.80 to $47.99."
+  },
   {
    "date": "2026-11-29",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the BLACK+DECKER CS1518 rose from $86.25 to $94.05."

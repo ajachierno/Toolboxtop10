@@ -82,7 +82,7 @@
    "name": "CRAFTSMAN V20 Cordless Router, Variable Speed, Fixed Base, Bare Tool (CMCW400B)",
    "brand": "CRAFTSMAN",
    "model": "CMCW400B",
-   "price": 89.1,
+   "price": 92.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 439,
@@ -208,7 +208,7 @@
    "name": "RYOBI ONE+ 18V Cordless Compact Fixed Base Router, Tool Only (PCL424B)",
    "brand": "RYOBI",
    "model": "PCL424B",
-   "price": 61.53,
+   "price": 64.39,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 644,
@@ -335,7 +335,7 @@
    "name": "Milwaukee M18 FUEL Cordless Compact Router, Tool Only (2723-20)",
    "brand": "Milwaukee",
    "model": "2723-20",
-   "price": 188.99,
+   "price": 188.9,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 4322,
@@ -377,7 +377,7 @@
    "name": "MtiolHig Cordless Compact Router for Milwaukee M18 Battery, 800W Brushless, 6 Speeds, Aluminum Base, 6 Bits (Tool Only)",
    "brand": "MtiolHig",
    "model": "Milwaukee-fit router",
-   "price": 57.75,
+   "price": 77.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 37,
@@ -385,7 +385,7 @@
    "award": null,
    "best_for": "M18 battery owners who rout edges now and then and don't want to pay for the Milwaukee router.",
    "bought_last_month": "50+/mo",
-   "verdict": "A bare-tool trim router made to run on Milwaukee M18 batteries, with an 800 W brushless motor, an aluminum base and six bits. It costs $57.75, well under the Milwaukee 2723-20.",
+   "verdict": "A bare-tool trim router made to run on Milwaukee M18 batteries, with an 800 W brushless motor, an aluminum base and six bits. It costs $77.99, well under the Milwaukee 2723-20.",
    "pros": [
     "Runs on Milwaukee M18 batteries",
     "Aluminum base, brushless motor",
@@ -421,7 +421,7 @@
    "name": "SXGSXG Cordless Compact Router for DEWALT 20V Battery, 800W Brushless, 5 Speeds, 15 Bits (RT01, Tool Only)",
    "brand": "SXGSXG",
    "model": "RT01",
-   "price": 55.99,
+   "price": 59.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 18,
@@ -431,7 +431,7 @@
    "bought_last_month": "200+/mo",
    "verdict": "A bare-tool trim router built to run on DEWALT 20V batteries, with an 800 W brushless motor and 15 quarter-inch bits in the box. It's new on Amazon, ranked #6 in cordless router results.",
    "pros": [
-    "$55.99 with 15 bits, edge guide and roller guide",
+    "$59.99 with 15 bits, edge guide and roller guide",
     "Brushless motor and LED",
     "Runs on DEWALT 20V batteries",
     "100+ bought last month"
@@ -506,6 +506,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the MtiolHig Milwaukee-fit router rose from $57.75 to $77.99."
+  },
   {
    "date": "2026-11-29",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."

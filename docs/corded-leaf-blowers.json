@@ -28,7 +28,7 @@
  },
  "picks": {
   "best_overall": "B00FREQC10",
-  "best_budget": "B01BJ2YRPQ",
+  "best_budget": "B01M3UK0VY",
   "money_no_object": null
  },
  "products": [
@@ -163,7 +163,7 @@
    "name": "WORX 12 Amp Turbine Electric Leaf Blower (WG520)",
    "brand": "WORX",
    "model": "WG520",
-   "price": 59.84,
+   "price": 75.27,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 12708,
@@ -245,7 +245,7 @@
    "name": "WORX Trivac 3-in-1 Leaf Blower/Vacuum/Mulcher (WG509)",
    "brand": "WORX",
    "model": "WG509",
-   "price": 66.49,
+   "price": 76.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 12122,
@@ -287,12 +287,12 @@
    "name": "Sun Joe 10-Amp 2-Speed Electric All-Purpose Blower (SBJ601E)",
    "brand": "Sun Joe",
    "model": "SBJ601E",
-   "price": 36.78,
+   "price": 45.97,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 3250,
    "score": 82,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Small yards and driveways where you want a low setting near flower beds.",
    "bought_last_month": "50+/mo",
    "verdict": "A light 10-amp blower with two speeds and a concentrator nozzle, for under $42. It's the cheapest pick here with a speed control.",
@@ -369,17 +369,17 @@
    "name": "Sun Joe 6-Amp Corded Electric Leaf Blower (SBJ597E)",
    "brand": "Sun Joe",
    "model": "SBJ597E",
-   "price": 29.67,
+   "price": 32.97,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 32329,
    "score": 76,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Patios, steps, sidewalks and small yards on a tight budget.",
    "bought_last_month": "200+/mo",
    "verdict": "The cheapest blower on this list and the most reviewed, with 32,300+ ratings at 4.6 stars. It moves 260 CFM, more than the BLACK+DECKER LB700, at 3.9 lb.",
    "pros": [
-    "Lowest price here at $29.67",
+    "Lowest price here at $32.97",
     "32,300+ reviews at 4.6 stars",
     "3.9 lb",
     "More airflow than the LB700 for less money"
@@ -493,6 +493,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the WORX WG520 rose from $59.84 to $75.27; the Sun Joe SBJ601E rose from $36.78 to $45.97; the WORX WG509 rose from $66.49 to $76.99."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the WORX WG520 dropped from $75.27 to $59.84; the WORX WG509 dropped from $76.99 to $66.49."

@@ -39,7 +39,7 @@
    "name": "OTC 1545 Ultra Low Profile Motorcycle and ATV Lift, 1,500 lb",
    "brand": "OTC",
    "model": "1545",
-   "price": 478.28,
+   "price": 476.9,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 926,
@@ -118,7 +118,7 @@
    "name": "VEVOR Hydraulic Motorcycle Lift Table, 350 lb, Wide Deck, J-Hooks, 4 Wheels, for Dirt Bikes",
    "brand": "VEVOR",
    "model": "350 lb Dirt Bike Lift",
-   "price": 123.47,
+   "price": 129.9,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1646,
@@ -158,7 +158,7 @@
    "name": "VIVOHOME 1,500 lb Hydraulic Motorcycle Lift Jack",
    "brand": "VIVOHOME",
    "model": "1,500 lb Hydraulic Jack",
-   "price": 127.99,
+   "price": 159.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1912,
@@ -399,7 +399,7 @@
    "name": "VIVOHOME 1,100 lb Motorcycle Lift Scissor Jack, Wide Deck Hoist Stand",
    "brand": "VIVOHOME",
    "model": "1,100 lb Scissor Jack",
-   "price": 63.99,
+   "price": 66.49,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2634,
@@ -480,6 +480,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VIVOHOME 1,500 lb Hydraulic Jack rose from $127.99 to $159.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."

@@ -81,7 +81,7 @@
    "name": "YIHUA 939D+ Digital Soldering Station, 75W Equivalent, Built-in Transformer, ESD Safe",
    "brand": "YIHUA",
    "model": "939D+",
-   "price": 45.99,
+   "price": 58.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 4221,
@@ -122,7 +122,7 @@
    "name": "HANDSKIT 90W Soldering Iron Kit for Electronics, Adjustable Temp 180-480°C, 21-in-1",
    "brand": "HANDSKIT",
    "model": "F Series",
-   "price": 24.99,
+   "price": 25.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3031,
@@ -162,7 +162,7 @@
    "name": "YIHUA 926 III 60W Digital Display Soldering Iron Station Kit with 2 Helping Hands, 6 Extra Tips, Lead-Free Solder",
    "brand": "YIHUA",
    "model": "926 III",
-   "price": 37.04,
+   "price": 43.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 7328,
@@ -286,7 +286,7 @@
    "name": "Hakko FX888DX-010 Digital Soldering Station with Rotary Encoder",
    "brand": "Hakko",
    "model": "FX888DX-010",
-   "price": 122.44,
+   "price": 122.63,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 412,
@@ -369,7 +369,7 @@
    "name": "Q-MING 60W Soldering Iron Kit with 5 Interchangeable Tips, 10-in-1 Adjustable Temperature",
    "brand": "Q-MING",
    "model": "60W kit",
-   "price": 12.99,
+   "price": 13.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 9551,
@@ -496,6 +496,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the YIHUA 939D+ rose from $45.99 to $58.99; the YIHUA 926 III rose from $37.04 to $43.99."
+  },
   {
    "date": "2026-11-26",
    "note": "Full audit. Replaced the Weller D550PK soldering gun, which is no longer sold on Amazon, with the Q-MING 80 W kit with an LCD readout ($9.99)."

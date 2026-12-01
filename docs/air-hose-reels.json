@@ -79,7 +79,7 @@
    "name": "Goodyear Retractable Air Hose Reel, 3/8 in x 50 ft SBR Rubber Hose, 300 PSI",
    "brand": "Goodyear",
    "model": "L815153G",
-   "price": 119.99,
+   "price": 133.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1380,
@@ -160,7 +160,7 @@
    "name": "Lincoln 83753 Value Series Air/Water Retractable Hose Reel with 50 ft x 3/8 in Rubber Hose",
    "brand": "Lincoln",
    "model": "83753",
-   "price": 230.51,
+   "price": 219.98,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 249,
@@ -200,7 +200,7 @@
    "name": "Giraffe Tools Retractable Air Hose Reel 50 ft, 3/8 in, with Swivel Bracket",
    "brand": "Giraffe Tools",
    "model": "TA",
-   "price": 80.74,
+   "price": 109.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 3157,
@@ -483,6 +483,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Giraffe Tools TA rose from $80.74 to $109.99; the Goodyear L815153G rose from $119.99 to $133.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Goodyear L815153G dropped from $133.99 to $119.99."

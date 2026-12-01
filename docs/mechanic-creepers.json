@@ -119,7 +119,7 @@
    "name": "Auto Dynasty 40 in Low-Profile Under-Car Rolling Mechanic Creeper, Red",
    "brand": "Auto Dynasty",
    "model": "ADTOOLS00005",
-   "price": 33.99,
+   "price": 42.88,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 325,
@@ -199,7 +199,7 @@
    "name": "MAXWORKS 50874 40 Inch Plastic Rolling Garage Creeper with Padded Headrest and Dual Tool Trays",
    "brand": "MAXWORKS",
    "model": "50874",
-   "price": 34.84,
+   "price": 42.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 297,
@@ -240,7 +240,7 @@
    "name": "Pro-LifT Convertible Mechanic Creeper and Seat",
    "brand": "Pro-LifT",
    "model": "C-2036DG",
-   "price": 49.99,
+   "price": 47.9,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 28496,
@@ -322,7 +322,7 @@
    "name": "Lisle 99102 Green Neon Low Profile Plastic Creeper",
    "brand": "Lisle",
    "model": "99102",
-   "price": 105.55,
+   "price": 105.54,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 255,
@@ -485,6 +485,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Auto Dynasty ADTOOLS00005 rose from $33.99 to $42.88; the MAXWORKS 50874 rose from $34.84 to $42.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

@@ -38,7 +38,7 @@
    "name": "ENEACRO 1-1/4 Inch SDS-Plus 13 Amp Heavy Duty Rotary Hammer Drill (ENRH3201)",
    "brand": "ENEACRO",
    "model": "ENRH3201",
-   "price": 99.95,
+   "price": 109.95,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3548,
@@ -80,7 +80,7 @@
    "name": "ENEACRO 1-1/4 Inch SDS-Plus 12.5 Amp Heavy Duty Rotary Hammer Drill",
    "brand": "ENEACRO",
    "model": "12.5 A 1-1/4 in",
-   "price": 89.95,
+   "price": 99.92,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2811,
@@ -121,7 +121,7 @@
    "name": "AOBEN 13 Amp Heavy Duty 1-1/4 Inch SDS-Plus Rotary Hammer Drill with Vibration Control and Safety Clutch",
    "brand": "AOBEN",
    "model": "AB2132ZA",
-   "price": 75.99,
+   "price": 109.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1832,
@@ -204,7 +204,7 @@
    "name": "DongCheng 1-1/8 Inch SDS-Plus Rotary Hammer, 9.2A Motor, 3.6J Impact Energy (DZC03-28)",
    "brand": "Dong Cheng",
    "model": "DZC03-28",
-   "price": 58.39,
+   "price": 75.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 383,
@@ -244,7 +244,7 @@
    "name": "Seesii 13 Amp SDS-Plus Rotary Hammer Drill for Concrete, 6J, 4 Functions (SE-EH09)",
    "brand": "Seesii",
    "model": "SE-EH09",
-   "price": 89.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 189,
@@ -327,7 +327,7 @@
    "name": "Berserker 1-1/8\" SDS-Plus Rotary Hammer Drill for Concrete 26FA, 9 Amp",
    "brand": "Berserker",
    "model": "26FA",
-   "price": 67.82,
+   "price": 79.79,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 920,
@@ -409,7 +409,7 @@
    "name": "DEKOPRO 1-1/4 Inch SDS-Plus Rotary Hammer Drill, 12.5 Amp Corded, 4 Functions, with Bits and Chisels",
    "brand": "DEKOPRO",
    "model": "DKPHRHG150C1",
-   "price": 75.99,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 53,
@@ -496,6 +496,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AOBEN AB2132ZA rose from $75.99 to $109.99; the Dong Cheng DZC03-28 rose from $58.39 to $75.99; the DEKOPRO DKPHRHG150C1 rose from $75.99 to $89.99."
+  },
   {
    "date": "2026-11-27",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

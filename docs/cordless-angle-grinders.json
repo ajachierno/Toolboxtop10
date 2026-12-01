@@ -40,7 +40,7 @@
    "name": "DEWALT 20V MAX Angle Grinder Tool Cordless Brushless, 4-1/2 Inch, Paddle Switch and Kickback Brake, Tool Only (DCG413B)",
    "brand": "DEWALT",
    "model": "DCG413B",
-   "price": 139.99,
+   "price": 148.95,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 9668,
@@ -208,7 +208,7 @@
    "name": "SEESII Cordless Angle Grinder 4-1/2 Inch, 10000RPM Brushless Motor, 21V Battery Grinder Tool with 2x 4.0Ah Batteries, 3-Speed",
    "brand": "SEESII",
    "model": "AG0200S",
-   "price": 69.99,
+   "price": 84.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 727,
@@ -250,7 +250,7 @@
    "name": "DEWALT 20V MAX Cordless 4-1/2 Inch Paddle-Switch Grinder, Bare Tool Only (DCG408B)",
    "brand": "DEWALT",
    "model": "DCG408B",
-   "price": 116.0,
+   "price": 117.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 408,
@@ -334,7 +334,7 @@
    "name": "AOBEN Cordless Angle Grinder 4-1/2 Inch, 21V Battery Grinder Kit, Brushless Motor, 2x4.0Ah Battery & Charger",
    "brand": "AOBEN",
    "model": "AT-102D",
-   "price": 55.56,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 987,
@@ -418,7 +418,7 @@
    "name": "RYOBI PCL445B 18V ONE+ Cordless 4-1/2 in. Angle Grinder, Tool Only",
    "brand": "RYOBI",
    "model": "PCL445B",
-   "price": 58.99,
+   "price": 59.0,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 391,
@@ -507,6 +507,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the AOBEN AT-102D rose from $55.56 to $79.99; the SEESII AG0200S rose from $69.99 to $84.99."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL445B rose from $53 to $57.97."

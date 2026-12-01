@@ -39,7 +39,7 @@
    "name": "DEWALT 20V MAX Cordless Jobsite Fan, 650 CFM, Variable Speed, Tool Only (DCE512B)",
    "brand": "DEWALT",
    "model": "DCE512B",
-   "price": 107.0,
+   "price": 108.25,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 8514,
@@ -79,7 +79,7 @@
    "name": "Paxwrenx 11.5\" Jobsite Fan, 800 CFM, for Milwaukee M18, Hybrid Power (DDTI-F12-003)",
    "brand": "Paxwrenx",
    "model": "DDTI-F12-003",
-   "price": 52.59,
+   "price": 59.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 92,
@@ -236,7 +236,7 @@
    "name": "Ecarke 8\" Cordless Jobsite Fan for Makita 18V, 2-Speed, Tool Only",
    "brand": "Ecarke",
    "model": "SKU067800008-US-FBA-5",
-   "price": 28.49,
+   "price": 34.19,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 622,
@@ -355,7 +355,7 @@
    "name": "Milwaukee M18 Brushless PACKOUT Fan, Tool Only (0818-20)",
    "brand": "Milwaukee",
    "model": "0818-20",
-   "price": 164.71,
+   "price": 159.36,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 165,
@@ -476,6 +476,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Ecarke SKU067800008-US-FBA-5 rose from $28.49 to $34.19; the Paxwrenx DDTI-F12-003 rose from $52.59 to $59.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DCE512B dropped from $117.99 to $107."

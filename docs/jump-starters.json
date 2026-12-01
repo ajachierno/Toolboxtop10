@@ -40,7 +40,7 @@
    "name": "WOLFBOX MegaVolt24 4000A Jump Starter with 65W Quick Charger, LED Display, 88.8Wh",
    "brand": "WOLFBOX",
    "model": "MegaVolt24",
-   "price": 102.59,
+   "price": 107.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 6374,
@@ -82,7 +82,7 @@
    "name": "Hulkman Alpha85 Smart Portable Jump Starter, 2000A, LED Display, 74Wh Power Bank",
    "brand": "Hulkman",
    "model": "Alpha 85",
-   "price": 104.48,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 13458,
@@ -98,7 +98,7 @@
    ],
    "cons": [
     "4.5 lbs",
-    "$104.48"
+    "$119.99"
    ],
    "specs": {
     "peak": "2000 A",
@@ -124,7 +124,7 @@
    "name": "S ZEVZO ET03 Car Jump Starter 4000A, for Up to 8.0L Gas and 7.0L Diesel Engines, 74Wh",
    "brand": "S ZEVZO",
    "model": "ET03",
-   "price": 51.29,
+   "price": 59.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 6853,
@@ -166,7 +166,7 @@
    "name": "AstroAI S8 Car Battery Jump Starter 1500A, Portable 12V Lithium Jump Box",
    "brand": "AstroAI",
    "model": "S8",
-   "price": 39.99,
+   "price": 42.19,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 11443,
@@ -176,7 +176,7 @@
    "bought_last_month": "9K+/mo",
    "verdict": "The cheapest pack here, rated for the same engines as the NOCO GB40 at under a pound, with a boost button for fully drained batteries, metal clamps and a 2-year warranty.",
    "pros": [
-    "$39.99; under 1 lb",
+    "$42.19; under 1 lb",
     "Boost mode for drained batteries",
     "2-year warranty, California support"
    ],
@@ -250,7 +250,7 @@
    "name": "NOCO Boost GB70 2000A UltraSafe Jump Starter, 12V Lithium Battery Booster",
    "brand": "NOCO",
    "model": "GB70",
-   "price": 118.99,
+   "price": 159.96,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 31309,
@@ -265,7 +265,7 @@
     "IP65, 400-lumen light"
    ],
    "cons": [
-    "$118.99",
+    "$159.96",
     "1-year warranty"
    ],
    "specs": {
@@ -292,7 +292,7 @@
    "name": "NOCO Boost GB50 1500A UltraSafe Jump Starter, 12V Lithium Battery Booster",
    "brand": "NOCO",
    "model": "GB50",
-   "price": 119.96,
+   "price": 149.95,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 17133,
@@ -376,7 +376,7 @@
    "name": "GOOLOO A3 12V 3000A Portable Jump Starter with Air Compressor (JS-506)",
    "brand": "GOOLOO",
    "model": "A3 (JS-506)",
-   "price": 66.46,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 5609,
@@ -461,7 +461,7 @@
    "name": "AIMAPOW Portable Car Battery Jump Starter 8000A Jump Box (A20)",
    "brand": "AIMAPOW",
    "model": "A20",
-   "price": 42.39,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 842,
@@ -501,6 +501,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the NOCO GB70 rose from $118.99 to $159.96; the NOCO GB50 rose from $119.96 to $149.95; the AIMAPOW A20 rose from $42.39 to $49.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

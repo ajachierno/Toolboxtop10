@@ -39,7 +39,7 @@
    "name": "WORKPRO 20V 4-1/2\" Cordless Mini Circular Saw Kit",
    "brand": "WORKPRO",
    "model": "Mini 20V",
-   "price": 99.99,
+   "price": 109.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 673,
@@ -81,7 +81,7 @@
    "name": "DEWALT DCS590B 20V MAX XR Brushless 7-1/4\" Saw (tool only)",
    "brand": "DEWALT",
    "model": "DCS590B",
-   "price": 189.99,
+   "price": 192.98,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 483,
@@ -123,7 +123,7 @@
    "name": "GALAX PRO 20V 4-1/2\" Cordless Mini Circular Saw Kit",
    "brand": "GALAX PRO",
    "model": "Mini 20V",
-   "price": 55.79,
+   "price": 59.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 2511,
@@ -207,7 +207,7 @@
    "name": "Extbtfor 20V Cordless Mini Circular Saw with 2.0Ah Battery, Charger, Laser Guide, 3 Blades, 45° Bevel (97630L)",
    "brand": "Extbtfor",
    "model": "97630L",
-   "price": 53.41,
+   "price": 75.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 228,
@@ -217,7 +217,7 @@
    "bought_last_month": "500+/mo",
    "verdict": "A 4-pound mini saw kit with a 2.0Ah battery, charger, laser guide, rip guide and three blades. It cuts 1-11/16 in deep at 90°, enough for plywood, paneling and trim.",
    "pros": [
-    "Battery, charger and three blades for $53.41",
+    "Battery, charger and three blades for $75.99",
     "Laser guide and rip guide included",
     "500+ bought last month"
    ],
@@ -250,7 +250,7 @@
    "name": "WORX 20V 6-1/2\" Cordless Circular Saw Kit (WX526L)",
    "brand": "WORX",
    "model": "WX526L",
-   "price": 84.99,
+   "price": 109.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 118,
@@ -292,7 +292,7 @@
    "name": "DEWALT DCS391B 20V MAX 6-1/2\" Circular Saw (tool only)",
    "brand": "DEWALT",
    "model": "DCS391B",
-   "price": 99.0,
+   "price": 129.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 11304,
@@ -334,7 +334,7 @@
    "name": "RYOBI ONE+ P505 18V 5-1/2\" Circular Saw (tool only)",
    "brand": "RYOBI",
    "model": "P505",
-   "price": 43.04,
+   "price": 41.48,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3570,
@@ -418,7 +418,7 @@
    "name": "CRAFTSMAN V20 RP 7-1/4\" Brushless Circular Saw (tool only)",
    "brand": "CRAFTSMAN",
    "model": "CMCS551B",
-   "price": 150.0,
+   "price": 144.43,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 424,
@@ -502,6 +502,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Extbtfor 97630L rose from $53.41 to $75.99; the DEWALT DCS391B rose from $99 to $129; the WORX WX526L rose from $84.99 to $109.99."
+  },
   {
    "date": "2026-11-29",
    "note": "Full audit. Replaced the BLACK+DECKER BDCCS20B, which has dropped out of Amazon's best-sellers, with the Extbtfor 20V mini saw kit ($53.41, battery, charger and three blades). The other nine picks were re-checked and kept."

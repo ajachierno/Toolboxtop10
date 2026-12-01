@@ -31,7 +31,7 @@
  "picks": {
   "best_overall": "B08VVX6PWJ",
   "best_budget": "B0069TRKJ0",
-  "money_no_object": null
+  "money_no_object": "B0BJVH4J6Q"
  },
  "products": [
   {
@@ -81,12 +81,12 @@
    "name": "haisstronica 6PCS Crimping Tool Set, Interchangeable Terminal Dies",
    "brand": "haisstronica",
    "model": "HS-1586",
-   "price": 40.37,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 979,
    "score": 90,
-   "award": null,
+   "award": "Money No Object",
    "best_for": "Hobbyists and mechanics who crimp many connector types.",
    "bought_last_month": "900+/mo",
    "verdict": "One ratcheting handle with six AWG-marked dies that swap in for heat-shrink, insulated and other terminal types.",
@@ -122,7 +122,7 @@
    "name": "haisstronica Crimping Tool for Heat Shrink Connectors, AWG 26-10, HS-8327",
    "brand": "haisstronica",
    "model": "HS-8327",
-   "price": 20.18,
+   "price": 24.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 4293,
@@ -245,7 +245,7 @@
    "name": "Plustool Crimping Tool for Heat Shrink Connectors AWG26-10, Ratcheting Wire Terminal Crimper",
    "brand": "Plustool",
    "model": "Heat shrink ratcheting crimper",
-   "price": 15.18,
+   "price": 18.98,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1917,
@@ -368,7 +368,7 @@
    "name": "WORKPRO 9.5\" Wire Cutter/Crimper, Cr-V Steel Wire Crimping/Cutting Tool",
    "brand": "WORKPRO",
    "model": "9.5 in crimper",
-   "price": 15.29,
+   "price": 16.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 621,
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Plustool Heat shrink ratcheting crimper rose from $15.18 to $18.98; the haisstronica HS-8327 rose from $20.18 to $24.99; the haisstronica HS-1586 rose from $40.37 to $49.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the WORKPRO 9.5 in crimper dropped from $19.99 to $15.29."

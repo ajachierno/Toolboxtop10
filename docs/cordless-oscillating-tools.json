@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B085B253MD",
-  "best_budget": "B0D3GTFJRM",
+  "best_budget": "B0FW4VFSD1",
   "money_no_object": null
  },
  "products": [
@@ -124,12 +124,12 @@
    "name": "WORKPRO 20V Brushless Cordless Oscillating Multi-Tool Kit, 6 Variable Speeds, 3.6° Oscillation, 21 Accessories, Battery and Bag (W125282AE)",
    "brand": "WORKPRO",
    "model": "W125282AE",
-   "price": 69.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 186,
    "score": 93,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "A brushless starter kit with accessories, without buying into a pro platform.",
    "bought_last_month": "100+/mo",
    "verdict": "A brushless 20V multi-tool kit with six speeds up to 19,000 OPM, a 3.6° oscillation angle, tool-free blade changes, an LED, 21 accessories, a battery and a storage bag.",
@@ -214,7 +214,7 @@
    "rating": 4.5,
    "reviews_count": 63,
    "score": 91,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A first oscillating tool for occasional cuts and sanding, battery included.",
    "bought_last_month": "300+/mo",
    "verdict": "A brushless 20V kit with a 4Ah battery, 25 accessories and a tool-free blade change for about $55. Its 3.2-degree swing sits between the common 2.8 and 4.0 degree tools.",
@@ -252,7 +252,7 @@
    "name": "AVID POWER 20V Cordless Oscillating Tool Kit",
    "brand": "AVID POWER",
    "model": "20V Kit",
-   "price": 59.83,
+   "price": 62.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 4020,
@@ -294,7 +294,7 @@
    "name": "Makita XMT03Z 18V LXT Cordless Multi-Tool (tool only)",
    "brand": "Makita",
    "model": "XMT03Z",
-   "price": 115.93,
+   "price": 118.58,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 5477,
@@ -422,7 +422,7 @@
    "name": "RYOBI ONE+ 18V Cordless Oscillating Multi-Tool (tool only)",
    "brand": "RYOBI",
    "model": "PCL430B",
-   "price": 49.0,
+   "price": 54.0,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1823,
@@ -465,7 +465,7 @@
    "name": "GALAX PRO 20V Cordless Oscillating Multi Tool Kit (15 accessories)",
    "brand": "GALAX PRO",
    "model": "98602-2",
-   "price": 37.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 3.7,
    "reviews_count": 84,
@@ -505,6 +505,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W125282AE rose from $69.99 to $99.99; the GALAX PRO 98602-2 rose from $37.99 to $49.99; the RYOBI PCL430B rose from $49 to $54."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2626-20 rose from $116.99 to $129."

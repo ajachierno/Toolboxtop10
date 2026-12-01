@@ -203,7 +203,7 @@
    "name": "CRAFTSMAN CMES300 7.5-Amp Corded Reciprocating Saw",
    "brand": "CRAFTSMAN",
    "model": "CMES300",
-   "price": 86.09,
+   "price": 89.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 624,
@@ -451,7 +451,7 @@
    "name": "Ingersoll Rand 529 3/8\" Reciprocating Air Saw",
    "brand": "Ingersoll Rand",
    "model": "529",
-   "price": 209.92,
+   "price": 246.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 240,
@@ -492,6 +492,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Ingersoll Rand 529 rose from $209.92 to $246.99."
+  },
   {
    "date": "2026-11-27",
    "note": "Full audit. Replaced the Makita JR3051T, which no longer has a buy box on Amazon, with the EZUVITA EZ114001 7 amp kit at $42.39. The other 9 picks stay; prices and ratings re-checked."

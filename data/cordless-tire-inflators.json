@@ -6,6 +6,7 @@
   "data_captured": "2026-11-29",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-01", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Airmoto Airmoto rose from $59.49 to $89; the AstroAI L7 rose from $21.83 to $25.99; the Fanttik X8 APEX rose from $59.99 to $69.99."},
     {"date": "2026-11-30", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2475-20 dropped from $114.99 to $99."},
     {"date": "2026-11-29", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-11-27", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Ziweo PL01 dropped from $21.99 to $16.99."},
@@ -83,8 +84,8 @@
       "brand": "AstroAI",
       "model": "Cordless 160 PSI",
       "image": "https://m.media-amazon.com/images/I/71emuEQT-YL._AC_SL1500_.jpg",
-      "price_checked": "2026-11-30",
-      "price": 52.24,
+      "price_checked": "2026-12-01",
+      "price": 54.99,
       "rating": 4.5,
       "reviews_count": 17045,
       "bought": "3K+/mo",
@@ -120,8 +121,8 @@
       "brand": "AstroAI",
       "model": "L7",
       "image": "https://m.media-amazon.com/images/I/71E8Cc-0ctL._AC_SL1500_.jpg",
-      "price_checked": "2026-11-30",
-      "price": 21.83,
+      "price_checked": "2026-12-01",
+      "price": 25.99,
       "rating": 4.3,
       "reviews_count": 21501,
       "bought": "50K+/mo",
@@ -142,7 +143,7 @@
       "best_for": "Glovebox top-offs and bikes for under $30.",
       "skip_if": "You inflate truck tires from flat; it's a top-off tool.",
       "pros": [
-        "$21.83",
+        "$25.99",
         "Under 1 lb",
         "40,000+ sold last month"
       ],
@@ -157,8 +158,8 @@
       "brand": "Fanttik",
       "model": "X8 APEX",
       "image": "https://m.media-amazon.com/images/I/61iKKq+XPXL._AC_SL1500_.jpg",
-      "price_checked": "2026-11-30",
-      "price": 59.99,
+      "price_checked": "2026-12-01",
+      "price": 69.99,
       "rating": 4.6,
       "reviews_count": 6730,
       "bought": "4K+/mo",
@@ -194,8 +195,8 @@
       "brand": "AVID POWER",
       "model": "20V inflator",
       "image": "https://m.media-amazon.com/images/I/71x1PasqOpL._AC_SL1500_.jpg",
-      "price_checked": "2026-11-30",
-      "price": 52.23,
+      "price_checked": "2026-12-01",
+      "price": 54.99,
       "rating": 4.4,
       "reviews_count": 28917,
       "bought": "3K+/mo",
@@ -231,8 +232,8 @@
       "brand": "ETENWOLF",
       "model": "Vortex S6",
       "image": "https://m.media-amazon.com/images/I/61lpH3IzIUL._AC_SL1500_.jpg",
-      "price_checked": "2026-11-30",
-      "price": 113.95,
+      "price_checked": "2026-12-01",
+      "price": 129.99,
       "rating": 4.6,
       "reviews_count": 3234,
       "bought": "4K+/mo",
@@ -258,7 +259,7 @@
         "±1 PSI"
       ],
       "cons": [
-        "$113.95",
+        "$129.99",
         "Weight not listed"
       ]
     },
@@ -268,7 +269,7 @@
       "brand": "CRAFTSMAN",
       "model": "CMCE521B",
       "image": "https://m.media-amazon.com/images/I/71fPPyyHI5L._AC_SL1500_.jpg",
-      "price_checked": "2026-11-30",
+      "price_checked": "2026-12-01",
       "price": 39.00,
       "rating": 4.6,
       "reviews_count": 1847,
@@ -305,7 +306,7 @@
       "brand": "Milwaukee",
       "model": "2475-20",
       "image": "https://m.media-amazon.com/images/I/61igXo2d5RL._AC_SL1280_.jpg",
-      "price_checked": "2026-11-30",
+      "price_checked": "2026-12-01",
       "price": 99.00,
       "rating": 4.6,
       "reviews_count": 3358,
@@ -342,8 +343,8 @@
       "brand": "AstroAI",
       "model": "AIRUN H2 Pro",
       "image": "https://m.media-amazon.com/images/I/71yWSeTLEUL._AC_SL1500_.jpg",
-      "price_checked": "2026-11-30",
-      "price": 37.99,
+      "price_checked": "2026-12-01",
+      "price": 39.99,
       "rating": 4.4,
       "reviews_count": 3695,
       "bought": "8K+/mo",
@@ -379,8 +380,8 @@
       "brand": "Airmoto",
       "model": "Airmoto",
       "image": "https://m.media-amazon.com/images/I/81yeGmVV7KL._AC_SL1500_.jpg",
-      "price_checked": "2026-11-30",
-      "price": 59.49,
+      "price_checked": "2026-12-01",
+      "price": 89.00,
       "rating": 4.2,
       "reviews_count": 29699,
       "bought": "20K+/mo",
@@ -407,7 +408,7 @@
       ],
       "cons": [
         "20 L/min",
-        "$59.49 for a small pump"
+        "$89 for a small pump"
       ]
     },
     {
@@ -417,8 +418,8 @@
       "brand": "DEWALT",
       "model": "DCC020IB",
       "image": "https://m.media-amazon.com/images/I/71cN2uWsNJL._AC_SL1500_.jpg",
-      "price_checked": "2026-11-30",
-      "price": 127.00,
+      "price_checked": "2026-12-01",
+      "price": 124.99,
       "rating": 4.6,
       "reviews_count": 18767,
       "bought": "8K+/mo",
@@ -445,7 +446,7 @@
       ],
       "cons": [
         "6.4 lbs",
-        "$127 bare tool"
+        "$124.99 bare tool"
       ]
     }
   ],

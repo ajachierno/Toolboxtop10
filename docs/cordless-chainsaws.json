@@ -40,7 +40,7 @@
    "name": "Greenworks 40V 16\" Brushless Cordless Chainsaw, 4.0Ah Battery and Charger (20312)",
    "brand": "Greenworks",
    "model": "20312",
-   "price": 159.99,
+   "price": 179.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 6236,
@@ -165,7 +165,7 @@
    "name": "SEESII 40V 16-Inch Brushless Cordless Chainsaw with Two 4.0Ah Batteries (M16 Ace)",
    "brand": "SEESII",
    "model": "M16 Ace",
-   "price": 151.89,
+   "price": 159.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1548,
@@ -206,7 +206,7 @@
    "name": "EGO POWER+ 16\" Brushless Cordless Chainsaw with 56V 4.0Ah Battery (CS1613)",
    "brand": "EGO",
    "model": "CS1613",
-   "price": 269.0,
+   "price": 345.06,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1011,
@@ -372,7 +372,7 @@
    "name": "WORX 20V 10\" Cordless Chainsaw with Auto-Tension (WG322)",
    "brand": "WORX",
    "model": "WG322",
-   "price": 104.97,
+   "price": 111.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 3933,
@@ -413,7 +413,7 @@
    "name": "DEWALT 20V MAX 12 in. Cordless Chainsaw, Tool Only (DCCS621B)",
    "brand": "DEWALT",
    "model": "DCCS621B",
-   "price": 171.99,
+   "price": 157.97,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 556,
@@ -456,7 +456,7 @@
    "name": "TEEANEES 12 in Brushless Cordless Chainsaw with 2 x 4.0Ah Batteries, 1200W, Auto Oiler, 4 Chains (WS12-Y2)",
    "brand": "TEEANEES",
    "model": "WS12-Y2",
-   "price": 47.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 81,
@@ -496,6 +496,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO CS1613 rose from $269 to $345.06; the Greenworks 20312 rose from $159.99 to $179.99; the DEWALT DCCS621B dropped from $171.99 to $157.97."
+  },
   {
    "date": "2026-11-29",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCCS621B rose from $161.18 to $180; the EGO CS1611 rose from $249.99 to $279."

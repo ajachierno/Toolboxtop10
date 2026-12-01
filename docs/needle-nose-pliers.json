@@ -123,7 +123,7 @@
    "name": "IRWIN VISE-GRIP Long Nose Pliers, 6 in (2078216)",
    "brand": "IRWIN",
    "model": "2078216",
-   "price": 8.99,
+   "price": 10.85,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 9332,
@@ -249,7 +249,7 @@
    "name": "Channellock 317 Long Nose Plier with Side Cutter, 8 in",
    "brand": "Channellock",
    "model": "317",
-   "price": 28.94,
+   "price": 28.62,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 936,
@@ -291,7 +291,7 @@
    "name": "WORKPRO Premium 8 in Needle Nose Pliers with Wire Cutter (W031269)",
    "brand": "WORKPRO",
    "model": "W031269",
-   "price": 9.48,
+   "price": 9.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3358,
@@ -417,7 +417,7 @@
    "name": "WORKPRO 6 in Needle Nose Pliers (Smooth Jaw) for Jewelry",
    "brand": "WORKPRO",
    "model": "6\" Smooth Jaw",
-   "price": 5.99,
+   "price": 6.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2226,
@@ -501,6 +501,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2078216 rose from $8.99 to $10.85; the WORKPRO 6\" Smooth Jaw rose from $5.99 to $6.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B0F626NYWM",
-  "best_budget": "B0CFF83CWW",
+  "best_budget": "B0DX1T6D1M",
   "money_no_object": "B017LTFSSG"
  },
  "products": [
@@ -40,7 +40,7 @@
    "name": "Alloyman Laser Level with Tripod, 4x360° Self Leveling, 16 Green Lines (ALT16-20)",
    "brand": "Alloyman",
    "model": "ALT16-20",
-   "price": 53.14,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 867,
@@ -208,12 +208,12 @@
    "name": "Fanttik D2 Pocket Green Laser Level for Picture Hanging and Home DIY",
    "brand": "Fanttik",
    "model": "D2",
-   "price": 33.2,
+   "price": 41.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1179,
    "score": 88,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Homeowners who want a small, rechargeable green laser.",
    "bought_last_month": "4K+/mo",
    "verdict": "A pocket-size 0.56 lb green laser that charges by USB-C and runs about 10 hours, with a magnetic bracket and a pulse mode that reaches 164 feet with a receiver.",
@@ -250,12 +250,12 @@
    "name": "Motovera Self Leveling Laser Level 100ft, Green Cross Line with Tripod, Pulse Function, IP54 (LL-T2)",
    "brand": "Motovera",
    "model": "LL-T2",
-   "price": 35.99,
+   "price": 37.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 4327,
    "score": 85,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A green laser with tripod and pulse mode for about $50.",
    "bought_last_month": "6K+/mo",
    "verdict": "The best-selling laser here: a green cross-line with four brightness settings, a pulse mode, IP54 sealing, a 30-inch drop rating, a tripod and a 24-month warranty.",
@@ -292,7 +292,7 @@
    "name": "DEWALT Line Laser, Self-Leveling, Cross Line, Red Beam (DW088K)",
    "brand": "DEWALT",
    "model": "DW088K",
-   "price": 124.86,
+   "price": 120.94,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 9151,
@@ -376,7 +376,7 @@
    "name": "Lusweimi Laser Level with 50\" Tripod, Self Leveling Green Cross Line Laser, 4 AA Batteries & Pouch",
    "brand": "Lusweimi",
    "model": "Green cross line",
-   "price": 27.99,
+   "price": 34.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 345,
@@ -386,7 +386,7 @@
    "bought_last_month": "2K+/mo",
    "verdict": "The cheapest laser here, and it still has a green beam, ±1/9-inch accuracy at 33 feet, a tilt alarm and a 50-inch tripod.",
    "pros": [
-    "$27.99 with a 50-inch tripod",
+    "$34.99 with a 50-inch tripod",
     "Green beam, ±1/9 in at 33 ft",
     "Spare batteries included"
    ],
@@ -418,7 +418,7 @@
    "name": "RockSeed Cross Line Laser Level, Self-Leveling, Rotatable 360 Degree, 40 Inch Tripod (LV1GT)",
    "brand": "RockSeed",
    "model": "LV1GT",
-   "price": 29.06,
+   "price": 32.29,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 6246,
@@ -501,6 +501,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Alloyman ALT16-20 rose from $53.14 to $69.99; the Fanttik D2 rose from $33.20 to $41.99; the Lusweimi Green cross line rose from $27.99 to $34.99."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BOSCH GLL50-20G dropped from $107.33 to $79."

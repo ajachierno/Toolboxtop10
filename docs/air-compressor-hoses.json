@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B07TV2F4YC",
-  "best_budget": "B08TZV5FWC",
+  "best_budget": "B095PG6J9K",
   "money_no_object": "B001C6NC7O"
  },
  "products": [
@@ -40,7 +40,7 @@
    "name": "YOTOO Air Hose 3/8 in x 50 ft, Hybrid, with 1/4-Inch Industrial Quick Coupler",
    "brand": "YOTOO",
    "model": "3/8 x 50 coupler",
-   "price": 23.99,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2467,
@@ -81,7 +81,7 @@
    "name": "YOTOO Hybrid Air Hose 3/8 in x 50 ft, 300 PSI, with 1/4-Inch Brass Male Fittings",
    "brand": "YOTOO",
    "model": "3/8 x 50 male",
-   "price": 25.49,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1743,
@@ -163,7 +163,7 @@
    "name": "Flexzilla Air Compressor Hose, 3/8 in x 50 ft, 1/4 in MNPT Fittings, 300 PSI",
    "brand": "Flexzilla",
    "model": "3/8 x 50",
-   "price": 38.33,
+   "price": 38.89,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 5985,
@@ -210,7 +210,7 @@
    "rating": 4.5,
    "reviews_count": 1123,
    "score": 92,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Budget buyers who want a ready-to-use 3/8-inch hose.",
    "bought_last_month": "900+/mo",
    "verdict": "A 3/8-inch three-layer hybrid hose with a coupler and plug installed, for about $25.",
@@ -287,12 +287,12 @@
    "name": "Hromee Air Compressor Hose, 1/4 in x 50 ft, Hybrid, with Industrial Coupler and Plug",
    "brand": "Hromee",
    "model": "1/4 x 50",
-   "price": 20.79,
+   "price": 25.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 949,
    "score": 91,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Nailers and inflators.",
    "bought_last_month": "200+/mo",
    "verdict": "A 1/4-inch hybrid hose with a coupler and plug already on, rated to -40°F.",
@@ -328,7 +328,7 @@
    "name": "YOTOO Polyurethane Recoil Air Hose, 1/4 in x 25 ft, with Bend Restrictor, Industrial Quick Coupler and Plug",
    "brand": "YOTOO",
    "model": "1/4 x 25 recoil",
-   "price": 15.99,
+   "price": 19.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 5612,
@@ -371,7 +371,7 @@
    "name": "Flexzilla Air Compressor Hose, 1/4 in x 50 ft, 1/4 in MNPT Fittings, 300 PSI",
    "brand": "Flexzilla",
    "model": "1/4 x 50",
-   "price": 23.3,
+   "price": 29.62,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3270,
@@ -413,7 +413,7 @@
    "name": "YOTOO Polyurethane Recoil Air Hose, 1/4 in x 50 ft, with Industrial Coupler and Plug",
    "brand": "YOTOO",
    "model": "1/4 x 50 recoil",
-   "price": 25.49,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 871,
@@ -496,6 +496,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Flexzilla 1/4 x 50 rose from $23.30 to $29.62; the YOTOO 1/4 x 25 recoil rose from $15.99 to $19.99; the Hromee 1/4 x 50 rose from $20.79 to $25.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Flexzilla 1/4 x 50 dropped from $28.90 to $23.30."

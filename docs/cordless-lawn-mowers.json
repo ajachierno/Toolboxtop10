@@ -29,7 +29,7 @@
  },
  "picks": {
   "best_overall": "B09SY912MK",
-  "best_budget": "B0HPF7T7Q1",
+  "best_budget": "B0DT143V9J",
   "money_no_object": "B0CVSG63DG"
  },
  "products": [
@@ -39,7 +39,7 @@
    "name": "Greenworks 60V 21\" Brushless Self-Propelled Lawn Mower, Two 4.0Ah Batteries (MO60L424)",
    "brand": "Greenworks",
    "model": "MO60L424",
-   "price": 427.0,
+   "price": 472.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 692,
@@ -79,7 +79,7 @@
    "name": "Greenworks 80V 21\" Brushless Self-Propelled Lawn Mower, 4.0Ah Battery (MO80L416)",
    "brand": "Greenworks",
    "model": "MO80L416",
-   "price": 499.99,
+   "price": 519.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 836,
@@ -159,12 +159,12 @@
    "name": "WORX 40V (2 x 20V) 17\" Brushless Cordless Lawn Mower for 1/4 Acre (WG745)",
    "brand": "WORX",
    "model": "WG745",
-   "price": 217.5,
+   "price": 150.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 203,
    "score": 83,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "WORX owners with small to mid yards.",
    "bought_last_month": "200+/mo",
    "verdict": "A WORX brushless mower running on two Power Share batteries, rated for about a quarter acre.",
@@ -239,7 +239,7 @@
    "name": "Greenworks 60V 21\" Push Lawn Mower with Steel Deck, 5.0Ah Battery (MO60L516)",
    "brand": "Greenworks",
    "model": "MO60L516",
-   "price": 369.99,
+   "price": 379.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 609,
@@ -326,7 +326,7 @@
    "rating": 4.0,
    "reviews_count": 215,
    "score": 80,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Small lawns on a tight budget.",
    "bought_last_month": null,
    "verdict": "A budget brushless 16-inch mower with two 20V 4.0Ah batteries and a 40 L bag. Its 215 reviews are shared with MZK's 13-inch mower.",
@@ -361,7 +361,7 @@
    "name": "Greenworks 48V (24V x 2) 17\" Cordless Push Lawn Mower, Two 4.0Ah Batteries (MO48B01)",
    "brand": "Greenworks",
    "model": "MO48B01",
-   "price": 239.99,
+   "price": 264.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 2550,
@@ -401,7 +401,7 @@
    "name": "Greenworks 40V 16\" Cordless Push Lawn Mower, 4.0Ah Battery and Charger (25322)",
    "brand": "Greenworks",
    "model": "25322",
-   "price": 218.0,
+   "price": 228.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 12396,
@@ -443,7 +443,7 @@
    "name": "Litheli Electric Lawn Mower Cordless, 13 in Cutting Width, for 1300 Sq. Ft.",
    "brand": "Litheli",
    "model": "EGT010172",
-   "price": 99.0,
+   "price": 110.19,
    "currency": "USD",
    "rating": 3.7,
    "reviews_count": 997,
@@ -483,6 +483,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG745 dropped from $217.50 to $150.99; the Litheli EGT010172 rose from $99 to $110.19; the Greenworks MO60L424 rose from $427 to $472.99."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

@@ -293,7 +293,7 @@
    "name": "NEU MASTER 2-in-1 Pneumatic Brad Nailer / Staple Gun, 18GA, 1000-Piece Kit (NPT5040)",
    "brand": "NEU MASTER",
    "model": "NPT5040",
-   "price": 35.99,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 3932,
@@ -335,7 +335,7 @@
    "name": "WORKPRO 2-in-1 Pneumatic Brad Nailer / Staple Gun, 18 GA (W181004A)",
    "brand": "WORKPRO",
    "model": "W181004A",
-   "price": 33.99,
+   "price": 38.69,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1751,
@@ -377,7 +377,7 @@
    "name": "meite 18 Gauge Pneumatic Brad Nailer, 5/8 to 2 Inch Brads, Tool-Free Depth Adjustment (F50C)",
    "brand": "meite",
    "model": "F50C",
-   "price": 30.58,
+   "price": 39.98,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 64,
@@ -502,6 +502,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the meite F50C rose from $30.58 to $39.98; the WORKPRO W181004A rose from $33.99 to $38.69; the NEU MASTER NPT5040 rose from $35.99 to $39.99."
+  },
   {
    "date": "2026-11-29",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWFP12231 rose from $60 to $102.35; the Metabo HPT NT50AE2 rose from $49.34 to $59."

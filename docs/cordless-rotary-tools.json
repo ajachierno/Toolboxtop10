@@ -80,7 +80,7 @@
    "name": "Dremel 8150 8V Cordless Rotary Tool Kit, Brushless Motor, USB-C, 20 Accessories",
    "brand": "Dremel",
    "model": "8150",
-   "price": 59.0,
+   "price": 59.98,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 397,
@@ -123,7 +123,7 @@
    "name": "WORKPRO 12V Cordless Rotary Tool Kit for DIY Crafts (W123015)",
    "brand": "WORKPRO",
    "model": "W123015",
-   "price": 39.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 2896,
@@ -205,7 +205,7 @@
    "name": "HARDELL 12V Cordless Rotary Tool Kit 6-Speed 30000RPM, 94 Accessories",
    "brand": "HARDELL",
    "model": "12V",
-   "price": 49.99,
+   "price": 45.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1247,
@@ -217,7 +217,7 @@
    "pros": [
     "5,000-30,000 rpm",
     "94 accessories",
-    "$49.99"
+    "$45.99"
    ],
    "cons": [
     "4.3 stars",
@@ -246,7 +246,7 @@
    "name": "Fanttik F2 PRO Cordless Rotary Tool Kit with Strong Magnetic Motor, 5 Speed",
    "brand": "Fanttik",
    "model": "F2 Pro",
-   "price": 59.99,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1143,
@@ -261,7 +261,7 @@
     "2,000+ sold last month"
    ],
    "cons": [
-    "$59.99 for a 4V tool",
+    "$79.99 for a 4V tool",
     "25,000 rpm top speed"
    ],
    "specs": {
@@ -287,7 +287,7 @@
    "name": "HARDELL Mini Cordless Rotary Tool, 5-Speed 69pcs Kit for 3D Printer Sanding",
    "brand": "HARDELL",
    "model": "Mini 3.7V",
-   "price": 20.99,
+   "price": 26.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 13330,
@@ -299,7 +299,7 @@
    "pros": [
     "8,000+ sold last month; 13,330 reviews",
     "69 accessories",
-    "$20.99"
+    "$26.99"
    ],
    "cons": [
     "18,000 rpm top speed",
@@ -494,6 +494,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Fanttik F2 Pro rose from $59.99 to $79.99; the HARDELL Mini 3.7V rose from $20.99 to $26.99; the WORKPRO W123015 rose from $39.99 to $49.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the HARDELL 12V rose from $42.99 to $49.99."

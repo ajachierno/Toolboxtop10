@@ -29,7 +29,7 @@
  },
  "picks": {
   "best_overall": "B006WZOJFE",
-  "best_budget": "B0GTRV9FTK",
+  "best_budget": "B07TSG977Y",
   "money_no_object": null
  },
  "products": [
@@ -79,12 +79,12 @@
    "name": "Titan 17121 3-Piece Flat Pry Bar Set, 5.5\", 7.5\" & 9.5\" Utility Claw Bars with Nail Puller, Forged Steel",
    "brand": "Titan",
    "model": "17121",
-   "price": 14.27,
+   "price": 17.56,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 6526,
    "score": 88,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Trim, baseboard and small nail-pulling jobs.",
    "bought_last_month": "600+/mo",
    "verdict": "Three small forged flat bars with beveled nail pullers, sized for trim, molding and getting under things a big bar can't reach.",
@@ -239,7 +239,7 @@
    "name": "ESTWING Gooseneck Wrecking Bar PRO, 36\" Crowbar (EWB-36PS)",
    "brand": "ESTWING",
    "model": "EWB-36PS",
-   "price": 33.44,
+   "price": 32.52,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1891,
@@ -284,7 +284,7 @@
    "rating": 4.8,
    "reviews_count": 704,
    "score": 83,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Demo, flooring and nail pulling on a budget.",
    "bought_last_month": "1K+/mo",
    "verdict": "A 15-inch flat bar with thin chisel tips, three nail slots at different angles and a bright enamel finish that's easy to spot on a job site.",
@@ -319,7 +319,7 @@
    "name": "GEARWRENCH 3 Pc. Indexing Pry Bar Set, 8\", 10\" & 16\" (82301D)",
    "brand": "GEARWRENCH",
    "model": "82301D",
-   "price": 79.97,
+   "price": 72.16,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1482,
@@ -334,7 +334,7 @@
     "400+ bought last month"
    ],
    "cons": [
-    "$79.97",
+    "$72.16",
     "Bullets are thin on specs"
    ],
    "specs": {
@@ -399,7 +399,7 @@
    "name": "GEARWRENCH 33\" Extendable Indexing Pry Bar (82220)",
    "brand": "GEARWRENCH",
    "model": "82220",
-   "price": 71.22,
+   "price": 71.76,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2449,
@@ -414,7 +414,7 @@
     "2,449 reviews at 4.8 stars"
    ],
    "cons": [
-    "$71.22 for one bar",
+    "$71.76 for one bar",
     "No strike cap"
    ],
    "specs": {
@@ -440,7 +440,7 @@
    "name": "GIRIAITUS EDC Pry Bar Multitool with Bi-Directional Ratchet Screwdriver (X9)",
    "brand": "GIRIAITUS",
    "model": "X9",
-   "price": 26.58,
+   "price": 38.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1734,
@@ -480,6 +480,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GIRIAITUS X9 rose from $26.58 to $38.99; the Titan 17121 rose from $14.27 to $17.56; the GEARWRENCH 82301D dropped from $79.97 to $72.16."
+  },
   {
    "date": "2026-11-29",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the ESTWING EWB-36PS dropped from $38.75 to $33.44; the Spec Ops Tools SPEC-D15BAR rose from $14.65 to $15.99."

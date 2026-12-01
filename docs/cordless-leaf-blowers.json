@@ -201,7 +201,7 @@
    "name": "YOOVL Cordless Leaf Blower, 650 CFM, 2 x 5.2Ah Batteries, 3 Speeds (LB-8184)",
    "brand": "YOOVL",
    "model": "LB-8184",
-   "price": 85.47,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1626,
@@ -242,7 +242,7 @@
    "name": "MZK 20V Cordless Leaf Blower, Lightweight (ET1613)",
    "brand": "MZK",
    "model": "ET1613",
-   "price": 37.99,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 5788,
@@ -283,7 +283,7 @@
    "name": "Greenworks 40V Cordless Leaf Blower, 135 CFM, 2.0Ah Battery and Charger",
    "brand": "Greenworks",
    "model": "40V Sweeper",
-   "price": 71.24,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 13021,
@@ -324,7 +324,7 @@
    "name": "DEWALT 20V MAX Compact Blower, 100 CFM, Variable Speed, Tool Only (DCE100B)",
    "brand": "DEWALT",
    "model": "DCE100B",
-   "price": 97.4,
+   "price": 97.45,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 15831,
@@ -365,7 +365,7 @@
    "name": "BLACK+DECKER 20V MAX Cordless Sweeper Blower with Battery and Charger (LSW221)",
    "brand": "BLACK+DECKER",
    "model": "LSW221",
-   "price": 67.13,
+   "price": 82.3,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 18551,
@@ -448,7 +448,7 @@
    "name": "990,000 RPM Cordless Leaf Blower with 2 Batteries and Charger, Electric Handheld Blower",
    "brand": "FAOGO",
    "model": "RL-008",
-   "price": 56.99,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 854,
@@ -488,6 +488,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the FAOGO RL-008 rose from $56.99 to $89.99; the Greenworks 40V Sweeper rose from $71.24 to $89.99; the BLACK+DECKER LSW221 rose from $67.13 to $82.30."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO LB5302 rose from $125.37 to $199.99."

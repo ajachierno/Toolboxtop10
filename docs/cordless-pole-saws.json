@@ -79,7 +79,7 @@
    "name": "TIETOC 2-in-1 Brushless Pole Saw with 8/6\" Bars, 2 x 4000mAh Batteries (MNCS-168)",
    "brand": "TIETOC",
    "model": "MNCS-168",
-   "price": 109.99,
+   "price": 125.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 22131,
@@ -119,7 +119,7 @@
    "name": "SEESII 2-in-1 Cordless Pole Saw and 6-Inch Mini Chainsaw, 10 ft Reach, 2 Batteries (P6 Plus)",
    "brand": "SEESII",
    "model": "P6 Plus",
-   "price": 82.49,
+   "price": 89.98,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 5856,
@@ -160,7 +160,7 @@
    "name": "WORX 20V 10\" 2-in-1 Cordless Chainsaw and Pole Saw with Auto-Tension (WG323)",
    "brand": "WORX",
    "model": "WG323",
-   "price": 123.49,
+   "price": 129.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 4521,
@@ -355,7 +355,7 @@
    "name": "Greenworks 40V 8-Inch Cordless Pole Saw, 2.0Ah Battery and Charger (PS40B210)",
    "brand": "Greenworks",
    "model": "PS40B210",
-   "price": 129.99,
+   "price": 139.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2583,
@@ -434,7 +434,7 @@
    "name": "2-IN-1 Cordless 8-Inch Pole Saw and Chainsaw for DeWALT 20V MAX Battery, 1200W Brushless Motor",
    "brand": "AVADA",
    "model": "Pole Saws for Tree Trimming",
-   "price": 165.99,
+   "price": 140.41,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 431,
@@ -474,6 +474,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the AVADA Pole Saws for Tree Trimming dropped from $165.99 to $140.41; the TIETOC MNCS-168 rose from $109.99 to $125.99; the SEESII P6 Plus rose from $82.49 to $89.98."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

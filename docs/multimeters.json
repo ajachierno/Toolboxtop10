@@ -123,7 +123,7 @@
    "name": "Crenova MS8233D Multimeter TRMS 6000 Counts Auto-Ranging Live Wire NCV",
    "brand": "Crenova",
    "model": "MS8233D",
-   "price": 19.54,
+   "price": 21.84,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 9145,
@@ -164,7 +164,7 @@
    "name": "AstroAI Digital Multimeter, True RMS 6000 Counts Auto-Ranging",
    "brand": "AstroAI",
    "model": "TRMS 6000",
-   "price": 29.99,
+   "price": 35.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 20397,
@@ -180,7 +180,7 @@
    ],
    "cons": [
     "No CAT safety rating listed",
-    "$29.99"
+    "$35.99"
    ],
    "specs": {
     "safety": "Not listed",
@@ -205,7 +205,7 @@
    "name": "Fluke 17B+ Digital Multimeter, AC/DC Voltage 1000V, Current to 10A, Temperature",
    "brand": "Fluke",
    "model": "17B+",
-   "price": 144.99,
+   "price": 138.39,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1105,
@@ -220,7 +220,7 @@
     "Fluke reliability"
    ],
    "cons": [
-    "$144.99",
+    "$138.39",
     "Not True RMS"
    ],
    "specs": {
@@ -328,7 +328,7 @@
    "name": "KAIWEETS Digital Multimeter Voltmeter with Case",
    "brand": "KAIWEETS",
    "model": "Basic DMM",
-   "price": 11.19,
+   "price": 13.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 25529,
@@ -338,7 +338,7 @@
    "bought_last_month": "2K+/mo",
    "verdict": "The cheapest meter here with a CAT III 600V rating: AC/DC voltage, DC current, resistance, continuity and diodes, with double fuses, a backlight and a case.",
    "pros": [
-    "$11.19 with CAT III 600V",
+    "$13.99 with CAT III 600V",
     "25,529 reviews",
     "Case included"
    ],
@@ -412,7 +412,7 @@
    "name": "AstroAI Digital Multimeter Tester 2000 Counts, DC/AC Voltmeter and Ohm Volt Amp Meter",
    "brand": "AstroAI",
    "model": "2000 count",
-   "price": 13.29,
+   "price": 14.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 56968,
@@ -423,7 +423,7 @@
    "verdict": "The most-reviewed multimeter here: a basic 2000-count meter with double fuses, a silicone cover, a backlight and data hold for car batteries, fuses and electronics.",
    "pros": [
     "56,968 reviews",
-    "$13.29",
+    "$14.99",
     "Double fuse, protective cover"
    ],
    "cons": [
@@ -454,7 +454,7 @@
    "name": "ANENG SZ301 Digital Multimeter with Case, DC AC Voltmeter, Ohm Volt Amp Meter",
    "brand": "ANENG",
    "model": "SZ301",
-   "price": 8.49,
+   "price": 9.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 2986,
@@ -494,6 +494,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the KAIWEETS Basic DMM rose from $11.19 to $13.99; the AstroAI TRMS 6000 rose from $29.99 to $35.99; the ANENG SZ301 rose from $8.49 to $9.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

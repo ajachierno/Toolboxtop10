@@ -30,7 +30,7 @@
  "picks": {
   "best_overall": "B000HBDW48",
   "best_budget": "B00NY5K9P4",
-  "money_no_object": null
+  "money_no_object": "B0C338LLFC"
  },
  "products": [
   {
@@ -39,7 +39,7 @@
    "name": "GEARWRENCH 77-Piece SAE/Metric Ratcheting Tap and Die Set (3887)",
    "brand": "GEARWRENCH",
    "model": "3887",
-   "price": 159.99,
+   "price": 169.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 4663,
@@ -80,7 +80,7 @@
    "name": "OMT 80-Piece SAE and Metric Tap and Die Set with Thread Pitch Gauges",
    "brand": "OMT",
    "model": "80-piece",
-   "price": 50.99,
+   "price": 56.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 2231,
@@ -160,7 +160,7 @@
    "name": "Anfrere 80-Piece Tap and Die Set, SAE and Metric M3-M12",
    "brand": "Anfrere",
    "model": "80-piece",
-   "price": 47.99,
+   "price": 62.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1076,
@@ -200,12 +200,12 @@
    "name": "toolant 127-Piece Metric and SAE Ratcheting Tap and Die Set with Drill Bits",
    "brand": "toolant",
    "model": "127-piece",
-   "price": 153.42,
+   "price": 189.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 821,
    "score": 86,
-   "award": null,
+   "award": "Money No Object",
    "best_for": "Shops that drill and tap new holes regularly.",
    "bought_last_month": "600+/mo",
    "verdict": "A big ratcheting set that includes the correct drill bit for each tap, in a drawer case, so you don't hunt for tap drill sizes.",
@@ -281,7 +281,7 @@
    "name": "OMT 66-Piece SAE and Metric Tap and Die Set with Screw Extractors",
    "brand": "OMT",
    "model": "66-piece",
-   "price": 37.76,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 505,
@@ -401,7 +401,7 @@
    "name": "EFFICERE 40-Piece SAE Tap and Die Set, #4 to 1/2 in, UNC, UNF and NPT",
    "brand": "EFFICERE",
    "model": "40-piece",
-   "price": 25.45,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 4789,
@@ -482,6 +482,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Anfrere 80-piece rose from $47.99 to $62.99; the toolant 127-piece rose from $153.42 to $189.99; the EFFICERE 40-piece rose from $25.45 to $29.99."
+  },
   {
    "date": "2026-11-25",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

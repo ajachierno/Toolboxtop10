@@ -29,7 +29,7 @@
  },
  "picks": {
   "best_overall": "B0GJFSCQHZ",
-  "best_budget": "B097SXK3FG",
+  "best_budget": "B00002X204",
   "money_no_object": null
  },
  "products": [
@@ -39,7 +39,7 @@
    "name": "VOTREK Retractable Metal Utility Knife, Built-In Blade Storage, Tool-Free Blade Change, Safety Lock, 2 Pack with SK5 Blades (UK003)",
    "brand": "VOTREK",
    "model": "UK003",
-   "price": 9.49,
+   "price": 9.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 418,
@@ -49,7 +49,7 @@
    "bought_last_month": "2K+/mo",
    "verdict": "A two-pack of metal retractable box cutters that store spare blades in the handle and swap blades without tools. It's #4 in Amazon's utility knife results.",
    "pros": [
-    "Two knives for $9.49",
+    "Two knives for $9.99",
     "Blade storage in the handle",
     "Tool-free blade change, 3 blade lengths",
     "2K+ bought last month"
@@ -81,12 +81,12 @@
    "name": "WORKPRO Premium Utility Knife, Retractable All-Metal Heavy Duty Box Cutter, Quick Change, with 10 Extra Blades",
    "brand": "WORKPRO",
    "model": "W013053",
-   "price": 9.48,
+   "price": 9.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 11676,
    "score": 93,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Anyone who needs one solid box cutter for packages, carpet and drywall.",
    "bought_last_month": "10K+/mo",
    "verdict": "The best-selling and among the best-rated knives here: an aluminum retractable knife with three blade positions, quick blade changes and 10 spare blades, for under $10.",
@@ -120,7 +120,7 @@
    "name": "WORKPRO Premium Retractable Utility Knife, All-Metal Heavy Duty Box Cutter, Quick Change Blade, 3 Pack with 10 Extra Blades",
    "brand": "WORKPRO",
    "model": "Premium 3-pack",
-   "price": 19.92,
+   "price": 22.61,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 11676,
@@ -136,7 +136,7 @@
     "4.8 stars on 11,676 reviews"
    ],
    "cons": [
-    "$19.92 for the set",
+    "$22.61 for the set",
     "No blade storage in the handle listed",
     "Retractable only"
    ],
@@ -201,7 +201,7 @@
    "name": "REXBETI Box Cutter 2-Pack, Utility Knife with Blade Storage, 18 Blades",
    "brand": "REXBETI",
    "model": "REX056",
-   "price": 11.82,
+   "price": 13.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 7758,
@@ -245,7 +245,7 @@
    "rating": 4.3,
    "reviews_count": 4093,
    "score": 88,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A plain, durable knife for the truck or the junk drawer.",
    "bought_last_month": "1K+/mo",
    "verdict": "The classic STANLEY 99: a die-cast zinc body, five blade positions and room for 10 blades in the handle. At $5.99 it's the cheapest knife on this list.",
@@ -282,7 +282,7 @@
    "name": "Milwaukee Fastback Folding Utility Knife with Blade Storage (48-22-1502)",
    "brand": "Milwaukee",
    "model": "48-22-1502",
-   "price": 20.96,
+   "price": 21.3,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1997,
@@ -321,7 +321,7 @@
    "name": "M MEEPO 4-Pack Folding Utility Knife Box Cutters with 10 Blades",
    "brand": "M MEEPO",
    "model": "MM011",
-   "price": 8.49,
+   "price": 9.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 5127,
@@ -440,7 +440,7 @@
    "name": "Milwaukee FASTBACK Folding Utility Knife w/Blade Multifunctionality, Red-black",
    "brand": "Milwaukee",
    "model": "48-22-1540",
-   "price": 28.99,
+   "price": 29.07,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1438,
@@ -480,6 +480,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the REXBETI REX056 rose from $11.82 to $13.99; the M MEEPO MM011 rose from $8.49 to $9.99; the WORKPRO Premium 3-pack rose from $19.92 to $22.61."
+  },
   {
    "date": "2026-11-29",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 48-22-1502 rose from $18.25 to $20.96."

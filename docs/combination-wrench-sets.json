@@ -29,7 +29,7 @@
  },
  "picks": {
   "best_overall": "B0745LSPRD",
-  "best_budget": "B09BYWBHRT",
+  "best_budget": "B09D951XQ9",
   "money_no_object": "B00H2W7LVK"
  },
  "products": [
@@ -39,7 +39,7 @@
    "name": "EFFICERE 24-Piece Master Combination Wrench Set with Roll-up Pouch, SAE 1/4\" to 1\", Metric 8mm to 24mm",
    "brand": "EFFICERE",
    "model": "MA-24PC-MULTI-COMBO-ES",
-   "price": 39.99,
+   "price": 24.95,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 7385,
@@ -80,7 +80,7 @@
    "name": "SEDY 30-Piece SAE and Metric Combination Wrench Set with Storage Rack, 12 Point",
    "brand": "SEDY",
    "model": "81061",
-   "price": 37.03,
+   "price": 44.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 282,
@@ -121,12 +121,12 @@
    "name": "HORUSDY 26-Piece Combination Wrench Set with Roll-up Pouch, SAE 1/4\"-1\" and Metric",
    "brand": "HORUSDY",
    "model": "26-Piece",
-   "price": 25.48,
+   "price": 31.86,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1424,
    "score": 87,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Household and garage work on a budget.",
    "bought_last_month": "400+/mo",
    "verdict": "A budget SAE and metric set in drop-forged, heat-treated chrome vanadium with a roll-up pouch, and 1,424 reviews behind it.",
@@ -201,7 +201,7 @@
    "name": "VEVOR 32-Piece SAE and Metric Combination Wrench Set, 12-Point Box End, Roll Up Pouch",
    "brand": "VEVOR",
    "model": "L0032BGY",
-   "price": 38.99,
+   "price": 45.9,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 581,
@@ -410,7 +410,7 @@
    "rating": 4.7,
    "reviews_count": 888,
    "score": 82,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A starter or backup set of the common SAE sizes.",
    "bought_last_month": "600+/mo",
    "verdict": "A small, cheap CRAFTSMAN SAE set with full polish chrome, 12-point box ends and a pouch, for a kitchen drawer or a bike bag.",
@@ -447,7 +447,7 @@
    "name": "VEVOR 44-Piece Combination Wrench Set, Metric 6 to 32mm, SAE 1/4\" to 1-1/4\"",
    "brand": "VEVOR",
    "model": "L0044BGY",
-   "price": 78.96,
+   "price": 92.9,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 581,
@@ -487,6 +487,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE MA-24PC-MULTI-COMBO-ES dropped from $39.99 to $24.95; the HORUSDY 26-Piece rose from $25.48 to $31.86; the SEDY 81061 rose from $37.03 to $44.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE WR-009 dropped from $39.99 to $29.95."
