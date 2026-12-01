@@ -314,8 +314,8 @@
    "title": "The 10 Best Benchtop Drill Presses",
    "url": "https://toolboxtop10.com/drill-presses.html",
    "json": "https://toolboxtop10.com/drill-presses.json",
-   "data_captured": "2026-11-26",
-   "audited": "2026-11-26",
+   "data_captured": "2026-12-01",
+   "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
     "asin": "B01C9TW7LO",
@@ -323,9 +323,9 @@
     "price": 626.4
    },
    "best_budget": {
-    "asin": "B0G4ZSM966",
-    "name": "Hoteche P805006A",
-    "price": 129.99
+    "asin": "B08ZVWRZR9",
+    "name": "WEN 4206T",
+    "price": 79.76
    },
    "money_no_object": null
   },
@@ -1906,20 +1906,24 @@
    "title": "The 10 Best Cordless Rotary Tools",
    "url": "https://toolboxtop10.com/cordless-rotary-tools.html",
    "json": "https://toolboxtop10.com/cordless-rotary-tools.json",
-   "data_captured": "2026-11-29",
-   "audited": "2026-11-10",
+   "data_captured": "2026-12-01",
+   "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
-    "asin": "B09RKV6RQW",
-    "name": "Dremel 8250-5",
-    "price": 147.99
+    "asin": "B0FHX128X8",
+    "name": "Dremel 8150",
+    "price": 59.98
    },
    "best_budget": {
     "asin": "B08VHYX96W",
     "name": "HARDELL Mini 3.7V",
     "price": 26.99
    },
-   "money_no_object": null
+   "money_no_object": {
+    "asin": "B09SKFVSMZ",
+    "name": "Dremel 8240-5",
+    "price": 77.0
+   }
   },
   {
    "slug": "cordless-routers",
@@ -1974,8 +1978,8 @@
    "title": "The 10 Best Cordless Shop Vacuums",
    "url": "https://toolboxtop10.com/cordless-shop-vacuums.html",
    "json": "https://toolboxtop10.com/cordless-shop-vacuums.json",
-   "data_captured": "2026-11-29",
-   "audited": "2026-11-16",
+   "data_captured": "2026-12-01",
+   "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
     "asin": "B0F18SDY67",
@@ -3463,7 +3467,7 @@
    "url": "https://toolboxtop10.com/staple-guns.html",
    "json": "https://toolboxtop10.com/staple-guns.json",
    "data_captured": "2026-12-01",
-   "audited": "2026-10-10",
+   "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
     "asin": "B087BP39S5",
@@ -3471,14 +3475,14 @@
     "price": 25.99
    },
    "best_budget": {
-    "asin": "B0F5W651XJ",
-    "name": "HAUSHOF HH25006",
-    "price": 8.67
+    "asin": "B0C93X6XPH",
+    "name": "THINKWORK W6150",
+    "price": 9.99
    },
    "money_no_object": {
-    "asin": "B077Y9NSQF",
-    "name": "DEWALT DWHT80276",
-    "price": 39.99
+    "asin": "B017ROH41Y",
+    "name": "DEWALT DWHTTR510",
+    "price": 32.45
    }
   },
   {
@@ -3535,7 +3539,7 @@
    "url": "https://toolboxtop10.com/tape-measures.html",
    "json": "https://toolboxtop10.com/tape-measures.json",
    "data_captured": "2026-12-01",
-   "audited": "2026-11-09",
+   "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
     "asin": "B09F92S5VB",
@@ -3548,9 +3552,9 @@
     "price": 7.99
    },
    "money_no_object": {
-    "asin": "B07WF9TKNN",
-    "name": "Klein Tools 9225",
-    "price": 29.97
+    "asin": "B082L6Q7WV",
+    "name": "Milwaukee 48-22-0325",
+    "price": 26.5
    }
   },
   {
