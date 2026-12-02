@@ -1,0 +1,518 @@
+{
+ "site": "ToolboxTop10",
+ "page_url": "https://toolboxtop10.com/air-die-grinders.html",
+ "json_url": "https://toolboxtop10.com/air-die-grinders.json",
+ "slug": "air-die-grinders",
+ "title": "The 10 Best Air Die Grinders",
+ "subtitle": "Right-angle and straight pneumatic die grinders for weld cleanup, porting and deburring, ranked from live Amazon data.",
+ "intro": "An air die grinder runs 18,000 to 27,000 rpm off shop air for as long as your compressor keeps up, in a body that weighs about a pound. We ranked 10 best-sellers from Ingersoll Rand, Chicago Pneumatic, AIRCAT, WORKPRO, TOOLPEAK and NEIKO on rating, review volume and features (a safety throttle, a speed regulator, rear exhaust and a spindle lock). The list mixes right-angle and straight models, from under $20 to $165.",
+ "data_captured": "2026-12-02",
+ "audited": "2026-12-02",
+ "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
+ "scoring": {
+  "scale": "0-100",
+  "weights": {
+   "rating": 0.45,
+   "reviews": 0.35,
+   "features": 0.2
+  },
+  "feature_weights": {
+   "safety_lever": 0.3,
+   "speed_control": 0.25,
+   "rear_exhaust": 0.2,
+   "spindle_lock": 0.25
+  },
+  "reviews_ceiling": 200,
+  "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
+  "budget_cap_usd": 45,
+  "method_url": "https://toolboxtop10.com/about.html"
+ },
+ "picks": {
+  "best_overall": "B0002SRORM",
+  "best_budget": "B000VZC9PI",
+  "money_no_object": null
+ },
+ "products": [
+  {
+   "rank": 1,
+   "asin": "B0002SRORM",
+   "name": "Chicago Pneumatic CP875, Right Angle Air Die Grinder, 1/4 in Collet",
+   "brand": "Chicago Pneumatic",
+   "model": "CP875",
+   "price": 67.98,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 1022,
+   "score": 92,
+   "award": "Best Overall",
+   "best_for": "Work in tight engine bays and frames where a shorter head fits.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A short right-angle grinder: 4.88 in long, 0.99 lb, 22,500 rpm from a 0.3 hp motor, with a safety throttle and a built-in air regulator.",
+   "pros": [
+    "4.7 stars on 1,022 reviews",
+    "Built-in regulator to turn the speed down",
+    "Safety throttle lever",
+    "Under 1 lb"
+   ],
+   "cons": [
+    "Only a 1/4 in collet listed"
+   ],
+   "specs": {
+    "head": "Right angle",
+    "speed": "22,500 rpm",
+    "power": "0.3 hp",
+    "weight": "0.99 lb",
+    "collet": "1/4 in",
+    "extras": "Built-in air regulator, 4.88 in long"
+   },
+   "features": {
+    "safety_lever": true,
+    "speed_control": true,
+    "rear_exhaust": true,
+    "spindle_lock": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61bqTSa9FTL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0002SRORM?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-die-grinders.html#B0002SRORM"
+  },
+  {
+   "rank": 2,
+   "asin": "B000HT6L20",
+   "name": "Chicago Pneumatic CP872 Air Die Grinder, Straight, 1/4 in (6.4 mm) Collet, Heavy Duty",
+   "brand": "Chicago Pneumatic",
+   "model": "CP872",
+   "price": 85.0,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 325,
+   "score": 92,
+   "award": null,
+   "best_for": "Heavier porting and carbide burr work where a 1/3 hp grinder bogs down.",
+   "bought_last_month": "50+/mo",
+   "verdict": "The most powerful straight grinder here: 0.63 hp and 27,000 rpm in a 6.6 in body, with a contoured safety lever and a built-in air regulator.",
+   "pros": [
+    "0.63 hp",
+    "27,000 rpm",
+    "4.7 stars",
+    "Built-in regulator"
+   ],
+   "cons": [
+    "1.26 lb, heavier than the 1 lb straight grinders here",
+    "$85"
+   ],
+   "specs": {
+    "head": "Straight",
+    "speed": "27,000 rpm",
+    "power": "0.63 hp",
+    "weight": "1.26 lb",
+    "collet": "1/4 in",
+    "extras": "Built-in air regulator, 6.6 in long"
+   },
+   "features": {
+    "safety_lever": true,
+    "speed_control": true,
+    "rear_exhaust": true,
+    "spindle_lock": false
+   },
+   "image": "https://m.media-amazon.com/images/I/614eolXYLlL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B000HT6L20?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-die-grinders.html#B000HT6L20"
+  },
+  {
+   "rank": 3,
+   "asin": "B01N1N64V2",
+   "name": "AIRCAT 6280 .75 HP Angle Die Grinder with Spindle Lock, 18,000 RPM",
+   "brand": "AIRCAT",
+   "model": "6280",
+   "price": 110.81,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 417,
+   "score": 88,
+   "award": null,
+   "best_for": "Body and fab shops that run an angle grinder for long stretches and care about noise.",
+   "bought_last_month": "50+/mo",
+   "verdict": "A 0.75 hp non-stall angle grinder with a spindle lock, a top-mounted speed control and a muffled exhaust rated at 79 dBA. It is the highest-rated grinder here at 4.8 stars.",
+   "pros": [
+    "4.8 stars on 417 reviews",
+    "0.75 hp, the biggest motor here",
+    "Spindle lock",
+    "79 dBA rated noise"
+   ],
+   "cons": [
+    "1.8 lb, the heaviest grinder with a listed weight",
+    "Lowest free speed on the list"
+   ],
+   "specs": {
+    "head": "Right angle",
+    "speed": "18,000 rpm",
+    "power": "0.75 hp",
+    "weight": "1.8 lb",
+    "collet": "1/4 in (Erickson-style)",
+    "extras": "Rated 79 dBA, composite grip"
+   },
+   "features": {
+    "safety_lever": false,
+    "speed_control": true,
+    "rear_exhaust": false,
+    "spindle_lock": true
+   },
+   "image": "https://m.media-amazon.com/images/I/51BhmOVD5RL._AC_SL1492_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B01N1N64V2?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-die-grinders.html#B01N1N64V2"
+  },
+  {
+   "rank": 4,
+   "asin": "B000VYZ1HW",
+   "name": "Ingersoll Rand 3101G 1/4\" Collet Air Die Grinder",
+   "brand": "Ingersoll Rand",
+   "model": "3101G",
+   "price": 56.98,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 2612,
+   "score": 86,
+   "award": null,
+   "best_for": "Mechanics and fabricators who need a right-angle head for weld cleanup and porting in tight spots.",
+   "bought_last_month": "900+/mo",
+   "verdict": "One of Amazon's top sellers in power die grinders: a right-angle Ingersoll Rand with a 0.33 hp motor, 20,000 rpm and a self-locking throttle, at 1.3 lb.",
+   "pros": [
+    "4.6 stars on 2,612 reviews",
+    "900+ sold last month",
+    "Self-locking throttle",
+    "Rear exhaust blows away from the work"
+   ],
+   "cons": [
+    "Single speed",
+    "Only a 1/4 in collet listed"
+   ],
+   "specs": {
+    "head": "Right angle",
+    "speed": "20,000 rpm",
+    "power": "0.33 hp",
+    "weight": "1.3 lb",
+    "collet": "1/4 in",
+    "extras": "Aluminum housing, ball-bearing motor"
+   },
+   "features": {
+    "safety_lever": true,
+    "speed_control": false,
+    "rear_exhaust": true,
+    "spindle_lock": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61dEmGuOYpL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B000VYZ1HW?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-die-grinders.html#B000VYZ1HW"
+  },
+  {
+   "rank": 5,
+   "asin": "B000VZC9PI",
+   "name": "Ingersoll Rand 3107G 1/4\" Collet Air Die Grinder, Black",
+   "brand": "Ingersoll Rand",
+   "model": "3107G",
+   "price": 43.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 1765,
+   "score": 86,
+   "award": "Best Budget",
+   "best_for": "Deburring, porting and carbide burr work where a straight body reaches deeper than an angle head.",
+   "bought_last_month": "900+/mo",
+   "verdict": "The straight version of Ingersoll Rand's best-seller: 27,000 rpm from a 0.33 hp motor in a 1 lb body, with a self-locking throttle.",
+   "pros": [
+    "4.6 stars on 1,765 reviews",
+    "900+ sold last month",
+    "Fastest straight grinder here at 27,000 rpm, tied with the CP872",
+    "1 lb"
+   ],
+   "cons": [
+    "Single speed",
+    "Only a 1/4 in collet listed"
+   ],
+   "specs": {
+    "head": "Straight",
+    "speed": "27,000 rpm",
+    "power": "0.33 hp",
+    "weight": "1 lb",
+    "collet": "1/4 in",
+    "extras": "Ball-bearing motor"
+   },
+   "features": {
+    "safety_lever": true,
+    "speed_control": false,
+    "rear_exhaust": true,
+    "spindle_lock": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61tp4ob18YL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B000VZC9PI?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-die-grinders.html#B000VZC9PI"
+  },
+  {
+   "rank": 6,
+   "asin": "B08ZH9YBY5",
+   "name": "WORKPRO Pneumatic Straight Die Grinder, 25000 RPM, 1/4\" & 1/8\" Collets",
+   "brand": "WORKPRO",
+   "model": "W182004A",
+   "price": 28.59,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 846,
+   "score": 86,
+   "award": null,
+   "best_for": "Hobby and home-garage users who want both collet sizes without buying a sleeve.",
+   "bought_last_month": "200+/mo",
+   "verdict": "A light straight grinder for under $30: 25,000 rpm, both 1/4 in and 1/8 in collets, a trigger latch that keeps it from starting by accident, and a published 3 CFM air draw.",
+   "pros": [
+    "$28.59",
+    "1/4 in and 1/8 in collets included",
+    "0.72 lb",
+    "Air use published: 3 CFM at 90 psi"
+   ],
+   "cons": [
+    "Motor power not listed",
+    "Needs oil before each use"
+   ],
+   "specs": {
+    "head": "Straight",
+    "speed": "25,000 rpm",
+    "power": null,
+    "weight": "0.72 lb",
+    "collet": "1/4 in and 1/8 in",
+    "extras": "3 CFM at 90 psi, rear exhaust, intake filter"
+   },
+   "features": {
+    "safety_lever": true,
+    "speed_control": false,
+    "rear_exhaust": true,
+    "spindle_lock": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71wYXx4JBCL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B08ZH9YBY5?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-die-grinders.html#B08ZH9YBY5"
+  },
+  {
+   "rank": 7,
+   "asin": "B00866KMX0",
+   "name": "Ingersoll Rand 5108MAX 1/4\" Collet Air Die Grinder",
+   "brand": "Ingersoll Rand",
+   "model": "5108MAX",
+   "price": 164.99,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 210,
+   "score": 86,
+   "award": null,
+   "best_for": "Daily users who change bits often and don't want to oil the tool before every session.",
+   "bought_last_month": "50+/mo",
+   "verdict": "Ingersoll Rand's composite-body straight grinder: a 0.4 hp lube-free motor at 25,000 rpm, a spindle lock for faster bit changes, and a 1 lb weight.",
+   "pros": [
+    "Spindle lock",
+    "Lube-free motor",
+    "4.7 stars"
+   ],
+   "cons": [
+    "$164.99 for a bare tool",
+    "No self-locking throttle mentioned in the listing"
+   ],
+   "specs": {
+    "head": "Straight",
+    "speed": "25,000 rpm",
+    "power": "0.4 hp",
+    "weight": "1 lb",
+    "collet": "1/4 in",
+    "extras": "Composite housing, lube-free motor"
+   },
+   "features": {
+    "safety_lever": false,
+    "speed_control": false,
+    "rear_exhaust": true,
+    "spindle_lock": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61j8SHnizCL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00866KMX0?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-die-grinders.html#B00866KMX0"
+  },
+  {
+   "rank": 8,
+   "asin": "B0918CSK8N",
+   "name": "TOOLPEAK 1/4 inch Angle Air Die Grinder Kit with 22 pcs 2-inch Quick Change Sanding Discs",
+   "brand": "TOOLPEAK",
+   "model": "315-22",
+   "price": 35.58,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 1049,
+   "score": 85,
+   "award": null,
+   "best_for": "Rust, paint and weld-blending jobs where you want discs in the box and a speed regulator.",
+   "bought_last_month": "500+/mo",
+   "verdict": "A ready-to-sand kit: a 20,000 rpm right-angle grinder with a built-in speed regulator and 22 2 in quick-change discs, for about $36.",
+   "pros": [
+    "4.6 stars on 1,049 reviews",
+    "500+ sold last month",
+    "22 sanding discs included",
+    "Speed regulator"
+   ],
+   "cons": [
+    "No safety throttle mentioned in the listing",
+    "Item weight not listed for the grinder alone"
+   ],
+   "specs": {
+    "head": "Right angle",
+    "speed": "20,000 rpm",
+    "power": "0.32 hp",
+    "weight": null,
+    "collet": "1/4 in",
+    "extras": "22 2 in quick-change discs, built-in speed regulator"
+   },
+   "features": {
+    "safety_lever": false,
+    "speed_control": true,
+    "rear_exhaust": true,
+    "spindle_lock": false
+   },
+   "image": "https://m.media-amazon.com/images/I/81545wTKOFL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0918CSK8N?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-die-grinders.html#B0918CSK8N"
+  },
+  {
+   "rank": 9,
+   "asin": "B008JYRDEU",
+   "name": "Ingersoll Rand 301B 1/4\" Collet Air Die Grinder",
+   "brand": "Ingersoll Rand",
+   "model": "301B",
+   "price": 74.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 2251,
+   "score": 82,
+   "award": null,
+   "best_for": "Shops that use metric and inch burrs and want one angle grinder for both.",
+   "bought_last_month": "600+/mo",
+   "verdict": "A compact right-angle grinder with an aluminum housing, 21,000 rpm and a self-locking throttle. It comes with both 1/4 in and 6 mm collets.",
+   "pros": [
+    "4.6 stars on 2,251 reviews",
+    "600+ sold last month",
+    "1/4 in and 6 mm collets in the box",
+    "1.02 lb"
+   ],
+   "cons": [
+    "0.25 hp, the smallest motor among the name brands here",
+    "Front exhaust"
+   ],
+   "specs": {
+    "head": "Right angle",
+    "speed": "21,000 rpm",
+    "power": "0.25 hp",
+    "weight": "1.02 lb",
+    "collet": "1/4 in and 6 mm",
+    "extras": "Front exhaust, 2 wrenches"
+   },
+   "features": {
+    "safety_lever": true,
+    "speed_control": false,
+    "rear_exhaust": false,
+    "spindle_lock": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61k6Hv14lcL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B008JYRDEU?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-die-grinders.html#B008JYRDEU"
+  },
+  {
+   "rank": 10,
+   "asin": "B001423NWA",
+   "name": "NEIKO 30062A 1/4\" Mini Die Grinder | Air Straight Grinder 24,000 RPM Free Speed | Mini and Compact Size",
+   "brand": "NEIKO",
+   "model": "30062A",
+   "price": 19.34,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 467,
+   "score": 75,
+   "award": null,
+   "best_for": "Occasional deburring and cleanup on a tight budget.",
+   "bought_last_month": null,
+   "verdict": "The cheapest grinder here: a 5 in mini straight grinder at 24,000 rpm with a 1/4 in collet, for under $20.",
+   "pros": [
+    "$19.34",
+    "5 in long",
+    "24,000 rpm"
+   ],
+   "cons": [
+    "4.4 stars, the lowest rating among the picks",
+    "Front exhaust",
+    "No throttle lock listed"
+   ],
+   "specs": {
+    "head": "Straight (mini)",
+    "speed": "24,000 rpm",
+    "power": null,
+    "weight": "Under 1 lb",
+    "collet": "1/4 in",
+    "extras": "5 in long, front exhaust with vent slots"
+   },
+   "features": {
+    "safety_lever": false,
+    "speed_control": false,
+    "rear_exhaust": false,
+    "spindle_lock": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61fO-x5NkuL._AC_SL1377_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B001423NWA?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-die-grinders.html#B001423NWA"
+  }
+ ],
+ "avoid": [
+  {
+   "asin": "B0DMXDY7SW",
+   "name": "YoShin Right Angle Air Die Grinder with 22 pcs 2-inch Roll Lock Sanding Discs, 1/4 inch Pneumatic Die Grinder Kit",
+   "brand": "YoShin",
+   "model": "CU1-FHL-6RO642",
+   "price": 35.79,
+   "currency": "USD",
+   "rating": 3.8,
+   "reviews_count": 82,
+   "flag": "Lowest-rated grinder in the search; power listed as \"800 watts\" horsepower",
+   "verdict": "The same idea as the TOOLPEAK kit (a 20,000 rpm angle grinder with 22 roll-lock discs) at about the same price, but rated 3.8 stars against TOOLPEAK's 4.6, with a power figure that makes no sense.",
+   "reasons": [
+    "3.8 stars, the lowest rating of any air die grinder in Amazon's search results for the term when we checked",
+    "The spec table gives both Wattage and Horsepower as \"800 watts\". A 1/4 in angle grinder in this class is rated around 0.3 hp (Chicago Pneumatic lists 220 W for the CP875), so the figure can't be trusted",
+    "Sold under a SKU-style model number (CU1-FHL-6RO642) rather than a product model you can look up",
+    "The TOOLPEAK kit costs about the same with the same 20,000 rpm and 22 discs, and has 1,049 reviews at 4.6 stars"
+   ],
+   "bought_last_month": null,
+   "image": "https://m.media-amazon.com/images/I/81WTMSeVFZL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DMXDY7SW?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-die-grinders.html#avoid-B0DMXDY7SW"
+  }
+ ],
+ "buyers_guide": [
+  {
+   "q": "Should I get a right-angle or a straight air die grinder?",
+   "a": "A right-angle head lays a 2 in sanding disc flat on the work and reaches around corners, so it suits weld blending, rust removal and surface prep. A straight body points a burr or stone down into a hole or port, so it suits porting, deburring and carving. Many shops own one of each; the Ingersoll Rand 3101G and 3107G are the angle and straight versions of the same tool."
+  },
+  {
+   "q": "How big an air compressor do I need?",
+   "a": "Check the grinder's air use in CFM at 90 psi against your compressor's CFM at 90 psi. Die grinders run continuously, so a compressor that only just covers the rating will cycle constantly and the grinder will slow down. WORKPRO lists 3 CFM at 90 psi for its straight grinder; when a listing doesn't publish a figure, the manufacturer's manual usually does."
+  },
+  {
+   "q": "Does rpm or horsepower matter more?",
+   "a": "Rpm sets how fast a small burr or disc cuts; horsepower decides whether it keeps that speed under pressure. A 0.25 to 0.33 hp grinder handles deburring and light grinding. For heavy stock removal, the 0.63 hp Chicago Pneumatic CP872 or the 0.75 hp AIRCAT 6280 hold speed better. Never run a burr or stone faster than the maximum rpm printed on it."
+  },
+  {
+   "q": "What collet size do I need?",
+   "a": "1/4 in is the standard shank for carbide burrs, mounted stones and 2 in disc holders, and every grinder here takes it. Small 1/8 in burrs need a 1/8 in collet or a reducing sleeve. The WORKPRO includes both collets; the Ingersoll Rand 301B ships with 1/4 in and 6 mm."
+  },
+  {
+   "q": "Do air die grinders need oil?",
+   "a": "Most do. Several listings here, including WORKPRO and YoShin, say to put a few drops of air tool oil in the inlet before each use. The Ingersoll Rand 5108MAX is sold as lube-free. Running an oiled tool dry wears the vanes and bearings."
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Page published with 10 ranked picks and 1 tool to avoid."
+  }
+ ],
+ "affiliate_disclosure": "Amazon links carry ToolboxTop10's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+}
