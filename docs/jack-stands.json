@@ -29,7 +29,7 @@
  },
  "picks": {
   "best_overall": "B09TPXRHF8",
-  "best_budget": "B0C8B2NWKK",
+  "best_budget": "B000CO86BY",
   "money_no_object": "B0093NBQNA"
  },
  "products": [
@@ -121,7 +121,7 @@
    "name": "BIG RED T43002A Torin Steel Jack Stands: Double Locking, 3 Ton (6,000 lb), 1 Pair",
    "brand": "BIG RED",
    "model": "T43002A",
-   "price": 59.01,
+   "price": 59.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3089,
@@ -203,12 +203,12 @@
    "name": "BIG RED T43202 Torin Heavy Duty Steel Jack Stands, 3 Ton (6,000 lb), 1 Pair",
    "brand": "BIG RED",
    "model": "T43202",
-   "price": 41.16,
+   "price": 32.39,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 12588,
    "score": 87,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Cars and small trucks; a proven name with 12,570 reviews.",
    "bought_last_month": "2K+/mo",
    "verdict": "A classic forged-steel 3-ton pair with a wide pyramid base, a large saddle and a double-locking pawl and tooth design, tested to ASME standards.",
@@ -244,12 +244,12 @@
    "name": "VEVOR Jack Stands, 3 Ton (6,000 lb), Double Locking, 10.8-16.3 in. Adjustable Height, 1 Pair (HM3141C)",
    "brand": "VEVOR",
    "model": "HM3141C",
-   "price": 25.42,
+   "price": 25.1,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1859,
    "score": 87,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Cars and small SUVs when you want a backup pin for the least money.",
    "bought_last_month": "1K+/mo",
    "verdict": "The 3-ton version of VEVOR's double-locking stands, sold by Amazon for about $25 a pair. A ratchet bar plus a metal pin hold the load, on a wide pyramid base with a notched saddle.",
@@ -286,7 +286,7 @@
    "name": "VEVOR Jack Stands 6 Ton Capacity, Double Locking, 2 pcs (HM6)",
    "brand": "VEVOR",
    "model": "HM6",
-   "price": 41.34,
+   "price": 42.76,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1859,
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the BIG RED T43202 dropped from $41.16 to $32.39."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the YELLOW JACKET AS43001C rose from $35.99 to $44.99."

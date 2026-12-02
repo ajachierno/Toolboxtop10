@@ -38,7 +38,7 @@
    "name": "Ingersoll Rand 2235TiMAX 1/2\"-Drive Air Impact Wrench",
    "brand": "Ingersoll Rand",
    "model": "2235TiMAX",
-   "price": 242.14,
+   "price": 237.25,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2796,
@@ -53,7 +53,7 @@
     "2,796 reviews at 4.7 stars"
    ],
    "cons": [
-    "$242.14",
+    "$237.25",
     "Bare tool"
    ],
    "specs": {
@@ -78,7 +78,7 @@
    "name": "Ingersoll Rand 2135QXPA 1/2\" Drive Air Impact Wrench",
    "brand": "Ingersoll Rand",
    "model": "2135QXPA",
-   "price": 182.98,
+   "price": 202.88,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1233,
@@ -94,7 +94,7 @@
    ],
    "cons": [
     "4.4 stars",
-    "$182.98"
+    "$202.88"
    ],
    "specs": {
     "torque": "1,100 ft-lb",
@@ -118,7 +118,7 @@
    "name": "Astro Pneumatic Tool 1822 ONYX 1/2\" Nano Impact Wrench v2, 500 ft/lb",
    "brand": "Astro Pneumatic",
    "model": "1822",
-   "price": 126.59,
+   "price": 123.14,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2117,
@@ -158,7 +158,7 @@
    "name": "BESWELL BW-112BN 1/2-Inch Air Impact Wrench with 1180 Ft-Lbs Max Torque",
    "brand": "BESWELL",
    "model": "BW-112BN",
-   "price": 39.99,
+   "price": 33.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 927,
@@ -168,7 +168,7 @@
    "bought_last_month": "100+/mo",
    "verdict": "The cheapest gun here: a 4.6 lb composite gun with a 3-speed regulator for under $40. Treat the 1,180 ft-lb figure as optimistic.",
    "pros": [
-    "$39.99",
+    "$33.99",
     "4.6 lbs, composite",
     "4.6 stars"
    ],
@@ -198,7 +198,7 @@
    "name": "Ingersoll Rand 36QMAX 1/2\"-Drive Air Impact Wrench",
    "brand": "Ingersoll Rand",
    "model": "36QMAX",
-   "price": 161.17,
+   "price": 158.73,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 440,
@@ -278,7 +278,7 @@
    "name": "Ingersoll Rand 231C 1/2\" Drive Air Impact Wrench",
    "brand": "Ingersoll Rand",
    "model": "231C",
-   "price": 125.94,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3345,
@@ -318,7 +318,7 @@
    "name": "Ingersoll Rand 231HA-2 1/2\"-Drive Air Impact Wrench, 2\" Extended Anvil",
    "brand": "Ingersoll Rand",
    "model": "231HA-2",
-   "price": 164.78,
+   "price": 162.34,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3345,
@@ -333,7 +333,7 @@
     "4.6 stars"
    ],
    "cons": [
-    "$164.78",
+    "$162.34",
     "Weight not listed accurately"
    ],
    "specs": {
@@ -479,6 +479,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BESWELL BW-112BN dropped from $39.99 to $33.99; the Ingersoll Rand 2135QXPA rose from $182.98 to $202.88."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BESWELL BW-112BN rose from $29.99 to $39.99; the AEROPRO A398 rose from $47.99 to $59.99; the Ingersoll Rand 231HA-2 rose from $135.94 to $164.78."

@@ -39,7 +39,7 @@
    "name": "OTC 1545 Ultra Low Profile Motorcycle and ATV Lift, 1,500 lb",
    "brand": "OTC",
    "model": "1545",
-   "price": 476.9,
+   "price": 477.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 926,
@@ -118,7 +118,7 @@
    "name": "VEVOR Hydraulic Motorcycle Lift Table, 350 lb, Wide Deck, J-Hooks, 4 Wheels, for Dirt Bikes",
    "brand": "VEVOR",
    "model": "350 lb Dirt Bike Lift",
-   "price": 129.9,
+   "price": 149.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1646,
@@ -480,6 +480,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 350 lb Dirt Bike Lift rose from $129.90 to $149.99."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VIVOHOME 1,500 lb Hydraulic Jack rose from $127.99 to $159.99."

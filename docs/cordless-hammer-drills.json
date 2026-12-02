@@ -82,7 +82,7 @@
    "name": "DCA 20V Brushless Cordless Hammer Drill, 492 in-lb, 2.0Ah Battery & Charger (ADJZ2055i)",
    "brand": "DCA",
    "model": "ADJZ2055i",
-   "price": 53.99,
+   "price": 50.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 269,
@@ -125,7 +125,7 @@
    "name": "Dong Cheng 20V Brushless Hammer Drill, 443 in-lbs, 27000 IPM, 2 Battery Kit (DCJZ2050i)",
    "brand": "Dong Cheng",
    "model": "DCJZ2050i",
-   "price": 69.99,
+   "price": 59.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 471,
@@ -168,7 +168,7 @@
    "name": "DEWALT 20V MAX XR Cordless Hammer Drill Driver, Brushless, 1/2\", 3-Speed, Tool Only (DCD996B)",
    "brand": "DEWALT",
    "model": "DCD996B",
-   "price": 209.0,
+   "price": 229.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 7249,
@@ -299,7 +299,7 @@
    "name": "DEWALT DCD799B 20V MAX ATOMIC COMPACT SERIES Brushless 1/2 in. Cordless Hammer Drill (Tool Only)",
    "brand": "DEWALT",
    "model": "DCD799B",
-   "price": 79.9,
+   "price": 82.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 764,
@@ -386,7 +386,7 @@
    "name": "DEWALT DCD798B 20V MAX Brushless 1/2 in. Cordless Hammer Drill Driver (Tool Only)",
    "brand": "DEWALT",
    "model": "DCD798B",
-   "price": 78.54,
+   "price": 79.8,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 314,
@@ -430,7 +430,7 @@
    "name": "Milwaukee M18 FUEL 1/2\" Hammer Drill/Driver, Tool Only (2904-20)",
    "brand": "Milwaukee",
    "model": "2904-20",
-   "price": 160.0,
+   "price": 163.49,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1415,
@@ -516,6 +516,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Dong Cheng DCJZ2050i dropped from $69.99 to $59.99; the DEWALT DCD996B rose from $209 to $229.99."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Dong Cheng DCJZ2050i rose from $45.99 to $69.99; the DCK KDJZ05-13 rose from $64.59 to $79.99; the GoYwato ID01 rose from $59.49 to $69.99."

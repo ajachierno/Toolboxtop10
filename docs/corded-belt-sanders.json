@@ -40,7 +40,7 @@
    "name": "VEVOR 7A Belt Sander 3\" x 21\", 6 Speeds 630-1200 FPM, 2-in-1 Handheld & Benchtop (9926)",
    "brand": "VEVOR",
    "model": "9926",
-   "price": 48.36,
+   "price": 56.9,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 208,
@@ -420,7 +420,7 @@
    "name": "CRAFTSMAN Electric 7 Amp Belt Sander, 3-in. x 21-in., Corded (CMEW213)",
    "brand": "CRAFTSMAN",
    "model": "CMEW213",
-   "price": 99.0,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1700,
@@ -503,6 +503,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the CRAFTSMAN CMEW213 dropped from $99 to $69.99; the VEVOR 9926 rose from $48.36 to $56.90."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Jellas S1T-SW02A-76 rose from $59.49 to $69.99."

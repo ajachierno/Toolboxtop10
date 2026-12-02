@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B0D95VWQB7",
-  "best_budget": "B0DLKSR6LD",
+  "best_budget": "B08DSCLXSC",
   "money_no_object": "B0DD36XCXB"
  },
  "products": [
@@ -83,7 +83,7 @@
    "name": "Klutch 29-Gallon Air Compressor, 2.5 HP, 120V, 175 PSI, 5.1 CFM at 90 PSI",
    "brand": "Klutch",
    "model": "29-gal 2.5 HP",
-   "price": 349.99,
+   "price": 359.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 801,
@@ -99,7 +99,7 @@
    ],
    "cons": [
     "127 lbs",
-    "$349.99, the most expensive here"
+    "$359.99, the most expensive here"
    ],
    "specs": {
     "tank": "29 gal upright",
@@ -212,12 +212,12 @@
    "name": "Metabo HPT Portable Pancake Air Compressor, 6 Gallon 200 PSI (EC914S)",
    "brand": "Metabo HPT",
    "model": "EC914S",
-   "price": 219.83,
+   "price": 152.25,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1538,
    "score": 84,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Running framing and roofing nailers from a pancake you can carry.",
    "bought_last_month": "600+/mo",
    "verdict": "The pancake compressor pros use: 200 PSI and 4 CFM from a 6-gallon tank, enough to run two framing nailers or five brad nailers at once per Metabo HPT, at 42 lbs. The most-reviewed compressor on the page.",
@@ -299,7 +299,7 @@
    "name": "DEWALT 2.5 Gallon Portable Electric Air Compressor, 200 PSI Max, Quiet Operation (DWFP55130)",
    "brand": "DEWALT",
    "model": "DWFP55130",
-   "price": 262.53,
+   "price": 269.82,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 921,
@@ -348,7 +348,7 @@
    "rating": 4.0,
    "reviews_count": 245,
    "score": 75,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Carrying around: a 19 lb compressor for trim nailers and tires.",
    "bought_last_month": "600+/mo",
    "verdict": "A 19 lb, 2-gallon hot-dog compressor with a hose and accessory kit, small enough to carry up a ladder for trim work or keep in the car.",
@@ -514,6 +514,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Metabo HPT EC914S dropped from $219.83 to $152.25."
+  },
   {
    "date": "2026-11-30",
    "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the Klutch 20-gal 2 HP dropped from $279.99 to $249.99."

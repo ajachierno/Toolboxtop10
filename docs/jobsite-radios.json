@@ -39,7 +39,7 @@
    "name": "Milwaukee M18 PACKOUT Radio + Charger (2950-20)",
    "brand": "Milwaukee",
    "model": "2950-20",
-   "price": 345.51,
+   "price": 349.0,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 507,
@@ -79,7 +79,7 @@
    "name": "DEWALT 20V MAX Bluetooth Radio, 100 ft Range, Portable for Jobsites (DCR025)",
    "brand": "DEWALT",
    "model": "DCR025",
-   "price": 233.29,
+   "price": 259.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2521,
@@ -199,7 +199,7 @@
    "name": "DEWALT 12V/20V MAX Portable Bluetooth Radio, Cordless, 100 ft Range, 3.5\" Subwoofers (DCR028B)",
    "brand": "DEWALT",
    "model": "DCR028B",
-   "price": 156.99,
+   "price": 157.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 4274,
@@ -319,7 +319,7 @@
    "name": "Makita XRM06B 18V LXT Lithium-Ion Cordless Bluetooth Job Site Radio",
    "brand": "Makita",
    "model": "XRM06B",
-   "price": 206.41,
+   "price": 202.11,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 901,
@@ -481,6 +481,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCR025 rose from $233.29 to $259."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Bosch GPB18V-2CN dropped from $170 to $143.52."

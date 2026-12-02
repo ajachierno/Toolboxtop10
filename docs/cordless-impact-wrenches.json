@@ -28,7 +28,7 @@
  },
  "picks": {
   "best_overall": "B0B9T821KC",
-  "best_budget": "B0FDVXVJCN",
+  "best_budget": "B0CGJ8H8K7",
   "money_no_object": "B0CLF1DHHW"
  },
  "products": [
@@ -38,7 +38,7 @@
    "name": "DEWALT 20V MAX XR Brushless High Torque 1/2\" Impact Wrench Kit with Hog Ring Anvil, Battery, Charger and Bag (DCF900P1)",
    "brand": "DEWALT",
    "model": "DCF900P1",
-   "price": 255.92,
+   "price": 252.65,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2838,
@@ -54,7 +54,7 @@
     "2,700+ reviews at 4.8 stars"
    ],
    "cons": [
-    "$255.92 is about three times the price of the value kits",
+    "$252.65 is about three times the price of the value kits",
     "Overkill for rotating tires on a car"
    ],
    "specs": {
@@ -79,7 +79,7 @@
    "name": "DEWALT 20V MAX XR Brushless High Torque 1/2\" Impact Wrench with Hog Ring Anvil, Tool Only (DCF900B)",
    "brand": "DEWALT",
    "model": "DCF900B",
-   "price": 229.95,
+   "price": 229.94,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2720,
@@ -120,7 +120,7 @@
    "name": "Milwaukee M18 FUEL 3/8\" Compact Impact Wrench with Friction Ring, Tool Only (2854-20)",
    "brand": "Milwaukee",
    "model": "2854-20",
-   "price": 142.0,
+   "price": 142.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2061,
@@ -162,7 +162,7 @@
    "name": "DEWALT ATOMIC 20V MAX 1/2\" Compact Impact Wrench with Hog Ring Anvil, Tool Only (DCF921B)",
    "brand": "DEWALT",
    "model": "DCF921B",
-   "price": 164.0,
+   "price": 158.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1085,
@@ -203,7 +203,7 @@
    "name": "MAGSEN 1/2\" Cordless Impact Wrench, 900 ft-lbs, Brushless, 3 Speeds, 2x 4.0Ah Batteries, 5 Sockets",
    "brand": "MAGSEN",
    "model": "21V 1/2\" kit",
-   "price": 80.99,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 798,
@@ -283,7 +283,7 @@
    "name": "Milwaukee M18 FUEL 1/2\" High Torque Impact Wrench with Friction Ring, Tool Only (2967-20)",
    "brand": "Milwaukee",
    "model": "2967-20",
-   "price": 269.99,
+   "price": 277.77,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1976,
@@ -324,12 +324,12 @@
    "name": "Robustrue 1/2\" Brushless Cordless Impact Wrench, 590 ft-lbs, 2x 4.0Ah Batteries, Charger, 4 Sockets (RT800B)",
    "brand": "Robustrue",
    "model": "RT800B",
-   "price": 89.99,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1456,
    "score": 89,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A light, complete kit with reverse auto-stop for about $90.",
    "bought_last_month": "500+/mo",
    "verdict": "A light, complete kit at about $90: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.",
@@ -369,7 +369,7 @@
    "rating": 4.5,
    "reviews_count": 307,
    "score": 89,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Tire rotations and lug nuts at home, with everything needed in one case.",
    "bought_last_month": "200+/mo",
    "verdict": "A 1/2-inch kit with two 4.0Ah batteries, a fast charger, ten sockets, an extension and a case, rated at 960 ft-lbs. It has four modes and a reverse brake stop that keeps loosened nuts from spinning off.",
@@ -405,7 +405,7 @@
    "name": "Seesii 1/2\" Cordless Impact Wrench, 665 ft-lbs, 21V, 2x 4.0Ah Batteries, 6 Sockets and Case (WH9 Pro)",
    "brand": "Seesii",
    "model": "WH9 Pro",
-   "price": 99.99,
+   "price": 84.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 3231,
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Seesii WH9 Pro dropped from $99.99 to $84.99; the MAGSEN 21V 1/2\" kit rose from $80.99 to $89.99; the Robustrue RT800B dropped from $89.99 to $79.99."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Seesii WH9 Pro rose from $70.98 to $99.99; the Robustrue RT800B rose from $66.47 to $89.99."

@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B0D686D5JS",
-  "best_budget": "B0CJDPDZHJ",
+  "best_budget": "B0FNM1776Q",
   "money_no_object": null
  },
  "products": [
@@ -128,12 +128,12 @@
    "name": "DEKOPRO Corded Snow Blower, 15A Motor, 20-Inch Electric Snow Blower with 25ft Throwing Distance, Dual LED Lights, 3300rpm",
    "brand": "DEKOPRO",
    "model": "DKPGSRA020C1-K1UL-GEAZ",
-   "price": 159.99,
+   "price": 139.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 263,
    "score": 91,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Deeper snow on a tight budget.",
    "bought_last_month": "200+/mo",
    "verdict": "The cheapest blower here with a steel auger and a 12 in intake. The listing can't decide whether it's 20 or 21 in wide.",
@@ -173,7 +173,7 @@
    "name": "SENIX Corded Snow Blower, 21in, 15Amp, 880lbs/min, 33ft Throw",
    "brand": "SENIX",
    "model": "ST15-M",
-   "price": 169.99,
+   "price": 199.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 159,
@@ -217,7 +217,7 @@
    "name": "Snow Joe Corded Electric Snow Blower, 22 Clearing Path, Dual LEDs, SJ627E",
    "brand": "Snow Joe",
    "model": "SJ627E",
-   "price": 224.99,
+   "price": 249.99,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 5851,
@@ -310,7 +310,7 @@
    "rating": 4.4,
    "reviews_count": 183,
    "score": 85,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "A full-size 20 in blower on a budget.",
    "bought_last_month": "50+/mo",
    "verdict": "Rated 4.4 stars, a tenth below the WSnow20, and one of the cheapest 20 in models. Same path as the WSnow20 for $40 less.",
@@ -523,6 +523,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SENIX ST15-M rose from $169.99 to $199.99; the DEKOPRO DKPGSRA020C1-K1UL-GEAZ dropped from $159.99 to $139.99; the Snow Joe SJ627E rose from $224.99 to $249.99."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEKOPRO DKPGSRA180C1-K1UL-GGAZ rose from $103.99 to $129.99; the DEKOPRO DKPGSRA020C1-K1UL-GEAZ rose from $127.99 to $159.99; the PowerSmart DB7521 rose from $169.15 to $199.99."

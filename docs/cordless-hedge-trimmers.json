@@ -39,7 +39,7 @@
    "name": "BLACK+DECKER 20V MAX 22\" Cordless Hedge Trimmer with Battery and Charger (LHT2220)",
    "brand": "BLACK+DECKER",
    "model": "LHT2220",
-   "price": 99.0,
+   "price": 79.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 7421,
@@ -201,7 +201,7 @@
    "name": "WORX 20V 22\" Cordless Hedge Trimmer (WG261)",
    "brand": "WORX",
    "model": "WG261",
-   "price": 79.99,
+   "price": 68.75,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 6608,
@@ -488,6 +488,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the BLACK+DECKER LHT2220 dropped from $99 to $79; the WORX WG261 dropped from $79.99 to $68.75."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the KOMASTY kom-GYHT rose from $55.24 to $69.99; the Supleap LLJFXIN260602 rose from $29.99 to $35.99."

@@ -6,6 +6,7 @@
   "data_captured": "2026-11-26",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-02", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BESWELL BW-112BN dropped from $39.99 to $33.99; the Ingersoll Rand 2135QXPA rose from $182.98 to $202.88."},
     {"date": "2026-12-01", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BESWELL BW-112BN rose from $29.99 to $39.99; the AEROPRO A398 rose from $47.99 to $59.99; the Ingersoll Rand 231HA-2 rose from $135.94 to $164.78."},
     {"date": "2026-11-28", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Ingersoll Rand 2135QXPA rose from $182.98 to $204.89."},
     {"date": "2026-11-27", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Ingersoll Rand 2135QXPA dropped from $204.89 to $182.98."},
@@ -85,8 +86,8 @@
       "brand": "Ingersoll Rand",
       "model": "231C",
       "image": "https://m.media-amazon.com/images/I/61Fw0IhPrIL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-01",
-      "price": 125.94,
+      "price_checked": "2026-12-02",
+      "price": 119.99,
       "rating": 4.6,
       "reviews_count": 3345,
       "bought": "300+/mo",
@@ -121,8 +122,8 @@
       "brand": "Ingersoll Rand",
       "model": "231HA-2",
       "image": "https://m.media-amazon.com/images/I/610hBjttVAL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-01",
-      "price": 164.78,
+      "price_checked": "2026-12-02",
+      "price": 162.34,
       "rating": 4.6,
       "reviews_count": 3345,
       "bought": "100+/mo",
@@ -147,7 +148,7 @@
         "4.6 stars"
       ],
       "cons": [
-        "$164.78",
+        "$162.34",
         "Weight not listed accurately"
       ]
     },
@@ -157,8 +158,8 @@
       "brand": "Astro Pneumatic",
       "model": "1822",
       "image": "https://m.media-amazon.com/images/I/610EY+jrUxL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-01",
-      "price": 126.59,
+      "price_checked": "2026-12-02",
+      "price": 123.14,
       "rating": 4.6,
       "reviews_count": 2117,
       "bought": "100+/mo",
@@ -193,8 +194,8 @@
       "brand": "Ingersoll Rand",
       "model": "2135QXPA",
       "image": "https://m.media-amazon.com/images/I/51kTjpjCZcL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-01",
-      "price": 182.98,
+      "price_checked": "2026-12-02",
+      "price": 202.88,
       "rating": 4.4,
       "reviews_count": 1233,
       "bought": "50+/mo",
@@ -220,7 +221,7 @@
       ],
       "cons": [
         "4.4 stars",
-        "$182.98"
+        "$202.88"
       ]
     },
     {
@@ -229,8 +230,8 @@
       "brand": "Ingersoll Rand",
       "model": "36QMAX",
       "image": "https://m.media-amazon.com/images/I/618kVAaWIIL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-01",
-      "price": 161.17,
+      "price_checked": "2026-12-02",
+      "price": 158.73,
       "rating": 4.3,
       "reviews_count": 440,
       "bought": "50+/mo",
@@ -265,7 +266,7 @@
       "brand": "CRAFTSMAN",
       "model": "CMXPTSG1003NB",
       "image": "https://m.media-amazon.com/images/I/61vUcp53GWL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-01",
+      "price_checked": "2026-12-02",
       "price": 119.99,
       "rating": 4.7,
       "reviews_count": 296,
@@ -300,7 +301,7 @@
       "brand": "ACDelco",
       "model": "ANI405A",
       "image": "https://m.media-amazon.com/images/I/71DB+MDJYtL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-01",
+      "price_checked": "2026-12-02",
       "price": 59.49,
       "rating": 4.5,
       "reviews_count": 1979,
@@ -336,7 +337,7 @@
       "brand": "AEROPRO",
       "model": "A398",
       "image": "https://m.media-amazon.com/images/I/71v3ZfI94RL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-01",
+      "price_checked": "2026-12-02",
       "price": 59.99,
       "rating": 4.6,
       "reviews_count": 595,
@@ -372,8 +373,8 @@
       "brand": "BESWELL",
       "model": "BW-112BN",
       "image": "https://m.media-amazon.com/images/I/61jzZtss2iL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-01",
-      "price": 39.99,
+      "price_checked": "2026-12-02",
+      "price": 33.99,
       "rating": 4.6,
       "reviews_count": 927,
       "bought": "100+/mo",
@@ -393,7 +394,7 @@
       "best_for": "Occasional tire changes on a tight budget.",
       "skip_if": "You use it daily; buy an Ingersoll Rand.",
       "pros": [
-        "$39.99",
+        "$33.99",
         "4.6 lbs, composite",
         "4.6 stars"
       ],
@@ -409,8 +410,8 @@
       "brand": "Ingersoll Rand",
       "model": "2235TiMAX",
       "image": "https://m.media-amazon.com/images/I/61cum3uXVpL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-01",
-      "price": 242.14,
+      "price_checked": "2026-12-02",
+      "price": 237.25,
       "rating": 4.7,
       "reviews_count": 2796,
       "bought": "400+/mo",
@@ -435,7 +436,7 @@
         "2,796 reviews at 4.7 stars"
       ],
       "cons": [
-        "$242.14",
+        "$237.25",
         "Bare tool"
       ]
     }
@@ -447,7 +448,7 @@
       "brand": "Trivd Frol",
       "model": "Not listed",
       "image": "https://m.media-amazon.com/images/I/71rqb3Kmw7L._AC_SL1500_.jpg",
-      "price_checked": "2026-12-01",
+      "price_checked": "2026-12-02",
       "price": 59.99,
       "rating": 4.5,
       "reviews_count": 355,

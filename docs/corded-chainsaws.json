@@ -199,7 +199,7 @@
    "name": "SENIX Electric Chainsaw, 18\" Corded, 15 Amp (CSE15-M)",
    "brand": "SENIX",
    "model": "CSE15-M",
-   "price": 57.6,
+   "price": 79.0,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 110,
@@ -207,9 +207,9 @@
    "award": null,
    "best_for": "Tight budgets that still need an 18 in bar.",
    "bought_last_month": "100+/mo",
-   "verdict": "The cheapest 18-inch, 15 A saw on this list at $57.60, with tool-less tensioning and a 5.8 oz auto-oiling tank.",
+   "verdict": "An 18-inch, 15 A saw for $79, with tool-less tensioning and a 5.8 oz auto-oiling tank.",
    "pros": [
-    "$57.60 for 18 in and 15 A",
+    "$79 for 18 in and 15 A",
     "11.2 lb",
     "Tool-less tension"
    ],
@@ -359,7 +359,7 @@
    "name": "Makita UC4051A Electric Chain Saw, 16 in. Bar",
    "brand": "Makita",
    "model": "UC4051A",
-   "price": 336.01,
+   "price": 335.27,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 861,
@@ -487,6 +487,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SENIX CSE15-M rose from $57.60 to $79."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SENIX CSE12-M rose from $40.80 to $47.99."

@@ -39,7 +39,7 @@
    "name": "Milwaukee M12 FUEL Compact Band Saw, Tool Only (2529-20)",
    "brand": "Milwaukee",
    "model": "2529-20",
-   "price": 244.97,
+   "price": 222.73,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 286,
@@ -79,7 +79,7 @@
    "name": "Makita XBP02Z 18V LXT Portable Band Saw, 4-3/4\" Capacity, Tool Only",
    "brand": "Makita",
    "model": "XBP02Z",
-   "price": 400.0,
+   "price": 433.52,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 371,
@@ -119,7 +119,7 @@
    "name": "DEWALT 20V MAX XR Brushless Band Saw, 3-3/8\" Capacity, Tool Only (DCS378B)",
    "brand": "DEWALT",
    "model": "DCS378B",
-   "price": 319.47,
+   "price": 320.57,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 292,
@@ -198,7 +198,7 @@
    "name": "Milwaukee M18 FUEL Deep Cut Band Saw with Cut-Brake, Tool Only (2929-20)",
    "brand": "Milwaukee",
    "model": "2929-20",
-   "price": 310.0,
+   "price": 325.5,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 100,
@@ -357,7 +357,7 @@
    "name": "FLEX 24V Brushless 2-1/2\" Compact Band Saw, Tool Only (FX2331-Z)",
    "brand": "FLEX",
    "model": "FX2331-Z",
-   "price": 214.95,
+   "price": 211.35,
    "currency": "USD",
    "rating": 5.0,
    "reviews_count": 18,
@@ -476,6 +476,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices re-checked on 7 of 11 listings. Biggest price moves: the Milwaukee 2529-20 dropped from $244.97 to $222.73; the Makita XBP02Z rose from $400 to $433.52."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Ecarke BDJZ021D0A01 rose from $111.99 to $132.99."
