@@ -6,8 +6,8 @@
  "title": "The 10 Best Moisture Meters",
  "subtitle": "Pin and pinless moisture meters for firewood, lumber, drywall and leak detection, ranked from live Amazon data.",
  "intro": "A moisture meter tells you how wet wood, drywall or flooring is, to find leaks, check firewood or know when lumber is ready to use. We ranked 10 best-sellers from General Tools, Klein, Tramex, LASELION and others on rating, review volume and features (pinless scanning, pins, wood species settings and room temperature or humidity readings).",
- "data_captured": "2026-11-30",
- "audited": "2026-10-10",
+ "data_captured": "2026-12-02",
+ "audited": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,7 +42,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 600,
+   "reviews_count": 601,
    "score": 92,
    "award": "Best Overall",
    "best_for": "DIYers who want both meter types for about $30.",
@@ -54,7 +54,7 @@
     "Low price"
    ],
    "cons": [
-    "600 reviews",
+    "601 reviews",
     "4.6 stars"
    ],
    "specs": {
@@ -82,7 +82,7 @@
    "price": 111.86,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 657,
+   "reviews_count": 658,
    "score": 87,
    "award": null,
    "best_for": "Mold and water-damage inspections where room humidity matters.",
@@ -122,7 +122,7 @@
    "price": 31.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1898,
+   "reviews_count": 1899,
    "score": 85,
    "award": null,
    "best_for": "Firewood and woodworking where species matters.",
@@ -131,7 +131,7 @@
    "pros": [
     "7 calibration scales",
     "Color-coded backlight",
-    "1,898 reviews"
+    "1,899 reviews"
    ],
    "cons": [
     "Pin only"
@@ -200,7 +200,7 @@
    "price": 49.97,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 6337,
+   "reviews_count": 6341,
    "score": 82,
    "award": null,
    "best_for": "Homeowners and inspectors tracing leaks in finished walls and floors.",
@@ -240,7 +240,7 @@
    "price": 24.64,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 4077,
+   "reviews_count": 4081,
    "score": 82,
    "award": "Best Budget",
    "best_for": "Home inspections on a budget.",
@@ -279,7 +279,7 @@
    "price": 48.95,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4157,
+   "reviews_count": 4160,
    "score": 81,
    "award": null,
    "best_for": "Scanning floors and walls without damage.",
@@ -288,7 +288,7 @@
    "pros": [
     "Pinless, 3/4 in",
     "Audible alert",
-    "4,157 reviews"
+    "4,160 reviews"
    ],
    "cons": [
     "4.4 stars"
@@ -357,14 +357,14 @@
    "price": 39.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 15308,
+   "reviews_count": 15311,
    "score": 80,
    "award": null,
    "best_for": "Checking firewood, lumber and drywall after a leak.",
    "bought_last_month": "7K+/mo",
    "verdict": "The best-selling and most-reviewed moisture meter here: a pin meter with a backlit display, spare 8 mm pins and a cap that checks calibration.",
    "pros": [
-    "15,308 reviews; 8,000+ sold last month",
+    "15,311 reviews; 8,000+ sold last month",
     "Calibration-check cap",
     "Spare pins"
    ],
@@ -397,7 +397,7 @@
    "price": 19.23,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 5816,
+   "reviews_count": 5823,
    "score": 80,
    "award": null,
    "best_for": "Checking firewood before burning.",
@@ -406,7 +406,7 @@
    "pros": [
     "Lowest price here",
     "Replaceable pins",
-    "5,816 reviews"
+    "5,823 reviews"
    ],
    "cons": [
     "4.4 stars",
@@ -438,7 +438,7 @@
    "price": 15.29,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 3203,
+   "reviews_count": 3212,
    "flag": "Names a different brand; claims 'no power supply required'",
    "verdict": "A pin meter whose listing names two different brands and claims an electronic meter needs no power supply.",
    "reasons": [
@@ -475,6 +475,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "All 10 picks kept; every one still ranks in Amazon's current best-sellers. Prices and ratings re-checked."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the LASELION MS03 rose from $23.99 to $29.99; the TopTes TS-630 rose from $25.59 to $31.99."

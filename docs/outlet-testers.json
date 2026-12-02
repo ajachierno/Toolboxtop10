@@ -5,9 +5,9 @@
  "slug": "outlet-testers",
  "title": "The 10 Best Outlet Testers",
  "subtitle": "Plug-in GFCI and receptacle testers for checking outlet wiring, ranked from live Amazon data.",
- "intro": "An outlet tester plugs into a receptacle and shows in seconds whether it's wired correctly and whether a GFCI trips. We ranked 10 best-sellers from Klein Tools, Fluke, Southwire, Sperry, Gardner Bender and value brands on rating, review volume and features (a GFCI test, a voltage readout, open-fault detection, a safety listing and extra functions).",
- "data_captured": "2026-12-01",
- "audited": "2026-11-01",
+ "intro": "An outlet tester plugs into a receptacle and shows in seconds whether it's wired correctly and whether a GFCI trips. We ranked 10 best-sellers from Klein Tools, Fluke, Sperry, Gardner Bender and value brands on rating, review volume and features (a GFCI test, a voltage readout, open-fault detection, a safety listing and extra functions).",
+ "data_captured": "2026-12-02",
+ "audited": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -84,14 +84,14 @@
    "price": 24.97,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 11714,
+   "reviews_count": 11720,
    "score": 92,
    "award": null,
    "best_for": "Homeowners and electricians who want a clear readout instead of light codes.",
    "bought_last_month": "4K+/mo",
-   "verdict": "The best-selling and most-reviewed outlet tester here: a backlit LCD that shows voltage, wiring faults and how long a GFCI takes to trip, rated 4.8 stars on 11,714 reviews.",
+   "verdict": "The best-selling and most-reviewed outlet tester here: a backlit LCD that shows voltage, wiring faults and how long a GFCI takes to trip, rated 4.8 stars on 11,720 reviews.",
    "pros": [
-    "11,714 reviews; 4.8 stars",
+    "11,720 reviews; 4.8 stars",
     "Shows voltage",
     "GFCI trip time"
    ],
@@ -197,6 +197,47 @@
   },
   {
    "rank": 5,
+   "asin": "B0912Z1W88",
+   "name": "Klein Tools 80025 Outlet Tester Kit, 2-Piece",
+   "brand": "Klein Tools",
+   "model": "80025",
+   "price": 26.99,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 1347,
+   "score": 85,
+   "award": null,
+   "best_for": "First-time DIY electrical work, where you want both an outlet tester and a voltage pen.",
+   "bought_last_month": "2K+/mo",
+   "verdict": "Klein's RT210 GFCI outlet tester paired with an NCVT1P non-contact voltage pen, so you can check receptacles and confirm a circuit is dead before you open a box.",
+   "pros": [
+    "Outlet tester and voltage pen in one kit",
+    "2,000+ sold last month",
+    "4.7 stars on 1,347 reviews"
+   ],
+   "cons": [
+    "Light codes only, no voltage readout",
+    "Costs more than the RT210 alone"
+   ],
+   "specs": {
+    "display": "Lights",
+    "tests": "Common wiring faults, GFCI",
+    "rating": null,
+    "extras": "Non-contact voltage tester pen (NCVT1P) included"
+   },
+   "features": {
+    "gfci_test": true,
+    "lcd_voltage": false,
+    "open_fault_detect": false,
+    "certified": false,
+    "extra_function": true
+   },
+   "image": "https://m.media-amazon.com/images/I/51TawZel4uL._SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0912Z1W88?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/outlet-testers.html#B0912Z1W88"
+  },
+  {
+   "rank": 6,
    "asin": "B0152U89DC",
    "name": "Sperry Instruments VD7504GFI DualCheck 2-in-1 Non-Contact Voltage Detector and GFCI Outlet Tester",
    "brand": "Sperry",
@@ -235,7 +276,7 @@
    "page_url": "https://toolboxtop10.com/outlet-testers.html#B0152U89DC"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "asin": "B01AKX8L0M",
    "name": "Klein Tools RT210 GFCI Outlet Tester",
    "brand": "Klein Tools",
@@ -243,14 +284,14 @@
    "price": 10.98,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 8996,
+   "reviews_count": 8997,
    "score": 83,
    "award": null,
    "best_for": "Checking outlets and GFCIs when you buy or remodel a house.",
    "bought_last_month": "4K+/mo",
-   "verdict": "Klein's standard light-code tester with a GFCI test button, rated 4.8 stars on 8,996 reviews.",
+   "verdict": "Klein's standard light-code tester with a GFCI test button, rated 4.8 stars on 8,997 reviews.",
    "pros": [
-    "4.8 stars; 8,996 reviews",
+    "4.8 stars; 8,997 reviews",
     "GFCI test",
     "Survives a 6.6 ft drop"
    ],
@@ -275,7 +316,7 @@
    "page_url": "https://toolboxtop10.com/outlet-testers.html#B01AKX8L0M"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "asin": "B00170KUPC",
    "name": "Gardner Bender GFI-3501 GFCI Outlet Tester and Circuit Analyzer",
    "brand": "Gardner Bender",
@@ -283,7 +324,7 @@
    "price": 6.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3271,
+   "reviews_count": 3272,
    "score": 82,
    "award": "Best Budget",
    "best_for": "Checking outlets and extension cords around the house.",
@@ -292,7 +333,7 @@
    "pros": [
     "Stated trip current",
     "Tests extension cords",
-    "3,271 reviews"
+    "3,272 reviews"
    ],
    "cons": [
     "No voltage readout"
@@ -313,46 +354,6 @@
    "image": "https://m.media-amazon.com/images/I/811MU-KljeL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B00170KUPC?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/outlet-testers.html#B00170KUPC"
-  },
-  {
-   "rank": 8,
-   "asin": "B07HB2J3ZG",
-   "name": "Southwire GFCI Receptacle Tester, 7 Test Functions (40022S)",
-   "brand": "Southwire",
-   "model": "40022S",
-   "price": 7.98,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 1997,
-   "score": 82,
-   "award": null,
-   "best_for": "A spare tester for the junk drawer or truck.",
-   "bought_last_month": "200+/mo",
-   "verdict": "A compact GFCI tester with a push-button trip test, one of the cheapest brand-name testers here at about $8.",
-   "pros": [
-    "About $8",
-    "GFCI test",
-    "4.7 stars"
-   ],
-   "cons": [
-    "Thin listing"
-   ],
-   "specs": {
-    "display": "Lights",
-    "tests": "7 test modes including GFCI",
-    "rating": null,
-    "extras": "Compact"
-   },
-   "features": {
-    "gfci_test": true,
-    "lcd_voltage": false,
-    "open_fault_detect": false,
-    "certified": false,
-    "extra_function": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61QlBsK05hL._SL1200_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B07HB2J3ZG?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/outlet-testers.html#B07HB2J3ZG"
   },
   {
    "rank": 9,
@@ -403,11 +404,11 @@
    "price": 7.59,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1121,
+   "reviews_count": 1122,
    "score": 79,
    "award": null,
    "best_for": "Quick wiring checks on standard outlets and extension cords.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A basic three-light plug-in tester that reads five common wiring errors on standard outlets and extension cords.",
    "pros": [
     "Reads 5 wiring errors",
@@ -445,7 +446,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 199,
+   "reviews_count": 200,
    "flag": "No listing for safety standards; model field is a database ID",
    "verdict": "A plug-in tester whose listing never says which wiring faults it detects or what standard it meets, for a tool you trust to tell you a circuit is safe.",
    "reasons": [
@@ -482,6 +483,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Replaced the Southwire 40022S, which Amazon lists as currently unavailable, with the Klein Tools 80025 kit (RT210 tester plus NCVT1P voltage pen, $26.99). Other prices and ratings re-checked."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

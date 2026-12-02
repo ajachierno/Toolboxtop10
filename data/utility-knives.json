@@ -3,9 +3,10 @@
   "title": "The 10 Best Utility Knives",
   "subtitle": "Retractable, folding and flip-open utility knives and box cutters, ranked from live Amazon data.",
   "intro": "A utility knife takes cheap replaceable blades for cutting boxes, carpet, drywall and rope. We ranked 10 best-sellers from WORKPRO, Klein, Milwaukee, STANLEY, REXBETI and others on rating, review volume and features (quick blade changes, blade storage, spare blades and a metal body). They're inexpensive enough that many people keep one in every drawer and toolbox.",
-  "data_captured": "2026-11-25",
-  "audited": "2026-11-10",
+  "data_captured": "2026-12-02",
+  "audited": "2026-12-02",
   "changelog": [
+    {"date": "2026-12-02", "note": "Replaced the Klein Tools 44304, which is out of stock on Amazon, and the Milwaukee 4932471356 compact Fastback, which has dropped out of the best-sellers, with the DEWALT DWHT10998 ($9.55) and the CRAFTSMAN CMHT10352 ($7.98). Other prices and ratings re-checked."},
     {"date": "2026-12-01", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the REXBETI REX056 rose from $11.82 to $13.99; the M MEEPO MM011 rose from $8.49 to $9.99; the WORKPRO Premium 3-pack rose from $19.92 to $22.61."},
     {"date": "2026-11-29", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 48-22-1502 rose from $18.25 to $20.96."},
     {"date": "2026-11-28", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the WORKPRO Premium 3-pack dropped from $22.61 to $19.92."},
@@ -83,7 +84,7 @@
       "price_checked": "2026-12-02",
       "price": 9.99,
       "rating": 4.8,
-      "reviews_count": 11676,
+      "reviews_count": 11729,
       "bought": "10K+/mo",
       "specs": {
         "style": "Retractable, 3 positions",
@@ -101,7 +102,7 @@
       "best_for": "Anyone who needs one solid box cutter for packages, carpet and drywall.",
       "skip_if": "You want a folding knife for your pocket.",
       "pros": [
-        "10,000+ sold last month; 11,676 reviews",
+        "10,000+ sold last month; 11,729 reviews",
         "All-metal body",
         "10 spare blades"
       ],
@@ -118,7 +119,7 @@
       "price_checked": "2026-12-02",
       "price": 9.99,
       "rating": 4.6,
-      "reviews_count": 5127,
+      "reviews_count": 5142,
       "bought": "10K+/mo",
       "specs": {
         "style": "Folding, fixed blade",
@@ -154,7 +155,7 @@
       "price_checked": "2026-12-02",
       "price": 20.98,
       "rating": 4.8,
-      "reviews_count": 896,
+      "reviews_count": 906,
       "bought": "4K+/mo",
       "specs": {
         "style": "Folding, 2 lock positions",
@@ -189,7 +190,7 @@
       "price_checked": "2026-12-02",
       "price": 13.99,
       "rating": 4.6,
-      "reviews_count": 7758,
+      "reviews_count": 7761,
       "bought": "2K+/mo",
       "specs": {
         "style": "1 retractable + 1 folding",
@@ -209,7 +210,7 @@
       "pros": [
         "2 knives, 18 blades",
         "Blade storage",
-        "7,758 reviews"
+        "7,761 reviews"
       ],
       "cons": [
         "4.6 stars"
@@ -224,7 +225,7 @@
       "price_checked": "2026-12-02",
       "price": 21.50,
       "rating": 4.7,
-      "reviews_count": 1997,
+      "reviews_count": 2002,
       "bought": "2K+/mo",
       "specs": {
         "style": "Flip open, one hand",
@@ -256,7 +257,7 @@
       "brand": "VOTREK", "model": "UK003",
       "image": "https://m.media-amazon.com/images/I/81m3v3-psqL._AC_SL1500_.jpg",
       "price_checked": "2026-12-02",
-      "price": 9.99, "rating": 4.7, "reviews_count": 418, "bought": "2K+/mo",
+      "price": 9.99, "rating": 4.7, "reviews_count": 443, "bought": "3K+/mo",
       "specs": { "style": "Retractable, 3 positions", "count": "2", "blades": "SK5 spares", "extras": "Metal body, blade storage in handle, safety lock" },
       "features": { "quick_change": true, "blade_storage": true, "spare_blades": true, "metal_body": true },
       "verdict": "A two-pack of metal retractable box cutters that store spare blades in the handle and swap blades without tools. It's #4 in Amazon's utility knife results.",
@@ -271,7 +272,7 @@
       "brand": "STANLEY", "model": "10-099",
       "image": "https://m.media-amazon.com/images/I/6179RJqNebL._AC_SL1500_.jpg",
       "price_checked": "2026-12-02",
-      "price": 5.99, "rating": 4.3, "reviews_count": 4093, "bought": "1K+/mo",
+      "price": 5.99, "rating": 4.3, "reviews_count": 4091, "bought": "1K+/mo",
       "specs": { "style": "Retractable, 5 positions", "count": "1", "blades": "3 included", "extras": "Die-cast zinc body, holds up to 10 blades" },
       "features": { "quick_change": false, "blade_storage": true, "spare_blades": true, "metal_body": true },
       "verdict": "The classic STANLEY 99: a die-cast zinc body, five blade positions and room for 10 blades in the handle. At $5.99 it's the cheapest knife on this list.",
@@ -286,83 +287,84 @@
       "brand": "WORKPRO", "model": "Premium 3-pack",
       "image": "https://m.media-amazon.com/images/I/71iGyfMaw2L._AC_SL1500_.jpg",
       "price_checked": "2026-12-02",
-      "price": 22.61, "rating": 4.8, "reviews_count": 11676, "bought": "1K+/mo",
+      "price": 22.61, "rating": 4.8, "reviews_count": 11729, "bought": "1K+/mo",
       "specs": { "style": "Retractable, 3 positions", "count": "3", "blades": "10 spares", "extras": "Aluminum body, 3.2 oz" },
       "features": { "quick_change": true, "blade_storage": false, "spare_blades": true, "metal_body": true },
       "verdict": "Three all-metal retractable knives with quick-release blade changes and 10 SK5 spare blades. It has 4.8 stars on more than 11,000 reviews.",
       "best_for": "Stocking a shop, truck and kitchen drawer in one buy.",
       "skip_if": "You only need one knife; the single WORKPRO W013053 costs less.",
-      "pros": ["Three knives plus 10 spare blades", "Quick-release blade change", "Aluminum body, 3.2 oz", "4.8 stars on 11,676 reviews"],
+      "pros": ["Three knives plus 10 spare blades", "Quick-release blade change", "Aluminum body, 3.2 oz", "4.8 stars on 11,729 reviews"],
       "cons": ["$22.61 for the set", "No blade storage in the handle listed", "Retractable only"]
     },
     {
-      "asin": "B0CVYD2GXS",
-      "name": "Klein Tools 44304 Folding FLICKBLADE Utility Knife with Removable Impact Driver",
-      "brand": "Klein Tools",
-      "model": "44304",
-      "image": "https://m.media-amazon.com/images/I/71GSoBAWQ+L._AC_SL1500_.jpg",
-      "price_checked": "2026-11-27",
-      "price": 20.98,
+      "asin": "B0F5ZGCR62",
+      "name": "DEWALT Retractable Utility Knife with Blade Storage DWHT10998",
+      "brand": "DEWALT",
+      "model": "DWHT10998",
+      "image": "https://m.media-amazon.com/images/I/61Q3jwb-huL._AC_SL1500_.jpg",
+      "price": 9.55,
       "rating": 4.6,
-      "reviews_count": 647,
-      "bought": "1K+/mo",
+      "reviews_count": 209,
+      "bought": "3K+/mo",
       "specs": {
-        "style": "Folding, 135° or 180°",
+        "style": "Retractable",
         "count": "1",
         "blades": null,
-        "extras": "Removable impact-rated 1/4 in nut driver and #2 Phillips bit"
+        "extras": "Onboard blade storage"
       },
       "features": {
         "quick_change": false,
-        "blade_storage": false,
+        "blade_storage": true,
         "spare_blades": false,
         "metal_body": false
       },
-      "verdict": "A Klein folding knife with a detachable impact-rated 1/4-inch nut driver and #2 Phillips bit, so you can cut and drive with one tool.",
-      "best_for": "Electricians and installers who want a driver bit on their knife.",
-      "skip_if": "You only need a knife.",
+      "verdict": "A basic DEWALT retractable knife with blade storage in the handle, selling 3,000+ a month at under $10. The listing gives little beyond that.",
+      "best_for": "Anyone who wants a name-brand box cutter with spare blades kept in the handle.",
+      "skip_if": "You want spare blades in the box or a quick-change button; the listing mentions neither.",
       "pros": [
-        "Impact-rated driver and bit",
-        "Two lock positions",
-        "4.6 stars"
+        "3,000+ sold last month",
+        "Blade storage in the handle",
+        "Under $10"
       ],
       "cons": [
-        "Pricier than plain knives"
+        "Thin listing: one line of description",
+        "Spare blades not listed as included"
       ]
     },
     {
-      "asin": "B082KL6HT3",
-      "name": "Milwaukee FASTBACK Compact Flip Utility Knife",
-      "brand": "Milwaukee",
-      "model": "4932471356",
-      "image": "https://m.media-amazon.com/images/I/41Nfu8LQ1PL._AC_SL1200_.jpg",
-      "price_checked": "2026-12-02",
-      "price": 13.74,
-      "rating": 4.8,
-      "reviews_count": 1082,
-      "bought": "2K+/mo",
+      "asin": "B0DTZT8VNB",
+      "name": "CRAFTSMAN High-Visibility Folding Utility Knife with 1 Blade (CMHT10352)",
+      "brand": "CRAFTSMAN",
+      "model": "CMHT10352",
+      "image": "https://m.media-amazon.com/images/I/51GyG-ykX9L._AC_SL1500_.jpg",
+      "price": 7.98,
+      "rating": 4.6,
+      "reviews_count": 97,
+      "bought": "700+/mo",
       "specs": {
-        "style": "Flip open, compact",
+        "style": "Folding, one-handed flick open",
         "count": "1",
-        "blades": null,
-        "extras": null
+        "blades": "1 in storage",
+        "extras": "High-visibility handle, reversible pocket clip"
       },
       "features": {
-        "quick_change": false,
-        "blade_storage": false,
+        "quick_change": true,
+        "blade_storage": true,
         "spare_blades": false,
-        "metal_body": false
+        "metal_body": true
       },
-      "verdict": "A smaller Fastback that rates 4.8 stars and sells over 2,000 a month. The listing has no bullets, so check the photos for details.",
-      "best_for": "Anyone who wants a pocket-size Fastback.",
-      "skip_if": "You want features listed; this listing has none.",
+      "verdict": "An all-metal folding knife with a high-visibility handle, push-button blade change and one spare blade stored in the handle, for under $8.",
+      "best_for": "Pocket carry on a jobsite where a bright handle is easier to find.",
+      "skip_if": "You want a retractable knife or a pack of spare blades.",
       "pros": [
-        "4.8 stars",
-        "2,000+ sold last month",
-        "Compact"
+        "All-metal construction",
+        "Push-button blade change",
+        "Reversible pocket clip",
+        "Under $8"
       ],
       "cons": [
-        "Listing has no feature bullets"
+        "Only one spare blade",
+        "97 reviews so far"
       ]
     }
   ],
@@ -374,9 +376,9 @@
       "model": "48-22-1540",
       "image": "https://m.media-amazon.com/images/I/61MZA8OlrIL._AC_SL1500_.jpg",
       "price_checked": "2026-12-02",
-      "price": 27.98,
+      "price": 27.99,
       "rating": 4.7,
-      "reviews_count": 1438,
+      "reviews_count": 1448,
       "flag": "Sold as a utility knife; bullets describe a pocket knife",
       "verdict": "The title says utility knife, but the listing describes a folding pocket knife with a fixed tanto blade and screwdriver bits, not one that takes replaceable utility blades.",
       "reasons": [
