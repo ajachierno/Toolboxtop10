@@ -6,7 +6,7 @@
  "title": "The 10 Best Benchtop Jointers",
  "subtitle": "Benchtop and compact jointers for flattening and squaring boards, ranked from live Amazon data.",
  "intro": "A jointer flattens a board's face and squares its edge so it can be planed and glued up straight. We ranked 10 best-sellers from WEN, Cutech, Wahuda, CRAFTSMAN and JET on rating, review volume and features (a spiral cutterhead, cast iron tables, 8-inch or wider capacity and carbide inserts).",
- "data_captured": "2026-11-26",
+ "data_captured": "2026-12-02",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -164,7 +164,7 @@
    "price": 617.79,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 51,
+   "reviews_count": 52,
    "score": 89,
    "award": null,
    "best_for": "Woodworkers who want wider than 8 inches without a floor machine.",
@@ -176,7 +176,7 @@
     "4.8 stars"
    ],
    "cons": [
-    "Only 51 reviews"
+    "Only 52 reviews"
    ],
    "specs": {
     "width": "10 in",
@@ -245,14 +245,14 @@
    "price": 273.83,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1077,
+   "reviews_count": 1078,
    "score": 83,
    "award": "Best Budget",
    "best_for": "Hobby shops flattening and edging boards on a budget.",
    "bought_last_month": "100+/mo",
    "verdict": "The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.",
    "pros": [
-    "1,077 reviews; 4.6 stars",
+    "1,078 reviews; 4.6 stars",
     "Spiral cutterhead",
     "Low price for spiral"
    ],
@@ -365,7 +365,7 @@
    "price": 329.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 679,
+   "reviews_count": 680,
    "score": 75,
    "award": null,
    "best_for": "Occasional jointing with a brand you can find parts for.",
@@ -373,7 +373,7 @@
    "verdict": "A brand-name benchtop jointer with variable speed and a center-mounted fence, using straight knives.",
    "pros": [
     "Variable speed",
-    "679 reviews"
+    "680 reviews"
    ],
    "cons": [
     "Straight knives",
@@ -484,6 +484,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-11-26",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

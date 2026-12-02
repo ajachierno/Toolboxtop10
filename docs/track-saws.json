@@ -6,7 +6,7 @@
  "title": "The 10 Best Track Saws",
  "subtitle": "Corded and cordless plunge track saws for plywood, doors and sheet goods, ranked from live Amazon data.",
  "intro": "A track saw is a plunge circular saw that rides a guide rail for straight, splinter-free cuts, the easiest way to cut plywood without a table saw. We ranked 10 best-sellers from WEN, DEWALT, Makita, Milwaukee, Festool and Evolution on rating, review volume and features (a track in the box, variable speed, cordless power and 2 inches or more of depth).",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-12-02",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -162,7 +162,7 @@
    "price": 161.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 303,
+   "reviews_count": 305,
    "score": 85,
    "award": null,
    "best_for": "Cutting thicker stock and using cheap, common blades.",
@@ -323,14 +323,14 @@
    "price": 99.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1598,
+   "reviews_count": 1601,
    "score": 80,
    "award": null,
    "best_for": "DIYers breaking down plywood without a table saw.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The best-selling and most-reviewed track saw here, at a fraction of pro prices: a 10-amp plunge saw that rips boards up to 2-1/3 inches thick. Tracks are sold separately.",
    "pros": [
-    "1,598 reviews; 500+ sold last month",
+    "1,601 reviews; 500+ sold last month",
     "About $100",
     "2-1/3 in depth"
    ],
@@ -361,14 +361,14 @@
    "name": "Milwaukee M18 FUEL 6-1/2\" Plunge Track Saw, Tool Only (2831-20)",
    "brand": "Milwaukee",
    "model": "2831-20",
-   "price": 364.18,
+   "price": 345.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 46,
+   "reviews_count": 47,
    "score": 78,
    "award": null,
    "best_for": "Milwaukee M18 crews.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "Milwaukee's M18 FUEL track saw with variable speed, a riving knife and a cam to dial in track fit for straight cuts.",
    "pros": [
     "Brushless FUEL",
@@ -376,7 +376,7 @@
     "4.7 stars"
    ],
    "cons": [
-    "Only 46 reviews",
+    "Only 47 reviews",
     "Bare tool"
    ],
    "specs": {
@@ -447,7 +447,7 @@
    "price": 111.59,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 29,
+   "reviews_count": 30,
    "flag": "Sold as a 'track saw kit' with no track; 3.7 stars",
    "verdict": "It's called a track saw kit, but the listing tells you to buy VEVOR's track separately, and it's rated 3.7 stars.",
    "reasons": [
@@ -484,6 +484,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-11-25",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

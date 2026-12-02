@@ -6,7 +6,7 @@
  "title": "The 10 Best Wheel Balancers",
  "subtitle": "Bubble and computerized wheel balancers for the home garage, ranked from live Amazon data.",
  "intro": "A wheel balancer lets you balance car and light-truck tires at home instead of paying a shop every time you swap wheels. Amazon sells two kinds: bubble balancers around $67 to $76 that find static imbalance with a level, and computerized spin balancers from about $650 to $1,200 (more when bundled with a tire changer) that also catch dynamic (side-to-side) imbalance. We ranked 10 on star rating, review volume, and features (electronic readout, automatic rim measurement, alloy-wheel modes, and a stated warranty).",
- "data_captured": "2026-11-25",
+ "data_captured": "2026-12-02",
  "audited": "2026-11-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -42,8 +42,8 @@
    "price": 1599.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 170,
-   "score": 87,
+   "reviews_count": 171,
+   "score": 88,
    "award": "Best Overall",
    "best_for": "A home shop that wants to mount and balance its own tires.",
    "bought_last_month": "50+/mo",
@@ -51,7 +51,7 @@
    "pros": [
     "Balancer and tire changer together",
     "±1 g accuracy with Alu modes",
-    "170 reviews at 4.5 stars"
+    "171 reviews at 4.5 stars"
    ],
    "cons": [
     "$1,599",
@@ -167,14 +167,14 @@
    "price": 75.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 263,
+   "reviews_count": 264,
    "score": 73,
    "award": "Best Budget",
    "best_for": "A bubble balancer with a long review record and simple assembly.",
    "bought_last_month": "100+/mo",
    "verdict": "A 24-inch bubble balancer with the longest review record of the ones still in stock. Assembly is three parts: bolt the shaft to the base and drop the cone set on top.",
    "pros": [
-    "The most-reviewed bubble balancer still in stock (263 reviews)",
+    "The most-reviewed bubble balancer still in stock (264 reviews)",
     "Aluminum base with rust-resistant enamel",
     "Simple three-part assembly"
    ],
@@ -209,7 +209,7 @@
    "price": 1748.0,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 14,
+   "reviews_count": 15,
    "score": 73,
    "award": null,
    "best_for": "A changer and balancer combo with a stated 12-month parts warranty.",
@@ -222,7 +222,7 @@
    ],
    "cons": [
     "Listing doesn't give rim range, weight or power",
-    "14 reviews",
+    "15 reviews",
     "Ships in 6 to 7 days"
    ],
    "specs": {
@@ -500,6 +500,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-11-25",
    "note": "Replaced five bubble balancers that Amazon lists as unavailable (Hkysnoa, NYXOVA, SIXIWANZI, Punmew, wonofa) with the MOTOOS bubble balancer, the I40 PRO bench balancer (back in stock at $648) and three KATOOL tire changer and balancer combos. The Senhontal 680S avoid pick is unavailable; the Goplus motorcycle balancer replaces it. The ATPEAM bubble balancer rose from $72.99 to $75.99."

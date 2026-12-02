@@ -6,7 +6,7 @@
  "title": "The 10 Best Air Impact Wrenches",
  "subtitle": "1/2-inch pneumatic impact guns for lug nuts, suspension and seized bolts, ranked from live Amazon data.",
  "intro": "An air impact wrench hammers lug nuts and rusted bolts loose in seconds, and in a shop with a compressor it's lighter and cheaper than a cordless equivalent. We ranked 10 best-selling 1/2-inch guns on rating, review volume and features (a twin-hammer mechanism, a weight of 4.6 lbs or less, and 1,000+ ft-lbs of breakaway torque). Ingersoll Rand dominates the list; budget brands quote bigger torque numbers with less to back them up. They run from about $40 for BESWELL's composite gun to $255 for Ingersoll Rand's titanium 2235TiMAX.",
- "data_captured": "2026-11-26",
+ "data_captured": "2026-12-02",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -41,16 +41,16 @@
    "price": 237.25,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2796,
+   "reviews_count": 2799,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Professional shops and seized suspension bolts.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "The pro's 1/2-inch: 1,350 ft-lbs from a 4.6 lb gun with a titanium hammer case, steel wear plate, 4-position regulator and one-handed forward/reverse.",
    "pros": [
     "1,350 ft-lb at 4.6 lbs",
     "Titanium hammer case",
-    "2,796 reviews at 4.7 stars"
+    "2,799 reviews at 4.7 stars"
    ],
    "cons": [
     "$237.25",
@@ -80,9 +80,9 @@
    "model": "2135QXPA",
    "price": 202.88,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 1233,
-   "score": 95,
+   "rating": 4.3,
+   "reviews_count": 1235,
+   "score": 94,
    "award": null,
    "best_for": "Heavy breakaway work in a light, compact gun.",
    "bought_last_month": "50+/mo",
@@ -93,7 +93,7 @@
     "One-handed forward/reverse"
    ],
    "cons": [
-    "4.4 stars",
+    "4.3 stars",
     "$202.88"
    ],
    "specs": {
@@ -121,7 +121,7 @@
    "price": 123.14,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2117,
+   "reviews_count": 2120,
    "score": 90,
    "award": null,
    "best_for": "Tight spaces: brakes, suspension and engine bays.",
@@ -161,7 +161,7 @@
    "price": 33.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 927,
+   "reviews_count": 932,
    "score": 89,
    "award": "Best Budget",
    "best_for": "Occasional tire changes on a tight budget.",
@@ -281,14 +281,14 @@
    "price": 119.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3345,
+   "reviews_count": 3346,
    "score": 83,
    "award": null,
    "best_for": "Tire work and general garage use that has to last decades.",
    "bought_last_month": "300+/mo",
    "verdict": "The classic shop gun and the best seller here: a twin-hammer 1/2-inch with pressure-fed lubrication and an adjustable power regulator, built for daily lug nuts and bolts.",
    "pros": [
-    "3,345 reviews at 4.6 stars; 300+ sold last month",
+    "3,346 reviews at 4.6 stars; 300+ sold last month",
     "Twin hammer, pressure-fed lube",
     "Proven design"
    ],
@@ -321,12 +321,12 @@
    "price": 162.34,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3345,
+   "reviews_count": 3346,
    "score": 83,
    "award": null,
    "best_for": "Deep-dish wheels and recessed bolts.",
    "bought_last_month": "100+/mo",
-   "verdict": "The 231 with a 2-inch extended anvil that reaches recessed lug nuts and bolts without an extension, for about $13 more than the 231C.",
+   "verdict": "The 231 with a 2-inch extended anvil that reaches recessed lug nuts and bolts without an extension, for about $42 more than the 231C.",
    "pros": [
     "2-in extended anvil",
     "Twin hammer",
@@ -441,8 +441,8 @@
    "model": "Not listed",
    "price": 59.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 355,
+   "rating": 4.4,
+   "reviews_count": 356,
    "flag": "1,500 ft-lb claim; no model number or warranty",
    "verdict": "A $60 gun claiming to out-torque Ingersoll Rand's $255 flagship. For the same price, the AEROPRO A398 lists a believable 810 ft-lb working torque and a twin hammer.",
    "reasons": [
@@ -479,6 +479,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BESWELL BW-112BN dropped from $39.99 to $33.99; the Ingersoll Rand 2135QXPA rose from $182.98 to $202.88."
