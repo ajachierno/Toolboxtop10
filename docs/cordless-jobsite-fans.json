@@ -5,9 +5,9 @@
  "slug": "cordless-jobsite-fans",
  "title": "The 10 Best Cordless Jobsite Fans",
  "subtitle": "Battery and hybrid fans for garages, attics and jobsites, ranked from live Amazon data.",
- "intro": "A cordless jobsite fan runs on the same batteries as your tools, so you can cool an attic, garage or job without an outlet. We ranked 10 best-sellers from DEWALT, FLEX, RIDGID, CRAFTSMAN, Milwaukee, RYOBI and value brands on rating, review volume and features (600 CFM or more, speed control, AC power and a weather rating).",
- "data_captured": "2026-11-28",
- "audited": "2026-10-10",
+ "intro": "A cordless jobsite fan runs on the same batteries as your tools, so you can cool an attic, garage or job without an outlet. We ranked 10 best-sellers from DEWALT, FLEX, Klein Tools, CRAFTSMAN, Milwaukee, RYOBI and value brands on rating, review volume and features (600 CFM or more, speed control, AC power and a weather rating).",
+ "data_captured": "2026-12-03",
+ "audited": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,17 +39,17 @@
    "name": "DEWALT 20V MAX Cordless Jobsite Fan, 650 CFM, Variable Speed, Tool Only (DCE512B)",
    "brand": "DEWALT",
    "model": "DCE512B",
-   "price": 114.95,
+   "price": 104.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 8514,
+   "reviews_count": 8518,
    "score": 93,
    "award": "Best Overall",
    "best_for": "DEWALT owners cooling a garage, attic or jobsite.",
    "bought_last_month": "1K+/mo",
    "verdict": "The best-selling and most-reviewed jobsite fan here: up to 650 CFM, a variable speed dial, IP54 dust and water resistance and up to 4.5 hours on a battery, rated 4.8 stars.",
    "pros": [
-    "4.8 stars; 8,514 reviews",
+    "4.8 stars; 8,518 reviews",
     "650 CFM, variable speed",
     "IP54"
    ],
@@ -79,10 +79,10 @@
    "name": "Paxwrenx 11.5\" Jobsite Fan, 800 CFM, for Milwaukee M18, Hybrid Power (DDTI-F12-003)",
    "brand": "Paxwrenx",
    "model": "DDTI-F12-003",
-   "price": 59.99,
+   "price": 59.79,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 92,
+   "reviews_count": 93,
    "score": 92,
    "award": null,
    "best_for": "M18 owners who want a cheaper fan than Milwaukee's.",
@@ -94,7 +94,7 @@
     "Cheaper than Milwaukee's"
    ],
    "cons": [
-    "Only 92 reviews",
+    "Only 93 reviews",
     "Third-party"
    ],
    "specs": {
@@ -126,7 +126,7 @@
    "score": 86,
    "award": null,
    "best_for": "Garages and workshops with an outlet nearby most of the time.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "A CRAFTSMAN fan that runs on battery or AC, with three speeds and up to 8 hours on high.",
    "pros": [
     "Battery or AC",
@@ -193,42 +193,43 @@
   },
   {
    "rank": 5,
-   "asin": "B0G7L4XM1J",
-   "name": "RIDGID 18V Cordless Hybrid Jobsite Fan, Tool Only (R860721B)",
-   "brand": "RIDGID",
-   "model": "R860721B",
-   "price": 70.99,
+   "asin": "B0B28Y87J4",
+   "name": "ohyes 5\" Jobsite Fan for DEWALT 20V Max Battery (DW-08)",
+   "brand": "ohyes",
+   "model": "DW-08",
+   "price": 29.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 43,
-   "score": 81,
+   "rating": 4.4,
+   "reviews_count": 1359,
+   "score": 80,
    "award": null,
-   "best_for": "RIDGID owners who want a fan that also plugs in.",
-   "bought_last_month": "50+/mo",
-   "verdict": "A hybrid fan that runs on RIDGID 18V batteries or AC, moving 670 CFM at under 50 dBA.",
+   "best_for": "DEWALT owners who want a cheap personal fan.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A tiny fan that runs on DEWALT 20V batteries for about $30.",
    "pros": [
-    "Battery or AC",
-    "670 CFM",
-    "Quiet"
+    "Cheap",
+    "Uses DEWALT batteries",
+    "1,359 reviews"
    ],
    "cons": [
-    "Only 43 reviews"
+    "5 in",
+    "4.4 stars"
    ],
    "specs": {
-    "size": "Jobsite fan",
-    "airflow": "670 CFM, 1,070 FPM",
-    "power": "RIDGID 18V or AC (hybrid)",
-    "extras": "Under 50 dBA, 40% more power than R860720"
+    "size": "5 in personal fan",
+    "airflow": null,
+    "power": "DEWALT 20V MAX",
+    "extras": "3 speeds"
    },
    "features": {
-    "cfm_600": true,
-    "variable_speed": false,
-    "ac_power": true,
+    "cfm_600": false,
+    "variable_speed": true,
+    "ac_power": false,
     "weather_rated": false
    },
-   "image": "https://m.media-amazon.com/images/I/51ai1TlU5EL._AC_SX569_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0G7L4XM1J?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-jobsite-fans.html#B0G7L4XM1J"
+   "image": "https://m.media-amazon.com/images/I/51XI7KeOu8L._AC_SX569_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0B28Y87J4?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-jobsite-fans.html#B0B28Y87J4"
   },
   {
    "rank": 6,
@@ -239,7 +240,7 @@
    "price": 41.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 622,
+   "reviews_count": 624,
    "score": 80,
    "award": null,
    "best_for": "Makita owners.",
@@ -311,46 +312,6 @@
   },
   {
    "rank": 8,
-   "asin": "B0B28Y87J4",
-   "name": "ohyes 5\" Jobsite Fan for DEWALT 20V Max Battery (DW-08)",
-   "brand": "ohyes",
-   "model": "DW-08",
-   "price": 29.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 1356,
-   "score": 79,
-   "award": null,
-   "best_for": "DEWALT owners who want a cheap personal fan.",
-   "bought_last_month": "100+/mo",
-   "verdict": "A tiny fan that runs on DEWALT 20V batteries for about $30.",
-   "pros": [
-    "Cheap",
-    "Uses DEWALT batteries",
-    "1,356 reviews"
-   ],
-   "cons": [
-    "5 in",
-    "4.3 stars"
-   ],
-   "specs": {
-    "size": "5 in personal fan",
-    "airflow": null,
-    "power": "DEWALT 20V MAX",
-    "extras": "3 speeds"
-   },
-   "features": {
-    "cfm_600": false,
-    "variable_speed": true,
-    "ac_power": false,
-    "weather_rated": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51XI7KeOu8L._AC_SX569_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0B28Y87J4?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-jobsite-fans.html#B0B28Y87J4"
-  },
-  {
-   "rank": 9,
    "asin": "B0DR3914W7",
    "name": "Milwaukee M18 Brushless PACKOUT Fan, Tool Only (0818-20)",
    "brand": "Milwaukee",
@@ -358,11 +319,11 @@
    "price": 159.36,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 165,
+   "reviews_count": 167,
    "score": 77,
    "award": "Money No Object",
    "best_for": "Milwaukee crews using PACKOUT.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "Milwaukee's brushless M18 fan that locks into PACKOUT storage, rated 4.8 stars. The listing gives almost no specs.",
    "pros": [
     "4.8 stars",
@@ -390,19 +351,19 @@
    "page_url": "https://toolboxtop10.com/cordless-jobsite-fans.html#B0DR3914W7"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B09QQLTMHM",
    "name": "RYOBI 18V ONE+ Cordless Clamp Fan, Tool Only (RCF18-0)",
    "brand": "RYOBI",
    "model": "RCF18-0",
-   "price": 30.0,
+   "price": 32.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1201,
+   "reviews_count": 1205,
    "score": 76,
    "award": null,
    "best_for": "RYOBI owners who want a fan they can clamp anywhere.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A small RYOBI clamp fan that grips a ladder, shelf or pipe and points wherever you need it.",
    "pros": [
     "Clamps on",
@@ -428,6 +389,47 @@
    "image": "https://m.media-amazon.com/images/I/71TbXZtTHfL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/cordless-jobsite-fans.html#B09QQLTMHM"
+  },
+  {
+   "rank": 10,
+   "asin": "B088CGFY1S",
+   "name": "Klein Tools PJSFM1 Cordless Rechargeable Personal Jobsite Fan",
+   "brand": "Klein Tools",
+   "model": "PJSFM1",
+   "price": 59.97,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 963,
+   "score": 76,
+   "award": null,
+   "best_for": "Electricians and trades working in tight spots who don't share a tool battery platform.",
+   "bought_last_month": "50+/mo",
+   "verdict": "A small fan with its own rechargeable battery that sticks to steel, hangs from a hook or clamps to a stud or conduit. The listing claims 9 hours on low and 5 on high, and it charges over USB-C.",
+   "pros": [
+    "Magnetic base, hang hole and stud clamp",
+    "Head turns 360 degrees",
+    "No tool battery needed"
+   ],
+   "cons": [
+    "Battery is built in, not replaceable",
+    "Two speeds only",
+    "No airflow figure listed"
+   ],
+   "specs": {
+    "size": "Personal fan",
+    "airflow": null,
+    "power": "Built-in battery, USB-C charging",
+    "extras": "Magnets, hang hole and clamp base; 9 h on low, 5 h on high"
+   },
+   "features": {
+    "cfm_600": false,
+    "variable_speed": false,
+    "ac_power": false,
+    "weather_rated": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61KY31ahWAL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B088CGFY1S?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-jobsite-fans.html#B088CGFY1S"
   }
  ],
  "avoid": [
@@ -436,7 +438,7 @@
    "name": "12\" Battery Powered Cordless Floor Fan, Compatible with Dewalt 20V",
    "brand": "T-SUNiceM",
    "model": "TS-F6410",
-   "price": 60.79,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 24,
@@ -460,7 +462,7 @@
   },
   {
    "q": "Battery only or hybrid?",
-   "a": "Hybrid fans (like the RIDGID, CRAFTSMAN CMCE001B and Paxwrenx) run on battery or AC, so you save the battery when an outlet's close."
+   "a": "Hybrid fans (like the CRAFTSMAN CMCE001B and Paxwrenx) run on battery or AC, so you save the battery when an outlet's close."
   },
   {
    "q": "How long will a battery last?",
@@ -476,6 +478,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-03",
+   "note": "Full audit. Replaced the RIDGID R860721B, now sold by a third-party seller and no longer among the best-sellers, with the Klein Tools PJSFM1 personal fan ($59.97, 4.5 stars from 963 reviews). The DEWALT DCE512B dropped from $114.95 to $104.99."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the Ecarke SKU067800008-US-FBA-5 rose from $34.19 to $41.99."

@@ -6,8 +6,8 @@
  "title": "The 10 Best Cordless Framing Nailers",
  "subtitle": "Battery-powered framing nailers for decks, sheds and remodels, ranked from live Amazon data.",
  "intro": "Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from DEWALT, Makita, Metabo HPT, CRAFTSMAN and RYOBI on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.",
- "data_captured": "2026-11-28",
- "audited": "2026-11-11",
+ "data_captured": "2026-12-03",
+ "audited": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -80,12 +80,12 @@
    "model": "NR1890DCA",
    "price": 359.0,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 58,
-   "score": 88,
+   "rating": 4.4,
+   "reviews_count": 59,
+   "score": 87,
    "award": null,
    "best_for": "Framers who use 30° paper-tape nails and want a complete kit.",
-   "bought_last_month": "50+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "The 30-degree twin of the NR1890DRA: brushless, 8.2 lb without the battery, up to 3 nails per second with no ramp-up time, and a battery, charger and lifetime tool warranty in the box.",
    "pros": [
     "Lightest here at 8.2 lb",
@@ -94,7 +94,7 @@
    ],
    "cons": [
     "About 500 nails per charge",
-    "Only 58 reviews so far"
+    "Only 59 reviews so far"
    ],
    "specs": {
     "angle": "30°",
@@ -121,7 +121,7 @@
    "price": 329.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 177,
+   "reviews_count": 179,
    "score": 82,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners building decks, sheds and additions.",
@@ -173,7 +173,7 @@
     "5-year limited warranty when registered"
    ],
    "cons": [
-    "Second most expensive nailer here",
+    "Third most expensive nailer here",
     "21 reviews",
     "Nail length range not listed"
    ],
@@ -202,7 +202,7 @@
    "price": 356.76,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 79,
+   "reviews_count": 80,
    "score": 78,
    "award": null,
    "best_for": "Makita 18V LXT owners who frame with plastic-strip full round head nails.",
@@ -246,7 +246,7 @@
    "score": 73,
    "award": null,
    "best_for": "DEWALT 20V MAX owners who frame with 30-degree paper-tape nails.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The best seller here: DEWALT's current 30-degree framing nailer as a bare tool for 20V MAX owners. The listing itself says almost nothing beyond the model and weight.",
    "pros": [
     "400+ bought last month, the most here",
@@ -281,9 +281,9 @@
    "model": "CMCN630PTB",
    "price": 329.0,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 53,
-   "score": 69,
+   "rating": 4.6,
+   "reviews_count": 56,
+   "score": 70,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners who use 30° paper-tape nails.",
    "bought_last_month": "50+/mo",
@@ -315,44 +315,44 @@
   },
   {
    "rank": 8,
-   "asin": "B0D45SJFKK",
-   "name": "DEWALT 20V MAX 21-Degree Cordless Framing Nailer, Tool Only (DCN920B)",
-   "brand": "DEWALT",
-   "model": "DCN920B",
-   "price": 339.0,
+   "asin": "B0GQX9RBLL",
+   "name": "Makita XNB03M1 18V LXT Brushless Cordless 21° Full Round Head 3-1/2\" Framing Nailer Kit (4.0Ah)",
+   "brand": "Makita",
+   "model": "XNB03M1",
+   "price": 453.59,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 93,
-   "score": 66,
+   "rating": 4.8,
+   "reviews_count": 14,
+   "score": 69,
    "award": null,
-   "best_for": "DEWALT owners whose local codes or habits call for full round head 21° nails.",
-   "bought_last_month": "100+/mo",
-   "verdict": "The 21-degree version of DEWALT's framing nailer, for plastic-collated full round head nails. It sells well but rates lower than the 30-degree model.",
+   "best_for": "Framers starting on Makita 18V LXT who need a battery and charger in the box.",
+   "bought_last_month": "50+/mo",
+   "verdict": "The XNB03Z nailer sold as a kit with a 4.0Ah battery, Makita's rapid charger and a tool case. The listing claims up to 1,000 framing nails per charge, sequential or bump fire, and tool-free depth adjustment.",
    "pros": [
-    "400+ sold last month",
-    "Takes 21° plastic-strip nails",
-    "DEWALT 20V MAX battery"
+    "Battery, charger and case included",
+    "Up to 1,000 nails per charge (claimed)",
+    "Anti-dry-fire lockout"
    ],
    "cons": [
-    "4.0 stars, lowest of the DEWALTs here",
-    "Bare tool",
-    "10.05 lb"
+    "$453.59, the most expensive nailer here",
+    "Only 14 reviews so far",
+    "Tool weight not listed for the kit"
    ],
    "specs": {
     "angle": "21°",
-    "nails": null,
-    "weight": "10.05 lb",
-    "platform": "DEWALT 20V MAX",
-    "included": "Nailer only"
+    "nails": "2 to 3-1/2 in full round head, .113 to .148 in",
+    "weight": null,
+    "platform": "Makita 18V LXT",
+    "included": "Nailer, 4.0Ah battery, rapid charger, case"
    },
    "features": {
-    "kit": false,
+    "kit": true,
     "light": false,
     "long_warranty": false
    },
-   "image": "https://m.media-amazon.com/images/I/51djtDhbRML._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D45SJFKK?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-framing-nailers.html#B0D45SJFKK"
+   "image": "https://m.media-amazon.com/images/I/71XePse-xsL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GQX9RBLL?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-framing-nailers.html#B0GQX9RBLL"
   },
   {
    "rank": 9,
@@ -363,8 +363,8 @@
    "price": 322.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 40,
-   "score": 62,
+   "reviews_count": 42,
+   "score": 63,
    "award": null,
    "best_for": "RYOBI ONE+ owners who want a 30-degree framer without a compressor.",
    "bought_last_month": "50+/mo",
@@ -372,7 +372,7 @@
    "pros": [
     "Takes clipped or full head nails up to 3-1/2 in",
     "Sequential and contact modes",
-    "$305, the cheapest bare framer here"
+    "$322, the cheapest bare framer here"
    ],
    "cons": [
     "Sold by a third-party seller, not Amazon",
@@ -483,6 +483,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-03",
+   "note": "Full audit. Replaced the DEWALT DCN920B, which Amazon lists as currently unavailable, with the Makita XNB03M1 kit ($453.59, 4.8 stars, battery and charger included). The other nine picks are still best-sellers and were kept; prices, ratings and review counts re-checked."
+  },
   {
    "date": "2026-11-28",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

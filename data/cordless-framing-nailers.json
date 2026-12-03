@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Framing Nailers",
   "subtitle": "Battery-powered framing nailers for decks, sheds and remodels, ranked from live Amazon data.",
   "intro": "Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from DEWALT, Makita, Metabo HPT, CRAFTSMAN and RYOBI on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.",
-  "data_captured": "2026-11-28",
-  "audited": "2026-11-11",
+  "data_captured": "2026-12-03",
+  "audited": "2026-12-03",
   "changelog": [
+    {"date": "2026-12-03", "note": "Full audit. Replaced the DEWALT DCN920B, which Amazon lists as currently unavailable, with the Makita XNB03M1 kit ($453.59, 4.8 stars, battery and charger included). The other nine picks are still best-sellers and were kept; prices, ratings and review counts re-checked."},
     {"date": "2026-11-28", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-11-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Freeman PE20V2183 dropped from $349 to $280.26; the Makita XNB07Z rose from $345.27 to $399; the Makita XNB03Z dropped from $398 to $356.76."},
@@ -84,7 +85,7 @@
       "price": 349.00,
       "rating": 4.3,
       "reviews_count": 173,
-      "bought": "100+/mo",
+      "bought": "200+/mo",
       "specs": {
         "angle": "30°",
         "nails": null,
@@ -111,40 +112,39 @@
       ]
     },
     {
-      "asin": "B0D45SJFKK",
-      "name": "DEWALT 20V MAX 21-Degree Cordless Framing Nailer, Tool Only (DCN920B)",
-      "brand": "DEWALT",
-      "model": "DCN920B",
-      "image": "https://m.media-amazon.com/images/I/51djtDhbRML._AC_SL1000_.jpg",
-      "price_checked": "2026-11-29",
-      "price": 339.00,
-      "rating": 4.0,
-      "reviews_count": 93,
-      "bought": "100+/mo",
+      "asin": "B0GQX9RBLL",
+      "name": "Makita XNB03M1 18V LXT Brushless Cordless 21° Full Round Head 3-1/2\" Framing Nailer Kit (4.0Ah)",
+      "brand": "Makita",
+      "model": "XNB03M1",
+      "image": "https://m.media-amazon.com/images/I/71XePse-xsL._AC_SL1500_.jpg",
+      "price": 453.59,
+      "rating": 4.8,
+      "reviews_count": 14,
+      "bought": "50+/mo",
       "specs": {
         "angle": "21°",
-        "nails": null,
-        "weight": "10.05 lb",
-        "platform": "DEWALT 20V MAX",
-        "included": "Nailer only"
+        "nails": "2 to 3-1/2 in full round head, .113 to .148 in",
+        "weight": null,
+        "platform": "Makita 18V LXT",
+        "included": "Nailer, 4.0Ah battery, rapid charger, case"
       },
       "features": {
-        "kit": false,
+        "kit": true,
         "light": false,
         "long_warranty": false
       },
-      "verdict": "The 21-degree version of DEWALT's framing nailer, for plastic-collated full round head nails. It sells well but rates lower than the 30-degree model.",
-      "best_for": "DEWALT owners whose local codes or habits call for full round head 21° nails.",
-      "skip_if": "You want the best-rated DEWALT; the 30° DCN930B rates higher.",
+      "verdict": "The XNB03Z nailer sold as a kit with a 4.0Ah battery, Makita's rapid charger and a tool case. The listing claims up to 1,000 framing nails per charge, sequential or bump fire, and tool-free depth adjustment.",
+      "best_for": "Framers starting on Makita 18V LXT who need a battery and charger in the box.",
+      "skip_if": "You already own LXT batteries; the bare XNB03Z costs about $97 less.",
       "pros": [
-        "400+ sold last month",
-        "Takes 21° plastic-strip nails",
-        "DEWALT 20V MAX battery"
+        "Battery, charger and case included",
+        "Up to 1,000 nails per charge (claimed)",
+        "Anti-dry-fire lockout"
       ],
       "cons": [
-        "4.0 stars, lowest of the DEWALTs here",
-        "Bare tool",
-        "10.05 lb"
+        "$453.59, the most expensive nailer here",
+        "Only 14 reviews so far",
+        "Tool weight not listed for the kit"
       ]
     },
     {
@@ -156,7 +156,7 @@
       "price_checked": "2026-12-03",
       "price": 329.00,
       "rating": 4.6,
-      "reviews_count": 177,
+      "reviews_count": 179,
       "bought": "50+/mo",
       "specs": {
         "angle": "21°",
@@ -228,7 +228,7 @@
       "price_checked": "2026-12-03",
       "price": 322.00,
       "rating": 4.2,
-      "reviews_count": 40,
+      "reviews_count": 42,
       "bought": "50+/mo",
       "specs": {
         "angle": "30°",
@@ -248,7 +248,7 @@
       "pros": [
         "Takes clipped or full head nails up to 3-1/2 in",
         "Sequential and contact modes",
-        "$305, the cheapest bare framer here"
+        "$322, the cheapest bare framer here"
       ],
       "cons": [
         "Sold by a third-party seller, not Amazon",
@@ -264,8 +264,8 @@
       "image": "https://m.media-amazon.com/images/I/71uwytIFAJL._AC_SL1500_.jpg",
       "price_checked": "2026-12-03",
       "price": 329.00,
-      "rating": 4.5,
-      "reviews_count": 53,
+      "rating": 4.6,
+      "reviews_count": 56,
       "bought": "50+/mo",
       "specs": {
         "angle": "30°",
@@ -300,9 +300,9 @@
       "image": "https://m.media-amazon.com/images/I/71PWPwmSYjL._AC_SL1500_.jpg",
       "price_checked": "2026-12-03",
       "price": 359.00,
-      "rating": 4.5,
-      "reviews_count": 58,
-      "bought": "50+/mo",
+      "rating": 4.4,
+      "reviews_count": 59,
+      "bought": "100+/mo",
       "specs": {
         "angle": "30°",
         "nails": "2 to 3-1/2 in",
@@ -325,7 +325,7 @@
       ],
       "cons": [
         "About 500 nails per charge",
-        "Only 58 reviews so far"
+        "Only 59 reviews so far"
       ]
     },
     {
@@ -360,7 +360,7 @@
         "5-year limited warranty when registered"
       ],
       "cons": [
-        "Second most expensive nailer here",
+        "Third most expensive nailer here",
         "21 reviews",
         "Nail length range not listed"
       ]
@@ -374,7 +374,7 @@
       "price_checked": "2026-12-03",
       "price": 356.76,
       "rating": 4.6,
-      "reviews_count": 79,
+      "reviews_count": 80,
       "specs": {
         "angle": "21°",
         "nails": "2 to 3-1/2 in full round head",

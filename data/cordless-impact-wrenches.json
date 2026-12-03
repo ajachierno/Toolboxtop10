@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Impact Wrenches",
   "subtitle": "Battery-powered impact wrenches ranked from live Amazon data — for lug nuts, suspension bolts, and rusted hardware.",
   "intro": "These are the best-selling cordless impact wrenches on Amazon right now, scored on rating, review volume, and a few features that matter on this tool: a complete kit, a hog ring anvil for quick socket changes, and selectable speed modes. The list splits into two camps: DEWALT and Milwaukee tools with up to 1,400 ft-lbs of breakaway torque, and $70-100 kits that include batteries but lock you into their own battery. Torque figures on the budget listings are the maker's own claims, not independent tests.",
-  "data_captured": "2026-11-29",
-  "audited": "2026-11-29",
+  "data_captured": "2026-12-03",
+  "audited": "2026-12-03",
   "changelog": [
+    {"date": "2026-12-03", "note": "Full audit. All 10 picks kept and still best-sellers. The DEWALT DCF900P1 kit is now sold by a third-party seller rather than Amazon, at $257.15. Prices, ratings and review counts re-checked."},
     {"date": "2026-12-02", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Seesii WH9 Pro dropped from $99.99 to $84.99; the MAGSEN 21V 1/2\" kit rose from $80.99 to $89.99; the Robustrue RT800B dropped from $89.99 to $79.99."},
     {"date": "2026-12-01", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Seesii WH9 Pro rose from $70.98 to $99.99; the Robustrue RT800B rose from $66.47 to $89.99."},
     {"date": "2026-11-30", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CloudDream Ratchet-7 dropped from $19.99 to $17.99."},
@@ -84,8 +85,8 @@
       "price_checked": "2026-12-03",
       "price": 63.99,
       "rating": 4.5,
-      "reviews_count": 307,
-      "bought": "200+/mo",
+      "reviews_count": 310,
+      "bought": "500+/mo",
       "specs": {"voltage": "21V", "drive": "1/2 in", "torque": "960 ft-lbs (1,300 N·m)", "battery": "2 x 4.0Ah + fast charger + 10 sockets + case", "modes": "4 modes + reverse brake stop"},
       "features": {"kit": true, "hog_ring": false, "multi_mode": true},
       "verdict": "A 1/2-inch kit with two 4.0Ah batteries, a fast charger, ten sockets, an extension and a case, rated at 960 ft-lbs. It has four modes and a reverse brake stop that keeps loosened nuts from spinning off.",
@@ -101,10 +102,10 @@
       "model": "DCF900P1",
       "image": "https://m.media-amazon.com/images/I/81rSIJtrJRL._AC_SX425_.jpg",
       "price_checked": "2026-12-03",
-      "price": 250.00,
+      "price": 257.15,
       "rating": 4.8,
-      "reviews_count": 2838,
-      "bought": "3K+/mo",
+      "reviews_count": 2839,
+      "bought": "5K+/mo",
       "specs": {
         "voltage": "20V MAX",
         "drive": "1/2 in, hog ring",
@@ -127,7 +128,7 @@
         "2,700+ reviews at 4.8 stars"
       ],
       "cons": [
-        "$250 is about three times the price of the value kits",
+        "$257.15 is about three times the price of the value kits",
         "Overkill for rotating tires on a car"
       ]
     },
@@ -139,8 +140,8 @@
       "image": "https://m.media-amazon.com/images/I/71Iy4AYMg9L._AC_SX425_.jpg",
       "price_checked": "2026-12-03",
       "price": 231.95,
-      "rating": 4.8,
-      "reviews_count": 2720,
+      "rating": 4.7,
+      "reviews_count": 2727,
       "bought": "1K+/mo",
       "specs": {
         "voltage": "20V MAX",
@@ -175,10 +176,10 @@
       "model": "DCF921B",
       "image": "https://m.media-amazon.com/images/I/51pa9bfvqyL._AC_SX425_.jpg",
       "price_checked": "2026-12-03",
-      "price": 158.00,
-      "rating": 4.8,
-      "reviews_count": 1085,
-      "bought": "600+/mo",
+      "price": 153.99,
+      "rating": 4.7,
+      "reviews_count": 1094,
+      "bought": "700+/mo",
       "specs": {
         "voltage": "20V MAX",
         "drive": "1/2 in, hog ring",
@@ -212,9 +213,9 @@
       "model": "2967-20",
       "image": "https://m.media-amazon.com/images/I/515REkS8lnL._AC_SX425_.jpg",
       "price_checked": "2026-12-03",
-      "price": 277.77,
+      "price": 270.90,
       "rating": 4.7,
-      "reviews_count": 1976,
+      "reviews_count": 1987,
       "bought": "2K+/mo",
       "specs": {
         "voltage": "18V",
@@ -251,8 +252,8 @@
       "price_checked": "2026-12-03",
       "price": 142.99,
       "rating": 4.8,
-      "reviews_count": 2061,
-      "bought": "1K+/mo",
+      "reviews_count": 2063,
+      "bought": "2K+/mo",
       "specs": {
         "voltage": "18V",
         "drive": "3/8 in, friction ring",
@@ -288,9 +289,9 @@
       "image": "https://m.media-amazon.com/images/I/81sgxhEQ9-L._AC_SX425_.jpg",
       "price_checked": "2026-12-03",
       "price": 84.99,
-      "rating": 4.5,
-      "reviews_count": 3231,
-      "bought": "2K+/mo",
+      "rating": 4.4,
+      "reviews_count": 1870,
+      "bought": "3K+/mo",
       "specs": {
         "voltage": "21V",
         "drive": "1/2 in",
@@ -313,7 +314,7 @@
       ],
       "cons": [
         "Proprietary battery; won't share packs with a major brand",
-        "Lowest rating of the value kits at 4.5 stars"
+        "Lowest rating of the value kits at 4.4 stars"
       ]
     },
     {
@@ -325,8 +326,8 @@
       "price_checked": "2026-12-03",
       "price": 79.99,
       "rating": 4.5,
-      "reviews_count": 1456,
-      "bought": "500+/mo",
+      "reviews_count": 1459,
+      "bought": "700+/mo",
       "specs": {
         "voltage": "21V",
         "drive": "1/2 in",
@@ -358,7 +359,7 @@
       "brand": "MAGSEN", "model": "21V 1/2\" kit",
       "image": "https://m.media-amazon.com/images/I/81MTd2ZayWL._AC_SL1500_.jpg",
       "price_checked": "2026-12-03",
-      "price": 89.99, "rating": 4.6, "reviews_count": 798, "bought": "500+/mo",
+      "price": 89.99, "rating": 4.5, "reviews_count": 798, "bought": "600+/mo",
       "specs": { "voltage": "21V", "drive": "1/2 in", "torque": "900 ft-lbs (1,200 N·m) claimed", "battery": "2 x 4.0Ah + charger", "modes": "3 speeds + reverse auto-stop" },
       "features": { "kit": true, "hog_ring": false, "multi_mode": true },
       "verdict": "A complete car-tire kit: brushless 1/2-inch wrench, two 4Ah batteries, a fast charger, five metric impact sockets, an extension and a hard case. Over 1,000 sold last month. The 900 ft-lb figure is the seller's claim, not an independent test.",
@@ -373,7 +374,7 @@
       "brand": "JESIMAIK", "model": "Z1320",
       "image": "https://m.media-amazon.com/images/I/71AeBzoCVWL._AC_SL1500_.jpg",
       "price_checked": "2026-12-03",
-      "price": 84.99, "rating": 4.6, "reviews_count": 279, "bought": "1K+/mo",
+      "price": 84.99, "rating": 4.6, "reviews_count": 351, "bought": "1K+/mo",
       "specs": { "voltage": "21V", "drive": "1/2 in", "torque": "900 ft-lbs (1,200 N·m) breakaway", "battery": "2 x 4.0Ah", "modes": "4 impact modes + 3 auto-stop modes" },
       "features": { "kit": true, "hog_ring": false, "multi_mode": true },
       "verdict": "A 2.98 lb, 8.3-inch brushless wrench sold with two 4.0Ah batteries, four impact modes, three auto-stop modes, five sockets and a case for about $86.",

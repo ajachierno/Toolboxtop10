@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Hedge Trimmers",
   "subtitle": "Battery-powered hedge trimmers for shrubs and hedges, ranked from live Amazon data.",
   "intro": "A cordless hedge trimmer shapes shrubs and hedges with no cord to cut and no engine to start. We ranked 10 best-sellers from BLACK+DECKER, WORX, EGO, Greenworks, CRAFTSMAN and budget brands on rating, review volume and features (a 22-inch or longer blade, a battery in the box, 3/4-inch or bigger cut capacity and dual-action blades).",
-  "data_captured": "2026-11-28",
-  "audited": "2026-10-10",
+  "data_captured": "2026-12-03",
+  "audited": "2026-12-03",
   "changelog": [
+    {"date": "2026-12-03", "note": "Full audit. Replaced the Endutools Plus MR8501 (listing now unavailable) and the MZK ET1609 (unavailable and out of the best-sellers) with two Greenworks 26-inch kits: the 80V 2216802 ($167.99) and the 40V HT40L210-00 ($209.99)."},
     {"date": "2026-12-02", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the BLACK+DECKER LHT2220 dropped from $99 to $79; the WORX WG261 dropped from $79.99 to $68.75."},
     {"date": "2026-12-01", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the KOMASTY kom-GYHT rose from $55.24 to $69.99; the Supleap LLJFXIN260602 rose from $29.99 to $35.99."},
     {"date": "2026-11-29", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Endutools Plus MR8501 rose from $47.49 to $69.99; the BLACK+DECKER LHT2220 rose from $79 to $99."},
@@ -90,7 +91,7 @@
       "price_checked": "2026-12-03",
       "price": 79.00,
       "rating": 4.7,
-      "reviews_count": 7421,
+      "reviews_count": 7428,
       "bought": "1K+/mo",
       "specs": {
         "blade": "22 in dual-action",
@@ -105,7 +106,7 @@
         "cut_3_4": true,
         "dual_action": true
       },
-      "verdict": "The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,421 reviews.",
+      "verdict": "The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,428 reviews.",
       "best_for": "Most homeowners with hedges and shrubs.",
       "skip_if": "You have overgrown hedges with 1 inch branches.",
       "pros": [
@@ -126,7 +127,7 @@
       "price_checked": "2026-12-03",
       "price": 79.00,
       "rating": 4.6,
-      "reviews_count": 1111,
+      "reviews_count": 1112,
       "bought": "300+/mo",
       "specs": {
         "blade": "18 in dual-action",
@@ -163,8 +164,8 @@
       "price_checked": "2026-12-03",
       "price": 68.75,
       "rating": 4.6,
-      "reviews_count": 6608,
-      "bought": "500+/mo",
+      "reviews_count": 6614,
+      "bought": "700+/mo",
       "specs": {
         "blade": "22 in dual-action",
         "capacity": null,
@@ -184,7 +185,7 @@
       "pros": [
         "5.5 lb",
         "22 in blade",
-        "6,608 reviews"
+        "6,614 reviews"
       ],
       "cons": [
         "Cut capacity not listed",
@@ -229,40 +230,39 @@
       ]
     },
     {
-      "asin": "B08J84G8J9",
-      "name": "MZK 20V 22-Inch Cordless Hedge Trimmer with 2 x 4Ah Batteries (ET1609)",
-      "brand": "MZK",
-      "model": "ET1609",
-      "image": "https://m.media-amazon.com/images/I/716Bvt9CVgL._AC_SL1500_.jpg",
-      "price_checked": "2026-11-25",
-      "price": 89.99,
-      "rating": 4.4,
-      "reviews_count": 2162,
+      "asin": "B0FBRBVQF4",
+      "name": "Greenworks 40V 26-Inch Cordless Hedge Trimmer with 2.0Ah Battery and Charger (HT40L210-00)",
+      "brand": "Greenworks",
+      "model": "HT40L210-00",
+      "image": "https://m.media-amazon.com/images/I/61Ref7LbtVL._AC_SL1500_.jpg",
+      "price": 209.99,
+      "rating": 4.6,
+      "reviews_count": 977,
       "bought": "300+/mo",
       "specs": {
-        "blade": "22.4 in dual-action",
-        "capacity": "5/8 in",
-        "battery": "Two 20V 4.0Ah, included",
-        "weight": "5 lb",
-        "extras": "Wrap-around handle"
+        "blade": "26 in steel",
+        "capacity": "1 in",
+        "battery": "40V 2.0Ah, included",
+        "weight": "6.3 lb",
+        "extras": "Rotating rear handle, wrap-around front handle, debris sweep"
       },
       "features": {
         "blade_22_plus": true,
         "battery_included": true,
-        "cut_3_4": false,
-        "dual_action": true
+        "cut_3_4": true,
+        "dual_action": false
       },
-      "verdict": "A budget kit with two 4.0Ah batteries, a 22-inch blade and a 5 lb body, for well under brand-name prices.",
-      "best_for": "Budget buyers who want long runtime.",
-      "skip_if": "You need to cut thicker than 5/8 inch.",
+      "verdict": "A 40V Greenworks kit with 26-inch blades, a 1-inch cut capacity and a rear handle that rotates for vertical cuts. The listing claims up to 60 minutes per charge on the included 2.0Ah battery.",
+      "best_for": "Greenworks 40V owners trimming tall or wide hedges with thicker branches.",
+      "skip_if": "You want the lower price; the 80V Greenworks kit here costs about $42 less.",
       "pros": [
-        "Two 4.0Ah batteries",
-        "5 lb",
-        "Low price"
+        "1 in cut capacity",
+        "26 in blades",
+        "Rotating rear handle"
       ],
       "cons": [
-        "4.4 stars",
-        "5/8 in capacity"
+        "$209.99 with a small 2.0Ah battery",
+        "Listing doesn't say the blades are dual-action"
       ]
     },
     {
@@ -274,7 +274,7 @@
       "price_checked": "2026-12-03",
       "price": 59.98,
       "rating": 4.5,
-      "reviews_count": 1298,
+      "reviews_count": 1358,
       "bought": "100+/mo",
       "specs": {
         "blade": "20.67 in dual-action",
@@ -295,7 +295,7 @@
       "pros": [
         "Brushless",
         "Two batteries",
-        "1,298 reviews"
+        "1,358 reviews"
       ],
       "cons": [
         "Unknown brand",
@@ -303,19 +303,40 @@
       ]
     },
     {
-      "asin": "B0HGRBY5M8",
-      "name": "Endutools Plus 20-Inch Cordless Hedge Trimmer with 2 x 2.0Ah Batteries and Charger",
-      "brand": "Endutools Plus", "model": "MR8501",
-      "image": "https://m.media-amazon.com/images/I/611FchhXH7L._AC_SL1500_.jpg",
-      "price_checked": "2026-11-29",
-      "price": 69.99, "rating": 4.7, "reviews_count": 1060, "bought": "100+/mo",
-      "specs": { "blade": "20 in dual-action", "capacity": "3/5 in", "battery": "Two 21V 2.0Ah, included", "weight": null, "extras": "270° rotating rear handle, 2,700 SPM" },
-      "features": { "blade_22_plus": false, "battery_included": true, "cut_3_4": false, "dual_action": true },
-      "verdict": "A 20-inch kit with two 2.0Ah batteries and a rear handle that rotates 135 degrees each way for vertical and angled cuts. The listing gives a 3/5-inch cut capacity and up to 60 minutes of runtime.",
-      "best_for": "Shaping small and medium hedges with a spare battery in the box.",
-      "skip_if": "You have thick branches; it cuts up to 3/5 inch.",
-      "pros": ["Two batteries and a charger included", "Rear handle rotates 270 degrees", "4.7 stars across 1,060 reviews"],
-      "cons": ["20 in blade, shorter than most here", "3/5 in capacity", "Weight not listed"]
+      "asin": "B0CLSF59XP",
+      "name": "Greenworks 80V 26-Inch Brushless Cordless Hedge Trimmer Kit with 2Ah Battery and Charger (2216802)",
+      "brand": "Greenworks",
+      "model": "2216802",
+      "image": "https://m.media-amazon.com/images/I/71f4yylJ0PL._AC_SL1500_.jpg",
+      "price": 167.99,
+      "rating": 4.6,
+      "reviews_count": 366,
+      "bought": "500+/mo",
+      "specs": {
+        "blade": "26 in dual-action steel",
+        "capacity": null,
+        "battery": "80V 2.0Ah, included",
+        "weight": "7.2 lb",
+        "extras": "Brushless motor, 2A charger"
+      },
+      "features": {
+        "blade_22_plus": true,
+        "battery_included": true,
+        "cut_3_4": false,
+        "dual_action": true
+      },
+      "verdict": "Greenworks' 80V trimmer with 26-inch dual-action blades, a brushless motor and a 2.0Ah battery and charger in the box. Amazon ranks it #7 in power hedge trimmers.",
+      "best_for": "Larger hedges, or anyone already on Greenworks' 80V battery line.",
+      "skip_if": "You need a stated cut capacity; the listing doesn't give one.",
+      "pros": [
+        "26 in dual-action blades",
+        "Battery and charger included",
+        "500+ bought in the past month"
+      ],
+      "cons": [
+        "7.2 lb, heavier than most here",
+        "Cut capacity not listed"
+      ]
     },
     {
       "asin": "B08T6BJ2HS",
@@ -326,7 +347,7 @@
       "price_checked": "2026-12-03",
       "price": 99.00,
       "rating": 4.7,
-      "reviews_count": 794,
+      "reviews_count": 798,
       "bought": "300+/mo",
       "specs": {
         "blade": "20 in dual-action",
@@ -362,9 +383,9 @@
       "image": "https://m.media-amazon.com/images/I/61v+nCE0hDL._AC_SL1500_.jpg",
       "price_checked": "2026-12-03",
       "price": 85.00,
-      "rating": 4.5,
-      "reviews_count": 85,
-      "bought": "100+/mo",
+      "rating": 4.6,
+      "reviews_count": 91,
+      "bought": "200+/mo",
       "specs": {
         "blade": "20 in dual-action",
         "capacity": "1.1 in",
@@ -384,10 +405,10 @@
       "pros": [
         "1.1 in cut capacity",
         "Brushless",
-        "4.5 stars"
+        "4.6 stars"
       ],
       "cons": [
-        "Only 85 reviews"
+        "Only 91 reviews"
       ]
     },
     {
@@ -399,8 +420,8 @@
       "price_checked": "2026-12-03",
       "price": 69.99,
       "rating": 4.7,
-      "reviews_count": 560,
-      "bought": "300+/mo",
+      "reviews_count": 568,
+      "bought": "400+/mo",
       "specs": {
         "blade": "22 in dual-action",
         "capacity": "3/4 in",
@@ -424,7 +445,7 @@
       ],
       "cons": [
         "Small 1.5Ah batteries",
-        "560 reviews"
+        "568 reviews"
       ]
     }
   ],
@@ -438,7 +459,7 @@
       "price_checked": "2026-12-03",
       "price": 35.99,
       "rating": 4.5,
-      "reviews_count": 210,
+      "reviews_count": 213,
       "flag": "No blade length or cut capacity listed; 600 W claim",
       "verdict": "A $20 handheld shear sold as a hedge trimmer, with no blade length or cutting capacity anywhere in the listing.",
       "reasons": [
