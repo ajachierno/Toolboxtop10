@@ -119,7 +119,7 @@
    "name": "EGO POWER+ 21\" Self-Propelled Lawn Mower with Two 6.0Ah Batteries (LM2134SP-2)",
    "brand": "EGO",
    "model": "LM2134SP-2",
-   "price": 669.99,
+   "price": 879.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 418,
@@ -159,7 +159,7 @@
    "name": "WORX 40V (2 x 20V) 17\" Brushless Cordless Lawn Mower for 1/4 Acre (WG745)",
    "brand": "WORX",
    "model": "WG745",
-   "price": 150.99,
+   "price": 157.91,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 203,
@@ -361,7 +361,7 @@
    "name": "Greenworks 48V (24V x 2) 17\" Cordless Push Lawn Mower, Two 4.0Ah Batteries (MO48B01)",
    "brand": "Greenworks",
    "model": "MO48B01",
-   "price": 264.99,
+   "price": 274.91,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 2550,
@@ -483,6 +483,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-03",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO LM2134SP-2 rose from $669.99 to $879.99."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Greenworks MO60L424 rose from $472.99 to $579.99."

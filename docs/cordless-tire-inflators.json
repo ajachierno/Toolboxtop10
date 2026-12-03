@@ -39,7 +39,7 @@
    "name": "DEWALT 20V MAX Tire Inflator Portable Air Compressor, Auto Shut Off, LED Light, Tool Only (DCC020IB)",
    "brand": "DEWALT",
    "model": "DCC020IB",
-   "price": 125.99,
+   "price": 126.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 18767,
@@ -55,7 +55,7 @@
    ],
    "cons": [
     "6.4 lbs",
-    "$125.99 bare tool"
+    "$126 bare tool"
    ],
    "specs": {
     "power": "DEWALT 20V MAX, 12V car plug or 110V wall",
@@ -80,7 +80,7 @@
    "name": "AVID POWER Cordless Tire Inflator Portable Air Compressor 20V Battery Pump",
    "brand": "AVID POWER",
    "model": "20V inflator",
-   "price": 54.99,
+   "price": 65.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 28917,
@@ -203,7 +203,7 @@
    "name": "Milwaukee M12 Compact Inflator (2475-20)",
    "brand": "Milwaukee",
    "model": "2475-20",
-   "price": 119.99,
+   "price": 117.9,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3358,
@@ -285,7 +285,7 @@
    "name": "AstroAI H2 Pro Cordless Tire Inflator Portable Air Compressor, 12VDC and Battery",
    "brand": "AstroAI",
    "model": "AIRUN H2 Pro",
-   "price": 39.99,
+   "price": 40.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 3695,
@@ -490,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-03",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the AVID POWER 20V inflator rose from $54.99 to $65.99."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Airmoto Airmoto dropped from $89 to $69.99; the Milwaukee 2475-20 rose from $99 to $119.99; the AstroAI Cordless 160 PSI rose from $54.99 to $65.99."

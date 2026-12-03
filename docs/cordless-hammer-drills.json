@@ -82,7 +82,7 @@
    "name": "DCA 20V Brushless Cordless Hammer Drill, 492 in-lb, 2.0Ah Battery & Charger (ADJZ2055i)",
    "brand": "DCA",
    "model": "ADJZ2055i",
-   "price": 50.99,
+   "price": 50.69,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 272,
@@ -168,7 +168,7 @@
    "name": "DEWALT 20V MAX XR Cordless Hammer Drill Driver, Brushless, 1/2\", 3-Speed, Tool Only (DCD996B)",
    "brand": "DEWALT",
    "model": "DCD996B",
-   "price": 229.99,
+   "price": 227.7,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 7248,
@@ -212,7 +212,7 @@
    "name": "DEWALT 20V MAX XR Brushless Cordless 1/2 in. Hammer Drill, Tool Only (DCD806B)",
    "brand": "DEWALT",
    "model": "DCD806B",
-   "price": 112.0,
+   "price": 105.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 473,
@@ -343,7 +343,7 @@
    "name": "DEWALT DCD799B 20V MAX ATOMIC COMPACT SERIES Brushless 1/2 in. Cordless Hammer Drill (Tool Only)",
    "brand": "DEWALT",
    "model": "DCD799B",
-   "price": 89.99,
+   "price": 82.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 766,
@@ -431,7 +431,7 @@
    "name": "Milwaukee M18 FUEL 1/2\" Hammer Drill/Driver, Tool Only (2904-20)",
    "brand": "Milwaukee",
    "model": "2904-20",
-   "price": 163.47,
+   "price": 160.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1416,
@@ -517,6 +517,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-03",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCD799B dropped from $89.99 to $82."
+  },
   {
    "date": "2026-12-02",
    "note": "Replaced the Makita XPH16Z, now sold only by a third-party seller instead of Amazon, with the DCA ADJZ20V-120i brushless kit ($59.99). Other prices and ratings re-checked."

@@ -29,7 +29,7 @@
  },
  "picks": {
   "best_overall": "B0CGLPL4PS",
-  "best_budget": "B0BLMQ8BXB",
+  "best_budget": "B09PFCX8Q1",
   "money_no_object": "B00BYFN9FI"
  },
  "products": [
@@ -39,7 +39,7 @@
    "name": "SKIL Twist 2.0 Rechargeable 4V Screwdriver, Pivoting Head, Torque Setting, USB-C, 28 PC Bit Set & Case (SD5619-02)",
    "brand": "SKIL",
    "model": "SD5619-02",
-   "price": 34.99,
+   "price": 44.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1950,
@@ -124,7 +124,7 @@
    "name": "WORX Cordless Screwdriver, 4V, 30-Piece Accessory Kit (WX242L)",
    "brand": "WORX",
    "model": "WX242L",
-   "price": 42.48,
+   "price": 42.49,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2938,
@@ -166,12 +166,12 @@
    "name": "HOTO 25-Piece Upgraded Electric Screwdriver Kit, Cordless Screwdriver (QWLSD011)",
    "brand": "HOTO",
    "model": "QWLSD011",
-   "price": 29.99,
+   "price": 34.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2725,
    "score": 92,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Furniture and gadget repairs with 25 bits, including Torx and tri-wing.",
    "bought_last_month": "20K+/mo",
    "verdict": "The best seller on the page by far, with 10,000+ sold last month: a pen-style driver with three torque settings, a shadowless ring light and 25 hardened bits in a magnetic case. A popular gift.",
@@ -213,7 +213,7 @@
    "rating": 4.4,
    "reviews_count": 4885,
    "score": 91,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Tight spots: a slim stick driver with torque settings for about $25.",
    "bought_last_month": "3K+/mo",
    "verdict": "A slim stick screwdriver made by SKIL under the Amazon Basics name, with three torque settings, an LED and nine bits for about $25. Slim enough to reach into cabinets.",
@@ -422,7 +422,7 @@
    "name": "Milwaukee 2101-22 M4 1/4\" Hex Screwdriver Kit with 2 Batteries",
    "brand": "Milwaukee",
    "model": "2101-22",
-   "price": 155.94,
+   "price": 155.92,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 683,
@@ -437,7 +437,7 @@
     "1,000+ bought in the past month"
    ],
    "cons": [
-    "$155.94, the most expensive here",
+    "$155.92, the most expensive here",
     "The listing has three generic bullets and no torque, speed or clutch figures"
    ],
    "specs": {
@@ -506,6 +506,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-03",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the SKIL SD5619-02 rose from $34.99 to $44.99; the HOTO QWLSD011 rose from $29.99 to $34.99."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the WORX WX242L rose from $31.27 to $42.48."

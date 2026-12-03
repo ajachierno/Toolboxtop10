@@ -38,7 +38,7 @@
    "name": "Ingersoll Rand 2235TiMAX 1/2\"-Drive Air Impact Wrench",
    "brand": "Ingersoll Rand",
    "model": "2235TiMAX",
-   "price": 237.25,
+   "price": 278.24,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2799,
@@ -53,7 +53,7 @@
     "2,799 reviews at 4.7 stars"
    ],
    "cons": [
-    "$237.25",
+    "$278.24",
     "Bare tool"
    ],
    "specs": {
@@ -78,7 +78,7 @@
    "name": "Ingersoll Rand 2135QXPA 1/2\" Drive Air Impact Wrench",
    "brand": "Ingersoll Rand",
    "model": "2135QXPA",
-   "price": 202.88,
+   "price": 200.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1235,
@@ -94,7 +94,7 @@
    ],
    "cons": [
     "4.3 stars",
-    "$202.88"
+    "$200.99"
    ],
    "specs": {
     "torque": "1,100 ft-lb",
@@ -118,7 +118,7 @@
    "name": "Astro Pneumatic Tool 1822 ONYX 1/2\" Nano Impact Wrench v2, 500 ft/lb",
    "brand": "Astro Pneumatic",
    "model": "1822",
-   "price": 123.14,
+   "price": 126.5,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2120,
@@ -198,7 +198,7 @@
    "name": "Ingersoll Rand 36QMAX 1/2\"-Drive Air Impact Wrench",
    "brand": "Ingersoll Rand",
    "model": "36QMAX",
-   "price": 158.73,
+   "price": 172.77,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 440,
@@ -318,7 +318,7 @@
    "name": "Ingersoll Rand 231HA-2 1/2\"-Drive Air Impact Wrench, 2\" Extended Anvil",
    "brand": "Ingersoll Rand",
    "model": "231HA-2",
-   "price": 162.34,
+   "price": 163.69,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3346,
@@ -333,7 +333,7 @@
     "4.6 stars"
    ],
    "cons": [
-    "$162.34",
+    "$163.69",
     "Weight not listed accurately"
    ],
    "specs": {
@@ -479,6 +479,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-03",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Ingersoll Rand 2235TiMAX rose from $237.25 to $278.24; the Ingersoll Rand 36QMAX rose from $158.73 to $172.77."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

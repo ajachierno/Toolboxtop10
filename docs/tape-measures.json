@@ -81,7 +81,7 @@
    "name": "CRAFTSMAN 25-Ft Tape Measure with Fraction Markings, Retractable, Self-Locking Blade (CMHT37225)",
    "brand": "CRAFTSMAN",
    "model": "CMHT37225S",
-   "price": 13.0,
+   "price": 13.03,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 16422,
@@ -165,7 +165,7 @@
    "name": "Komelon SL2825 Self-Lock 25-Foot Power Tape",
    "brand": "Komelon",
    "model": "SL2825",
-   "price": 15.59,
+   "price": 9.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 17128,
@@ -499,6 +499,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-03",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Komelon SL2825 dropped from $15.59 to $9.99."
+  },
   {
    "date": "2026-12-01",
    "note": "Removed the DEWALT DWHT38130S, which Amazon lists as currently unavailable, plus the Klein Tools 9225 and STANLEY 33-158, which fell out of Amazon's top tape measure results. Added the CRAFTSMAN CMHT38225LW ($7.98), STANLEY FATMAX 33-725 ($21.13) and Milwaukee 48-22-0325 ($26.50). The Money No Object tag moved to the Milwaukee. Prices, ratings and reviews re-checked on every pick."
