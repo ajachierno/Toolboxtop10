@@ -2,10 +2,11 @@
   "slug": "cordless-lawn-mowers",
   "title": "The 10 Best Cordless Lawn Mowers",
   "subtitle": "Battery-powered push and self-propelled lawn mowers, ranked from live Amazon data.",
-  "intro": "A cordless lawn mower starts with a button, needs no gas or oil changes and is much quieter than a gas mower. We ranked 10 best-sellers from Greenworks, EGO, WORX and MZK on rating, review volume and features (a 21-inch deck, self-propelled drive, a brushless motor and two batteries). Size the deck and battery to your lawn.",
+  "intro": "A cordless lawn mower starts with a button, needs no gas or oil changes and is much quieter than a gas mower. We ranked 10 best-sellers from Greenworks, EGO and WORX on rating, review volume and features (a 21-inch deck, self-propelled drive, a brushless motor and two batteries). Size the deck and battery to your lawn.",
   "data_captured": "2026-11-28",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-03", "note": "Replaced the MZK ET2602, which Amazon lists as currently unavailable, with the WORX WG733.1 14-inch kit ($149.99, 4.2 stars from 120 reviews, battery and charger included)."},
     {"date": "2026-12-03", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO LM2134SP-2 rose from $669.99 to $879.99."},
     {"date": "2026-12-02", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Greenworks MO60L424 rose from $472.99 to $579.99."},
     {"date": "2026-12-01", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG745 dropped from $217.50 to $150.99; the Litheli EGT010172 rose from $99 to $110.19; the Greenworks MO60L424 rose from $427 to $472.99."},
@@ -188,38 +189,40 @@
       ]
     },
     {
-      "asin": "B0HPF7T7Q1",
-      "name": "MZK 40V (2 x 20V) 16\" Brushless Cordless Lawn Mower (ET2602)",
-      "brand": "MZK",
-      "model": "ET2602",
-      "image": "https://m.media-amazon.com/images/I/71HpVb27deL._AC_SL1500_.jpg",
-      "price_checked": "2026-11-30",
+      "asin": "B0GT4WP24L",
+      "name": "WORX Cordless Lawn Mower, 20V 14\" 2-in-1 Grass Mower for Lawn Care, WG733.1",
+      "brand": "WORX",
+      "model": "WG733.1",
+      "image": "https://m.media-amazon.com/images/I/61fBPrqKUyL._AC_SL1500_.jpg",
       "price": 149.99,
-      "rating": 4.0,
-      "reviews_count": 215,
+      "rating": 4.2,
+      "reviews_count": 120,
+      "bought": "200+/mo",
       "specs": {
-        "deck": "16 in",
-        "battery": "Two 20V 4.0Ah, included",
-        "coverage": "Up to 45 min",
-        "heights": "5 positions, 1.4 to 3 in",
-        "extras": "40 L bag, 2-in-1"
+        "deck": "14 in",
+        "battery": "One 20V 5.0Ah, included",
+        "coverage": null,
+        "heights": "6 positions, 1 to 3 in",
+        "extras": "Mulch or bag, cut-to-edge deck"
       },
       "features": {
         "wide_deck": false,
         "self_propelled": false,
         "brushless": true,
-        "two_batteries": true
+        "two_batteries": false
       },
-      "verdict": "A budget brushless 16-inch mower with two 20V 4.0Ah batteries and a 40 L bag. Its 215 reviews are shared with MZK's 13-inch mower.",
-      "best_for": "Small lawns on a tight budget.",
-      "skip_if": "You want a big brand's dealer network.",
+      "verdict": "A compact 14-inch WORX mower with a brushless motor, a 20V 5.0Ah battery and charger, and a deck that cuts close to fences and bed edges. It runs on WORX's PowerShare batteries.",
+      "best_for": "Small lawns, or anyone already on WORX 20V batteries.",
+      "skip_if": "Your lawn is bigger than a small yard; the 14-inch deck and single battery are built for small jobs.",
       "pros": [
-        "Brushless",
-        "Two batteries",
-        "4.0 stars"
+        "Brushless motor",
+        "Cuts close to edges",
+        "Battery and charger included"
       ],
       "cons": [
-        "Reviews shared with another MZK mower"
+        "14 in deck, the narrowest here",
+        "One battery",
+        "Runtime not listed"
       ]
     },
     {
