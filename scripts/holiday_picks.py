@@ -85,7 +85,8 @@ def api():
             price = float(str(r.get("price")).replace("$", "").replace(",", "")) if r.get("price") else None
         except ValueError:
             price = None
-        if r.get("notfound") or not r.get("buybox") or None in (price, rating, reviews):
+        used = (r.get("condition") or "New").strip().lower() != "new"  # used/renewed buy box (2026-12-03)
+        if r.get("notfound") or not r.get("buybox") or used or None in (price, rating, reviews):
             failed.append(asin)
             continue
         prices[asin] = {"price": price, "rating": rating, "reviews_count": reviews, "checked": TODAY}

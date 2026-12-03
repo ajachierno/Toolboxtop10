@@ -63,6 +63,11 @@ def why_not(p, r):
         return f"no price ({r.get('avail')})"
     if not r.get("buybox"):
         return f"no buy-box winner ({r.get('avail')})"
+    # A used or renewed buy box (Amazon Resale, a reseller's used offer) is not the product's
+    # new price; keep the last new price and send the page to an audit (added 2026-12-03).
+    cond = (r.get("condition") or "New").strip().lower()
+    if cond != "new":
+        return f"used buy box: {r.get('condition')} from {r.get('seller')} at {r.get('price')}"
     a_w, o_w = words(r.get("title")), words(p.get("name"))
     if a_w and o_w and len(a_w & o_w) < 0.5 * min(len(a_w), len(o_w)):
         return f"title changed: {(r.get('title') or '')[:70]!r}"
