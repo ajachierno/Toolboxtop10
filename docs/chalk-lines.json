@@ -6,7 +6,7 @@
  "title": "The 10 Best Chalk Lines",
  "subtitle": "Chalk reels and chalk boxes for snapping layout lines on framing, flooring, roofing and drywall, ranked from live Amazon data.",
  "intro": "A chalk line snaps a long, straight mark that a tape and pencil can't. We ranked 10 best-sellers from IRWIN, Tajima, OX, Klein Tools, Milwaukee, Lufkin and Keson on rating, review volume and features (rewind gear ratio, line length, chalk in the box and a metal case). Prices run from $9.49 to $48.64.",
- "data_captured": "2026-11-27",
+ "data_captured": "2026-12-03",
  "audited": "2026-11-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -46,7 +46,7 @@
    "score": 92,
    "award": "Best Overall",
    "best_for": "Pros who snap lines every day and want a metal case that lasts.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A die-cast aluminum chalk box with a 1.0 mm braided nylon line, a 5-gear fast wind and a line lock that releases when you start winding. It has the most reviews and the highest rating on this page.",
    "pros": [
     "Die-cast aluminum case with a gasket",
@@ -85,7 +85,7 @@
    "price": 23.94,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1366,
+   "reviews_count": 1367,
    "score": 91,
    "award": null,
    "best_for": "Anyone starting from scratch who wants fast rewind and chalk in one purchase.",
@@ -127,11 +127,11 @@
    "price": 21.07,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1366,
+   "reviews_count": 1367,
    "score": 87,
    "award": null,
    "best_for": "Framers and roofers who snap a lot of long lines and want fast rewind.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A 100 ft reel with a 6:1 gear, a metal handle and a curved hook. The thick line leaves a bold mark that's easy to see on rough lumber and sheathing.",
    "pros": [
     "6:1 gear rewind",
@@ -142,7 +142,7 @@
    "cons": [
     "Chalk sold separately",
     "Line thickness not given in mm",
-    "The 1,366 reviews are shared with the OX kit listing"
+    "The 1,367 reviews are shared with the OX kit listing"
    ],
    "specs": {
     "length": "100 ft",
@@ -170,11 +170,11 @@
    "price": 9.55,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 697,
+   "reviews_count": 703,
    "score": 86,
    "award": "Best Budget",
    "best_for": "Short layout lines indoors: drywall, tile, cabinets.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "A pocket-size 30 ft reel with a 3:1 rewind and blue chalk included. It suits drywall, tile and cabinet layout, where long snaps are rare.",
    "pros": [
     "3:1 gear rewinds three times faster than a direct-drive reel",
@@ -211,9 +211,9 @@
    "model": "CHLK150",
    "price": 29.98,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 155,
-   "score": 84,
+   "rating": 4.2,
+   "reviews_count": 159,
+   "score": 85,
    "award": null,
    "best_for": "Long runs on slabs, parking lots and big roof decks.",
    "bought_last_month": "200+/mo",
@@ -226,8 +226,8 @@
    ],
    "cons": [
     "Chalk not included",
-    "4.1 stars",
-    "Newer listing with 155 reviews"
+    "4.2 stars",
+    "Newer listing with 159 reviews"
    ],
    "specs": {
     "length": "150 ft",
@@ -255,7 +255,7 @@
    "price": 10.98,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 380,
+   "reviews_count": 381,
    "score": 83,
    "award": null,
    "best_for": "Someone who wants line, chalk and a comfortable grip for about $11.",
@@ -341,7 +341,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 665,
+   "reviews_count": 668,
    "score": 80,
    "award": null,
    "best_for": "A cheap, full-length reel for framing and general layout.",
@@ -384,7 +384,7 @@
    "price": 8.53,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 703,
+   "reviews_count": 704,
    "score": 79,
    "award": null,
    "best_for": "Homeowners who snap the odd line and want chalk in the box.",
@@ -424,7 +424,7 @@
    "name": "Milwaukee 48-22-3986 Bold Line Chalk Reel (2-Pack)",
    "brand": "Milwaukee",
    "model": "48-22-3986",
-   "price": 24.96,
+   "price": 25.94,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 151,
@@ -507,6 +507,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-03",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the IRWIN IWHT48441BC rose from $7.99 to $9.99; the Crescent Lufkin CL50 dropped from $9.49 to $8.53."

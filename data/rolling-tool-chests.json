@@ -3,9 +3,10 @@
   "title": "The 10 Best Rolling Tool Chests & Cabinets",
   "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
   "intro": "We pulled the best-selling rolling tool chests and cabinets on Amazon, then scored each one on a single 100-point scale built from its star rating, how many people have reviewed it, its value for the price, and the features that matter for shop storage. Heavy steel with ball-bearing drawers, modular stacking systems, or a full workbench on wheels — here is where each lands.",
-  "data_captured": "2026-11-26",
+  "data_captured": "2026-12-03",
   "audited": "2026-11-26",
   "changelog": [
+    {"date": "2026-12-03", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Garvee 5-Drawer dropped from $183.99 to $163.99."},
     {"date": "2026-12-03", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR TBC112015 rose from $123.21 to $136.90."},
     {"date": "2026-12-01", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the LARBANKE 7-Drawer rose from $148.19 to $189.99."},
     {"date": "2026-11-30", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the LARBANKE 020507C rose from $497.69 to $629.99."},
@@ -103,9 +104,9 @@
       "image": "https://m.media-amazon.com/images/I/71SVZ+fTxdL._AC_SL1500_.jpg",
       "price_checked": "2026-12-03",
       "price": 189.99,
-      "rating": 4.5,
-      "reviews_count": 123,
-      "bought": "100+/mo",
+      "rating": 4.4,
+      "reviews_count": 125,
+      "bought": "300+/mo",
       "specs": {"drawers": "7", "width": "24.6 in", "capacity": null, "slides": null, "material": "Powder-coated steel, plastic top", "casters": "2.5 in (2 braking)", "lock_type": "Keyed", "weight": "57.5 lb"},
       "features": {"ball_bearing": false, "lock": true, "riser": false, "wood_top": false, "power_strip": false},
       "verdict": "A 24.6 in steel chest with seven foam-lined drawers in two depths, a keyed lock and an anti-tip design. Connecting rods let it stack on the matching LARBANKE 5-drawer cabinet later.",
@@ -261,9 +262,9 @@
       "image": "https://m.media-amazon.com/images/I/81llzH-M2aL._AC_SX522_.jpg",
       "price_checked": "2026-12-03",
       "price": 169.99,
-      "rating": 4.3,
-      "reviews_count": 439,
-      "bought": "200+/mo",
+      "rating": 4.2,
+      "reviews_count": 429,
+      "bought": "300+/mo",
       "specs": {
         "drawers": "8 + bottom cabinet",
         "width": "24.1 in",
@@ -304,9 +305,9 @@
       "image": "https://m.media-amazon.com/images/I/71LgMOJodBL._AC_SX522_.jpg",
       "price_checked": "2026-12-03",
       "price": 136.90,
-      "rating": 4.3,
-      "reviews_count": 195,
-      "bought": "200+/mo",
+      "rating": 4.2,
+      "reviews_count": 198,
+      "bought": "300+/mo",
       "specs": {
         "drawers": "5 + top box",
         "width": "23.6 in",
@@ -328,7 +329,7 @@
       "best_for": "A Goplus alternative with a better rating and a pegboard side.",
       "skip_if": "You need a keyed lock; it has a lock bar only.",
       "pros": [
-        "Rated 4.3 stars, higher than the Goplus",
+        "Rated 4.2 stars, higher than the Goplus",
         "Perforated side panel with three hooks",
         "Lock bar secures drawers and door while rolling",
         "Mostly pre-assembled"
@@ -349,7 +350,7 @@
       "price": 184.99,
       "rating": 4.2,
       "reviews_count": 117,
-      "bought": "200+/mo",
+      "bought": "100+/mo",
       "specs": {
         "drawers": "7",
         "width": "24 in",
@@ -391,7 +392,7 @@
       "price_checked": "2026-12-03",
       "price": 629.99,
       "rating": 4.3,
-      "reviews_count": 143,
+      "reviews_count": 144,
       "specs": {"drawers": "20", "width": "77 in", "capacity": null, "slides": null, "material": "Steel, stainless steel top", "casters": "Swivel with brakes, or padded feet", "lock_type": "Keyed", "weight": "176 lb"},
       "features": {"ball_bearing": false, "lock": true, "riser": true, "wood_top": false, "power_strip": false},
       "verdict": "A 77 in wide set of linked chests with 20 lined drawers, a lift-off top toolbox and a stainless steel work surface. It ships with both wheels and padded feet, so it can roll or stand still.",
@@ -461,8 +462,8 @@
       "price_checked": "2026-12-03",
       "price": 118.99,
       "rating": 4.6,
-      "reviews_count": 1558,
-      "bought": "1K+/mo",
+      "reviews_count": 1572,
+      "bought": "3K+/mo",
       "specs": {
         "drawers": "0 (3 stacking units)",
         "width": "20.7 in",
@@ -526,7 +527,7 @@
       "model": "5-Drawer",
       "image": "https://m.media-amazon.com/images/I/51SvcsaBp2L._AC_SL1254_.jpg",
       "price_checked": "2026-12-02",
-      "price": 183.99,
+      "price": 163.99,
       "rating": 3.8,
       "reviews_count": 56,
       "flag": "Contradictory drawer count, no model number",
@@ -535,7 +536,7 @@
         "The title, the spec table and the first bullet say 5 drawers; another bullet says it has six. On a drawer chest, the drawer count is the one spec that should be right.",
         "The model number field is a random string of letters (aY1-vIKwcQE-nwJPf4n-3g), so there's no model to look up for parts, a manual or warranty service.",
         "No load rating or drawer slide type is published anywhere on the listing.",
-        "At $183.99 it costs about $56 to $61 more than the Goplus and VEVOR five-drawer chests in our ranking, which add a lift-off top box and carry higher ratings."
+        "At $163.99 it sits between the VEVOR ($136.90) and Goplus ($194.27) five-drawer chests in our ranking, which add a lift-off top box and carry higher ratings."
       ]
     }
   ]

@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "page_count": 176,
@@ -398,7 +398,7 @@
    "title": "The 10 Best Biscuit Joiners",
    "url": "https://toolboxtop10.com/biscuit-joiners.html",
    "json": "https://toolboxtop10.com/biscuit-joiners.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-13",
    "products": 10,
    "best_overall": {
@@ -422,13 +422,13 @@
    "title": "The 10 Best Bolt Cutters",
    "url": "https://toolboxtop10.com/bolt-cutters.html",
    "json": "https://toolboxtop10.com/bolt-cutters.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-09",
    "products": 10,
    "best_overall": {
     "asin": "B00140X8W2",
     "name": "RIDGID 14223",
-    "price": 146.6
+    "price": 146.59
    },
    "best_budget": {
     "asin": "B015W3BAW6",
@@ -466,7 +466,7 @@
    "title": "The 10 Best Car Lifts for Home Garages",
    "url": "https://toolboxtop10.com/car-lifts.html",
    "json": "https://toolboxtop10.com/car-lifts.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-01",
    "products": 10,
    "best_overall": {
@@ -486,7 +486,7 @@
    "title": "The 10 Best Car Ramps",
    "url": "https://toolboxtop10.com/car-ramps.html",
    "json": "https://toolboxtop10.com/car-ramps.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -510,7 +510,7 @@
    "title": "The 10 Best Chalk Lines",
    "url": "https://toolboxtop10.com/chalk-lines.html",
    "json": "https://toolboxtop10.com/chalk-lines.json",
-   "data_captured": "2026-11-27",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-27",
    "products": 10,
    "best_overall": {
@@ -530,7 +530,7 @@
    "title": "The 10 Best Claw Hammers",
    "url": "https://toolboxtop10.com/claw-hammers.html",
    "json": "https://toolboxtop10.com/claw-hammers.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -554,7 +554,7 @@
    "title": "The 10 Best Combination Wrench Sets",
    "url": "https://toolboxtop10.com/combination-wrench-sets.html",
    "json": "https://toolboxtop10.com/combination-wrench-sets.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -598,7 +598,7 @@
    "title": "The 10 Best Corded Belt Sanders",
    "url": "https://toolboxtop10.com/corded-belt-sanders.html",
    "json": "https://toolboxtop10.com/corded-belt-sanders.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-16",
    "products": 10,
    "best_overall": {
@@ -622,7 +622,7 @@
    "title": "The 10 Best Corded Car Polishers",
    "url": "https://toolboxtop10.com/corded-car-polishers.html",
    "json": "https://toolboxtop10.com/corded-car-polishers.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -646,7 +646,7 @@
    "title": "The 10 Best Corded Chainsaws",
    "url": "https://toolboxtop10.com/corded-chainsaws.html",
    "json": "https://toolboxtop10.com/corded-chainsaws.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-10-25",
    "products": 10,
    "best_overall": {
@@ -670,7 +670,7 @@
    "title": "The 10 Best Corded Circular Saws",
    "url": "https://toolboxtop10.com/corded-circular-saws.html",
    "json": "https://toolboxtop10.com/corded-circular-saws.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-09",
    "products": 10,
    "best_overall": {
@@ -694,7 +694,7 @@
    "title": "The 10 Best Corded Detail Sanders",
    "url": "https://toolboxtop10.com/corded-detail-sanders.html",
    "json": "https://toolboxtop10.com/corded-detail-sanders.json",
-   "data_captured": "2026-11-27",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-02",
    "products": 10,
    "best_overall": {
@@ -714,18 +714,18 @@
    "title": "The 10 Best Corded Die Grinders",
    "url": "https://toolboxtop10.com/corded-die-grinders.html",
    "json": "https://toolboxtop10.com/corded-die-grinders.json",
-   "data_captured": "2026-11-27",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
     "asin": "B00P888CCM",
     "name": "DEWALT DWE4887",
-    "price": 158.33
+    "price": 159.33
    },
    "best_budget": {
-    "asin": "B0GKZPL1JY",
-    "name": "AOBEN AT3504C",
-    "price": 51.99
+    "asin": "B0F842WS8M",
+    "name": "SENCAN SC-702517",
+    "price": 65.89
    },
    "money_no_object": {
     "asin": "B086XLM6BP",
@@ -738,13 +738,13 @@
    "title": "The 10 Best Corded Drills",
    "url": "https://toolboxtop10.com/corded-drills.html",
    "json": "https://toolboxtop10.com/corded-drills.json",
-   "data_captured": "2026-11-27",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-07",
    "products": 10,
    "best_overall": {
     "asin": "B00T2VJ93C",
     "name": "BLACK+DECKER DR260C",
-    "price": 49.95
+    "price": 49.99
    },
    "best_budget": {
     "asin": "B08WCN3KGR",
@@ -758,13 +758,13 @@
    "title": "The 10 Best Corded Hammer Drills",
    "url": "https://toolboxtop10.com/corded-hammer-drills.html",
    "json": "https://toolboxtop10.com/corded-hammer-drills.json",
-   "data_captured": "2026-11-27",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-08",
    "products": 10,
    "best_overall": {
     "asin": "B01AX4AEGM",
     "name": "Bosch HD18-2",
-    "price": 169.0
+    "price": 168.95
    },
    "best_budget": {
     "asin": "B0DL5N42M9",
@@ -798,7 +798,7 @@
    "title": "The 10 Best Corded Hedge Trimmers",
    "url": "https://toolboxtop10.com/corded-hedge-trimmers.html",
    "json": "https://toolboxtop10.com/corded-hedge-trimmers.json",
-   "data_captured": "2026-11-27",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-15",
    "products": 10,
    "best_overall": {
@@ -842,7 +842,7 @@
    "title": "The 10 Best Corded Jigsaws",
    "url": "https://toolboxtop10.com/corded-jigsaws.html",
    "json": "https://toolboxtop10.com/corded-jigsaws.json",
-   "data_captured": "2026-11-27",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -866,7 +866,7 @@
    "title": "The 10 Best Corded Leaf Blowers",
    "url": "https://toolboxtop10.com/corded-leaf-blowers.html",
    "json": "https://toolboxtop10.com/corded-leaf-blowers.json",
-   "data_captured": "2026-11-27",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-15",
    "products": 10,
    "best_overall": {
@@ -902,7 +902,7 @@
    "title": "The 10 Best Corded Miter Saws",
    "url": "https://toolboxtop10.com/corded-miter-saws.html",
    "json": "https://toolboxtop10.com/corded-miter-saws.json",
-   "data_captured": "2026-11-27",
+   "data_captured": "2026-12-03",
    "audited": "2026-10-27",
    "products": 10,
    "best_overall": {
@@ -946,7 +946,7 @@
    "title": "The 10 Best Corded Random Orbital Sanders",
    "url": "https://toolboxtop10.com/corded-random-orbital-sanders.html",
    "json": "https://toolboxtop10.com/corded-random-orbital-sanders.json",
-   "data_captured": "2026-11-27",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-16",
    "products": 10,
    "best_overall": {
@@ -962,7 +962,7 @@
    "money_no_object": {
     "asin": "B0076I69H2",
     "name": "Makita BO5041",
-    "price": 129.0
+    "price": 84.99
    }
   },
   {
@@ -1186,7 +1186,7 @@
    "title": "The 10 Best Cordless Car Polishers",
    "url": "https://toolboxtop10.com/cordless-car-polishers.html",
    "json": "https://toolboxtop10.com/cordless-car-polishers.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-26",
    "products": 10,
    "best_overall": {
@@ -2238,7 +2238,7 @@
    "title": "The 10 Best Electric Hand Planers",
    "url": "https://toolboxtop10.com/corded-hand-planers.html",
    "json": "https://toolboxtop10.com/corded-hand-planers.json",
-   "data_captured": "2026-11-27",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-13",
    "products": 10,
    "best_overall": {
@@ -2254,7 +2254,7 @@
    "money_no_object": {
     "asin": "B0033WSK5O",
     "name": "Makita KP0800K",
-    "price": 199.39
+    "price": 180.17
    }
   },
   {
@@ -3286,7 +3286,7 @@
    "title": "The 10 Best Rolling Tool Chests & Cabinets",
    "url": "https://toolboxtop10.com/rolling-tool-chests.html",
    "json": "https://toolboxtop10.com/rolling-tool-chests.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-26",
    "products": 10,
    "best_overall": {
@@ -3330,7 +3330,7 @@
    "title": "The 10 Best Screwdriver Sets",
    "url": "https://toolboxtop10.com/screwdrivers.html",
    "json": "https://toolboxtop10.com/screwdrivers.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-26",
    "products": 10,
    "best_overall": {
@@ -3354,7 +3354,7 @@
    "title": "The 10 Best Scroll Saws",
    "url": "https://toolboxtop10.com/scroll-saws.html",
    "json": "https://toolboxtop10.com/scroll-saws.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-26",
    "products": 10,
    "best_overall": {
@@ -3418,7 +3418,7 @@
    "title": "The 10 Best Soldering Irons",
    "url": "https://toolboxtop10.com/soldering-irons.html",
    "json": "https://toolboxtop10.com/soldering-irons.json",
-   "data_captured": "2026-11-26",
+   "data_captured": "2026-12-03",
    "audited": "2026-11-26",
    "products": 10,
    "best_overall": {

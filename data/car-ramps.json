@@ -3,9 +3,10 @@
   "title": "The 10 Best Car Ramps",
   "subtitle": "Plastic car ramps for oil changes and under-car maintenance, ranked from live Amazon data.",
   "intro": "Car ramps lift the front of your car in seconds so you can change the oil or inspect underneath without a jack. We ranked 10 best-sellers from Ironton, MaxxHaul, ROBLOCK, TOWKING and others on rating, review volume and features (6 inches or more of lift, a gentle incline, rubber feet, stackable storage and a matched pair).",
-  "data_captured": "2026-11-26",
+  "data_captured": "2026-12-03",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-03", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the WINMAX WT04J1290 rose from $63.99 to $79.99."},
     {"date": "2026-12-01", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Florety HONGZIEN12 rose from $28.79 to $35.99; the MaxxHaul 50515 rose from $59.49 to $69.99."},
     {"date": "2026-11-26", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the WINMAX WT04J1290 dropped from $79.99 to $63.99."},
@@ -86,7 +87,7 @@
       "price_checked": "2026-12-03",
       "price": 59.99,
       "rating": 4.7,
-      "reviews_count": 1062,
+      "reviews_count": 1065,
       "bought": "3K+/mo",
       "specs": {
         "lift": null,
@@ -124,7 +125,7 @@
       "price": 69.99,
       "rating": 4.6,
       "reviews_count": 1047,
-      "bought": "1K+/mo",
+      "bought": "2K+/mo",
       "specs": {
         "lift": "6.25 in",
         "capacity": "3,250 lb per ramp, 6,500 lb per pair",
@@ -160,8 +161,8 @@
       "price_checked": "2026-12-03",
       "price": 72.99,
       "rating": 4.5,
-      "reviews_count": 329,
-      "bought": "200+/mo",
+      "reviews_count": 333,
+      "bought": "100+/mo",
       "specs": {
         "lift": "6.7 in",
         "capacity": "3,250 lb per ramp, 6,500 lb per pair",
@@ -197,7 +198,7 @@
       "price_checked": "2026-12-03",
       "price": 132.99,
       "rating": 4.6,
-      "reviews_count": 312,
+      "reviews_count": 313,
       "bought": "200+/mo",
       "specs": {
         "lift": "6-1/2 in",
@@ -235,7 +236,7 @@
       "price_checked": "2026-12-03",
       "price": 99.99,
       "rating": 4.4,
-      "reviews_count": 57,
+      "reviews_count": 58,
       "bought": "200+/mo",
       "specs": {
         "lift": "7.3 in",
@@ -260,7 +261,7 @@
         "Stackable"
       ],
       "cons": [
-        "Only 57 reviews"
+        "Only 58 reviews"
       ]
     },
     {
@@ -271,9 +272,9 @@
       "image": "https://m.media-amazon.com/images/I/71O6f1uvosL._AC_SL1500_.jpg",
       "price_checked": "2026-12-03",
       "price": 99.99,
-      "rating": 4.6,
-      "reviews_count": 94,
-      "bought": "300+/mo",
+      "rating": 4.5,
+      "reviews_count": 95,
+      "bought": "400+/mo",
       "specs": {
         "lift": "7.1 in",
         "capacity": "16,000 lb per pair (stated)",
@@ -294,10 +295,10 @@
       "pros": [
         "7.1 in lift",
         "Wide surface",
-        "4.6 stars"
+        "4.5 stars"
       ],
       "cons": [
-        "Only 94 reviews"
+        "Only 95 reviews"
       ]
     },
     {
@@ -309,7 +310,7 @@
       "price_checked": "2026-12-03",
       "price": 99.99,
       "rating": 4.3,
-      "reviews_count": 1135,
+      "reviews_count": 1140,
       "bought": "50+/mo",
       "specs": {
         "lift": "6.1 in",
@@ -343,7 +344,7 @@
       "brand": "WINMAX",
       "model": "WT04J1290",
       "image": "https://m.media-amazon.com/images/I/71tP8OrqJKL._AC_SL1500_.jpg",
-      "price": 63.99,
+      "price": 79.99,
       "rating": 4.1,
       "reviews_count": 51,
       "bought": "50+/mo",
@@ -383,8 +384,8 @@
       "price_checked": "2026-12-03",
       "price": 31.99,
       "rating": 4.3,
-      "reviews_count": 1135,
-      "bought": "800+/mo",
+      "reviews_count": 1140,
+      "bought": "600+/mo",
       "specs": {
         "lift": "2.6 in",
         "capacity": null,
@@ -420,7 +421,7 @@
       "price_checked": "2026-12-03",
       "price": 35.99,
       "rating": 4.4,
-      "reviews_count": 51,
+      "reviews_count": 54,
       "bought": "100+/mo",
       "specs": {
         "lift": "5.5 in",
@@ -445,7 +446,7 @@
       ],
       "cons": [
         "Sold singly",
-        "Only 51 reviews"
+        "Only 54 reviews"
       ]
     }
   ],
@@ -459,7 +460,7 @@
       "price_checked": "2026-12-03",
       "price": 113.77,
       "rating": 4.3,
-      "reviews_count": 109,
+      "reviews_count": 111,
       "flag": "Listing contradicts itself on capacity and lift",
       "verdict": "A ramp set whose listing gives two different lift heights and a capacity that doesn't add up, on a product you'll lie under.",
       "reasons": [

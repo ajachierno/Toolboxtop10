@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded Miter Saws",
   "subtitle": "Plug-in miter saws from 10 to 12 inches, sliding and fixed, ranked from live Amazon data.",
   "intro": "We ranked 10 corded miter saws from Amazon's power miter saw best-sellers on rating, review volume, and three features: sliding rails, dual bevel, and a laser or LED cut guide. They run from $139 for the Metabo HPT C10FCG2 to $799 for the Makita LS1019L. Cordless saws and metal-cutting chop saws are left out.",
-  "data_captured": "2026-11-27",
+  "data_captured": "2026-12-03",
   "audited": "2026-10-27",
   "changelog": [
+    {"date": "2026-12-03", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the MarvTool JS-1017C3 dropped from $139.99 to $125.99."},
     {"date": "2026-12-03", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the MarvTool JS-1017C3 rose from $125.99 to $139.99."},
     {"date": "2026-12-02", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Metabo HPT C10FCG2 rose from $111.94 to $139; the DOVAMAN DMS01A dropped from $229.97 to $189.97."},
     {"date": "2026-12-01", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DOVAMAN DMS01A rose from $179.97 to $229.97."},
@@ -95,8 +96,8 @@
       "price_checked": "2026-12-03",
       "price": 299.99,
       "rating": 4.8,
-      "reviews_count": 6949,
-      "bought": "300+/mo",
+      "reviews_count": 6947,
+      "bought": "400+/mo",
       "specs": {
         "blade": "12\"",
         "power": "15 A",
@@ -112,7 +113,7 @@
         "dual_bevel": false,
         "cut_guide": false
       },
-      "verdict": "The most-reviewed miter saw on Amazon, with 6,949 ratings at 4.8 stars. A 12-inch blade on a fixed arm, so it cuts a 2x8 square without the cost or bulk of a slider.",
+      "verdict": "The most-reviewed miter saw on Amazon, with 6,947 ratings at 4.8 stars. A 12-inch blade on a fixed arm, so it cuts a 2x8 square without the cost or bulk of a slider.",
       "best_for": "Most people: a proven 12-inch chop saw that cuts a 2x8.",
       "skip_if": "You bevel both ways or cut wide shelving.",
       "pros": [
@@ -136,8 +137,8 @@
       "price_checked": "2026-12-03",
       "price": 449.00,
       "rating": 4.7,
-      "reviews_count": 2552,
-      "bought": "1K+/mo",
+      "reviews_count": 2556,
+      "bought": "2K+/mo",
       "specs": {
         "blade": "12\"",
         "power": "15 A",
@@ -177,8 +178,8 @@
       "image": "https://m.media-amazon.com/images/I/61pHnFODF3L._AC_SL1000_.jpg",
       "price_checked": "2026-12-03",
       "price": 299.00,
-      "rating": 4.7,
-      "reviews_count": 1390,
+      "rating": 4.8,
+      "reviews_count": 1389,
       "bought": "100+/mo",
       "specs": {
         "blade": "10\"",
@@ -207,7 +208,7 @@
       "cons": [
         "2x6 crosscut at 90°, 2x4 at 45°",
         "Single bevel, no cut guide",
-        "$187 more than the Metabo HPT for a similar 10\" chop saw"
+        "$160 more than the Metabo HPT for a similar 10\" chop saw"
       ]
     },
     {
@@ -219,7 +220,7 @@
       "price_checked": "2026-12-03",
       "price": 229.00,
       "rating": 4.6,
-      "reviews_count": 2292,
+      "reviews_count": 2295,
       "bought": "1K+/mo",
       "specs": {
         "blade": "10\"",
@@ -302,8 +303,8 @@
       "price_checked": "2026-12-03",
       "price": 139.00,
       "rating": 4.6,
-      "reviews_count": 772,
-      "bought": "2K+/mo",
+      "reviews_count": 777,
+      "bought": "3K+/mo",
       "specs": {
         "blade": "10\"",
         "power": "15 A",
@@ -343,7 +344,7 @@
       "price_checked": "2026-12-03",
       "price": 170.90,
       "rating": 4.4,
-      "reviews_count": 174,
+      "reviews_count": 175,
       "bought": null,
       "specs": {
         "blade": "10\"",
@@ -466,7 +467,7 @@
       "price_checked": "2026-12-03",
       "price": 189.97,
       "rating": 4.4,
-      "reviews_count": 790,
+      "reviews_count": 792,
       "bought": "100+/mo",
       "specs": {
         "blade": "10\"",
@@ -483,7 +484,7 @@
         "dual_bevel": false,
         "cut_guide": true
       },
-      "verdict": "The cheapest slider with a real following: 790 ratings, a 13-inch rail, and a low 3,200 rpm setting for plastic and soft metal. It's a budget brand sold by a third-party storefront.",
+      "verdict": "The cheapest slider with a real following: 792 ratings, a 13-inch rail, and a low 3,200 rpm setting for plastic and soft metal. It's a budget brand sold by a third-party storefront.",
       "best_for": "The cheapest slider with a real following and a low speed for plastic.",
       "skip_if": "You want to buy from Amazon; it's a third-party seller.",
       "pros": [
@@ -508,7 +509,7 @@
       "model": "JS-1017C3",
       "image": "https://m.media-amazon.com/images/I/718YSPNNb7L._AC_SL1500_.jpg",
       "price_checked": "2026-12-03",
-      "price": 139.99,
+      "price": 125.99,
       "rating": 4.5,
       "reviews_count": 357,
       "flag": "Sold \"for Metal\" with a 36T wood blade at 5,000 rpm; listing contradicts itself on bevel and miter",

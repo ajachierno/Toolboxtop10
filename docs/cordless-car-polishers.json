@@ -6,7 +6,7 @@
  "title": "The 10 Best Cordless Car Polishers",
  "subtitle": "Battery-powered dual-action and rotary polishers for waxing and swirl removal without a cord on the paint, ranked from live Amazon data.",
  "intro": "A cordless polisher does the same waxing and swirl removal as a corded one without a cord dragging across the paint. We ranked 10 best-sellers on rating, review volume and features (dual-action motion, batteries in the box, a brushless motor and a tool battery platform). Budget kits come with two batteries, a charger and pads; DEWALT and Milwaukee sell pro tools bare for their platforms. They run from about $37 for Avhrit's 6-inch kit to $245 for Milwaukee's M18 FUEL random orbital.",
- "data_captured": "2026-11-26",
+ "data_captured": "2026-12-03",
  "audited": "2026-11-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -42,11 +42,11 @@
    "price": 63.15,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 664,
+   "reviews_count": 665,
    "score": 91,
    "award": "Best Overall",
    "best_for": "Swirl removal with a cordless kit.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.",
    "pros": [
     "Brushless, 8 mm throw",
@@ -83,11 +83,11 @@
    "price": 245.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 385,
+   "reviews_count": 386,
    "score": 90,
    "award": "Money No Object",
    "best_for": "Serious detailers who want cordless DA correction.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A pro-grade 15 mm long-throw random orbital: an 8-speed dial plus variable trigger, electronic feedback that holds speed under load, and a lock-on switch for long sessions.",
    "pros": [
     "15 mm throw corrects faster",
@@ -117,6 +117,47 @@
   },
   {
    "rank": 3,
+   "asin": "B0DC69VJJL",
+   "name": "VERVEWAVE Cordless Buffer Polisher for Dewalt 20V Battery, 6-Inch Orbital, 1800-5500 RPM (WT8633)",
+   "brand": "VERVEWAVE",
+   "model": "WT8633",
+   "price": 75.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 434,
+   "score": 87,
+   "award": null,
+   "best_for": "DEWALT battery owners who want an orbital polisher.",
+   "bought_last_month": "300+/mo",
+   "verdict": "A third-party brushless orbital polisher that runs on DEWALT 20V batteries, with a 17-piece pad kit and a lock switch. DEWALT doesn't make or warrant it.",
+   "pros": [
+    "4.6 stars",
+    "Brushless",
+    "17-piece pad kit"
+   ],
+   "cons": [
+    "Third-party tool on DEWALT batteries",
+    "Tool only"
+   ],
+   "specs": {
+    "type": "Orbital",
+    "battery": "Takes DEWALT 20V packs",
+    "speed": "6 speeds, 1,800-5,500 rpm",
+    "pad": "6 in",
+    "in_box": "17-piece pad kit"
+   },
+   "features": {
+    "dual_action": true,
+    "kit": false,
+    "brushless": true,
+    "platform": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71U7GpcWgcL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DC69VJJL?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-car-polishers.html#B0DC69VJJL"
+  },
+  {
+   "rank": 4,
    "asin": "B08SJXDZBZ",
    "name": "BATOCA S3 Cordless Car Polisher, DA Orbital Polishing Machine",
    "brand": "BATOCA",
@@ -124,14 +165,14 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2208,
+   "reviews_count": 2207,
    "score": 86,
    "award": null,
    "best_for": "Waxing and light swirl removal without a cord.",
    "bought_last_month": "100+/mo",
    "verdict": "One of the most-reviewed cordless polishers here: a 3 lb dual-action kit with two batteries, a fast charger, a battery-level indicator and a tool bag.",
    "pros": [
-    "2,208 reviews",
+    "2,207 reviews",
     "3 lbs",
     "Two batteries and charger"
    ],
@@ -157,7 +198,7 @@
    "page_url": "https://toolboxtop10.com/cordless-car-polishers.html#B08SJXDZBZ"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "asin": "B0DB5K1PXG",
    "name": "BATOCA S5 Cordless Mini Car Polisher Buffer, Rotary & Dual Action",
    "brand": "BATOCA",
@@ -165,7 +206,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 652,
+   "reviews_count": 657,
    "score": 86,
    "award": null,
    "best_for": "Detail areas a 6-inch pad can't reach.",
@@ -198,47 +239,6 @@
    "page_url": "https://toolboxtop10.com/cordless-car-polishers.html#B0DB5K1PXG"
   },
   {
-   "rank": 5,
-   "asin": "B0DC69VJJL",
-   "name": "VERVEWAVE Cordless Buffer Polisher for Dewalt 20V Battery, 6-Inch Orbital, 1800-5500 RPM (WT8633)",
-   "brand": "VERVEWAVE",
-   "model": "WT8633",
-   "price": 75.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 493,
-   "score": 86,
-   "award": null,
-   "best_for": "DEWALT battery owners who want an orbital polisher.",
-   "bought_last_month": "200+/mo",
-   "verdict": "A third-party brushless orbital polisher that runs on DEWALT 20V batteries, with a 17-piece pad kit and a lock switch. DEWALT doesn't make or warrant it.",
-   "pros": [
-    "4.5 stars",
-    "Brushless",
-    "17-piece pad kit"
-   ],
-   "cons": [
-    "Third-party tool on DEWALT batteries",
-    "Tool only"
-   ],
-   "specs": {
-    "type": "Orbital",
-    "battery": "Takes DEWALT 20V packs",
-    "speed": "6 speeds, 1,800-5,500 rpm",
-    "pad": "6 in",
-    "in_box": "17-piece pad kit"
-   },
-   "features": {
-    "dual_action": true,
-    "kit": false,
-    "brushless": true,
-    "platform": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71U7GpcWgcL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DC69VJJL?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-car-polishers.html#B0DC69VJJL"
-  },
-  {
    "rank": 6,
    "asin": "B0GC63N21P",
    "name": "cotaros Cordless Car Buffer Polisher, 8-Speed, 2 x 21V 2000mAh Batteries, Random Orbital, 5-Inch Back Plate, LED Display, 18 Pads",
@@ -247,11 +247,11 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 187,
+   "reviews_count": 200,
    "score": 86,
    "award": null,
    "best_for": "A first polisher with everything in the box.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A 3 lb random orbital kit with eight speeds, an LED speed and battery display, two batteries, a fast charger and 18 pads, bonnets and sanding discs.",
    "pros": [
     "Eight speeds up to 6,300 rpm",
@@ -288,7 +288,7 @@
    "price": 45.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3186,
+   "reviews_count": 3217,
    "score": 85,
    "award": null,
    "best_for": "Waxing on a budget.",
@@ -296,7 +296,7 @@
    "verdict": "A budget orbital kit with temperature protection, six speeds, two batteries and sponge, wave and wool pads, with a 2-year warranty.",
    "pros": [
     "$45.99",
-    "3,186 reviews",
+    "3,217 reviews",
     "2-year warranty"
    ],
    "cons": [
@@ -329,7 +329,7 @@
    "price": 230.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2055,
+   "reviews_count": 2061,
    "score": 84,
    "award": null,
    "best_for": "Detailers on DEWALT 20V doing correction work.",
@@ -338,7 +338,7 @@
    "pros": [
     "Brushless",
     "Trigger and dial speed control",
-    "2,055 reviews"
+    "2,061 reviews"
    ],
    "cons": [
     "$230 bare tool",
@@ -370,11 +370,11 @@
    "price": 218.51,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1739,
+   "reviews_count": 1747,
    "score": 84,
    "award": null,
    "best_for": "M18 owners doing heavy correction and boats.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "Milwaukee's M18 FUEL 7-inch rotary polisher, promising corded performance on a battery. The listing is thin; check Milwaukee's specs before buying.",
    "pros": [
     "M18 FUEL brushless",
@@ -411,11 +411,11 @@
    "price": 45.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1231,
+   "reviews_count": 1238,
    "score": 78,
    "award": null,
    "best_for": "Waxing on the tightest budget.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "The cheapest kit here: a 3 lb, 300 W polisher with six speeds, two batteries and a fast charger, with a 1-year warranty.",
    "pros": [
     "$45.99",
@@ -490,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-03",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Avhrit ZHP0052MG rose from $39.99 to $45.99."

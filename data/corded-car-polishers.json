@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded Car Polishers",
   "subtitle": "Dual-action and rotary buffers for waxing, swirl removal and paint correction, ranked from live Amazon data.",
   "intro": "A car polisher spreads wax in minutes and, with the right pads and compound, removes swirls and light scratches that hand polishing can't. We ranked 10 best-sellers on rating, review volume and features (dual-action motion, variable speed, a soft start and a 2-year-plus warranty). The type matters most: dual-action (random orbital) polishers are hard to damage paint with and suit beginners; rotary buffers cut faster but can burn paint in inexperienced hands. Simple orbital waxers just apply and buff wax. They run from about $27 for WEN's 6-inch waxer to $215 for Chemical Guys' TORQX kit.",
-  "data_captured": "2026-11-26",
+  "data_captured": "2026-12-03",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-03", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-02", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Chemical Guys BUF503X rose from $172 to $214.99."},
     {"date": "2026-12-01", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the ZOTA P702 rose from $47.49 to $69.99; the AOBEN At-35001 rose from $40.37 to $49.99; the AVID POWER Rotary 1200W dropped from $69.99 to $59.99."},
     {"date": "2026-11-30", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AVID POWER Rotary 1200W rose from $49.99 to $69.99."},
@@ -89,7 +90,7 @@
       "price_checked": "2026-12-03",
       "price": 249.00,
       "rating": 4.7,
-      "reviews_count": 6933,
+      "reviews_count": 6936,
       "bought": "400+/mo",
       "specs": {
         "type": "Rotary",
@@ -108,7 +109,7 @@
       "best_for": "Experienced detailers doing heavy paint correction and boats.",
       "skip_if": "You're new to polishing; a dual-action polisher won't burn the paint.",
       "pros": [
-        "6,933 reviews at 4.7 stars",
+        "6,936 reviews at 4.7 stars",
         "Ball bearings, steel gears, soft start",
         "3-year warranty"
       ],
@@ -126,8 +127,8 @@
       "price_checked": "2026-12-03",
       "price": 102.44,
       "rating": 4.7,
-      "reviews_count": 1912,
-      "bought": "800+/mo",
+      "reviews_count": 1915,
+      "bought": "1K+/mo",
       "specs": {
         "type": "Dual action",
         "pad": "5 and 6 in pads",
@@ -163,7 +164,7 @@
       "price_checked": "2026-12-03",
       "price": 49.99,
       "rating": 4.5,
-      "reviews_count": 1789,
+      "reviews_count": 1798,
       "bought": "2K+/mo",
       "specs": {
         "type": "Dual action",
@@ -200,7 +201,7 @@
       "price_checked": "2026-12-03",
       "price": 26.50,
       "rating": 4.4,
-      "reviews_count": 7543,
+      "reviews_count": 7542,
       "bought": "700+/mo",
       "specs": {
         "type": "Orbital waxer",
@@ -220,7 +221,7 @@
       "skip_if": "You want to remove swirls; a 0.5A waxer can't correct paint.",
       "pros": [
         "$26.50",
-        "7,543 reviews",
+        "7,542 reviews",
         "Light, palm-size"
       ],
       "cons": [
@@ -274,7 +275,7 @@
       "price_checked": "2026-12-03",
       "price": 71.06,
       "rating": 4.4,
-      "reviews_count": 10614,
+      "reviews_count": 10616,
       "bought": "50+/mo",
       "specs": {
         "type": "Random orbit waxer",
@@ -293,7 +294,7 @@
       "best_for": "Even wax coats with less fatigue.",
       "skip_if": "Price matters; the WEN 6010 waxes for $45 less.",
       "pros": [
-        "10,614 reviews",
+        "10,616 reviews",
         "Random orbit, two handles",
         "2-year warranty"
       ],
@@ -348,7 +349,7 @@
       "price_checked": "2026-12-03",
       "price": 59.99,
       "rating": 4.4,
-      "reviews_count": 898,
+      "reviews_count": 899,
       "bought": "50+/mo",
       "specs": {
         "type": "Rotary",
@@ -385,7 +386,7 @@
       "price_checked": "2026-12-03",
       "price": 53.99,
       "rating": 4.2,
-      "reviews_count": 3297,
+      "reviews_count": 3302,
       "bought": "1K+/mo",
       "specs": {
         "type": "Rotary",
@@ -423,8 +424,8 @@
       "price_checked": "2026-12-03",
       "price": 214.99,
       "rating": 4.6,
-      "reviews_count": 6423,
-      "bought": "800+/mo",
+      "reviews_count": 6425,
+      "bought": "1K+/mo",
       "specs": {
         "type": "Dual action, 8 mm throw",
         "pad": null,
@@ -444,7 +445,7 @@
       "pros": [
         "Complete 9-piece kit",
         "8 mm dual action",
-        "6,423 reviews"
+        "6,425 reviews"
       ],
       "cons": [
         "$214.99",
@@ -462,7 +463,7 @@
       "price_checked": "2026-12-03",
       "price": 69.99,
       "rating": 4.1,
-      "reviews_count": 209,
+      "reviews_count": 211,
       "bought": "100+/mo",
       "flag": "13.3 A draw; calls itself rotary and dual action",
       "verdict": "A budget buffer that can't decide what kind of polisher it is. For the same $50, the AOBEN is a real dual-action polisher with 1,711 reviews at 4.5 stars.",

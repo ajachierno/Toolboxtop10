@@ -3,9 +3,10 @@
   "title": "The 10 Best Biscuit Joiners",
   "subtitle": "Corded and cordless biscuit (plate) joiners for tabletops, cabinets and frames, ranked from live Amazon data.",
   "intro": "A biscuit joiner cuts slots for glued wooden biscuits that align and strengthen joints in tabletops, cabinets and frames. We ranked 10 best-sellers from DEWALT, Makita, Lamello, WEN and budget brands on rating, review volume and features (a rack-and-pinion fence, an angle fence, dust collection, cordless power and biscuits in the box).",
-  "data_captured": "2026-11-26",
+  "data_captured": "2026-12-03",
   "audited": "2026-11-13",
   "changelog": [
+    {"date": "2026-12-03", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-01", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AOBEN 3705 rose from $61.59 to $76.99."},
     {"date": "2026-11-28", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AOBEN 3705 dropped from $76.99 to $61.59."},
     {"date": "2026-11-27", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AOBEN 3705 rose from $61.59 to $76.99."},
@@ -87,7 +88,7 @@
       "price_checked": "2026-12-03",
       "price": 228.15,
       "rating": 4.7,
-      "reviews_count": 2856,
+      "reviews_count": 2857,
       "bought": "100+/mo",
       "specs": {
         "power": "Corded, 6.5 A",
@@ -102,11 +103,11 @@
         "cordless": false,
         "biscuits_included": false
       },
-      "verdict": "The classic biscuit joiner and the most-reviewed here, with 2,856 reviews: a dual rack-and-pinion fence that stays parallel to the blade for accurate slots every time.",
+      "verdict": "The classic biscuit joiner and the most-reviewed here, with 2,857 reviews: a dual rack-and-pinion fence that stays parallel to the blade for accurate slots every time.",
       "best_for": "Furniture and cabinet makers who want the proven standard.",
       "skip_if": "You want cordless; the DCW682B is the same design on 20V.",
       "pros": [
-        "2,856 reviews; 4.7 stars",
+        "2,857 reviews; 4.7 stars",
         "Dual rack-and-pinion fence",
         "Tilting fence 0-90°"
       ],
@@ -123,7 +124,7 @@
       "price_checked": "2026-12-03",
       "price": 239.00,
       "rating": 4.8,
-      "reviews_count": 441,
+      "reviews_count": 442,
       "bought": "300+/mo",
       "specs": {
         "power": "Cordless, DEWALT 20V MAX (not included)",
@@ -194,7 +195,7 @@
       "price_checked": "2026-12-03",
       "price": 319.00,
       "rating": 4.8,
-      "reviews_count": 382,
+      "reviews_count": 383,
       "bought": "50+/mo",
       "specs": {
         "power": "Cordless, Makita 18V LXT (not included)",
@@ -304,14 +305,14 @@
       "price_checked": "2026-12-03",
       "price": 57.99,
       "rating": 4.6,
-      "reviews_count": 2542,
+      "reviews_count": 2546,
       "specs": {"power": "Corded, 8.5 A", "speed": "10,000 rpm", "fence": "Adjustable height and angle", "extras": "Preset stops for #0/#10/#20, case and biscuits"},
       "features": {"rack_pinion": false, "angle_fence": true, "dust_collection": false, "cordless": false, "biscuits_included": true},
       "verdict": "WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.",
       "best_for": "A first biscuit joiner for under $60.",
       "skip_if": "You want dust collection; the listing doesn't mention a bag or port.",
       "pros": [
-        "4.6 stars on 2,542 reviews",
+        "4.6 stars on 2,546 reviews",
         "Case and biscuits included",
         "Carbide-tipped 4-inch blade"
       ],
@@ -329,14 +330,14 @@
       "price_checked": "2026-12-03",
       "price": 120.50,
       "rating": 4.2,
-      "reviews_count": 49,
+      "reviews_count": 50,
       "specs": {"power": "Cordless, WEN 20V Max, 4.0Ah battery", "speed": null, "fence": "Adjustable height and angle", "extras": "Six preset stops for #0, #10, #20; 40 biscuits, tool bag, dust bag"},
       "features": {"rack_pinion": false, "angle_fence": true, "dust_collection": true, "cordless": true, "biscuits_included": true},
       "verdict": "WEN's cordless joiner ships as a complete kit: a 4.0Ah battery, charger, 40 biscuits, a dust bag and a tool bag, with six preset depth stops.",
       "best_for": "Joining panels away from an outlet without buying a battery separately.",
       "skip_if": "You already own DEWALT or Makita batteries; their bare tools rate higher.",
       "pros": ["Battery and charger included", "40 biscuits and a tool bag in the box", "Runs on WEN 20V Max batteries"],
-      "cons": ["4.2 stars across 49 reviews", "No speed figure on the listing"]
+      "cons": ["4.2 stars across 50 reviews", "No speed figure on the listing"]
     },
     {
       "asin": "B0CBY3NJMQ",

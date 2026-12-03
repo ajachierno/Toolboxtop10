@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded Chainsaws",
   "subtitle": "Plug-in electric chainsaws for firewood, limbs and storm cleanup, ranked from live Amazon data.",
   "intro": "A corded chainsaw starts with a trigger, never needs a charge or a gas mix, and costs less than a battery saw of the same size. We ranked 10 best-sellers from Oregon, CRAFTSMAN, BLACK+DECKER, WEN, SENIX and Makita on rating, review volume and features (an 18-inch bar, a 15 A motor, tool-free chain tensioning and automatic oiling). For battery saws, see our cordless chainsaw page.",
-  "data_captured": "2026-11-26",
+  "data_captured": "2026-12-03",
   "audited": "2026-10-25",
   "changelog": [
+    {"date": "2026-12-03", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the KAKEI KR-405AZ dropped from $129.99 to $69.99."},
     {"date": "2026-12-03", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the BLACK+DECKER CS1518 dropped from $94.05 to $84.36."},
     {"date": "2026-12-02", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SENIX CSE15-M rose from $57.60 to $79."},
     {"date": "2026-12-01", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SENIX CSE12-M rose from $40.80 to $47.99."},
@@ -86,8 +87,8 @@
       "price_checked": "2026-12-03",
       "price": 133.00,
       "rating": 4.4,
-      "reviews_count": 9429,
-      "bought": "500+/mo",
+      "reviews_count": 9430,
+      "bought": "600+/mo",
       "specs": {
         "bar": "18 in",
         "motor": "15 A",
@@ -122,7 +123,7 @@
       "price_checked": "2026-12-03",
       "price": 89.00,
       "rating": 4.4,
-      "reviews_count": 2612,
+      "reviews_count": 2624,
       "bought": "500+/mo",
       "specs": {
         "bar": "16 in",
@@ -157,8 +158,8 @@
       "image": "https://m.media-amazon.com/images/I/61gJjkhqJIL._AC_SL1500_.jpg",
       "price_checked": "2026-12-03",
       "price": 118.00,
-      "rating": 4.4,
-      "reviews_count": 1493,
+      "rating": 4.3,
+      "reviews_count": 1494,
       "bought": "100+/mo",
       "specs": {
         "bar": "16 in",
@@ -265,8 +266,8 @@
       "price_checked": "2026-12-03",
       "price": 72.00,
       "rating": 4.1,
-      "reviews_count": 136,
-      "bought": "200+/mo",
+      "reviews_count": 137,
+      "bought": "100+/mo",
       "specs": {
         "bar": "18 in",
         "motor": "15 A",
@@ -301,7 +302,7 @@
       "price_checked": "2026-12-03",
       "price": 89.00,
       "rating": 4.4,
-      "reviews_count": 655,
+      "reviews_count": 656,
       "specs": {
         "bar": "16 in",
         "motor": "12 A",
@@ -335,9 +336,9 @@
       "image": "https://m.media-amazon.com/images/I/71x2ilmHobL._AC_SL1500_.jpg",
       "price_checked": "2026-12-03",
       "price": 79.00,
-      "rating": 4.1,
-      "reviews_count": 110,
-      "bought": "100+/mo",
+      "rating": 4.0,
+      "reviews_count": 111,
+      "bought": "300+/mo",
       "specs": {
         "bar": "18 in",
         "motor": "15 A",
@@ -445,7 +446,7 @@
       "brand": "KAKEI",
       "model": "KR-405AZ",
       "image": "https://m.media-amazon.com/images/I/61PdyHQuKEL._AC_SL1500_.jpg",
-      "price": 129.99,
+      "price": 69.99,
       "rating": 3.7,
       "reviews_count": 35,
       "flag": "Wrench-only tensioning; power figures don't agree",
@@ -454,7 +455,7 @@
         "Chain tension needs a wrench on two hex nuts. The listing calls tool-free knobs 'fragile', but every saw on this page has tool-free or tool-less tensioning.",
         "The title says 15 A and '2200W peak', and the spec table says 2.8 hp. A 15 A motor on a 120 V outlet draws at most 1,800 W, so the peak and horsepower figures don't describe what the motor can sustain.",
         "The bullets say it cuts logs up to 14 inches, less than the 16-inch bar suggests.",
-        "At $129.99 it costs about $58 more than the WEN CP1518, which has an 18 in bar, a 15 A motor and tool-free tensioning."
+        "At $69.99 it costs about the same as the WEN CP1518, which has an 18 in bar, a 15 A motor and tool-free tensioning."
       ]
     }
   ],

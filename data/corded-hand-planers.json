@@ -3,9 +3,10 @@
   "title": "The 10 Best Electric Hand Planers",
   "subtitle": "Corded power planers for trimming doors, flattening boards and chamfering edges, ranked from live Amazon data.",
   "intro": "An electric hand planer shaves wood down fast: trim a sticking door, flatten a cupped board, or take a beam down to size. We ranked 10 corded best-sellers on rating, review volume and features (a cut depth of 1/8 inch or more, a rabbeting guide, dust ejection to either side and a kickstand that protects the blades). Most cut 3-1/4 inches wide; WEN also sells a narrow 2-3/8-inch model and a wide 4-3/8-inch one for 2x4s. They run from about $31 for WEN's 6528 to $292 for Makita's KP0810.",
-  "data_captured": "2026-11-27",
+  "data_captured": "2026-12-03",
   "audited": "2026-11-13",
   "changelog": [
+    {"date": "2026-12-03", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Makita KP0800K dropped from $199.39 to $180.17."},
     {"date": "2026-12-01", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Masitke 191 rose from $59.99 to $64.99."},
     {"date": "2026-11-27", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-11-25", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -85,7 +86,7 @@
       "price_checked": "2026-12-03",
       "price": 42.44,
       "rating": 4.5,
-      "reviews_count": 8006,
+      "reviews_count": 8010,
       "bought": "1K+/mo",
       "specs": {
         "width": "3-1/4 in",
@@ -104,7 +105,7 @@
       "best_for": "Doors, trim and general DIY planing.",
       "skip_if": "You plane wide 2x4 faces; the 6534 cuts 4-3/8 inches.",
       "pros": [
-        "8,006 reviews at 4.5 stars",
+        "8,010 reviews at 4.5 stars",
         "1/8-in depth, 16 stops",
         "Kickstand, rabbet guide, 2-year warranty"
       ],
@@ -122,7 +123,7 @@
       "price_checked": "2026-12-03",
       "price": 31.35,
       "rating": 4.5,
-      "reviews_count": 2283,
+      "reviews_count": 2284,
       "bought": "200+/mo",
       "specs": {
         "width": "2-3/8 in",
@@ -159,7 +160,7 @@
       "price_checked": "2026-12-03",
       "price": 56.44,
       "rating": 4.5,
-      "reviews_count": 2715,
+      "reviews_count": 2714,
       "bought": "400+/mo",
       "specs": {
         "width": "4-3/8 in",
@@ -251,7 +252,7 @@
       "price_checked": "2026-12-03",
       "price": 46.67,
       "rating": 4.4,
-      "reviews_count": 231,
+      "reviews_count": 233,
       "bought": "50+/mo",
       "specs": {
         "width": "3-1/4 in",
@@ -324,7 +325,7 @@
       "price_checked": "2026-12-03",
       "price": 48.99,
       "rating": 4.2,
-      "reviews_count": 36,
+      "reviews_count": 37,
       "bought": "200+/mo",
       "specs": {"width": "3-1/4 in", "depth": "3 mm (30 stops)", "motor": "7.5 A", "speed": "16,000 rpm", "weight": "6.75 lb"},
       "features": {"deep_cut": true, "rabbet": false, "dual_dust": true, "kickstand": false},
@@ -386,7 +387,7 @@
       "model": "KP0800K",
       "image": "https://m.media-amazon.com/images/I/61QoaWCr9DL._AC_SL1500_.jpg",
       "price_checked": "2026-12-02",
-      "price": 199.39,
+      "price": 180.17,
       "rating": 4.7,
       "reviews_count": 823,
       "bought": "50+/mo",
@@ -412,7 +413,7 @@
         "Tool case and guide"
       ],
       "cons": [
-        "$199.39",
+        "$180.17",
         "1-year warranty"
       ]
     }
