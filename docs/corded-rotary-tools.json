@@ -6,7 +6,7 @@
  "title": "The 10 Best Corded Rotary Tools",
  "subtitle": "Dremel and its rivals for cutting, sanding, engraving, polishing and grinding small parts, ranked from live Amazon data.",
  "intro": "A rotary tool spins small bits at up to 35,000 rpm or more to cut bolts, sand curves, engrave, polish and sharpen. We ranked 10 corded best-sellers on rating, review volume and features (electronic speed control that holds rpm under load, a keyless chuck, a flex shaft and a big accessory kit). Dremel's tools take the widest range of attachments; the budget kits pack in more bits for less. They run from about $22 for WEN's 2305 to $99 for Dremel's 4300.",
- "data_captured": "2026-11-27",
+ "data_captured": "2026-12-04",
  "audited": "2026-11-06",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -42,7 +42,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 125,
+   "reviews_count": 129,
    "score": 90,
    "award": "Best Overall",
    "best_for": "A budget kit with a keyless chuck.",
@@ -83,11 +83,11 @@
    "price": 32.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2224,
+   "reviews_count": 2250,
    "score": 88,
    "award": null,
    "best_for": "The most complete budget kit: chuck, guard, locator and flex shaft.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A 1.5A kit with a 3-jaw chuck as well as collets, a 42-inch flex shaft, a cutting guard, a drill locator, an assist handle and 129 accessories in a case.",
    "pros": [
     "3-jaw chuck plus 4 collets",
@@ -124,16 +124,16 @@
    "price": 98.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 9292,
+   "reviews_count": 9297,
    "score": 87,
    "award": "Money No Object",
    "best_for": "Heavy users who swap bits all day.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "5K+/mo",
    "verdict": "Dremel's top corded tool: its most powerful motor with electronic feedback, a universal 3-jaw chuck that takes every Dremel shank size without changing collets, a pivoting LED light, ball bearings and replaceable brushes.",
    "pros": [
     "3-jaw chuck takes any Dremel shank",
     "Pivot light attachment",
-    "9,292 reviews at 4.7 stars; replaceable brushes"
+    "9,297 reviews at 4.7 stars; replaceable brushes"
    ],
    "cons": [
     "$98.99",
@@ -165,14 +165,14 @@
    "price": 22.54,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 17515,
+   "reviews_count": 17519,
    "score": 85,
    "award": "Best Budget",
    "best_for": "Occasional cutting, sanding and polishing on a budget.",
    "bought_last_month": "1K+/mo",
    "verdict": "The most-reviewed rotary tool here and one of the cheapest: variable speed, a spindle lock, a flex shaft and 80 accessories for about $22.",
    "pros": [
-    "17,515 reviews",
+    "17,519 reviews",
     "Flex shaft and 80 accessories",
     "$22.54"
    ],
@@ -206,11 +206,11 @@
    "price": 49.97,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4049,
+   "reviews_count": 4066,
    "score": 85,
    "award": null,
    "best_for": "A big kit with a stronger motor than the WENs.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "One of the best-selling rotary kits: a 1.5A motor, six speeds, four collet sizes, a flex shaft and 139 accessories.",
    "pros": [
     "2,000+ sold last month",
@@ -247,11 +247,11 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 227,
+   "reviews_count": 239,
    "score": 84,
    "award": null,
    "best_for": "Beginners who want a two-handed grip and a full kit for about $30.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A gray DEKOPRO kit with a 1.4 A motor, six speed settings from 8,000 to 35,000 rpm, a flex shaft, an assist handle, a cover shield and 127 accessories in a case.",
    "pros": [
     "127 accessories and a flex shaft",
@@ -288,7 +288,7 @@
    "price": 36.35,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 92,
+   "reviews_count": 93,
    "score": 84,
    "award": null,
    "best_for": "Sharpening a chainsaw as well as general rotary work.",
@@ -326,10 +326,10 @@
    "name": "Dremel 4000-2/32 Rotary Tool Kit, Engraver, Polisher & Sander",
    "brand": "Dremel",
    "model": "4000-2/32",
-   "price": 84.99,
+   "price": 94.22,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 940,
+   "reviews_count": 948,
    "score": 83,
    "award": null,
    "best_for": "Regular use on metal, wood and plastic with the full Dremel accessory range.",
@@ -370,11 +370,11 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 878,
+   "reviews_count": 893,
    "score": 76,
    "award": null,
    "best_for": "A real Dremel for crafts and light DIY.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "Dremel's entry corded tool: a 1.2A motor, 5,000-35,000 rpm and a 6-foot cord, with access to the Dremel accessory range for $31 less than the 4000.",
    "pros": [
     "Dremel build and accessory range",
@@ -411,11 +411,11 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 673,
+   "reviews_count": 684,
    "score": 75,
    "award": null,
    "best_for": "A simple, well-rated budget tool without a flex shaft.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A 180 W tool that reaches 35,000 rpm with a soft grip and 61 accessories, rated 4.4 stars.",
    "pros": [
     "4.4 stars",
@@ -461,7 +461,7 @@
     "The whole point of a flex-shaft tool is a shaft that bends, yet the listing warns that the flexible shaft 'must not be bent during use' or it will be irreversibly damaged.",
     "The spec table lists the power source as 'Cordless Rotary Tool Pink' for a corded, pedal-controlled machine, so the listing's details can't be trusted."
    ],
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "image": "https://m.media-amazon.com/images/I/71S8IwEhD7L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0F4XS1WS1?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/corded-rotary-tools.html#avoid-B0F4XS1WS1"
@@ -490,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Dremel 4000-2/32 rose from $84.99 to $94.22."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Dremel 4000-2/32 rose from $71.81 to $84.99."

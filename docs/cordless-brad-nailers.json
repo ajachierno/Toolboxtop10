@@ -6,7 +6,7 @@
  "title": "The 10 Best Cordless Brad Nailers",
  "subtitle": "Battery-powered 18-gauge brad nailers ranked from live Amazon data, for trim, baseboard, and cabinet work.",
  "intro": "These are the best-selling cordless 18-gauge brad nailers on Amazon right now, scored on rating, review volume, and a few features that matter on this tool: a complete kit, a brushless motor, a firing-mode switch, and tool-free jam release. The list runs from a $108 WEN kit to $300+ DEWALT and Milwaukee bare tools. Where a listing doesn't state a spec, we leave it blank rather than guess.",
- "data_captured": "2026-11-27",
+ "data_captured": "2026-12-04",
  "audited": "2026-10-07",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -42,11 +42,11 @@
    "price": 359.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3446,
+   "reviews_count": 3447,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Starting on DEWALT 20V with the best-rated nailer.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The DCN680 with a battery and charger. Same 4.8-star tool as the bare version, for buyers starting on DEWALT 20V.",
    "pros": [
     "Brushless motor",
@@ -77,47 +77,6 @@
   },
   {
    "rank": 2,
-   "asin": "B0BRTC5VN7",
-   "name": "Metabo HPT 18 Gauge Brushless Cordless Brad Nailer Kit (NT1850DFT)",
-   "brand": "Metabo HPT",
-   "model": "NT1850DFT",
-   "price": 279.8,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 252,
-   "score": 93,
-   "award": null,
-   "best_for": "Metabo HPT users who want brushless speed and a firing-mode switch.",
-   "bought_last_month": "50+/mo",
-   "verdict": "Metabo HPT's brushless air-spring nailer: lighter and faster than the NT1850DG, with a firing-mode switch.",
-   "pros": [
-    "Brushless motor and air spring drive, up to 2 nails per second",
-    "Up to 1,300 nails per charge (Metabo HPT's figure)",
-    "Sequential or bump fire switch, tool-less depth",
-    "Metabo HPT lifetime warranty"
-   ],
-   "cons": [
-    "$279.80 against $119 for the NT1850DG",
-    "Sold by a third-party seller (AB Promise)"
-   ],
-   "specs": {
-    "voltage": "18V (MultiVolt)",
-    "nails": "5/8 to 2 in",
-    "battery": "2.0Ah battery + charger",
-    "mechanism": "Air spring"
-   },
-   "features": {
-    "kit": true,
-    "brushless": true,
-    "mode_select": true,
-    "tool_free_jam": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71N94ToykCL._AC_SX425_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0BRTC5VN7?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-brad-nailers.html#B0BRTC5VN7"
-  },
-  {
-   "rank": 3,
    "asin": "B07KHBZ2BP",
    "name": "CRAFTSMAN V20 Cordless Brad Nailer, 18 Gauge, with Battery and Charger (CMCN618C1)",
    "brand": "CRAFTSMAN",
@@ -125,7 +84,7 @@
    "price": 219.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3153,
+   "reviews_count": 3156,
    "score": 92,
    "award": null,
    "best_for": "Starting fresh: a complete brad nailer kit sold by Amazon.",
@@ -156,6 +115,47 @@
    "image": "https://m.media-amazon.com/images/I/71gAUZoiv5L._AC_SX425_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B07KHBZ2BP?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/cordless-brad-nailers.html#B07KHBZ2BP"
+  },
+  {
+   "rank": 3,
+   "asin": "B0BRTC5VN7",
+   "name": "Metabo HPT 18 Gauge Brushless Cordless Brad Nailer Kit (NT1850DFT)",
+   "brand": "Metabo HPT",
+   "model": "NT1850DFT",
+   "price": 279.8,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 253,
+   "score": 92,
+   "award": null,
+   "best_for": "Metabo HPT users who want brushless speed and a firing-mode switch.",
+   "bought_last_month": "50+/mo",
+   "verdict": "Metabo HPT's brushless air-spring nailer: lighter and faster than the NT1850DG, with a firing-mode switch.",
+   "pros": [
+    "Brushless motor and air spring drive, up to 2 nails per second",
+    "Up to 1,300 nails per charge (Metabo HPT's figure)",
+    "Sequential or bump fire switch, tool-less depth",
+    "Metabo HPT lifetime warranty"
+   ],
+   "cons": [
+    "$279.80 against $119 for the NT1850DG",
+    "Sold by a third-party seller (AB Promise)"
+   ],
+   "specs": {
+    "voltage": "18V (MultiVolt)",
+    "nails": "5/8 to 2 in",
+    "battery": "2.0Ah battery + charger",
+    "mechanism": "Air spring"
+   },
+   "features": {
+    "kit": true,
+    "brushless": true,
+    "mode_select": true,
+    "tool_free_jam": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71N94ToykCL._AC_SX425_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0BRTC5VN7?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-brad-nailers.html#B0BRTC5VN7"
   },
   {
    "rank": 4,
@@ -212,7 +212,7 @@
    "score": 88,
    "award": null,
    "best_for": "A brushless kit with a USB-C battery at a mid-range price.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A brushless kit at a mid-range price. The battery charges over USB-C, and SKIL claims up to 1,000 nails per charge.",
    "pros": [
     "Brushless motor",
@@ -249,7 +249,7 @@
    "price": 279.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 824,
+   "reviews_count": 826,
    "score": 86,
    "award": null,
    "best_for": "Milwaukee M18 owners who want zero ramp-up and two firing modes.",
@@ -374,7 +374,7 @@
    "price": 108.0,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 714,
+   "reviews_count": 718,
    "score": 78,
    "award": "Best Budget",
    "best_for": "Occasional trim work with the cheapest complete kit.",
@@ -458,13 +458,13 @@
    "price": 31.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 30,
+   "reviews_count": 31,
    "flag": "Fires 5/8 in brads only",
    "verdict": "A small USB-C stapler sold as a brad nailer. It only takes 5/8 in brads, yet the listing recommends it for framing, flooring, and drywall.",
    "reasons": [
     "Takes one brad length, 5/8 in (15 mm). Baseboard and casing usually need 1-1/4 to 2 in, which every pick above can drive",
     "The listing says it's ideal for construction framing, flooring, and drywall install. A 5/8 in 18-gauge brad can't do any of those",
-    "Rated at up to 30 nails per minute; the WORX WX842L is rated at 80",
+    "Rated at up to 31 nails per minute; the WORX WX842L is rated at 80",
     "The manufacturer part number field holds a French product name, not a part number"
    ],
    "bought_last_month": null,
@@ -500,6 +500,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Metabo HPT NT1850DFT rose from $259 to $279.80."

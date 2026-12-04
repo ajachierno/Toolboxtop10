@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Rotary Hammers",
   "subtitle": "Battery-powered SDS-Plus rotary hammers for concrete and masonry, ranked from live Amazon data.",
   "intro": "We ranked 10 cordless SDS-Plus best-sellers on rating, review volume, and features (vibration control, a clutch or bind-up sensor, and a battery in the box). Most name-brand hammers are sold as bare tools for people who already own the batteries. The list runs from a $77 bare tool for DEWALT packs to a $325 Milwaukee M18, and includes two complete kits under $120.",
-  "data_captured": "2026-11-27",
+  "data_captured": "2026-12-04",
   "audited": "2026-11-27",
   "changelog": [
+    {"date": "2026-12-04", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-04", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2912-20 rose from $287 to $314.77."},
     {"date": "2026-12-01", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the MtiolHig 1\" SDS-Plus 3J rose from $59.99 to $85.99; the PandaTOP SDS Plus 20V rose from $63.99 to $79.99; the Seesii EH09P-US rose from $103.99 to $129.99."},
     {"date": "2026-11-27", "note": "Full audit. All 10 picks are still current best sellers and stay. Prices, ratings and review counts re-checked."},
@@ -90,7 +91,7 @@
       "price_checked": "2026-12-04",
       "price": 256.99,
       "rating": 4.7,
-      "reviews_count": 3482,
+      "reviews_count": 3486,
       "bought": "1K+/mo",
       "specs": {
         "platform": "DEWALT 20V MAX",
@@ -129,7 +130,7 @@
       "price_checked": "2026-12-04",
       "price": 79.99,
       "rating": 4.3,
-      "reviews_count": 96,
+      "reviews_count": 92,
       "bought": "100+/mo",
       "specs": {
         "platform": "DEWALT 20V MAX (fits)",
@@ -167,7 +168,7 @@
       "price_checked": "2026-12-04",
       "price": 119.99,
       "rating": 4.5,
-      "reviews_count": 120,
+      "reviews_count": 127,
       "bought": "100+/mo",
       "specs": {
         "platform": "Seesii (Makita 18V-compatible)",
@@ -204,9 +205,9 @@
       "image": "https://m.media-amazon.com/images/I/61ukA6SXpAL._AC_SL1500_.jpg",
       "price_checked": "2026-12-04",
       "price": 314.77,
-      "rating": 4.7,
-      "reviews_count": 646,
-      "bought": "200+/mo",
+      "rating": 4.6,
+      "reviews_count": 648,
+      "bought": "100+/mo",
       "specs": {
         "platform": "Milwaukee M18",
         "impact": null,
@@ -243,7 +244,7 @@
       "price_checked": "2026-12-04",
       "price": 299.00,
       "rating": 4.8,
-      "reviews_count": 1025,
+      "reviews_count": 1026,
       "bought": "50+/mo",
       "specs": {
         "platform": "Milwaukee M18",
@@ -258,11 +259,11 @@
         "safety_clutch": false,
         "kit": false
       },
-      "verdict": "Milwaukee's M18 1\" SDS Plus hammer, rated 4.8 stars on 1,025 reviews with a 5-year tool warranty. The listing is thin: it gives no impact energy and doesn't mention anti-vibration or a clutch, and at $299 from a third-party seller it's the most expensive hammer on the page.",
+      "verdict": "Milwaukee's M18 1\" SDS Plus hammer, rated 4.8 stars on 1,026 reviews with a 5-year tool warranty. The listing is thin: it gives no impact energy and doesn't mention anti-vibration or a clutch, and at $299 from a third-party seller it's the most expensive hammer on the page.",
       "best_for": "M18 owners who want a well-reviewed 1\" hammer and don't mind paying for it.",
       "skip_if": "You want published impact energy or the best price; the 2912-20 FUEL costs less.",
       "pros": [
-        "4.8 stars on 1,025 reviews",
+        "4.8 stars on 1,026 reviews",
         "5-year tool warranty per the listing",
         "Runs on M18 batteries"
       ],
@@ -281,7 +282,7 @@
       "price_checked": "2026-12-04",
       "price": 162.94,
       "rating": 4.7,
-      "reviews_count": 133,
+      "reviews_count": 136,
       "bought": "50+/mo",
       "specs": {
         "platform": "Bosch 18V",
@@ -356,8 +357,8 @@
       "image": "https://m.media-amazon.com/images/I/71MuIVmDbOL._AC_SL1500_.jpg",
       "price_checked": "2026-12-04",
       "price": 129.99,
-      "rating": 4.6,
-      "reviews_count": 189,
+      "rating": 4.5,
+      "reviews_count": 195,
       "bought": "50+/mo",
       "specs": {
         "platform": "Seesii 18V (takes Makita 18V packs)",
@@ -396,8 +397,8 @@
       "price_checked": "2026-12-04",
       "price": 85.99,
       "rating": 4.2,
-      "reviews_count": 61,
-      "bought": "50+/mo",
+      "reviews_count": 63,
+      "bought": "100+/mo",
       "specs": {
         "platform": "DEWALT 20V MAX (fits)",
         "impact": "3 J",

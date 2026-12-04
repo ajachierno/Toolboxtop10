@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded LED Work Lights",
   "subtitle": "Tripod and hanging LED work lights for job sites, garages and remodels, ranked from live Amazon data.",
   "intro": "A corded LED work light floods a room, garage or job site with daylight-white light all day without a battery. We ranked 10 best-sellers on rating, review volume and features (a wet-location or IP66 rating, a stated wattage, dimming or color control and a telescoping tripod). Be careful with brightness claims: most budget lights quote 21,000-32,000 lumens without a test standard. A listed wattage is a better reality check, since today's LEDs make roughly 100-150 lumens per watt. They run from about $49 for Wufoty's 2-head tripod light to $120 for LUTEC's tripod light or NS's 150 W hanging light.",
-  "data_captured": "2026-11-27",
+  "data_captured": "2026-12-04",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-04", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Szwbee 4-head tripod rose from $59.49 to $69.99; the SOARFLY 3-head tripod dropped from $59.99 to $49.97; the Zetunlo 3-head tripod dropped from $64.99 to $59.52."},
     {"date": "2026-12-02", "note": "Prices re-checked on 6 of 11 listings. Biggest price moves: the NS 150W high bay dropped from $119.99 to $107.99."},
     {"date": "2026-12-01", "note": "Prices re-checked on 6 of 11 listings. Biggest price moves: the Jefedana 3-head tripod rose from $50.39 to $62.99; the NS 150W high bay rose from $95.99 to $119.99; the LUTEC 15000 lm tripod rose from $94.04 to $109.99."},
     {"date": "2026-11-30", "note": "Prices re-checked on 6 of 11 listings. Biggest price moves: the Jefedana 3-head tripod dropped from $62.99 to $50.39."},
@@ -89,8 +90,8 @@
       "price_checked": "2026-12-04",
       "price": 109.99,
       "rating": 4.6,
-      "reviews_count": 997,
-      "bought": "300+/mo",
+      "reviews_count": 999,
+      "bought": "400+/mo",
       "specs": {
         "lumens": "15,000",
         "watts": "105 W",
@@ -108,7 +109,7 @@
       "best_for": "Job sites and garages where you want a light you can trust in the rain.",
       "skip_if": "You want a taller stand; it tops out at 5 ft 6 in.",
       "pros": [
-        "997 reviews at 4.6 stars",
+        "999 reviews at 4.6 stars",
         "ETL listed for wet locations",
         "Honest 105 W / 15,000 lm"
       ],
@@ -125,7 +126,7 @@
       "image": "https://m.media-amazon.com/images/I/71O9EQtp0EL._AC_SL1500_.jpg",
       "price": 59.99,
       "rating": 4.6,
-      "reviews_count": 692,
+      "reviews_count": 695,
       "specs": {
         "lumens": "22,000 (title) / 21,000 (spec)",
         "watts": null,
@@ -158,9 +159,9 @@
       "brand": "Zetunlo",
       "model": "3-head tripod",
       "image": "https://m.media-amazon.com/images/I/61tT1KI5PlL._AC_SL1500_.jpg",
-      "price": 64.99,
+      "price": 59.52,
       "rating": 4.5,
-      "reviews_count": 992,
+      "reviews_count": 995,
       "specs": {
         "lumens": "21,000",
         "watts": "210 W",
@@ -193,9 +194,9 @@
       "brand": "JDZKOMKE",
       "model": "3-head tripod",
       "image": "https://m.media-amazon.com/images/I/71NVFi4+BsL._AC_SL1500_.jpg",
-      "price": 53.69,
+      "price": 54.99,
       "rating": 4.6,
-      "reviews_count": 217,
+      "reviews_count": 219,
       "bought": "800+/mo",
       "specs": {
         "lumens": "21,000",
@@ -232,7 +233,7 @@
       "price_checked": "2026-12-04",
       "price": 61.98,
       "rating": 4.6,
-      "reviews_count": 484,
+      "reviews_count": 485,
       "specs": {
         "lumens": "14,000",
         "watts": null,
@@ -265,10 +266,10 @@
       "brand": "Szwbee",
       "model": "4-head tripod",
       "image": "https://m.media-amazon.com/images/I/61E3YR8kgfL._AC_SL1500_.jpg",
-      "price": 59.49,
-      "rating": 4.2,
-      "reviews_count": 187,
-      "bought": "500+/mo",
+      "price": 69.99,
+      "rating": 4.3,
+      "reviews_count": 189,
+      "bought": "1K+/mo",
       "specs": {
         "lumens": "32,000",
         "watts": "280 W",
@@ -291,7 +292,7 @@
         "IP66"
       ],
       "cons": [
-        "4.2 stars",
+        "4.3 stars",
         "Bulky"
       ]
     },
@@ -304,7 +305,7 @@
       "price_checked": "2026-12-04",
       "price": 62.99,
       "rating": 4.5,
-      "reviews_count": 614,
+      "reviews_count": 623,
       "bought": "900+/mo",
       "specs": {
         "lumens": "21,000",
@@ -338,9 +339,9 @@
       "brand": "SOARFLY",
       "model": "3-head tripod",
       "image": "https://m.media-amazon.com/images/I/61vMaMg9-uL._AC_SL1500_.jpg",
-      "price": 59.99,
+      "price": 49.97,
       "rating": 4.5,
-      "reviews_count": 429,
+      "reviews_count": 431,
       "specs": {
         "lumens": "21,000",
         "watts": null,
@@ -376,7 +377,7 @@
       "price_checked": "2026-12-04",
       "price": 77.99,
       "rating": 4.5,
-      "reviews_count": 109,
+      "reviews_count": 110,
       "bought": "100+/mo",
       "specs": {
         "lumens": "12,000",
@@ -451,7 +452,7 @@
       "price_checked": "2026-12-04",
       "price": 47.59,
       "rating": 4.6,
-      "reviews_count": 193,
+      "reviews_count": 198,
       "bought": "200+/mo",
       "flag": "Sold as 14,000 lumens and 21,000 lumens at once",
       "verdict": "A tripod light whose listing gives two different brightness figures. The Wufoty is $5 more, with the same 2-head design and one consistent 14,000-lumen claim.",

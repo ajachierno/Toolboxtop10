@@ -6,7 +6,7 @@
  "title": "The 10 Best Corded LED Work Lights",
  "subtitle": "Tripod and hanging LED work lights for job sites, garages and remodels, ranked from live Amazon data.",
  "intro": "A corded LED work light floods a room, garage or job site with daylight-white light all day without a battery. We ranked 10 best-sellers on rating, review volume and features (a wet-location or IP66 rating, a stated wattage, dimming or color control and a telescoping tripod). Be careful with brightness claims: most budget lights quote 21,000-32,000 lumens without a test standard. A listed wattage is a better reality check, since today's LEDs make roughly 100-150 lumens per watt. They run from about $49 for Wufoty's 2-head tripod light to $120 for LUTEC's tripod light or NS's 150 W hanging light.",
- "data_captured": "2026-11-27",
+ "data_captured": "2026-12-04",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -29,7 +29,7 @@
  },
  "picks": {
   "best_overall": "B0FCF85D97",
-  "best_budget": null,
+  "best_budget": "B0DHZVRHBV",
   "money_no_object": null
  },
  "products": [
@@ -39,14 +39,14 @@
    "name": "Szwbee 32000 Lumen LED Work Light with Stand, 4-Head Tripod, Remote Control",
    "brand": "Szwbee",
    "model": "4-head tripod",
-   "price": 59.49,
+   "price": 69.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 187,
-   "score": 93,
+   "rating": 4.3,
+   "reviews_count": 189,
+   "score": 94,
    "award": "Best Overall",
    "best_for": "Big spaces and adjustable light for painting or photos.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A 4-head, 280 W IP66 tripod light with a remote that switches it on and off, dims it and changes color temperature from warm 3000K to daylight 6500K. The heads detach.",
    "pros": [
     "Remote, dimming, 4 color temperatures",
@@ -54,7 +54,7 @@
     "IP66"
    ],
    "cons": [
-    "4.2 stars",
+    "4.3 stars",
     "Bulky"
    ],
    "specs": {
@@ -83,14 +83,14 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 997,
+   "reviews_count": 999,
    "score": 92,
    "award": null,
    "best_for": "Job sites and garages where you want a light you can trust in the rain.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "The most-reviewed light here with believable numbers: 15,000 lumens from 105 W, ETL-listed for wet locations, a die-cast aluminum housing and a telescoping tripod to 5 ft 6 in.",
    "pros": [
-    "997 reviews at 4.6 stars",
+    "999 reviews at 4.6 stars",
     "ETL listed for wet locations",
     "Honest 105 W / 15,000 lm"
    ],
@@ -121,10 +121,10 @@
    "name": "Zetunlo 21000 Lumen LED Work Lights with Stand, 3 Head, 16FT Cord, IP66",
    "brand": "Zetunlo",
    "model": "3-head tripod",
-   "price": 64.99,
+   "price": 59.52,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 992,
+   "reviews_count": 995,
    "score": 92,
    "award": null,
    "best_for": "Tall, bright light over a work area.",
@@ -165,7 +165,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 692,
+   "reviews_count": 695,
    "score": 86,
    "award": null,
    "best_for": "Lighting a whole room during a remodel.",
@@ -206,7 +206,7 @@
    "price": 62.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 614,
+   "reviews_count": 623,
    "score": 86,
    "award": null,
    "best_for": "A bright tripod light for indoor work.",
@@ -288,7 +288,7 @@
    "price": 61.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 484,
+   "reviews_count": 485,
    "score": 80,
    "award": null,
    "best_for": "Garage and shop lighting on a budget.",
@@ -326,12 +326,12 @@
    "name": "SOARFLY Upgraded LED Work Lights with Stand, 21000 Lumen, 3-Head, Waterproof Foldable Tripod",
    "brand": "SOARFLY",
    "model": "3-head tripod",
-   "price": 59.99,
+   "price": 49.97,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 429,
+   "reviews_count": 431,
    "score": 80,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A mid-price 3-head light.",
    "bought_last_month": null,
    "verdict": "A 3-head folding tripod light with 360° heads and tempered glass, sold as waterproof.",
@@ -367,10 +367,10 @@
    "name": "JDZKOMKE 21000 Lumens LED Work Lights with Stand, 3 Adjustable Heads",
    "brand": "JDZKOMKE",
    "model": "3-head tripod",
-   "price": 53.69,
+   "price": 54.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 217,
+   "reviews_count": 219,
    "score": 80,
    "award": null,
    "best_for": "A cheap 3-head light for the garage.",
@@ -411,7 +411,7 @@
    "price": 77.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 109,
+   "reviews_count": 110,
    "score": 78,
    "award": null,
    "best_for": "Lighting a whole room from the ceiling during framing and drywall.",
@@ -453,7 +453,7 @@
    "price": 47.59,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 193,
+   "reviews_count": 198,
    "flag": "Sold as 14,000 lumens and 21,000 lumens at once",
    "verdict": "A tripod light whose listing gives two different brightness figures. The Wufoty is $5 more, with the same 2-head design and one consistent 14,000-lumen claim.",
    "reasons": [
@@ -490,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Szwbee 4-head tripod rose from $59.49 to $69.99; the SOARFLY 3-head tripod dropped from $59.99 to $49.97; the Zetunlo 3-head tripod dropped from $64.99 to $59.52."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices re-checked on 6 of 11 listings. Biggest price moves: the NS 150W high bay dropped from $119.99 to $107.99."
