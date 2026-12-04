@@ -7,7 +7,7 @@
  "subtitle": "Dremel and its rivals for cutting, sanding, engraving, polishing and grinding small parts, ranked from live Amazon data.",
  "intro": "A rotary tool spins small bits at up to 35,000 rpm or more to cut bolts, sand curves, engrave, polish and sharpen. We ranked 10 corded best-sellers on rating, review volume and features (electronic speed control that holds rpm under load, a keyless chuck, a flex shaft and a big accessory kit). Dremel's tools take the widest range of attachments; the budget kits pack in more bits for less. They run from about $22 for WEN's 2305 to $99 for Dremel's 4300.",
  "data_captured": "2026-12-04",
- "audited": "2026-11-06",
+ "audited": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -363,6 +363,47 @@
   },
   {
    "rank": 9,
+   "asin": "B0C3V71FCH",
+   "name": "ValueMax Rotary Tool Kit, Corded Rotary Tool and Accessories, 1.2-Amp Variable Speed, 120 Pcs Accessories, Carrying Bag",
+   "brand": "ValueMax",
+   "model": "V004148",
+   "price": 18.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 310,
+   "score": 80,
+   "award": null,
+   "best_for": "Occasional crafts, sanding and polishing on a small budget.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A 1.2 A variable-speed rotary tool with 120 accessories and a zippered case for under $20. The collets take Dremel-size bits, so you can buy accessories from the bigger brands later.",
+   "pros": [
+    "$18.99",
+    "120 accessories",
+    "Takes standard Dremel-size bits"
+   ],
+   "cons": [
+    "1.2 A motor",
+    "No flex shaft"
+   ],
+   "specs": {
+    "speed": "8,000-35,000 rpm, variable",
+    "motor": "1.2 A",
+    "chuck": "2 collet sizes",
+    "kit": "120 accessories, zippered case",
+    "weight": "2.4 lb (kit)"
+   },
+   "features": {
+    "electronic_speed": false,
+    "keyless_chuck": false,
+    "flex_shaft": false,
+    "big_kit": true
+   },
+   "image": "https://m.media-amazon.com/images/I/81ZSaT3HoRL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0C3V71FCH?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-rotary-tools.html#B0C3V71FCH"
+  },
+  {
+   "rank": 10,
    "asin": "B0CWBLTK5Y",
    "name": "Dremel 3100-1/15 Rotary Tool Kit with 1 Attachment and 15 Accessories",
    "brand": "Dremel",
@@ -401,47 +442,6 @@
    "image": "https://m.media-amazon.com/images/I/61YUqPTZGaL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0CWBLTK5Y?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/corded-rotary-tools.html#B0CWBLTK5Y"
-  },
-  {
-   "rank": 10,
-   "asin": "B0DLWNRJBR",
-   "name": "HARDELL 180W Corded Rotary Tool Kit, 8000-35000 RPM, 61 Accessories",
-   "brand": "HARDELL",
-   "model": "180W",
-   "price": 29.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 684,
-   "score": 75,
-   "award": null,
-   "best_for": "A simple, well-rated budget tool without a flex shaft.",
-   "bought_last_month": "700+/mo",
-   "verdict": "A 180 W tool that reaches 35,000 rpm with a soft grip and 61 accessories, rated 4.4 stars.",
-   "pros": [
-    "4.4 stars",
-    "Up to 35,000 rpm",
-    "$29.99"
-   ],
-   "cons": [
-    "No flex shaft",
-    "Collet sizes not listed"
-   ],
-   "specs": {
-    "speed": "8,000-35,000 rpm, 6 speeds",
-    "motor": "180 W",
-    "chuck": null,
-    "kit": "61 accessories",
-    "weight": null
-   },
-   "features": {
-    "electronic_speed": false,
-    "keyless_chuck": false,
-    "flex_shaft": false,
-    "big_kit": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71MtAPdWJ5L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DLWNRJBR?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-rotary-tools.html#B0DLWNRJBR"
   }
  ],
  "avoid": [
@@ -492,7 +492,7 @@
  "changelog": [
   {
    "date": "2026-12-04",
-   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Dremel 4000-2/32 rose from $84.99 to $94.22."
+   "note": "Replaced the HARDELL 180W, which has dropped out of Amazon's rotary tool best-sellers, with the ValueMax V004148 ($18.99). Prices, ratings and review counts re-checked on the rest."
   },
   {
    "date": "2026-12-04",

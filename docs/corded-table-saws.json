@@ -6,8 +6,8 @@
  "title": "The 10 Best Corded Table Saws",
  "subtitle": "Portable jobsite and benchtop table saws that plug in, ranked from live Amazon data.",
  "intro": "We ranked 10 corded jobsite and benchtop table saws from Amazon's table saw best-sellers on rating, review volume, and features: an included stand, a rack and pinion fence, dado capability, and soft start. They run from a $170 benchtop saw to $648 for the SKILSAW SPT99-11, with either a 10-inch blade or the more portable 8-1/4-inch size.",
- "data_captured": "2026-11-27",
- "audited": "2026-09-27",
+ "data_captured": "2026-12-04",
+ "audited": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -29,7 +29,7 @@
  },
  "picks": {
   "best_overall": "B0FKHGHLZZ",
-  "best_budget": "B08F9RFJ2K",
+  "best_budget": "B0DHS4RHR8",
   "money_no_object": "B0CKS6G6TC"
  },
  "products": [
@@ -42,11 +42,11 @@
    "price": 475.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 203,
+   "reviews_count": 206,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Cutting wood and metal, with dado plate and cross-cut sled included.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The only saw here that ships with a zero-clearance throat plate, a dado plate, and a cross-cut sled, and its blade is rated for mild steel and aluminum as well as wood. It's a newer listing that's already selling 200+ a month.",
    "pros": [
     "Dado plate, zero-clearance plate, and cross-cut sled included",
@@ -88,9 +88,9 @@
    "model": "GTS15-10",
    "price": 549.0,
    "currency": "USD",
-   "rating": 4.7,
+   "rating": 4.8,
    "reviews_count": 205,
-   "score": 94,
+   "score": 95,
    "award": "Money No Object",
    "best_for": "Shared jobsite circuits and quick setup with the gravity-rise stand.",
    "bought_last_month": "100+/mo",
@@ -130,53 +130,6 @@
   },
   {
    "rank": 3,
-   "asin": "B08F9RFJ2K",
-   "name": "SKIL 15 Amp 10-Inch Jobsite Table Saw with Folding Stand (TS6307-00)",
-   "brand": "SKIL",
-   "model": "TS6307-00",
-   "price": 279.0,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 3087,
-   "score": 92,
-   "award": "Best Budget",
-   "best_for": "A 10-inch saw with a good fence and built-in legs for about $300.",
-   "bought_last_month": "2K+/mo",
-   "verdict": "Amazon's #1 table saw right now: a 10-inch saw with rack and pinion fence rails and legs that fold into the body, for about half the price of the DEWALT. The rip is 7 inches shorter.",
-   "pros": [
-    "Rack and pinion fence rails keep the fence parallel to the blade",
-    "Integrated folding legs, so no separate stand to buy",
-    "Takes an 8\" dado stack up to 5/8\" wide (dado insert sold separately)",
-    "Cuts a 4x4 in one pass at 90 degrees",
-    "3-year limited warranty; sold and shipped by Amazon"
-   ],
-   "cons": [
-    "25-1/2\" rip is short of the DEWALT's 32-1/2\"",
-    "The listing doesn't say it has soft start",
-    "At $279 it sits right at our $300 budget line"
-   ],
-   "specs": {
-    "type": "Jobsite",
-    "power": "15 A",
-    "blade": "10\"",
-    "rip": "25-1/2\"",
-    "max_rpm": 4600,
-    "fence": "Rack & pinion",
-    "stand": "Folding, built in",
-    "weight": "51.2 lb"
-   },
-   "features": {
-    "stand": true,
-    "rack_pinion_fence": true,
-    "dado": true,
-    "soft_start": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61pTjnqf86L._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B08F9RFJ2K?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-table-saws.html#B08F9RFJ2K"
-  },
-  {
-   "rank": 4,
    "asin": "B08ZH2HG6G",
    "name": "DEWALT Portable Table Saw with Stand, 8-1/4 inch, up to 48-Degree Angle Cuts (DWE7485WS)",
    "brand": "DEWALT",
@@ -184,7 +137,7 @@
    "price": 424.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1100,
+   "reviews_count": 1103,
    "score": 92,
    "award": null,
    "best_for": "The compact DEWALT with a stand, if you have no bench for it.",
@@ -221,7 +174,7 @@
    "page_url": "https://toolboxtop10.com/corded-table-saws.html#B08ZH2HG6G"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B00F2CGXGG",
    "name": "DEWALT 10-Inch Jobsite Table Saw with Foldable Rolling Stand, 15 Amp, 32-1/2-Inch Rip Capacity (DWE7491RS)",
    "brand": "DEWALT",
@@ -229,7 +182,7 @@
    "price": 699.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5815,
+   "reviews_count": 5818,
    "score": 91,
    "award": null,
    "best_for": "Ripping full plywood sheets, with a rolling stand included.",
@@ -268,7 +221,7 @@
    "page_url": "https://toolboxtop10.com/corded-table-saws.html#B00F2CGXGG"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B07657FP2G",
    "name": "SKILSAW 10 Inch Heavy Duty Worm Drive Table Saw with Stand (SPT99-11)",
    "brand": "SKILSAW",
@@ -289,7 +242,7 @@
     "Rack and pinion fence"
    ],
    "cons": [
-    "The listing gives only a 1-year limited warranty, against 3 years for the DEWALT and SKIL TS6307",
+    "The listing gives only a 1-year limited warranty, against 3 years for the DEWALT and the Evolution R10TS",
     "94.3 lb",
     "Among the most expensive saws here"
    ],
@@ -314,6 +267,51 @@
    "page_url": "https://toolboxtop10.com/corded-table-saws.html#B07657FP2G"
   },
   {
+   "rank": 6,
+   "asin": "B0DVCZWB19",
+   "name": "Evolution R10TS 10\" Jobsite Table Saw, Zero-Clearance Throat Plate, Dado Plate Included, 15A Motor, 26\" Rip",
+   "brand": "EVOLUTION",
+   "model": "R10TS",
+   "price": 400.0,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 206,
+   "score": 90,
+   "award": null,
+   "best_for": "Someone who wants dado capability and a rack and pinion fence without buying a full-size saw.",
+   "bought_last_month": "100+/mo",
+   "verdict": "Evolution's 10-inch jobsite saw with a rack and pinion fence, a 26-inch rip, a 3-3/8 in cut depth and a soft-start 15 A motor. It ships with a dado plate, a zero-clearance throat plate and a cross-cut sled, and it has an electronic blade brake. The included 40-tooth TCT blade is sold for wood, mild steel, aluminum and composites.",
+   "pros": [
+    "Dado plate and zero-clearance plate included",
+    "Soft start and electronic blade brake",
+    "3-year warranty"
+   ],
+   "cons": [
+    "No stand",
+    "$400",
+    "Weight not listed"
+   ],
+   "specs": {
+    "type": "Jobsite",
+    "power": "15 A",
+    "blade": "10\"",
+    "rip": "26\"",
+    "max_rpm": null,
+    "fence": "Dual rack & pinion",
+    "stand": "Not included",
+    "weight": null
+   },
+   "features": {
+    "stand": false,
+    "rack_pinion_fence": true,
+    "dado": true,
+    "soft_start": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71vp2YkOqKL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DVCZWB19?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-table-saws.html#B0DVCZWB19"
+  },
+  {
    "rank": 7,
    "asin": "B0842QDW95",
    "name": "DEWALT 15 Amp 8-1/4 in. Compact Portable Jobsite Table Saw (DWE7485)",
@@ -322,12 +320,12 @@
    "price": 329.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 5832,
+   "reviews_count": 5834,
    "score": 88,
    "award": null,
    "best_for": "One-person carrying, with the highest rating here.",
    "bought_last_month": "1K+/mo",
-   "verdict": "The highest-rated saw on the list (4.8 stars across 5,832 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.",
+   "verdict": "The highest-rated saw on the list (4.8 stars across 5,834 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.",
    "pros": [
     "4.8 stars from over 5,800 reviews",
     "Rack and pinion telescoping fence rails",
@@ -368,11 +366,11 @@
    "price": 229.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 149,
+   "reviews_count": 151,
    "score": 84,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A light saw with a real rack-and-pinion fence for $229.",
-   "bought_last_month": "50+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "The cheapest saw here with a rack and pinion fence, from a brand with a real parts and service network. At 40 lb it's the lightest name-brand saw on the list. You'll need a bench or SKIL's folding stand.",
    "pros": [
     "Rack and pinion fence rails at $229",
@@ -412,10 +410,10 @@
    "name": "MarvTool 15Amp Portable Table Saw 10 inch, 4600RPM Compact Tablesaw with 36T Blade",
    "brand": "MarvTool",
    "model": "MJT255VC1",
-   "price": 185.99,
+   "price": 219.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 100,
+   "reviews_count": 103,
    "score": 75,
    "award": null,
    "best_for": "Occasional crosscuts and small rips on a light benchtop saw.",
@@ -424,7 +422,7 @@
    "pros": [
     "$185.99 for a 10\" 15-amp saw",
     "28.3 lb, the lightest saw here",
-    "3.4\" depth at 100 degrees, 2.1\" at 45",
+    "3.4\" depth at 103 degrees, 2.1\" at 45",
     "36-tooth blade included"
    ],
    "cons": [
@@ -460,18 +458,18 @@
    "model": "ARMPSTS02D",
    "price": 199.49,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 67,
-   "score": 75,
+   "rating": 4.2,
+   "reviews_count": 68,
+   "score": 74,
    "award": null,
    "best_for": "A 10-inch saw on a stand for about $210.",
-   "bought_last_month": null,
+   "bought_last_month": "50+/mo",
    "verdict": "A 10-inch saw on a four-leg metal stand for about $210. Its fence is a metal lever-lock design, not rack and pinion, and the listing doesn't state a rip capacity.",
    "pros": [
     "10\" blade and a stand for $199.49",
     "Metal rip fence with a locking lever",
     "Dust port and side storage",
-    "4.3 stars from 67 reviews"
+    "4.2 stars from 68 reviews"
    ],
    "cons": [
     "No rip capacity, depth of cut, or weight on the listing",
@@ -542,7 +540,7 @@
   },
   {
    "q": "Can a portable table saw cut dados?",
-   "a": "Some can. You need a saw whose arbor and throat accept a stacked dado blade, plus a dado insert plate. Of the saws here, the Evolution R10TBLX ships with a dado plate, and the SKIL TS6307 takes an 8-inch dado stack up to 5/8 inch wide with an insert sold separately. Check the manual before buying a dado set for any saw."
+   "a": "Some can. You need a saw whose arbor and throat accept a stacked dado blade, plus a dado insert plate. Of the saws here, the Evolution R10TBLX and R10TS both ship with a dado plate. Check the manual before buying a dado set for any saw."
   },
   {
    "q": "Will a 15-amp saw trip my breaker?",
@@ -550,6 +548,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Replaced the SKIL TS6307-00, which has no seller on Amazon right now, with the Evolution R10TS ($400). The MarvTool MJT255VC1 rose from $185.99 to $219.99. Prices, ratings and review counts re-checked on the rest."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the MarvTool MJT255VC1 rose from $144.49 to $185.99; the Prostormer ARMPSTS02D rose from $169.99 to $209.99."

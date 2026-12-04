@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded Shop Vacuums",
   "subtitle": "Plug-in wet/dry shop vacs ranked from live Amazon data, from 2.5-gallon car vacs to 16-gallon garage vacs.",
   "intro": "A shop vac picks up sawdust, drywall dust, water, and whatever else would wreck a house vacuum. The best-sellers run from 2.5-gallon carry vacs under $50 to 16-gallon garage vacs around $120. We ranked 10 corded wet/dry vacs on rating, review volume, and features (a blower port, a hose 1-7/8 in. or wider, a drain port, and a stainless tank). Every one of them handles both wet and dry pickup.",
-  "data_captured": "2026-11-27",
-  "audited": "2026-09-30",
+  "data_captured": "2026-12-04",
+  "audited": "2026-12-04",
   "changelog": [
+    {"date": "2026-12-04", "note": "Replaced the Armor All AA255W, which has dropped out of Amazon's shop vac best-sellers, with the Shop-Vac 5922805 8-gallon vac ($67.99). Prices, ratings and review counts re-checked on the rest."},
     {"date": "2026-12-03", "note": "Prices re-checked on 11 of 11 listings."},
     {"date": "2026-12-02", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMXEVBE17595 rose from $124.99 to $144.99; the Vacmaster VBVB611PF 1101 rose from $78.99 to $89.99."},
     {"date": "2026-12-01", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Armor All AA255W rose from $61.08 to $75.99; the Vacmaster VOC508S 1101 rose from $62.99 to $74.99."},
@@ -91,8 +92,8 @@
       "price_checked": "2026-12-02",
       "price": 57.39,
       "rating": 4.6,
-      "reviews_count": 14631,
-      "bought": "3K+/mo",
+      "reviews_count": 14643,
+      "bought": "4K+/mo",
       "specs": {
         "capacity": "6 gal",
         "peak_hp": "4 HP",
@@ -129,8 +130,8 @@
       "price_checked": "2026-12-04",
       "price": 37.99,
       "rating": 4.4,
-      "reviews_count": 10375,
-      "bought": "7K+/mo",
+      "reviews_count": 10392,
+      "bought": "10K+/mo",
       "specs": {
         "capacity": "2.5 gal",
         "peak_hp": "2.5 HP",
@@ -167,7 +168,7 @@
       "price_checked": "2026-12-04",
       "price": 134.99,
       "rating": 4.7,
-      "reviews_count": 8651,
+      "reviews_count": 8653,
       "bought": "1K+/mo",
       "specs": {
         "capacity": "16 gal",
@@ -205,8 +206,8 @@
       "price_checked": "2026-12-04",
       "price": 109.99,
       "rating": 4.7,
-      "reviews_count": 5772,
-      "bought": "600+/mo",
+      "reviews_count": 5774,
+      "bought": "400+/mo",
       "specs": {
         "capacity": "6 gal",
         "peak_hp": "4 HP",
@@ -243,8 +244,8 @@
       "price_checked": "2026-12-04",
       "price": 74.99,
       "rating": 4.5,
-      "reviews_count": 3067,
-      "bought": "600+/mo",
+      "reviews_count": 3074,
+      "bought": "900+/mo",
       "specs": {
         "capacity": "5 gal",
         "peak_hp": "4 HP",
@@ -281,7 +282,7 @@
       "price_checked": "2026-12-04",
       "price": 62.46,
       "rating": 4.4,
-      "reviews_count": 2811,
+      "reviews_count": 2818,
       "bought": "2K+/mo",
       "specs": {
         "capacity": "4 gal",
@@ -311,21 +312,20 @@
       ]
     },
     {
-      "asin": "B00Y5BX674",
-      "name": "Armor All AA255W 2.5 Gal 2 Peak HP Wet/Dry Utility Vac",
-      "brand": "Armor All",
-      "model": "AA255W",
-      "image": "https://m.media-amazon.com/images/I/71Gxvfh0J0L._AC_SX425_.jpg",
-      "price_checked": "2026-12-04",
-      "price": 75.99,
+      "asin": "B0DF93DC4H",
+      "name": "Shop-Vac 5922805 8 Gallon 4.5 Peak HP Wet/Dry Vacuum with Blower Function",
+      "brand": "Shop-Vac",
+      "model": "5922805",
+      "image": "https://m.media-amazon.com/images/I/71IuWB8Pm9L._AC_SL1500_.jpg",
+      "price": 67.99,
       "rating": 4.5,
-      "reviews_count": 3537,
-      "bought": "4K+/mo",
+      "reviews_count": 601,
+      "bought": "2K+/mo",
       "specs": {
-        "capacity": "2.5 gal",
-        "peak_hp": "2 HP",
-        "hose": "1-1/4\" x 6 ft",
-        "cord": "12 ft",
+        "capacity": "8 gal",
+        "peak_hp": "4.5 HP",
+        "hose": "1-1/4\" x 7 ft",
+        "cord": "6 ft",
         "tank": null,
         "warranty": null
       },
@@ -335,17 +335,18 @@
         "drain_port": false,
         "stainless_tank": false
       },
-      "verdict": "A small car-and-garage vac that ships with 13 accessories, including a car nozzle, dust brush, and squeegee nozzle. It converts to a blower.",
-      "best_for": "Car detailing with 13 accessories.",
-      "skip_if": "You need suction power; it's the weakest here.",
+      "verdict": "An 8-gallon, 4.5 peak HP wet/dry vac on casters with a 95 CFM blower port, and the first non-sponsored result in Amazon's shop vac search. It comes with three extension wands, floor, gulper and crevice nozzles, a cartridge filter, a filter bag and a foam sleeve.",
+      "best_for": "Garage and workshop cleanups where you want a bigger tank than the 5 to 6 gallon vacs here.",
+      "skip_if": "You need it this week; the listing says it usually ships in 6 to 9 days.",
       "pros": [
-        "13 accessories, the most of any vac here",
-        "12 ft cord on a 2.5-gallon vac",
-        "On-board hose and accessory storage"
+        "8-gallon tank on casters",
+        "Blower function (95 CFM)",
+        "Three wands and four nozzles included"
       ],
       "cons": [
-        "2 peak HP is the weakest motor on the list",
-        "Costs more than the CRAFTSMAN 2.5-gallon, which has a 3-year warranty"
+        "6 ft cord",
+        "No drain port listed",
+        "Ships in 6 to 9 days per the listing"
       ]
     },
     {
@@ -357,7 +358,7 @@
       "price_checked": "2026-12-04",
       "price": 119.00,
       "rating": 4.7,
-      "reviews_count": 2180,
+      "reviews_count": 2184,
       "bought": "1K+/mo",
       "specs": {
         "capacity": "12 gal",
@@ -396,8 +397,8 @@
       "price_checked": "2026-12-04",
       "price": 76.49,
       "rating": 4.4,
-      "reviews_count": 3555,
-      "bought": "600+/mo",
+      "reviews_count": 3556,
+      "bought": "1K+/mo",
       "specs": {
         "capacity": "5 gal",
         "peak_hp": "4.5 HP",
@@ -434,7 +435,7 @@
       "price_checked": "2026-12-04",
       "price": 89.99,
       "rating": 4.5,
-      "reviews_count": 2300,
+      "reviews_count": 2306,
       "bought": "400+/mo",
       "specs": {
         "capacity": "6 gal",
