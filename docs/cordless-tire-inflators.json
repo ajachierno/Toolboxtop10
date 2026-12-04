@@ -39,7 +39,7 @@
    "name": "DEWALT 20V MAX Tire Inflator Portable Air Compressor, Auto Shut Off, LED Light, Tool Only (DCC020IB)",
    "brand": "DEWALT",
    "model": "DCC020IB",
-   "price": 126.0,
+   "price": 126.89,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 18767,
@@ -55,7 +55,7 @@
    ],
    "cons": [
     "6.4 lbs",
-    "$126 bare tool"
+    "$126.89 bare tool"
    ],
    "specs": {
     "power": "DEWALT 20V MAX, 12V car plug or 110V wall",
@@ -80,7 +80,7 @@
    "name": "AVID POWER Cordless Tire Inflator Portable Air Compressor 20V Battery Pump",
    "brand": "AVID POWER",
    "model": "20V inflator",
-   "price": 65.99,
+   "price": 54.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 28917,
@@ -162,7 +162,7 @@
    "name": "ETENWOLF VORTEX S6 Tire Inflator Portable Air Compressor, Cordless Air Pump",
    "brand": "ETENWOLF",
    "model": "Vortex S6",
-   "price": 129.99,
+   "price": 119.95,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3234,
@@ -177,7 +177,7 @@
     "±1 PSI"
    ],
    "cons": [
-    "$129.99",
+    "$119.95",
     "Weight not listed"
    ],
    "specs": {
@@ -203,7 +203,7 @@
    "name": "Milwaukee M12 Compact Inflator (2475-20)",
    "brand": "Milwaukee",
    "model": "2475-20",
-   "price": 117.9,
+   "price": 118.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3358,
@@ -367,7 +367,7 @@
    "name": "AstroAI L7 Tire Inflator Portable Air Compressor, 150 PSI Cordless Bike Pump",
    "brand": "AstroAI",
    "model": "L7",
-   "price": 25.99,
+   "price": 22.98,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 21501,
@@ -377,7 +377,7 @@
    "bought_last_month": "50K+/mo",
    "verdict": "By far the best-selling inflator here (40,000+ a month): a sub-1-lb pump with presets, auto-off and a 4,000 mAh battery that tops up about 8 tires per charge.",
    "pros": [
-    "$25.99",
+    "$22.98",
     "Under 1 lb",
     "40,000+ sold last month"
    ],
@@ -490,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the AVID POWER 20V inflator dropped from $65.99 to $54.99; the AstroAI L7 dropped from $25.99 to $22.98."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the AVID POWER 20V inflator rose from $54.99 to $65.99."

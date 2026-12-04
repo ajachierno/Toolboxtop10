@@ -79,7 +79,7 @@
    "name": "DEWALT 20V MAX Bluetooth Radio, 100 ft Range, Portable for Jobsites (DCR025)",
    "brand": "DEWALT",
    "model": "DCR025",
-   "price": 251.31,
+   "price": 259.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2521,
@@ -199,7 +199,7 @@
    "name": "DEWALT 12V/20V MAX Portable Bluetooth Radio, Cordless, 100 ft Range, 3.5\" Subwoofers (DCR028B)",
    "brand": "DEWALT",
    "model": "DCR028B",
-   "price": 159.99,
+   "price": 168.95,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 4274,
@@ -239,7 +239,7 @@
    "name": "BOSCH GPB18V-5CN 18V Jobsite Radio with Bluetooth 5.0 and Power Station",
    "brand": "Bosch",
    "model": "GPB18V-5CN",
-   "price": 220.0,
+   "price": 189.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 397,
@@ -319,7 +319,7 @@
    "name": "Makita XRM06B 18V LXT Lithium-Ion Cordless Bluetooth Job Site Radio",
    "brand": "Makita",
    "model": "XRM06B",
-   "price": 202.0,
+   "price": 205.33,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 901,
@@ -359,7 +359,7 @@
    "name": "Sangean LB-100 Worksite AM/FM Utility Radio, Tough, Water Resistant",
    "brand": "Sangean",
    "model": "LB-100",
-   "price": 92.3,
+   "price": 92.29,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2353,
@@ -481,6 +481,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Bosch GPB18V-5CN dropped from $220 to $189."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCR025 rose from $233.29 to $259."

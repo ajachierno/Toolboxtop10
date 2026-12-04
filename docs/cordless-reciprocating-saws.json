@@ -40,7 +40,7 @@
    "name": "DEWALT DCS367B 20V MAX XR Brushless Reciprocating Saw (tool only)",
    "brand": "DEWALT",
    "model": "DCS367B",
-   "price": 229.0,
+   "price": 199.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 10900,
@@ -82,7 +82,7 @@
    "name": "DEWALT ATOMIC 20V MAX Reciprocating Saw, One-Handed, Cordless, Tool Only (DCS369B)",
    "brand": "DEWALT",
    "model": "DCS369B",
-   "price": 128.61,
+   "price": 124.92,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 8541,
@@ -293,7 +293,7 @@
    "name": "Milwaukee 2719-20 M18 FUEL HACKZALL (tool only)",
    "brand": "Milwaukee",
    "model": "2719-20",
-   "price": 138.88,
+   "price": 138.7,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 6615,
@@ -422,7 +422,7 @@
    "name": "RYOBI ONE+ 18V Cordless Reciprocating Saw (tool only)",
    "brand": "RYOBI",
    "model": "PCL515B",
-   "price": 55.99,
+   "price": 59.95,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1716,
@@ -508,6 +508,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCS367B dropped from $229 to $199."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Olmlmo RS03 dropped from $69.99 to $59.99."

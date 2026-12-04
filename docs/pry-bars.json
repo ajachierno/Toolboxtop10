@@ -29,7 +29,7 @@
  },
  "picks": {
   "best_overall": "B006WZOJFE",
-  "best_budget": "B07TSG977Y",
+  "best_budget": "B089SQSXVW",
   "money_no_object": null
  },
  "products": [
@@ -79,7 +79,7 @@
    "name": "Titan 17121 3-Piece Flat Pry Bar Set, 5.5\", 7.5\" & 9.5\" Utility Claw Bars with Nail Puller, Forged Steel",
    "brand": "Titan",
    "model": "17121",
-   "price": 17.56,
+   "price": 17.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 6531,
@@ -199,12 +199,12 @@
    "name": "Spec Ops Tools 15\" Flat Pry Bar, Crowbar for Demolition & Nail Pulling, High-Carbon Steel (SPEC-D15BAR)",
    "brand": "Spec Ops Tools",
    "model": "SPEC-D15BAR",
-   "price": 15.99,
+   "price": 14.65,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 3228,
    "score": 83,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "General demo and nail pulling where a thin bar might bend.",
    "bought_last_month": "500+/mo",
    "verdict": "A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.",
@@ -284,7 +284,7 @@
    "rating": 4.8,
    "reviews_count": 706,
    "score": 83,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Demo, flooring and nail pulling on a budget.",
    "bought_last_month": "900+/mo",
    "verdict": "A 15-inch flat bar with thin chisel tips, three nail slots at different angles and a bright enamel finish that's easy to spot on a job site.",
@@ -480,6 +480,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Spec Ops Tools SPEC-D15BAR dropped from $15.99 to $14.65."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Titan 17121 rose from $15.42 to $17.56."

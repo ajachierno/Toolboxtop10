@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B0DQ8T1JPN",
-  "best_budget": "B0D256FJXF",
+  "best_budget": "B07MFD6N3L",
   "money_no_object": "B08J8GNNTW"
  },
  "products": [
@@ -124,7 +124,7 @@
    "name": "Milwaukee 2880-20 M18 FUEL Brushless Lithium-Ion 4-1/2 in. / 5 in. Cordless Small Angle Grinder with No-Lock Paddle Switch (Tool Only)",
    "brand": "Milwaukee",
    "model": "2880-20",
-   "price": 132.97,
+   "price": 131.67,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2585,
@@ -166,7 +166,7 @@
    "name": "Milwaukee 2888-20 18V Cordless 4.5\"/5\" Grinder w/ Variable Speed, Tool Only",
    "brand": "Milwaukee",
    "model": "2888-20",
-   "price": 139.99,
+   "price": 130.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 292,
@@ -208,7 +208,7 @@
    "name": "SEESII Cordless Angle Grinder 4-1/2 Inch, 10000RPM Brushless Motor, 21V Battery Grinder Tool with 2x 4.0Ah Batteries, 3-Speed",
    "brand": "SEESII",
    "model": "AG0200S",
-   "price": 84.99,
+   "price": 72.19,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 733,
@@ -339,7 +339,7 @@
    "rating": 4.3,
    "reviews_count": 880,
    "score": 87,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "A complete grinder kit with two batteries and wheels, no platform needed.",
    "bought_last_month": "1K+/mo",
    "verdict": "The value pick — a complete cordless kit with two 4.0Ah batteries, a charger, and a case full of wheels for about $80, backed by more reviews than any other kit here. Ready to cut out of the box, no platform required.",
@@ -381,7 +381,7 @@
    "rating": 4.7,
    "reviews_count": 3024,
    "score": 77,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "CRAFTSMAN V20 owners who want a cheap, well-rated grinder.",
    "bought_last_month": "800+/mo",
    "verdict": "A straightforward, well-reviewed bare tool on the CRAFTSMAN V20 platform — 8,500 RPM, a tool-free guard, and a cast metal gear housing to dissipate heat, backed by nearly 3,024 reviews at 4.7 stars.",
@@ -418,7 +418,7 @@
    "name": "RYOBI PCL445B 18V ONE+ Cordless 4-1/2 in. Angle Grinder, Tool Only",
    "brand": "RYOBI",
    "model": "PCL445B",
-   "price": 58.0,
+   "price": 50.0,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 395,
@@ -507,6 +507,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the SEESII AG0200S dropped from $84.99 to $72.19; the RYOBI PCL445B dropped from $58 to $50."
+  },
   {
    "date": "2026-12-02",
    "note": "All 10 picks kept; every one still ranks in Amazon's current best-sellers. Prices and ratings re-checked; the TEENO T-3608 rose from $31.99 to $39.99."

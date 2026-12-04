@@ -78,7 +78,7 @@
    "name": "Milwaukee M18 FUEL Drywall Screw Gun, Tool Only (2866-20)",
    "brand": "Milwaukee",
    "model": "2866-20",
-   "price": 192.0,
+   "price": 168.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1455,
@@ -156,7 +156,7 @@
    "name": "DEWALT 20V MAX Drywall Screw Gun Kit with Battery and Charger (DCF630E1)",
    "brand": "DEWALT",
    "model": "DCF630E1",
-   "price": 278.43,
+   "price": 261.62,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 68,
@@ -475,6 +475,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2866-20 dropped from $192 to $168."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2866-20 rose from $168 to $192."

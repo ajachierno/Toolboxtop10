@@ -318,7 +318,7 @@
    "name": "Makita TW0350 1/2\" Impact Wrench w/Detent Pin Anvil",
    "brand": "Makita",
    "model": "TW0350",
-   "price": 280.14,
+   "price": 299.0,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 70,
@@ -333,7 +333,7 @@
     "Belt clip and tool case included"
    ],
    "cons": [
-    "$280.14, the most expensive wrench here",
+    "$299, the most expensive wrench here",
     "3.9 stars",
     "No torque figure on the listing"
    ],
@@ -441,7 +441,7 @@
    "name": "Ingersoll Rand 231C 1/2\" Air Impact Wrench",
    "brand": "Ingersoll Rand",
    "model": "231C",
-   "price": 119.99,
+   "price": 132.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3345,
@@ -482,6 +482,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Ingersoll Rand 231C rose from $119.99 to $132.99."
+  },
   {
    "date": "2026-11-30",
    "note": "Removed the Hyperion 12V wrench and the generic 12V 400 N·m wrench, which Amazon lists as currently unavailable. Added the Makita TW0350 120V shop wrench and the Performance Tool W50099 12V trunk kit. Other prices and ratings re-checked."

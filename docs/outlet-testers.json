@@ -242,7 +242,7 @@
    "name": "Sperry Instruments VD7504GFI DualCheck 2-in-1 Non-Contact Voltage Detector and GFCI Outlet Tester",
    "brand": "Sperry",
    "model": "VD7504GFI",
-   "price": 26.41,
+   "price": 24.78,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2746,
@@ -321,7 +321,7 @@
    "name": "Gardner Bender GFI-3501 GFCI Outlet Tester and Circuit Analyzer",
    "brand": "Gardner Bender",
    "model": "GFI-3501",
-   "price": 6.99,
+   "price": 4.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3272,
@@ -483,6 +483,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Gardner Bender GFI-3501 dropped from $6.99 to $4.99."
+  },
   {
    "date": "2026-12-02",
    "note": "Replaced the Southwire 40022S, which Amazon lists as currently unavailable, with the Klein Tools 80025 kit (RT210 tester plus NCVT1P voltage pen, $26.99). Other prices and ratings re-checked."

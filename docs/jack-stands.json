@@ -29,7 +29,7 @@
  },
  "picks": {
   "best_overall": "B09TPXRHF8",
-  "best_budget": "B000CO86BY",
+  "best_budget": "B00026Z3E0",
   "money_no_object": "B0093NBQNA"
  },
  "products": [
@@ -121,12 +121,12 @@
    "name": "BIG RED T43002A Torin Steel Jack Stands: Double Locking, 3 Ton (6,000 lb), 1 Pair",
    "brand": "BIG RED",
    "model": "T43002A",
-   "price": 49.99,
+   "price": 32.39,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3089,
    "score": 88,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A backup pin lock at a budget price.",
    "bought_last_month": "500+/mo",
    "verdict": "BIG RED's stand with a removable locking pin through the ratchet bar as a backup, a 7.5 x 6.7-inch base and a 3.35-inch saddle, for less than the T43202.",
@@ -203,12 +203,12 @@
    "name": "BIG RED T43202 Torin Heavy Duty Steel Jack Stands, 3 Ton (6,000 lb), 1 Pair",
    "brand": "BIG RED",
    "model": "T43202",
-   "price": 32.39,
+   "price": 46.65,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 12588,
    "score": 87,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Cars and small trucks; a proven name with 12,570 reviews.",
    "bought_last_month": "2K+/mo",
    "verdict": "A classic forged-steel 3-ton pair with a wide pyramid base, a large saddle and a double-locking pawl and tooth design, tested to ASME standards.",
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the BIG RED T43202 rose from $32.39 to $46.65; the BIG RED T43002A dropped from $49.99 to $32.39."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR HM3141C rose from $25.10 to $31.09; the BIG RED T43002A dropped from $59.99 to $49.99."

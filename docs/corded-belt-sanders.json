@@ -208,7 +208,7 @@
    "name": "Makita 9404 4\" x 24\" Belt Sander, with Variable Speed",
    "brand": "Makita",
    "model": "9404",
-   "price": 383.95,
+   "price": 396.9,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 902,
@@ -223,7 +223,7 @@
     "16.4-foot cord"
    ],
    "cons": [
-    "$383.95",
+    "$396.90",
     "Listing showed only 2 left in stock"
    ],
    "specs": {
@@ -420,7 +420,7 @@
    "name": "CRAFTSMAN Electric 7 Amp Belt Sander, 3-in. x 21-in., Corded (CMEW213)",
    "brand": "CRAFTSMAN",
    "model": "CMEW213",
-   "price": 97.0,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1700,
@@ -503,6 +503,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the CRAFTSMAN CMEW213 dropped from $97 to $69.99."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the CRAFTSMAN CMEW213 rose from $69.99 to $97; the DEKOPRO DKPBDSB101C1 rose from $42.83 to $47.87."

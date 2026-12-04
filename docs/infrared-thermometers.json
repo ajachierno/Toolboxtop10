@@ -29,7 +29,7 @@
  },
  "picks": {
   "best_overall": "B07K1JB9TQ",
-  "best_budget": "B0DK51CTZX",
+  "best_budget": "B07VTPJXH9",
   "money_no_object": null
  },
  "products": [
@@ -117,12 +117,12 @@
    "name": "TempPro TempScan Infrared Thermometer Gun (TP30)",
    "brand": "TempPro",
    "model": "TP-30",
-   "price": 24.99,
+   "price": 19.74,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 11261,
    "score": 96,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Pizza oven and griddle cooks who also check HVAC vents.",
    "bought_last_month": "10K+/mo",
    "verdict": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,261 reviews.",
@@ -156,7 +156,7 @@
    "name": "TempPro TempScan PLUS TP450 Infrared Thermometer with 2 Lasers",
    "brand": "TempPro",
    "model": "TP450",
-   "price": 32.99,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 11261,
@@ -239,7 +239,7 @@
    "rating": 4.6,
    "reviews_count": 2505,
    "score": 86,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Pizza oven cooks on a budget.",
    "bought_last_month": "3K+/mo",
    "verdict": "A 12:1 thermometer that reads up to 1112°F, high enough for pizza ovens, for under $20.",
@@ -474,6 +474,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the TempPro TP-30 dropped from $24.99 to $19.74; the TempPro TP450 dropped from $32.99 to $29.99."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the TempPro TP-30 rose from $21.99 to $24.99."

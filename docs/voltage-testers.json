@@ -274,7 +274,7 @@
    "name": "Klein Tools NCVT-6 Non-Contact Volt Tester, 12-1000V AC, with Laser Distance Meter",
    "brand": "Klein Tools",
    "model": "NCVT6",
-   "price": 51.99,
+   "price": 51.9,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2037,
@@ -392,7 +392,7 @@
    "name": "Fluke 2AC Alert Voltage Tester, 90-1000V AC",
    "brand": "Fluke",
    "model": "2AC",
-   "price": 29.99,
+   "price": 35.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3087,
@@ -473,6 +473,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Fluke 2AC rose from $29.99 to $35.99."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the KAIWEETS HT100s dropped from $10.99 to $9.99."
