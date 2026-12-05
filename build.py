@@ -634,9 +634,12 @@ def write_all_csv():
     return len(CSV_ROWS)
 
 
-def csv_button(href, label="Download data (CSV)"):
-    return (f'<a class="csv-dl" href="{esc(href)}" download title="The data behind this page as a spreadsheet">'
-            f'<span aria-hidden="true">&#8681;</span> {esc(label)}</a>')
+def csv_button(href, is_home=False):
+    """Small download note for the bottom of the page (above the footer disclosure)."""
+    what = ("every page on ToolboxTop10 in one file" if is_home else "the data behind this page")
+    return (f'<p class="data-dl">Want to run your own analysis? Download {what}: '
+            f'<a class="csv-dl" href="{esc(href)}" download>CSV file <span aria-hidden="true">&#8681;</span></a>. '
+            'Prices, ratings, review counts, scores and specs as of the date shown. Free to use.</p>')
 
 
 def write_page_json(site, cat, ranked, avoid, overall, budget, premium, canonical):
@@ -797,6 +800,7 @@ TRACKING = load_tracking()
 
 def page(site, title, body, is_home=False, description=None, canonical=None,
          image=None, structured_data="", updated=None, noindex=False, alternate=None, download=None):
+    dl = csv_button(download, is_home) if download else ""
     tag_state = ("" if site["affiliate_tag"] else
                  '<div class="notice">Preview build &mdash; affiliate links are '
                  'untagged until the Amazon Associates account is approved.</div>')
@@ -840,13 +844,14 @@ def page(site, title, body, is_home=False, description=None, canonical=None,
 <body>
 <header class="site{hol_head()[0]}">
   <a class="logo" href="./"><img class="logo-std" src="assets/logo.webp" width="336" height="112" alt="{esc(site['brand'])}">{hol_logo_img()}</a>
-  <span class="slogan">{esc(site['tagline'])}</span>{(chr(10) + "  " + csv_button(download)) if download else ""}{hol_head()[1]}
+  <span class="slogan">{esc(site['tagline'])}</span>{hol_head()[1]}
 </header>
 {tag_state}
 <main>
 {body}
 </main>
 <footer>
+  {dl}
   <p class="disclosure"><b>Affiliate disclosure.</b> {esc(site['brand'])} is reader-supported.
   When you buy through links on this site we may earn {commission_phrase(site)}, at no
   extra cost to you. Prices and ratings are pulled from Amazon and change over time; the figures
@@ -2729,10 +2734,8 @@ header.site{max-width:var(--max);margin:0 auto;padding:16px 20px;display:flex;al
 .logo{display:inline-flex;align-items:center;line-height:0}
 .logo img{height:56px;width:auto;max-width:72vw;display:block}
 .slogan{color:var(--muted);font-size:.95rem}
-.csv-dl{margin-left:auto;flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 12px;
-  border-radius:10px;border:1px solid var(--brand);color:var(--brand-ink);font-size:.85rem;font-weight:600;white-space:nowrap}
-.csv-dl:hover,.csv-dl:focus{background:var(--brand);color:#000}
-@media (max-width:720px){.csv-dl{height:32px;font-size:.78rem}}
+.data-dl{font-size:.8rem;color:var(--muted);margin:0 0 14px}
+.data-dl .csv-dl{color:var(--brand-ink);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
 .notice{max-width:var(--max);margin:0 auto 8px;padding:8px 20px;color:var(--brand-ink);font-size:.85rem}
 /* lead */
 .lead{padding:14px 0 8px}
