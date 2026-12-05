@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless String Trimmers",
   "subtitle": "Battery-powered string trimmers and trimmer-edgers for lawns and weeds, ranked from live Amazon data.",
   "intro": "A cordless string trimmer handles edges, fences and weeds without gas or a pull cord. We ranked 10 best-sellers from WORX, BLACK+DECKER, EGO, Greenworks and CRAFTSMAN on rating, review volume and features (a 13-inch or wider swath, auto or push-button line feed, an edger mode and a battery in the box).",
-  "data_captured": "2026-11-29",
+  "data_captured": "2026-12-05",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-05", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-04", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG163 dropped from $149.52 to $124.99."},
     {"date": "2026-12-03", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Houselife HL-DST30A-0DB dropped from $49.99 to $39.99."},
     {"date": "2026-12-02", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO ST1623T rose from $199 to $229."},
@@ -86,8 +87,8 @@
       "price_checked": "2026-12-05",
       "price": 124.99,
       "rating": 4.3,
-      "reviews_count": 28758,
-      "bought": "1K+/mo",
+      "reviews_count": 28772,
+      "bought": "2K+/mo",
       "specs": {
         "swath": "12 in",
         "line": "Push-button command feed",
@@ -100,11 +101,11 @@
         "battery_included": true,
         "wide_swath": false
       },
-      "verdict": "The best seller and most-reviewed trimmer here, with 28,758 reviews: a light 20V trimmer that converts to an edger, with a push-button line feed and a head that tilts for slopes.",
+      "verdict": "The best seller and most-reviewed trimmer here, with 28,772 reviews: a light 20V trimmer that converts to an edger, with a push-button line feed and a head that tilts for slopes.",
       "best_for": "Small and medium yards that need trimming and edging.",
       "skip_if": "You have thick weeds; a 15-16 in EGO cuts faster.",
       "pros": [
-        "28,758 reviews; 6,000+ sold last month",
+        "28,772 reviews; 6,000+ sold last month",
         "Trimmer and edger",
         "Push-button line feed"
       ],
@@ -122,7 +123,7 @@
       "price_checked": "2026-12-05",
       "price": 79.00,
       "rating": 4.4,
-      "reviews_count": 9778,
+      "reviews_count": 9784,
       "bought": "1K+/mo",
       "specs": {
         "swath": "12 in",
@@ -142,7 +143,7 @@
       "pros": [
         "Auto feed, no bumping",
         "Converts to edger",
-        "9,778 reviews"
+        "9,784 reviews"
       ],
       "cons": [
         "12 in swath",
@@ -158,7 +159,7 @@
       "price_checked": "2026-12-05",
       "price": 110.81,
       "rating": 4.4,
-      "reviews_count": 6437,
+      "reviews_count": 6439,
       "bought": "300+/mo",
       "specs": {
         "swath": "12 in",
@@ -193,7 +194,7 @@
       "price_checked": "2026-12-05",
       "price": 59.99,
       "rating": 4.4,
-      "reviews_count": 6103,
+      "reviews_count": 6107,
       "bought": "100+/mo",
       "specs": {
         "swath": "10 in",
@@ -225,14 +226,14 @@
       "brand": "Greenworks", "model": "ST60L413",
       "image": "https://m.media-amazon.com/images/I/61HEnWC7lzL._AC_SL1500_.jpg",
       "price_checked": "2026-12-05",
-      "price": 193.99, "rating": 4.3, "reviews_count": 1281, "bought": "100+/mo",
+      "price": 193.99, "rating": 4.3, "reviews_count": 1296, "bought": "100+/mo",
       "specs": { "swath": "16 in", "line": "Load N' Go head", "battery": "60V 4.0Ah, included", "extras": "Brushless, attachment capable, shoulder strap" },
       "features": { "auto_feed": false, "edger": false, "battery_included": true, "wide_swath": true },
       "verdict": "A 60V brushless trimmer with a 16-inch cutting path, a shaft that takes Greenworks attachments and a Load N' Go head for quick line reloads. The 4.0Ah battery and charger are included, with a 4-year warranty on tool and battery.",
       "best_for": "Medium to large yards and Greenworks 60V owners.",
       "skip_if": "You want auto feed or an edger mode.",
       "pros": ["16 in cutting path", "Brushless 60V motor", "Takes Greenworks attachments"],
-      "cons": ["No auto feed listed", "1,281 reviews"]
+      "cons": ["No auto feed listed", "1,296 reviews"]
     },
     {
       "asin": "B0GFYJ2WYD",
@@ -243,7 +244,7 @@
       "price_checked": "2026-12-05",
       "price": 99.00,
       "rating": 4.6,
-      "reviews_count": 256,
+      "reviews_count": 263,
       "bought": "400+/mo",
       "specs": {
         "swath": "13 in",
@@ -266,7 +267,7 @@
         "4.6 stars"
       ],
       "cons": [
-        "Only 256 reviews"
+        "Only 263 reviews"
       ]
     },
     {
@@ -278,7 +279,7 @@
       "price_checked": "2026-12-05",
       "price": 159.00,
       "rating": 4.4,
-      "reviews_count": 8410,
+      "reviews_count": 8409,
       "bought": "100+/mo",
       "specs": {
         "swath": "13 in",
@@ -298,7 +299,7 @@
       "pros": [
         "40V with power/runtime dial",
         "Auto feed",
-        "8,410 reviews"
+        "8,409 reviews"
       ],
       "cons": [
         "Heavier than 20V models"
@@ -313,7 +314,7 @@
       "price_checked": "2026-12-05",
       "price": 199.00,
       "rating": 4.2,
-      "reviews_count": 3347,
+      "reviews_count": 3348,
       "bought": "200+/mo",
       "specs": {
         "swath": "15 in",
@@ -333,7 +334,7 @@
       "pros": [
         "15 in swath, .095 in line",
         "56V power",
-        "3,347 reviews"
+        "3,348 reviews"
       ],
       "cons": [
         "4.2 stars",
@@ -349,7 +350,7 @@
       "price_checked": "2026-12-05",
       "price": 219.00,
       "rating": 4.4,
-      "reviews_count": 2089,
+      "reviews_count": 2095,
       "bought": "50+/mo",
       "specs": {
         "swath": "15 in",
@@ -386,8 +387,8 @@
       "price_checked": "2026-12-05",
       "price": 229.00,
       "rating": 4.4,
-      "reviews_count": 2332,
-      "bought": "700+/mo",
+      "reviews_count": 2339,
+      "bought": "2K+/mo",
       "specs": {
         "swath": "16 in",
         "line": "LINE IQ auto-sensing feed, POWERLOAD",

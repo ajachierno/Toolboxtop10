@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Right Angle Drills",
   "subtitle": "Compact and heavy-duty right-angle drills for tight spaces, ranked from live Amazon data.",
   "intro": "A right-angle drill puts the chuck at 90 degrees so you can drill and drive between studs, inside cabinets and under sinks. We ranked 10 best-sellers from Milwaukee, RYOBI, Bosch, Makita and value brands on rating, review volume and features (a brushless motor, 300 in-lb or more of torque, a clutch and a battery in the box).",
-  "data_captured": "2026-11-29",
+  "data_captured": "2026-12-05",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-05", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-01", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the ADOTOCAM ZJ-001Z rose from $59.49 to $79.99."},
     {"date": "2026-11-30", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI PSBRA02B rose from $89.99 to $99."},
     {"date": "2026-11-29", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
@@ -86,10 +87,10 @@
       "model": "2415-20",
       "image": "https://m.media-amazon.com/images/I/51FSsTrLKVL._AC_SL1500_.jpg",
       "price_checked": "2026-12-05",
-      "price": 95.00,
+      "price": 92.29,
       "rating": 4.7,
-      "reviews_count": 1822,
-      "bought": "700+/mo",
+      "reviews_count": 1823,
+      "bought": "800+/mo",
       "specs": {
         "chuck": "3/8 in",
         "torque": null,
@@ -103,11 +104,11 @@
         "torque_300": false,
         "clutch": false
       },
-      "verdict": "The best-selling and most-reviewed right-angle drill here: Milwaukee's compact M12 for drilling and driving between joists and inside cabinets. The listing's bullets are filler, but it's rated 4.7 stars on 1,822 reviews.",
+      "verdict": "The best-selling and most-reviewed right-angle drill here: Milwaukee's compact M12 for drilling and driving between joists and inside cabinets. The listing's bullets are filler, but it's rated 4.7 stars on 1,823 reviews.",
       "best_for": "Electricians, plumbers and cabinet installers with M12 batteries.",
       "skip_if": "You need to bore big holes through studs; get a HOLE HAWG.",
       "pros": [
-        "4.7 stars; 1,822 reviews",
+        "4.7 stars; 1,823 reviews",
         "Compact M12",
         "700+ sold last month"
       ],
@@ -123,7 +124,7 @@
       "model": "PSBRA02B",
       "image": "https://m.media-amazon.com/images/I/61mZNQ+Xw0L._AC_SL1500_.jpg",
       "price_checked": "2026-12-05",
-      "price": 92.44,
+      "price": 94.99,
       "rating": 4.7,
       "reviews_count": 661,
       "bought": "100+/mo",
@@ -195,9 +196,9 @@
       "model": "2807-20",
       "image": "https://m.media-amazon.com/images/I/51DVvsBDUvL._AC_SL1000_.jpg",
       "price_checked": "2026-12-05",
-      "price": 209.95,
+      "price": 199.00,
       "rating": 4.3,
-      "reviews_count": 585,
+      "reviews_count": 593,
       "bought": "400+/mo",
       "specs": {
         "chuck": "1/2 in",
@@ -218,7 +219,7 @@
       "pros": [
         "Heavy-duty 1/2 in chuck",
         "Brushless FUEL",
-        "585 reviews"
+        "593 reviews"
       ],
       "cons": [
         "Bare tool",
@@ -234,7 +235,7 @@
       "price_checked": "2026-12-05",
       "price": 241.30,
       "rating": 4.2,
-      "reviews_count": 310,
+      "reviews_count": 311,
       "bought": "200+/mo",
       "specs": {
         "chuck": "7/16 in QUIK-LOK",
@@ -343,7 +344,7 @@
       "price_checked": "2026-12-05",
       "price": 56.09,
       "rating": 4.4,
-      "reviews_count": 81,
+      "reviews_count": 82,
       "specs": {
         "chuck": "3/8 in",
         "torque": "45 N-m (about 400 in-lb)",
@@ -367,7 +368,7 @@
       ],
       "cons": [
         "4.4 stars",
-        "Only 81 reviews"
+        "Only 82 reviews"
       ]
     },
     {
@@ -379,8 +380,8 @@
       "price_checked": "2026-12-05",
       "price": 79.99,
       "rating": 4.8,
-      "reviews_count": 81,
-      "bought": "300+/mo",
+      "reviews_count": 84,
+      "bought": "400+/mo",
       "specs": {
         "chuck": "3/8 in ratchet",
         "torque": "Up to 400 in-lb (claimed)",
@@ -394,7 +395,7 @@
         "torque_300": true,
         "clutch": false
       },
-      "verdict": "A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.8 stars on 81 reviews.",
+      "verdict": "A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.8 stars on 84 reviews.",
       "best_for": "DEWALT owners who want a cheap right-angle drill.",
       "skip_if": "You want DEWALT's warranty.",
       "pros": [
@@ -404,7 +405,7 @@
       ],
       "cons": [
         "Third-party tool",
-        "Only 81 reviews"
+        "Only 84 reviews"
       ]
     },
     {

@@ -3,9 +3,10 @@
   "title": "The 10 Best Electric Demolition Hammers",
   "subtitle": "Electric demolition and jack hammers for tile removal, chipping and breaking concrete, ranked from live Amazon data.",
   "intro": "An electric demolition hammer chisels without drilling: light ones strip tile and mortar, heavy ones break slabs. We ranked 10 best-sellers from Berserker, VEVOR, XtremepowerUS, ENEACRO, Makita and Bosch on rating, review volume and features (a listed impact energy, vibration control, chisels and a case in the box). Wattage claims on this category run high, so compare amps and joules instead.",
-  "data_captured": "2026-11-29",
+  "data_captured": "2026-12-05",
   "audited": "2026-11-13",
   "changelog": [
+    {"date": "2026-12-05", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-02", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 2200W 1350 BPM dropped from $205.90 to $173.69."},
     {"date": "2026-12-01", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Berserker 45HM rose from $93.32 to $109.79; the Berserker 45HMC rose from $101.82 to $119.79; the Berserker 65F rose from $212.32 to $249.79."},
     {"date": "2026-11-29", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -125,7 +126,7 @@
       "price": 109.79,
       "rating": 4.6,
       "reviews_count": 520,
-      "bought": "50+/mo",
+      "bought": "100+/mo",
       "specs": {
         "impact": "15 J (11.1 ft-lb)",
         "bpm": "4,100",
@@ -160,7 +161,7 @@
       "image": "https://m.media-amazon.com/images/I/71SgooTbulL._AC_SL1500_.jpg",
       "price": 70.46,
       "rating": 4.3,
-      "reviews_count": 415,
+      "reviews_count": 419,
       "bought": "100+/mo",
       "specs": {
         "impact": "19 J",
@@ -234,8 +235,8 @@
       "price_checked": "2026-12-05",
       "price": 173.69,
       "rating": 4.4,
-      "reviews_count": 380,
-      "bought": "300+/mo",
+      "reviews_count": 381,
+      "bought": "200+/mo",
       "specs": {"impact": "Listed 66 J", "bpm": "1,350", "weight": null, "shank": "1-1/8 in hex", "motor": "Listed 2,200 W max"},
       "features": {"listed_impact": true, "vibration_control": false, "bits_included": true, "case": true},
       "verdict": "A large VEVOR breaker sold with six chisels (point, flat, two spades and two scrapers), a 360-degree side handle and a carrying case.",
@@ -253,7 +254,7 @@
       "price_checked": "2026-12-05",
       "price": 119.95,
       "rating": 4.7,
-      "reviews_count": 372,
+      "reviews_count": 373,
       "bought": "50+/mo",
       "specs": {
         "impact": "15.7 J (11.6 ft-lb)",
@@ -289,8 +290,8 @@
       "image": "https://m.media-amazon.com/images/I/71PIPE4HVEL._AC_SL1500_.jpg",
       "price_checked": "2026-12-05",
       "price": 119.79,
-      "rating": 4.4,
-      "reviews_count": 66,
+      "rating": 4.5,
+      "reviews_count": 68,
       "bought": "100+/mo",
       "specs": {"impact": "15 J (11.1 ft-lb)", "bpm": "4,100", "weight": "12 lb", "shank": "SDS-Max", "motor": "11 A, 1,300 W"},
       "features": {"listed_impact": true, "vibration_control": true, "bits_included": true, "case": true},
@@ -298,7 +299,7 @@
       "best_for": "Tile, thinset and mortar removal where a light tool matters.",
       "skip_if": "You're breaking thick slabs; 15 J is light for that.",
       "pros": ["12 lb", "Three SDS-Max chisels and a case", "Spare carbon brush included"],
-      "cons": ["66 reviews", "Hammer only, no drill mode"]
+      "cons": ["68 reviews", "Hammer only, no drill mode"]
     },
     {
       "asin": "B003ANBKXA",
@@ -308,7 +309,7 @@
       "model": "HM0870C",
       "image": "https://m.media-amazon.com/images/I/51RkyUhUSmL._AC_SL1500_.jpg",
       "price_checked": "2026-12-05",
-      "price": 444.30,
+      "price": 444.70,
       "rating": 4.7,
       "reviews_count": 164,
       "specs": {
@@ -333,7 +334,7 @@
         "Tool case included"
       ],
       "cons": [
-        "$444.30, the second most expensive here",
+        "$444.70, the second most expensive here",
         "Lower impact energy than the cheap breakers claim"
       ]
     },
@@ -346,7 +347,7 @@
       "price_checked": "2026-12-05",
       "price": 89.95,
       "rating": 4.5,
-      "reviews_count": 400,
+      "reviews_count": 402,
       "specs": {
         "impact": null,
         "bpm": "3,900",
@@ -401,8 +402,8 @@
       "image": "https://m.media-amazon.com/images/I/715D7U+CLjL._AC_SL1500_.jpg",
       "price_checked": "2026-12-05",
       "price": 149.00,
-      "rating": 4.4,
-      "reviews_count": 392,
+      "rating": 4.5,
+      "reviews_count": 395,
       "flag": "Claims 3,500 W; its own spec table says 13 A",
       "verdict": "The listing advertises a 3,500 W motor and 60 J, but its own spec table lists 13 amps at 110 V, about 1,430 W.",
       "reasons": [

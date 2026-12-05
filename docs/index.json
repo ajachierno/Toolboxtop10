@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "page_count": 176,
@@ -778,7 +778,7 @@
    "title": "The 10 Best Corded Heat Guns",
    "url": "https://toolboxtop10.com/corded-heat-guns.html",
    "json": "https://toolboxtop10.com/corded-heat-guns.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-29",
    "products": 10,
    "best_overall": {
@@ -1258,7 +1258,7 @@
    "title": "The 10 Best Cordless Circular Saws",
    "url": "https://toolboxtop10.com/cordless-circular-saws.html",
    "json": "https://toolboxtop10.com/cordless-circular-saws.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-29",
    "products": 10,
    "best_overall": {
@@ -1274,7 +1274,7 @@
    "money_no_object": {
     "asin": "B0DDDW9GWK",
     "name": "DEWALT DCS590B",
-    "price": 192.98
+    "price": 192.99
    }
   },
   {
@@ -1586,7 +1586,7 @@
    "title": "The 10 Best Cordless Jigsaws",
    "url": "https://toolboxtop10.com/cordless-jigsaws.html",
    "json": "https://toolboxtop10.com/cordless-jigsaws.json",
-   "data_captured": "2026-11-28",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -1602,7 +1602,7 @@
    "money_no_object": {
     "asin": "B0BDGQKRLS",
     "name": "Makita XVJ04Z",
-    "price": 129.99
+    "price": 121.45
    }
   },
   {
@@ -1634,7 +1634,7 @@
    "title": "The 10 Best Cordless Lawn Mowers",
    "url": "https://toolboxtop10.com/cordless-lawn-mowers.html",
    "json": "https://toolboxtop10.com/cordless-lawn-mowers.json",
-   "data_captured": "2026-11-28",
+   "data_captured": "2026-12-05",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -1682,7 +1682,7 @@
    "title": "The 10 Best Cordless Miter Saws",
    "url": "https://toolboxtop10.com/cordless-miter-saws.html",
    "json": "https://toolboxtop10.com/cordless-miter-saws.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-29",
    "products": 10,
    "best_overall": {
@@ -1702,13 +1702,13 @@
    "title": "The 10 Best Cordless Oscillating Tools",
    "url": "https://toolboxtop10.com/cordless-oscillating-tools.html",
    "json": "https://toolboxtop10.com/cordless-oscillating-tools.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-29",
    "products": 10,
    "best_overall": {
     "asin": "B085B253MD",
     "name": "DEWALT DCS356C1",
-    "price": 139.99
+    "price": 136.88
    },
    "best_budget": {
     "asin": "B0FW4VFSD1",
@@ -1722,7 +1722,7 @@
    "title": "The 10 Best Cordless Paint Sprayers",
    "url": "https://toolboxtop10.com/cordless-paint-sprayers.html",
    "json": "https://toolboxtop10.com/cordless-paint-sprayers.json",
-   "data_captured": "2026-11-28",
+   "data_captured": "2026-12-05",
    "audited": "2026-10-18",
    "products": 10,
    "best_overall": {
@@ -1742,13 +1742,13 @@
    "title": "The 10 Best Cordless Pole Saws",
    "url": "https://toolboxtop10.com/cordless-pole-saws.html",
    "json": "https://toolboxtop10.com/cordless-pole-saws.json",
-   "data_captured": "2026-11-28",
+   "data_captured": "2026-12-05",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
     "asin": "B0FH4MDXK1",
     "name": "Supstable S5 Sky",
-    "price": 108.29
+    "price": 122.99
    },
    "best_budget": {
     "asin": "B0D91VSS5P",
@@ -1790,7 +1790,7 @@
    "title": "The 10 Best Cordless Pressure Washers",
    "url": "https://toolboxtop10.com/cordless-pressure-washers.html",
    "json": "https://toolboxtop10.com/cordless-pressure-washers.json",
-   "data_captured": "2026-11-28",
+   "data_captured": "2026-12-05",
    "audited": "2026-10-21",
    "products": 10,
    "best_overall": {
@@ -1810,13 +1810,13 @@
    "title": "The 10 Best Cordless Random Orbital Sanders",
    "url": "https://toolboxtop10.com/cordless-random-orbital-sanders.html",
    "json": "https://toolboxtop10.com/cordless-random-orbital-sanders.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-16",
    "products": 10,
    "best_overall": {
     "asin": "B07JY2MWLF",
     "name": "DEWALT DCW210P1",
-    "price": 187.99
+    "price": 179.99
    },
    "best_budget": {
     "asin": "B0D17S7D1B",
@@ -1830,7 +1830,7 @@
    "title": "The 10 Best Cordless Ratchets",
    "url": "https://toolboxtop10.com/cordless-ratchets.html",
    "json": "https://toolboxtop10.com/cordless-ratchets.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-12",
    "products": 10,
    "best_overall": {
@@ -1878,13 +1878,13 @@
    "title": "The 10 Best Cordless Right Angle Drills",
    "url": "https://toolboxtop10.com/cordless-right-angle-drills.html",
    "json": "https://toolboxtop10.com/cordless-right-angle-drills.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
     "asin": "B08XF7BWQ4",
     "name": "RYOBI PSBRA02B",
-    "price": 92.44
+    "price": 94.99
    },
    "best_budget": {
     "asin": "B0GF7RLJ23",
@@ -1950,7 +1950,7 @@
    "title": "The 10 Best Cordless Routers",
    "url": "https://toolboxtop10.com/cordless-routers.html",
    "json": "https://toolboxtop10.com/cordless-routers.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-10",
    "products": 10,
    "best_overall": {
@@ -1974,7 +1974,7 @@
    "title": "The 10 Best Cordless Screwdrivers",
    "url": "https://toolboxtop10.com/cordless-screwdrivers.html",
    "json": "https://toolboxtop10.com/cordless-screwdrivers.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -1990,7 +1990,7 @@
    "money_no_object": {
     "asin": "B00BYFN9FI",
     "name": "Milwaukee 2101-22",
-    "price": 148.76
+    "price": 155.97
    }
   },
   {
@@ -2022,18 +2022,18 @@
    "title": "The 10 Best Cordless Snow Blowers",
    "url": "https://toolboxtop10.com/cordless-snow-blowers.html",
    "json": "https://toolboxtop10.com/cordless-snow-blowers.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-10-22",
    "products": 10,
    "best_overall": {
-    "asin": "B0HJ1C59F9",
-    "name": "VOLTASK CSS004-160ARO",
-    "price": 229.99
+    "asin": "B0HHQJ586V",
+    "name": "STEELITE AZDG851",
+    "price": 269.99
    },
    "best_budget": {
-    "asin": "B0HKW8FWSS",
-    "name": "Vibekio CSS012-120",
-    "price": 99.99
+    "asin": "B0B1TXSFMK",
+    "name": "VOLTASK SS-20B",
+    "price": 109.99
    },
    "money_no_object": {
     "asin": "B0CHLRYPK1",
@@ -2046,7 +2046,7 @@
    "title": "The 10 Best Cordless String Trimmers",
    "url": "https://toolboxtop10.com/cordless-string-trimmers.html",
    "json": "https://toolboxtop10.com/cordless-string-trimmers.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2070,13 +2070,13 @@
    "title": "The 10 Best Cordless Tire Inflators",
    "url": "https://toolboxtop10.com/cordless-tire-inflators.html",
    "json": "https://toolboxtop10.com/cordless-tire-inflators.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
     "asin": "B07H39S9JQ",
     "name": "DEWALT DCC020IB",
-    "price": 126.68
+    "price": 127.95
    },
    "best_budget": {
     "asin": "B0CS3B7MD8",
@@ -2090,13 +2090,13 @@
    "title": "The 10 Best Diagonal Cutting Pliers",
    "url": "https://toolboxtop10.com/diagonal-cutting-pliers.html",
    "json": "https://toolboxtop10.com/diagonal-cutting-pliers.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-16",
    "products": 10,
    "best_overall": {
     "asin": "B005EXOBKI",
     "name": "KNIPEX 74 22 200",
-    "price": 43.51
+    "price": 43.49
    },
    "best_budget": {
     "asin": "B08PFKBW7F",
@@ -2110,7 +2110,7 @@
    "title": "The 10 Best Digital Calipers",
    "url": "https://toolboxtop10.com/digital-calipers.html",
    "json": "https://toolboxtop10.com/digital-calipers.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2158,7 +2158,7 @@
    "title": "The 10 Best Drill Bit Sets",
    "url": "https://toolboxtop10.com/drill-bit-sets.html",
    "json": "https://toolboxtop10.com/drill-bit-sets.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-02",
    "products": 10,
    "best_overall": {
@@ -2222,7 +2222,7 @@
    "title": "The 10 Best Electric Demolition Hammers",
    "url": "https://toolboxtop10.com/demolition-hammers.html",
    "json": "https://toolboxtop10.com/demolition-hammers.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-13",
    "products": 10,
    "best_overall": {
@@ -2234,7 +2234,7 @@
    "money_no_object": {
     "asin": "B003ANBKXA",
     "name": "Makita HM0870C",
-    "price": 444.3
+    "price": 444.7
    }
   },
   {
@@ -2994,7 +2994,7 @@
    "title": "The 10 Best Oscillating Spindle Sanders",
    "url": "https://toolboxtop10.com/oscillating-spindle-sanders.html",
    "json": "https://toolboxtop10.com/oscillating-spindle-sanders.json",
-   "data_captured": "2026-11-28",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-28",
    "products": 10,
    "best_overall": {
@@ -3634,7 +3634,7 @@
    "title": "The 10 Best Tire Changers",
    "url": "https://toolboxtop10.com/tire-changers.html",
    "json": "https://toolboxtop10.com/tire-changers.json",
-   "data_captured": "2026-11-28",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-28",
    "products": 10,
    "best_overall": {
@@ -3870,7 +3870,7 @@
    "title": "The 10 Best Wire Crimping Tools",
    "url": "https://toolboxtop10.com/crimping-tools.html",
    "json": "https://toolboxtop10.com/crimping-tools.json",
-   "data_captured": "2026-11-29",
+   "data_captured": "2026-12-05",
    "audited": "2026-11-13",
    "products": 10,
    "best_overall": {

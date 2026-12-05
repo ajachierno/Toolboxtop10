@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Miter Saws",
  "subtitle": "Battery-powered miter saws from 6-1/2 to 12 inches, sliding and fixed, ranked from live Amazon data.",
  "intro": "We ranked 10 cordless miter saws from Amazon's miter saw search results on rating, review volume, and five features: sliding rails, dual bevel, a brushless motor, a cut-line guide, and a battery in the box. Most name-brand saws are sold as bare tools for people who already own the batteries. Prices run from $165 for the RYOBI P553 to $1,139 for the Makita XSL06PT kit.",
- "data_captured": "2026-11-29",
+ "data_captured": "2026-12-05",
  "audited": "2026-11-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -232,8 +232,8 @@
    "price": 299.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 69,
-   "score": 80,
+   "reviews_count": 74,
+   "score": 81,
    "award": null,
    "best_for": "Trim carpenters who want dual bevel with no rails out back.",
    "bought_last_month": "300+/mo",
@@ -276,10 +276,10 @@
    "name": "RYOBI ONE+ 18V Cordless 7-1/4-Inch Sliding Compound Miter Saw (PBT01B)",
    "brand": "RYOBI",
    "model": "PBT01B",
-   "price": 229.99,
+   "price": 238.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 92,
+   "reviews_count": 93,
    "score": 78,
    "award": null,
    "best_for": "RYOBI ONE+ owners who want a slider that cuts a 2x10.",
@@ -419,7 +419,7 @@
    "price": 155.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 419,
+   "reviews_count": 420,
    "score": 76,
    "award": null,
    "best_for": "Occasional trim and 2x4 cuts on RYOBI batteries.",
@@ -429,7 +429,7 @@
     "Lowest price here at $155",
     "19 lb, easy to carry",
     "Works with any RYOBI ONE+ 18V battery",
-    "419 ratings at 4.5 stars"
+    "420 ratings at 4.5 stars"
    ],
    "cons": [
     "The listing has no bullets and no published bevel, crosscut, or speed figures",
@@ -465,13 +465,13 @@
    "model": "BM10A",
    "price": 199.97,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 8,
-   "score": 65,
+   "rating": 4.3,
+   "reviews_count": 9,
+   "score": 67,
    "award": null,
    "best_for": "DEWALT 20V owners who want a brushless slider for less than DEWALT's own.",
-   "bought_last_month": null,
-   "verdict": "An 8-1/4-inch brushless slider that runs on DEWALT 20V MAX batteries, with a laser guide, two 40-tooth TCT blades and a 12.2-inch crosscut. It is new, with only a handful of ratings so far.",
+   "bought_last_month": "50+/mo",
+   "verdict": "An 9-1/4-inch brushless slider that runs on DEWALT 20V MAX batteries, with a laser guide, two 40-tooth TCT blades and a 12.2-inch crosscut. It is new, with only a handful of ratings so far.",
    "pros": [
     "Uses DEWALT 20V MAX batteries you may already own",
     "Brushless motor, laser guide, two TCT blades",
@@ -480,7 +480,7 @@
    "cons": [
     "Tool only: battery and charger not included",
     "Single bevel",
-    "Only 8 ratings at 4.2 stars so far"
+    "Only 9 ratings at 4.3 stars so far"
    ],
    "specs": {
     "blade": "8-1/4\"",
@@ -513,7 +513,7 @@
    "price": 201.37,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 175,
+   "reviews_count": 177,
    "flag": "Proprietary 18.5V battery of unstated size; sold for metal with a 24T blade",
    "verdict": "It's a best-seller and the cheapest complete kit in the search, but the battery fits nothing else, the listing never says how big it is, and it markets a 24-tooth wood blade for metal. The RYOBI PBT01B costs about the same and runs on a battery platform with hundreds of tools.",
    "reasons": [
@@ -555,6 +555,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-05",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P553 dropped from $175 to $155."

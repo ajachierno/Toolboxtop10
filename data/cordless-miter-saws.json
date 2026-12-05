@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Miter Saws",
   "subtitle": "Battery-powered miter saws from 6-1/2 to 12 inches, sliding and fixed, ranked from live Amazon data.",
   "intro": "We ranked 10 cordless miter saws from Amazon's miter saw search results on rating, review volume, and five features: sliding rails, dual bevel, a brushless motor, a cut-line guide, and a battery in the box. Most name-brand saws are sold as bare tools for people who already own the batteries. Prices run from $165 for the RYOBI P553 to $1,139 for the Makita XSL06PT kit.",
-  "data_captured": "2026-11-29",
+  "data_captured": "2026-12-05",
   "audited": "2026-11-29",
   "changelog": [
+    {"date": "2026-12-05", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-05", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P553 dropped from $175 to $155."},
     {"date": "2026-12-04", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCS785B rose from $495 to $699."},
     {"date": "2026-12-01", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SEESII 8 in sliding kit rose from $215.99 to $249.99."},
@@ -100,16 +101,16 @@
       "image": "https://m.media-amazon.com/images/I/718xHIbUDzL._AC_SL1500_.jpg",
       "price_checked": "2026-12-05",
       "price": 199.97,
-      "rating": 4.2,
-      "reviews_count": 8,
-      "bought": null,
+      "rating": 4.3,
+      "reviews_count": 9,
+      "bought": "50+/mo",
       "specs": {"blade": "8-1/4\"", "voltage": "DEWALT 20V MAX-fit", "type": "Sliding compound", "bevel": "0-45° single", "crosscut": "2.56 x 12.20 in", "speed": "4,100 rpm", "weight": "27 lb", "battery": "Tool only, 2 blades"},
       "features": {"sliding": true, "dual_bevel": false, "brushless": true, "cut_guide": true, "kit": false},
-      "verdict": "An 8-1/4-inch brushless slider that runs on DEWALT 20V MAX batteries, with a laser guide, two 40-tooth TCT blades and a 12.2-inch crosscut. It is new, with only a handful of ratings so far.",
+      "verdict": "An 9-1/4-inch brushless slider that runs on DEWALT 20V MAX batteries, with a laser guide, two 40-tooth TCT blades and a 12.2-inch crosscut. It is new, with only a handful of ratings so far.",
       "best_for": "DEWALT 20V owners who want a brushless slider for less than DEWALT's own.",
       "skip_if": "You want a long track record; the listing has few ratings yet.",
       "pros": ["Uses DEWALT 20V MAX batteries you may already own", "Brushless motor, laser guide, two TCT blades", "Crosscuts 12.2 in wide; miters 47° left and right"],
-      "cons": ["Tool only: battery and charger not included", "Single bevel", "Only 8 ratings at 4.2 stars so far"]
+      "cons": ["Tool only: battery and charger not included", "Single bevel", "Only 9 ratings at 4.3 stars so far"]
     },
     {
       "asin": "B0F296QZPS",
@@ -182,7 +183,7 @@
       "price_checked": "2026-12-05",
       "price": 299.00,
       "rating": 4.7,
-      "reviews_count": 69,
+      "reviews_count": 74,
       "bought": "300+/mo",
       "specs": {
         "blade": "10\"",
@@ -352,9 +353,9 @@
       "model": "PBT01B",
       "image": "https://m.media-amazon.com/images/I/61rE0aaz+nL._AC_SL1500_.jpg",
       "price_checked": "2026-12-05",
-      "price": 229.99,
+      "price": 238.99,
       "rating": 4.7,
-      "reviews_count": 92,
+      "reviews_count": 93,
       "bought": "50+/mo",
       "specs": {
         "blade": "7-1/4\"",
@@ -397,7 +398,7 @@
       "price_checked": "2026-12-05",
       "price": 155.00,
       "rating": 4.5,
-      "reviews_count": 419,
+      "reviews_count": 420,
       "bought": "50+/mo",
       "specs": {
         "blade": "7-1/4\"",
@@ -423,7 +424,7 @@
         "Lowest price here at $155",
         "19 lb, easy to carry",
         "Works with any RYOBI ONE+ 18V battery",
-        "419 ratings at 4.5 stars"
+        "420 ratings at 4.5 stars"
       ],
       "cons": [
         "The listing has no bullets and no published bevel, crosscut, or speed figures",
@@ -485,7 +486,7 @@
       "price_checked": "2026-12-05",
       "price": 201.37,
       "rating": 4.4,
-      "reviews_count": 175,
+      "reviews_count": 177,
       "flag": "Proprietary 18.5V battery of unstated size; sold for metal with a 24T blade",
       "verdict": "It's a best-seller and the cheapest complete kit in the search, but the battery fits nothing else, the listing never says how big it is, and it markets a 24-tooth wood blade for metal. The RYOBI PBT01B costs about the same and runs on a battery platform with hundreds of tools.",
       "reasons": [
