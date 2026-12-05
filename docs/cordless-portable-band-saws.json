@@ -7,8 +7,8 @@
  "title": "The 10 Best Cordless Portable Band Saws",
  "subtitle": "Battery-powered deep-cut and compact band saws for conduit, pipe and strut, ranked from live Amazon data.",
  "intro": "A portable band saw cuts metal cleanly and quietly with almost no sparks, which is why electricians and plumbers carry them. We ranked 10 best-sellers from DEWALT, Milwaukee, Makita, FLEX and value brands on rating, review volume and features (a deep cut capacity, a brushless motor, variable speed and a work light).",
- "data_captured": "2026-11-28",
- "audited": "2026-11-01",
+ "data_captured": "2026-12-05",
+ "audited": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -29,50 +29,50 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "picks": {
-  "best_overall": "B09FLVT1Q6",
-  "best_budget": "B0G6CRNHH5",
-  "money_no_object": "B00LIV0QOU"
+  "best_overall": "B019CP6WCS",
+  "best_budget": "B0GSQGB69R",
+  "money_no_object": null
  },
  "products": [
   {
    "rank": 1,
-   "asin": "B09FLVT1Q6",
-   "name": "Milwaukee M12 FUEL Compact Band Saw, Tool Only (2529-20)",
-   "brand": "Milwaukee",
-   "model": "2529-20",
-   "price": 222.73,
+   "asin": "B019CP6WCS",
+   "name": "DEWALT 20V MAX Deep Cut Band Saw Kit with Two 5.0Ah Batteries (DCS374P2)",
+   "brand": "DEWALT",
+   "model": "DCS374P2",
+   "price": 565.51,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 286,
-   "score": 91,
+   "rating": 4.8,
+   "reviews_count": 240,
+   "score": 93,
    "award": "Best Overall",
-   "best_for": "Electricians cutting conduit and strut overhead.",
-   "bought_last_month": "300+/mo",
-   "verdict": "A 6 lb one-handed band saw on M12 that cuts up to 2-1/2 inches, with electronic speed control and a work light.",
+   "best_for": "Starting on DEWALT 20V with a deep-cut saw and enough battery for a full day of conduit work.",
+   "bought_last_month": null,
+   "verdict": "DEWALT's 5-inch deep-cut band saw as a full kit, with two 5.0Ah batteries, a charger and a kit box. It cuts 4-inch Schedule 40 pipe and double strut.",
    "pros": [
-    "6 lb, one-handed",
-    "Speed control",
-    "4.7 stars"
+    "4.8 stars",
+    "5 in capacity, cuts 4 in Schedule 40 pipe",
+    "Two 5.0Ah batteries and a charger included"
    ],
    "cons": [
-    "2.5 in capacity",
-    "Bare tool"
+    "$565.51, the most expensive saw here",
+    "25 lb shipping weight with the kit"
    ],
    "specs": {
-    "capacity": "2.5 in",
-    "speed": "Electronic speed control",
-    "platform": "Milwaukee M12, not included",
-    "extras": "6 lb, work light"
+    "capacity": "5 in",
+    "speed": "Variable",
+    "platform": "DEWALT 20V MAX, two 5.0Ah batteries included",
+    "extras": "LED with 20-second delay, hang hook, kit box"
    },
    "features": {
-    "deep_cut": false,
-    "brushless": true,
+    "deep_cut": true,
+    "brushless": false,
     "variable_speed": true,
     "work_light": true
    },
-   "image": "https://m.media-amazon.com/images/I/51s6Tdbep5L._SL1080_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B09FLVT1Q6?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-portable-band-saws.html#B09FLVT1Q6"
+   "image": "https://m.media-amazon.com/images/I/515NrhhUqOL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B019CP6WCS?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-portable-band-saws.html#B019CP6WCS"
   },
   {
    "rank": 2,
@@ -83,9 +83,9 @@
    "price": 428.07,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 371,
+   "reviews_count": 372,
    "score": 89,
-   "award": "Money No Object",
+   "award": null,
    "best_for": "Makita owners cutting larger pipe and stock.",
    "bought_last_month": "50+/mo",
    "verdict": "Makita's deep-cut 18V saw with a 4-3/4-inch capacity, variable speed and an over-torque warning light.",
@@ -123,12 +123,12 @@
    "price": 319.47,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 292,
+   "reviews_count": 294,
    "score": 89,
    "award": null,
    "best_for": "Pros who want brushless power in a lighter saw.",
-   "bought_last_month": "200+/mo",
-   "verdict": "DEWALT's newer brushless XR band saw, smaller than the DCS374B with a 3-3/8-inch capacity and 535 watts out at 570 SFPM.",
+   "bought_last_month": "300+/mo",
+   "verdict": "DEWALT's newer brushless XR band saw, smaller than the DCS374P2 with a 3-3/8-inch capacity and 535 watts out at 570 SFPM.",
    "pros": [
     "Brushless",
     "4.8 stars",
@@ -156,54 +156,15 @@
   },
   {
    "rank": 4,
-   "asin": "B00VEA2904",
-   "name": "DEWALT 20V MAX Deep Cut Band Saw, 5\" Capacity, Tool Only (DCS374B)",
-   "brand": "DEWALT",
-   "model": "DCS374B",
-   "price": 330.0,
-   "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 1781,
-   "score": 88,
-   "award": null,
-   "best_for": "Electricians, plumbers and fabricators cutting conduit, pipe, strut and rod.",
-   "bought_last_month": "700+/mo",
-   "verdict": "The best-selling and most-reviewed portable band saw here: DEWALT's 5-inch deep-cut saw, rated 4.8 stars, with an LED and a hang hook.",
-   "pros": [
-    "4.8 stars; 1,781 reviews",
-    "5 in capacity",
-    "LED work light"
-   ],
-   "cons": [
-    "Bare tool"
-   ],
-   "specs": {
-    "capacity": "5 in",
-    "speed": null,
-    "platform": "DEWALT 20V MAX, not included",
-    "extras": "LED with 20-second delay, hang hook"
-   },
-   "features": {
-    "deep_cut": true,
-    "brushless": false,
-    "variable_speed": false,
-    "work_light": true
-   },
-   "image": "https://m.media-amazon.com/images/I/615-LtWbWpL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B00VEA2904?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-portable-band-saws.html#B00VEA2904"
-  },
-  {
-   "rank": 5,
    "asin": "B0F3VWZZT8",
    "name": "Milwaukee M18 FUEL Deep Cut Band Saw with Cut-Brake, Tool Only (2929-20)",
    "brand": "Milwaukee",
    "model": "2929-20",
-   "price": 317.0,
+   "price": 325.5,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 100,
-   "score": 85,
+   "reviews_count": 105,
+   "score": 86,
    "award": null,
    "best_for": "Milwaukee crews cutting strut, pipe and threaded rod all day.",
    "bought_last_month": "300+/mo",
@@ -215,7 +176,7 @@
    ],
    "cons": [
     "Bare tool",
-    "Only 100 reviews"
+    "Only 105 reviews"
    ],
    "specs": {
     "capacity": "5 x 5 in",
@@ -234,74 +195,114 @@
    "page_url": "https://toolboxtop10.com/cordless-portable-band-saws.html#B0F3VWZZT8"
   },
   {
-   "rank": 6,
-   "asin": "B084D8WF2C",
-   "name": "Milwaukee M18 FUEL Compact Band Saw, Tool Only (2829-20)",
-   "brand": "Milwaukee",
-   "model": "2829-20",
-   "price": 292.91,
+   "rank": 5,
+   "asin": "B0GSQGB69R",
+   "name": "Ecarke 2-1/2\" Brushless Cordless Band Saw for Milwaukee 18V Battery, 6 Speeds, Tool Only (BW2110)",
+   "brand": "Ecarke",
+   "model": "BW2110 (M18 fit)",
+   "price": 139.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 1051,
-   "score": 81,
-   "award": null,
-   "best_for": "M18 owners who want a lighter band saw.",
-   "bought_last_month": "200+/mo",
-   "verdict": "Milwaukee's compact M18 FUEL band saw, which the listing says is over 20% lighter than the original. The listing is thin, but it has 1,051 reviews.",
+   "rating": 4.4,
+   "reviews_count": 51,
+   "score": 84,
+   "award": "Best Budget",
+   "best_for": "Milwaukee M18 owners who cut conduit now and then and don't want to pay Milwaukee prices.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A brushless compact band saw that runs on Milwaukee M18 batteries, with six speeds up to 630 SFPM, a tool-free blade change and an LED.",
    "pros": [
-    "1,051 reviews",
-    "Lighter design",
-    "Brushless FUEL"
+    "Brushless motor",
+    "Six speeds",
+    "5-year warranty listed"
    ],
    "cons": [
-    "Thin listing",
-    "Bare tool"
+    "Third-party tool",
+    "51 reviews"
    ],
    "specs": {
-    "capacity": null,
-    "speed": null,
+    "capacity": "2.5 in",
+    "speed": "6 speeds, up to 630 SFPM",
     "platform": "Milwaukee M18, not included",
-    "extras": "Over 20% lighter than the original M18 compact band saw"
+    "extras": "Tool-free blade change, LED, hang hook"
    },
    "features": {
     "deep_cut": false,
     "brushless": true,
-    "variable_speed": false,
-    "work_light": false
+    "variable_speed": true,
+    "work_light": true
    },
-   "image": "https://m.media-amazon.com/images/I/51lRsDOvkoL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B084D8WF2C?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-portable-band-saws.html#B084D8WF2C"
+   "image": "https://m.media-amazon.com/images/I/71LvkXHODGL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GSQGB69R?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-portable-band-saws.html#B0GSQGB69R"
+  },
+  {
+   "rank": 6,
+   "asin": "B0CR7JR231",
+   "name": "ONEMANA 20V Brushless Cordless Band Saw, 2.5\" Deep Cut, 6 Speeds, for Makita Batteries, Tool Only (bw2110)",
+   "brand": "ONEMANA",
+   "model": "bw2110 (Makita fit)",
+   "price": 129.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 37,
+   "score": 79,
+   "award": null,
+   "best_for": "Makita owners who want a compact metal saw without paying for Makita's.",
+   "bought_last_month": null,
+   "verdict": "A brushless 2.5-inch band saw for Makita batteries, with six speeds and an LED, for much less than Makita's own compact saws.",
+   "pros": [
+    "Brushless motor",
+    "Six speeds and an LED",
+    "Runs on Makita batteries"
+   ],
+   "cons": [
+    "Third-party tool",
+    "37 reviews"
+   ],
+   "specs": {
+    "capacity": "2.5 in",
+    "speed": "6 speeds",
+    "platform": "Makita 18V, not included",
+    "extras": "LED"
+   },
+   "features": {
+    "deep_cut": false,
+    "brushless": true,
+    "variable_speed": true,
+    "work_light": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61UtS91wa3L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CR7JR231?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-portable-band-saws.html#B0CR7JR231"
   },
   {
    "rank": 7,
-   "asin": "B0FCBRS9GC",
-   "name": "VEVOR 20V Portable Band Saw Kit, 360W Brushless, 5 in. Deep Cut, Variable Speed, with 4.0Ah Battery (BW2111)",
+   "asin": "B0FF211QCT",
+   "name": "VEVOR 20V Portable Band Saw, 5\" Cordless Deep Cut Bandsaw, Brushless, Bare Tool Only (BW2111)",
    "brand": "VEVOR",
-   "model": "BW2111",
-   "price": 209.9,
+   "model": "BW2111 bare",
+   "price": 103.27,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 15,
    "score": 76,
    "award": null,
-   "best_for": "Occasional metal cutting at full 5-inch depth without buying into a pro battery platform.",
+   "best_for": "Occasional deep cuts in pipe and angle on a small budget.",
    "bought_last_month": null,
-   "verdict": "A brushless 20V deep-cut band saw sold with a 4.0Ah battery, for about $110 less than a DEWALT DCS374B bare tool.",
+   "verdict": "The cheapest 5-inch deep-cut saw here: brushless, with stepless variable speed, an LED and a hang hook, sold as a bare tool.",
    "pros": [
-    "5-in deep cut, brushless",
-    "Battery included",
-    "Stepless speed dial and LED"
+    "5 in capacity",
+    "Brushless, variable speed",
+    "Lowest price here"
    ],
    "cons": [
-    "15.1 lbs",
-    "Listing is unclear on whether a charger is included"
+    "Battery and charger not included",
+    "15 reviews"
    ],
    "specs": {
-    "capacity": "5 in",
+    "capacity": "5 x 4.53 in",
     "speed": "Variable, 0-120 m/min",
-    "platform": "20V, 4.0Ah battery included",
-    "extras": "LED sight light, hang hook"
+    "platform": "VEVOR 20V, not included",
+    "extras": "LED, hang hook, quick-change blade lever"
    },
    "features": {
     "deep_cut": true,
@@ -309,22 +310,62 @@
     "variable_speed": true,
     "work_light": true
    },
-   "image": "https://m.media-amazon.com/images/I/71zPxzqvc4L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FCBRS9GC?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-portable-band-saws.html#B0FCBRS9GC"
+   "image": "https://m.media-amazon.com/images/I/71dN8GcLzGL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FF211QCT?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-portable-band-saws.html#B0FF211QCT"
   },
   {
    "rank": 8,
+   "asin": "B0FCBP3YN4",
+   "name": "VEVOR 20V Portable Band Saw, 2.56\" Cordless Compact Bandsaw, Brushless, with 4Ah Battery (BW2110)",
+   "brand": "VEVOR",
+   "model": "BW2110 kit",
+   "price": 115.9,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 14,
+   "score": 73,
+   "award": null,
+   "best_for": "Someone without a battery platform who wants a complete compact kit.",
+   "bought_last_month": null,
+   "verdict": "A brushless compact saw sold with a 4.0Ah battery and charger, so it cuts out of the box, with stepless speed and an LED.",
+   "pros": [
+    "Battery and charger included",
+    "Brushless, variable speed",
+    "4.6 stars"
+   ],
+   "cons": [
+    "14 reviews",
+    "2.56 in capacity"
+   ],
+   "specs": {
+    "capacity": "2.56 in",
+    "speed": "Variable, 0-192 m/min",
+    "platform": "20V, Makita-style 4.0Ah battery and charger included",
+    "extras": "LED, hang hook, quick-change blade lever"
+   },
+   "features": {
+    "deep_cut": false,
+    "brushless": true,
+    "variable_speed": true,
+    "work_light": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71obUQ9pc2L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FCBP3YN4?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-portable-band-saws.html#B0FCBP3YN4"
+  },
+  {
+   "rank": 9,
    "asin": "B0G6CRNHH5",
    "name": "Ecarke 2-1/2\" Cordless Band Saw for DEWALT 20V Battery, Tool Only",
    "brand": "Ecarke",
    "model": "BDJZ021D0A01",
    "price": 132.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 50,
-   "score": 69,
-   "award": "Best Budget",
+   "rating": 4.4,
+   "reviews_count": 51,
+   "score": 70,
+   "award": null,
    "best_for": "DEWALT owners with occasional metal cutting.",
    "bought_last_month": "50+/mo",
    "verdict": "A DEWALT-battery compact band saw with tool-free blade changes, for much less than DEWALT's own saws.",
@@ -334,7 +375,7 @@
    ],
    "cons": [
     "Third-party tool",
-    "50 reviews"
+    "51 reviews"
    ],
    "specs": {
     "capacity": "2.5 in",
@@ -353,7 +394,7 @@
    "page_url": "https://toolboxtop10.com/cordless-portable-band-saws.html#B0G6CRNHH5"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "asin": "B0CT1QX7HW",
    "name": "FLEX 24V Brushless 2-1/2\" Compact Band Saw, Tool Only (FX2331-Z)",
    "brand": "FLEX",
@@ -390,45 +431,6 @@
    "image": "https://m.media-amazon.com/images/I/51tX0Ydm2GL._AC_SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0CT1QX7HW?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/cordless-portable-band-saws.html#B0CT1QX7HW"
-  },
-  {
-   "rank": 10,
-   "asin": "B0D5LPG11M",
-   "name": "WORKPRO 20V Cordless Metal Cutting Band Saw, 2.5\" Capacity (W125293AE)",
-   "brand": "WORKPRO",
-   "model": "W125293AE",
-   "price": 113.99,
-   "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 34,
-   "score": 64,
-   "award": null,
-   "best_for": "Occasional cuts on a tight budget.",
-   "bought_last_month": null,
-   "verdict": "One of the two cheapest band saws here, with six speeds from 324 to 587 SFPM.",
-   "pros": [
-    "Lowest price here",
-    "6 speeds"
-   ],
-   "cons": [
-    "3.9 stars",
-    "Only 34 reviews"
-   ],
-   "specs": {
-    "capacity": "2.5 in",
-    "speed": "6 speeds, 324-587 SFPM",
-    "platform": "WORKPRO 20V",
-    "extras": null
-   },
-   "features": {
-    "deep_cut": false,
-    "brushless": false,
-    "variable_speed": true,
-    "work_light": false
-   },
-   "image": "https://m.media-amazon.com/images/I/81PQ8kniTdL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D5LPG11M?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-portable-band-saws.html#B0D5LPG11M"
   }
  ],
  "avoid": [
@@ -437,10 +439,10 @@
    "name": "RYOBI ONEAND 18V Cordless 2-1/2 in. Compact Band Saw Tool ONLY P590",
    "brand": "RYOBI",
    "model": "P590",
-   "price": 159.0,
+   "price": 169.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 653,
+   "reviews_count": 654,
    "flag": "Listing's only bullet is about lawn-mower parts",
    "verdict": "A RYOBI band saw listing whose only description is a line about Stens lawn and landscape parts, under a garbled 'ONEAND' title.",
    "reasons": [
@@ -477,6 +479,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-05",
+   "note": "Replaced five picks that Amazon no longer sells or that lost their buy box (DEWALT DCS374B, Milwaukee 2529-20 and 2829-20, the VEVOR BW2111 kit and the WORKPRO W125293AE) with the DEWALT DCS374P2 kit ($565.51), Ecarke's M18-fit saw ($139.99), VEVOR's bare 5-inch BW2111 ($103.27), VEVOR's 2.56-inch kit with a battery ($115.90) and ONEMANA's Makita-fit saw ($129.99). Best Overall moves to the DCS374P2 and Best Budget to the Ecarke M18-fit saw."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices re-checked on 7 of 11 listings. Biggest price moves: the Milwaukee 2529-20 dropped from $244.97 to $222.73; the Makita XBP02Z rose from $400 to $433.52."

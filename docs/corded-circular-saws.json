@@ -7,8 +7,8 @@
  "title": "The 10 Best Corded Circular Saws",
  "subtitle": "Wired saws ranked from live Amazon data — full power for the least money, no batteries.",
  "intro": "A corded circular saw plugs in and gives you full, unlimited power for as long as you're cutting — no battery to charge or run flat, and the lowest price for the most muscle. It's the right choice for a fixed shop, long rip cuts, and anyone who'd rather not buy into a battery platform. SKIL and DEWALT own this category; a couple of names here, the SKIL 5280 and the SKILSAW worm drive, are near-legendary. If you want to cut anywhere without a cord, see the cordless list instead.",
- "data_captured": "2026-12-03",
- "audited": "2026-11-09",
+ "data_captured": "2026-12-05",
+ "audited": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -85,14 +85,14 @@
    "price": 59.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 14258,
+   "reviews_count": 14262,
    "score": 92,
    "award": "Best Budget",
    "best_for": "The most saw per dollar: 15 amps and a laser guide for about $59.",
    "bought_last_month": "2K+/mo",
    "verdict": "The value legend: 14,000 reviews at 4.6 stars, full 15-amp power, and a laser guide for around $59. The most saw per dollar you can buy.",
    "pros": [
-    "Most-reviewed saw here — 14,258 ratings at 4.6 stars",
+    "Most-reviewed saw here — 14,262 ratings at 4.6 stars",
     "Full 15-amp power under $70",
     "Single-beam laser guide"
    ],
@@ -127,7 +127,7 @@
    "price": 169.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2538,
+   "reviews_count": 2540,
    "score": 91,
    "award": "Money No Object",
    "best_for": "Framing and long rips in wet or thick lumber.",
@@ -169,7 +169,7 @@
    "price": 169.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2220,
+   "reviews_count": 2221,
    "score": 90,
    "award": null,
    "best_for": "The DEWALT build for less, if you can live without the brake.",
@@ -253,7 +253,7 @@
    "price": 39.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5508,
+   "reviews_count": 5511,
    "score": 89,
    "award": null,
    "best_for": "Occasional cuts around the house at the lowest price for a name-brand full-size saw.",
@@ -261,7 +261,7 @@
    "verdict": "The cheapest name-brand 7-1/4\" saw here. A 13-amp motor is a touch less muscle than the 15-amp models, but for occasional cuts around the house it's hard to argue with $44 and 5,000+ reviews.",
    "pros": [
     "Cheapest name-brand full-size saw here",
-    "13-amp power, 5,508 reviews at 4.6 stars",
+    "13-amp power, 5,511 reviews at 4.6 stars",
     "Just plug in and cut"
    ],
    "cons": [
@@ -337,7 +337,7 @@
    "price": 59.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 866,
+   "reviews_count": 869,
    "score": 89,
    "award": null,
    "best_for": "A no-drama 14-amp saw under $60.",
@@ -379,11 +379,11 @@
    "price": 42.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 288,
+   "reviews_count": 289,
    "score": 85,
    "award": null,
    "best_for": "A full-size 7-1/4 in saw for about $40 for occasional jobs.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "The budget floor for a full-size corded saw. An 11-amp motor is modest, but you get a real 7-1/4\" blade, bevel adjustment, and dust collection for around $40.",
    "pros": [
     "Full-size 7-1/4\" saw for about $40",
@@ -421,7 +421,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 160,
+   "reviews_count": 163,
    "score": 82,
    "award": null,
    "best_for": "Occasional cuts in 2x4s, plywood and PVC on the smallest budget.",
@@ -466,7 +466,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 31,
+   "reviews_count": 32,
    "flag": "A 4\" angle grinder with a saw guard — cuts 5/8\" deep",
    "verdict": "This isn't a circular saw — it's a 4-inch angle grinder with a saw guard bolted on. It cuts 5/8 of an inch deep and spins at grinder speed. Wrong, and genuinely unsafe, for the work a circular saw does.",
    "reasons": [
@@ -505,6 +505,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-05",
+   "note": "All 10 picks kept. Prices and ratings re-checked."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

@@ -3,9 +3,10 @@
   "title": "The 10 Best Socket Sets",
   "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
   "intro": "We pulled the best-selling socket sets on Amazon, from $25 starter kits to 230-piece mechanics sets and dedicated impact sets, and scored each on one 100-point scale built from its star rating, review volume and the features that matter: both SAE and metric sizes, more than one drive size, impact-rated sockets, and a lifetime warranty. Hex bit socket sets and nut driver sets are different tools and aren't ranked here.",
-  "data_captured": "2026-12-04",
-  "audited": "2026-11-27",
+  "data_captured": "2026-12-05",
+  "audited": "2026-12-05",
   "changelog": [
+    {"date": "2026-12-05", "note": "All 10 picks kept. Prices and ratings re-checked."},
     {"date": "2026-12-05", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMMT45256 dropped from $157.68 to $99."},
     {"date": "2026-12-04", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-02", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWMT74739 rose from $52.97 to $64.74."},
@@ -83,7 +84,7 @@
       "price_checked": "2026-12-05",
       "price": 159.98,
       "rating": 4.8,
-      "reviews_count": 8076,
+      "reviews_count": 8078,
       "bought": "3K+/mo",
       "specs": {
         "drive": "1/4, 3/8, 1/2 in",
@@ -121,7 +122,7 @@
       "price_checked": "2026-12-05",
       "price": 69.97,
       "rating": 4.7,
-      "reviews_count": 13344,
+      "reviews_count": 13350,
       "bought": "3K+/mo",
       "specs": {
         "drive": "1/4, 3/8, 1/2 in",
@@ -160,7 +161,7 @@
       "price_checked": "2026-12-05",
       "price": 99.00,
       "rating": 4.8,
-      "reviews_count": 535,
+      "reviews_count": 541,
       "bought": "4K+/mo",
       "specs": {
         "drive": "1/4 & 3/8 in listed",
@@ -196,9 +197,9 @@
       "model": "DWMT73801",
       "image": "https://m.media-amazon.com/images/I/71mPvINiSKL._SL1500_.jpg",
       "price_checked": "2026-12-05",
-      "price": 71.95,
+      "price": 72.99,
       "rating": 4.8,
-      "reviews_count": 7608,
+      "reviews_count": 7610,
       "bought": "1K+/mo",
       "specs": {
         "drive": "1/4, 3/8 in",
@@ -236,7 +237,7 @@
       "price_checked": "2026-12-05",
       "price": 64.74,
       "rating": 4.8,
-      "reviews_count": 9382,
+      "reviews_count": 9383,
       "bought": "5K+/mo",
       "specs": {
         "drive": "1/2 in",
@@ -274,7 +275,7 @@
       "price_checked": "2026-12-05",
       "price": 29.97,
       "rating": 4.6,
-      "reviews_count": 13041,
+      "reviews_count": 13040,
       "bought": "1K+/mo",
       "specs": {
         "drive": "1/4, 3/8 in",
@@ -312,7 +313,7 @@
       "price_checked": "2026-12-05",
       "price": 25.99,
       "rating": 4.6,
-      "reviews_count": 5433,
+      "reviews_count": 5436,
       "bought": "3K+/mo",
       "specs": {
         "drive": "1/4, 3/8 in",
@@ -350,7 +351,7 @@
       "price_checked": "2026-12-05",
       "price": 39.97,
       "rating": 4.7,
-      "reviews_count": 5884,
+      "reviews_count": 5887,
       "bought": "1K+/mo",
       "specs": {
         "drive": "3/8 in",
@@ -467,7 +468,7 @@
       "price_checked": "2026-12-05",
       "price": 9.99,
       "rating": 3.8,
-      "reviews_count": 344,
+      "reviews_count": 349,
       "flag": "Carbon steel, 24-tooth ratchet, metric only",
       "verdict": "The one to skip. It sells itself as a professional set, but the listing's own specs describe carbon-steel sockets and a coarse 24-tooth ratchet, and at 3.8 stars it's the lowest-rated socket set in Amazon's top results.",
       "reasons": [

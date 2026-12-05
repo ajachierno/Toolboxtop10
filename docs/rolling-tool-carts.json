@@ -7,8 +7,8 @@
  "title": "The 10 Best Rolling Tool Carts",
  "subtitle": "Service carts, mechanic carts and power-tool carts for the garage and shop, ranked from live Amazon data.",
  "intro": "A tool cart is an open, rolling shelf unit you push to the job: plastic service carts with deep trays, steel mechanic carts with a locking drawer, and a few specialty carts. If you want a stack of drawers instead, see our rolling tool chests. We ranked 10 best-sellers on rating, review volume and features (locking casters, a lockable drawer, a rust-proof body, storage in the handle and places to hang tools). They run from about $50 for a steel 3-tier cart to $194 for a Rubbermaid commercial cart.",
- "data_captured": "2026-12-01",
- "audited": "2026-10-10",
+ "data_captured": "2026-12-05",
+ "audited": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,57 +30,13 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "picks": {
-  "best_overall": "B0D948DG53",
+  "best_overall": "B09XB5Z5QT",
   "best_budget": "B0CS39GL1D",
   "money_no_object": "B00FZ318KS"
  },
  "products": [
   {
    "rank": 1,
-   "asin": "B0D948DG53",
-   "name": "VEVOR Utility Service Cart, 2 Shelf 550LBS Heavy Duty Plastic Rolling Cart, Lipped Shelf",
-   "brand": "VEVOR",
-   "model": "2-shelf 550 lb",
-   "price": 69.33,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 591,
-   "score": 92,
-   "award": "Best Overall",
-   "best_for": "A service cart with locking wheels and hooks for under $80.",
-   "bought_last_month": "1K+/mo",
-   "verdict": "A two-tray polypropylene cart with locking casters, a storage handle and side holes for tool hooks, rated for 550 lbs. It has more features than the WEN and MaxWorks for less money, with fewer reviews behind it.",
-   "pros": [
-    "Locking casters",
-    "550 lbs, 275 per shelf",
-    "Side holes for hooks and small tools"
-   ],
-   "cons": [
-    "Two of the four casters are fixed, so it doesn't spin in place",
-    "The listing doesn't state a warranty"
-   ],
-   "specs": {
-    "type": "Service cart",
-    "shelves": "2 lipped trays, 4.4 in deep",
-    "capacity": "550 lbs (275 per shelf)",
-    "size": "40.6 x 17.7 x 33.5 in",
-    "material": "Polypropylene",
-    "casters": "5 in, 2 swivel + 2 fixed",
-    "weight": "32.6 lbs"
-   },
-   "features": {
-    "locking_casters": true,
-    "drawer": false,
-    "rust_proof": true,
-    "handle_storage": true,
-    "tool_holders": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71beUIObXSL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D948DG53?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/rolling-tool-carts.html#B0D948DG53"
-  },
-  {
-   "rank": 2,
    "asin": "B09XB5Z5QT",
    "name": "ELAFROS 2-Tier Utility Rolling Cart, 34 x 17 in, 5\" Swivel Wheels, 550lb (UDT252-2)",
    "brand": "ELAFROS",
@@ -88,9 +44,9 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1076,
+   "reviews_count": 1075,
    "score": 90,
-   "award": null,
+   "award": "Best Overall",
    "best_for": "Tight spaces: four swivel casters, two with locks, in a 34-inch cart.",
    "bought_last_month": "1K+/mo",
    "verdict": "The best-rated cart here at 4.8 stars: a 550 lb polypropylene cart with four swivel casters (two lock), rubber-wrapped wheels and a storage compartment in the handle.",
@@ -124,7 +80,7 @@
    "page_url": "https://toolboxtop10.com/rolling-tool-carts.html#B09XB5Z5QT"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "asin": "B00FZ318KS",
    "name": "Rubbermaid Commercial Products Medium 2-Shelf Utility Cart, 500lb, Ergo Handle (FG452089BLA)",
    "brand": "Rubbermaid Commercial",
@@ -169,16 +125,104 @@
    "page_url": "https://toolboxtop10.com/rolling-tool-carts.html#B00FZ318KS"
   },
   {
+   "rank": 3,
+   "asin": "B0D7ZSSMK7",
+   "name": "WORKPRO 3-Tier Collapsible Utility Cart, 210 LBS Cart with Wheels",
+   "brand": "WORKPRO",
+   "model": "3-tier collapsible",
+   "price": 99.99,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 797,
+   "score": 87,
+   "award": null,
+   "best_for": "Moving tools and parts around a small garage, then folding the cart away.",
+   "bought_last_month": "1K+/mo",
+   "verdict": "A three-tray service cart that unfolds with no assembly and folds flat for storage, on four swivel casters with two brakes, rated 4.8 stars on 797 reviews.",
+   "pros": [
+    "Folds flat, no assembly",
+    "Four swivel casters, two with brakes",
+    "4.8 stars on 797 reviews"
+   ],
+   "cons": [
+    "70 lbs per shelf, 210 lbs total",
+    "No drawer or tool hooks"
+   ],
+   "specs": {
+    "type": "Folding service cart",
+    "shelves": "3 trays",
+    "capacity": "210 lbs (70 per shelf)",
+    "size": "24 x 17.4 x 34.9 in",
+    "material": "Aluminum frame, PP trays",
+    "casters": "4 swivel, 2 with brakes",
+    "weight": null
+   },
+   "features": {
+    "locking_casters": true,
+    "drawer": false,
+    "rust_proof": true,
+    "handle_storage": false,
+    "tool_holders": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71NZmXT635L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D7ZSSMK7?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/rolling-tool-carts.html#B0D7ZSSMK7"
+  },
+  {
    "rank": 4,
+   "asin": "B0F2MPLZFF",
+   "name": "VEVOR 4-Tier Tool Cart with Wheels, 350 lbs, Lockable Drawer & Pegboard (T271401)",
+   "brand": "VEVOR",
+   "model": "T271401",
+   "price": 88.9,
+   "currency": "USD",
+   "rating": 4.1,
+   "reviews_count": 338,
+   "score": 85,
+   "award": null,
+   "best_for": "Mechanics who want a lockable drawer and pegboard on a steel cart.",
+   "bought_last_month": "300+/mo",
+   "verdict": "A steel mechanic cart with three trays, a lockable drawer lined with EVA foam, and pegboard sides with hooks, for about $89.",
+   "pros": [
+    "Lockable drawer with EVA liner",
+    "Pegboard sides with hooks",
+    "Two braking casters"
+   ],
+   "cons": [
+    "4.1 stars, the lowest here",
+    "Steel can rust if the coating chips"
+   ],
+   "specs": {
+    "type": "Mechanic cart",
+    "shelves": "3 trays + lockable drawer",
+    "capacity": "350 lbs (100 per tray, 33 in drawer)",
+    "size": "32.7 x 13.8 x 32.5 in",
+    "material": "Carbon steel",
+    "casters": "2 swivel + 2 fixed, 2 braking",
+    "weight": "29.1 lbs"
+   },
+   "features": {
+    "locking_casters": true,
+    "drawer": true,
+    "rust_proof": false,
+    "handle_storage": false,
+    "tool_holders": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61gxqRXOPmL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0F2MPLZFF?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/rolling-tool-carts.html#B0F2MPLZFF"
+  },
+  {
+   "rank": 5,
    "asin": "B0CS39GL1D",
    "name": "Pelnuies 3 Tier Rolling Tool Cart with Drawers, 400 LBS, Pegboard, Matte Black",
    "brand": "Pelnuies",
    "model": "3-tier with drawer",
    "price": 49.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 184,
-   "score": 86,
+   "rating": 4.2,
+   "reviews_count": 186,
+   "score": 85,
    "award": "Best Budget",
    "best_for": "A steel cart with a locking drawer for about $50.",
    "bought_last_month": "100+/mo",
@@ -213,7 +257,7 @@
    "page_url": "https://toolboxtop10.com/rolling-tool-carts.html#B0CS39GL1D"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "asin": "B00H1V4EB2",
    "name": "WEN Service Utility Cart, 500-Pound Capacity, 40 x 17-Inch (73002)",
    "brand": "WEN",
@@ -221,14 +265,14 @@
    "price": 79.19,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 4481,
+   "reviews_count": 4483,
    "score": 84,
    "award": null,
    "best_for": "Most garages: a proven 500 lb service cart that won't rust or dent.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "The classic garage service cart: two 4-inch-deep trays rated for 500 lbs together, a handle with small compartments and a cup holder, and 5-inch casters that won't scuff floors. Nearly 4,500 reviews at 4.7 stars.",
    "pros": [
-    "4,481 reviews at 4.7 stars",
+    "4,483 reviews at 4.7 stars",
     "Two deep trays, 500 lb total",
     "Compartments and a cup holder in the handle",
     "Polypropylene won't rust, chip or dent"
@@ -258,7 +302,7 @@
    "page_url": "https://toolboxtop10.com/rolling-tool-carts.html#B00H1V4EB2"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "asin": "B07CK3DPPN",
    "name": "MaxWorks Heavy Duty 2-Shelf Service Cart, 500 lb Capacity (80855)",
    "brand": "MaxWorks",
@@ -302,50 +346,6 @@
    "page_url": "https://toolboxtop10.com/rolling-tool-carts.html#B07CK3DPPN"
   },
   {
-   "rank": 7,
-   "asin": "B0F2MPLZFF",
-   "name": "VEVOR 4-Tier Tool Cart with Wheels, 350 lbs, Lockable Drawer & Pegboard (T271401)",
-   "brand": "VEVOR",
-   "model": "T271401",
-   "price": 88.9,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 326,
-   "score": 84,
-   "award": null,
-   "best_for": "Mechanics who want a lockable drawer and pegboard on a steel cart.",
-   "bought_last_month": "200+/mo",
-   "verdict": "A steel mechanic cart with three trays, a lockable drawer lined with EVA foam, and pegboard sides with hooks, for about $89.",
-   "pros": [
-    "Lockable drawer with EVA liner",
-    "Pegboard sides with hooks",
-    "Two braking casters"
-   ],
-   "cons": [
-    "4.0 stars, the lowest here",
-    "Steel can rust if the coating chips"
-   ],
-   "specs": {
-    "type": "Mechanic cart",
-    "shelves": "3 trays + lockable drawer",
-    "capacity": "350 lbs (100 per tray, 33 in drawer)",
-    "size": "32.7 x 13.8 x 32.5 in",
-    "material": "Carbon steel",
-    "casters": "2 swivel + 2 fixed, 2 braking",
-    "weight": "29.1 lbs"
-   },
-   "features": {
-    "locking_casters": true,
-    "drawer": true,
-    "rust_proof": false,
-    "handle_storage": false,
-    "tool_holders": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61gxqRXOPmL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F2MPLZFF?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/rolling-tool-carts.html#B0F2MPLZFF"
-  },
-  {
    "rank": 8,
    "asin": "B0199R9WH6",
    "name": "WEN 500-Pound Capacity 46 By 25.5-Inch Extra Wide Service Utility Cart (73004)",
@@ -358,7 +358,7 @@
    "score": 83,
    "award": null,
    "best_for": "Big loads: trays wide enough for a toolbox and parts side by side.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "WEN's wide cart, with 36 x 24 inch trays that hold a toolbox, a compressor or a full case of parts side by side. A 2-year warranty, double the smaller WEN's.",
    "pros": [
     "36 x 24 in trays, the biggest here",
@@ -398,11 +398,11 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 876,
+   "reviews_count": 880,
    "score": 80,
    "award": null,
    "best_for": "Cordless tool owners who want drills and chargers on one rolling rack.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "A rolling rack for cordless tools: a holder for 8 drills, side pockets, and an 8-outlet power strip with a circuit breaker for charging batteries in one spot.",
    "pros": [
     "8-outlet power strip with a circuit breaker",
@@ -442,14 +442,14 @@
    "price": 114.43,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 7000,
+   "reviews_count": 7003,
    "score": 76,
    "award": null,
    "best_for": "Small garages and mobile work, where the cart folds flat to 8 inches.",
    "bought_last_month": "1K+/mo",
    "verdict": "The most-reviewed cart on the page: three shelves that fold down to 8 inches so it hangs on a wall or rides in a trunk. Rated for 150 lbs, so it's for light tools and supplies.",
    "pros": [
-    "7,000 reviews, the most here",
+    "7,003 reviews, the most here",
     "Folds to 8 in deep for storage",
     "Locking mechanism keeps it from collapsing"
    ],
@@ -486,14 +486,14 @@
    "model": "XR-814176C-LAN",
    "price": 129.99,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 8,
+   "rating": 4.4,
+   "reviews_count": 105,
    "flag": "Sold \"with Drawers\"; the listing describes none",
-   "verdict": "A steel 8-tier cart that costs $41 more than the VEVOR 4-tier, which has a real lockable drawer. The title promises drawers the description never mentions.",
+   "verdict": "A steel 3-tier cart that costs $41 more than the VEVOR 4-tier, which has a real lockable drawer. The title promises drawers the description never mentions.",
    "reasons": [
     "The title says \"with Drawers.\" The bullet points describe three open levels and a pegboard, and never mention a drawer.",
     "It claims 660 lbs, more than the Rubbermaid commercial cart (500 lbs), from a 40.8 lb steel cart, with no per-shelf rating.",
-    "At $129.99 it costs more than most carts on this page. The VEVOR 4-tier ($73.87) and Pelnuies ($49.99) both have a lockable drawer."
+    "At $129.99 it costs more than most carts on this page. The VEVOR 4-tier ($88.90) and Pelnuies ($49.99) both have a lockable drawer."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/810MMvCLvSL._AC_SL1500_.jpg",
@@ -524,6 +524,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-05",
+   "note": "Replaced the VEVOR 2-shelf service cart, which Amazon no longer sells new, with the WORKPRO 3-tier collapsible cart ($99.99). The other nine picks are still best-sellers; prices and ratings re-checked."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the JUNNUJ FY-GJC006 rose from $71.99 to $79.99."
