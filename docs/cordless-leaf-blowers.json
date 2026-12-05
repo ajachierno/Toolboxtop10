@@ -121,7 +121,7 @@
    "name": "EGO POWER+ 765 CFM Cordless Leaf Blower with 5.0Ah Battery (LB7654)",
    "brand": "EGO",
    "model": "LB7654",
-   "price": 299.0,
+   "price": 334.0,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 3611,
@@ -162,7 +162,7 @@
    "name": "EGO POWER+ 615 CFM Cordless Leaf Blower with 2.5Ah Battery (LB6151)",
    "brand": "EGO",
    "model": "LB6151",
-   "price": 199.0,
+   "price": 194.0,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1543,
@@ -325,7 +325,7 @@
    "name": "DEWALT 20V MAX Compact Blower, 100 CFM, Variable Speed, Tool Only (DCE100B)",
    "brand": "DEWALT",
    "model": "DCE100B",
-   "price": 97.4,
+   "price": 99.95,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 15848,
@@ -449,7 +449,7 @@
    "name": "990,000 RPM Cordless Leaf Blower with 2 Batteries and Charger, Electric Handheld Blower",
    "brand": "FAOGO",
    "model": "RL-008",
-   "price": 59.99,
+   "price": 64.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 895,
@@ -489,6 +489,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-05",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO LB7654 rose from $299 to $334; the FAOGO RL-008 rose from $59.99 to $64.99."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

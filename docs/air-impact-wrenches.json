@@ -39,7 +39,7 @@
    "name": "Ingersoll Rand 2235TiMAX 1/2\"-Drive Air Impact Wrench",
    "brand": "Ingersoll Rand",
    "model": "2235TiMAX",
-   "price": 278.24,
+   "price": 254.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2799,
@@ -54,7 +54,7 @@
     "2,799 reviews at 4.7 stars"
    ],
    "cons": [
-    "$278.24",
+    "$254.99",
     "Bare tool"
    ],
    "specs": {
@@ -79,7 +79,7 @@
    "name": "Ingersoll Rand 2135QXPA 1/2\" Drive Air Impact Wrench",
    "brand": "Ingersoll Rand",
    "model": "2135QXPA",
-   "price": 200.99,
+   "price": 199.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1235,
@@ -95,7 +95,7 @@
    ],
    "cons": [
     "4.3 stars",
-    "$200.99"
+    "$199.99"
    ],
    "specs": {
     "torque": "1,100 ft-lb",
@@ -199,7 +199,7 @@
    "name": "Ingersoll Rand 36QMAX 1/2\"-Drive Air Impact Wrench",
    "brand": "Ingersoll Rand",
    "model": "36QMAX",
-   "price": 172.71,
+   "price": 154.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 440,
@@ -319,7 +319,7 @@
    "name": "Ingersoll Rand 231HA-2 1/2\"-Drive Air Impact Wrench, 2\" Extended Anvil",
    "brand": "Ingersoll Rand",
    "model": "231HA-2",
-   "price": 166.14,
+   "price": 163.69,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3346,
@@ -334,7 +334,7 @@
     "4.6 stars"
    ],
    "cons": [
-    "$166.14",
+    "$163.69",
     "Weight not listed accurately"
    ],
    "specs": {
@@ -480,6 +480,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-05",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Ingersoll Rand 36QMAX dropped from $172.71 to $154.99; the Ingersoll Rand 2235TiMAX dropped from $278.24 to $254.99."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Ingersoll Rand 231C rose from $119.99 to $132.99."

@@ -83,7 +83,7 @@
    "name": "CRAFTSMAN V20 Cordless Router, Variable Speed, Fixed Base, Bare Tool (CMCW400B)",
    "brand": "CRAFTSMAN",
    "model": "CMCW400B",
-   "price": 91.05,
+   "price": 92.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 439,
@@ -209,7 +209,7 @@
    "name": "RYOBI ONE+ 18V Cordless Compact Fixed Base Router, Tool Only (PCL424B)",
    "brand": "RYOBI",
    "model": "PCL424B",
-   "price": 59.33,
+   "price": 64.5,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 644,
@@ -507,6 +507,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-05",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the RYOBI PCL424B rose from $59.33 to $64.50."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the RYOBI PCL424B dropped from $64.76 to $59.33."

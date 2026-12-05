@@ -159,7 +159,7 @@
    "name": "BLACK+DECKER Detail Sander, 1.2 Amp, 16,000 OPM, 3-Position Grip, Dust Collector (BDEMS600)",
    "brand": "BLACK+DECKER",
    "model": "BDEMS600",
-   "price": 41.49,
+   "price": 49.98,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 19124,
@@ -359,7 +359,7 @@
    "name": "THINKLEARN Detail Sander, 13000 OPM Compact Electric Sander Tool, 1.2A, 15 Sandpapers (Pink)",
    "brand": "THINKLEARN",
    "model": "Detail Sander 1.2A",
-   "price": 35.99,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 121,
@@ -481,6 +481,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-05",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER BDEMS600 rose from $41.49 to $49.98; the THINKLEARN Detail Sander 1.2A dropped from $35.99 to $29.99."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER BDEMS600 dropped from $50.51 to $41.49."

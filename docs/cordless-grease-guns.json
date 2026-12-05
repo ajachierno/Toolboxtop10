@@ -81,7 +81,7 @@
    "name": "DEWALT 20V MAX Cordless Grease Gun, 42\" Hose, 10,000 PSI, Variable Speed Trigger, Tool Only (DCGG571B)",
    "brand": "DEWALT",
    "model": "DCGG571B",
-   "price": 190.12,
+   "price": 194.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 6420,
@@ -122,7 +122,7 @@
    "name": "Milwaukee 2646-22CT M18 2-Speed Grease Gun Kit with 2 Compact Batteries",
    "brand": "Milwaukee",
    "model": "2646-22CT",
-   "price": 336.0,
+   "price": 353.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 834,
@@ -245,7 +245,7 @@
    "name": "CRAFTSMAN V20 Cordless Grease Gun, 40\" Hose, LED Light, 10,000 Max PSI, up to 9 oz/min, Tool Only",
    "brand": "CRAFTSMAN",
    "model": "CMCGG001B",
-   "price": 169.0,
+   "price": 149.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 137,
@@ -368,7 +368,7 @@
    "name": "RYOBI 18V ONE+ Cordless Grease Gun P3410 (Tool Only)",
    "brand": "RYOBI",
    "model": "P3410",
-   "price": 132.99,
+   "price": 131.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1294,
@@ -492,6 +492,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-05",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMCGG001B dropped from $169 to $149."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

@@ -125,7 +125,7 @@
    "name": "Milwaukee 2880-20 M18 FUEL Brushless Lithium-Ion 4-1/2 in. / 5 in. Cordless Small Angle Grinder with No-Lock Paddle Switch (Tool Only)",
    "brand": "Milwaukee",
    "model": "2880-20",
-   "price": 131.67,
+   "price": 120.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2585,
@@ -167,7 +167,7 @@
    "name": "Milwaukee 2888-20 18V Cordless 4.5\"/5\" Grinder w/ Variable Speed, Tool Only",
    "brand": "Milwaukee",
    "model": "2888-20",
-   "price": 130.0,
+   "price": 139.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 292,
@@ -419,7 +419,7 @@
    "name": "RYOBI PCL445B 18V ONE+ Cordless 4-1/2 in. Angle Grinder, Tool Only",
    "brand": "RYOBI",
    "model": "PCL445B",
-   "price": 50.0,
+   "price": 56.0,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 395,
@@ -508,6 +508,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-05",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL445B rose from $50 to $56; the Milwaukee 2880-20 dropped from $131.67 to $120."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the SEESII AG0200S dropped from $84.99 to $72.19; the RYOBI PCL445B dropped from $58 to $50."
