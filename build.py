@@ -6,6 +6,7 @@ single 100-point scale, then writes a static site into docs/ (served by GitHub P
 
 No third-party dependencies. Run:  python build.py
 """
+import csv
 import datetime
 import json
 import math
@@ -579,13 +580,73 @@ def _agent_product(p, site, canonical):
             "page_url": f"{canonical}#{p['asin']}"}
 
 
+# --------------------------------------------------------------------------- CSV downloads
+# Every category page offers <slug>.csv (top-right button) with the data it ranks; the home page
+# offers ALL_CSV, every category's rows in one file. Same columns in both.
+ALL_CSV = "toolboxtop10-data.csv"
+CSV_ROWS = []          # filled by write_page_csv per category, written by write_all_csv
+CSV_COLUMNS = ["page", "page_title", "page_url", "data_captured", "list", "rank", "award", "asin", "brand", "model",
+               "name", "price_usd", "rating", "reviews_count", "bought_last_month", "score", "best_for", "skip_if",
+               "specs", "verdict", "pros", "cons", "avoid_flag", "avoid_reasons", "amazon_url"]
+
+
+def _csv_specs(item, cat):
+    """'Label: value; ...' in the page's spec-table order."""
+    specs = item.get("specs") or {}
+    return "; ".join(f"{f['label']}: {specs[f['key']]}" for f in cat.get("spec_fields", [])
+                     if specs.get(f["key"]) not in (None, ""))
+
+
+def write_page_csv(site, cat, ranked, avoid, canonical):
+    """<slug>.csv: one row per ranked product, then the avoid pick(s)."""
+    common = {"page": cat["slug"], "page_title": cat["title"], "page_url": canonical,
+              "data_captured": cat_date(cat, site)}
+    link = lambda asin: amazon_url(asin, site["affiliate_tag"], site["amazon_domain"])  # noqa: E731
+    rows = [{**common, "list": "ranked", "rank": p.get("rank"), "award": p.get("badge") or "", "asin": p["asin"],
+             "brand": p["brand"], "model": p["model"], "name": p["name"], "price_usd": p.get("price"),
+             "rating": p.get("rating"), "reviews_count": p.get("reviews_count"),
+             "bought_last_month": p.get("bought") or "", "score": p.get("score"),
+             "best_for": p.get("best_for") or "", "skip_if": p.get("skip_if") or "", "specs": _csv_specs(p, cat),
+             "verdict": p.get("verdict") or "", "pros": "; ".join(p.get("pros", [])),
+             "cons": "; ".join(p.get("cons", [])), "avoid_flag": "", "avoid_reasons": "",
+             "amazon_url": link(p["asin"])} for p in ranked]
+    rows += [{**common, "list": "avoid", "rank": "", "award": "", "asin": a["asin"], "brand": a["brand"],
+              "model": a["model"], "name": a["name"], "price_usd": a.get("price"), "rating": a.get("rating"),
+              "reviews_count": a.get("reviews_count"), "bought_last_month": a.get("bought") or "", "score": "",
+              "best_for": "", "skip_if": "", "specs": _csv_specs(a, cat), "verdict": a.get("verdict") or "",
+              "pros": "", "cons": "", "avoid_flag": a.get("flag") or "", "avoid_reasons": "; ".join(a.get("reasons", [])),
+              "amazon_url": link(a["asin"])} for a in avoid]
+    _write_csv(OUT / f"{cat['slug']}.csv", rows)
+    CSV_ROWS.extend(rows)
+
+
+def _write_csv(path, rows):
+    # utf-8-sig so Excel opens accented brand names correctly; csv handles commas and quotes in the text
+    with open(path, "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=CSV_COLUMNS)
+        w.writeheader()
+        w.writerows(rows)
+
+
+def write_all_csv():
+    """The home page's download: every category's rows, in site order."""
+    _write_csv(OUT / ALL_CSV, CSV_ROWS)
+    return len(CSV_ROWS)
+
+
+def csv_button(href, label="Download data (CSV)"):
+    return (f'<a class="csv-dl" href="{esc(href)}" download title="The data behind this page as a spreadsheet">'
+            f'<span aria-hidden="true">&#8681;</span> {esc(label)}</a>')
+
+
 def write_page_json(site, cat, ranked, avoid, overall, budget, premium, canonical):
     """<slug>.json: the data behind the page, so an agent gets the ranking in one fetch
     instead of parsing HTML. Returns the summary row used by index.json and llms.txt."""
     base = f"https://{site['custom_domain']}"
     json_url = f"{base}/{cat['slug']}.json"
     data = {
-        "site": site["brand"], "page_url": canonical, "json_url": json_url, "slug": cat["slug"],
+        "site": site["brand"], "page_url": canonical, "json_url": json_url,
+        "csv_url": f"{base}/{cat['slug']}.csv", "slug": cat["slug"],
         "title": cat["title"], "subtitle": cat.get("subtitle"), "intro": cat.get("intro"),
         "data_captured": cat_date(cat, site), "audited": cat.get("audited"),
         "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review "
@@ -735,7 +796,7 @@ TRACKING = load_tracking()
 
 
 def page(site, title, body, is_home=False, description=None, canonical=None,
-         image=None, structured_data="", updated=None, noindex=False, alternate=None):
+         image=None, structured_data="", updated=None, noindex=False, alternate=None, download=None):
     tag_state = ("" if site["affiliate_tag"] else
                  '<div class="notice">Preview build &mdash; affiliate links are '
                  'untagged until the Amazon Associates account is approved.</div>')
@@ -779,7 +840,7 @@ def page(site, title, body, is_home=False, description=None, canonical=None,
 <body>
 <header class="site{hol_head()[0]}">
   <a class="logo" href="./"><img class="logo-std" src="assets/logo.webp" width="336" height="112" alt="{esc(site['brand'])}">{hol_logo_img()}</a>
-  <span class="slogan">{esc(site['tagline'])}</span>{hol_head()[1]}
+  <span class="slogan">{esc(site['tagline'])}</span>{(chr(10) + "  " + csv_button(download)) if download else ""}{hol_head()[1]}
 </header>
 {tag_state}
 <main>
@@ -1070,9 +1131,11 @@ def build_category(site, filename):
         page(site, title, body, description=description, canonical=canonical,
              image=overall["image"] if overall else None,
              structured_data=sd, updated=cat_date(cat, site),
-             alternate=f"{cat['slug']}.json" if base else None), encoding="utf-8")
+             alternate=f"{cat['slug']}.json" if base else None,
+             download=f"{cat['slug']}.csv" if base else None), encoding="utf-8")
     if base:
         cat["_agent"] = write_page_json(site, cat, ranked, avoid, overall, budget, premium, canonical)
+        write_page_csv(site, cat, ranked, avoid, canonical)
     return cat, overall, budget
 
 
@@ -2315,7 +2378,7 @@ def build_home(site, cats):
     (OUT / "index.html").write_text(
         page(site, f"{site['brand']} — {site['tagline']}", body, is_home=True,
              canonical=f"{base}/" if base else "", structured_data=jsonld(org, website),
-             updated=max(dates)),
+             updated=max(dates), download=ALL_CSV if base else None),
         encoding="utf-8")
 
 
@@ -2587,6 +2650,8 @@ def main():
     if added:
         print(f"Listing dates: {added} new or earlier from scrapes")
     cats = [build_category(site, f"{c['slug']}.json") for c in site["categories"]]
+    if CSV_ROWS:
+        print(f"CSV downloads: {len(cats)} page files + {ALL_CSV} ({write_all_csv()} rows)")
     build_home(site, cats)
     seasonal = build_seasonal(site, cats) + build_brands(site, cats)
     best = build_best_of(site, [c for c, _, _ in cats], datetime.date.today().isoformat())
@@ -2628,7 +2693,8 @@ def main():
                  + [{"title": "Price tracker: tracked Amazon prices, biggest drops and rises, dataset download",
                      "url": f"{base}/price-tracker.html"}]
                  + [{"title": f"Price report {slug[-7:]}", "url": f"{base}/{slug}.html"} for slug, _d in tracker if slug != "price-tracker"]
-                 + [{"title": "Price history dataset (CSV)", "url": f"{base}/price-history.csv"}])
+                 + [{"title": "Price history dataset (CSV)", "url": f"{base}/price-history.csv"},
+                    {"title": "Every category's products, prices, ratings and scores (CSV)", "url": f"{base}/{ALL_CSV}"}])
         write_agent_index(site, [cat["_agent"] for cat, _, _ in cats if cat.get("_agent")], other)
     build_redirects(site)
     # IndexNow ownership key (Bing/Yandex/Seznam/Naver); pinged by .github/workflows/indexnow.yml
@@ -2663,6 +2729,10 @@ header.site{max-width:var(--max);margin:0 auto;padding:16px 20px;display:flex;al
 .logo{display:inline-flex;align-items:center;line-height:0}
 .logo img{height:56px;width:auto;max-width:72vw;display:block}
 .slogan{color:var(--muted);font-size:.95rem}
+.csv-dl{margin-left:auto;flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 12px;
+  border-radius:10px;border:1px solid var(--brand);color:var(--brand-ink);font-size:.85rem;font-weight:600;white-space:nowrap}
+.csv-dl:hover,.csv-dl:focus{background:var(--brand);color:#000}
+@media (max-width:720px){.csv-dl{height:32px;font-size:.78rem}}
 .notice{max-width:var(--max);margin:0 auto 8px;padding:8px 20px;color:var(--brand-ink);font-size:.85rem}
 /* lead */
 .lead{padding:14px 0 8px}

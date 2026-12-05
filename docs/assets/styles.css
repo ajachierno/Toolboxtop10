@@ -19,6 +19,10 @@ header.site{max-width:var(--max);margin:0 auto;padding:16px 20px;display:flex;al
 .logo{display:inline-flex;align-items:center;line-height:0}
 .logo img{height:56px;width:auto;max-width:72vw;display:block}
 .slogan{color:var(--muted);font-size:.95rem}
+.csv-dl{margin-left:auto;flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 12px;
+  border-radius:10px;border:1px solid var(--brand);color:var(--brand-ink);font-size:.85rem;font-weight:600;white-space:nowrap}
+.csv-dl:hover,.csv-dl:focus{background:var(--brand);color:#000}
+@media (max-width:720px){.csv-dl{height:32px;font-size:.78rem}}
 .notice{max-width:var(--max);margin:0 auto 8px;padding:8px 20px;color:var(--brand-ink);font-size:.85rem}
 /* lead */
 .lead{padding:14px 0 8px}
