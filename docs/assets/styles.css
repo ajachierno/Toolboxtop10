@@ -433,3 +433,25 @@ header.hol-mothers-day{--hol-bg:linear-gradient(135deg,#f8bbd0,#e1bee7);--hol-bd
 header.hol-fathers-day{--hol-bg:linear-gradient(135deg,#1b2a41,#324a5f);--hol-bd:#c08a52;--hol-ring:#c08a52;--hol-ink:#f2d0a4;--hol-note:#f2d0a4;--hol-band:none}
 header.hol-back-to-school{--hol-bg:#f2c200;--hol-bd:#1d1d1d;--hol-ring:#f2c200;--hol-ink:#1d1d1d;--hol-note:#f2c200;--hol-band:none}
 header.hol-festive{--hol-bg:linear-gradient(135deg,#7b1e3a,#c0392b);--hol-bd:#f1c40f;--hol-ring:#f1c40f;--hol-ink:#fff;--hol-note:#f1c40f;--hol-band:none}
+
+.req-box{margin:34px 0 10px;padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);text-align:center}
+.req-box h2{margin:0 0 6px;font-size:1.2rem}
+.req-box .group-sub{margin:0 0 14px}
+.req-box .btn{border:0;cursor:pointer;font:inherit;font-weight:700}
+.req-dlg{width:min(520px,calc(100vw - 32px));padding:0;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+.req-dlg::backdrop{background:rgba(0,0,0,.65)}
+.req-dlg form{display:flex;flex-direction:column;gap:6px;padding:20px 22px}
+.req-dlg h2{margin:0 0 8px;font-size:1.15rem}
+.req-dlg label{font-size:.9rem;color:var(--muted);margin-top:6px}
+.req-dlg textarea,.req-dlg input[type=email]{width:100%;box-sizing:border-box;background:var(--card-2);color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:10px 12px;font:inherit;font-size:.95rem}
+.req-dlg textarea{resize:vertical;min-height:110px}
+.req-dlg textarea:focus,.req-dlg input[type=email]:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent}
+.req-count{align-self:flex-end;font-size:.78rem;color:var(--muted)}
+.req-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.req-msg{min-height:1.2em;margin:6px 0 0;font-size:.9rem}
+.req-msg.ok{color:#5fc98f}.req-msg.err{color:#ff8a7a}
+.req-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:8px}
+.req-actions .btn{border:0;cursor:pointer;font:inherit;font-weight:700}
+.req-actions .btn:disabled{opacity:.6;cursor:default}
+.req-cancel{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:9px 16px;font:inherit;cursor:pointer}
+.req-cancel:hover{border-color:var(--brand)}

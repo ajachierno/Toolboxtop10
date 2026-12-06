@@ -17,6 +17,7 @@ from pathlib import Path
 
 import price_tracker  # price-tracker hub, monthly reports and data downloads (same folder)
 import best_of  # Best of 2026 table: live awards until the freeze, then data/best-of-2026.json (same folder)
+import request_form  # home-page request form that posts to the site-requests Worker (same folder)
 import listing_age  # review counts weighted by how long a listing has been on Amazon (same folder)
 
 ROOT = Path(__file__).parent
@@ -2301,6 +2302,14 @@ def render_quicknav(nav_groups, compact=False, back_home=False):
   </section>"""
 
 
+def render_request_form(site):
+    return request_form.render(
+        site.get("request_endpoint", ""),
+        "Missing a tool type or feature?",
+        "Tell us what you'd like ranked or added, and we'll email you when it's live.",
+        "A tool type, brand or comparison you couldn't find here")
+
+
 def build_home(site, cats):
     by_slug = {cat["slug"]: (cat, overall, budget) for cat, overall, budget in cats}
 
@@ -2370,6 +2379,7 @@ def build_home(site, cats):
   <h2 class="shop-head">Shop by category</h2>
   {''.join(sections)}
   {render_home_deals(major, site, min(dates), max(dates))}
+  {render_request_form(site)}
   <script>{hover_js}</script>"""
     base = f"https://{site['custom_domain']}" if site.get("custom_domain") else ""
     org = {"@context": "https://schema.org", "@type": "Organization", "name": site["brand"],
@@ -3110,7 +3120,7 @@ header.hol-head .logo .logo-hol{display:block}
 .home-head .site-search{order:2}
 """
 
-CSS_TEXT = CSS + price_tracker.CSS + hol_logo_css()
+CSS_TEXT = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--brand)")
 CSS_VERSION = __import__("hashlib").md5(CSS_TEXT.encode("utf-8")).hexdigest()[:8]  # stylesheet cache-buster
 
 if __name__ == "__main__":

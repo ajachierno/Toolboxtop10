@@ -23,7 +23,7 @@
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1483bf31a4f44247bcef3fa61b0010d1"}'></script>
 
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "name": "ToolboxTop10", "url": "https://toolboxtop10.com/", "logo": "https://toolboxtop10.com/assets/logo.png", "sameAs": ["https://www.pinterest.com/toolboxtop10/", "https://github.com/ajachierno/Toolboxtop10", "https://www.amazon.com/shop/toolboxtop10"], "email": "admin@toolboxtop10.com"}, {"@context": "https://schema.org", "@type": "WebSite", "name": "ToolboxTop10", "url": "https://toolboxtop10.com/", "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust."}]</script>
-<link rel="stylesheet" href="assets/styles.css?v=92f2d5b1">
+<link rel="stylesheet" href="assets/styles.css?v=fd23bcc2">
 </head>
 <body>
 <header class="site hol-head hol-cyber-monday">
@@ -1736,6 +1736,51 @@
     live Amazon listing &mdash; click through to see what a tool actually costs today
     before you buy.</p>
   </section>
+  
+  <section class="req-box" aria-labelledby="req-head">
+    <h2 id="req-head">Missing a tool type or feature?</h2>
+    <p class="group-sub">Tell us what you&#x27;d like ranked or added, and we&#x27;ll email you when it&#x27;s live.</p>
+    <button type="button" class="btn" id="req-open" hidden>Request it here</button>
+    <noscript><p class="group-sub">The request form needs JavaScript turned on.</p></noscript>
+  </section>
+  <dialog id="req-dlg" class="req-dlg" aria-labelledby="req-title">
+    <form id="req-form" novalidate>
+      <h2 id="req-title">Missing a tool type or feature?</h2>
+      <label for="req-text">What should we add?</label>
+      <textarea id="req-text" name="request" maxlength="500" rows="5" required placeholder="A tool type, brand or comparison you couldn&#x27;t find here"></textarea>
+      <div class="req-count"><span id="req-n">0</span>/500</div>
+      <label for="req-email">Your email, so we can tell you when it&rsquo;s added</label>
+      <input id="req-email" name="email" type="email" required autocomplete="email" maxlength="254" placeholder="you@example.com">
+      <div class="req-hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="req-msg" id="req-msg" role="status" aria-live="polite"></p>
+      <div class="req-actions">
+        <button type="button" class="req-cancel" id="req-cancel">Cancel</button>
+        <button type="submit" class="btn" id="req-send">Send request</button>
+      </div>
+    </form>
+  </dialog>
+  <script>(function(){var C={"endpoint": "https://site-requests.site-requests.workers.dev/", "max": 500},$=function(i){return document.getElementById(i)};
+var d=$('req-dlg'),f=$('req-form'),t=$('req-text'),m=$('req-email'),n=$('req-n'),msg=$('req-msg'),send=$('req-send'),open=$('req-open'),t0=0;
+if(!d||typeof d.showModal!=='function'){return;}
+open.hidden=false;
+function say(s,ok){msg.textContent=s;msg.className='req-msg'+(ok?' ok':s?' err':'');}
+open.addEventListener('click',function(){f.hidden=false;say('');send.disabled=false;send.textContent='Send request';t0=Date.now();d.showModal();t.focus();});
+$('req-cancel').addEventListener('click',function(){d.close();});
+d.addEventListener('click',function(e){if(e.target===d)d.close();});
+t.addEventListener('input',function(){n.textContent=t.value.length;});
+f.addEventListener('submit',function(e){e.preventDefault();
+var r=t.value.trim(),em=m.value.trim();
+if(!r){say('Tell us what you’d like added.');t.focus();return;}
+if(r.length>C.max){say('Keep it under '+C.max+' characters.');t.focus();return;}
+if(!m.checkValidity()||!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(em)){say('Enter a valid email address.');m.focus();return;}
+send.disabled=true;send.textContent='Sending…';say('');
+fetch(C.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+body:JSON.stringify({request:r,email:em,website:f.website.value,elapsed:Date.now()-t0,page:location.pathname})})
+.then(function(res){return res.json().catch(function(){return {};}).then(function(j){return {ok:res.ok&&j.ok,j:j};});})
+.then(function(x){if(x.ok){f.reset();n.textContent='0';say('Thanks, got it. We’ll email you when it’s added.',true);send.textContent='Sent';setTimeout(function(){if(d.open)d.close();},3500);}
+else{say((x.j&&x.j.error)||'Couldn’t send that. Try again in a few minutes.');send.disabled=false;send.textContent='Send request';}})
+.catch(function(){say('Couldn’t send that. Check your connection and try again.');send.disabled=false;send.textContent='Send request';});});
+})();</script>
   <script>(function(){document.querySelectorAll('details.cats').forEach(function(d){var s=d.querySelector('summary'),c=d.querySelector('.cats-collapse');c.hidden=false;d.addEventListener('mouseenter',function(){d.open=true;});s.addEventListener('click',function(e){e.preventDefault();d.open=true;});c.addEventListener('click',function(){d.open=false;s.focus();});});})();</script>
 </main>
 <footer>
