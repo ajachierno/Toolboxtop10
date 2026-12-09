@@ -1267,6 +1267,13 @@
       "blurb": "10 best pneumatic die grinders, right-angle and straight, for weld cleanup, porting and deburring.",
       "count": 10,
       "power": "air"
+    },
+    {
+      "slug": "home-tool-kits",
+      "title": "Home Tool Kits",
+      "blurb": "10 best household tool kits, from $17 starter boxes to 325-piece sets with sockets and a drawer.",
+      "count": 10,
+      "power": "hand"
     }
   ]
 }
