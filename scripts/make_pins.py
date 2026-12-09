@@ -408,11 +408,19 @@ def main():
                          "them on the day each page goes live)")
     ap.add_argument("--max-rows", type=int, default=90,
                     help="rows per CSV; Pinterest caps scheduled pins at 100 per account")
+    ap.add_argument("--refresh", metavar="TAG",
+                    help="fresh-pin round for pages that were already pinned: gift pins first, then "
+                         "top-3/avoid pins of the pages whose first pin is oldest (marketing/pins/sent.csv). "
+                         "TAG is appended to each pin id, so the PNG and the link are new (Pinterest "
+                         "rejects a repeated link); the image shows today's rankings")
+    ap.add_argument("--limit", type=int, help="with --refresh: how many pins to make")
     args = ap.parse_args()
     site, year, cats, by_group = collect()
     if args.holidays:
         return write_holidays(site, cats, Path(args.out))
     pins = all_pins(site, year, cats, by_group)
+    if args.refresh:
+        pins = refresh_pins(pins, args.refresh, args.limit)
     if args.new_only:
         pins = [p for p in pins if not (Path(args.out) / f"{p[0]}.png").exists()]
     if args.only == "sample":
@@ -441,6 +449,29 @@ def main():
                 w.writeheader()
                 w.writerows(part)
             print(f"wrote {path} ({len(part)} rows, {part[0]['Publish date']} .. {part[-1]['Publish date']})")
+
+
+def refresh_pins(pins, tag, limit):
+    """Re-pin pages that were pinned before, oldest first, under new ids '<id>-<tag>'.
+    Gift pins lead (seasonal); then top-3/avoid pins ordered by the date the page's first pin
+    went out (ids missing from sent.csv predate it and count as oldest)."""
+    import re
+    first = {}
+    sent = CSV_DIR / "sent.csv"
+    if sent.exists():
+        for r in csv.DictReader(sent.open(encoding="utf-8")):
+            m = re.search(r"utm_content=([^&#]+)", r.get("Link", ""))
+            if m:
+                first.setdefault(m.group(1), r.get("Publish date", ""))
+    gifts = [p for p in pins if p[0].startswith("gifts-")]
+    rest = [p for p in pins if not p[0].startswith("gifts-")]
+
+    def page_age(p):
+        slug = p[0].split("-", 1)[1]
+        return min(first.get(f"top3-{slug}", ""), first.get(f"avoid-{slug}", ""))
+    rest.sort(key=lambda p: (page_age(p), 0 if p[0].startswith("top3-") else 1, p[0]))
+    picked = (gifts + rest)[:limit] if limit else gifts + rest
+    return [(f"{pid}-{tag}", board, pin) for pid, board, pin in picked]
 
 
 def pin_row(base, pid, board, when, pin):
