@@ -7,7 +7,7 @@
  "title": "The 10 Best Jobsite Radios",
  "subtitle": "Battery and plug-in jobsite radios and Bluetooth speakers for the garage, shop and jobsite, ranked from live Amazon data.",
  "intro": "A jobsite radio is built to take drops and dust and to run on the same batteries as your tools. We ranked 10 best-sellers from DEWALT, Milwaukee, Bosch, Makita, RYOBI and Sangean on rating, review volume and features (Bluetooth, AC power, charging your tool batteries and a weather rating). Start with the battery platform you already own.",
- "data_captured": "2026-11-30",
+ "data_captured": "2026-12-09",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -83,16 +83,16 @@
    "price": 259.54,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2521,
+   "reviews_count": 2522,
    "score": 92,
    "award": null,
    "best_for": "DEWALT crews who want one box that plays music, charges batteries and powers chargers or lights.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A bigger DEWALT radio that doubles as a charger and power strip: plugged in, it charges 20V MAX and FLEXVOLT batteries at 3 amps and gives you two extra AC outlets.",
    "pros": [
     "Charges DEWALT batteries at 3 A on AC",
     "2 extra AC outlets",
-    "2,521 reviews"
+    "2,522 reviews"
    ],
    "cons": [
     "Bulky",
@@ -123,11 +123,11 @@
    "price": 137.78,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1379,
+   "reviews_count": 1384,
    "score": 92,
    "award": null,
    "best_for": "M12 owners who want a small, hangable radio for a van, garage or attic.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A small M12 radio and charger that's rated IP54 against water and dust. The listing claims up to 10 hours on an M12 2.0Ah battery, and it hangs from a keyhole or its hollow handle.",
    "pros": [
     "IP54 water and dust rating",
@@ -163,7 +163,7 @@
    "price": 143.52,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 301,
+   "reviews_count": 300,
    "score": 89,
    "award": null,
    "best_for": "Bosch 18V owners who want a compact, weather-rated radio.",
@@ -200,17 +200,17 @@
    "name": "DEWALT 12V/20V MAX Portable Bluetooth Radio, Cordless, 100 ft Range, 3.5\" Subwoofers (DCR028B)",
    "brand": "DEWALT",
    "model": "DCR028B",
-   "price": 178.64,
+   "price": 178.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 4274,
+   "reviews_count": 4283,
    "score": 88,
    "award": null,
    "best_for": "DEWALT owners who want a tough, good-sounding radio for the shop or jobsite.",
    "bought_last_month": "1K+/mo",
    "verdict": "The best seller and the most-reviewed radio here. It runs on any DEWALT 12V, 20V MAX or FLEXVOLT battery or the included AC cord, with dual 3.5-inch woofers, Bluetooth and a roll cage.",
    "pros": [
-    "800+ sold last month; 4,274 reviews",
+    "800+ sold last month; 4,283 reviews",
     "Runs on 12V, 20V, FLEXVOLT or AC",
     "Roll cage and USB charging port"
    ],
@@ -243,7 +243,7 @@
    "price": 189.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 397,
+   "reviews_count": 400,
    "score": 87,
    "award": null,
    "best_for": "Bosch 18V users who want a radio that also powers lights and chargers.",
@@ -280,14 +280,14 @@
    "name": "Milwaukee M18 Bluetooth Jobsite Radio, Bare Tool",
    "brand": "Milwaukee",
    "model": "2952-20",
-   "price": 125.0,
+   "price": 129.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 264,
+   "reviews_count": 273,
    "score": 87,
    "award": null,
    "best_for": "Milwaukee M18 owners who want a compact jobsite speaker and radio.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "Milwaukee's current M18 radio, with dual 3.5-inch woofers, dual tweeters and Bluetooth 5.0 with up to 120 ft of range. It runs on any M18 battery or the included AC adapter.",
    "pros": [
     "500+ sold last month",
@@ -363,7 +363,7 @@
    "price": 92.27,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2353,
+   "reviews_count": 2359,
    "score": 85,
    "award": "Best Budget",
    "best_for": "Anyone who just wants reliable AM/FM in a garage or shop, on any tool brand.",
@@ -372,7 +372,7 @@
    "pros": [
     "Works with no tool batteries at all",
     "Water and dust resistant",
-    "2,353 reviews"
+    "2,359 reviews"
    ],
    "cons": [
     "No Bluetooth",
@@ -400,10 +400,10 @@
    "name": "RYOBI 18V ONE+ Compact Bluetooth Radio",
    "brand": "RYOBI",
    "model": "PCL600B",
-   "price": 50.59,
+   "price": 52.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 151,
+   "reviews_count": 154,
    "score": 75,
    "award": null,
    "best_for": "RYOBI owners who want music in the garage for little money.",
@@ -442,10 +442,10 @@
    "name": "RIDGID 18V Hybrid JOBSITE Radio with Bluetooth Technology Tool ONLY R84089B",
    "brand": "RIDGID",
    "model": "R84089B",
-   "price": 122.99,
+   "price": 112.94,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 51,
+   "reviews_count": 52,
    "flag": "Listing's only bullet describes lawn-mower parts",
    "verdict": "The radio may be fine, but this listing can't tell you anything about it: its only bullet is about Stens lawn and landscape replacement parts.",
    "reasons": [
@@ -482,6 +482,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the RIDGID R84089B dropped from $122.99 to $112.94."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Bosch GPB18V-5CN dropped from $220 to $189."

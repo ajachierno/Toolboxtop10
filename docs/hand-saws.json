@@ -7,7 +7,7 @@
  "title": "The 10 Best Hand Saws",
  "subtitle": "Carpenter saws, Japanese pull saws, flush-cut and coping saws for wood, ranked from live Amazon data.",
  "intro": "A hand saw is still the quickest way to make one cut without dragging out a power tool. We ranked 10 best-sellers from IRWIN, SUIZAN, JORGENSEN and value brands on rating, review volume and features (triple-ground teeth, double-edge blades and replaceable blades). The list mixes push-stroke Western saws for lumber with Japanese pull saws for joinery and flush trimming, plus a coping saw for curves, from about $9 to $43.",
- "data_captured": "2026-11-30",
+ "data_captured": "2026-12-09",
  "audited": "2026-11-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -42,11 +42,11 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1007,
+   "reviews_count": 1027,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Woodworkers who want one pull saw for both rip cuts and crosscuts in boards.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A 10-inch double-edge pull saw with induction-hardened SK5 teeth: a coarse 7-12 TPI rip edge and an 18 TPI crosscut edge. The blade swaps out with one screw.",
    "pros": [
     "Replaceable blade: loosen one screw",
@@ -54,7 +54,7 @@
     "Long enough to cut through dimensional lumber"
    ],
    "cons": [
-    "Its 1,007 reviews are shared with JORGENSEN's 5- and 7-inch pull saws",
+    "Its 1,027 reviews are shared with JORGENSEN's 5- and 7-inch pull saws",
     "Plastic handle"
    ],
    "specs": {
@@ -82,16 +82,16 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 6558,
+   "reviews_count": 6618,
    "score": 90,
    "award": null,
    "best_for": "Dowels, plugs, small joinery and flush trimming where a big saw won't fit.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "10K+/mo",
    "verdict": "A 6-inch double-edge Ryoba pull saw: 14 TPI on one edge for softwood and rip cuts, 17 TPI on the other for hardwood and crosscuts. The flexible SK5 blade bends for flush cuts.",
    "pros": [
     "Two tooth patterns on one blade",
     "Flexible enough for flush cuts",
-    "6,558 reviews and about 3,000 bought in the past month"
+    "6,618 reviews and about 3,000 bought in the past month"
    ],
    "cons": [
     "6-inch blade is slow in thick stock",
@@ -123,11 +123,11 @@
    "price": 42.8,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 337,
+   "reviews_count": 346,
    "score": 90,
    "award": "Money No Object",
    "best_for": "Furniture makers and joiners who want a Japanese-made Ryoba they can re-blade.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A made-in-Japan 9.5-inch Ryoba with a 9 TPI rip edge and a 15 TPI crosscut edge on a 0.5 mm blade that leaves a 0.8 mm kerf. When the teeth wear, a replacement blade slides in and locks with one screw.",
    "pros": [
     "Japanese-made blade with a narrow 0.8 mm kerf",
@@ -136,7 +136,7 @@
    ],
    "cons": [
     "Most expensive saw here",
-    "337 reviews, far fewer than the smaller SUIZAN"
+    "346 reviews, far fewer than the smaller SUIZAN"
    ],
    "specs": {
     "blade": "9.5 in",
@@ -163,7 +163,7 @@
    "price": 20.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1004,
+   "reviews_count": 1005,
    "score": 85,
    "award": null,
    "best_for": "Framing, decking and cutting 2x lumber to length.",
@@ -204,11 +204,11 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 400,
+   "reviews_count": 403,
    "score": 85,
    "award": null,
    "best_for": "Fast rough cuts in framing lumber, posts and yard work.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A 15-inch, 8 TPI rough-cut saw with triple-ground SK5 teeth and a Teflon-coated blade that cuts friction and buildup. A plastic edge protector comes in the box.",
    "pros": [
     "SK5 high-carbon steel blade with Teflon coating",
@@ -245,7 +245,7 @@
    "price": 19.8,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 7223,
+   "reviews_count": 7231,
    "score": 84,
    "award": null,
    "best_for": "Trimming dowels, plugs and edging flush with a finished surface.",
@@ -254,7 +254,7 @@
    "pros": [
     "No-set teeth won't mar the surface around the cut",
     "Thin 0.3 mm blade leaves a narrow kerf",
-    "7,223 reviews, the most on this page"
+    "7,231 reviews, the most on this page"
    ],
    "cons": [
     "Blade is fixed to the handle and not replaceable, per the listing",
@@ -285,7 +285,7 @@
    "price": 8.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5239,
+   "reviews_count": 5250,
    "score": 82,
    "award": "Best Budget",
    "best_for": "Coping baseboard and crown molding, and cutting curves in thin stock.",
@@ -294,7 +294,7 @@
    "pros": [
     "Cuts tight curves no straight saw can follow",
     "Standard pinned blades are easy to replace",
-    "5,239 reviews and about 900 bought in the past month"
+    "5,250 reviews and about 900 bought in the past month"
    ],
    "cons": [
     "5-1/2 in frame depth limits how far from an edge it can cut",
@@ -325,7 +325,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1512,
+   "reviews_count": 1518,
    "score": 82,
    "award": null,
    "best_for": "A low-cost saw for the garage or truck that handles wood, PVC and drywall.",
@@ -366,11 +366,11 @@
    "price": 12.29,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1465,
+   "reviews_count": 1479,
    "score": 82,
    "award": null,
    "best_for": "Hobby woodworkers who want a flush-cut saw and a small Ryoba for the price of one.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "Two small Japanese pull saws for about $13: a 6-inch flush-cut saw and a double-edge Ryoba, both with flexible SK5 blades and wooden handles.",
    "pros": [
     "Two saws in one box",
@@ -406,7 +406,7 @@
    "price": 8.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1410,
+   "reviews_count": 1411,
    "score": 82,
    "award": null,
    "best_for": "Crosscutting boards, laminate flooring and trim on a tight budget.",
@@ -446,14 +446,14 @@
    "model": "20 in 7 TPI",
    "price": 16.69,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 8,
+   "rating": 4.1,
+   "reviews_count": 9,
    "flag": "Coarse 7 TPI sold as a fine-cut saw",
    "verdict": "A long, thin-bladed saw whose listing sells its coarsest-on-the-page teeth as fine and precise.",
    "reasons": [
     "The listing promises fine, precise cuts from 7 teeth per inch. 7 TPI is a rough-cut tooth, coarser than every saw on this page that publishes a count, and it leaves a ragged edge.",
     "Its 20-inch push-stroke blade is listed at 0.9 mm thick, thinner than the 14-inch HAUTMEC's 1.0 mm. A long, thin blade on a push saw is the one most likely to bend in the cut.",
-    "If you want a fast rough-cut saw, the JORGENSEN 15-inch is 8 TPI with an SK5 blade and an edge protector; for fine cuts, the HAUTMEC or QYQRQF 11 TPI saws cost less."
+    "If you want a fast rough-cut saw, the JORGENSEN 15-inch is 9 TPI with an SK5 blade and an edge protector; for fine cuts, the HAUTMEC or QYQRQF 11 TPI saws cost less."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/61DDXurR7TL._AC_SL1500_.jpg",
@@ -488,6 +488,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the RUITOOL 6 in Ryoba rose from $15.99 to $19.99."

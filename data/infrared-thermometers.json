@@ -3,9 +3,10 @@
   "title": "The 10 Best Infrared Thermometers",
   "subtitle": "Infrared temperature guns for HVAC, electrical, automotive and cooking, ranked from live Amazon data.",
   "intro": "An infrared thermometer reads surface temperature instantly from a distance, for anything from a breaker panel to a pizza stone. We ranked 10 best-sellers from Fluke, Klein Tools, Etekcity, TempPro and value brands on rating, review volume and features (adjustable emissivity, 12:1 or better distance-to-spot, a range over 1,000°F and max/min readings).",
-  "data_captured": "2026-11-30",
+  "data_captured": "2026-12-09",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-09", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-09", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Etekcity Lasergrip 774 dropped from $18.99 to $16.99."},
     {"date": "2026-12-05", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Fluke 62 Max rose from $102.34 to $122.39."},
     {"date": "2026-12-04", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the TempPro TP-30 dropped from $24.99 to $19.74; the TempPro TP450 dropped from $32.99 to $29.99."},
@@ -84,8 +85,8 @@
       "image": "https://m.media-amazon.com/images/I/61zQDIcb0FL._AC_SL1500_.jpg",
       "price_checked": "2026-12-09",
       "price": 16.99,
-      "rating": 4.6,
-      "reviews_count": 48997,
+      "rating": 4.7,
+      "reviews_count": 9494,
       "bought": "10K+/mo",
       "specs": {
         "range": "-58 to 842°F",
@@ -103,7 +104,7 @@
       "best_for": "Checking griddles, ovens, AC vents and engines at home.",
       "skip_if": "You measure shiny metal; emissivity isn't adjustable.",
       "pros": [
-        "48,997 reviews; 10,000+ sold last month",
+        "9,494 reviews; 10,000+ sold last month",
         "Under $20",
         "12:1"
       ],
@@ -121,7 +122,7 @@
       "price_checked": "2026-12-09",
       "price": 24.99,
       "rating": 4.6,
-      "reviews_count": 37692,
+      "reviews_count": 32941,
       "bought": "2K+/mo",
       "specs": {
         "range": "-58 to 1130°F",
@@ -141,7 +142,7 @@
       "pros": [
         "Adjustable emissivity",
         "Up to 1130°F",
-        "37,692 reviews"
+        "32,941 reviews"
       ],
       "cons": [
         "Reviews shared with the Lasergrip 800"
@@ -156,7 +157,7 @@
       "price_checked": "2026-12-09",
       "price": 19.74,
       "rating": 4.6,
-      "reviews_count": 11261,
+      "reviews_count": 11313,
       "bought": "10K+/mo",
       "specs": {
         "range": "-58 to 1022°F",
@@ -170,7 +171,7 @@
         "wide_range": true,
         "max_min": true
       },
-      "verdict": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,261 reviews.",
+      "verdict": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,313 reviews.",
       "best_for": "Pizza oven and griddle cooks who also check HVAC vents.",
       "skip_if": "You need over 1,022°F.",
       "pros": [
@@ -191,7 +192,7 @@
       "price_checked": "2026-12-09",
       "price": 39.98,
       "rating": 4.6,
-      "reviews_count": 3729,
+      "reviews_count": 3745,
       "bought": "2K+/mo",
       "specs": {
         "range": "-4 to 752°F",
@@ -263,8 +264,8 @@
       "price_checked": "2026-12-09",
       "price": 16.17,
       "rating": 4.6,
-      "reviews_count": 2505,
-      "bought": "3K+/mo",
+      "reviews_count": 2522,
+      "bought": "5K+/mo",
       "specs": {
         "range": "-58 to 1112°F",
         "ds": "12:1",
@@ -298,7 +299,7 @@
       "price_checked": "2026-12-09",
       "price": 29.99,
       "rating": 4.6,
-      "reviews_count": 11261,
+      "reviews_count": 11313,
       "bought": "2K+/mo",
       "specs": {
         "range": "Up to 1022°F",
@@ -333,7 +334,7 @@
       "price_checked": "2026-12-09",
       "price": 61.95,
       "rating": 4.6,
-      "reviews_count": 1313,
+      "reviews_count": 1316,
       "bought": "600+/mo",
       "specs": {
         "range": "-22 to 752°F",
@@ -368,7 +369,7 @@
       "price_checked": "2026-12-09",
       "price": 114.99,
       "rating": 4.7,
-      "reviews_count": 371,
+      "reviews_count": 372,
       "bought": "100+/mo",
       "specs": {
         "range": "-40 to 1200°F (IR and probe)",
@@ -391,7 +392,7 @@
         "Up to 1200°F"
       ],
       "cons": [
-        "Only 371 reviews"
+        "Only 372 reviews"
       ]
     },
     {
@@ -404,8 +405,8 @@
       "price_checked": "2026-12-09",
       "price": 122.39,
       "rating": 4.7,
-      "reviews_count": 2104,
-      "bought": "700+/mo",
+      "reviews_count": 2109,
+      "bought": "800+/mo",
       "specs": {
         "range": "-22 to 932°F",
         "ds": "10:1",
@@ -427,7 +428,7 @@
         "4.7 stars"
       ],
       "cons": [
-        "Second most expensive here",
+        "Most expensive here",
         "10:1"
       ]
     }
@@ -442,7 +443,7 @@
       "price_checked": "2026-12-09",
       "price": 37.77,
       "rating": 4.4,
-      "reviews_count": 150,
+      "reviews_count": 130,
       "flag": "Claims 50:1 for $40",
       "verdict": "A $40 thermometer claiming a 50:1 distance-to-spot ratio, two and a half times Klein's $115 IR10 and five times Fluke's 62 Max.",
       "reasons": [

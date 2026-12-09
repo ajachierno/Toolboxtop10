@@ -3,9 +3,10 @@
   "title": "The 10 Best Jobsite Radios",
   "subtitle": "Battery and plug-in jobsite radios and Bluetooth speakers for the garage, shop and jobsite, ranked from live Amazon data.",
   "intro": "A jobsite radio is built to take drops and dust and to run on the same batteries as your tools. We ranked 10 best-sellers from DEWALT, Milwaukee, Bosch, Makita, RYOBI and Sangean on rating, review volume and features (Bluetooth, AC power, charging your tool batteries and a weather rating). Start with the battery platform you already own.",
-  "data_captured": "2026-11-30",
+  "data_captured": "2026-12-09",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-09", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the RIDGID R84089B dropped from $122.99 to $112.94."},
     {"date": "2026-12-04", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Bosch GPB18V-5CN dropped from $220 to $189."},
     {"date": "2026-12-02", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCR025 rose from $233.29 to $259."},
     {"date": "2026-12-01", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Bosch GPB18V-2CN dropped from $170 to $143.52."},
@@ -83,9 +84,9 @@
       "model": "DCR028B",
       "image": "https://m.media-amazon.com/images/I/61FAv4QeAbL._AC_SL1000_.jpg",
       "price_checked": "2026-12-09",
-      "price": 178.64,
+      "price": 178.00,
       "rating": 4.7,
-      "reviews_count": 4274,
+      "reviews_count": 4283,
       "bought": "1K+/mo",
       "specs": {
         "power": "DEWALT 12V, 20V MAX, FLEXVOLT or AC cord",
@@ -103,7 +104,7 @@
       "best_for": "DEWALT owners who want a tough, good-sounding radio for the shop or jobsite.",
       "skip_if": "You want it to charge your batteries; the DCR025 does that.",
       "pros": [
-        "800+ sold last month; 4,274 reviews",
+        "800+ sold last month; 4,283 reviews",
         "Runs on 12V, 20V, FLEXVOLT or AC",
         "Roll cage and USB charging port"
       ],
@@ -119,10 +120,10 @@
       "model": "2952-20",
       "image": "https://m.media-amazon.com/images/I/51k5-6-WShL._AC_SL1206_.jpg",
       "price_checked": "2026-12-09",
-      "price": 125.00,
+      "price": 129.00,
       "rating": 4.6,
-      "reviews_count": 264,
-      "bought": "500+/mo",
+      "reviews_count": 273,
+      "bought": "1K+/mo",
       "specs": {
         "power": "Milwaukee M18 or AC adapter",
         "bluetooth_range": "Up to 120 ft (Bluetooth 5.0)",
@@ -157,8 +158,8 @@
       "price_checked": "2026-12-09",
       "price": 259.54,
       "rating": 4.5,
-      "reviews_count": 2521,
-      "bought": "200+/mo",
+      "reviews_count": 2522,
+      "bought": "300+/mo",
       "specs": {
         "power": "DEWALT 20V MAX, FLEXVOLT or AC",
         "bluetooth_range": "Up to 100 ft",
@@ -177,7 +178,7 @@
       "pros": [
         "Charges DEWALT batteries at 3 A on AC",
         "2 extra AC outlets",
-        "2,521 reviews"
+        "2,522 reviews"
       ],
       "cons": [
         "Bulky",
@@ -193,8 +194,8 @@
       "price_checked": "2026-12-09",
       "price": 137.78,
       "rating": 4.7,
-      "reviews_count": 1379,
-      "bought": "200+/mo",
+      "reviews_count": 1384,
+      "bought": "300+/mo",
       "specs": {
         "power": "Milwaukee M12 or 12V DC port",
         "bluetooth_range": "Bluetooth 4.2",
@@ -266,7 +267,7 @@
       "price_checked": "2026-12-09",
       "price": 189.00,
       "rating": 4.6,
-      "reviews_count": 397,
+      "reviews_count": 400,
       "specs": {
         "power": "Bosch 18V or 120V AC cord",
         "bluetooth_range": "Up to 100 ft (Bluetooth 5.0)",
@@ -301,7 +302,7 @@
       "price_checked": "2026-12-09",
       "price": 92.27,
       "rating": 4.6,
-      "reviews_count": 2353,
+      "reviews_count": 2359,
       "bought": "100+/mo",
       "specs": {
         "power": "AC cord",
@@ -321,7 +322,7 @@
       "pros": [
         "Works with no tool batteries at all",
         "Water and dust resistant",
-        "2,353 reviews"
+        "2,359 reviews"
       ],
       "cons": [
         "No Bluetooth",
@@ -337,7 +338,7 @@
       "price_checked": "2026-12-09",
       "price": 143.52,
       "rating": 4.3,
-      "reviews_count": 301,
+      "reviews_count": 300,
       "specs": {
         "power": "Bosch 18V or AC/DC adapter",
         "bluetooth_range": "Up to 100 ft (Bluetooth 5.0)",
@@ -405,9 +406,9 @@
       "brand": "RYOBI",
       "model": "PCL600B",
       "image": "https://m.media-amazon.com/images/I/51daOtAAS0L._AC_SL1000_.jpg",
-      "price": 50.59,
+      "price": 52.99,
       "rating": 4.0,
-      "reviews_count": 151,
+      "reviews_count": 154,
       "bought": "100+/mo",
       "specs": {
         "power": "RYOBI 18V ONE+",
@@ -444,9 +445,9 @@
       "model": "R84089B",
       "image": "https://m.media-amazon.com/images/I/71udVYRzcXL._AC_SL1500_.jpg",
       "price_checked": "2026-12-09",
-      "price": 122.99,
+      "price": 112.94,
       "rating": 4.4,
-      "reviews_count": 51,
+      "reviews_count": 52,
       "flag": "Listing's only bullet describes lawn-mower parts",
       "verdict": "The radio may be fine, but this listing can't tell you anything about it: its only bullet is about Stens lawn and landscape replacement parts.",
       "reasons": [

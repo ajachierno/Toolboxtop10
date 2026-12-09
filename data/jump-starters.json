@@ -3,9 +3,10 @@
   "title": "The 10 Best Jump Starters",
   "subtitle": "Portable lithium and lead-acid jump starters that start a dead battery without a second car, ranked from live Amazon data.",
   "intro": "A jump starter is a battery pack with clamps that starts your car on its own, no second vehicle needed. We ranked 10 best-sellers on rating, review volume and features (weather sealing, a boost or override mode for fully dead batteries, a 2-year warranty, a USB power bank and a status display). One warning: 'peak amps' isn't a standardized rating, so a cheap pack claiming 4000A isn't necessarily stronger than a NOCO rated 1000A. The engine size each maker lists is a better guide. They run from about $58 for AstroAI's S8 to $300 for NOCO's GB150.",
-  "data_captured": "2026-11-30",
+  "data_captured": "2026-12-09",
   "audited": "2026-11-14",
   "changelog": [
+    {"date": "2026-12-09", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-09", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GOOLOO A3 (JS-506) dropped from $89.99 to $69.99; the NOCO GB70 dropped from $199.95 to $173.50; the S ZEVZO ET03 dropped from $59.99 to $53.99."},
     {"date": "2026-12-05", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Hulkman Alpha 85 dropped from $119.99 to $109.98."},
     {"date": "2026-12-04", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GOOLOO A3 (JS-506) rose from $69.99 to $89.99."},
@@ -94,7 +95,7 @@
       "price_checked": "2026-12-09",
       "price": 95.83,
       "rating": 4.6,
-      "reviews_count": 131037,
+      "reviews_count": 131409,
       "bought": "100K+/mo",
       "specs": {
         "peak": "1000 A",
@@ -114,7 +115,7 @@
       "best_for": "Most cars and small SUVs: the glovebox standard.",
       "skip_if": "You have a V8 or a diesel over 3.0L; step up to the GB70.",
       "pros": [
-        "131,037 reviews; 9,000+ sold last month",
+        "131,409 reviews; 9,000+ sold last month",
         "Spark-proof, reverse-polarity protected; IP65",
         "2.4 lbs with power bank and light"
       ],
@@ -132,8 +133,8 @@
       "price_checked": "2026-12-09",
       "price": 173.50,
       "rating": 4.6,
-      "reviews_count": 31309,
-      "bought": "20K+/mo",
+      "reviews_count": 31401,
+      "bought": "30K+/mo",
       "specs": {
         "peak": "2000 A",
         "engines": "8.0L gas / 6.0L diesel",
@@ -170,7 +171,7 @@
       "price_checked": "2026-12-09",
       "price": 53.99,
       "rating": 4.6,
-      "reviews_count": 6853,
+      "reviews_count": 6903,
       "bought": "10K+/mo",
       "specs": {
         "peak": "4000 A (claimed)",
@@ -208,8 +209,8 @@
       "price_checked": "2026-12-09",
       "price": 42.19,
       "rating": 4.4,
-      "reviews_count": 11443,
-      "bought": "9K+/mo",
+      "reviews_count": 11516,
+      "bought": "10K+/mo",
       "specs": {
         "peak": "1500 A",
         "engines": "6.0L gas / 3.0L diesel",
@@ -246,8 +247,8 @@
       "price_checked": "2026-12-09",
       "price": 69.99,
       "rating": 4.4,
-      "reviews_count": 5609,
-      "bought": "20K+/mo",
+      "reviews_count": 5723,
+      "bought": "30K+/mo",
       "specs": {
         "peak": "3000 A (claimed)",
         "engines": "9.0L gas / 6.5L diesel",
@@ -284,8 +285,8 @@
       "price_checked": "2026-12-09",
       "price": 107.99,
       "rating": 4.6,
-      "reviews_count": 6374,
-      "bought": "6K+/mo",
+      "reviews_count": 6436,
+      "bought": "8K+/mo",
       "specs": {
         "peak": "4000 A (claimed)",
         "engines": "10L gas / 10L diesel",
@@ -322,8 +323,8 @@
       "price_checked": "2026-12-09",
       "price": 109.98,
       "rating": 4.7,
-      "reviews_count": 13458,
-      "bought": "1K+/mo",
+      "reviews_count": 13465,
+      "bought": "2K+/mo",
       "specs": {
         "peak": "2000 A",
         "engines": "8.5L gas / 6.0L diesel",
@@ -342,7 +343,7 @@
       "best_for": "Owners who want clear status and a pack that holds its charge.",
       "skip_if": "Weight matters; it's 4.5 lbs.",
       "pros": [
-        "4.7 stars across 13,458 reviews",
+        "4.7 stars across 13,465 reviews",
         "Smart 3.3-in display, IP65",
         "Holds charge up to 18 months; 2-year warranty"
       ],
@@ -360,8 +361,8 @@
       "price_checked": "2026-12-09",
       "price": 149.95,
       "rating": 4.6,
-      "reviews_count": 17133,
-      "bought": "4K+/mo",
+      "reviews_count": 17173,
+      "bought": "5K+/mo",
       "specs": {
         "peak": "1500 A",
         "engines": "7.0L gas / 4.5L diesel",
@@ -398,7 +399,7 @@
       "price_checked": "2026-12-09",
       "price": 126.02,
       "rating": 4.6,
-      "reviews_count": 20036,
+      "reviews_count": 20057,
       "bought": "5K+/mo",
       "specs": {
         "peak": "1700 A",
@@ -420,7 +421,7 @@
       "pros": [
         "22 Ah AGM battery",
         "46-in #2 AWG cables",
-        "20,036 reviews at 4.6 stars"
+        "20,057 reviews at 4.6 stars"
       ],
       "cons": [
         "18 lbs",
@@ -437,8 +438,8 @@
       "price_checked": "2026-12-09",
       "price": 299.95,
       "rating": 4.6,
-      "reviews_count": 13168,
-      "bought": "6K+/mo",
+      "reviews_count": 13192,
+      "bought": "7K+/mo",
       "specs": {
         "peak": "3000 A",
         "engines": "9.0L gas / 7.0L diesel",
@@ -475,9 +476,9 @@
       "model": "A20",
       "image": "https://m.media-amazon.com/images/I/81iKypo7ncL._AC_SL1500_.jpg",
       "price_checked": "2026-12-09",
-      "price": 49.99,
+      "price": 52.99,
       "rating": 4.6,
-      "reviews_count": 842,
+      "reviews_count": 873,
       "bought": "1K+/mo",
       "flag": "8000A claim from a 0.9 lb, 7,200 mAh pack",
       "verdict": "A small pack sold on a giant number. For about $13 more, the AstroAI S8 is a similar size and lists modest, believable ratings with a 2-year warranty.",

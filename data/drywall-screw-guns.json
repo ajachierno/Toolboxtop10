@@ -3,9 +3,10 @@
   "title": "The 10 Best Drywall Screw Guns",
   "subtitle": "Cordless and corded drywall screw guns for hanging sheetrock, ranked from live Amazon data.",
   "intro": "A drywall screw gun sets every screw at the same depth so you don't tear the paper or leave screws proud. We ranked 10 best-sellers from DEWALT, Milwaukee, RYOBI and a budget brand on rating, review volume and features (a brushless motor, cordless power, push or auto start and a battery in the box).",
-  "data_captured": "2026-11-29",
+  "data_captured": "2026-12-09",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-09", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI P225 dropped from $99.99 to $89.97."},
     {"date": "2026-12-09", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DW276 dropped from $179.98 to $153.58; the DEWALT DCF630E1 dropped from $254.06 to $229.99."},
     {"date": "2026-12-04", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2866-20 dropped from $192 to $168."},
     {"date": "2026-12-03", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2866-20 rose from $168 to $192."},
@@ -83,9 +84,9 @@
       "model": "DCF630B",
       "image": "https://m.media-amazon.com/images/I/51FsCRlKaBL._AC_SL1000_.jpg",
       "price_checked": "2026-12-09",
-      "price": 124.79,
+      "price": 124.80,
       "rating": 4.5,
-      "reviews_count": 2249,
+      "reviews_count": 2259,
       "bought": "1K+/mo",
       "specs": {
         "power": "DEWALT 20V MAX (not included)",
@@ -103,7 +104,7 @@
       "best_for": "DEWALT owners hanging drywall, from one room to a whole house.",
       "skip_if": "You don't own DEWALT batteries.",
       "pros": [
-        "2,249 reviews; 1,000+ sold last month",
+        "2,259 reviews; 1,000+ sold last month",
         "PushStart and lock-on modes",
         "2.6 lb"
       ],
@@ -119,8 +120,8 @@
       "image": "https://m.media-amazon.com/images/I/51yfxaxvMqL._AC_SL1000_.jpg",
       "price_checked": "2026-12-09",
       "price": 101.02,
-      "rating": 4.4,
-      "reviews_count": 644,
+      "rating": 4.3,
+      "reviews_count": 646,
       "bought": "200+/mo",
       "specs": {
         "power": "Corded, 6.0 A",
@@ -144,7 +145,7 @@
       ],
       "cons": [
         "Corded",
-        "4.4 stars"
+        "4.3 stars"
       ]
     },
     {
@@ -154,7 +155,7 @@
       "model": "2866-20",
       "image": "https://m.media-amazon.com/images/I/61xZaUEWsPL._AC_SL1500_.jpg",
       "price_checked": "2026-12-09",
-      "price": 167.00,
+      "price": 168.00,
       "rating": 4.6,
       "reviews_count": 1455,
       "bought": "100+/mo",
@@ -189,10 +190,10 @@
       "model": "P225",
       "image": "https://m.media-amazon.com/images/I/616+REoZMnL._AC_SL1000_.jpg",
       "price_checked": "2026-12-09",
-      "price": 99.99,
+      "price": 89.97,
       "rating": 4.4,
       "reviews_count": 366,
-      "bought": "50+/mo",
+      "bought": "100+/mo",
       "specs": {
         "power": "RYOBI 18V ONE+ (not included)",
         "speed": "4,700 RPM",
@@ -228,7 +229,7 @@
       "price_checked": "2026-12-09",
       "price": 349.82,
       "rating": 4.4,
-      "reviews_count": 417,
+      "reviews_count": 419,
       "bought": "50+/mo",
       "specs": {
         "power": "DEWALT 20V MAX, two 2.0Ah batteries and charger included",
@@ -402,7 +403,7 @@
       "price_checked": "2026-12-09",
       "price": 39.99,
       "rating": 3.8,
-      "reviews_count": 42,
+      "reviews_count": 43,
       "specs": {
         "power": "Corded, 4.5 A",
         "speed": "0-4,500 RPM",
@@ -424,7 +425,7 @@
       ],
       "cons": [
         "3.8 stars",
-        "Only 42 reviews"
+        "Only 43 reviews"
       ]
     }
   ],

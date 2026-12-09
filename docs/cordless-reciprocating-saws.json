@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Reciprocating Saws",
  "subtitle": "Battery-powered demo saws ranked from live Amazon data — cut, prune, and tear out anywhere.",
  "intro": "A reciprocating saw (the tool everyone calls a Sawzall) pushes a long blade back and forth to rip through wood, metal, nail-embedded lumber, PVC, and tree branches. It's the demolition and rough-cut workhorse. Cordless models let you use it up a ladder, in a crawlspace, or out in the yard with no cord. Most of the best sell as a bare tool, so check whether a pick is a bare tool or a ready-to-use kit, and which battery platform it rides. Need maximum sustained power for the least money? See the corded list.",
- "data_captured": "2026-11-30",
+ "data_captured": "2026-12-09",
  "audited": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -44,7 +44,7 @@
    "price": 199.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 10900,
+   "reviews_count": 10910,
    "score": 91,
    "award": "Money No Object",
    "best_for": "Remodelers on DEWALT 20V MAX who cut nail-embedded lumber regularly.",
@@ -83,14 +83,14 @@
    "name": "DEWALT ATOMIC 20V MAX Reciprocating Saw, One-Handed, Cordless, Tool Only (DCS369B)",
    "brand": "DEWALT",
    "model": "DCS369B",
-   "price": 126.77,
+   "price": 126.84,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 8541,
+   "reviews_count": 8556,
    "score": 91,
    "award": null,
    "best_for": "DEWALT 20V owners who want a light saw they can run with one hand.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "DEWALT's one-handed brushless recip saw: 12.5 in long and 37% lighter than the DCS367, with an LED, a pivoting shoe and tool-free blade changes. Built for pruning, plumbing cuts and overhead work rather than heavy demolition.",
    "pros": [
     "One-handed, 12.5 in front to back",
@@ -128,15 +128,15 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 10095,
+   "reviews_count": 10101,
    "score": 90,
    "award": "Best Overall",
    "best_for": "Homeowners without a battery platform who need occasional demolition and pruning cuts.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "BLACK+DECKER's 20V MAX saw sold as a kit with a battery and charger, so it cuts out of the box. Tool-free blade changes, a pivoting shoe and a variable-speed trigger.",
    "pros": [
     "Battery and charger included",
-    "10,095 reviews at 4.6 stars",
+    "10,101 reviews at 4.6 stars",
     "Tool-free blade change, pivoting shoe"
    ],
    "cons": [
@@ -163,48 +163,6 @@
   },
   {
    "rank": 4,
-   "asin": "B0DPW3VYX5",
-   "name": "SEESII Cordless Reciprocating Saw Kit (2 x 4.0Ah)",
-   "brand": "SEESII",
-   "model": "Recip Kit",
-   "price": 53.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 821,
-   "score": 89,
-   "award": "Best Budget",
-   "best_for": "A kit with two 4.0Ah batteries for long cutting sessions for about $63.",
-   "bought_last_month": "1K+/mo",
-   "verdict": "A loaded budget kit — two 4.0Ah batteries, charger, and blades for about $70. No brand pedigree, but a lot of runtime and everything you need to start cutting out of the box.",
-   "pros": [
-    "Two 4.0Ah batteries and charger included",
-    "Tool-free blade change, variable speed",
-    "Ready to use, no platform needed"
-   ],
-   "cons": [
-    "Off-brand batteries, no ecosystem",
-    "Not brushless"
-   ],
-   "specs": {
-    "type": "Cordless",
-    "power": "21V",
-    "max_rpm": "0-3,000 SPM",
-    "stroke": null,
-    "blade_change": "Tool-free"
-   },
-   "features": {
-    "kit": true,
-    "brushless": false,
-    "variable_speed": true,
-    "tool_free": true,
-    "orbital": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71wP67a4TJL._AC_SX425_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DPW3VYX5?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-reciprocating-saws.html#B0DPW3VYX5"
-  },
-  {
-   "rank": 5,
    "asin": "B00ODN0S70",
    "name": "DEWALT DCS387B 20V MAX Compact Reciprocating Saw (tool only)",
    "brand": "DEWALT",
@@ -246,6 +204,48 @@
    "page_url": "https://toolboxtop10.com/cordless-reciprocating-saws.html#B00ODN0S70"
   },
   {
+   "rank": 5,
+   "asin": "B0DPW3VYX5",
+   "name": "SEESII Cordless Reciprocating Saw Kit (2 x 4.0Ah)",
+   "brand": "SEESII",
+   "model": "Recip Kit",
+   "price": 53.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 834,
+   "score": 88,
+   "award": "Best Budget",
+   "best_for": "A kit with two 4.0Ah batteries for long cutting sessions for about $63.",
+   "bought_last_month": "1K+/mo",
+   "verdict": "A loaded budget kit — two 4.0Ah batteries, charger, and blades for about $70. No brand pedigree, but a lot of runtime and everything you need to start cutting out of the box.",
+   "pros": [
+    "Two 4.0Ah batteries and charger included",
+    "Tool-free blade change, variable speed",
+    "Ready to use, no platform needed"
+   ],
+   "cons": [
+    "Off-brand batteries, no ecosystem",
+    "Not brushless"
+   ],
+   "specs": {
+    "type": "Cordless",
+    "power": "21V",
+    "max_rpm": "0-3,000 SPM",
+    "stroke": null,
+    "blade_change": "Tool-free"
+   },
+   "features": {
+    "kit": true,
+    "brushless": false,
+    "variable_speed": true,
+    "tool_free": true,
+    "orbital": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71wP67a4TJL._AC_SX425_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DPW3VYX5?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-reciprocating-saws.html#B0DPW3VYX5"
+  },
+  {
    "rank": 6,
    "asin": "B007NVSTCK",
    "name": "DEWALT DCS380B 20V MAX Reciprocating Saw (tool only)",
@@ -254,14 +254,14 @@
    "price": 129.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 8619,
+   "reviews_count": 8628,
    "score": 87,
    "award": null,
    "best_for": "DEWALT 20V MAX owners who want a full-size demo and pruning saw.",
    "bought_last_month": "2K+/mo",
    "verdict": "Amazon's #1 seller in power reciprocating saws: DEWALT's standard 20V MAX recip with a 1-1/8 in stroke, a 4-position blade clamp, and a 3-year warranty, at $129 sold by Amazon. It's a bare tool, so it makes the most sense if you already own a DEWALT 20V MAX battery.",
    "pros": [
-    "8,619 reviews at 4.7 stars",
+    "8,628 reviews at 4.7 stars",
     "1-1/8 in stroke, longer than the compact saws here",
     "4-position blade clamp for flush cuts, tool-free blade change",
     "3-year limited warranty, sold by Amazon"
@@ -297,16 +297,16 @@
    "price": 138.49,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 6615,
+   "reviews_count": 6625,
    "score": 87,
    "award": null,
    "best_for": "Milwaukee M18 owners who want a one-handed saw for tight spots and overhead cuts.",
-   "bought_last_month": "1K+/mo",
-   "verdict": "A one-handed brushless recip saw for M18 owners: shorter and lighter than a full SAWZALL, with a 7/8 in stroke and a pivoting shoe. Rated 4.8 stars on 6,615 reviews. Good for cutting overhead, in cabinets, and between studs.",
+   "bought_last_month": "2K+/mo",
+   "verdict": "A one-handed brushless recip saw for M18 owners: shorter and lighter than a full SAWZALL, with a 7/8 in stroke and a pivoting shoe. Rated 4.8 stars on 6,625 reviews. Good for cutting overhead, in cabinets, and between studs.",
    "pros": [
     "One-handed design, 1.8 kg per the listing",
     "POWERSTATE brushless motor",
-    "4.8 stars on 6,615 reviews",
+    "4.8 stars on 6,625 reviews",
     "Pivoting shoe for steadier cuts"
    ],
    "cons": [
@@ -341,11 +341,11 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1600,
+   "reviews_count": 1607,
    "score": 87,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners who want a full 1-1/8 in stroke.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "A full 1-1/8\" stroke on the CRAFTSMAN V20 platform, with a variable-speed trigger and tool-free blade change. Solid 4.7-star name-brand pick if you're already in V20.",
    "pros": [
     "Long 1-1/8\" stroke for a mid-price saw",
@@ -383,15 +383,15 @@
    "price": 76.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 4105,
+   "reviews_count": 4107,
    "score": 86,
    "award": null,
    "best_for": "BLACK+DECKER 20V MAX owners who want a low-cost name-brand saw.",
    "bought_last_month": "100+/mo",
-   "verdict": "A name-brand saw at $76.99: the bare-tool version of the popular BLACK+DECKER recip. Grab it if you already own 20V POWERCONNECT batteries. 4,105 reviews and tool-free blade change.",
+   "verdict": "A name-brand saw at $76.99: the bare-tool version of the popular BLACK+DECKER recip. Grab it if you already own 20V POWERCONNECT batteries. 4,107 reviews and tool-free blade change.",
    "pros": [
     "Under $80 from a name brand",
-    "4,105 reviews at 4.6 stars",
+    "4,107 reviews at 4.6 stars",
     "Tool-free blade change, variable speed",
     "Sold and shipped by Amazon"
    ],
@@ -423,10 +423,10 @@
    "name": "RYOBI ONE+ 18V Cordless Reciprocating Saw (tool only)",
    "brand": "RYOBI",
    "model": "PCL515B",
-   "price": 55.89,
+   "price": 57.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1716,
+   "reviews_count": 1727,
    "score": 86,
    "award": null,
    "best_for": "RYOBI ONE+ owners who want the fastest stroke rate here.",
@@ -469,8 +469,8 @@
    "model": "RS03",
    "price": 59.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 198,
+   "rating": 4.3,
+   "reviews_count": 201,
    "flag": "Listing contradicts itself on power, weight and blades",
    "verdict": "A cheap kit whose own listing can't agree on what you're buying: the bullets and the spec table give different wattage, weight and blade material. Buy a saw whose specs you can trust.",
    "reasons": [
@@ -509,6 +509,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCS367B dropped from $229 to $199."

@@ -7,7 +7,7 @@
  "title": "The 10 Best Hacksaws",
  "subtitle": "High-tension, compact and mini hacksaws for cutting metal, PVC and bolts, ranked from live Amazon data.",
  "intro": "A hacksaw holds a thin blade under tension for clean, controlled cuts in metal, pipe and bolts. We ranked 10 best-sellers from LENOX, Milwaukee, CRAFTSMAN, Klein Tools and value brands on rating, review volume and features (high-tension frames, flush-cut blade angles, spare blades and blade storage).",
- "data_captured": "2026-11-29",
+ "data_captured": "2026-12-09",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -43,14 +43,14 @@
    "price": 34.35,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1481,
+   "reviews_count": 1484,
    "score": 88,
    "award": "Best Overall",
    "best_for": "Plumbers, electricians and fabricators who cut metal often.",
    "bought_last_month": "200+/mo",
    "verdict": "The best-rated hacksaw here at 4.8 stars: an I-beam frame that tensions blades to 50,000 psi, stores five spares and doubles as a jab saw with reciprocating saw blades.",
    "pros": [
-    "4.8 stars; 1,481 reviews",
+    "4.8 stars; 1,484 reviews",
     "50,000 psi tension",
     "Stores 5 blades"
    ],
@@ -82,14 +82,14 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 4825,
+   "reviews_count": 4833,
    "score": 87,
    "award": "Best Budget",
    "best_for": "Homeowners who want one good hacksaw.",
    "bought_last_month": "1K+/mo",
    "verdict": "The most-reviewed hacksaw here: a solid metal frame that tensions the blade to 225 lb, with 90- and 180-degree blade positions for flush cuts, for about $10.",
    "pros": [
-    "4.6 stars; 4,825 reviews",
+    "4.6 stars; 4,833 reviews",
     "About $10",
     "Flush-cut blade angle"
    ],
@@ -114,45 +114,6 @@
   },
   {
    "rank": 3,
-   "asin": "B01BMVZVUY",
-   "name": "Milwaukee 48-22-0050 12-Inch High Tension Hacksaw",
-   "brand": "Milwaukee",
-   "model": "48-22-0050",
-   "price": 24.97,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 549,
-   "score": 87,
-   "award": null,
-   "best_for": "Trades who want a pro saw for less than the LENOX.",
-   "bought_last_month": "300+/mo",
-   "verdict": "Milwaukee's high-tension hacksaw with a reinforced frame, an easy high-leverage tension knob and storage for six spare blades.",
-   "pros": [
-    "Stores 6 blades",
-    "Easy tensioning",
-    "4.7 stars"
-   ],
-   "cons": [
-    "Tension rating not listed"
-   ],
-   "specs": {
-    "blade": "12 in",
-    "tension": "High-leverage tension knob",
-    "blades_incl": null,
-    "extras": "Reinforced frame, stores up to 6 blades"
-   },
-   "features": {
-    "high_tension": true,
-    "flush_cut": false,
-    "extra_blades": false,
-    "blade_storage": true
-   },
-   "image": "https://m.media-amazon.com/images/I/31C8VODfMrL._AC_SX522_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B01BMVZVUY?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/hacksaws.html#B01BMVZVUY"
-  },
-  {
-   "rank": 4,
    "asin": "B0DK2TJ44N",
    "name": "AIRAJ 12-Inch High-Tension Hacksaw with 10 Spare Blades",
    "brand": "AIRAJ",
@@ -160,11 +121,11 @@
    "price": 13.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 798,
+   "reviews_count": 803,
    "score": 86,
    "award": null,
    "best_for": "DIYers who go through blades.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A steel-frame hacksaw with ten spare blades in the box, for about $13.",
    "pros": [
     "10 spare blades",
@@ -191,58 +152,58 @@
    "page_url": "https://toolboxtop10.com/hacksaws.html#B0DK2TJ44N"
   },
   {
-   "rank": 5,
-   "asin": "B0024OW0F8",
-   "name": "LENOX Lightweight Hacksaw (1213188300)",
-   "brand": "LENOX",
-   "model": "1213188300",
-   "price": 21.49,
+   "rank": 4,
+   "asin": "B01BMVZVUY",
+   "name": "Milwaukee 48-22-0050 12-Inch High Tension Hacksaw",
+   "brand": "Milwaukee",
+   "model": "48-22-0050",
+   "price": 24.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 151,
+   "reviews_count": 555,
    "score": 86,
    "award": null,
-   "best_for": "Anyone who wants LENOX quality for less.",
-   "bought_last_month": null,
-   "verdict": "A lighter LENOX frame that still tensions to 30,000 psi, with a front grip for two-handed cutting and a 45-degree position for flush cuts.",
+   "best_for": "Trades who want a pro saw for less than the LENOX.",
+   "bought_last_month": "300+/mo",
+   "verdict": "Milwaukee's high-tension hacksaw with a reinforced frame, an easy high-leverage tension knob and storage for six spare blades.",
    "pros": [
-    "30,000 psi",
-    "Front grip",
-    "45° flush cuts"
+    "Stores 6 blades",
+    "Easy tensioning",
+    "4.6 stars"
    ],
    "cons": [
-    "Only 151 reviews"
+    "Tension rating not listed"
    ],
    "specs": {
     "blade": "12 in",
-    "tension": "Up to 30,000 psi",
+    "tension": "High-leverage tension knob",
     "blades_incl": null,
-    "extras": "Front-handle grip, 45° blade mounting"
+    "extras": "Reinforced frame, stores up to 6 blades"
    },
    "features": {
     "high_tension": true,
-    "flush_cut": true,
+    "flush_cut": false,
     "extra_blades": false,
-    "blade_storage": false
+    "blade_storage": true
    },
-   "image": "https://m.media-amazon.com/images/I/41exRVbObtL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0024OW0F8?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/hacksaws.html#B0024OW0F8"
+   "image": "https://m.media-amazon.com/images/I/31C8VODfMrL._AC_SX522_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B01BMVZVUY?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/hacksaws.html#B01BMVZVUY"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B09B3BY5XF",
    "name": "DOWELL 3-Piece Hacksaw Set, 12, 10 and 6-Inch, with 8 Extra Blades",
    "brand": "DOWELL",
    "model": "3-piece",
    "price": 24.99,
    "currency": "USD",
-   "rating": 4.4,
+   "rating": 4.5,
    "reviews_count": 539,
-   "score": 85,
+   "score": 86,
    "award": null,
    "best_for": "Stocking a shop or garage with every size at once.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "Three hacksaws, full-size, compact and mini, plus eight spare blades including a double-sided wood/metal blade.",
    "pros": [
     "3 saws",
@@ -251,7 +212,7 @@
    ],
    "cons": [
     "Aluminum frames",
-    "4.4 stars"
+    "4.5 stars"
    ],
    "specs": {
     "blade": "12, 10 and 6 in",
@@ -270,54 +231,55 @@
    "page_url": "https://toolboxtop10.com/hacksaws.html#B09B3BY5XF"
   },
   {
-   "rank": 7,
-   "asin": "B0D8VFQZ77",
-   "name": "HAUTMEC 12-Inch High Tension Hacksaw with 24 TPI Bi-Metal HSS Blade (HT0398)",
-   "brand": "HAUTMEC",
-   "model": "HT0398",
-   "price": 9.99,
+   "rank": 6,
+   "asin": "B0024OW0F8",
+   "name": "LENOX Lightweight Hacksaw (1213188300)",
+   "brand": "LENOX",
+   "model": "1213188300",
+   "price": 21.49,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 586,
-   "score": 82,
+   "reviews_count": 152,
+   "score": 85,
    "award": null,
-   "best_for": "A cheap spare for the garage.",
-   "bought_last_month": "400+/mo",
-   "verdict": "A basic high-tension steel frame with a top-mounted knob, the cheapest full-size saw here.",
+   "best_for": "Anyone who wants LENOX quality for less.",
+   "bought_last_month": null,
+   "verdict": "A lighter LENOX frame that still tensions to 30,000 psi, with a front grip for two-handed cutting and a 45-degree position for flush cuts.",
    "pros": [
-    "Under $10",
-    "Tool-free tensioning"
+    "30,000 psi",
+    "Front grip",
+    "45° flush cuts"
    ],
    "cons": [
-    "One blade"
+    "Only 152 reviews"
    ],
    "specs": {
-    "blade": "12 in, 24 TPI bi-metal HSS",
-    "tension": "Top-mounted knob, tool-free",
-    "blades_incl": "1",
-    "extras": "Steel frame"
+    "blade": "12 in",
+    "tension": "Up to 30,000 psi",
+    "blades_incl": null,
+    "extras": "Front-handle grip, 45° blade mounting"
    },
    "features": {
     "high_tension": true,
-    "flush_cut": false,
+    "flush_cut": true,
     "extra_blades": false,
     "blade_storage": false
    },
-   "image": "https://m.media-amazon.com/images/I/61vqNNB56RL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D8VFQZ77?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/hacksaws.html#B0D8VFQZ77"
+   "image": "https://m.media-amazon.com/images/I/41exRVbObtL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0024OW0F8?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/hacksaws.html#B0024OW0F8"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B0F1Z2RS83",
    "name": "Klein Tools 31430 High Tension Hacksaw with Heavy-Duty Frame and Jab Saw",
    "brand": "Klein Tools",
    "model": "31430",
    "price": 29.98,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 69,
-   "score": 82,
+   "rating": 4.7,
+   "reviews_count": 72,
+   "score": 83,
    "award": null,
    "best_for": "Electricians cutting conduit and strut.",
    "bought_last_month": "100+/mo",
@@ -328,7 +290,7 @@
     "30,000 psi"
    ],
    "cons": [
-    "Only 69 reviews"
+    "Only 72 reviews"
    ],
    "specs": {
     "blade": "12 in, bi-metal",
@@ -347,7 +309,7 @@
    "page_url": "https://toolboxtop10.com/hacksaws.html#B0F1Z2RS83"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B09PYHS642",
    "name": "KATA 10-Inch Mini Hacksaw with 3 Bi-Metal Blades",
    "brand": "KATA",
@@ -355,7 +317,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2047,
+   "reviews_count": 2051,
    "score": 80,
    "award": null,
    "best_for": "Light jobs and tight spaces.",
@@ -387,6 +349,44 @@
    "page_url": "https://toolboxtop10.com/hacksaws.html#B09PYHS642"
   },
   {
+   "rank": 9,
+   "asin": "B0D8VFQZ77",
+   "name": "HAUTMEC 12-Inch High Tension Hacksaw with 24 TPI Bi-Metal HSS Blade (HT0398)",
+   "brand": "HAUTMEC",
+   "model": "HT0398",
+   "price": 9.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 137,
+   "score": 79,
+   "award": null,
+   "best_for": "A cheap spare for the garage.",
+   "bought_last_month": "500+/mo",
+   "verdict": "A basic high-tension steel frame with a top-mounted knob, the cheapest full-size saw here.",
+   "pros": [
+    "Under $10",
+    "Tool-free tensioning"
+   ],
+   "cons": [
+    "One blade"
+   ],
+   "specs": {
+    "blade": "12 in, 24 TPI bi-metal HSS",
+    "tension": "Top-mounted knob, tool-free",
+    "blades_incl": "1",
+    "extras": "Steel frame"
+   },
+   "features": {
+    "high_tension": true,
+    "flush_cut": false,
+    "extra_blades": false,
+    "blade_storage": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61vqNNB56RL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D8VFQZ77?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/hacksaws.html#B0D8VFQZ77"
+  },
+  {
    "rank": 10,
    "asin": "B003VY8WA2",
    "name": "Milwaukee 48-22-0012 Compact Hacksaw with Tool-Less Blade Change, 10-Inch Blade",
@@ -395,7 +395,7 @@
    "price": 17.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1686,
+   "reviews_count": 1692,
    "score": 76,
    "award": null,
    "best_for": "Cutting in cabinets, crawlspaces and tight runs.",
@@ -404,7 +404,7 @@
    "pros": [
     "Compact",
     "Tool-free blade change",
-    "1,686 reviews"
+    "1,692 reviews"
    ],
    "cons": [
     "Thin listing",
@@ -436,7 +436,7 @@
    "price": 19.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2502,
+   "reviews_count": 2526,
    "flag": "No frame to tension a hacksaw blade",
    "verdict": "A handle that clamps short blades, sold as a hacksaw, though it has no frame to hold a blade in tension.",
    "reasons": [
@@ -473,6 +473,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 48-22-0012 rose from $12.08 to $17.97."

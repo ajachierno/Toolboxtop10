@@ -7,7 +7,7 @@
  "title": "The 10 Best Drywall Sanders",
  "subtitle": "Electric drywall and ceiling sanders with dust collection, ranked from live Amazon data.",
  "intro": "A drywall sander spins a round 9-inch pad on the end of a long handle so you can smooth joint compound on walls and ceilings without a ladder for every pass. Most pull the dust through the head into a hose and bag. We ranked 10 corded best-sellers on rating, review volume and features (dust collection, variable speed, an extending handle and a work light). They run from about $70 for VEVOR's handheld 800 W model to $599 for DEWALT's DWE7800, which is built to run off a dust extractor.",
- "data_captured": "2026-11-30",
+ "data_captured": "2026-12-09",
  "audited": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -118,6 +118,47 @@
   },
   {
    "rank": 3,
+   "asin": "B0F5HWT6RB",
+   "name": "KUPERIA Drywall Sander Tool, 8.5 Amp Popcorn Ceiling Removal Tool, 7 Variable Speed 800-1800RPM with Extendable Handle and LED Light, Yellow",
+   "brand": "KUPERIA",
+   "model": "KU1Y",
+   "price": 129.97,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 381,
+   "score": 93,
+   "award": null,
+   "best_for": "Heavy ceiling work where you want the most motor for the money.",
+   "bought_last_month": "200+/mo",
+   "verdict": "The most powerful motor here at 8.5 A, with a dual-channel vacuum, seven speeds, an LED strip and a detachable corner edge. At 8.5 lb it is lighter than most pole sanders on this list.",
+   "pros": [
+    "8.5 A motor",
+    "8.5 lb",
+    "Spare carbon brushes included"
+   ],
+   "cons": [
+    "4.2 stars",
+    "Pad size not listed"
+   ],
+   "specs": {
+    "motor": "8.5 A",
+    "speed": "800-1,800 rpm, 7 settings",
+    "pad": null,
+    "weight": "8.5 lb",
+    "in_box": "Extension rod, dust hose and bag, carry bag, gloves, 6 grid sheets, 2 carbon brushes"
+   },
+   "features": {
+    "dust_collection": true,
+    "variable_speed": true,
+    "extension_handle": true,
+    "led": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71fRRcRQhkL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0F5HWT6RB?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/drywall-sanders.html#B0F5HWT6RB"
+  },
+  {
+   "rank": 4,
    "asin": "B0H2VLYNVQ",
    "name": "POPULO 9-Inch Drywall Sander with Dust Collection, Variable Speed, LED Light and Foldable Extending Handle for Walls and Ceilings",
    "brand": "POPULO",
@@ -125,7 +166,7 @@
    "price": 109.97,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 413,
+   "reviews_count": 420,
    "score": 92,
    "award": null,
    "best_for": "Wall and ceiling prep on a mid-range budget, with a light for spotting ridges.",
@@ -156,47 +197,6 @@
    "image": "https://m.media-amazon.com/images/I/71+s2c5X8PL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0H2VLYNVQ?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/drywall-sanders.html#B0H2VLYNVQ"
-  },
-  {
-   "rank": 4,
-   "asin": "B0F5HWT6RB",
-   "name": "KUPERIA Drywall Sander Tool, 8.5 Amp Popcorn Ceiling Removal Tool, 7 Variable Speed 800-1800RPM with Extendable Handle and LED Light, Yellow",
-   "brand": "KUPERIA",
-   "model": "KU1Y",
-   "price": 129.97,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 369,
-   "score": 92,
-   "award": null,
-   "best_for": "Heavy ceiling work where you want the most motor for the money.",
-   "bought_last_month": "200+/mo",
-   "verdict": "The most powerful motor here at 8.5 A, with a dual-channel vacuum, seven speeds, an LED strip and a detachable corner edge. At 8.5 lb it is lighter than most pole sanders on this list.",
-   "pros": [
-    "8.5 A motor",
-    "8.5 lb",
-    "Spare carbon brushes included"
-   ],
-   "cons": [
-    "4.1 stars",
-    "Pad size not listed"
-   ],
-   "specs": {
-    "motor": "8.5 A",
-    "speed": "800-1,800 rpm, 7 settings",
-    "pad": null,
-    "weight": "8.5 lb",
-    "in_box": "Extension rod, dust hose and bag, carry bag, gloves, 6 grid sheets, 2 carbon brushes"
-   },
-   "features": {
-    "dust_collection": true,
-    "variable_speed": true,
-    "extension_handle": true,
-    "led": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71fRRcRQhkL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F5HWT6RB?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/drywall-sanders.html#B0F5HWT6RB"
   },
   {
    "rank": 5,
@@ -248,7 +248,7 @@
    "price": 549.0,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 128,
+   "reviews_count": 127,
    "score": 87,
    "award": null,
    "best_for": "Drywall crews and remodelers who sand ceilings for hours.",
@@ -330,11 +330,11 @@
    "price": 69.9,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 156,
+   "reviews_count": 160,
    "score": 86,
    "award": null,
    "best_for": "Patch jobs and walls you can reach from the floor or a step stool.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "A handheld drywall sander rather than a pole sander: 800 W, 1,200 to 2,300 rpm, a 180 mm pad, a double-layer LED and a side handle you can mount left or right. It weighs 7.4 lb and comes with 12 discs.",
    "pros": [
     "$69.90",
@@ -412,8 +412,8 @@
    "price": 599.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 76,
-   "score": 77,
+   "reviews_count": 79,
+   "score": 78,
    "award": "Money No Object",
    "best_for": "Pros who already run a DEWALT dust extractor.",
    "bought_last_month": null,
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the IMQUALI IM008R rose from $159.99 to $209.99."

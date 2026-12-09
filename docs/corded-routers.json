@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Routers",
  "subtitle": "Compact, fixed-base and plunge routers for edges, dados and joinery, ranked from live Amazon data.",
  "intro": "A router spins a shaped bit at high speed to round over edges, cut grooves and dados, trim laminate and copy templates. Compact (palm) routers with 1/4-inch collets handle edge work; full-size 2+ HP routers with 1/2-inch collets drive big bits and live in router tables. We ranked 10 best-sellers on rating, review volume and features (variable speed, soft start, a plunge base, fine depth adjustment and bits or guides in the box). They run from about $50 for a WEN trim router to $230 for Bosch's plunge-and-fixed kit.",
- "data_captured": "2026-11-30",
+ "data_captured": "2026-12-09",
  "audited": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -44,14 +44,14 @@
    "price": 239.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5009,
+   "reviews_count": 5012,
    "score": 97,
    "award": "Best Overall",
    "best_for": "One router for everything: edges, plunge cuts, templates and a router table.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.",
    "pros": [
-    "5,009 reviews, the most here",
+    "5,012 reviews, the most here",
     "Fixed and plunge bases plus a case",
     "Constant-response speed control and microfine depth"
    ],
@@ -80,64 +80,21 @@
   },
   {
    "rank": 2,
-   "asin": "B00004TKHV",
-   "name": "Bosch 1617EVS 2.25 HP Electronic Fixed-Base Router",
-   "brand": "Bosch",
-   "model": "1617EVS",
-   "price": 211.3,
-   "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 3566,
-   "score": 91,
-   "award": null,
-   "best_for": "A first full-size router that can also go in a router table.",
-   "bought_last_month": "500+/mo",
-   "verdict": "The full-size router woodworkers have bought for decades: 2.25 HP with constant-response speed control, microfine depth adjustment, hardwood handles and a three-hole base pattern for router tables. The best-rated router here, with 900+ sold last month.",
-   "pros": [
-    "4.8 stars, tied for the best here; 900+ sold last month",
-    "2.25 HP with constant speed under load",
-    "Microfine depth; mounts to router tables"
-   ],
-   "cons": [
-    "Listing shows it ships in 8 to 14 days",
-    "1-year warranty"
-   ],
-   "specs": {
-    "type": "Full-size fixed base",
-    "power": "12 A, 2.25 HP",
-    "speed": "8,000-25,000 rpm",
-    "collets": "1/4 and 1/2 in",
-    "weight": null,
-    "in_box": "Router, 2 collets, 2 wrenches"
-   },
-   "features": {
-    "variable_speed": true,
-    "soft_start": true,
-    "plunge_base": false,
-    "fine_depth": true,
-    "kit": false
-   },
-   "image": "https://m.media-amazon.com/images/I/41woXvar2RL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B00004TKHV?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-routers.html#B00004TKHV"
-  },
-  {
-   "rank": 3,
    "asin": "B00E7D3V4S",
    "name": "Makita RT0701C 1-1/4 HP Compact Router, Fixed Base",
    "brand": "Makita",
    "model": "RT0701C",
-   "price": 109.0,
+   "price": 108.96,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3941,
+   "reviews_count": 3943,
    "score": 90,
    "award": null,
    "best_for": "Edge profiles, hinge mortises and laminate with a pro compact router.",
    "bought_last_month": "300+/mo",
    "verdict": "The compact router trim carpenters reach for: 1.25 HP in a slim aluminum body with electronic speed control, soft start and a rack-and-pinion depth adjuster. Takes standard template guides.",
    "pros": [
-    "3,941 reviews at 4.7 stars",
+    "3,943 reviews at 4.7 stars",
     "Electronic speed control and soft start",
     "Rack-and-pinion fine depth; aluminum motor housing"
    ],
@@ -165,6 +122,49 @@
    "page_url": "https://toolboxtop10.com/corded-routers.html#B00E7D3V4S"
   },
   {
+   "rank": 3,
+   "asin": "B00004TKHV",
+   "name": "Bosch 1617EVS 2.25 HP Electronic Fixed-Base Router",
+   "brand": "Bosch",
+   "model": "1617EVS",
+   "price": 216.4,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 3571,
+   "score": 90,
+   "award": null,
+   "best_for": "A first full-size router that can also go in a router table.",
+   "bought_last_month": "400+/mo",
+   "verdict": "The full-size router woodworkers have bought for decades: 2.25 HP with constant-response speed control, microfine depth adjustment, hardwood handles and a three-hole base pattern for router tables. The best-rated router here, with 900+ sold last month.",
+   "pros": [
+    "4.7 stars, tied for the best here; 900+ sold last month",
+    "2.25 HP with constant speed under load",
+    "Microfine depth; mounts to router tables"
+   ],
+   "cons": [
+    "Listing shows it ships in 8 to 14 days",
+    "1-year warranty"
+   ],
+   "specs": {
+    "type": "Full-size fixed base",
+    "power": "12 A, 2.25 HP",
+    "speed": "8,000-25,000 rpm",
+    "collets": "1/4 and 1/2 in",
+    "weight": null,
+    "in_box": "Router, 2 collets, 2 wrenches"
+   },
+   "features": {
+    "variable_speed": true,
+    "soft_start": true,
+    "plunge_base": false,
+    "fine_depth": true,
+    "kit": false
+   },
+   "image": "https://m.media-amazon.com/images/I/41woXvar2RL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00004TKHV?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-routers.html#B00004TKHV"
+  },
+  {
    "rank": 4,
    "asin": "B082CKWGXK",
    "name": "SKIL 14 Amp Plunge and Fixed Base Router Combo (RT1322-00)",
@@ -173,11 +173,11 @@
    "price": 139.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2006,
+   "reviews_count": 2010,
    "score": 90,
    "award": null,
    "best_for": "Big bits and plunge cuts at a lower price than the Bosch combo.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "The most powerful router here at 14 amps, with both bases and an LCD that suggests a speed for your bit and material. Electronic feedback holds speed under load.",
    "pros": [
     "14 A, 2.5 HP, the most power here",
@@ -216,11 +216,11 @@
    "price": 89.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1348,
+   "reviews_count": 1350,
    "score": 90,
    "award": null,
    "best_for": "A full-size router with 1/2 in bits for around $100.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A 2 HP full-size router for about $89, tied for the best rating here, with soft start, speed control, a live-tool light and a parallel guide and dust adaptor in the box.",
    "pros": [
     "4.8 stars, tied for the best here",
@@ -259,7 +259,7 @@
    "price": 214.62,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1382,
+   "reviews_count": 1386,
    "score": 88,
    "award": null,
    "best_for": "DEWALT fans who want variable speed and a 3-year warranty.",
@@ -302,7 +302,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4272,
+   "reviews_count": 4271,
    "score": 87,
    "award": "Best Budget",
    "best_for": "A first router with bits and guides in the box for under $70.",
@@ -311,7 +311,7 @@
    "pros": [
     "Five bits, edge guide, roller guide and dust hood",
     "Rack-and-pinion depth; twin LEDs",
-    "4,272 reviews"
+    "4,271 reviews"
    ],
    "cons": [
     "No soft start listed",
@@ -345,7 +345,7 @@
    "price": 49.67,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 354,
+   "reviews_count": 356,
    "score": 86,
    "award": null,
    "best_for": "Laminate trimming and small edge work for about $50.",
@@ -388,11 +388,11 @@
    "price": 109.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3527,
+   "reviews_count": 3529,
    "score": 85,
    "award": null,
    "best_for": "One-handed edge and laminate work with a light palm router.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "Bosch's Colt palm router: 1 HP, macro and micro depth adjustment, a quick-clamp motor that moves between bases and an edge guide in the box. Lighter than the Makita, and the same price at our latest check.",
    "pros": [
     "3.3 lbs, the lightest here",
@@ -431,7 +431,7 @@
    "price": 146.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2747,
+   "reviews_count": 2748,
    "score": 80,
    "award": null,
    "best_for": "Straight bits and edge work where one speed is fine.",
@@ -512,6 +512,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Bosch 1617EVSPK rose from $212.42 to $239; the Bosch 1617EVS rose from $194.99 to $219; the AVID POWER Compact router kit rose from $63.99 to $69.99."
