@@ -7,8 +7,8 @@
  "title": "The 10 Best Band Saws",
  "subtitle": "9-inch benchtop to 14-inch floor band saws for curves, resawing and small-shop woodworking, ranked from live Amazon data.",
  "intro": "A band saw cuts curves, rips small stock and resaws boards into thinner ones, with a narrow kerf that wastes little wood. We ranked 10 best-sellers on rating, review volume and features (two speeds, a resaw height of 4.5 inches or more, ball-bearing blade guides and a fence in the box). Wheel size sets the class: 9- and 10-inch benchtop saws handle curves and small parts; 14-inch floor saws resaw boards 8 to 13 inches tall. They run from about $139 for WEN's 9-inch to $1,349 for JET's 14-inch.",
- "data_captured": "2026-12-02",
- "audited": "2026-10-30",
+ "data_captured": "2026-12-09",
+ "audited": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -43,7 +43,7 @@
    "price": 391.02,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 598,
+   "reviews_count": 599,
    "score": 90,
    "award": "Best Overall",
    "best_for": "Resawing up to 6 inches without stepping up to a 14-inch saw.",
@@ -84,7 +84,7 @@
    "price": 469.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 103,
+   "reviews_count": 109,
    "score": 87,
    "award": null,
    "best_for": "Wood and light metal in a mid-size saw.",
@@ -125,7 +125,7 @@
    "price": 339.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 524,
+   "reviews_count": 528,
    "score": 85,
    "award": null,
    "best_for": "A stand-mounted 10-inch with good blade guidance.",
@@ -166,7 +166,7 @@
    "price": 219.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 311,
+   "reviews_count": 316,
    "score": 85,
    "award": null,
    "best_for": "A benchtop saw that's easy to set up and keep in tune.",
@@ -207,14 +207,14 @@
    "price": 139.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1419,
+   "reviews_count": 1424,
    "score": 84,
    "award": "Best Budget",
    "best_for": "A first band saw for curves and crafts.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The best-selling and most-reviewed band saw here: a 9-inch with 3-1/2 inches of cut depth, a rip fence, a miter gauge, a 2-1/2-inch dust port and an adjustable blade guard, for about $139.",
    "pros": [
-    "700+ sold last month; 1,419 reviews",
+    "700+ sold last month; 1,424 reviews",
     "Rip fence and miter gauge included",
     "$139"
    ],
@@ -289,7 +289,7 @@
    "price": 891.88,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 66,
+   "reviews_count": 67,
    "score": 81,
    "award": null,
    "best_for": "Resawing on a budget for a 14-inch.",
@@ -302,7 +302,7 @@
    ],
    "cons": [
     "4.2 stars",
-    "66 reviews"
+    "67 reviews"
    ],
    "specs": {
     "size": "14 in, with stand",
@@ -330,7 +330,7 @@
    "price": 222.77,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 524,
+   "reviews_count": 528,
    "score": 75,
    "award": null,
    "best_for": "A sturdy 9-inch with a miter gauge.",
@@ -412,7 +412,7 @@
    "price": 199.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 46,
+   "reviews_count": 47,
    "score": 68,
    "award": null,
    "best_for": "More resaw height on a benchtop budget.",
@@ -424,7 +424,7 @@
     "Under $200"
    ],
    "cons": [
-    "4.1 stars, 46 reviews",
+    "4.1 stars, 47 reviews",
     "No fence listed"
    ],
    "specs": {
@@ -447,25 +447,25 @@
  ],
  "avoid": [
   {
-   "asin": "B0GRWFVDQL",
-   "name": "DeWalt 9\" Band Saw, 3.5 AMP Motor, Two-Speed (1700 & 2500 SPM), LED Worklight",
-   "brand": "DEWALT",
+   "asin": "B0G2L7VQZK",
+   "name": "VEVOR Band Saw, 9-Inch, Woodworking Benchtop Bandsaw with 1/2 HP Motor, 3.5-Inch Max Cutting Height",
+   "brand": "VEVOR",
    "model": "9 in",
-   "price": 249.0,
+   "price": 188.9,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 9,
-   "flag": "Blade speed given in strokes per minute; lowest rating",
-   "verdict": "A 9-inch band saw whose listing rates it in a unit band saws don't use. For $30 less, the SKIL BW9501 is a 2-speed 9-inch with a clear spec sheet.",
+   "rating": 3.8,
+   "reviews_count": 32,
+   "flag": "Costs more than the WEN BA3959 for the same cut; lowest rating",
+   "verdict": "A 9-inch benchtop saw with the same 3-1/2 inch cut height, fence and miter gauge as the WEN BA3959, for about $50 more and with a much weaker review record.",
    "reasons": [
-    "It quotes blade speed as '1700 & 2500 SPM' (strokes per minute), the unit for reciprocating and scroll saws. A band saw's continuous blade is rated in feet per minute.",
-    "At 4.0 stars it's the lowest-rated band saw we compared.",
-    "The spec table says it needs 'Nonstandard Battery batteries' for a corded saw, so the listing's details can't be trusted."
+    "It cuts up to 3-1/2 inches tall and 9 inches wide, the same capacity as the WEN BA3959, which costs about $139.",
+    "At 3.8 stars on 32 reviews it's the lowest-rated band saw we compared. The WEN holds 4.4 stars on 1,424 reviews.",
+    "The listing doesn't give a blade speed, so you can't compare it against the other saws here."
    ],
    "bought_last_month": null,
-   "image": "https://m.media-amazon.com/images/I/71v-eqo008L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GRWFVDQL?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/band-saws.html#avoid-B0GRWFVDQL"
+   "image": "https://m.media-amazon.com/images/I/611XUqx8TeL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0G2L7VQZK?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/band-saws.html#avoid-B0G2L7VQZK"
   }
  ],
  "buyers_guide": [
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Full audit. Replaced the avoid pick, the DEWALT 9 in, which Amazon lists as currently unavailable, with the VEVOR 9-inch ($188.90, 3.8 stars on 32 reviews), which costs about $50 more than the WEN BA3959 for the same cut height. All 10 picks kept; prices, ratings and review counts re-checked."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the SKIL BW9501-00 rose from $169 to $219."

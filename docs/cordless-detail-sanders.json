@@ -7,8 +7,8 @@
  "title": "The 10 Best Cordless Detail Sanders",
  "subtitle": "Battery-powered mouse and detail sanders for corners, trim and furniture, ranked from live Amazon data.",
  "intro": "A cordless detail sander has the same pointed, iron-shaped pad as a corded mouse sander, so it reaches into corners and along trim where a round pad can't, but there's no cord to drag over the finish. We ranked 10 current best-sellers on rating, review volume and features: brushless motor, variable speed, a shop-vac port, and whether a battery and charger come in the box. Most run at about 12,000 orbits per minute, so the bigger choices are battery platform and kit versus bare tool. Prices run from $42.99 for the TRONYAN bare tool to $92.74 for the WORX WX822L kit.",
- "data_captured": "2026-12-04",
- "audited": "2026-10-20",
+ "data_captured": "2026-12-09",
+ "audited": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -84,14 +84,14 @@
    "price": 69.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2485,
+   "reviews_count": 2486,
    "score": 82,
    "award": "Best Overall",
    "best_for": "Anyone who wants a proven mouse sander that works out of the box.",
    "bought_last_month": "50+/mo",
    "verdict": "The most-reviewed cordless detail sander, sold as a complete kit with a 1.5Ah battery and charger. It runs at 12,000 opm, has a 2-position grip, and includes a detail finger attachment for slats and tight gaps.",
    "pros": [
-    "2,485 reviews at 4.6 stars, the most on this page",
+    "2,486 reviews at 4.6 stars, the most on this page",
     "Battery, charger and detail finger included",
     "Battery fits other BLACK+DECKER 20V MAX tools"
    ],
@@ -122,7 +122,7 @@
    "name": "WORX 20V Cordless Detail Sander, Finger Sander Kit with 2.0Ah Battery and Charger (WX822L)",
    "brand": "WORX",
    "model": "WX822L",
-   "price": 91.59,
+   "price": 93.98,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 287,
@@ -137,7 +137,7 @@
     "Finger attachment for tight spots"
    ],
    "cons": [
-    "$91.59, the priciest sander on this page",
+    "$93.98, the priciest sander on this page",
     "Single speed, no vacuum port"
    ],
    "specs": {
@@ -159,47 +159,6 @@
   },
   {
    "rank": 4,
-   "asin": "B0D1Y3K7HB",
-   "name": "THINKLEARN 20V Cordless Detail Sander with 2.0Ah Battery, Charger, 22 Sandpapers and Tool Bag",
-   "brand": "THINKLEARN",
-   "model": "20V Detail Sander",
-   "price": 69.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 182,
-   "score": 80,
-   "award": null,
-   "best_for": "Off-brand buyers who want a bigger battery and a bag to store it all.",
-   "bought_last_month": "100+/mo",
-   "verdict": "A complete kit with a larger 2.0Ah battery, a quick charger, 22 sheets and a tool bag. The dust outlet has an O-ring seal to stop the bag leaking.",
-   "pros": [
-    "2.0Ah battery, larger than most kits here",
-    "22 sandpapers plus tool bag",
-    "4.4 stars across 182 reviews"
-   ],
-   "cons": [
-    "Heaviest listed weight here at 2.63 lb",
-    "Battery doesn't fit a major tool platform"
-   ],
-   "specs": {
-    "voltage": "THINKLEARN 20V (2.0Ah included)",
-    "opm": "12,000",
-    "dust": "Dust bag",
-    "weight": "2.63 lb",
-    "in_box": "Sander, 2.0Ah battery, quick charger, 22 sandpapers, dust bag, tool bag"
-   },
-   "features": {
-    "kit": true,
-    "brushless": false,
-    "variable_speed": false,
-    "vac_port": false
-   },
-   "image": "https://m.media-amazon.com/images/I/81LykDJZSWL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D1Y3K7HB?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-detail-sanders.html#B0D1Y3K7HB"
-  },
-  {
-   "rank": 5,
    "asin": "B0FMNDM8X5",
    "name": "Mellif Brushless Cordless Detail Sander for DeWalt 20V MAX Battery, Tool Only",
    "brand": "Mellif",
@@ -207,7 +166,7 @@
    "price": 46.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 149,
+   "reviews_count": 151,
    "score": 80,
    "award": null,
    "best_for": "DeWalt 20V owners who want a detail sander on the batteries they have.",
@@ -240,7 +199,7 @@
    "page_url": "https://toolboxtop10.com/cordless-detail-sanders.html#B0FMNDM8X5"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B07Z3M9BWD",
    "name": "GALAX PRO 20V Cordless Detail Sander with 1.3Ah Battery, Charger and 20 Sandpapers",
    "brand": "GALAX PRO",
@@ -248,7 +207,7 @@
    "price": 40.84,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 555,
+   "reviews_count": 556,
    "score": 79,
    "award": "Best Budget",
    "best_for": "Occasional sanding jobs on a tight budget.",
@@ -257,7 +216,7 @@
    "pros": [
     "$40.84 with battery and charger",
     "20 sandpapers across 4 grits",
-    "555 reviews, 100+ bought last month"
+    "556 reviews, 100+ bought last month"
    ],
    "cons": [
     "Small 1.3Ah battery",
@@ -279,6 +238,47 @@
    "image": "https://m.media-amazon.com/images/I/81ej3m6P5TL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B07Z3M9BWD?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/cordless-detail-sanders.html#B07Z3M9BWD"
+  },
+  {
+   "rank": 6,
+   "asin": "B0D1Y3K7HB",
+   "name": "THINKLEARN 20V Cordless Detail Sander with 2.0Ah Battery, Charger, 22 Sandpapers and Tool Bag",
+   "brand": "THINKLEARN",
+   "model": "20V Detail Sander",
+   "price": 69.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 188,
+   "score": 79,
+   "award": null,
+   "best_for": "Off-brand buyers who want a bigger battery and a bag to store it all.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A complete kit with a larger 2.0Ah battery, a quick charger, 22 sheets and a tool bag. The dust outlet has an O-ring seal to stop the bag leaking.",
+   "pros": [
+    "2.0Ah battery, larger than most kits here",
+    "22 sandpapers plus tool bag",
+    "4.3 stars across 188 reviews"
+   ],
+   "cons": [
+    "Heaviest listed weight here at 2.63 lb",
+    "Battery doesn't fit a major tool platform"
+   ],
+   "specs": {
+    "voltage": "THINKLEARN 20V (2.0Ah included)",
+    "opm": "12,000",
+    "dust": "Dust bag",
+    "weight": "2.63 lb",
+    "in_box": "Sander, 2.0Ah battery, quick charger, 22 sandpapers, dust bag, tool bag"
+   },
+   "features": {
+    "kit": true,
+    "brushless": false,
+    "variable_speed": false,
+    "vac_port": false
+   },
+   "image": "https://m.media-amazon.com/images/I/81LykDJZSWL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D1Y3K7HB?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-detail-sanders.html#B0D1Y3K7HB"
   },
   {
    "rank": 7,
@@ -371,11 +371,11 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 153,
+   "reviews_count": 155,
    "score": 71,
    "award": null,
    "best_for": "DeWalt 20V owners who want the lowest price.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "A cheaper, brushed alternative to the Mellif for DeWalt 20V owners. It runs at 12,000 opm and ships with 10 sheets from 60 to 220 grit.",
    "pros": [
     "$39.99, the cheapest DeWalt-battery option here",
@@ -492,6 +492,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Full audit: every pick and the avoid pick checked against live Amazon listings and search results; all kept. Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."

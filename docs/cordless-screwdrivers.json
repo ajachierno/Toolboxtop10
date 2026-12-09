@@ -6,9 +6,9 @@
  "slug": "cordless-screwdrivers",
  "title": "The 10 Best Cordless Screwdrivers",
  "subtitle": "Rechargeable 4V to 8V power screwdrivers for furniture, outlets and small repairs, ranked from live Amazon data.",
- "intro": "A cordless screwdriver is a small, light power driver for the jobs where a drill is overkill: flat-pack furniture, switch plates, cabinet hinges, battery covers. Most run on a built-in 4V battery that charges over USB. We ranked 10 best-sellers on rating, review volume and features (adjustable torque, an LED, a pivoting or two-position grip and a bit set in the box). They run from about $20 to $140 for Milwaukee's M4 kit. For heavier driving, see our impact driver list.",
- "data_captured": "2026-12-05",
- "audited": "2026-11-25",
+ "intro": "A cordless screwdriver is a small, light power driver for the jobs where a drill is overkill: flat-pack furniture, switch plates, cabinet hinges, battery covers. Most run on a built-in 4V battery that charges over USB. We ranked 10 best-sellers on rating, review volume and features (adjustable torque, an LED, a pivoting or two-position grip and a bit set in the box). They run from about $23 to $156 for Milwaukee's M4 kit. For heavier driving, see our impact driver list.",
+ "data_captured": "2026-12-09",
+ "audited": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,15 +42,15 @@
    "model": "SD5619-02",
    "price": 44.9,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 1959,
-   "score": 97,
+   "rating": 4.6,
+   "reviews_count": 1970,
+   "score": 96,
    "award": "Best Overall",
    "best_for": "The most complete 4V kit: pivoting head, torque settings and 28 bits.",
-   "bought_last_month": "7K+/mo",
+   "bought_last_month": "8K+/mo",
    "verdict": "The best-rated screwdriver here and the one with every feature we score: a head that pivots and locks at 0, 22.5 and 45 degrees, three torque settings, an LED, USB-C charging and 28 bits in a case.",
    "pros": [
-    "4.7 stars, the best rating here",
+    "4.6 stars, the best rating here",
     "Pivoting head locks at three angles; 3 torque settings",
     "USB-C charging; LED",
     "28 bits and a case"
@@ -86,7 +86,7 @@
    "price": 41.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 5757,
+   "reviews_count": 5764,
    "score": 94,
    "award": null,
    "best_for": "Wood screws and light drilling, with more than double the torque of the 4V drivers.",
@@ -121,6 +121,90 @@
   },
   {
    "rank": 3,
+   "asin": "B0BLMQ8BXB",
+   "name": "HOTO 25-Piece Upgraded Electric Screwdriver Kit, Cordless Screwdriver (QWLSD011)",
+   "brand": "HOTO",
+   "model": "QWLSD011",
+   "price": 39.99,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 2874,
+   "score": 93,
+   "award": null,
+   "best_for": "Furniture and gadget repairs with 25 bits, including Torx and tri-wing.",
+   "bought_last_month": "40K+/mo",
+   "verdict": "The best seller on the page by far, with 40,000+ sold last month: a pen-style driver with three torque settings, a shadowless ring light and 25 hardened bits in a magnetic case. A popular gift.",
+   "pros": [
+    "40,000+ bought in the past month",
+    "25 S2 bits including Torx, tri-wing and Pozidriv",
+    "3 torque settings and a ring LED"
+   ],
+   "cons": [
+    "Charging cable not included",
+    "3.6V, the lowest voltage here"
+   ],
+   "specs": {
+    "voltage": "3.6V",
+    "torque": "4 N·m (35 in-lb); 8 N·m by hand",
+    "speed": null,
+    "torque_settings": "3",
+    "charging": "USB-C (cable not included)",
+    "in_box": "25 S2 bits, 60 mm extension, magnetic case"
+   },
+   "features": {
+    "adjustable_torque": true,
+    "led": true,
+    "pivoting_grip": false,
+    "bit_set": true
+   },
+   "image": "https://m.media-amazon.com/images/I/711E-1W75iL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0BLMQ8BXB?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-screwdrivers.html#B0BLMQ8BXB"
+  },
+  {
+   "rank": 4,
+   "asin": "B0C141QZVL",
+   "name": "Fanttik S1 Pro Electric Screwdriver, 16 S2 Steel Bits, 3 Torque Settings, LED Light",
+   "brand": "Fanttik",
+   "model": "S1 Pro",
+   "price": 34.99,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 2615,
+   "score": 93,
+   "award": null,
+   "best_for": "PC builds, electronics and furniture where you want torque control.",
+   "bought_last_month": "10K+/mo",
+   "verdict": "A stick-style electric screwdriver with three torque settings (1.5, 3 and 4.2 N·m), a 220 rpm motor, an LED and 16 S2 steel bits stored in a magnetic aluminum case. It charges over USB-C, and the cable is in the box.",
+   "pros": [
+    "4.7 stars, tied for the highest rating here",
+    "3 torque settings plus 8 N·m by hand",
+    "USB-C cable and magnetic case included"
+   ],
+   "cons": [
+    "Sold by Fanttik's own store, not Amazon",
+    "Fewer reviews than the older drivers here"
+   ],
+   "specs": {
+    "voltage": null,
+    "torque": "6 N·m max; 8 N·m by hand",
+    "speed": "220 rpm",
+    "torque_settings": "3",
+    "charging": "USB-C, 2,000 mAh battery",
+    "in_box": "16 S2 bits, magnetic aluminum case, USB-C cable"
+   },
+   "features": {
+    "adjustable_torque": true,
+    "led": true,
+    "pivoting_grip": false,
+    "bit_set": true
+   },
+   "image": "https://m.media-amazon.com/images/I/717XHLvqrfL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0C141QZVL?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-screwdrivers.html#B0C141QZVL"
+  },
+  {
+   "rank": 5,
    "asin": "B0DV3XNC3C",
    "name": "WORX Cordless Screwdriver, 4V, 30-Piece Accessory Kit (WX242L)",
    "brand": "WORX",
@@ -128,7 +212,7 @@
    "price": 42.1,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2963,
+   "reviews_count": 2973,
    "score": 92,
    "award": null,
    "best_for": "Mixed jobs, from electronics to furniture, with 7 torque settings.",
@@ -162,49 +246,7 @@
    "page_url": "https://toolboxtop10.com/cordless-screwdrivers.html#B0DV3XNC3C"
   },
   {
-   "rank": 4,
-   "asin": "B0BLMQ8BXB",
-   "name": "HOTO 25-Piece Upgraded Electric Screwdriver Kit, Cordless Screwdriver (QWLSD011)",
-   "brand": "HOTO",
-   "model": "QWLSD011",
-   "price": 39.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 2788,
-   "score": 92,
-   "award": null,
-   "best_for": "Furniture and gadget repairs with 25 bits, including Torx and tri-wing.",
-   "bought_last_month": "40K+/mo",
-   "verdict": "The best seller on the page by far, with 10,000+ sold last month: a pen-style driver with three torque settings, a shadowless ring light and 25 hardened bits in a magnetic case. A popular gift.",
-   "pros": [
-    "10,000+ bought in the past month",
-    "25 S2 bits including Torx, tri-wing and Pozidriv",
-    "3 torque settings and a ring LED"
-   ],
-   "cons": [
-    "Charging cable not included",
-    "3.6V, the lowest voltage here"
-   ],
-   "specs": {
-    "voltage": "3.6V",
-    "torque": "4 N·m (35 in-lb); 8 N·m by hand",
-    "speed": null,
-    "torque_settings": "3",
-    "charging": "USB-C (cable not included)",
-    "in_box": "25 S2 bits, 60 mm extension, magnetic case"
-   },
-   "features": {
-    "adjustable_torque": true,
-    "led": true,
-    "pivoting_grip": false,
-    "bit_set": true
-   },
-   "image": "https://m.media-amazon.com/images/I/711E-1W75iL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0BLMQ8BXB?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-screwdrivers.html#B0BLMQ8BXB"
-  },
-  {
-   "rank": 5,
+   "rank": 6,
    "asin": "B09PFCX8Q1",
    "name": "Amazon Basics by SKIL 4V Cordless Stick Screwdriver with 10-Piece Bit Set, USB Cable, LED, 3 Torque Settings",
    "brand": "Amazon Basics",
@@ -212,14 +254,14 @@
    "price": 30.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4902,
+   "reviews_count": 4917,
    "score": 91,
    "award": "Best Budget",
-   "best_for": "Tight spots: a slim stick driver with torque settings for about $25.",
-   "bought_last_month": "3K+/mo",
-   "verdict": "A slim stick screwdriver made by SKIL under the Amazon Basics name, with three torque settings, an LED and nine bits for about $25. Slim enough to reach into cabinets.",
+   "best_for": "Tight spots: a slim stick driver with torque settings for about $30.",
+   "bought_last_month": "4K+/mo",
+   "verdict": "A slim stick screwdriver made by SKIL under the Amazon Basics name, with three torque settings, an LED and nine bits for about $30. Slim enough to reach into cabinets.",
    "pros": [
-    "3 torque settings and an LED for about $25",
+    "3 torque settings and an LED for about $30",
     "Slim stick shape",
     "USB-C charging port"
    ],
@@ -246,7 +288,7 @@
    "page_url": "https://toolboxtop10.com/cordless-screwdrivers.html#B09PFCX8Q1"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "asin": "B0DJBQ9ZBF",
    "name": "DEWALT Cordless Screwdriver, 4V USB Rechargeable, 12 Bits, LED, FLEXDRIVE Control (DWHT66719)",
    "brand": "DEWALT",
@@ -254,11 +296,11 @@
    "price": 82.12,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2443,
+   "reviews_count": 2469,
    "score": 91,
    "award": null,
    "best_for": "Trades use: a screwdriver-shaped power driver with 6 torque stages and a 3-year warranty.",
-   "bought_last_month": "6K+/mo",
+   "bought_last_month": "7K+/mo",
    "verdict": "DEWALT's 4V screwdriver, shaped like a manual screwdriver and driven by sliding a collar instead of pressing a button. Six torque stages, soft start, a 2Ah battery DEWALT rates at 680 screws per charge, and a 3-year warranty.",
    "pros": [
     "6-stage torque and soft start",
@@ -267,7 +309,7 @@
     "3-year limited warranty"
    ],
    "cons": [
-    "$82.12, more than three times the SKIL SD561801",
+    "$82.12, more than three times the SKIL SD561201",
     "Straight body only"
    ],
    "specs": {
@@ -289,7 +331,50 @@
    "page_url": "https://toolboxtop10.com/cordless-screwdrivers.html#B0DJBQ9ZBF"
   },
   {
-   "rank": 7,
+   "rank": 8,
+   "asin": "B07C4916LS",
+   "name": "SKIL Rechargeable 4V Cordless Screwdriver with Circuit Sensor, 9pcs Bit, Bit Holder, USB Charging Cable (SD561201)",
+   "brand": "SKIL",
+   "model": "SD561201",
+   "price": 22.79,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 9083,
+   "score": 86,
+   "award": null,
+   "best_for": "Switch plates, outlets and light fixtures on a small budget.",
+   "bought_last_month": "3K+/mo",
+   "verdict": "SKIL's 4V pistol-grip screwdriver with a built-in circuit sensor that warns when an outlet, switch or fixture is live, two LEDs, nine bits and a holder. The cheapest driver here at about $23.",
+   "pros": [
+    "Circuit sensor detects live current at outlets and switches",
+    "9,083 reviews at 4.5 stars",
+    "$22.79, the lowest price here"
+   ],
+   "cons": [
+    "No adjustable torque, so it can strip small screws",
+    "Micro USB, not USB-C",
+    "SKIL doesn't publish torque or speed on the listing"
+   ],
+   "specs": {
+    "voltage": "4V",
+    "torque": null,
+    "speed": null,
+    "torque_settings": null,
+    "charging": "Micro USB",
+    "in_box": "9 bits, bit holder, USB cable"
+   },
+   "features": {
+    "adjustable_torque": false,
+    "led": true,
+    "pivoting_grip": false,
+    "bit_set": true
+   },
+   "image": "https://m.media-amazon.com/images/I/51YS3qHC87L._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B07C4916LS?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-screwdrivers.html#B07C4916LS"
+  },
+  {
+   "rank": 9,
    "asin": "B0753F9HK9",
    "name": "BLACK+DECKER Cordless Screwdriver with LED Light, 4V MAX, 2 Bits (BDCSFL20C)",
    "brand": "BLACK+DECKER",
@@ -297,14 +382,14 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 15151,
+   "reviews_count": 15159,
    "score": 84,
    "award": null,
    "best_for": "Awkward angles: the handle pivots to three positions and has a built-in light.",
    "bought_last_month": "2K+/mo",
-   "verdict": "One of the two most-reviewed screwdrivers on the page: a 4V driver whose handle pivots into three positions and doubles as a flashlight. Only two bits in the box.",
+   "verdict": "The most-reviewed screwdriver on the page: a 4V driver whose handle pivots into three positions and doubles as a flashlight. Only two bits in the box.",
    "pros": [
-    "15,151 reviews, the most here",
+    "15,159 reviews, the most here",
     "3-position pivoting handle",
     "Doubles as a flashlight; 2-year warranty"
    ],
@@ -332,92 +417,6 @@
    "page_url": "https://toolboxtop10.com/cordless-screwdrivers.html#B0753F9HK9"
   },
   {
-   "rank": 8,
-   "asin": "B07F23B9FH",
-   "name": "SKIL Rechargeable 4V Cordless Screwdriver, 9pcs Bit, Bit Holder, USB Charging Cable (SD561801)",
-   "brand": "SKIL",
-   "model": "SD561801",
-   "price": 24.98,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 9152,
-   "score": 82,
-   "award": null,
-   "best_for": "Most homes: a proven, cheap power screwdriver with a 5-year warranty.",
-   "bought_last_month": "1K+/mo",
-   "verdict": "The best-selling name-brand power screwdriver on Amazon for years: a pistol-grip 4V driver with 36 in-lb of torque, nine bits and a magnetic holder, and a 5-year warranty, for about $25.",
-   "pros": [
-    "9,152 reviews at 4.6 stars",
-    "36 in-lb, more than most 4V drivers here",
-    "5-year limited warranty"
-   ],
-   "cons": [
-    "No adjustable torque, so it can strip small screws",
-    "Micro USB, not USB-C",
-    "No LED"
-   ],
-   "specs": {
-    "voltage": "4V",
-    "torque": "36 in-lb",
-    "speed": "220 rpm",
-    "torque_settings": null,
-    "charging": "Micro USB",
-    "in_box": "9 bits, magnetic bit holder, cable"
-   },
-   "features": {
-    "adjustable_torque": false,
-    "led": false,
-    "pivoting_grip": false,
-    "bit_set": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61p9Vfu11JL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B07F23B9FH?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-screwdrivers.html#B07F23B9FH"
-  },
-  {
-   "rank": 9,
-   "asin": "B013PTOXA0",
-   "name": "Hi-Spec Small Electric Screwdriver, Mini Drill Set (3.6V, 23 Bits)",
-   "brand": "Hi-Spec",
-   "model": "DT30317",
-   "price": 19.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 16355,
-   "score": 81,
-   "award": null,
-   "best_for": "Occasional flat-pack assembly on the smallest budget.",
-   "bought_last_month": "5K+/mo",
-   "verdict": "The cheapest driver here and one of the most-reviewed: a 0.7 lb, 3.6V pistol-grip screwdriver with 23 bits for furniture assembly and small household jobs. One speed at 180 rpm and no clutch, and the maker says it's for driving screws only, not drilling.",
-   "pros": [
-    "$19.99 with 23 bits",
-    "16,355 reviews at 4.4 stars",
-    "Light at 0.7 lb"
-   ],
-   "cons": [
-    "Single speed, no adjustable torque",
-    "Spec table lists torque as '3 N mm' while the bullets say 4 Nm",
-    "Built-in battery takes 3 to 5 hours to charge"
-   ],
-   "specs": {
-    "voltage": "3.6V",
-    "torque": "4 Nm",
-    "speed": "180 rpm",
-    "torque_settings": null,
-    "charging": "USB, 1,300 mAh built-in battery",
-    "in_box": "23 bits, USB cable"
-   },
-   "features": {
-    "adjustable_torque": false,
-    "led": false,
-    "pivoting_grip": false,
-    "bit_set": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71pakL-cgrL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B013PTOXA0?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-screwdrivers.html#B013PTOXA0"
-  },
-  {
    "rank": 10,
    "asin": "B00BYFN9FI",
    "name": "Milwaukee 2101-22 M4 1/4\" Hex Screwdriver Kit with 2 Batteries",
@@ -426,7 +425,7 @@
    "price": 155.92,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 687,
+   "reviews_count": 690,
    "score": 77,
    "award": "Money No Object",
    "best_for": "Pros already on Milwaukee who want a pro-grade compact screwdriver.",
@@ -469,9 +468,9 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2124,
+   "reviews_count": 2128,
    "flag": "Listing names a different brand and contradicts its own specs",
-   "verdict": "A budget kit whose listing can't keep its own name or numbers straight. The Amazon Basics by SKIL driver costs about $5 more, comes from a known maker and has three torque settings.",
+   "verdict": "A budget kit whose listing can't keep its own name or numbers straight. The Amazon Basics by SKIL driver costs about $10 more, comes from a known maker and has three torque settings.",
    "reasons": [
     "It's sold by the MQFORU store, but every bullet calls it a \"MYMULIKE\" screwdriver, so it's unclear who makes it or stands behind it.",
     "The title says 3.7V; the spec table says 3.6V.",
@@ -507,6 +506,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Full audit. Replaced the SKIL SD561801, which no longer has a seller, with the SKIL SD561201 ($22.79, 4.5 stars on 9,083 reviews), and the Hi-Spec DT30317, whose listing is gone, with the Fanttik S1 Pro ($34.99, 4.7 stars on 2,615 reviews). The other 8 picks and the avoid pick kept; prices, ratings and review counts re-checked."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the Amazon Basics ASD2401-01 rose from $24.97 to $30."
