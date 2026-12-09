@@ -40,7 +40,7 @@
    "name": "DCK 20V Brushless Hammer Drill Kit, 531 in.lbs, 36000 BPM, 4.0Ah Battery (KDJZ05-13)",
    "brand": "DCK",
    "model": "KDJZ05-13",
-   "price": 79.99,
+   "price": 80.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 837,
@@ -169,7 +169,7 @@
    "name": "DEWALT 20V MAX XR Cordless Hammer Drill Driver, Brushless, 1/2\", 3-Speed, Tool Only (DCD996B)",
    "brand": "DEWALT",
    "model": "DCD996B",
-   "price": 197.99,
+   "price": 199.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 7248,
@@ -213,7 +213,7 @@
    "name": "DEWALT 20V MAX XR Brushless Cordless 1/2 in. Hammer Drill, Tool Only (DCD806B)",
    "brand": "DEWALT",
    "model": "DCD806B",
-   "price": 109.27,
+   "price": 107.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 473,
@@ -257,7 +257,7 @@
    "name": "DCA 20V Brushless Hammer Drill, 1062 in-lb Torque, 1/2\" Keyless All-Metal Chuck, 32000 IPM, Cordless Drill Kit with 4.0Ah Battery",
    "brand": "DCA",
    "model": "ADJZ20V-120i",
-   "price": 59.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 31,
@@ -344,7 +344,7 @@
    "name": "DEWALT DCD799B 20V MAX ATOMIC COMPACT SERIES Brushless 1/2 in. Cordless Hammer Drill (Tool Only)",
    "brand": "DEWALT",
    "model": "DCD799B",
-   "price": 82.0,
+   "price": 80.09,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 766,
@@ -432,7 +432,7 @@
    "name": "Milwaukee M18 FUEL 1/2\" Hammer Drill/Driver, Tool Only (2904-20)",
    "brand": "Milwaukee",
    "model": "2904-20",
-   "price": 169.0,
+   "price": 169.23,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1416,
@@ -518,6 +518,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DCA ADJZ20V-120i dropped from $59.99 to $49.99."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCD798B rose from $79.80 to $87.92; the DEWALT DCD996B dropped from $227.70 to $209."

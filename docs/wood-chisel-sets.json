@@ -80,7 +80,7 @@
    "name": "WORKPRO 10-Piece Wood Chisel Set with Sharpening Stone, Honing Guide and Case (W043013AR)",
    "brand": "WORKPRO",
    "model": "W043013AR",
-   "price": 27.4,
+   "price": 27.36,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 256,
@@ -120,7 +120,7 @@
    "name": "Amazon Basics 8-Piece Wood Chisel Set with Honing Guide, Sharpening Stone and Storage Case",
    "brand": "Amazon Basics",
    "model": "DS-CHAMZ004",
-   "price": 35.0,
+   "price": 29.38,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 8191,
@@ -160,7 +160,7 @@
    "name": "DEWALT Pro Wood Chisel Set, 3-Piece (DWHT16862)",
    "brand": "DEWALT",
    "model": "DWHT16862",
-   "price": 16.49,
+   "price": 16.39,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1117,
@@ -240,7 +240,7 @@
    "name": "Narex 6-Piece Woodworking Chisel Set in Wooden Presentation Box (853053)",
    "brand": "Narex",
    "model": "853053",
-   "price": 109.99,
+   "price": 106.88,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 697,
@@ -322,7 +322,7 @@
    "name": "HURRICANE 4-Piece Wood Chisel Set, CR-V Steel Beveled Edge Blades with Safety Caps",
    "brand": "HURRICANE",
    "model": "HK-BBPR-ZWV0",
-   "price": 13.99,
+   "price": 11.54,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 7056,
@@ -363,7 +363,7 @@
    "name": "Narex Bevel Edge Chisel Set with Wooden Handles, 4 pcs (863010)",
    "brand": "Narex",
    "model": "863010",
-   "price": 47.99,
+   "price": 45.54,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 981,
@@ -485,6 +485,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the HURRICANE HK-BBPR-ZWV0 dropped from $13.99 to $11.54; the Amazon Basics DS-CHAMZ004 dropped from $35 to $29.38."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

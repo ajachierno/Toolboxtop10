@@ -31,7 +31,7 @@
  "picks": {
   "best_overall": "B07MXB85S3",
   "best_budget": "B0CC1Z35Y7",
-  "money_no_object": null
+  "money_no_object": "B0G4LBWPKK"
  },
  "products": [
   {
@@ -80,7 +80,7 @@
    "name": "SEDY 29-Piece 1/2-Inch Drive Impact Socket Set, SAE 3/8 to 1 Inch and Metric 10-24 mm (84018)",
    "brand": "SEDY",
    "model": "84018",
-   "price": 43.99,
+   "price": 39.98,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1430,
@@ -120,12 +120,12 @@
    "name": "VEVOR 91-Piece 1/2-Inch Drive Impact Socket Set, Deep and Shallow",
    "brand": "VEVOR",
    "model": "69300004",
-   "price": 119.6,
+   "price": 129.9,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 4215,
    "score": 97,
-   "award": null,
+   "award": "Money No Object",
    "best_for": "Shops that want every size and accessory.",
    "bought_last_month": "1K+/mo",
    "verdict": "The biggest set here at 91 pieces, with deep and shallow sockets, extensions and a universal joint in a carrying case.",
@@ -485,6 +485,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the SEDY 84018 dropped from $43.99 to $39.98; the VEVOR 69300004 rose from $119.60 to $129.90."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR SS213878655 rose from $70.99 to $79.99."

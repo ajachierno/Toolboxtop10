@@ -199,7 +199,7 @@
    "name": "Makita JV0600K Top Handle Jig Saw, with Tool Case",
    "brand": "Makita",
    "model": "JV0600K",
-   "price": 133.0,
+   "price": 122.7,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1209,
@@ -239,7 +239,7 @@
    "name": "DEWALT Jig Saw, Top Handle, 5.5-Amp, Corded (DW317K)",
    "brand": "DEWALT",
    "model": "DW317K",
-   "price": 129.0,
+   "price": 129.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1077,
@@ -247,7 +247,7 @@
    "award": null,
    "best_for": "DEWALT fans who want a keyless top-handle saw with a metal gear case.",
    "bought_last_month": null,
-   "verdict": "DEWALT's top-handle jigsaw with a 5.5-amp motor, a keyless lever blade clamp, 4-position orbital action and an all-metal gear case. A solid pro-grade saw, but at $129 it costs more than the Bosch JS260, which has a stronger 6-amp motor and comes with a carrying bag.",
+   "verdict": "DEWALT's top-handle jigsaw with a 5.5-amp motor, a keyless lever blade clamp, 4-position orbital action and an all-metal gear case. A solid pro-grade saw, but at $129.99 it costs more than the Bosch JS260, which has a stronger 6-amp motor and comes with a carrying bag.",
    "pros": [
     "Keyless lever blade clamp, no wrench needed",
     "4-position orbital action and 0–3,100 SPM variable speed",
@@ -402,7 +402,7 @@
    "name": "CRAFTSMAN Jig Saw, 6.0-Amp, Corded (CMES612)",
    "brand": "CRAFTSMAN",
    "model": "CMES612",
-   "price": 108.95,
+   "price": 109.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 440,
@@ -443,7 +443,7 @@
    "name": "Extbtfor 350W Corded Jig Saw, 0-3000 RPM, 45° Bevel",
    "brand": "Extbtfor",
    "model": "78129",
-   "price": 33.79,
+   "price": 25.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 76,
@@ -489,6 +489,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Extbtfor 78129 dropped from $33.79 to $25.99."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita JV0600K rose from $121.99 to $133."

@@ -163,7 +163,7 @@
    "name": "VEVOR Demolition Jack Hammer, MAX 2200W, 1350 BPM, 6 Chisels, with Case",
    "brand": "VEVOR",
    "model": "2200W 1350 BPM",
-   "price": 173.69,
+   "price": 199.9,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 381,
@@ -327,7 +327,7 @@
    "name": "Makita HM0870C 11-Pound Demolition Hammer, SDS-Max",
    "brand": "Makita",
    "model": "HM0870C",
-   "price": 444.7,
+   "price": 444.3,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 164,
@@ -342,7 +342,7 @@
     "Tool case included"
    ],
    "cons": [
-    "$444.70, the second most expensive here",
+    "$444.30, the second most expensive here",
     "Lower impact energy than the cheap breakers claim"
    ],
    "specs": {
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 2200W 1350 BPM rose from $173.69 to $199.90."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

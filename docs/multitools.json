@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B005DI0XM4",
-  "best_budget": "B09YLPWXTX",
+  "best_budget": "B082VBWGTZ",
   "money_no_object": "B079MJ6MLV"
  },
  "products": [
@@ -119,12 +119,12 @@
    "name": "WETOLS 21-in-1 Multitool with Pocket Knife, Pliers and Pouch",
    "brand": "WETOLS",
    "model": "WE-182",
-   "price": 38.99,
+   "price": 23.95,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 13433,
    "score": 91,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A budget gift with a warranty.",
    "bought_last_month": "4K+/mo",
    "verdict": "A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.",
@@ -164,7 +164,7 @@
    "rating": 4.7,
    "reviews_count": 1819,
    "score": 91,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "A budget all-rounder with a sheath.",
    "bought_last_month": "4K+/mo",
    "verdict": "A 17-tool budget multi-tool in 440A stainless with side locks on every tool and a nylon sheath. The listing says it opens with one hand.",
@@ -239,7 +239,7 @@
    "name": "MOSSY OAK 21-in-1 Multitool, Stainless Steel Pliers with Pocket Knife and Pouch",
    "brand": "Mossy Oak",
    "model": "MO19012",
-   "price": 27.97,
+   "price": 21.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 8266,
@@ -319,7 +319,7 @@
    "name": "SOG PowerPint Mini Compact Stainless Steel Multi-Tool, 18 Tools, Stone Wash",
    "brand": "SOG",
    "model": "PP1001-CP",
-   "price": 31.95,
+   "price": 31.94,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2070,
@@ -398,7 +398,7 @@
    "name": "Gerber Dime 12-in-1 Mini Multitool Pliers, Pocket Knife, Bottle Opener, Black",
    "brand": "Gerber",
    "model": "30-000469N",
-   "price": 34.99,
+   "price": 24.49,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 22358,
@@ -479,6 +479,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the WETOLS WE-182 dropped from $38.99 to $23.95; the Gerber 30-000469N dropped from $34.99 to $24.49; the Mossy Oak MO19012 dropped from $27.97 to $21.99."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Gerber 30-001364N rose from $31.12 to $40.76."

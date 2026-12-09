@@ -40,7 +40,7 @@
    "name": "DEWALT 20V MAX XR Brushless Drywall Screw Gun and Cut-Out Tool Combo Kit (DCK265D2)",
    "brand": "DEWALT",
    "model": "DCK265D2",
-   "price": 358.82,
+   "price": 349.82,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 417,
@@ -79,7 +79,7 @@
    "name": "Milwaukee M18 FUEL Drywall Screw Gun, Tool Only (2866-20)",
    "brand": "Milwaukee",
    "model": "2866-20",
-   "price": 168.0,
+   "price": 167.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1455,
@@ -118,7 +118,7 @@
    "name": "DEWALT 20V MAX XR Brushless Drywall Screwgun, Tool Only (DCF630B)",
    "brand": "DEWALT",
    "model": "DCF630B",
-   "price": 124.48,
+   "price": 124.79,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2249,
@@ -157,7 +157,7 @@
    "name": "DEWALT 20V MAX Drywall Screw Gun Kit with Battery and Charger (DCF630E1)",
    "brand": "DEWALT",
    "model": "DCF630E1",
-   "price": 254.06,
+   "price": 229.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 68,
@@ -317,7 +317,7 @@
    "name": "DEWALT Drywall Screw Gun, Variable Speed Reversible, 6.5-Amp (DW276)",
    "brand": "DEWALT",
    "model": "DW276",
-   "price": 179.98,
+   "price": 153.58,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 162,
@@ -476,6 +476,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DW276 dropped from $179.98 to $153.58; the DEWALT DCF630E1 dropped from $254.06 to $229.99."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2866-20 dropped from $192 to $168."

@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B09TPXRHF8",
-  "best_budget": "B00026Z3E0",
+  "best_budget": "B000CO86BY",
   "money_no_object": "B0093NBQNA"
  },
  "products": [
@@ -40,7 +40,7 @@
    "name": "Pro-LifT PL3300 Heavy Duty Jack Stands, 3 Ton Pair with Double Pins, Handle Lock and Mobility Pin",
    "brand": "Pro-LifT",
    "model": "PL3300",
-   "price": 39.74,
+   "price": 47.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 7693,
@@ -122,12 +122,12 @@
    "name": "BIG RED T43002A Torin Steel Jack Stands: Double Locking, 3 Ton (6,000 lb), 1 Pair",
    "brand": "BIG RED",
    "model": "T43002A",
-   "price": 32.39,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3089,
    "score": 88,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "A backup pin lock at a budget price.",
    "bought_last_month": "500+/mo",
    "verdict": "BIG RED's stand with a removable locking pin through the ratchet bar as a backup, a 7.5 x 6.7-inch base and a 3.35-inch saddle, for less than the T43202.",
@@ -204,12 +204,12 @@
    "name": "BIG RED T43202 Torin Heavy Duty Steel Jack Stands, 3 Ton (6,000 lb), 1 Pair",
    "brand": "BIG RED",
    "model": "T43202",
-   "price": 46.65,
+   "price": 32.39,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 12588,
    "score": 87,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Cars and small trucks; a proven name with 12,570 reviews.",
    "bought_last_month": "2K+/mo",
    "verdict": "A classic forged-steel 3-ton pair with a wide pyramid base, a large saddle and a double-locking pawl and tooth design, tested to ASME standards.",
@@ -245,7 +245,7 @@
    "name": "VEVOR Jack Stands, 3 Ton (6,000 lb), Double Locking, 10.8-16.3 in. Adjustable Height, 1 Pair (HM3141C)",
    "brand": "VEVOR",
    "model": "HM3141C",
-   "price": 31.09,
+   "price": 33.9,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1859,
@@ -452,7 +452,7 @@
    "name": "Powerbuilt 3 Ton, Bottle Jack and Jack Stands in One, Heavy Duty Vehicle Unijack (620471)",
    "brand": "Powerbuilt",
    "model": "620471",
-   "price": 90.0,
+   "price": 78.3,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 3224,
@@ -492,6 +492,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the BIG RED T43002A rose from $32.39 to $49.99; the BIG RED T43202 dropped from $46.65 to $32.39; the Pro-LifT PL3300 rose from $39.74 to $47.99."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the BIG RED T43202 rose from $32.39 to $46.65; the BIG RED T43002A dropped from $49.99 to $32.39."

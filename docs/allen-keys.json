@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B0776C2D6H",
-  "best_budget": "B0DLNNJ6MC",
+  "best_budget": "B07V844YR8",
   "money_no_object": "B0CYQY5QLS"
  },
  "products": [
@@ -40,7 +40,7 @@
    "name": "Amazon Basics 26-Piece Long-Arm Ball-End Hex Key Set, SAE & Metric",
    "brand": "Amazon Basics",
    "model": "26-Piece Ball-End",
-   "price": 12.32,
+   "price": 13.2,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 29430,
@@ -166,7 +166,7 @@
    "name": "ELEAD 41-Piece Hex and Torx Key Set with Torque Handle, SAE, Metric & Torx",
    "brand": "ELEAD",
    "model": "41-Piece Hex & Torx",
-   "price": 25.99,
+   "price": 22.98,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 819,
@@ -213,7 +213,7 @@
    "rating": 4.7,
    "reviews_count": 29430,
    "score": 87,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Most people: SAE and metric keys in labeled cases for about $10.",
    "bought_last_month": "5K+/mo",
    "verdict": "The best all-rounder, and it's ten bucks. Thirty-six keys in both SAE and metric, in long and short arm lengths, in two hinged cases with labeled slots. Chrome vanadium steel, 29,430 ratings — this is the set to keep in a drawer for everything from furniture to bikes.",
@@ -297,7 +297,7 @@
    "rating": 4.7,
    "reviews_count": 1000,
    "score": 87,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "A pocketable folder with common sizes for about $10.",
    "bought_last_month": "5K+/mo",
    "verdict": "The cheapest folder worth carrying. A compact CRV folding set with the common metric and SAE sizes for under ten dollars — small enough for a bike bag or a junk drawer, and a fast seller for exactly that reason.",
@@ -376,7 +376,7 @@
    "name": "ELEAD 31-Piece Hex Key Set with Torque Handle, SAE & Metric",
    "brand": "ELEAD",
    "model": "31-Piece",
-   "price": 13.29,
+   "price": 14.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 3801,
@@ -502,6 +502,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the ELEAD 31-Piece rose from $13.29 to $14.99; the ELEAD 41-Piece Hex & Torx dropped from $25.99 to $22.98."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

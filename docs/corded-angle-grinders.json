@@ -40,7 +40,7 @@
    "name": "Makita 9557PBX1 4-1/2\" Paddle Switch Cut-Off/Angle Grinder Kit",
    "brand": "Makita",
    "model": "9557PBX1",
-   "price": 124.0,
+   "price": 109.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 3974,
@@ -292,7 +292,7 @@
    "name": "DEWALT Angle Grinder, One-Touch Guard, 4-1/2-Inch (DWE4011)",
    "brand": "DEWALT",
    "model": "DWE4011",
-   "price": 82.0,
+   "price": 78.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2508,
@@ -508,6 +508,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita 9557PBX1 dropped from $124 to $109."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SKIL 9295-01 rose from $27.99 to $32.99."

@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B0DRVF2ZXQ",
-  "best_budget": "B09BJJX1B8",
+  "best_budget": "B0BF9759C8",
   "money_no_object": "B07YDYTYPT"
  },
  "products": [
@@ -120,12 +120,12 @@
    "name": "TopTes TS-630 Pin Wood Moisture Meter, 2.25-inch LCD, Tricolor Backlight",
    "brand": "TopTes",
    "model": "TS-630",
-   "price": 31.99,
+   "price": 26.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1899,
    "score": 85,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Firewood and woodworking where species matters.",
    "bought_last_month": "1K+/mo",
    "verdict": "A pin meter with seven calibration scales for different wood groups and a backlight that turns green, orange or red for dry, moist or wet.",
@@ -243,7 +243,7 @@
    "rating": 4.5,
    "reviews_count": 4081,
    "score": 82,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Home inspections on a budget.",
    "bought_last_month": "600+/mo",
    "verdict": "A budget pinless meter with a built-in flashlight for crawl spaces, attics and under-sink cabinets.",
@@ -476,6 +476,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the TopTes TS-630 dropped from $31.99 to $26.99."
+  },
   {
    "date": "2026-12-02",
    "note": "All 10 picks kept; every one still ranks in Amazon's current best-sellers. Prices and ratings re-checked."

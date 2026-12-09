@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B087BP39S5",
-  "best_budget": "B082R1PJTD",
+  "best_budget": "B0C93X6XPH",
   "money_no_object": "B017ROH41Y"
  },
  "products": [
@@ -81,7 +81,7 @@
    "name": "Arrow Heavy Duty 3-in-1 Upholstery Staple Gun with 3000 Staples",
    "brand": "Arrow",
    "model": "3-in-1 Heavy Duty",
-   "price": 22.99,
+   "price": 27.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 183,
@@ -122,12 +122,12 @@
    "name": "YEAHOME 4-in-1 Heavy Duty Upholstery Staple Gun with 4000 Staples (ST12)",
    "brand": "YEAHOME",
    "model": "ST12",
-   "price": 13.99,
+   "price": 16.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 15842,
    "score": 88,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Upholstery and DIY on a budget.",
    "bought_last_month": "7K+/mo",
    "verdict": "The most-reviewed staple gun here: a steel gun with adjustable power that takes four fastener types, including small brad-style pins, with 4,000 in the box.",
@@ -332,7 +332,7 @@
    "rating": 4.2,
    "reviews_count": 2017,
    "score": 78,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Crafts, fabric and light decorating.",
    "bought_last_month": "2K+/mo",
    "verdict": "A light-duty squeeze stapler for JT21 staples, with 1,600 staples in three sizes, a magnetic staple remover and a handle lock. The gun weighs about 5 oz.",
@@ -451,7 +451,7 @@
    "name": "PHITRIC 4-in-1 Heavy Duty Upholstery Staple Gun with 1200 Staples (PTHT-010)",
    "brand": "PHITRIC",
    "model": "PTHT-010",
-   "price": 14.99,
+   "price": 12.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 3277,
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Arrow 3-in-1 Heavy Duty rose from $22.99 to $27.99; the YEAHOME ST12 rose from $13.99 to $16.99; the PHITRIC PTHT-010 dropped from $14.99 to $12.99."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the YEAHOME ST12 dropped from $16.99 to $13.99."

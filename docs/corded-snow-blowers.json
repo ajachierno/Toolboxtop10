@@ -31,7 +31,7 @@
  },
  "picks": {
   "best_overall": "B0D686D5JS",
-  "best_budget": "B0FNM1776Q",
+  "best_budget": "B0CJDPDZHJ",
   "money_no_object": null
  },
  "products": [
@@ -129,12 +129,12 @@
    "name": "DEKOPRO Corded Snow Blower, 15A Motor, 20-Inch Electric Snow Blower with 25ft Throwing Distance, Dual LED Lights, 3300rpm",
    "brand": "DEKOPRO",
    "model": "DKPGSRA020C1-K1UL-GEAZ",
-   "price": 139.99,
+   "price": 159.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 266,
    "score": 91,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Deeper snow on a tight budget.",
    "bought_last_month": "300+/mo",
    "verdict": "The cheapest blower here with a steel auger and a 12 in intake. The listing can't decide whether it's 20 or 21 in wide.",
@@ -174,7 +174,7 @@
    "name": "SENIX Corded Snow Blower, 21in, 15Amp, 880lbs/min, 33ft Throw",
    "brand": "SENIX",
    "model": "ST15-M",
-   "price": 179.96,
+   "price": 169.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 162,
@@ -311,7 +311,7 @@
    "rating": 4.4,
    "reviews_count": 183,
    "score": 85,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A full-size 20 in blower on a budget.",
    "bought_last_month": "50+/mo",
    "verdict": "Rated 4.4 stars, a tenth below the WSnow20, and one of the cheapest 20 in models. Same path as the WSnow20 for $40 less.",
@@ -524,6 +524,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEKOPRO DKPGSRA020C1-K1UL-GEAZ rose from $139.99 to $159.99."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

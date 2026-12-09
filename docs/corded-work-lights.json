@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B0FCF85D97",
-  "best_budget": "B0DHZVRHBV",
+  "best_budget": "B0D3HZP3B9",
   "money_no_object": null
  },
  "products": [
@@ -81,7 +81,7 @@
    "name": "LUTEC 5000K 15000 LM 105 W LED Work Light with Telescoping Tripod",
    "brand": "LUTEC",
    "model": "15000 lm tripod",
-   "price": 109.99,
+   "price": 107.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 999,
@@ -96,7 +96,7 @@
     "Honest 105 W / 15,000 lm"
    ],
    "cons": [
-    "$109.99",
+    "$107.99",
     "Not dimmable"
    ],
    "specs": {
@@ -204,7 +204,7 @@
    "name": "Jefedana 21000-Lumen LED Work Light with Stand for Job Site Garage",
    "brand": "Jefedana",
    "model": "3-head tripod",
-   "price": 62.99,
+   "price": 56.69,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 623,
@@ -286,17 +286,17 @@
    "name": "Wufoty LED Work Lights with Stand, 14000 Lumen, 2-Head Adjustable",
    "brand": "Wufoty",
    "model": "2-head tripod",
-   "price": 61.98,
+   "price": 49.98,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 485,
    "score": 80,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Garage and shop lighting on a budget.",
    "bought_last_month": null,
    "verdict": "Tied for the best rating here: a 2-head stand light with heads that rotate 360°.",
    "pros": [
-    "$61.98",
+    "$49.98",
     "4.6 stars",
     "360° heads"
    ],
@@ -332,7 +332,7 @@
    "rating": 4.5,
    "reviews_count": 431,
    "score": 80,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "A mid-price 3-head light.",
    "bought_last_month": null,
    "verdict": "A 3-head folding tripod light with 360° heads and tempered glass, sold as waterproof.",
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 6 of 11 listings. Biggest price moves: the Wufoty 2-head tripod dropped from $61.98 to $49.98; the Jefedana 3-head tripod dropped from $62.99 to $56.69."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Szwbee 4-head tripod rose from $59.49 to $69.99; the SOARFLY 3-head tripod dropped from $59.99 to $49.97; the Zetunlo 3-head tripod dropped from $64.99 to $59.52."

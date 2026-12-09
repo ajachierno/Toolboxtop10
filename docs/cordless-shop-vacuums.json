@@ -84,7 +84,7 @@
    "name": "Milwaukee 0880-20 M18 18-Volt Cordless Wet/Dry Vacuum (Tool Only)",
    "brand": "Milwaukee",
    "model": "0880-20",
-   "price": 147.76,
+   "price": 145.72,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3212,
@@ -434,7 +434,7 @@
    "name": "Vacmaster DVOM202P 1101 2.5-Gal 20V Cordless Portable Wet/Dry Vac",
    "brand": "Vacmaster",
    "model": "DVOM202P",
-   "price": 69.99,
+   "price": 56.98,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 156,
@@ -445,7 +445,7 @@
    "verdict": "A compact 2.5-gallon 20V wet/dry vac with a cloth filter, a 4 ft hose, blower function and on-board storage for the hose and six accessories. Vacmaster rates it for about 13 to 15 minutes per charge.",
    "pros": [
     "300+ bought last month",
-    "$69.99",
+    "$56.98",
     "Blower function and six accessories, including a crevice tool",
     "On-board hose and accessory storage"
    ],
@@ -523,6 +523,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the Vacmaster DVOM202P dropped from $69.99 to $56.98."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Rueqior Cordless Vacuum dropped from $59.97 to $48.97."

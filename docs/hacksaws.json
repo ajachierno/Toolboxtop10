@@ -235,7 +235,7 @@
    "name": "DOWELL 3-Piece Hacksaw Set, 12, 10 and 6-Inch, with 8 Extra Blades",
    "brand": "DOWELL",
    "model": "3-piece",
-   "price": 25.99,
+   "price": 24.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 539,
@@ -392,7 +392,7 @@
    "name": "Milwaukee 48-22-0012 Compact Hacksaw with Tool-Less Blade Change, 10-Inch Blade",
    "brand": "Milwaukee",
    "model": "48-22-0012",
-   "price": 12.08,
+   "price": 17.97,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1686,
@@ -473,6 +473,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 48-22-0012 rose from $12.08 to $17.97."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 48-22-0012 dropped from $17.97 to $12.08."

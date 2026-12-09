@@ -82,7 +82,7 @@
    "name": "DEWALT DCS590B 20V MAX XR Brushless 7-1/4\" Saw (tool only)",
    "brand": "DEWALT",
    "model": "DCS590B",
-   "price": 192.99,
+   "price": 188.0,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 486,
@@ -335,7 +335,7 @@
    "name": "RYOBI ONE+ P505 18V 5-1/2\" Circular Saw (tool only)",
    "brand": "RYOBI",
    "model": "P505",
-   "price": 40.25,
+   "price": 40.59,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3572,
@@ -377,7 +377,7 @@
    "name": "Milwaukee M18 2630-20 6-1/2\" Circular Saw (tool only)",
    "brand": "Milwaukee",
    "model": "2630-20",
-   "price": 149.0,
+   "price": 134.48,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1727,
@@ -419,7 +419,7 @@
    "name": "CRAFTSMAN V20 RP 7-1/4\" Brushless Circular Saw (tool only)",
    "brand": "CRAFTSMAN",
    "model": "CMCS551B",
-   "price": 140.0,
+   "price": 150.69,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 424,
@@ -462,7 +462,7 @@
    "name": "Bigheimer 4\" \"Mini Circular Saw\" / Cut-Off Tool",
    "brand": "Bigheimer",
    "model": "4\" 2-in-1",
-   "price": 39.99,
+   "price": 41.99,
    "currency": "USD",
    "rating": 3.7,
    "reviews_count": 32,
@@ -503,6 +503,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2630-20 dropped from $149 to $134.48."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

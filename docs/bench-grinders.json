@@ -199,7 +199,7 @@
    "name": "BUCKTOOL 6\" 1/3HP Low Speed Bench Grinder, Wobble Free Wheels (TLG-150S)",
    "brand": "BUCKTOOL",
    "model": "TLG-150S",
-   "price": 89.29,
+   "price": 94.29,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 269,
@@ -319,7 +319,7 @@
    "name": "JET 6-Inch Bench Grinder w/ Wire Wheel, 3450 RPM, 115V 1Ph (JBG-6W)",
    "brand": "JET",
    "model": "JBG-6W",
-   "price": 339.0,
+   "price": 299.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 108,
@@ -334,7 +334,7 @@
     "Pre-drilled base for a stand or bench"
    ],
    "cons": [
-    "$339 for a 6-inch",
+    "$299.99 for a 6-inch",
     "Only one grinding wheel; no light"
    ],
    "specs": {
@@ -480,6 +480,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the JET JBG-6W dropped from $339 to $299.99."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR MD150 rose from $57.70 to $63.99."

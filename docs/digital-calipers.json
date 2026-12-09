@@ -163,7 +163,7 @@
    "name": "General Tools Digital Caliper #147, 6\", Stainless Steel",
    "brand": "General Tools",
    "model": "147",
-   "price": 37.31,
+   "price": 37.39,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 904,
@@ -179,7 +179,7 @@
    ],
    "cons": [
     "No IP rating",
-    "$37.31"
+    "$37.39"
    ],
    "specs": {
     "body": "Stainless steel and carbon fiber",
@@ -204,7 +204,7 @@
    "name": "Kynup Digital Caliper, Stainless Steel, 6 Inch (170)",
    "brand": "Kynup",
    "model": "170",
-   "price": 24.99,
+   "price": 21.58,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 12102,
@@ -286,7 +286,7 @@
    "name": "Jiavarry Digital Caliper, Stainless Steel, Inch/Metric/Fraction, 6 Inch",
    "brand": "Jiavarry",
    "model": "6 in",
-   "price": 19.98,
+   "price": 21.98,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 9945,
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Kynup 170 dropped from $24.99 to $21.58; the Jiavarry 6 in rose from $19.98 to $21.98."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the NEIKO 01407A rose from $21.24 to $27.99."

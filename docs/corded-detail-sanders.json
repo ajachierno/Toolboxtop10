@@ -159,7 +159,7 @@
    "name": "BLACK+DECKER Detail Sander, 1.2 Amp, 16,000 OPM, 3-Position Grip, Dust Collector (BDEMS600)",
    "brand": "BLACK+DECKER",
    "model": "BDEMS600",
-   "price": 49.98,
+   "price": 53.21,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 19124,
@@ -319,7 +319,7 @@
    "name": "HYCHIKA Detail Sander, 14,000 OPM, 12 Pcs Sandpapers, Dust Collection (MS200W)",
    "brand": "HYCHIKA",
    "model": "MS200W",
-   "price": 16.99,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 2128,
@@ -481,6 +481,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the HYCHIKA MS200W rose from $16.99 to $29.99."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER BDEMS600 rose from $41.49 to $49.98; the THINKLEARN Detail Sander 1.2A dropped from $35.99 to $29.99."

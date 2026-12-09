@@ -125,7 +125,7 @@
    "name": "S ZEVZO ET03 Car Jump Starter 4000A, for Up to 8.0L Gas and 7.0L Diesel Engines, 74Wh",
    "brand": "S ZEVZO",
    "model": "ET03",
-   "price": 59.99,
+   "price": 53.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 6853,
@@ -209,7 +209,7 @@
    "name": "NOCO Boost GB40 12V 1000A UltraSafe Portable Lithium Jump Starter",
    "brand": "NOCO",
    "model": "GB40",
-   "price": 99.95,
+   "price": 95.83,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 131037,
@@ -251,7 +251,7 @@
    "name": "NOCO Boost GB70 2000A UltraSafe Jump Starter, 12V Lithium Battery Booster",
    "brand": "NOCO",
    "model": "GB70",
-   "price": 199.95,
+   "price": 173.5,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 31309,
@@ -266,7 +266,7 @@
     "IP65, 400-lumen light"
    ],
    "cons": [
-    "$199.95",
+    "$173.50",
     "1-year warranty"
    ],
    "specs": {
@@ -377,7 +377,7 @@
    "name": "GOOLOO A3 12V 3000A Portable Jump Starter with Air Compressor (JS-506)",
    "brand": "GOOLOO",
    "model": "A3 (JS-506)",
-   "price": 89.99,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 5609,
@@ -502,6 +502,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GOOLOO A3 (JS-506) dropped from $89.99 to $69.99; the NOCO GB70 dropped from $199.95 to $173.50; the S ZEVZO ET03 dropped from $59.99 to $53.99."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Hulkman Alpha 85 dropped from $119.99 to $109.98."

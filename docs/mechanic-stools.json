@@ -40,7 +40,7 @@
    "name": "MaxWorks 80771 Pneumatic Roller Seat with Tool Tray, 300 lb",
    "brand": "MaxWorks",
    "model": "80771",
-   "price": 45.34,
+   "price": 44.12,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1207,
@@ -80,7 +80,7 @@
    "name": "Pro-LifT PL9300H Pneumatic Rolling Mechanic Chair",
    "brand": "Pro-LifT",
    "model": "PL9300H",
-   "price": 37.1,
+   "price": 53.03,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 7465,
@@ -324,7 +324,7 @@
    "name": "BIG RED TR63002 Mechanic Stool with Wheels, Rolling Creeper Seat",
    "brand": "BIG RED",
    "model": "TR63002",
-   "price": 32.11,
+   "price": 32.37,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 94,
@@ -487,6 +487,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-09",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Pro-LifT PL9300H rose from $37.10 to $53.03."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the MaxWorks 80771 dropped from $49.83 to $45.34."
