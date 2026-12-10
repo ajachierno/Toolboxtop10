@@ -82,7 +82,7 @@
    "name": "YIHUA 939D+ Digital Soldering Station, 75W Equivalent, Built-in Transformer, ESD Safe",
    "brand": "YIHUA",
    "model": "939D+",
-   "price": 58.99,
+   "price": 50.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 4224,
@@ -123,7 +123,7 @@
    "name": "HANDSKIT 90W Soldering Iron Kit for Electronics, Adjustable Temp 180-480°C, 21-in-1",
    "brand": "HANDSKIT",
    "model": "F Series",
-   "price": 31.99,
+   "price": 33.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3033,
@@ -163,7 +163,7 @@
    "name": "YIHUA 926 III 60W Digital Display Soldering Iron Station Kit with 2 Helping Hands, 6 Extra Tips, Lead-Free Solder",
    "brand": "YIHUA",
    "model": "926 III",
-   "price": 43.99,
+   "price": 38.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 7338,
@@ -497,6 +497,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the YIHUA 939D+ dropped from $58.99 to $50.99; the YIHUA 926 III dropped from $43.99 to $38.99."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Q-MING 80W-BLUE rose from $9.99 to $11.68; the YIHUA 939D+ rose from $52.99 to $58.99; the HANDSKIT F Series rose from $28.99 to $31.99."

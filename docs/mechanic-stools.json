@@ -80,7 +80,7 @@
    "name": "Pro-LifT PL9300H Pneumatic Rolling Mechanic Chair",
    "brand": "Pro-LifT",
    "model": "PL9300H",
-   "price": 53.03,
+   "price": 52.8,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 7465,
@@ -324,7 +324,7 @@
    "name": "BIG RED TR63002 Mechanic Stool with Wheels, Rolling Creeper Seat",
    "brand": "BIG RED",
    "model": "TR63002",
-   "price": 32.37,
+   "price": 31.08,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 94,
@@ -365,7 +365,7 @@
    "name": "VEVOR Rolling Creeper Seat, 250 lb, Padded with Tool Tray",
    "brand": "VEVOR",
    "model": "creeper seat",
-   "price": 21.2,
+   "price": 29.55,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 2223,
@@ -487,6 +487,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR creeper seat rose from $21.20 to $29.55."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Pro-LifT PL9300H rose from $37.10 to $53.03."

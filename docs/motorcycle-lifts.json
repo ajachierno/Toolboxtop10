@@ -40,7 +40,7 @@
    "name": "OTC 1545 Ultra Low Profile Motorcycle and ATV Lift, 1,500 lb",
    "brand": "OTC",
    "model": "1545",
-   "price": 477.0,
+   "price": 476.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 926,
@@ -119,7 +119,7 @@
    "name": "VEVOR Hydraulic Motorcycle Lift Table, 350 lb, Wide Deck, J-Hooks, 4 Wheels, for Dirt Bikes",
    "brand": "VEVOR",
    "model": "350 lb Dirt Bike Lift",
-   "price": 137.61,
+   "price": 152.9,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1646,
@@ -199,7 +199,7 @@
    "name": "VEVOR Hydraulic Motorcycle Lift Jack, 1,500 lb, Foot-Operated, 4 Wheels",
    "brand": "VEVOR",
    "model": "1,500 lb Hydraulic Jack",
-   "price": 110.42,
+   "price": 101.9,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 2173,
@@ -481,6 +481,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 350 lb Dirt Bike Lift rose from $137.61 to $152.90."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VIVOHOME 1,100 lb Scissor Jack dropped from $66.49 to $55.98; the Orion Motor Tech 1,100 lb Scissor Jack rose from $69.99 to $79.99."

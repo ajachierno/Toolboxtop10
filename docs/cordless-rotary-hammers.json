@@ -82,7 +82,7 @@
    "name": "Seesii 1 inch Cordless SDS Plus Rotary Hammer Drill, 2.5J Brushless, 4-Mode, with 2x4.0Ah Batteries and Drill Bits",
    "brand": "Seesii",
    "model": "EH09P-US",
-   "price": 129.99,
+   "price": 109.98,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 195,
@@ -168,7 +168,7 @@
    "name": "DEWALT 20V MAX SDS Rotary Hammer Drill, Cordless, 3 Application Modes, Bare Tool Only (DCH273B)",
    "brand": "DEWALT",
    "model": "DCH273B",
-   "price": 256.99,
+   "price": 253.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3486,
@@ -337,7 +337,7 @@
    "name": "Seesii 1-Inch Cordless SDS-Plus Rotary Hammer Drill, 2.8J, Brushless Motor, 4 Modes, with 2x 4.0Ah Batteries and Charger",
    "brand": "Seesii",
    "model": "1-Inch 2.8J",
-   "price": 119.99,
+   "price": 107.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 127,
@@ -508,6 +508,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Seesii EH09P-US dropped from $129.99 to $109.98; the Seesii 1-Inch 2.8J dropped from $119.99 to $107.99."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

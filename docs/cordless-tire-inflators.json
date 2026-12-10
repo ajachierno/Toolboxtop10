@@ -40,7 +40,7 @@
    "name": "DEWALT 20V MAX Tire Inflator Portable Air Compressor, Auto Shut Off, LED Light, Tool Only (DCC020IB)",
    "brand": "DEWALT",
    "model": "DCC020IB",
-   "price": 127.02,
+   "price": 126.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 18795,
@@ -56,7 +56,7 @@
    ],
    "cons": [
     "6.4 lbs",
-    "$127.02 bare tool"
+    "$126 bare tool"
    ],
    "specs": {
     "power": "DEWALT 20V MAX, 12V car plug or 110V wall",
@@ -81,7 +81,7 @@
    "name": "AVID POWER Cordless Tire Inflator Portable Air Compressor 20V Battery Pump",
    "brand": "AVID POWER",
    "model": "20V inflator",
-   "price": 56.99,
+   "price": 54.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 28953,
@@ -204,7 +204,7 @@
    "name": "Milwaukee M12 Compact Inflator (2475-20)",
    "brand": "Milwaukee",
    "model": "2475-20",
-   "price": 122.79,
+   "price": 110.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3358,
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2475-20 dropped from $122.79 to $110."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the AstroAI Cordless 160 PSI dropped from $65.99 to $54.99; the Fanttik X8 APEX dropped from $69.99 to $59.99; the Airmoto Airmoto dropped from $69.99 to $63.99."

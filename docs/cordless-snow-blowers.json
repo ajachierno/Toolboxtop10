@@ -40,7 +40,7 @@
    "name": "STEELITE 40V (2 x 20V) 20-Inch Cordless Snow Blower with 2 x 4.0Ah Batteries and Chargers, Brushless Motor",
    "brand": "STEELITE",
    "model": "AZDG851",
-   "price": 269.99,
+   "price": 249.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 47,
@@ -82,7 +82,7 @@
    "name": "EGO Power+ 24\" Cordless Self-Propelled 2-Stage XP Snow Blower, (2) 56V 10.0Ah Batteries and Dual Port Charger (SNT2416)",
    "brand": "EGO",
    "model": "SNT2416",
-   "price": 1799.0,
+   "price": 1979.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 90,
@@ -97,7 +97,7 @@
     "Heated grips, 200-degree remote chute"
    ],
    "cons": [
-    "$1,799",
+    "$1,979",
     "198 lb: needs garage floor space"
    ],
    "specs": {
@@ -250,7 +250,7 @@
    "name": "WORX 40V 20\" Brushless Cordless Snow Blower, (2) 20V 6.0Ah PowerShare Batteries and Charger (WG461)",
    "brand": "WORX",
    "model": "WG461",
-   "price": 419.99,
+   "price": 369.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 21,
@@ -266,7 +266,7 @@
    ],
    "cons": [
     "Only 21 ratings so far",
-    "$419.99"
+    "$369.99"
    ],
    "specs": {
     "type": "Single-stage, 20 in",
@@ -501,6 +501,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG461 dropped from $419.99 to $369.99; the EGO SNT2416 rose from $1,799 to $1,979."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO SNT2416 dropped from $1,979 to $1,799."
