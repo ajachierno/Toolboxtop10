@@ -802,6 +802,41 @@ def tracking_head(ids, is_home):
 TRACKING = load_tracking()
 
 
+TITLE_MAX = 60  # Google cuts search-result titles at roughly 600 px, about 60 characters
+
+
+def seo_title(title, brand):
+    """The <title> tag: the page title as written when it fits, else a shorter form. Steps, stopping
+    as soon as it fits: drop the site-name suffix; tighten stock wording; keep only the part before a
+    colon; use '&' for 'and'. The site name comes back whenever there is room for it. og:title and
+    the h1 keep the full wording."""
+    if len(title) <= TITLE_MAX:
+        return title
+    suffix = ""
+    m = re.search(r"\s+[|–—-]\s+" + re.escape(brand) + r"$", title)
+    if m:
+        suffix, title = title[m.start():], title[:m.start()]
+
+    def done(t):
+        return t + suffix if len(t + suffix) <= TITLE_MAX else t
+
+    steps = [
+        lambda t: t,
+        lambda t: re.sub(r"^The (\d+ )?Best ", r"\1Best ", t),
+        lambda t: t.replace(" Compared Across Every Protocol", " by Protocol"),
+        lambda t: re.sub(r", [^,:()]+$", "", t),  # trailing tag-on clause: ", re-checked weekly"
+        lambda t: t.split(": ")[0] if ": " in t and len(t.split(": ")[0]) >= 20 else t,
+        lambda t: t.replace(" and ", " & "),
+        lambda t: t[:1] + t[1:].replace(" Smart ", " "),
+    ]
+    t = title
+    for step in steps:
+        t = step(t)
+        if len(done(t)) <= TITLE_MAX:
+            return done(t)
+    return done(t)
+
+
 def page(site, title, body, is_home=False, description=None, canonical=None,
          image=None, structured_data="", updated=None, noindex=False, alternate=None, download=None):
     dl = csv_button(download, is_home) if download else ""
@@ -836,7 +871,7 @@ def page(site, title, body, is_home=False, description=None, canonical=None,
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title)}</title>
+<title>{esc(seo_title(title, site['brand']))}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="{"noindex, follow" if noindex else "index, follow, max-image-preview:large, max-snippet:-1"}">{canonical_tag}{alt_tag}
 <meta name="theme-color" content="#000000">
