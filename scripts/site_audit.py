@@ -48,16 +48,28 @@ async def main():
                         pg.on("pageerror", lambda e: errs.append(str(e)[:160]))
                         pg.on("console", lambda m: m.type == "error" and "Failed to load resource" not in m.text
                               and errs.append(m.text[:160]))
-                        pg.on("requestfailed", lambda r: r.url.startswith(BASE) and fails.append(r.url[len(BASE):]))
+                        nobuf = []
+                        pg.on("requestfailed", lambda r: r.url.startswith(BASE) and (
+                            fails.append(r.url[len(BASE):]),
+                            "ERR_NO_BUFFER_SPACE" in (r.failure or "") and nobuf.append(1)))
                         pg.on("response", lambda r: r.url.startswith(BASE) and r.status >= 400
                               and fails.append(f"{r.status} {r.url[len(BASE):]}"))
-                        try:
-                            await pg.goto(BASE + name, wait_until="load", timeout=60000)
-                            await pg.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-                            await pg.wait_for_timeout(300)
-                            info = await pg.evaluate(CHECK)
-                        except Exception as e:
-                            info = {"fatal": str(e)[:160]}
+                        for attempt in (1, 2, 3):
+                            try:
+                                await pg.goto(BASE + name, wait_until="load", timeout=60000)
+                                await pg.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                                await pg.wait_for_timeout(300)
+                                info = await pg.evaluate(CHECK)
+                            except Exception as e:
+                                info = {"fatal": str(e)[:160]}
+                            # Windows briefly out of socket buffers after heavy crawling (the page or
+                            # any file it loads fails with ERR_NO_BUFFER_SPACE): not a site problem,
+                            # so wait and load it again.
+                            if attempt < 3 and (nobuf or "ERR_NO_BUFFER_SPACE" in info.get("fatal", "")):
+                                errs.clear(); fails.clear(); nobuf.clear()
+                                await asyncio.sleep(5)
+                                continue
+                            break
                         loads += 1
                         tag = f"{name} [{view}]"
                         if info.get("fatal") and name not in REDIRECTS:
