@@ -126,6 +126,13 @@ for cat in site["categories"]:
         "change": notes[0] if notes else None, "all": rows,
     })
 
+# A category filed under a group the React home doesn't know would silently drop out of the
+# picker and the All tools list. Stop the build instead.
+_unknown = sorted({p["group"] for p in pages if p["group"] not in GROUPS})
+if _unknown:
+    sys.exit(f"categories use a home group the React home doesn't know: {_unknown} "
+             "(set site.json 'power' to one of " + ", ".join(GROUPS) + ")")
+
 
 # ---- price drops, day-weighted (psych review finding 1; the 16 CFR 233.1 former-price test).
 # Checks are bunched (daily in some weeks, none in others), so counting checks over-weights busy weeks.
