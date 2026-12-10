@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Drill and Impact Driver Combo Kits",
   "subtitle": "Two-tool drill and impact driver kits with batteries and charger, ranked from live Amazon data.",
   "intro": "A combo kit pairs a drill/driver with an impact driver, two batteries and a charger, the starter set for most cordless tool owners. We ranked 10 best-sellers from DEWALT, Makita, CRAFTSMAN and Greenworks on rating, review volume and features (brushless motors, two batteries, a 1/2-inch drill chuck and a bag or case). Choose the battery platform first; it decides which tools you can add later.",
-  "data_captured": "2026-12-04",
-  "audited": "2026-12-04",
+  "data_captured": "2026-12-10",
+  "audited": "2026-12-10",
   "changelog": [
+    {"date": "2026-12-10", "note": "Full audit. Replaced the DEWALT DCK360D3, which Amazon lists as currently unavailable, with the Milwaukee 2892-22CT ($245.99, 4.6 stars on 1,013 reviews), which now scores highest and takes Best Overall. Other prices unchanged."},
     {"date": "2026-12-04", "note": "Replaced the Greenworks CK322 and DEWALT DCK540D1, which have dropped out of Amazon's combo kit best-sellers, with the SKIL CB8002B-10 ($79) and BLACK+DECKER BD2KITCDDI ($89.99). The DEWALT DCK250QQ2 is now the Money No Object pick. Prices, ratings and review counts re-checked on the rest."},
     {"date": "2026-12-03", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMCK201D1 dropped from $137.20 to $79."},
     {"date": "2026-12-02", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMCK201D1 rose from $79 to $137.20."},
@@ -91,7 +92,7 @@
       "price_checked": "2026-12-10",
       "price": 129.00,
       "rating": 4.7,
-      "reviews_count": 61617,
+      "reviews_count": 61704,
       "bought": "30K+/mo",
       "specs": {
         "platform": "DEWALT 20V MAX",
@@ -106,11 +107,11 @@
         "half_inch_chuck": true,
         "bag_or_case": true
       },
-      "verdict": "The best-selling and most-reviewed kit here by a mile, with 61,617 reviews: DEWALT's compact drill and impact driver with two batteries, a charger and a bag.",
+      "verdict": "The best-selling and most-reviewed kit here by a mile, with 61,704 reviews: DEWALT's compact drill and impact driver with two batteries, a charger and a bag.",
       "best_for": "First-time buyers who want the most proven kit on the biggest battery platform.",
       "skip_if": "You want brushless motors; the DCK277D2 or a FUEL kit has them.",
       "pros": [
-        "61,617 reviews; 10,000+ sold last month",
+        "61,704 reviews; 10,000+ sold last month",
         "Two batteries, charger, bag",
         "Compact and light"
       ],
@@ -125,7 +126,7 @@
       "brand": "CRAFTSMAN", "model": "CMCK700D2",
       "image": "https://m.media-amazon.com/images/I/618TuELD6TL._AC_SL1000_.jpg",
       "price_checked": "2026-12-10",
-      "price": 329.00, "rating": 4.6, "reviews_count": 1445, "bought": "800+/mo",
+      "price": 329.00, "rating": 4.6, "reviews_count": 1446, "bought": "800+/mo",
       "specs": { "platform": "CRAFTSMAN V20", "tools": "7 tools incl. 1/2 in drill, impact driver, reciprocating saw, 6-1/2 in circular saw, oscillating tool", "batteries": "2", "torque": "Impact 1,460 in-lb", "extras": "Charger" },
       "features": { "brushless": false, "two_batteries": true, "half_inch_chuck": true, "bag_or_case": false },
       "verdict": "A seven-tool V20 starter shop: a 1/2-inch two-speed drill, an impact driver, a reciprocating saw, a 6-1/2-inch circular saw and an oscillating tool among them, with two batteries and a charger.",
@@ -142,8 +143,8 @@
       "image": "https://m.media-amazon.com/images/I/81TNIf2gUHL._AC_SL1500_.jpg",
       "price_checked": "2026-12-10",
       "price": 119.99,
-      "rating": 4.6,
-      "reviews_count": 230,
+      "rating": 4.5,
+      "reviews_count": 248,
       "bought": "400+/mo",
       "specs": {
         "platform": "Greenworks 24V",
@@ -180,7 +181,7 @@
       "price": 79.00,
       "rating": 4.9,
       "reviews_count": 72,
-      "bought": "300+/mo",
+      "bought": "400+/mo",
       "specs": {
         "platform": "SKIL PWRCORE 20V",
         "tools": "1/2 in drill/driver + 1/4 in impact driver",
@@ -217,7 +218,7 @@
       "price_checked": "2026-12-10",
       "price": 89.99,
       "rating": 4.6,
-      "reviews_count": 3897,
+      "reviews_count": 3898,
       "bought": "100+/mo",
       "specs": {
         "platform": "BLACK+DECKER 20V MAX",
@@ -236,7 +237,7 @@
       "best_for": "Light household jobs: furniture, shelves, curtain rods.",
       "skip_if": "You drill masonry or large holes; the 3/8 in chuck and brushed motors limit it.",
       "pros": [
-        "3,897 reviews at 4.6 stars",
+        "3,898 reviews at 4.6 stars",
         "Compact, light tools",
         "2-year warranty"
       ],
@@ -255,8 +256,8 @@
       "price_checked": "2026-12-10",
       "price": 199.00,
       "rating": 4.7,
-      "reviews_count": 1109,
-      "bought": "500+/mo",
+      "reviews_count": 1111,
+      "bought": "600+/mo",
       "specs": {
         "platform": "Makita 18V LXT",
         "tools": "1/2 in drill (XFD10Z) + impact driver (XDT11Z)",
@@ -276,7 +277,7 @@
       "pros": [
         "Light, compact drill",
         "Huge LXT tool range",
-        "1,109 reviews"
+        "1,111 reviews"
       ],
       "cons": [
         "Brushed motors",
@@ -292,8 +293,8 @@
       "price_checked": "2026-12-10",
       "price": 149.00,
       "rating": 4.8,
-      "reviews_count": 4877,
-      "bought": "4K+/mo",
+      "reviews_count": 4893,
+      "bought": "6K+/mo",
       "specs": {
         "platform": "DEWALT 20V MAX",
         "tools": "DCD777 drill/driver + DCF787 impact driver",
@@ -311,7 +312,7 @@
       "best_for": "DEWALT buyers who want more runtime than the entry kit.",
       "skip_if": "You only need light-duty tools.",
       "pros": [
-        "4.8 stars; 4,877 reviews",
+        "4.8 stars; 4,893 reviews",
         "2.0Ah batteries",
         "3-year warranty"
       ],
@@ -328,7 +329,7 @@
       "price_checked": "2026-12-10",
       "price": 79.00,
       "rating": 4.3,
-      "reviews_count": 101,
+      "reviews_count": 115,
       "bought": "2K+/mo",
       "specs": {
         "platform": "CRAFTSMAN V20",
@@ -358,40 +359,39 @@
       ]
     },
     {
-      "asin": "B0GR1K5HK1",
-      "name": "DEWALT 20V MAX 3-Tool Brushless Combo Kit: Drill, Impact Driver, Oscillating Tool, 3 Batteries and Charger (DCK360D3)",
-      "brand": "DEWALT",
-      "model": "DCK360D3",
-      "image": "https://m.media-amazon.com/images/I/61E9t2zAfYL._AC_SL1080_.jpg",
-      "price_checked": "2026-12-05",
-      "price": 269.00,
-      "rating": 4.8,
-      "reviews_count": 956,
-      "bought": "900+/mo",
+      "asin": "B07JND2WZ9",
+      "name": "Milwaukee 2892-22CT M18 Compact Brushless 2-Tool Combo Kit, Drill Driver/Impact Driver",
+      "brand": "Milwaukee",
+      "model": "2892-22CT",
+      "image": "https://m.media-amazon.com/images/I/61+8j8mW7wL._AC_SL1000_.jpg",
+      "price": 245.99,
+      "rating": 4.6,
+      "reviews_count": 1013,
+      "bought": "1K+/mo",
       "specs": {
-        "platform": "DEWALT 20V MAX",
-        "tools": "Drill/driver (1/2 in) + impact driver + oscillating multi-tool",
-        "batteries": "3 (2Ah)",
-        "torque": "Impact 1,500 in-lb",
-        "extras": "Charger, 3-year limited warranty"
+        "platform": "Milwaukee M18",
+        "tools": "1/2 in compact brushless drill/driver + 1/4 in brushless impact driver",
+        "batteries": "2 (2Ah compact)",
+        "torque": "Drill 500 in-lb",
+        "extras": "M18/M12 multi-voltage charger, carrying case"
       },
       "features": {
         "brushless": true,
         "two_batteries": true,
         "half_inch_chuck": true,
-        "bag_or_case": false
+        "bag_or_case": true
       },
-      "verdict": "Three brushless DEWALT 20V MAX tools in one box: the DCD777 drill/driver, the DCF787 impact driver and the DCS356 oscillating multi-tool, with three 2Ah batteries and a charger.",
-      "best_for": "New DEWALT owners who want an oscillating tool for flush cuts and trim work along with the usual pair.",
-      "skip_if": "You only need a drill and impact driver; the DCK240C2 covers that for about half the price.",
+      "verdict": "Milwaukee's compact brushless M18 pair: a 1/2-inch drill/driver and a 1/4-inch impact driver with two 2Ah batteries, a charger that also takes M12 packs, and a carrying case.",
+      "best_for": "Buyers who want to start on Milwaukee's M18 battery platform with a compact drill and driver.",
+      "skip_if": "You want the lowest price; it costs about $117 more than the DEWALT DCK240C2.",
       "pros": [
-        "Three brushless tools",
-        "Three batteries, so one is always charging",
-        "3-year limited warranty"
+        "Both tools brushless",
+        "Two batteries and a case in the box",
+        "M18 batteries fit more than 175 Milwaukee tools (listing claim)"
       ],
       "cons": [
-        "2Ah batteries are small for the oscillating tool",
-        "No bag or case listed"
+        "$245.99, sold by a third-party store when we checked",
+        "2Ah compact batteries"
       ]
     },
     {
@@ -403,8 +403,8 @@
       "price_checked": "2026-12-10",
       "price": 320.81,
       "rating": 4.8,
-      "reviews_count": 221,
-      "bought": "300+/mo",
+      "reviews_count": 226,
+      "bought": "400+/mo",
       "specs": {
         "platform": "DEWALT 20V MAX XR",
         "tools": "Hammer drill (1/2 in, 2,000 rpm) + impact driver",
@@ -443,7 +443,7 @@
       "price_checked": "2026-12-10",
       "price": 75.99,
       "rating": 4.5,
-      "reviews_count": 314,
+      "reviews_count": 315,
       "flag": "'Combo kit' with no battery or charger; torque claim beats DEWALT's own",
       "verdict": "It's sold as a combo kit but includes no battery or charger, and claims more impact torque than DEWALT's own impact driver.",
       "reasons": [

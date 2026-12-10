@@ -7,8 +7,8 @@
  "title": "The 10 Best Cordless Framing Nailers",
  "subtitle": "Battery-powered framing nailers for decks, sheds and remodels, ranked from live Amazon data.",
  "intro": "Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from DEWALT, Makita, Metabo HPT, CRAFTSMAN and RYOBI on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.",
- "data_captured": "2026-12-03",
- "audited": "2026-12-03",
+ "data_captured": "2026-12-10",
+ "audited": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -41,12 +41,12 @@
    "model": "NR1890DRA",
    "price": 359.0,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 102,
-   "score": 90,
+   "rating": 4.2,
+   "reviews_count": 103,
+   "score": 89,
    "award": "Best Overall",
    "best_for": "Framers buying into a cordless nailer from scratch who want the lightest tool here.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "A complete kit with a 4.0Ah battery and charger. The listing quotes 120 joules of driving power, about 500 nails per charge and 8.4 lb without the battery, and Metabo HPT covers the tool body for life.",
    "pros": [
     "Battery and charger included",
@@ -55,7 +55,7 @@
    ],
    "cons": [
     "About 500 nails per charge on the included battery",
-    "4.3 stars"
+    "4.2 stars"
    ],
    "specs": {
     "angle": "21°",
@@ -82,7 +82,7 @@
    "price": 359.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 59,
+   "reviews_count": 60,
    "score": 87,
    "award": null,
    "best_for": "Framers who use 30° paper-tape nails and want a complete kit.",
@@ -95,7 +95,7 @@
    ],
    "cons": [
     "About 500 nails per charge",
-    "Only 59 reviews so far"
+    "Only 60 reviews so far"
    ],
    "specs": {
     "angle": "30°",
@@ -122,7 +122,7 @@
    "price": 329.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 179,
+   "reviews_count": 180,
    "score": 82,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners building decks, sheds and additions.",
@@ -196,55 +196,15 @@
   },
   {
    "rank": 5,
-   "asin": "B0F6PM9ZLN",
-   "name": "Makita XNB03Z 18V LXT Cordless 21° Full Round Head 3-1/2\" Framing Nailer, Tool Only",
-   "brand": "Makita",
-   "model": "XNB03Z",
-   "price": 356.76,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 80,
-   "score": 78,
-   "award": null,
-   "best_for": "Makita 18V LXT owners who frame with plastic-strip full round head nails.",
-   "bought_last_month": null,
-   "verdict": "Makita's 21-degree full round head framer for 18V LXT owners, with a 3-year warranty. The listing claims up to 1,000 nails per charge, a 41-nail magazine and an anti-dry-fire lockout.",
-   "pros": [
-    "Up to 1,000 nails per charge (claimed)",
-    "Sequential or bump fire",
-    "3-year warranty"
-   ],
-   "cons": [
-    "11.9 lb with a battery",
-    "Bare tool at $356.76"
-   ],
-   "specs": {
-    "angle": "21°",
-    "nails": "2 to 3-1/2 in full round head",
-    "weight": "11.9 lb with battery",
-    "platform": "Makita 18V LXT",
-    "included": "Nailer only"
-   },
-   "features": {
-    "kit": false,
-    "light": false,
-    "long_warranty": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71hhr1-tnlL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F6PM9ZLN?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-framing-nailers.html#B0F6PM9ZLN"
-  },
-  {
-   "rank": 6,
    "asin": "B0D45VCFCS",
    "name": "DEWALT 20V MAX 30-Degree Cordless Framing Nailer, Tool Only (DCN930B)",
    "brand": "DEWALT",
    "model": "DCN930B",
    "price": 349.0,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 173,
-   "score": 73,
+   "rating": 4.4,
+   "reviews_count": 175,
+   "score": 74,
    "award": null,
    "best_for": "DEWALT 20V MAX owners who frame with 30-degree paper-tape nails.",
    "bought_last_month": "200+/mo",
@@ -273,6 +233,47 @@
    "image": "https://m.media-amazon.com/images/I/51t9dnRiUeL._AC_SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0D45VCFCS?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/cordless-framing-nailers.html#B0D45VCFCS"
+  },
+  {
+   "rank": 6,
+   "asin": "B0GQX9RBLL",
+   "name": "Makita XNB03M1 18V LXT Brushless Cordless 21° Full Round Head 3-1/2\" Framing Nailer Kit (4.0Ah)",
+   "brand": "Makita",
+   "model": "XNB03M1",
+   "price": 465.33,
+   "currency": "USD",
+   "rating": 5.0,
+   "reviews_count": 14,
+   "score": 71,
+   "award": null,
+   "best_for": "Framers starting on Makita 18V LXT who need a battery and charger in the box.",
+   "bought_last_month": "50+/mo",
+   "verdict": "The XNB03Z nailer sold as a kit with a 4.0Ah battery, Makita's rapid charger and a tool case. The listing claims up to 1,000 framing nails per charge, sequential or bump fire, and tool-free depth adjustment.",
+   "pros": [
+    "Battery, charger and case included",
+    "Up to 1,000 nails per charge (claimed)",
+    "Anti-dry-fire lockout"
+   ],
+   "cons": [
+    "$465.33, the most expensive nailer here",
+    "Only 14 reviews so far",
+    "Tool weight not listed for the kit"
+   ],
+   "specs": {
+    "angle": "21°",
+    "nails": "2 to 3-1/2 in full round head, .113 to .148 in",
+    "weight": null,
+    "platform": "Makita 18V LXT",
+    "included": "Nailer, 4.0Ah battery, rapid charger, case"
+   },
+   "features": {
+    "kit": true,
+    "light": false,
+    "long_warranty": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71XePse-xsL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GQX9RBLL?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-framing-nailers.html#B0GQX9RBLL"
   },
   {
    "rank": 7,
@@ -316,44 +317,44 @@
   },
   {
    "rank": 8,
-   "asin": "B0GQX9RBLL",
-   "name": "Makita XNB03M1 18V LXT Brushless Cordless 21° Full Round Head 3-1/2\" Framing Nailer Kit (4.0Ah)",
-   "brand": "Makita",
-   "model": "XNB03M1",
-   "price": 465.33,
+   "asin": "B0CF3HS7ZP",
+   "name": "RYOBI ONE+ HP 18V Brushless Cordless AirStrike 21° Framing Nailer, Tool Only (PBL345B)",
+   "brand": "RYOBI",
+   "model": "PBL345B",
+   "price": 329.0,
    "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 14,
+   "rating": 4.6,
+   "reviews_count": 64,
    "score": 69,
    "award": null,
-   "best_for": "Framers starting on Makita 18V LXT who need a battery and charger in the box.",
-   "bought_last_month": "50+/mo",
-   "verdict": "The XNB03Z nailer sold as a kit with a 4.0Ah battery, Makita's rapid charger and a tool case. The listing claims up to 1,000 framing nails per charge, sequential or bump fire, and tool-free depth adjustment.",
+   "best_for": "RYOBI ONE+ owners who frame with 21-degree plastic-strip nails.",
+   "bought_last_month": null,
+   "verdict": "The 21-degree version of RYOBI's brushless ONE+ HP AirStrike framer, for RYOBI 18V owners who use plastic-strip nails. The listing gives little beyond the model, the angle and an 11 lb weight.",
    "pros": [
-    "Battery, charger and case included",
-    "Up to 1,000 nails per charge (claimed)",
-    "Anti-dry-fire lockout"
+    "Runs on RYOBI ONE+ 18V batteries",
+    "Brushless",
+    "4.6 stars"
    ],
    "cons": [
-    "$465.33, the most expensive nailer here",
-    "Only 14 reviews so far",
-    "Tool weight not listed for the kit"
+    "Bare tool",
+    "Sold by a third-party store when we checked",
+    "Listing gives no nail range or features"
    ],
    "specs": {
     "angle": "21°",
-    "nails": "2 to 3-1/2 in full round head, .113 to .148 in",
-    "weight": null,
-    "platform": "Makita 18V LXT",
-    "included": "Nailer, 4.0Ah battery, rapid charger, case"
+    "nails": null,
+    "weight": "11 lb",
+    "platform": "RYOBI ONE+ 18V",
+    "included": "Nailer only"
    },
    "features": {
-    "kit": true,
+    "kit": false,
     "light": false,
     "long_warranty": false
    },
-   "image": "https://m.media-amazon.com/images/I/71XePse-xsL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GQX9RBLL?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-framing-nailers.html#B0GQX9RBLL"
+   "image": "https://m.media-amazon.com/images/I/5186TRtUn7L._AC_SL1080_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CF3HS7ZP?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-framing-nailers.html#B0CF3HS7ZP"
   },
   {
    "rank": 9,
@@ -404,9 +405,9 @@
    "model": "XNB07Z",
    "price": 399.0,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 23,
-   "score": 61,
+   "rating": 4.6,
+   "reviews_count": 24,
+   "score": 63,
    "award": null,
    "best_for": "Makita 18V LXT owners framing with engineered lumber.",
    "bought_last_month": "50+/mo",
@@ -418,7 +419,7 @@
    ],
    "cons": [
     "11.9 lb with a battery",
-    "Only 23 reviews so far"
+    "Only 24 reviews so far"
    ],
    "specs": {
     "angle": "30°",
@@ -443,7 +444,7 @@
    "name": "Freeman 20V Cordless 21° Framing Nailer Kit, 750 Shots per Charge (PE20V2183)",
    "brand": "Freeman",
    "model": "PE20V2183",
-   "price": 280.26,
+   "price": 349.0,
    "currency": "USD",
    "rating": 3.1,
    "reviews_count": 16,
@@ -484,6 +485,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Full audit. Replaced the Makita XNB03Z, which Amazon lists as currently unavailable, with the RYOBI PBL345B ($329, 4.6 stars on 64 reviews). The Freeman PE20V2183 rose from $280.26 to $349."
+  },
   {
    "date": "2026-12-03",
    "note": "Full audit. Replaced the DEWALT DCN920B, which Amazon lists as currently unavailable, with the Makita XNB03M1 kit ($453.59, 4.8 stars, battery and charger included). The other nine picks are still best-sellers and were kept; prices, ratings and review counts re-checked."

@@ -7,8 +7,8 @@
  "title": "The 10 Best OBD2 Scanners",
  "subtitle": "Code readers, Bluetooth adapters and ABS/SRS scan tools for 1996-and-newer vehicles, ranked from live Amazon data.",
  "intro": "An OBD2 scanner plugs into the port under your dash and tells you why the check engine light is on, before you pay a shop to tell you. We ranked 10 best-sellers on rating, review volume and features (live data, ABS and airbag codes, Bluetooth to a phone app, and bidirectional tests). Basic code readers cover the engine and emissions; full scan tools also read brakes, airbags and the transmission. They run from about $24 for MOTOPOWER's code reader to $350 for Innova's bidirectional 5610.",
- "data_captured": "2026-11-30",
- "audited": "2026-10-10",
+ "data_captured": "2026-12-10",
+ "audited": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -43,7 +43,7 @@
    "price": 349.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4324,
+   "reviews_count": 4379,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Serious DIYers doing brakes, batteries and component tests.",
@@ -84,16 +84,16 @@
    "price": 139.95,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 63459,
+   "reviews_count": 63531,
    "score": 92,
    "award": null,
    "best_for": "Drivers who want to know what's wrong and what usually fixes it.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "The most complete scanner for most drivers: a Bluetooth adapter and app that read engine, ABS, airbag, TPMS and transmission codes, show live data, and give unlimited repair reports matched to your VIN, with no subscription.",
    "pros": [
     "Engine, ABS, SRS, TPMS and transmission codes",
     "VIN-matched repair reports",
-    "63,459 reviews; no subscription"
+    "63,531 reviews; no subscription"
    ],
    "cons": [
     "$139.95",
@@ -125,7 +125,7 @@
    "price": 139.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 15890,
+   "reviews_count": 15941,
    "score": 92,
    "award": null,
    "best_for": "Ford, GM and BMW owners who code and tune with apps.",
@@ -166,7 +166,7 @@
    "price": 135.94,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 5301,
+   "reviews_count": 5317,
    "score": 88,
    "award": null,
    "best_for": "ABS and airbag lights without a phone app.",
@@ -207,7 +207,7 @@
    "price": 31.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 24559,
+   "reviews_count": 24629,
    "score": 84,
    "award": null,
    "best_for": "Phone users who want live data and app flexibility for about $32.",
@@ -216,7 +216,7 @@
    "pros": [
     "Works with many apps",
     "Bluetooth LE for iPhone and Android",
-    "24,559 reviews"
+    "24,629 reviews"
    ],
    "cons": [
     "Needs a third-party app",
@@ -248,7 +248,7 @@
    "price": 55.94,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 30393,
+   "reviews_count": 30432,
    "score": 82,
    "award": null,
    "best_for": "DIYers who want to watch fuel trims and O2 sensors, not just read codes.",
@@ -257,7 +257,7 @@
    "pros": [
     "Live data graphing and logging",
     "O2 and EVAP tests",
-    "30,393 reviews"
+    "30,432 reviews"
    ],
    "cons": [
     "Engine and emissions only",
@@ -289,7 +289,7 @@
    "price": 29.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 26264,
+   "reviews_count": 26283,
    "score": 82,
    "award": "Best Budget",
    "best_for": "Checking smog readiness before an emissions test.",
@@ -330,16 +330,16 @@
    "price": 38.96,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 16003,
+   "reviews_count": 16056,
    "score": 82,
    "award": null,
    "best_for": "Live data on a budget.",
-   "bought_last_month": "8K+/mo",
+   "bought_last_month": "9K+/mo",
    "verdict": "ANCEL's step up from the AD310: live data such as RPM, coolant temperature, fuel trim and O2 readings, freeze frame and smog readiness, for $9 more.",
    "pros": [
     "Live data and freeze frame",
     "I/M readiness",
-    "16,003 reviews"
+    "16,056 reviews"
    ],
    "cons": [
     "Engine and emissions only",
@@ -371,14 +371,14 @@
    "price": 25.19,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 68028,
+   "reviews_count": 68237,
    "score": 76,
    "award": null,
    "best_for": "Finding out why the check engine light is on.",
-   "bought_last_month": "20K+/mo",
+   "bought_last_month": "30K+/mo",
    "verdict": "The best-selling scanner here by a mile (30,000+ a month): a plug-in reader that reads and clears check engine codes on any 1996-or-newer OBD2 car, with a thick 2.5-foot cable.",
    "pros": [
-    "68,028 reviews; 30,000+ sold last month",
+    "68,237 reviews; 30,000+ sold last month",
     "Supports all five OBD2 protocols",
     "No batteries or app needed"
    ],
@@ -412,15 +412,15 @@
    "price": 23.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 52836,
+   "reviews_count": 52946,
    "score": 76,
    "award": null,
    "best_for": "A glovebox code reader for under $30.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "6K+/mo",
    "verdict": "Tied for the cheapest scanner here: reads and clears engine codes, looks them up in a built-in library and shows freeze frame data on a 2.8-inch backlit screen, powered by the car.",
    "pros": [
     "$23.99",
-    "52,836 reviews at 4.6 stars",
+    "52,946 reviews at 4.6 stars",
     "Built-in code definitions"
    ],
    "cons": [
@@ -454,7 +454,7 @@
    "price": 8.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 195,
+   "reviews_count": 199,
    "flag": "Model number doesn't match; overstated battery testing",
    "verdict": "A $9 reader whose listing can't agree on which model it is. For about $15 more, the MOTOPOWER is a known reader with 52,419 reviews.",
    "reasons": [
@@ -462,7 +462,7 @@
     "It claims to 'monitor vehicle battery health and charging system status', but the bullet describes only a voltage reading. Voltage alone can't tell you a battery's health.",
     "It's rated 4.2 stars, below every scanner we rank, and it lists no warranty."
    ],
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "image": "https://m.media-amazon.com/images/I/61Jj3nY8ArL._AC_SL1254_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DWSK445J?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/obd2-scanners.html#avoid-B0DWSK445J"
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Full audit. All 10 picks kept; every one is still in Amazon's top 25 OBD2 scanner results. Prices, ratings and review counts re-checked."
+  },
   {
    "date": "2026-12-10",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT301 dropped from $69.99 to $55.94."

@@ -7,8 +7,8 @@
  "title": "The 10 Best Tool Bags",
  "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
  "intro": "We pulled the best-selling tool bags on Amazon — open-top totes, zippered technician bags, and rugged jobsite haulers — then scored each one on a single 100-point scale built from its star rating, review volume, value, and the features that matter when tools ride on your shoulder. Here is where each lands.",
- "data_captured": "2026-12-02",
- "audited": "2026-10-08",
+ "data_captured": "2026-12-10",
+ "audited": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -44,11 +44,11 @@
    "price": 94.98,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 707,
+   "reviews_count": 711,
    "score": 96,
    "award": "Best Overall",
    "best_for": "Jobsite use with a drill pocket and a water-resistant sealed compartment.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "DEWALT's large jobsite bag: 33 pockets including one sized for a drill and battery, an IP54 water-resistant zippered compartment, a waterproof hard base and a hi-vis yellow lining so tools are easy to spot.",
    "pros": [
     "IP54 water-resistant compartment and waterproof base",
@@ -87,7 +87,7 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 16999,
+   "reviews_count": 17029,
    "score": 95,
    "award": "Best Budget",
    "best_for": "Most people: a zippered bag on a waterproof base for about $26.",
@@ -123,51 +123,6 @@
   },
   {
    "rank": 3,
-   "asin": "B00MK9UY0A",
-   "name": "Klein Tools 55421BP-14 Tradesman Pro Tool Backpack, 39 Pocket",
-   "brand": "Klein Tools",
-   "model": "55421BP-14",
-   "price": 99.97,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 5302,
-   "score": 95,
-   "award": null,
-   "best_for": "Climbing ladders with both hands free.",
-   "bought_last_month": "400+/mo",
-   "verdict": "The hands-free hauler. A 39-pocket backpack with a molded base and Klein build quality — carry a full kit up a ladder with both hands free.",
-   "pros": [
-    "39 pockets plus a hard molded front pocket for glasses",
-    "Backpack straps free both hands on ladders",
-    "Molded water-resistant base",
-    "One of the most trusted electrician's backpacks"
-   ],
-   "cons": [
-    "Backpack access is slower than an open tote",
-    "Heavier on the shoulders when loaded",
-    "Premium price"
-   ],
-   "specs": {
-    "pockets": "39",
-    "size": "14 x 8 x 20 in",
-    "material": "1680D ballistic weave",
-    "base": "Molded",
-    "closure": "Zippered",
-    "weight": "3.4 lb"
-   },
-   "features": {
-    "hard_base": true,
-    "shoulder_strap": true,
-    "zippered": true,
-    "water_resistant": true,
-    "lighted": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61LmP-mOWqL._AC_SX522_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B00MK9UY0A?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/tool-bags.html#B00MK9UY0A"
-  },
-  {
-   "rank": 4,
    "asin": "B00MS16CU6",
    "name": "Klein Tools 5541610-14 Tradesman Pro Tool Bag, 40 Pocket",
    "brand": "Klein Tools",
@@ -179,7 +134,7 @@
    "score": 93,
    "award": "Money No Object",
    "best_for": "Electricians who want 40 pockets and easy-to-see tools.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "The electrician's bag. Forty pockets, an orange interior so tools stand out, and Klein's build quality — an open-top design for fast grab-and-go access.",
    "pros": [
     "Bright orange interior makes tools easy to spot",
@@ -212,7 +167,7 @@
    "page_url": "https://toolboxtop10.com/tool-bags.html#B00MS16CU6"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B09P4Y2VK5",
    "name": "WORKPRO 18 in. Open-Top Tool Bag with Waterproof Molded Base",
    "brand": "WORKPRO",
@@ -220,11 +175,11 @@
    "price": 22.79,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 621,
+   "reviews_count": 624,
    "score": 93,
    "award": null,
    "best_for": "A cheap open tote with a waterproof base that stands up on its own.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "The budget hard-base tote. A wide-mouth 18 in bag with a waterproof molded bottom and 20 pockets — one of the cheapest bags here that stand up and shrug off a wet floor.",
    "pros": [
     "Waterproof molded base stands and stays open",
@@ -257,7 +212,7 @@
    "page_url": "https://toolboxtop10.com/tool-bags.html#B09P4Y2VK5"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B0D2RH3NHK",
    "name": "UUP Heavy Duty Tool Bag 15 Inch, 16-Pocket, Water-Resistant, MOLLE Webbing",
    "brand": "UUP",
@@ -265,11 +220,11 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1676,
+   "reviews_count": 1702,
    "score": 91,
    "award": null,
    "best_for": "A water-resistant zippered bag with MOLLE webbing for extra pouches.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "6K+/mo",
    "verdict": "A 15-inch zippered bag in PVC-coated fabric with MOLLE webbing on the outside for extra pouches or a flashlight. Rubber feet instead of a molded base. Over 1,000 sold last month.",
    "pros": [
     "Water-resistant PVC-coated fabric",
@@ -300,6 +255,50 @@
    "page_url": "https://toolboxtop10.com/tool-bags.html#B0D2RH3NHK"
   },
   {
+   "rank": 6,
+   "asin": "B0HD779YBS",
+   "name": "Veitorld 12 Inch Small Tool Bag, 10 Pockets Utility Tool Storage Organizer, 600D Water-Resistant Fabric (STB-03)",
+   "brand": "Veitorld",
+   "model": "STB-03",
+   "price": 9.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 891,
+   "score": 90,
+   "award": null,
+   "best_for": "A small set of hand tools for home repairs or the car trunk.",
+   "bought_last_month": null,
+   "verdict": "A small zippered bag for a basic home kit: 12 inches wide, 10 pockets, water-resistant 600D fabric, and an adjustable shoulder strap on metal D-rings.",
+   "pros": [
+    "$9.99",
+    "10 pockets",
+    "Water-resistant 600D fabric",
+    "Shoulder strap included"
+   ],
+   "cons": [
+    "Small: 12.2 x 4.8 x 7.9 in",
+    "No hard base"
+   ],
+   "specs": {
+    "pockets": "10 (7 inside, 3 outside)",
+    "size": "12.2 x 4.8 x 7.9 in",
+    "material": "600D Oxford fabric",
+    "base": null,
+    "closure": "Zippered",
+    "weight": null
+   },
+   "features": {
+    "hard_base": false,
+    "shoulder_strap": true,
+    "zippered": true,
+    "water_resistant": true,
+    "lighted": false
+   },
+   "image": "https://m.media-amazon.com/images/I/81pKMmwqOuL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HD779YBS?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/tool-bags.html#B0HD779YBS"
+  },
+  {
    "rank": 7,
    "asin": "B0788C34VB",
    "name": "Amazon Basics Tool Storage Bag with Adjustable Shoulder Strap, 16 Pockets, 12 in",
@@ -308,15 +307,15 @@
    "price": 15.74,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 11260,
+   "reviews_count": 11297,
    "score": 88,
    "award": null,
    "best_for": "A small zippered bag for home or car hand tools, about $12.",
    "bought_last_month": "2K+/mo",
-   "verdict": "One of the most-reviewed tool bags on Amazon, with 11,260 ratings at 4.7 stars. A small zippered bag with 16 pockets and a shoulder strap for the hand tools you keep at home or in the car.",
+   "verdict": "One of the most-reviewed tool bags on Amazon, with 11,297 ratings at 4.7 stars. A small zippered bag with 16 pockets and a shoulder strap for the hand tools you keep at home or in the car.",
    "pros": [
     "About $12",
-    "11,260 reviews at 4.7 stars",
+    "11,297 reviews at 4.7 stars",
     "Zippered top and an adjustable shoulder strap"
    ],
    "cons": [
@@ -351,11 +350,11 @@
    "price": 80.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2681,
+   "reviews_count": 2682,
    "score": 88,
    "award": null,
    "best_for": "Tradespeople who want 50 pockets and a zippered bay for a drill kit.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "The tradesperson's default. Fifty pockets around a big zippered center that swallows power tools — the bag most pros reach for first.",
    "pros": [
     "50 pockets sort everything from drivers to a cordless drill",
@@ -396,11 +395,11 @@
    "price": 74.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 261,
+   "reviews_count": 268,
    "score": 87,
    "award": null,
    "best_for": "Tight spaces where a compact, tough 14-inch bag fits.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A compact 14-inch open-top bag in heavy 1200D fabric with Carhartt's water-repellent finish, an abrasion-resistant base and an internal metal frame that keeps it standing open. 26 pockets for its size.",
    "pros": [
     "Heavy 1200D fabric with a water-repellent finish",
@@ -438,12 +437,12 @@
    "model": "1L-20015",
    "price": 12.91,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 2220,
-   "score": 84,
+   "rating": 4.7,
+   "reviews_count": 2230,
+   "score": 85,
    "award": null,
    "best_for": "Hauling a few big tools in a $15 tote.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "One of the cheapest bags here: a plain 15-inch tote with a spring-loaded mouth that snaps shut, three outside pockets and one big main compartment. Good for hauling a few large tools, not for organizing small ones.",
    "pros": [
     "About $15",
@@ -521,6 +520,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Full audit. Replaced the Klein Tools 55421BP-14 backpack, which no longer shows in Amazon's top tool bag results, with the Veitorld STB-03 ($9.99, 4.6 stars on 891 reviews)."
+  },
   {
    "date": "2026-12-10",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWST560104 rose from $82.96 to $94.98."
