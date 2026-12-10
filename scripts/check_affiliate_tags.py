@@ -15,7 +15,7 @@ from urllib.parse import parse_qs, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "docs"
-TAG = json.loads((ROOT / "data" / "site.json").read_text(encoding="utf-8"))["affiliate_tag"]
+TAG = json.loads(((DOCS.parent if len(sys.argv) > 1 else ROOT) / "data" / "site.json").read_text(encoding="utf-8"))["affiliate_tag"]
 URL = re.compile(r"""https?://(?:[\w-]+\.)*(?:amazon\.[a-z.]+|amzn\.[a-z]+|a\.co)/[^\s"'`<>)\]\\]*""", re.I)
 # JSON-LD sameAs lists the storefront as an identity URL (who we are), not a link anyone clicks.
 LD = re.compile(r'"sameAs":\s*\[[^\]]*\]')
