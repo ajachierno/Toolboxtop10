@@ -133,7 +133,8 @@ def test_render_header_and_noindex():
             assert 'href="gone-category.html"' not in html and "Gone Cat" in html
             assert f'href="{rows[0]["slug"]}.html"' in html and "1,234" in html
             out = build.build_best_of(site, [], "2027-01-01")
-            assert out == ("best-of-2026", "2026-11-15")
+            # lastmod comes from category captures, never daily price checks; no categories -> site date
+            assert out == ("best-of-2026", site["updated"])
             assert "noindex" not in (Path(tmp) / "best-of-2026.html").read_text(encoding="utf-8")
     finally:
         best_of.rows_for_page, build.OUT, best_of.ensure_frozen = real_rows, real_out, real_freeze

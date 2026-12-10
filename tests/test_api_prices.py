@@ -10,6 +10,8 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 import api_prices  # noqa: E402
 
+REAL_DATA = api_prices.DATA
+
 TODAY = "2026-11-20"
 
 
@@ -68,7 +70,7 @@ def test_flags_leave_listing_alone():
         assert [a["price"] for a in after["products"][:4]] == [p["price"] for p in ps[:4]]
         assert len(out["flags"]) == len(before["products"]) + len(before.get("avoid", []))  # unlisted ones are "not returned"
         assert out["priced"] == 0
-        assert not any("price_checked" in a for a in after["products"] + after.get("avoid", [])),             "a flagged listing keeps its old price and its old date"
+        assert [a.get("price_checked") for a in after["products"] + after.get("avoid", [])] ==             [b.get("price_checked") for b in before["products"] + before.get("avoid", [])],             "a flagged listing keeps its old price and its old date"
         assert after["changelog"] == before["changelog"]
 
 
@@ -152,24 +154,33 @@ def test_best_of_uses_price_date():
 
 def test_holiday_api_keeps_newest_ratings():
     import holiday_picks
-    with tempfile.TemporaryDirectory() as tmp:
-        holiday_picks.OUT = Path(tmp) / "holiday-prices.json"
-        holiday_picks.OUT.write_text(json.dumps({
-            "A": {"price": 5, "rating": 4.4, "reviews_count": 77, "checked": "2026-11-01"},
-            "C": {"price": 5, "rating": 4.9, "reviews_count": 500, "checked": "2026-11-12"}}), encoding="utf-8")
-        holiday_picks.award_asins = lambda: ["A", "B", "C"]
-        # category files: A re-scraped 11-10 (newer than its holiday entry), C scraped 11-05 (older)
-        holiday_picks._last_ratings = lambda: {"A": (4.6, 90, "2026-11-10"), "C": (4.7, 450, "2026-11-05")}
-        fake = type("F", (), {})()
-        fake.get_items = lambda asins: ({"A": {}, "B": {}, "C": {}}, [])
-        fake.record = lambda a, it: {"price": "$9.50", "buybox": True, "notfound": False} if a != "B" else             {"price": None, "buybox": False, "notfound": True}
-        holiday_picks.creators_api = fake
-        holiday_picks.TODAY = TODAY
-        holiday_picks.api()
-        got = json.loads(holiday_picks.OUT.read_text(encoding="utf-8"))
-        assert got["A"] == {"price": 9.5, "rating": 4.6, "reviews_count": 90, "checked": TODAY}
-        assert got["C"] == {"price": 9.5, "rating": 4.9, "reviews_count": 500, "checked": TODAY}
-        assert "B" not in got
+    saved = {k: getattr(holiday_picks, k) for k in ("OUT", "award_asins", "_last_ratings", "creators_api", "TODAY")}
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            holiday_picks.OUT = Path(tmp) / "holiday-prices.json"
+            holiday_picks.OUT.write_text(json.dumps({
+                "A": {"price": 5, "rating": 4.4, "reviews_count": 77, "checked": "2026-11-01"},
+                "C": {"price": 5, "rating": 4.9, "reviews_count": 500, "checked": "2026-11-12"}}), encoding="utf-8")
+            holiday_picks.award_asins = lambda: ["A", "B", "C"]
+            # category files: A re-scraped 11-10 (newer than its holiday entry), C scraped 11-05 (older)
+            holiday_picks._last_ratings = lambda: {"A": (4.6, 90, "2026-11-10"), "C": (4.7, 450, "2026-11-05")}
+            fake = type("F", (), {})()
+            fake.get_items = lambda asins: ({"A": {}, "B": {}, "C": {}}, [])
+            fake.record = lambda a, it: {"price": "$9.50", "buybox": True, "notfound": False} if a != "B" else             {"price": None, "buybox": False, "notfound": True}
+            holiday_picks.creators_api = fake
+            holiday_picks.TODAY = TODAY
+            holiday_picks.api()
+            got = json.loads(holiday_picks.OUT.read_text(encoding="utf-8"))
+            assert got["A"] == {"price": 9.5, "rating": 4.6, "reviews_count": 90, "checked": TODAY}
+            assert got["C"] == {"price": 9.5, "rating": 4.9, "reviews_count": 500, "checked": TODAY}
+            assert "B" not in got
+    finally:
+        for k, v in saved.items():
+            setattr(holiday_picks, k, v)
+
+
+def teardown_module(module):
+    api_prices.DATA = REAL_DATA
 
 
 if __name__ == "__main__":

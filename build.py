@@ -6,6 +6,7 @@ single 100-point scale, then writes a static site into docs/ (served by GitHub P
 
 No third-party dependencies. Run:  python build.py
 """
+import struct
 import csv
 import datetime
 import json
@@ -839,7 +840,7 @@ def page(site, title, body, is_home=False, description=None, canonical=None,
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="{"noindex, follow" if noindex else "index, follow, max-image-preview:large, max-snippet:-1"}">{canonical_tag}{alt_tag}
 <meta name="theme-color" content="#000000">
-<link rel="icon" href="assets/logo.png">{social}{tracking_head(TRACKING, is_home)}
+<link rel="icon" href="assets/favicon.png">{social}{tracking_head(TRACKING, is_home)}
 {site.get('head_extra', '')}
 {structured_data}
 <link rel="stylesheet" href="assets/styles.css?v={CSS_VERSION}">
@@ -2658,6 +2659,19 @@ def build_redirects(site):
 """, encoding="utf-8")
 
 
+def write_favicon_ico(png_path, out_path):
+    """Root /favicon.ico for clients that ask for it by name (crawlers, feed readers, bookmarks):
+    the square PNG icon wrapped in an ICO container, which every current browser reads."""
+    png = png_path.read_bytes()
+    if png[:8] != b"\x89PNG\r\n\x1a\n":
+        return
+    w, h = int.from_bytes(png[16:20], "big"), int.from_bytes(png[20:24], "big")
+    ico = (struct.pack("<HHH", 0, 1, 1)
+           + struct.pack("<BBBBHHII", w % 256, h % 256, 0, 0, 1, 32, len(png), 22) + png)
+    if not out_path.exists() or out_path.read_bytes() != ico:
+        out_path.write_bytes(ico)
+
+
 def main():
     site = load("site.json")
     OUT.mkdir(exist_ok=True)
@@ -2667,6 +2681,7 @@ def main():
     if site.get("custom_domain"):
         (OUT / "CNAME").write_text(site["custom_domain"], encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    write_favicon_ico(ASSETS / "favicon.png", OUT / "favicon.ico")
     record_prices(site)
     # Top up the known Amazon listing dates (they calibrate the review-age weighting) from every scrape.
     added = listing_age.update_dates(sorted((ROOT / "scrape-results").glob("*.json")))
