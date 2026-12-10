@@ -1,0 +1,229 @@
+{
+ "built": "2026-12-09",
+ "updated": "2026-12-09",
+ "request_endpoint": "https://site-requests.site-requests.workers.dev/",
+ "tagline": "Real data, ranked. No fluff, no filler.",
+ "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
+ "storefront": "https://www.amazon.com/shop/toolboxtop10?tag=toolboxtop10-20",
+ "email": "admin@toolboxtop10.com",
+ "strip": [
+  {
+   "slug": "tool-gifts-under-50",
+   "label": "Best Tool Gifts Under $50",
+   "holiday": false,
+   "from": null,
+   "until": null,
+   "theme": null,
+   "phase": null
+  },
+  {
+   "slug": "tool-gifts-under-100",
+   "label": "Best Tool Gifts Under $100",
+   "holiday": false,
+   "from": null,
+   "until": null,
+   "theme": null,
+   "phase": null
+  },
+  {
+   "slug": "money-no-object-tool-gifts",
+   "label": "Money No Object Gifts",
+   "holiday": false,
+   "from": null,
+   "until": null,
+   "theme": null,
+   "phase": null
+  },
+  {
+   "slug": "black-friday-tool-deals",
+   "label": "Cyber Monday Tool Deals 2026",
+   "holiday": true,
+   "from": "2026-11-20",
+   "until": "2026-12-06",
+   "theme": "cyber-monday",
+   "phase": null
+  },
+  {
+   "slug": "veterans-day-tool-deals",
+   "label": "Veterans Day Tool Deals 2026",
+   "holiday": true,
+   "from": "2026-11-04",
+   "until": "2026-11-16",
+   "theme": "patriotic",
+   "phase": null
+  },
+  {
+   "slug": "christmas-tool-deals",
+   "label": "Christmas Tool Deals 2026",
+   "holiday": true,
+   "from": "2026-12-18",
+   "until": "2026-12-28",
+   "theme": "christmas",
+   "phase": null
+  },
+  {
+   "slug": "new-year-tool-deals",
+   "label": "New Year Tool Deals 2027",
+   "holiday": true,
+   "from": "2026-12-25",
+   "until": "2027-01-04",
+   "theme": "new-year",
+   "phase": null
+  },
+  {
+   "slug": "presidents-day-tool-deals",
+   "label": "Presidents' Day Tool Deals 2027",
+   "holiday": true,
+   "from": "2027-02-08",
+   "until": "2027-02-22",
+   "theme": "patriotic",
+   "phase": null
+  }
+ ],
+ "hol": [
+  {
+   "from": "2026-12-18",
+   "until": "2026-12-28",
+   "theme": "christmas",
+   "note": "Merry Christmas and happy holidays from ToolboxTop10."
+  },
+  {
+   "from": "2026-12-25",
+   "until": "2027-01-04",
+   "theme": "new-year",
+   "note": "Happy New Year! Here is to new projects in 2027."
+  },
+  {
+   "from": "2027-02-08",
+   "until": "2027-02-22",
+   "theme": "patriotic",
+   "note": "Happy Presidents' Day. A long weekend is a good excuse for a garage project."
+  }
+ ],
+ "hol_colors": {
+  "patriotic": [
+   "radial-gradient(circle,rgba(255,255,255,.3) 1px,transparent 1.6px) 0 0/12px 12px,#0a3161",
+   "#fff",
+   "#b22234",
+   "#fff",
+   "#fff",
+   "repeating-linear-gradient(180deg,#b22234 0 3px,#fff 3px 6px)"
+  ],
+  "christmas": [
+   "#0b5d2a",
+   "#c8102e",
+   "#fff",
+   "#fff",
+   "#ff5a6e",
+   "repeating-linear-gradient(135deg,#c8102e 0 6px,#fff 6px 12px)"
+  ],
+  "new-year": [
+   "radial-gradient(circle,rgba(245,215,110,.75) 1px,transparent 1.6px) 0 0/14px 14px,linear-gradient(135deg,#0b0b1e,#2a1f5c)",
+   "#d4af37",
+   "#d4af37",
+   "#f5d76e",
+   "#f5d76e",
+   "none"
+  ],
+  "black-friday": [
+   "#000",
+   "#ffd400",
+   "#ffd400",
+   "#ffd400",
+   "#ffd400",
+   "none"
+  ],
+  "cyber-monday": [
+   "linear-gradient(135deg,#0f0c29,#302b63)",
+   "#ff00c8",
+   "#00e5ff",
+   "#00e5ff",
+   "#00e5ff",
+   "none"
+  ],
+  "prime-day": [
+   "linear-gradient(135deg,#0b3d91,#00a8e1)",
+   "#ffb400",
+   "#ffb400",
+   "#fff",
+   "#4fc3f7",
+   "none"
+  ],
+  "thanksgiving": [
+   "linear-gradient(135deg,#7a3e12,#c2601d)",
+   "#e8a33d",
+   "#e8a33d",
+   "#ffe8c2",
+   "#e8a33d",
+   "none"
+  ],
+  "halloween": [
+   "#1a1023",
+   "#ff8c1a",
+   "#ff8c1a",
+   "#ff8c1a",
+   "#ff8c1a",
+   "repeating-linear-gradient(135deg,#ff8c1a 0 6px,#111 6px 12px)"
+  ],
+  "valentines": [
+   "linear-gradient(135deg,#c9184a,#ff4d6d)",
+   "#ffccd5",
+   "#c9184a",
+   "#fff",
+   "#ff8fa3",
+   "none"
+  ],
+  "st-patricks": [
+   "#0b6e3a",
+   "#f5c542",
+   "#f5c542",
+   "#fff",
+   "#5fd38d",
+   "none"
+  ],
+  "easter": [
+   "linear-gradient(135deg,#ffd6e8,#cde7ff,#e2f7d0)",
+   "#b39ddb",
+   "#b39ddb",
+   "#3b2a5a",
+   "#cbb8f0",
+   "none"
+  ],
+  "mothers-day": [
+   "linear-gradient(135deg,#f8bbd0,#e1bee7)",
+   "#ec407a",
+   "#ec407a",
+   "#4a1942",
+   "#f48fb1",
+   "none"
+  ],
+  "fathers-day": [
+   "linear-gradient(135deg,#1b2a41,#324a5f)",
+   "#c08a52",
+   "#c08a52",
+   "#f2d0a4",
+   "#f2d0a4",
+   "none"
+  ],
+  "back-to-school": [
+   "#f2c200",
+   "#1d1d1d",
+   "#f2c200",
+   "#1d1d1d",
+   "#f2c200",
+   "none"
+  ],
+  "festive": [
+   "linear-gradient(135deg,#7b1e3a,#c0392b)",
+   "#f1c40f",
+   "#f1c40f",
+   "#fff",
+   "#f1c40f",
+   "none"
+  ]
+ },
+ "best_of": {
+  "slug": "best-of-2026",
+  "reveal": "2027-01-01"
+ }
+}

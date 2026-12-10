@@ -12,7 +12,7 @@
     "https://www.amazon.com/shop/toolboxtop10"
   ],
   "contact_email": "admin@toolboxtop10.com",
-  "storefront_url": "https://www.amazon.com/shop/toolboxtop10",
+  "storefront_url": "https://www.amazon.com/shop/toolboxtop10?tag=toolboxtop10-20",
   "retailers": {
     "_readme": "Non-Amazon affiliate programs. Nothing renders until enabled is true AND link_template is set. link_template is the network's deep-link pattern with {url} where the URL-encoded product page goes. Per product, add \"retailers\": {\"walmart\": \"https://www.walmart.com/ip/...\"} in the category JSON.",
     "walmart": {

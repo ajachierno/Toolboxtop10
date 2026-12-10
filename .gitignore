@@ -15,3 +15,8 @@ marketing/seo-ranking-plan.md
 marketing/pins/*.py
 marketing/pins/boards.json
 marketing/pins/batch-*.csv
+
+# React home build output (built outside OneDrive by react_home.py)
+home/node_modules/
+home/dist/
+home/dist-ssr/

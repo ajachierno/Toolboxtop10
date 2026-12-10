@@ -19,6 +19,8 @@ import price_tracker  # price-tracker hub, monthly reports and data downloads (s
 import best_of  # Best of 2026 table: live awards until the freeze, then data/best-of-2026.json (same folder)
 import request_form  # home-page request form that posts to the site-requests Worker (same folder)
 import listing_age  # review counts weighted by how long a listing has been on Amazon (same folder)
+import sys
+import react_home  # the home page (React app in home/), rebuilt from this build's data
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
@@ -2390,11 +2392,14 @@ def build_home(site, cats):
         org["email"] = site["contact_email"]
     website = {"@context": "https://schema.org", "@type": "WebSite", "name": site["brand"],
                "url": f"{base}/" if base else "", "description": site["description"]}
-    (OUT / "index.html").write_text(
-        page(site, f"{site['brand']} — {site['tagline']}", body, is_home=True,
-             canonical=f"{base}/" if base else "", structured_data=jsonld(org, website),
-             updated=max(dates), download=ALL_CSV if base else None),
-        encoding="utf-8")
+    # The public home (docs/index.html) is the React page react_home.py builds at the end of main().
+    # This classic page stays as docs/index-classic.html (noindex, canonical to the home): the React
+    # home reads its group subtitles and major-brands list, and it is the fallback if Node is missing.
+    classic = page(site, f"{site['brand']} — {site['tagline']}", body, is_home=True,
+                   canonical=f"{base}/" if base else "", structured_data=jsonld(org, website),
+                   updated=max(dates), download=ALL_CSV if base else None, noindex=True)
+    (OUT / "index-classic.html").write_text(classic, encoding="utf-8")
+    return classic
 
 
 def build_about(site, cats):
@@ -2667,7 +2672,7 @@ def main():
     cats = [build_category(site, f"{c['slug']}.json") for c in site["categories"]]
     if CSV_ROWS:
         print(f"CSV downloads: {len(cats)} page files + {ALL_CSV} ({write_all_csv()} rows)")
-    build_home(site, cats)
+    classic_home = build_home(site, cats)
     seasonal = build_seasonal(site, cats) + build_brands(site, cats)
     best = build_best_of(site, [c for c, _, _ in cats], datetime.date.today().isoformat())
     if best:  # public from best_of.REVEAL_DATE: sitemap + agent index, same as the seasonal pages
@@ -2715,6 +2720,8 @@ def main():
     # IndexNow ownership key (Bing/Yandex/Seznam/Naver); pinged by .github/workflows/indexnow.yml
     if TRACKING.get("indexnow_key"):
         (OUT / f"{TRACKING['indexnow_key']}.txt").write_text(TRACKING["indexnow_key"], encoding="utf-8")
+    # The React home last: it reads the twins, price history and classic home written above.
+    react_home.build(site, sys.modules[__name__], classic_home)
     print(f"Built {len(cats)} category page(s) + home into {OUT}")
     warn_long_names()
     for cat, overall, budget in cats:
