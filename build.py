@@ -2395,11 +2395,14 @@ def build_home(site, cats):
     # The public home (docs/index.html) is the React page react_home.py builds at the end of main().
     # This classic page stays as docs/index-classic.html (noindex, canonical to the home): the React
     # home reads its group subtitles and major-brands list, and it is the fallback if Node is missing.
-    classic = page(site, f"{site['brand']} — {site['tagline']}", body, is_home=True,
-                   canonical=f"{base}/" if base else "", structured_data=jsonld(org, website),
-                   updated=max(dates), download=ALL_CSV if base else None, noindex=True)
-    (OUT / "index-classic.html").write_text(classic, encoding="utf-8")
-    return classic
+    def classic(noindex):
+        return page(site, f"{site['brand']} — {site['tagline']}", body, is_home=True,
+                    canonical=f"{base}/" if base else "", structured_data=jsonld(org, website),
+                    updated=max(dates), download=ALL_CSV if base else None, noindex=noindex)
+    (OUT / "index-classic.html").write_text(classic(True), encoding="utf-8")
+    # Indexable copy: react_home uses it for the head tags, and writes it as docs/index.html
+    # when the React build can't run (no Node, rollback with TBT_HOME_SKIP=1).
+    return classic(False)
 
 
 def build_about(site, cats):
