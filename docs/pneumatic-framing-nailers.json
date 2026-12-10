@@ -7,7 +7,7 @@
  "title": "The 10 Best Pneumatic Framing Nailers",
  "subtitle": "Air framing nailers for studs, decks, sheathing and fencing, ranked from live Amazon data.",
  "intro": "A pneumatic framing nailer drives 2- to 3-1/2-inch nails for walls, decks, roof sheathing and fences. Most use 21-degree plastic-collated strips; some take 30-degree paper strips or 15-degree wire coils, and the angle decides which nails you can buy. We ranked 10 best-sellers on rating, review volume and features (selectable trigger, tool-free depth, dry-fire lockout and a rafter hook). They run from about $91 to $270. A framing nailer needs a compressor with around 2 to 4 CFM; see our air compressor list.",
- "data_captured": "2026-12-01",
+ "data_captured": "2026-12-10",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -84,7 +84,7 @@
    "price": 159.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 826,
+   "reviews_count": 827,
    "score": 91,
    "award": null,
    "best_for": "The NuMax feature set with a 7-year warranty and a case.",
@@ -125,11 +125,11 @@
    "price": 95.8,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 421,
+   "reviews_count": 423,
    "score": 90,
    "award": "Best Budget",
    "best_for": "Occasional framing and decks for under $100.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "The cheapest framing nailer here, with the full feature list: selectable trigger, tool-free depth, dry-fire lockout and a hardened claw tip for toe-nailing.",
    "pros": [
     "Lowest price here",
@@ -166,7 +166,7 @@
    "price": 169.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2530,
+   "reviews_count": 2538,
    "score": 88,
    "award": null,
    "best_for": "Most framing, decking and sheathing, from the pro-preferred nailer brand.",
@@ -207,7 +207,7 @@
    "price": 169.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1368,
+   "reviews_count": 1373,
    "score": 86,
    "award": null,
    "best_for": "Tight corners and paper-collated nails that don't leave plastic shards.",
@@ -248,7 +248,7 @@
    "price": 270.19,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1003,
+   "reviews_count": 1004,
    "score": 86,
    "award": "Money No Object",
    "best_for": "Daily framing crews who want the proven pro workhorse.",
@@ -289,7 +289,7 @@
    "price": 279.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 680,
+   "reviews_count": 681,
    "score": 86,
    "award": null,
    "best_for": "Sheathing and subfloors, where a big coil means fewer reloads.",
@@ -330,7 +330,7 @@
    "price": 259.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 399,
+   "reviews_count": 400,
    "score": 81,
    "award": null,
    "best_for": "Rough jobsites, where durability matters more than features.",
@@ -370,8 +370,8 @@
    "model": "DOTOOL1",
    "price": 109.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 266,
+   "rating": 4.5,
+   "reviews_count": 196,
    "score": 80,
    "award": null,
    "best_for": "Careful, one-nail-at-a-time framing on a budget.",
@@ -380,7 +380,7 @@
    "pros": [
     "Tool-free depth and jam release",
     "Aluminum body; rubber nose sleeve",
-    "4.4 stars"
+    "4.5 stars"
    ],
    "cons": [
     "Sequential trigger only",
@@ -409,7 +409,7 @@
    "name": "DEWALT 15 Degree Coil Framing Nailer (DWF83C)",
    "brand": "DEWALT",
    "model": "DWF83C",
-   "price": 228.94,
+   "price": 224.0,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 65,
@@ -490,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Freeman PFR2190 rose from $133 to $159."

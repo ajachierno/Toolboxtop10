@@ -3,9 +3,10 @@
   "title": "The 10 Best Motorcycle Lifts",
   "subtitle": "Scissor jacks, hydraulic lifts, and lift tables for motorcycles and ATVs, ranked from live Amazon data.",
   "intro": "A motorcycle lift gets both wheels off the ground for tire, chain, and suspension work. Amazon sells three kinds: crank scissor jacks around $55 to $70, foot-pedal hydraulic jacks from $125 to $450, and full lift tables near $1,600 that raise the bike to standing height. We ranked 10 on star rating, review volume, and features (hydraulic lift, included tie-downs, casters, and a lift height of 15.5 inches or more).",
-  "data_captured": "2026-11-30",
+  "data_captured": "2026-12-10",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-10", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-10", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 350 lb Dirt Bike Lift rose from $137.61 to $152.90."},
     {"date": "2026-12-09", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VIVOHOME 1,100 lb Scissor Jack dropped from $66.49 to $55.98; the Orion Motor Tech 1,100 lb Scissor Jack rose from $69.99 to $79.99."},
     {"date": "2026-12-03", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR 350 lb Dirt Bike Lift dropped from $149.99 to $137.61."},
@@ -85,8 +86,8 @@
       "price_checked": "2026-12-10",
       "price": 79.99,
       "rating": 4.5,
-      "reviews_count": 4739,
-      "bought": "50+/mo",
+      "reviews_count": 4757,
+      "bought": "100+/mo",
       "specs": {
         "type": "Scissor jack",
         "capacity": "1,100 lb",
@@ -121,8 +122,8 @@
       "price_checked": "2026-12-10",
       "price": 55.98,
       "rating": 4.6,
-      "reviews_count": 2634,
-      "bought": "200+/mo",
+      "reviews_count": 2649,
+      "bought": "300+/mo",
       "specs": {
         "type": "Scissor jack",
         "capacity": "1,100 lb",
@@ -157,7 +158,7 @@
       "price_checked": "2026-12-10",
       "price": 48.37,
       "rating": 4.7,
-      "reviews_count": 1436,
+      "reviews_count": 1453,
       "bought": "1K+/mo",
       "specs": {
         "type": "Scissor jack",
@@ -192,9 +193,9 @@
       "image": "https://m.media-amazon.com/images/I/71yC1ItfiVL._AC_SX425_.jpg",
       "price_checked": "2026-12-10",
       "price": 101.90,
-      "rating": 4.2,
-      "reviews_count": 2173,
-      "bought": "500+/mo",
+      "rating": 4.3,
+      "reviews_count": 2198,
+      "bought": "700+/mo",
       "specs": {
         "type": "Hydraulic jack",
         "capacity": "1,500 lb",
@@ -216,7 +217,7 @@
         "#2 in Amazon's Motorcycle Lifts category"
       ],
       "cons": [
-        "4.2 stars, below the scissor jacks",
+        "4.3 stars, below the scissor jacks",
         "Needs about 4.7 in. of clearance under the bike"
       ]
     },
@@ -229,8 +230,8 @@
       "price_checked": "2026-12-10",
       "price": 159.99,
       "rating": 4.3,
-      "reviews_count": 1912,
-      "bought": "100+/mo",
+      "reviews_count": 1920,
+      "bought": "200+/mo",
       "specs": {
         "type": "Hydraulic jack",
         "capacity": "1,500 lb",
@@ -301,7 +302,7 @@
       "price_checked": "2026-12-10",
       "price": 199.99,
       "rating": 4.5,
-      "reviews_count": 262,
+      "reviews_count": 263,
       "specs": {
         "type": "Hydraulic jack",
         "capacity": "1,500 lb",
@@ -334,9 +335,9 @@
       "model": "1545",
       "image": "https://m.media-amazon.com/images/I/51Eng7FKt+L._AC_SX425_.jpg",
       "price_checked": "2026-12-10",
-      "price": 476.00,
+      "price": 478.28,
       "rating": 4.5,
-      "reviews_count": 926,
+      "reviews_count": 925,
       "specs": {
         "type": "Hydraulic jack",
         "capacity": "1,500 lb",
@@ -370,7 +371,7 @@
       "price_checked": "2026-12-10",
       "price": 1589.00,
       "rating": 4.6,
-      "reviews_count": 416,
+      "reviews_count": 417,
       "specs": {
         "type": "Lift table",
         "capacity": "1,500 lb",
@@ -405,8 +406,8 @@
       "image": "https://m.media-amazon.com/images/I/71AuZysWZ0L._AC_SX425_.jpg",
       "price_checked": "2026-12-10",
       "price": 152.90,
-      "rating": 4.3,
-      "reviews_count": 1646,
+      "rating": 4.0,
+      "reviews_count": 408,
       "bought": "1K+/mo",
       "specs": {
         "type": "Dirt bike lift",

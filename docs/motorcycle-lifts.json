@@ -7,7 +7,7 @@
  "title": "The 10 Best Motorcycle Lifts",
  "subtitle": "Scissor jacks, hydraulic lifts, and lift tables for motorcycles and ATVs, ranked from live Amazon data.",
  "intro": "A motorcycle lift gets both wheels off the ground for tire, chain, and suspension work. Amazon sells three kinds: crank scissor jacks around $55 to $70, foot-pedal hydraulic jacks from $125 to $450, and full lift tables near $1,600 that raise the bike to standing height. We ranked 10 on star rating, review volume, and features (hydraulic lift, included tie-downs, casters, and a lift height of 15.5 inches or more).",
- "data_captured": "2026-11-30",
+ "data_captured": "2026-12-10",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -40,10 +40,10 @@
    "name": "OTC 1545 Ultra Low Profile Motorcycle and ATV Lift, 1,500 lb",
    "brand": "OTC",
    "model": "1545",
-   "price": 476.0,
+   "price": 478.28,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 926,
+   "reviews_count": 925,
    "score": 96,
    "award": "Best Overall",
    "best_for": "Lowered bikes and big touring bikes or baggers.",
@@ -82,7 +82,7 @@
    "price": 199.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 262,
+   "reviews_count": 263,
    "score": 92,
    "award": null,
    "best_for": "Riders who want a 16 in. lift and a 1-year warranty.",
@@ -115,43 +115,43 @@
   },
   {
    "rank": 3,
-   "asin": "B0CQ2DMK86",
-   "name": "VEVOR Hydraulic Motorcycle Lift Table, 350 lb, Wide Deck, J-Hooks, 4 Wheels, for Dirt Bikes",
+   "asin": "B0C4KQH4SC",
+   "name": "VEVOR Hydraulic Motorcycle Lift Jack, 1,500 lb, Foot-Operated, 4 Wheels",
    "brand": "VEVOR",
-   "model": "350 lb Dirt Bike Lift",
-   "price": 152.9,
+   "model": "1,500 lb Hydraulic Jack",
+   "price": 101.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1646,
-   "score": 90,
+   "reviews_count": 2198,
+   "score": 89,
    "award": null,
-   "best_for": "Dirt bikes and small ATVs you want to work on standing up.",
-   "bought_last_month": "1K+/mo",
-   "verdict": "The dirt-bike pick. It lifts a 350 lb off-road bike from 13.8 to 36 inches with a foot pedal, so you can work on it standing up.",
+   "best_for": "Foot-pedal lifting with straps and casters included.",
+   "bought_last_month": "700+/mo",
+   "verdict": "The best-selling hydraulic motorcycle jack: a foot pedal lifts 1,500 lb, it rolls under the bike on casters, and two ratchet straps come in the box.",
    "pros": [
-    "Lifts to 36 in., the highest of any jack here",
-    "Foot pedal, J-hook, and lockable casters",
-    "500+ sold a month"
+    "Foot-pedal hydraulics, no cranking",
+    "Two ratchet straps included; three-position safety pin",
+    "#2 in Amazon's Motorcycle Lifts category"
    ],
    "cons": [
-    "350 lb max: dirt bikes and small ATVs only",
-    "Starts at 13.8 in., too tall for street bikes and cruisers"
+    "4.3 stars, below the scissor jacks",
+    "Needs about 4.7 in. of clearance under the bike"
    ],
    "specs": {
-    "type": "Dirt bike lift",
-    "capacity": "350 lb",
-    "range": "13.8 to 36 in.",
+    "type": "Hydraulic jack",
+    "capacity": "1,500 lb",
+    "range": "4.7 to 15 in.",
     "operation": "Foot pedal"
    },
    "features": {
     "hydraulic": true,
-    "tie_downs": false,
+    "tie_downs": true,
     "casters": true,
-    "high_lift": true
+    "high_lift": false
    },
-   "image": "https://m.media-amazon.com/images/I/71AuZysWZ0L._AC_SX425_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CQ2DMK86?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/motorcycle-lifts.html#B0CQ2DMK86"
+   "image": "https://m.media-amazon.com/images/I/71yC1ItfiVL._AC_SX425_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0C4KQH4SC?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/motorcycle-lifts.html#B0C4KQH4SC"
   },
   {
    "rank": 4,
@@ -162,11 +162,11 @@
    "price": 159.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1912,
+   "reviews_count": 1920,
    "score": 89,
    "award": null,
    "best_for": "Hydraulic lifting with straps, if your bike clears 4.5 in.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "VIVOHOME's hydraulic jack, with a published fitment note that's worth reading: it needs 4.5 inches of ground clearance and won't fit bikes with full lower fairings.",
    "pros": [
     "Foot-pedal hydraulic lift with a three-position lock",
@@ -195,46 +195,6 @@
   },
   {
    "rank": 5,
-   "asin": "B0C4KQH4SC",
-   "name": "VEVOR Hydraulic Motorcycle Lift Jack, 1,500 lb, Foot-Operated, 4 Wheels",
-   "brand": "VEVOR",
-   "model": "1,500 lb Hydraulic Jack",
-   "price": 101.9,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 2173,
-   "score": 88,
-   "award": null,
-   "best_for": "Foot-pedal lifting with straps and casters included.",
-   "bought_last_month": "500+/mo",
-   "verdict": "The best-selling hydraulic motorcycle jack: a foot pedal lifts 1,500 lb, it rolls under the bike on casters, and two ratchet straps come in the box.",
-   "pros": [
-    "Foot-pedal hydraulics, no cranking",
-    "Two ratchet straps included; three-position safety pin",
-    "#2 in Amazon's Motorcycle Lifts category"
-   ],
-   "cons": [
-    "4.2 stars, below the scissor jacks",
-    "Needs about 4.7 in. of clearance under the bike"
-   ],
-   "specs": {
-    "type": "Hydraulic jack",
-    "capacity": "1,500 lb",
-    "range": "4.7 to 15 in.",
-    "operation": "Foot pedal"
-   },
-   "features": {
-    "hydraulic": true,
-    "tie_downs": true,
-    "casters": true,
-    "high_lift": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71yC1ItfiVL._AC_SX425_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0C4KQH4SC?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/motorcycle-lifts.html#B0C4KQH4SC"
-  },
-  {
-   "rank": 6,
    "asin": "B075HTDCJQ",
    "name": "APlusLift MT1500X 1,500 lb Air Operated 48 in. Wide Motorcycle ATV Lift Table",
    "brand": "APlusLift",
@@ -242,7 +202,7 @@
    "price": 1589.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 416,
+   "reviews_count": 417,
    "score": 88,
    "award": "Money No Object",
    "best_for": "Working on a bike or ATV at standing height.",
@@ -274,6 +234,46 @@
    "page_url": "https://toolboxtop10.com/motorcycle-lifts.html#B075HTDCJQ"
   },
   {
+   "rank": 6,
+   "asin": "B0CQ2DMK86",
+   "name": "VEVOR Hydraulic Motorcycle Lift Table, 350 lb, Wide Deck, J-Hooks, 4 Wheels, for Dirt Bikes",
+   "brand": "VEVOR",
+   "model": "350 lb Dirt Bike Lift",
+   "price": 152.9,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 408,
+   "score": 87,
+   "award": null,
+   "best_for": "Dirt bikes and small ATVs you want to work on standing up.",
+   "bought_last_month": "1K+/mo",
+   "verdict": "The dirt-bike pick. It lifts a 350 lb off-road bike from 13.8 to 36 inches with a foot pedal, so you can work on it standing up.",
+   "pros": [
+    "Lifts to 36 in., the highest of any jack here",
+    "Foot pedal, J-hook, and lockable casters",
+    "500+ sold a month"
+   ],
+   "cons": [
+    "350 lb max: dirt bikes and small ATVs only",
+    "Starts at 13.8 in., too tall for street bikes and cruisers"
+   ],
+   "specs": {
+    "type": "Dirt bike lift",
+    "capacity": "350 lb",
+    "range": "13.8 to 36 in.",
+    "operation": "Foot pedal"
+   },
+   "features": {
+    "hydraulic": true,
+    "tie_downs": false,
+    "casters": true,
+    "high_lift": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71AuZysWZ0L._AC_SX425_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CQ2DMK86?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/motorcycle-lifts.html#B0CQ2DMK86"
+  },
+  {
    "rank": 7,
    "asin": "B0C4KQGQ92",
    "name": "VEVOR Motorcycle Lift, 1,100 lb Scissor Lift Jack with Wide Deck and Safety Pin",
@@ -282,7 +282,7 @@
    "price": 48.37,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1436,
+   "reviews_count": 1453,
    "score": 77,
    "award": "Best Budget",
    "best_for": "The best-rated scissor jack at the lowest price here.",
@@ -322,11 +322,11 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 4739,
+   "reviews_count": 4757,
    "score": 76,
    "award": null,
    "best_for": "Street bikes, with the most reviews and a five-position safety bar.",
-   "bought_last_month": "50+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "The most-reviewed motorcycle lift we found, with 4,700+ ratings at 4.5 stars. A wide-deck scissor jack that cranks with the included T-handle or a 3/8-inch ratchet and locks with a safety bar in five positions.",
    "pros": [
     "4,700+ reviews at 4.5 stars",
@@ -403,11 +403,11 @@
    "price": 55.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2634,
+   "reviews_count": 2649,
    "score": 76,
    "award": null,
    "best_for": "Uneven garage floors, thanks to adjustable leveling feet.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A 4.6-star wide-deck scissor jack for about $80, with adjustable feet for uneven floors and a textured rubber pad.",
    "pros": [
     "4.6 stars across 2,500+ reviews; 600+ sold a month",
@@ -481,6 +481,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-10",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 350 lb Dirt Bike Lift rose from $137.61 to $152.90."

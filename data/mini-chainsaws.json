@@ -3,9 +3,10 @@
   "title": "The 10 Best Mini Chainsaws",
   "subtitle": "Cordless 6 and 8-inch mini chainsaws for pruning and small limbs, ranked from live Amazon data.",
   "intro": "A mini chainsaw is a light, one-handed battery saw for pruning and small branches, and one of Amazon's best-selling gift tools. We ranked 10 best-sellers from SEESII, Tietoc, Greenworks, CRAFTSMAN and others on rating, review volume and features (two batteries, auto oiling, a brushless motor and an 8-inch bar option).",
-  "data_captured": "2026-11-30",
+  "data_captured": "2026-12-10",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-10", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-09", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Tietoc MNCS-118 rose from $29.99 to $33.99; the DEJUNPIOOL JY-CH0701 rose from $59.99 to $67.99; the SEESII M8 Max rose from $49.99 to $53.99."},
     {"date": "2026-12-05", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Tietoc MNCS-118 dropped from $32.99 to $29.99."},
     {"date": "2026-12-02", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SEESII M8 Boost dropped from $99.99 to $75.99; the Tietoc MNCS-118 dropped from $35.99 to $32.99."},
@@ -88,7 +89,7 @@
       "price_checked": "2026-12-10",
       "price": 33.29,
       "rating": 4.5,
-      "reviews_count": 17579,
+      "reviews_count": 17849,
       "bought": "10K+/mo",
       "specs": {
         "bar": "6 in",
@@ -125,8 +126,8 @@
       "price_checked": "2026-12-10",
       "price": 33.99,
       "rating": 4.4,
-      "reviews_count": 20359,
-      "bought": "10K+/mo",
+      "reviews_count": 20932,
+      "bought": "20K+/mo",
       "specs": {
         "bar": "6 in",
         "battery": "Included",
@@ -140,11 +141,11 @@
         "brushless": false,
         "bar_8": false
       },
-      "verdict": "The most-reviewed mini saw here, with 20,359 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $33.99.",
+      "verdict": "The most-reviewed mini saw here, with 20,932 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $33.99.",
       "best_for": "Light pruning on a budget.",
       "skip_if": "You want brushless or an 8-inch bar.",
       "pros": [
-        "20,359 reviews",
+        "20,932 reviews",
         "Auto oiler",
         "Under $32"
       ],
@@ -160,9 +161,9 @@
       "image": "https://m.media-amazon.com/images/I/7114Tk1blaL._AC_SL1500_.jpg",
       "price_checked": "2026-12-10",
       "price": 59.99,
-      "rating": 4.4,
-      "reviews_count": 5331,
-      "bought": "3K+/mo",
+      "rating": 4.3,
+      "reviews_count": 5963,
+      "bought": "4K+/mo",
       "specs": {
         "bar": "8 in and 6 in",
         "battery": "Two 2.0Ah, included",
@@ -197,7 +198,7 @@
       "price_checked": "2026-12-10",
       "price": 53.99,
       "rating": 4.4,
-      "reviews_count": 4267,
+      "reviews_count": 4310,
       "bought": "1K+/mo",
       "specs": {
         "bar": "8 in and 6 in",
@@ -233,7 +234,7 @@
       "price_checked": "2026-12-10",
       "price": 75.99,
       "rating": 4.5,
-      "reviews_count": 17579,
+      "reviews_count": 17849,
       "bought": "1K+/mo",
       "specs": {
         "bar": "8 in",
@@ -269,8 +270,8 @@
       "price_checked": "2026-12-10",
       "price": 94.99,
       "rating": 4.5,
-      "reviews_count": 710,
-      "bought": "600+/mo",
+      "reviews_count": 720,
+      "bought": "800+/mo",
       "specs": {
         "bar": "6 in",
         "battery": "24V 2.0Ah, included",
@@ -306,8 +307,8 @@
       "price_checked": "2026-12-10",
       "price": 89.00,
       "rating": 4.6,
-      "reviews_count": 355,
-      "bought": "600+/mo",
+      "reviews_count": 359,
+      "bought": "900+/mo",
       "specs": {
         "bar": "6 in (4 in cut capacity)",
         "battery": "V20 2.0Ah, included",
@@ -340,7 +341,7 @@
       "brand": "DEJUNPIOOL", "model": "JY-CH0701",
       "image": "https://m.media-amazon.com/images/I/714wAvKyGLL._AC_SL1500_.jpg",
       "price_checked": "2026-12-10",
-      "price": 67.99, "rating": 4.4, "reviews_count": 991, "bought": "2K+/mo",
+      "price": 67.99, "rating": 4.4, "reviews_count": 1006, "bought": "2K+/mo",
       "specs": { "bar": "8 in and 6 in", "battery": "Not included (DEWALT 20V MAX)", "motor": "Brushless", "weight": "2.7 lb", "extras": "Auto-oiling, tool-free chain tensioning, 4 chains" },
       "features": { "two_batteries": false, "auto_oil": true, "brushless": true, "bar_8": true },
       "verdict": "A bare brushless saw that runs on DEWALT 20V MAX batteries and ships with both 6- and 8-inch bars' worth of chains, automatic oiling and tool-free tensioning. It's a third-party tool, not a DEWALT.",
@@ -358,8 +359,8 @@
       "price_checked": "2026-12-10",
       "price": 29.98,
       "rating": 4.4,
-      "reviews_count": 1694,
-      "bought": "600+/mo",
+      "reviews_count": 1701,
+      "bought": "1K+/mo",
       "specs": {
         "bar": "6 in",
         "battery": "1 battery, included",
@@ -379,7 +380,7 @@
       "pros": [
         "Low price",
         "Spare chain included",
-        "1,694 reviews"
+        "1,701 reviews"
       ],
       "cons": [
         "One battery",
@@ -395,7 +396,7 @@
       "price_checked": "2026-12-10",
       "price": 59.98,
       "rating": 4.5,
-      "reviews_count": 4794,
+      "reviews_count": 4805,
       "bought": "100+/mo",
       "specs": {
         "bar": "6 in",
@@ -410,12 +411,12 @@
         "brushless": false,
         "bar_8": false
       },
-      "verdict": "Saker's two-battery mini saw, rated 4.5 stars on 4,794 reviews.",
+      "verdict": "Saker's two-battery mini saw, rated 4.5 stars on 4,805 reviews.",
       "best_for": "Small pruning jobs with a spare battery.",
       "skip_if": "You want brushless or an 8-inch bar.",
       "pros": [
         "Two batteries",
-        "4,794 reviews",
+        "4,805 reviews",
         "4.5 stars"
       ],
       "cons": [
@@ -433,13 +434,13 @@
       "price_checked": "2026-12-10",
       "price": 28.49,
       "rating": 4.5,
-      "reviews_count": 118,
+      "reviews_count": 124,
       "flag": "1,000 W and 30 minutes from a 21V 2Ah battery",
       "verdict": "Its power and runtime claims can't both be true on the battery it ships with.",
       "reasons": [
         "A 21V 2,000 mAh battery holds about 42 watt-hours. Running a 1,000 W motor for the claimed 'up to 30 minutes of continuous operation' would take about 500 watt-hours, roughly 12 times what the battery holds.",
         "With the headline numbers inflated, nothing else in the listing can be compared to the SEESII and Tietoc saws, which have thousands of reviews.",
-        "It has 118 reviews; the Tietoc MNCS-118 costs the same, has an auto oiler and 19,340 reviews."
+        "It has 124 reviews; the Tietoc MNCS-124 costs the same, has an auto oiler and 19,340 reviews."
       ]
     }
   ],

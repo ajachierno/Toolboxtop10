@@ -7,7 +7,7 @@
  "title": "The 10 Best Rivet Guns",
  "subtitle": "Manual pop rivet guns and hand riveters for sheet metal, gutters, trailers and auto work, ranked from live Amazon data.",
  "intro": "A hand rivet gun sets blind (pop) rivets from one side of the work, so it joins sheet metal, gutters, trailer skins and plastic where you can't reach the back. We ranked 10 best-sellers on rating, review volume and features (1/4-inch capacity, rivets and drill bits in the box, a case and a warranty of a year or more). Most one-hand guns top out at 3/16-inch rivets; for 1/4-inch and stainless rivets, buy a long-handle two-hand riveter. They run from about $14 to $73.",
- "data_captured": "2026-12-01",
+ "data_captured": "2026-12-10",
  "audited": "2026-10-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -44,14 +44,14 @@
    "price": 27.97,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 11182,
+   "reviews_count": 11192,
    "score": 92,
    "award": "Best Overall",
    "best_for": "A first rivet gun that comes with everything to start.",
    "bought_last_month": "1K+/mo",
    "verdict": "Amazon's top-selling riveter: four tool-free nosepieces from 3/32 to 3/16 inch, 200 rivets, matching drill bits and a hard case, with a 24-month warranty.",
    "pros": [
-    "11,182 reviews; 1,000+ sold last month",
+    "11,192 reviews; 1,000+ sold last month",
     "Rivets, drill bits and case included",
     "24-month warranty"
    ],
@@ -127,11 +127,11 @@
    "price": 26.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2295,
+   "reviews_count": 2299,
    "score": 88,
    "award": null,
    "best_for": "A complete kit at a slightly lower price.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "A complete kit like the WETOLS: four color-coded nosepieces, 200 rivets, four drill bits and a carrying box, for about $3 less.",
    "pros": [
     "4.5 stars",
@@ -168,7 +168,7 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2068,
+   "reviews_count": 2078,
    "score": 88,
    "award": null,
    "best_for": "Tight spots where a longer riveter won't fit.",
@@ -210,7 +210,7 @@
    "price": 23.19,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2641,
+   "reviews_count": 2640,
    "score": 86,
    "award": null,
    "best_for": "A full kit with a warranty for a few dollars less than the WETOLS.",
@@ -252,14 +252,14 @@
    "price": 16.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 8314,
+   "reviews_count": 8346,
    "score": 84,
    "award": "Best Budget",
    "best_for": "Occasional riveting on a budget.",
    "bought_last_month": "400+/mo",
    "verdict": "An all-steel one-hand riveter with four nosepieces stored on the handle, 80 rivets and four drill bits, for about $11 less than the WETOLS kit.",
    "pros": [
-    "8,314 reviews",
+    "8,346 reviews",
     "All-steel construction",
     "Nosepieces store on the handle"
    ],
@@ -294,7 +294,7 @@
    "price": 34.85,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2900,
+   "reviews_count": 2901,
    "score": 80,
    "award": null,
    "best_for": "Large and stainless steel rivets on trailers, boats and truck bodies.",
@@ -303,7 +303,7 @@
    "pros": [
     "Sets 1/4-in stainless rivets",
     "Double compound hinges for leverage",
-    "2,900 reviews"
+    "2,901 reviews"
    ],
    "cons": [
     "No rivets or drill bits included",
@@ -335,8 +335,8 @@
    "model": "RH200SKITAM",
    "price": 21.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 2127,
+   "rating": 4.5,
+   "reviews_count": 2131,
    "score": 80,
    "award": null,
    "best_for": "Gutters, canvas and furniture work in tight spots.",
@@ -378,16 +378,16 @@
    "price": 13.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3121,
+   "reviews_count": 3127,
    "score": 79,
    "award": null,
    "best_for": "A spare riveter for the garage or truck.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "The cheapest riveter here: four nosepieces, 100 rivets and a wrench for changing the nose.",
    "pros": [
     "Cheapest pick here",
     "100 rivets included",
-    "3,121 reviews"
+    "3,127 reviews"
    ],
    "cons": [
     "Needs a wrench to change nosepieces",
@@ -500,6 +500,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the NEU MASTER NHR958 dropped from $25.99 to $23.19."

@@ -7,7 +7,7 @@
  "title": "The 10 Best Pneumatic Brad Nailers",
  "subtitle": "18-gauge air brad nailers for trim, molding and furniture, ranked from live Amazon data.",
  "intro": "A pneumatic brad nailer drives thin 18-gauge brads, 5/8 to 2 inches long, for trim, baseboard, casing and furniture. It needs an air compressor, but even a small pancake runs one, and it's lighter and much cheaper than a cordless model. We ranked 10 best-sellers on rating, review volume and features (tool-free depth adjustment, tool-free jam release, oil-free motor, selectable trigger and a case). They run from about $29 for a bare NuMax to $134 for Makita's aluminum AF506. See our air compressor list if you need one.",
- "data_captured": "2026-12-01",
+ "data_captured": "2026-12-10",
  "audited": "2026-11-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -83,17 +83,17 @@
    "name": "DEWALT Brad Nailer Kit, 18GA, 5/8-Inch to 2-Inch, Pneumatic (DWFP12231)",
    "brand": "DEWALT",
    "model": "DWFP12231",
-   "price": 100.49,
+   "price": 95.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5037,
+   "reviews_count": 5043,
    "score": 93,
    "award": null,
    "best_for": "Finish work where oil spots on the wood aren't an option.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "The most-reviewed brad nailer here: a maintenance-free (oil-free) DEWALT with tool-free depth and jam release, rear exhaust, a belt hook and a non-marring tip that stores on the tool.",
    "pros": [
-    "5,037 reviews, the most here",
+    "5,043 reviews, the most here",
     "Oil-free motor won't stain trim",
     "Tool-free depth and jam release; belt hook"
    ],
@@ -128,7 +128,7 @@
    "price": 59.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3691,
+   "reviews_count": 3707,
    "score": 92,
    "award": null,
    "best_for": "Most people: a pro-brand brad nailer with a 5-year warranty for under $70.",
@@ -171,7 +171,7 @@
    "price": 41.79,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 324,
+   "reviews_count": 326,
    "score": 89,
    "award": "Best Budget",
    "best_for": "Brads and staples from one tool, with a depth wheel.",
@@ -213,7 +213,7 @@
    "price": 39.16,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 770,
+   "reviews_count": 773,
    "score": 88,
    "award": null,
    "best_for": "Small craft and molding work with brads as short as 3/8 in.",
@@ -255,7 +255,7 @@
    "price": 134.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3737,
+   "reviews_count": 3740,
    "score": 85,
    "award": "Money No Object",
    "best_for": "Daily trim work where an aluminum body earns its price.",
@@ -264,7 +264,7 @@
    "pros": [
     "Aluminum body, magazine and cylinder",
     "Narrow nose and built-in air duster",
-    "3,737 reviews at 4.7 stars"
+    "3,740 reviews at 4.7 stars"
    ],
    "cons": [
     "$134, the most expensive here",
@@ -297,7 +297,7 @@
    "price": 37.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 3934,
+   "reviews_count": 3941,
    "score": 84,
    "award": null,
    "best_for": "A first air nailer that also staples, with 1,000 fasteners in the box.",
@@ -339,11 +339,11 @@
    "price": 38.69,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1751,
+   "reviews_count": 1762,
    "score": 84,
    "award": null,
    "best_for": "Upholstery and trim with one tool and fasteners to start.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A 2-in-1 brad nailer and stapler with a depth wheel, tool-free jam clearing and 700 fasteners. Popular for upholstery as well as trim.",
    "pros": [
     "Brads and staples",
@@ -380,17 +380,17 @@
    "model": "F50C",
    "price": 39.98,
    "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 65,
+   "rating": 4.7,
+   "reviews_count": 71,
    "score": 79,
    "award": null,
    "best_for": "DIY trim and furniture work on a tight budget.",
    "bought_last_month": "200+/mo",
-   "verdict": "A low-cost 18-gauge nailer with tool-free depth, a quick-release nose for jams, a 360-degree exhaust and a safety lock, rated 4.8 stars on 65 reviews.",
+   "verdict": "A low-cost 18-gauge nailer with tool-free depth, a quick-release nose for jams, a 360-degree exhaust and a safety lock, rated 4.7 stars on 71 reviews.",
    "pros": [
     "Tool-free depth and jam release",
     "360-degree exhaust",
-    "4.8 stars"
+    "4.7 stars"
    ],
    "cons": [
     "Contact firing only",
@@ -466,7 +466,7 @@
    "price": 47.69,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1268,
+   "reviews_count": 1269,
    "flag": "One magazine for 16 ga nails, 18 ga brads and staples",
    "verdict": "A 3-in-1 gun that tries to drive two nail gauges and staples through one nose. Buy a dedicated 18-gauge nailer here, or a separate 16-gauge finish nailer if you need one.",
    "reasons": [
@@ -503,6 +503,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

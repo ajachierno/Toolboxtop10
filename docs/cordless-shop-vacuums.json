@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Shop Vacuums",
  "subtitle": "Battery-powered wet/dry shop vacs ranked from live Amazon data, from 2-gallon jobsite vacs to a 9-gallon garage vac.",
  "intro": "A cordless shop vac handles spills, car interiors, and jobsite dust without hunting for an outlet. Most best-sellers are 2 to 2.6-gallon vacs sold as bare tools for an existing battery platform; a few come as kits with batteries. We ranked 10 on rating, review volume, and features (a HEPA-rated filter, a blower function, a brushless motor, and whether a battery is included).",
- "data_captured": "2026-12-01",
+ "data_captured": "2026-12-10",
  "audited": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -43,11 +43,11 @@
    "price": 104.49,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 447,
+   "reviews_count": 462,
    "score": 96,
    "award": "Best Overall",
    "best_for": "Anyone without a tool-battery platform who wants a cordless wet/dry vac out of the box.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "A complete kit: 2.6-gallon wet/dry vac, two 4.0Ah batteries, and a charger for $104.49. It's the pick if you don't own a battery platform and don't want to start one.",
    "pros": [
     "Two 4.0Ah batteries and a charger included",
@@ -84,14 +84,14 @@
    "name": "Milwaukee 0880-20 M18 18-Volt Cordless Wet/Dry Vacuum (Tool Only)",
    "brand": "Milwaukee",
    "model": "0880-20",
-   "price": 147.98,
+   "price": 143.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3212,
+   "reviews_count": 3217,
    "score": 89,
    "award": null,
    "best_for": "M18 owners who want a sturdy wet/dry vac with a blower port.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "Milwaukee's long-running M18 wet/dry vac in a toolbox-style body. It has the highest rating on this list among vacs with 1,000+ reviews and a 5-year warranty.",
    "pros": [
     "4.7 stars across more than 3,000 reviews",
@@ -175,7 +175,7 @@
    "price": 179.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 398,
+   "reviews_count": 404,
    "score": 84,
    "award": null,
    "best_for": "M18 owners already using PACKOUT boxes who want strong water pickup.",
@@ -212,6 +212,48 @@
   },
   {
    "rank": 5,
+   "asin": "B0HBQK35V3",
+   "name": "JESIMAIK Cordless Shop Vac, 18.5KPa Brushless Wet Dry Vacuum with 2x4.0Ah Batteries, 4.2 Gallon Tank, 3-in-1 Wet Dry",
+   "brand": "JESIMAIK",
+   "model": "Cordless Shop Vac 4.2 gal",
+   "price": 119.99,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 23,
+   "score": 84,
+   "award": null,
+   "best_for": "Buyers with no battery platform who want a big tank in a kit.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A complete kit: a brushless 4.2-gallon wet/dry vac with two 4.0Ah batteries, a charger, a washable HEPA filter, a sponge filter for wet pickup, a blower mode and a 10.5-foot hose.",
+   "pros": [
+    "Two batteries and a charger included",
+    "4.2-gallon tank, second only to the EGO (9 gal) here",
+    "Up to 80 minutes on low with two batteries, per the listing"
+   ],
+   "cons": [
+    "Its own battery system, not shared with tool brands",
+    "Warranty not listed"
+   ],
+   "specs": {
+    "capacity": "4.2 gal",
+    "battery": "2 x 4.0Ah (included)",
+    "suction": "18.5 kPa max / 12 kPa low",
+    "hose": "10.5 ft",
+    "runtime": "Up to 80 min low / 40 min high",
+    "warranty": null
+   },
+   "features": {
+    "hepa": true,
+    "blower": true,
+    "brushless": true,
+    "kit": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71k7-VgN3NL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HBQK35V3?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-shop-vacuums.html#B0HBQK35V3"
+  },
+  {
+   "rank": 6,
    "asin": "B07MHZJVM4",
    "name": "CRAFTSMAN V20 Cordless Wet/Dry Shop Vac, 2 Gallon, Tool Only (CMCV002B)",
    "brand": "CRAFTSMAN",
@@ -219,11 +261,11 @@
    "price": 95.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1360,
+   "reviews_count": 1369,
    "score": 83,
    "award": "Best Budget",
    "best_for": "CRAFTSMAN V20 owners who want a cheap, long-reach vac for the car and garage.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A 2-gallon V20 wet/dry vac with the longest hose of the 2-gallon group. At $95 it costs less than the DEWALT and Milwaukee bare vacs on the list.",
    "pros": [
     "7 ft 8 in. hose, longer than the DEWALT and Milwaukee 2-gallon vacs",
@@ -255,7 +297,7 @@
    "page_url": "https://toolboxtop10.com/cordless-shop-vacuums.html#B07MHZJVM4"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "asin": "B0CLS6VPYH",
    "name": "ReliaRoads 20V Cordless Wet/Dry Shop Vac, 2.6 Gallon, Compatible with DEWALT Batteries (Bare Tool, RCSV-20)",
    "brand": "ReliaRoads",
@@ -263,11 +305,11 @@
    "price": 71.96,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 644,
+   "reviews_count": 659,
    "score": 83,
    "award": null,
    "best_for": "DEWALT battery owners who want a wet/dry vac for under $90.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A third-party wet/dry vac built to run on DEWALT 20V MAX batteries. It's the cheapest way onto this list if you already own those batteries.",
    "pros": [
     "$71.96, one of the lowest prices on the list",
@@ -299,7 +341,7 @@
    "page_url": "https://toolboxtop10.com/cordless-shop-vacuums.html#B0CLS6VPYH"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "asin": "B00DD1UQ3Y",
    "name": "DEWALT 20V MAX Shop Vacuum Wet and Dry, 2 Gallon, Cordless and Corded, HEPA Filter, Tool Only (DCV581H)",
    "brand": "DEWALT",
@@ -343,48 +385,6 @@
    "page_url": "https://toolboxtop10.com/cordless-shop-vacuums.html#B00DD1UQ3Y"
   },
   {
-   "rank": 8,
-   "asin": "B0HBQK35V3",
-   "name": "JESIMAIK Cordless Shop Vac, 18.5KPa Brushless Wet Dry Vacuum with 2x4.0Ah Batteries, 4.2 Gallon Tank, 3-in-1 Wet Dry",
-   "brand": "JESIMAIK",
-   "model": "Cordless Shop Vac 4.2 gal",
-   "price": 119.99,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 20,
-   "score": 82,
-   "award": null,
-   "best_for": "Buyers with no battery platform who want a big tank in a kit.",
-   "bought_last_month": "100+/mo",
-   "verdict": "A complete kit: a brushless 4.2-gallon wet/dry vac with two 4.0Ah batteries, a charger, a washable HEPA filter, a sponge filter for wet pickup, a blower mode and a 10.5-foot hose.",
-   "pros": [
-    "Two batteries and a charger included",
-    "4.2-gallon tank, second only to the EGO (9 gal) here",
-    "Up to 80 minutes on low with two batteries, per the listing"
-   ],
-   "cons": [
-    "Its own battery system, not shared with tool brands",
-    "Warranty not listed"
-   ],
-   "specs": {
-    "capacity": "4.2 gal",
-    "battery": "2 x 4.0Ah (included)",
-    "suction": "18.5 kPa max / 12 kPa low",
-    "hose": "10.5 ft",
-    "runtime": "Up to 80 min low / 40 min high",
-    "warranty": null
-   },
-   "features": {
-    "hepa": true,
-    "blower": true,
-    "brushless": true,
-    "kit": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71k7-VgN3NL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0HBQK35V3?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-shop-vacuums.html#B0HBQK35V3"
-  },
-  {
    "rank": 9,
    "asin": "B0CMT9ML47",
    "name": "EGO Power+ 9 Gallon 110 CFM 56V Cordless Wet/Dry Shop Vacuum, Battery and Charger Not Included (WDV0900)",
@@ -393,11 +393,11 @@
    "price": 329.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 318,
+   "reviews_count": 319,
    "score": 81,
    "award": "Money No Object",
    "best_for": "EGO 56V owners who want a full-size garage vac without a cord.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The only full-size cordless shop vac on the list: 9 gallons, 110 CFM, a drain plug, and a wireless remote. It's the one to get if you want a garage vac with no cord at all.",
    "pros": [
     "110 CFM and 100 in. of water lift, far beyond the compact vacs",
@@ -437,7 +437,7 @@
    "price": 56.98,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 156,
+   "reviews_count": 161,
    "score": 77,
    "award": null,
    "best_for": "Quick wet or dry cleanups in a car or small shop.",
@@ -482,7 +482,7 @@
    "price": 48.97,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 407,
+   "reviews_count": 415,
    "flag": "A 0.7-liter handheld sold as a shop vacuum",
    "verdict": "It turns up in shop vac searches and calls itself a shop vacuum in its bullets, but it's a handheld car vac with a 0.7-liter bin, rated for indoor use on carpet and upholstery.",
    "reasons": [
@@ -490,7 +490,7 @@
     "The listing rates it for indoor use on carpet, upholstery and cars and never claims wet pickup, so it can't do the spill and jobsite cleanup a shop vac is for.",
     "It's a third-party body for DEWALT 20V batteries, so DEWALT doesn't warrant it. DEWALT's own bare 20V vacs are on this list."
    ],
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "900+/mo",
    "image": "https://m.media-amazon.com/images/I/71b8orPGoqL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0F3XFCPKZ?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/cordless-shop-vacuums.html#avoid-B0F3XFCPKZ"
@@ -523,6 +523,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the Vacmaster DVOM202P dropped from $69.99 to $56.98."

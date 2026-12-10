@@ -7,7 +7,7 @@
  "title": "The 10 Best MIG Welders",
  "subtitle": "Flux-core and gas MIG welders for home garages, farms and fabrication, ranked from live Amazon data.",
  "intro": "A MIG welder feeds wire through a gun to join steel quickly, the easiest kind of welding to learn. We ranked 10 best-sellers from YESWELDER, ARCCAPTAIN, Lincoln Electric, BESTMIG and FEMEROL on rating, review volume and features (gas MIG capability, 110V/220V input, spool-gun aluminum and synergic setup). Flux-core-only machines are the cheapest way to start.",
- "data_captured": "2026-11-30",
+ "data_captured": "2026-12-10",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -43,7 +43,7 @@
    "price": 499.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 200,
+   "reviews_count": 203,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Serious hobby fabricators welding thicker steel and aluminum.",
@@ -83,17 +83,17 @@
    "model": "MIG-205DS PRO",
    "price": 369.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 1478,
+   "rating": 4.6,
+   "reviews_count": 1482,
    "score": 96,
    "award": null,
    "best_for": "Fabricators who want aluminum capability without a pro price.",
-   "bought_last_month": "400+/mo",
-   "verdict": "A 200-amp YESWELDER that adds spool-gun aluminum welding to gas MIG, flux core, stick and lift TIG, with 1,478 reviews.",
+   "bought_last_month": "700+/mo",
+   "verdict": "A 200-amp YESWELDER that adds spool-gun aluminum welding to gas MIG, flux core, stick and lift TIG, with 1,482 reviews.",
    "pros": [
     "Spool gun aluminum MIG",
     "110V and 220V",
-    "4.5 stars"
+    "4.6 stars"
    ],
    "cons": [
     "Spool gun and TIG torch extra",
@@ -125,16 +125,16 @@
    "price": 369.97,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 998,
+   "reviews_count": 1001,
    "score": 96,
    "award": null,
    "best_for": "Hobbyists who want gas MIG, aluminum and 220V power in one machine.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A 200-amp, six-process welder that can take an optional spool gun for aluminum, with synergic control and pro features like crater fill and burn-back adjustment.",
    "pros": [
     "6 processes incl. spool gun",
     "110V and 220V",
-    "4.5 stars, 998 reviews"
+    "4.5 stars, 1,001 reviews"
    ],
    "cons": [
     "Spool gun and TIG torch extra"
@@ -165,11 +165,11 @@
    "price": 179.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 946,
+   "reviews_count": 951,
    "score": 90,
    "award": null,
    "best_for": "Home garages that want room to grow from flux core into gas MIG and 220V.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A versatile 160-amp machine that runs on 110V or 220V and does gas MIG, flux core, stick and lift TIG, with synergic control that sets voltage for you.",
    "pros": [
     "110V and 220V",
@@ -205,12 +205,12 @@
    "model": "MIG165",
    "price": 189.97,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 323,
+   "rating": 4.4,
+   "reviews_count": 338,
    "score": 90,
    "award": null,
    "best_for": "Garages that want gas MIG on 220V for thicker steel.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A 165-amp, dual-voltage welder with synergic and manual MIG modes and a stated 60% rated duty cycle.",
    "pros": [
     "60% rated duty cycle",
@@ -219,7 +219,7 @@
    ],
    "cons": [
     "TIG torch extra",
-    "323 reviews"
+    "338 reviews"
    ],
    "specs": {
     "amps": "165 A",
@@ -247,7 +247,7 @@
    "price": 414.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 301,
+   "reviews_count": 305,
    "score": 82,
    "award": null,
    "best_for": "Homeowners who want a name-brand MIG welder for light repairs.",
@@ -288,7 +288,7 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 469,
+   "reviews_count": 477,
    "score": 80,
    "award": "Best Budget",
    "best_for": "Beginners who want a welder and basic safety gear in one box.",
@@ -329,14 +329,14 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 3109,
+   "reviews_count": 3122,
    "score": 79,
    "award": null,
    "best_for": "Beginners who want to start welding steel cheaply, indoors or out.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "The best-selling and most-reviewed welder here: a light 110V flux-core machine with synergic control, for beginners repairing gates, trailers and farm gear.",
    "pros": [
-    "3,109 reviews; 1,000+ sold last month",
+    "3,122 reviews; 1,000+ sold last month",
     "Low price",
     "No gas bottle needed"
    ],
@@ -370,7 +370,7 @@
    "price": 328.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 594,
+   "reviews_count": 595,
    "score": 76,
    "award": null,
    "best_for": "Farm and outdoor repairs with a name-brand machine.",
@@ -452,8 +452,8 @@
    "model": "MIG-145",
    "price": 75.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 219,
+   "rating": 4.4,
+   "reviews_count": 242,
    "flag": "Says 'no extra purchases required'; TIG torch sold separately",
    "verdict": "A flux-core welder sold as a 3-in-1 'MIG' welder whose listing contradicts itself on what's in the box and offers only a 30-day money-back guarantee.",
    "reasons": [
@@ -490,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the ARCCAPTAIN MIG200 dropped from $449.99 to $369.99."

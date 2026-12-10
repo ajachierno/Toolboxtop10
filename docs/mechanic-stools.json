@@ -7,7 +7,7 @@
  "title": "The 10 Best Mechanic Stools",
  "subtitle": "Pneumatic and low rolling mechanic stools and creeper seats, ranked from live Amazon data.",
  "intro": "A rolling mechanic stool saves your knees and back on brake jobs, detailing and anything at wheel height. We ranked 10 best-sellers from Pro-LifT, MaxWorks, WEN, BIG RED, VEVOR and others on rating, review volume and features (pneumatic height, a tool tray, a 300 lb rating and five casters).",
- "data_captured": "2026-11-30",
+ "data_captured": "2026-12-10",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -43,7 +43,7 @@
    "price": 44.12,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1207,
+   "reviews_count": 1212,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Home mechanics who want the full feature set at a low price.",
@@ -83,14 +83,14 @@
    "price": 52.8,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 7465,
+   "reviews_count": 7466,
    "score": 96,
    "award": null,
    "best_for": "Brake jobs, detailing and any work at wheel height.",
    "bought_last_month": "1K+/mo",
-   "verdict": "The most-reviewed stool here: a pneumatic seat that adjusts 5 inches, five casters, a segmented tool tray and a 300 lb rating, rated 4.6 stars on 7,465 reviews.",
+   "verdict": "The most-reviewed stool here: a pneumatic seat that adjusts 5 inches, five casters, a segmented tool tray and a 300 lb rating, rated 4.6 stars on 7,466 reviews.",
    "pros": [
-    "7,465 reviews; 4.6 stars",
+    "7,466 reviews; 4.6 stars",
     "Pneumatic lift",
     "Tool tray"
    ],
@@ -123,14 +123,14 @@
    "price": 37.36,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 4584,
+   "reviews_count": 4600,
    "score": 91,
    "award": null,
    "best_for": "Anyone who wants a simple, padded rolling stool.",
    "bought_last_month": "1K+/mo",
-   "verdict": "A pneumatic stool that adjusts from 15 to 20 inches with five casters and thick padding, with 4,584 reviews.",
+   "verdict": "A pneumatic stool that adjusts from 15 to 20 inches with five casters and thick padding, with 4,600 reviews.",
    "pros": [
-    "4,584 reviews",
+    "4,600 reviews",
     "15-20 in pneumatic",
     "Five casters"
    ],
@@ -156,6 +156,47 @@
   },
   {
    "rank": 4,
+   "asin": "B0BM4C2L13",
+   "name": "DNA Motoring TOOLS-00253 Pneumatic Rolling Mechanic Stool with Tool Tray, 300 lb",
+   "brand": "DNA Motoring",
+   "model": "TOOLS-00253",
+   "price": 45.87,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 440,
+   "score": 89,
+   "award": null,
+   "best_for": "Mechanics who want a removable parts tray.",
+   "bought_last_month": "400+/mo",
+   "verdict": "A pneumatic stool with a removable tray under the seat and a 300 lb rating.",
+   "pros": [
+    "Pneumatic lift",
+    "Removable tray",
+    "300 lb"
+   ],
+   "cons": [
+    "4.2 stars",
+    "Four casters"
+   ],
+   "specs": {
+    "height": "40 to 54 cm (about 15.7 to 21.3 in)",
+    "capacity": "300 lb",
+    "casters": "4 swivel, 2.5 in",
+    "storage": "Removable tray under the seat",
+    "extras": "Foam-padded seat"
+   },
+   "features": {
+    "pneumatic": true,
+    "tool_tray": true,
+    "capacity_300": true,
+    "five_casters": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71szBhRsATL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0BM4C2L13?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/mechanic-stools.html#B0BM4C2L13"
+  },
+  {
+   "rank": 5,
    "asin": "B000COC67O",
    "name": "BIG RED TR6350 Pneumatic Rolling Mechanic Stool, Large",
    "brand": "BIG RED",
@@ -163,12 +204,12 @@
    "price": 64.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1715,
+   "reviews_count": 1716,
    "score": 88,
    "award": null,
    "best_for": "Mechanics who want a big tray.",
    "bought_last_month": "50+/mo",
-   "verdict": "A large pneumatic stool with a segmented tool tray and a heavy-duty steel frame, rated 4.7 stars on 1,715 reviews.",
+   "verdict": "A large pneumatic stool with a segmented tool tray and a heavy-duty steel frame, rated 4.7 stars on 1,716 reviews.",
    "pros": [
     "4.7 stars",
     "Large tool tray",
@@ -196,47 +237,6 @@
    "page_url": "https://toolboxtop10.com/mechanic-stools.html#B000COC67O"
   },
   {
-   "rank": 5,
-   "asin": "B0BM4C2L13",
-   "name": "DNA Motoring TOOLS-00253 Pneumatic Rolling Mechanic Stool with Tool Tray, 300 lb",
-   "brand": "DNA Motoring",
-   "model": "TOOLS-00253",
-   "price": 45.87,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 439,
-   "score": 88,
-   "award": null,
-   "best_for": "Mechanics who want a removable parts tray.",
-   "bought_last_month": "400+/mo",
-   "verdict": "A pneumatic stool with a removable tray under the seat and a 300 lb rating.",
-   "pros": [
-    "Pneumatic lift",
-    "Removable tray",
-    "300 lb"
-   ],
-   "cons": [
-    "4.1 stars",
-    "Four casters"
-   ],
-   "specs": {
-    "height": "40 to 54 cm (about 15.7 to 21.3 in)",
-    "capacity": "300 lb",
-    "casters": "4 swivel, 2.5 in",
-    "storage": "Removable tray under the seat",
-    "extras": "Foam-padded seat"
-   },
-   "features": {
-    "pneumatic": true,
-    "tool_tray": true,
-    "capacity_300": true,
-    "five_casters": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71szBhRsATL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0BM4C2L13?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/mechanic-stools.html#B0BM4C2L13"
-  },
-  {
    "rank": 6,
    "asin": "B0D1BHQD2T",
    "name": "FreekyFit Shop Stool with Backrest, Pneumatic, 300 lb (D05-B)",
@@ -245,11 +245,11 @@
    "price": 85.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 690,
+   "reviews_count": 703,
    "score": 87,
    "award": "Money No Object",
    "best_for": "Long sessions at a workbench rather than at wheel height.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "A taller workbench stool with a backrest and a thick memory foam seat that adjusts from 24.5 to 30 inches.",
    "pros": [
     "Backrest",
@@ -286,7 +286,7 @@
    "price": 59.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1516,
+   "reviews_count": 1535,
    "score": 84,
    "award": null,
    "best_for": "Mechanics who want lots of organized storage at the seat.",
@@ -327,11 +327,11 @@
    "price": 31.08,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 94,
-   "score": 81,
+   "reviews_count": 170,
+   "score": 83,
    "award": null,
    "best_for": "Low work like tires and brakes.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A low creeper seat with a three-zone tray and locknut-secured casters, rated 4.8 stars.",
    "pros": [
     "4.8 stars",
@@ -340,7 +340,7 @@
    ],
    "cons": [
     "Fixed height",
-    "Only 94 reviews"
+    "Only 170 reviews"
    ],
    "specs": {
     "height": "15 in",
@@ -368,16 +368,16 @@
    "price": 29.55,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2223,
+   "reviews_count": 2463,
    "score": 80,
    "award": "Best Budget",
    "best_for": "Wheel and brake work on a budget.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "A low, fixed-height creeper seat with a three-section tray, for about $27.",
    "pros": [
     "About $27",
     "Tool tray",
-    "2,223 reviews"
+    "2,463 reviews"
    ],
    "cons": [
     "Fixed height",
@@ -408,9 +408,9 @@
    "model": "ASLCG-New",
    "price": 29.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 180,
-   "score": 79,
+   "rating": 4.2,
+   "reviews_count": 183,
+   "score": 78,
    "award": null,
    "best_for": "Low work on a budget.",
    "bought_last_month": "300+/mo",
@@ -421,7 +421,7 @@
    ],
    "cons": [
     "Fixed height",
-    "4.3 stars"
+    "4.2 stars"
    ],
    "specs": {
     "height": "14 in",
@@ -450,7 +450,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 298,
+   "reviews_count": 314,
    "flag": "Salon stool claiming 400 lb; no tray",
    "verdict": "A small salon-style stool sold as a mechanic stool, with a weight rating higher than any purpose-built garage stool here.",
    "reasons": [
@@ -487,6 +487,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-10",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR creeper seat rose from $21.20 to $29.55."

@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "page_count": 177,
@@ -14,13 +14,13 @@
    "title": "The 10 Best 23-Gauge Pin Nailers",
    "url": "https://toolboxtop10.com/pin-nailers.html",
    "json": "https://toolboxtop10.com/pin-nailers.json",
-   "data_captured": "2026-12-01",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
     "asin": "B07K4YTZ4K",
     "name": "DEWALT DWFP2350K",
-    "price": 165.0
+    "price": 168.93
    },
    "best_budget": {
     "asin": "B0D95PXDY4",
@@ -334,7 +334,7 @@
    "title": "The 10 Best Benchtop Drill Presses",
    "url": "https://toolboxtop10.com/drill-presses.html",
    "json": "https://toolboxtop10.com/drill-presses.json",
-   "data_captured": "2026-12-01",
+   "data_captured": "2026-12-10",
    "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
@@ -1922,7 +1922,7 @@
    "title": "The 10 Best Cordless Rotary Tools",
    "url": "https://toolboxtop10.com/cordless-rotary-tools.html",
    "json": "https://toolboxtop10.com/cordless-rotary-tools.json",
-   "data_captured": "2026-12-01",
+   "data_captured": "2026-12-10",
    "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
@@ -1994,7 +1994,7 @@
    "title": "The 10 Best Cordless Shop Vacuums",
    "url": "https://toolboxtop10.com/cordless-shop-vacuums.html",
    "json": "https://toolboxtop10.com/cordless-shop-vacuums.json",
-   "data_captured": "2026-12-01",
+   "data_captured": "2026-12-10",
    "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
@@ -2130,7 +2130,7 @@
    "title": "The 10 Best Digital Multimeters",
    "url": "https://toolboxtop10.com/multimeters.html",
    "json": "https://toolboxtop10.com/multimeters.json",
-   "data_captured": "2026-11-30",
+   "data_captured": "2026-12-10",
    "audited": "2026-11-09",
    "products": 10,
    "best_overall": {
@@ -2734,7 +2734,7 @@
    "title": "The 10 Best Mechanic Creepers",
    "url": "https://toolboxtop10.com/mechanic-creepers.html",
    "json": "https://toolboxtop10.com/mechanic-creepers.json",
-   "data_captured": "2026-11-30",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2758,7 +2758,7 @@
    "title": "The 10 Best Mechanic Stools",
    "url": "https://toolboxtop10.com/mechanic-stools.html",
    "json": "https://toolboxtop10.com/mechanic-stools.json",
-   "data_captured": "2026-11-30",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2782,7 +2782,7 @@
    "title": "The 10 Best MIG Welders",
    "url": "https://toolboxtop10.com/mig-welders.html",
    "json": "https://toolboxtop10.com/mig-welders.json",
-   "data_captured": "2026-11-30",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2802,7 +2802,7 @@
    "title": "The 10 Best Mini Chainsaws",
    "url": "https://toolboxtop10.com/mini-chainsaws.html",
    "json": "https://toolboxtop10.com/mini-chainsaws.json",
-   "data_captured": "2026-11-30",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2850,13 +2850,13 @@
    "title": "The 10 Best Motorcycle Lifts",
    "url": "https://toolboxtop10.com/motorcycle-lifts.html",
    "json": "https://toolboxtop10.com/motorcycle-lifts.json",
-   "data_captured": "2026-11-30",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
     "asin": "B000OCHCIW",
     "name": "OTC 1545",
-    "price": 476.0
+    "price": 478.28
    },
    "best_budget": {
     "asin": "B0C4KQGQ92",
@@ -2874,7 +2874,7 @@
    "title": "The 10 Best Multi-Tools",
    "url": "https://toolboxtop10.com/multitools.html",
    "json": "https://toolboxtop10.com/multitools.json",
-   "data_captured": "2026-11-30",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2898,7 +2898,7 @@
    "title": "The 10 Best Narrow Crown Staplers",
    "url": "https://toolboxtop10.com/narrow-crown-staplers.html",
    "json": "https://toolboxtop10.com/narrow-crown-staplers.json",
-   "data_captured": "2026-11-30",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2918,7 +2918,7 @@
    "title": "The 10 Best Needle-Nose Pliers",
    "url": "https://toolboxtop10.com/needle-nose-pliers.html",
    "json": "https://toolboxtop10.com/needle-nose-pliers.json",
-   "data_captured": "2026-11-30",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-15",
    "products": 10,
    "best_overall": {
@@ -2942,18 +2942,18 @@
    "title": "The 10 Best Non-Contact Voltage Testers",
    "url": "https://toolboxtop10.com/voltage-testers.html",
    "json": "https://toolboxtop10.com/voltage-testers.json",
-   "data_captured": "2026-11-30",
+   "data_captured": "2026-12-10",
    "audited": "2026-11-30",
    "products": 10,
    "best_overall": {
-    "asin": "B0DCNWJKZX",
-    "name": "AstroAI VTS1000H",
-    "price": 14.99
-   },
-   "best_budget": {
     "asin": "B0C2CNC624",
     "name": "KAIWEETS HT100s",
     "price": 9.98
+   },
+   "best_budget": {
+    "asin": "B01JYCVU2Q",
+    "name": "Neoteck PM8908C",
+    "price": 9.5
    },
    "money_no_object": {
     "asin": "B07SLFX6B2",
@@ -2986,7 +2986,7 @@
    "title": "The 10 Best Oil Drain Pans",
    "url": "https://toolboxtop10.com/oil-drain-pans.html",
    "json": "https://toolboxtop10.com/oil-drain-pans.json",
-   "data_captured": "2026-11-30",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3054,7 +3054,7 @@
    "title": "The 10 Best Pipe Wrenches",
    "url": "https://toolboxtop10.com/pipe-wrenches.html",
    "json": "https://toolboxtop10.com/pipe-wrenches.json",
-   "data_captured": "2026-12-01",
+   "data_captured": "2026-12-10",
    "audited": "2026-11-14",
    "products": 10,
    "best_overall": {
@@ -3074,7 +3074,7 @@
    "title": "The 10 Best Pliers Sets",
    "url": "https://toolboxtop10.com/pliers.html",
    "json": "https://toolboxtop10.com/pliers.json",
-   "data_captured": "2026-12-01",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-14",
    "products": 10,
    "best_overall": {
@@ -3098,7 +3098,7 @@
    "title": "The 10 Best Pneumatic Brad Nailers",
    "url": "https://toolboxtop10.com/pneumatic-brad-nailers.html",
    "json": "https://toolboxtop10.com/pneumatic-brad-nailers.json",
-   "data_captured": "2026-12-01",
+   "data_captured": "2026-12-10",
    "audited": "2026-11-14",
    "products": 10,
    "best_overall": {
@@ -3122,7 +3122,7 @@
    "title": "The 10 Best Pneumatic Finish Nailers",
    "url": "https://toolboxtop10.com/pneumatic-finish-nailers.html",
    "json": "https://toolboxtop10.com/pneumatic-finish-nailers.json",
-   "data_captured": "2026-12-01",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3146,7 +3146,7 @@
    "title": "The 10 Best Pneumatic Framing Nailers",
    "url": "https://toolboxtop10.com/pneumatic-framing-nailers.html",
    "json": "https://toolboxtop10.com/pneumatic-framing-nailers.json",
-   "data_captured": "2026-12-01",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3194,7 +3194,7 @@
    "title": "The 10 Best Pry Bars",
    "url": "https://toolboxtop10.com/pry-bars.html",
    "json": "https://toolboxtop10.com/pry-bars.json",
-   "data_captured": "2026-12-01",
+   "data_captured": "2026-12-10",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -3214,7 +3214,7 @@
    "title": "The 10 Best Ratcheting Wrench Sets",
    "url": "https://toolboxtop10.com/ratcheting-wrench-sets.html",
    "json": "https://toolboxtop10.com/ratcheting-wrench-sets.json",
-   "data_captured": "2026-12-01",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3238,7 +3238,7 @@
    "title": "The 10 Best Rechargeable Work Lights",
    "url": "https://toolboxtop10.com/rechargeable-work-lights.html",
    "json": "https://toolboxtop10.com/rechargeable-work-lights.json",
-   "data_captured": "2026-12-01",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3262,7 +3262,7 @@
    "title": "The 10 Best Rivet Guns",
    "url": "https://toolboxtop10.com/rivet-guns.html",
    "json": "https://toolboxtop10.com/rivet-guns.json",
-   "data_captured": "2026-12-01",
+   "data_captured": "2026-12-10",
    "audited": "2026-10-30",
    "products": 10,
    "best_overall": {

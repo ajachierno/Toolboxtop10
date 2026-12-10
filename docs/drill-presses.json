@@ -7,7 +7,7 @@
  "title": "The 10 Best Benchtop Drill Presses",
  "subtitle": "8-inch to 12-inch benchtop drill presses for straight, repeatable holes in wood and metal, ranked from live Amazon data.",
  "intro": "A drill press drills dead-square holes to a set depth, every time, which a handheld drill can't. We ranked 10 benchtop best-sellers on rating, review volume and features (variable speed without moving belts, a laser crosshair, a work light and a digital speed readout). The big split is size: 8-inch machines with 1/2-inch chucks for small parts and hobby work, and 12-inch machines with 5/8-inch chucks and over 3 inches of spindle travel for furniture and metal. They run from about $125 for WOODSKIL's 8-inch to $600 for JET's 12-inch.",
- "data_captured": "2026-12-01",
+ "data_captured": "2026-12-10",
  "audited": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -85,7 +85,7 @@
    "price": 247.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 169,
+   "reviews_count": 170,
    "score": 95,
    "award": null,
    "best_for": "Variable speed, a laser and a light on a 10-inch press.",
@@ -127,7 +127,7 @@
    "price": 305.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 169,
+   "reviews_count": 170,
    "score": 94,
    "award": null,
    "best_for": "A 12-inch swing with variable speed for less than the 1216BVS.",
@@ -168,12 +168,12 @@
    "model": "DP9505-00",
    "price": 219.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 537,
-   "score": 83,
+   "rating": 4.3,
+   "reviews_count": 543,
+   "score": 84,
    "award": null,
    "best_for": "A brand-name 10-inch press with a laser and a 3-year warranty.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A 10-inch press from a major brand with a laser, LED light, depth stop bump-off switch and a 3-year warranty.",
    "pros": [
     "Laser alignment and LED work light",
@@ -183,7 +183,7 @@
    "cons": [
     "Belt-change speeds",
     "Spindle travel and weight aren't listed",
-    "4.2 stars"
+    "4.3 stars"
    ],
    "specs": {
     "swing": "10 in",
@@ -211,12 +211,12 @@
    "model": "4206T",
    "price": 79.76,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 822,
+   "rating": 4.6,
+   "reviews_count": 824,
    "score": 76,
    "award": "Best Budget",
    "best_for": "Small parts and occasional drilling on a tight budget.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "WEN's 8-inch cast iron press: a 2.3 A induction motor, five belt speeds from 750 to 3,200 rpm, 2 inches of spindle travel and a 6.5-inch table that bevels 45 degrees each way.",
    "pros": [
     "$79.76",
@@ -296,8 +296,8 @@
    "model": "DP103L",
    "price": 179.54,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 59,
+   "rating": 4.3,
+   "reviews_count": 73,
    "score": 72,
    "award": null,
    "best_for": "A 10-inch press with a strong motor and a work light.",
@@ -339,8 +339,8 @@
    "price": 127.7,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 91,
-   "score": 69,
+   "reviews_count": 98,
+   "score": 70,
    "award": null,
    "best_for": "A 10-inch swing on a budget.",
    "bought_last_month": "200+/mo",
@@ -381,15 +381,15 @@
    "model": "JWDP-10",
    "price": 199.0,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 18,
-   "score": 56,
+   "rating": 4.2,
+   "reviews_count": 24,
+   "score": 59,
    "award": null,
    "best_for": "A name-brand 10-inch press for a third of the JWDP-12's price.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "JET's 10-inch benchtop press: five belt speeds from 630 to 3,300 rpm, a table that tilts 45 degrees each way, and a 48.5 lb frame you can move around the shop.",
    "pros": [
-    "JET build, 4.1 stars",
+    "JET build, 4.2 stars",
     "630-3,300 rpm across 5 speeds",
     "Table tilts ±45°"
    ],
@@ -421,11 +421,11 @@
    "name": "RYOBI 10 in. 5 Speed Drill Press with EXACTLINE Alignment System",
    "brand": "RYOBI",
    "model": "DP103L-A",
-   "price": 189.99,
+   "price": 214.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 11,
-   "score": 54,
+   "rating": 4.3,
+   "reviews_count": 12,
+   "score": 56,
    "award": null,
    "best_for": "Buyers who want a name-brand 10-inch press.",
    "bought_last_month": null,
@@ -436,7 +436,7 @@
     "EXACTLINE alignment system"
    ],
    "cons": [
-    "$189.99, one of the pricier 10-inch presses here",
+    "$214.99, one of the pricier 10-inch presses here",
     "Sold by a third-party seller",
     "No spindle travel or motor amps listed"
    ],
@@ -505,6 +505,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI DP103L-A rose from $189.99 to $214.99."
+  },
   {
    "date": "2026-12-10",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR DP1006L dropped from $141.90 to $127.70."
