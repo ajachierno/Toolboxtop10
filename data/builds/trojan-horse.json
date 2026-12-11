@@ -1,0 +1,49 @@
+{
+ "slug": "trojan-horse",
+ "title": "Doug Builds the Trojan Horse",
+ "checked": "2026-12-11",
+ "hook": "Doug is a beaver and his teeth have retired, so he spent $439.53 on four tools and built a full-size Trojan horse. Nobody asked why.",
+ "extra": "Not included: one plywood horse's worth of lumber, three screws, one beaver.",
+ "total": 439.53,
+ "tools": [
+  {
+   "label": "DEWALT DCS391B Saw",
+   "model": "DCS391B 20V MAX 6-1/2 in. circular saw (tool only)",
+   "role": "cuts the plywood",
+   "price": 129.0,
+   "asin": "B007NVSTO8",
+   "review": "cordless-circular-saws"
+  },
+  {
+   "label": "EGO LB5302 Blower",
+   "model": "POWER+ LB5302 530 CFM leaf blower with 2.5Ah battery",
+   "role": "clears the sawdust",
+   "price": 199.99,
+   "asin": "B06Y52TZB2",
+   "review": "cordless-leaf-blowers"
+  },
+  {
+   "label": "DEWALT DCD771C2 Drill",
+   "model": "DCD771C2 20V MAX drill/driver kit (2 batteries + charger)",
+   "role": "drives the screws, and its batteries run the saw",
+   "price": 99.0,
+   "asin": "B00ET5VMTU",
+   "review": "cordless-drills"
+  },
+  {
+   "label": "HURRICANE Chisel Set",
+   "model": "4-piece wood chisel set, CR-V steel",
+   "role": "carves the face",
+   "price": 11.54,
+   "asin": "B07GGYNHSQ",
+   "review": "wood-chisel-sets"
+  }
+ ],
+ "notes": [
+  "The DEWALT DCS391B is sold as a bare tool with no battery. The DCD771C2 drill kit comes with two DEWALT 20V MAX batteries and a charger, and those batteries run the saw too, which is why the kit is on this list.",
+  "The EGO blower runs on EGO's own 56V batteries (one comes in this kit). They don't fit DEWALT tools, and DEWALT batteries don't fit EGO tools.",
+  "Wear eye protection with every tool here. Doug does.",
+  "Eleven minutes is a lie. A real plywood horse this size is a weekend or three."
+ ],
+ "video": ""
+}

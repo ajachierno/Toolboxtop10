@@ -2671,6 +2671,84 @@ def build_privacy(site):
     <p class="muted">Last updated {_policy_date()}.</p>""")
 
 
+def build_builds(site, today):
+    """Build-list pages for the ToolboxTop10 YouTube Shorts (data/builds/<slug>.json, written by the tool-shorts
+    pipeline, outputs/tool-shorts/pipeline/video_docs.py). Each video's end card says toolboxtop10.com/build/<slug>,
+    so the page lives at build-<slug>.html (root, where every relative link works) and build/<slug>.html redirects
+    to it. build.html lists them all and build/index.html sends /build/ there. Returns [(slug, lastmod)]."""
+    src = sorted((DATA / "builds").glob("*.json"))
+    if not src:
+        return []
+    base = f"https://{site['custom_domain']}" if site.get("custom_domain") else ""
+    (OUT / "build").mkdir(exist_ok=True)
+    link = 'style="color:var(--brand-ink);text-decoration:underline;text-underline-offset:2px"'
+
+    def redirect(target, title):
+        return (f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><title>{esc(title)}</title>\n'
+                f'<link rel="canonical" href="{esc(f"{base}/{target}" if base else "../" + target)}">\n'
+                f'<meta name="robots" content="noindex, follow">\n'
+                f'<meta http-equiv="refresh" content="0; url=../{target}">\n'
+                f'<script>location.replace("../{target}" + location.search + location.hash);</script>\n'
+                f'</head><body><p><a href="../{target}">{esc(title)}</a></p></body></html>\n')
+
+    out, cards = [], []
+    for f in src:
+        b = json.loads(f.read_text(encoding="utf-8"))
+        slug, name = b["slug"], f"build-{b['slug']}"
+        # one row per tool: name and job on the left, price and buy button on the right (phone-first: people
+        # arrive here from a Short)
+        rows = "".join(
+            f'<li style="display:flex;align-items:center;gap:12px;padding:12px 14px;margin:0 0 8px;'
+            f'background:var(--card);border:1px solid var(--line);border-radius:10px">'
+            f'<div style="flex:1;min-width:0"><b>{i}.</b> <a href="{esc(t["review"])}.html" {link}>{esc(t["label"])}</a>'
+            f'<div class="muted tiny">{esc(t["model"])}. Job in the video: {esc(t["role"])}.</div></div>'
+            f'<b style="white-space:nowrap">{money(t["price"])}</b>'
+            f'<a class="btn" href="{esc(amazon_url(t["asin"], site["affiliate_tag"], site["amazon_domain"]))}" '
+            f'target="_blank" rel="sponsored nofollow noopener">Amazon</a></li>'
+            for i, t in enumerate(b["tools"], 1))
+        video = (f'<p><a href="{esc(b["video"])}" target="_blank" rel="noopener" {link}>Watch the video on YouTube</a></p>'
+                 if b.get("video") else "")
+        body = f"""
+  <section class="lead">
+    <h1>{esc(b['title'])}: the tools</h1>
+    <p class="intro">{esc(b['hook'])} Every tool in the video, in the order it shows up. {esc(b['extra'])}</p>
+    {video}
+  </section>
+  <section>
+    <ul style="list-style:none;padding:0;margin:0">{rows}</ul>
+    <p>Total: <b>{money(b['total'])}</b> at Amazon prices checked {esc(_short_date(b['checked']))}. Each tool name links to
+    our ranking of its category, where you can compare it against nine others.</p>
+  </section>
+  <section>
+    <h2>Good to know</h2>
+    {"".join(f"<p>{esc(n)}</p>" for n in b['notes'])}
+    <p><a href="build.html" {link}>More builds from our videos</a></p>
+  </section>"""
+        (OUT / f"{name}.html").write_text(
+            page(site, f"{b['title']}: the tools and prices", body,
+                 description=f"{b['hook']} Every tool from the video with its price.",
+                 canonical=f"{base}/{name}.html" if base else None, updated=_short_date(b["checked"])),
+            encoding="utf-8")
+        (OUT / "build" / f"{slug}.html").write_text(redirect(f"{name}.html", f"{b['title']} tools"), encoding="utf-8")
+        out.append((name, b["checked"]))
+        cards.append(f'<li><a href="{name}.html" {link}><b>{esc(b["title"])}</b></a> ({money(b["total"])}): '
+                     f'{esc(b["hook"])}</li>')
+    hub = f"""
+  <section class="lead">
+    <h1>Builds from our videos</h1>
+    <p class="intro">Each of our YouTube Shorts builds something ridiculous with real tools from our rankings.
+    These pages list every tool, what it does in the video and what it costs.</p>
+  </section>
+  <section><ul>{"".join(cards)}</ul></section>"""
+    newest = max(d for _, d in out)
+    (OUT / "build.html").write_text(
+        page(site, "Builds from our videos", hub,
+             description="Every tool and price from the ToolboxTop10 YouTube Shorts.",
+             canonical=f"{base}/build.html" if base else None, updated=_short_date(newest)), encoding="utf-8")
+    (OUT / "build" / "index.html").write_text(redirect("build.html", "Builds from our videos"), encoding="utf-8")
+    return out + [("build", newest)]
+
+
 def build_redirects(site):
     """Stub pages for old URLs listed in data/redirects.json (see its _readme)."""
     path = DATA / "redirects.json"
@@ -2734,6 +2812,7 @@ def main():
     build_disclosure(site)
     build_privacy(site)
     tracker = build_price_tracker(site, cats)
+    builds = build_builds(site, datetime.date.today().isoformat())
     # sitemap.xml + robots.txt (SEO / Search Console)
     if site.get("custom_domain"):
         base = f"https://{site['custom_domain']}"
@@ -2747,6 +2826,7 @@ def main():
                    if compare_built(slug) and not COMPARE_NOINDEX]
                 + [(f"{base}/{slug}.html", "0.7", d) for slug, d in seasonal]
                 + [(f"{base}/{slug}.html", "0.7" if slug == "price-tracker" else "0.6", d) for slug, d in tracker]
+                + [(f"{base}/{slug}.html", "0.5", d) for slug, d in builds]
                 + [(f"{base}/about.html", "0.5", about_date)]
                 + [(f"{base}/{slug}.html", "0.3", POLICY_UPDATED) for slug in ("disclosure", "privacy")])
         entries = "\n".join(
@@ -2763,6 +2843,8 @@ def main():
                   for b in BRANDS if not b.get("noindex")]
                  + [{"title": slug.replace("-", " ").capitalize(), "url": f"{base}/{slug}.html"}
                     for slug, _d in seasonal if slug not in brand_slugs]
+                 + [{"title": "Builds from our YouTube Shorts" if slug == "build" else f"Video build: {slug[6:].replace('-', ' ')}",
+                     "url": f"{base}/{slug}.html"} for slug, _d in builds]
                  + [{"title": "Price tracker: tracked Amazon prices, biggest drops and rises, dataset download",
                      "url": f"{base}/price-tracker.html"}]
                  + [{"title": f"Price report {slug[-7:]}", "url": f"{base}/{slug}.html"} for slug, _d in tracker if slug != "price-tracker"]
