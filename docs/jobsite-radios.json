@@ -80,7 +80,7 @@
    "name": "DEWALT 20V MAX Bluetooth Radio, 100 ft Range, Portable for Jobsites (DCR025)",
    "brand": "DEWALT",
    "model": "DCR025",
-   "price": 259.54,
+   "price": 255.3,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2522,
@@ -320,7 +320,7 @@
    "name": "Makita XRM06B 18V LXT Lithium-Ion Cordless Bluetooth Job Site Radio",
    "brand": "Makita",
    "model": "XRM06B",
-   "price": 210.61,
+   "price": 190.08,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 901,
@@ -482,6 +482,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Makita XRM06B dropped from $210.61 to $190.08."
+  },
   {
    "date": "2026-12-10",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the RIDGID R84089B rose from $112.94 to $122.99."

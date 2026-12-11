@@ -40,7 +40,7 @@
    "name": "Milwaukee M18 FUEL Braking Die Grinder, Paddle Switch, ONE-KEY, Tool Only (2984-20)",
    "brand": "Milwaukee",
    "model": "2984-20",
-   "price": 229.0,
+   "price": 239.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 195,
@@ -80,7 +80,7 @@
    "name": "DEWALT 20V MAX Brushless Variable Speed Die Grinder, Tool Only (DCG426B)",
    "brand": "DEWALT",
    "model": "DCG426B",
-   "price": 160.0,
+   "price": 147.47,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2702,
@@ -119,7 +119,7 @@
    "name": "Milwaukee M12 FUEL 1/4\" Straight Die Grinder, Tool Only (2486-20)",
    "brand": "Milwaukee",
    "model": "2486-20",
-   "price": 189.99,
+   "price": 195.67,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 209,
@@ -199,7 +199,7 @@
    "name": "Milwaukee M12 FUEL 1/4\" Right Angle Die Grinder Kit with 2 Batteries (3485-22)",
    "brand": "Milwaukee",
    "model": "3485-22",
-   "price": 276.13,
+   "price": 294.25,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 90,
@@ -278,7 +278,7 @@
    "name": "SEESII 1/4\" Brushless Right Angle Die Grinder Kit with 2 Batteries and 23 Accessories (DG21 Pro)",
    "brand": "SEESII",
    "model": "DG21 Pro",
-   "price": 99.99,
+   "price": 109.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 73,
@@ -477,6 +477,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SEESII DG21 Pro rose from $99.99 to $109.99."
+  },
   {
    "date": "2026-12-10",
    "note": "Full audit. Amazon's old listing for the Milwaukee 2486-20 went unavailable, so the page now links to its current listing ($189.99, 4.5 stars on 209 reviews). The DEWALT DCG426B rose from $147.47 to $160."

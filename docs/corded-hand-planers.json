@@ -204,7 +204,7 @@
    "name": "Makita KP0800K 3-1/4\" Planer, with Tool Case",
    "brand": "Makita",
    "model": "KP0800K",
-   "price": 203.4,
+   "price": 202.16,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 823,
@@ -219,7 +219,7 @@
     "Tool case and guide"
    ],
    "cons": [
-    "$203.40",
+    "$202.16",
     "1-year warranty"
    ],
    "specs": {
@@ -286,7 +286,7 @@
    "name": "CRAFTSMAN Hand Planer, 6-Amp, 5/64-Inch (CMEW300)",
    "brand": "CRAFTSMAN",
    "model": "CMEW300",
-   "price": 102.97,
+   "price": 101.62,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 790,
@@ -301,7 +301,7 @@
     "10 depth steps"
    ],
    "cons": [
-    "$102.97",
+    "$101.62",
     "4.5 stars"
    ],
    "specs": {
@@ -327,7 +327,7 @@
    "name": "WOODSTARTER Corded Electric Hand Planer, 7.7 AMP 15000 RPM, Edge Guide and Dust Bag (HP15K)",
    "brand": "WOODSTARTER",
    "model": "HP15K",
-   "price": 59.99,
+   "price": 42.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 54,
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WOODSTARTER HP15K dropped from $59.99 to $42.99."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita KP0800K rose from $180.17 to $200.96."

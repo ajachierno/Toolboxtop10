@@ -41,7 +41,7 @@
    "name": "Klutch 20-Gallon Air Compressor, 2 HP, 120V",
    "brand": "Klutch",
    "model": "20-gal 2 HP",
-   "price": 249.99,
+   "price": 279.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 804,
@@ -127,7 +127,7 @@
    "name": "VEVOR 13-Gallon Air Compressor, 2HP, 4.6 SCFM@90PSI, Oil-Free, 66dB Quiet",
    "brand": "VEVOR",
    "model": "DOF1500-50V-I",
-   "price": 242.98,
+   "price": 235.9,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 265,
@@ -515,6 +515,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Klutch 20-gal 2 HP rose from $249.99 to $279.99."
+  },
   {
    "date": "2026-12-10",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Limodot LJ8120K dropped from $189.99 to $170.99."

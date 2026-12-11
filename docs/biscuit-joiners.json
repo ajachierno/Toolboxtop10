@@ -122,7 +122,7 @@
    "name": "DEWALT 6.5 Amp Biscuit Joiner Kit with Retractable 45° Notch (DW682K)",
    "brand": "DEWALT",
    "model": "DW682K",
-   "price": 229.99,
+   "price": 225.7,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2857,
@@ -243,7 +243,7 @@
    "name": "Makita PJ7000 Plate Joiner",
    "brand": "Makita",
    "model": "PJ7000",
-   "price": 259.0,
+   "price": 228.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1012,
@@ -363,7 +363,7 @@
    "name": "WOODSTARTER 8.5 Amp Biscuit Joiner with Dust Bag and 100 Biscuits",
    "brand": "WOODSTARTER",
    "model": "458618261",
-   "price": 69.99,
+   "price": 54.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 19,
@@ -486,6 +486,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WOODSTARTER 458618261 dropped from $69.99 to $54.99; the Makita PJ7000 dropped from $259 to $228.99."
+  },
   {
    "date": "2026-12-10",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCW682B rose from $239 to $265."

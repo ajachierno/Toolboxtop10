@@ -30,7 +30,7 @@
  },
  "picks": {
   "best_overall": "B0CC51Q3K2",
-  "best_budget": "B07G9X19G1",
+  "best_budget": null,
   "money_no_object": "B0DSQ5DYBR"
  },
  "products": [
@@ -81,7 +81,7 @@
    "name": "TRESDA 3000LM Rechargeable Work Light, Magnetic LED, Foldable & Portable",
    "brand": "TRESDA",
    "model": "3000 lm",
-   "price": 40.99,
+   "price": 41.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1459,
@@ -122,17 +122,17 @@
    "name": "Coquimbo 2 Pack Rechargeable Work Light, Magnetic, 5 Modes",
    "brand": "Coquimbo",
    "model": "2-pack",
-   "price": 14.99,
+   "price": 16.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 24952,
    "score": 84,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Glovebox, toolbox and stocking stuffers.",
    "bought_last_month": "20K+/mo",
    "verdict": "Two pocket-size magnetic lights for $14, the best seller here, with a hook, five modes and USB-C charging.",
    "pros": [
-    "2 lights for $14.99",
+    "2 lights for $16.99",
     "24,952 reviews; 8,000+ sold last month",
     "Magnet, hook, USB-C"
    ],
@@ -163,7 +163,7 @@
    "name": "DEWALT 20V MAX LED Work Light, Rechargeable Flashlight, Pivoting Head, Bare Tool (DCL050)",
    "brand": "DEWALT",
    "model": "DCL050",
-   "price": 49.99,
+   "price": 49.5,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 13809,
@@ -245,7 +245,7 @@
    "name": "DEWALT 20V MAX LED Work Light/Flashlight (DCL040)",
    "brand": "DEWALT",
    "model": "DCL040",
-   "price": 41.5,
+   "price": 41.95,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 11323,
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Coquimbo 2-pack rose from $14.99 to $16.99."
+  },
   {
    "date": "2026-12-10",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

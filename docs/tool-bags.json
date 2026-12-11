@@ -347,7 +347,7 @@
    "name": "CLC Custom Leathercraft 1539 Multi-Compartment 50-Pocket Tool Bag",
    "brand": "CLC",
    "model": "1539",
-   "price": 80.0,
+   "price": 100.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2682,
@@ -520,6 +520,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CLC 1539 rose from $80 to $100."
+  },
   {
    "date": "2026-12-10",
    "note": "Full audit. Replaced the Klein Tools 55421BP-14 backpack, which no longer shows in Amazon's top tool bag results, with the Veitorld STB-03 ($9.99, 4.6 stars on 891 reviews)."
