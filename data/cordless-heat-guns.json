@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Heat Guns",
   "subtitle": "Battery-powered heat guns ranked from live Amazon data: shrink tubing, vinyl, and quick heat jobs away from an outlet.",
   "intro": "A cordless heat gun runs on the same battery pack as your drill, which makes it the tool for shrink tubing on a truck, a frozen fitting in a crawlspace, or vinyl trim on a ladder. The best-sellers are mostly bare tools for DEWALT, Milwaukee, RYOBI, CRAFTSMAN, and Makita packs, plus cheaper 350-watt guns built to fit those batteries and a few all-in-one kits. We ranked 10 on rating, review volume, and features (adjustable temperature, included nozzles, a work light, and whether a battery comes in the box).",
-  "data_captured": "2026-12-04",
-  "audited": "2026-10-31",
+  "data_captured": "2026-12-11",
+  "audited": "2026-12-11",
   "changelog": [
+    {"date": "2026-12-11", "note": "Full audit. All 10 picks kept and still best-sellers. Prices, ratings and review counts re-checked."},
     {"date": "2026-12-11", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCE530P1 rose from $159.99 to $239; the Performance Tool W2082 rose from $28.99 to $33.81; the Milwaukee M18 BHG-0 dropped from $169.99 to $156."},
     {"date": "2026-12-10", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee M18 BHG-0 rose from $156 to $169.99."},
     {"date": "2026-12-09", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Performance Tool W2082 rose from $24.99 to $28.99; the WORKPRO W125372AE dropped from $39.99 to $34.99."},
@@ -94,7 +95,7 @@
       "price_checked": "2026-12-11",
       "price": 239.00,
       "rating": 4.4,
-      "reviews_count": 722,
+      "reviews_count": 725,
       "bought": "300+/mo",
       "specs": {
         "battery": "DEWALT 20V MAX 5.0Ah + charger (included)",
@@ -131,9 +132,9 @@
       "model": "DCE530B",
       "image": "https://m.media-amazon.com/images/I/71TiTiAFXkL._AC_SL1500_.jpg",
       "price_checked": "2026-12-11",
-      "price": 91.69,
+      "price": 91.99,
       "rating": 4.4,
-      "reviews_count": 6254,
+      "reviews_count": 6260,
       "bought": "3K+/mo",
       "specs": {
         "battery": "DEWALT 20V MAX (not included)",
@@ -153,7 +154,7 @@
       "best_for": "DEWALT 20V owners who want the proven, most-reviewed cordless heat gun.",
       "skip_if": "You need a low setting for delicate plastics; it has one temperature.",
       "pros": [
-        "Most-reviewed cordless heat gun on Amazon (6,254 ratings, 4.4 stars)",
+        "Most-reviewed cordless heat gun on Amazon (6,260 ratings, 4.4 stars)",
         "Up to 990°F and 6.7 CFM",
         "Light at 1.17 lb before the battery",
         "Flat and hook nozzles and an LED work light"
@@ -172,8 +173,8 @@
       "price_checked": "2026-12-11",
       "price": 156.00,
       "rating": 4.4,
-      "reviews_count": 471,
-      "bought": "200+/mo",
+      "reviews_count": 472,
+      "bought": "300+/mo",
       "specs": {
         "battery": "Milwaukee M18 (not included)",
         "temp": null,
@@ -193,7 +194,7 @@
       "skip_if": "You want published specs; this listing gives no temperature or airflow.",
       "pros": [
         "Made by Milwaukee for M18 batteries",
-        "4.4 stars over 471 ratings, 76% of them 5-star",
+        "4.4 stars over 472 ratings, 76% of them 5-star",
         "Light at 1.08 kg"
       ],
       "cons": [
@@ -209,9 +210,9 @@
       "model": "P3150",
       "image": "https://m.media-amazon.com/images/I/51X7GVIPMuL._SL1000_.jpg",
       "price_checked": "2026-12-11",
-      "price": 68.99,
+      "price": 65.00,
       "rating": 4.2,
-      "reviews_count": 1323,
+      "reviews_count": 1324,
       "bought": "600+/mo",
       "specs": {
         "battery": "RYOBI ONE+ 18V (not included)",
@@ -231,7 +232,7 @@
       "best_for": "RYOBI ONE+ owners who want a cordless heat gun for under $70.",
       "skip_if": "You want a runtime or airflow figure up front; the listing gives neither.",
       "pros": [
-        "Lowest price of the name-brand guns at $68.99",
+        "Lowest price of the name-brand guns at $65",
         "Up to 875°F, at operating temperature in under 10 seconds",
         "Deflector and concentrator nozzles included",
         "Runs on any RYOBI ONE+ 18V battery"
@@ -248,9 +249,9 @@
       "model": "CMCE530B",
       "image": "https://m.media-amazon.com/images/I/61KCPIzP8YL._AC_SL1500_.jpg",
       "price_checked": "2026-12-11",
-      "price": 113.19,
-      "rating": 4.5,
-      "reviews_count": 330,
+      "price": 119.00,
+      "rating": 4.4,
+      "reviews_count": 334,
       "bought": "100+/mo",
       "specs": {
         "battery": "CRAFTSMAN V20 (not included)",
@@ -276,7 +277,7 @@
       ],
       "cons": [
         "Up to 15 minutes of runtime is the shortest listed figure among the name brands",
-        "$113.19 bare is about $24 more than the DEWALT DCE530B"
+        "$119 bare is about $27 more than the DEWALT DCE530B"
       ]
     },
     {
@@ -288,7 +289,7 @@
       "price_checked": "2026-12-11",
       "price": 39.99,
       "rating": 4.1,
-      "reviews_count": 1089,
+      "reviews_count": 1096,
       "bought": "600+/mo",
       "specs": {
         "battery": "Fits DEWALT 20V MAX (not included)",
@@ -328,8 +329,8 @@
       "image": "https://m.media-amazon.com/images/I/51NACVw77OL._AC_SL1000_.jpg",
       "price_checked": "2026-12-11",
       "price": 229.00,
-      "rating": 4.3,
-      "reviews_count": 138,
+      "rating": 4.4,
+      "reviews_count": 140,
       "bought": "50+/mo",
       "specs": {
         "battery": "Makita 18V LXT (not included)",
@@ -368,7 +369,7 @@
       "price_checked": "2026-12-11",
       "price": 34.99,
       "rating": 4.2,
-      "reviews_count": 325,
+      "reviews_count": 338,
       "bought": "1K+/mo",
       "specs": {
         "battery": "Built-in 7.2V 4,000mAh (21700), USB-C charging",
@@ -407,7 +408,7 @@
       "image": "https://m.media-amazon.com/images/I/71hFN5In8cL._AC_SL1500_.jpg",
       "price": 53.99,
       "rating": 3.9,
-      "reviews_count": 131,
+      "reviews_count": 132,
       "bought": null,
       "specs": {
         "battery": "Makita-compatible 18V, 2 x 4.0Ah + fast charger (included)",
@@ -446,8 +447,8 @@
       "price_checked": "2026-12-11",
       "price": 43.99,
       "rating": 4.5,
-      "reviews_count": 33,
-      "bought": "200+/mo",
+      "reviews_count": 35,
+      "bought": "300+/mo",
       "specs": {
         "battery": "Fits Milwaukee M18 (not included)",
         "temp": "122-572°F / 122-1,112°F (LCD)",
@@ -474,7 +475,7 @@
       "cons": [
         "Not a Milwaukee product; it fits M18 packs only",
         "No runtime figure on the listing",
-        "Few ratings so far (33)"
+        "Few ratings so far (35)"
       ]
     }
   ],
@@ -488,7 +489,7 @@
       "price_checked": "2026-12-11",
       "price": 33.81,
       "rating": 3.5,
-      "reviews_count": 1071,
+      "reviews_count": 1073,
       "flag": "600°F max, sealed 3.6 V battery",
       "verdict": "A 3.6-volt pocket heater sold as a heat gun. It tops out at 600°F, runs 15 to 20 minutes, and the battery is built in, so it can't strip paint or thaw a pipe and it's finished when the cell wears out.",
       "reasons": [

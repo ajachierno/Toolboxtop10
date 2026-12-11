@@ -7,8 +7,8 @@
  "title": "The 10 Best Hacksaws",
  "subtitle": "High-tension, compact and mini hacksaws for cutting metal, PVC and bolts, ranked from live Amazon data.",
  "intro": "A hacksaw holds a thin blade under tension for clean, controlled cuts in metal, pipe and bolts. We ranked 10 best-sellers from LENOX, Milwaukee, CRAFTSMAN, Klein Tools and value brands on rating, review volume and features (high-tension frames, flush-cut blade angles, spare blades and blade storage).",
- "data_captured": "2026-12-09",
- "audited": "2026-10-10",
+ "data_captured": "2026-12-11",
+ "audited": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -82,14 +82,14 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 4833,
+   "reviews_count": 4834,
    "score": 87,
    "award": "Best Budget",
    "best_for": "Homeowners who want one good hacksaw.",
    "bought_last_month": "1K+/mo",
    "verdict": "The most-reviewed hacksaw here: a solid metal frame that tensions the blade to 225 lb, with 90- and 180-degree blade positions for flush cuts, for about $10.",
    "pros": [
-    "4.6 stars; 4,833 reviews",
+    "4.6 stars; 4,834 reviews",
     "About $10",
     "Flush-cut blade angle"
    ],
@@ -160,7 +160,7 @@
    "price": 24.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 555,
+   "reviews_count": 557,
    "score": 86,
    "award": null,
    "best_for": "Trades who want a pro saw for less than the LENOX.",
@@ -278,7 +278,7 @@
    "price": 29.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 72,
+   "reviews_count": 73,
    "score": 83,
    "award": null,
    "best_for": "Electricians cutting conduit and strut.",
@@ -290,7 +290,7 @@
     "30,000 psi"
    ],
    "cons": [
-    "Only 72 reviews"
+    "Only 73 reviews"
    ],
    "specs": {
     "blade": "12 in, bi-metal",
@@ -317,7 +317,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2051,
+   "reviews_count": 2053,
    "score": 80,
    "award": null,
    "best_for": "Light jobs and tight spaces.",
@@ -357,7 +357,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 137,
+   "reviews_count": 138,
    "score": 79,
    "award": null,
    "best_for": "A cheap spare for the garage.",
@@ -399,7 +399,7 @@
    "score": 76,
    "award": null,
    "best_for": "Cutting in cabinets, crawlspaces and tight runs.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A compact Milwaukee saw for tight spots, with tool-free blade changes Milwaukee says are up to 10 times faster.",
    "pros": [
     "Compact",
@@ -436,7 +436,7 @@
    "price": 19.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2526,
+   "reviews_count": 2533,
    "flag": "No frame to tension a hacksaw blade",
    "verdict": "A handle that clamps short blades, sold as a hacksaw, though it has no frame to hold a blade in tension.",
    "reasons": [
@@ -473,6 +473,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "note": "Full audit. All 10 picks kept and still best-sellers. Prices, ratings and review counts re-checked."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
