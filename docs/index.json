@@ -7,7 +7,7 @@
  "updated": "2026-12-11",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
- "page_count": 177,
+ "page_count": 178,
  "pages": [
   {
    "slug": "pin-nailers",
@@ -1800,6 +1800,30 @@
     "price": 84.99
    },
    "money_no_object": null
+  },
+  {
+   "slug": "cordless-pruning-shears",
+   "title": "The 10 Best Cordless Pruning Shears",
+   "url": "https://toolboxtop10.com/cordless-pruning-shears.html",
+   "json": "https://toolboxtop10.com/cordless-pruning-shears.json",
+   "data_captured": "2026-12-11",
+   "audited": "2026-12-11",
+   "products": 10,
+   "best_overall": {
+    "asin": "B0FJ5VPHFW",
+    "name": "SEESII CS300",
+    "price": 44.98
+   },
+   "best_budget": {
+    "asin": "B0D2L8DRJG",
+    "name": "MODOFO 1.4 in pruner",
+    "price": 42.49
+   },
+   "money_no_object": {
+    "asin": "B09YTM4F26",
+    "name": "DEWALT DCPR320B",
+    "price": 99.0
+   }
   },
   {
    "slug": "cordless-random-orbital-sanders",

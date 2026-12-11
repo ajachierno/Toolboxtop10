@@ -4,7 +4,7 @@
 
 Machine-readable data: every ranking page has a JSON twin at the same path with `.json` in place of `.html` (ranked products with ASIN, price, rating, review count, score, specs, pros, cons and the capture date). The site index is https://toolboxtop10.com/index.json. Each page links its twin with `<link rel="alternate" type="application/json">`. Links to Amazon carry our Associates tag; a purchase may earn us a commission at no extra cost to the buyer.
 
-## Rankings (177 pages)
+## Rankings (178 pages)
 
 - [The 10 Best 23-Gauge Pin Nailers](https://toolboxtop10.com/pin-nailers.html): Best Overall DEWALT DWFP2350K ($168.93); Best Budget KEENTECH KT-P635A ($52.99). Data captured 2026-12-10. JSON: https://toolboxtop10.com/pin-nailers.json
 - [The 10 Best Adjustable (Crescent) Wrenches](https://toolboxtop10.com/adjustable-wrenches.html): Best Overall Klein Tools D5072 ($29.98); Best Budget Amazon Basics 6-Inch ($9.40). Data captured 2026-12-11. JSON: https://toolboxtop10.com/adjustable-wrenches.json
@@ -87,6 +87,7 @@ Machine-readable data: every ranking page has a JSON twin at the same path with 
 - [The 10 Best Cordless Pole Saws](https://toolboxtop10.com/cordless-pole-saws.html): Best Overall Supstable S5 Sky ($122.99); Best Budget SEESII P6 Plus ($89.98). Data captured 2026-12-05. JSON: https://toolboxtop10.com/cordless-pole-saws.json
 - [The 10 Best Cordless Portable Band Saws](https://toolboxtop10.com/cordless-portable-band-saws.html): Best Overall DEWALT DCS374P2 ($544.99); Best Budget Ecarke BW2110 (M18 fit) ($139.99). Data captured 2026-12-05. JSON: https://toolboxtop10.com/cordless-portable-band-saws.json
 - [The 10 Best Cordless Pressure Washers](https://toolboxtop10.com/cordless-pressure-washers.html): Best Overall EGO HPW3204-2 ($879); Best Budget Sun Joe WA24C-LTE ($84.99). Data captured 2026-12-05. JSON: https://toolboxtop10.com/cordless-pressure-washers.json
+- [The 10 Best Cordless Pruning Shears](https://toolboxtop10.com/cordless-pruning-shears.html): Best Overall SEESII CS300 ($44.98); Best Budget MODOFO 1.4 in pruner ($42.49). Data captured 2026-12-11. JSON: https://toolboxtop10.com/cordless-pruning-shears.json
 - [The 10 Best Cordless Random Orbital Sanders](https://toolboxtop10.com/cordless-random-orbital-sanders.html): Best Overall DEWALT DCW210P1 ($187.99); Best Budget AVID POWER 20V ROS ($49.99). Data captured 2026-12-05. JSON: https://toolboxtop10.com/cordless-random-orbital-sanders.json
 - [The 10 Best Cordless Ratchets](https://toolboxtop10.com/cordless-ratchets.html): Best Overall ALLOY POWER JLBS-12V-DM03 ($84.99); Best Budget Seesii 21V ratchet ($58.99). Data captured 2026-12-05. JSON: https://toolboxtop10.com/cordless-ratchets.json
 - [The 10 Best Cordless Reciprocating Saws](https://toolboxtop10.com/cordless-reciprocating-saws.html): Best Overall BLACK+DECKER BDCR20C ($69.99); Best Budget SEESII Recip Kit ($53.99). Data captured 2026-12-09. JSON: https://toolboxtop10.com/cordless-reciprocating-saws.json
