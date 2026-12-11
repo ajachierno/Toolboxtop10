@@ -7,7 +7,7 @@
  "title": "The 10 Best Benchtop Thickness Planers",
  "subtitle": "Benchtop planers for milling rough lumber to thickness, ranked from live Amazon data.",
  "intro": "A benchtop thickness planer turns rough or uneven boards into flat, parallel stock at the exact thickness you want. We ranked 10 best-sellers from DEWALT, WEN, CRAFTSMAN, JET, RIKON and Cutech on rating, review volume and features (a helical cutterhead, two feed speeds, snipe control and 13-inch capacity). The DEWALT DW735X is the long-running favorite; helical heads cost more but cut quieter and smoother.",
- "data_captured": "2026-12-01",
+ "data_captured": "2026-12-11",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -82,14 +82,14 @@
    "price": 649.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 7539,
+   "reviews_count": 7542,
    "score": 90,
    "award": null,
    "best_for": "Serious hobby shops that mill rough lumber regularly.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "The best-selling and most-reviewed planer here. It has a two-speed gearbox, a three-knife head, fan-assisted chip ejection, an automatic carriage lock against snipe, and the X kit adds infeed and outfeed tables and a spare set of knives.",
    "pros": [
-    "7,539 reviews; 500+ sold last month",
+    "7,542 reviews; 500+ sold last month",
     "Tables and spare knives included",
     "Automatic carriage lock, 3-year warranty"
    ],
@@ -122,7 +122,7 @@
    "price": 769.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2229,
+   "reviews_count": 2233,
    "score": 90,
    "award": null,
    "best_for": "Buyers who find the DW735 cheaper than the DW735X at the time they shop.",
@@ -130,7 +130,7 @@
    "verdict": "The same DW735 planer without the tables and spare knives of the X kit. At this capture both listed at the same price, so the DW735X is the better buy.",
    "pros": [
     "Same planer as the DW735X",
-    "2,229 reviews"
+    "2,233 reviews"
    ],
    "cons": [
     "No tables or spare knives",
@@ -204,7 +204,7 @@
    "score": 87,
    "award": null,
    "best_for": "Woodworkers who want a spiral head's smoother finish and easier blade care on a budget.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The cheapest 13-inch helical-style planer here: a spiral cutterhead with 26 staggered, rotatable HSS inserts, a 13-inch width and an onboard removal gauge.",
    "pros": [
     "Spiral head with 26 rotatable inserts",
@@ -240,7 +240,7 @@
    "price": 604.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 94,
+   "reviews_count": 95,
    "score": 87,
    "award": null,
    "best_for": "Woodworkers who want helical and two speeds for less than JET or RIKON.",
@@ -251,7 +251,7 @@
     "13 in width"
    ],
    "cons": [
-    "94 reviews",
+    "95 reviews",
     "HSS inserts"
    ],
    "specs": {
@@ -359,7 +359,7 @@
    "price": 384.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1521,
+   "reviews_count": 1524,
    "score": 76,
    "award": null,
    "best_for": "First-time planer buyers milling pine and poplar.",
@@ -367,7 +367,7 @@
    "verdict": "A budget brand-name planer with a two-knife head on ball bearings and reversible high-carbon steel knives.",
    "pros": [
     "One of the lowest-priced brand-name planers here",
-    "1,521 reviews; 4.6 stars"
+    "1,524 reviews; 4.6 stars"
    ],
    "cons": [
     "Two knives",
@@ -398,7 +398,7 @@
    "price": 296.12,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 528,
+   "reviews_count": 529,
    "score": 76,
    "award": "Best Budget",
    "best_for": "Occasional planing on a budget.",
@@ -406,7 +406,7 @@
    "verdict": "A basic WEN planer with two reversible blades and a 12.5-inch width for boards up to 6 inches thick.",
    "pros": [
     "Low price",
-    "4.6 stars, 528 reviews"
+    "4.6 stars, 529 reviews"
    ],
    "cons": [
     "Two knives",
@@ -475,6 +475,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-01",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

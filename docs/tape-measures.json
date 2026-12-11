@@ -7,7 +7,7 @@
  "title": "The 10 Best Tape Measures",
  "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
  "intro": "We pulled the best-selling retractable steel tape measures on Amazon — jobsite workhorses, value classics, and a few clever niche designs — then scored each one on a single 100-point scale built from its star rating, review volume, value, and the features that actually matter: blade standout, an auto-lock or thumb lock, a magnetic hook, easy-read fractions, and double-sided printing. Soft sewing tapes and laser gadgets are a different tool; this list is the metal tape that lives in your pocket.",
- "data_captured": "2026-12-01",
+ "data_captured": "2026-12-11",
  "audited": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -43,7 +43,7 @@
    "price": 13.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2371,
+   "reviews_count": 2387,
    "score": 90,
    "award": "Best Overall",
    "best_for": "Solo measuring with a magnetic hook and markings on both edges.",
@@ -85,16 +85,16 @@
    "price": 14.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 16422,
+   "reviews_count": 16433,
    "score": 88,
    "award": null,
    "best_for": "Anyone who wants the blade to stay out without holding a lock.",
-   "bought_last_month": "8K+/mo",
+   "bought_last_month": "9K+/mo",
    "verdict": "Amazon's top-ranked tape measure right now: a 25-foot self-locking tape with fractions printed on the blade and a rubber overmold. CRAFTSMAN rates it accurate to 1/16 inch per 10 feet.",
    "pros": [
     "Self-locking blade",
     "Fractions printed on the blade",
-    "4.7 stars on 16,422 reviews",
+    "4.7 stars on 16,433 reviews",
     "2K+ bought last month"
    ],
    "cons": [
@@ -127,11 +127,11 @@
    "price": 11.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1717,
+   "reviews_count": 1746,
    "score": 88,
    "award": null,
    "best_for": "A magnetic hook and fractions for about $12.",
-   "bought_last_month": "5K+/mo",
+   "bought_last_month": "6K+/mo",
    "verdict": "The value magnetic pick. A 1-inch nylon-coated blade with a magnetic hook, 1/8-inch fractions, and a 7.2-foot standout, all wrapped in a rubber case — most of what the pricier tapes offer for around twelve dollars.",
    "pros": [
     "Magnetic hook for solo measuring",
@@ -169,7 +169,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 17128,
+   "reviews_count": 17143,
    "score": 83,
    "award": null,
    "best_for": "Most people: a self-locking 25 ft tape for about $10.",
@@ -211,7 +211,7 @@
    "price": 7.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3786,
+   "reviews_count": 3801,
    "score": 82,
    "award": "Best Budget",
    "best_for": "A cheap everyday 25 ft tape with metric and imperial scales.",
@@ -253,11 +253,11 @@
    "price": 18.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2754,
+   "reviews_count": 2793,
    "score": 81,
    "award": null,
    "best_for": "A 13 ft standout from a known brand for about $19.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "The trusted-name value tape. Craftsman's 25-footer has a 13-foot standout, alternating-color fractions printed on the blade, and a heavy rubber over-mold — a lot of tape for thirteen dollars from a brand most people already know. One of the best-selling tapes on Amazon.",
    "pros": [
     "13-foot standout for a mid-priced tape",
@@ -295,11 +295,11 @@
    "price": 26.5,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1141,
+   "reviews_count": 1154,
    "score": 81,
    "award": "Money No Object",
    "best_for": "Electricians and metal-stud framing.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "Milwaukee's compact wide-blade tape: a 1-inch blade with up to 15 feet of reach, a magnetic hook that grabs EMT and steel studs, and a five-point reinforced frame.",
    "pros": [
     "Up to 15 ft standout",
@@ -335,11 +335,11 @@
    "price": 7.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 210,
+   "reviews_count": 225,
    "score": 81,
    "award": null,
    "best_for": "A cheap 25 ft tape that's easy to find in a drawer.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "A 25-foot CRAFTSMAN tape in a high-visibility green case, with fractions printed on the blade in alternating colors and heights. The listing doesn't give standout or a real blade width.",
    "pros": [
     "$7.98",
@@ -372,14 +372,14 @@
    "name": "Amazon Basics Retractable Tape Measure, 16 ft, SAE & Metric",
    "brand": "Amazon Basics",
    "model": "16 ft",
-   "price": 5.61,
+   "price": 5.97,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 8592,
+   "reviews_count": 8714,
    "score": 78,
    "award": null,
    "best_for": "The kitchen drawer, the car or a starter kit, for under $6.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The cheapest tape worth buying. Under six dollars for a 16-foot blade with both SAE and metric scales, a belt clip, and a molded impact-resistant case. It's the tape to keep in a kitchen drawer, a car, or a starter kit.",
    "pros": [
     "Cheapest pick on the list",
@@ -414,10 +414,10 @@
    "name": "STANLEY FATMAX Tape Measure, 25-Foot (33-725)",
    "brand": "STANLEY",
    "model": "33-725",
-   "price": 24.0,
+   "price": 24.5,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 8708,
+   "reviews_count": 8722,
    "score": 76,
    "award": null,
    "best_for": "Framing and general carpentry where standout matters.",
@@ -426,7 +426,7 @@
    "pros": [
     "11 ft standout",
     "Limited lifetime warranty",
-    "8,708 reviews at 4.6 stars"
+    "8,722 reviews at 4.6 stars"
    ],
    "cons": [
     "No magnetic hook",
@@ -458,7 +458,7 @@
    "price": 21.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 363,
+   "reviews_count": 379,
    "flag": "\"About\" 25 ft: the listing's own 7.5 m is 24.6 ft",
    "verdict": "Five tapes for under $20 sounds like a deal, but the listing hedges on the one number a tape measure has to get right. The Komelon SL2825 on this page is a real 25-footer for $9.99, and the Amazon Basics 16-foot tape is $5.84.",
    "reasons": [
@@ -500,6 +500,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-11",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the STANLEY 33-725 rose from $21.13 to $24."

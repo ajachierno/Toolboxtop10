@@ -7,7 +7,7 @@
  "title": "The 10 Best Air Ratchets",
  "subtitle": "1/4, 3/8 and 1/2-inch pneumatic ratchets for engine bays and fast fastener run-down, ranked from live Amazon data.",
  "intro": "An air ratchet spins nuts and bolts on and off far faster than a hand ratchet once they're broken loose, and it fits where an impact gun won't. We ranked 10 best-sellers on rating, review volume and features (70+ ft-lbs of torque, a variable-speed throttle, a 360-degree exhaust and a weight of 2.6 lbs or less). Most are 3/8-inch drive; 1/4-inch palm ratchets get under dashboards, and 1/2-inch drives suit bigger fasteners. They run from about $31 for Dynamic Power's 3/8-inch to $191 for Ingersoll Rand's 109XPA.",
- "data_captured": "2026-12-02",
+ "data_captured": "2026-12-11",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -43,7 +43,7 @@
    "price": 137.94,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 533,
+   "reviews_count": 532,
    "score": 85,
    "award": "Best Overall",
    "best_for": "Daily mechanic use.",
@@ -84,7 +84,7 @@
    "price": 129.88,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 533,
+   "reviews_count": 532,
    "score": 85,
    "award": null,
    "best_for": "Running 1/2-inch sockets without adapters.",
@@ -122,11 +122,11 @@
    "name": "Ingersoll Rand 109XPA 3/8\" Drive Air Ratchet Wrench",
    "brand": "Ingersoll Rand",
    "model": "109XPA",
-   "price": 214.29,
+   "price": 189.97,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 628,
-   "score": 82,
+   "rating": 4.7,
+   "reviews_count": 629,
+   "score": 83,
    "award": "Money No Object",
    "best_for": "Heavy professional use where reach matters.",
    "bought_last_month": null,
@@ -137,7 +137,7 @@
     "Extended reach"
    ],
    "cons": [
-    "$214.29",
+    "$189.97",
     "3.1 lbs"
    ],
    "specs": {
@@ -207,7 +207,7 @@
    "price": 42.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 190,
+   "reviews_count": 192,
    "score": 82,
    "award": "Best Budget",
    "best_for": "A budget ratchet with a 360° exhaust.",
@@ -289,7 +289,7 @@
    "price": 32.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 919,
+   "reviews_count": 920,
    "score": 80,
    "award": null,
    "best_for": "Occasional use on a budget.",
@@ -297,7 +297,7 @@
    "verdict": "The cheapest ratchet here and one of the most reviewed: a basic reversible 3/8-inch for about $31.",
    "pros": [
     "$32.99",
-    "919 reviews at 4.4 stars",
+    "920 reviews at 4.4 stars",
     "2.6 lbs"
    ],
    "cons": [
@@ -412,14 +412,14 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1021,
+   "reviews_count": 1022,
    "score": 76,
    "award": null,
    "best_for": "Engine repair and general garage use.",
    "bought_last_month": "50+/mo",
    "verdict": "The most-reviewed air ratchet here: Ingersoll Rand's general-purpose 3/8-inch with a heat-treated head, 55 ft-lbs and 170 rpm.",
    "pros": [
-    "1,021 reviews at 4.6 stars",
+    "1,022 reviews at 4.6 stars",
     "Heat-treated head",
     "55 ft-lb, 170 rpm"
    ],
@@ -454,7 +454,7 @@
    "price": 31.47,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 427,
+   "reviews_count": 431,
    "flag": "Lowest rating; torque claim above Ingersoll Rand's",
    "verdict": "A $31 ratchet claiming more torque than the brand-name ones and rating worst. For the same money, the Dynamic Power has 919 reviews at 4.5 stars.",
    "reasons": [
@@ -491,6 +491,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Ingersoll Rand 109XPA dropped from $214.29 to $189.97."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Astro Pneumatic 1111A rose from $45.99 to $55.97."

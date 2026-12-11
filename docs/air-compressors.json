@@ -7,7 +7,7 @@
  "title": "The 10 Best Air Compressors",
  "subtitle": "Pancake, portable and upright shop compressors for nailers, tires and air tools, ranked from live Amazon data.",
  "intro": "A shop air compressor stores air in a tank so it can run nail guns, inflate tires, blow off parts and power air tools. The number that matters most is airflow (CFM at 90 PSI): small pancakes run brad and finish nailers, and bigger tanks with more CFM keep up with framing nailers, impact wrenches and spray guns. We ranked 10 best-sellers on rating, review volume and features (4+ CFM, 150+ PSI, quiet operation, wheels and an accessory kit). They run from about $140 for a 2-gallon hot dog to $400 for a 29-gallon upright. Tire inflators are left out.",
- "data_captured": "2026-12-02",
+ "data_captured": "2026-12-11",
  "audited": "2026-11-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -44,11 +44,11 @@
    "price": 279.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 804,
+   "reviews_count": 818,
    "score": 88,
    "award": "Best Overall",
    "best_for": "Garage air tools: impact wrenches, framing nailers and blow guns.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A 20-gallon garage compressor on big rubber wheels: 175 PSI and 4.2 SCFM for impact wrenches, framing nailers and longer air-tool runs, with a 2-year warranty.",
    "pros": [
     "20-gallon tank, 175 PSI",
@@ -87,11 +87,11 @@
    "price": 379.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 804,
+   "reviews_count": 818,
    "score": 88,
    "award": "Money No Object",
    "best_for": "Continuous air tools and spray painting on household 120V power.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "The biggest compressor here that still runs on a normal 120V outlet: 29 gallons, 5.1 SCFM and 175 PSI, on flat-free tires. It keeps up with continuous air-tool use and spray painting.",
    "pros": [
     "29 gallons and 5.1 SCFM, the most here",
@@ -130,11 +130,11 @@
    "price": 235.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 265,
+   "reviews_count": 272,
    "score": 87,
    "award": null,
    "best_for": "Air tools in an attached garage, where 66 dB keeps the peace.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A quiet 13-gallon compressor rated at 66 dB, with 4.6 SCFM and 7-inch wheels. Quiet enough for an attached garage or basement shop.",
    "pros": [
     "66 dB, the quietest here",
@@ -173,7 +173,7 @@
    "price": 170.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 957,
+   "reviews_count": 964,
    "score": 86,
    "award": null,
    "best_for": "Quiet indoor nailing and inflation, with a hose and fittings included.",
@@ -260,11 +260,11 @@
    "price": 189.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 343,
+   "reviews_count": 344,
    "score": 84,
    "award": null,
    "best_for": "Starting from nothing: a pancake with a 25 ft hose and fittings included.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "The best-selling pancake here: 150 PSI, a 6-gallon tank, dual couplers and a 25 ft hose with a blow gun, tire chuck and gauge in the box.",
    "pros": [
     "4.6 stars, the best rating here",
@@ -303,7 +303,7 @@
    "price": 257.14,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 921,
+   "reviews_count": 922,
    "score": 78,
    "award": null,
    "best_for": "Trim carpenters carrying a compressor from room to room.",
@@ -340,6 +340,93 @@
   },
   {
    "rank": 8,
+   "asin": "B0H829K3TN",
+   "name": "Limodot Quiet Oil-Free Air Compressor, 6 Gallon, 150 PSI, 68 dB, with 25 ft Hose and 13-Piece Kit",
+   "brand": "Limodot",
+   "model": "6-gal 150 PSI quiet",
+   "price": 199.99,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 16,
+   "score": 76,
+   "award": null,
+   "best_for": "Quiet nailing and inflation in a garage or indoors, with a hose and fittings in the box.",
+   "bought_last_month": "200+/mo",
+   "verdict": "A 6-gallon oil-free compressor with a 68 dB induction motor, 150 PSI max and 2.9 CFM at 90 PSI. It comes with wheels, a 25 ft hose and a 13-piece accessory kit.",
+   "pros": [
+    "68 dB induction motor",
+    "150 PSI max",
+    "Wheels, 25 ft hose and 13-piece kit"
+   ],
+   "cons": [
+    "2.9 CFM at 90 PSI",
+    "Weight not listed",
+    "Only 16 reviews so far"
+   ],
+   "specs": {
+    "tank": "6 gal",
+    "cfm": "2.9 CFM",
+    "psi": "150 PSI",
+    "hp": "1.2 HP",
+    "noise": "68 dB",
+    "weight": null
+   },
+   "features": {
+    "high_cfm": false,
+    "high_psi": true,
+    "quiet": true,
+    "wheels": true,
+    "accessory_kit": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71-LyO-YkpL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0H829K3TN?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-compressors.html#B0H829K3TN"
+  },
+  {
+   "rank": 9,
+   "asin": "B0DLKSR6LD",
+   "name": "CRAFTSMAN 2 Gallon Portable Air Compressor, 1/3HP, Max 125 PSI, Oil-Free, 10-Piece Accessory Kit",
+   "brand": "CRAFTSMAN",
+   "model": "CMXECXA0200244A",
+   "price": 139.99,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 259,
+   "score": 75,
+   "award": null,
+   "best_for": "Carrying around: a 19 lb compressor for trim nailers and tires.",
+   "bought_last_month": "700+/mo",
+   "verdict": "A 19 lb, 2-gallon hot-dog compressor with a hose and accessory kit, small enough to carry up a ladder for trim work or keep in the car.",
+   "pros": [
+    "19 lbs, the lightest here",
+    "Hose and 10-piece accessory kit",
+    "Two quick couplers"
+   ],
+   "cons": [
+    "1/3 HP and no published CFM",
+    "4.0 stars, the lowest here"
+   ],
+   "specs": {
+    "tank": "2 gal hot dog",
+    "cfm": null,
+    "psi": "125 PSI",
+    "hp": "1/3 HP",
+    "noise": null,
+    "weight": "19 lb"
+   },
+   "features": {
+    "high_cfm": false,
+    "high_psi": false,
+    "quiet": false,
+    "wheels": false,
+    "accessory_kit": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71uBNzpLCzL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DLKSR6LD?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-compressors.html#B0DLKSR6LD"
+  },
+  {
+   "rank": 10,
    "asin": "B0FYCLKJQT",
    "name": "CRAFTSMAN 6-Gal 150 PSI Oil-Free Pancake Air Compressor with 25-ft Hose (CMXECXA0210641C)",
    "brand": "CRAFTSMAN",
@@ -347,11 +434,11 @@
    "price": 219.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 59,
+   "reviews_count": 60,
    "score": 75,
    "award": null,
    "best_for": "Brad and finish nailers, tires and blow-off around the home shop.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "A 6-gallon pancake from a name brand: 150 PSI, 2.6 SCFM at 90 PSI, two quick couplers and a low-voltage start motor at 30.8 lbs. This listing adds a 25-ft hose.",
    "pros": [
     "150 PSI from a 6-gallon pancake",
@@ -380,93 +467,6 @@
    "image": "https://m.media-amazon.com/images/I/71BKvCvcqiL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FYCLKJQT?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/air-compressors.html#B0FYCLKJQT"
-  },
-  {
-   "rank": 9,
-   "asin": "B0DLKSR6LD",
-   "name": "CRAFTSMAN 2 Gallon Portable Air Compressor, 1/3HP, Max 125 PSI, Oil-Free, 10-Piece Accessory Kit",
-   "brand": "CRAFTSMAN",
-   "model": "CMXECXA0200244A",
-   "price": 139.99,
-   "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 248,
-   "score": 74,
-   "award": null,
-   "best_for": "Carrying around: a 19 lb compressor for trim nailers and tires.",
-   "bought_last_month": "600+/mo",
-   "verdict": "A 19 lb, 2-gallon hot-dog compressor with a hose and accessory kit, small enough to carry up a ladder for trim work or keep in the car.",
-   "pros": [
-    "19 lbs, the lightest here",
-    "Hose and 10-piece accessory kit",
-    "Two quick couplers"
-   ],
-   "cons": [
-    "1/3 HP and no published CFM",
-    "3.9 stars, the lowest here"
-   ],
-   "specs": {
-    "tank": "2 gal hot dog",
-    "cfm": null,
-    "psi": "125 PSI",
-    "hp": "1/3 HP",
-    "noise": null,
-    "weight": "19 lb"
-   },
-   "features": {
-    "high_cfm": false,
-    "high_psi": false,
-    "quiet": false,
-    "wheels": false,
-    "accessory_kit": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71uBNzpLCzL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DLKSR6LD?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/air-compressors.html#B0DLKSR6LD"
-  },
-  {
-   "rank": 10,
-   "asin": "B0H829K3TN",
-   "name": "Limodot Quiet Oil-Free Air Compressor, 6 Gallon, 150 PSI, 68 dB, with 25 ft Hose and 13-Piece Kit",
-   "brand": "Limodot",
-   "model": "6-gal 150 PSI quiet",
-   "price": 199.99,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 10,
-   "score": 73,
-   "award": null,
-   "best_for": "Quiet nailing and inflation in a garage or indoors, with a hose and fittings in the box.",
-   "bought_last_month": "200+/mo",
-   "verdict": "A 6-gallon oil-free compressor with a 68 dB induction motor, 150 PSI max and 2.9 CFM at 90 PSI. It comes with wheels, a 25 ft hose and a 13-piece accessory kit.",
-   "pros": [
-    "68 dB induction motor",
-    "150 PSI max",
-    "Wheels, 25 ft hose and 13-piece kit"
-   ],
-   "cons": [
-    "2.9 CFM at 90 PSI",
-    "Weight not listed",
-    "Only 10 reviews so far"
-   ],
-   "specs": {
-    "tank": "6 gal",
-    "cfm": "2.9 CFM",
-    "psi": "150 PSI",
-    "hp": "1.2 HP",
-    "noise": "68 dB",
-    "weight": null
-   },
-   "features": {
-    "high_cfm": false,
-    "high_psi": true,
-    "quiet": true,
-    "wheels": true,
-    "accessory_kit": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71-LyO-YkpL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H829K3TN?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/air-compressors.html#B0H829K3TN"
   }
  ],
  "avoid": [
@@ -477,14 +477,14 @@
    "model": "MZB-1100H-50-A",
    "price": 219.99,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 50,
+   "rating": 4.0,
+   "reviews_count": 53,
    "flag": "Claims 14.83 CFM and 3 HP from a 110V outlet",
    "verdict": "A 13-gallon compressor sold on an airflow figure no 110V compressor can deliver. The VEVOR 13-gallon costs about $16 more, publishes a believable 4.6 SCFM, and is rated 66 dB.",
    "reasons": [
     "The spec table claims 14.83 CFM and 3 HP. The 2.5 HP, 29-gallon Klutch on this page delivers 5.1 SCFM on the same household power; a standard 120V circuit can't run a motor that makes three times that.",
     "The bullet points promise \"high airflow\" but never give a CFM figure at 90 PSI, the number that tells you which tools it can run.",
-    "It's rated 3.9 stars, the lowest of any compressor we considered, and its 115 PSI maximum is lower than every pick here."
+    "It's rated 4.0 stars, the lowest of any compressor we considered, and its 115 PSI maximum is lower than every pick here."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/717HNKvPg2L._AC_SL1500_.jpg",
@@ -515,6 +515,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-11",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Klutch 20-gal 2 HP rose from $249.99 to $279.99."

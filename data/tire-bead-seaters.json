@@ -3,9 +3,10 @@
   "title": "The 10 Best Tire Bead Seaters",
   "subtitle": "Tank and handheld bead blasters for seating stubborn tubeless tires, ranked from live Amazon data.",
   "intro": "A bead seater stores a tank of compressed air and dumps it into the gap between a tubeless tire and the rim in one blast, snapping the bead into place when an air chuck can't. Amazon's best-sellers are 5-gallon tanks and handheld blasters from about $55 to $110, with pro tools from TSI and LAUCO above $200. We ranked 10 on star rating, review volume, and features (pressure gauge, safety valve, a CE or ASME-certified tank, and a push-button trigger).",
-  "data_captured": "2026-12-01",
+  "data_captured": "2026-12-11",
   "audited": "2026-11-15",
   "changelog": [
+    {"date": "2026-12-11", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-10", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR XJC-019 rose from $59.31 to $65.90."},
     {"date": "2026-12-02", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the TUFFIOM 5 Gallon Bead Seater rose from $57.79 to $79.19."},
     {"date": "2026-12-01", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -82,8 +83,8 @@
       "price_checked": "2026-12-11",
       "price": 65.90,
       "rating": 4.5,
-      "reviews_count": 819,
-      "bought": "300+/mo",
+      "reviews_count": 829,
+      "bought": "500+/mo",
       "specs": {
         "tank": "5 gal, aluminum alloy",
         "max_psi": "145 psi",
@@ -118,8 +119,8 @@
       "price_checked": "2026-12-11",
       "price": 59.23,
       "rating": 4.5,
-      "reviews_count": 819,
-      "bought": "900+/mo",
+      "reviews_count": 829,
+      "bought": "2K+/mo",
       "specs": {
         "tank": "2.1 gal, steel",
         "max_psi": "120 psi",
@@ -151,14 +152,14 @@
       "brand": "higehio", "model": "5 Gallon",
       "image": "https://m.media-amazon.com/images/I/61qqPqh22SL._AC_SL1500_.jpg",
       "price_checked": "2026-12-11",
-      "price": 69.99, "rating": 4.2, "reviews_count": 69, "bought": null,
+      "price": 69.99, "rating": 4.3, "reviews_count": 70, "bought": null,
       "specs": { "tank": "5 gal, carbon steel", "max_psi": "145 psi", "operating": "87 to 116 psi", "tires": "Up to 24.5 in." },
       "features": { "gauge": true, "safety_valve": true, "certified_tank": false, "push_button": false },
       "verdict": "A 5-gallon, 2.5 mm carbon-steel bead seater with a gauge, an angled nozzle lip and an automatic safety valve, rated 145 PSI max for tires up to 24.5 inches.",
       "best_for": "Seating car, truck and tractor tires up to 24.5 in.",
       "skip_if": "You want a trigger release; this one opens with a valve.",
       "pros": ["Automatic safety valve", "Gauge", "2.5 mm carbon steel, powder-coated"],
-      "cons": ["69 reviews", "Amazon shows low stock"]
+      "cons": ["70 reviews", "Amazon shows low stock"]
     },
     {
       "asin": "B0D84J33T2",
@@ -169,8 +170,8 @@
       "price_checked": "2026-12-11",
       "price": 109.95,
       "rating": 4.0,
-      "reviews_count": 726,
-      "bought": "400+/mo",
+      "reviews_count": 730,
+      "bought": "500+/mo",
       "specs": {
         "tank": "3.2 gal, steel",
         "max_psi": "116 psi",
@@ -241,7 +242,7 @@
       "price_checked": "2026-12-11",
       "price": 77.96,
       "rating": 4.4,
-      "reviews_count": 1151,
+      "reviews_count": 1156,
       "bought": "100+/mo",
       "specs": {
         "tank": "5 gal, steel",
@@ -275,9 +276,9 @@
       "model": "5 Gallon Bead Seater",
       "image": "https://m.media-amazon.com/images/I/61KjfMqy7VL._AC_SX425_.jpg",
       "price_checked": "2026-12-11",
-      "price": 72.86,
+      "price": 67.99,
       "rating": 4.5,
-      "reviews_count": 556,
+      "reviews_count": 559,
       "specs": {
         "tank": "5 gal, steel",
         "max_psi": "Safety valve at 0.8 MPa (116 psi)",
@@ -295,7 +296,7 @@
       "skip_if": "You need tire fit listed by rim size, not \"12R and under.\"",
       "pros": [
         "Safety valve vents at 0.8 MPa (116 psi)",
-        "4.5 stars across 556 reviews",
+        "4.5 stars across 559 reviews",
         "Pressure gauge and carry handle"
       ],
       "cons": [
@@ -309,10 +310,10 @@
       "brand": "SCITOO", "model": "2.1 Gallon",
       "image": "https://m.media-amazon.com/images/I/615BFrYEfQL._AC_SL1500_.jpg",
       "price_checked": "2026-12-11",
-      "price": 53.99, "rating": 4.2, "reviews_count": 90, "bought": "50+/mo",
+      "price": 53.99, "rating": 4.1, "reviews_count": 92, "bought": "50+/mo",
       "specs": { "tank": "2.1 gal, steel", "max_psi": null, "operating": "87 to 116 psi", "tires": "Car, truck and ATV" },
       "features": { "gauge": false, "safety_valve": false, "certified_tank": false, "push_button": true },
-      "verdict": "A compact 8-liter steel bead seater you hold in one hand and fire with a trigger. Runs at 90 to 116 PSI.",
+      "verdict": "A compact 8-liter steel bead seater you hold in one hand and fire with a trigger. Runs at 92 to 116 PSI.",
       "best_for": "Occasional bead seating on cars, light trucks and ATVs.",
       "skip_if": "You want a gauge or safety valve; the listing mentions neither.",
       "pros": ["$53.99, one of the cheapest picks here", "Trigger release", "13.7 lb"],

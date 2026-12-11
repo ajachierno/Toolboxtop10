@@ -7,7 +7,7 @@
  "title": "The 10 Best Bench Grinders",
  "subtitle": "6-inch and 8-inch bench grinders for sharpening, shaping and cleaning up metal, ranked from live Amazon data.",
  "intro": "A bench grinder spins two abrasive wheels for sharpening mower blades, chisels and drill bits, shaping metal and cleaning rust with a wire wheel. We ranked 10 best-sellers on rating, review volume and features (a cast iron base or body, a work light, and a slow speed for sharpening without burning the edge). Standard grinders run about 3,450 rpm; low-speed 1,750 rpm models are made for woodworking tools. They run from about $49 for WEN's 6-inch to $470 for JET's 8-inch with a wire wheel.",
- "data_captured": "2026-12-02",
+ "data_captured": "2026-12-11",
  "audited": "2026-10-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -41,9 +41,9 @@
    "model": "TDS-200C4HL",
    "price": 206.8,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 328,
-   "score": 96,
+   "rating": 4.7,
+   "reviews_count": 330,
+   "score": 97,
    "award": "Best Overall",
    "best_for": "Woodturners and carvers sharpening gouges, or anyone moving to CBN wheels.",
    "bought_last_month": "50+/mo",
@@ -82,7 +82,7 @@
    "price": 181.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 467,
+   "reviews_count": 468,
    "score": 90,
    "award": null,
    "best_for": "One grinder for both sharpening and metal work.",
@@ -122,11 +122,11 @@
    "price": 63.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 207,
+   "reviews_count": 215,
    "score": 89,
    "award": "Best Budget",
    "best_for": "A heavier 6-inch grinder with a light.",
-   "bought_last_month": "50+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.",
    "pros": [
     "Cast iron body, steel base, rubber feet",
@@ -166,7 +166,7 @@
    "score": 88,
    "award": null,
    "best_for": "Mixed sharpening and grinding on a 6-inch grinder.",
-   "bought_last_month": "50+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "WEN's variable-speed 6-inch grinder: dial it down to 2,000 rpm for sharpening or up to 3,400 for grinding, with a flexible work light.",
    "pros": [
     "Variable 2,000-3,400 rpm",
@@ -202,7 +202,7 @@
    "price": 94.29,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 269,
+   "reviews_count": 272,
    "score": 84,
    "award": null,
    "best_for": "Sharpening chisels, plane irons and turning tools.",
@@ -322,7 +322,7 @@
    "price": 299.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 108,
+   "reviews_count": 109,
    "score": 77,
    "award": null,
    "best_for": "A cast iron 6-inch for wire-brushing and grinding in a metal shop.",
@@ -402,11 +402,11 @@
    "price": 56.06,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 739,
+   "reviews_count": 742,
    "score": 75,
    "award": null,
    "best_for": "Sharpening mower blades, knives and drill bits on a budget.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "WEN's basic 6-inch grinder: 36- and 60-grit wheels, pivoting tool rests, eye guards and a 2-year warranty. It's the cheapest grinder here.",
    "pros": [
     "Pivoting tool rests",
@@ -443,7 +443,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 82,
+   "reviews_count": 86,
    "flag": "No eye shields or tool rests listed; 3-in wheels",
    "verdict": "A 3-inch hobby grinder sold for jobs it isn't built for. For about $16 more, the WEN BG4260 has 6-inch wheels, eye guards, tool rests and a 2-year warranty.",
    "reasons": [
@@ -480,6 +480,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the JET JBG-6W dropped from $339 to $299.99."

@@ -3,9 +3,10 @@
   "title": "The 10 Best Benchtop Thickness Planers",
   "subtitle": "Benchtop planers for milling rough lumber to thickness, ranked from live Amazon data.",
   "intro": "A benchtop thickness planer turns rough or uneven boards into flat, parallel stock at the exact thickness you want. We ranked 10 best-sellers from DEWALT, WEN, CRAFTSMAN, JET, RIKON and Cutech on rating, review volume and features (a helical cutterhead, two feed speeds, snipe control and 13-inch capacity). The DEWALT DW735X is the long-running favorite; helical heads cost more but cut quieter and smoother.",
-  "data_captured": "2026-12-01",
+  "data_captured": "2026-12-11",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-11", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-01", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-11-28", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Cutech 40700H dropped from $499.99 to $395.24."},
     {"date": "2026-11-27", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DW735X dropped from $754.99 to $649."},
@@ -80,8 +81,8 @@
       "price_checked": "2026-12-11",
       "price": 649.00,
       "rating": 4.7,
-      "reviews_count": 7539,
-      "bought": "300+/mo",
+      "reviews_count": 7542,
+      "bought": "400+/mo",
       "specs": {
         "width": "13 in",
         "cutterhead": "3 knives",
@@ -98,7 +99,7 @@
       "best_for": "Serious hobby shops that mill rough lumber regularly.",
       "skip_if": "You want a helical head; this uses straight knives.",
       "pros": [
-        "7,539 reviews; 500+ sold last month",
+        "7,542 reviews; 500+ sold last month",
         "Tables and spare knives included",
         "Automatic carriage lock, 3-year warranty"
       ],
@@ -152,7 +153,7 @@
       "price_checked": "2026-12-11",
       "price": 384.00,
       "rating": 4.6,
-      "reviews_count": 1521,
+      "reviews_count": 1524,
       "bought": "50+/mo",
       "specs": {
         "width": "12.25 in",
@@ -171,7 +172,7 @@
       "skip_if": "You need it now; Amazon listed it as shipping in 1 to 2 months when we checked.",
       "pros": [
         "One of the lowest-priced brand-name planers here",
-        "1,521 reviews; 4.6 stars"
+        "1,524 reviews; 4.6 stars"
       ],
       "cons": [
         "Two knives",
@@ -188,7 +189,7 @@
       "price": 417.00,
       "rating": 4.7,
       "reviews_count": 747,
-      "bought": "100+/mo",
+      "bought": "200+/mo",
       "specs": {
         "width": "13 in",
         "cutterhead": "Spiral, 26 HSS inserts",
@@ -223,7 +224,7 @@
       "price_checked": "2026-12-11",
       "price": 296.12,
       "rating": 4.6,
-      "reviews_count": 528,
+      "reviews_count": 529,
       "specs": {
         "width": "12.5 in",
         "cutterhead": "2 knives",
@@ -241,7 +242,7 @@
       "skip_if": "You want a smoother finish; spiral or three-knife planers do better.",
       "pros": [
         "Low price",
-        "4.6 stars, 528 reviews"
+        "4.6 stars, 529 reviews"
       ],
       "cons": [
         "Two knives",
@@ -257,7 +258,7 @@
       "price_checked": "2026-12-11",
       "price": 769.00,
       "rating": 4.7,
-      "reviews_count": 2229,
+      "reviews_count": 2233,
       "specs": {
         "width": "13 in",
         "cutterhead": "3 knives",
@@ -275,7 +276,7 @@
       "skip_if": "The DW735X is the same price; it includes more.",
       "pros": [
         "Same planer as the DW735X",
-        "2,229 reviews"
+        "2,233 reviews"
       ],
       "cons": [
         "No tables or spare knives",
@@ -291,7 +292,7 @@
       "price_checked": "2026-12-11",
       "price": 604.99,
       "rating": 4.5,
-      "reviews_count": 94,
+      "reviews_count": 95,
       "specs": {
         "width": "13 in",
         "cutterhead": "Spiral, 26 HSS inserts",
@@ -312,7 +313,7 @@
         "13 in width"
       ],
       "cons": [
-        "94 reviews",
+        "95 reviews",
         "HSS inserts"
       ]
     },

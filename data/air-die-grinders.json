@@ -3,9 +3,10 @@
   "title": "The 10 Best Air Die Grinders",
   "subtitle": "Right-angle and straight pneumatic die grinders for weld cleanup, porting and deburring, ranked from live Amazon data.",
   "intro": "An air die grinder runs 18,000 to 27,000 rpm off shop air for as long as your compressor keeps up, in a body that weighs about a pound. We ranked 10 best-sellers from Ingersoll Rand, Chicago Pneumatic, AIRCAT, WORKPRO, TOOLPEAK and NEIKO on rating, review volume and features (a safety throttle, a speed regulator, rear exhaust and a spindle lock). The list mixes right-angle and straight models, from under $20 to $165.",
-  "data_captured": "2026-12-02",
+  "data_captured": "2026-12-11",
   "audited": "2026-12-02",
   "changelog": [
+    {"date": "2026-12-11", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {
       "date": "2026-12-02",
       "note": "Page published with 10 ranked picks and 1 tool to avoid."
@@ -79,8 +80,8 @@
       "price_checked": "2026-12-11",
       "price": 56.98,
       "rating": 4.6,
-      "reviews_count": 2612,
-      "bought": "900+/mo",
+      "reviews_count": 2617,
+      "bought": "1K+/mo",
       "specs": {
         "head": "Right angle",
         "speed": "20,000 rpm",
@@ -99,7 +100,7 @@
       "best_for": "Mechanics and fabricators who need a right-angle head for weld cleanup and porting in tight spots.",
       "skip_if": "You want variable speed on the tool itself; the listing doesn't claim any.",
       "pros": [
-        "4.6 stars on 2,612 reviews",
+        "4.6 stars on 2,617 reviews",
         "900+ sold last month",
         "Self-locking throttle",
         "Rear exhaust blows away from the work"
@@ -119,7 +120,7 @@
       "price": 43.99,
       "rating": 4.6,
       "reviews_count": 1765,
-      "bought": "900+/mo",
+      "bought": "1K+/mo",
       "specs": {
         "head": "Straight",
         "speed": "27,000 rpm",
@@ -157,8 +158,8 @@
       "price_checked": "2026-12-11",
       "price": 74.99,
       "rating": 4.6,
-      "reviews_count": 2251,
-      "bought": "600+/mo",
+      "reviews_count": 2256,
+      "bought": "500+/mo",
       "specs": {
         "head": "Right angle",
         "speed": "21,000 rpm",
@@ -177,7 +178,7 @@
       "best_for": "Shops that use metric and inch burrs and want one angle grinder for both.",
       "skip_if": "You'd rather have exhaust air leave from the back; this one exhausts out the front.",
       "pros": [
-        "4.6 stars on 2,251 reviews",
+        "4.6 stars on 2,256 reviews",
         "600+ sold last month",
         "1/4 in and 6 mm collets in the box",
         "1.02 lb"
@@ -234,7 +235,7 @@
       "price_checked": "2026-12-11",
       "price": 67.98,
       "rating": 4.7,
-      "reviews_count": 1022,
+      "reviews_count": 1025,
       "bought": "100+/mo",
       "specs": {
         "head": "Right angle",
@@ -254,7 +255,7 @@
       "best_for": "Work in tight engine bays and frames where a shorter head fits.",
       "skip_if": "You need more than 0.3 hp for heavy stock removal.",
       "pros": [
-        "4.7 stars on 1,022 reviews",
+        "4.7 stars on 1,025 reviews",
         "Built-in regulator to turn the speed down",
         "Safety throttle lever",
         "Under 1 lb"
@@ -272,7 +273,7 @@
       "price_checked": "2026-12-11",
       "price": 90.57,
       "rating": 4.7,
-      "reviews_count": 325,
+      "reviews_count": 326,
       "bought": "50+/mo",
       "specs": {
         "head": "Straight",
@@ -312,7 +313,7 @@
       "price": 111.18,
       "rating": 4.8,
       "reviews_count": 417,
-      "bought": "50+/mo",
+      "bought": "100+/mo",
       "specs": {
         "head": "Right angle",
         "speed": "18,000 rpm",
@@ -350,8 +351,8 @@
       "price_checked": "2026-12-11",
       "price": 27.16,
       "rating": 4.5,
-      "reviews_count": 846,
-      "bought": "200+/mo",
+      "reviews_count": 848,
+      "bought": "300+/mo",
       "specs": {
         "head": "Straight",
         "speed": "25,000 rpm",
@@ -389,7 +390,7 @@
       "price_checked": "2026-12-11",
       "price": 35.58,
       "rating": 4.6,
-      "reviews_count": 1049,
+      "reviews_count": 1058,
       "bought": "500+/mo",
       "specs": {
         "head": "Right angle",
@@ -409,7 +410,7 @@
       "best_for": "Rust, paint and weld-blending jobs where you want discs in the box and a speed regulator.",
       "skip_if": "You only run carbide burrs; the discs add nothing for you.",
       "pros": [
-        "4.6 stars on 1,049 reviews",
+        "4.6 stars on 1,058 reviews",
         "500+ sold last month",
         "22 sanding discs included",
         "Speed regulator"
@@ -469,7 +470,7 @@
       "price_checked": "2026-12-11",
       "price": 35.79,
       "rating": 3.8,
-      "reviews_count": 82,
+      "reviews_count": 84,
       "flag": "Lowest-rated grinder in the search; power listed as \"800 watts\" horsepower",
       "verdict": "The same idea as the TOOLPEAK kit (a 20,000 rpm angle grinder with 22 roll-lock discs) at about the same price, but rated 3.8 stars against TOOLPEAK's 4.6, with a power figure that makes no sense.",
       "reasons": [
