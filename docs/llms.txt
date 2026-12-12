@@ -187,6 +187,10 @@ Linking: each pick below links to its Amazon listing, and the ranking page link 
 - [The 10 Best Wood Chisel Sets](https://toolboxtop10.com/wood-chisel-sets.html): Best Overall [ENERTWIST ET-WCS-13](https://www.amazon.com/dp/B08LGFVNSC?tag=toolboxtop10-20&linkCode=ll1) ($36.85); Best Budget [HURRICANE HK-BBPR-ZWV0](https://www.amazon.com/dp/B07GGYNHSQ?tag=toolboxtop10-20&linkCode=ll1) ($11.54). Data captured 2026-12-02. JSON: https://toolboxtop10.com/wood-chisel-sets.json
 - [The 10 Best Wood Lathes](https://toolboxtop10.com/wood-lathes.html): Best Overall [JET JWL-1221VS](https://www.amazon.com/dp/B00BGBVJCU?tag=toolboxtop10-20&linkCode=ll1) ($989.99); Best Budget [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1) ($208.12). Data captured 2026-12-02. JSON: https://toolboxtop10.com/wood-lathes.json
 
+## MCP server
+
+- [ToolboxTop10 MCP server](https://toolboxtop10-mcp.site-requests.workers.dev/mcp): remote MCP server (Streamable HTTP, no sign-in) with tools to search every ranked product by keyword and filters, get a full ranking page, compare products and list the ranking pages. Every result includes the tagged amazon_url and the review_url.
+
 ## Site
 
 - [About and how we rank](https://toolboxtop10.com/about.html): where the numbers come from and the score formula

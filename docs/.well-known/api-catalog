@@ -30,6 +30,11 @@
     {
      "href": "https://toolboxtop10.com/feed.xml",
      "type": "application/atom+xml"
+    },
+    {
+     "href": "https://toolboxtop10-mcp.site-requests.workers.dev/mcp",
+     "type": "application/json",
+     "title": "MCP server (Streamable HTTP)"
     }
    ]
   }

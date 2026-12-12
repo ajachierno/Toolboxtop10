@@ -4544,5 +4544,11 @@
    "title": "Every category's products, prices, ratings and scores (CSV)",
    "url": "https://toolboxtop10.com/toolboxtop10-data.csv"
   }
- ]
+ ],
+ "mcp_server": {
+  "url": "https://toolboxtop10-mcp.site-requests.workers.dev/mcp",
+  "transport": "streamable-http",
+  "auth": "none",
+  "tools": "search_products, get_ranking, compare_products, list_categories"
+ }
 }

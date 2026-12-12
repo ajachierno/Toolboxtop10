@@ -127,13 +127,27 @@ def _page_md(twin, cfg):
     return "\n".join(md)
 
 
-def build(out, brand, base, tag, link_note, description):
+def build(out, brand, base, tag, link_note, description, mcp_url=None):
     """Write every file listed in the module docstring into `out` (docs/). Returns a stats dict.
+    mcp_url: the site's public MCP server (site.json "mcp_endpoint"); listed in llms.txt, index.json,
+    openapi.json and the api-catalog when set.
     Raises SystemExit if a twin lacks a tagged amazon_url or any written Amazon link is untagged."""
     out = Path(out)
     cfg = {"base": base, "link_note": link_note}
     index = json.loads((out / "index.json").read_text(encoding="utf-8"))
     problems, written = [], []
+    if mcp_url:
+        index["mcp_server"] = {"url": mcp_url, "transport": "streamable-http", "auth": "none",
+                               "tools": "search_products, get_ranking, compare_products, list_categories"}
+        (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        llms_path = out / "llms.txt"
+        llms_text = llms_path.read_text(encoding="utf-8")
+        section = ("## MCP server\n\n"
+                   f"- [{brand} MCP server]({mcp_url}): remote MCP server (Streamable HTTP, no sign-in) with tools "
+                   "to search every ranked product by keyword and filters, get a full ranking page, compare products "
+                   "and list the ranking pages. Every result includes the tagged amazon_url and the review_url.\n\n")
+        if "## MCP server" not in llms_text and "## Site" in llms_text:
+            llms_path.write_text(llms_text.replace("## Site", section + "## Site", 1), encoding="utf-8")
 
     def write(name, text):
         path = out / name
@@ -228,7 +242,8 @@ def build(out, brand, base, tag, link_note, description):
         "openapi": "3.1.0",
         "info": {"title": f"{brand} data", "version": newest,
                  "description": f"{description} Static, read-only JSON files, regenerated on every site build. "
-                                "No key or sign-up. " + link_note},
+                                "No key or sign-up. " + link_note
+                                + (f" A remote MCP server with search tools over the same data is at {mcp_url}." if mcp_url else "")},
         "servers": [{"url": base}],
         "paths": {
             "/index.json": get("Site index: every ranking page with its picks and capture date"),
@@ -254,7 +269,9 @@ def build(out, brand, base, tag, link_note, description):
         "item": [{"href": f"{base}/index.json", "type": "application/json"},
                  {"href": f"{base}/products.json", "type": "application/json"},
                  {"href": f"{base}/changes.json", "type": "application/json"},
-                 {"href": f"{base}/feed.xml", "type": "application/atom+xml"}]}]}, indent=1) + "\n")
+                 {"href": f"{base}/feed.xml", "type": "application/atom+xml"}]
+                + ([{"href": mcp_url, "type": "application/json", "title": "MCP server (Streamable HTTP)"}] if mcp_url else [])}]},
+        indent=1) + "\n")
 
     # Final gate: every Amazon link in every file written here carries our tag.
     links = 0

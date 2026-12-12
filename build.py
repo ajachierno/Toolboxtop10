@@ -2883,7 +2883,8 @@ def main():
                  + [{"title": "Price history dataset (CSV)", "url": f"{base}/price-history.csv"},
                     {"title": "Every category's products, prices, ratings and scores (CSV)", "url": f"{base}/{ALL_CSV}"}])
         write_agent_index(site, [cat["_agent"] for cat, _, _ in cats if cat.get("_agent")], other)
-        st = agent_extras.build(OUT, site["brand"], base, site["affiliate_tag"], LINK_NOTE, site["description"])
+        st = agent_extras.build(OUT, site["brand"], base, site["affiliate_tag"], LINK_NOTE, site["description"],
+                                site.get("mcp_endpoint"))
         print(f"Agent files: products.json ({st['products']} products), {st['markdown']} .md twins, llms-full.txt, "
               f"changes.json + feed.xml ({st['changes']} notes), openapi.json; {st['amazon_links']} Amazon links, all tagged")
     build_redirects(site)
