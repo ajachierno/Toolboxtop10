@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/gantry-cranes.csv
 
 ## Quick answer
 
-Our top pick is the JEGS 1-Ton Gantry at $729.99, rated 4.5 stars from 43 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the JEGS 1-Ton Gantry at $729.99, rated 4.5 stars from 43 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [JEGS 1-Ton Gantry](https://www.amazon.com/dp/B073Y9KBMM?tag=toolboxtop10-20&linkCode=ll1), $729.99, 4.5 stars (43 reviews). The most-reviewed gantry crane we found, from JEGS. A 1-ton frame with adjustable height and span that starts under 8 feet, so it rolls into a standard garage.
 - Best Budget: [Dkenicor 3 Ton with Trolley](https://www.amazon.com/dp/B0DSHWQHBQ?tag=toolboxtop10-20&linkCode=ll1), $694.39, 4.7 stars (14 reviews). A 4.7-star 3-ton gantry with a matching 3-ton manual trolley in the box. A 404-pound welded steel frame on 360-degree wheels.

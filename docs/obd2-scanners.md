@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/obd2-scanners.csv
 
 ## Quick answer
 
-Our top pick is the Innova 5610 at $349.99, rated 4.4 stars from 4,379 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Innova 5610 at $349.99, rated 4.4 stars from 4,379 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1), $349.99, 4.4 stars (4,379 reviews). The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.
 - Best Budget: [Autel AL319](https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.6 stars (26,283 reviews). A $30 reader from a pro-tool brand that adds live data, a color screen and a one-click smog readiness check with LED and speaker, plus a 12-month warranty.

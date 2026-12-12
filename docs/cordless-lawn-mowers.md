@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-lawn-mowers.csv
 
 ## Quick answer
 
-Our top pick is the Greenworks MO60L424 at $449.99, rated 4.4 stars from 703 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Greenworks MO60L424 at $449.99, rated 4.4 stars from 703 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Greenworks MO60L424](https://www.amazon.com/dp/B09SY912MK?tag=toolboxtop10-20&linkCode=ll1), $449.99, 4.4 stars (703 reviews). A full-size 21-inch self-propelled mower with a brushless motor, rear-wheel drive and two 4.0Ah batteries, for well under EGO's self-propelled price.
 - Best Budget: [WORX WG733.1](https://www.amazon.com/dp/B0GT4WP24L?tag=toolboxtop10-20&linkCode=ll1), $149.98, 4.2 stars (120 reviews). A compact 14-inch WORX mower with a brushless motor, a 20V 5.0Ah battery and charger, and a deck that cuts close to fences and bed edges. It runs on WORX's PowerShare batteries.

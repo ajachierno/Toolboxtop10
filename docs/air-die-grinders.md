@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-die-grinders.csv
 
 ## Quick answer
 
-Our top pick is the Chicago Pneumatic CP875 at $67.98, rated 4.7 stars from 1,025 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Chicago Pneumatic CP875 at $67.98, rated 4.7 stars from 1,025 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Chicago Pneumatic CP875](https://www.amazon.com/dp/B0002SRORM?tag=toolboxtop10-20&linkCode=ll1), $67.98, 4.7 stars (1,025 reviews). A short right-angle grinder: 4.88 in long, 0.99 lb, 22,500 rpm from a 0.3 hp motor, with a safety throttle and a built-in air regulator.
 - Best Budget: [Ingersoll Rand 3107G](https://www.amazon.com/dp/B000VZC9PI?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.6 stars (1,765 reviews). The straight version of Ingersoll Rand's best-seller: 27,000 rpm from a 0.33 hp motor in a 1 lb body, with a self-locking throttle.

@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/speed-squares.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 9357SSQ at $16.98, rated 4.8 stars from 317 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Klein Tools 9357SSQ at $16.98, rated 4.8 stars from 317 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Klein Tools 9357SSQ](https://www.amazon.com/dp/B0DWTDLY69?tag=toolboxtop10-20&linkCode=ll1), $16.98, 4.8 stars (317 reviews). Klein's 7-inch rafter square with 1/4-inch scribe notches and a prop that holds pipe steady for marking and cutting.
 - Best Budget: [Mr. Pen 7 in 2-Pack](https://www.amazon.com/dp/B07RLBJ63S?tag=toolboxtop10-20&linkCode=ll1), $8.95, 4.6 stars (2,700 reviews). Two 7-inch aluminum rafter squares for $8.95, with 1/8-inch graduations and scales for marking 45-degree lines and finding roof pitch.
-- Money No Object: [Johnson Level 1904-0700V](https://www.amazon.com/dp/B0F9JT2BN7?tag=toolboxtop10-20&linkCode=ll1), $32.00, 4.7 stars (313 reviews). A layout square with cutouts at stud, joist and LVL widths, angle slots, and a level vial that reads roof pitch on existing framing.
+- Money No Object: [Johnson Level 1904-0700V](https://www.amazon.com/dp/B0F9JT2BN7?tag=toolboxtop10-20&linkCode=ll1), $34.34, 4.7 stars (313 reviews). A layout square with cutouts at stud, joist and LVL widths, angle slots, and a level vial that reads roof pitch on existing framing.
 - Skip: ALLWIN AL-SJC25. A cheap rafter square that claims it replaces a level and lasts three times longer, with no vial or test behind either claim.
 
 A speed square marks square and angled cuts, guides your circular saw and lays out rafters. We ranked 10 best-sellers from Swanson, Johnson Level, Klein Tools and value brands on rating, review volume and features (aluminum construction, scribe notches, rafter guides and multi-square packs).
@@ -30,7 +30,7 @@ A speed square marks square and angled cuts, guides your circular saw and lays o
 | 5 | [Mr. Pen 7 in 2-Pack](https://www.amazon.com/dp/B07RLBJ63S?tag=toolboxtop10-20&linkCode=ll1) | $8.95 | 4.6 | 2700 | 91 | Best Budget |
 | 6 | [Swanson S0101](https://www.amazon.com/dp/B00002255O?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.8 | 17399 | 89 |  |
 | 7 | [THORVALD 51gd5](https://www.amazon.com/dp/B0BQ3Z1MWJ?tag=toolboxtop10-20&linkCode=ll1) | $20.97 | 4.7 | 2128 | 88 |  |
-| 8 | [Johnson Level 1904-0700V](https://www.amazon.com/dp/B0F9JT2BN7?tag=toolboxtop10-20&linkCode=ll1) | $32.00 | 4.7 | 313 | 87 | Money No Object |
+| 8 | [Johnson Level 1904-0700V](https://www.amazon.com/dp/B0F9JT2BN7?tag=toolboxtop10-20&linkCode=ll1) | $34.34 | 4.7 | 313 | 87 | Money No Object |
 | 9 | [Swanson T0118](https://www.amazon.com/dp/B0002YS7JU?tag=toolboxtop10-20&linkCode=ll1) | $4.99 | 4.8 | 4936 | 83 |  |
 | 10 | [Mecurate MDSS](https://www.amazon.com/dp/B09922V3QX?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 1497 | 83 |  |
 
@@ -217,7 +217,7 @@ Review: https://toolboxtop10.com/speed-squares.html#B0BQ3Z1MWJ
 
 Johnson Level 1904-0700V 7-1/4-Inch Johnny Square MACH-1 Smart Mark Rafter Square with Level Vial
 
-Price $32.00, 4.7 stars from 313 Amazon reviews, score 87. 1K+/mo.
+Price $34.34, 4.7 stars from 313 Amazon reviews, score 87. 1K+/mo.
 
 A layout square with cutouts at stud, joist and LVL widths, angle slots, and a level vial that reads roof pitch on existing framing.
 

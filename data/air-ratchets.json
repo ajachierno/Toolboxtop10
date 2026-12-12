@@ -6,6 +6,7 @@
   "data_captured": "2026-12-11",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-12", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Ingersoll Rand 109XPA rose from $189.97 to $207.29."},
     {"date": "2026-12-11", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Ingersoll Rand 109XPA dropped from $214.29 to $189.97."},
     {"date": "2026-12-05", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Astro Pneumatic 1111A rose from $45.99 to $55.97."},
     {"date": "2026-12-02", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -88,7 +89,7 @@
       "brand": "Ingersoll Rand",
       "model": "170G",
       "image": "https://m.media-amazon.com/images/I/614SL-JmdQL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-11",
+      "price_checked": "2026-12-12",
       "price": 99.99,
       "rating": 4.6,
       "reviews_count": 1022,
@@ -125,8 +126,8 @@
       "brand": "Ingersoll Rand",
       "model": "107XPA",
       "image": "https://m.media-amazon.com/images/I/51s+8jOSFGL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-11",
-      "price": 137.94,
+      "price_checked": "2026-12-12",
+      "price": 136.50,
       "rating": 4.6,
       "reviews_count": 532,
       "specs": {
@@ -151,7 +152,7 @@
         "360° exhaust"
       ],
       "cons": [
-        "$137.94",
+        "$136.50",
         "54 ft-lb"
       ]
     },
@@ -161,7 +162,7 @@
       "brand": "Ingersoll Rand",
       "model": "1077XPA",
       "image": "https://m.media-amazon.com/images/I/61v4wlqDdWL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-11",
+      "price_checked": "2026-12-12",
       "price": 129.88,
       "rating": 4.6,
       "reviews_count": 532,
@@ -197,7 +198,7 @@
       "brand": "Dynamic Power",
       "model": "43237-2",
       "image": "https://m.media-amazon.com/images/I/61Tz8YVkpOL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-11",
+      "price_checked": "2026-12-12",
       "price": 32.99,
       "rating": 4.4,
       "reviews_count": 920,
@@ -234,7 +235,7 @@
       "brand": "CRAFTSMAN",
       "model": "CMXPTSG1007NB",
       "image": "https://m.media-amazon.com/images/I/61dBMH67VQL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-11",
+      "price_checked": "2026-12-12",
       "price": 69.99,
       "rating": 4.6,
       "reviews_count": 252,
@@ -270,7 +271,7 @@
       "brand": "AEROPRO",
       "model": "AP17411",
       "image": "https://m.media-amazon.com/images/I/41WqdX+3GFL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-11",
+      "price_checked": "2026-12-12",
       "price": 42.99,
       "rating": 4.3,
       "reviews_count": 192,
@@ -307,8 +308,8 @@
       "brand": "Astro Pneumatic",
       "model": "1111A",
       "image": "https://m.media-amazon.com/images/I/710uTH3KOnL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-11",
-      "price": 52.51,
+      "price_checked": "2026-12-12",
+      "price": 52.95,
       "rating": 4.5,
       "reviews_count": 238,
       "specs": {
@@ -343,7 +344,7 @@
       "brand": "Ingersoll Rand",
       "model": "105-D2",
       "image": "https://m.media-amazon.com/images/I/710eKINrkIL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-11",
+      "price_checked": "2026-12-12",
       "price": 124.64,
       "rating": 4.7,
       "reviews_count": 408,
@@ -378,7 +379,7 @@
       "name": "AIRCAT 807 3/8\" Mini Palm Ratchet",
       "brand": "AIRCAT", "model": "807",
       "image": "https://m.media-amazon.com/images/I/515bC0PhLCL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-11",
+      "price_checked": "2026-12-12",
       "price": 94.00, "rating": 4.5, "reviews_count": 286,
       "specs": { "drive": "3/8 in", "torque": "35 ft-lb", "speed": "300 rpm", "weight": "1.1 lb", "extras": "5.4 in long, quick socket release button" },
       "features": { "high_torque": false, "variable": false, "exhaust_360": false, "light": true },
@@ -395,8 +396,8 @@
       "brand": "Ingersoll Rand",
       "model": "109XPA",
       "image": "https://m.media-amazon.com/images/I/51mHNj0P+4L._AC_SL1500_.jpg",
-      "price_checked": "2026-12-11",
-      "price": 189.97,
+      "price_checked": "2026-12-12",
+      "price": 207.29,
       "rating": 4.7,
       "reviews_count": 629,
       "specs": {
@@ -421,7 +422,7 @@
         "Extended reach"
       ],
       "cons": [
-        "$189.97",
+        "$207.29",
         "3.1 lbs"
       ]
     }

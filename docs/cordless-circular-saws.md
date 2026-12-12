@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-circular-saws.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO Mini 20V at $109.99, rated 4.5 stars from 674 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the WORKPRO Mini 20V at $109.99, rated 4.5 stars from 674 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [WORKPRO Mini 20V](https://www.amazon.com/dp/B0C27CF6JC?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.5 stars (674 reviews). A one-handed mini saw that ships with a big 4.0Ah battery. Great for plywood, laminate, and paneling in tight spots — just not deep enough for framing lumber.
 - Best Budget: [GALAX PRO Mini 20V](https://www.amazon.com/dp/B07V2919RV?tag=toolboxtop10-20&linkCode=ll1), $62.99, 4.2 stars (2,524 reviews). A cheap mini saw that comes with a battery and two blades. Handy one-handed for plywood, PVC, and flooring — know the limit: a 4-1/2" blade won't cut through a 2x4 in one pass.
-- Money No Object: [DEWALT DCS590B](https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1), $188.00, 4.4 stars (486 reviews). The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)
+- Money No Object: [DEWALT DCS590B](https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1), $192.22, 4.4 stars (486 reviews). The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)
 - Skip: Bigheimer 4" 2-in-1. This isn't a circular saw — it's a 4-inch angle grinder with a saw guard bolted on. It cuts 5/8 of an inch deep and spins at grinder speed. Wrong, and genuinely unsafe, for the work a circular saw does.
 
 A cordless circular saw trades a little sustained power for the freedom to cut anywhere — up a ladder, out in the yard, on a job site with no outlet. The catch is the battery: most of the best cordless saws sell as a bare tool (no battery or charger), which is a bargain if you already own that brand's packs and a trap if you don't. Each pick below says whether it's a bare tool or a ready-to-use kit, and which battery platform it rides. Want the most power for the least money? See the corded list.
@@ -24,14 +24,14 @@ A cordless circular saw trades a little sustained power for the freedom to cut a
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [WORKPRO Mini 20V](https://www.amazon.com/dp/B0C27CF6JC?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.5 | 674 | 88 | Best Overall |
-| 2 | [DEWALT DCS590B](https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1) | $188.00 | 4.4 | 486 | 86 | Money No Object |
+| 2 | [DEWALT DCS590B](https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1) | $192.22 | 4.4 | 486 | 86 | Money No Object |
 | 3 | [GALAX PRO Mini 20V](https://www.amazon.com/dp/B07V2919RV?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.2 | 2524 | 85 | Best Budget |
-| 4 | [DEKOPRO 20V](https://www.amazon.com/dp/B0DLG2C7SG?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.5 | 322 | 85 |  |
+| 4 | [DEKOPRO 20V](https://www.amazon.com/dp/B0DLG2C7SG?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 322 | 85 |  |
 | 5 | [Extbtfor 97630L](https://www.amazon.com/dp/B0FT7MHLV3?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.2 | 232 | 85 |  |
 | 6 | [WORX WX526L](https://www.amazon.com/dp/B0DLB75JLR?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.5 | 120 | 85 |  |
-| 7 | [DEWALT DCS391B](https://www.amazon.com/dp/B007NVSTO8?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.6 | 11326 | 84 |  |
-| 8 | [RYOBI P505](https://www.amazon.com/dp/B01GUM6YQU?tag=toolboxtop10-20&linkCode=ll1) | $42.45 | 4.6 | 3572 | 84 |  |
-| 9 | [Milwaukee 2630-20](https://www.amazon.com/dp/B005UQNS3U?tag=toolboxtop10-20&linkCode=ll1) | $148.00 | 4.6 | 1727 | 84 |  |
+| 7 | [DEWALT DCS391B](https://www.amazon.com/dp/B007NVSTO8?tag=toolboxtop10-20&linkCode=ll1) | $116.10 | 4.6 | 11326 | 84 |  |
+| 8 | [RYOBI P505](https://www.amazon.com/dp/B01GUM6YQU?tag=toolboxtop10-20&linkCode=ll1) | $40.52 | 4.6 | 3572 | 84 |  |
+| 9 | [Milwaukee 2630-20](https://www.amazon.com/dp/B005UQNS3U?tag=toolboxtop10-20&linkCode=ll1) | $148.85 | 4.6 | 1727 | 84 |  |
 | 10 | [CRAFTSMAN CMCS551B](https://www.amazon.com/dp/B0B9HPSB27?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.5 | 424 | 83 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-circular-saws.html#B0C27CF6JC
 
 DEWALT DCS590B 20V MAX XR Brushless 7-1/4" Saw (tool only)
 
-Price $188.00, 4.4 stars from 486 Amazon reviews, score 86. 1K+/mo.
+Price $192.22, 4.4 stars from 486 Amazon reviews, score 86. 1K+/mo.
 
 The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)
 
@@ -118,9 +118,9 @@ Review: https://toolboxtop10.com/cordless-circular-saws.html#B07V2919RV
 
 DEKOPRO 20V 6-1/2" Cordless Circular Saw Kit
 
-Price $89.99, 4.5 stars from 322 Amazon reviews, score 85. 100+/mo.
+Price $99.99, 4.5 stars from 322 Amazon reviews, score 85. 100+/mo.
 
-One of the cheapest full-size cordless saws here that comes with a battery. A 6-1/2" blade, charger, and pack in the box for $89.99 — genuinely ready to cut out of the box, no platform required.
+One of the cheapest full-size cordless saws here that comes with a battery. A 6-1/2" blade, charger, and pack in the box for $99.99 — genuinely ready to cut out of the box, no platform required.
 
 Best for: A full-size saw with battery and charger, no platform required.
 
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/cordless-circular-saws.html#B0DLB75JLR
 
 DEWALT DCS391B 20V MAX 6-1/2" Circular Saw (tool only)
 
-Price $129.00, 4.6 stars from 11326 Amazon reviews, score 84. 4K+/mo.
+Price $116.10, 4.6 stars from 11326 Amazon reviews, score 84. 4K+/mo.
 
 The best-selling cordless saw here by a mile — 11,000+ reviews at 4.6 stars. Fast, well-balanced, and it rides the huge DEWALT 20V MAX platform. It's a bare tool, so you'll need a battery.
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/cordless-circular-saws.html#B007NVSTO8
 
 RYOBI ONE+ P505 18V 5-1/2" Circular Saw (tool only)
 
-Price $42.45, 4.6 stars from 3572 Amazon reviews, score 84. 200+/mo.
+Price $40.52, 4.6 stars from 3572 Amazon reviews, score 84. 200+/mo.
 
 The cheapest way into a cordless saw — if you're on RYOBI ONE+. The 5-1/2" blade is light and handy for plywood, trim, and breaking down sheet goods. A bare tool, so grab a ONE+ battery.
 
@@ -249,7 +249,7 @@ Review: https://toolboxtop10.com/cordless-circular-saws.html#B01GUM6YQU
 
 Milwaukee M18 2630-20 6-1/2" Circular Saw (tool only)
 
-Price $148.00, 4.6 stars from 1727 Amazon reviews, score 84. 300+/mo.
+Price $148.85, 4.6 stars from 1727 Amazon reviews, score 84. 300+/mo.
 
 The pick for anyone already on Milwaukee M18. Solid and well-balanced for a bare tool; not the fastest, but it taps into one of the best battery platforms out there.
 
@@ -338,6 +338,7 @@ Plenty of cheap 'mini' cordless saws in the search results have 4-1/2" or smalle
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEKOPRO 20V rose from $89.99 to $99.99; the Bigheimer 4" 2-in-1 rose from $49.79 to $54.99; the DEWALT DCS391B dropped from $129 to $116.10.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the Bigheimer 4" 2-in-1 rose from $41.99 to $49.79.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WX526L dropped from $109.99 to $89.99.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2630-20 dropped from $149 to $134.48.

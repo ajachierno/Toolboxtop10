@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/adjustable-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools D5072 at $29.98, rated 4.8 stars from 211 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Klein Tools D5072 at $29.98, rated 4.8 stars from 211 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Klein Tools D5072](https://www.amazon.com/dp/B0CVMFY8PM?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.8 stars (211 reviews). The two-wrench pro pick. The 6 and 10-inch pairing covers most jobs, with the same extra-capacity jaws, smooth adjusting knurl, and dipped handles as the 3-piece — the highest-rated set on the list. Buy this if you don't need the 8-inch.
 - Best Budget: [Amazon Basics 6-Inch](https://www.amazon.com/dp/B08L6WJ5SM?tag=toolboxtop10-20&linkCode=ll1), $9.40, 4.5 stars (5,214 reviews). The cheap single done right. A drop-forged 6-inch with a wide jaw, soft grip, and SAE/metric scales for under ten dollars — more features than most budget singles, in the compact size that lives in a kitchen drawer or glovebox.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-detail-sanders.csv
 
 ## Quick answer
 
-Our top pick is the SKIL SR232301 at $34, rated 4.5 stars from 7,180 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the SKIL SR232301 at $34, rated 4.5 stars from 7,180 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [SKIL SR232301](https://www.amazon.com/dp/B07FDL1TW5?tag=toolboxtop10-20&linkCode=ll1), $34.00, 4.5 stars (7,180 reviews). By far the best-selling detail sander: a 4-in-1 with three tool-free attachments for corners, edges and contours, a micro-filter dust box, a 1-1/4-inch vacuum port and 12 sheets in the box.
 - Best Budget: [WEN 6301](https://www.amazon.com/dp/B000EUH4TG?tag=toolboxtop10-20&linkCode=ll1), $18.11, 4.6 stars (5,774 reviews). One of the cheapest detail sanders here and one of the best rated: a 2 lb sander with a 3.75 x 5.5-inch hook-and-loop pad, an angled tip and a dust port.

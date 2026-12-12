@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/engine-stands.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 1,300 lb Stand at $89.99, rated 4.4 stars from 288 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the VEVOR 1,300 lb Stand at $89.99, rated 4.4 stars from 288 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [VEVOR 1,300 lb Stand](https://www.amazon.com/dp/B0BZTVNRMQ?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.4 stars (288 reviews). The middle VEVOR: 1,300 lb on a U-shaped base with four swivel casters, two of them locking, for about $98.
-- Best Budget: [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1), $64.71, 4.5 stars (585 reviews). One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.
+- Best Budget: [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1), $63.90, 4.5 stars (585 reviews). One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.
 - Money No Object: [Jackco 71000R](https://www.amazon.com/dp/B078HNR8LF?tag=toolboxtop10-20&linkCode=ll1), $439.95, 4.4 stars (45 reviews). A pro-shop stand with self-locking rotation: the engine stays put at any angle without a pin. It adds a tool tray and front locking casters on a 95-pound frame.
 - Skip: EliteEdge 1,600 lb Stand. It claims more capacity than the 1,500 lb stands on our list, on a frame that weighs about the same as a 750 lb stand. The VEVOR 1,300 lb costs about $38 more and publishes a believable rating.
 
@@ -26,11 +26,11 @@ An engine stand holds a pulled engine at working height and lets you roll it ove
 | 1 | [VEVOR 1,300 lb Stand](https://www.amazon.com/dp/B0BZTVNRMQ?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.4 | 288 | 85 | Best Overall |
 | 2 | [VEVOR 1,500 lb Folding Stand](https://www.amazon.com/dp/B0CJ9KLTWM?tag=toolboxtop10-20&linkCode=ll1) | $101.07 | 3.6 | 336 | 82 |  |
 | 3 | [BIG RED T25671](https://www.amazon.com/dp/B00A54H71G?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.3 | 299 | 82 |  |
-| 4 | [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1) | $64.71 | 4.5 | 585 | 80 | Best Budget |
+| 4 | [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1) | $63.90 | 4.5 | 585 | 80 | Best Budget |
 | 5 | [Performance Tool W41025](https://www.amazon.com/dp/B001DKSQX4?tag=toolboxtop10-20&linkCode=ll1) | $161.77 | 4.3 | 288 | 80 |  |
 | 6 | [Jackco 71000R](https://www.amazon.com/dp/B078HNR8LF?tag=toolboxtop10-20&linkCode=ll1) | $439.95 | 4.4 | 45 | 80 | Money No Object |
 | 7 | [Maxority MAX1110-4A](https://www.amazon.com/dp/B0FSKJYK19?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.4 | 22 | 71 |  |
-| 8 | [Hantec HNTSM1](https://www.amazon.com/dp/B08MHSBP7H?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.6 | 15 | 66 |  |
+| 8 | [Hantec HNTSM1](https://www.amazon.com/dp/B08MHSBP7H?tag=toolboxtop10-20&linkCode=ll1) | $99.95 | 4.6 | 15 | 66 |  |
 | 9 | [Tolpassa Y-2000LBSFDJZJ-RED](https://www.amazon.com/dp/B0GTQGKS5J?tag=toolboxtop10-20&linkCode=ll1) | $164.99 | 3.9 | 10 | 62 |  |
 | 10 | [YELLOW JACKET 1/2 ton stand](https://www.amazon.com/dp/B0G7ZGFSZY?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 5.0 | 1 | 56 |  |
 
@@ -112,7 +112,7 @@ Review: https://toolboxtop10.com/engine-stands.html#B00A54H71G
 
 VEVOR Engine Stand, 750 lb Rotating Engine Motor Stand with 360 Degree Head, H-Base
 
-Price $64.71, 4.5 stars from 585 Amazon reviews, score 80. 900+/mo.
+Price $63.90, 4.5 stars from 585 Amazon reviews, score 80. 900+/mo.
 
 One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.
 
@@ -208,7 +208,7 @@ Review: https://toolboxtop10.com/engine-stands.html#B0FSKJYK19
 
 Hantec 1,200 lb Engine Stand, Heavy-Duty Steel Base, Adjustable Arms, 360° Rotating Head, Swivel Wheels (HNTSM1)
 
-Price $119.99, 4.6 stars from 15 Amazon reviews, score 66.
+Price $99.95, 4.6 stars from 15 Amazon reviews, score 66.
 
 A 1,200 lb (540 kg) steel stand with adjustable arms, a 360° rotating head and swivel wheels. At 41.8 lb it is one of the lighter stands here.
 
@@ -323,6 +323,7 @@ On a basic stand you pull a pin, rotate, and re-pin; the engine can swing if it'
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 10 of 11 listings. Biggest price moves: the Hantec HNTSM1 dropped from $119.99 to $99.95.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 1,300 lb Stand dropped from $106.45 to $89.99; the VEVOR 750 lb Stand rose from $57.94 to $65.90.
 - 2026-12-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR 1,300 lb Stand rose from $84.99 to $108.90.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tape-measures.csv
 
 ## Quick answer
 
-Our top pick is the DURATECH 25 ft Magnetic at $13.99, rated 4.6 stars from 2,387 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DURATECH 25 ft Magnetic at $13.99, rated 4.6 stars from 2,387 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [DURATECH 25 ft Magnetic](https://www.amazon.com/dp/B09F92S5VB?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.6 stars (2,387 reviews). The most feature-loaded tape for the money. A magnetic hook grabs steel studs and lets you measure solo, and the blade is printed on both edges with easy-read 1/8-inch fractions. A lot of tape for fourteen dollars.
 - Best Budget: [Mr. Pen 25 ft](https://www.amazon.com/dp/B09K4G8NX6?tag=toolboxtop10-20&linkCode=ll1), $7.99, 4.7 stars (3,801 reviews). The cheap everyday tape. A rubberized 25-footer with both imperial and metric markings and printed fractions, for about seven dollars. Nothing fancy, but it's accurate, reads easily, and it's a fraction of the price of a pro tape.

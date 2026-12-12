@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/locking-pliers.csv
 
 ## Quick answer
 
-Our top pick is the Crescent CLP5SETN-08 at $26.97, rated 4.6 stars from 872 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Crescent CLP5SETN-08 at $26.97, rated 4.6 stars from 872 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Crescent CLP5SETN-08](https://www.amazon.com/dp/B095THVMZV?tag=toolboxtop10-20&linkCode=ll1), $26.97, 4.6 stars (872 reviews). A brand-name five-piece set with curved and long-nose jaws, a wire cutter, padded handles and a limited lifetime warranty, for under $30.
 - Best Budget: [Evertools HDR10010](https://www.amazon.com/dp/B0DKF7B8VK?tag=toolboxtop10-20&linkCode=ll1), $20.69, 4.6 stars (288 reviews). Six pieces including two needle-nose sizes and a locking C-clamp, for about $23.
@@ -28,7 +28,7 @@ Locking pliers clamp down and stay put, so they hold work for welding, grip stri
 | 3 | [Evertools HDR10010](https://www.amazon.com/dp/B0DKF7B8VK?tag=toolboxtop10-20&linkCode=ll1) | $20.69 | 4.6 | 288 | 91 | Best Budget |
 | 4 | [FASTPRO F00158-A](https://www.amazon.com/dp/B07VPTSHSZ?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.5 | 1929 | 90 |  |
 | 5 | [Amazon Basics DS--LOPAMZ005](https://www.amazon.com/dp/B08L6S1V1Z?tag=toolboxtop10-20&linkCode=ll1) | $19.94 | 4.6 | 1227 | 87 |  |
-| 6 | [IRWIN 323S](https://www.amazon.com/dp/B001MXTDNE?tag=toolboxtop10-20&linkCode=ll1) | $46.99 | 4.7 | 445 | 87 |  |
+| 6 | [IRWIN 323S](https://www.amazon.com/dp/B001MXTDNE?tag=toolboxtop10-20&linkCode=ll1) | $46.89 | 4.7 | 445 | 87 |  |
 | 7 | [Klein Tools 38665](https://www.amazon.com/dp/B0F16M933X?tag=toolboxtop10-20&linkCode=ll1) | $38.99 | 4.8 | 174 | 87 |  |
 | 8 | [WORKPRO W001308A](https://www.amazon.com/dp/B0109PTUYM?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.6 | 4176 | 85 |  |
 | 9 | [SK 5-piece](https://www.amazon.com/dp/B0DP645X7T?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.8 | 113 | 85 |  |
@@ -167,7 +167,7 @@ Review: https://toolboxtop10.com/locking-pliers.html#B08L6S1V1Z
 
 IRWIN VISE-GRIP Locking Pliers Set, 3-Piece (323S)
 
-Price $46.99, 4.7 stars from 445 Amazon reviews, score 87. 200+/mo.
+Price $46.89, 4.7 stars from 445 Amazon reviews, score 87. 200+/mo.
 
 Three original Vise-Grips: a 10-inch curved jaw with wire cutter, a 7-inch curved jaw and a 6-inch long nose.
 

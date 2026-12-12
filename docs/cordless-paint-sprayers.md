@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-paint-sprayers.csv
 
 ## Quick answer
 
-Our top pick is the Graco 17M367 at $1,049.99, rated 4.0 stars from 278 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Graco 17M367 at $1,049.99, rated 4.0 stars from 278 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Graco 17M367](https://www.amazon.com/dp/B072C4HZ9B?tag=toolboxtop10-20&linkCode=ll1), $1,049.99, 4.0 stars (278 reviews). A contractor's handheld airless sprayer that runs on DEWALT 20V batteries and, per Graco, sprays without thinning. It's fully repairable, uses standard RAC X tips, and handles water, solvent and flammable coatings.
 - Best Budget: [DTEZTECH DW SG05-1](https://www.amazon.com/dp/B0G6JRY18D?tag=toolboxtop10-20&linkCode=ll1), $39.99, 3.9 stars (1,730 reviews). The cheapest brushless sprayer on the list, with four copper nozzles, three patterns and a flow knob. Its 3.9-star rating trails the Tilswall guns, and the listing rates it for coatings only up to 40 DIN/s, so plan on thinning.

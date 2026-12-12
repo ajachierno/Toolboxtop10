@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/air-impact-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the Ingersoll Rand 2235TiMAX at $254.99, rated 4.7 stars from 2,801 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Ingersoll Rand 2235TiMAX at $231.66, rated 4.7 stars from 2,801 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [Ingersoll Rand 2235TiMAX](https://www.amazon.com/dp/B00LV9Y1FE?tag=toolboxtop10-20&linkCode=ll1), $254.99, 4.7 stars (2,801 reviews). The pro's 1/2-inch: 1,350 ft-lbs from a 4.6 lb gun with a titanium hammer case, steel wear plate, 4-position regulator and one-handed forward/reverse.
+- Best Overall: [Ingersoll Rand 2235TiMAX](https://www.amazon.com/dp/B00LV9Y1FE?tag=toolboxtop10-20&linkCode=ll1), $231.66, 4.7 stars (2,801 reviews). The pro's 1/2-inch: 1,350 ft-lbs from a 4.6 lb gun with a titanium hammer case, steel wear plate, 4-position regulator and one-handed forward/reverse.
 - Best Budget: [BESWELL BW-112BN](https://www.amazon.com/dp/B0BTP57RHQ?tag=toolboxtop10-20&linkCode=ll1), $33.99, 4.6 stars (941 reviews). The cheapest gun here: a 4.6 lb composite gun with a 3-speed regulator for under $40. Treat the 1,180 ft-lb figure as optimistic.
 - Skip: Trivd Frol Not listed. A $60 gun claiming to out-torque Ingersoll Rand's $255 flagship. For the same price, the AEROPRO A398 lists a believable 810 ft-lb working torque and a twin hammer.
 
@@ -22,13 +22,13 @@ An air impact wrench hammers lug nuts and rusted bolts loose in seconds, and in 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Ingersoll Rand 2235TiMAX](https://www.amazon.com/dp/B00LV9Y1FE?tag=toolboxtop10-20&linkCode=ll1) | $254.99 | 4.7 | 2801 | 97 | Best Overall |
+| 1 | [Ingersoll Rand 2235TiMAX](https://www.amazon.com/dp/B00LV9Y1FE?tag=toolboxtop10-20&linkCode=ll1) | $231.66 | 4.7 | 2801 | 97 | Best Overall |
 | 2 | [Ingersoll Rand 2135QXPA](https://www.amazon.com/dp/B00PPGE8DE?tag=toolboxtop10-20&linkCode=ll1) | $195.50 | 4.3 | 1235 | 94 |  |
-| 3 | [Astro Pneumatic 1822](https://www.amazon.com/dp/B00VTQIURE?tag=toolboxtop10-20&linkCode=ll1) | $119.95 | 4.6 | 2124 | 90 |  |
+| 3 | [Astro Pneumatic 1822](https://www.amazon.com/dp/B00VTQIURE?tag=toolboxtop10-20&linkCode=ll1) | $123.66 | 4.6 | 2124 | 90 |  |
 | 4 | [BESWELL BW-112BN](https://www.amazon.com/dp/B0BTP57RHQ?tag=toolboxtop10-20&linkCode=ll1) | $33.99 | 4.6 | 941 | 89 | Best Budget |
 | 5 | [Ingersoll Rand 36QMAX](https://www.amazon.com/dp/B08KSCZVR3?tag=toolboxtop10-20&linkCode=ll1) | $154.99 | 4.3 | 441 | 88 |  |
 | 6 | [Ingersoll Rand 231C](https://www.amazon.com/dp/B0002SRM3I?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.7 | 3346 | 84 |  |
-| 7 | [Ingersoll Rand 231HA-2](https://www.amazon.com/dp/B000E25LSK?tag=toolboxtop10-20&linkCode=ll1) | $159.95 | 4.7 | 3346 | 84 |  |
+| 7 | [Ingersoll Rand 231HA-2](https://www.amazon.com/dp/B000E25LSK?tag=toolboxtop10-20&linkCode=ll1) | $161.38 | 4.7 | 3346 | 84 |  |
 | 8 | [CRAFTSMAN CMXPTSG1003NB](https://www.amazon.com/dp/B08299VVN2?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.7 | 297 | 84 |  |
 | 9 | [AEROPRO A398](https://www.amazon.com/dp/B09VNJYRY5?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 598 | 83 |  |
 | 10 | [ACDelco ANI405A](https://www.amazon.com/dp/B0041PGNZQ?tag=toolboxtop10-20&linkCode=ll1) | $59.49 | 4.5 | 1981 | 82 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Ingersoll Rand 2235TiMAX 1/2"-Drive Air Impact Wrench
 
-Price $254.99, 4.7 stars from 2801 Amazon reviews, score 97. 400+/mo.
+Price $231.66, 4.7 stars from 2801 Amazon reviews, score 97. 400+/mo.
 
 The pro's 1/2-inch: 1,350 ft-lbs from a 4.6 lb gun with a titanium hammer case, steel wear plate, 4-position regulator and one-handed forward/reverse.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $254.99
+- $231.66
 - Bare tool
 
 Specs: torque: 1,350 ft-lb; weight: 4.6 lb; settings: 4-position regulator; body: Composite, titanium hammer case; in box: Bare tool
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/air-impact-wrenches.html#B00PPGE8DE
 
 Astro Pneumatic Tool 1822 ONYX 1/2" Nano Impact Wrench v2, 500 ft/lb
 
-Price $119.95, 4.6 stars from 2124 Amazon reviews, score 90. 100+/mo.
+Price $123.66, 4.6 stars from 2124 Amazon reviews, score 90. 100+/mo.
 
 A stubby twin-hammer gun under 3-7/8 inches long and 3 lbs, for bolts in wheel wells, engine bays and suspension where a full-size gun won't fit.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/air-impact-wrenches.html#B0002SRM3I
 
 Ingersoll Rand 231HA-2 1/2"-Drive Air Impact Wrench, 2" Extended Anvil
 
-Price $159.95, 4.7 stars from 3346 Amazon reviews, score 84. 100+/mo.
+Price $161.38, 4.7 stars from 3346 Amazon reviews, score 84. 100+/mo.
 
 The 231 with a 2-inch extended anvil that reaches recessed lug nuts and bolts without an extension, for about $30 more than the 231C.
 
@@ -209,7 +209,7 @@ Pros:
 
 Cons:
 
-- $159.95
+- $161.38
 - Weight not listed accurately
 
 Specs: torque: 600 ft-lb reverse; settings: Adjustable regulator; body: Metal; in box: Wrench
@@ -335,6 +335,7 @@ Yes. Put a few drops of air tool oil in the inlet before each use, or use an inl
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the Ingersoll Rand 2235TiMAX dropped from $254.99 to $231.66.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Ingersoll Rand 231HA-2 dropped from $179.57 to $159.95.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the Ingersoll Rand 231HA-2 rose from $162.34 to $179.57; the Astro Pneumatic 1822 rose from $113.13 to $123.66.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the Astro Pneumatic 1822 dropped from $123.20 to $113.13.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/diagonal-cutting-pliers.csv
 
 ## Quick answer
 
-Our top pick is the KNIPEX 74 22 200 at $41.99, rated 4.8 stars from 1,747 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the KNIPEX 74 22 200 at $41.99, rated 4.8 stars from 1,747 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [KNIPEX 74 22 200](https://www.amazon.com/dp/B005EXOBKI?tag=toolboxtop10-20&linkCode=ll1), $41.99, 4.8 stars (1,747 reviews). KNIPEX's 8-inch high-leverage cutter with a 12-degree angled head for hand clearance, edges induction hardened to about 64 HRC that cut piano wire, and comfort handles. KNIPEX says it needs 20% less effort than a standard cutter of the same length.
 - Best Budget: [CRAFTSMAN CMHT81647](https://www.amazon.com/dp/B08PFKBW7F?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.8 stars (1,379 reviews). A 7-inch drop-forged side cutter with induction-hardened edges, bi-material grips and a corrosion-resistant finish, for under $10.

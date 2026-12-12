@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-routers.csv
 
 ## Quick answer
 
-Our top pick is the Bosch 1617EVSPK at $239, rated 4.7 stars from 5,012 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Bosch 1617EVSPK at $239, rated 4.7 stars from 5,012 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1), $239.00, 4.7 stars (5,012 reviews). The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.
 - Best Budget: [AVID POWER Compact router kit](https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.4 stars (4,271 reviews). A complete compact-router starter kit for under $70: 1.25 HP, six speeds, rack-and-pinion depth, twin LEDs, five bits, edge and roller guides and a dust hood.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tire-bead-seaters.csv
 
 ## Quick answer
 
-Our top pick is the TOOLUXE 30007L at $91.13, rated 4.6 stars from 891 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the TOOLUXE 30007L at $91.13, rated 4.6 stars from 891 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [TOOLUXE 30007L](https://www.amazon.com/dp/B007SWZ7EC?tag=toolboxtop10-20&linkCode=ll1), $91.13, 4.6 stars (891 reviews). A CE-approved steel tank with an automatic safety valve and a lipped metal barrel, rated 4.6 stars across nearly 900 reviews.
 - Best Budget: [VEVOR XJC-026](https://www.amazon.com/dp/B0CB8NGFCR?tag=toolboxtop10-20&linkCode=ll1), $59.23, 4.5 stars (829 reviews). A handheld bead blaster with a push-button trigger: you hold it like a rifle and aim the duck-bill barrel between bead and rim. Good for car and light-truck tires.
@@ -26,7 +26,7 @@ A bead seater stores a tank of compressed air and dumps it into the gap between 
 | 1 | [TOOLUXE 30007L](https://www.amazon.com/dp/B007SWZ7EC?tag=toolboxtop10-20&linkCode=ll1) | $91.13 | 4.6 | 891 | 92 | Best Overall |
 | 2 | [VEVOR XJC-026](https://www.amazon.com/dp/B0CB8NGFCR?tag=toolboxtop10-20&linkCode=ll1) | $59.23 | 4.5 | 829 | 90 | Best Budget |
 | 3 | [VEVOR XJC-019](https://www.amazon.com/dp/B0CB8M75GC?tag=toolboxtop10-20&linkCode=ll1) | $65.90 | 4.5 | 829 | 86 |  |
-| 4 | [TUFFIOM 5 Gallon Bead Seater](https://www.amazon.com/dp/B0836ZWJ6V?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.5 | 559 | 86 |  |
+| 4 | [TUFFIOM 5 Gallon Bead Seater](https://www.amazon.com/dp/B0836ZWJ6V?tag=toolboxtop10-20&linkCode=ll1) | $72.86 | 4.5 | 559 | 86 |  |
 | 5 | [Tire Service Equipment CH-5](https://www.amazon.com/dp/B000VNHWUM?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.5 | 344 | 82 |  |
 | 6 | [Mallofusa 2039MU007](https://www.amazon.com/dp/B075431DKH?tag=toolboxtop10-20&linkCode=ll1) | $77.96 | 4.4 | 1156 | 79 |  |
 | 7 | [XtremepowerUS 12L Handheld](https://www.amazon.com/dp/B0D84J33T2?tag=toolboxtop10-20&linkCode=ll1) | $109.95 | 4.0 | 730 | 79 |  |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/tire-bead-seaters.html#B0CB8M75GC
 
 TUFFIOM 5 Gallon Air Tire Bead Blaster Seater with Pressure Gauge and Handle, 85 to 116 PSI
 
-Price $67.99, 4.5 stars from 559 Amazon reviews, score 86.
+Price $72.86, 4.5 stars from 559 Amazon reviews, score 86.
 
 A 5-gallon steel seater whose safety valve vents at 116 psi, the top of the normal operating range, so you can't overfill it.
 

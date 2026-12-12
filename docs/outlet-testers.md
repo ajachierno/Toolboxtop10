@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/outlet-testers.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools RT390 at $159.99, rated 4.8 stars from 319 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Klein Tools RT390 at $159.99, rated 4.8 stars from 319 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Klein Tools RT390](https://www.amazon.com/dp/B0BT87LJRL?tag=toolboxtop10-20&linkCode=ll1), $159.99, 4.8 stars (319 reviews). A full circuit analyzer: it checks wiring faults, trips AFCI and GFCI devices while timing them, and load-tests the circuit at 12, 15 and 20 amps to show voltage drop.
 - Best Budget: [Gardner Bender GFI-3501](https://www.amazon.com/dp/B00170KUPC?tag=toolboxtop10-20&linkCode=ll1), $4.99, 4.7 stars (3,272 reviews). A GFCI tester that states its 6-9 mA trip current and also checks extension cords.
@@ -27,7 +27,7 @@ An outlet tester plugs into a receptacle and shows in seconds whether it's wired
 | 3 | [KAIWEETS KT301T](https://www.amazon.com/dp/B0FDLG18Y6?tag=toolboxtop10-20&linkCode=ll1) | $16.49 | 4.6 | 532 | 89 |  |
 | 4 | [Fluke ST120+](https://www.amazon.com/dp/B0B3VCZ4XK?tag=toolboxtop10-20&linkCode=ll1) | $21.00 | 4.8 | 1738 | 86 |  |
 | 5 | [Klein Tools 80025](https://www.amazon.com/dp/B0912Z1W88?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.7 | 1347 | 85 |  |
-| 6 | [Sperry VD7504GFI](https://www.amazon.com/dp/B0152U89DC?tag=toolboxtop10-20&linkCode=ll1) | $26.48 | 4.5 | 2746 | 84 |  |
+| 6 | [Sperry VD7504GFI](https://www.amazon.com/dp/B0152U89DC?tag=toolboxtop10-20&linkCode=ll1) | $27.16 | 4.5 | 2746 | 84 |  |
 | 7 | [Klein Tools RT210](https://www.amazon.com/dp/B01AKX8L0M?tag=toolboxtop10-20&linkCode=ll1) | $10.98 | 4.8 | 8997 | 83 |  |
 | 8 | [Gardner Bender GFI-3501](https://www.amazon.com/dp/B00170KUPC?tag=toolboxtop10-20&linkCode=ll1) | $4.99 | 4.7 | 3272 | 82 | Best Budget |
 | 9 | [Klein Tools RT110](https://www.amazon.com/dp/B01AKX3AYE?tag=toolboxtop10-20&linkCode=ll1) | $9.97 | 4.8 | 3654 | 81 |  |
@@ -166,7 +166,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B0912Z1W88
 
 Sperry Instruments VD7504GFI DualCheck 2-in-1 Non-Contact Voltage Detector and GFCI Outlet Tester
 
-Price $26.48, 4.5 stars from 2746 Amazon reviews, score 84. 200+/mo.
+Price $27.16, 4.5 stars from 2746 Amazon reviews, score 84. 200+/mo.
 
 Two testers in one: a GFCI outlet analyzer on one end and a non-contact voltage detector on the other.
 

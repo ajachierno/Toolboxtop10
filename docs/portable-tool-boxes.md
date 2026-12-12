@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/portable-tool-boxes.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWST17806 at $29.98, rated 4.8 stars from 13,021 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DEWALT DWST17806 at $29.98, rated 4.8 stars from 13,021 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [DEWALT DWST17806](https://www.amazon.com/dp/B00CBY2EIO?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.8 stars (13,021 reviews). The deep TSTAK box. A tall single-latch case with a lift-out tote tray that stacks with the rest of the TSTAK line — great for a full hand-tool loadout.
 - Best Budget: [DEWALT DWST17807](https://www.amazon.com/dp/B00B6K4V80?tag=toolboxtop10-20&linkCode=ll1), $19.97, 4.7 stars (12,079 reviews). The shallow, flat-top TSTAK case: one open compartment, metal side latches, and a top that takes another TSTAK unit. At $19.97 it's the cheapest way into the TSTAK system and one of the best-selling boxes on Amazon.

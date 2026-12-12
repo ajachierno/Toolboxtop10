@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/roofing-nailers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH RN46-1 at $199, rated 4.6 stars from 2,471 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the BOSTITCH RN46-1 at $199, rated 4.6 stars from 2,471 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [BOSTITCH RN46-1](https://www.amazon.com/dp/B0000AMK5F?tag=toolboxtop10-20&linkCode=ll1), $199.00, 4.6 stars (2,471 reviews). The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,471 reviews.
 - Best Budget: [HBT HBCN45P](https://www.amazon.com/dp/B07BHRCX9M?tag=toolboxtop10-20&linkCode=ll1), $103.48, 4.5 stars (233 reviews). A magnesium-bodied budget nailer with a selectable trigger, tool-free depth and a shingle guide, rated 4.5 stars.
-- Money No Object: [DEWALT DCN45RND1](https://www.amazon.com/dp/B088Y413MP?tag=toolboxtop10-20&linkCode=ll1), $374.90, 4.4 stars (221 reviews). DEWALT's cordless roofing nailer kit, with no compressor or hose to drag across the roof. The listing gives almost no detail.
+- Money No Object: [DEWALT DCN45RND1](https://www.amazon.com/dp/B088Y413MP?tag=toolboxtop10-20&linkCode=ll1), $373.50, 4.4 stars (221 reviews). DEWALT's cordless roofing nailer kit, with no compressor or hose to drag across the roof. The listing gives almost no detail.
 - Skip: UPWOOD CN55. A coil nailer built for pallets and fencing that shows up in roofing searches, with an exaggerated speed claim.
 
 A coil roofing nailer drives shingle nails fast and to a consistent depth, which matters for a roof that keeps water out. We ranked 10 best-sellers from BOSTITCH, Metabo HPT, DEWALT, WEN and value brands on rating, review volume and features (depth adjustment, a selectable trigger, a shingle guide, dry-fire lockout and carbide nose inserts).
@@ -32,7 +32,7 @@ A coil roofing nailer drives shingle nails fast and to a consistent depth, which
 | 7 | [AEROPRO CN45RC](https://www.amazon.com/dp/B09ZY4SY5L?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 181 | 81 |  |
 | 8 | [toolant TA01105](https://www.amazon.com/dp/B0FBWLY5VL?tag=toolboxtop10-20&linkCode=ll1) | $206.99 | 4.5 | 202 | 76 |  |
 | 9 | [AeroPro CN45RN](https://www.amazon.com/dp/B072FGQG6T?tag=toolboxtop10-20&linkCode=ll1) | $170.06 | 4.4 | 603 | 75 |  |
-| 10 | [DEWALT DCN45RND1](https://www.amazon.com/dp/B088Y413MP?tag=toolboxtop10-20&linkCode=ll1) | $374.90 | 4.4 | 221 | 75 | Money No Object |
+| 10 | [DEWALT DCN45RND1](https://www.amazon.com/dp/B088Y413MP?tag=toolboxtop10-20&linkCode=ll1) | $373.50 | 4.4 | 221 | 75 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -264,7 +264,7 @@ Review: https://toolboxtop10.com/roofing-nailers.html#B072FGQG6T
 
 DEWALT DCN45RND1 20V MAX Cordless 15 Degree Coil Roofing Nailer Kit
 
-Price $374.90, 4.4 stars from 221 Amazon reviews, score 75. 50+/mo.
+Price $373.50, 4.4 stars from 221 Amazon reviews, score 75. 50+/mo.
 
 DEWALT's cordless roofing nailer kit, with no compressor or hose to drag across the roof. The listing gives almost no detail.
 

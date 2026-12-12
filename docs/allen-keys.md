@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/allen-keys.csv
 
 ## Quick answer
 
-Our top pick is the Amazon Basics 26-Piece Ball-End at $14.08, rated 4.7 stars from 29,501 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Amazon Basics 26-Piece Ball-End at $14.08, rated 4.7 stars from 29,501 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Amazon Basics 26-Piece Ball-End](https://www.amazon.com/dp/B0776C2D6H?tag=toolboxtop10-20&linkCode=ll1), $14.08, 4.7 stars (29,501 reviews). The ball-end pick. Same value and huge review base as the 36-piece, but with long ball-end arms that let you turn a screw from up to 25 degrees off-axis — a real help when you can't get square to the fastener. The set to buy if you work on bikes or machinery.
 - Best Budget: [Amazon Basics 36-Piece](https://www.amazon.com/dp/B07V844YR8?tag=toolboxtop10-20&linkCode=ll1), $12.99, 4.7 stars (29,501 reviews). The best all-rounder, and it's ten bucks. Thirty-six keys in both SAE and metric, in long and short arm lengths, in two hinged cases with labeled slots. Chrome vanadium steel, 29,501 ratings — this is the set to keep in a drawer for everything from furniture to bikes.

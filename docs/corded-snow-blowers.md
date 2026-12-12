@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-snow-blowers.csv
 
 ## Quick answer
 
-Our top pick is the Westinghouse WSnow22 at $249, rated 4.3 stars from 232 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Westinghouse WSnow22 at $249, rated 4.3 stars from 232 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Westinghouse WSnow22](https://www.amazon.com/dp/B0D686D5JS?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.3 stars (232 reviews). The bigger WSnow20: 2 in wider, 3 in deeper and rated for 840 lb of snow a minute. Worth the extra $69 if your storms regularly top 10 in.
 - Best Budget: [WEN 5670](https://www.amazon.com/dp/B0CJDPDZHJ?tag=toolboxtop10-20&linkCode=ll1), $139.71, 4.4 stars (183 reviews). Rated 4.4 stars, a tenth below the WSnow20, and one of the cheapest 20 in models. Same path as the WSnow20 for $40 less.

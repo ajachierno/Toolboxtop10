@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-miter-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,556 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,556 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [DEWALT DWS780](https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1), $449.00, 4.7 stars (2,556 reviews). The contractor's standard: a 12-inch double-bevel slider that crosscuts a 2x14 and marks the cut with a shadow line that never needs calibrating.
 - Best Budget: [Metabo HPT C10FCG2](https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.6 stars (777 reviews). Amazon's #1 power miter saw right now and the cheapest name-brand saw here: a light 10-inch chop saw with a 5-year warranty for $139.

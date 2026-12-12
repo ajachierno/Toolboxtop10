@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bar-clamps.csv
 
 ## Quick answer
 
-Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 491 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 491 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1), $165.98, 4.7 stars (491 reviews). A four-clamp parallel set with 3.5-inch wide padded jaws that spread pressure evenly, a passive lock that holds the jaw while you tighten, and reversible jaws for spreading.
 - Best Budget: [WORKPRO W001413AR](https://www.amazon.com/dp/B0875RW1Y6?tag=toolboxtop10-20&linkCode=ll1), $21.99, 4.7 stars (5,875 reviews). Two 12-inch trigger clamps that convert to spreaders with a red button, with nylon bodies on hardened steel bars and non-marring pads.

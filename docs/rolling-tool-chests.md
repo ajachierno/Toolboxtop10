@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rolling-tool-chests.csv
 
 ## Quick answer
 
-Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,572 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,572 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1), $118.99, 4.6 stars (1,572 reviews). The budget answer to PACKOUT. A rolling cart, toolbox, and clear-lid parts organizer that latch together, for under $90.
 - Money No Object: [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1), $799.99, 4.2 stars (59 reviews). The whole garage in one unit. A 62 in workbench with a wood top, seven drawers, two locking doors, and a built-in power strip — the money-no-object shop centerpiece.

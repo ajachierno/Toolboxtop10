@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/torque-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the Hairich 6CVB at $29.99, rated 4.6 stars from 1,642 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Hairich 6CVB at $29.99, rated 4.6 stars from 1,642 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Hairich 6CVB](https://www.amazon.com/dp/B0C9BLJYMH?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.6 stars (1,642 reviews). The cheapest wrench here, and on paper one of the best equipped: ±3%, measures in both directions, a 72-tooth ratchet, a calibration certificate and a storage box.
 - Money No Object: [TEKTON TRQ51402](https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1), $110.00, 4.6 stars (103 reviews). Calibrated across the full range to the ISO standard, ±3% in both directions, with a serialized certificate listing the actual test results and a 90-tooth head that keeps 9 teeth engaged so it won't skip.

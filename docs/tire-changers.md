@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tire-changers.csv
 
 ## Quick answer
 
-Our top pick is the XK 580-690 at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the XK 580-690 at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [XK 580-690](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.5 stars (171 reviews). A shop tire changer and a computer wheel balancer sold together for $1,599, with a 5,600 lb bead breaker, rims up to 20 inches and tires up to 37 inches.
 - Best Budget: [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1), $60.13, 4.4 stars (519 reviews). The best-rated manual tire changer with a big review count. It breaks the bead, holds the wheel with a locking collar, and handles car, trailer, and mower tires up to 16 inches.
@@ -24,7 +24,7 @@ A tire changer pays for itself fast if you swap your own tires, run a trailer, o
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [XK 580-690](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1) | $1,599.00 | 4.5 | 171 | 92 | Best Overall |
 | 2 | [KATOOL KT-T830 + KT-B700](https://www.amazon.com/dp/B0CFF3QVH8?tag=toolboxtop10-20&linkCode=ll1) | $2,169.00 | 4.6 | 53 | 88 |  |
-| 3 | [Rabaconda Street Bike Tire Changer](https://www.amazon.com/dp/B0BMQQBX5T?tag=toolboxtop10-20&linkCode=ll1) | $673.00 | 4.5 | 171 | 85 |  |
+| 3 | [Rabaconda Street Bike Tire Changer](https://www.amazon.com/dp/B0BMQQBX5T?tag=toolboxtop10-20&linkCode=ll1) | $759.00 | 4.5 | 171 | 85 |  |
 | 4 | [KATOOL ME-T500](https://www.amazon.com/dp/B0D7PHNVHX?tag=toolboxtop10-20&linkCode=ll1) | $1,048.00 | 4.7 | 44 | 84 |  |
 | 5 | [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1) | $60.13 | 4.4 | 519 | 80 | Best Budget |
 | 6 | [BILT HARD Changer and balancer combo](https://www.amazon.com/dp/B0GC353LJ5?tag=toolboxtop10-20&linkCode=ll1) | $2,199.99 | 4.5 | 14 | 78 |  |
@@ -93,7 +93,7 @@ Review: https://toolboxtop10.com/tire-changers.html#B0CFF3QVH8
 
 Rabaconda Motorcycle Tire Changer, Street Bike Starter Kit, 12 to 21 in. Wheels
 
-Price $673.00, 4.5 stars from 171 Amazon reviews, score 85. 50+/mo.
+Price $759.00, 4.5 stars from 171 Amazon reviews, score 85. 50+/mo.
 
 The motorcycle pick. It folds into a carry bag, holds cast, forged, and spoked street-bike wheels at a comfortable angle, and uses a plastic mount head so it won't mark your rims.
 
@@ -342,6 +342,7 @@ No. A changer only mounts and dismounts tires. You'll still need to balance the 
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 10 of 11 listings. Biggest price moves: the Rabaconda Street Bike Tire Changer rose from $673 to $759.
 - 2026-12-09: Prices re-checked on 9 of 11 listings. Biggest price moves: the VEVOR Manual Tire Changer rose from $59.42 to $69.90.
 - 2026-12-05: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-11-28: Replaced the Olympia Tools 75-378-101, now sold only used, and the MOTOOS 1032RD7288, which dropped out of Amazon's top sellers, with the BILT HARD changer and balancer combo ($2,199.99) and the KATOOL KT-T810 ($1,199). Prices, ratings and review counts re-checked.

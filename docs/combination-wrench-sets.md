@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/combination-wrench-sets.csv
 
 ## Quick answer
 
-Our top pick is the EFFICERE MA-24PC-MULTI-COMBO-ES at $24.95, rated 4.6 stars from 7,386 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the EFFICERE MA-24PC-MULTI-COMBO-ES at $24.95, rated 4.6 stars from 7,386 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [EFFICERE MA-24PC-MULTI-COMBO-ES](https://www.amazon.com/dp/B0745LSPRD?tag=toolboxtop10-20&linkCode=ll1), $24.95, 4.6 stars (7,386 reviews). The best-selling and most-reviewed set here: 24 drop-forged chrome vanadium wrenches in SAE and metric, raised-panel bodies, a heavy-duty roll pouch and a lifetime guarantee, for very little money.
 - Best Budget: [CRAFTSMAN CMMT21085](https://www.amazon.com/dp/B09D951XQ9?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.7 stars (889 reviews). A small, cheap CRAFTSMAN SAE set with full polish chrome, 12-point box ends and a pouch, for a kitchen drawer or a bike bag.
@@ -25,9 +25,9 @@ A combination wrench has an open end on one side and a closed box end on the oth
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [EFFICERE MA-24PC-MULTI-COMBO-ES](https://www.amazon.com/dp/B0745LSPRD?tag=toolboxtop10-20&linkCode=ll1) | $24.95 | 4.6 | 7386 | 92 | Best Overall |
 | 2 | [SEDY 81061](https://www.amazon.com/dp/B0D9VM25JD?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.7 | 285 | 88 |  |
-| 3 | [HORUSDY 26-Piece](https://www.amazon.com/dp/B09BYWBHRT?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 1428 | 87 |  |
+| 3 | [HORUSDY 26-Piece](https://www.amazon.com/dp/B09BYWBHRT?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.6 | 1428 | 87 |  |
 | 4 | [CRAFTSMAN CMMT12080](https://www.amazon.com/dp/B07KH6F8WL?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.6 | 680 | 87 |  |
-| 5 | [VEVOR L0032BGY](https://www.amazon.com/dp/B0GHBX2G91?tag=toolboxtop10-20&linkCode=ll1) | $41.31 | 4.6 | 581 | 87 |  |
+| 5 | [VEVOR L0032BGY](https://www.amazon.com/dp/B0GHBX2G91?tag=toolboxtop10-20&linkCode=ll1) | $45.90 | 4.6 | 581 | 87 |  |
 | 6 | [EFFICERE WR-009](https://www.amazon.com/dp/B07Y7ZTDMM?tag=toolboxtop10-20&linkCode=ll1) | $24.95 | 4.7 | 4126 | 86 |  |
 | 7 | [GEARWRENCH 81919](https://www.amazon.com/dp/B00H2W7LVK?tag=toolboxtop10-20&linkCode=ll1) | $263.33 | 4.6 | 1276 | 86 | Money No Object |
 | 8 | [TEKTON WCB91202](https://www.amazon.com/dp/B08FSGSNYQ?tag=toolboxtop10-20&linkCode=ll1) | $115.00 | 4.8 | 315 | 83 |  |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/combination-wrench-sets.html#B0D9VM25JD
 
 HORUSDY 26-Piece Combination Wrench Set with Roll-up Pouch, SAE 1/4"-1" and Metric
 
-Price $29.99, 4.6 stars from 1428 Amazon reviews, score 87. 700+/mo.
+Price $26.99, 4.6 stars from 1428 Amazon reviews, score 87. 700+/mo.
 
 A budget SAE and metric set in drop-forged, heat-treated chrome vanadium with a roll-up pouch, and 1,428 reviews behind it.
 
@@ -142,7 +142,7 @@ Review: https://toolboxtop10.com/combination-wrench-sets.html#B07KH6F8WL
 
 VEVOR 32-Piece SAE and Metric Combination Wrench Set, 12-Point Box End, Roll Up Pouch
 
-Price $41.31, 4.6 stars from 581 Amazon reviews, score 87. 300+/mo.
+Price $45.90, 4.6 stars from 581 Amazon reviews, score 87. 300+/mo.
 
 A 32-piece SAE and metric set in a labeled roll-up pouch, with 12-point box ends and 15-degree open ends.
 
@@ -333,6 +333,7 @@ CRAFTSMAN lists a full lifetime warranty on the 32-piece set, and EFFICERE backs
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR L0032BGY rose from $41.31 to $45.90; the HORUSDY 26-Piece dropped from $29.99 to $26.99.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE WR-009 dropped from $29.95 to $24.95.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE MA-24PC-MULTI-COMBO-ES dropped from $29.95 to $24.95.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE MA-24PC-MULTI-COMBO-ES rose from $24.95 to $29.95; the GEARWRENCH 81919 dropped from $299 to $263.33; the VEVOR L0032BGY dropped from $45.90 to $41.31.

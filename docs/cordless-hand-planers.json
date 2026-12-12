@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-11",
-  "lead": "Our top pick is the DEWALT DCP580B at $154.99, rated 4.7 stars from 4,660 Amazon reviews (prices checked Dec 11, 2026).",
+  "as_of": "2026-12-12",
+  "lead": "Our top pick is the DEWALT DCP580B at $148.67, rated 4.7 stars from 4,660 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B01FHOWQQO",
     "name": "DEWALT DCP580B",
-    "price": 154.99,
+    "price": 148.67,
     "rating": 4.7,
     "reviews_count": 4660,
     "reason": "The best-seller of this group: 1,000+ sold last month, ten times any other planer here. A brushless motor drives 30,000 cuts per minute, the depth knob is calibrated in steps of about 0.01 mm, and a kickstand keeps the blades off the work between passes.",
@@ -56,7 +56,7 @@
     "label": "Money No Object",
     "asin": "B00NOVNV76",
     "name": "Makita XPK01Z",
-    "price": 210.16,
+    "price": 177.6,
     "rating": 4.8,
     "reviews_count": 1343,
     "reason": "Makita's long-running 18V planer and, at 4.8 stars, the best rated of the well-reviewed planers here. A two-blade head with double-edge carbide blades gives a clean finish, and the click depth knob reads from 0 to 5/64 in.",
@@ -84,7 +84,7 @@
    "name": "DEWALT 20V MAX Brushless Planer, 30,000 Cuts Per Minute, 2 mm Cut Depth, Bare Tool (DCP580B)",
    "brand": "DEWALT",
    "model": "DCP580B",
-   "price": 154.99,
+   "price": 148.67,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 4660,
@@ -166,7 +166,7 @@
    "name": "Makita XPK01Z 18V LXT Lithium-Ion Cordless 3-1/4-Inch Planer, Tool Only",
    "brand": "Makita",
    "model": "XPK01Z",
-   "price": 210.16,
+   "price": 177.6,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1343,
@@ -248,7 +248,7 @@
    "name": "Milwaukee M12 Brushless 2 in. Planer, Tool Only (2524-20)",
    "brand": "Milwaukee",
    "model": "2524-20",
-   "price": 214.27,
+   "price": 189.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 131,
@@ -412,7 +412,7 @@
    "name": "Heimerdinger 3-1/4-Inch Brushless Cordless Hand Planer for Makita 18V Battery, Tool Only",
    "brand": "Heimerdinger",
    "model": "LB294N",
-   "price": 59.89,
+   "price": 56.89,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 68,
@@ -540,6 +540,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita XPK01Z dropped from $210.16 to $177.60; the Milwaukee 2524-20 dropped from $214.27 to $189."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2524-20 rose from $189 to $205."

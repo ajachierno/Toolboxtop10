@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mini-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the SEESII M8 Max at $53.99, rated 4.4 stars from 4,310 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the SEESII M8 Max at $53.99, rated 4.4 stars from 4,310 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [SEESII M8 Max](https://www.amazon.com/dp/B0G7DY678V?tag=toolboxtop10-20&linkCode=ll1), $53.99, 4.4 stars (4,310 reviews). SEESII's step-up mini saw: brushless, an auto oiler, both bar sizes and two batteries at 3.2 lb.
 - Best Budget: [Tietoc MNCS-118](https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.4 stars (20,932 reviews). The most-reviewed mini saw here, with 20,932 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $34.99.
@@ -331,6 +331,7 @@ They're easier to control than a full saw, but they still cut flesh. Use both ha
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the VOTLEMI VT2602 rose from $28.49 to $39.99.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the Supstable BL-168 dropped from $59.99 to $53.99.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the Tietoc MNCS-118 rose from $29.99 to $33.99; the DEJUNPIOOL JY-CH0701 rose from $59.99 to $67.99; the SEESII M8 Max rose from $49.99 to $53.99.

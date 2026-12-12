@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/oscillating-spindle-sanders.csv
 
 ## Quick answer
 
-Our top pick is the WEN 6524 at $199, rated 4.4 stars from 1,443 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the WEN 6524 at $188.49, rated 4.4 stars from 1,443 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1), $199.00, 4.4 stars (1,443 reviews). A belt and spindle combo with a 4 x 24 in. belt, five spindle sizes from 1/2 to 2 inches and a beveling table, with onboard storage for the drums and throat plates. It has far more reviews than any other combo here.
+- Best Overall: [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1), $188.49, 4.4 stars (1,443 reviews). A belt and spindle combo with a 4 x 24 in. belt, five spindle sizes from 1/2 to 2 inches and a beveling table, with onboard storage for the drums and throat plates. It has far more reviews than any other combo here.
 - Best Budget: [WEN HA5932](https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1), $55.72, 4.5 stars (1,264 reviews). The cheapest sander here and the most versatile: use it handheld on work too big to lift, or clamp it upside down to the bench, with variable speed, four spindles, clamps and an edge guide.
 - Money No Object: [JET JBOS-5](https://www.amazon.com/dp/B00005A3GW?tag=toolboxtop10-20&linkCode=ll1), $654.50, 4.3 stars (185 reviews). A shop-grade benchtop: the spindle runs on precision ball bearings with a worm-gear oscillation in a sealed oil bath, on a 14-1/2-inch cast iron table that tilts to 45°.
 - Skip: RIKON 50-300. A $700 sander with a lower rating and a muddled motor spec. For more money you get JET's sealed gearbox; for far less, the WEN 6510T is rated 4.7.
@@ -23,7 +23,7 @@ An oscillating spindle sander smooths curved edges (band-saw cuts, cabriole legs
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.4 | 1443 | 85 | Best Overall |
+| 1 | [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1) | $188.49 | 4.4 | 1443 | 85 | Best Overall |
 | 2 | [JET JBOS-5](https://www.amazon.com/dp/B00005A3GW?tag=toolboxtop10-20&linkCode=ll1) | $654.50 | 4.3 | 185 | 83 | Money No Object |
 | 3 | [WEN HA5932](https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1) | $55.72 | 4.5 | 1264 | 80 | Best Budget |
 | 4 | [VEVOR Belt and spindle](https://www.amazon.com/dp/B0FQ1FK2BP?tag=toolboxtop10-20&linkCode=ll1) | $106.81 | 4.1 | 86 | 80 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 WEN 6524 Oscillating Belt and Spindle Sander
 
-Price $199.00, 4.4 stars from 1443 Amazon reviews, score 85. 200+/mo.
+Price $188.49, 4.4 stars from 1443 Amazon reviews, score 85. 200+/mo.
 
 A belt and spindle combo with a 4 x 24 in. belt, five spindle sizes from 1/2 to 2 inches and a beveling table, with onboard storage for the drums and throat plates. It has far more reviews than any other combo here.
 

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-impact-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the CRAFTSMAN CMEF901 at $129, rated 4.6 stars from 723 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the CRAFTSMAN CMEF901 at $129, rated 4.6 stars from 723 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [CRAFTSMAN CMEF901](https://www.amazon.com/dp/B07QH3MBQ2?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.6 stars (723 reviews). The best corded impact wrench you can buy new right now. 450 ft-lbs from a wall outlet, a hog-ring anvil, a variable-speed trigger, and 723 reviews at 4.6 stars. It costs more than the off-brand 7.5-amp wrenches, and the brand and track record are what you're paying for.
 - Best Budget: [Eastvolt 800W](https://www.amazon.com/dp/B08K9MRX8Q?tag=toolboxtop10-20&linkCode=ll1), $42.99, 4.2 stars (1,228 reviews). The value pick: a genuine 7.5-amp corded impact wrench for about $43, rated for 450 ft-lbs, with 1,200 reviews behind it. It plugs into the wall and breaks loose lug nuts for a third of the CRAFTSMAN's price.
@@ -26,7 +26,7 @@ Quick note on names: there is no such thing as a corded impact driver — the im
 | 2 | [Hammerhead HDIW075](https://www.amazon.com/dp/B00OZHIN0S?tag=toolboxtop10-20&linkCode=ll1) | $109.97 | 4.5 | 686 | 95 |  |
 | 3 | [Eastvolt 800W](https://www.amazon.com/dp/B08K9MRX8Q?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.2 | 1228 | 92 | Best Budget |
 | 4 | [OEMTOOLS 24666](https://www.amazon.com/dp/B01N0GU186?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.5 | 118 | 92 |  |
-| 5 | [Wagan EL2257](https://www.amazon.com/dp/B0038KNJQ6?tag=toolboxtop10-20&linkCode=ll1) | $61.74 | 4.1 | 1342 | 86 |  |
+| 5 | [Wagan EL2257](https://www.amazon.com/dp/B0038KNJQ6?tag=toolboxtop10-20&linkCode=ll1) | $82.79 | 4.1 | 1342 | 86 |  |
 | 6 | [WEN 49439](https://www.amazon.com/dp/B0CLFJG2ZH?tag=toolboxtop10-20&linkCode=ll1) | $50.16 | 4.2 | 56 | 84 |  |
 | 7 | [K Tool International 81380A](https://www.amazon.com/dp/B07CZR2YH8?tag=toolboxtop10-20&linkCode=ll1) | $44.85 | 5.0 | 6 | 78 |  |
 | 8 | [Makita TW0350](https://www.amazon.com/dp/B000140B5O?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 3.9 | 70 | 72 |  |
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/corded-impact-wrenches.html#B01N0GU186
 
 Wagan EL2257 12V DC 1/2" Impact Wrench (automotive)
 
-Price $61.74, 4.1 stars from 1342 Amazon reviews, score 86. 200+/mo.
+Price $82.79, 4.1 stars from 1342 Amazon reviews, score 86. 200+/mo.
 
 A roadside impact wrench that runs off your car's 12V socket — perfect for the trunk when you get a flat far from an outlet. Not shop-grade power, but 1,300 reviews say it does the tire-change job.
 
@@ -338,6 +338,7 @@ It's a socket retainer that lets you push sockets on and pull them off by hand �
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 9 of 11 listings. Biggest price moves: the Wagan EL2257 rose from $61.74 to $82.79.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the Wagan EL2257 dropped from $82.79 to $61.74.
 - 2026-12-04: Prices re-checked on 10 of 11 listings. Biggest price moves: the Ingersoll Rand 231C rose from $119.99 to $132.99.

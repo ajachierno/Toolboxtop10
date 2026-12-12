@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-right-angle-drills.csv
 
 ## Quick answer
 
-Our top pick is the RYOBI PSBRA02B at $92.44, rated 4.7 stars from 661 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the RYOBI PSBRA02B at $92.44, rated 4.7 stars from 661 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [RYOBI PSBRA02B](https://www.amazon.com/dp/B08XF7BWQ4?tag=toolboxtop10-20&linkCode=ll1), $92.44, 4.7 stars (661 reviews). A brushless RYOBI right-angle drill with 350 in-lb of torque, rated 4.7 stars, for RYOBI ONE+ owners.
 - Best Budget: [ADOTOCAM ZJ-001Z](https://www.amazon.com/dp/B0GF7RLJ23?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.8 stars (84 reviews). A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.8 stars on 84 reviews.
@@ -26,7 +26,7 @@ A right-angle drill puts the chuck at 90 degrees so you can drill and drive betw
 | 1 | [RYOBI PSBRA02B](https://www.amazon.com/dp/B08XF7BWQ4?tag=toolboxtop10-20&linkCode=ll1) | $92.44 | 4.7 | 661 | 89 | Best Overall |
 | 2 | [ADOTOCAM ZJ-001Z](https://www.amazon.com/dp/B0GF7RLJ23?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.8 | 84 | 89 | Best Budget |
 | 3 | [VEVOR DJZO5030-10](https://www.amazon.com/dp/B0FP8XTTDD?tag=toolboxtop10-20&linkCode=ll1) | $67.90 | 4.4 | 82 | 88 |  |
-| 4 | [Milwaukee 2807-20](https://www.amazon.com/dp/B08FF459QJ?tag=toolboxtop10-20&linkCode=ll1) | $234.98 | 4.3 | 593 | 81 |  |
+| 4 | [Milwaukee 2807-20](https://www.amazon.com/dp/B08FF459QJ?tag=toolboxtop10-20&linkCode=ll1) | $244.93 | 4.3 | 593 | 81 |  |
 | 5 | [Bosch PS11-102](https://www.amazon.com/dp/B00BD5G3UC?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.5 | 1034 | 80 |  |
 | 6 | [Milwaukee C18RAD-0](https://www.amazon.com/dp/B005S38V3C?tag=toolboxtop10-20&linkCode=ll1) | $174.49 | 4.5 | 331 | 80 |  |
 | 7 | [Milwaukee 2808-20](https://www.amazon.com/dp/B08FVH5D13?tag=toolboxtop10-20&linkCode=ll1) | $238.92 | 4.2 | 311 | 80 |  |
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/cordless-right-angle-drills.html#B0FP8XTTDD
 
 Milwaukee M18 FUEL HOLE HAWG 1/2" Right Angle Drill, Tool Only (2807-20)
 
-Price $234.98, 4.3 stars from 593 Amazon reviews, score 81. 400+/mo.
+Price $244.93, 4.3 stars from 593 Amazon reviews, score 81. 400+/mo.
 
 The tool electricians and plumbers use to bore big holes through studs and joists: Milwaukee's brushless M18 FUEL HOLE HAWG with a 1/2-inch chuck.
 

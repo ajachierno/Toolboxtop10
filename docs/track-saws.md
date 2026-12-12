@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/track-saws.csv
 
 ## Quick answer
 
-Our top pick is the Makita SP6000J1 at $589, rated 4.6 stars from 1,290 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Makita SP6000J1 at $589, rated 4.6 stars from 1,290 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Makita SP6000J1](https://www.amazon.com/dp/B00CHN6L74?tag=toolboxtop10-20&linkCode=ll1), $589.00, 4.6 stars (1,290 reviews). A complete pro kit: Makita's 12-amp plunge saw with variable speed, a 55-inch guide rail and a stackable case, so you can start cutting out of the box.
 - Best Budget: [Evolution R185CCSX](https://www.amazon.com/dp/B07T4CZP31?tag=toolboxtop10-20&linkCode=ll1), $135.00, 4.3 stars (325 reviews). A budget kit with a 40-inch track and a multi-material blade that cuts wood, plastic and metal without a blade change.
@@ -31,7 +31,7 @@ A track saw is a plunge circular saw that rides a guide rail for straight, splin
 | 6 | [Festool TS 55 FEQ](https://www.amazon.com/dp/B0897YPSF8?tag=toolboxtop10-20&linkCode=ll1) | $818.00 | 4.8 | 479 | 84 | Money No Object |
 | 7 | [WEN 20691](https://www.amazon.com/dp/B0BR8LCVC8?tag=toolboxtop10-20&linkCode=ll1) | $176.68 | 4.4 | 103 | 84 |  |
 | 8 | [WEN CT1065](https://www.amazon.com/dp/B07VFXFTVP?tag=toolboxtop10-20&linkCode=ll1) | $99.90 | 4.4 | 1610 | 80 |  |
-| 9 | [Milwaukee 2831-20](https://www.amazon.com/dp/B0F3NZ7H52?tag=toolboxtop10-20&linkCode=ll1) | $345.95 | 4.6 | 48 | 78 |  |
+| 9 | [Milwaukee 2831-20](https://www.amazon.com/dp/B0F3NZ7H52?tag=toolboxtop10-20&linkCode=ll1) | $349.10 | 4.6 | 48 | 78 |  |
 | 10 | [DEWALT DWS520K](https://www.amazon.com/dp/B001J69QAO?tag=toolboxtop10-20&linkCode=ll1) | $506.77 | 4.2 | 190 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -242,7 +242,7 @@ Review: https://toolboxtop10.com/track-saws.html#B07VFXFTVP
 
 Milwaukee M18 FUEL 6-1/2" Plunge Track Saw, Tool Only (2831-20)
 
-Price $345.95, 4.6 stars from 48 Amazon reviews, score 78. 300+/mo.
+Price $349.10, 4.6 stars from 48 Amazon reviews, score 78. 300+/mo.
 
 Milwaukee's M18 FUEL track saw with variable speed, a riving knife and a cam to dial in track fit for straight cuts.
 

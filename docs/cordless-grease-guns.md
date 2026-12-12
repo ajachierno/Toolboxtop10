@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-grease-guns.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,669 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,669 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [DEWALT DCGG571M1](https://www.amazon.com/dp/B00FL2SOXW?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.8 stars (6,669 reviews). The same DEWALT grease gun with a 4.0Ah battery and charger in the box, for anyone starting from scratch.
 - Best Budget: [TaskStar HNNEW-SL-LD-B001](https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1), $66.86, 4.5 stars (460 reviews). A complete kit with two 2.0Ah batteries, a charger, a case and a shoulder strap. It matches DEWALT's 10,000 PSI and 5 oz per minute, adds a lock-on trigger, and weighs 5.6 lb.

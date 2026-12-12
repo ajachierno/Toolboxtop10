@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-pressure-washers.csv
 
 ## Quick answer
 
-Our top pick is the EGO HPW3204-2 at $879, rated 4.3 stars from 553 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the EGO HPW3204-2 at $879, rated 4.3 stars from 553 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [EGO HPW3204-2](https://www.amazon.com/dp/B0CTJ7V9D5?tag=toolboxtop10-20&linkCode=ll1), $879.00, 4.3 stars (553 reviews). The only battery washer here that matches a full-size plug-in machine: two 56V batteries drive it to 3,200 PSI at 1.2 GPM, with ECO, High and Turbo modes and up to 60 minutes per charge. It's a 65.6 lb cart with a 5-year tool warranty and costs as much as a gas washer.
 - Best Budget: [Sun Joe WA24C-LTE](https://www.amazon.com/dp/B07FV12KP7?tag=toolboxtop10-20&linkCode=ll1), $84.99, 4.0 stars (1,276 reviews). A 5-gallon bucket with a battery pump and spray gun, rated 116 PSI with up to 38 minutes of runtime. It's a rinse station for camping, pets, muddy boots and cars, not a pressure washer in the usual sense, and its spec table is honest about that.
@@ -24,7 +24,7 @@ A cordless pressure washer runs on a battery and can pull water from a bucket, a
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [EGO HPW3204-2](https://www.amazon.com/dp/B0CTJ7V9D5?tag=toolboxtop10-20&linkCode=ll1) | $879.00 | 4.3 | 553 | 90 | Best Overall |
 | 2 | [WORX WG647](https://www.amazon.com/dp/B0FHPRZPQV?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 3.9 | 116 | 89 |  |
-| 3 | [WORX WG620](https://www.amazon.com/dp/B089F8LZ57?tag=toolboxtop10-20&linkCode=ll1) | $121.80 | 4.0 | 1532 | 87 |  |
+| 3 | [WORX WG620](https://www.amazon.com/dp/B089F8LZ57?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.0 | 1532 | 87 |  |
 | 4 | [Sun Joe WA24C-LTE](https://www.amazon.com/dp/B07FV12KP7?tag=toolboxtop10-20&linkCode=ll1) | $84.99 | 4.0 | 1276 | 87 | Best Budget |
 | 5 | [SEESII S005](https://www.amazon.com/dp/B0GV3YL59M?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.2 | 387 | 87 |  |
 | 6 | [MIMYTH MBBT24015](https://www.amazon.com/dp/B0H7R2S6KS?tag=toolboxtop10-20&linkCode=ll1) | $68.99 | 4.4 | 84 | 83 |  |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/cordless-pressure-washers.html#B0FHPRZPQV
 
 WORX Hydroshot 20V Power Share 320 PSI Portable Power Cleaner WG620 (Battery & Charger Included)
 
-Price $121.80, 4.0 stars from 1532 Amazon reviews, score 87. 50+/mo.
+Price $109.99, 4.0 stars from 1532 Amazon reviews, score 87. 50+/mo.
 
 The most-reviewed cordless cleaner on Amazon and the one whose numbers you can believe: 320 PSI at 0.5 GPM, a 4.0Ah battery and a 20-foot draw hose that pulls from a bucket, a pool or a 2-liter bottle. It's a power cleaner for bikes, cars, windows and patio furniture, not a driveway machine.
 
@@ -106,7 +106,7 @@ Pros:
 Cons:
 
 - 320 PSI is light-duty; it won't replace a plug-in washer
-- Rated 4.0 stars, and $121.80 is steep for the output
+- Rated 4.0 stars, and $109.99 is steep for the output
 
 Specs: psi: 320; gpm: 0.5; battery: WORX 20V Power Share (4.0Ah); hose: 20 ft draw hose; in box: 4.0Ah battery, charger, 5-in-1 nozzle, bottle connector
 
@@ -335,6 +335,7 @@ Listings claim 20 to 60 minutes per charge depending on battery size and pressur
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG620 dropped from $121.80 to $109.99.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the MIMYTH MBBT24015 dropped from $79.99 to $68.99; the EGO HPW3204-2 rose from $799 to $879.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the MIMYTH MBBT24015 rose from $69.99 to $79.99; the EGO HPW3204-2 dropped from $879 to $799.
 - 2026-12-05: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the MIMYTH MBBT24015 dropped from $79.99 to $69.99.

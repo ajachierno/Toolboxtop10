@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/home-tool-kits.csv
 
 ## Quick answer
 
-Our top pick is the STANLEY 94-248 at $55.92, rated 4.7 stars from 3,480 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the STANLEY 94-248 at $55.92, rated 4.7 stars from 3,480 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [STANLEY 94-248](https://www.amazon.com/dp/B000UHMITE?tag=toolboxtop10-20&linkCode=ll1), $55.92, 4.7 stars (3,480 reviews). A smaller kit built around better tools. You get a hammer, tape, snap-off knife, torpedo level, pliers and screwdrivers, plus SAE and metric sockets with drive tools in all three sizes, and STANLEY's full lifetime warranty covers the lot.
 - Best Budget: [Eastvolt EVHT12801](https://www.amazon.com/dp/B082BDDGWC?tag=toolboxtop10-20&linkCode=ll1), $28.99, 4.7 stars (2,769 reviews). A lot of kit for under $30: an 8 oz hammer, 10 ft tape, cutting pliers, 8 in adjustable wrench, eight metric and eight SAE hex keys, nine metric 1/4 in sockets, 30 bits and a mini dual-head ratchet screwdriver for tight spaces.

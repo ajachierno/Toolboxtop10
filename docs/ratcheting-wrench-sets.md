@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/ratcheting-wrench-sets.csv
 
 ## Quick answer
 
-Our top pick is the CRAFTSMAN CMMT87220 at $69.99, rated 4.8 stars from 665 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the CRAFTSMAN CMMT87220 at $69.99, rated 4.8 stars from 665 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [CRAFTSMAN CMMT87220](https://www.amazon.com/dp/B0DPGJVJZV?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.8 stars (665 reviews). A 90-tooth CRAFTSMAN set that needs only a 4-degree swing, with large size markings and a case, rated 4.8 stars.
 - Best Budget: [DISEN 22-piece](https://www.amazon.com/dp/B08T6KW58N?tag=toolboxtop10-20&linkCode=ll1), $41.87, 4.7 stars (2,173 reviews). A 22-piece metric and SAE set of fixed-head ratcheting wrenches with an organizer bag, rated 4.7 stars, for about $42.
-- Money No Object: [GEARWRENCH 86702](https://www.amazon.com/dp/B09CHJ5XZQ?tag=toolboxtop10-20&linkCode=ll1), $285.57, 4.7 stars (471 reviews). A 30-piece metric and SAE set with off-corner loading to reduce rounded bolts and a limited lifetime warranty.
+- Money No Object: [GEARWRENCH 86702](https://www.amazon.com/dp/B09CHJ5XZQ?tag=toolboxtop10-20&linkCode=ll1), $285.55, 4.7 stars (471 reviews). A 30-piece metric and SAE set with off-corner loading to reduce rounded bolts and a limited lifetime warranty.
 - Skip: HORUSDY 22-Piece. A popular set whose listing contradicts itself on how many wrenches you get and which sizes they are.
 
 A ratcheting wrench turns a bolt without lifting off, which saves time anywhere a socket won't fit. We ranked 10 best-sellers from GEARWRENCH, CRAFTSMAN, Klein Tools, WORKPRO and value brands on rating, review volume and features (metric and SAE sizes, flex heads, storage and a 90-tooth ratchet).
@@ -30,9 +30,9 @@ A ratcheting wrench turns a bolt without lifting off, which saves time anywhere 
 | 5 | [ELEAD E70031](https://www.amazon.com/dp/B0CN2DBC1M?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.7 | 565 | 88 |  |
 | 6 | [WORKPRO W003377AE](https://www.amazon.com/dp/B0CQKVK1KR?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.7 | 516 | 88 |  |
 | 7 | [WORKPRO W003320A](https://www.amazon.com/dp/B06ZY3DG6P?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.7 | 8217 | 87 |  |
-| 8 | [VEVOR J0030H](https://www.amazon.com/dp/B0DQCTYZ53?tag=toolboxtop10-20&linkCode=ll1) | $75.49 | 4.6 | 434 | 87 |  |
+| 8 | [VEVOR J0030H](https://www.amazon.com/dp/B0DQCTYZ53?tag=toolboxtop10-20&linkCode=ll1) | $83.20 | 4.6 | 434 | 87 |  |
 | 9 | [Klein Tools 69408G](https://www.amazon.com/dp/B0D721FTJ3?tag=toolboxtop10-20&linkCode=ll1) | $79.98 | 4.8 | 412 | 87 |  |
-| 10 | [GEARWRENCH 86702](https://www.amazon.com/dp/B09CHJ5XZQ?tag=toolboxtop10-20&linkCode=ll1) | $285.57 | 4.7 | 471 | 83 | Money No Object |
+| 10 | [GEARWRENCH 86702](https://www.amazon.com/dp/B09CHJ5XZQ?tag=toolboxtop10-20&linkCode=ll1) | $285.55 | 4.7 | 471 | 83 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -218,7 +218,7 @@ Review: https://toolboxtop10.com/ratcheting-wrench-sets.html#B06ZY3DG6P
 
 VEVOR 30-Piece Ratcheting Combination Wrench Set, 72 Teeth (J0030H)
 
-Price $75.49, 4.6 stars from 434 Amazon reviews, score 87. 2K+/mo.
+Price $83.20, 4.6 stars from 434 Amazon reviews, score 87. 2K+/mo.
 
 A 30-piece set that runs up to 24 mm, larger than most sets here, with a storage rack.
 
@@ -270,7 +270,7 @@ Review: https://toolboxtop10.com/ratcheting-wrench-sets.html#B0D721FTJ3
 
 GEARWRENCH 30-Piece 12-Point SAE/Metric Ratcheting Combination Wrench Set (86702)
 
-Price $285.57, 4.7 stars from 471 Amazon reviews, score 83. 200+/mo.
+Price $285.55, 4.7 stars from 471 Amazon reviews, score 83. 200+/mo.
 
 A 30-piece metric and SAE set with off-corner loading to reduce rounded bolts and a limited lifetime warranty.
 
@@ -332,6 +332,7 @@ Ratcheting mechanisms aren't meant for breaking loose seized bolts. Break them f
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR J0030H rose from $75.49 to $83.20; the HORUSDY 22-Piece rose from $49.99 to $54.99.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-05: Prices re-checked on 11 of 11 listings. Biggest price moves: the GEARWRENCH 86702 rose from $260.54 to $293.79.
 - 2026-12-02: Prices re-checked on 11 of 11 listings. Biggest price moves: the SUZUME SM2324 dropped from $97.88 to $89.89.

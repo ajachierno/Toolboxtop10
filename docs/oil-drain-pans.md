@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/oil-drain-pans.csv
 
 ## Quick answer
 
-Our top pick is the PAK 9100-0301 at $31.50, rated 4.8 stars from 73 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the PAK 9100-0301 at $31.50, rated 4.8 stars from 73 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [PAK 9100-0301](https://www.amazon.com/dp/B0GJTCYC2M?tag=toolboxtop10-20&linkCode=ll1), $31.50, 4.8 stars (73 reviews). A 16-quart American-made container with two drain holes for faster flow and a tethered cap for transport.
 - Best Budget: [Funnel King 32950](https://www.amazon.com/dp/B007RXBU52?tag=toolboxtop10-20&linkCode=ll1), $9.80, 4.4 stars (856 reviews). A small 4.5-inch-tall pan that slides under mowers, snowblowers and cars, made in the USA for about $10.
@@ -31,8 +31,8 @@ A good drain pan catches every drop of an oil change and gets it to the recyclin
 | 6 | [Performance Tool W4072](https://www.amazon.com/dp/B0793HN57H?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.8 | 140 | 81 | Money No Object |
 | 7 | [Funnel King 32950](https://www.amazon.com/dp/B007RXBU52?tag=toolboxtop10-20&linkCode=ll1) | $9.80 | 4.4 | 856 | 80 | Best Budget |
 | 8 | [Capri Tools CP21023](https://www.amazon.com/dp/B00JJ63QF2?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.8 | 2618 | 78 |  |
-| 9 | [Scepter AM07029](https://www.amazon.com/dp/B0D54RZCQ9?tag=toolboxtop10-20&linkCode=ll1) | $25.32 | 3.7 | 1314 | 78 |  |
-| 10 | [NEIKO 20762A](https://www.amazon.com/dp/B00JJ63MDS?tag=toolboxtop10-20&linkCode=ll1) | $23.59 | 4.7 | 4376 | 77 |  |
+| 9 | [Scepter AM07029](https://www.amazon.com/dp/B0D54RZCQ9?tag=toolboxtop10-20&linkCode=ll1) | $25.29 | 3.7 | 1314 | 78 |  |
+| 10 | [NEIKO 20762A](https://www.amazon.com/dp/B00JJ63MDS?tag=toolboxtop10-20&linkCode=ll1) | $23.67 | 4.7 | 4376 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -240,7 +240,7 @@ Review: https://toolboxtop10.com/oil-drain-pans.html#B00JJ63QF2
 
 Scepter 7.3 Qt Oil Drain Pan with Lid, Filter Drain Screen and Pour Spout (AM07029)
 
-Price $25.32, 3.7 stars from 1314 Amazon reviews, score 78. 900+/mo.
+Price $25.29, 3.7 stars from 1314 Amazon reviews, score 78. 900+/mo.
 
 A 7.3-quart pan with a screw-on lid, a removable screen that catches the drain plug and holds a filter while it drains, and a gasketed spout cap tethered to the pan.
 
@@ -266,7 +266,7 @@ Review: https://toolboxtop10.com/oil-drain-pans.html#B0D54RZCQ9
 
 NEIKO 20762A Oil Drain Pan, 2 Gallon, Anti-Splash
 
-Price $23.59, 4.7 stars from 4376 Amazon reviews, score 77. 6K+/mo.
+Price $23.67, 4.7 stars from 4376 Amazon reviews, score 77. 6K+/mo.
 
 The best-selling and most-reviewed drain pan here: a 2-gallon open pan with a curled anti-splash lip, handles on both sides and a spout, rated 4.7 stars.
 

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-shop-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the CRAFTSMAN CMXEVBE17595 at $127.49, rated 4.7 stars from 8,653 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the CRAFTSMAN CMXEVBE17595 at $127.49, rated 4.7 stars from 8,653 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [CRAFTSMAN CMXEVBE17595](https://www.amazon.com/dp/B07H84CNG9?tag=toolboxtop10-20&linkCode=ll1), $127.49, 4.7 stars (8,653 reviews). The big garage vac: 16 gallons, 6.5 peak HP, a 2-1/2 in. hose, and an oversized drain for flooded basements. It's 26 lb and needs floor space, but it swallows sawdust and water that would choke a small vac.
 - Best Budget: [STANLEY SL18116P](https://www.amazon.com/dp/B00IS94BWS?tag=toolboxtop10-20&linkCode=ll1), $57.39, 4.6 stars (14,643 reviews). The most-reviewed shop vac on Amazon: a 6-gallon, 4 peak HP vac with a rear blower port for under $60. It suits garage, car, and small-shop cleanup where you don't need a big tank.

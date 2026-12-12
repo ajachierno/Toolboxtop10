@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/infrared-thermometers.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools IR10 at $114.99, rated 4.7 stars from 372 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Klein Tools IR10 at $114.99, rated 4.7 stars from 372 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Klein Tools IR10](https://www.amazon.com/dp/B07K1JB9TQ?tag=toolboxtop10-20&linkCode=ll1), $114.99, 4.7 stars (372 reviews). Klein's top model: 20:1 for small or distant targets, a range to 1200°F, and a K-type probe for measuring air, gas and liquid that IR can't read.
 - Best Budget: [TempPro TP-30](https://www.amazon.com/dp/B07VTPJXH9?tag=toolboxtop10-20&linkCode=ll1), $19.74, 4.6 stars (11,313 reviews). Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,313 reviews.

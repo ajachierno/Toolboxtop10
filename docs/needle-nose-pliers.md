@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/needle-nose-pliers.csv
 
 ## Quick answer
 
-Our top pick is the ZUZUAN 6 in & 8 in 2-Piece at $9.99, rated 4.6 stars from 1,577 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the ZUZUAN 6 in & 8 in 2-Piece at $9.99, rated 4.6 stars from 1,577 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [ZUZUAN 6 in & 8 in 2-Piece](https://www.amazon.com/dp/B0B5CQ6KNS?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (1,577 reviews). The two-pair starter. A 6-inch and an 8-inch long-nose, both with a wire cutter, for the price of one value pair. The 6-inch has a spring that opens the jaws for you; the 8-inch adds reach and leverage.
 - Best Budget: [Dykes 6-Inch](https://www.amazon.com/dp/B0733NWRCS?tag=toolboxtop10-20&linkCode=ll1), $4.99, 4.5 stars (3,817 reviews). The cheap hobby pair. Long tempered jaws with fine tips and a leaf-spring that opens the pliers for you — made for bending wire, jewelry, electronics, and gripping tiny parts in tight spots. Five dollars, and a repeat best-seller with crafters.
@@ -28,7 +28,7 @@ We pulled the best-selling needle-nose (long-nose) pliers on Amazon — standard
 | 3 | [IRWIN 2078216](https://www.amazon.com/dp/B000A0OW2M?tag=toolboxtop10-20&linkCode=ll1) | $10.85 | 4.8 | 9332 | 89 |  |
 | 4 | [CRAFTSMAN CMHT81645](https://www.amazon.com/dp/B08PFK8YWQ?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.8 | 4070 | 89 |  |
 | 5 | [KNIPEX 26 11 200](https://www.amazon.com/dp/B000I1LMDU?tag=toolboxtop10-20&linkCode=ll1) | $32.25 | 4.8 | 2626 | 89 | Money No Object |
-| 6 | [Channellock 317](https://www.amazon.com/dp/B000RY7PXY?tag=toolboxtop10-20&linkCode=ll1) | $28.90 | 4.8 | 936 | 89 |  |
+| 6 | [Channellock 317](https://www.amazon.com/dp/B000RY7PXY?tag=toolboxtop10-20&linkCode=ll1) | $28.47 | 4.8 | 936 | 89 |  |
 | 7 | [WORKPRO W031269](https://www.amazon.com/dp/B08F7F5C8N?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 3374 | 88 |  |
 | 8 | [Klein Tools D203-8](https://www.amazon.com/dp/B0000302WQ?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.7 | 858 | 88 |  |
 | 9 | [Dykes 6-Inch](https://www.amazon.com/dp/B0733NWRCS?tag=toolboxtop10-20&linkCode=ll1) | $4.99 | 4.5 | 3817 | 84 | Best Budget |
@@ -180,7 +180,7 @@ Review: https://toolboxtop10.com/needle-nose-pliers.html#B000I1LMDU
 
 Channellock 317 Long Nose Plier with Side Cutter, 8 in
 
-Price $28.90, 4.8 stars from 936 Amazon reviews, score 89. 100+/mo.
+Price $28.47, 4.8 stars from 936 Amazon reviews, score 89. 100+/mo.
 
 The American-made workhorse. Channellock's 317 has a crosshatched jaw forged from high-carbon steel for maximum grip, a knife-and-anvil side cutter, and a rust-preventive coating. A no-nonsense, long-lasting long-nose from a name synonymous with pliers.
 

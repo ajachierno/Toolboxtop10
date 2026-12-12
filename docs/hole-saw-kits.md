@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hole-saw-kits.csv
 
 ## Quick answer
 
-Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 742 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 742 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Bosch HSBIM9](https://www.amazon.com/dp/B08NTW1613?tag=toolboxtop10-20&linkCode=ll1), $47.49, 4.4 stars (742 reviews). A compact name-brand starter kit: six 8% cobalt bi-metal hole saws, two SpinLOCK universal arbors that fit any brand's saws, a pilot bit and a case.
 - Best Budget: [KATA 25-piece](https://www.amazon.com/dp/B08JCHY2DM?tag=toolboxtop10-20&linkCode=ll1), $21.99, 4.3 stars (3,814 reviews). The best-selling hole saw kit on Amazon: saws from 3/4 to 6 in for recessed lights, speakers and drywall, in a case. It's carbon steel, so it's for wood, drywall and plastic, not metal.

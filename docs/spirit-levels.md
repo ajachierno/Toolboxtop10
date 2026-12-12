@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/spirit-levels.csv
 
 ## Quick answer
 
-Our top pick is the ARROW AHT06007 at $55.99, rated 4.8 stars from 235 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the ARROW AHT06007 at $55.99, rated 4.8 stars from 235 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [ARROW AHT06007](https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1), $55.99, 4.8 stars (235 reviews). Three aluminum levels, a 9-inch torpedo, a 16-inch and a 48-inch, with magnets on the two short ones and a carrying bag.
 - Best Budget: [WORKPRO W062071AE](https://www.amazon.com/dp/B09ZPB3FC7?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.7 stars (2,242 reviews). A 12-inch aluminum torpedo level with a fourth vial that reads drain-pipe slope in 1/8-inch-per-foot steps.
@@ -29,7 +29,7 @@ A level tells you when something is truly flat or plumb, from a picture frame to
 | 5 | [Firecore FSL230PC](https://www.amazon.com/dp/B08GJ9XB5C?tag=toolboxtop10-20&linkCode=ll1) | $5.99 | 4.7 | 2800 | 86 |  |
 | 6 | [CRAFTSMAN CMHT43191](https://www.amazon.com/dp/B08DJDWHQ9?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.7 | 1891 | 86 |  |
 | 7 | [PREXISO P1P20](https://www.amazon.com/dp/B0962ZGBZP?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 2766 | 85 |  |
-| 8 | [STABILA 02282](https://www.amazon.com/dp/B000C74WCI?tag=toolboxtop10-20&linkCode=ll1) | $27.40 | 4.7 | 841 | 84 |  |
+| 8 | [STABILA 02282](https://www.amazon.com/dp/B000C74WCI?tag=toolboxtop10-20&linkCode=ll1) | $26.97 | 4.7 | 841 | 84 |  |
 | 9 | [Franklin Sensors FSLiA12X02AZ](https://www.amazon.com/dp/B0D6WZZ418?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.8 | 2625 | 83 |  |
 | 10 | [MAYES 10101](https://www.amazon.com/dp/B000CFL9VM?tag=toolboxtop10-20&linkCode=ll1) | $24.66 | 4.7 | 131 | 79 |  |
 
@@ -216,7 +216,7 @@ Review: https://toolboxtop10.com/spirit-levels.html#B0962ZGBZP
 
 STABILA Type 70 Spirit Level, 40 cm (02282)
 
-Price $27.40, 4.7 stars from 841 Amazon reviews, score 84.
+Price $26.97, 4.7 stars from 841 Amazon reviews, score 84.
 
 A 16-inch STABILA with an aluminum frame, a coated base that won't mark finishes, and a stated ±0.5 mm/m accuracy, the tightest here.
 

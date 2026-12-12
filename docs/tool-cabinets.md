@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tool-cabinets.csv
 
 ## Quick answer
 
-Our top pick is the Reemoon EJ-N1D-DB-NB at $189.99, rated 4.2 stars from 409 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Reemoon EJ-N1D-DB-NB at $189.99, rated 4.2 stars from 409 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Reemoon EJ-N1D-DB-NB](https://www.amazon.com/dp/B0FLX8DK84?tag=toolboxtop10-20&linkCode=ll1), $189.99, 4.2 stars (409 reviews). A 71-inch cabinet with a full rear pegboard and hooks, a center drawer, two adjustable shelves, a keyed lock and four removable casters with brakes, in a 15-inch-deep frame that fits a narrow garage.
 - Best Budget: [GREATMEET Rolling Cabinet](https://www.amazon.com/dp/B0H8D8K9L3?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.6 stars (135 reviews). One of the two cheapest cabinets here: a compact 32-inch rolling cabinet with a push handle, side hanging holes with 6 hooks, a raised-edge top and an anti-tip kit.

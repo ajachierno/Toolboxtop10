@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-car-polishers.csv
 
 ## Quick answer
 
-Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 665 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 665 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1), $63.15, 4.4 stars (665 reviews). A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.
-- Money No Object: [Milwaukee 2684-20](https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1), $244.94, 4.4 stars (386 reviews). A pro-grade 15 mm long-throw random orbital: an 8-speed dial plus variable trigger, electronic feedback that holds speed under load, and a lock-on switch for long sessions.
+- Money No Object: [Milwaukee 2684-20](https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1), $245.00, 4.4 stars (386 reviews). A pro-grade 15 mm long-throw random orbital: an 8-speed dial plus variable trigger, electronic feedback that holds speed under load, and a lock-on switch for long sessions.
 - Skip: BLACKCUBE 230 RPM polisher. Sold for scratch removal, but at 230 rpm it's a powered wax applicator. The Avhrit kit costs $4.55 more and runs 2,500-6,000 rpm on two 21V batteries.
 
 A cordless polisher does the same waxing and swirl removal as a corded one without a cord dragging across the paint. We ranked 10 best-sellers on rating, review volume and features (dual-action motion, batteries in the box, a brushless motor and a tool battery platform). Budget kits come with two batteries, a charger and pads; DEWALT and Milwaukee sell pro tools bare for their platforms. They run from about $37 for Avhrit's 6-inch kit to $245 for Milwaukee's M18 FUEL random orbital.
@@ -23,7 +23,7 @@ A cordless polisher does the same waxing and swirl removal as a corded one witho
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1) | $63.15 | 4.4 | 665 | 91 | Best Overall |
-| 2 | [Milwaukee 2684-20](https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1) | $244.94 | 4.4 | 386 | 90 | Money No Object |
+| 2 | [Milwaukee 2684-20](https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1) | $245.00 | 4.4 | 386 | 90 | Money No Object |
 | 3 | [VERVEWAVE WT8633](https://www.amazon.com/dp/B0DC69VJJL?tag=toolboxtop10-20&linkCode=ll1) | $72.98 | 4.6 | 434 | 87 |  |
 | 4 | [BATOCA S3 (B02PO37)](https://www.amazon.com/dp/B08SJXDZBZ?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 2207 | 86 |  |
 | 5 | [BATOCA S5 (B02PO62)](https://www.amazon.com/dp/B0DB5K1PXG?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.4 | 657 | 86 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-car-polishers.html#B09QPQN84R
 
 Milwaukee M18 FUEL 15mm Random Orbital Polisher, Bare Tool (2684-20)
 
-Price $244.94, 4.4 stars from 386 Amazon reviews, score 90. 300+/mo.
+Price $245.00, 4.4 stars from 386 Amazon reviews, score 90. 300+/mo.
 
 A pro-grade 15 mm long-throw random orbital: an 8-speed dial plus variable trigger, electronic feedback that holds speed under load, and a lock-on switch for long sessions.
 
@@ -79,7 +79,7 @@ Pros:
 
 Cons:
 
-- $244.94 bare tool
+- $245 bare tool
 - Listing showed only 4 left
 
 Specs: type: Random orbital, 15 mm throw; battery: Milwaukee M18; speed: 8 speeds, 2,650-5,100 rpm; in box: Bare tool

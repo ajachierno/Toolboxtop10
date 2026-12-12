@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-blow-guns.csv
 
 ## Quick answer
 
-Our top pick is the Flexzilla AG1502FZ at $18.99, rated 4.6 stars from 806 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Flexzilla AG1502FZ at $18.99, rated 4.6 stars from 806 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Flexzilla AG1502FZ](https://www.amazon.com/dp/B002Z32OLI?tag=toolboxtop10-20&linkCode=ll1), $18.99, 4.6 stars (806 reviews). An aluminum blow gun with a high-flow safety nozzle that meets OSHA standards and modular extensions and tips.
 - Best Budget: [Milton S-148](https://www.amazon.com/dp/B001XBI1E2?tag=toolboxtop10-20&linkCode=ll1), $10.50, 4.5 stars (1,357 reviews). A lever blow gun with both a mar-resistant rubber tip and a safety tip, and actual flow ratings for each, for about $10.

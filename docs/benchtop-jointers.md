@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/benchtop-jointers.csv
 
 ## Quick answer
 
-Our top pick is the Wahuda Tools 50110CC-WHD at $699.99, rated 4.4 stars from 523 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Wahuda Tools 50110CC-WHD at $699.99, rated 4.4 stars from 523 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Wahuda Tools 50110CC-WHD](https://www.amazon.com/dp/B08B1RBSD1?tag=toolboxtop10-20&linkCode=ll1), $699.99, 4.4 stars (523 reviews). A 10-inch jointer with four-sided carbide inserts (four fresh edges per insert) and cast iron tables with pull-out extensions.
 - Best Budget: [WEN JT630H](https://www.amazon.com/dp/B08M6KQ5LX?tag=toolboxtop10-20&linkCode=ll1), $273.83, 4.6 stars (1,078 reviews). The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.

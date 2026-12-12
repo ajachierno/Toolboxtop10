@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-hand-planers.csv
 
 ## Quick answer
 
-Our top pick is the WEN 6530 at $42.44, rated 4.5 stars from 8,010 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the WEN 6530 at $42.44, rated 4.5 stars from 8,010 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [WEN 6530](https://www.amazon.com/dp/B00OW5AJTG?tag=toolboxtop10-20&linkCode=ll1), $42.44, 4.5 stars (8,010 reviews). The best-selling and most-reviewed planer here: a 6A, 3-1/4-inch planer with 16 depth stops to 1/8 inch, a rabbeting guide for rabbets up to 1 inch, a kickstand, a dust bag and a 2-year warranty, for about $43.
 - Best Budget: [WEN 6528](https://www.amazon.com/dp/B079FBDPF4?tag=toolboxtop10-20&linkCode=ll1), $31.35, 4.5 stars (2,284 reviews). The cheapest and lightest planer here: a 4.3 lb, 2-3/8-inch planer for edges, doors and small trim, with a kickstand and onboard wrench storage.

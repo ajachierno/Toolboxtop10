@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-heat-guns.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO W125372AE at $34.99, rated 4.2 stars from 338 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the WORKPRO W125372AE at $34.99, rated 4.2 stars from 338 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [WORKPRO W125372AE](https://www.amazon.com/dp/B0F59R37B9?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.2 stars (338 reviews). A pocket-size craft heat gun with its own USB-C battery, so it needs no tool platform at all. It handles shrink tubing, resin and vinyl, and it's the best-selling gun in this search, but it tops out at 842°F and isn't meant for paint stripping or soldering.
 - Money No Object: [Makita XGH02ZK](https://www.amazon.com/dp/B0B2FCXXX7?tag=toolboxtop10-20&linkCode=ll1), $229.00, 4.4 stars (140 reviews). The only name-brand cordless gun here with variable temperature and two airflow speeds, and it comes with four nozzles in a case. It's the one to buy if you do vinyl, plastics, or paint work on battery power.
@@ -25,13 +25,13 @@ A cordless heat gun runs on the same battery pack as your drill, which makes it 
 | 1 | [WORKPRO W125372AE](https://www.amazon.com/dp/B0F59R37B9?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.2 | 338 | 90 | Best Overall |
 | 2 | [DEWALT DCE530P1](https://www.amazon.com/dp/B07RJDLQXH?tag=toolboxtop10-20&linkCode=ll1) | $239.00 | 4.4 | 725 | 89 |  |
 | 3 | [FULLYEA FHG101-029A](https://www.amazon.com/dp/B0G5NJ8NRY?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 3.9 | 132 | 87 |  |
-| 4 | [DEWALT DCE530B](https://www.amazon.com/dp/B07RJDRS6Y?tag=toolboxtop10-20&linkCode=ll1) | $91.99 | 4.4 | 6260 | 82 |  |
+| 4 | [DEWALT DCE530B](https://www.amazon.com/dp/B07RJDRS6Y?tag=toolboxtop10-20&linkCode=ll1) | $91.20 | 4.4 | 6260 | 82 |  |
 | 5 | [LIVOWALNY SKU070120001](https://www.amazon.com/dp/B0BVB9XBBM?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.1 | 1096 | 82 |  |
 | 6 | [Makita XGH02ZK](https://www.amazon.com/dp/B0B2FCXXX7?tag=toolboxtop10-20&linkCode=ll1) | $229.00 | 4.4 | 140 | 82 | Money No Object |
-| 7 | [CRAFTSMAN CMCE530B](https://www.amazon.com/dp/B07Y47CKZX?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.4 | 334 | 79 |  |
+| 7 | [CRAFTSMAN CMCE530B](https://www.amazon.com/dp/B07Y47CKZX?tag=toolboxtop10-20&linkCode=ll1) | $113.19 | 4.4 | 334 | 79 |  |
 | 8 | [RIWELF R-Heat Gun-01](https://www.amazon.com/dp/B0HMWGNKFK?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.5 | 35 | 79 |  |
-| 9 | [RYOBI P3150](https://www.amazon.com/dp/B07SGYWXRY?tag=toolboxtop10-20&linkCode=ll1) | $65.00 | 4.2 | 1324 | 77 |  |
-| 10 | [Milwaukee M18 BHG-0](https://www.amazon.com/dp/B07BKZGLCP?tag=toolboxtop10-20&linkCode=ll1) | $156.00 | 4.4 | 472 | 75 |  |
+| 9 | [RYOBI P3150](https://www.amazon.com/dp/B07SGYWXRY?tag=toolboxtop10-20&linkCode=ll1) | $69.94 | 4.2 | 1324 | 77 |  |
+| 10 | [Milwaukee M18 BHG-0](https://www.amazon.com/dp/B07BKZGLCP?tag=toolboxtop10-20&linkCode=ll1) | $162.90 | 4.4 | 472 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/cordless-heat-guns.html#B0G5NJ8NRY
 
 DEWALT 20V MAX Cordless Heat Gun, Up to 990 Degrees, 42 Minutes of Run Time, LED Light, Flat and Hook Nozzles, Tool Only (DCE530B)
 
-Price $91.99, 4.4 stars from 6260 Amazon reviews, score 82. 3K+/mo.
+Price $91.20, 4.4 stars from 6260 Amazon reviews, score 82. 3K+/mo.
 
 The best-selling cordless heat gun on Amazon by a wide margin, with over 6,000 reviews and 2,000+ sold a month. If you run DEWALT 20V batteries, this is the default choice.
 
@@ -203,7 +203,7 @@ Review: https://toolboxtop10.com/cordless-heat-guns.html#B0B2FCXXX7
 
 CRAFTSMAN V20 Cordless Heat Gun, Up to 950 Degrees, Portable Heat Gun, Tool Only (CMCE530B)
 
-Price $119.00, 4.4 stars from 334 Amazon reviews, score 79. 100+/mo.
+Price $113.19, 4.4 stars from 334 Amazon reviews, score 79. 100+/mo.
 
 CRAFTSMAN's V20 heat gun: 950°F, at temperature in 7 seconds, with two nozzles. It makes sense if you're already on V20 batteries.
 
@@ -218,7 +218,7 @@ Pros:
 Cons:
 
 - Up to 15 minutes of runtime is the shortest listed figure among the name brands
-- $119 bare is about $27 more than the DEWALT DCE530B
+- $113.19 bare is about $22 more than the DEWALT DCE530B
 
 Specs: battery: CRAFTSMAN V20 (not included); temp: Up to 950°F; runtime: Up to 15 min; weight: 1.63 lb
 
@@ -257,7 +257,7 @@ Review: https://toolboxtop10.com/cordless-heat-guns.html#B0HMWGNKFK
 
 Ryobi ONE+ 18V Cordless Heat Gun (Tool Only)
 
-Price $65.00, 4.2 stars from 1324 Amazon reviews, score 77. 600+/mo.
+Price $69.94, 4.2 stars from 1324 Amazon reviews, score 77. 600+/mo.
 
 The cheapest name-brand cordless heat gun on the list, on the biggest homeowner battery platform. For RYOBI owners it's an easy add-on for shrink tubing, thawing, and light paint work.
 
@@ -265,7 +265,7 @@ Best for: RYOBI ONE+ owners who want a cordless heat gun for under $70.
 
 Pros:
 
-- Lowest price of the name-brand guns at $65
+- Lowest price of the name-brand guns at $69.94
 - Up to 875°F, at operating temperature in under 10 seconds
 - Deflector and concentrator nozzles included
 - Runs on any RYOBI ONE+ 18V battery
@@ -284,7 +284,7 @@ Review: https://toolboxtop10.com/cordless-heat-guns.html#B07SGYWXRY
 
 Milwaukee M18 BHG-0 Cordless Heat Gun 18V Bare Unit, RED
 
-Price $156.00, 4.4 stars from 472 Amazon reviews, score 75. 300+/mo.
+Price $162.90, 4.4 stars from 472 Amazon reviews, score 75. 300+/mo.
 
 Milwaukee's own M18 heat gun, sold here under its international part number (4933459771). It's the pick for M18 owners who want the battery maker's tool rather than a compatible one, but the listing is thin: no temperature, airflow or runtime figures.
 
@@ -353,6 +353,7 @@ Take it off when you're done. The LIVOWALNY listing warns that the gun drains th
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 10 of 11 listings. Biggest price moves: the Performance Tool W2082 dropped from $33.81 to $28.99.
 - 2026-12-11: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCE530P1 rose from $159.99 to $239; the Performance Tool W2082 rose from $28.99 to $33.81; the Milwaukee M18 BHG-0 dropped from $169.99 to $156.
 - 2026-12-11: Full audit. All 10 picks kept and still best-sellers. Prices, ratings and review counts re-checked.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee M18 BHG-0 rose from $156 to $169.99.

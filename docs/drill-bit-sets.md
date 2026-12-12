@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/drill-bit-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DW1361 at $30.55, rated 4.8 stars from 29,174 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DEWALT DW1361 at $30.55, rated 4.8 stars from 29,174 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [DEWALT DW1361](https://www.amazon.com/dp/B004GIO0F8?tag=toolboxtop10-20&linkCode=ll1), $30.55, 4.8 stars (29,174 reviews). The most-reviewed drill bit set on Amazon and the safe default: 21 titanium nitride coated bits from 1/16 to 1/2 inch, with doubles of the five smallest sizes that break most often. Pilot Point tips start on contact, and the shanks have flats so they don't spin in the chuck.
 - Best Budget: [CRAFTSMAN CMAM2214](https://www.amazon.com/dp/B07KHG79Z8?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.7 stars (3,044 reviews). The cheapest set here and still a full 1/16 to 1/2 inch run: 13 sizes with a spare 1/8 inch bit, split points and a gold oxide finish, all for $9.98. The bits are high-carbon steel, which is softer than HSS.
@@ -31,7 +31,7 @@ A good drill bit set matters more than most people think: a dull or wandering bi
 | 7 | [DEWALT DWA1184](https://www.amazon.com/dp/B07DH55YRX?tag=toolboxtop10-20&linkCode=ll1) | $14.96 | 4.8 | 20648 | 88 |  |
 | 8 | [MACXCOIP 115-piece M35](https://www.amazon.com/dp/B0B3HVCC1D?tag=toolboxtop10-20&linkCode=ll1) | $129.98 | 4.1 | 190 | 88 |  |
 | 9 | [Amazon Basics DS-DB100](https://www.amazon.com/dp/B07S96B1LJ?tag=toolboxtop10-20&linkCode=ll1) | $25.17 | 4.6 | 4332 | 81 |  |
-| 10 | [COMOWARE 246-piece](https://www.amazon.com/dp/B0964MR7KB?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.4 | 2057 | 80 |  |
+| 10 | [COMOWARE 246-piece](https://www.amazon.com/dp/B0964MR7KB?tag=toolboxtop10-20&linkCode=ll1) | $46.99 | 4.4 | 2057 | 80 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/drill-bit-sets.html#B07S96B1LJ
 
 COMOWARE Drill Bit Set, 246 Pcs, Drill Driver Bit Set for Wood, Metal, Masonry and Screwdriver Bits Combo Kit
 
-Price $44.99, 4.4 stars from 2057 Amazon reviews, score 80. 1K+/mo.
+Price $46.99, 4.4 stars from 2057 Amazon reviews, score 80. 1K+/mo.
 
 The biggest combo kit here: 57 titanium and 30 black oxide twist bits plus brad point, masonry and spade bits, hole saws and 96 screwdriver bits in a foam-lined case. Good coverage for a new homeowner; the twist bits are generic HSS.
 

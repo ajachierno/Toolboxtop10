@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-framing-nailers.csv
 
 ## Quick answer
 
-Our top pick is the Metabo HPT NR1890DRA at $359, rated 4.2 stars from 103 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Metabo HPT NR1890DRA at $359, rated 4.2 stars from 103 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Metabo HPT NR1890DRA](https://www.amazon.com/dp/B0DV6M6Y6F?tag=toolboxtop10-20&linkCode=ll1), $359.00, 4.2 stars (103 reviews). A complete kit with a 4.0Ah battery and charger. The listing quotes 120 joules of driving power, about 500 nails per charge and 8.4 lb without the battery, and Metabo HPT covers the tool body for life.
 - Skip: Freeman PE20V2183. A $311 kit that costs about what a bare CRAFTSMAN or RYOBI framer does, but buyers rate it 3.1 stars and Freeman backs it for one year. Spend the same on a name-brand bare tool, or on the CRAFTSMAN CMCN621PLB if you need a battery platform with more tools.
@@ -26,7 +26,7 @@ Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose 
 | 3 | [CRAFTSMAN CMCN621PLB](https://www.amazon.com/dp/B0B9T45MH8?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 180 | 82 |  |
 | 4 | [FLEX FX4351A-1C](https://www.amazon.com/dp/B0DN8GWXMV?tag=toolboxtop10-20&linkCode=ll1) | $389.00 | 4.4 | 21 | 80 |  |
 | 5 | [DEWALT DCN930B](https://www.amazon.com/dp/B0D45VCFCS?tag=toolboxtop10-20&linkCode=ll1) | $349.00 | 4.4 | 175 | 74 |  |
-| 6 | [Makita XNB03M1](https://www.amazon.com/dp/B0GQX9RBLL?tag=toolboxtop10-20&linkCode=ll1) | $465.33 | 5.0 | 14 | 71 |  |
+| 6 | [Makita XNB03M1](https://www.amazon.com/dp/B0GQX9RBLL?tag=toolboxtop10-20&linkCode=ll1) | $460.94 | 5.0 | 14 | 71 |  |
 | 7 | [CRAFTSMAN CMCN630PTB](https://www.amazon.com/dp/B0FBXC9L4G?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 56 | 70 |  |
 | 8 | [RYOBI PBL345B](https://www.amazon.com/dp/B0CF3HS7ZP?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 64 | 69 |  |
 | 9 | [RYOBI PBL350B](https://www.amazon.com/dp/B0CM9QFS4V?tag=toolboxtop10-20&linkCode=ll1) | $311.00 | 4.2 | 42 | 63 |  |
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0D45VCFCS
 
 Makita XNB03M1 18V LXT Brushless Cordless 21° Full Round Head 3-1/2" Framing Nailer Kit (4.0Ah)
 
-Price $465.33, 5.0 stars from 14 Amazon reviews, score 71. 50+/mo.
+Price $460.94, 5.0 stars from 14 Amazon reviews, score 71. 50+/mo.
 
 The XNB03Z nailer sold as a kit with a 4.0Ah battery, Makita's rapid charger and a tool case. The listing claims up to 1,000 framing nails per charge, sequential or bump fire, and tool-free depth adjustment.
 
@@ -183,7 +183,7 @@ Pros:
 
 Cons:
 
-- $465.33, the most expensive nailer here
+- $460.94, the most expensive nailer here
 - Only 14 reviews so far
 - Tool weight not listed for the kit
 

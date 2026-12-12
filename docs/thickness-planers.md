@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/thickness-planers.csv
 
 ## Quick answer
 
-Our top pick is the JET JWP-13BT at $934.99, rated 4.1 stars from 176 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the JET JWP-13BT at $934.99, rated 4.1 stars from 176 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [JET JWP-13BT](https://www.amazon.com/dp/B07QSCZR6D?tag=toolboxtop10-20&linkCode=ll1), $934.99, 4.1 stars (176 reviews). A premium benchtop planer with a helical head, two speeds, a cast iron bed and four-post head support to keep boards flat and reduce snipe.
 - Best Budget: [WEN PL1252](https://www.amazon.com/dp/B09486BBLJ?tag=toolboxtop10-20&linkCode=ll1), $296.12, 4.6 stars (529 reviews). A basic WEN planer with two reversible blades and a 12.5-inch width for boards up to 6 inches thick.

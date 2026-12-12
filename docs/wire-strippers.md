@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wire-strippers.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,252 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,252 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Klein Tools 11063W](https://www.amazon.com/dp/B00BC39YFQ?tag=toolboxtop10-20&linkCode=ll1), $30.97, 4.8 stars (11,252 reviews). A heavy-duty automatic stripper with a cast alloy body that strips 8-20 AWG solid wire in one squeeze and rates 4.8 stars.
 - Best Budget: [haisstronica HX1519](https://www.amazon.com/dp/B0B2NWK1QX?tag=toolboxtop10-20&linkCode=ll1), $12.49, 4.6 stars (4,119 reviews). A self-adjusting stripper with a built-in crimper and cutter for 24-10 AWG, for about $9 less than the Klein 11061.
@@ -25,7 +25,7 @@ A wire stripper removes insulation without nicking the copper, which a knife can
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Klein Tools 11063W](https://www.amazon.com/dp/B00BC39YFQ?tag=toolboxtop10-20&linkCode=ll1) | $30.97 | 4.8 | 11252 | 89 | Best Overall |
 | 2 | [haisstronica HX1519](https://www.amazon.com/dp/B0B2NWK1QX?tag=toolboxtop10-20&linkCode=ll1) | $12.49 | 4.6 | 4119 | 88 | Best Budget |
-| 3 | [Klein Tools 11061](https://www.amazon.com/dp/B00CXKOEQ6?tag=toolboxtop10-20&linkCode=ll1) | $22.96 | 4.6 | 10648 | 87 |  |
+| 3 | [Klein Tools 11061](https://www.amazon.com/dp/B00CXKOEQ6?tag=toolboxtop10-20&linkCode=ll1) | $22.97 | 4.6 | 10648 | 87 |  |
 | 4 | [IRWIN 2078309](https://www.amazon.com/dp/B000JNNWQ2?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.7 | 21350 | 86 |  |
 | 5 | [Klein Tools 11055](https://www.amazon.com/dp/B00080DPNQ?tag=toolboxtop10-20&linkCode=ll1) | $18.87 | 4.8 | 9169 | 86 |  |
 | 6 | [KNIPEX 13 72 8](https://www.amazon.com/dp/B08L8D54FB?tag=toolboxtop10-20&linkCode=ll1) | $59.51 | 4.8 | 3871 | 86 | Money No Object |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B0B2NWK1QX
 
 Klein Tools 11061 8-Inch Self-Adjusting Wire Stripper/Cutter
 
-Price $22.96, 4.6 stars from 10648 Amazon reviews, score 87. 2K+/mo.
+Price $22.97, 4.6 stars from 10648 Amazon reviews, score 87. 2K+/mo.
 
 Klein's self-adjusting stripper grabs and strips in one squeeze and handles 12/2 and 14/3 Romex sheathing, not just individual conductors.
 

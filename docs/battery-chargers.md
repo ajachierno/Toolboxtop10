@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/battery-chargers.csv
 
 ## Quick answer
 
-Our top pick is the NOCO GENIUS5 at $69.95, rated 4.6 stars from 21,588 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the NOCO GENIUS5 at $69.95, rated 4.6 stars from 21,588 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [NOCO GENIUS5](https://www.amazon.com/dp/B07W8KJH44?tag=toolboxtop10-20&linkCode=ll1), $69.95, 4.6 stars (21,588 reviews). The all-rounder: 5 amps is enough to charge a flat car battery overnight and gentle enough to maintain one all winter. It handles lead-acid and lithium, 6V and 12V, and adjusts for temperature.
-- Best Budget: [NOCO GENIUS1](https://www.amazon.com/dp/B07W46BX31?tag=toolboxtop10-20&linkCode=ll1), $29.95, 4.4 stars (64,612 reviews). The best-selling and most-reviewed charger here: a small 1-amp maintainer for keeping a stored car, motorcycle, mower or boat battery topped up, lithium included.
-- Money No Object: [CTEK MXS 5.0](https://www.amazon.com/dp/B00CD44RQO?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.7 stars (6,921 reviews). A premium 8-step charger from CTEK with a reconditioning mode, built to charge marine, car and bike batteries in all conditions.
+- Best Budget: [NOCO GENIUS1](https://www.amazon.com/dp/B07W46BX31?tag=toolboxtop10-20&linkCode=ll1), $29.87, 4.4 stars (64,612 reviews). The best-selling and most-reviewed charger here: a small 1-amp maintainer for keeping a stored car, motorcycle, mower or boat battery topped up, lithium included.
+- Money No Object: [CTEK MXS 5.0](https://www.amazon.com/dp/B00CD44RQO?tag=toolboxtop10-20&linkCode=ll1), $99.98, 4.7 stars (6,921 reviews). A premium 8-step charger from CTEK with a reconditioning mode, built to charge marine, car and bike batteries in all conditions.
 - Skip: KASPARMP KP02. A cheap charger whose listing contradicts itself on which batteries it can maintain, the one job a maintainer has.
 
 A smart battery charger refills a flat battery and then holds it at full charge without overcharging. We ranked 10 best-sellers from NOCO, Battery Tender, Schumacher, CTEK and MOTOPOWER on rating, review volume and features (4 A or more charging, lithium support, a 5-year or longer warranty and 6V support). Pick the amps for the battery: small for bikes and mowers, bigger for cars and trucks.
@@ -27,11 +27,11 @@ A smart battery charger refills a flat battery and then holds it at full charge 
 | 2 | [Schumacher SC1281](https://www.amazon.com/dp/B07BLLRM8R?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.5 | 12177 | 86 |  |
 | 3 | [Schumacher SC1280](https://www.amazon.com/dp/B0797KK3N2?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.6 | 9743 | 86 |  |
 | 4 | [Schumacher SC1445](https://www.amazon.com/dp/B08PQ28NPB?tag=toolboxtop10-20&linkCode=ll1) | $161.49 | 4.4 | 1243 | 85 |  |
-| 5 | [NOCO GENIUS1](https://www.amazon.com/dp/B07W46BX31?tag=toolboxtop10-20&linkCode=ll1) | $29.95 | 4.4 | 64612 | 84 | Best Budget |
-| 6 | [Battery Tender 021-0123](https://www.amazon.com/dp/B000CITK8S?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.8 | 50208 | 83 |  |
-| 7 | [CTEK MXS 5.0](https://www.amazon.com/dp/B00CD44RQO?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.7 | 6921 | 83 | Money No Object |
-| 8 | [Battery Tender 021-0128](https://www.amazon.com/dp/B00068XCQU?tag=toolboxtop10-20&linkCode=ll1) | $63.37 | 4.7 | 21800 | 82 |  |
-| 9 | [Schumacher SC1355](https://www.amazon.com/dp/B078962VRM?tag=toolboxtop10-20&linkCode=ll1) | $37.98 | 4.5 | 3170 | 80 |  |
+| 5 | [NOCO GENIUS1](https://www.amazon.com/dp/B07W46BX31?tag=toolboxtop10-20&linkCode=ll1) | $29.87 | 4.4 | 64612 | 84 | Best Budget |
+| 6 | [Battery Tender 021-0123](https://www.amazon.com/dp/B000CITK8S?tag=toolboxtop10-20&linkCode=ll1) | $37.95 | 4.8 | 50208 | 83 |  |
+| 7 | [CTEK MXS 5.0](https://www.amazon.com/dp/B00CD44RQO?tag=toolboxtop10-20&linkCode=ll1) | $99.98 | 4.7 | 6921 | 83 | Money No Object |
+| 8 | [Battery Tender 021-0128](https://www.amazon.com/dp/B00068XCQU?tag=toolboxtop10-20&linkCode=ll1) | $51.21 | 4.7 | 21800 | 82 |  |
+| 9 | [Schumacher SC1355](https://www.amazon.com/dp/B078962VRM?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.5 | 3170 | 80 |  |
 | 10 | [MOTOPOWER MP00205A](https://www.amazon.com/dp/B06XWDZ2KQ?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.5 | 17098 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/battery-chargers.html#B08PQ28NPB
 
 NOCO GENIUS1 1A 6/12V Smart Battery Charger, Trickle Charger and Maintainer
 
-Price $29.95, 4.4 stars from 64612 Amazon reviews, score 84. 50K+/mo.
+Price $29.87, 4.4 stars from 64612 Amazon reviews, score 84. 50K+/mo.
 
 The best-selling and most-reviewed charger here: a small 1-amp maintainer for keeping a stored car, motorcycle, mower or boat battery topped up, lithium included.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/battery-chargers.html#B07W46BX31
 
 Battery Tender Junior 12V 750mA Charger and Maintainer
 
-Price $39.98, 4.8 stars from 50208 Amazon reviews, score 83. 10K+/mo.
+Price $37.95, 4.8 stars from 50208 Amazon reviews, score 83. 10K+/mo.
 
 The classic motorcycle and powersports maintainer, rated 4.8 stars on almost 50,000 reviews, with a ring-terminal harness you leave on the bike and a 5-year warranty.
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/battery-chargers.html#B000CITK8S
 
 CTEK MXS 5.0 Fully Automatic 4.3 Amp Battery Charger and Maintainer, 12V (40-206)
 
-Price $99.99, 4.7 stars from 6921 Amazon reviews, score 83. 3K+/mo.
+Price $99.98, 4.7 stars from 6921 Amazon reviews, score 83. 3K+/mo.
 
 A premium 8-step charger from CTEK with a reconditioning mode, built to charge marine, car and bike batteries in all conditions.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/battery-chargers.html#B00CD44RQO
 
 Battery Tender Plus 12V 1.25 AMP Car and Motorcycle Battery Charger and Maintainer
 
-Price $63.37, 4.7 stars from 21800 Amazon reviews, score 82. 8K+/mo.
+Price $51.21, 4.7 stars from 21800 Amazon reviews, score 82. 8K+/mo.
 
 A slightly stronger Battery Tender for cars and bikes in storage, with a 4-step program and a 10-year warranty, the longest here.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/battery-chargers.html#B00068XCQU
 
 Schumacher Electric 1.5A Car Battery Charger and Maintainer, 6V/12V (SC1355)
 
-Price $37.98, 4.5 stars from 3170 Amazon reviews, score 80. 2K+/mo.
+Price $35.99, 4.5 stars from 3170 Amazon reviews, score 80. 2K+/mo.
 
 A cheap 1.5-amp maintainer from Schumacher with desulfation and automatic 6V/12V detection.
 
@@ -336,6 +336,7 @@ It pulses the battery to break down sulfate crystals that build up when a lead-a
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the Battery Tender 021-0128 dropped from $63.37 to $51.21.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the Schumacher SC1355 rose from $32.99 to $37.98.
 - 2026-12-05: Prices re-checked on 11 of 11 listings. Biggest price moves: the Battery Tender 021-0128 rose from $47.99 to $59.95.

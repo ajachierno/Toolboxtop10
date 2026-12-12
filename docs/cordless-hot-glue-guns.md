@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-hot-glue-guns.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO W125330AC at $39.99, rated 4.5 stars from 331 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the WORKPRO W125330AC at $39.99, rated 4.5 stars from 331 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [WORKPRO W125330AC](https://www.amazon.com/dp/B0DL9MPB8R?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.5 stars (331 reviews). The only built-in-battery gun here with a temperature switch: 115°C for delicate materials and 165°C for wood, metal and plastic. WORKPRO rates the 2600mAh battery at up to 45 minutes, quotes a 30-second heat-up, and includes 50 sticks and a storage bag. It carries a 1-year warranty.
 - Best Budget: [MONVICT SD-830](https://www.amazon.com/dp/B0FD3C1JHH?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.4 stars (2,717 reviews). A complete kit for $26.99: a mini gun with a 2.2Ah built-in battery (rated up to 100 minutes), a magnetic base to park it on, 40 sticks, 10 craft sticks and a carry case. It charges over USB-C in about 1.25 hours and turns off after 5 idle minutes.
@@ -30,7 +30,7 @@ A cordless glue gun goes where an extension cord won't: up a ladder, out to the 
 | 6 | [MONVICT SD-830](https://www.amazon.com/dp/B0FD3C1JHH?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.4 | 2717 | 84 | Best Budget |
 | 7 | [RYOBI P307](https://www.amazon.com/dp/B09MDLTYFX?tag=toolboxtop10-20&linkCode=ll1) | $64.00 | 4.7 | 255 | 83 |  |
 | 8 | [GoGonova GGU4-Li](https://www.amazon.com/dp/B0CF5HMR69?tag=toolboxtop10-20&linkCode=ll1) | $20.88 | 4.2 | 5710 | 82 |  |
-| 9 | [Surebonder PRO2-60](https://www.amazon.com/dp/B016J05NN8?tag=toolboxtop10-20&linkCode=ll1) | $30.75 | 4.6 | 505 | 81 |  |
+| 9 | [Surebonder PRO2-60](https://www.amazon.com/dp/B016J05NN8?tag=toolboxtop10-20&linkCode=ll1) | $30.73 | 4.6 | 505 | 81 |  |
 | 10 | [HOTO QWRJQ001](https://www.amazon.com/dp/B09MR82F8M?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.0 | 1862 | 80 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -251,7 +251,7 @@ Review: https://toolboxtop10.com/cordless-hot-glue-guns.html#B0CF5HMR69
 
 Surebonder PRO2-60 Fully Cordless Hot Glue Gun for Ryobi 18V Batteries, 60W, Full Size (Tool Only)
 
-Price $30.75, 4.6 stars from 505 Amazon reviews, score 81. 200+/mo.
+Price $30.73, 4.6 stars from 505 Amazon reviews, score 81. 200+/mo.
 
 A full-size gun from a long-running glue brand that runs on Ryobi 18V packs. The 60 W heater reaches 380°F in 5 to 6 minutes, and Surebonder rates it at up to 1.5 hours on a 2.0Ah battery. It's sold by Amazon.
 

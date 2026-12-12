@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-die-grinders.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE4887 at $158.33, rated 4.7 stars from 963 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DEWALT DWE4887 at $158.33, rated 4.7 stars from 963 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1), $158.33, 4.7 stars (963 reviews). The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.
 - Best Budget: [AOBEN AT3504C](https://www.amazon.com/dp/B0GKZPL1JY?tag=toolboxtop10-20&linkCode=ll1), $64.99, 4.2 stars (32 reviews). A variable-speed straight grinder with a six-position dial up to 30,000 rpm, a metal gear housing and a rubber-covered grip. Bits are not included.
@@ -26,7 +26,7 @@ A corded die grinder spins 1/4 in burrs and stones at 25,000 to 33,000 rpm for a
 | 1 | [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1) | $158.33 | 4.7 | 963 | 90 | Best Overall |
 | 2 | [Makita GD0600](https://www.amazon.com/dp/B000I6PIQ2?tag=toolboxtop10-20&linkCode=ll1) | $195.00 | 4.4 | 1006 | 88 |  |
 | 3 | [DEWALT DWE4887N](https://www.amazon.com/dp/B00SHAW3VY?tag=toolboxtop10-20&linkCode=ll1) | $156.50 | 4.7 | 82 | 84 |  |
-| 4 | [Makita GD0601](https://www.amazon.com/dp/B001ASC73E?tag=toolboxtop10-20&linkCode=ll1) | $154.43 | 4.6 | 1150 | 82 |  |
+| 4 | [Makita GD0601](https://www.amazon.com/dp/B001ASC73E?tag=toolboxtop10-20&linkCode=ll1) | $151.40 | 4.6 | 1150 | 82 |  |
 | 5 | [Makita GD0603](https://www.amazon.com/dp/B01C3WPX6I?tag=toolboxtop10-20&linkCode=ll1) | $128.50 | 4.5 | 322 | 82 |  |
 | 6 | [DEWALT DWE4997VS](https://www.amazon.com/dp/B086XLM6BP?tag=toolboxtop10-20&linkCode=ll1) | $339.99 | 4.5 | 24 | 82 | Money No Object |
 | 7 | [AOBEN AT3504C](https://www.amazon.com/dp/B0GKZPL1JY?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.2 | 32 | 72 | Best Budget |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/corded-die-grinders.html#B00SHAW3VY
 
 Makita GD0601 1/4" Die Grinder, with AC/DC Switch
 
-Price $154.43, 4.6 stars from 1150 Amazon reviews, score 82. 50+/mo.
+Price $151.40, 4.6 stars from 1150 Amazon reviews, score 82. 50+/mo.
 
 Makita's long-running straight die grinder and the most-reviewed tool here. A 3.5 A motor runs 25,000 rpm at a quoted 73 dB(A), the barrel is slim, and vents push exhaust air away from your face.
 

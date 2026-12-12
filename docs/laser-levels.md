@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/laser-levels.csv
 
 ## Quick answer
 
-Our top pick is the Alloyman ALT16-20 at $69.99, rated 4.3 stars from 881 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Alloyman ALT16-20 at $69.99, rated 4.3 stars from 881 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Alloyman ALT16-20](https://www.amazon.com/dp/B0F626NYWM?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.3 stars (881 reviews). The most complete kit here: 4x360 green lines (including a floor plane), two rechargeable batteries, a tripod, a magnetic swivel stand, a remote and a target plate, for the same price as the IKOVWUK.
 - Best Budget: [Fanttik D2](https://www.amazon.com/dp/B0CFF83CWW?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.5 stars (1,195 reviews). A pocket-size 0.56 lb green laser that charges by USB-C and runs about 10 hours, with a magnetic bracket and a pulse mode that reaches 164 feet with a receiver.

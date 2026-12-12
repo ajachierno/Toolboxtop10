@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rolling-tool-carts.csv
 
 ## Quick answer
 
-Our top pick is the ELAFROS UDT252-2 at $109.99, rated 4.8 stars from 1,075 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the ELAFROS UDT252-2 at $109.99, rated 4.8 stars from 1,075 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [ELAFROS UDT252-2](https://www.amazon.com/dp/B09XB5Z5QT?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.8 stars (1,075 reviews). The best-rated cart here at 4.8 stars: a 550 lb polypropylene cart with four swivel casters (two lock), rubber-wrapped wheels and a storage compartment in the handle.
 - Best Budget: [Pelnuies 3-tier with drawer](https://www.amazon.com/dp/B0CS39GL1D?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.2 stars (186 reviews). The cheapest cart on the page: a cold-rolled steel 3-tier cart with a lockable sliding drawer, side hanging holes and two braking wheels, rated for 400 lbs.
@@ -31,7 +31,7 @@ A tool cart is an open, rolling shelf unit you push to the job: plastic service 
 | 6 | [WEN 73002](https://www.amazon.com/dp/B00H1V4EB2?tag=toolboxtop10-20&linkCode=ll1) | $79.19 | 4.7 | 4483 | 84 |  |
 | 7 | [MaxWorks 80855](https://www.amazon.com/dp/B07CK3DPPN?tag=toolboxtop10-20&linkCode=ll1) | $85.53 | 4.7 | 2678 | 84 |  |
 | 8 | [WEN 73004](https://www.amazon.com/dp/B0199R9WH6?tag=toolboxtop10-20&linkCode=ll1) | $120.68 | 4.6 | 2587 | 83 |  |
-| 9 | [JUNNUJ FY-GJC006](https://www.amazon.com/dp/B0D1QVKWGH?tag=toolboxtop10-20&linkCode=ll1) | $106.99 | 4.6 | 880 | 80 |  |
+| 9 | [JUNNUJ FY-GJC006](https://www.amazon.com/dp/B0D1QVKWGH?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.6 | 880 | 80 |  |
 | 10 | [Olympia Tools 85-188](https://www.amazon.com/dp/B00M0V5PWA?tag=toolboxtop10-20&linkCode=ll1) | $114.43 | 4.6 | 7003 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -250,7 +250,7 @@ Review: https://toolboxtop10.com/rolling-tool-carts.html#B0199R9WH6
 
 JUNNUJ Power Tool Organizer Cart with Charging Station, 8 Outlets, 6 FT Cord (FY-GJC006)
 
-Price $106.99, 4.6 stars from 880 Amazon reviews, score 80. 4K+/mo.
+Price $139.99, 4.6 stars from 880 Amazon reviews, score 80. 4K+/mo.
 
 A rolling rack for cordless tools: a holder for 8 drills, side pockets, and an 8-outlet power strip with a circuit breaker for charging batteries in one spot.
 
@@ -338,6 +338,7 @@ Five-inch casters roll over cords, cracks and expansion joints much more easily 
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the JUNNUJ FY-GJC006 rose from $106.99 to $139.99.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the JUNNUJ FY-GJC006 rose from $79.99 to $94.99; the MaxWorks 80855 dropped from $93.99 to $85.53.
 - 2026-12-05: Replaced the VEVOR 2-shelf service cart, which Amazon no longer sells new, with the WORKPRO 3-tier collapsible cart ($99.99). The other nine picks are still best-sellers; prices and ratings re-checked.
 - 2026-12-05: Prices re-checked on 10 of 11 listings. Biggest price moves: the JUNNUJ FY-GJC006 rose from $71.99 to $79.99.

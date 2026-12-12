@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-routers.csv
 
 ## Quick answer
 
-Our top pick is the SEESII X1 at $89.99, rated 4.3 stars from 64 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the SEESII X1 at $89.99, rated 4.3 stars from 64 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [SEESII X1](https://www.amazon.com/dp/B0GR4HLXV8?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.3 stars (64 reviews). A brushless kit with two 4Ah batteries, eight bits, an aluminum base, an LED speed display and a vacuum hose.
 - Best Budget: [JEXUGK JCWR-G1](https://www.amazon.com/dp/B0F32P9L82?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.4 stars (83 reviews). A complete brushless kit with two 4Ah batteries, a charger and 10 bits on an aluminum base, for about $80.
@@ -23,14 +23,14 @@ A cordless router is usually a compact (trim) router on a tool battery: perfect 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCW600B](https://www.amazon.com/dp/B07KSRTDML?tag=toolboxtop10-20&linkCode=ll1) | $115.74 | 4.8 | 10888 | 93 |  |
+| 1 | [DEWALT DCW600B](https://www.amazon.com/dp/B07KSRTDML?tag=toolboxtop10-20&linkCode=ll1) | $114.99 | 4.8 | 10888 | 93 |  |
 | 2 | [CRAFTSMAN CMCW400B](https://www.amazon.com/dp/B0BZQZ2NS9?tag=toolboxtop10-20&linkCode=ll1) | $92.00 | 4.7 | 440 | 89 |  |
 | 3 | [SEESII X1](https://www.amazon.com/dp/B0GR4HLXV8?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.3 | 64 | 88 | Best Overall |
 | 4 | [Makita XTR01Z](https://www.amazon.com/dp/B074BYS49M?tag=toolboxtop10-20&linkCode=ll1) | $142.84 | 4.7 | 2201 | 86 |  |
 | 5 | [RYOBI PCL424B](https://www.amazon.com/dp/B0BNFBL5PR?tag=toolboxtop10-20&linkCode=ll1) | $62.95 | 4.7 | 646 | 84 |  |
 | 6 | [JEXUGK JCWR-G1](https://www.amazon.com/dp/B0F32P9L82?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.4 | 83 | 84 | Best Budget |
 | 7 | [DEWALT DCW620B](https://www.amazon.com/dp/B0D484Q8QN?tag=toolboxtop10-20&linkCode=ll1) | $274.00 | 4.6 | 185 | 83 | Money No Object |
-| 8 | [Milwaukee 2723-20](https://www.amazon.com/dp/B07XM9876N?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.8 | 4323 | 78 |  |
+| 8 | [Milwaukee 2723-20](https://www.amazon.com/dp/B07XM9876N?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.8 | 4323 | 78 |  |
 | 9 | [MtiolHig Milwaukee-fit router](https://www.amazon.com/dp/B0FWCD6RS4?tag=toolboxtop10-20&linkCode=ll1) | $77.99 | 4.1 | 41 | 74 |  |
 | 10 | [SXGSXG RT01](https://www.amazon.com/dp/B0HCBHNYH6?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 3.9 | 18 | 67 |  |
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V Max XR Cordless Router, Brushless, Tool Only (DCW600B)
 
-Price $115.74, 4.8 stars from 10888 Amazon reviews, score 93. 5K+/mo.
+Price $114.99, 4.8 stars from 10888 Amazon reviews, score 93. 5K+/mo.
 
 The best-selling cordless router by a wide margin: brushless, with variable speed, soft start, electronic feedback that holds speed in the cut, an electric brake and dual LEDs. Bare tool for DEWALT 20V owners.
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/cordless-routers.html#B0D484Q8QN
 
 Milwaukee M18 FUEL Cordless Compact Router, Tool Only (2723-20)
 
-Price $179.00, 4.8 stars from 4323 Amazon reviews, score 78. 700+/mo.
+Price $199.00, 4.8 stars from 4323 Amazon reviews, score 78. 700+/mo.
 
 Milwaukee's M18 compact router, tied for the best rating among the established routers here and tied for second on sales. The Amazon listing is nearly empty: it gives 1.25 HP and nothing about speed control, so check Milwaukee's site for features.
 
@@ -341,6 +341,7 @@ Compact routers can go in small trim-router tables, but battery runtime makes th
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 9 of 11 listings. Biggest price moves: the Milwaukee 2723-20 rose from $179 to $199.
 - 2026-12-11: Prices re-checked on 9 of 11 listings. Biggest price moves: the Milwaukee 2723-20 dropped from $198.99 to $179.
 - 2026-12-05: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL424B dropped from $64.50 to $58.99.
 - 2026-12-05: Prices re-checked on 9 of 11 listings. Biggest price moves: the RYOBI PCL424B rose from $59.33 to $64.50.

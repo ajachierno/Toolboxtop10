@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/car-lifts.csv
 
 ## Quick answer
 
-Our top pick is the APlusLift 8SXLT at $3,299, rated 4.4 stars from 98 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the APlusLift 8SXLT at $3,299, rated 4.4 stars from 98 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [APlusLift 8SXLT](https://www.amazon.com/dp/B07QG7JLT6?tag=toolboxtop10-20&linkCode=ll1), $3,299.00, 4.4 stars (98 reviews). A drive-on four-post that lifts 82 inches and runs on 110V. It doubles as parking storage, and the caster kit, jack tray, drip trays, and aluminum ramps are in the box.
 - Best Budget: [Rueekfil RECL1422](https://www.amazon.com/dp/B0GD7K2JPW?tag=toolboxtop10-20&linkCode=ll1), $949.99, 4.5 stars (5 reviews). A lower-priced copy of the two-frame portable design: adjustable columns, 11-inch extension plates, mechanical safety locks and wall-hanging handles for about $950.

@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/corded-reciprocating-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE305 at $126.93, rated 4.8 stars from 3,938 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DEWALT DWE305 at $127.62, rated 4.8 stars from 3,938 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [DEWALT DWE305](https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1), $126.93, 4.8 stars (3,938 reviews). The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.8 stars. If price is no object and you want a demolition workhorse, this is it.
+- Best Overall: [DEWALT DWE305](https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1), $127.62, 4.8 stars (3,938 reviews). The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.8 stars. If price is no object and you want a demolition workhorse, this is it.
 - Best Budget: [SKIL 9206-02](https://www.amazon.com/dp/B008J1GNEO?tag=toolboxtop10-20&linkCode=ll1), $54.99, 4.6 stars (1,946 reviews). The value pick — a genuine 7.5-amp corded recip with variable speed and a tool-free blade change for around $55, backed by nearly 2,000 reviews. Everything a homeowner needs to demo and prune, nothing they don't.
 - Skip: Ingersoll Rand 529. A quality pro saw — but it's pneumatic. It doesn't plug into a wall outlet; it runs on compressed air and needs a good-sized shop compressor. Buy it only if you already have one.
 
@@ -22,7 +22,7 @@ A reciprocating saw (a.k.a. Sawzall) rips a long blade back and forth through wo
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DWE305](https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1) | $126.93 | 4.8 | 3938 | 95 | Best Overall |
+| 1 | [DEWALT DWE305](https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1) | $127.62 | 4.8 | 3938 | 95 | Best Overall |
 | 2 | [SKIL RAS900](https://www.amazon.com/dp/B075LPPW87?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 980 | 94 |  |
 | 3 | [SKIL 9206-02](https://www.amazon.com/dp/B008J1GNEO?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.6 | 1946 | 93 | Best Budget |
 | 4 | [SKIL 9216-01](https://www.amazon.com/dp/B004W5ZAFO?tag=toolboxtop10-20&linkCode=ll1) | $69.00 | 4.6 | 642 | 93 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT DWE305 12-Amp Corded Reciprocating Saw
 
-Price $126.93, 4.8 stars from 3938 Amazon reviews, score 95. 500+/mo.
+Price $127.62, 4.8 stars from 3938 Amazon reviews, score 95. 500+/mo.
 
 The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.8 stars. If price is no object and you want a demolition workhorse, this is it.
 

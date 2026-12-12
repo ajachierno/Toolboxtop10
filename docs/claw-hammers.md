@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/claw-hammers.csv
 
 ## Quick answer
 
-Our top pick is the JORGENSEN 20 oz Rip Claw at $23.99, rated 4.7 stars from 510 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the JORGENSEN 20 oz Rip Claw at $23.99, rated 4.7 stars from 510 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [JORGENSEN 20 oz Rip Claw](https://www.amazon.com/dp/B0BLYY27BF?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.7 stars (510 reviews). The most feature-loaded hammer on the list for the money. One-piece forged steel, a magnetic nail starter, a shock-absorbing anti-slip grip, and a side nail puller notch — everything the pricier framing hammers have, at a mid-list price.
 - Best Budget: [Mr. Pen 8 oz Magnetic](https://www.amazon.com/dp/B08BJC7FZS?tag=toolboxtop10-20&linkCode=ll1), $6.99, 4.8 stars (10,234 reviews). The best small hammer, and the best-seller of the bunch by review count. At 8 oz it's built for hanging pictures, tacking trim, and drawer-kit jobs — not framing. The magnetic head starts small nails and brads so you don't hit your fingers.

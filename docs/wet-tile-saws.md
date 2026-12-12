@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wet-tile-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT D24000S at $999, rated 4.7 stars from 826 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DEWALT D24000S at $999, rated 4.7 stars from 826 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [DEWALT D24000S](https://www.amazon.com/dp/B000J0BG7W?tag=toolboxtop10-20&linkCode=ll1), $999.00, 4.7 stars (826 reviews). The highest-rated tile saw here and the pro standard: a 10-inch sliding saw on a stand that cuts within 1/32 inch over 18 inches, with a porcelain blade and submersible pump included.
 - Best Budget: [SKIL 3540-02](https://www.amazon.com/dp/B003HIWR08?tag=toolboxtop10-20&linkCode=ll1), $79.00, 4.4 stars (6,505 reviews). The most-reviewed tile saw here by a wide margin: a 7-inch tabletop with a corrosion-resistant stainless steel top, a rip fence and miter gauge, a water reservoir and 0-45° bevels, for about $79.

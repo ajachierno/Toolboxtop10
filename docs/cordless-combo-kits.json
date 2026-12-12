@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-11",
-  "lead": "Our top pick is the Milwaukee 2892-22CT at $259, rated 4.6 stars from 1,013 Amazon reviews (prices checked Dec 11, 2026).",
+  "as_of": "2026-12-12",
+  "lead": "Our top pick is the Milwaukee 2892-22CT at $259, rated 4.6 stars from 1,013 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -56,7 +56,7 @@
     "label": "Money No Object",
     "asin": "B0FKKKVN7M",
     "name": "DEWALT DCK250QQ2",
-    "price": 320.81,
+    "price": 320.78,
     "rating": 4.8,
     "reviews_count": 226,
     "reason": "DEWALT's strongest 20V pair here: the brushless DCD806 hammer drill, which DEWALT calls its most powerful 20V MAX hammer drill, and the 1,825 in-lb DCF845 impact driver, with two 4Ah POWERPACK batteries.",
@@ -125,7 +125,7 @@
    "name": "DEWALT 20V MAX XR Brushless Hammer Drill and Impact Driver Combo Kit, 2 x 4Ah POWERPACK Batteries and Charger (DCK250QQ2)",
    "brand": "DEWALT",
    "model": "DCK250QQ2",
-   "price": 320.81,
+   "price": 320.78,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 226,
@@ -207,7 +207,7 @@
    "name": "DEWALT 20V MAX Cordless Drill and Impact Driver Combo Kit, 2 Batteries, Charger and Bag (DCK240C2)",
    "brand": "DEWALT",
    "model": "DCK240C2",
-   "price": 129.0,
+   "price": 116.1,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 61704,
@@ -537,6 +537,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCK240C2 dropped from $129 to $116.10."
+  },
   {
    "date": "2026-12-10",
    "note": "Full audit. Replaced the DEWALT DCK360D3, which Amazon lists as currently unavailable, with the Milwaukee 2892-22CT ($245.99, 4.6 stars on 1,013 reviews), which now scores highest and takes Best Overall. Other prices unchanged."

@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/soldering-irons.csv
 
 ## Quick answer
 
-Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,478 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,478 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Liouhoum 936H](https://www.amazon.com/dp/B08PZBPXLZ?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.5 stars (5,478 reviews). The best-selling iron in the search: an 80 W plug-in pencil iron with an LCD temperature readout, a 5-minute auto sleep on the stand and temperature memory, sold as a kit for about $10.
-- Money No Object: [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1), $124.99, 4.8 stars (412 reviews). Hakko's updated FX-888D with a rotary encoder for setting the temperature and a 50-480°C range. It's the best-rated station on this list at 4.8 stars.
+- Money No Object: [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1), $121.47, 4.8 stars (412 reviews). Hakko's updated FX-888D with a rotary encoder for setting the temperature and a 50-480°C range. It's the best-rated station on this list at 4.8 stars.
 - Skip: GoGoPanda 300WWT. A 300 W iron with no temperature control, sold for circuit repair, with a spec table that rates it to only 480°F.
 
 We ranked 10 corded best-sellers, from $10 pencil-iron kits to Hakko and Weller stations, on rating, review volume and features (temperature control, a display, auto sleep, spare tips and a ready-to-use kit). Most picks are aimed at electronics; the Weller gun is for heavy wire and stained glass.
@@ -28,7 +28,7 @@ We ranked 10 corded best-sellers, from $10 pencil-iron kits to Hakko and Weller 
 | 4 | [YIHUA 926 III](https://www.amazon.com/dp/B082F1WKP9?tag=toolboxtop10-20&linkCode=ll1) | $38.99 | 4.4 | 7338 | 95 |  |
 | 5 | [Weller WE1010NA](https://www.amazon.com/dp/B077JDGY1J?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 4715 | 93 |  |
 | 6 | [Q-MING 80W-BLUE](https://www.amazon.com/dp/B08R3515SF?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 6463 | 92 |  |
-| 7 | [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.8 | 412 | 91 | Money No Object |
+| 7 | [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1) | $121.47 | 4.8 | 412 | 91 | Money No Object |
 | 8 | [PINE64 PINECIL-BB2](https://www.amazon.com/dp/B096X6SG13?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 2607 | 90 |  |
 | 9 | [Q-MING 60W kit](https://www.amazon.com/dp/B087767KNW?tag=toolboxtop10-20&linkCode=ll1) | $12.59 | 4.5 | 9568 | 88 |  |
 | 10 | [Hakko FX601-02](https://www.amazon.com/dp/B00FZPSX3G?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.6 | 1795 | 82 |  |
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/soldering-irons.html#B08R3515SF
 
 Hakko FX888DX-010 Digital Soldering Station with Rotary Encoder
 
-Price $124.99, 4.8 stars from 412 Amazon reviews, score 91. 1K+/mo.
+Price $121.47, 4.8 stars from 412 Amazon reviews, score 91. 1K+/mo.
 
 Hakko's updated FX-888D with a rotary encoder for setting the temperature and a 50-480°C range. It's the best-rated station on this list at 4.8 stars.
 

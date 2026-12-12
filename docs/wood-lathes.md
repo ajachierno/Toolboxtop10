@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wood-lathes.csv
 
 ## Quick answer
 
-Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [JET JWL-1221VS](https://www.amazon.com/dp/B00BGBVJCU?tag=toolboxtop10-20&linkCode=ll1), $989.99, 4.4 stars (666 reviews). The most-reviewed serious lathe here: 1 HP, electronic variable speed down to 60 RPM, smooth forward-to-reverse, a digital speed readout and 24 indexing positions.
 - Best Budget: [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1), $208.12, 4.3 stars (272 reviews). A small variable-speed lathe for pens, small bowls, cups and chess pieces, with a soft-start motor.
@@ -30,7 +30,7 @@ A wood lathe spins the wood while you shape it with handheld tools, for bowls, p
 | 5 | [VEVOR WL1218V](https://www.amazon.com/dp/B0FH45FQDB?tag=toolboxtop10-20&linkCode=ll1) | $389.90 | 3.9 | 585 | 84 |  |
 | 6 | [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1) | $208.12 | 4.3 | 272 | 82 | Best Budget |
 | 7 | [WEN 34035](https://www.amazon.com/dp/B0992RZXK9?tag=toolboxtop10-20&linkCode=ll1) | $779.30 | 4.4 | 111 | 79 |  |
-| 8 | [ArtyMaster WM101A Plus](https://www.amazon.com/dp/B0CPF111ZR?tag=toolboxtop10-20&linkCode=ll1) | $251.99 | 4.3 | 103 | 77 |  |
+| 8 | [ArtyMaster WM101A Plus](https://www.amazon.com/dp/B0CPF111ZR?tag=toolboxtop10-20&linkCode=ll1) | $251.80 | 4.3 | 103 | 77 |  |
 | 9 | [WEN LA3424](https://www.amazon.com/dp/B07MQ2VM7Q?tag=toolboxtop10-20&linkCode=ll1) | $362.29 | 4.5 | 298 | 76 |  |
 | 10 | [VEVOR MCS1000](https://www.amazon.com/dp/B0CW5LLB2R?tag=toolboxtop10-20&linkCode=ll1) | $242.90 | 3.9 | 585 | 70 |  |
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/wood-lathes.html#B0992RZXK9
 
 ArtyMaster WM101A-Plus Mini Wood Lathe, 24VDC 96W, Variable Speed, with Turning Tools
 
-Price $251.99, 4.3 stars from 103 Amazon reviews, score 77. 100+/mo.
+Price $251.80, 4.3 stars from 103 Amazon reviews, score 77. 100+/mo.
 
 A tabletop mini lathe with a 96 W DC motor, variable speed and a set of turning tools, for pens, beads and very small parts.
 

@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/multitools.csv
 
 ## Quick answer
 
-Our top pick is the Leatherman Wingman (831426) at $49.95, rated 4.7 stars from 10,068 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Leatherman Wingman (831426) at $49.95, rated 4.7 stars from 10,068 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Leatherman Wingman (831426)](https://www.amazon.com/dp/B005DI0XM4?tag=toolboxtop10-20&linkCode=ll1), $49.95, 4.7 stars (10,068 reviews). The best-selling Leatherman here and the cheapest way into a 25-year warranty: 14 tools, spring-action pliers and scissors, and every tool opens with one hand.
-- Best Budget: [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1), $22.97, 4.6 stars (13,455 reviews). A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.
+- Best Budget: [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1), $21.97, 4.6 stars (13,455 reviews). A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.
 - Money No Object: [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1), $103.95, 4.7 stars (4,700 reviews). Leatherman's best-selling all-rounder: 18 tools with blades you can open one-handed from the outside, replaceable wire cutters, spring scissors, locking tools and a 25-year warranty.
 - Skip: fangfo A-00123. A basic pliers multi-tool whose '14-in-1' count is padded and whose listing data is placeholder text. For about $20 more, the Gerber Suspension NXT has a known brand and 23,830 reviews behind it.
 
@@ -25,9 +25,9 @@ A multi-tool folds pliers, a knife, screwdrivers and more into one pocket-size t
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Leatherman Wingman (831426)](https://www.amazon.com/dp/B005DI0XM4?tag=toolboxtop10-20&linkCode=ll1) | $49.95 | 4.7 | 10068 | 93 | Best Overall |
 | 2 | [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1) | $103.95 | 4.7 | 4700 | 93 | Money No Object |
-| 3 | [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1) | $22.97 | 4.6 | 13455 | 91 | Best Budget |
+| 3 | [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1) | $21.97 | 4.6 | 13455 | 91 | Best Budget |
 | 4 | [PERWIN TR-01](https://www.amazon.com/dp/B09YLPWXTX?tag=toolboxtop10-20&linkCode=ll1) | $22.40 | 4.7 | 1840 | 91 |  |
-| 5 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $64.95 | 4.6 | 8374 | 90 |  |
+| 5 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $69.94 | 4.6 | 8374 | 90 |  |
 | 6 | [Mossy Oak MO19012](https://www.amazon.com/dp/B084VJFX9M?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.7 | 8283 | 86 |  |
 | 7 | [Leatherman Skeletool CX (70101003)](https://www.amazon.com/dp/B000059GTH?tag=toolboxtop10-20&linkCode=ll1) | $79.95 | 4.6 | 3398 | 82 |  |
 | 8 | [SOG PP1001-CP](https://www.amazon.com/dp/B077LYXB6B?tag=toolboxtop10-20&linkCode=ll1) | $31.94 | 4.6 | 2089 | 82 |  |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/multitools.html#B079MJ6MLV
 
 WETOLS 21-in-1 Multitool with Pocket Knife, Pliers and Pouch
 
-Price $22.97, 4.6 stars from 13455 Amazon reviews, score 91. 5K+/mo.
+Price $21.97, 4.6 stars from 13455 Amazon reviews, score 91. 5K+/mo.
 
 A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/multitools.html#B09YLPWXTX
 
 Gerber Multi-Plier 600 14-in-1 Multitool with Sheath
 
-Price $64.95, 4.6 stars from 8374 Amazon reviews, score 90. 600+/mo.
+Price $69.94, 4.6 stars from 8374 Amazon reviews, score 90. 600+/mo.
 
 A classic Gerber whose pliers slide out with one hand, with Saf.T.Plus locking tools and a sheath, popular with tradespeople and hunters.
 

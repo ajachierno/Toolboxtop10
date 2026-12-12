@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-rotary-hammers.csv
 
 ## Quick answer
 
-Our top pick is the ENEACRO ENRH3201 at $109.95, rated 4.6 stars from 3,550 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the ENEACRO ENRH3201 at $109.95, rated 4.6 stars from 3,550 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [ENEACRO ENRH3201](https://www.amazon.com/dp/B07QW55TPV?tag=toolboxtop10-20&linkCode=ll1), $109.95, 4.6 stars (3,550 reviews). The most-reviewed hammer on the list at 3,500+ ratings, and the hardest hitting at 5.5 ft-lb. A heavy 13-amp tool for breaking tile and chiseling concrete, with bits, chisels, and a case in the box.
 - Best Budget: [DESHUO DS-LD26](https://www.amazon.com/dp/B0F6CK5VC5?tag=toolboxtop10-20&linkCode=ll1), $54.79, 4.5 stars (569 reviews). The best-selling rotary hammer in our search, at 1,000+ sold a month. At 7.2 lb it's the lightest tool here, and it has a clutch, reverse, and a lock-on trigger for about $55.

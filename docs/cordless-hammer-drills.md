@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-hammer-drills.csv
 
 ## Quick answer
 
-Our top pick is the DCK KDJZ05-13 at $80.99, rated 4.6 stars from 837 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DCK KDJZ05-13 at $80.99, rated 4.6 stars from 837 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [DCK KDJZ05-13](https://www.amazon.com/dp/B09ZYHHTMK?tag=toolboxtop10-20&linkCode=ll1), $80.99, 4.6 stars (837 reviews). A complete brushless kit with a 4.0Ah battery, a charger, bits and a bag for under $80, and the highest blow rate on the page at 36,000 bpm.
 - Best Budget: [DCA ADJZ2055i](https://www.amazon.com/dp/B0F1F6WD1P?tag=toolboxtop10-20&linkCode=ll1), $50.69, 4.5 stars (272 reviews). One of the cheapest kits on the page: a brushless hammer drill with a 2.0Ah battery, a charger, 28 bits, a flexible shaft and a bag, and a 2-year warranty.
@@ -27,12 +27,12 @@ A cordless hammer drill is a drill/driver with a hammer mode for brick, block an
 | 2 | [DCA ADJZ2055i](https://www.amazon.com/dp/B0F1F6WD1P?tag=toolboxtop10-20&linkCode=ll1) | $50.69 | 4.5 | 272 | 96 | Best Budget |
 | 3 | [Dong Cheng DCJZ2050i](https://www.amazon.com/dp/B0CWQPPJKX?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 471 | 92 |  |
 | 4 | [DEWALT DCD996B](https://www.amazon.com/dp/B01DR90MM6?tag=toolboxtop10-20&linkCode=ll1) | $209.00 | 4.7 | 7248 | 91 | Money No Object |
-| 5 | [DEWALT DCD806B](https://www.amazon.com/dp/B0F8P55L5D?tag=toolboxtop10-20&linkCode=ll1) | $105.08 | 4.7 | 473 | 91 |  |
+| 5 | [DEWALT DCD806B](https://www.amazon.com/dp/B0F8P55L5D?tag=toolboxtop10-20&linkCode=ll1) | $105.03 | 4.7 | 473 | 91 |  |
 | 6 | [DCA ADJZ20V-120i](https://www.amazon.com/dp/B0GG9X2DG6?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 31 | 87 |  |
 | 7 | [CRAFTSMAN CMCD711C2](https://www.amazon.com/dp/B07KK7RBBZ?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.6 | 1201 | 86 |  |
-| 8 | [DEWALT DCD799B](https://www.amazon.com/dp/B0BY184ZY2?tag=toolboxtop10-20&linkCode=ll1) | $79.85 | 4.6 | 766 | 86 |  |
+| 8 | [DEWALT DCD799B](https://www.amazon.com/dp/B0BY184ZY2?tag=toolboxtop10-20&linkCode=ll1) | $81.57 | 4.6 | 766 | 86 |  |
 | 9 | [DEWALT DCD798B](https://www.amazon.com/dp/B0BY19V6S3?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 315 | 82 |  |
-| 10 | [Milwaukee 2904-20](https://www.amazon.com/dp/B0BB854SJ8?tag=toolboxtop10-20&linkCode=ll1) | $167.93 | 4.5 | 1416 | 80 |  |
+| 10 | [Milwaukee 2904-20](https://www.amazon.com/dp/B0BB854SJ8?tag=toolboxtop10-20&linkCode=ll1) | $175.00 | 4.5 | 1416 | 80 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -145,7 +145,7 @@ Review: https://toolboxtop10.com/cordless-hammer-drills.html#B01DR90MM6
 
 DEWALT 20V MAX XR Brushless Cordless 1/2 in. Hammer Drill, Tool Only (DCD806B)
 
-Price $105.08, 4.7 stars from 473 Amazon reviews, score 91. 3K+/mo.
+Price $105.03, 4.7 stars from 473 Amazon reviews, score 91. 3K+/mo.
 
 DEWALT's newest XR hammer drill, which DEWALT calls its most powerful 20V MAX two-speed hammer drill: brushless, up to 2,000 rpm, a metal ratcheting chuck and an anti-rotation system that shuts the tool off if it kicks.
 
@@ -225,7 +225,7 @@ Review: https://toolboxtop10.com/cordless-hammer-drills.html#B07KK7RBBZ
 
 DEWALT DCD799B 20V MAX ATOMIC COMPACT SERIES Brushless 1/2 in. Cordless Hammer Drill (Tool Only)
 
-Price $79.85, 4.6 stars from 766 Amazon reviews, score 86. 1K+/mo.
+Price $81.57, 4.6 stars from 766 Amazon reviews, score 86. 1K+/mo.
 
 DEWALT's shortest 20V hammer drill, 6.49 inches head length, for tight spots between studs and joists. Brushless, with an LED and 28,050 bpm.
 
@@ -279,7 +279,7 @@ Review: https://toolboxtop10.com/cordless-hammer-drills.html#B0BY19V6S3
 
 Milwaukee M18 FUEL 1/2" Hammer Drill/Driver, Tool Only (2904-20)
 
-Price $167.93, 4.5 stars from 1416 Amazon reviews, score 80. 1K+/mo.
+Price $175.00, 4.5 stars from 1416 Amazon reviews, score 80. 1K+/mo.
 
 Milwaukee's M18 FUEL hammer drill, the best seller on the page last month, with 1,400 in-lb of torque, an all-metal carbide-tooth chuck and a mechanical clutch. Bare tool for M18 owners.
 

@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-screwdrivers.csv
 
 ## Quick answer
 
-Our top pick is the SKIL SD5619-02 at $44.99, rated 4.6 stars from 1,970 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the SKIL SD5619-02 at $34.99, rated 4.6 stars from 1,970 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [SKIL SD5619-02](https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1), $44.99, 4.6 stars (1,970 reviews). The screwdriver here with every feature we score: a head that pivots and locks at 0, 22.5 and 45 degrees, three torque settings, an LED, USB-C charging and 28 bits in a case.
-- Best Budget: [Amazon Basics ASD2401-01](https://www.amazon.com/dp/B09PFCX8Q1?tag=toolboxtop10-20&linkCode=ll1), $30.00, 4.4 stars (4,917 reviews). A slim stick screwdriver made by SKIL under the Amazon Basics name, with three torque settings, an LED and nine bits for about $30. Slim enough to reach into cabinets.
+- Best Overall: [SKIL SD5619-02](https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.6 stars (1,970 reviews). The screwdriver here with every feature we score: a head that pivots and locks at 0, 22.5 and 45 degrees, three torque settings, an LED, USB-C charging and 28 bits in a case.
+- Best Budget: [Amazon Basics ASD2401-01](https://www.amazon.com/dp/B09PFCX8Q1?tag=toolboxtop10-20&linkCode=ll1), $24.97, 4.4 stars (4,917 reviews). A slim stick screwdriver made by SKIL under the Amazon Basics name, with three torque settings, an LED and nine bits for about $25. Slim enough to reach into cabinets.
 - Money No Object: [Milwaukee 2101-22](https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1), $155.97, 4.7 stars (690 reviews). Milwaukee's M4 screwdriver kit with two batteries, rated 4.7 stars and selling 1,000+ a month. The Amazon listing gives almost no specs, so check Milwaukee's site for torque and clutch details before buying.
 - Skip: MQFORU TY002. A budget kit whose listing can't keep its own name or numbers straight. The Amazon Basics by SKIL driver costs about $10 more, comes from a known maker and has three torque settings.
 
@@ -23,12 +23,12 @@ A cordless screwdriver is a small, light power driver for the jobs where a drill
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SKIL SD5619-02](https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.6 | 1970 | 96 | Best Overall |
+| 1 | [SKIL SD5619-02](https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.6 | 1970 | 96 | Best Overall |
 | 2 | [ENERTWIST ET-CS-8](https://www.amazon.com/dp/B0812ZHY5N?tag=toolboxtop10-20&linkCode=ll1) | $41.99 | 4.3 | 5764 | 94 |  |
 | 3 | [HOTO QWLSD011](https://www.amazon.com/dp/B0BLMQ8BXB?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.7 | 2874 | 93 |  |
 | 4 | [Fanttik S1 Pro](https://www.amazon.com/dp/B0C141QZVL?tag=toolboxtop10-20&linkCode=ll1) | $38.99 | 4.7 | 2615 | 93 |  |
 | 5 | [WORX WX242L](https://www.amazon.com/dp/B0DV3XNC3C?tag=toolboxtop10-20&linkCode=ll1) | $31.26 | 4.5 | 2973 | 92 |  |
-| 6 | [Amazon Basics ASD2401-01](https://www.amazon.com/dp/B09PFCX8Q1?tag=toolboxtop10-20&linkCode=ll1) | $30.00 | 4.4 | 4917 | 91 | Best Budget |
+| 6 | [Amazon Basics ASD2401-01](https://www.amazon.com/dp/B09PFCX8Q1?tag=toolboxtop10-20&linkCode=ll1) | $24.97 | 4.4 | 4917 | 91 | Best Budget |
 | 7 | [DEWALT DWHT66719](https://www.amazon.com/dp/B0DJBQ9ZBF?tag=toolboxtop10-20&linkCode=ll1) | $82.12 | 4.4 | 2469 | 91 |  |
 | 8 | [SKIL SD561201](https://www.amazon.com/dp/B07C4916LS?tag=toolboxtop10-20&linkCode=ll1) | $22.79 | 4.5 | 9083 | 86 |  |
 | 9 | [BLACK+DECKER BDCSFL20C](https://www.amazon.com/dp/B0753F9HK9?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 15159 | 84 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 SKIL Twist 2.0 Rechargeable 4V Screwdriver, Pivoting Head, Torque Setting, USB-C, 28 PC Bit Set & Case (SD5619-02)
 
-Price $44.99, 4.6 stars from 1970 Amazon reviews, score 96. 8K+/mo.
+Price $34.99, 4.6 stars from 1970 Amazon reviews, score 96. 8K+/mo.
 
 The screwdriver here with every feature we score: a head that pivots and locks at 0, 22.5 and 45 degrees, three torque settings, an LED, USB-C charging and 28 bits in a case.
 
@@ -171,15 +171,15 @@ Review: https://toolboxtop10.com/cordless-screwdrivers.html#B0DV3XNC3C
 
 Amazon Basics by SKIL 4V Cordless Stick Screwdriver with 10-Piece Bit Set, USB Cable, LED, 3 Torque Settings
 
-Price $30.00, 4.4 stars from 4917 Amazon reviews, score 91. 4K+/mo.
+Price $24.97, 4.4 stars from 4917 Amazon reviews, score 91. 4K+/mo.
 
-A slim stick screwdriver made by SKIL under the Amazon Basics name, with three torque settings, an LED and nine bits for about $30. Slim enough to reach into cabinets.
+A slim stick screwdriver made by SKIL under the Amazon Basics name, with three torque settings, an LED and nine bits for about $25. Slim enough to reach into cabinets.
 
-Best for: Tight spots: a slim stick driver with torque settings for about $30.
+Best for: Tight spots: a slim stick driver with torque settings for about $25.
 
 Pros:
 
-- 3 torque settings and an LED for about $30
+- 3 torque settings and an LED for about $25
 - Slim stick shape
 - USB-C charging port
 
@@ -341,6 +341,7 @@ A pivoting or two-position handle lets you switch between a straight stick grip 
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 10 of 11 listings. Biggest price moves: the SKIL SD5619-02 dropped from $44.99 to $34.99; the Amazon Basics ASD2401-01 dropped from $30 to $24.97.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WX242L dropped from $42.10 to $31.26; the Fanttik S1 Pro rose from $34.99 to $37.99.
 - 2026-12-09: Prices re-checked on 8 of 11 listings. Biggest price moves: the Amazon Basics ASD2401-01 rose from $24.97 to $30.
 - 2026-12-09: Full audit. Replaced the SKIL SD561801, which no longer has a seller, with the SKIL SD561201 ($22.79, 4.5 stars on 9,083 reviews), and the Hi-Spec DT30317, whose listing is gone, with the Fanttik S1 Pro ($34.99, 4.7 stars on 2,615 reviews). The other 8 picks and the avoid pick kept; prices, ratings and review counts re-checked.

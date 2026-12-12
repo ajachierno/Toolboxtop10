@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tool-backpacks.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWST560102 at $103.71, rated 4.8 stars from 1,260 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DEWALT DWST560102 at $103.71, rated 4.8 stars from 1,260 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [DEWALT DWST560102](https://www.amazon.com/dp/B0BWSQN5DL?tag=toolboxtop10-20&linkCode=ll1), $103.71, 4.8 stars (1,260 reviews). The highest-rated backpack here at 4.8 stars. It has 43 pockets, a separate drill-and-battery compartment, a laptop compartment, an IP54 water-resistant compartment and a waterproof base, plus a fold-down main pocket for quick access.
 - Best Budget: [XINHESDEN Tool Backpack](https://www.amazon.com/dp/B0DJCTVC9R?tag=toolboxtop10-20&linkCode=ll1), $37.99, 4.5 stars (254 reviews). A simple 1680D backpack with a thickened molded base, a double-slider zipper and reflective strips on the front. Twelve pockets plus slots and elastic bands make it more of a carry-all than an organizer.
@@ -323,7 +323,7 @@ The listing can't agree with itself on how many pockets the bag has or how big i
 
 - The pocket count changes across the listing: the first bullet's heading says 59, the same bullet says 54 pockets and 5 straps, and the spec table says 52 compartments.
 - The spec table lists the bag at 5 x 2 x 0.5 in, while the bullets say 12.2 x 9.1 x 18.1 in, so neither number is safe to use when checking that your tools fit.
-- At $66.49 it costs more than the AWP and XINHESDEN backpacks, which rate 4.3 and 4.6 stars.
+- At $69.99 it costs more than the AWP and XINHESDEN backpacks, which rate 4.3 and 4.6 stars.
 - 3.3 stars from buyers, against 4.3 to 4.8 for every pick on this page.
 
 Amazon listing: https://www.amazon.com/dp/B0GYNYRMW4?tag=toolboxtop10-20&linkCode=ll1

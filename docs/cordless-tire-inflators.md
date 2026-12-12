@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-tire-inflators.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCC020IB at $125.62, rated 4.6 stars from 18,795 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DEWALT DCC020IB at $125.62, rated 4.6 stars from 18,795 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1), $125.62, 4.6 stars (18,795 reviews). Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.
 - Best Budget: [AstroAI L7](https://www.amazon.com/dp/B0CS3B7MD8?tag=toolboxtop10-20&linkCode=ll1), $22.98, 4.3 stars (21,815 reviews). By far the best-selling inflator here (40,000+ a month): a sub-1-lb pump with presets, auto-off and a 4,000 mAh battery that tops up about 8 tires per charge.
@@ -23,10 +23,10 @@ A cordless tire inflator tops off a low tire in a minute or two with no gas stat
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1) | $125.62 | 4.6 | 18795 | 91 | Best Overall |
-| 2 | [AVID POWER 20V inflator](https://www.amazon.com/dp/B07CTGM2LD?tag=toolboxtop10-20&linkCode=ll1) | $65.99 | 4.4 | 28953 | 86 |  |
+| 2 | [AVID POWER 20V inflator](https://www.amazon.com/dp/B07CTGM2LD?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.4 | 28953 | 86 |  |
 | 3 | [Fanttik X8 APEX](https://www.amazon.com/dp/B09YD2D96V?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 6742 | 86 |  |
 | 4 | [ETENWOLF Vortex S6](https://www.amazon.com/dp/B0CGLTPKBZ?tag=toolboxtop10-20&linkCode=ll1) | $119.95 | 4.6 | 3264 | 86 |  |
-| 5 | [Milwaukee 2475-20](https://www.amazon.com/dp/B07CTY3W98?tag=toolboxtop10-20&linkCode=ll1) | $135.00 | 4.6 | 3358 | 85 |  |
+| 5 | [Milwaukee 2475-20](https://www.amazon.com/dp/B07CTY3W98?tag=toolboxtop10-20&linkCode=ll1) | $113.99 | 4.6 | 3358 | 85 |  |
 | 6 | [AstroAI Cordless 160 PSI](https://www.amazon.com/dp/B0948WY5YX?tag=toolboxtop10-20&linkCode=ll1) | $54.98 | 4.5 | 17058 | 82 |  |
 | 7 | [AstroAI AIRUN H2 Pro](https://www.amazon.com/dp/B0GGGTLJ9F?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.4 | 3717 | 81 |  |
 | 8 | [CRAFTSMAN CMCE521B](https://www.amazon.com/dp/B0CMBZ6R3V?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.6 | 1858 | 80 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-tire-inflators.html#B07H39S9JQ
 
 AVID POWER Cordless Tire Inflator Portable Air Compressor 20V Battery Pump
 
-Price $65.99, 4.4 stars from 28953 Amazon reviews, score 86. 4K+/mo.
+Price $54.99, 4.4 stars from 28953 Amazon reviews, score 86. 4K+/mo.
 
 One of the two most-reviewed inflators here: a 20V pump with a 9.8-foot 12V cord, an all-metal cylinder and metal gears, and a 4-unit anti-glare display.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/cordless-tire-inflators.html#B0CGLTPKBZ
 
 Milwaukee M12 Compact Inflator (2475-20)
 
-Price $135.00, 4.6 stars from 3358 Amazon reviews, score 85. 800+/mo.
+Price $113.99, 4.6 stars from 3358 Amazon reviews, score 85. 800+/mo.
 
 A caged, weather-resistant M12 inflator that tops off a car tire in under a minute and fills a light truck tire from 30 to 45 PSI in under 4 minutes.
 
@@ -335,6 +335,7 @@ Yes, but batteries lose capacity in the cold. Keep a dual-power model that also 
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 10 of 11 listings. Biggest price moves: the AVID POWER 20V inflator dropped from $65.99 to $54.99; the Milwaukee 2475-20 dropped from $135 to $113.99.
 - 2026-12-11: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2475-20 rose from $110 to $135; the AVID POWER 20V inflator rose from $54.99 to $65.99.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2475-20 dropped from $122.79 to $110.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the AstroAI Cordless 160 PSI dropped from $65.99 to $54.99; the Fanttik X8 APEX dropped from $69.99 to $59.99; the Airmoto Airmoto dropped from $69.99 to $63.99.

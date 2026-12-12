@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-circular-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,232 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,232 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1), $143.99, 4.8 stars (5,232 reviews). The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.
 - Best Budget: [SKIL 5280-01](https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.6 stars (14,262 reviews). The value legend: 14,000 reviews at 4.6 stars, full 15-amp power, and a laser guide for around $59. The most saw per dollar you can buy.
@@ -340,6 +340,7 @@ An electric brake stops the spinning blade in a second or two when you release t
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the Bigheimer 4" 2-in-1 rose from $49.79 to $54.99.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the Bigheimer 4" 2-in-1 rose from $41.99 to $49.79.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWE575SB dropped from $160.54 to $143.99.
 - 2026-12-05: All 10 picks kept. Prices and ratings re-checked.

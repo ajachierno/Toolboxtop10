@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wheel-balancers.csv
 
 ## Quick answer
 
-Our top pick is the XK 580/690 combo at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the XK 580/690 combo at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [XK 580/690 combo](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.5 stars (171 reviews). Two machines in one order: XK's 690 spin balancer (±1 g, dynamic, static, Alu 1-3 and motorcycle modes, 6 to 9 second cycle) and its 580 tire changer.
 - Best Budget: [ATPEAM AP-04-2690](https://www.amazon.com/dp/B093H7NHPF?tag=toolboxtop10-20&linkCode=ll1), $75.99, 4.2 stars (264 reviews). A 24-inch bubble balancer with the longest review record of the ones still in stock. Assembly is three parts: bolt the shaft to the base and drop the cone set on top.
@@ -345,6 +345,7 @@ Wheel weights (clip-on for steel rims, adhesive for alloys), a weight hammer or 
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 8 of 11 listings. Biggest price moves: the Goplus Motorcycle Bike Wheel Balancer rose from $33.47 to $37.70.
 - 2026-12-09: Prices re-checked on 9 of 11 listings. Biggest price moves: the Goplus Motorcycle Bike Wheel Balancer rose from $26.50 to $33.47.
 - 2026-12-02: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-11-25: Replaced five bubble balancers that Amazon lists as unavailable (Hkysnoa, NYXOVA, SIXIWANZI, Punmew, wonofa) with the MOTOOS bubble balancer, the I40 PRO bench balancer (back in stock at $648) and three KATOOL tire changer and balancer combos. The Senhontal 680S avoid pick is unavailable; the Goplus motorcycle balancer replaces it. The ATPEAM bubble balancer rose from $72.99 to $75.99.

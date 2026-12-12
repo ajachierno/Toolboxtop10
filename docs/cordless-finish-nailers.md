@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-finish-nailers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCN660D1 at $418.95, rated 4.7 stars from 841 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DEWALT DCN660D1 at $418.95, rated 4.7 stars from 841 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1), $418.95, 4.7 stars (841 reviews). The DCN660 as a kit with a 2.0Ah battery, charger and box: the highest-rated cordless finish nailer here.
 - Best Budget: [CRAFTSMAN CMCN616B](https://www.amazon.com/dp/B09NC27Q8B?tag=toolboxtop10-20&linkCode=ll1), $149.00, 4.4 stars (235 reviews). A V20 16-gauge for about $150 less than DEWALT's, with tool-free jam and stall settings and a 3-year warranty, rated for up to 375 nails per charge.
@@ -31,7 +31,7 @@ A cordless finish nailer drives 15 or 16-gauge trim nails with no compressor, ho
 | 7 | [CRAFTSMAN CMCN616C1](https://www.amazon.com/dp/B07KH6P3D2?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.5 | 483 | 80 |  |
 | 8 | [CRAFTSMAN CMCN616B](https://www.amazon.com/dp/B09NC27Q8B?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.4 | 235 | 79 | Best Budget |
 | 9 | [Milwaukee 3020-20](https://www.amazon.com/dp/B0DDJ57P8B?tag=toolboxtop10-20&linkCode=ll1) | $379.00 | 4.6 | 45 | 79 |  |
-| 10 | [Makita XNB02Z](https://www.amazon.com/dp/B01JOX9EJG?tag=toolboxtop10-20&linkCode=ll1) | $273.97 | 4.3 | 985 | 78 |  |
+| 10 | [Makita XNB02Z](https://www.amazon.com/dp/B01JOX9EJG?tag=toolboxtop10-20&linkCode=ll1) | $259.99 | 4.3 | 985 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/cordless-finish-nailers.html#B0DDJ57P8B
 
 Makita XNB02Z 18V LXT Straight Finish Nailer, 16 Gauge, 2-1/2"
 
-Price $273.97, 4.3 stars from 985 Amazon reviews, score 78.
+Price $259.99, 4.3 stars from 985 Amazon reviews, score 78.
 
 Makita's LXT 16-gauge straight nailer drives 1 to 2-1/2 inch nails, up to 1,000 per 5.0Ah charge, with dry-fire lockout and a compact nose for tight spots.
 

@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-11",
-  "lead": "Our top pick is the MaxWorks 80771 at $44.12, rated 4.7 stars from 1,212 Amazon reviews (prices checked Dec 11, 2026).",
+  "as_of": "2026-12-12",
+  "lead": "Our top pick is the MaxWorks 80771 at $44.12, rated 4.7 stars from 1,212 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0FTZY993T",
-    "name": "YELLOW JACKET ASLCG-New",
-    "price": 29.99,
-    "rating": 4.2,
-    "reviews_count": 183,
-    "reason": "A 14-inch creeper seat with a three-compartment tray for about $30.",
-    "amazon_url": "https://www.amazon.com/dp/B0FTZY993T?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0BZTT3M68",
+    "name": "VEVOR creeper seat",
+    "price": 29.55,
+    "rating": 4.4,
+    "reviews_count": 2463,
+    "reason": "A low, fixed-height creeper seat with a three-section tray, for about $27.",
+    "amazon_url": "https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B077VW227N",
-  "best_budget": "B0FTZY993T",
+  "best_budget": "B0BZTT3M68",
   "money_no_object": "B0D1BHQD2T"
  },
  "products": [
@@ -124,7 +124,7 @@
    "name": "Pro-LifT PL9300H Pneumatic Rolling Mechanic Chair",
    "brand": "Pro-LifT",
    "model": "PL9300H",
-   "price": 52.8,
+   "price": 52.9,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 7466,
@@ -368,7 +368,7 @@
    "name": "BIG RED TR63002 Mechanic Stool with Wheels, Rolling Creeper Seat",
    "brand": "BIG RED",
    "model": "TR63002",
-   "price": 31.09,
+   "price": 31.1,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 170,
@@ -409,12 +409,12 @@
    "name": "VEVOR Rolling Creeper Seat, 250 lb, Padded with Tool Tray",
    "brand": "VEVOR",
    "model": "creeper seat",
-   "price": 31.9,
+   "price": 29.55,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 2463,
    "score": 80,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Wheel and brake work on a budget.",
    "bought_last_month": "2K+/mo",
    "verdict": "A low, fixed-height creeper seat with a three-section tray, for about $27.",
@@ -455,7 +455,7 @@
    "rating": 4.2,
    "reviews_count": 183,
    "score": 78,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Low work on a budget.",
    "bought_last_month": "300+/mo",
    "verdict": "A 14-inch creeper seat with a three-compartment tray for about $30.",

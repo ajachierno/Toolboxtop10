@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-snow-blowers.csv
 
 ## Quick answer
 
-Our top pick is the STEELITE AZDG851 at $249.99, rated 4.6 stars from 47 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the STEELITE AZDG851 at $249.99, rated 4.6 stars from 47 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [STEELITE AZDG851](https://www.amazon.com/dp/B0HHQJ586V?tag=toolboxtop10-20&linkCode=ll1), $249.99, 4.6 stars (47 reviews). A 26 lb walk-behind blower with a 20-inch path, a brushless motor and two 20V 4.0Ah batteries in the box. It lists a 12-inch intake depth, a 25 ft throw and a 180-degree chute.
 - Best Budget: [VOLTASK SS-20B](https://www.amazon.com/dp/B0B1TXSFMK?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.4 stars (2,183 reviews). The most-reviewed pick on the page: a 9.3 lb powered shovel with a battery and charger in the box, built for steps, decks and walks.
-- Money No Object: [EGO SNT2416](https://www.amazon.com/dp/B0CHLRYPK1?tag=toolboxtop10-20&linkCode=ll1), $1,799.00, 4.5 stars (90 reviews). A self-propelled two-stage machine that runs on batteries. EGO rates it for a 24-car driveway in 8 in of snow on one charge, with heated grips and trigger steering.
+- Money No Object: [EGO SNT2416](https://www.amazon.com/dp/B0CHLRYPK1?tag=toolboxtop10-20&linkCode=ll1), $1,979.00, 4.5 stars (90 reviews). A self-propelled two-stage machine that runs on batteries. EGO rates it for a 24-car driveway in 8 in of snow on one charge, with heated grips and trigger steering.
 - Skip: Westinghouse WSnow18 48V. It costs more than the STEELITE 20 in blower, cuts a narrower path and lists only 15 minutes of runtime. The listing also disagrees with itself on throw distance and voltage.
 
 Battery snow removal splits into two kinds of tool. Powered snow shovels (12-16 in wide) clear steps, decks and walks after a light snowfall; walk-behind blowers (16-24 in) handle driveways. We ranked 10 best-sellers from EGO, VOLTASK, WORX, Greenworks, Snow Joe and Vibekio on rating, review volume and features (a battery in the box, a path 16 in or wider, a brushless motor and a throw of 25 ft or more). Check whether the battery is included: two picks are bare tools.
@@ -24,7 +24,7 @@ Battery snow removal splits into two kinds of tool. Powered snow shovels (12-16 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [STEELITE AZDG851](https://www.amazon.com/dp/B0HHQJ586V?tag=toolboxtop10-20&linkCode=ll1) | $249.99 | 4.6 | 47 | 91 | Best Overall |
-| 2 | [EGO SNT2416](https://www.amazon.com/dp/B0CHLRYPK1?tag=toolboxtop10-20&linkCode=ll1) | $1,799.00 | 4.5 | 90 | 86 | Money No Object |
+| 2 | [EGO SNT2416](https://www.amazon.com/dp/B0CHLRYPK1?tag=toolboxtop10-20&linkCode=ll1) | $1,979.00 | 4.5 | 90 | 86 | Money No Object |
 | 3 | [Greenworks SN40B01-00](https://www.amazon.com/dp/B0FG7R4BHY?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.1 | 319 | 82 |  |
 | 4 | [VOLTASK SS-20B](https://www.amazon.com/dp/B0B1TXSFMK?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 2183 | 81 | Best Budget |
 | 5 | [EGO SNS1200](https://www.amazon.com/dp/B0DLQHWY77?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.4 | 133 | 80 |  |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-snow-blowers.html#B0HHQJ586V
 
 EGO Power+ 24" Cordless Self-Propelled 2-Stage XP Snow Blower, (2) 56V 10.0Ah Batteries and Dual Port Charger (SNT2416)
 
-Price $1,799.00, 4.5 stars from 90 Amazon reviews, score 86. 500+/mo.
+Price $1,979.00, 4.5 stars from 90 Amazon reviews, score 86. 500+/mo.
 
 A self-propelled two-stage machine that runs on batteries. EGO rates it for a 24-car driveway in 8 in of snow on one charge, with heated grips and trigger steering.
 
@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- $1,799
+- $1,979
 - 198 lb: needs garage floor space
 
 Specs: type: Two-stage, self-propelled; width: 24 in; depth: 20 in intake; throw: Up to 50 ft; battery: 2x 56V 10.0Ah, included; runtime: Up to a 24-car driveway in 8 in (listed)
@@ -336,6 +336,7 @@ Width is the path cut in one pass. Depth is the deepest snow the intake handles.
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO SNT2416 rose from $1,799 to $1,979.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO SNT2416 dropped from $1,979 to $1,799; the VOLTASK SS-20B dropped from $109.98 to $99.99.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG461 dropped from $419.99 to $369.99; the EGO SNT2416 rose from $1,799 to $1,979.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO SNT2416 dropped from $1,979 to $1,799.

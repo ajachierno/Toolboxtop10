@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-compressors.csv
 
 ## Quick answer
 
-Our top pick is the Klutch 20-gal 2 HP at $279.99, rated 4.5 stars from 818 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Klutch 20-gal 2 HP at $279.99, rated 4.5 stars from 818 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Klutch 20-gal 2 HP](https://www.amazon.com/dp/B0D95VWQB7?tag=toolboxtop10-20&linkCode=ll1), $279.99, 4.5 stars (818 reviews). A 20-gallon garage compressor on big rubber wheels: 175 PSI and 4.2 SCFM for impact wrenches, framing nailers and longer air-tool runs, with a 2-year warranty.
 - Best Budget: [Metabo HPT EC914S](https://www.amazon.com/dp/B08DSCLXSC?tag=toolboxtop10-20&linkCode=ll1), $152.25, 4.4 stars (1,538 reviews). The pancake compressor pros use: 200 PSI and 4 CFM from a 6-gallon tank, enough to run two framing nailers or five brad nailers at once per Metabo HPT, at 42 lbs. The most-reviewed compressor on the page.
@@ -29,7 +29,7 @@ A shop air compressor stores air in a tank so it can run nail guns, inflate tire
 | 4 | [Limodot LJ8120K](https://www.amazon.com/dp/B0FM3JBX6Z?tag=toolboxtop10-20&linkCode=ll1) | $170.99 | 4.5 | 964 | 86 |  |
 | 5 | [Metabo HPT EC914S](https://www.amazon.com/dp/B08DSCLXSC?tag=toolboxtop10-20&linkCode=ll1) | $152.25 | 4.4 | 1538 | 84 | Best Budget |
 | 6 | [ECOMAX 0210673A](https://www.amazon.com/dp/B0D7322DB2?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.6 | 344 | 84 |  |
-| 7 | [DEWALT DWFP55130](https://www.amazon.com/dp/B00HQYFZGM?tag=toolboxtop10-20&linkCode=ll1) | $257.14 | 4.3 | 922 | 78 |  |
+| 7 | [DEWALT DWFP55130](https://www.amazon.com/dp/B00HQYFZGM?tag=toolboxtop10-20&linkCode=ll1) | $254.70 | 4.3 | 922 | 78 |  |
 | 8 | [Limodot 6-gal 150 PSI quiet](https://www.amazon.com/dp/B0H829K3TN?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.7 | 16 | 76 |  |
 | 9 | [CRAFTSMAN CMXECXA0200244A](https://www.amazon.com/dp/B0DLKSR6LD?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.0 | 259 | 75 |  |
 | 10 | [CRAFTSMAN CMXECXA0210641C](https://www.amazon.com/dp/B0FYCLKJQT?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.4 | 60 | 75 |  |
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/air-compressors.html#B0D7322DB2
 
 DEWALT 2.5 Gallon Portable Electric Air Compressor, 200 PSI Max, Quiet Operation (DWFP55130)
 
-Price $257.14, 4.3 stars from 922 Amazon reviews, score 78. 200+/mo.
+Price $254.70, 4.3 stars from 922 Amazon reviews, score 78. 200+/mo.
 
 DEWALT's trim compressor: a 2.5-gallon tank at 200 PSI max, 3.0 SCFM at 90 PSI and 71.5 dB, in a 12.5-inch-thin body that runs upright or flat.
 

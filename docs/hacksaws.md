@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hacksaws.csv
 
 ## Quick answer
 
-Our top pick is the LENOX HT50 at $34.35, rated 4.8 stars from 1,484 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the LENOX HT50 at $34.35, rated 4.8 stars from 1,484 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [LENOX HT50](https://www.amazon.com/dp/B000LGBZDE?tag=toolboxtop10-20&linkCode=ll1), $34.35, 4.8 stars (1,484 reviews). The best-rated hacksaw here at 4.8 stars: an I-beam frame that tensions blades to 50,000 psi, stores five spares and doubles as a jab saw with reciprocating saw blades.
 - Best Budget: [CRAFTSMAN CMHT20138](https://www.amazon.com/dp/B07R92S9YZ?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (4,834 reviews). The most-reviewed hacksaw here: a solid metal frame that tensions the blade to 225 lb, with 90- and 180-degree blade positions for flush cuts, for about $10.

@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-11",
-  "lead": "Our top pick is the Pro-LifT PL3300 at $47.99, rated 4.7 stars from 7,698 Amazon reviews (prices checked Dec 11, 2026).",
+  "as_of": "2026-12-12",
+  "lead": "Our top pick is the Pro-LifT PL3300 at $47.99, rated 4.7 stars from 7,698 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B00026Z3E0",
-    "name": "BIG RED T43002A",
-    "price": 32.39,
+    "asin": "B0C8B2NWKK",
+    "name": "VEVOR HM3141C",
+    "price": 33.9,
     "rating": 4.7,
-    "reviews_count": 3092,
-    "reason": "BIG RED's stand with a removable locking pin through the ratchet bar as a backup, a 7.5 x 6.7-inch base and a 3.35-inch saddle, for less than the T43202.",
-    "amazon_url": "https://www.amazon.com/dp/B00026Z3E0?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 1884,
+    "reason": "The 3-ton version of VEVOR's double-locking stands, sold by Amazon for about $25 a pair. A ratchet bar plus a metal pin hold the load, on a wide pyramid base with a notched saddle.",
+    "amazon_url": "https://www.amazon.com/dp/B0C8B2NWKK?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B09TPXRHF8",
-  "best_budget": "B00026Z3E0",
+  "best_budget": "B0C8B2NWKK",
   "money_no_object": "B0093NBQNA"
  },
  "products": [
@@ -166,12 +166,12 @@
    "name": "BIG RED T43002A Torin Steel Jack Stands: Double Locking, 3 Ton (6,000 lb), 1 Pair",
    "brand": "BIG RED",
    "model": "T43002A",
-   "price": 32.39,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3092,
    "score": 88,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "A backup pin lock at a budget price.",
    "bought_last_month": "500+/mo",
    "verdict": "BIG RED's stand with a removable locking pin through the ratchet bar as a backup, a 7.5 x 6.7-inch base and a 3.35-inch saddle, for less than the T43202.",
@@ -212,7 +212,7 @@
    "rating": 4.7,
    "reviews_count": 1884,
    "score": 88,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Cars and small SUVs when you want a backup pin for the least money.",
    "bought_last_month": "2K+/mo",
    "verdict": "The 3-ton version of VEVOR's double-locking stands, sold by Amazon for about $25 a pair. A ratchet bar plus a metal pin hold the load, on a wide pyramid base with a notched saddle.",
@@ -536,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the BIG RED T43002A rose from $32.39 to $49.99."
+  },
   {
    "date": "2026-12-11",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the BIG RED T43002A dropped from $59.99 to $32.39; the BIG RED T43202 rose from $32.39 to $46.65."

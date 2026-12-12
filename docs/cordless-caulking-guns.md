@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-caulking-guns.csv
 
 ## Quick answer
 
-Our top pick is the SEESII CG120 at $65.99, rated 4.4 stars from 734 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the SEESII CG120 at $65.99, rated 4.4 stars from 734 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [SEESII CG120](https://www.amazon.com/dp/B0FR9BCKVQ?tag=toolboxtop10-20&linkCode=ll1), $65.99, 4.4 stars (734 reviews). SEESII's brushless version, with stepless speed instead of four steps, a ring-shaped LED around the nozzle and a drip-proof plunger. It shares its review count with the CG100.
 - Best Budget: [Uaoaii CZ100](https://www.amazon.com/dp/B0C4GH9Y2P?tag=toolboxtop10-20&linkCode=ll1), $63.99, 4.4 stars (562 reviews). A kit with two batteries, four speeds, anti-drip and an LED aimed at the nozzle, at one of the lowest prices for a battery kit here.

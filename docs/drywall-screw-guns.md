@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/drywall-screw-guns.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCK265D2 at $344.82, rated 4.4 stars from 419 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the DEWALT DCK265D2 at $344.79, rated 4.4 stars from 419 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1), $344.82, 4.4 stars (419 reviews). A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.
+- Best Overall: [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1), $344.79, 4.4 stars (419 reviews). A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.
 - Best Budget: [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.4 stars (366 reviews). A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.
 - Skip: MAXXT 8504+1901. A 2-in-1 screw gun and router whose listing contradicts itself on what's in the box, with the lowest rating of the guns we looked at.
 
@@ -22,9 +22,9 @@ A drywall screw gun sets every screw at the same depth so you don't tear the pap
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1) | $344.82 | 4.4 | 419 | 95 | Best Overall |
-| 2 | [Milwaukee 2866-20](https://www.amazon.com/dp/B01M1UQ7NJ?tag=toolboxtop10-20&linkCode=ll1) | $168.00 | 4.6 | 1455 | 93 |  |
-| 3 | [DEWALT DCF630B](https://www.amazon.com/dp/B0BPY8L57P?tag=toolboxtop10-20&linkCode=ll1) | $122.95 | 4.5 | 2259 | 92 |  |
+| 1 | [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1) | $344.79 | 4.4 | 419 | 95 | Best Overall |
+| 2 | [Milwaukee 2866-20](https://www.amazon.com/dp/B01M1UQ7NJ?tag=toolboxtop10-20&linkCode=ll1) | $177.90 | 4.6 | 1455 | 93 |  |
+| 3 | [DEWALT DCF630B](https://www.amazon.com/dp/B0BPY8L57P?tag=toolboxtop10-20&linkCode=ll1) | $124.40 | 4.5 | 2259 | 92 |  |
 | 4 | [DEWALT DCF630E1](https://www.amazon.com/dp/B0BVXQJW1L?tag=toolboxtop10-20&linkCode=ll1) | $246.57 | 4.6 | 68 | 89 |  |
 | 5 | [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 366 | 87 | Best Budget |
 | 6 | [DEWALT DW268](https://www.amazon.com/dp/B0000224J5?tag=toolboxtop10-20&linkCode=ll1) | $197.85 | 4.6 | 180 | 76 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX XR Brushless Drywall Screw Gun and Cut-Out Tool Combo Kit (DCK265D2)
 
-Price $344.82, 4.4 stars from 419 Amazon reviews, score 95. 50+/mo.
+Price $344.79, 4.4 stars from 419 Amazon reviews, score 95. 50+/mo.
 
 A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.
 
@@ -64,7 +64,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B0BZ3VDDBL
 
 Milwaukee M18 FUEL Drywall Screw Gun, Tool Only (2866-20)
 
-Price $168.00, 4.6 stars from 1455 Amazon reviews, score 93. 100+/mo.
+Price $177.90, 4.6 stars from 1455 Amazon reviews, score 93. 100+/mo.
 
 Milwaukee's M18 FUEL screw gun with an Auto Start mode that keeps the motor off until the screw touches the board, which Milwaukee says triples runtime.
 
@@ -89,7 +89,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B01M1UQ7NJ
 
 DEWALT 20V MAX XR Brushless Drywall Screwgun, Tool Only (DCF630B)
 
-Price $122.95, 4.5 stars from 2259 Amazon reviews, score 92. 1K+/mo.
+Price $124.40, 4.5 stars from 2259 Amazon reviews, score 92. 1K+/mo.
 
 The best-selling and most-reviewed drywall screw gun here: brushless, 2.6 lb, with four modes including PushStart, where the motor only spins when the screw meets the board.
 

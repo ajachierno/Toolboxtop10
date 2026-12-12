@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the Oregon CS1500 at $133, rated 4.4 stars from 9,430 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Oregon CS1500 at $133, rated 4.4 stars from 9,430 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Oregon CS1500](https://www.amazon.com/dp/B00OIZ1XHW?tag=toolboxtop10-20&linkCode=ll1), $133.00, 4.4 stars (9,430 reviews). The most-reviewed saw on this page and the only one that sharpens its own chain. Pull the PowerSharp lever for 3 to 5 seconds and the chain is back in shape without a file.
 - Best Budget: [WEN CP1518](https://www.amazon.com/dp/B0FCZRMWYF?tag=toolboxtop10-20&linkCode=ll1), $72.00, 4.1 stars (137 reviews). The WEN CP1216's bigger sibling: an 18-inch bar and a 15 A motor with the same tensioning, oiling and kickback brake, for about $2 more.

@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/laser-distance-measures.csv
 
 ## Quick answer
 
-Our top pick is the MILESEEY D5 at $29.99, rated 4.5 stars from 9,867 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the MILESEEY D5 at $29.99, rated 4.5 stars from 9,867 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [MILESEEY D5](https://www.amazon.com/dp/B085NX87K3?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.5 stars (9,867 reviews). A budget laser measure with an electronic angle sensor, 229 ft range and ±1/16 inch accuracy, rated IP54 with a 2-year assurance.
 - Best Budget: [RockSeed S2](https://www.amazon.com/dp/B0FPLD3LL7?tag=toolboxtop10-20&linkCode=ll1), $20.38, 4.4 stars (22,852 reviews). Tied for the best seller and the most-reviewed laser measure here: 165 ft range, ±1/16 inch, two bubble levels, area and volume modes, IP54, for about $24.
-- Money No Object: [Bosch GLM400C](https://www.amazon.com/dp/B07L8LWXZB?tag=toolboxtop10-20&linkCode=ll1), $265.34, 4.5 stars (585 reviews). Bosch's outdoor meter uses a 5-megapixel zoom viewfinder to find the dot at 400 ft, with Bluetooth to send measurements to your phone and a 360-degree inclinometer.
+- Money No Object: [Bosch GLM400C](https://www.amazon.com/dp/B07L8LWXZB?tag=toolboxtop10-20&linkCode=ll1), $214.00, 4.5 stars (585 reviews). Bosch's outdoor meter uses a 5-megapixel zoom viewfinder to find the dot at 400 ft, with Bluetooth to send measurements to your phone and a 360-degree inclinometer.
 - Skip: ACEGMET 229LMT-0902. The listing can't agree on how far the laser reaches, which is the main spec of a laser measure.
 
 A laser distance measure reads distance with a button press, then works out area, volume and height for you. We ranked 10 best-sellers from Bosch, Klein, MILESEEY, RockSeed, DTAPE and Fanttik on rating, review volume and features (±1/16 inch accuracy, 165 ft or more range, a green beam and angle or app functions). Even the cheap ones are accurate enough for most home projects.
@@ -26,13 +26,13 @@ A laser distance measure reads distance with a button press, then works out area
 | 1 | [MILESEEY D5](https://www.amazon.com/dp/B085NX87K3?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.5 | 9867 | 92 | Best Overall |
 | 2 | [Bosch GLM165-25G](https://www.amazon.com/dp/B0931YY9LZ?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 1576 | 91 |  |
 | 3 | [MILESEEY S50](https://www.amazon.com/dp/B0FL6B9LLC?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.5 | 571 | 90 |  |
-| 4 | [Bosch GLM165-40](https://www.amazon.com/dp/B076C3TB8P?tag=toolboxtop10-20&linkCode=ll1) | $89.75 | 4.7 | 5905 | 88 |  |
+| 4 | [Bosch GLM165-40](https://www.amazon.com/dp/B076C3TB8P?tag=toolboxtop10-20&linkCode=ll1) | $86.59 | 4.7 | 5905 | 88 |  |
 | 5 | [RockSeed S2](https://www.amazon.com/dp/B0FPLD3LL7?tag=toolboxtop10-20&linkCode=ll1) | $20.38 | 4.4 | 22852 | 86 | Best Budget |
 | 6 | [DTAPE S5V](https://www.amazon.com/dp/B0D48DY5YJ?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.5 | 5269 | 86 |  |
-| 7 | [Bosch GLM400C](https://www.amazon.com/dp/B07L8LWXZB?tag=toolboxtop10-20&linkCode=ll1) | $265.34 | 4.5 | 585 | 86 | Money No Object |
+| 7 | [Bosch GLM400C](https://www.amazon.com/dp/B07L8LWXZB?tag=toolboxtop10-20&linkCode=ll1) | $214.00 | 4.5 | 585 | 86 | Money No Object |
 | 8 | [Fanttik A10 Pro](https://www.amazon.com/dp/B0F8VQVS28?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 623 | 85 |  |
 | 9 | [Bosch GLM100-23](https://www.amazon.com/dp/B0C76CPGC7?tag=toolboxtop10-20&linkCode=ll1) | $44.92 | 4.6 | 2855 | 82 |  |
-| 10 | [Klein Tools 93LDM100C](https://www.amazon.com/dp/B09VJS94G3?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.4 | 1183 | 81 |  |
+| 10 | [Klein Tools 93LDM100C](https://www.amazon.com/dp/B09VJS94G3?tag=toolboxtop10-20&linkCode=ll1) | $38.79 | 4.4 | 1183 | 81 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -116,7 +116,7 @@ Review: https://toolboxtop10.com/laser-distance-measures.html#B0FL6B9LLC
 
 Bosch GLM165-40 Blaze Pro 165 Ft. Laser Measure
 
-Price $89.75, 4.7 stars from 5905 Amazon reviews, score 88. 700+/mo.
+Price $86.59, 4.7 stars from 5905 Amazon reviews, score 88. 700+/mo.
 
 The best-rated laser measure here: pocket-size, 165 ft range, ±1/16 inch accuracy, a real-time mode that updates as you move and an IP54 rating against rain and dust.
 
@@ -191,7 +191,7 @@ Review: https://toolboxtop10.com/laser-distance-measures.html#B0D48DY5YJ
 
 BOSCH PRO GLM400C BLAZE Outdoor 400 Ft. Connected Laser Measure
 
-Price $265.34, 4.5 stars from 585 Amazon reviews, score 86. 50+/mo.
+Price $214.00, 4.5 stars from 585 Amazon reviews, score 86. 50+/mo.
 
 Bosch's outdoor meter uses a 5-megapixel zoom viewfinder to find the dot at 400 ft, with Bluetooth to send measurements to your phone and a 360-degree inclinometer.
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/laser-distance-measures.html#B0C76CPGC7
 
 Klein Tools Laser Distance Measure, 100 ft (93LDM100C)
 
-Price $39.98, 4.4 stars from 1183 Amazon reviews, score 81. 1K+/mo.
+Price $38.79, 4.4 stars from 1183 Amazon reviews, score 81. 1K+/mo.
 
 A pocket-clip laser measure from Klein with a reverse-contrast display that reads well in dim rooms, accurate to ±1/16 inch out to 30 ft.
 
@@ -330,6 +330,7 @@ Some dual-laser models advertise the two directions added together, so a '656 ft
 
 ## What changed
 
+- 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the Bosch GLM400C dropped from $265.34 to $214.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the ACEGMET 229LMT-0902 dropped from $25.99 to $19.99.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the Klein Tools 93LDM100C rose from $31.98 to $38.79.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

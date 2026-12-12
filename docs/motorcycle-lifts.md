@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/motorcycle-lifts.csv
 
 ## Quick answer
 
-Our top pick is the OTC 1545 at $476, rated 4.5 stars from 925 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the OTC 1545 at $476, rated 4.5 stars from 925 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [OTC 1545](https://www.amazon.com/dp/B000OCHCIW?tag=toolboxtop10-20&linkCode=ll1), $476.00, 4.5 stars (925 reviews). The shop-grade jack: it slides under at 3.5 inches, lifts to 16.75, and has 17-inch skids for the biggest touring bikes. It has an automatic safety lock, locking casters, and two ratchet straps.
 - Best Budget: [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1), $48.37, 4.7 stars (1,453 reviews). The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.
