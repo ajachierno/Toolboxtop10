@@ -351,6 +351,7 @@ export function Footer() {
         <nav aria-label="Footer">
           {links.map(([href, t]) => <a key={href} href={href.startsWith('mailto:') ? href : SITE + href}>{t}</a>)}
           {siteLive.storefront && <a href={siteLive.storefront} {...ext}>Our Amazon storefront</a>}
+          {(siteLive.socials ?? []).map((s) => <a key={s.href} href={s.href} {...ext}>{s.text}</a>)}
         </nav>
         <div className="csv">
           <b>Run your own analysis</b>

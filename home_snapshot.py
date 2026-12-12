@@ -285,7 +285,7 @@ for h in b.holiday_configs():
 hol.sort(key=lambda w: w["from"])
 live = {"built": b.NOW.strftime("%Y-%m-%d"), "updated": site["updated"], "request_endpoint": site.get("request_endpoint", ""),
         "tagline": site.get("tagline", ""), "description": site.get("description", ""), "storefront": site.get("storefront_url", ""),
-        "email": site.get("contact_email", ""), "strip": strip, "hol": hol,
+        "email": site.get("contact_email", ""), "socials": site.get("socials", []), "strip": strip, "hol": hol,
         "hol_colors": {k: list(v) for k, v in b.HOLIDAY_LOGO.items()},
         "best_of": {"slug": b.best_of.SLUG, "reveal": b.best_of.REVEAL_DATE}}
 

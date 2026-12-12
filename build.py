@@ -107,6 +107,12 @@ def retailer_names(site):
     return ["Amazon"] + [r["name"] for _, r in live_retailers(site)]
 
 
+def social_links(site):
+    """Footer links to the ToolboxTop10 social accounts (data/site.json "socials")."""
+    return "".join(f' &middot; <a href="{esc(s["href"])}" target="_blank" rel="noopener">{esc(s["text"])}</a>'
+                   for s in site.get("socials", []))
+
+
 def commission_phrase(site):
     names = [esc(n) for n in retailer_names(site)]
     if len(names) == 1:
@@ -895,7 +901,7 @@ def page(site, title, body, is_home=False, description=None, canonical=None,
   When you buy through links on this site we may earn {commission_phrase(site)}, at no
   extra cost to you. Prices and ratings are pulled from Amazon and change over time; the figures
   here were captured on the date shown and are not guaranteed to be current.</p>
-  <p class="footlinks"><a href="about.html">About &amp; how we rank</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="price-tracker.html">Price tracker</a> &middot; <a href="mailto:{esc(site.get('contact_email', ''))}">Contact</a>{storefront_link}</p>
+  <p class="footlinks"><a href="about.html">About &amp; how we rank</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="price-tracker.html">Price tracker</a> &middot; <a href="mailto:{esc(site.get('contact_email', ''))}">Contact</a>{storefront_link}{social_links(site)}</p>
   <p class="muted">{home_link} &nbsp; Last updated on {esc(updated or site['updated'])}. Rankings and prices are updated several times a week and can change as new data comes in. Not affiliated with Amazon or any manufacturer.</p>
 </footer>
 {REVEAL_JS + chr(10) if 'data-show-from' in body or 'data-hide-from' in body or 'data-phase-from' in body else ''}</body>

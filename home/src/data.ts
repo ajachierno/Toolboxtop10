@@ -95,7 +95,7 @@ export const platBrand = (plat: string) => plat.split(' ')[0]
 /** Site data written by snapshot_tbt.py: holiday windows, header themes, Best of reveal, request endpoint. */
 type StripItem = { slug: string; label: string; holiday: boolean; from: string | null; until: string | null; theme: string | null; phase: { from: string; label: string; theme: string } | null }
 type HolWindow = { from: string; until: string; theme: string; note: string }
-type SiteLive = { built: string; updated: string; request_endpoint: string; tagline: string; description: string; storefront: string; email: string
+type SiteLive = { built: string; updated: string; request_endpoint: string; tagline: string; description: string; storefront: string; email: string; socials?: { text: string; href: string }[]
   strip: StripItem[]; hol: HolWindow[]; hol_colors: Record<string, string[]>; best_of: { slug: string; reveal: string } }
 export const siteLive = live as unknown as SiteLive
 

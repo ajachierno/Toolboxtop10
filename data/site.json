@@ -7,9 +7,18 @@
   "amazon_domain": "www.amazon.com",
   "custom_domain": "toolboxtop10.com",
   "same_as": [
+    "https://www.instagram.com/toolboxtop10/",
+    "https://www.youtube.com/@toolboxtop10",
+    "https://www.facebook.com/toolboxtop10",
     "https://www.pinterest.com/toolboxtop10/",
     "https://github.com/ajachierno/Toolboxtop10",
     "https://www.amazon.com/shop/toolboxtop10"
+  ],
+  "socials": [
+    {"text": "Instagram", "href": "https://www.instagram.com/toolboxtop10/"},
+    {"text": "YouTube", "href": "https://www.youtube.com/@toolboxtop10"},
+    {"text": "Facebook", "href": "https://www.facebook.com/toolboxtop10"},
+    {"text": "Pinterest", "href": "https://www.pinterest.com/toolboxtop10/"}
   ],
   "contact_email": "admin@toolboxtop10.com",
   "storefront_url": "https://www.amazon.com/shop/toolboxtop10?tag=toolboxtop10-20",

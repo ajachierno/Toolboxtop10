@@ -1,11 +1,29 @@
 {
- "built": "2026-12-10",
- "updated": "2026-12-10",
+ "built": "2026-12-11",
+ "updated": "2026-12-11",
  "request_endpoint": "https://site-requests.site-requests.workers.dev/",
  "tagline": "Real data, ranked. No fluff, no filler.",
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "storefront": "https://www.amazon.com/shop/toolboxtop10?tag=toolboxtop10-20",
  "email": "admin@toolboxtop10.com",
+ "socials": [
+  {
+   "text": "Instagram",
+   "href": "https://www.instagram.com/toolboxtop10/"
+  },
+  {
+   "text": "YouTube",
+   "href": "https://www.youtube.com/@toolboxtop10"
+  },
+  {
+   "text": "Facebook",
+   "href": "https://www.facebook.com/toolboxtop10"
+  },
+  {
+   "text": "Pinterest",
+   "href": "https://www.pinterest.com/toolboxtop10/"
+  }
+ ],
  "strip": [
   {
    "slug": "tool-gifts-under-50",
