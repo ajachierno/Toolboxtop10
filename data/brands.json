@@ -1,5 +1,5 @@
 {
-  "_readme": "Brand hub pages built by build.py from the ranked category data. Each page shows the brand's highest-ranked product in every category where it made our top 10, grouped by battery platform, and says honestly where another brand ranked higher. 'brand' must match the product 'brand' field exactly (case-insensitive). Set \"enabled\": false to drop a page. 'button' / 'button_text' are the brand's own color and the text color it pairs with, used on that brand's buttons. Set \"noindex\": true to keep a page built and linked but out of Google and the sitemap.",
+  "_readme": "Brand hub pages built by build.py from the ranked category data. Each page shows the brand's highest-ranked product in every category where it made our top 10, grouped by battery platform, and says honestly where another brand ranked higher. 'brand' must match the product 'brand' field exactly (case-insensitive). Set \"enabled\": false to drop a page. 'button' / 'button_text' are the brand's own color and the text color it pairs with, used on that brand's buttons. Set \"noindex\": true to keep a page built and linked but out of Google and the sitemap. Set \"home_strip\": false to keep a page out of the classic home page's \"Shop by brand\" strip (it is still linked from the other brand pages and from the matching category pages).",
   "brands": [
     {
       "enabled": true,
@@ -177,6 +177,111 @@
       ],
       "button": "#008C95",
       "button_text": "#FFFFFF"
+    },
+    {
+      "enabled": true,
+      "home_strip": false,
+      "slug": "best-ryobi-tools",
+      "brand": "RYOBI",
+      "title": "Best RYOBI Tools (2026): Our Top Pick in Every Category",
+      "subtitle": "Running on RYOBI green? Here's the highest-ranked RYOBI in each of our top-10 lists, from 18V ONE+ cordless tools to a drill press and a wet tile saw.",
+      "intro": "RYOBI's 18V ONE+ platform is built around one battery for a very long list of tools, which is why so many homeowners stay with it once they own a couple of packs. This page shows the best RYOBI in each of our ranked lists. Every pick is scored on the same data as everything else on the site: Amazon star rating, number of reviews, and the features that matter for the job.",
+      "platforms": [
+        {
+          "match": "40V",
+          "label": "40V HP"
+        },
+        {
+          "match": "USB",
+          "label": "USB Lithium"
+        },
+        {
+          "match": "18V|ONE\\+",
+          "label": "18V ONE+"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do new RYOBI ONE+ batteries fit older ONE+ tools?",
+          "a": "Yes. RYOBI has kept the 18V ONE+ battery fit the same since the platform launched in 1996, so current ONE+ batteries fit older ONE+ tools and older batteries fit new ones."
+        },
+        {
+          "q": "What's the difference between ONE+ and ONE+ HP?",
+          "a": "HP is RYOBI's brushless, higher-performance ONE+ line. HP tools take the same 18V ONE+ batteries as every other ONE+ tool; RYOBI's HP batteries are designed to get the most out of them, but any ONE+ battery fits."
+        },
+        {
+          "q": "Why is there no RYOBI drill or impact driver on this page?",
+          "a": "Our lists are built from Amazon's best-selling, most-reviewed products, and no RYOBI drill or impact driver made those top 10s when we last checked. See our cordless drill and impact driver lists for the best from any brand."
+        }
+      ],
+      "button": "#BFD730",
+      "button_text": "#000000"
+    },
+    {
+      "enabled": true,
+      "home_strip": false,
+      "slug": "best-black-decker-tools",
+      "brand": "BLACK+DECKER",
+      "title": "Best BLACK+DECKER Tools (2026): Our Top Pick in Every Category",
+      "subtitle": "Going with BLACK+DECKER? Here's the highest-ranked BLACK+DECKER in each of our top-10 lists, from 20V MAX cordless tools to corded yard and shop tools.",
+      "intro": "BLACK+DECKER makes budget-friendly tools for home projects and yard work, either on its 20V MAX battery platform or with a cord. This page shows the best BLACK+DECKER in each of our ranked lists. Every pick is scored on the same data as everything else on the site: Amazon star rating, number of reviews, and the features that matter for the job.",
+      "platforms": [
+        {
+          "match": "40V",
+          "label": "40V MAX"
+        },
+        {
+          "match": "12V",
+          "label": "12V MAX"
+        },
+        {
+          "match": "20V|POWERCONNECT",
+          "label": "20V MAX"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do BLACK+DECKER 20V MAX batteries fit DEWALT or CRAFTSMAN tools?",
+          "a": "No. All three brands belong to Stanley Black & Decker, but each uses its own battery design, so a BLACK+DECKER 20V MAX battery only fits BLACK+DECKER 20V MAX tools."
+        },
+        {
+          "q": "What is POWERCONNECT?",
+          "a": "It's BLACK+DECKER's name for its 20V MAX cordless line. POWERCONNECT tools and batteries are the same 20V MAX platform, so they work with each other and with other BLACK+DECKER 20V MAX tools."
+        }
+      ],
+      "button": "#F26722",
+      "button_text": "#000000"
+    },
+    {
+      "enabled": true,
+      "home_strip": false,
+      "slug": "best-worx-tools",
+      "brand": "WORX",
+      "title": "Best WORX Tools (2026): Our Top Pick in Every Category",
+      "subtitle": "On the WORX PowerShare battery? Here's the highest-ranked WORX in each of our top-10 lists, mostly yard tools plus a few shop tools.",
+      "intro": "WORX is strongest in the yard. Its 20V PowerShare battery runs trimmers, blowers, mowers, chainsaws and more, and its 40V tools take two of the same 20V batteries. This page shows the best WORX in each of our ranked lists. Every pick is scored on the same data as everything else on the site: Amazon star rating, number of reviews, and the features that matter for the job.",
+      "platforms": [
+        {
+          "match": "40V",
+          "label": "40V (two 20V PowerShare batteries)"
+        },
+        {
+          "match": "20V|PowerShare",
+          "label": "20V PowerShare"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do WORX 20V batteries work in WORX 40V tools?",
+          "a": "Yes. WORX 40V tools run on two 20V PowerShare batteries at once, so one set of packs covers both."
+        },
+        {
+          "q": "Do WORX batteries fit other brands' tools?",
+          "a": "No. PowerShare batteries only fit WORX tools."
+        }
+      ],
+      "button": "#F7941D",
+      "button_text": "#000000"
     }
   ]
 }

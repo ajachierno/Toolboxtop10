@@ -1189,7 +1189,7 @@ def build_category(site, filename):
     {render_byline(cat, site)}
     <p class="intro">{esc(cat['intro'])}</p>{twin_link}
   </section>
-  {render_quick_answer(quick_answer(site, cat, overall, budget, premium, avoid))}
+  {render_quick_answer(quick_answer(site, cat, overall, budget, premium, avoid))}{render_brand_link(ranked)}
   {render_jump(bool(avoid))}
   <section class="heroes" id="picks">{heroes}</section>{compare_link}{render_fit_list(ranked)}{render_platforms(cat, ranked, site)}
   {render_deals(brands, site, cat_date(cat, site))}
@@ -2280,10 +2280,23 @@ def build_brands(site, cats):
     return [(b["slug"], lastmod) for b, lastmod in built if not b.get("noindex")]
 
 
-def render_brand_strip():
-    if not BRANDS:
+def render_brand_link(ranked):
+    """One line under a category page's quick answer: the brand pages for brands ranked on it."""
+    here = {p["brand"].lower() for p in ranked}
+    mine = [bd for bd in BRANDS if bd["brand"].lower() in here]
+    if not mine:
         return ""
-    links = "".join(f'<a class="btn ghost-btn brand-btn" href="{b["slug"]}.html"{brand_style(b)}>Best {esc(b["brand"])} tools &rarr;</a>' for b in BRANDS)
+    links = ", ".join(f'<a href="{bd["slug"]}.html">{esc(bd["brand"])}</a>' for bd in mine)
+    return f'\n  <p class="vs-link brand-link">Sticking with one brand? Our top pick in every category for {links}.</p>'
+
+
+def render_brand_strip():
+    # "home_strip": false keeps a brand off the classic home page (Adam, 2026-12-11: new brand
+    # pages are linked from category and brand pages only, never added to the home page).
+    strip = [b for b in BRANDS if b.get("home_strip", True)]
+    if not strip:
+        return ""
+    links = "".join(f'<a class="btn ghost-btn brand-btn" href="{b["slug"]}.html"{brand_style(b)}>Best {esc(b["brand"])} tools &rarr;</a>' for b in strip)
     return f"""
   <section class="deals seasonal-strip brand-strip">
     <h2>Shop by brand</h2>

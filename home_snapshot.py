@@ -211,7 +211,8 @@ for d in drops:
 # ---- brand hubs (live "Shop by brand")
 hubs = [{"slug": x["slug"], "brand": x["brand"], "button": x.get("button"), "ink": x.get("button_text"),
          "platforms": [p["label"] for p in x.get("platforms", [])]}
-        for x in brands["brands"] if x.get("enabled", True)]
+        for x in brands["brands"] if x.get("enabled", True) and x.get("home_strip", True)]
+# home_strip: false keeps a brand page off the home page (Adam, 2026-12-11).
 
 # Group subtitles exactly as the live home shows them.
 import html as _html
