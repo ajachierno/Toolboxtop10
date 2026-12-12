@@ -1,6 +1,6 @@
 """Check that every Amazon link the site publishes carries the Associates tag.
 
-Scans docs/ (HTML pages, the JSON twins and index.json agents read, llms.txt, CSV downloads, sitemap)
+Scans docs/ (HTML pages, the JSON and markdown twins, products.json and index.json agents read, llms.txt, CSV downloads, sitemap)
 for amazon.* and amzn.* URLs. Product images (m.media-amazon.com, images-amazon.com) aren't links and
 are skipped. A link passes when its query has tag=<affiliate_tag from data/site.json>.
 
@@ -23,7 +23,7 @@ IMAGE_HOSTS = ("m.media-amazon.com", "images-amazon.com", "ssl-images-amazon.com
 
 kinds, bad, total = Counter(), defaultdict(list), 0
 for f in sorted(DOCS.rglob("*")):
-    if f.suffix.lower() not in (".html", ".json", ".txt", ".csv", ".xml", ".js") or "home-assets" in f.parts and f.suffix != ".js":
+    if f.suffix.lower() not in (".html", ".json", ".txt", ".csv", ".xml", ".js", ".md") or "home-assets" in f.parts and f.suffix != ".js":
         continue
     text = LD.sub("", f.read_text(encoding="utf-8", errors="replace")).replace("&amp;", "&")
     for u in URL.findall(text):

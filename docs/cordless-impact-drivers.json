@@ -605,5 +605,6 @@
    "note": "Added the Milwaukee 2656-20 M18 (4.8 stars, 4,700+ reviews). Removed the SKIL 12V kit after its price rose 33% and its rating slipped. Prices and ratings re-checked on every pick."
   }
  ],
- "affiliate_disclosure": "Amazon links carry ToolboxTop10's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ToolboxTop10's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

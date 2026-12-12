@@ -1,0 +1,106 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "ToolboxTop10 data",
+  "version": "2026-12-11",
+  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust. Static, read-only JSON files, regenerated on every site build. No key or sign-up. To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
+ },
+ "servers": [
+  {
+   "url": "https://toolboxtop10.com"
+  }
+ ],
+ "paths": {
+  "/index.json": {
+   "get": {
+    "summary": "Site index: every ranking page with its picks and capture date",
+    "responses": {
+     "200": {
+      "description": "OK"
+     }
+    }
+   }
+  },
+  "/products.json": {
+   "get": {
+    "summary": "Every product on the site, one row per ASIN, with the pages that rank or flag it",
+    "responses": {
+     "200": {
+      "description": "OK"
+     }
+    }
+   }
+  },
+  "/{slug}.json": {
+   "get": {
+    "summary": "One ranking page: ranked products, scores, specs, pros, cons, avoid pick",
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      },
+      "description": "Page slug from index.json pages[].slug"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     }
+    }
+   }
+  },
+  "/{slug}.md": {
+   "get": {
+    "summary": "The same ranking page as markdown",
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     }
+    }
+   }
+  },
+  "/changes.json": {
+   "get": {
+    "summary": "Dated change notes from every page, newest first",
+    "responses": {
+     "200": {
+      "description": "OK"
+     }
+    }
+   }
+  },
+  "/llms.txt": {
+   "get": {
+    "summary": "llms.txt index",
+    "responses": {
+     "200": {
+      "description": "OK"
+     }
+    }
+   }
+  },
+  "/llms-full.txt": {
+   "get": {
+    "summary": "llms.txt plus every page as markdown",
+    "responses": {
+     "200": {
+      "description": "OK"
+     }
+    }
+   }
+  }
+ }
+}

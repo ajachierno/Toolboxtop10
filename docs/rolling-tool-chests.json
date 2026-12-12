@@ -618,5 +618,6 @@
    "note": "Replaced 8 of 10 picks: 5 listings had no sellers left on Amazon and 3 were only offered by third parties at marked-up prices. The Goplus 5-drawer chest is the new Best Budget."
   }
  ],
- "affiliate_disclosure": "Amazon links carry ToolboxTop10's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ToolboxTop10's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

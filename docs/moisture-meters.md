@@ -1,0 +1,342 @@
+# The 10 Best Moisture Meters
+
+Pin and pinless moisture meters for firewood, lumber, drywall and leak detection, ranked from live Amazon data.
+
+Data captured 2026-12-02 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+
+Web page: https://toolboxtop10.com/moisture-meters.html  
+Data (JSON): https://toolboxtop10.com/moisture-meters.json  
+Data (CSV): https://toolboxtop10.com/moisture-meters.csv
+
+A moisture meter tells you how wet wood, drywall or flooring is, to find leaks, check firewood or know when lumber is ready to use. We ranked 10 best-sellers from General Tools, Klein, Tramex, LASELION and others on rating, review volume and features (pinless scanning, pins, wood species settings and room temperature or humidity readings).
+
+## Ranking
+
+| Rank | Product | Price | Rating | Reviews | Score | Award |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | [LASELION MS03](https://www.amazon.com/dp/B0DRVF2ZXQ?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 601 | 92 | Best Overall |
+| 2 | [General Tools MMH800](https://www.amazon.com/dp/B00563TQFG?tag=toolboxtop10-20&linkCode=ll1) | $111.86 | 4.0 | 658 | 87 |  |
+| 3 | [TopTes TS-630](https://www.amazon.com/dp/B0BF9759C8?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.6 | 1899 | 85 | Best Budget |
+| 4 | [Tramex ME5](https://www.amazon.com/dp/B07YDYTYPT?tag=toolboxtop10-20&linkCode=ll1) | $630.00 | 4.5 | 131 | 83 | Money No Object |
+| 5 | [Klein Tools ET140](https://www.amazon.com/dp/B07SZX8QXH?tag=toolboxtop10-20&linkCode=ll1) | $49.97 | 4.5 | 6341 | 82 |  |
+| 6 | [RDINSCOS MT28](https://www.amazon.com/dp/B09BJJX1B8?tag=toolboxtop10-20&linkCode=ll1) | $24.65 | 4.5 | 4081 | 82 |  |
+| 7 | [General Tools MMD7NP](https://www.amazon.com/dp/B00HARYVUQ?tag=toolboxtop10-20&linkCode=ll1) | $48.95 | 4.4 | 4160 | 81 |  |
+| 8 | [General Tools MM8](https://www.amazon.com/dp/B01BLXVDFA?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.4 | 915 | 81 |  |
+| 9 | [General Tools MMD4E](https://www.amazon.com/dp/B00275F5O2?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.5 | 15311 | 80 |  |
+| 10 | [RDINSCOS MT19B](https://www.amazon.com/dp/B0967ZP5B1?tag=toolboxtop10-20&linkCode=ll1) | $19.23 | 4.4 | 5823 | 80 |  |
+
+Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
+
+### 1. LASELION MS03 (Best Overall)
+
+LASELION MS03 2-in-1 Pin and Pinless Moisture Meter
+
+Price $29.99, 4.6 stars from 601 Amazon reviews, score 92. 1K+/mo.
+
+A cheap meter with both modes: pinless for finished surfaces and pins for exact readings in lumber and drywall, plus an ambient temperature readout.
+
+Best for: DIYers who want both meter types for about $30.
+
+Pros:
+
+- Pin and pinless
+- Temperature readout
+- Low price
+
+Cons:
+
+- 601 reviews
+- 4.6 stars
+
+Specs: type: Pin + pinless; extras: Ambient temperature, hold
+
+Buy on Amazon: https://www.amazon.com/dp/B0DRVF2ZXQ?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/moisture-meters.html#B0DRVF2ZXQ
+
+### 2. General Tools MMH800
+
+General Tools MMH800 Pin/Pinless Moisture Meter with Temperature and Humidity
+
+Price $111.86, 4.0 stars from 658 Amazon reviews, score 87. 100+/mo.
+
+An inspector-style combo meter with pin and pinless sensors and a second display for room temperature and relative humidity.
+
+Best for: Mold and water-damage inspections where room humidity matters.
+
+Pros:
+
+- Pin and pinless
+- Temperature and humidity
+- Dual display
+
+Cons:
+
+- 4.0 stars
+- Expensive
+
+Specs: type: Pin + pinless; extras: Separate displays for moisture, temperature and relative humidity
+
+Buy on Amazon: https://www.amazon.com/dp/B00563TQFG?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/moisture-meters.html#B00563TQFG
+
+### 3. TopTes TS-630 (Best Budget)
+
+TopTes TS-630 Pin Wood Moisture Meter, 2.25-inch LCD, Tricolor Backlight
+
+Price $26.99, 4.6 stars from 1899 Amazon reviews, score 85. 1K+/mo.
+
+A pin meter with seven calibration scales for different wood groups and a backlight that turns green, orange or red for dry, moist or wet.
+
+Best for: Firewood and woodworking where species matters.
+
+Pros:
+
+- 7 calibration scales
+- Color-coded backlight
+- 1,899 reviews
+
+Cons:
+
+- Pin only
+
+Specs: type: Pin; extras: 7 calibration scales, tricolor backlight
+
+Buy on Amazon: https://www.amazon.com/dp/B0BF9759C8?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/moisture-meters.html#B0BF9759C8
+
+### 4. Tramex ME5 (Money No Object)
+
+Tramex Moisture Encounter ME5 Pinless Moisture Meter
+
+Price $630.00, 4.5 stars from 131 Amazon reviews, score 83. 100+/mo.
+
+A professional pinless meter that reads at two depths so you can compare surface and core moisture, with tables to adjust for wood density.
+
+Best for: Flooring installers and restoration pros.
+
+Pros:
+
+- Two measuring depths
+- Wood density tables
+- Pro brand
+
+Cons:
+
+- Most expensive here
+
+Specs: type: Pinless, dual depth; depth: 0.4 in and 1.25 in; range: 5-30% wood; 0-100 relative; extras: Wood density adjustment tables
+
+Buy on Amazon: https://www.amazon.com/dp/B07YDYTYPT?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/moisture-meters.html#B07YDYTYPT
+
+### 5. Klein Tools ET140
+
+Klein Tools ET140 Pinless Moisture Meter, Detects up to 3/4-Inch Deep
+
+Price $49.97, 4.5 stars from 6341 Amazon reviews, score 82. 2K+/mo.
+
+A pinless meter that scans up to 3/4 inch into drywall and building materials without making holes, for finding where a leak has spread.
+
+Best for: Homeowners and inspectors tracing leaks in finished walls and floors.
+
+Pros:
+
+- No holes
+- 3/4 in depth
+- 5,000+ sold last month
+
+Cons:
+
+- Relative readings
+- No wood species settings
+
+Specs: type: Pinless; depth: Up to 3/4 in; range: Relative; extras: EMF sensing
+
+Buy on Amazon: https://www.amazon.com/dp/B07SZX8QXH?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/moisture-meters.html#B07SZX8QXH
+
+### 6. RDINSCOS MT28
+
+RDINSCOS Pinless Moisture Meter for Wood, Digital Wall Moisture Detector
+
+Price $24.65, 4.5 stars from 4081 Amazon reviews, score 82. 600+/mo.
+
+A budget pinless meter with a built-in flashlight for crawl spaces, attics and under-sink cabinets.
+
+Best for: Home inspections on a budget.
+
+Pros:
+
+- Low price
+- Flashlight
+- 4.5 stars
+
+Cons:
+
+- Range and depth not stated in the bullets
+
+Specs: type: Pinless; extras: Built-in flashlight
+
+Buy on Amazon: https://www.amazon.com/dp/B09BJJX1B8?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/moisture-meters.html#B09BJJX1B8
+
+### 7. General Tools MMD7NP
+
+General Tools MMD7NP Pinless Digital Moisture Meter
+
+Price $48.95, 4.4 stars from 4160 Amazon reviews, score 81. 1K+/mo.
+
+General Tools' pinless meter reads up to 3/4 inch deep with a 0-53% wood range, an LED bar graph, hold button and audible alert.
+
+Best for: Scanning floors and walls without damage.
+
+Pros:
+
+- Pinless, 3/4 in
+- Audible alert
+- 4,160 reviews
+
+Cons:
+
+- 4.4 stars
+
+Specs: type: Pinless; depth: Up to 3/4 in; range: 0-53% wood; extras: Auto-calibrating, LED bar graph, hold, audible alert
+
+Buy on Amazon: https://www.amazon.com/dp/B00HARYVUQ?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/moisture-meters.html#B00HARYVUQ
+
+### 8. General Tools MM8
+
+General Tools MM8 Pinless Moisture Meter for Wood, Walls and Mold Detection
+
+Price $44.99, 4.4 stars from 915 Amazon reviews, score 81. 400+/mo.
+
+A step up from the MMD7NP with large 2-inch backlit digits and a three-color bar graph, reading 3/4 inch into wood and construction materials.
+
+Best for: Contractors who want a big, easy-to-read pinless display.
+
+Pros:
+
+- Large 2 in digits
+- Pinless, 3/4 in
+- 4.4 stars
+
+Cons:
+
+- Costs about the same as the MMD7NP
+
+Specs: type: Pinless; depth: Up to 3/4 in; range: 0-53% wood; extras: 2 in backlit digits, 3-color LED bar graph, auto-calibrating
+
+Buy on Amazon: https://www.amazon.com/dp/B01BLXVDFA?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/moisture-meters.html#B01BLXVDFA
+
+### 9. General Tools MMD4E
+
+General Tools MMD4E Pin Moisture Meter for Wood, Walls and Water Leak Detection
+
+Price $39.98, 4.5 stars from 15311 Amazon reviews, score 80. 7K+/mo.
+
+The best-selling and most-reviewed moisture meter here: a pin meter with a backlit display, spare 8 mm pins and a cap that checks calibration.
+
+Best for: Checking firewood, lumber and drywall after a leak.
+
+Pros:
+
+- 15,311 reviews; 8,000+ sold last month
+- Calibration-check cap
+- Spare pins
+
+Cons:
+
+- Pins leave small holes
+- No species scales listed
+
+Specs: type: Pin; range: 5-50%; extras: Backlit LCD, spare pins, cap doubles as calibration checker, 9V battery
+
+Buy on Amazon: https://www.amazon.com/dp/B00275F5O2?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/moisture-meters.html#B00275F5O2
+
+### 10. RDINSCOS MT19B
+
+RDINSCOS Replaceable Pins Moisture Meter
+
+Price $19.23, 4.4 stars from 5823 Amazon reviews, score 80. 2K+/mo.
+
+The cheapest pin meter here, with replaceable pins, aimed at checking firewood and drywall after a leak.
+
+Best for: Checking firewood before burning.
+
+Pros:
+
+- Lowest price here
+- Replaceable pins
+- 5,823 reviews
+
+Cons:
+
+- 4.4 stars
+- Few specs in the listing
+
+Specs: type: Pin; extras: Replaceable pins
+
+Buy on Amazon: https://www.amazon.com/dp/B0967ZP5B1?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/moisture-meters.html#B0967ZP5B1
+
+## Listing to avoid
+
+### coczow PM6811A
+
+Wood moisture meters and water leak detectors are suitable for the rapid determination of moisture content in various materials
+
+Why we flag it: Names a different brand; claims 'no power supply required'
+
+A pin meter whose listing names two different brands and claims an electronic meter needs no power supply.
+
+- The bullets call it a 'COCZOW moisture meter' and then say 'Get professional and accurate results with Peakmeter Wood Moisture Tester', a different brand.
+- It lists a backlit LCD with hold and auto-shutoff, then says 'no power supply required'. Every digital meter needs a battery.
+- The title is a sentence about moisture meters in general with no product name. The General Tools MMD4E is a clearly specified pin meter with 15,230 reviews.
+
+Amazon listing: https://www.amazon.com/dp/B0C9M5NBSP?tag=toolboxtop10-20&linkCode=ll1
+
+## Buyer's guide
+
+### Pin or pinless?
+
+Pin meters push two pins into the material and read moisture between them; they're precise and good for lumber and firewood but leave tiny holes. Pinless meters scan up to about 3/4 inch deep with a flat pad, so they're better for finished floors, walls and furniture. Combo meters do both.
+
+### What reading is too wet?
+
+Firewood should be under about 20% before you burn it. Lumber for indoor furniture is usually dried to 6 to 8%. In drywall, compare a suspect spot to a dry area of the same wall; a big difference means water.
+
+### Why do species scales matter?
+
+Different woods conduct electricity differently, so a meter set for oak reads pine wrong. Meters with species or density settings give real moisture percentages for each wood.
+
+### Can a moisture meter find mold?
+
+Not directly. It finds the moisture mold needs. If a wall reads wet, open it up or call a pro.
+
+### Do I need temperature and humidity?
+
+For inspections, yes. High room humidity explains damp readings and helps you judge drying. For firewood, no.
+
+## What changed
+
+- 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the TopTes TS-630 dropped from $31.99 to $26.99.
+- 2026-12-02: All 10 picks kept; every one still ranks in Amazon's current best-sellers. Prices and ratings re-checked.
+- 2026-12-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the LASELION MS03 rose from $23.99 to $29.99; the TopTes TS-630 rose from $25.59 to $31.99.
+- 2026-11-30: Prices, ratings and review counts re-checked on every listing. No price changes.
+- 2026-11-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the TopTes TS-630 dropped from $31.99 to $25.59.
+- 2026-11-25: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
+- 2026-11-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the coczow PM6811A dropped from $17.99 to $14.39; the LASELION MS03 dropped from $29.99 to $23.99; the General Tools MM8 rose from $41.57 to $44.99.
+- 2026-11-13: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the TopTes TS-630 rose from $26.99 to $31.99; the General Tools MM8 rose from $37.79 to $41.57.
+- 2026-11-10: Badges now follow the scores instead of hand picks. Best Overall is now the LASELION MS03 (was the General Tools MMD4E). Best Budget is now the TopTes TS-630 (was the LASELION MS03).
+- 2026-11-06: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the General Tools MM8 dropped from $59.99 to $37.79; the TopTes TS-630 dropped from $29.99 to $26.99.
+- 2026-10-31: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
+- 2026-10-10: Page published with 10 ranked picks and 1 tool to avoid.
+
+---
+
+Amazon links carry ToolboxTop10's Associates tag; a purchase may earn a commission at no extra cost to the buyer.
+
+To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.

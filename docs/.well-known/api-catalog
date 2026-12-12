@@ -1,0 +1,37 @@
+{
+ "linkset": [
+  {
+   "anchor": "https://toolboxtop10.com/",
+   "service-desc": [
+    {
+     "href": "https://toolboxtop10.com/openapi.json",
+     "type": "application/vnd.oai.openapi+json"
+    }
+   ],
+   "service-doc": [
+    {
+     "href": "https://toolboxtop10.com/llms.txt",
+     "type": "text/plain"
+    }
+   ],
+   "item": [
+    {
+     "href": "https://toolboxtop10.com/index.json",
+     "type": "application/json"
+    },
+    {
+     "href": "https://toolboxtop10.com/products.json",
+     "type": "application/json"
+    },
+    {
+     "href": "https://toolboxtop10.com/changes.json",
+     "type": "application/json"
+    },
+    {
+     "href": "https://toolboxtop10.com/feed.xml",
+     "type": "application/atom+xml"
+    }
+   ]
+  }
+ ]
+}

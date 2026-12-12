@@ -552,5 +552,6 @@
    "note": "Removed 3 listings that went unavailable or reseller-only (PORTER-CABLE PCE211, a generic 12V wrench, BAUER 64120). Added the OEMTOOLS 24666, Hammerhead HDIW075 and a Hyperion 12V wrench. The CRAFTSMAN CMEF901 is now Best Overall."
   }
  ],
- "affiliate_disclosure": "Amazon links carry ToolboxTop10's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ToolboxTop10's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

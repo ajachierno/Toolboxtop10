@@ -21,6 +21,7 @@ import best_of  # Best of 2026 table: live awards until the freeze, then data/be
 import request_form  # home-page request form that posts to the site-requests Worker (same folder)
 import listing_age  # review counts weighted by how long a listing has been on Amazon (same folder)
 import sys
+import agent_extras  # products.json, .md twins, llms-full, changes feed, OpenAPI (same folder)
 import react_home  # the home page (React app in home/), rebuilt from this build's data
 
 ROOT = Path(__file__).parent
@@ -682,15 +683,22 @@ def write_page_json(site, cat, ranked, avoid, overall, budget, premium, canonica
         "changelog": cat.get("changelog", []),
         "affiliate_disclosure": f"Amazon links carry {site['brand']}'s Associates tag; a purchase may earn "
                                 "a commission at no extra cost to the buyer.",
+        "how_to_link": LINK_NOTE,
     }
     (OUT / f"{cat['slug']}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n",
                                              encoding="utf-8")
 
     def pick(p):
-        return {"asin": p["asin"], "name": f"{p['brand']} {p['model']}", "price": p.get("price")} if p else None
+        return {"asin": p["asin"], "name": f"{p['brand']} {p['model']}", "price": p.get("price"),
+                "amazon_url": amazon_url(p["asin"], site["affiliate_tag"], site["amazon_domain"])} if p else None
     return {"slug": cat["slug"], "title": cat["title"], "url": canonical, "json": json_url,
             "data_captured": cat_date(cat, site), "audited": cat.get("audited"), "products": len(ranked),
             "best_overall": pick(overall), "best_budget": pick(budget), "money_no_object": pick(premium)}
+
+
+# Told to agents in every JSON file and in llms.txt: which link to hand a reader.
+LINK_NOTE = ("To send a reader to buy a product, use its amazon_url exactly as given; it carries our "
+             "Amazon Associates tag. To send them to the review, use page_url.")
 
 
 def write_robots(base):
@@ -701,6 +709,9 @@ def write_robots(base):
         "Content-Signal: search=yes, ai-input=yes, ai-train=yes\n\n"
         "# AI assistants and answer engines are welcome. Machine-readable copies of the\n"
         f"# rankings: {base}/llms.txt (index) and <page>.json beside every <page>.html.\n\n"
+        "# Markdown twins duplicate the HTML pages, so search engines skip them; AI agents may read them.\n"
+        "User-agent: Googlebot\nAllow: /\nDisallow: /*.md$\n\n"
+        "User-agent: Bingbot\nAllow: /\nDisallow: /*.md$\n\n"
         f"{groups}Sitemap: {base}/sitemap.xml\n", encoding="utf-8")
 
 
@@ -713,13 +724,17 @@ def write_agent_index(site, rows, other_pages):
              "llms_txt": f"{base}/llms.txt", "sitemap": f"{base}/sitemap.xml", "updated": newest,
              "data_source": "Amazon product listings; each page carries its own data_captured date.",
              "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
-             "page_count": len(rows), "pages": rows, "other_pages": other_pages}
+             "products_json": f"{base}/products.json", "changes_json": f"{base}/changes.json",
+             "feed": f"{base}/feed.xml", "llms_full_txt": f"{base}/llms-full.txt", "openapi": f"{base}/openapi.json",
+             "page_markdown": "Every ranking page also has a markdown twin with .md in place of .html.",
+             "how_to_link": LINK_NOTE, "page_count": len(rows), "pages": rows, "other_pages": other_pages}
     (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     def pick(p):
         if not p:
             return "none"
-        return f"{p['name']} ({money(p['price'])})" if isinstance(p.get("price"), (int, float)) else p["name"]
+        name = f"[{p['name']}]({p['amazon_url']})" if p.get("amazon_url") else p["name"]
+        return f"{name} ({money(p['price'])})" if isinstance(p.get("price"), (int, float)) else name
     lines = [f"# {site['brand']}", "",
              f"> {site['description']} Every price, star rating and review count comes from the product's "
              "live Amazon listing on the date shown for that page; nothing is estimated. Each ranking page "
@@ -730,6 +745,8 @@ def write_agent_index(site, rows, other_pages):
              f"the capture date). The site index is {base}/index.json. Each page links its twin with "
              '`<link rel="alternate" type="application/json">`. Links to Amazon carry our Associates tag; a '
              "purchase may earn us a commission at no extra cost to the buyer.", "",
+             "Linking: each pick below links to its Amazon listing, and the ranking page link comes first. "
+             + LINK_NOTE, "",
              f"## Rankings ({len(rows)} pages)", ""]
     for r in rows:
         lines.append(f"- [{r['title']}]({r['url']}): Best Overall {pick(r['best_overall'])}; Best Budget "
@@ -739,6 +756,10 @@ def write_agent_index(site, rows, other_pages):
               f"- [Affiliate disclosure]({base}/disclosure.html)",
               f"- [Privacy]({base}/privacy.html)",
               f"- [Site index, JSON]({base}/index.json)",
+              f"- [Every product, one row per ASIN (JSON)]({base}/products.json): which pages rank or flag each product, with its tagged amazon_url",
+              f"- [Full text of every page (markdown)]({base}/llms-full.txt); each page also has a `.md` twin beside its `.html`",
+              f"- [What changed (JSON)]({base}/changes.json) and [Atom feed]({base}/feed.xml): dated change notes from every page",
+              f"- [OpenAPI description]({base}/openapi.json) of these files; catalog at {base}/.well-known/api-catalog",
               f"- [Sitemap]({base}/sitemap.xml)"]
     if other_pages:
         lines += ["", "## Optional", ""] + [f"- [{p['title']}]({p['url']})" for p in other_pages]
@@ -860,6 +881,11 @@ def page(site, title, body, is_home=False, description=None, canonical=None,
     canonical_tag = f'\n<link rel="canonical" href="{esc(canonical_url)}">' if canonical_url else ""
     alt_tag = (f'\n<link rel="alternate" type="application/json" href="{esc(alternate)}" '
                f'title="{esc(site["brand"])} data for this page">' if alternate else "")
+    if alternate and alternate.endswith(".json"):  # markdown twin written by agent_extras
+        alt_tag += (f'\n<link rel="alternate" type="text/markdown" href="{esc(alternate[:-5])}.md" '
+                    f'title="{esc(site["brand"])} page as markdown">')
+    alt_tag += (f'\n<link rel="alternate" type="application/atom+xml" href="/feed.xml" '
+                f'title="{esc(site["brand"])}: what changed">')
     og_url = f'\n<meta property="og:url" content="{esc(canonical_url)}">' if canonical_url else ""
     social = (
         f'\n<meta property="og:type" content="{"website" if is_home else "article"}">'
@@ -2857,6 +2883,9 @@ def main():
                  + [{"title": "Price history dataset (CSV)", "url": f"{base}/price-history.csv"},
                     {"title": "Every category's products, prices, ratings and scores (CSV)", "url": f"{base}/{ALL_CSV}"}])
         write_agent_index(site, [cat["_agent"] for cat, _, _ in cats if cat.get("_agent")], other)
+        st = agent_extras.build(OUT, site["brand"], base, site["affiliate_tag"], LINK_NOTE, site["description"])
+        print(f"Agent files: products.json ({st['products']} products), {st['markdown']} .md twins, llms-full.txt, "
+              f"changes.json + feed.xml ({st['changes']} notes), openapi.json; {st['amazon_links']} Amazon links, all tagged")
     build_redirects(site)
     # IndexNow ownership key (Bing/Yandex/Seznam/Naver); pinged by .github/workflows/indexnow.yml
     if TRACKING.get("indexnow_key"):
