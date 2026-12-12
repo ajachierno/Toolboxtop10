@@ -3,9 +3,10 @@
   "title": "The 10 Best Air Blow Guns",
   "subtitle": "Air compressor blow guns for blowoff, drying and cleaning, ranked from live Amazon data.",
   "intro": "A blow gun turns your compressor into a fast way to clear dust, chips and water from parts and tools. We ranked 10 best-sellers from Milton, Flexzilla, JASTIND, Capri Tools, Astro Pneumatic and NEIKO on rating, review volume and features (an OSHA safety nozzle, stated flow or pressure ratings, a metal body and extra nozzles).",
-  "data_captured": "2026-12-02",
-  "audited": "2026-10-10",
+  "data_captured": "2026-12-12",
+  "audited": "2026-12-12",
   "changelog": [
+    {"date": "2026-12-12", "note": "Replaced the Milton S-148, which has dropped out of Amazon's top blow-gun results, with the WYNNsky TH1166 four-gun set ($17.99). The JASTIND JABG-01D now holds Best Budget. Other prices and ratings re-checked."},
     {"date": "2026-12-02", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-01", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milton S-148 rose from $6.83 to $10.50; the JASTIND JABG-01C rose from $9.99 to $12.99; the SARDVISA 49B002 rose from $7.67 to $9.59."},
     {"date": "2026-11-26", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -81,7 +82,7 @@
       "price_checked": "2026-12-12",
       "price": 11.99,
       "rating": 4.6,
-      "reviews_count": 12588,
+      "reviews_count": 12629,
       "bought": "6K+/mo",
       "specs": {
         "body": "Chromed zinc alloy",
@@ -95,11 +96,11 @@
         "metal_body": true,
         "extra_nozzles": true
       },
-      "verdict": "The best-selling and most-reviewed blow gun here: an all-metal gun with an adjustable brass nozzle and two extensions, rated 4.6 stars on 12,588 reviews.",
+      "verdict": "The best-selling and most-reviewed blow gun here: an all-metal gun with an adjustable brass nozzle and two extensions, rated 4.6 stars on 12,629 reviews.",
       "best_for": "Shop cleanup, blowing out parts and drying.",
       "skip_if": "You need an OSHA-compliant safety nozzle for work use.",
       "pros": [
-        "12,588 reviews; 6,000+ sold last month",
+        "12,629 reviews; 6,000+ sold last month",
         "Adjustable flow",
         "All metal"
       ],
@@ -118,7 +119,7 @@
       "price_checked": "2026-12-12",
       "price": 18.99,
       "rating": 4.6,
-      "reviews_count": 806,
+      "reviews_count": 810,
       "bought": "100+/mo",
       "specs": {
         "body": "Aircraft aluminum",
@@ -145,38 +146,39 @@
       ]
     },
     {
-      "asin": "B001XBI1E2",
-      "name": "Milton S-148 1/4-Inch NPT Lever Blow Gun with Rubber and Safety Tip Nozzles",
-      "brand": "Milton",
-      "model": "S-148",
-      "image": "https://m.media-amazon.com/images/I/51N82SIciqL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-12",
-      "price": 10.50,
-      "rating": 4.5,
-      "reviews_count": 1357,
-      "bought": "300+/mo",
+      "asin": "B0DSVZMYZV",
+      "name": "WYNNsky 4-Piece Air Blow Gun Set with 1/4 in Air Fittings for Compressors (TH1166)",
+      "brand": "WYNNsky",
+      "model": "TH1166",
+      "image": "https://m.media-amazon.com/images/I/71pl1aIA+-L._AC_SL1500_.jpg",
+      "price": 17.99,
+      "rating": 4.1,
+      "reviews_count": 72,
+      "bought": "400+/mo",
       "specs": {
-        "body": null,
-        "nozzle": "Rubber tip and safety tip",
-        "rating": "150 PSI max; 12.9 SCFM (rubber) / 11.7 SCFM (safety) at 100 PSI",
-        "extras": "Mar-resistant rubber tip"
+        "body": "Impact-resistant plastic",
+        "nozzle": "Angled",
+        "rating": "90 PSI max working pressure",
+        "extras": "4 guns, 4 steel 1/4 in I/M plugs"
       },
       "features": {
-        "safety_nozzle": true,
+        "safety_nozzle": false,
         "specs_stated": true,
         "metal_body": false,
-        "extra_nozzles": true
+        "extra_nozzles": false
       },
-      "verdict": "A lever blow gun with both a mar-resistant rubber tip and a safety tip, and actual flow ratings for each, for about $10.",
-      "best_for": "Car detailing and painted surfaces, plus safe general blowoff.",
-      "skip_if": "You want an all-metal gun.",
+      "verdict": "Four pistol-grip blow guns with brass 1/4 in NPT inlets and four steel I/M plugs, so every bench or hose drop can have its own gun.",
+      "best_for": "Shops that want a gun at every air drop for the price of one name-brand gun.",
+      "skip_if": "You want a safety tip or a metal body; these are plastic with plain angled nozzles.",
       "pros": [
-        "Safety tip included",
-        "Flow rated",
-        "About $10"
+        "Four guns and four plugs in the set",
+        "Brass inlets",
+        "90 PSI working pressure stated"
       ],
       "cons": [
-        "4.5 stars"
+        "Plastic body",
+        "No safety or rubber tip",
+        "Rated 4.1 stars"
       ]
     },
     {
@@ -188,7 +190,7 @@
       "price_checked": "2026-12-12",
       "price": 15.26,
       "rating": 4.7,
-      "reviews_count": 1197,
+      "reviews_count": 1198,
       "bought": "300+/mo",
       "specs": {
         "body": null,
@@ -223,7 +225,7 @@
       "price_checked": "2026-12-12",
       "price": 19.99,
       "rating": 4.7,
-      "reviews_count": 1743,
+      "reviews_count": 1746,
       "bought": "500+/mo",
       "specs": {
         "body": null,
@@ -258,7 +260,7 @@
       "price_checked": "2026-12-12",
       "price": 12.99,
       "rating": 4.6,
-      "reviews_count": 6255,
+      "reviews_count": 6261,
       "bought": "1K+/mo",
       "specs": {
         "body": "Chromed zinc alloy",
@@ -278,7 +280,7 @@
       "pros": [
         "Reaches 26 in",
         "All metal",
-        "6,255 reviews"
+        "6,261 reviews"
       ],
       "cons": [
         "No safety nozzle"
@@ -293,8 +295,8 @@
       "price_checked": "2026-12-12",
       "price": 13.32,
       "rating": 4.6,
-      "reviews_count": 1694,
-      "bought": "300+/mo",
+      "reviews_count": 1696,
+      "bought": "200+/mo",
       "specs": {
         "body": "High-impact plastic",
         "nozzle": "4 in with removable tip",
@@ -328,7 +330,7 @@
       "price_checked": "2026-12-12",
       "price": 14.29,
       "rating": 4.6,
-      "reviews_count": 1037,
+      "reviews_count": 1039,
       "bought": "500+/mo",
       "specs": {
         "body": null,
@@ -363,7 +365,7 @@
       "price_checked": "2026-12-12",
       "price": 9.99,
       "rating": 4.5,
-      "reviews_count": 2317,
+      "reviews_count": 2322,
       "bought": "800+/mo",
       "specs": {
         "body": "Chromed zinc alloy",
@@ -398,7 +400,7 @@
       "price_checked": "2026-12-12",
       "price": 9.59,
       "rating": 4.6,
-      "reviews_count": 529,
+      "reviews_count": 533,
       "bought": "500+/mo",
       "specs": {
         "body": "Engineering plastic",
@@ -421,7 +423,7 @@
       ],
       "cons": [
         "Plastic body",
-        "Only 529 reviews"
+        "Only 533 reviews"
       ]
     }
   ],
@@ -435,13 +437,13 @@
       "price_checked": "2026-12-12",
       "price": 7.99,
       "rating": 4.2,
-      "reviews_count": 98,
+      "reviews_count": 102,
       "flag": "Listing text copied from other brands; no ratings",
       "verdict": "A 4-inch blow gun whose description is lifted from other brands' listings, with no pressure, flow or safety information of its own.",
       "reasons": [
         "Its bullets repeat the Astro Pneumatic 1717A's 'high-impact plastic body' with a 'built-in hook slot' and 'Female ¼” Npt for All Types of Air Fittings', and Capri Tools' 'Handle is designed with excellent grip for an ergonomic feel'.",
         "It gives no maximum pressure, flow rating or safety-tip information.",
-        "It's rated 4.2 stars on 98 reviews. The Astro 1717A it borrows from costs a few dollars more with 1,474 reviews."
+        "It's rated 4.2 stars on 102 reviews. The Astro 1717A it borrows from costs a few dollars more with 1,474 reviews."
       ]
     }
   ],

@@ -2,10 +2,11 @@
   "slug": "pneumatic-finish-nailers",
   "title": "The 10 Best Pneumatic Finish Nailers",
   "subtitle": "15- and 16-gauge air finish nailers for baseboard, casing, crown and cabinets, ranked from live Amazon data.",
-  "intro": "A finish nailer drives 15- or 16-gauge nails up to 2-1/2 inches, long enough to hold door casing, baseboard and crown into framing, where an 18-gauge brad nailer is too light. We ranked 10 best-sellers on rating, review volume and features (switchable sequential and bump fire, a 5-year-plus warranty, a weight under 4.5 lbs and a carrying case). 16-gauge nailers use straight strips; 15-gauge angled nailers hold heavier nails and reach into corners. They run from about $48 for 3PLUS's 16-gauge to $207 for BOSTITCH's 15-gauge kit. Each needs an air compressor.",
-  "data_captured": "2026-12-10",
-  "audited": "2026-10-10",
+  "intro": "A finish nailer drives 15- or 16-gauge nails up to 2-1/2 inches, long enough to hold door casing, baseboard and crown into framing, where an 18-gauge brad nailer is too light. We ranked 10 best-sellers on rating, review volume and features (switchable sequential and bump fire, a 5-year-plus warranty, a weight under 4.5 lbs and a carrying case). 16-gauge nailers use straight strips; 15-gauge angled nailers hold heavier nails and reach into corners. They run from about $48 for 3PLUS's 16-gauge to $204 for BOSTITCH's 15-gauge kit. Each needs an air compressor.",
+  "data_captured": "2026-12-12",
+  "audited": "2026-12-12",
   "changelog": [
+    {"date": "2026-12-12", "note": "Removed the DEWALT DWFP71917, which Amazon now shows only from a used seller, and added DEWALT's 15-gauge DWFP72155 ($199.99). Other prices and ratings re-checked."},
     {"date": "2026-12-10", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-10", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BOSTITCH BTFP72156 rose from $171 to $203.98."},
     {"date": "2026-12-09", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BOSTITCH BTFP72156 dropped from $190.34 to $171."},
@@ -123,7 +124,7 @@
       "price_checked": "2026-12-12",
       "price": 129.00,
       "rating": 4.7,
-      "reviews_count": 2295,
+      "reviews_count": 2296,
       "bought": "400+/mo",
       "specs": {
         "gauge": "15, angled (DA)",
@@ -142,7 +143,7 @@
       "best_for": "Crown molding, door jambs and heavier trim.",
       "skip_if": "You want smaller holes to fill; 16-gauge nails leave less to putty.",
       "pros": [
-        "2,295 reviews at 4.7 stars",
+        "2,296 reviews at 4.7 stars",
         "Angled magazine reaches corners",
         "5-year warranty, case included"
       ],
@@ -234,7 +235,7 @@
       "price_checked": "2026-12-12",
       "price": 57.88,
       "rating": 4.5,
-      "reviews_count": 340,
+      "reviews_count": 339,
       "bought": "50+/mo",
       "specs": {
         "gauge": "16, straight",
@@ -344,7 +345,7 @@
       "price_checked": "2026-12-12",
       "price": 72.99,
       "rating": 4.0,
-      "reviews_count": 24,
+      "reviews_count": 25,
       "bought": "100+/mo",
       "specs": {
         "gauge": "16, straight",
@@ -368,44 +369,43 @@
         "Tool-free depth"
       ],
       "cons": [
-        "24 reviews",
+        "25 reviews",
         "Firing modes and warranty not listed"
       ]
     },
     {
-      "asin": "B00VSO3AFO",
-      "name": "DEWALT Finish Nailer with Precision Point, 16GA (DWFP71917)",
+      "asin": "B00YIPB8Y0",
+      "name": "DEWALT Pneumatic Finish Nailer, 15-Gauge, Precision Point (DWFP72155)",
       "brand": "DEWALT",
-      "model": "DWFP71917",
-      "image": "https://m.media-amazon.com/images/I/61cJrTTS1UL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-10",
-      "price": 199.00,
+      "model": "DWFP72155",
+      "image": "https://m.media-amazon.com/images/I/61tspU-EGrL._AC_SL1000_.jpg",
+      "price": 199.99,
       "rating": 4.6,
-      "reviews_count": 274,
+      "reviews_count": 272,
       "specs": {
-        "gauge": "16, straight",
+        "gauge": "15, angled",
         "nails": null,
         "weight": null,
-        "modes": null,
+        "modes": "Sequential or contact",
         "warranty": null
       },
       "features": {
-        "selective": false,
+        "selective": true,
         "long_warranty": false,
         "light": false,
-        "case": false
+        "case": true
       },
-      "verdict": "DEWALT's 16-gauge Precision Point kit, rated 4.6 stars. The Amazon listing repeats the product name five times instead of listing specs, so check DEWALT's site for details.",
-      "best_for": "DEWALT loyalists.",
-      "skip_if": "You want specs before buying; the listing has none.",
+      "verdict": "DEWALT's 15-gauge Precision Point nailer with a small nose that fires without compressing the contact trip, a tool-free jam release and depth adjustment, and a carrying case.",
+      "best_for": "Door casing, baseboard and stair trim where a 15-gauge nail holds better than a 16.",
+      "skip_if": "You want nail-length and weight specs up front; the listing doesn't give them.",
       "pros": [
-        "4.6 stars",
-        "Precision Point nose",
-        "Kit"
+        "Selectable trigger",
+        "Tool-free jam release and depth",
+        "Case and no-mar tips included"
       ],
       "cons": [
-        "$199",
-        "Listing gives no specs"
+        "$199.99",
+        "Listing gives no nail range or tool weight"
       ]
     },
     {

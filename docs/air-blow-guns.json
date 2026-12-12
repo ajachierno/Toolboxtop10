@@ -7,8 +7,8 @@
  "title": "The 10 Best Air Blow Guns",
  "subtitle": "Air compressor blow guns for blowoff, drying and cleaning, ranked from live Amazon data.",
  "intro": "A blow gun turns your compressor into a fast way to clear dust, chips and water from parts and tools. We ranked 10 best-sellers from Milton, Flexzilla, JASTIND, Capri Tools, Astro Pneumatic and NEIKO on rating, review volume and features (an OSHA safety nozzle, stated flow or pressure ratings, a metal body and extra nozzles).",
- "data_captured": "2026-12-02",
- "audited": "2026-10-10",
+ "data_captured": "2026-12-12",
+ "audited": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-12",
-  "lead": "Our top pick is the Flexzilla AG1502FZ at $18.99, rated 4.6 stars from 806 Amazon reviews (prices checked Dec 12, 2026).",
+  "lead": "Our top pick is the Flexzilla AG1502FZ at $18.99, rated 4.6 stars from 810 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,19 +38,19 @@
     "name": "Flexzilla AG1502FZ",
     "price": 18.99,
     "rating": 4.6,
-    "reviews_count": 806,
+    "reviews_count": 810,
     "reason": "An aluminum blow gun with a high-flow safety nozzle that meets OSHA standards and modular extensions and tips.",
     "amazon_url": "https://www.amazon.com/dp/B002Z32OLI?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B001XBI1E2",
-    "name": "Milton S-148",
-    "price": 10.5,
+    "asin": "B07FNP6V7Q",
+    "name": "JASTIND JABG-01D",
+    "price": 9.99,
     "rating": 4.5,
-    "reviews_count": 1357,
-    "reason": "A lever blow gun with both a mar-resistant rubber tip and a safety tip, and actual flow ratings for each, for about $10.",
-    "amazon_url": "https://www.amazon.com/dp/B001XBI1E2?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 2322,
+    "reason": "A metal gun with an extended aluminum nozzle and a rubber guard that won't scratch paint, for about $10.",
+    "amazon_url": "https://www.amazon.com/dp/B07FNP6V7Q?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B002Z32OLI",
-  "best_budget": "B001XBI1E2",
+  "best_budget": "B07FNP6V7Q",
   "money_no_object": null
  },
  "products": [
@@ -77,7 +77,7 @@
    "price": 18.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 806,
+   "reviews_count": 810,
    "score": 91,
    "award": "Best Overall",
    "best_for": "Pro shops that need OSHA-compliant blowoff.",
@@ -109,45 +109,6 @@
   },
   {
    "rank": 2,
-   "asin": "B001XBI1E2",
-   "name": "Milton S-148 1/4-Inch NPT Lever Blow Gun with Rubber and Safety Tip Nozzles",
-   "brand": "Milton",
-   "model": "S-148",
-   "price": 10.5,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 1357,
-   "score": 90,
-   "award": "Best Budget",
-   "best_for": "Car detailing and painted surfaces, plus safe general blowoff.",
-   "bought_last_month": "300+/mo",
-   "verdict": "A lever blow gun with both a mar-resistant rubber tip and a safety tip, and actual flow ratings for each, for about $10.",
-   "pros": [
-    "Safety tip included",
-    "Flow rated",
-    "About $10"
-   ],
-   "cons": [
-    "4.5 stars"
-   ],
-   "specs": {
-    "body": null,
-    "nozzle": "Rubber tip and safety tip",
-    "rating": "150 PSI max; 12.9 SCFM (rubber) / 11.7 SCFM (safety) at 100 PSI",
-    "extras": "Mar-resistant rubber tip"
-   },
-   "features": {
-    "safety_nozzle": true,
-    "specs_stated": true,
-    "metal_body": false,
-    "extra_nozzles": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51N82SIciqL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B001XBI1E2?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/air-blow-guns.html#B001XBI1E2"
-  },
-  {
-   "rank": 3,
    "asin": "B07GJQJJMQ",
    "name": "JASTIND Industrial Air Blow Gun with Brass Adjustable Air Flow Nozzle Kit (JTABG103A)",
    "brand": "JASTIND",
@@ -155,14 +116,14 @@
    "price": 11.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 12588,
+   "reviews_count": 12629,
    "score": 85,
    "award": null,
    "best_for": "Shop cleanup, blowing out parts and drying.",
    "bought_last_month": "6K+/mo",
-   "verdict": "The best-selling and most-reviewed blow gun here: an all-metal gun with an adjustable brass nozzle and two extensions, rated 4.6 stars on 12,588 reviews.",
+   "verdict": "The best-selling and most-reviewed blow gun here: an all-metal gun with an adjustable brass nozzle and two extensions, rated 4.6 stars on 12,629 reviews.",
    "pros": [
-    "12,588 reviews; 6,000+ sold last month",
+    "12,629 reviews; 6,000+ sold last month",
     "Adjustable flow",
     "All metal"
    ],
@@ -187,7 +148,7 @@
    "page_url": "https://toolboxtop10.com/air-blow-guns.html#B07GJQJJMQ"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B07DQJDZNR",
    "name": "JASTIND High Volume Industrial Air Blow Gun, 17-26 Inch Extensible Steel Nozzle (JABG-01C)",
    "brand": "JASTIND",
@@ -195,7 +156,7 @@
    "price": 12.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 6255,
+   "reviews_count": 6261,
    "score": 85,
    "award": null,
    "best_for": "Blowing out long cavities, radiators and machine beds.",
@@ -204,7 +165,7 @@
    "pros": [
     "Reaches 26 in",
     "All metal",
-    "6,255 reviews"
+    "6,261 reviews"
    ],
    "cons": [
     "No safety nozzle"
@@ -226,7 +187,7 @@
    "page_url": "https://toolboxtop10.com/air-blow-guns.html#B07DQJDZNR"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B07KY1TQYG",
    "name": "NEIKO 31121A High Flow Air Blow Gun with 3 Nozzles",
    "brand": "NEIKO",
@@ -234,7 +195,7 @@
    "price": 14.29,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1037,
+   "reviews_count": 1039,
    "score": 85,
    "award": null,
    "best_for": "Quick one-handed blowoff and tight spots.",
@@ -265,7 +226,7 @@
    "page_url": "https://toolboxtop10.com/air-blow-guns.html#B07KY1TQYG"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B0002SRL0C",
    "name": "Milton S-153 Lever-Style Industrial Air Blow Gun with Rubber Tip, Made in USA",
    "brand": "Milton",
@@ -273,7 +234,7 @@
    "price": 15.26,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1197,
+   "reviews_count": 1198,
    "score": 82,
    "award": null,
    "best_for": "Buyers who want a USA-made gun.",
@@ -304,7 +265,7 @@
    "page_url": "https://toolboxtop10.com/air-blow-guns.html#B0002SRL0C"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B09VB8MW12",
    "name": "Capri Tools 5-Inch and 12-Inch Air Blow Gun Kit with Rubber Tips",
    "brand": "Capri Tools",
@@ -312,7 +273,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1743,
+   "reviews_count": 1746,
    "score": 81,
    "award": null,
    "best_for": "Mechanics who want a short gun and a long reach.",
@@ -343,7 +304,7 @@
    "page_url": "https://toolboxtop10.com/air-blow-guns.html#B09VB8MW12"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B07FNP6V7Q",
    "name": "JASTIND High Volume Air Blow Gun with Aluminum Rubber-Guard Nozzle (JABG-01D)",
    "brand": "JASTIND",
@@ -351,9 +312,9 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2317,
+   "reviews_count": 2322,
    "score": 80,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Detailing and painted parts.",
    "bought_last_month": "800+/mo",
    "verdict": "A metal gun with an extended aluminum nozzle and a rubber guard that won't scratch paint, for about $10.",
@@ -382,7 +343,7 @@
    "page_url": "https://toolboxtop10.com/air-blow-guns.html#B07FNP6V7Q"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B01JBJZJJC",
    "name": "Astro Pneumatic 1717A Deluxe 4-Inch Air Blow Gun with 1/2-Inch Removable Tip",
    "brand": "Astro Pneumatic",
@@ -390,11 +351,11 @@
    "price": 13.32,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1694,
+   "reviews_count": 1696,
    "score": 76,
    "award": null,
    "best_for": "Everyday blowoff at a compressor.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "A simple 4-inch blow gun with an insulated handle and a hanger slot, rated 4.6 stars.",
    "pros": [
     "Insulated handle",
@@ -421,7 +382,7 @@
    "page_url": "https://toolboxtop10.com/air-blow-guns.html#B01JBJZJJC"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B0CF22QKFS",
    "name": "SARDVISA High-Volume Air Blow Gun with Angled Rubber-Tip Nozzle (49B002)",
    "brand": "SARDVISA",
@@ -429,7 +390,7 @@
    "price": 9.59,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 529,
+   "reviews_count": 533,
    "score": 76,
    "award": null,
    "best_for": "Reaching around obstacles on a budget.",
@@ -441,7 +402,7 @@
    ],
    "cons": [
     "Plastic body",
-    "Only 529 reviews"
+    "Only 533 reviews"
    ],
    "specs": {
     "body": "Engineering plastic",
@@ -458,6 +419,47 @@
    "image": "https://m.media-amazon.com/images/I/71W6qU-JqZL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0CF22QKFS?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/air-blow-guns.html#B0CF22QKFS"
+  },
+  {
+   "rank": 10,
+   "asin": "B0DSVZMYZV",
+   "name": "WYNNsky 4-Piece Air Blow Gun Set with 1/4 in Air Fittings for Compressors (TH1166)",
+   "brand": "WYNNsky",
+   "model": "TH1166",
+   "price": 17.99,
+   "currency": "USD",
+   "rating": 4.1,
+   "reviews_count": 72,
+   "score": 70,
+   "award": null,
+   "best_for": "Shops that want a gun at every air drop for the price of one name-brand gun.",
+   "bought_last_month": "400+/mo",
+   "verdict": "Four pistol-grip blow guns with brass 1/4 in NPT inlets and four steel I/M plugs, so every bench or hose drop can have its own gun.",
+   "pros": [
+    "Four guns and four plugs in the set",
+    "Brass inlets",
+    "90 PSI working pressure stated"
+   ],
+   "cons": [
+    "Plastic body",
+    "No safety or rubber tip",
+    "Rated 4.1 stars"
+   ],
+   "specs": {
+    "body": "Impact-resistant plastic",
+    "nozzle": "Angled",
+    "rating": "90 PSI max working pressure",
+    "extras": "4 guns, 4 steel 1/4 in I/M plugs"
+   },
+   "features": {
+    "safety_nozzle": false,
+    "specs_stated": true,
+    "metal_body": false,
+    "extra_nozzles": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71pl1aIA+-L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DSVZMYZV?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-blow-guns.html#B0DSVZMYZV"
   }
  ],
  "avoid": [
@@ -469,13 +471,13 @@
    "price": 7.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 98,
+   "reviews_count": 102,
    "flag": "Listing text copied from other brands; no ratings",
    "verdict": "A 4-inch blow gun whose description is lifted from other brands' listings, with no pressure, flow or safety information of its own.",
    "reasons": [
     "Its bullets repeat the Astro Pneumatic 1717A's 'high-impact plastic body' with a 'built-in hook slot' and 'Female ¼” Npt for All Types of Air Fittings', and Capri Tools' 'Handle is designed with excellent grip for an ergonomic feel'.",
     "It gives no maximum pressure, flow rating or safety-tip information.",
-    "It's rated 4.2 stars on 98 reviews. The Astro 1717A it borrows from costs a few dollars more with 1,474 reviews."
+    "It's rated 4.2 stars on 102 reviews. The Astro 1717A it borrows from costs a few dollars more with 1,474 reviews."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/51t4wKRGlfL._AC_SL1500_.jpg",
@@ -506,6 +508,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "note": "Replaced the Milton S-148, which has dropped out of Amazon's top blow-gun results, with the WYNNsky TH1166 four-gun set ($17.99). The JASTIND JABG-01D now holds Best Budget. Other prices and ratings re-checked."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

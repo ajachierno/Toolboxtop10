@@ -6,9 +6,9 @@
  "slug": "moisture-meters",
  "title": "The 10 Best Moisture Meters",
  "subtitle": "Pin and pinless moisture meters for firewood, lumber, drywall and leak detection, ranked from live Amazon data.",
- "intro": "A moisture meter tells you how wet wood, drywall or flooring is, to find leaks, check firewood or know when lumber is ready to use. We ranked 10 best-sellers from General Tools, Klein, Tramex, LASELION and others on rating, review volume and features (pinless scanning, pins, wood species settings and room temperature or humidity readings).",
- "data_captured": "2026-12-02",
- "audited": "2026-12-02",
+ "intro": "A moisture meter tells you how wet wood, drywall or flooring is, to find leaks, check firewood or know when lumber is ready to use. We ranked 10 best-sellers from General Tools, Protimeter, Tramex, LASELION and others on rating, review volume and features (pinless scanning, pins, wood species settings and room temperature or humidity readings).",
+ "data_captured": "2026-12-12",
+ "audited": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-12",
-  "lead": "Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 601 Amazon reviews (prices checked Dec 12, 2026).",
+  "lead": "Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 617 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "LASELION MS03",
     "price": 29.99,
     "rating": 4.6,
-    "reviews_count": 601,
+    "reviews_count": 617,
     "reason": "A cheap meter with both modes: pinless for finished surfaces and pins for exact readings in lumber and drywall, plus an ambient temperature readout.",
     "amazon_url": "https://www.amazon.com/dp/B0DRVF2ZXQ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "TopTes TS-630",
     "price": 26.99,
     "rating": 4.6,
-    "reviews_count": 1899,
+    "reviews_count": 1917,
     "reason": "A pin meter with seven calibration scales for different wood groups and a backlight that turns green, orange or red for dry, moist or wet.",
     "amazon_url": "https://www.amazon.com/dp/B0BF9759C8?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "Tramex ME5",
     "price": 630.0,
     "rating": 4.5,
-    "reviews_count": 131,
+    "reviews_count": 132,
     "reason": "A professional pinless meter that reads at two depths so you can compare surface and core moisture, with tables to adjust for wood density.",
     "amazon_url": "https://www.amazon.com/dp/B07YDYTYPT?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,11 +87,11 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 601,
+   "reviews_count": 617,
    "score": 92,
    "award": "Best Overall",
    "best_for": "DIYers who want both meter types for about $30.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "A cheap meter with both modes: pinless for finished surfaces and pins for exact readings in lumber and drywall, plus an ambient temperature readout.",
    "pros": [
     "Pin and pinless",
@@ -99,7 +99,7 @@
     "Low price"
    ],
    "cons": [
-    "601 reviews",
+    "617 reviews",
     "4.6 stars"
    ],
    "specs": {
@@ -127,11 +127,11 @@
    "price": 111.86,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 658,
+   "reviews_count": 661,
    "score": 87,
    "award": null,
    "best_for": "Mold and water-damage inspections where room humidity matters.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "An inspector-style combo meter with pin and pinless sensors and a second display for room temperature and relative humidity.",
    "pros": [
     "Pin and pinless",
@@ -167,7 +167,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1899,
+   "reviews_count": 1917,
    "score": 85,
    "award": "Best Budget",
    "best_for": "Firewood and woodworking where species matters.",
@@ -176,7 +176,7 @@
    "pros": [
     "7 calibration scales",
     "Color-coded backlight",
-    "1,899 reviews"
+    "1,917 reviews"
    ],
    "cons": [
     "Pin only"
@@ -206,7 +206,7 @@
    "price": 630.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 131,
+   "reviews_count": 132,
    "score": 83,
    "award": "Money No Object",
    "best_for": "Flooring installers and restoration pros.",
@@ -238,46 +238,6 @@
   },
   {
    "rank": 5,
-   "asin": "B07SZX8QXH",
-   "name": "Klein Tools ET140 Pinless Moisture Meter, Detects up to 3/4-Inch Deep",
-   "brand": "Klein Tools",
-   "model": "ET140",
-   "price": 49.97,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 6341,
-   "score": 82,
-   "award": null,
-   "best_for": "Homeowners and inspectors tracing leaks in finished walls and floors.",
-   "bought_last_month": "2K+/mo",
-   "verdict": "A pinless meter that scans up to 3/4 inch into drywall and building materials without making holes, for finding where a leak has spread.",
-   "pros": [
-    "No holes",
-    "3/4 in depth",
-    "5,000+ sold last month"
-   ],
-   "cons": [
-    "Relative readings",
-    "No wood species settings"
-   ],
-   "specs": {
-    "type": "Pinless",
-    "depth": "Up to 3/4 in",
-    "range": "Relative",
-    "extras": "EMF sensing"
-   },
-   "features": {
-    "pinless_mode": true,
-    "pin_mode": false,
-    "species_scales": false,
-    "ambient_readings": false
-   },
-   "image": "https://m.media-amazon.com/images/I/5175CMtXLlL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B07SZX8QXH?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/moisture-meters.html#B07SZX8QXH"
-  },
-  {
-   "rank": 6,
    "asin": "B09BJJX1B8",
    "name": "RDINSCOS Pinless Moisture Meter for Wood, Digital Wall Moisture Detector",
    "brand": "RDINSCOS",
@@ -285,11 +245,11 @@
    "price": 24.65,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 4081,
+   "reviews_count": 4100,
    "score": 82,
    "award": null,
    "best_for": "Home inspections on a budget.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A budget pinless meter with a built-in flashlight for crawl spaces, attics and under-sink cabinets.",
    "pros": [
     "Low price",
@@ -316,46 +276,7 @@
    "page_url": "https://toolboxtop10.com/moisture-meters.html#B09BJJX1B8"
   },
   {
-   "rank": 7,
-   "asin": "B00HARYVUQ",
-   "name": "General Tools MMD7NP Pinless Digital Moisture Meter",
-   "brand": "General Tools",
-   "model": "MMD7NP",
-   "price": 48.95,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 4160,
-   "score": 81,
-   "award": null,
-   "best_for": "Scanning floors and walls without damage.",
-   "bought_last_month": "1K+/mo",
-   "verdict": "General Tools' pinless meter reads up to 3/4 inch deep with a 0-53% wood range, an LED bar graph, hold button and audible alert.",
-   "pros": [
-    "Pinless, 3/4 in",
-    "Audible alert",
-    "4,160 reviews"
-   ],
-   "cons": [
-    "4.4 stars"
-   ],
-   "specs": {
-    "type": "Pinless",
-    "depth": "Up to 3/4 in",
-    "range": "0-53% wood",
-    "extras": "Auto-calibrating, LED bar graph, hold, audible alert"
-   },
-   "features": {
-    "pinless_mode": true,
-    "pin_mode": false,
-    "species_scales": false,
-    "ambient_readings": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61cQ9+0e5PL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B00HARYVUQ?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/moisture-meters.html#B00HARYVUQ"
-  },
-  {
-   "rank": 8,
+   "rank": 6,
    "asin": "B01BLXVDFA",
    "name": "General Tools MM8 Pinless Moisture Meter for Wood, Walls and Mold Detection",
    "brand": "General Tools",
@@ -363,7 +284,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 915,
+   "reviews_count": 917,
    "score": 81,
    "award": null,
    "best_for": "Contractors who want a big, easy-to-read pinless display.",
@@ -394,7 +315,7 @@
    "page_url": "https://toolboxtop10.com/moisture-meters.html#B01BLXVDFA"
   },
   {
-   "rank": 9,
+   "rank": 7,
    "asin": "B00275F5O2",
    "name": "General Tools MMD4E Pin Moisture Meter for Wood, Walls and Water Leak Detection",
    "brand": "General Tools",
@@ -402,14 +323,14 @@
    "price": 39.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 15311,
+   "reviews_count": 15323,
    "score": 80,
    "award": null,
    "best_for": "Checking firewood, lumber and drywall after a leak.",
    "bought_last_month": "7K+/mo",
    "verdict": "The best-selling and most-reviewed moisture meter here: a pin meter with a backlit display, spare 8 mm pins and a cap that checks calibration.",
    "pros": [
-    "15,311 reviews; 8,000+ sold last month",
+    "15,323 reviews; 8,000+ sold last month",
     "Calibration-check cap",
     "Spare pins"
    ],
@@ -434,7 +355,7 @@
    "page_url": "https://toolboxtop10.com/moisture-meters.html#B00275F5O2"
   },
   {
-   "rank": 10,
+   "rank": 8,
    "asin": "B0967ZP5B1",
    "name": "RDINSCOS Replaceable Pins Moisture Meter",
    "brand": "RDINSCOS",
@@ -442,16 +363,16 @@
    "price": 19.23,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 5823,
+   "reviews_count": 5849,
    "score": 80,
    "award": null,
    "best_for": "Checking firewood before burning.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The cheapest pin meter here, with replaceable pins, aimed at checking firewood and drywall after a leak.",
    "pros": [
     "Lowest price here",
     "Replaceable pins",
-    "5,823 reviews"
+    "5,849 reviews"
    ],
    "cons": [
     "4.4 stars",
@@ -472,6 +393,85 @@
    "image": "https://m.media-amazon.com/images/I/71FU1kHEHSL._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0967ZP5B1?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/moisture-meters.html#B0967ZP5B1"
+  },
+  {
+   "rank": 9,
+   "asin": "B00HARYVUQ",
+   "name": "General Tools MMD7NP Pinless Digital Moisture Meter",
+   "brand": "General Tools",
+   "model": "MMD7NP",
+   "price": 48.95,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 4165,
+   "score": 80,
+   "award": null,
+   "best_for": "Scanning floors and walls without damage.",
+   "bought_last_month": "2K+/mo",
+   "verdict": "General Tools' pinless meter reads up to 3/4 inch deep with a 0-53% wood range, an LED bar graph, hold button and audible alert.",
+   "pros": [
+    "Pinless, 3/4 in",
+    "Audible alert",
+    "4,165 reviews"
+   ],
+   "cons": [
+    "4.3 stars"
+   ],
+   "specs": {
+    "type": "Pinless",
+    "depth": "Up to 3/4 in",
+    "range": "0-53% wood",
+    "extras": "Auto-calibrating, LED bar graph, hold, audible alert"
+   },
+   "features": {
+    "pinless_mode": true,
+    "pin_mode": false,
+    "species_scales": false,
+    "ambient_readings": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61cQ9+0e5PL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00HARYVUQ?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/moisture-meters.html#B00HARYVUQ"
+  },
+  {
+   "rank": 10,
+   "asin": "B0DT1M5VT2",
+   "name": "Protimeter Survey Master Dual-Function Moisture Meter, Pin and Non-Invasive (BLD5375)",
+   "brand": "Protimeter",
+   "model": "BLD5375",
+   "price": 759.0,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 35,
+   "score": 74,
+   "award": null,
+   "best_for": "Inspectors and restoration crews who need logged readings for reports.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A professional survey meter that switches between pin and non-invasive modes for wood, drywall, concrete and boat hulls, and logs time-stamped readings to the Protimeter Connect app over Bluetooth.",
+   "pros": [
+    "Pin and non-invasive modes",
+    "Bluetooth logging with time stamps",
+    "Auto calibration checks and firmware updates"
+   ],
+   "cons": [
+    "$759",
+    "Listing gives no pinless depth or measuring range"
+   ],
+   "specs": {
+    "type": "Pin and pinless",
+    "depth": null,
+    "range": null,
+    "extras": "Bluetooth app logging, case, HD probe"
+   },
+   "features": {
+    "pinless_mode": true,
+    "pin_mode": true,
+    "species_scales": false,
+    "ambient_readings": false
+   },
+   "image": "https://m.media-amazon.com/images/I/516Iv8yMBZL._AC_SL1200_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DT1M5VT2?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/moisture-meters.html#B0DT1M5VT2"
   }
  ],
  "avoid": [
@@ -483,7 +483,7 @@
    "price": 15.29,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 3212,
+   "reviews_count": 3293,
    "flag": "Names a different brand; claims 'no power supply required'",
    "verdict": "A pin meter whose listing names two different brands and claims an electronic meter needs no power supply.",
    "reasons": [
@@ -520,6 +520,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "note": "Removed the Klein Tools ET140, which Amazon now shows only as a used listing, and added the Protimeter Survey Master BLD5375 ($759), a pin and non-invasive meter with Bluetooth logging. Other prices and ratings re-checked."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the TopTes TS-630 dropped from $31.99 to $26.99."

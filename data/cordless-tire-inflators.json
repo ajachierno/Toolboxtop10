@@ -2,11 +2,11 @@
   "slug": "cordless-tire-inflators",
   "title": "The 10 Best Cordless Tire Inflators",
   "subtitle": "Battery-powered tire inflators with auto shut-off for cars, trucks, bikes and balls, ranked from live Amazon data.",
-  "intro": "A cordless tire inflator tops off a low tire in a minute or two with no gas station and no cord. Set the pressure, clamp it on, and it stops itself. We ranked 10 best-sellers on rating, review volume and features (dual battery and 12V power, ±1 PSI accuracy, a tool battery platform and high airflow). Small built-in-battery units fit a glovebox; tool-battery inflators from DEWALT, Milwaukee and CRAFTSMAN suit the garage. They run from about $24 for AstroAI's L7 to $144 for DEWALT's 3-way inflator.",
-  "data_captured": "2026-12-05",
-  "audited": "2026-10-10",
+  "intro": "A cordless tire inflator tops off a low tire in a minute or two with no gas station and no cord. Set the pressure, clamp it on, and it stops itself. We ranked 10 best-sellers on rating, review volume and features (dual battery and 12V power, ±1 PSI accuracy, a tool battery platform and high airflow). Small built-in-battery units fit a glovebox; tool-battery inflators from DEWALT, Milwaukee and CRAFTSMAN suit the garage. They run from about $23 for AstroAI's L7 to $126 for DEWALT's 3-way inflator.",
+  "data_captured": "2026-12-12",
+  "audited": "2026-12-12",
   "changelog": [
-    {"date": "2026-12-12", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the AVID POWER 20V inflator dropped from $65.99 to $54.99; the Milwaukee 2475-20 dropped from $135 to $113.99."},
+    {"date": "2026-12-12", "note": "Replaced the Milwaukee 2475-20, which has dropped out of Amazon's top inflator results, with the KeenPower KPYC218 ($49.98). The Ziweo PL01 we warned against is no longer sold; the OlarHike TIC3V401 takes its place on the avoid list because its listing claims 160 psi but limits it to 51 PSI tires. Other prices and ratings re-checked."},
     {"date": "2026-12-11", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2475-20 rose from $110 to $135; the AVID POWER 20V inflator rose from $54.99 to $65.99."},
     {"date": "2026-12-10", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2475-20 dropped from $122.79 to $110."},
     {"date": "2026-12-09", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the AstroAI Cordless 160 PSI dropped from $65.99 to $54.99; the Fanttik X8 APEX dropped from $69.99 to $59.99; the Airmoto Airmoto dropped from $69.99 to $63.99."},
@@ -96,8 +96,8 @@
       "price_checked": "2026-12-12",
       "price": 54.98,
       "rating": 4.5,
-      "reviews_count": 17058,
-      "bought": "4K+/mo",
+      "reviews_count": 17099,
+      "bought": "3K+/mo",
       "specs": {
         "power": "20V battery or 12V car plug",
         "max_psi": "160 psi",
@@ -111,12 +111,12 @@
         "platform": false,
         "high_flow": false
       },
-      "verdict": "A metal-bodied inflator that runs on its 20V battery or the car's 12V socket, with auto shut-off, a digital gauge, a storage bag and nozzles, rated 4.6 across 17,058 reviews.",
+      "verdict": "A metal-bodied inflator that runs on its 20V battery or the car's 12V socket, with auto shut-off, a digital gauge, a storage bag and nozzles, rated 4.6 across 17,099 reviews.",
       "best_for": "A trunk inflator that never runs out of battery.",
       "skip_if": "You want ±1 PSI accuracy; it isn't listed.",
       "pros": [
         "Battery or 12V power",
-        "17,058 reviews at 4.5 stars",
+        "17,099 reviews at 4.5 stars",
         "160 psi, metal build"
       ],
       "cons": [
@@ -133,8 +133,8 @@
       "price_checked": "2026-12-12",
       "price": 22.98,
       "rating": 4.3,
-      "reviews_count": 21815,
-      "bought": "70K+/mo",
+      "reviews_count": 22180,
+      "bought": "90K+/mo",
       "specs": {
         "power": "Built-in 4,000 mAh",
         "max_psi": "150 psi",
@@ -170,7 +170,7 @@
       "price_checked": "2026-12-12",
       "price": 59.99,
       "rating": 4.6,
-      "reviews_count": 6742,
+      "reviews_count": 6760,
       "bought": "6K+/mo",
       "specs": {
         "power": "Built-in 11.1V battery",
@@ -207,8 +207,8 @@
       "price_checked": "2026-12-12",
       "price": 54.99,
       "rating": 4.4,
-      "reviews_count": 28953,
-      "bought": "4K+/mo",
+      "reviews_count": 28968,
+      "bought": "5K+/mo",
       "specs": {
         "power": "20V battery or 12V car plug",
         "max_psi": "100 psi",
@@ -226,7 +226,7 @@
       "best_for": "Car and SUV tires with a backup 12V cord.",
       "skip_if": "You need over 100 psi for road-bike tires.",
       "pros": [
-        "28,953 reviews",
+        "28,968 reviews",
         "Battery or 12V with 9.8-ft cord",
         "Metal cylinder and gears"
       ],
@@ -244,7 +244,7 @@
       "price_checked": "2026-12-12",
       "price": 119.95,
       "rating": 4.6,
-      "reviews_count": 3264,
+      "reviews_count": 3313,
       "bought": "5K+/mo",
       "specs": {
         "power": "Built-in 19,200 mAh, USB-C",
@@ -281,8 +281,8 @@
       "price_checked": "2026-12-12",
       "price": 39.00,
       "rating": 4.6,
-      "reviews_count": 1858,
-      "bought": "2K+/mo",
+      "reviews_count": 1866,
+      "bought": "3K+/mo",
       "specs": {
         "power": "CRAFTSMAN V20 battery",
         "max_psi": "150 psi",
@@ -310,40 +310,39 @@
       ]
     },
     {
-      "asin": "B07CTY3W98",
-      "name": "Milwaukee M12 Compact Inflator (2475-20)",
-      "brand": "Milwaukee",
-      "model": "2475-20",
-      "image": "https://m.media-amazon.com/images/I/61igXo2d5RL._AC_SL1280_.jpg",
-      "price_checked": "2026-12-12",
-      "price": 113.99,
-      "rating": 4.6,
-      "reviews_count": 3358,
-      "bought": "800+/mo",
+      "asin": "B0BYSJVD3F",
+      "name": "KeenPower Tire Inflator Portable Air Compressor, 21V Battery Powered, 160 PSI (KPYC218)",
+      "brand": "KeenPower",
+      "model": "KPYC218",
+      "image": "https://m.media-amazon.com/images/I/71v-Mr5c2hL._AC_SL1500_.jpg",
+      "price": 49.98,
+      "rating": 4.3,
+      "reviews_count": 4300,
+      "bought": "5K+/mo",
       "specs": {
-        "power": "Milwaukee M12 battery",
-        "max_psi": "120 psi",
-        "airflow": "0.88 CFM at 0 PSI",
-        "weight": "3.5 lb",
-        "extras": "Reinforced cage, 26-in hose"
+        "power": "21V battery or 12V car plug",
+        "max_psi": "160 psi",
+        "airflow": null,
+        "weight": "3.65 lb",
+        "extras": "Battery, charger, auto shut-off, 3-mode light"
       },
       "features": {
-        "dual_power": false,
+        "dual_power": true,
         "accurate": false,
-        "platform": true,
-        "high_flow": true
+        "platform": false,
+        "high_flow": false
       },
-      "verdict": "A caged, weather-resistant M12 inflator that tops off a car tire in under a minute and fills a light truck tire from 30 to 45 PSI in under 4 minutes.",
-      "best_for": "M12 owners and work trucks.",
-      "skip_if": "You need over 120 psi.",
+      "verdict": "A handheld inflator with its own 21V battery and charger, plus a 12V car cord for when the pack runs down. It shuts off at the set pressure and has a flashlight with SOS and strobe modes.",
+      "best_for": "Drivers without a tool battery platform who want a complete kit.",
+      "skip_if": "You already own DEWALT, Milwaukee or CRAFTSMAN batteries; a bare platform inflator saves a pack.",
       "pros": [
-        "Reinforced cage",
-        "0.88 CFM",
-        "26-in hose"
+        "Battery and charger included",
+        "12V car cord backup",
+        "1-hour charge, USB output"
       ],
       "cons": [
-        "Tool only",
-        "120 psi max"
+        "Listing gives no airflow figure",
+        "Not for large truck tires"
       ]
     },
     {
@@ -355,7 +354,7 @@
       "price_checked": "2026-12-12",
       "price": 62.99,
       "rating": 4.4,
-      "reviews_count": 3717,
+      "reviews_count": 3741,
       "bought": "10K+/mo",
       "specs": {
         "power": "Battery or 12V car plug",
@@ -392,8 +391,8 @@
       "price_checked": "2026-12-12",
       "price": 63.99,
       "rating": 4.2,
-      "reviews_count": 29769,
-      "bought": "30K+/mo",
+      "reviews_count": 29916,
+      "bought": "40K+/mo",
       "specs": {
         "power": "Built-in 7.4V battery",
         "max_psi": null,
@@ -411,7 +410,7 @@
       "best_for": "A compact gift for a car owner.",
       "skip_if": "You want speed; at 20 L/min it's slower than the Fanttik for more money.",
       "pros": [
-        "29,769 reviews",
+        "29,916 reviews",
         "7,000+ sold last month",
         "Presta and Schrader adapters"
       ],
@@ -430,7 +429,7 @@
       "price_checked": "2026-12-12",
       "price": 125.62,
       "rating": 4.6,
-      "reviews_count": 18795,
+      "reviews_count": 18894,
       "bought": "10K+/mo",
       "specs": {
         "power": "DEWALT 20V MAX, 12V car plug or 110V wall",
@@ -451,7 +450,7 @@
       "pros": [
         "Battery, 12V or 110V power",
         "High-volume mode for inflatables",
-        "18,795 reviews; 3-year warranty"
+        "18,894 reviews; 3-year warranty"
       ],
       "cons": [
         "6.4 lbs",
@@ -461,22 +460,20 @@
   ],
   "avoid": [
     {
-      "asin": "B0G2M9L6QB",
-      "name": "Ziweo Tire Inflator Portable Air Compressor, Cordless & 12V DC (PL01)",
-      "brand": "Ziweo",
-      "model": "PL01",
-      "image": "https://m.media-amazon.com/images/I/71aFYcrc6ML._AC_SL1500_.jpg",
-      "price_checked": "2026-11-27",
-      "price": 16.99,
-      "rating": 4.1,
-      "reviews_count": 1355,
-      "bought": "300+/mo",
-      "flag": "Rated at '150 bar'; no airflow or battery specs",
-      "verdict": "A $14 pump with almost no real specs. For $10 more, the AstroAI L7 lists its battery and runtime and sells 40,000 a month.",
+      "asin": "B0FDWMP57L",
+      "name": "OlarHike Tire Inflator Portable Air Compressor, 3 x 2000mAh Battery and 12V DC Dual Power (TIC3V401)",
+      "brand": "OlarHike",
+      "model": "TIC3V401",
+      "image": "https://m.media-amazon.com/images/I/81qS8GRkcvL._AC_SL1500_.jpg",
+      "price": 29.99,
+      "rating": 4.4,
+      "reviews_count": 4070,
+      "bought": "40K+/mo",
+      "flag": "Spec table says 160 psi; listing limits it to 51 PSI tires",
+      "verdict": "A best-selling $30 pump whose listing contradicts itself on pressure and weight. The AstroAI L7 costs less and lists its battery capacity and weight.",
       "reasons": [
-        "The spec table rates it at 150 bar, which is about 2,175 psi. That's an obvious error on the one number an inflator is sold on.",
-        "The listing gives no airflow, battery capacity or runtime, so you can't tell how long a tire takes or how many it can fill.",
-        "It's rated 4.1 stars, below every inflator we rank."
+        "The spec table rates it at 160 psi, but the listing's own description says it can only inflate tires up to 51 PSI and isn't for heavy-duty pickups or RVs.",
+        "The spec table gives 1.86 lb while the description says 1.2 lb, so you can't trust either number."
       ]
     }
   ],
