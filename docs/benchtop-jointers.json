@@ -7,7 +7,7 @@
  "title": "The 10 Best Benchtop Jointers",
  "subtitle": "Benchtop and compact jointers for flattening and squaring boards, ranked from live Amazon data.",
  "intro": "A jointer flattens a board's face and squares its edge so it can be planed and glued up straight. We ranked 10 best-sellers from WEN, Cutech, Wahuda, CRAFTSMAN and JET on rating, review volume and features (a spiral cutterhead, cast iron tables, 8-inch or wider capacity and carbide inserts).",
- "data_captured": "2026-12-02",
+ "data_captured": "2026-12-12",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,7 +48,7 @@
     "name": "WEN JT630H",
     "price": 273.83,
     "rating": 4.6,
-    "reviews_count": 1078,
+    "reviews_count": 1080,
     "reason": "The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.",
     "amazon_url": "https://www.amazon.com/dp/B08M6KQ5LX?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -128,7 +128,7 @@
    "price": 549.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 80,
+   "reviews_count": 82,
    "score": 90,
    "award": null,
    "best_for": "Serious hobbyists who want 8-inch capacity in a benchtop.",
@@ -140,7 +140,7 @@
     "Cast iron tables"
    ],
    "cons": [
-    "Only 80 reviews"
+    "Only 82 reviews"
    ],
    "specs": {
     "width": "8 in",
@@ -169,7 +169,7 @@
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 58,
-   "score": 90,
+   "score": 89,
    "award": null,
    "best_for": "Woodworkers who mill wide boards in a small shop.",
    "bought_last_month": "50+/mo",
@@ -290,14 +290,14 @@
    "price": 273.83,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1078,
+   "reviews_count": 1080,
    "score": 83,
    "award": "Best Budget",
    "best_for": "Hobby shops flattening and edging boards on a budget.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.",
    "pros": [
-    "1,078 reviews; 4.6 stars",
+    "1,080 reviews; 4.6 stars",
     "Spiral cutterhead",
     "Low price for spiral"
    ],
@@ -331,7 +331,7 @@
    "price": 319.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 63,
+   "reviews_count": 65,
    "score": 80,
    "award": null,
    "best_for": "Small shops that want carbide on a budget.",
@@ -343,7 +343,7 @@
    ],
    "cons": [
     "Aluminum tables",
-    "Only 63 reviews"
+    "Only 65 reviews"
    ],
    "specs": {
     "width": "6 in",
@@ -491,14 +491,14 @@
    "model": "WDS-BJ-6",
    "price": 159.99,
    "currency": "USD",
-   "rating": 2.6,
+   "rating": 3.0,
    "reviews_count": 6,
-   "flag": "Claims a 15 A motor; 2.6 stars",
+   "flag": "Claims a 15 A motor; 3.0 stars",
    "verdict": "A 6-inch benchtop jointer claiming a 15-amp motor, more than any benchtop here, with a short aluminum table and a 2.4-star rating.",
    "reasons": [
     "It claims a '15A' motor, while Cutech calls its 12-amp benchtop motors the most powerful available and the WEN jointers run 10 amps.",
     "Its 22.8-inch table is shorter than the 30-inch tables on WEN's 6-inch jointers, and shorter tables make straightening boards harder.",
-    "It's rated 2.6 stars. The WEN JT630H costs more but has a spiral head and 1,073 reviews."
+    "It's rated 3.0 stars. The WEN JT630H costs more but has a spiral head and 1,073 reviews."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/61-CU5xb4cL._AC_SL1500_.jpg",
@@ -529,6 +529,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

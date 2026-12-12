@@ -7,7 +7,7 @@
  "title": "The 10 Best Car Ramps",
  "subtitle": "Plastic car ramps for oil changes and under-car maintenance, ranked from live Amazon data.",
  "intro": "Car ramps lift the front of your car in seconds so you can change the oil or inspect underneath without a jack. We ranked 10 best-sellers from Ironton, MaxxHaul, ROBLOCK, TOWKING and others on rating, review volume and features (6 inches or more of lift, a gentle incline, rubber feet, stackable storage and a matched pair).",
- "data_captured": "2026-12-03",
+ "data_captured": "2026-12-12",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,15 +31,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-12",
-  "lead": "Our top pick is the TOWKING TK-CR992004 at $99.99, rated 4.4 stars from 58 Amazon reviews (prices checked Dec 12, 2026).",
+  "lead": "Our top pick is the TOWKING TK-CR992004 at $99.99, rated 4.5 stars from 62 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0GTTWGPLY",
     "name": "TOWKING TK-CR992004",
     "price": 99.99,
-    "rating": 4.4,
-    "reviews_count": 58,
+    "rating": 4.5,
+    "reviews_count": 62,
     "reason": "Stackable ramps with the most lift here at 7.3 inches, a 17-degree incline and 18 rubber feet per ramp.",
     "amazon_url": "https://www.amazon.com/dp/B0GTTWGPLY?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "ROBLOCK RBTS265",
     "price": 31.99,
     "rating": 4.3,
-    "reviews_count": 1140,
+    "reviews_count": 1146,
     "reason": "Short 2.6-inch ramps that lift a low car just enough to slide a floor jack under it.",
     "amazon_url": "https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -59,7 +59,7 @@
     "name": "MaxxHaul 50709",
     "price": 132.99,
     "rating": 4.6,
-    "reviews_count": 313,
+    "reviews_count": 314,
     "reason": "Long, gentle ramps with a 9.5-degree incline for low cars, and a front section that detaches once you're up to free space under the car.",
     "amazon_url": "https://www.amazon.com/dp/B0BP5C3749?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,9 +87,9 @@
    "model": "TK-CR992004",
    "price": 99.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 58,
-   "score": 91,
+   "rating": 4.5,
+   "reviews_count": 62,
+   "score": 92,
    "award": "Best Overall",
    "best_for": "Trucks and SUVs that need more clearance.",
    "bought_last_month": "200+/mo",
@@ -100,7 +100,7 @@
     "Stackable"
    ],
    "cons": [
-    "Only 58 reviews"
+    "Only 62 reviews"
    ],
    "specs": {
     "lift": "7.3 in",
@@ -129,12 +129,12 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1047,
+   "reviews_count": 1055,
    "score": 89,
    "award": null,
    "best_for": "Oil changes on cars and small SUVs.",
    "bought_last_month": "2K+/mo",
-   "verdict": "A 6.25-inch plastic ramp pair with rubber stops on the base and deep grooves for the tires, with 1,047 reviews.",
+   "verdict": "A 6.25-inch plastic ramp pair with rubber stops on the base and deep grooves for the tires, with 1,055 reviews.",
    "pros": [
     "6.25 in lift",
     "Rubber stops",
@@ -170,7 +170,7 @@
    "price": 132.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 313,
+   "reviews_count": 314,
    "score": 89,
    "award": "Money No Object",
    "best_for": "Low sports cars that scrape on steeper ramps.",
@@ -212,7 +212,7 @@
    "price": 72.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 333,
+   "reviews_count": 339,
    "score": 88,
    "award": null,
    "best_for": "Small garages where storage space matters.",
@@ -252,7 +252,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 95,
+   "reviews_count": 98,
    "score": 88,
    "award": null,
    "best_for": "SUV and pickup owners.",
@@ -264,7 +264,7 @@
     "4.5 stars"
    ],
    "cons": [
-    "Only 95 reviews"
+    "Only 98 reviews"
    ],
    "specs": {
     "lift": "7.1 in",
@@ -293,7 +293,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1065,
+   "reviews_count": 1072,
    "score": 84,
    "award": null,
    "best_for": "Oil changes and under-car work on cars, SUVs and light trucks.",
@@ -334,7 +334,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1140,
+   "reviews_count": 1146,
    "score": 83,
    "award": null,
    "best_for": "Oil changes on cars with wider tires.",
@@ -375,11 +375,11 @@
    "price": 31.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1140,
+   "reviews_count": 1146,
    "score": 81,
    "award": "Best Budget",
    "best_for": "Sports cars and lowered cars that can't fit a jack.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "Short 2.6-inch ramps that lift a low car just enough to slide a floor jack under it.",
    "pros": [
     "Fits a jack under low cars",
@@ -415,12 +415,12 @@
    "model": "WT04J1290",
    "price": 79.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 51,
-   "score": 74,
+   "rating": 4.2,
+   "reviews_count": 52,
+   "score": 75,
    "award": null,
    "best_for": "SUVs and light trucks.",
-   "bought_last_month": "50+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "12-inch-wide ramps with 6.7 inches of lift and bumper strips at the top, rated 8,000 lb per pair.",
    "pros": [
     "8,000 lb per pair",
@@ -429,7 +429,7 @@
    ],
    "cons": [
     "20° incline",
-    "4.1 stars"
+    "4.2 stars"
    ],
    "specs": {
     "lift": "6.7 in",
@@ -458,11 +458,11 @@
    "price": 35.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 54,
+   "reviews_count": 57,
    "score": 71,
    "award": null,
    "best_for": "Leveling RVs and campers, or lifting one corner.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A single short ramp with a handle, for leveling a trailer or RV or lifting one wheel.",
    "pros": [
     "Built-in handle",
@@ -470,7 +470,7 @@
    ],
    "cons": [
     "Sold singly",
-    "Only 54 reviews"
+    "Only 57 reviews"
    ],
    "specs": {
     "lift": "5.5 in",
@@ -499,14 +499,14 @@
    "model": "TS295DT",
    "price": 113.77,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 111,
+   "rating": 4.4,
+   "reviews_count": 134,
    "flag": "Listing contradicts itself on capacity and lift",
    "verdict": "A ramp set whose listing gives two different lift heights and a capacity that doesn't add up, on a product you'll lie under.",
    "reasons": [
     "The title says 6.3-inch lift, but the bullets say 6.7 inches, and the part number field reads 'Car ramps,6.3 in lift', a description rather than a part number.",
     "The title says 13,000 lb GVW, but the bullets say 4,000 lb per ramp and 8,000 lb per pair, which works out to 16,000 lb GVW on other brands' math.",
-    "It's rated 4.3 stars and costs over $100. The Ironton set is about $59, rated 4.7, and states 6,000 lb per ramp plainly."
+    "It's rated 4.4 stars and costs over $100. The Ironton set is about $59, rated 4.7, and states 6,000 lb per ramp plainly."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/71EeWojYw4L._AC_SL1500_.jpg",
@@ -537,6 +537,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-03",
    "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the WINMAX WT04J1290 rose from $63.99 to $79.99."

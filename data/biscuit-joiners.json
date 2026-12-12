@@ -3,9 +3,10 @@
   "title": "The 10 Best Biscuit Joiners",
   "subtitle": "Corded and cordless biscuit (plate) joiners for tabletops, cabinets and frames, ranked from live Amazon data.",
   "intro": "A biscuit joiner cuts slots for glued wooden biscuits that align and strengthen joints in tabletops, cabinets and frames. We ranked 10 best-sellers from DEWALT, Makita, Lamello, WEN and budget brands on rating, review volume and features (a rack-and-pinion fence, an angle fence, dust collection, cordless power and biscuits in the box).",
-  "data_captured": "2026-12-03",
+  "data_captured": "2026-12-12",
   "audited": "2026-11-13",
   "changelog": [
+    {"date": "2026-12-12", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Makita PJ7000 rose from $228.99 to $259."},
     {"date": "2026-12-11", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WOODSTARTER 458618261 dropped from $69.99 to $54.99; the Makita PJ7000 dropped from $259 to $228.99."},
     {"date": "2026-12-10", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCW682B rose from $239 to $265."},
     {"date": "2026-12-03", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -90,7 +91,7 @@
       "price_checked": "2026-12-12",
       "price": 223.27,
       "rating": 4.7,
-      "reviews_count": 2857,
+      "reviews_count": 2859,
       "bought": "100+/mo",
       "specs": {
         "power": "Corded, 6.5 A",
@@ -105,11 +106,11 @@
         "cordless": false,
         "biscuits_included": false
       },
-      "verdict": "The classic biscuit joiner and the most-reviewed here, with 2,857 reviews: a dual rack-and-pinion fence that stays parallel to the blade for accurate slots every time.",
+      "verdict": "The classic biscuit joiner and the most-reviewed here, with 2,859 reviews: a dual rack-and-pinion fence that stays parallel to the blade for accurate slots every time.",
       "best_for": "Furniture and cabinet makers who want the proven standard.",
       "skip_if": "You want cordless; the DCW682B is the same design on 20V.",
       "pros": [
-        "2,857 reviews; 4.7 stars",
+        "2,859 reviews; 4.7 stars",
         "Dual rack-and-pinion fence",
         "Tilting fence 0-90°"
       ],
@@ -126,7 +127,7 @@
       "price_checked": "2026-12-12",
       "price": 269.00,
       "rating": 4.8,
-      "reviews_count": 442,
+      "reviews_count": 445,
       "bought": "300+/mo",
       "specs": {
         "power": "Cordless, DEWALT 20V MAX (not included)",
@@ -160,9 +161,9 @@
       "model": "PJ7000",
       "image": "https://m.media-amazon.com/images/I/51rgezPG5CL._AC_SL1000_.jpg",
       "price_checked": "2026-12-12",
-      "price": 228.99,
+      "price": 259.00,
       "rating": 4.7,
-      "reviews_count": 1012,
+      "reviews_count": 1013,
       "specs": {
         "power": "Corded, 5.6 A",
         "speed": "11,000 RPM",
@@ -176,11 +177,11 @@
         "cordless": false,
         "biscuits_included": false
       },
-      "verdict": "Makita's corded plate joiner with a cast aluminum pivot fence and six one-touch depth stops, rated 4.7 stars on 1,012 reviews.",
+      "verdict": "Makita's corded plate joiner with a cast aluminum pivot fence and six one-touch depth stops, rated 4.7 stars on 1,013 reviews.",
       "best_for": "Woodworkers who want a Makita in the shop.",
       "skip_if": "You want rack-and-pinion fence adjustment.",
       "pros": [
-        "4.7 stars; 1,012 reviews",
+        "4.7 stars; 1,013 reviews",
         "Six depth stops",
         "Cast aluminum fence"
       ],
@@ -197,7 +198,7 @@
       "price_checked": "2026-12-12",
       "price": 319.00,
       "rating": 4.8,
-      "reviews_count": 383,
+      "reviews_count": 382,
       "bought": "50+/mo",
       "specs": {
         "power": "Cordless, Makita 18V LXT (not included)",
@@ -271,7 +272,7 @@
       "price_checked": "2026-12-12",
       "price": 76.99,
       "rating": 4.5,
-      "reviews_count": 1220,
+      "reviews_count": 1219,
       "bought": "300+/mo",
       "specs": {
         "power": "Corded, 8.5 A",
@@ -286,12 +287,12 @@
         "cordless": false,
         "biscuits_included": true
       },
-      "verdict": "A budget joiner kit with an 8.5-amp motor, a dust bag and 110 biscuits in three sizes, rated 4.5 stars on 1,220 reviews.",
+      "verdict": "A budget joiner kit with an 8.5-amp motor, a dust bag and 110 biscuits in three sizes, rated 4.5 stars on 1,219 reviews.",
       "best_for": "Beginners who want everything in one box.",
       "skip_if": "You want the precision of a rack-and-pinion fence.",
       "pros": [
         "Biscuits included",
-        "1,220 reviews",
+        "1,219 reviews",
         "Low price"
       ],
       "cons": [
@@ -306,15 +307,15 @@
       "image": "https://m.media-amazon.com/images/I/81dqG+FEvwL._AC_SL1500_.jpg",
       "price_checked": "2026-12-12",
       "price": 57.99,
-      "rating": 4.6,
-      "reviews_count": 2546,
+      "rating": 4.5,
+      "reviews_count": 2550,
       "specs": {"power": "Corded, 8.5 A", "speed": "10,000 rpm", "fence": "Adjustable height and angle", "extras": "Preset stops for #0/#10/#20, case and biscuits"},
       "features": {"rack_pinion": false, "angle_fence": true, "dust_collection": false, "cordless": false, "biscuits_included": true},
       "verdict": "WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.",
       "best_for": "A first biscuit joiner for under $60.",
       "skip_if": "You want dust collection; the listing doesn't mention a bag or port.",
       "pros": [
-        "4.6 stars on 2,546 reviews",
+        "4.5 stars on 2,550 reviews",
         "Case and biscuits included",
         "Carbide-tipped 4-inch blade"
       ],

@@ -2,7 +2,7 @@
 
 Dual-action and rotary buffers for waxing, swirl removal and paint correction, ranked from live Amazon data.
 
-Data captured 2026-12-03 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-car-polishers.html  
 Data (JSON): https://toolboxtop10.com/corded-car-polishers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/corded-car-polishers.csv
 
 ## Quick answer
 
-Our top pick is the SPTA DAPSET-US at $102.44, rated 4.7 stars from 1,915 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the SPTA DAPSET-US at $102.44, rated 4.7 stars from 1,929 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1), $102.44, 4.7 stars (1,915 reviews). A complete beginner-friendly correction kit: a 6.5A dual-action polisher with electronic speed control and smooth start, eight pads in two sizes, coarse and fine compound, and a bag.
-- Best Budget: [WEN 10PMC](https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1), $31.50, 4.5 stars (3,443 reviews). A 10-inch waxer that covers big panels quickly, with three bonnets, a wash mitt and a storage case.
-- Money No Object: [Chemical Guys BUF503X](https://www.amazon.com/dp/B01BKT63XM?tag=toolboxtop10-20&linkCode=ll1), $214.99, 4.6 stars (6,425 reviews). A complete detailing kit: the TORQX 8 mm dual-action polisher plus the pads, polishes and compounds for compounding, polishing and finishing.
+- Best Overall: [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1), $102.44, 4.7 stars (1,929 reviews). A complete beginner-friendly correction kit: a 6.5A dual-action polisher with electronic speed control and smooth start, eight pads in two sizes, coarse and fine compound, and a bag.
+- Best Budget: [WEN 10PMC](https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1), $31.50, 4.5 stars (3,445 reviews). A 10-inch waxer that covers big panels quickly, with three bonnets, a wash mitt and a storage case.
+- Money No Object: [Chemical Guys BUF503X](https://www.amazon.com/dp/B01BKT63XM?tag=toolboxtop10-20&linkCode=ll1), $214.99, 4.6 stars (6,430 reviews). A complete detailing kit: the TORQX 8 mm dual-action polisher plus the pads, polishes and compounds for compounding, polishing and finishing.
 - Skip: ZOTA P702. A budget buffer that can't decide what kind of polisher it is. For the same $50, the AOBEN is a real dual-action polisher with 1,711 reviews at 4.5 stars.
 
 A car polisher spreads wax in minutes and, with the right pads and compound, removes swirls and light scratches that hand polishing can't. We ranked 10 best-sellers on rating, review volume and features (dual-action motion, variable speed, a soft start and a 2-year-plus warranty). The type matters most: dual-action (random orbital) polishers are hard to damage paint with and suit beginners; rotary buffers cut faster but can burn paint in inexperienced hands. Simple orbital waxers just apply and buff wax. They run from about $27 for WEN's 6-inch waxer to $215 for Chemical Guys' TORQX kit.
@@ -23,16 +23,16 @@ A car polisher spreads wax in minutes and, with the right pads and compound, rem
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1) | $102.44 | 4.7 | 1915 | 93 | Best Overall |
-| 2 | [DEWALT DWP849X](https://www.amazon.com/dp/B004W1WGIC?tag=toolboxtop10-20&linkCode=ll1) | $249.00 | 4.7 | 6936 | 91 |  |
-| 3 | [Chemical Guys BUF503X](https://www.amazon.com/dp/B01BKT63XM?tag=toolboxtop10-20&linkCode=ll1) | $214.99 | 4.6 | 6425 | 88 | Money No Object |
-| 4 | [AOBEN At-35001](https://www.amazon.com/dp/B0BM5VMBHC?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.5 | 1798 | 88 |  |
-| 5 | [LDHTHOPI 980W DA](https://www.amazon.com/dp/B0B5MMPQWX?tag=toolboxtop10-20&linkCode=ll1) | $53.86 | 4.3 | 483 | 86 |  |
-| 6 | [BLACK+DECKER WP900](https://www.amazon.com/dp/B000077CPT?tag=toolboxtop10-20&linkCode=ll1) | $71.99 | 4.4 | 10616 | 85 |  |
-| 7 | [AVID POWER Rotary 1200W](https://www.amazon.com/dp/B0DKHDHNF5?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 899 | 81 |  |
-| 8 | [LDHTHOPI 1600W rotary](https://www.amazon.com/dp/B0B4V9K7WV?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.2 | 3302 | 79 |  |
-| 9 | [WEN 10PMC](https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1) | $31.50 | 4.5 | 3443 | 76 | Best Budget |
-| 10 | [WEN 6010](https://www.amazon.com/dp/B0000AXOHT?tag=toolboxtop10-20&linkCode=ll1) | $26.50 | 4.4 | 7542 | 75 |  |
+| 1 | [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1) | $102.44 | 4.7 | 1929 | 93 | Best Overall |
+| 2 | [DEWALT DWP849X](https://www.amazon.com/dp/B004W1WGIC?tag=toolboxtop10-20&linkCode=ll1) | $249.00 | 4.7 | 6940 | 91 |  |
+| 3 | [Chemical Guys BUF503X](https://www.amazon.com/dp/B01BKT63XM?tag=toolboxtop10-20&linkCode=ll1) | $214.99 | 4.6 | 6430 | 88 | Money No Object |
+| 4 | [AOBEN At-35001](https://www.amazon.com/dp/B0BM5VMBHC?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.5 | 1823 | 88 |  |
+| 5 | [LDHTHOPI 980W DA](https://www.amazon.com/dp/B0B5MMPQWX?tag=toolboxtop10-20&linkCode=ll1) | $53.86 | 4.3 | 485 | 86 |  |
+| 6 | [BLACK+DECKER WP900](https://www.amazon.com/dp/B000077CPT?tag=toolboxtop10-20&linkCode=ll1) | $71.99 | 4.4 | 10615 | 85 |  |
+| 7 | [AVID POWER Rotary 1200W](https://www.amazon.com/dp/B0DKHDHNF5?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 902 | 81 |  |
+| 8 | [LDHTHOPI 1600W rotary](https://www.amazon.com/dp/B0B4V9K7WV?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.2 | 3315 | 79 |  |
+| 9 | [WEN 10PMC](https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1) | $31.50 | 4.5 | 3445 | 76 | Best Budget |
+| 10 | [WEN 6010](https://www.amazon.com/dp/B0000AXOHT?tag=toolboxtop10-20&linkCode=ll1) | $26.50 | 4.4 | 7546 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 SPTA 5-Inch 125mm Dual Action Random Orbital Car Polisher, Detailing Kit (DAPSET-US)
 
-Price $102.44, 4.7 stars from 1915 Amazon reviews, score 93. 1K+/mo.
+Price $102.44, 4.7 stars from 1929 Amazon reviews, score 93. 1K+/mo.
 
 A complete beginner-friendly correction kit: a 6.5A dual-action polisher with electronic speed control and smooth start, eight pads in two sizes, coarse and fine compound, and a bag.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/corded-car-polishers.html#B089N83CWF
 
 DEWALT Buffer Polisher, 7-in-9-in, 12 amp, Variable Speed Dial 0-3,500 RPM, Soft Start (DWP849X)
 
-Price $249.00, 4.7 stars from 6936 Amazon reviews, score 91. 400+/mo.
+Price $249.00, 4.7 stars from 6940 Amazon reviews, score 91. 400+/mo.
 
 The pro's rotary buffer: a 12A motor on ball bearings and precision-cut steel gears, a speed dial plus variable trigger, soft start, a wool ingestion shield and a 3-year warranty.
 
@@ -74,7 +74,7 @@ Best for: Experienced detailers doing heavy paint correction and boats.
 
 Pros:
 
-- 6,936 reviews at 4.7 stars
+- 6,940 reviews at 4.7 stars
 - Ball bearings, steel gears, soft start
 - 3-year warranty
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/corded-car-polishers.html#B004W1WGIC
 
 Chemical Guys TORQX Random Orbital Polisher Kit, 9-Piece (BUF503X)
 
-Price $214.99, 4.6 stars from 6425 Amazon reviews, score 88. 1K+/mo.
+Price $214.99, 4.6 stars from 6430 Amazon reviews, score 88. 1K+/mo.
 
 A complete detailing kit: the TORQX 8 mm dual-action polisher plus the pads, polishes and compounds for compounding, polishing and finishing.
 
@@ -102,7 +102,7 @@ Pros:
 
 - Complete 9-piece kit
 - 8 mm dual action
-- 6,425 reviews
+- 6,430 reviews
 
 Cons:
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/corded-car-polishers.html#B01BKT63XM
 
 AOBEN Car Buffer Polisher, 6 inch Dual Action, 6 Variable Speed 1000-4500rpm (At-35001)
 
-Price $44.99, 4.5 stars from 1798 Amazon reviews, score 88. 2K+/mo.
+Price $44.99, 4.5 stars from 1823 Amazon reviews, score 88. 2K+/mo.
 
 The best-selling polisher here: a 6-inch dual-action machine with six speeds, a detachable side or top handle and four pads, for about $50.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/corded-car-polishers.html#B0BM5VMBHC
 
 LDHTHOPI Dual Action Polisher, 980W 5/6 Inch, 9mm Random Orbital, 2800-5800 RPM
 
-Price $53.86, 4.3 stars from 483 Amazon reviews, score 86. 100+/mo.
+Price $53.86, 4.3 stars from 485 Amazon reviews, score 86. 100+/mo.
 
 A 9 mm-throw dual-action polisher with six speeds, D and side handles, and eight pads for 5- and 6-inch backing plates.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/corded-car-polishers.html#B0B5MMPQWX
 
 BLACK+DECKER 6" Buffer Polisher, Orbital Car Polisher with Wool and Foam Bonnets (WP900)
 
-Price $71.99, 4.4 stars from 10616 Amazon reviews, score 85. 50+/mo.
+Price $71.99, 4.4 stars from 10615 Amazon reviews, score 85. 50+/mo.
 
 The most-reviewed polisher here: a two-handled random-orbit waxer with a 10-foot cord, foam applicator and two bonnets, and a 2-year warranty.
 
@@ -178,7 +178,7 @@ Best for: Even wax coats with less fatigue.
 
 Pros:
 
-- 10,616 reviews
+- 10,615 reviews
 - Random orbit, two handles
 - 2-year warranty
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/corded-car-polishers.html#B000077CPT
 
 AVID POWER Car Rotary Buffer Polisher Waxer 1200W 6 Speeds, 4 x 6" Polish Pads
 
-Price $59.99, 4.4 stars from 899 Amazon reviews, score 81. 50+/mo.
+Price $59.99, 4.4 stars from 902 Amazon reviews, score 81. 50+/mo.
 
 A budget rotary with a 10A copper motor, six speeds, three grip positions and pads plus sanding papers.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/corded-car-polishers.html#B0DKHDHNF5
 
 LDHTHOPI Buffer Polisher, 1600W 7 Inch/6 Inch Rotary, 7 Variable Speed 1000-3500 RPM
 
-Price $64.99, 4.2 stars from 3302 Amazon reviews, score 79. 1K+/mo.
+Price $64.99, 4.2 stars from 3315 Amazon reviews, score 79. 1K+/mo.
 
 A popular budget rotary with seven speeds, three grip options and seven kinds of pads for compounding, polishing and waxing.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/corded-car-polishers.html#B0B4V9K7WV
 
 WEN 10PMC 10-Inch Waxer/Polisher in Case with Extra Bonnets
 
-Price $31.50, 4.5 stars from 3443 Amazon reviews, score 76. 500+/mo.
+Price $31.50, 4.5 stars from 3445 Amazon reviews, score 76. 500+/mo.
 
 A 10-inch waxer that covers big panels quickly, with three bonnets, a wash mitt and a storage case.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/corded-car-polishers.html#B0092K1F2Q
 
 WEN 6010 6-Inch Waxer/Polisher
 
-Price $26.50, 4.4 stars from 7542 Amazon reviews, score 75. 700+/mo.
+Price $26.50, 4.4 stars from 7546 Amazon reviews, score 75. 700+/mo.
 
 The cheapest way to wax a car: a light one- or two-hand waxer with applicator and terry bonnets.
 
@@ -283,7 +283,7 @@ Best for: Applying and buffing off wax.
 Pros:
 
 - $26.50
-- 7,542 reviews
+- 7,546 reviews
 - Light, palm-size
 
 Cons:
@@ -336,6 +336,7 @@ Yes. Polishers restore cloudy headlights with the right compound, and rotary buf
 
 ## What changed
 
+- 2026-12-12: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the LDHTHOPI 1600W rotary rose from $53.98 to $64.99.
 - 2026-12-04: Prices re-checked on 11 of 11 listings. Biggest price moves: the AOBEN At-35001 dropped from $49.99 to $44.99.
 - 2026-12-03: Prices, ratings and review counts re-checked on every listing. No price changes.

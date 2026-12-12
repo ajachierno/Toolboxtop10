@@ -6,8 +6,8 @@
  "slug": "wet-tile-saws",
  "title": "The 10 Best Wet Tile Saws",
  "subtitle": "7-inch tabletop, 10-inch sliding and handheld wet saws for ceramic, porcelain and stone, ranked from live Amazon data.",
- "intro": "A wet tile saw cuts ceramic, porcelain and stone cleanly with a water-cooled diamond blade that keeps dust down and the blade from overheating. We ranked 10 best-sellers on rating, review volume and features (a sliding cutting cart, capacity for 18-inch tile or larger, water containment and a stand). 7-inch tabletop saws handle backsplashes and bathroom floors; 10-inch sliding saws cut large-format porcelain and planks dead straight. They run from $79 for SKIL's 3540-02 to $1,456 for DEWALT's D36000S.",
- "data_captured": "2026-12-02",
+ "intro": "A wet tile saw cuts ceramic, porcelain and stone cleanly with a water-cooled diamond blade that keeps dust down and the blade from overheating. We ranked 10 best-sellers on rating, review volume and features (a sliding cutting cart, capacity for 18-inch tile or larger, water containment and a stand). 7-inch tabletop saws handle backsplashes and bathroom floors; 10-inch sliding saws cut large-format porcelain and planks dead straight. They run from $109 for SKIL's 3540-02 to $1,456 for DEWALT's D36000S.",
+ "data_captured": "2026-12-12",
  "audited": "2026-11-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -43,22 +43,12 @@
     "amazon_url": "https://www.amazon.com/dp/B000J0BG7W?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
-    "label": "Best Budget",
-    "asin": "B003HIWR08",
-    "name": "SKIL 3540-02",
-    "price": 79.0,
-    "rating": 4.4,
-    "reviews_count": 6505,
-    "reason": "The most-reviewed tile saw here by a wide margin: a 7-inch tabletop with a corrosion-resistant stainless steel top, a rip fence and miter gauge, a water reservoir and 0-45° bevels, for about $79.",
-    "amazon_url": "https://www.amazon.com/dp/B003HIWR08?tag=toolboxtop10-20&linkCode=ll1"
-   },
-   {
     "label": "Money No Object",
     "asin": "B08526D2PK",
     "name": "DEWALT D36000S",
     "price": 1456.25,
     "rating": 4.6,
-    "reviews_count": 441,
+    "reviews_count": 442,
     "reason": "Built for large-format porcelain: a 37-inch rip that handles 36 x 36-inch tile, an 8-1/2-inch crosscut for 8 x 48-inch planks, accurate to 1/32 inch over 30 inches, and still narrow enough to fit through a 30-inch door.",
     "amazon_url": "https://www.amazon.com/dp/B08526D2PK?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -74,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B000J0BG7W",
-  "best_budget": "B003HIWR08",
+  "best_budget": null,
   "money_no_object": "B08526D2PK"
  },
  "products": [
@@ -128,7 +118,7 @@
    "price": 1456.25,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 441,
+   "reviews_count": 442,
    "score": 96,
    "award": "Money No Object",
    "best_for": "Large-format tile and planks.",
@@ -169,7 +159,7 @@
    "price": 829.9,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 109,
+   "reviews_count": 112,
    "score": 88,
    "award": null,
    "best_for": "A 10-inch sliding saw if you won't pay for DEWALT.",
@@ -210,7 +200,7 @@
    "price": 269.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1600,
+   "reviews_count": 1601,
    "score": 85,
    "award": null,
    "best_for": "Straighter cuts and jobsite toughness on a mid budget.",
@@ -248,7 +238,7 @@
    "name": "Makita XCC01Z 18V LXT Brushless Cordless 5\" Wet/Dry Masonry Saw, Tool Only",
    "brand": "Makita",
    "model": "XCC01Z",
-   "price": 236.9,
+   "price": 272.45,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 170,
@@ -264,7 +254,7 @@
    ],
    "cons": [
     "Tool only",
-    "$236.90"
+    "$272.45"
    ],
    "specs": {
     "type": "Cordless handheld wet/dry",
@@ -289,10 +279,10 @@
    "name": "Skil 3550-02 7-Inch Wet Tile Saw with HydroLock Water Containment System",
    "brand": "SKIL",
    "model": "3550-02",
-   "price": 139.0,
+   "price": 148.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1861,
+   "reviews_count": 1862,
    "score": 83,
    "award": null,
    "best_for": "Indoor cutting where splash matters, and 18-inch tile.",
@@ -305,7 +295,7 @@
    ],
    "cons": [
     "4.2 stars",
-    "$139.00"
+    "$148"
    ],
    "specs": {
     "type": "7 in tabletop",
@@ -330,10 +320,10 @@
    "name": "DEWALT Wet Tile Saw, Masonry, 4-3/8-Inch (DWC860W)",
    "brand": "DEWALT",
    "model": "DWC860W",
-   "price": 169.99,
+   "price": 170.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1294,
+   "reviews_count": 1297,
    "score": 80,
    "award": null,
    "best_for": "Notches, installed tile, granite and countertops.",
@@ -371,17 +361,17 @@
    "name": "SKIL 7-Inch Wet Tile Saw (3540-02)",
    "brand": "SKIL",
    "model": "3540-02",
-   "price": 79.0,
+   "price": 109.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 6505,
+   "reviews_count": 6508,
    "score": 75,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Bathrooms, backsplashes and 12-inch floor tile.",
    "bought_last_month": null,
-   "verdict": "The most-reviewed tile saw here by a wide margin: a 7-inch tabletop with a corrosion-resistant stainless steel top, a rip fence and miter gauge, a water reservoir and 0-45° bevels, for about $79.",
+   "verdict": "The most-reviewed tile saw here by a wide margin: a 7-inch tabletop with a corrosion-resistant stainless steel top, a rip fence and miter gauge, a water reservoir and 0-45° bevels, for about $109.",
    "pros": [
-    "6,505 reviews at 4.4 stars",
+    "6,508 reviews at 4.4 stars",
     "Stainless steel top",
     "Rip fence, miter gauge, 45° bevel"
    ],
@@ -412,10 +402,10 @@
    "name": "RYOBI TC401 12 Amp 4 in. Blade Corded Wet Tile Saw",
    "brand": "RYOBI",
    "model": "TC401",
-   "price": 115.95,
+   "price": 113.95,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 438,
+   "reviews_count": 439,
    "score": 74,
    "award": null,
    "best_for": "Small ceramic and porcelain trims where a 7-inch saw is more than you need.",
@@ -423,7 +413,7 @@
    "verdict": "A small 12-amp RYOBI wet saw with a 4-inch blade, at 9.3 lb the lightest corded saw here. It suits trimming wall tile and small floor jobs.",
    "pros": [
     "12-amp motor for a 4-inch blade",
-    "4.3 stars from 438 reviews",
+    "4.3 stars from 439 reviews",
     "9.3 lb, easy to carry and store"
    ],
    "cons": [
@@ -457,7 +447,7 @@
    "price": 113.9,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 109,
+   "reviews_count": 112,
    "score": 72,
    "award": null,
    "best_for": "One small tiling job on a budget.",
@@ -469,7 +459,7 @@
     "Reset safety switch"
    ],
    "cons": [
-    "109 reviews",
+    "112 reviews",
     "4.1 stars"
    ],
    "specs": {
@@ -536,6 +526,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the SKIL 3540-02 rose from $79 to $109; the Makita XCC01Z rose from $236.90 to $272.45."
+  },
   {
    "date": "2026-12-02",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Makita XCC01Z dropped from $284 to $236.90."

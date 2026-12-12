@@ -2,7 +2,7 @@
 
 Compact, 14-inch and long-handled bolt cutters for wire, chain and bolts, ranked from live Amazon data.
 
-Data captured 2026-12-03 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/bolt-cutters.html  
 Data (JSON): https://toolboxtop10.com/bolt-cutters.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/bolt-cutters.csv
 
 ## Quick answer
 
-Our top pick is the RIDGID 14223 at $153.64, rated 4.7 stars from 162 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the RIDGID 14223 at $154.25, rated 4.7 stars from 162 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [RIDGID 14223](https://www.amazon.com/dp/B00140X8W2?tag=toolboxtop10-20&linkCode=ll1), $153.64, 4.7 stars (162 reviews). A pro-grade 24-inch RIDGID with hardened alloy jaws, an internal cam that keeps blades aligned, and ratings for soft, medium and hard metal.
-- Best Budget: [WORKPRO W017004A](https://www.amazon.com/dp/B015W3BAW6?tag=toolboxtop10-20&linkCode=ll1), $16.34, 4.4 stars (14,657 reviews). The best-selling bolt cutter here: a 14-inch cutter with forged Cr-Mo jaws and rubber grips that handles wire, chain and small bolts for under $20.
+- Best Overall: [RIDGID 14223](https://www.amazon.com/dp/B00140X8W2?tag=toolboxtop10-20&linkCode=ll1), $154.25, 4.7 stars (162 reviews). A pro-grade 24-inch RIDGID with hardened alloy jaws, an internal cam that keeps blades aligned, and ratings for soft, medium and hard metal.
+- Best Budget: [WORKPRO W017004A](https://www.amazon.com/dp/B015W3BAW6?tag=toolboxtop10-20&linkCode=ll1), $16.34, 4.4 stars (14,676 reviews). The best-selling bolt cutter here: a 14-inch cutter with forged Cr-Mo jaws and rubber grips that handles wire, chain and small bolts for under $20.
 - Skip: GRENPRO GRENPRO-071366. A 14-inch cutter marketed as ideal for padlocks, though its own listing limits it to 4 mm on hard steel.
 
 Bolt cutters use compound leverage to cut wire, chain, bolts and rod that would defeat snips or a hacksaw. We ranked 10 best-sellers from KNIPEX, RIDGID, Klein Tools, WORKPRO, STEELMAN and value brands on rating, review volume and features (a rating for hard metal, adjustable jaws, cushioned grips and multi-cutter sets).
@@ -22,16 +22,16 @@ Bolt cutters use compound leverage to cut wire, chain, bolts and rod that would 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [RIDGID 14223](https://www.amazon.com/dp/B00140X8W2?tag=toolboxtop10-20&linkCode=ll1) | $153.64 | 4.7 | 162 | 92 | Best Overall |
-| 2 | [SHALL SH206006AE](https://www.amazon.com/dp/B0DFY2DTQH?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.6 | 1432 | 90 |  |
-| 3 | [SPENDINS 30-inch](https://www.amazon.com/dp/B0C693Z9Z2?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.3 | 475 | 90 |  |
-| 4 | [Klein Tools 63314](https://www.amazon.com/dp/B0042T5X20?tag=toolboxtop10-20&linkCode=ll1) | $49.62 | 4.8 | 164 | 88 |  |
-| 5 | [WORKPRO W017004A](https://www.amazon.com/dp/B015W3BAW6?tag=toolboxtop10-20&linkCode=ll1) | $16.34 | 4.4 | 14657 | 86 | Best Budget |
-| 6 | [WORKPRO 18-inch](https://www.amazon.com/dp/B09YH5T9DV?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.5 | 788 | 86 |  |
+| 1 | [RIDGID 14223](https://www.amazon.com/dp/B00140X8W2?tag=toolboxtop10-20&linkCode=ll1) | $154.25 | 4.7 | 162 | 92 | Best Overall |
+| 2 | [SHALL SH206006AE](https://www.amazon.com/dp/B0DFY2DTQH?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.6 | 1444 | 90 |  |
+| 3 | [SPENDINS 30-inch](https://www.amazon.com/dp/B0C693Z9Z2?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.3 | 483 | 90 |  |
+| 4 | [Klein Tools 63314](https://www.amazon.com/dp/B0042T5X20?tag=toolboxtop10-20&linkCode=ll1) | $49.62 | 4.8 | 166 | 88 |  |
+| 5 | [WORKPRO W017004A](https://www.amazon.com/dp/B015W3BAW6?tag=toolboxtop10-20&linkCode=ll1) | $16.34 | 4.4 | 14676 | 86 | Best Budget |
+| 6 | [WORKPRO 18-inch](https://www.amazon.com/dp/B09YH5T9DV?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.5 | 816 | 86 |  |
 | 7 | [STEELMAN 24-inch folding](https://www.amazon.com/dp/B01HJL3N2O?tag=toolboxtop10-20&linkCode=ll1) | $59.50 | 4.5 | 149 | 85 |  |
-| 8 | [KNIPEX 71 01 250](https://www.amazon.com/dp/B01N74RCAA?tag=toolboxtop10-20&linkCode=ll1) | $66.20 | 4.8 | 4324 | 84 |  |
-| 9 | [ValueMax V001304AE](https://www.amazon.com/dp/B0BQVN99DY?tag=toolboxtop10-20&linkCode=ll1) | $18.80 | 4.5 | 501 | 80 |  |
-| 10 | [KNIPEX 71 01 200](https://www.amazon.com/dp/B000SOSC4Y?tag=toolboxtop10-20&linkCode=ll1) | $50.50 | 4.8 | 4324 | 78 |  |
+| 8 | [KNIPEX 71 01 250](https://www.amazon.com/dp/B01N74RCAA?tag=toolboxtop10-20&linkCode=ll1) | $66.20 | 4.8 | 4333 | 84 |  |
+| 9 | [ValueMax V001304AE](https://www.amazon.com/dp/B0BQVN99DY?tag=toolboxtop10-20&linkCode=ll1) | $18.80 | 4.5 | 511 | 80 |  |
+| 10 | [KNIPEX 71 01 200](https://www.amazon.com/dp/B000SOSC4Y?tag=toolboxtop10-20&linkCode=ll1) | $50.50 | 4.8 | 4333 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 RIDGID 14223 Model S24 Heavy-Duty Bolt Cutter, 24-Inch
 
-Price $153.64, 4.7 stars from 162 Amazon reviews, score 92.
+Price $154.25, 4.7 stars from 162 Amazon reviews, score 92.
 
 A pro-grade 24-inch RIDGID with hardened alloy jaws, an internal cam that keeps blades aligned, and ratings for soft, medium and hard metal.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/bolt-cutters.html#B00140X8W2
 
 SHALL 3-Piece Bolt Cutter Set: 14-Inch, 8-Inch Mini and 8-Inch Wire Rope Cutter (SH206006AE)
 
-Price $25.99, 4.6 stars from 1432 Amazon reviews, score 90. 300+/mo.
+Price $25.99, 4.6 stars from 1444 Amazon reviews, score 90. 300+/mo.
 
 A three-cutter set with adjustment screws on the jaws and handle locks on the small cutters, rated 4.6 stars.
 
@@ -75,7 +75,7 @@ Pros:
 
 - 3 cutters
 - Adjustable jaws
-- 4.6 stars; 1,432 reviews
+- 4.6 stars; 1,444 reviews
 
 Cons:
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/bolt-cutters.html#B0DFY2DTQH
 
 SPENDINS 30-Inch Bolt Cutter with Drop-Forged Cr-Mo Alloy Steel Blades
 
-Price $39.99, 4.3 stars from 475 Amazon reviews, score 90. 200+/mo.
+Price $39.99, 4.3 stars from 483 Amazon reviews, score 90. 200+/mo.
 
 A 30-inch cutter that cuts up to 1/2-inch soft rod, the most capacity here, for about $40.
 
@@ -116,7 +116,7 @@ Review: https://toolboxtop10.com/bolt-cutters.html#B0C693Z9Z2
 
 Klein Tools 63314 Bolt Cutter, 14-Inch, Steel Handle
 
-Price $49.62, 4.8 stars from 164 Amazon reviews, score 88. 100+/mo.
+Price $49.62, 4.8 stars from 166 Amazon reviews, score 88. 50+/mo.
 
 Klein's 14-inch center-cut bolt cutter with precision-ground forged jaws rated for soft, medium and hard metal, rated 4.8 stars.
 
@@ -130,7 +130,7 @@ Pros:
 
 Cons:
 
-- Only 164 reviews
+- Only 166 reviews
 - Costs over twice the WORKPRO
 
 Specs: length: 14 in; capacity: 5/16 in soft and medium; 3/16 in hard; jaws: Forged alloy tool steel, center-cut; extras: Vinyl grips with flat ends for 90° cuts
@@ -142,7 +142,7 @@ Review: https://toolboxtop10.com/bolt-cutters.html#B0042T5X20
 
 WORKPRO 14-Inch Bolt Cutter, Bi-Material Handle with Soft Rubber Grip (W017004A)
 
-Price $16.34, 4.4 stars from 14657 Amazon reviews, score 86. 2K+/mo.
+Price $16.34, 4.4 stars from 14676 Amazon reviews, score 86. 2K+/mo.
 
 The best-selling bolt cutter here: a 14-inch cutter with forged Cr-Mo jaws and rubber grips that handles wire, chain and small bolts for under $20.
 
@@ -168,7 +168,7 @@ Review: https://toolboxtop10.com/bolt-cutters.html#B015W3BAW6
 
 WORKPRO 18-Inch Heavy Duty Bolt Cutter, Chrome Molybdenum Steel Blade, Soft Rubber Grip
 
-Price $20.99, 4.5 stars from 788 Amazon reviews, score 86. 300+/mo.
+Price $20.99, 4.5 stars from 816 Amazon reviews, score 86. 300+/mo.
 
 The 18-inch version with more leverage and capacity, still for about $21.
 
@@ -218,7 +218,7 @@ Review: https://toolboxtop10.com/bolt-cutters.html#B01HJL3N2O
 
 KNIPEX CoBolt Compact Bolt Cutter, 10-Inch (71 01 250)
 
-Price $66.20, 4.8 stars from 4324 Amazon reviews, score 84. 300+/mo.
+Price $66.20, 4.8 stars from 4333 Amazon reviews, score 84. 300+/mo.
 
 The 10-inch CoBolt, which KNIPEX says needs 60% less hand force, cuts hard wire up to 4 mm and has a notch for gripping and pulling nails.
 
@@ -243,7 +243,7 @@ Review: https://toolboxtop10.com/bolt-cutters.html#B01N74RCAA
 
 ValueMax 3-Piece Bolt Cutter Set: 14-Inch and 8-Inch Bolt Cutters plus 8-Inch Cable Cutter (V001304AE)
 
-Price $18.80, 4.5 stars from 501 Amazon reviews, score 80. 300+/mo.
+Price $18.80, 4.5 stars from 511 Amazon reviews, score 80. 200+/mo.
 
 A 14-inch bolt cutter, an 8-inch mini cutter and an 8-inch cable cutter in a bag, for about $21.
 
@@ -268,15 +268,15 @@ Review: https://toolboxtop10.com/bolt-cutters.html#B0BQVN99DY
 
 KNIPEX CoBolt Compact Bolt Cutter, 8-Inch (71 01 200)
 
-Price $50.50, 4.8 stars from 4324 Amazon reviews, score 78. 800+/mo.
+Price $50.50, 4.8 stars from 4333 Amazon reviews, score 78. 900+/mo.
 
-KNIPEX's compact CoBolt: an 8-inch plier-size bolt cutter with induction-hardened blades and 4,324 reviews at 4.8 stars.
+KNIPEX's compact CoBolt: an 8-inch plier-size bolt cutter with induction-hardened blades and 4,333 reviews at 4.8 stars.
 
 Best for: Tradespeople who want bolt cutter power in a tool pouch.
 
 Pros:
 
-- 4.8 stars; 4,324 reviews
+- 4.8 stars; 4,333 reviews
 - 900+ sold last month
 - Pocket size
 
@@ -330,6 +330,7 @@ As blades wear, adjustment bolts or a cam bring them back together so they cut c
 
 ## What changed
 
+- 2026-12-12: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the ValueMax V001304AE dropped from $22.18 to $18.80.
 - 2026-12-03: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the SPENDINS 30-inch rose from $31.99 to $39.99; the GRENPRO GRENPRO-071366 rose from $15.24 to $18.39.

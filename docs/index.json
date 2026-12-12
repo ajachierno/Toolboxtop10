@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "products_json": "https://toolboxtop10.com/products.json",
@@ -401,7 +401,7 @@
    "title": "The 10 Best Benchtop Jointers",
    "url": "https://toolboxtop10.com/benchtop-jointers.html",
    "json": "https://toolboxtop10.com/benchtop-jointers.json",
-   "data_captured": "2026-12-02",
+   "data_captured": "2026-12-12",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -450,7 +450,7 @@
    "title": "The 10 Best Biscuit Joiners",
    "url": "https://toolboxtop10.com/biscuit-joiners.html",
    "json": "https://toolboxtop10.com/biscuit-joiners.json",
-   "data_captured": "2026-12-03",
+   "data_captured": "2026-12-12",
    "audited": "2026-11-13",
    "products": 10,
    "best_overall": {
@@ -477,13 +477,13 @@
    "title": "The 10 Best Bolt Cutters",
    "url": "https://toolboxtop10.com/bolt-cutters.html",
    "json": "https://toolboxtop10.com/bolt-cutters.json",
-   "data_captured": "2026-12-03",
+   "data_captured": "2026-12-12",
    "audited": "2026-11-09",
    "products": 10,
    "best_overall": {
     "asin": "B00140X8W2",
     "name": "RIDGID 14223",
-    "price": 153.64,
+    "price": 154.25,
     "amazon_url": "https://www.amazon.com/dp/B00140X8W2?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -526,7 +526,7 @@
    "title": "The 10 Best Car Lifts for Home Garages",
    "url": "https://toolboxtop10.com/car-lifts.html",
    "json": "https://toolboxtop10.com/car-lifts.json",
-   "data_captured": "2026-12-03",
+   "data_captured": "2026-12-12",
    "audited": "2026-11-01",
    "products": 10,
    "best_overall": {
@@ -548,7 +548,7 @@
    "title": "The 10 Best Car Ramps",
    "url": "https://toolboxtop10.com/car-ramps.html",
    "json": "https://toolboxtop10.com/car-ramps.json",
-   "data_captured": "2026-12-03",
+   "data_captured": "2026-12-12",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -575,7 +575,7 @@
    "title": "The 10 Best Chalk Lines",
    "url": "https://toolboxtop10.com/chalk-lines.html",
    "json": "https://toolboxtop10.com/chalk-lines.json",
-   "data_captured": "2026-12-03",
+   "data_captured": "2026-12-12",
    "audited": "2026-11-27",
    "products": 10,
    "best_overall": {
@@ -597,7 +597,7 @@
    "title": "The 10 Best Claw Hammers",
    "url": "https://toolboxtop10.com/claw-hammers.html",
    "json": "https://toolboxtop10.com/claw-hammers.json",
-   "data_captured": "2026-12-03",
+   "data_captured": "2026-12-12",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -624,7 +624,7 @@
    "title": "The 10 Best Combination Wrench Sets",
    "url": "https://toolboxtop10.com/combination-wrench-sets.html",
    "json": "https://toolboxtop10.com/combination-wrench-sets.json",
-   "data_captured": "2026-12-03",
+   "data_captured": "2026-12-12",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -673,7 +673,7 @@
    "title": "The 10 Best Corded Belt Sanders",
    "url": "https://toolboxtop10.com/corded-belt-sanders.html",
    "json": "https://toolboxtop10.com/corded-belt-sanders.json",
-   "data_captured": "2026-12-03",
+   "data_captured": "2026-12-12",
    "audited": "2026-11-16",
    "products": 10,
    "best_overall": {
@@ -691,7 +691,7 @@
    "money_no_object": {
     "asin": "B000056NOA",
     "name": "Makita 9404",
-    "price": 390.0,
+    "price": 390.7,
     "amazon_url": "https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -700,7 +700,7 @@
    "title": "The 10 Best Corded Car Polishers",
    "url": "https://toolboxtop10.com/corded-car-polishers.html",
    "json": "https://toolboxtop10.com/corded-car-polishers.json",
-   "data_captured": "2026-12-03",
+   "data_captured": "2026-12-12",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -727,7 +727,7 @@
    "title": "The 10 Best Corded Chainsaws",
    "url": "https://toolboxtop10.com/corded-chainsaws.html",
    "json": "https://toolboxtop10.com/corded-chainsaws.json",
-   "data_captured": "2026-12-03",
+   "data_captured": "2026-12-12",
    "audited": "2026-10-25",
    "products": 10,
    "best_overall": {
@@ -781,7 +781,7 @@
    "title": "The 10 Best Corded Detail Sanders",
    "url": "https://toolboxtop10.com/corded-detail-sanders.html",
    "json": "https://toolboxtop10.com/corded-detail-sanders.json",
-   "data_captured": "2026-12-03",
+   "data_captured": "2026-12-12",
    "audited": "2026-11-02",
    "products": 10,
    "best_overall": {
@@ -803,13 +803,13 @@
    "title": "The 10 Best Corded Die Grinders",
    "url": "https://toolboxtop10.com/corded-die-grinders.html",
    "json": "https://toolboxtop10.com/corded-die-grinders.json",
-   "data_captured": "2026-12-03",
+   "data_captured": "2026-12-12",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
     "asin": "B00P888CCM",
     "name": "DEWALT DWE4887",
-    "price": 158.33,
+    "price": 159.33,
     "amazon_url": "https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -1283,7 +1283,7 @@
    "title": "The 10 Best Cordless Angle Grinders",
    "url": "https://toolboxtop10.com/cordless-angle-grinders.html",
    "json": "https://toolboxtop10.com/cordless-angle-grinders.json",
-   "data_captured": "2026-12-02",
+   "data_captured": "2026-12-12",
    "audited": "2026-12-02",
    "products": 10,
    "best_overall": {
@@ -1594,7 +1594,7 @@
    "title": "The 10 Best Cordless Hammer Drills",
    "url": "https://toolboxtop10.com/cordless-hammer-drills.html",
    "json": "https://toolboxtop10.com/cordless-hammer-drills.json",
-   "data_captured": "2026-12-02",
+   "data_captured": "2026-12-12",
    "audited": "2026-12-02",
    "products": 10,
    "best_overall": {
@@ -1612,7 +1612,7 @@
    "money_no_object": {
     "asin": "B01DR90MM6",
     "name": "DEWALT DCD996B",
-    "price": 209.0,
+    "price": 235.49,
     "amazon_url": "https://www.amazon.com/dp/B01DR90MM6?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -3418,7 +3418,7 @@
    "title": "The 10 Best Outlet Testers",
    "url": "https://toolboxtop10.com/outlet-testers.html",
    "json": "https://toolboxtop10.com/outlet-testers.json",
-   "data_captured": "2026-12-02",
+   "data_captured": "2026-12-12",
    "audited": "2026-12-02",
    "products": 10,
    "best_overall": {
@@ -4141,7 +4141,7 @@
    "title": "The 10 Best Tool Backpacks",
    "url": "https://toolboxtop10.com/tool-backpacks.html",
    "json": "https://toolboxtop10.com/tool-backpacks.json",
-   "data_captured": "2026-12-02",
+   "data_captured": "2026-12-12",
    "audited": "2026-11-09",
    "products": 10,
    "best_overall": {
@@ -4222,7 +4222,7 @@
    "title": "The 10 Best Torque Wrenches",
    "url": "https://toolboxtop10.com/torque-wrenches.html",
    "json": "https://toolboxtop10.com/torque-wrenches.json",
-   "data_captured": "2026-12-02",
+   "data_captured": "2026-12-12",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -4271,19 +4271,19 @@
    "title": "The 10 Best Transmission Jacks",
    "url": "https://toolboxtop10.com/transmission-jacks.html",
    "json": "https://toolboxtop10.com/transmission-jacks.json",
-   "data_captured": "2026-12-02",
+   "data_captured": "2026-12-12",
    "audited": "2026-11-08",
    "products": 10,
    "best_overall": {
     "asin": "B0082LTO10",
     "name": "Sunex Tools 7796",
-    "price": 1266.22,
+    "price": 1266.2,
     "amazon_url": "https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
     "asin": "B0GPPRRBNN",
     "name": "Garvee 450 lb Low Profile",
-    "price": 98.99,
+    "price": 93.99,
     "amazon_url": "https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1"
    },
    "money_no_object": null
@@ -4315,7 +4315,7 @@
    "title": "The 10 Best Wet Tile Saws",
    "url": "https://toolboxtop10.com/wet-tile-saws.html",
    "json": "https://toolboxtop10.com/wet-tile-saws.json",
-   "data_captured": "2026-12-02",
+   "data_captured": "2026-12-12",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -4324,12 +4324,7 @@
     "price": 999.0,
     "amazon_url": "https://www.amazon.com/dp/B000J0BG7W?tag=toolboxtop10-20&linkCode=ll1"
    },
-   "best_budget": {
-    "asin": "B003HIWR08",
-    "name": "SKIL 3540-02",
-    "price": 79.0,
-    "amazon_url": "https://www.amazon.com/dp/B003HIWR08?tag=toolboxtop10-20&linkCode=ll1"
-   },
+   "best_budget": null,
    "money_no_object": {
     "asin": "B08526D2PK",
     "name": "DEWALT D36000S",
@@ -4342,7 +4337,7 @@
    "title": "The 10 Best Wheel Balancers",
    "url": "https://toolboxtop10.com/wheel-balancers.html",
    "json": "https://toolboxtop10.com/wheel-balancers.json",
-   "data_captured": "2026-12-02",
+   "data_captured": "2026-12-12",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -4386,7 +4381,7 @@
    "title": "The 10 Best Wire Strippers",
    "url": "https://toolboxtop10.com/wire-strippers.html",
    "json": "https://toolboxtop10.com/wire-strippers.json",
-   "data_captured": "2026-12-02",
+   "data_captured": "2026-12-12",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -4413,7 +4408,7 @@
    "title": "The 10 Best Wood Chisel Sets",
    "url": "https://toolboxtop10.com/wood-chisel-sets.html",
    "json": "https://toolboxtop10.com/wood-chisel-sets.json",
-   "data_captured": "2026-12-02",
+   "data_captured": "2026-12-12",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -4431,7 +4426,7 @@
    "money_no_object": {
     "asin": "B0165WKKY2",
     "name": "Narex 853053",
-    "price": 104.36,
+    "price": 104.35,
     "amazon_url": "https://www.amazon.com/dp/B0165WKKY2?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -4440,7 +4435,7 @@
    "title": "The 10 Best Wood Lathes",
    "url": "https://toolboxtop10.com/wood-lathes.html",
    "json": "https://toolboxtop10.com/wood-lathes.json",
-   "data_captured": "2026-12-02",
+   "data_captured": "2026-12-12",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {

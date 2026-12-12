@@ -2,7 +2,7 @@
 
 SAE and metric combination wrench sets for home, garage and auto work, ranked from live Amazon data.
 
-Data captured 2026-12-03 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/combination-wrench-sets.html  
 Data (JSON): https://toolboxtop10.com/combination-wrench-sets.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/combination-wrench-sets.csv
 
 ## Quick answer
 
-Our top pick is the EFFICERE MA-24PC-MULTI-COMBO-ES at $24.95, rated 4.6 stars from 7,386 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the EFFICERE MA-24PC-MULTI-COMBO-ES at $24.95, rated 4.6 stars from 7,393 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [EFFICERE MA-24PC-MULTI-COMBO-ES](https://www.amazon.com/dp/B0745LSPRD?tag=toolboxtop10-20&linkCode=ll1), $24.95, 4.6 stars (7,386 reviews). The best-selling and most-reviewed set here: 24 drop-forged chrome vanadium wrenches in SAE and metric, raised-panel bodies, a heavy-duty roll pouch and a lifetime guarantee, for very little money.
-- Best Budget: [CRAFTSMAN CMMT21085](https://www.amazon.com/dp/B09D951XQ9?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.7 stars (889 reviews). A small, cheap CRAFTSMAN SAE set with full polish chrome, 12-point box ends and a pouch, for a kitchen drawer or a bike bag.
+- Best Overall: [EFFICERE MA-24PC-MULTI-COMBO-ES](https://www.amazon.com/dp/B0745LSPRD?tag=toolboxtop10-20&linkCode=ll1), $24.95, 4.6 stars (7,393 reviews). The best-selling and most-reviewed set here: 24 drop-forged chrome vanadium wrenches in SAE and metric, raised-panel bodies, a heavy-duty roll pouch and a lifetime guarantee, for very little money.
+- Best Budget: [CRAFTSMAN CMMT21085](https://www.amazon.com/dp/B09D951XQ9?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.7 stars (895 reviews). A small, cheap CRAFTSMAN SAE set with full polish chrome, 12-point box ends and a pouch, for a kitchen drawer or a bike bag.
 - Money No Object: [GEARWRENCH 81919](https://www.amazon.com/dp/B00H2W7LVK?tag=toolboxtop10-20&linkCode=ll1), $263.33, 4.6 stars (1,276 reviews). A pro master set with 44 long-pattern wrenches whose box ends grip the flats of the fastener (off-corner loading) to reduce rounding.
 - Skip: VEVOR L0044BGY. You can't tell from the listing whether you're getting 44 wrenches or 25.
 
@@ -23,16 +23,16 @@ A combination wrench has an open end on one side and a closed box end on the oth
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [EFFICERE MA-24PC-MULTI-COMBO-ES](https://www.amazon.com/dp/B0745LSPRD?tag=toolboxtop10-20&linkCode=ll1) | $24.95 | 4.6 | 7386 | 92 | Best Overall |
-| 2 | [SEDY 81061](https://www.amazon.com/dp/B0D9VM25JD?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.7 | 285 | 88 |  |
-| 3 | [HORUSDY 26-Piece](https://www.amazon.com/dp/B09BYWBHRT?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.6 | 1428 | 87 |  |
-| 4 | [CRAFTSMAN CMMT12080](https://www.amazon.com/dp/B07KH6F8WL?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.6 | 680 | 87 |  |
-| 5 | [VEVOR L0032BGY](https://www.amazon.com/dp/B0GHBX2G91?tag=toolboxtop10-20&linkCode=ll1) | $45.90 | 4.6 | 581 | 87 |  |
-| 6 | [EFFICERE WR-009](https://www.amazon.com/dp/B07Y7ZTDMM?tag=toolboxtop10-20&linkCode=ll1) | $24.95 | 4.7 | 4126 | 86 |  |
+| 1 | [EFFICERE MA-24PC-MULTI-COMBO-ES](https://www.amazon.com/dp/B0745LSPRD?tag=toolboxtop10-20&linkCode=ll1) | $24.95 | 4.6 | 7393 | 92 | Best Overall |
+| 2 | [SEDY 81061](https://www.amazon.com/dp/B0D9VM25JD?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.7 | 293 | 88 |  |
+| 3 | [HORUSDY 26-Piece](https://www.amazon.com/dp/B09BYWBHRT?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.6 | 1437 | 87 |  |
+| 4 | [CRAFTSMAN CMMT12080](https://www.amazon.com/dp/B07KH6F8WL?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.6 | 681 | 87 |  |
+| 5 | [VEVOR L0032BGY](https://www.amazon.com/dp/B0GHBX2G91?tag=toolboxtop10-20&linkCode=ll1) | $45.90 | 4.6 | 628 | 87 |  |
+| 6 | [EFFICERE WR-009](https://www.amazon.com/dp/B07Y7ZTDMM?tag=toolboxtop10-20&linkCode=ll1) | $24.95 | 4.7 | 4129 | 86 |  |
 | 7 | [GEARWRENCH 81919](https://www.amazon.com/dp/B00H2W7LVK?tag=toolboxtop10-20&linkCode=ll1) | $263.33 | 4.6 | 1276 | 86 | Money No Object |
 | 8 | [TEKTON WCB91202](https://www.amazon.com/dp/B08FSGSNYQ?tag=toolboxtop10-20&linkCode=ll1) | $115.00 | 4.8 | 315 | 83 |  |
-| 9 | [NEIKO 03574A](https://www.amazon.com/dp/B0013VBIXS?tag=toolboxtop10-20&linkCode=ll1) | $44.19 | 4.7 | 1709 | 82 |  |
-| 10 | [CRAFTSMAN CMMT21085](https://www.amazon.com/dp/B09D951XQ9?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.7 | 889 | 82 | Best Budget |
+| 9 | [NEIKO 03574A](https://www.amazon.com/dp/B0013VBIXS?tag=toolboxtop10-20&linkCode=ll1) | $44.19 | 4.7 | 1712 | 82 |  |
+| 10 | [CRAFTSMAN CMMT21085](https://www.amazon.com/dp/B09D951XQ9?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.7 | 895 | 82 | Best Budget |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 EFFICERE 24-Piece Master Combination Wrench Set with Roll-up Pouch, SAE 1/4" to 1", Metric 8mm to 24mm
 
-Price $24.95, 4.6 stars from 7386 Amazon reviews, score 92. 800+/mo.
+Price $24.95, 4.6 stars from 7393 Amazon reviews, score 92. 700+/mo.
 
 The best-selling and most-reviewed set here: 24 drop-forged chrome vanadium wrenches in SAE and metric, raised-panel bodies, a heavy-duty roll pouch and a lifetime guarantee, for very little money.
 
@@ -48,7 +48,7 @@ Best for: A first wrench set for home, car and bike work.
 
 Pros:
 
-- 7,386 reviews; 1,000+ sold last month
+- 7,393 reviews; 1,000+ sold last month
 - SAE and metric
 - Lifetime guarantee
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/combination-wrench-sets.html#B0745LSPRD
 
 SEDY 30-Piece SAE and Metric Combination Wrench Set with Storage Rack, 12 Point
 
-Price $49.99, 4.7 stars from 285 Amazon reviews, score 88. 700+/mo.
+Price $49.99, 4.7 stars from 293 Amazon reviews, score 88. 800+/mo.
 
 A 30-piece SAE and metric set with laser-etched sizes and a folding storage rack with grippers that hold each wrench in place.
 
@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- 285 reviews
+- 293 reviews
 - No warranty listed
 
 Specs: pieces: 30; sizes: SAE 1/4-1 in plus metric; box end: 12-point, 15° offset; storage type: Folding storage rack; finish: Powder coated, laser-etched sizes
@@ -92,15 +92,15 @@ Review: https://toolboxtop10.com/combination-wrench-sets.html#B0D9VM25JD
 
 HORUSDY 26-Piece Combination Wrench Set with Roll-up Pouch, SAE 1/4"-1" and Metric
 
-Price $26.99, 4.6 stars from 1428 Amazon reviews, score 87. 700+/mo.
+Price $26.99, 4.6 stars from 1437 Amazon reviews, score 87. 800+/mo.
 
-A budget SAE and metric set in drop-forged, heat-treated chrome vanadium with a roll-up pouch, and 1,428 reviews behind it.
+A budget SAE and metric set in drop-forged, heat-treated chrome vanadium with a roll-up pouch, and 1,437 reviews behind it.
 
 Best for: Household and garage work on a budget.
 
 Pros:
 
-- 1,428 reviews
+- 1,437 reviews
 - SAE and metric
 - Chrome vanadium
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/combination-wrench-sets.html#B09BYWBHRT
 
 CRAFTSMAN 32-Piece SAE/Metric Combination Wrench Set (CMMT12080)
 
-Price $99.00, 4.6 stars from 680 Amazon reviews, score 87. 100+/mo.
+Price $99.00, 4.6 stars from 681 Amazon reviews, score 87. 200+/mo.
 
 A full 32-piece CRAFTSMAN SAE and metric set with full polish chrome, large size markings and CRAFTSMAN's full lifetime warranty.
 
@@ -142,7 +142,7 @@ Review: https://toolboxtop10.com/combination-wrench-sets.html#B07KH6F8WL
 
 VEVOR 32-Piece SAE and Metric Combination Wrench Set, 12-Point Box End, Roll Up Pouch
 
-Price $45.90, 4.6 stars from 581 Amazon reviews, score 87. 300+/mo.
+Price $45.90, 4.6 stars from 628 Amazon reviews, score 87. 600+/mo.
 
 A 32-piece SAE and metric set in a labeled roll-up pouch, with 12-point box ends and 15-degree open ends.
 
@@ -168,7 +168,7 @@ Review: https://toolboxtop10.com/combination-wrench-sets.html#B0GHBX2G91
 
 EFFICERE Max Torque 15-Piece Long Pattern Combination Wrench Set, Metric 8-22 mm
 
-Price $24.95, 4.7 stars from 4126 Amazon reviews, score 86. 100+/mo.
+Price $24.95, 4.7 stars from 4129 Amazon reviews, score 86. 100+/mo.
 
 A metric set with long-pattern bodies for more leverage and a V-cut open end that grips four flats of a nut, plus a folding storage rack.
 
@@ -178,7 +178,7 @@ Pros:
 
 - Long pattern
 - V-cut open end grips 4 flats
-- 4,126 reviews
+- 4,129 reviews
 
 Cons:
 
@@ -193,7 +193,7 @@ Review: https://toolboxtop10.com/combination-wrench-sets.html#B07Y7ZTDMM
 
 GEARWRENCH 44-Piece 12-Point Master Combination Wrench Set, Metric/SAE (81919)
 
-Price $263.33, 4.6 stars from 1276 Amazon reviews, score 86. 50+/mo.
+Price $263.33, 4.6 stars from 1276 Amazon reviews, score 86. 100+/mo.
 
 A pro master set with 44 long-pattern wrenches whose box ends grip the flats of the fastener (off-corner loading) to reduce rounding.
 
@@ -245,7 +245,7 @@ Review: https://toolboxtop10.com/combination-wrench-sets.html#B08FSGSNYQ
 
 Neiko 03574A Jumbo Combination Wrench Set, 16 Piece, SAE 1/4" to 1-1/4", Raised Panel
 
-Price $44.19, 4.7 stars from 1709 Amazon reviews, score 82. 200+/mo.
+Price $44.19, 4.7 stars from 1712 Amazon reviews, score 82. 200+/mo.
 
 A 'jumbo' SAE set that runs up to 1-1/4 inch, with raised-panel bodies and a black oxide finish, for big fasteners on trucks, tractors and equipment.
 
@@ -254,7 +254,7 @@ Best for: Big SAE fasteners on trucks, trailers and farm equipment.
 Pros:
 
 - Sizes to 1-1/4 in
-- 1,709 reviews; 4.7 stars
+- 1,712 reviews; 4.7 stars
 - Roll-up case
 
 Cons:
@@ -271,7 +271,7 @@ Review: https://toolboxtop10.com/combination-wrench-sets.html#B0013VBIXS
 
 CRAFTSMAN 7-Piece SAE Wrench Set in Pouch (CMMT21085)
 
-Price $16.99, 4.7 stars from 889 Amazon reviews, score 82. 600+/mo.
+Price $16.99, 4.7 stars from 895 Amazon reviews, score 82. 700+/mo.
 
 A small, cheap CRAFTSMAN SAE set with full polish chrome, 12-point box ends and a pouch, for a kitchen drawer or a bike bag.
 
@@ -333,6 +333,7 @@ CRAFTSMAN lists a full lifetime warranty on the 32-piece set, and EFFICERE backs
 
 ## What changed
 
+- 2026-12-12: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR L0032BGY rose from $41.31 to $45.90; the HORUSDY 26-Piece dropped from $29.99 to $26.99.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE WR-009 dropped from $29.95 to $24.95.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE MA-24PC-MULTI-COMBO-ES dropped from $29.95 to $24.95.

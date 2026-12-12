@@ -148,11 +148,11 @@ Price $189.99, 4.9 stars from 19 Amazon reviews, score 64.
 
 A plain 2-ton folding crane with metal 360-degree casters and a corrosion-resistant coat. At 4.9 stars it has one of the highest averages on the page.
 
-Best for: A 2-ton hoist under $190 with a 4.7-star average.
+Best for: A 2-ton hoist under $190 with a 4.9-star average.
 
 Pros:
 
-- 4.7-star average
+- 4.9-star average
 - Metal casters that swivel 360 degrees
 - Folding arm and stand for storage
 

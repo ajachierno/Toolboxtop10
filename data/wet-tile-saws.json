@@ -2,10 +2,11 @@
   "slug": "wet-tile-saws",
   "title": "The 10 Best Wet Tile Saws",
   "subtitle": "7-inch tabletop, 10-inch sliding and handheld wet saws for ceramic, porcelain and stone, ranked from live Amazon data.",
-  "intro": "A wet tile saw cuts ceramic, porcelain and stone cleanly with a water-cooled diamond blade that keeps dust down and the blade from overheating. We ranked 10 best-sellers on rating, review volume and features (a sliding cutting cart, capacity for 18-inch tile or larger, water containment and a stand). 7-inch tabletop saws handle backsplashes and bathroom floors; 10-inch sliding saws cut large-format porcelain and planks dead straight. They run from $79 for SKIL's 3540-02 to $1,456 for DEWALT's D36000S.",
-  "data_captured": "2026-12-02",
+  "intro": "A wet tile saw cuts ceramic, porcelain and stone cleanly with a water-cooled diamond blade that keeps dust down and the blade from overheating. We ranked 10 best-sellers on rating, review volume and features (a sliding cutting cart, capacity for 18-inch tile or larger, water containment and a stand). 7-inch tabletop saws handle backsplashes and bathroom floors; 10-inch sliding saws cut large-format porcelain and planks dead straight. They run from $109 for SKIL's 3540-02 to $1,456 for DEWALT's D36000S.",
+  "data_captured": "2026-12-12",
   "audited": "2026-11-25",
   "changelog": [
+    {"date": "2026-12-12", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the SKIL 3540-02 rose from $79 to $109; the Makita XCC01Z rose from $236.90 to $272.45."},
     {"date": "2026-12-02", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Makita XCC01Z dropped from $284 to $236.90."},
     {"date": "2026-11-30", "note": "Prices re-checked on 4 of 11 listings. Biggest price moves: the Hoteche 8 in with stand rose from $263.49 to $309.99."},
     {"date": "2026-11-25", "note": "Replaced the Leegol 7-inch saw, which Amazon no longer lists, with the RYOBI TC401 4-inch wet saw ($114.95, 438 reviews)."},
@@ -82,9 +83,9 @@
       "brand": "SKIL",
       "model": "3540-02",
       "image": "https://m.media-amazon.com/images/I/51lYs+jVLvL._AC_SL1000_.jpg",
-      "price": 79.00,
+      "price": 109.00,
       "rating": 4.4,
-      "reviews_count": 6505,
+      "reviews_count": 6508,
       "specs": {
         "type": "7 in tabletop",
         "blade": "7 in",
@@ -98,11 +99,11 @@
         "water_control": false,
         "stand": false
       },
-      "verdict": "The most-reviewed tile saw here by a wide margin: a 7-inch tabletop with a corrosion-resistant stainless steel top, a rip fence and miter gauge, a water reservoir and 0-45° bevels, for about $79.",
+      "verdict": "The most-reviewed tile saw here by a wide margin: a 7-inch tabletop with a corrosion-resistant stainless steel top, a rip fence and miter gauge, a water reservoir and 0-45° bevels, for about $109.",
       "best_for": "Bathrooms, backsplashes and 12-inch floor tile.",
       "skip_if": "You're cutting large-format tile over 12 inches.",
       "pros": [
-        "6,505 reviews at 4.4 stars",
+        "6,508 reviews at 4.4 stars",
         "Stainless steel top",
         "Rip fence, miter gauge, 45° bevel"
       ],
@@ -120,7 +121,7 @@
       "price_checked": "2026-12-12",
       "price": 113.90,
       "rating": 4.1,
-      "reviews_count": 109,
+      "reviews_count": 112,
       "specs": {
         "type": "7 in tabletop",
         "blade": "7 in, 65Mn steel",
@@ -143,7 +144,7 @@
         "Reset safety switch"
       ],
       "cons": [
-        "109 reviews",
+        "112 reviews",
         "4.1 stars"
       ]
     },
@@ -153,9 +154,9 @@
       "brand": "SKIL",
       "model": "3550-02",
       "image": "https://m.media-amazon.com/images/I/61wGASYvbIL._AC_SL1500_.jpg",
-      "price": 139.00,
+      "price": 148.00,
       "rating": 4.2,
-      "reviews_count": 1861,
+      "reviews_count": 1862,
       "specs": {
         "type": "7 in tabletop",
         "blade": "7 in",
@@ -179,7 +180,7 @@
       ],
       "cons": [
         "4.2 stars",
-        "$139.00"
+        "$148"
       ]
     },
     {
@@ -188,9 +189,9 @@
       "brand": "RYOBI",
       "model": "TC401",
       "image": "https://m.media-amazon.com/images/I/61didizEzsL._AC_SL1000_.jpg",
-      "price": 115.95,
+      "price": 113.95,
       "rating": 4.3,
-      "reviews_count": 438,
+      "reviews_count": 439,
       "bought": "50+/mo",
       "specs": {
         "type": "4 in corded",
@@ -210,7 +211,7 @@
       "skip_if": "You cut large-format tile; a 4-inch blade limits how thick and wide you can go.",
       "pros": [
         "12-amp motor for a 4-inch blade",
-        "4.3 stars from 438 reviews",
+        "4.3 stars from 439 reviews",
         "9.3 lb, easy to carry and store"
       ],
       "cons": [
@@ -227,7 +228,7 @@
       "image": "https://m.media-amazon.com/images/I/51bg66VBrVL._AC_SL1000_.jpg",
       "price": 269.99,
       "rating": 4.4,
-      "reviews_count": 1600,
+      "reviews_count": 1601,
       "specs": {
         "type": "7 in sliding tabletop",
         "blade": "7 in",
@@ -260,9 +261,9 @@
       "brand": "DEWALT",
       "model": "DWC860W",
       "image": "https://m.media-amazon.com/images/I/81fwgUWhsVL._AC_SL1500_.jpg",
-      "price": 169.99,
+      "price": 170.99,
       "rating": 4.3,
-      "reviews_count": 1294,
+      "reviews_count": 1297,
       "specs": {
         "type": "Handheld wet/dry",
         "blade": "4-3/8 in diamond",
@@ -295,7 +296,7 @@
       "brand": "Makita",
       "model": "XCC01Z",
       "image": "https://m.media-amazon.com/images/I/61899DtSUlL._AC_SL1500_.jpg",
-      "price": 236.90,
+      "price": 272.45,
       "rating": 4.4,
       "reviews_count": 170,
       "bought": "50+/mo",
@@ -322,7 +323,7 @@
       ],
       "cons": [
         "Tool only",
-        "$236.90"
+        "$272.45"
       ]
     },
     {
@@ -334,7 +335,7 @@
       "price_checked": "2026-12-12",
       "price": 829.90,
       "rating": 4.1,
-      "reviews_count": 109,
+      "reviews_count": 112,
       "specs": {
         "type": "10 in sliding with stand",
         "blade": "10 in",
@@ -387,7 +388,7 @@
       },
       "verdict": "The highest-rated tile saw here and the pro standard: a 10-inch sliding saw on a stand that cuts within 1/32 inch over 18 inches, with a porcelain blade and submersible pump included.",
       "best_for": "Tile setters and serious remodels.",
-      "skip_if": "You're tiling one bathroom; a $79 SKIL handles it.",
+      "skip_if": "You're tiling one bathroom; a $109 SKIL handles it.",
       "pros": [
         "4.7 stars",
         "Accurate to 1/32 in over 18 in",
@@ -408,7 +409,7 @@
       "price_checked": "2026-12-12",
       "price": 1456.25,
       "rating": 4.6,
-      "reviews_count": 441,
+      "reviews_count": 442,
       "bought": "50+/mo",
       "specs": {
         "type": "10 in large-format sliding with stand",

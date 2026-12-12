@@ -2,7 +2,7 @@
  "openapi": "3.1.0",
  "info": {
   "title": "ToolboxTop10 data",
-  "version": "2026-12-11",
+  "version": "2026-12-12",
   "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust. Static, read-only JSON files, regenerated on every site build. No key or sign-up. To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url. A remote MCP server with search tools over the same data is at https://toolboxtop10-mcp.site-requests.workers.dev/mcp."
  },
  "servers": [

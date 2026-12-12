@@ -7,7 +7,7 @@
  "title": "The 10 Best Car Lifts for Home Garages",
  "subtitle": "Portable, mid-rise, 2-post, and 4-post car lifts, ranked from live Amazon data.",
  "intro": "A car lift replaces jack stands and lets you work under the car in comfort. Amazon sells four kinds: portable low-rise frames ($950 to $1,500) that lift about 27 inches and store against a wall, mid-rise scissor lifts around 39 inches, and anchored 2-post and drive-on 4-post lifts ($2,050 to $3,300) that raise a car to standing height. We ranked 10 on star rating, review volume, and features (portable, standing-height lift, published load testing, 110V power, and a 3-year warranty).",
- "data_captured": "2026-12-03",
+ "data_captured": "2026-12-12",
  "audited": "2026-11-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -119,9 +119,9 @@
    "model": "7,000 lb Portable Lift",
    "price": 1399.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 167,
-   "score": 76,
+   "rating": 4.1,
+   "reviews_count": 169,
+   "score": 75,
    "award": null,
    "best_for": "Most cars and SUVs, folded away against a wall after use.",
    "bought_last_month": null,
@@ -162,9 +162,9 @@
    "model": "JT-7000",
    "price": 1599.9,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 248,
-   "score": 73,
+   "rating": 4.0,
+   "reviews_count": 131,
+   "score": 72,
    "award": null,
    "best_for": "A portable lift with the most reviews of the portables here.",
    "bought_last_month": null,
@@ -172,10 +172,10 @@
    "pros": [
     "11 in. extension plates",
     "Folds and hangs on a wall",
-    "248 reviews"
+    "131 reviews"
    ],
    "cons": [
-    "3.8 stars",
+    "4.0 stars",
     "The listing doesn't say what powers the pump"
    ],
    "specs": {
@@ -288,9 +288,9 @@
    "model": "4-Post 8,500 lb",
    "price": 2899.0,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 13,
-   "score": 67,
+   "rating": 4.2,
+   "reviews_count": 15,
+   "score": 69,
    "award": null,
    "best_for": "A movable four-post with dual locks on every post, on 110V.",
    "bought_last_month": null,
@@ -331,8 +331,8 @@
    "price": 1898.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 10,
-   "score": 64,
+   "reviews_count": 11,
+   "score": 65,
    "award": null,
    "best_for": "Lowered cars, with work height for sitting on a stool.",
    "bought_last_month": null,
@@ -408,6 +408,48 @@
   },
   {
    "rank": 9,
+   "asin": "B0HFNTZ1Q2",
+   "name": "Albott 8000 LBS Portable Car Lift for Home Garage Use (JSJ111)",
+   "brand": "Albott",
+   "model": "JSJ111",
+   "price": 1424.99,
+   "currency": "USD",
+   "rating": 4.1,
+   "reviews_count": 14,
+   "score": 59,
+   "award": null,
+   "best_for": "Heavier SUVs and trucks that push past a 7,000 lb portable lift.",
+   "bought_last_month": null,
+   "verdict": "Albott's heavier-duty portable lift: 8,000 lb on Q355B steel frames, dual locking pins, and 8.3-inch extension plates for up to 75 inches of overall length.",
+   "pros": [
+    "8,000 lb, the highest-rated capacity of the portables here",
+    "Dual locking pins plus mechanical locks",
+    "Each frame weighs about 130 lb"
+   ],
+   "cons": [
+    "Power unit not described on the listing",
+    "1-year warranty"
+   ],
+   "specs": {
+    "type": "Portable low-rise",
+    "capacity": "8,000 lb",
+    "height": "27.4 in.",
+    "power": null,
+    "install": "None, built-in wheels"
+   },
+   "features": {
+    "portable": true,
+    "standing_height": false,
+    "load_tested": false,
+    "runs_110v": false,
+    "long_warranty": false
+   },
+   "image": "https://m.media-amazon.com/images/I/710AO0p60EL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HFNTZ1Q2?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/car-lifts.html#B0HFNTZ1Q2"
+  },
+  {
+   "rank": 10,
    "asin": "B0GD7K2JPW",
    "name": "Rueekfil 7,000 lb Portable Car Lift with Mechanical Safety Locks, Folding, with Wheels (RECL1422)",
    "brand": "Rueekfil",
@@ -448,48 +490,6 @@
    "image": "https://m.media-amazon.com/images/I/71m5-GY8PEL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0GD7K2JPW?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/car-lifts.html#B0GD7K2JPW"
-  },
-  {
-   "rank": 10,
-   "asin": "B0HFNTZ1Q2",
-   "name": "Albott 8000 LBS Portable Car Lift for Home Garage Use (JSJ111)",
-   "brand": "Albott",
-   "model": "JSJ111",
-   "price": 1424.99,
-   "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 10,
-   "score": 54,
-   "award": null,
-   "best_for": "Heavier SUVs and trucks that push past a 7,000 lb portable lift.",
-   "bought_last_month": null,
-   "verdict": "Albott's heavier-duty portable lift: 8,000 lb on Q355B steel frames, dual locking pins, and 8.3-inch extension plates for up to 75 inches of overall length.",
-   "pros": [
-    "8,000 lb, the highest-rated capacity of the portables here",
-    "Dual locking pins plus mechanical locks",
-    "Each frame weighs about 130 lb"
-   ],
-   "cons": [
-    "Power unit not described on the listing",
-    "1-year warranty"
-   ],
-   "specs": {
-    "type": "Portable low-rise",
-    "capacity": "8,000 lb",
-    "height": "27.4 in.",
-    "power": null,
-    "install": "None, built-in wheels"
-   },
-   "features": {
-    "portable": true,
-    "standing_height": false,
-    "load_tested": false,
-    "runs_110v": false,
-    "long_warranty": false
-   },
-   "image": "https://m.media-amazon.com/images/I/710AO0p60EL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0HFNTZ1Q2?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/car-lifts.html#B0HFNTZ1Q2"
   }
  ],
  "avoid": [
@@ -538,6 +538,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-10",
    "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the VEVOR JT-7000 rose from $1,339.12 to $1,599.90."

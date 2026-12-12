@@ -7,7 +7,7 @@
  "title": "The 10 Best Chalk Lines",
  "subtitle": "Chalk reels and chalk boxes for snapping layout lines on framing, flooring, roofing and drywall, ranked from live Amazon data.",
  "intro": "A chalk line snaps a long, straight mark that a tape and pencil can't. We ranked 10 best-sellers from IRWIN, Tajima, OX, Klein Tools, Milwaukee, Lufkin and Keson on rating, review volume and features (rewind gear ratio, line length, chalk in the box and a metal case). Prices run from $9.49 to $48.64.",
- "data_captured": "2026-12-03",
+ "data_captured": "2026-12-12",
  "audited": "2026-11-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-12",
-  "lead": "Our top pick is the Tajima CR201C-CP at $48.64, rated 4.7 stars from 2,322 Amazon reviews (prices checked Dec 12, 2026).",
+  "lead": "Our top pick is the Tajima CR201C-CP at $48.64, rated 4.7 stars from 2,324 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Tajima CR201C-CP",
     "price": 48.64,
     "rating": 4.7,
-    "reviews_count": 2322,
+    "reviews_count": 2324,
     "reason": "A die-cast aluminum chalk box with a 1.0 mm braided nylon line, a 5-gear fast wind and a line lock that releases when you start winding. It has the most reviews and the highest rating on this page.",
     "amazon_url": "https://www.amazon.com/dp/B0BR8GJH2H?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "IRWIN IWHT48440BC",
     "price": 9.49,
     "rating": 4.4,
-    "reviews_count": 703,
+    "reviews_count": 715,
     "reason": "A pocket-size 30 ft reel with a 3:1 rewind and blue chalk included. It suits drywall, tile and cabinet layout, where long snaps are rare.",
     "amazon_url": "https://www.amazon.com/dp/B0C5G7FNHW?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 48.64,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2322,
+   "reviews_count": 2324,
    "score": 92,
    "award": "Best Overall",
    "best_for": "Pros who snap lines every day and want a metal case that lasts.",
@@ -86,7 +86,7 @@
    "pros": [
     "Die-cast aluminum case with a gasket",
     "Line lock holds the string tight while you snap",
-    "4.7 stars on 2,322 reviews",
+    "4.7 stars on 2,324 reviews",
     "Chalk included"
    ],
    "cons": [
@@ -120,7 +120,7 @@
    "price": 23.94,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1367,
+   "reviews_count": 1369,
    "score": 91,
    "award": null,
    "best_for": "Anyone starting from scratch who wants fast rewind and chalk in one purchase.",
@@ -162,7 +162,7 @@
    "price": 21.07,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1367,
+   "reviews_count": 1369,
    "score": 87,
    "award": null,
    "best_for": "Framers and roofers who snap a lot of long lines and want fast rewind.",
@@ -177,7 +177,7 @@
    "cons": [
     "Chalk sold separately",
     "Line thickness not given in mm",
-    "The 1,367 reviews are shared with the OX kit listing"
+    "The 1,369 reviews are shared with the OX kit listing"
    ],
    "specs": {
     "length": "100 ft",
@@ -205,11 +205,11 @@
    "price": 9.49,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 703,
+   "reviews_count": 715,
    "score": 86,
    "award": "Best Budget",
    "best_for": "Short layout lines indoors: drywall, tile, cabinets.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "A pocket-size 30 ft reel with a 3:1 rewind and blue chalk included. It suits drywall, tile and cabinet layout, where long snaps are rare.",
    "pros": [
     "3:1 gear rewinds three times faster than a direct-drive reel",
@@ -247,7 +247,7 @@
    "price": 29.98,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 159,
+   "reviews_count": 165,
    "score": 85,
    "award": null,
    "best_for": "Long runs on slabs, parking lots and big roof decks.",
@@ -262,7 +262,7 @@
    "cons": [
     "Chalk not included",
     "4.2 stars",
-    "Newer listing with 159 reviews"
+    "Newer listing with 165 reviews"
    ],
    "specs": {
     "length": "150 ft",
@@ -290,7 +290,7 @@
    "price": 10.98,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 381,
+   "reviews_count": 383,
    "score": 83,
    "award": null,
    "best_for": "Someone who wants line, chalk and a comfortable grip for about $11.",
@@ -333,14 +333,14 @@
    "price": 17.65,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 883,
+   "reviews_count": 886,
    "score": 81,
    "award": null,
    "best_for": "Bold lines on rough surfaces, and corner work where a round reel rolls.",
    "bought_last_month": "100+/mo",
    "verdict": "A long-running octagonal reel with a 1.5 mm bold cord, a steel crank and a self-sealing refill grommet. The flat sides sit square in corners.",
    "pros": [
-    "4.6 stars on 883 reviews",
+    "4.6 stars on 886 reviews",
     "1.5 mm bold cord",
     "Steel crank",
     "Self-sealing grommet for refills"
@@ -376,11 +376,11 @@
    "price": 7.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 668,
+   "reviews_count": 682,
    "score": 80,
    "award": null,
    "best_for": "A cheap, full-length reel for framing and general layout.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "IRWIN's basic 100 ft reel and the best seller on this page by monthly sales. IRWIN says one pull of chalk gives 5 to 6 snaps, and the center line doubles as a plumb bob.",
    "pros": [
     "$7.99 for 100 ft of line",
@@ -419,7 +419,7 @@
    "price": 9.49,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 704,
+   "reviews_count": 707,
    "score": 79,
    "award": null,
    "best_for": "Homeowners who snap the odd line and want chalk in the box.",
@@ -462,11 +462,11 @@
    "price": 23.75,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 151,
+   "reviews_count": 152,
    "score": 70,
    "award": null,
    "best_for": "Crews that want two matching reels, one per chalk color.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "Two Milwaukee bold-line reels for about $12.50 each, handy for a crew or for keeping two chalk colors loaded. The listing has almost no specs.",
    "pros": [
     "Two reels in the pack",
@@ -542,6 +542,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-12",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the IRWIN IWHT48441BC dropped from $9.99 to $7.99."

@@ -7,7 +7,7 @@
  "title": "The 10 Best Outlet Testers",
  "subtitle": "Plug-in GFCI and receptacle testers for checking outlet wiring, ranked from live Amazon data.",
  "intro": "An outlet tester plugs into a receptacle and shows in seconds whether it's wired correctly and whether a GFCI trips. We ranked 10 best-sellers from Klein Tools, Fluke, Sperry, Gardner Bender and value brands on rating, review volume and features (a GFCI test, a voltage readout, open-fault detection, a safety listing and extra functions).",
- "data_captured": "2026-12-02",
+ "data_captured": "2026-12-12",
  "audited": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,15 +31,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-12",
-  "lead": "Our top pick is the Klein Tools RT390 at $159.99, rated 4.8 stars from 319 Amazon reviews (prices checked Dec 12, 2026).",
+  "lead": "Our top pick is the Klein Tools RT390 at $159.99, rated 4.7 stars from 322 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0BT87LJRL",
     "name": "Klein Tools RT390",
     "price": 159.99,
-    "rating": 4.8,
-    "reviews_count": 319,
+    "rating": 4.7,
+    "reviews_count": 322,
     "reason": "A full circuit analyzer: it checks wiring faults, trips AFCI and GFCI devices while timing them, and load-tests the circuit at 12, 15 and 20 amps to show voltage drop.",
     "amazon_url": "https://www.amazon.com/dp/B0BT87LJRL?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "Gardner Bender GFI-3501",
     "price": 4.99,
     "rating": 4.7,
-    "reviews_count": 3272,
+    "reviews_count": 3278,
     "reason": "A GFCI tester that states its 6-9 mA trip current and also checks extension cords.",
     "amazon_url": "https://www.amazon.com/dp/B00170KUPC?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,17 +77,17 @@
    "model": "RT390",
    "price": 159.99,
    "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 319,
-   "score": 98,
+   "rating": 4.7,
+   "reviews_count": 322,
+   "score": 97,
    "award": "Best Overall",
    "best_for": "Electricians and inspectors who need to document AFCI/GFCI trip times and voltage drop.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A full circuit analyzer: it checks wiring faults, trips AFCI and GFCI devices while timing them, and load-tests the circuit at 12, 15 and 20 amps to show voltage drop.",
    "pros": [
     "AFCI and GFCI trip-time readout",
     "Load test with voltage drop",
-    "4.8 stars from 319 reviews"
+    "4.7 stars from 322 reviews"
    ],
    "cons": [
     "Most expensive here by far",
@@ -119,14 +119,14 @@
    "price": 21.97,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 11720,
+   "reviews_count": 11756,
    "score": 92,
    "award": null,
    "best_for": "Homeowners and electricians who want a clear readout instead of light codes.",
-   "bought_last_month": "4K+/mo",
-   "verdict": "The best-selling and most-reviewed outlet tester here: a backlit LCD that shows voltage, wiring faults and how long a GFCI takes to trip, rated 4.8 stars on 11,720 reviews.",
+   "bought_last_month": "5K+/mo",
+   "verdict": "The best-selling and most-reviewed outlet tester here: a backlit LCD that shows voltage, wiring faults and how long a GFCI takes to trip, rated 4.8 stars on 11,756 reviews.",
    "pros": [
-    "11,720 reviews; 4.8 stars",
+    "11,756 reviews; 4.8 stars",
     "Shows voltage",
     "GFCI trip time"
    ],
@@ -159,7 +159,7 @@
    "price": 16.49,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 532,
+   "reviews_count": 551,
    "score": 89,
    "award": null,
    "best_for": "Homeowners who want a color LCD and auto hold.",
@@ -171,7 +171,7 @@
     "CAT II 300V"
    ],
    "cons": [
-    "Only 532 reviews"
+    "Only 551 reviews"
    ],
    "specs": {
     "display": "Color LCD plus indicators",
@@ -199,11 +199,11 @@
    "price": 21.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1738,
+   "reviews_count": 1746,
    "score": 86,
    "award": null,
    "best_for": "Anyone hunting for which breaker feeds an outlet.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "Fluke's GFCI tester with a beeper that sounds while the outlet is live, so you can flip breakers until it goes quiet without a helper.",
    "pros": [
     "Beeper finds the breaker",
@@ -239,7 +239,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1347,
+   "reviews_count": 1365,
    "score": 85,
    "award": null,
    "best_for": "First-time DIY electrical work, where you want both an outlet tester and a voltage pen.",
@@ -248,7 +248,7 @@
    "pros": [
     "Outlet tester and voltage pen in one kit",
     "2,000+ sold last month",
-    "4.7 stars on 1,347 reviews"
+    "4.7 stars on 1,365 reviews"
    ],
    "cons": [
     "Light codes only, no voltage readout",
@@ -319,14 +319,14 @@
    "price": 10.98,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 8997,
+   "reviews_count": 9004,
    "score": 83,
    "award": null,
    "best_for": "Checking outlets and GFCIs when you buy or remodel a house.",
-   "bought_last_month": "4K+/mo",
-   "verdict": "Klein's standard light-code tester with a GFCI test button, rated 4.8 stars on 8,997 reviews.",
+   "bought_last_month": "5K+/mo",
+   "verdict": "Klein's standard light-code tester with a GFCI test button, rated 4.8 stars on 9,004 reviews.",
    "pros": [
-    "4.8 stars; 8,997 reviews",
+    "4.8 stars; 9,004 reviews",
     "GFCI test",
     "Survives a 6.6 ft drop"
    ],
@@ -359,7 +359,7 @@
    "price": 4.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3272,
+   "reviews_count": 3278,
    "score": 82,
    "award": "Best Budget",
    "best_for": "Checking outlets and extension cords around the house.",
@@ -368,7 +368,7 @@
    "pros": [
     "Stated trip current",
     "Tests extension cords",
-    "3,272 reviews"
+    "3,278 reviews"
    ],
    "cons": [
     "No voltage readout"
@@ -399,7 +399,7 @@
    "price": 9.97,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 3654,
+   "reviews_count": 3663,
    "score": 81,
    "award": null,
    "best_for": "A quick wiring check on standard outlets.",
@@ -439,7 +439,7 @@
    "price": 7.59,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1122,
+   "reviews_count": 1128,
    "score": 79,
    "award": null,
    "best_for": "Quick wiring checks on standard outlets and extension cords.",
@@ -481,7 +481,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 200,
+   "reviews_count": 201,
    "flag": "No listing for safety standards; model field is a database ID",
    "verdict": "A plug-in tester whose listing never says which wiring faults it detects or what standard it meets, for a tool you trust to tell you a circuit is safe.",
    "reasons": [
@@ -518,6 +518,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Fluke ST120+ rose from $18.01 to $21; the KAIWEETS KT301T dropped from $17.99 to $16.49."

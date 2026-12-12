@@ -168,7 +168,7 @@ Giraffe Tools Retractable Air Hose Reel 50 ft, 3/8 in, with Swivel Bracket
 
 Price $109.99, 4.2 stars from 315 Amazon reviews, score 93. 500+/mo.
 
-The most-reviewed reel here, with 315 reviews: an all-steel auto-rewind reel with a 50 ft hybrid hose and swivel bracket.
+Rated 4.2 stars on 315 reviews: an all-steel auto-rewind reel with a 50 ft hybrid hose and swivel bracket.
 
 Best for: Anyone who wants a proven reel with lots of owner feedback.
 

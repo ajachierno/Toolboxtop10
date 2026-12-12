@@ -2,7 +2,7 @@
 
 Bubble and computerized wheel balancers for the home garage, ranked from live Amazon data.
 
-Data captured 2026-12-02 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/wheel-balancers.html  
 Data (JSON): https://toolboxtop10.com/wheel-balancers.json  
@@ -24,7 +24,7 @@ A wheel balancer lets you balance car and light-truck tires at home instead of p
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [XK 580/690 combo](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1) | $1,599.00 | 4.5 | 171 | 88 | Best Overall |
 | 2 | [Ibextronic I40 PRO](https://www.amazon.com/dp/B0FKBCVMLB?tag=toolboxtop10-20&linkCode=ll1) | $648.00 | 4.8 | 9 | 78 |  |
-| 3 | [KATOOL KT-T830 + KT-B700](https://www.amazon.com/dp/B0CFF3QVH8?tag=toolboxtop10-20&linkCode=ll1) | $2,169.00 | 4.5 | 51 | 76 |  |
+| 3 | [KATOOL KT-T830 + KT-B700](https://www.amazon.com/dp/B0CFF3QVH8?tag=toolboxtop10-20&linkCode=ll1) | $2,169.00 | 4.6 | 55 | 77 |  |
 | 4 | [ATPEAM AP-04-2690](https://www.amazon.com/dp/B093H7NHPF?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.2 | 264 | 73 | Best Budget |
 | 5 | [KATOOL KT-T800 + KT-B700](https://www.amazon.com/dp/B0D1Y5QZBR?tag=toolboxtop10-20&linkCode=ll1) | $1,748.00 | 4.3 | 15 | 73 |  |
 | 6 | [KATOOL KT-B760](https://www.amazon.com/dp/B0GD6ZDN54?tag=toolboxtop10-20&linkCode=ll1) | $1,199.00 | 4.3 | 11 | 68 |  |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/wheel-balancers.html#B0FKBCVMLB
 
 KATOOL 2.0HP Tire Changer and Wheel Balancer Combo KT-T830 + KT-B700 with Bead Blaster
 
-Price $2,169.00, 4.5 stars from 51 Amazon reviews, score 76.
+Price $2,169.00, 4.6 stars from 55 Amazon reviews, score 77.
 
 KATOOL's KT-B700 balancer bundled with its KT-T830 tire changer and bead blaster, for a shop that mounts and balances its own tires.
 
@@ -102,7 +102,7 @@ Pros:
 
 - Tire changer, bead blaster and balancer together
 - Changer takes 12 to 26 in. rims depending on the clamp
-- 4.5 stars from 51 reviews
+- 4.6 stars from 55 reviews
 
 Cons:
 
@@ -345,6 +345,7 @@ Wheel weights (clip-on for steel rims, adhesive for alloys), a weight hammer or 
 
 ## What changed
 
+- 2026-12-12: Prices, ratings and review counts re-checked on 8 of 11 listings. Biggest price moves: the Goplus Motorcycle Bike Wheel Balancer dropped from $37.70 to $32.99.
 - 2026-12-12: Prices re-checked on 8 of 11 listings. Biggest price moves: the Goplus Motorcycle Bike Wheel Balancer rose from $33.47 to $37.70.
 - 2026-12-09: Prices re-checked on 9 of 11 listings. Biggest price moves: the Goplus Motorcycle Bike Wheel Balancer rose from $26.50 to $33.47.
 - 2026-12-02: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

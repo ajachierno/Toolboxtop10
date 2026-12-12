@@ -2,7 +2,7 @@
 
 Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.
 
-Data captured 2026-12-03 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/claw-hammers.html  
 Data (JSON): https://toolboxtop10.com/claw-hammers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/claw-hammers.csv
 
 ## Quick answer
 
-Our top pick is the JORGENSEN 20 oz Rip Claw at $23.99, rated 4.7 stars from 510 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the JORGENSEN 20 oz Rip Claw at $23.99, rated 4.7 stars from 515 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [JORGENSEN 20 oz Rip Claw](https://www.amazon.com/dp/B0BLYY27BF?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.7 stars (510 reviews). The most feature-loaded hammer on the list for the money. One-piece forged steel, a magnetic nail starter, a shock-absorbing anti-slip grip, and a side nail puller notch — everything the pricier framing hammers have, at a mid-list price.
-- Best Budget: [Mr. Pen 8 oz Magnetic](https://www.amazon.com/dp/B08BJC7FZS?tag=toolboxtop10-20&linkCode=ll1), $6.99, 4.8 stars (10,234 reviews). The best small hammer, and the best-seller of the bunch by review count. At 8 oz it's built for hanging pictures, tacking trim, and drawer-kit jobs — not framing. The magnetic head starts small nails and brads so you don't hit your fingers.
-- Money No Object: [ESTWING E3-16C](https://www.amazon.com/dp/B00002N5NA?tag=toolboxtop10-20&linkCode=ll1), $31.79, 4.9 stars (1,824 reviews). The highest-rated hammer here, at 4.9 stars. Same one-piece forged steel and shock-reduction grip as the rip model, but with a curved claw that gives more leverage for pulling bent nails. A buy-it-once tool with a smooth face safe for finish work.
+- Best Overall: [JORGENSEN 20 oz Rip Claw](https://www.amazon.com/dp/B0BLYY27BF?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.7 stars (515 reviews). The most feature-loaded hammer on the list for the money. One-piece forged steel, a magnetic nail starter, a shock-absorbing anti-slip grip, and a side nail puller notch — everything the pricier framing hammers have, at a mid-list price.
+- Best Budget: [Mr. Pen 8 oz Magnetic](https://www.amazon.com/dp/B08BJC7FZS?tag=toolboxtop10-20&linkCode=ll1), $6.99, 4.8 stars (10,282 reviews). The best small hammer, and the best-seller of the bunch by review count. At 8 oz it's built for hanging pictures, tacking trim, and drawer-kit jobs — not framing. The magnetic head starts small nails and brads so you don't hit your fingers.
+- Money No Object: [ESTWING E3-16C](https://www.amazon.com/dp/B00002N5NA?tag=toolboxtop10-20&linkCode=ll1), $31.79, 4.9 stars (1,831 reviews). The highest-rated hammer here, at 4.9 stars. Same one-piece forged steel and shock-reduction grip as the rip model, but with a curved claw that gives more leverage for pulling bent nails. A buy-it-once tool with a smooth face safe for finish work.
 - Skip: No-name 32 oz Adjustable. The one to skip. A 32 oz head is the wrong tool for driving nails, and the 'adjustable' rotating claw adds a moving joint to a tool that should be one solid piece.
 
 We pulled the best-selling claw hammers on Amazon — fiberglass all-rounders, one-piece forged steel, and classic wood-handled models — then scored each one on a single 100-point scale built from its star rating, review volume, value, and the features that matter when you're driving and pulling nails all day: a shock-absorbing handle, a magnetic nail starter, one-piece construction, and a side nail puller. Here is where each lands.
@@ -23,16 +23,16 @@ We pulled the best-selling claw hammers on Amazon — fiberglass all-rounders, o
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [JORGENSEN 20 oz Rip Claw](https://www.amazon.com/dp/B0BLYY27BF?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.7 | 510 | 97 | Best Overall |
-| 2 | [Spec Ops SPEC-M22CF](https://www.amazon.com/dp/B089S9B49G?tag=toolboxtop10-20&linkCode=ll1) | $24.48 | 4.8 | 4658 | 95 |  |
-| 3 | [Spec Ops SPEC-M16CN](https://www.amazon.com/dp/B0CRXZ86L5?tag=toolboxtop10-20&linkCode=ll1) | $24.29 | 4.7 | 1872 | 94 |  |
-| 4 | [ESTWING E3-16C](https://www.amazon.com/dp/B00002N5NA?tag=toolboxtop10-20&linkCode=ll1) | $31.79 | 4.9 | 1824 | 90 | Money No Object |
-| 5 | [ESTWING E3-16S](https://www.amazon.com/dp/B0000224VG?tag=toolboxtop10-20&linkCode=ll1) | $24.98 | 4.8 | 5004 | 89 |  |
-| 6 | [Mr. Pen 8 oz Magnetic](https://www.amazon.com/dp/B08BJC7FZS?tag=toolboxtop10-20&linkCode=ll1) | $6.99 | 4.8 | 10234 | 84 | Best Budget |
-| 7 | [Klein Tools H80718](https://www.amazon.com/dp/B09LHTKKMY?tag=toolboxtop10-20&linkCode=ll1) | $25.97 | 4.7 | 274 | 83 |  |
-| 8 | [IRWIN 1954889](https://www.amazon.com/dp/B01HD6N80W?tag=toolboxtop10-20&linkCode=ll1) | $11.99 | 4.8 | 7401 | 78 |  |
-| 9 | [CRAFTSMAN CMHT51398](https://www.amazon.com/dp/B07RRNSFY4?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.8 | 5408 | 78 |  |
-| 10 | [Edward Tools 16 oz Oak](https://www.amazon.com/dp/B079P5KXD5?tag=toolboxtop10-20&linkCode=ll1) | $13.95 | 4.6 | 1135 | 76 |  |
+| 1 | [JORGENSEN 20 oz Rip Claw](https://www.amazon.com/dp/B0BLYY27BF?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.7 | 515 | 97 | Best Overall |
+| 2 | [Spec Ops SPEC-M22CF](https://www.amazon.com/dp/B089S9B49G?tag=toolboxtop10-20&linkCode=ll1) | $24.48 | 4.8 | 4670 | 95 |  |
+| 3 | [Spec Ops SPEC-M16CN](https://www.amazon.com/dp/B0CRXZ86L5?tag=toolboxtop10-20&linkCode=ll1) | $24.29 | 4.7 | 1884 | 94 |  |
+| 4 | [ESTWING E3-16C](https://www.amazon.com/dp/B00002N5NA?tag=toolboxtop10-20&linkCode=ll1) | $31.79 | 4.9 | 1831 | 90 | Money No Object |
+| 5 | [ESTWING E3-16S](https://www.amazon.com/dp/B0000224VG?tag=toolboxtop10-20&linkCode=ll1) | $24.98 | 4.8 | 5017 | 89 |  |
+| 6 | [Mr. Pen 8 oz Magnetic](https://www.amazon.com/dp/B08BJC7FZS?tag=toolboxtop10-20&linkCode=ll1) | $6.99 | 4.8 | 10282 | 84 | Best Budget |
+| 7 | [Klein Tools H80718](https://www.amazon.com/dp/B09LHTKKMY?tag=toolboxtop10-20&linkCode=ll1) | $25.97 | 4.7 | 275 | 83 |  |
+| 8 | [IRWIN 1954889](https://www.amazon.com/dp/B01HD6N80W?tag=toolboxtop10-20&linkCode=ll1) | $11.99 | 4.8 | 7412 | 78 |  |
+| 9 | [CRAFTSMAN CMHT51398](https://www.amazon.com/dp/B07RRNSFY4?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.8 | 5414 | 78 |  |
+| 10 | [Edward Tools 16 oz Oak](https://www.amazon.com/dp/B079P5KXD5?tag=toolboxtop10-20&linkCode=ll1) | $13.95 | 4.6 | 1134 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 JORGENSEN 20 oz One-Piece Forged Rip Claw Hammer with Magnetic Nail Holder
 
-Price $23.99, 4.7 stars from 510 Amazon reviews, score 97. 400+/mo.
+Price $23.99, 4.7 stars from 515 Amazon reviews, score 97. 300+/mo.
 
 The most feature-loaded hammer on the list for the money. One-piece forged steel, a magnetic nail starter, a shock-absorbing anti-slip grip, and a side nail puller notch — everything the pricier framing hammers have, at a mid-list price.
 
@@ -68,7 +68,7 @@ Review: https://toolboxtop10.com/claw-hammers.html#B0BLYY27BF
 
 Spec Ops Tools 22 oz Framing Hammer, Magnetic Nail Holder, Rip Claw, Milled Face
 
-Price $24.48, 4.8 stars from 4658 Amazon reviews, score 95. 900+/mo.
+Price $24.48, 4.8 stars from 4670 Amazon reviews, score 95. 1K+/mo.
 
 The framer's choice. A 22 oz steel-handled framing hammer with a magnetic nail starter and a milled (waffle) face that bites the nail head so it won't skate off. Built for driving framing nails fast, not for finish work.
 
@@ -96,7 +96,7 @@ Review: https://toolboxtop10.com/claw-hammers.html#B089S9B49G
 
 Spec Ops Tools 16 oz Nailing Hammer, Magnetic Nail Holder, Rip Claw
 
-Price $24.29, 4.7 stars from 1872 Amazon reviews, score 94. 300+/mo.
+Price $24.29, 4.7 stars from 1884 Amazon reviews, score 94. 300+/mo.
 
 The magnetic-start all-rounder. A 16 oz steel hammer with the same magnetic nail starter and shock-absorbing grip as the framing model, but at a general-purpose weight and with a smooth face that works for both rough and finish nailing.
 
@@ -124,7 +124,7 @@ Review: https://toolboxtop10.com/claw-hammers.html#B0CRXZ86L5
 
 ESTWING Curved Claw Hammer, 16 oz Smooth Face, Shock Reduction Grip, E3-16C
 
-Price $31.79, 4.9 stars from 1824 Amazon reviews, score 90. 300+/mo.
+Price $31.79, 4.9 stars from 1831 Amazon reviews, score 90. 400+/mo.
 
 The highest-rated hammer here, at 4.9 stars. Same one-piece forged steel and shock-reduction grip as the rip model, but with a curved claw that gives more leverage for pulling bent nails. A buy-it-once tool with a smooth face safe for finish work.
 
@@ -152,7 +152,7 @@ Review: https://toolboxtop10.com/claw-hammers.html#B00002N5NA
 
 ESTWING Rip Hammer, 16 oz Smooth Face, Shock Reduction Grip, E3-16S
 
-Price $24.98, 4.8 stars from 5004 Amazon reviews, score 89. 1K+/mo.
+Price $24.98, 4.8 stars from 5017 Amazon reviews, score 89. 1K+/mo.
 
 The one to own. Estwing's 16 oz rip hammer is forged from a single piece of American steel, so the head can never work loose or fly off, and the patented shock-reduction grip takes the sting out of every strike. It's the hammer most carpenters have carried for decades.
 
@@ -180,7 +180,7 @@ Review: https://toolboxtop10.com/claw-hammers.html#B0000224VG
 
 Mr. Pen 8 oz Magnetic Claw Hammer, Small Nail Hammer
 
-Price $6.99, 4.8 stars from 10234 Amazon reviews, score 84. 5K+/mo.
+Price $6.99, 4.8 stars from 10282 Amazon reviews, score 84. 5K+/mo.
 
 The best small hammer, and the best-seller of the bunch by review count. At 8 oz it's built for hanging pictures, tacking trim, and drawer-kit jobs — not framing. The magnetic head starts small nails and brads so you don't hit your fingers.
 
@@ -208,7 +208,7 @@ Review: https://toolboxtop10.com/claw-hammers.html#B08BJC7FZS
 
 Klein Tools H80718 Straight-Claw Hammer, 18 oz, Fiberglass Shock-Absorbing Grip
 
-Price $25.97, 4.7 stars from 274 Amazon reviews, score 83. 100+/mo.
+Price $25.97, 4.7 stars from 275 Amazon reviews, score 83. 100+/mo.
 
 The trade-grade fiberglass option. Klein's 18 oz straight-claw hammer pairs a shock-absorbing fiberglass handle with the brand's electrician-grade build quality, plus a tether hole for working at height. A middle weight between a 16 and a 20.
 
@@ -236,7 +236,7 @@ Review: https://toolboxtop10.com/claw-hammers.html#B09LHTKKMY
 
 IRWIN Hammer, Fiberglass, General Purpose, Claw, 16 oz. (1954889)
 
-Price $11.99, 4.8 stars from 7401 Amazon reviews, score 78. 900+/mo.
+Price $11.99, 4.8 stars from 7412 Amazon reviews, score 78. 1K+/mo.
 
 The value pick most people should buy. A 16 oz fiberglass general-purpose hammer at around twelve dollars, with 4.8 stars across thousands of reviews. The fiberglass handle absorbs more shock than bare steel and won't rot like wood. No frills, just a solid everyday hammer.
 
@@ -264,7 +264,7 @@ Review: https://toolboxtop10.com/claw-hammers.html#B01HD6N80W
 
 CRAFTSMAN Hammer, Fiberglass, 16 oz. (CMHT51398)
 
-Price $8.99, 4.8 stars from 5408 Amazon reviews, score 78. 6K+/mo.
+Price $8.99, 4.8 stars from 5414 Amazon reviews, score 78. 7K+/mo.
 
 The other budget default. Craftsman's 16 oz fiberglass hammer trades blow-for-blow with the Irwin — same weight, same money, same 4.8 stars — and carries a name a lot of buyers already trust. Pick whichever is cheaper the day you buy.
 
@@ -292,7 +292,7 @@ Review: https://toolboxtop10.com/claw-hammers.html#B07RRNSFY4
 
 Edward Tools 16 oz Oak Claw Hammer, Forged Carbon Steel Head, Solid Oak Handle
 
-Price $13.95, 4.6 stars from 1135 Amazon reviews, score 76. 100+/mo.
+Price $13.95, 4.6 stars from 1134 Amazon reviews, score 76. 100+/mo.
 
 The wood-handle pick. If you like the feel and shock damping of a traditional hardwood handle, this 16 oz forged-steel head on solid oak is an affordable classic. Wood absorbs vibration well and is cheap to replace if it ever breaks.
 
@@ -326,7 +326,7 @@ Why we flag it: Wrong weight, gimmick claw
 
 The one to skip. A 32 oz head is the wrong tool for driving nails, and the 'adjustable' rotating claw adds a moving joint to a tool that should be one solid piece.
 
-- At 32 oz the head is roughly double a standard 19 oz hammer and heavier than even a 22–25 oz framing hammer. That much mass fatigues your wrist and elbow fast and overdrives nails — it's a demolition weight sold as a general claw hammer.
+- At 32 oz the head is roughly double a standard 20 oz hammer and heavier than even a 22–25 oz framing hammer. That much mass fatigues your wrist and elbow fast and overdrives nails — it's a demolition weight sold as a general claw hammer.
 - The 'adjustable' rotating claw is a gimmick. It introduces a pivot and moving parts exactly where a hammer should be a single rigid piece — a built-in failure point under the shock of hard strikes.
 - It's an unbranded marketplace listing with no trade reputation, service record, or warranty behind it — for less money you can buy a one-piece forged Estwing or a fully featured Jorgensen from our list.
 - For real nail-pulling leverage a proper cat's-paw or pry bar does the job better and cheaper than a swiveling claw bolted onto an oversized head.
@@ -361,6 +361,7 @@ On a two-piece hammer, the head is fixed to a separate handle, and years of hard
 
 ## What changed
 
+- 2026-12-12: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-03: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the No-name 32 oz Adjustable rose from $30.32 to $34.99.
 - 2026-11-26: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

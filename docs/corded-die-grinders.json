@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Die Grinders",
  "subtitle": "Plug-in straight die grinders for porting, deburring and weld cleanup, ranked from live Amazon data.",
  "intro": "A corded die grinder spins 1/4 in burrs and stones at 25,000 to 33,000 rpm for as long as you need. We ranked 10 best-sellers from DEWALT, Makita, Metabo HPT and three value brands on rating, review volume and features (variable speed, a paddle switch that stops when released, and a name brand behind it). The main split is switch type: paddle for safety, slide or rocker for comfort on long jobs.",
- "data_captured": "2026-12-03",
+ "data_captured": "2026-12-12",
  "audited": "2026-11-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -29,13 +29,13 @@
  },
  "quick_answer": {
   "as_of": "2026-12-12",
-  "lead": "Our top pick is the DEWALT DWE4887 at $158.33, rated 4.7 stars from 963 Amazon reviews (prices checked Dec 12, 2026).",
+  "lead": "Our top pick is the DEWALT DWE4887 at $159.33, rated 4.7 stars from 963 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B00P888CCM",
     "name": "DEWALT DWE4887",
-    "price": 158.33,
+    "price": 159.33,
     "rating": 4.7,
     "reviews_count": 963,
     "reason": "The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.",
@@ -83,7 +83,7 @@
    "name": "DEWALT Die Grinder, Corded, 1-1/2-Inch, 4.2-Amp, 25,000 RPM, AC/DC Capacity (DWE4887)",
    "brand": "DEWALT",
    "model": "DWE4887",
-   "price": 158.33,
+   "price": 159.33,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 963,
@@ -126,7 +126,7 @@
    "price": 195.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1006,
+   "reviews_count": 1008,
    "score": 88,
    "award": null,
    "best_for": "Makita fans who want the tool to stop when they let go.",
@@ -134,7 +134,7 @@
    "verdict": "The paddle-switch version of the GD0601, with the same 3.5 A motor, 25,000 rpm, 73 dB(A) rating and AC/DC switch.",
    "pros": [
     "Paddle switch",
-    "1,006 reviews",
+    "1,008 reviews",
     "AC/DC switch"
    ],
    "cons": [
@@ -203,17 +203,17 @@
    "name": "Makita GD0601 1/4\" Die Grinder, with AC/DC Switch",
    "brand": "Makita",
    "model": "GD0601",
-   "price": 151.4,
+   "price": 151.39,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1150,
+   "reviews_count": 1151,
    "score": 82,
    "award": null,
    "best_for": "Anyone who wants a quiet, slim grinder they can lock on for long porting or deburring jobs.",
    "bought_last_month": "50+/mo",
    "verdict": "Makita's long-running straight die grinder and the most-reviewed tool here. A 3.5 A motor runs 25,000 rpm at a quoted 73 dB(A), the barrel is slim, and vents push exhaust air away from your face.",
    "pros": [
-    "4.6 stars; 1,150 reviews",
+    "4.6 stars; 1,151 reviews",
     "73 dB(A) noise rating",
     "AC/DC switch"
    ],
@@ -367,7 +367,7 @@
    "price": 65.89,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 70,
+   "reviews_count": 71,
    "score": 71,
    "award": null,
    "best_for": "Variable-speed deburring and polishing on a budget.",
@@ -381,7 +381,7 @@
    "cons": [
     "3.8 stars, the lowest rating here",
     "Slide switch only",
-    "70 reviews"
+    "71 reviews"
    ],
    "specs": {
     "power": "5.5 A / 600 W",
@@ -489,7 +489,7 @@
    "price": 56.9,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 153,
+   "reviews_count": 156,
    "flag": "Title, bullets and spec table give different speeds and power",
    "verdict": "A listing that can't agree with itself on speed or power, sold under a SKU instead of a model number. The SENCAN SC-702517, for about $11 more, publishes one consistent set of figures.",
    "reasons": [
@@ -531,6 +531,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the AOBEN AT3504C dropped from $79.99 to $64.99."
