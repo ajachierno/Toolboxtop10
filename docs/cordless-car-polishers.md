@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/cordless-car-polishers.html
 Data (JSON): https://toolboxtop10.com/cordless-car-polishers.json  
 Data (CSV): https://toolboxtop10.com/cordless-car-polishers.csv
 
+## Quick answer
+
+Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 665 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1), $63.15, 4.4 stars (665 reviews). A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.
+- Money No Object: [Milwaukee 2684-20](https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1), $244.94, 4.4 stars (386 reviews). A pro-grade 15 mm long-throw random orbital: an 8-speed dial plus variable trigger, electronic feedback that holds speed under load, and a lock-on switch for long sessions.
+- Skip: BLACKCUBE 230 RPM polisher. Sold for scratch removal, but at 230 rpm it's a powered wax applicator. The Avhrit kit costs $4.55 more and runs 2,500-6,000 rpm on two 21V batteries.
+
 A cordless polisher does the same waxing and swirl removal as a corded one without a cord dragging across the paint. We ranked 10 best-sellers on rating, review volume and features (dual-action motion, batteries in the box, a brushless motor and a tool battery platform). Budget kits come with two batteries, a charger and pads; DEWALT and Milwaukee sell pro tools bare for their platforms. They run from about $37 for Avhrit's 6-inch kit to $245 for Milwaukee's M18 FUEL random orbital.
 
 ## Ranking

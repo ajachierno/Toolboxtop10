@@ -28,6 +28,40 @@
   "budget_cap_usd": 130,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the JET JWDP-12 at $626.40, rated 4.5 stars from 250 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B01C9TW7LO",
+    "name": "JET JWDP-12",
+    "price": 626.4,
+    "rating": 4.5,
+    "reviews_count": 250,
+    "reason": "JET's 12-inch press: change speed with a lever while it runs, read the actual spindle rpm, and work on a cast iron table that tilts 45 degrees under two crosshair lasers. MT2 spindle taper and a 5-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B01C9TW7LO?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08ZVWRZR9",
+    "name": "WEN 4206T",
+    "price": 79.76,
+    "rating": 4.6,
+    "reviews_count": 824,
+    "reason": "WEN's 8-inch cast iron press: a 2.3 A induction motor, five belt speeds from 750 to 3,200 rpm, 2 inches of spindle travel and a 6.5-inch table that bevels 45 degrees each way.",
+    "amazon_url": "https://www.amazon.com/dp/B08ZVWRZR9?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B07ZBXD2MX",
+    "name": "BACHIN Mini bench drill 710W",
+    "reason": "A mini drill on a stand whose own numbers don't add up. For about $35 more, the WOODSKIL DP-8 is a real 8-inch cast iron press with a stated swing and spindle travel.",
+    "amazon_url": "https://www.amazon.com/dp/B07ZBXD2MX?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B01C9TW7LO",
   "best_budget": "B08ZVWRZR9",

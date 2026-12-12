@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/tap-and-die-sets.html
 Data (JSON): https://toolboxtop10.com/tap-and-die-sets.json  
 Data (CSV): https://toolboxtop10.com/tap-and-die-sets.csv
 
+## Quick answer
+
+Our top pick is the GEARWRENCH 3887 at $169, rated 4.7 stars from 4,662 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [GEARWRENCH 3887](https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1), $169.00, 4.7 stars (4,662 reviews). The best-rated set here at 4.7 stars: ratcheting T-handles that wind taps and dies with a 5-degree swing, and a Twist Lock guide that keeps dies centered so threads start straight.
+- Best Budget: [Hi-Spec 39-piece](https://www.amazon.com/dp/B00NY5K9P4?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.4 stars (1,141 reviews). A compact SAE and metric set with plug and taper taps and a 16-blade pitch gauge, for about $30.
+- Money No Object: [toolant 127-piece](https://www.amazon.com/dp/B0C338LLFC?tag=toolboxtop10-20&linkCode=ll1), $189.99, 4.5 stars (836 reviews). A big ratcheting set that includes the correct drill bit for each tap, in a drawer case, so you don't hunt for tap drill sizes.
+- Skip: KJE 86-piece. A titanium-coated set that claims high-speed steel in its bullets while its spec table also lists bearing steel, with the lowest rating of the sets we looked at.
+
 A tap and die set cuts new threads and cleans up damaged ones on bolts and holes. We ranked 10 best-sellers from GEARWRENCH, OMT, EFFICERE and value brands on rating, review volume and features (metric and SAE sizes, ratcheting handles, a thread pitch gauge and sizes past 1/2 inch).
 
 ## Ranking

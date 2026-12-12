@@ -28,6 +28,50 @@
   "budget_cap_usd": 17,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,241 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B087CN1ZDJ",
+    "name": "WORKPRO 5-Piece Cr-V",
+    "price": 23.99,
+    "rating": 4.6,
+    "reviews_count": 2241,
+    "reason": "The value set that comes rolled up. Five Cr-V pliers covering long-nose, diagonal, groove-joint, slip-joint, and linesman, in a storage pouch that keeps them together in a bag or drawer. A step up in steel from the base WORKPRO set.",
+    "amazon_url": "https://www.amazon.com/dp/B087CN1ZDJ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07QN1PYYM",
+    "name": "CRAFTSMAN CMHT82547",
+    "price": 14.98,
+    "rating": 4.7,
+    "reviews_count": 11915,
+    "reason": "The two you'll grab most. A pair of Craftsman groove-joint (tongue-and-groove) pliers in 8 and 10 inch — the go-to for plumbing, nuts, bolts, and anything round. If you don't need a whole mixed set, these two cover most gripping jobs.",
+    "amazon_url": "https://www.amazon.com/dp/B07QN1PYYM?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B000X4KNTG",
+    "name": "KNIPEX 00 20 06 US1",
+    "price": 115.49,
+    "rating": 4.9,
+    "reviews_count": 3998,
+    "reason": "The gold standard. Knipex Cobras adjust with a push button through dozens of positions, self-lock onto the work so they can't slip, and never mar what they grip. At 4.9 stars they're the pliers pros save up for — expensive, and worth it.",
+    "amazon_url": "https://www.amazon.com/dp/B000X4KNTG?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0F7L89YZT",
+    "name": "DISEN 21-Piece",
+    "reason": "The one to skip. Ninety dollars for a 21-piece no-name assortment puts you in Gearwrench and Knipex territory, for pliers with no track record and a rating tied for the lowest in this comparison.",
+    "amazon_url": "https://www.amazon.com/dp/B0F7L89YZT?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B087CN1ZDJ",
   "best_budget": "B07QN1PYYM",

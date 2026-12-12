@@ -28,6 +28,40 @@
   "budget_cap_usd": 80,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the XK 580/690 combo at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B076XLNVQB",
+    "name": "XK 580/690 combo",
+    "price": 1599.0,
+    "rating": 4.5,
+    "reviews_count": 171,
+    "reason": "Two machines in one order: XK's 690 spin balancer (±1 g, dynamic, static, Alu 1-3 and motorcycle modes, 6 to 9 second cycle) and its 580 tire changer.",
+    "amazon_url": "https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B093H7NHPF",
+    "name": "ATPEAM AP-04-2690",
+    "price": 75.99,
+    "rating": 4.2,
+    "reviews_count": 264,
+    "reason": "A 24-inch bubble balancer with the longest review record of the ones still in stock. Assembly is three parts: bolt the shaft to the base and drop the cone set on top.",
+    "amazon_url": "https://www.amazon.com/dp/B093H7NHPF?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B01969NEH6",
+    "name": "Goplus Motorcycle Bike Wheel Balancer",
+    "reason": "It shows up in Amazon's wheel balancer results at a fraction of the price of a car balancer, but it is a motorcycle stand. Car and light-truck wheels don't fit it.",
+    "amazon_url": "https://www.amazon.com/dp/B01969NEH6?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B076XLNVQB",
   "best_budget": "B093H7NHPF",

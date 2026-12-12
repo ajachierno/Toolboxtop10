@@ -28,6 +28,40 @@
   "budget_cap_usd": 10,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the LENOX HT50 at $34.35, rated 4.8 stars from 1,484 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B000LGBZDE",
+    "name": "LENOX HT50",
+    "price": 34.35,
+    "rating": 4.8,
+    "reviews_count": 1484,
+    "reason": "The best-rated hacksaw here at 4.8 stars: an I-beam frame that tensions blades to 50,000 psi, stores five spares and doubles as a jab saw with reciprocating saw blades.",
+    "amazon_url": "https://www.amazon.com/dp/B000LGBZDE?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07R92S9YZ",
+    "name": "CRAFTSMAN CMHT20138",
+    "price": 9.99,
+    "rating": 4.6,
+    "reviews_count": 4834,
+    "reason": "The most-reviewed hacksaw here: a solid metal frame that tensions the blade to 225 lb, with 90- and 180-degree blade positions for flush cuts, for about $10.",
+    "amazon_url": "https://www.amazon.com/dp/B07R92S9YZ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0BYT8T642",
+    "name": "TOOLAN 8-in-1",
+    "reason": "A handle that clamps short blades, sold as a hacksaw, though it has no frame to hold a blade in tension.",
+    "amazon_url": "https://www.amazon.com/dp/B0BYT8T642?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B000LGBZDE",
   "best_budget": "B07R92S9YZ",

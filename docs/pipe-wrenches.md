@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/pipe-wrenches.html
 Data (JSON): https://toolboxtop10.com/pipe-wrenches.json  
 Data (CSV): https://toolboxtop10.com/pipe-wrenches.csv
 
+## Quick answer
+
+Our top pick is the RIDGID 31100 at $79.99, rated 4.8 stars from 1,218 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [RIDGID 31100](https://www.amazon.com/dp/B0000224JF?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.8 stars (1,218 reviews). The plumber's standard: an 18-inch aluminum RIDGID that's about 40% lighter than cast iron, handles pipe up to 2-1/2 inches, and takes replacement jaws.
+- Best Budget: [DURATECH DTAHDPW10](https://www.amazon.com/dp/B08G8TKYJ3?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.5 stars (2,558 reviews). A light 10-inch aluminum pipe wrench for under-sink work, for about $17.
+- Skip: Performance Tool W1133-10B. A cheap 10-inch pipe wrench whose listing describes a different model and names a different manufacturer.
+
 A pipe wrench grips round pipe and fittings with teeth that bite harder as you turn. We ranked 10 best-sellers from RIDGID, Klein Tools, DURATECH, HURRICANE and value brands on rating, review volume and features (an aluminum handle, 2-inch or larger capacity, a multi-wrench set and replaceable jaws).
 
 ## Ranking

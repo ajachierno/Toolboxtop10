@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/torque-wrenches.html
 Data (JSON): https://toolboxtop10.com/torque-wrenches.json  
 Data (CSV): https://toolboxtop10.com/torque-wrenches.csv
 
+## Quick answer
+
+Our top pick is the Hairich 6CVB at $29.99, rated 4.6 stars from 1,642 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Hairich 6CVB](https://www.amazon.com/dp/B0C9BLJYMH?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.6 stars (1,642 reviews). The cheapest wrench here, and on paper one of the best equipped: ±3%, measures in both directions, a 72-tooth ratchet, a calibration certificate and a storage box.
+- Money No Object: [TEKTON TRQ51402](https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1), $110.00, 4.6 stars (103 reviews). Calibrated across the full range to the ISO standard, ±3% in both directions, with a serialized certificate listing the actual test results and a 90-tooth head that keeps 9 teeth engaged so it won't skip.
+- Skip: INGJER Mini 1/4 in. A $17 inch-pound wrench whose listing can't keep its own specs straight. If you need inch-pounds, the LEXIVON LX-181 is $21 more and comes with a calibration certificate from a brand with 7,760 reviews on it.
+
 A torque wrench tightens a bolt to a set spec and tells you when to stop, so wheels stay on and threads don't strip. We ranked 10 best-sellers on rating, review volume and features (accuracy of ±3% or better, measuring in both directions, a calibration certificate and a storage case). Pick the drive size by the job: 1/4-inch in inch-pounds for bikes and small fasteners, 3/8-inch for spark plugs and engine work, 1/2-inch for lug nuts and suspension. They run from about $30 for Hairich's 1/2-inch to $99 for TEKTON's micrometer wrench.
 
 ## Ranking

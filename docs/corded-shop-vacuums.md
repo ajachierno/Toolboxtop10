@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/corded-shop-vacuums.html
 Data (JSON): https://toolboxtop10.com/corded-shop-vacuums.json  
 Data (CSV): https://toolboxtop10.com/corded-shop-vacuums.csv
 
+## Quick answer
+
+Our top pick is the CRAFTSMAN CMXEVBE17595 at $127.49, rated 4.7 stars from 8,653 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [CRAFTSMAN CMXEVBE17595](https://www.amazon.com/dp/B07H84CNG9?tag=toolboxtop10-20&linkCode=ll1), $127.49, 4.7 stars (8,653 reviews). The big garage vac: 16 gallons, 6.5 peak HP, a 2-1/2 in. hose, and an oversized drain for flooded basements. It's 26 lb and needs floor space, but it swallows sawdust and water that would choke a small vac.
+- Best Budget: [STANLEY SL18116P](https://www.amazon.com/dp/B00IS94BWS?tag=toolboxtop10-20&linkCode=ll1), $57.39, 4.6 stars (14,643 reviews). The most-reviewed shop vac on Amazon: a 6-gallon, 4 peak HP vac with a rear blower port for under $60. It suits garage, car, and small-shop cleanup where you don't need a big tank.
+- Skip: VEVOR BJC2411-800-10. It shows up in wet/dry shop vac searches at shop vac prices, but it's a dry-only vacuum. It can't handle the spills and flooded floors most people buy a shop vac for, and the CRAFTSMAN 2.5-gallon does wet, dry, and blowing for about $14 more.
+
 A shop vac picks up sawdust, drywall dust, water, and whatever else would wreck a house vacuum. The best-sellers run from 2.5-gallon carry vacs under $50 to 16-gallon garage vacs around $120. We ranked 10 corded wet/dry vacs on rating, review volume, and features (a blower port, a hose 1-7/8 in. or wider, a drain port, and a stainless tank). Every one of them handles both wet and dry pickup.
 
 ## Ranking

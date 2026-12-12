@@ -29,6 +29,50 @@
   "budget_cap_usd": 110,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the BOSTITCH RN46-1 at $199, rated 4.6 stars from 2,471 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0000AMK5F",
+    "name": "BOSTITCH RN46-1",
+    "price": 199.0,
+    "rating": 4.6,
+    "reviews_count": 2471,
+    "reason": "The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,471 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B0000AMK5F?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07BHRCX9M",
+    "name": "HBT HBCN45P",
+    "price": 103.48,
+    "rating": 4.5,
+    "reviews_count": 233,
+    "reason": "A magnesium-bodied budget nailer with a selectable trigger, tool-free depth and a shingle guide, rated 4.5 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B07BHRCX9M?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B088Y413MP",
+    "name": "DEWALT DCN45RND1",
+    "price": 374.9,
+    "rating": 4.4,
+    "reviews_count": 221,
+    "reason": "DEWALT's cordless roofing nailer kit, with no compressor or hose to drag across the roof. The listing gives almost no detail.",
+    "amazon_url": "https://www.amazon.com/dp/B088Y413MP?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B09DW33NBQ",
+    "name": "UPWOOD CN55",
+    "reason": "A coil nailer built for pallets and fencing that shows up in roofing searches, with an exaggerated speed claim.",
+    "amazon_url": "https://www.amazon.com/dp/B09DW33NBQ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0000AMK5F",
   "best_budget": "B07BHRCX9M",

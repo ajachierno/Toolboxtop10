@@ -455,3 +455,10 @@ header.hol-festive{--hol-bg:linear-gradient(135deg,#7b1e3a,#c0392b);--hol-bd:#f1
 .req-actions .btn:disabled{opacity:.6;cursor:default}
 .req-cancel{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:9px 16px;font:inherit;cursor:pointer}
 .req-cancel:hover{border-color:var(--brand)}
+
+/* quick answer block at the top of each ranking page */
+.quick-answer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:var(--radius);padding:14px 18px;margin:14px 0 18px}
+.quick-answer h2{margin:0 0 6px;font-size:1.1rem}
+.quick-answer p{margin:0 0 8px;max-width:75ch}
+.quick-answer ul{margin:0;padding-left:18px} .quick-answer li{margin:4px 0;max-width:80ch}
+.quick-answer a{color:var(--brand-ink)}

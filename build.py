@@ -484,6 +484,49 @@ def render_avoid(avoid, site):
   </section>"""
 
 
+def quick_answer(site, cat, overall, budget, premium, avoid):
+    """The page's answer in a few dated lines: Best Overall, Best Budget and Money No Object with
+    price, rating and a one-line reason, plus the tool to avoid. Shown at the top of the page and
+    copied into the JSON and markdown twins, so a person or an agent gets the answer up front."""
+    picks, seen = [], set()
+    for label, p in (("Best Overall", overall), ("Best Budget", budget), ("Money No Object", premium)):
+        if not p or p["asin"] in seen:
+            continue
+        seen.add(p["asin"])
+        picks.append({"label": label, "asin": p["asin"], "name": f"{p['brand']} {p['model']}",
+                      "price": p.get("price"), "rating": p.get("rating"), "reviews_count": p.get("reviews_count"),
+                      "reason": p.get("verdict") or p.get("best_for"),
+                      "amazon_url": amazon_url(p["asin"], site["affiliate_tag"], site["amazon_domain"])})
+    skip = [{"asin": a["asin"], "name": f"{a['brand']} {a['model']}", "reason": a.get("verdict"),
+             "amazon_url": amazon_url(a["asin"], site["affiliate_tag"], site["amazon_domain"])} for a in avoid]
+    # Daily price passes stamp price_checked on each product; the audit date (cat_date) can be older.
+    checked = [p.get("price_checked") for p in (overall, budget, premium) if p and p.get("price_checked")]
+    as_of = max(checked) if checked else str(cat_date(cat, site))
+    lead = ""
+    if picks:
+        top = picks[0]
+        lead = (f"Our top pick is the {top['name']} at {money(top['price'])}, rated {top['rating']} stars "
+                f"from {top['reviews_count']:,} Amazon reviews (prices checked {_short_date(as_of)}).")
+    return {"as_of": as_of, "lead": lead, "picks": picks, "avoid": skip}
+
+
+def render_quick_answer(qa):
+    if not qa["picks"]:
+        return ""
+    rows = "".join(
+        f'<li><b>{esc(p["label"])}:</b> <a href="{p["amazon_url"]}" target="_blank" rel="sponsored nofollow noopener">'
+        f'{esc(p["name"])}</a>, {money(p["price"])}, {p["rating"]} stars ({p["reviews_count"]:,} reviews). '
+        f'{esc(p["reason"] or "")}</li>' for p in qa["picks"])
+    rows += "".join(f'<li><b>Skip:</b> <a href="#avoid-{esc(a["asin"])}">{esc(a["name"])}</a>. {esc(a["reason"] or "")}</li>'
+                    for a in qa["avoid"])
+    return f"""
+  <section class="quick-answer" id="quick-answer" aria-label="Quick answer">
+    <h2>Quick answer</h2>
+    <p>{esc(qa['lead'])}</p>
+    <ul>{rows}</ul>
+  </section>"""
+
+
 def render_guide(items):
     out = []
     for it in items:
@@ -669,6 +712,7 @@ def write_page_json(site, cat, ranked, avoid, overall, budget, premium, canonica
                     "reviews_ceiling": listing_age.review_ceiling(cat, 60000),
                     "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.", "budget_cap_usd": cat.get("budget_cap"),
                     "method_url": f"{base}/about.html"},
+        "quick_answer": quick_answer(site, cat, overall, budget, premium, avoid),
         "picks": {"best_overall": overall["asin"] if overall else None,
                   "best_budget": budget["asin"] if budget else None,
                   "money_no_object": premium["asin"] if premium else None},
@@ -1145,6 +1189,7 @@ def build_category(site, filename):
     {render_byline(cat, site)}
     <p class="intro">{esc(cat['intro'])}</p>{twin_link}
   </section>
+  {render_quick_answer(quick_answer(site, cat, overall, budget, premium, avoid))}
   {render_jump(bool(avoid))}
   <section class="heroes" id="picks">{heroes}</section>{compare_link}{render_fit_list(ranked)}{render_platforms(cat, ranked, site)}
   {render_deals(brands, site, cat_date(cat, site))}
@@ -3298,7 +3343,15 @@ header.hol-head .logo .logo-hol{display:block}
 .home-head .site-search{order:2}
 """
 
-CSS_TEXT = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--brand)")
+QUICK_ANSWER_CSS = """
+/* quick answer block at the top of each ranking page */
+.quick-answer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:var(--radius);padding:14px 18px;margin:14px 0 18px}
+.quick-answer h2{margin:0 0 6px;font-size:1.1rem}
+.quick-answer p{margin:0 0 8px;max-width:75ch}
+.quick-answer ul{margin:0;padding-left:18px} .quick-answer li{margin:4px 0;max-width:80ch}
+.quick-answer a{color:var(--brand-ink)}
+"""
+CSS_TEXT = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--brand)") + QUICK_ANSWER_CSS
 CSS_VERSION = __import__("hashlib").md5(CSS_TEXT.encode("utf-8")).hexdigest()[:8]  # stylesheet cache-buster
 
 if __name__ == "__main__":

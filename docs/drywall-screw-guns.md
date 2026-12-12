@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/drywall-screw-guns.html
 Data (JSON): https://toolboxtop10.com/drywall-screw-guns.json  
 Data (CSV): https://toolboxtop10.com/drywall-screw-guns.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCK265D2 at $344.82, rated 4.4 stars from 419 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1), $344.82, 4.4 stars (419 reviews). A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.
+- Best Budget: [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.4 stars (366 reviews). A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.
+- Skip: MAXXT 8504+1901. A 2-in-1 screw gun and router whose listing contradicts itself on what's in the box, with the lowest rating of the guns we looked at.
+
 A drywall screw gun sets every screw at the same depth so you don't tear the paper or leave screws proud. We ranked 10 best-sellers from DEWALT, Milwaukee, RYOBI and a budget brand on rating, review volume and features (a brushless motor, cordless power, push or auto start and a battery in the box).
 
 ## Ranking

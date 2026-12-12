@@ -28,6 +28,40 @@
   "budget_cap_usd": 15,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Mayhew 61366 at $129.99, rated 4.8 stars from 1,425 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B006WZOJFE",
+    "name": "Mayhew 61366",
+    "price": 129.99,
+    "rating": 4.8,
+    "reviews_count": 1425,
+    "reason": "Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.",
+    "amazon_url": "https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B089SQSXVW",
+    "name": "Spec Ops Tools SPEC-D15BAR",
+    "price": 14.65,
+    "rating": 4.8,
+    "reviews_count": 3230,
+    "reason": "A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.",
+    "amazon_url": "https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CKLPKJ92",
+    "name": "GIRIAITUS X9",
+    "reason": "A pocket gadget with a pen, bottle opener and ratchet screwdriver that its listing calls a heavy-duty pry bar. At 5.7 inches it can't do a pry bar's job.",
+    "amazon_url": "https://www.amazon.com/dp/B0CKLPKJ92?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B006WZOJFE",
   "best_budget": "B089SQSXVW",

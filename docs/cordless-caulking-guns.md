@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-caulking-guns.html
 Data (JSON): https://toolboxtop10.com/cordless-caulking-guns.json  
 Data (CSV): https://toolboxtop10.com/cordless-caulking-guns.csv
 
+## Quick answer
+
+Our top pick is the SEESII CG120 at $65.99, rated 4.4 stars from 734 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SEESII CG120](https://www.amazon.com/dp/B0FR9BCKVQ?tag=toolboxtop10-20&linkCode=ll1), $65.99, 4.4 stars (734 reviews). SEESII's brushless version, with stepless speed instead of four steps, a ring-shaped LED around the nozzle and a drip-proof plunger. It shares its review count with the CG100.
+- Best Budget: [Uaoaii CZ100](https://www.amazon.com/dp/B0C4GH9Y2P?tag=toolboxtop10-20&linkCode=ll1), $63.99, 4.4 stars (562 reviews). A kit with two batteries, four speeds, anti-drip and an LED aimed at the nozzle, at one of the lowest prices for a battery kit here.
+- Money No Object: [DEWALT DCE560B](https://www.amazon.com/dp/B01J6KTBI6?tag=toolboxtop10-20&linkCode=ll1), $209.98, 4.5 stars (1,830 reviews). The most-reviewed cordless caulk gun here: a variable speed trigger plus a dial that sets the minimum and maximum flow, anti-drip, an LED and quick-change trays for different cartridge sizes.
+- Skip: byczone Ccg-2000. A DEWALT-battery caulk gun that claims 800 kg of thrust and has the lowest rating of the guns we looked at, 3.7 stars.
+
 A cordless caulking gun drives the plunger with a motor, so you get a steady bead without squeezing a trigger hundreds of times. We ranked 10 best-sellers from DEWALT, Milwaukee, CRAFTSMAN, RYOBI and budget brands on rating, review volume and features (batteries in the box, anti-drip, speed control and a work light). Brand-name guns are bare tools; the budget kits include batteries that fit nothing else.
 
 ## Ranking

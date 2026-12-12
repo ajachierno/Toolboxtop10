@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-pole-saws.html
 Data (JSON): https://toolboxtop10.com/cordless-pole-saws.json  
 Data (CSV): https://toolboxtop10.com/cordless-pole-saws.csv
 
+## Quick answer
+
+Our top pick is the Supstable S5 Sky at $122.99, rated 4.3 stars from 5,922 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1), $122.99, 4.3 stars (5,922 reviews). A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
+- Best Budget: [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1), $89.98, 4.4 stars (5,892 reviews). A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
+- Money No Object: [EGO PS1001](https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1), $389.00, 4.5 stars (407 reviews). The premium pick: a telescoping carbon fiber shaft for up to 13 feet of reach, an LED that shows the cut line, and up to 100 cuts per charge.
+- Skip: AVADA Pole Saws for Tree Trimming. A DEWALT-battery pole saw whose 'model number' is just 'Pole Saws for Tree Trimming' and whose 1,200 W claim isn't backed by any runtime or cut count.
+
 A cordless pole saw cuts branches high in a tree from the ground, no ladder needed. We ranked 10 best-sellers from Greenworks, EGO, CRAFTSMAN, WORX and budget brands on rating, review volume and features (12 ft or more reach, a battery in the box, auto oiling and detaching for handheld use).
 
 ## Ranking

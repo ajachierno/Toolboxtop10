@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/utility-knives.html
 Data (JSON): https://toolboxtop10.com/utility-knives.json  
 Data (CSV): https://toolboxtop10.com/utility-knives.csv
 
+## Quick answer
+
+Our top pick is the VOTREK UK003 at $9.99, rated 4.8 stars from 492 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [VOTREK UK003](https://www.amazon.com/dp/B0GJFSCQHZ?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.8 stars (492 reviews). A two-pack of metal retractable box cutters that store spare blades in the handle and swap blades without tools. It's #4 in Amazon's utility knife results.
+- Best Budget: [CRAFTSMAN CMHT10352](https://www.amazon.com/dp/B0DTZT8VNB?tag=toolboxtop10-20&linkCode=ll1), $7.98, 4.6 stars (105 reviews). An all-metal folding knife with a high-visibility handle, push-button blade change and one spare blade stored in the handle, for under $8.
+- Skip: Milwaukee 48-22-1540. The title says utility knife, but the listing describes a folding pocket knife with a fixed tanto blade and screwdriver bits, not one that takes replaceable utility blades.
+
 A utility knife takes cheap replaceable blades for cutting boxes, carpet, drywall and rope. We ranked 10 best-sellers from WORKPRO, Klein, Milwaukee, STANLEY, REXBETI and others on rating, review volume and features (quick blade changes, blade storage, spare blades and a metal body). They're inexpensive enough that many people keep one in every drawer and toolbox.
 
 ## Ranking

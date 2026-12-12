@@ -28,6 +28,50 @@
   "budget_cap_usd": 45,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the BLACK+DECKER BESTA510 at $44.99, rated 4.4 stars from 16,375 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B077Z78YQX",
+    "name": "BLACK+DECKER BESTA510",
+    "price": 44.99,
+    "rating": 4.4,
+    "reviews_count": 16375,
+    "reason": "The best seller and the most-reviewed corded trimmer on Amazon, with 16,375 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $44.99.",
+    "amazon_url": "https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08W2BKMX6",
+    "name": "BLACK+DECKER BEST935",
+    "price": 39.0,
+    "rating": 4.3,
+    "reviews_count": 748,
+    "reason": "The cheapest BLACK+DECKER corded trimmer here at $39.00, with a 4-amp motor, a 13-inch swath and automatic line feed. It rates 4.3 stars on 748 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B08W2BKMX6?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B078YYPWLY",
+    "name": "BLACK+DECKER BESTA512CM",
+    "price": 89.0,
+    "rating": 4.1,
+    "reviews_count": 9755,
+    "reason": "A 6.5-amp trimmer that clips into a 12-inch mower deck, so one tool trims, edges and mows a very small lawn. It has 9,755 reviews at 4.1 stars and costs $89.00.",
+    "amazon_url": "https://www.amazon.com/dp/B078YYPWLY?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GX9LCTHR",
+    "name": "DEKOPRO DKPGGTB025C1-K1UL-GGAZ",
+    "reason": "The weakest motor and narrowest swath in the search, sold as \"powerful\" for $69.99, $17 more than a 6.5-amp, 14-inch BLACK+DECKER.",
+    "amazon_url": "https://www.amazon.com/dp/B0GX9LCTHR?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B077Z78YQX",
   "best_budget": "B08W2BKMX6",

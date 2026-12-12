@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/cordless-brad-nailers.html
 Data (JSON): https://toolboxtop10.com/cordless-brad-nailers.json  
 Data (CSV): https://toolboxtop10.com/cordless-brad-nailers.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCN680D1 at $359.96, rated 4.7 stars from 3,447 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCN680D1](https://www.amazon.com/dp/B06XF8KV58?tag=toolboxtop10-20&linkCode=ll1), $359.96, 4.7 stars (3,447 reviews). The DCN680 with a battery and charger. Same 4.8-star tool as the bare version, for buyers starting on DEWALT 20V.
+- Best Budget: [WEN 20512](https://www.amazon.com/dp/B0CH3R5G59?tag=toolboxtop10-20&linkCode=ll1), $108.00, 4.1 stars (718 reviews). The cheapest real kit on the list: battery, charger, and 400 brads for $108. Fine for occasional trim work.
+- Skip: VEVOR J-120. A small USB-C stapler sold as a brad nailer. It only takes 5/8 in brads, yet the listing recommends it for framing, flooring, and drywall.
+
 These are the best-selling cordless 18-gauge brad nailers on Amazon right now, scored on rating, review volume, and a few features that matter on this tool: a complete kit, a brushless motor, a firing-mode switch, and tool-free jam release. The list runs from a $108 WEN kit to $300+ DEWALT and Milwaukee bare tools. Where a listing doesn't state a spec, we leave it blank rather than guess.
 
 ## Ranking

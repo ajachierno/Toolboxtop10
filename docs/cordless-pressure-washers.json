@@ -28,6 +28,40 @@
   "budget_cap_usd": 90,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the EGO HPW3204-2 at $879, rated 4.3 stars from 553 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CTJ7V9D5",
+    "name": "EGO HPW3204-2",
+    "price": 879.0,
+    "rating": 4.3,
+    "reviews_count": 553,
+    "reason": "The only battery washer here that matches a full-size plug-in machine: two 56V batteries drive it to 3,200 PSI at 1.2 GPM, with ECO, High and Turbo modes and up to 60 minutes per charge. It's a 65.6 lb cart with a 5-year tool warranty and costs as much as a gas washer.",
+    "amazon_url": "https://www.amazon.com/dp/B0CTJ7V9D5?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07FV12KP7",
+    "name": "Sun Joe WA24C-LTE",
+    "price": 84.99,
+    "rating": 4.0,
+    "reviews_count": 1276,
+    "reason": "A 5-gallon bucket with a battery pump and spray gun, rated 116 PSI with up to 38 minutes of runtime. It's a rinse station for camping, pets, muddy boots and cars, not a pressure washer in the usual sense, and its spec table is honest about that.",
+    "amazon_url": "https://www.amazon.com/dp/B07FV12KP7?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0HK2V1Q7V",
+    "name": "Zelonpro CPW",
+    "reason": "Its own listing can't agree on how strong it is or what battery comes with it. For the same $69.99, the KEEPEAK kit includes two 4.0Ah batteries and a foam cannon.",
+    "amazon_url": "https://www.amazon.com/dp/B0HK2V1Q7V?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0CTJ7V9D5",
   "best_budget": "B07FV12KP7",

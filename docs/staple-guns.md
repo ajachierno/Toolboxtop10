@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/staple-guns.html
 Data (JSON): https://toolboxtop10.com/staple-guns.json  
 Data (CSV): https://toolboxtop10.com/staple-guns.csv
 
+## Quick answer
+
+Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,945 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [WORKPRO W023035](https://www.amazon.com/dp/B087BP39S5?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.5 stars (6,945 reviews). A 6-in-1 gun that takes T50 staples and five other fastener types with no adjustment, a high/low power lever and a handle lock for storage.
+- Best Budget: [THINKWORK W6150](https://www.amazon.com/dp/B0C93X6XPH?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.2 stars (2,044 reviews). A light-duty squeeze stapler for JT21 staples, with 1,600 staples in three sizes, a magnetic staple remover and a handle lock. The gun weighs about 5 oz.
+- Money No Object: [DEWALT DWHTTR510](https://www.amazon.com/dp/B017ROH41Y?tag=toolboxtop10-20&linkCode=ll1), $32.45, 4.5 stars (1,455 reviews). A die-cast aluminum multi-tacker with easy-squeeze action and an anti-jam magazine that takes T50 and TRA700 staples plus 18-gauge brads, with a 3-year warranty.
+- Skip: PHITRIC PTHT-010. A 4-in-1 kit that can't say how many staples you get. The YEAHOME 4-in-1 is $2 more with 4,000 staples and nearly five times the reviews.
+
 A manual staple gun fastens fabric, screen, insulation, wire and house wrap with no battery or hose. We ranked 10 best-sellers on rating, review volume and features (adjustable driving power, the ability to drive brad nails, staples in the box and a long warranty). Check the staple type: heavy-duty guns take T50 staples (Arrow's standard, also sold by others) up to 9/16 inch, while light-duty guns take smaller JT21 staples for crafts and fabric. They run from about $8 for HAUSHOF's light-duty gun to $42 for DEWALT's carbon fiber tacker.
 
 ## Ranking

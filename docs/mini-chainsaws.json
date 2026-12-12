@@ -28,6 +28,50 @@
   "budget_cap_usd": 40,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SEESII M8 Max at $53.99, rated 4.4 stars from 4,310 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0G7DY678V",
+    "name": "SEESII M8 Max",
+    "price": 53.99,
+    "rating": 4.4,
+    "reviews_count": 4310,
+    "reason": "SEESII's step-up mini saw: brushless, an auto oiler, both bar sizes and two batteries at 3.2 lb.",
+    "amazon_url": "https://www.amazon.com/dp/B0G7DY678V?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0C1Z9V6N1",
+    "name": "Tietoc MNCS-118",
+    "price": 34.99,
+    "rating": 4.4,
+    "reviews_count": 20932,
+    "reason": "The most-reviewed mini saw here, with 20,932 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $34.99.",
+    "amazon_url": "https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0BML4QZQJ",
+    "name": "Greenworks CS24L210",
+    "price": 94.99,
+    "rating": 4.5,
+    "reviews_count": 720,
+    "reason": "A name-brand mini saw with a brushless motor, tool-free tensioning and a battery that fits Greenworks' 24V tools.",
+    "amazon_url": "https://www.amazon.com/dp/B0BML4QZQJ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GJZVC4MH",
+    "name": "VOTLEMI VT2602",
+    "reason": "Its power and runtime claims can't both be true on the battery it ships with.",
+    "amazon_url": "https://www.amazon.com/dp/B0GJZVC4MH?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0G7DY678V",
   "best_budget": "B0C1Z9V6N1",

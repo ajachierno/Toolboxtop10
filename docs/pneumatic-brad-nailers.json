@@ -29,6 +29,50 @@
   "budget_cap_usd": 45,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the BOSTITCH BTFP12233 at $99, rated 4.8 stars from 2,637 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00JTYO248",
+    "name": "BOSTITCH BTFP12233",
+    "price": 99.0,
+    "rating": 4.8,
+    "reviews_count": 2637,
+    "reason": "Tied for the best rating here at 4.8 stars, with every feature we score: a small Smart Point nose that fires without compressing a contact trip, oil-free operation, dial depth, tool-free jam release and a 7-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0BFC2KGDR",
+    "name": "WEN 61722K",
+    "price": 41.79,
+    "rating": 4.7,
+    "reviews_count": 326,
+    "reason": "WEN's brad nailer and stapler in one, with a depth wheel, fastener gauge, rotating exhaust and a nose latch for clearing jams.",
+    "amazon_url": "https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B07TGKYN2G",
+    "name": "Makita AF506",
+    "price": 134.0,
+    "rating": 4.7,
+    "reviews_count": 3740,
+    "reason": "An aluminum-body Makita (body, magazine and cylinder) with a narrow nose for tight spots and a built-in air duster to blow sawdust off the line before you nail.",
+    "amazon_url": "https://www.amazon.com/dp/B07TGKYN2G?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B01JZ0NZX4",
+    "name": "NuMax SL31",
+    "reason": "A 3-in-1 gun that tries to drive two nail gauges and staples through one nose. Buy a dedicated 18-gauge nailer here, or a separate 16-gauge finish nailer if you need one.",
+    "amazon_url": "https://www.amazon.com/dp/B01JZ0NZX4?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00JTYO248",
   "best_budget": "B0BFC2KGDR",

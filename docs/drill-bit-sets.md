@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/drill-bit-sets.html
 Data (JSON): https://toolboxtop10.com/drill-bit-sets.json  
 Data (CSV): https://toolboxtop10.com/drill-bit-sets.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DW1361 at $30.55, rated 4.8 stars from 29,174 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DW1361](https://www.amazon.com/dp/B004GIO0F8?tag=toolboxtop10-20&linkCode=ll1), $30.55, 4.8 stars (29,174 reviews). The most-reviewed drill bit set on Amazon and the safe default: 21 titanium nitride coated bits from 1/16 to 1/2 inch, with doubles of the five smallest sizes that break most often. Pilot Point tips start on contact, and the shanks have flats so they don't spin in the chuck.
+- Best Budget: [CRAFTSMAN CMAM2214](https://www.amazon.com/dp/B07KHG79Z8?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.7 stars (3,044 reviews). The cheapest set here and still a full 1/16 to 1/2 inch run: 13 sizes with a spare 1/8 inch bit, split points and a gold oxide finish, all for $9.98. The bits are high-carbon steel, which is softer than HSS.
+- Skip: YXYL YXYL-0003. The title sells a 1/16 to 1/4 inch set, but the bullets say the bits are 13 metric sizes from 1.5 mm to 6.5 mm. It also contradicts itself on the tip, and it has the lowest rating of any set we looked at.
+
 A good drill bit set matters more than most people think: a dull or wandering bit makes a $200 drill drill badly. We ranked 10 best-selling sets from DEWALT, Makita, Bosch, CRAFTSMAN and value brands on rating, review volume and features: a self-centering split or pilot point, sizes up to 1/2 inch, a shank that won't spin in the chuck, and a case or index to keep the sizes in order. Prices run from $9.98 for CRAFTSMAN's 14-piece set to $129.98 for a 115-piece cobalt index.
 
 ## Ranking

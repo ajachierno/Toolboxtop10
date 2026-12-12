@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-snow-blowers.html
 Data (JSON): https://toolboxtop10.com/cordless-snow-blowers.json  
 Data (CSV): https://toolboxtop10.com/cordless-snow-blowers.csv
 
+## Quick answer
+
+Our top pick is the STEELITE AZDG851 at $249.99, rated 4.6 stars from 47 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [STEELITE AZDG851](https://www.amazon.com/dp/B0HHQJ586V?tag=toolboxtop10-20&linkCode=ll1), $249.99, 4.6 stars (47 reviews). A 26 lb walk-behind blower with a 20-inch path, a brushless motor and two 20V 4.0Ah batteries in the box. It lists a 12-inch intake depth, a 25 ft throw and a 180-degree chute.
+- Best Budget: [VOLTASK SS-20B](https://www.amazon.com/dp/B0B1TXSFMK?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.4 stars (2,183 reviews). The most-reviewed pick on the page: a 9.3 lb powered shovel with a battery and charger in the box, built for steps, decks and walks.
+- Money No Object: [EGO SNT2416](https://www.amazon.com/dp/B0CHLRYPK1?tag=toolboxtop10-20&linkCode=ll1), $1,799.00, 4.5 stars (90 reviews). A self-propelled two-stage machine that runs on batteries. EGO rates it for a 24-car driveway in 8 in of snow on one charge, with heated grips and trigger steering.
+- Skip: Westinghouse WSnow18 48V. It costs more than the STEELITE 20 in blower, cuts a narrower path and lists only 15 minutes of runtime. The listing also disagrees with itself on throw distance and voltage.
+
 Battery snow removal splits into two kinds of tool. Powered snow shovels (12-16 in wide) clear steps, decks and walks after a light snowfall; walk-behind blowers (16-24 in) handle driveways. We ranked 10 best-sellers from EGO, VOLTASK, WORX, Greenworks, Snow Joe and Vibekio on rating, review volume and features (a battery in the box, a path 16 in or wider, a brushless motor and a throw of 25 ft or more). Check whether the battery is included: two picks are bare tools.
 
 ## Ranking

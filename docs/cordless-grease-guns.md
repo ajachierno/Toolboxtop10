@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-grease-guns.html
 Data (JSON): https://toolboxtop10.com/cordless-grease-guns.json  
 Data (CSV): https://toolboxtop10.com/cordless-grease-guns.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,669 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCGG571M1](https://www.amazon.com/dp/B00FL2SOXW?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.8 stars (6,669 reviews). The same DEWALT grease gun with a 4.0Ah battery and charger in the box, for anyone starting from scratch.
+- Best Budget: [TaskStar HNNEW-SL-LD-B001](https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1), $66.86, 4.5 stars (460 reviews). A complete kit with two 2.0Ah batteries, a charger, a case and a shoulder strap. It matches DEWALT's 10,000 PSI and 5 oz per minute, adds a lock-on trigger, and weighs 5.6 lb.
+- Money No Object: [Milwaukee 2646-22CT](https://www.amazon.com/dp/B00D5YL9EE?tag=toolboxtop10-20&linkCode=ll1), $338.99, 4.4 stars (834 reviews). The Milwaukee 2646 as a kit with two compact M18 batteries. The listing itself is thin, with filler bullets, but it's the same 2-speed gun as the bare 2646-20.
+- Skip: SXBSXB HYQ-002H. A bare tool priced above kits that include batteries. The title calls it a 'Grease Gun Kit' and then says '(No Battery)'.
+
 A cordless grease gun pumps grease with a motor instead of your hand, which saves hours on farm, fleet and equipment maintenance. We ranked 10 best-sellers on rating, review volume and features (a battery in the box, a hose of 40 inches or more, speed control and a work light).
 
 ## Ranking

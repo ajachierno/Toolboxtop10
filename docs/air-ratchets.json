@@ -28,6 +28,50 @@
   "budget_cap_usd": 45,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Ingersoll Rand 107XPA at $137.94, rated 4.6 stars from 532 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0000AXBNT",
+    "name": "Ingersoll Rand 107XPA",
+    "price": 137.94,
+    "rating": 4.6,
+    "reviews_count": 532,
+    "reason": "The shop-standard 3/8-inch with a variable-speed lever throttle, a 360° adjustable exhaust and a reinforced head.",
+    "amazon_url": "https://www.amazon.com/dp/B0000AXBNT?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0BZ3NRD2C",
+    "name": "AEROPRO AP17411",
+    "price": 42.99,
+    "rating": 4.3,
+    "reviews_count": 192,
+    "reason": "A budget set with a 360° adjustable exhaust, orbital trigger and a slim 2.6 lb composite body.",
+    "amazon_url": "https://www.amazon.com/dp/B0BZ3NRD2C?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00004XOSY",
+    "name": "Ingersoll Rand 109XPA",
+    "price": 189.97,
+    "rating": 4.7,
+    "reviews_count": 629,
+    "reason": "Ingersoll Rand's high-torque 3/8-inch with the Twin Pawl Plus head for durability, extended reach into deep spots and a wide low-profile reverse control.",
+    "amazon_url": "https://www.amazon.com/dp/B00004XOSY?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B08FRHP993",
+    "name": "QWORK WD3807",
+    "reason": "A $31 ratchet claiming more torque than the brand-name ones and rating worst. For the same money, the Dynamic Power has 919 reviews at 4.5 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B08FRHP993?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0000AXBNT",
   "best_budget": "B0BZ3NRD2C",

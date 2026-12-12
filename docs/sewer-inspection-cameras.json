@@ -29,6 +29,40 @@
   "budget_cap_usd": 230,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the ChoosePRO HD1080P 100 ft at $299.99, rated 4.3 stars from 133 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FFGFV5J8",
+    "name": "ChoosePRO HD1080P 100 ft",
+    "price": 299.99,
+    "rating": 4.3,
+    "reviews_count": 133,
+    "reason": "The most-reviewed dedicated sewer camera we found, with a 4.3-star average. A 1080p head, a 7-inch screen that clamps to the reel, and a twist-lock reel brake that's easier to use than the usual thumb screws.",
+    "amazon_url": "https://www.amazon.com/dp/B0FFGFV5J8?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FPBZ2R5N",
+    "name": "VEVOR 98 ft Sewer Camera",
+    "price": 219.9,
+    "rating": 4.1,
+    "reviews_count": 131,
+    "reason": "The cheapest real sewer camera with a solid review count. It records to a 16GB card and has distance markings on a 98-foot fiberglass cable.",
+    "amazon_url": "https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DWSKVF5H",
+    "name": "TGJOR 16.4 ft Dual-Lens Borescope",
+    "reason": "It's a handy $30 borescope for looking behind walls and into engines, but the title sells it as a sewer camera, and it can't do that job. For sewer lines, the VEVOR 98 ft camera is the cheapest real option.",
+    "amazon_url": "https://www.amazon.com/dp/B0DWSKVF5H?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0FFGFV5J8",
   "best_budget": "B0FPBZ2R5N",

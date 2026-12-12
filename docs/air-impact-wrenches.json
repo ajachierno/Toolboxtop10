@@ -27,6 +27,40 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Ingersoll Rand 2235TiMAX at $254.99, rated 4.7 stars from 2,801 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00LV9Y1FE",
+    "name": "Ingersoll Rand 2235TiMAX",
+    "price": 254.99,
+    "rating": 4.7,
+    "reviews_count": 2801,
+    "reason": "The pro's 1/2-inch: 1,350 ft-lbs from a 4.6 lb gun with a titanium hammer case, steel wear plate, 4-position regulator and one-handed forward/reverse.",
+    "amazon_url": "https://www.amazon.com/dp/B00LV9Y1FE?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0BTP57RHQ",
+    "name": "BESWELL BW-112BN",
+    "price": 33.99,
+    "rating": 4.6,
+    "reviews_count": 941,
+    "reason": "The cheapest gun here: a 4.6 lb composite gun with a 3-speed regulator for under $40. Treat the 1,180 ft-lb figure as optimistic.",
+    "amazon_url": "https://www.amazon.com/dp/B0BTP57RHQ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DD3RWKYL",
+    "name": "Trivd Frol Not listed",
+    "reason": "A $60 gun claiming to out-torque Ingersoll Rand's $255 flagship. For the same price, the AEROPRO A398 lists a believable 810 ft-lb working torque and a twin hammer.",
+    "amazon_url": "https://www.amazon.com/dp/B0DD3RWKYL?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00LV9Y1FE",
   "best_budget": "B0BTP57RHQ",

@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/soldering-irons.html
 Data (JSON): https://toolboxtop10.com/soldering-irons.json  
 Data (CSV): https://toolboxtop10.com/soldering-irons.csv
 
+## Quick answer
+
+Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,478 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Liouhoum 936H](https://www.amazon.com/dp/B08PZBPXLZ?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.5 stars (5,478 reviews). The best-selling iron in the search: an 80 W plug-in pencil iron with an LCD temperature readout, a 5-minute auto sleep on the stand and temperature memory, sold as a kit for about $10.
+- Money No Object: [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1), $124.99, 4.8 stars (412 reviews). Hakko's updated FX-888D with a rotary encoder for setting the temperature and a 50-480°C range. It's the best-rated station on this list at 4.8 stars.
+- Skip: GoGoPanda 300WWT. A 300 W iron with no temperature control, sold for circuit repair, with a spec table that rates it to only 480°F.
+
 We ranked 10 corded best-sellers, from $10 pencil-iron kits to Hakko and Weller stations, on rating, review volume and features (temperature control, a display, auto sleep, spare tips and a ready-to-use kit). Most picks are aimed at electronics; the Weller gun is for heavy wire and stained glass.
 
 ## Ranking

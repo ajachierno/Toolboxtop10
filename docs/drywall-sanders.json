@@ -28,6 +28,50 @@
   "budget_cap_usd": 80,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the IMQUALI IM008R at $139.99, rated 4.4 stars from 773 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GJZ1G942",
+    "name": "IMQUALI IM008R",
+    "price": 139.99,
+    "rating": 4.4,
+    "reviews_count": 773,
+    "reason": "An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.",
+    "amazon_url": "https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B078S1X5TW",
+    "name": "ZENY ZENY-800W",
+    "price": 75.99,
+    "rating": 4.4,
+    "reviews_count": 416,
+    "reason": "A low-cost pole-style sander with six speeds from 1,000 to 2,000 rpm, an 8.8-inch hook-and-loop pad, a removable base for sanding up to an edge, and a hose. It rates 4.4 stars, tied for best here.",
+    "amazon_url": "https://www.amazon.com/dp/B078S1X5TW?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B092CFL38K",
+    "name": "DEWALT DWE7800",
+    "price": 599.0,
+    "rating": 4.2,
+    "reviews_count": 79,
+    "reason": "DEWALT's corded pro drywall sander, with an articulating head, a 9-inch hook-and-loop pad, a variable speed dial and a trigger that runs momentary or locked on. It connects tool-free to DEWALT dust extractors through AirLock.",
+    "amazon_url": "https://www.amazon.com/dp/B092CFL38K?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FQSZKZL2",
+    "name": "MODOFO TOOL D225-3",
+    "reason": "The headline number doesn't add up: the title says 1200 W, but the listing's own spec table says 7 A at 110 V, which is about 770 W. The '3x stronger suction' claim has nothing behind it.",
+    "amazon_url": "https://www.amazon.com/dp/B0FQSZKZL2?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0GJZ1G942",
   "best_budget": "B078S1X5TW",

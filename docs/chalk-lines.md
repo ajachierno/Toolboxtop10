@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/chalk-lines.html
 Data (JSON): https://toolboxtop10.com/chalk-lines.json  
 Data (CSV): https://toolboxtop10.com/chalk-lines.csv
 
+## Quick answer
+
+Our top pick is the Tajima CR201C-CP at $48.64, rated 4.7 stars from 2,322 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Tajima CR201C-CP](https://www.amazon.com/dp/B0BR8GJH2H?tag=toolboxtop10-20&linkCode=ll1), $48.64, 4.7 stars (2,322 reviews). A die-cast aluminum chalk box with a 1.0 mm braided nylon line, a 5-gear fast wind and a line lock that releases when you start winding. It has the most reviews and the highest rating on this page.
+- Best Budget: [IRWIN IWHT48440BC](https://www.amazon.com/dp/B0C5G7FNHW?tag=toolboxtop10-20&linkCode=ll1), $9.50, 4.4 stars (703 reviews). A pocket-size 30 ft reel with a 3:1 rewind and blue chalk included. It suits drywall, tile and cabinet layout, where long snaps are rare.
+- Skip: Edward Tools ET-CLTS3. A cheap set whose feature bullets repeat IRWIN's STRAIT-LINE listing nearly word for word, so the listing doesn't tell you what this reel does. It also states a 1:1 gear, the slowest rewind there is.
+
 A chalk line snaps a long, straight mark that a tape and pencil can't. We ranked 10 best-sellers from IRWIN, Tajima, OX, Klein Tools, Milwaukee, Lufkin and Keson on rating, review volume and features (rewind gear ratio, line length, chalk in the box and a metal case). Prices run from $9.49 to $48.64.
 
 ## Ranking

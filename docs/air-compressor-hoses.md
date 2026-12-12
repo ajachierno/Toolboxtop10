@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/air-compressor-hoses.html
 Data (JSON): https://toolboxtop10.com/air-compressor-hoses.json  
 Data (CSV): https://toolboxtop10.com/air-compressor-hoses.csv
 
+## Quick answer
+
+Our top pick is the YOTOO 3/8 x 50 coupler at $29.99, rated 4.7 stars from 2,474 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [YOTOO 3/8 x 50 coupler](https://www.amazon.com/dp/B07TV2F4YC?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.7 stars (2,474 reviews). A 3/8-inch hybrid hose with an industrial quick coupler already installed, rated 300 PSI with a 1,200 PSI burst, and 4.7 stars on 2,474 reviews.
+- Best Budget: [JOROY 3/8 x 50](https://www.amazon.com/dp/B095PG6J9K?tag=toolboxtop10-20&linkCode=ll1), $25.18, 4.5 stars (1,148 reviews). A 3/8-inch three-layer hybrid hose with a coupler and plug installed, for about $25.
+- Money No Object: [Flexzilla 3/8 x 50](https://www.amazon.com/dp/B001C6NC7O?tag=toolboxtop10-20&linkCode=ll1), $38.89, 4.6 stars (5,990 reviews). The best-known hybrid hose and the most-reviewed here: stays flexible down to -40°F, won't kink under pressure and lays flat, with crush-resistant aluminum fittings.
+- Skip: Goodyear 3/8 x 50. A Goodyear-branded hose whose listing gives two different pressure ratings, with the lowest rating of the hoses we looked at.
+
 The right air hose stays flexible, doesn't kink and delivers enough air to your tools. We ranked 10 best-sellers from Flexzilla, YOTOO, Estwing and others on rating, review volume and features (3/8-inch ID, a 300 PSI rating, a coupler in the box, bend restrictors and cold-weather flexibility).
 
 ## Ranking

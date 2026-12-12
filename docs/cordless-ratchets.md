@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-ratchets.html
 Data (JSON): https://toolboxtop10.com/cordless-ratchets.json  
 Data (CSV): https://toolboxtop10.com/cordless-ratchets.csv
 
+## Quick answer
+
+Our top pick is the ALLOY POWER JLBS-12V-DM03 at $84.99, rated 4.4 stars from 594 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [ALLOY POWER JLBS-12V-DM03](https://www.amazon.com/dp/B0DLVSJ9KY?tag=toolboxtop10-20&linkCode=ll1), $84.99, 4.4 stars (594 reviews). An extended-reach kit: a 5.5-inch neck and slim head for bolts deep in an engine bay, 60 ft-lb, two batteries and a socket set in a case.
+- Best Budget: [Seesii 21V ratchet](https://www.amazon.com/dp/B0DHVZ3PN8?tag=toolboxtop10-20&linkCode=ll1), $58.99, 4.3 stars (446 reviews). The cheapest kit here, and tied for the most torque among the kits: 60 ft-lb, two batteries, a charger, metric sockets, both drive adapters and a hard case, backed by a 3-year warranty.
+- Money No Object: [DEWALT DCF510B](https://www.amazon.com/dp/B00EQ53HG4?tag=toolboxtop10-20&linkCode=ll1), $189.99, 4.7 stars (1,521 reviews). The most torque here at 75 ft-lb, a brushless motor, and an anvil that swaps between 3/8 and 1/2-inch drive, so one ratchet covers small bolts and suspension work.
+- Skip: VERVEWAVE VVW-DC5129-AS. A $53 DEWALT-battery ratchet that claims to beat DEWALT's $194 flagship on both torque and speed. If you're on DEWALT batteries, the ACROPOW is about $7 more with more modest claims, and the DCF510B is the real thing.
+
 A cordless ratchet does the spinning for you: break a bolt loose by hand, then let the motor run it out in seconds. We ranked 10 best-sellers on rating, review volume and features (batteries in the box, a brushless motor, 60 ft-lb or more of torque and an extended head for reach). Bare tools from Milwaukee and DEWALT suit people already on those batteries; the 12V kits include two batteries, a charger and sockets. They run from about $60 to $193 for DEWALT's 3/8- and 1/2-inch ratchet.
 
 ## Ranking

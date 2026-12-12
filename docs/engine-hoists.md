@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/engine-hoists.html
 Data (JSON): https://toolboxtop10.com/engine-hoists.json  
 Data (CSV): https://toolboxtop10.com/engine-hoists.csv
 
+## Quick answer
+
+Our top pick is the GarveeTech 2-Ton Hoist with Leveler at $215.99, rated 4.0 stars from 83 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [GarveeTech 2-Ton Hoist with Leveler](https://www.amazon.com/dp/B0GWPY7JF9?tag=toolboxtop10-20&linkCode=ll1), $215.99, 4.0 stars (83 reviews). A 2-ton hoist with a 1,500 lb leveler included, and the second-largest review count on the page.
+- Best Budget: [Parts-Diyer SD-G33001972-2307](https://www.amazon.com/dp/B0D25Z84XZ?tag=toolboxtop10-20&linkCode=ll1), $179.99, 4.0 stars (250 reviews). The most-reviewed hoist here, with a 4.0-star average: a 128 lb folding frame with retractable outriggers and locking casters.
+- Money No Object: [Sunex Tools 5222](https://www.amazon.com/dp/B00YTNC7NC?tag=toolboxtop10-20&linkCode=ll1), $808.99, 3.9 stars (18 reviews). A name-brand shop crane with a dual-piston pump that Sunex says reaches full height 25% faster, low 4.7-inch legs that slide under sports cars, and a chainless swivel hook that doesn't sway.
+- Skip: VORTEXTOVE 2-Ton Hoist. It's priced above most of the ranked hoists without adding anything, and its listing encourages moving a loaded crane over gravel and uneven ground. The MAXSA with leveler costs less and publishes its reach.
+
 An engine hoist (also called a cherry picker or shop crane) lifts an engine or transmission out of the bay and rolls it to a stand. Almost every best-seller is a folding 2-ton hoist with an 8-ton ram and a four-position boom, priced from about $110 to $250, with a name-brand Sunex around $800. We ranked 10 on star rating, review volume, and features (an included load leveler, a published lift height, a dual-piston pump, and low-profile legs).
 
 ## Ranking

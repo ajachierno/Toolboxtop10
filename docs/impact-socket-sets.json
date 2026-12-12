@@ -28,6 +28,40 @@
   "budget_cap_usd": 45,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,673 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07MXB85S3",
+    "name": "NEIKO 02448A",
+    "price": 126.94,
+    "rating": 4.8,
+    "reviews_count": 5673,
+    "reason": "The third most-reviewed set here: 65 pieces of deep and shallow 1/2-inch impact sockets from 3/8 to 1-1/4 inches and 10 to 24 mm, in a labeled case with lever locks, rated 4.8 stars on 5,673 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CC1Z35Y7",
+    "name": "SEDY 84018",
+    "price": 39.98,
+    "rating": 4.8,
+    "reviews_count": 1445,
+    "reason": "A 29-piece 1/2-inch set with deep and shallow sockets to 1 inch and 24 mm and three extensions, rated 4.8 stars, for about $40.",
+    "amazon_url": "https://www.amazon.com/dp/B0CC1Z35Y7?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CF9WD3KC",
+    "name": "VEVOR SS213878655",
+    "reason": "A 65-piece VEVOR set that covers the same sizes as VEVOR's other 65-piece listing, with a muddled description.",
+    "amazon_url": "https://www.amazon.com/dp/B0CF9WD3KC?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07MXB85S3",
   "best_budget": "B0CC1Z35Y7",

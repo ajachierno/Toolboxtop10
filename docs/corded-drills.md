@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/corded-drills.html
 Data (JSON): https://toolboxtop10.com/corded-drills.json  
 Data (CSV): https://toolboxtop10.com/corded-drills.csv
 
+## Quick answer
+
+Our top pick is the BLACK+DECKER DR260C at $49.99, rated 4.6 stars from 7,753 Amazon reviews (prices checked Dec 3, 2026).
+
+- Best Overall: [BLACK+DECKER DR260C](https://www.amazon.com/dp/B00T2VJ93C?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.6 stars (7,753 reviews). The value legend, and the highest-scoring corded drill here. 7,700 reviews at 4.6 stars, a keyless chuck, and variable-speed reversible control for around $48. The one to buy if you just need a reliable drill.
+- Best Budget: [SKIL DL181901](https://www.amazon.com/dp/B08WCN3KGR?tag=toolboxtop10-20&linkCode=ll1), $44.00, 4.5 stars (472 reviews). A 7.5-amp, 1/2-inch corded drill that takes bigger bits than the 3/8" models — good for spade bits and hole saws. Solid SKIL value at just over $50.
+- Skip: Generic 9A 1050W. The lowest-rated corded drill here at 3.3 stars, from a no-name seller, with a '9 AMP / 1050W' spec that outruns every name-brand drill here on paper — but not in the reviews, where buyers report weak, rough performance.
+
 Cordless drills get all the attention, but a corded drill still wins on two things: it never runs out of charge, and it delivers full torque for the least money. Plug it in and it just keeps going — ideal for big mixing jobs, long sessions, or a drill you leave on the bench for years without worrying about a dead battery. This list covers corded drill/drivers and hammer drills (which add a pounding action for masonry). If you want to drill anywhere with no cord, see the cordless drills instead.
 
 ## Ranking

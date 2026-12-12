@@ -27,6 +27,50 @@
   "budget_cap_usd": 70,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DWE4887 at $158.33, rated 4.7 stars from 963 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00P888CCM",
+    "name": "DEWALT DWE4887",
+    "price": 158.33,
+    "rating": 4.7,
+    "reviews_count": 963,
+    "reason": "The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.",
+    "amazon_url": "https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GKZPL1JY",
+    "name": "AOBEN AT3504C",
+    "price": 64.99,
+    "rating": 4.2,
+    "reviews_count": 32,
+    "reason": "A variable-speed straight grinder with a six-position dial up to 30,000 rpm, a metal gear housing and a rubber-covered grip. Bits are not included.",
+    "amazon_url": "https://www.amazon.com/dp/B0GKZPL1JY?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B086XLM6BP",
+    "name": "DEWALT DWE4997VS",
+    "price": 339.99,
+    "rating": 4.5,
+    "reviews_count": 24,
+    "reason": "DEWALT's top corded die grinder: a brushless motor, a variable-speed paddle from 7,500 to 25,000 rpm, a spindle lock for one-wrench accessory changes, and a 1/8 in reducing sleeve in the box.",
+    "amazon_url": "https://www.amazon.com/dp/B086XLM6BP?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DYV2P54S",
+    "name": "VEVOR Die Grinder, 1/4\"",
+    "reason": "A listing that can't agree with itself on speed or power, sold under a SKU instead of a model number. The SENCAN SC-702517, for about $11 more, publishes one consistent set of figures.",
+    "amazon_url": "https://www.amazon.com/dp/B0DYV2P54S?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00P888CCM",
   "best_budget": "B0GKZPL1JY",

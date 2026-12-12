@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/floor-jacks.html
 Data (JSON): https://toolboxtop10.com/floor-jacks.json  
 Data (CSV): https://toolboxtop10.com/floor-jacks.csv
 
+## Quick answer
+
+Our top pick is the Jack Boss AS830011L at $169.99, rated 4.5 stars from 1,947 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Jack Boss AS830011L](https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1), $169.99, 4.5 stars (1,947 reviews). An aluminum-and-steel racing jack, each one factory tested to 1.5 times its 3-ton rating, with a dual-piston pump, an 18-inch lift and the ANSI/ASME PASE standard.
+- Best Budget: [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1), $53.67, 4.4 stars (2,017 reviews). The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.
+- Skip: TONDA TD050114. A small jack with an unclear rating and too little lift for most vehicles. For $6 more, the DNA Motoring 2-ton has a clear rating, lifts higher and rates better.
+
 A floor jack lifts one corner or end of a vehicle so you can set jack stands under it. We ranked 10 best-sellers on rating, review volume and features (a dual-piston pump for faster lifting, a low entry height, at least 18 inches of lift, 3-ton capacity and a stated ANSI/ASME safety standard). Match the jack to the vehicle: low-profile jacks slide under sports cars and sedans, high-lift jacks reach SUVs and trucks. They run from about $46 for DNA Motoring's 2-ton to $170 for Jack Boss's aluminum 3-ton. Never work under a car held only by a jack.
 
 ## Ranking

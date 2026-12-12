@@ -28,6 +28,40 @@
   "budget_cap_usd": 50,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-03",
+  "lead": "Our top pick is the BLACK+DECKER DR260C at $49.99, rated 4.6 stars from 7,753 Amazon reviews (prices checked Dec 3, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00T2VJ93C",
+    "name": "BLACK+DECKER DR260C",
+    "price": 49.99,
+    "rating": 4.6,
+    "reviews_count": 7753,
+    "reason": "The value legend, and the highest-scoring corded drill here. 7,700 reviews at 4.6 stars, a keyless chuck, and variable-speed reversible control for around $48. The one to buy if you just need a reliable drill.",
+    "amazon_url": "https://www.amazon.com/dp/B00T2VJ93C?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08WCN3KGR",
+    "name": "SKIL DL181901",
+    "price": 44.0,
+    "rating": 4.5,
+    "reviews_count": 472,
+    "reason": "A 7.5-amp, 1/2-inch corded drill that takes bigger bits than the 3/8\" models — good for spade bits and hole saws. Solid SKIL value at just over $50.",
+    "amazon_url": "https://www.amazon.com/dp/B08WCN3KGR?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0D88T1L8N",
+    "name": "Generic 9A 1050W",
+    "reason": "The lowest-rated corded drill here at 3.3 stars, from a no-name seller, with a '9 AMP / 1050W' spec that outruns every name-brand drill here on paper — but not in the reviews, where buyers report weak, rough performance.",
+    "amazon_url": "https://www.amazon.com/dp/B0D88T1L8N?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00T2VJ93C",
   "best_budget": "B08WCN3KGR",

@@ -28,6 +28,50 @@
   "budget_cap_usd": 35,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Wilton 674U at $149.99, rated 4.7 stars from 204 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07V7YFRJK",
+    "name": "Wilton 674U",
+    "price": 149.99,
+    "rating": 4.7,
+    "reviews_count": 204,
+    "reason": "Wilton's utility vise: dual lockdowns on a 360° swivel, built-in pipe jaws, replaceable hardened serrated jaws and Wilton's lifetime warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B07V7YFRJK?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B00YS401X0",
+    "name": "Yost LV-4",
+    "price": 27.16,
+    "rating": 4.5,
+    "reviews_count": 10830,
+    "reason": "The most-reviewed vise here: a light homeowner's vise in 30,000 psi gray iron with a 240° swivel, a 3.5 x 2.7-inch anvil and pipe capacity up to 1.85 inches.",
+    "amazon_url": "https://www.amazon.com/dp/B00YS401X0?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B07FPCCHVC",
+    "name": "Wilton 880M",
+    "price": 628.54,
+    "rating": 4.7,
+    "reviews_count": 308,
+    "reason": "A shop vise built for life: a precision-machined slide bar that keeps the jaw from wobbling at any opening, an enclosed spindle, a needle roller thrust bearing for more force with less effort, and an 8-1/2-inch opening.",
+    "amazon_url": "https://www.amazon.com/dp/B07FPCCHVC?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DG1GGL97",
+    "name": "Nakkaa NA-250746",
+    "reason": "A 6-inch vise that doesn't say clearly what it's made of. For about $20 more, the VEVOR 6-inch is clearly ductile iron with a deeper throat, pipe jaws and better ratings.",
+    "amazon_url": "https://www.amazon.com/dp/B0DG1GGL97?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07V7YFRJK",
   "best_budget": "B00YS401X0",

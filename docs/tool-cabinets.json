@@ -28,6 +28,50 @@
   "budget_cap_usd": 120,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Reemoon EJ-N1D-DB-NB at $189.99, rated 4.2 stars from 409 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FLX8DK84",
+    "name": "Reemoon EJ-N1D-DB-NB",
+    "price": 189.99,
+    "rating": 4.2,
+    "reviews_count": 409,
+    "reason": "A 71-inch cabinet with a full rear pegboard and hooks, a center drawer, two adjustable shelves, a keyed lock and four removable casters with brakes, in a 15-inch-deep frame that fits a narrow garage.",
+    "amazon_url": "https://www.amazon.com/dp/B0FLX8DK84?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0H8D8K9L3",
+    "name": "GREATMEET Rolling Cabinet",
+    "price": 99.99,
+    "rating": 4.6,
+    "reviews_count": 135,
+    "reason": "One of the two cheapest cabinets here: a compact 32-inch rolling cabinet with a push handle, side hanging holes with 6 hooks, a raised-edge top and an anti-tip kit.",
+    "amazon_url": "https://www.amazon.com/dp/B0H8D8K9L3?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0FSDXNMDC",
+    "name": "SISESOL DBUSCK25024B",
+    "price": 289.99,
+    "rating": 4.3,
+    "reviews_count": 994,
+    "reason": "The biggest cabinet here: 43.3 inches wide and 20 deep, with four adjustable shelves, two pegboards, a 3-point keyed lock and detachable locking casters.",
+    "amazon_url": "https://www.amazon.com/dp/B0FSDXNMDC?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0G7DC84DG",
+    "name": "Yizosh LCS-22232",
+    "reason": "A 35.5-inch, two-shelf office cabinet that shows the star rating and 7,338 reviews of Yizosh's 71-inch, five-shelf cabinet.",
+    "amazon_url": "https://www.amazon.com/dp/B0G7DC84DG?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0FLX8DK84",
   "best_budget": "B0H8D8K9L3",

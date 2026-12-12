@@ -28,6 +28,40 @@
   "budget_cap_usd": 45,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Chicago Pneumatic CP875 at $67.98, rated 4.7 stars from 1,025 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0002SRORM",
+    "name": "Chicago Pneumatic CP875",
+    "price": 67.98,
+    "rating": 4.7,
+    "reviews_count": 1025,
+    "reason": "A short right-angle grinder: 4.88 in long, 0.99 lb, 22,500 rpm from a 0.3 hp motor, with a safety throttle and a built-in air regulator.",
+    "amazon_url": "https://www.amazon.com/dp/B0002SRORM?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B000VZC9PI",
+    "name": "Ingersoll Rand 3107G",
+    "price": 43.99,
+    "rating": 4.6,
+    "reviews_count": 1765,
+    "reason": "The straight version of Ingersoll Rand's best-seller: 27,000 rpm from a 0.33 hp motor in a 1 lb body, with a self-locking throttle.",
+    "amazon_url": "https://www.amazon.com/dp/B000VZC9PI?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DMXDY7SW",
+    "name": "YoShin CU1-FHL-6RO642",
+    "reason": "The same idea as the TOOLPEAK kit (a 20,000 rpm angle grinder with 22 roll-lock discs) at about the same price, but rated 3.8 stars against TOOLPEAK's 4.6, with a power figure that makes no sense.",
+    "amazon_url": "https://www.amazon.com/dp/B0DMXDY7SW?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0002SRORM",
   "best_budget": "B000VZC9PI",

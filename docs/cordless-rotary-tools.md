@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-rotary-tools.html
 Data (JSON): https://toolboxtop10.com/cordless-rotary-tools.json  
 Data (CSV): https://toolboxtop10.com/cordless-rotary-tools.csv
 
+## Quick answer
+
+Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 407 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Dremel 8150](https://www.amazon.com/dp/B0FHX128X8?tag=toolboxtop10-20&linkCode=ll1), $59.98, 4.7 stars (407 reviews). Dremel's new 8V brushless rotary tool, #2 in Amazon's cordless rotary tool results. It charges over USB-C, has an LED at the nose and takes standard Dremel accessories.
+- Best Budget: [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.3 stars (13,377 reviews). The best-selling rotary tool here: a pen-size 3.7V tool with five speeds, an LED and 69 accessories for resin, 3D prints and crafts.
+- Money No Object: [Dremel 8240-5](https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1), $77.00, 4.5 stars (2,449 reviews). A real Dremel without the cord: 5,000 to 35,000 rpm on a 12V 2Ah battery, a wrench-free EZ Twist nose cap, a battery gauge and full compatibility with Dremel accessories and attachments.
+- Skip: Esakoya 3.7V rotary. A pen-size clone with a listing that can't agree on its own speed. The HARDELL mini is about $8 more, with more reviews and its limits stated honestly.
+
 A cordless rotary tool does the same cutting, sanding, engraving and polishing as a corded one, without a cord to drag over the work. We ranked 10 best-sellers on rating, review volume and features (30,000 rpm or more, a brand battery platform, a brushless motor and a big accessory kit). There are two classes: 12V tools from Dremel, Milwaukee and others that can cut metal, and 4V pen-size tools for crafts, engraving and 3D-print cleanup that their makers say aren't for heavy work. They run from about $17 for GINELSON's mini to $135 for Dremel's brushless 8250.
 
 ## Ranking

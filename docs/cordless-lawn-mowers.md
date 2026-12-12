@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-lawn-mowers.html
 Data (JSON): https://toolboxtop10.com/cordless-lawn-mowers.json  
 Data (CSV): https://toolboxtop10.com/cordless-lawn-mowers.csv
 
+## Quick answer
+
+Our top pick is the Greenworks MO60L424 at $449.99, rated 4.4 stars from 703 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Greenworks MO60L424](https://www.amazon.com/dp/B09SY912MK?tag=toolboxtop10-20&linkCode=ll1), $449.99, 4.4 stars (703 reviews). A full-size 21-inch self-propelled mower with a brushless motor, rear-wheel drive and two 4.0Ah batteries, for well under EGO's self-propelled price.
+- Best Budget: [WORX WG733.1](https://www.amazon.com/dp/B0GT4WP24L?tag=toolboxtop10-20&linkCode=ll1), $149.98, 4.2 stars (120 reviews). A compact 14-inch WORX mower with a brushless motor, a 20V 5.0Ah battery and charger, and a deck that cuts close to fences and bed edges. It runs on WORX's PowerShare batteries.
+- Money No Object: [EGO LM2134SP-2](https://www.amazon.com/dp/B0CVSG63DG?tag=toolboxtop10-20&linkCode=ll1), $879.99, 4.4 stars (422 reviews). EGO's 800 Series self-propelled mower with two 6.0Ah batteries for up to 100 minutes of mowing and Touch Drive speed control.
+- Skip: Litheli EGT010172. The listing itself says it mows about 1,300 sq ft per charge, a tiny fraction of what the mowers we rank cover, and it's rated 3.7 stars.
+
 A cordless lawn mower starts with a button, needs no gas or oil changes and is much quieter than a gas mower. We ranked 10 best-sellers from Greenworks, EGO and WORX on rating, review volume and features (a 21-inch deck, self-propelled drive, a brushless motor and two batteries). Size the deck and battery to your lawn.
 
 ## Ranking

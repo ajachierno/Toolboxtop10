@@ -27,6 +27,40 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the ENEACRO ENRH3201 at $109.95, rated 4.6 stars from 3,550 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07QW55TPV",
+    "name": "ENEACRO ENRH3201",
+    "price": 109.95,
+    "rating": 4.6,
+    "reviews_count": 3550,
+    "reason": "The most-reviewed hammer on the list at 3,500+ ratings, and the hardest hitting at 5.5 ft-lb. A heavy 13-amp tool for breaking tile and chiseling concrete, with bits, chisels, and a case in the box.",
+    "amazon_url": "https://www.amazon.com/dp/B07QW55TPV?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0F6CK5VC5",
+    "name": "DESHUO DS-LD26",
+    "price": 54.79,
+    "rating": 4.5,
+    "reviews_count": 569,
+    "reason": "The best-selling rotary hammer in our search, at 1,000+ sold a month. At 7.2 lb it's the lightest tool here, and it has a clutch, reverse, and a lock-on trigger for about $55.",
+    "amazon_url": "https://www.amazon.com/dp/B0F6CK5VC5?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0F7HFQR1T",
+    "name": "VEVOR Z1C-DS-50K",
+    "reason": "The listing can't agree on what this tool is. The title sells a 1-1/4 inch SDS-Plus hammer, the bullets describe an SDS-Max demolition hammer, and it costs about twice the ENEACRO 12.5 A, which publishes one consistent set of specs.",
+    "amazon_url": "https://www.amazon.com/dp/B0F7HFQR1T?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07QW55TPV",
   "best_budget": "B0F6CK5VC5",

@@ -28,6 +28,40 @@
   "budget_cap_usd": 115,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the ARCCAPTAIN MIG250 at $499.97, rated 4.7 stars from 203 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DKHCFZXV",
+    "name": "ARCCAPTAIN MIG250",
+    "price": 499.97,
+    "rating": 4.7,
+    "reviews_count": 203,
+    "reason": "The most powerful welder here: 250 amps on 220V, six processes including spool-gun aluminum, and pre/post-flow gas control. It's tied for the best rating here at 4.7 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0DKHCFZXV?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DQ4D33GD",
+    "name": "BESTMIG FLUX-135",
+    "price": 109.99,
+    "rating": 4.6,
+    "reviews_count": 477,
+    "reason": "A beginner flux-core welder that ships with a helmet and gloves, so you can start welding with one purchase.",
+    "amazon_url": "https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FP14VVQM",
+    "name": "Futelo MIG-145",
+    "reason": "A flux-core welder sold as a 3-in-1 'MIG' welder whose listing contradicts itself on what's in the box and offers only a 30-day money-back guarantee.",
+    "amazon_url": "https://www.amazon.com/dp/B0FP14VVQM?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0DKHCFZXV",
   "best_budget": "B0DQ4D33GD",

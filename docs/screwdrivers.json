@@ -28,6 +28,40 @@
   "budget_cap_usd": 10,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the JOREST Precision Set at $9.99, rated 4.7 stars from 28,528 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B09FFCGLHK",
+    "name": "JOREST Precision Set",
+    "price": 9.99,
+    "rating": 4.7,
+    "reviews_count": 28528,
+    "reason": "The electronics pick. A magnetic precision driver with the odd bits — Torx, tri-wing, pentalobe — that open phones, laptops, game consoles, and glasses. More than 27,000 ratings and ten dollars for the kit that a full-size set can't replace.",
+    "amazon_url": "https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0007ZA29C",
+    "name": "Klein Tools 85076",
+    "price": 49.97,
+    "rating": 4.8,
+    "reviews_count": 1482,
+    "reason": "The buy-it-for-life set. Seven individual American-made drivers with Klein's Tip-Ident handles so you can spot the size at a glance. Dedicated drivers beat a multi-bit for grip and torque, and these are built to outlast the job.",
+    "amazon_url": "https://www.amazon.com/dp/B0007ZA29C?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GZN9HV74",
+    "name": "SEDY 87073",
+    "reason": "The set we'd skip. It sells two of its drivers as \"VDE insulated\" and adds a voltage tester, but the listing never says what voltage they're rated for or what standard they meet, and most of the 101 pieces are bits.",
+    "amazon_url": "https://www.amazon.com/dp/B0GZN9HV74?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B09FFCGLHK",
   "best_budget": null,

@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/corded-impact-wrenches.html
 Data (JSON): https://toolboxtop10.com/corded-impact-wrenches.json  
 Data (CSV): https://toolboxtop10.com/corded-impact-wrenches.csv
 
+## Quick answer
+
+Our top pick is the CRAFTSMAN CMEF901 at $129, rated 4.6 stars from 723 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [CRAFTSMAN CMEF901](https://www.amazon.com/dp/B07QH3MBQ2?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.6 stars (723 reviews). The best corded impact wrench you can buy new right now. 450 ft-lbs from a wall outlet, a hog-ring anvil, a variable-speed trigger, and 723 reviews at 4.6 stars. It costs more than the off-brand 7.5-amp wrenches, and the brand and track record are what you're paying for.
+- Best Budget: [Eastvolt 800W](https://www.amazon.com/dp/B08K9MRX8Q?tag=toolboxtop10-20&linkCode=ll1), $42.99, 4.2 stars (1,228 reviews). The value pick: a genuine 7.5-amp corded impact wrench for about $43, rated for 450 ft-lbs, with 1,200 reviews behind it. It plugs into the wall and breaks loose lug nuts for a third of the CRAFTSMAN's price.
+- Skip: Ingersoll Rand 231C. To be clear, this is a superb impact wrench and a shop standard. The catch: it's pneumatic. It doesn't plug into a wall outlet; it needs a good-sized air compressor to run. Buy it only if you already have one.
+
 Quick note on names: there is no such thing as a corded impact driver — the impact-driver format (1/4-inch hex, for screws) is inherently cordless. The corded impact tool that actually exists is the impact wrench: a 1/2-inch square drive that spins sockets to break loose and tighten lug nuts, suspension bolts, and rusted hardware. This list covers electric corded impact wrenches — the ones that plug into a wall outlet (120V) or a car's 12V socket. If you want to drive screws, you want an impact driver from the cordless list; if you want to wrench on a car without an air compressor, you're in the right place.
 
 ## Ranking

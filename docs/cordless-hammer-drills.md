@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-hammer-drills.html
 Data (JSON): https://toolboxtop10.com/cordless-hammer-drills.json  
 Data (CSV): https://toolboxtop10.com/cordless-hammer-drills.csv
 
+## Quick answer
+
+Our top pick is the DCK KDJZ05-13 at $80.99, rated 4.6 stars from 837 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DCK KDJZ05-13](https://www.amazon.com/dp/B09ZYHHTMK?tag=toolboxtop10-20&linkCode=ll1), $80.99, 4.6 stars (837 reviews). A complete brushless kit with a 4.0Ah battery, a charger, bits and a bag for under $80, and the highest blow rate on the page at 36,000 bpm.
+- Best Budget: [DCA ADJZ2055i](https://www.amazon.com/dp/B0F1F6WD1P?tag=toolboxtop10-20&linkCode=ll1), $50.69, 4.5 stars (272 reviews). One of the cheapest kits on the page: a brushless hammer drill with a 2.0Ah battery, a charger, 28 bits, a flexible shaft and a bag, and a 2-year warranty.
+- Money No Object: [DEWALT DCD996B](https://www.amazon.com/dp/B01DR90MM6?tag=toolboxtop10-20&linkCode=ll1), $209.00, 4.7 stars (7,248 reviews). DEWALT's flagship 20V hammer drill and the best seller here by review count: brushless, three speeds, a carbide-insert ratcheting chuck and a three-mode LED. Bare tool with a 3-year warranty.
+- Skip: GoYwato ID01. A no-name kit whose headline numbers don't add up. The Dong Cheng kit costs the same, comes with two batteries, and is rated 4.6.
+
 A cordless hammer drill is a drill/driver with a hammer mode for brick, block and concrete anchor holes. Most of the best sellers are sold as bare tools for people who already own the batteries, so check whether a pick is a kit before you buy. We ranked 10 best-sellers on rating, review volume and features (brushless motor, battery included, a two-speed gearbox and an LED). They run from about $63 for a complete kit to $210 for DEWALT's flagship bare tool.
 
 ## Ranking

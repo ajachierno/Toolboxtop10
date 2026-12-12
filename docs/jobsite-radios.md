@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/jobsite-radios.html
 Data (JSON): https://toolboxtop10.com/jobsite-radios.json  
 Data (CSV): https://toolboxtop10.com/jobsite-radios.csv
 
+## Quick answer
+
+Our top pick is the Milwaukee 2950-20 at $349, rated 4.4 stars from 507 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Milwaukee 2950-20](https://www.amazon.com/dp/B07YVDLDLR?tag=toolboxtop10-20&linkCode=ll1), $349.00, 4.4 stars (507 reviews). Milwaukee's big radio-and-charger that locks into the PACKOUT storage system. The listing is short, but it plays Bluetooth and AM/FM, charges M18 batteries and lists a waterproof rating.
+- Best Budget: [Sangean LB-100](https://www.amazon.com/dp/B0033WSDY2?tag=toolboxtop10-20&linkCode=ll1), $92.26, 4.6 stars (2,359 reviews). A plain, rugged AM/FM radio that plugs into the wall. It's rain, dust and shock resistant with a 5-inch speaker and 10 presets, but no Bluetooth and no battery option on this listing.
+- Skip: RIDGID R84089B. The radio may be fine, but this listing can't tell you anything about it: its only bullet is about Stens lawn and landscape replacement parts.
+
 A jobsite radio is built to take drops and dust and to run on the same batteries as your tools. We ranked 10 best-sellers from DEWALT, Milwaukee, Bosch, Makita, RYOBI and Sangean on rating, review volume and features (Bluetooth, AC power, charging your tool batteries and a weather rating). Start with the battery platform you already own.
 
 ## Ranking

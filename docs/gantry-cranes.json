@@ -29,6 +29,50 @@
   "budget_cap_usd": 750,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the JEGS 1-Ton Gantry at $729.99, rated 4.5 stars from 43 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B073Y9KBMM",
+    "name": "JEGS 1-Ton Gantry",
+    "price": 729.99,
+    "rating": 4.5,
+    "reviews_count": 43,
+    "reason": "The most-reviewed gantry crane we found, from JEGS. A 1-ton frame with adjustable height and span that starts under 8 feet, so it rolls into a standard garage.",
+    "amazon_url": "https://www.amazon.com/dp/B073Y9KBMM?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DSHWQHBQ",
+    "name": "Dkenicor 3 Ton with Trolley",
+    "price": 694.39,
+    "rating": 4.7,
+    "reviews_count": 14,
+    "reason": "A 4.7-star 3-ton gantry with a matching 3-ton manual trolley in the box. A 404-pound welded steel frame on 360-degree wheels.",
+    "amazon_url": "https://www.amazon.com/dp/B0DSHWQHBQ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0G4LR8713",
+    "name": "LYFOO 10.5 ft 4,000 lb",
+    "price": 1599.0,
+    "rating": 5.0,
+    "reviews_count": 4,
+    "reason": "The widest and tallest gantry here: up to 10.5 feet wide with 115 inches inside and up to 13.9 feet tall, with a hoist, trolley, slings, and an engine-leveling lever included.",
+    "amazon_url": "https://www.amazon.com/dp/B0G4LR8713?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0F63LQSX6",
+    "name": "HUAGHEE 1 Ton Kit",
+    "reason": "It's a complete kit like the Yannivia, but the listing gives three different numbers for how much it can lift. The Yannivia 1-ton kit costs the same, states 2,000 lb, and backs it with a 1.5x load test.",
+    "amazon_url": "https://www.amazon.com/dp/B0F63LQSX6?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B073Y9KBMM",
   "best_budget": "B0DSHWQHBQ",

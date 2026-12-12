@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/air-impact-wrenches.html
 Data (JSON): https://toolboxtop10.com/air-impact-wrenches.json  
 Data (CSV): https://toolboxtop10.com/air-impact-wrenches.csv
 
+## Quick answer
+
+Our top pick is the Ingersoll Rand 2235TiMAX at $254.99, rated 4.7 stars from 2,801 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Ingersoll Rand 2235TiMAX](https://www.amazon.com/dp/B00LV9Y1FE?tag=toolboxtop10-20&linkCode=ll1), $254.99, 4.7 stars (2,801 reviews). The pro's 1/2-inch: 1,350 ft-lbs from a 4.6 lb gun with a titanium hammer case, steel wear plate, 4-position regulator and one-handed forward/reverse.
+- Best Budget: [BESWELL BW-112BN](https://www.amazon.com/dp/B0BTP57RHQ?tag=toolboxtop10-20&linkCode=ll1), $33.99, 4.6 stars (941 reviews). The cheapest gun here: a 4.6 lb composite gun with a 3-speed regulator for under $40. Treat the 1,180 ft-lb figure as optimistic.
+- Skip: Trivd Frol Not listed. A $60 gun claiming to out-torque Ingersoll Rand's $255 flagship. For the same price, the AEROPRO A398 lists a believable 810 ft-lb working torque and a twin hammer.
+
 An air impact wrench hammers lug nuts and rusted bolts loose in seconds, and in a shop with a compressor it's lighter and cheaper than a cordless equivalent. We ranked 10 best-selling 1/2-inch guns on rating, review volume and features (a twin-hammer mechanism, a weight of 4.6 lbs or less, and 1,000+ ft-lbs of breakaway torque). Ingersoll Rand dominates the list; budget brands quote bigger torque numbers with less to back them up. They run from about $40 for BESWELL's composite gun to $255 for Ingersoll Rand's titanium 2235TiMAX.
 
 ## Ranking

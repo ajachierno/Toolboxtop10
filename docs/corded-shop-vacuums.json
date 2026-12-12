@@ -28,6 +28,40 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the CRAFTSMAN CMXEVBE17595 at $127.49, rated 4.7 stars from 8,653 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07H84CNG9",
+    "name": "CRAFTSMAN CMXEVBE17595",
+    "price": 127.49,
+    "rating": 4.7,
+    "reviews_count": 8653,
+    "reason": "The big garage vac: 16 gallons, 6.5 peak HP, a 2-1/2 in. hose, and an oversized drain for flooded basements. It's 26 lb and needs floor space, but it swallows sawdust and water that would choke a small vac.",
+    "amazon_url": "https://www.amazon.com/dp/B07H84CNG9?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B00IS94BWS",
+    "name": "STANLEY SL18116P",
+    "price": 57.39,
+    "rating": 4.6,
+    "reviews_count": 14643,
+    "reason": "The most-reviewed shop vac on Amazon: a 6-gallon, 4 peak HP vac with a rear blower port for under $60. It suits garage, car, and small-shop cleanup where you don't need a big tank.",
+    "amazon_url": "https://www.amazon.com/dp/B00IS94BWS?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GD94B7H9",
+    "name": "VEVOR BJC2411-800-10",
+    "reason": "It shows up in wet/dry shop vac searches at shop vac prices, but it's a dry-only vacuum. It can't handle the spills and flooded floors most people buy a shop vac for, and the CRAFTSMAN 2.5-gallon does wet, dry, and blowing for about $14 more.",
+    "amazon_url": "https://www.amazon.com/dp/B0GD94B7H9?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07H84CNG9",
   "best_budget": "B00IS94BWS",

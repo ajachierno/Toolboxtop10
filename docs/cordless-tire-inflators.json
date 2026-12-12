@@ -28,6 +28,40 @@
   "budget_cap_usd": 30,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DCC020IB at $125.62, rated 4.6 stars from 18,795 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07H39S9JQ",
+    "name": "DEWALT DCC020IB",
+    "price": 125.62,
+    "rating": 4.6,
+    "reviews_count": 18795,
+    "reason": "Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CS3B7MD8",
+    "name": "AstroAI L7",
+    "price": 22.98,
+    "rating": 4.3,
+    "reviews_count": 21815,
+    "reason": "By far the best-selling inflator here (40,000+ a month): a sub-1-lb pump with presets, auto-off and a 4,000 mAh battery that tops up about 8 tires per charge.",
+    "amazon_url": "https://www.amazon.com/dp/B0CS3B7MD8?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0G2M9L6QB",
+    "name": "Ziweo PL01",
+    "reason": "A $14 pump with almost no real specs. For $10 more, the AstroAI L7 lists its battery and runtime and sells 40,000 a month.",
+    "amazon_url": "https://www.amazon.com/dp/B0G2M9L6QB?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07H39S9JQ",
   "best_budget": "B0CS3B7MD8",

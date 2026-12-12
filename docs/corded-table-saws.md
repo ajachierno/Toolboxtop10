@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/corded-table-saws.html
 Data (JSON): https://toolboxtop10.com/corded-table-saws.json  
 Data (CSV): https://toolboxtop10.com/corded-table-saws.csv
 
+## Quick answer
+
+Our top pick is the EVOLUTION R10TBLX at $475, rated 4.5 stars from 206 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [EVOLUTION R10TBLX](https://www.amazon.com/dp/B0FKHGHLZZ?tag=toolboxtop10-20&linkCode=ll1), $475.00, 4.5 stars (206 reviews). The only saw here that ships with a zero-clearance throat plate, a dado plate, and a cross-cut sled, and its blade is rated for mild steel and aluminum as well as wood. It's a newer listing that's already selling 200+ a month.
+- Best Budget: [SKIL TS6308-00](https://www.amazon.com/dp/B0DHS4RHR8?tag=toolboxtop10-20&linkCode=ll1), $229.00, 4.6 stars (151 reviews). The cheapest saw here with a rack and pinion fence, from a brand with a real parts and service network. At 40 lb it's the lightest name-brand saw on the list. You'll need a bench or SKIL's folding stand.
+- Money No Object: [BOSCH GTS15-10](https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1), $549.00, 4.8 stars (205 reviews). The most complete feature set here: soft start, electronic speed regulation under load, a blade brake that stops in about three seconds, and Bosch's gravity-rise wheeled stand. It costs the most, and it has far fewer reviews than the DEWALT.
+- Skip: VEVOR Table Saw with Stand. The listing contradicts itself on voltage and on how far the blade tilts, and it has no model number. For less money, the SKIL TS6308 has a rack and pinion fence and a brand behind it.
+
 We ranked 10 corded jobsite and benchtop table saws from Amazon's table saw best-sellers on rating, review volume, and features: an included stand, a rack and pinion fence, dado capability, and soft start. They run from a $170 benchtop saw to $648 for the SKILSAW SPT99-11, with either a 10-inch blade or the more portable 8-1/4-inch size.
 
 ## Ranking

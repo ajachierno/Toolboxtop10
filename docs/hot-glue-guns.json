@@ -28,6 +28,50 @@
   "budget_cap_usd": 15,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the ROMECH 60/100W at $26.99, rated 4.8 stars from 4,946 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B09MRNT9WY",
+    "name": "ROMECH 60/100W",
+    "price": 26.99,
+    "rating": 4.8,
+    "reviews_count": 4946,
+    "reason": "The highest-rated glue gun here: a full-size 60/100 W dual-temp gun with a no-drip copper nozzle, 21 high-viscosity sticks and a carrying case.",
+    "amazon_url": "https://www.amazon.com/dp/B09MRNT9WY?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DSK5PHZ7",
+    "name": "SHJADE LFT-A601",
+    "price": 12.99,
+    "rating": 4.6,
+    "reviews_count": 6513,
+    "reason": "A $10 mini gun and 30 sticks that sells over 10,000 a month, with a fold-up stand and a 1-3 minute warm-up.",
+    "amazon_url": "https://www.amazon.com/dp/B0DSK5PHZ7?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B002KVB0EM",
+    "name": "AdTech Pro200 (0189)",
+    "price": 44.97,
+    "rating": 4.5,
+    "reviews_count": 1230,
+    "reason": "A professional high-output gun with a 200 W PTC heater at 410°F and a light-pull trigger, for carpentry, remodeling and long production runs.",
+    "amazon_url": "https://www.amazon.com/dp/B002KVB0EM?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B09FYWQ44L",
+    "name": "Assark HL-E 20W",
+    "reason": "A mini gun sold on a wattage its own model number contradicts. The SHJADE is a dollar cheaper, rated higher and honest about being 20 W.",
+    "amazon_url": "https://www.amazon.com/dp/B09FYWQ44L?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B09MRNT9WY",
   "best_budget": "B0DSK5PHZ7",

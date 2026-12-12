@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/corded-work-lights.html
 Data (JSON): https://toolboxtop10.com/corded-work-lights.json  
 Data (CSV): https://toolboxtop10.com/corded-work-lights.csv
 
+## Quick answer
+
+Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.3 stars from 189 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Szwbee 4-head tripod](https://www.amazon.com/dp/B0FCF85D97?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.3 stars (189 reviews). A 4-head, 280 W IP66 tripod light with a remote that switches it on and off, dims it and changes color temperature from warm 3000K to daylight 6500K. The heads detach.
+- Best Budget: [Wufoty 2-head tripod](https://www.amazon.com/dp/B0D3HZP3B9?tag=toolboxtop10-20&linkCode=ll1), $49.98, 4.6 stars (485 reviews). Tied for the best rating here: a 2-head stand light with heads that rotate 360°.
+- Skip: YKXJM 2-head tripod. A tripod light whose listing gives two different brightness figures. The Wufoty is $5 more, with the same 2-head design and one consistent 14,000-lumen claim.
+
 A corded LED work light floods a room, garage or job site with daylight-white light all day without a battery. We ranked 10 best-sellers on rating, review volume and features (a wet-location or IP66 rating, a stated wattage, dimming or color control and a telescoping tripod). Be careful with brightness claims: most budget lights quote 21,000-32,000 lumens without a test standard. A listed wattage is a better reality check, since today's LEDs make roughly 100-150 lumens per watt. They run from about $49 for Wufoty's 2-head tripod light to $120 for LUTEC's tripod light or NS's 150 W hanging light.
 
 ## Ranking

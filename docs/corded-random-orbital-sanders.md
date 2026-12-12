@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/corded-random-orbital-sanders.html
 Data (JSON): https://toolboxtop10.com/corded-random-orbital-sanders.json  
 Data (CSV): https://toolboxtop10.com/corded-random-orbital-sanders.csv
 
+## Quick answer
+
+Our top pick is the Bosch ROS20VSC at $69, rated 4.6 stars from 5,027 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Bosch ROS20VSC](https://www.amazon.com/dp/B00BD5G9VA?tag=toolboxtop10-20&linkCode=ll1), $69.00, 4.6 stars (5,027 reviews). The most feature-complete sander here. Variable speed, a pad-dampening system that fights swirl marks on lift-off, and a twist-off dust canister with a microfilter that traps particles down to half a micron. Comes with the canister, a vacuum adapter, and a carrying bag, so it does everything out of the box.
+- Best Budget: [SKIL SR211601](https://www.amazon.com/dp/B07FKBDNNQ?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.5 stars (7,832 reviews). The value pick, and the best-selling random orbital sander on Amazon at 5,000+ a month. Under $40 gets you variable speed and a clear cyclonic dust box that snaps off to empty, plus three sanding sheets to start. A lot of tool for the money, and the reason it's the category's #1 seller.
+- Money No Object: [Makita BO5041](https://www.amazon.com/dp/B0076I69H2?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.7 stars (1,819 reviews). Makita's 3-amp variable-speed sander, the same tool as the BO5041K without the hard case. A dial sets 4,000 to 12,000 OPM, and the adjustable front handle helps in corners and tight spots. Sold by Amazon.com when we checked.
+- Skip: ZFE PA0000375PLUS5. This isn't an electric sander. It's a pneumatic (air) tool that does nothing on its own — it needs an air compressor most buyers don't have, yet it sits in the results right beside plug-in sanders. If you want to plug in and sand, any of the corded tools above is the right buy.
+
 A random orbital sander spins and orbits its pad at the same time, so it smooths wood and metal without leaving the swirl marks a fixed rotary sander does. Corded models give you steady power for long sessions and cost far less than a cordless tool plus its battery, which is why they still lead the category. This list covers 5-inch sanders from budget kits under $30 to pro tools, sorted by what varies most: variable speed, how they collect dust, and whether they ship ready to sand.
 
 ## Ranking

@@ -28,6 +28,50 @@
   "budget_cap_usd": 100,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Supstable S5 Sky at $122.99, rated 4.3 stars from 5,922 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FH4MDXK1",
+    "name": "Supstable S5 Sky",
+    "price": 122.99,
+    "rating": 4.3,
+    "reviews_count": 5922,
+    "reason": "A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.",
+    "amazon_url": "https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0D91VSS5P",
+    "name": "SEESII P6 Plus",
+    "price": 89.98,
+    "rating": 4.4,
+    "reviews_count": 5892,
+    "reason": "A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.",
+    "amazon_url": "https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0BRXJKRLP",
+    "name": "EGO PS1001",
+    "price": 389.0,
+    "rating": 4.5,
+    "reviews_count": 407,
+    "reason": "The premium pick: a telescoping carbon fiber shaft for up to 13 feet of reach, an LED that shows the cut line, and up to 100 cuts per charge.",
+    "amazon_url": "https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FDB34119",
+    "name": "AVADA Pole Saws for Tree Trimming",
+    "reason": "A DEWALT-battery pole saw whose 'model number' is just 'Pole Saws for Tree Trimming' and whose 1,200 W claim isn't backed by any runtime or cut count.",
+    "amazon_url": "https://www.amazon.com/dp/B0FDB34119?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0FH4MDXK1",
   "best_budget": "B0D91VSS5P",

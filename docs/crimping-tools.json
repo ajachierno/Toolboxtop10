@@ -29,6 +29,40 @@
   "budget_cap_usd": 20,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,519 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B08VVX6PWJ",
+    "name": "Klein Tools 80013",
+    "price": 47.99,
+    "rating": 4.8,
+    "reviews_count": 2519,
+    "reason": "The Klein 3005CR ratcheting crimper paired with Klein's automatic wire stripper and cutter, so one purchase covers stripping, cutting and crimping.",
+    "amazon_url": "https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0069TRKJ0",
+    "name": "TITAN 11477",
+    "price": 19.99,
+    "rating": 4.7,
+    "reviews_count": 7102,
+    "reason": "A ratcheting double-crimp tool for nylon insulated terminals with adjustable force and a quick-release lever. TITAN says not to use it on heat-shrink connectors.",
+    "amazon_url": "https://www.amazon.com/dp/B0069TRKJ0?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0BWLZDMVJ",
+    "name": "smseace 11475",
+    "reason": "An $8 plier sold as a heat-shrink crimper, with a listing whose own details disagree with each other.",
+    "amazon_url": "https://www.amazon.com/dp/B0BWLZDMVJ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B08VVX6PWJ",
   "best_budget": "B0069TRKJ0",

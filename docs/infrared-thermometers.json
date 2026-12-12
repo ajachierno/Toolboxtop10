@@ -28,6 +28,50 @@
   "budget_cap_usd": 20,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Klein Tools IR10 at $114.99, rated 4.7 stars from 372 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07K1JB9TQ",
+    "name": "Klein Tools IR10",
+    "price": 114.99,
+    "rating": 4.7,
+    "reviews_count": 372,
+    "reason": "Klein's top model: 20:1 for small or distant targets, a range to 1200°F, and a K-type probe for measuring air, gas and liquid that IR can't read.",
+    "amazon_url": "https://www.amazon.com/dp/B07K1JB9TQ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07VTPJXH9",
+    "name": "TempPro TP-30",
+    "price": 19.74,
+    "rating": 4.6,
+    "reviews_count": 11313,
+    "reason": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,313 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B07VTPJXH9?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B008EW837S",
+    "name": "Fluke 62 Max",
+    "price": 122.39,
+    "rating": 4.7,
+    "reviews_count": 2109,
+    "reason": "Fluke's industrial thermometer: IP54 dust and water resistance, a stated ±1.5% accuracy, and a 3-year warranty, rated 4.7 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CCYRWHB4",
+    "name": "SURPEER IR-1796",
+    "reason": "A $40 thermometer claiming a 50:1 distance-to-spot ratio, two and a half times Klein's $115 IR10 and five times Fluke's 62 Max.",
+    "amazon_url": "https://www.amazon.com/dp/B0CCYRWHB4?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07K1JB9TQ",
   "best_budget": "B07VTPJXH9",

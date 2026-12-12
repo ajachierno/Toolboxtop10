@@ -28,6 +28,40 @@
   "budget_cap_usd": 110,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DCN680D1 at $359.96, rated 4.7 stars from 3,447 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B06XF8KV58",
+    "name": "DEWALT DCN680D1",
+    "price": 359.96,
+    "rating": 4.7,
+    "reviews_count": 3447,
+    "reason": "The DCN680 with a battery and charger. Same 4.8-star tool as the bare version, for buyers starting on DEWALT 20V.",
+    "amazon_url": "https://www.amazon.com/dp/B06XF8KV58?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CH3R5G59",
+    "name": "WEN 20512",
+    "price": 108.0,
+    "rating": 4.1,
+    "reviews_count": 718,
+    "reason": "The cheapest real kit on the list: battery, charger, and 400 brads for $108. Fine for occasional trim work.",
+    "amazon_url": "https://www.amazon.com/dp/B0CH3R5G59?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FRZCD6MV",
+    "name": "VEVOR J-120",
+    "reason": "A small USB-C stapler sold as a brad nailer. It only takes 5/8 in brads, yet the listing recommends it for framing, flooring, and drywall.",
+    "amazon_url": "https://www.amazon.com/dp/B0FRZCD6MV?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B06XF8KV58",
   "best_budget": "B0CH3R5G59",

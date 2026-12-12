@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/narrow-crown-staplers.html
 Data (JSON): https://toolboxtop10.com/narrow-crown-staplers.json  
 Data (CSV): https://toolboxtop10.com/narrow-crown-staplers.csv
 
+## Quick answer
+
+Our top pick is the BOSTITCH SX1838K at $129.82, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1), $129.82, 4.7 stars (838 reviews). An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.
+- Best Budget: [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1), $41.79, 4.7 stars (326 reviews). WEN's 2-in-1 brad nailer and stapler with a depth wheel and a fastener gauge, in a case.
+- Skip: POPULO ABN-5040. A 2-in-1 brad nailer and stapler that markets itself as a finish nailer for crown molding and door casing, jobs an 18-gauge brad isn't meant to hold.
+
 A narrow crown stapler drives 1/4-inch crown staples that hold thin panels and trim backing better than brads. We ranked 10 best-sellers from Metabo HPT, BOSTITCH, Makita, Senco, CRAFTSMAN, RYOBI and value brands on rating, review volume and features (depth adjustment, a selectable trigger, a case, dry-fire lockout and a no-mar tip).
 
 ## Ranking

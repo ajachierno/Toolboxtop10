@@ -28,6 +28,40 @@
   "budget_cap_usd": 45,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DWE315K at $199, rated 4.8 stars from 2,699 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00DQH1K2Q",
+    "name": "DEWALT DWE315K",
+    "price": 199.0,
+    "rating": 4.8,
+    "reviews_count": 2699,
+    "reason": "The pro's corded pick. A refined DEWALT with a dual-grip body, tool-free blade change, and a big accessory kit — 4.8 stars over 2,600 reviews. Expensive, but the one to buy if price is no object.",
+    "amazon_url": "https://www.amazon.com/dp/B00DQH1K2Q?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0BVSKCNLC",
+    "name": "WEN 3.5A",
+    "price": 44.99,
+    "rating": 4.4,
+    "reviews_count": 362,
+    "reason": "A value pick. WEN's usual formula of real power for a low price: a 3.5-amp motor with variable speed and an accessory set for about $50, from a brand that specializes in value tools.",
+    "amazon_url": "https://www.amazon.com/dp/B0BVSKCNLC?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B07X2QWG3L",
+    "name": "NEWONE 1.8A",
+    "reason": "At 1.8 amps this has roughly half the motor of a proper oscillating tool. It'll trim drywall and plastic, but it bogs down and overheats on the hardwood, nails, and grout you actually buy an oscillating tool to cut.",
+    "amazon_url": "https://www.amazon.com/dp/B07X2QWG3L?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00DQH1K2Q",
   "best_budget": "B0BVSKCNLC",

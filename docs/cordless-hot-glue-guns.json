@@ -28,6 +28,40 @@
   "budget_cap_usd": 30,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the WORKPRO W125330AC at $39.99, rated 4.5 stars from 331 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DL9MPB8R",
+    "name": "WORKPRO W125330AC",
+    "price": 39.99,
+    "rating": 4.5,
+    "reviews_count": 331,
+    "reason": "The only built-in-battery gun here with a temperature switch: 115°C for delicate materials and 165°C for wood, metal and plastic. WORKPRO rates the 2600mAh battery at up to 45 minutes, quotes a 30-second heat-up, and includes 50 sticks and a storage bag. It carries a 1-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B0DL9MPB8R?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FD3C1JHH",
+    "name": "MONVICT SD-830",
+    "price": 26.99,
+    "rating": 4.4,
+    "reviews_count": 2717,
+    "reason": "A complete kit for $26.99: a mini gun with a 2.2Ah built-in battery (rated up to 100 minutes), a magnetic base to park it on, 40 sticks, 10 craft sticks and a carry case. It charges over USB-C in about 1.25 hours and turns off after 5 idle minutes.",
+    "amazon_url": "https://www.amazon.com/dp/B0FD3C1JHH?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CQ251ZM2",
+    "name": "WORKPRO W125259AE",
+    "reason": "It's sold on being faster than other full-size guns, but two full-size guns on this list are rated for more glue per minute, and it's the lowest-rated battery gun we compared.",
+    "amazon_url": "https://www.amazon.com/dp/B0CQ251ZM2?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0DL9MPB8R",
   "best_budget": "B0FD3C1JHH",

@@ -28,6 +28,40 @@
   "budget_cap_usd": 110,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the VEVOR 1400W 2900 BPM at $70.46, rated 4.3 stars from 419 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BS96YLCS",
+    "name": "VEVOR 1400W 2900 BPM",
+    "price": 70.46,
+    "rating": 4.3,
+    "reviews_count": 419,
+    "reason": "The cheapest jack hammer here, with two chisels, gloves, a case and a shock-absorbing handle. It's rated 19 J, enough for tile and light chipping.",
+    "amazon_url": "https://www.amazon.com/dp/B0BS96YLCS?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B003ANBKXA",
+    "name": "Makita HM0870C",
+    "price": 444.7,
+    "rating": 4.7,
+    "reviews_count": 164,
+    "reason": "One of two big-brand demolition hammers here: Makita's 11 lb SDS-Max hammer with constant speed control that holds speed under load, soft start, and a tool case.",
+    "amazon_url": "https://www.amazon.com/dp/B003ANBKXA?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0BX68HD7H",
+    "name": "VEVOR 3500W 1900 BPM",
+    "reason": "The listing advertises a 3,500 W motor and 60 J, but its own spec table lists 13 amps at 110 V, about 1,430 W.",
+    "amazon_url": "https://www.amazon.com/dp/B0BX68HD7H?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0BS96YLCS",
   "best_budget": null,

@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/corded-string-trimmers.html
 Data (JSON): https://toolboxtop10.com/corded-string-trimmers.json  
 Data (CSV): https://toolboxtop10.com/corded-string-trimmers.csv
 
+## Quick answer
+
+Our top pick is the BLACK+DECKER BESTA510 at $44.99, rated 4.4 stars from 16,375 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [BLACK+DECKER BESTA510](https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1), $44.99, 4.4 stars (16,375 reviews). The best seller and the most-reviewed corded trimmer on Amazon, with 16,375 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $44.99.
+- Best Budget: [BLACK+DECKER BEST935](https://www.amazon.com/dp/B08W2BKMX6?tag=toolboxtop10-20&linkCode=ll1), $39.00, 4.3 stars (748 reviews). The cheapest BLACK+DECKER corded trimmer here at $39.00, with a 4-amp motor, a 13-inch swath and automatic line feed. It rates 4.3 stars on 748 reviews.
+- Money No Object: [BLACK+DECKER BESTA512CM](https://www.amazon.com/dp/B078YYPWLY?tag=toolboxtop10-20&linkCode=ll1), $89.00, 4.1 stars (9,755 reviews). A 6.5-amp trimmer that clips into a 12-inch mower deck, so one tool trims, edges and mows a very small lawn. It has 9,755 reviews at 4.1 stars and costs $89.00.
+- Skip: DEKOPRO DKPGGTB025C1-K1UL-GGAZ. The weakest motor and narrowest swath in the search, sold as "powerful" for $69.99, $17 more than a 6.5-amp, 14-inch BLACK+DECKER.
+
 A corded string trimmer never needs a charge or a gas mix, and it costs less than a battery model of the same size. We ranked 10 best-sellers from BLACK+DECKER, WORX, CRAFTSMAN, Sun Joe and WEN on rating, review volume and features (a 5-amp or bigger motor, a 14-inch or wider swath, automatic or push-button line feed and an edger mode). All of them need an outdoor extension cord, sold separately. For battery trimmers, see our cordless string trimmer page.
 
 ## Ranking

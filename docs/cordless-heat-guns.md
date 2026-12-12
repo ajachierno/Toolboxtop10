@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/cordless-heat-guns.html
 Data (JSON): https://toolboxtop10.com/cordless-heat-guns.json  
 Data (CSV): https://toolboxtop10.com/cordless-heat-guns.csv
 
+## Quick answer
+
+Our top pick is the WORKPRO W125372AE at $34.99, rated 4.2 stars from 338 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [WORKPRO W125372AE](https://www.amazon.com/dp/B0F59R37B9?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.2 stars (338 reviews). A pocket-size craft heat gun with its own USB-C battery, so it needs no tool platform at all. It handles shrink tubing, resin and vinyl, and it's the best-selling gun in this search, but it tops out at 842°F and isn't meant for paint stripping or soldering.
+- Money No Object: [Makita XGH02ZK](https://www.amazon.com/dp/B0B2FCXXX7?tag=toolboxtop10-20&linkCode=ll1), $229.00, 4.4 stars (140 reviews). The only name-brand cordless gun here with variable temperature and two airflow speeds, and it comes with four nozzles in a case. It's the one to buy if you do vinyl, plastics, or paint work on battery power.
+- Skip: Performance Tool W2082. A 3.6-volt pocket heater sold as a heat gun. It tops out at 600°F, runs 15 to 20 minutes, and the battery is built in, so it can't strip paint or thaw a pipe and it's finished when the cell wears out.
+
 A cordless heat gun runs on the same battery pack as your drill, which makes it the tool for shrink tubing on a truck, a frozen fitting in a crawlspace, or vinyl trim on a ladder. The best-sellers are mostly bare tools for DEWALT, Milwaukee, RYOBI, CRAFTSMAN, and Makita packs, plus cheaper 350-watt guns built to fit those batteries and a few all-in-one kits. We ranked 10 on rating, review volume, and features (adjustable temperature, included nozzles, a work light, and whether a battery comes in the box).
 
 ## Ranking

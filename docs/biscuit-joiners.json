@@ -29,6 +29,50 @@
   "budget_cap_usd": 80,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DCW682B at $265, rated 4.8 stars from 442 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0B39NZFRX",
+    "name": "DEWALT DCW682B",
+    "price": 265.0,
+    "rating": 4.8,
+    "reviews_count": 442,
+    "reason": "The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08BZX83N2",
+    "name": "WEN JN8504",
+    "price": 57.99,
+    "rating": 4.6,
+    "reviews_count": 2546,
+    "reason": "WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.",
+    "amazon_url": "https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B07QWB3N9Q",
+    "name": "Lamello Zeta P2",
+    "price": 2175.0,
+    "rating": 5.0,
+    "reviews_count": 16,
+    "reason": "Lamello's P-System joiner. It cuts standard biscuit slots and the profiled slots for Lamello's Clamex and Tenso connectors, which pull joints tight or let cabinets knock down and reassemble.",
+    "amazon_url": "https://www.amazon.com/dp/B07QWB3N9Q?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FJXLTR85",
+    "name": "Ecarke FPCAG 001",
+    "reason": "A Makita-battery joiner whose listing contradicts itself on the fence, and it has the lowest rating of the joiners we looked at.",
+    "amazon_url": "https://www.amazon.com/dp/B0FJXLTR85?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0B39NZFRX",
   "best_budget": "B08BZX83N2",

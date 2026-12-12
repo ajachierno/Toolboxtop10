@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/portable-tool-boxes.html
 Data (JSON): https://toolboxtop10.com/portable-tool-boxes.json  
 Data (CSV): https://toolboxtop10.com/portable-tool-boxes.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DWST17806 at $29.98, rated 4.8 stars from 13,021 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DWST17806](https://www.amazon.com/dp/B00CBY2EIO?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.8 stars (13,021 reviews). The deep TSTAK box. A tall single-latch case with a lift-out tote tray that stacks with the rest of the TSTAK line — great for a full hand-tool loadout.
+- Best Budget: [DEWALT DWST17807](https://www.amazon.com/dp/B00B6K4V80?tag=toolboxtop10-20&linkCode=ll1), $19.97, 4.7 stars (12,079 reviews). The shallow, flat-top TSTAK case: one open compartment, metal side latches, and a top that takes another TSTAK unit. At $19.97 it's the cheapest way into the TSTAK system and one of the best-selling boxes on Amazon.
+- Money No Object: [CRAFTSMAN CMST23001](https://www.amazon.com/dp/B0BMPMZ98L?tag=toolboxtop10-20&linkCode=ll1), $42.98, 4.5 stars (289 reviews). CRAFTSMAN's 23-inch PRO box, sold as extra heavy-duty, with a water seal, a lockable lid and a half tray that leaves room for drills and other large tools.
+- Skip: VEVOR TBD-2003SSBK. A steel drawer box whose listing can't agree with itself on how much it holds, and that weighs almost 18 lbs before you put a tool in it. The DEWALT TSTAK 2-drawer unit on this page costs about half as much.
+
 We pulled the best-selling hand-carry tool boxes on Amazon — classic cantilever trays, stackable modular cases, small portable drawer boxes, and totes — then scored each one on a single 100-point scale built from its star rating, review volume, value, and the features that matter when a box has to travel. Here is where each lands.
 
 ## Ranking

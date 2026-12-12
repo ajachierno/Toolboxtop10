@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/jack-stands.html
 Data (JSON): https://toolboxtop10.com/jack-stands.json  
 Data (CSV): https://toolboxtop10.com/jack-stands.csv
 
+## Quick answer
+
+Our top pick is the Pro-LifT PL3300 at $47.99, rated 4.7 stars from 7,698 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Pro-LifT PL3300](https://www.amazon.com/dp/B09TPXRHF8?tag=toolboxtop10-20&linkCode=ll1), $47.99, 4.7 stars (7,698 reviews). Double locking and a stated safety standard for about $40: a handle lock and a mobility pin, a cast ductile iron ratchet bar and testing to meet or exceed ANSI/PALD.
+- Best Budget: [BIG RED T43002A](https://www.amazon.com/dp/B00026Z3E0?tag=toolboxtop10-20&linkCode=ll1), $32.39, 4.7 stars (3,092 reviews). BIG RED's stand with a removable locking pin through the ratchet bar as a backup, a 7.5 x 6.7-inch base and a 3.35-inch saddle, for less than the T43202.
+- Money No Object: [Sunex 1310](https://www.amazon.com/dp/B0093NBQNA?tag=toolboxtop10-20&linkCode=ll1), $215.19, 4.7 stars (326 reviews). Shop-grade 10-ton pin stands: a four-leg steel base, a schedule-pipe support tube, six pin heights with an attached pin, and a saddle with locating lugs for frames.
+- Skip: Powerbuilt 620471. A jack-and-stand combo whose listing can't agree on how much it holds, sold as one unit for the price of two or three pairs of real stands. Buy a floor jack and a pair of Amazon Basics stands instead.
+
 Jack stands are what actually hold the car while you're under it; the floor jack only lifts it. We ranked 10 best-selling pairs on rating, review volume and features (a second locking pin, a stated ASME or ANSI safety standard, 3-ton or higher capacity, and a tall reach for trucks). Most stands use a ratchet bar that locks as you raise it; double-locking stands add a pin through the bar as a backup. They run from about $25 a pair to $215 for Sunex's 10-ton pin stands.
 
 ## Ranking

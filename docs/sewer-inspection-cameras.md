@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/sewer-inspection-cameras.html
 Data (JSON): https://toolboxtop10.com/sewer-inspection-cameras.json  
 Data (CSV): https://toolboxtop10.com/sewer-inspection-cameras.csv
 
+## Quick answer
+
+Our top pick is the ChoosePRO HD1080P 100 ft at $299.99, rated 4.3 stars from 133 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [ChoosePRO HD1080P 100 ft](https://www.amazon.com/dp/B0FFGFV5J8?tag=toolboxtop10-20&linkCode=ll1), $299.99, 4.3 stars (133 reviews). The most-reviewed dedicated sewer camera we found, with a 4.3-star average. A 1080p head, a 7-inch screen that clamps to the reel, and a twist-lock reel brake that's easier to use than the usual thumb screws.
+- Best Budget: [VEVOR 98 ft Sewer Camera](https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1), $219.90, 4.1 stars (131 reviews). The cheapest real sewer camera with a solid review count. It records to a 16GB card and has distance markings on a 98-foot fiberglass cable.
+- Skip: TGJOR 16.4 ft Dual-Lens Borescope. It's a handy $30 borescope for looking behind walls and into engines, but the title sells it as a sewer camera, and it can't do that job. For sewer lines, the VEVOR 98 ft camera is the cheapest real option.
+
 A sewer camera shows you what's inside a drain or main line, whether that's roots, a belly, a crushed pipe, or a lost toy, before you pay for a dig. Amazon's sewer cameras run from about $175 for a basic 100-foot camera to about $1,100 for self-leveling systems with a locator that pinpoints the problem from above ground. We ranked 10 on star rating, review volume, and features (self-leveling head, locator, recording, distance markings, and a 7-inch or larger screen).
 
 ## Ranking

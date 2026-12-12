@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/transmission-jacks.html
 Data (JSON): https://toolboxtop10.com/transmission-jacks.json  
 Data (CSV): https://toolboxtop10.com/transmission-jacks.csv
 
+## Quick answer
+
+Our top pick is the Sunex Tools 7796 at $1,377.99, rated 4.6 stars from 139 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Sunex Tools 7796](https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1), $1,377.99, 4.6 stars (139 reviews). A shop-grade jack: an air-powered first stage on the foot pedal, a hydraulic second stage on the hand pump, and four ratcheting saddle arms that grab the oil-pan flange.
+- Best Budget: [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1), $98.99, 4.1 stars (107 reviews). A $107 low-profile jack for cars up on jack stands. It rolls under at 7 inches, lifts to 23, and comes with 2-meter straps to hold the transmission down.
+- Skip: Lucky Seven Floor jack adapter. It shows up among transmission jacks, but it is a tilting saddle that bolts onto a floor jack you already own. You get the floor jack's lift range and footprint, a listing with placeholder specs, and a 3.3-star rating, for about $24 less than the Garvee 450 lb low-profile jack on this page.
+
 A transmission jack holds a transmission level while you unbolt it and lower it out, a job that is dangerous on a floor jack. There are two kinds: telescoping (high-lift) jacks that reach 67 to 74 inches for cars on a lift, and low-profile floor jacks that roll under cars on jack stands. We ranked 10 on star rating, review volume, and features (foot-pedal lift, a tilting saddle, a dual-piston pump, and locking casters).
 
 ## Ranking

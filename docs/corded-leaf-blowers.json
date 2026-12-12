@@ -27,6 +27,40 @@
   "budget_cap_usd": 45,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the BLACK+DECKER BV6000 at $99, rated 4.2 stars from 6,184 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00FREQC10",
+    "name": "BLACK+DECKER BV6000",
+    "price": 99.0,
+    "rating": 4.2,
+    "reviews_count": 6184,
+    "reason": "A 12-amp 3-in-1 with a metal fan that resists clogging when mulching, 250 mph air speed and two speeds. It ships with a reusable bag and two disposable bags you can tie off and throw away.",
+    "amazon_url": "https://www.amazon.com/dp/B00FREQC10?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B01BJ2YRPQ",
+    "name": "Sun Joe SBJ601E",
+    "price": 41.36,
+    "rating": 4.4,
+    "reviews_count": 3250,
+    "reason": "A light 10-amp blower with two speeds and a concentrator nozzle, for under $42. It's the cheapest pick here with a speed control.",
+    "amazon_url": "https://www.amazon.com/dp/B01BJ2YRPQ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CHYNF5F4",
+    "name": "Generic 3000W turbine",
+    "reason": "A no-name corded blower that claims 3,000 watts. A standard 15-amp, 120-volt household outlet tops out around 1,800 watts, so the headline number can't be true, and the listing also describes a lithium-ion battery on a corded tool.",
+    "amazon_url": "https://www.amazon.com/dp/B0CHYNF5F4?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00FREQC10",
   "best_budget": "B01BJ2YRPQ",

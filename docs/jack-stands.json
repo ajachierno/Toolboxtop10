@@ -28,6 +28,50 @@
   "budget_cap_usd": 35,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Pro-LifT PL3300 at $47.99, rated 4.7 stars from 7,698 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B09TPXRHF8",
+    "name": "Pro-LifT PL3300",
+    "price": 47.99,
+    "rating": 4.7,
+    "reviews_count": 7698,
+    "reason": "Double locking and a stated safety standard for about $40: a handle lock and a mobility pin, a cast ductile iron ratchet bar and testing to meet or exceed ANSI/PALD.",
+    "amazon_url": "https://www.amazon.com/dp/B09TPXRHF8?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B00026Z3E0",
+    "name": "BIG RED T43002A",
+    "price": 32.39,
+    "rating": 4.7,
+    "reviews_count": 3092,
+    "reason": "BIG RED's stand with a removable locking pin through the ratchet bar as a backup, a 7.5 x 6.7-inch base and a 3.35-inch saddle, for less than the T43202.",
+    "amazon_url": "https://www.amazon.com/dp/B00026Z3E0?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0093NBQNA",
+    "name": "Sunex 1310",
+    "price": 215.19,
+    "rating": 4.7,
+    "reviews_count": 326,
+    "reason": "Shop-grade 10-ton pin stands: a four-leg steel base, a schedule-pipe support tube, six pin heights with an attached pin, and a saddle with locating lugs for frames.",
+    "amazon_url": "https://www.amazon.com/dp/B0093NBQNA?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B00GJJZ5NI",
+    "name": "Powerbuilt 620471",
+    "reason": "A jack-and-stand combo whose listing can't agree on how much it holds, sold as one unit for the price of two or three pairs of real stands. Buy a floor jack and a pair of Amazon Basics stands instead.",
+    "amazon_url": "https://www.amazon.com/dp/B00GJJZ5NI?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B09TPXRHF8",
   "best_budget": "B00026Z3E0",

@@ -28,6 +28,50 @@
   "budget_cap_usd": 40,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Bosch ROS20VSC at $69, rated 4.6 stars from 5,027 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00BD5G9VA",
+    "name": "Bosch ROS20VSC",
+    "price": 69.0,
+    "rating": 4.6,
+    "reviews_count": 5027,
+    "reason": "The most feature-complete sander here. Variable speed, a pad-dampening system that fights swirl marks on lift-off, and a twist-off dust canister with a microfilter that traps particles down to half a micron. Comes with the canister, a vacuum adapter, and a carrying bag, so it does everything out of the box.",
+    "amazon_url": "https://www.amazon.com/dp/B00BD5G9VA?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07FKBDNNQ",
+    "name": "SKIL SR211601",
+    "price": 29.98,
+    "rating": 4.5,
+    "reviews_count": 7832,
+    "reason": "The value pick, and the best-selling random orbital sander on Amazon at 5,000+ a month. Under $40 gets you variable speed and a clear cyclonic dust box that snaps off to empty, plus three sanding sheets to start. A lot of tool for the money, and the reason it's the category's #1 seller.",
+    "amazon_url": "https://www.amazon.com/dp/B07FKBDNNQ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0076I69H2",
+    "name": "Makita BO5041",
+    "price": 129.0,
+    "rating": 4.7,
+    "reviews_count": 1819,
+    "reason": "Makita's 3-amp variable-speed sander, the same tool as the BO5041K without the hard case. A dial sets 4,000 to 12,000 OPM, and the adjustable front handle helps in corners and tight spots. Sold by Amazon.com when we checked.",
+    "amazon_url": "https://www.amazon.com/dp/B0076I69H2?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B00N1JC7HQ",
+    "name": "ZFE PA0000375PLUS5",
+    "reason": "This isn't an electric sander. It's a pneumatic (air) tool that does nothing on its own — it needs an air compressor most buyers don't have, yet it sits in the results right beside plug-in sanders. If you want to plug in and sand, any of the corded tools above is the right buy.",
+    "amazon_url": "https://www.amazon.com/dp/B00N1JC7HQ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00BD5G9VA",
   "best_budget": "B07FKBDNNQ",

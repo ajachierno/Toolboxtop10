@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/oil-drain-pans.html
 Data (JSON): https://toolboxtop10.com/oil-drain-pans.json  
 Data (CSV): https://toolboxtop10.com/oil-drain-pans.csv
 
+## Quick answer
+
+Our top pick is the PAK 9100-0301 at $31.50, rated 4.8 stars from 73 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [PAK 9100-0301](https://www.amazon.com/dp/B0GJTCYC2M?tag=toolboxtop10-20&linkCode=ll1), $31.50, 4.8 stars (73 reviews). A 16-quart American-made container with two drain holes for faster flow and a tethered cap for transport.
+- Best Budget: [Funnel King 32950](https://www.amazon.com/dp/B007RXBU52?tag=toolboxtop10-20&linkCode=ll1), $9.80, 4.4 stars (856 reviews). A small 4.5-inch-tall pan that slides under mowers, snowblowers and cars, made in the USA for about $10.
+- Money No Object: [Performance Tool W4072](https://www.amazon.com/dp/B0793HN57H?tag=toolboxtop10-20&linkCode=ll1), $49.00, 4.8 stars (140 reviews). A 7.5-gallon open tub for transmissions, radiators and other high-volume drains, with a wide opening, a molded pour spout and a flat basin for washing and sorting small parts.
+- Skip: Dorman 95-1371. A 15-quart drain pan listed under Dorman with another company's name in the model field and almost no product detail.
+
 A good drain pan catches every drop of an oil change and gets it to the recycling center without a spill. We ranked 10 best-sellers from NEIKO, Performance Tool, CHAPIN, Scepter and others on rating, review volume and features (a sealed container, 12 quarts or more, a low profile and a drain-plug screen).
 
 ## Ranking

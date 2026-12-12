@@ -28,6 +28,40 @@
   "budget_cap_usd": 310,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the JET JWP-13BT at $934.99, rated 4.1 stars from 176 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07QSCZR6D",
+    "name": "JET JWP-13BT",
+    "price": 934.99,
+    "rating": 4.1,
+    "reviews_count": 176,
+    "reason": "A premium benchtop planer with a helical head, two speeds, a cast iron bed and four-post head support to keep boards flat and reduce snipe.",
+    "amazon_url": "https://www.amazon.com/dp/B07QSCZR6D?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B09486BBLJ",
+    "name": "WEN PL1252",
+    "price": 296.12,
+    "rating": 4.6,
+    "reviews_count": 529,
+    "reason": "A basic WEN planer with two reversible blades and a 12.5-inch width for boards up to 6 inches thick.",
+    "amazon_url": "https://www.amazon.com/dp/B09486BBLJ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0G1XGPYM2",
+    "name": "WOODERS PL13-15AB",
+    "reason": "The listing's power and blade claims don't add up, and it rates 4.1 stars on 66 reviews. The WEN PL1252 and CRAFTSMAN CMEW320 cost about the same with hundreds more reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B0G1XGPYM2?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07QSCZR6D",
   "best_budget": "B09486BBLJ",

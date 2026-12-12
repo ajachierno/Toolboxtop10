@@ -29,6 +29,40 @@
   "budget_cap_usd": 10,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Klein Tools RT390 at $159.99, rated 4.8 stars from 319 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BT87LJRL",
+    "name": "Klein Tools RT390",
+    "price": 159.99,
+    "rating": 4.8,
+    "reviews_count": 319,
+    "reason": "A full circuit analyzer: it checks wiring faults, trips AFCI and GFCI devices while timing them, and load-tests the circuit at 12, 15 and 20 amps to show voltage drop.",
+    "amazon_url": "https://www.amazon.com/dp/B0BT87LJRL?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B00170KUPC",
+    "name": "Gardner Bender GFI-3501",
+    "price": 4.99,
+    "rating": 4.7,
+    "reviews_count": 3272,
+    "reason": "A GFCI tester that states its 6-9 mA trip current and also checks extension cords.",
+    "amazon_url": "https://www.amazon.com/dp/B00170KUPC?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DHWS19ZZ",
+    "name": "Sahanula SA051",
+    "reason": "A plug-in tester whose listing never says which wiring faults it detects or what standard it meets, for a tool you trust to tell you a circuit is safe.",
+    "amazon_url": "https://www.amazon.com/dp/B0DHWS19ZZ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0BT87LJRL",
   "best_budget": "B00170KUPC",

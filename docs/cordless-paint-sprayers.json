@@ -28,6 +28,40 @@
   "budget_cap_usd": 50,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Graco 17M367 at $1,049.99, rated 4.0 stars from 278 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B072C4HZ9B",
+    "name": "Graco 17M367",
+    "price": 1049.99,
+    "rating": 4.0,
+    "reviews_count": 278,
+    "reason": "A contractor's handheld airless sprayer that runs on DEWALT 20V batteries and, per Graco, sprays without thinning. It's fully repairable, uses standard RAC X tips, and handles water, solvent and flammable coatings.",
+    "amazon_url": "https://www.amazon.com/dp/B072C4HZ9B?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0G6JRY18D",
+    "name": "DTEZTECH DW SG05-1",
+    "price": 39.99,
+    "rating": 3.9,
+    "reviews_count": 1730,
+    "reason": "The cheapest brushless sprayer on the list, with four copper nozzles, three patterns and a flow knob. Its 3.9-star rating trails the Tilswall guns, and the listing rates it for coatings only up to 40 DIN/s, so plan on thinning.",
+    "amazon_url": "https://www.amazon.com/dp/B0G6JRY18D?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0H4QJ54GC",
+    "name": "PUCAITR CX8080",
+    "reason": "Its headline number doesn't hold up: 1200 W from two small 20V 2.0Ah packs isn't physically workable, and the listing also says it's compatible with Makita while shipping its own batteries. The NANWEI kit costs $5 more and includes twice the battery capacity.",
+    "amazon_url": "https://www.amazon.com/dp/B0H4QJ54GC?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B072C4HZ9B",
   "best_budget": "B0G6JRY18D",

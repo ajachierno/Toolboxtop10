@@ -28,6 +28,40 @@
   "budget_cap_usd": 13,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the KNIPEX 74 22 200 at $41.99, rated 4.8 stars from 1,747 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B005EXOBKI",
+    "name": "KNIPEX 74 22 200",
+    "price": 41.99,
+    "rating": 4.8,
+    "reviews_count": 1747,
+    "reason": "KNIPEX's 8-inch high-leverage cutter with a 12-degree angled head for hand clearance, edges induction hardened to about 64 HRC that cut piano wire, and comfort handles. KNIPEX says it needs 20% less effort than a standard cutter of the same length.",
+    "amazon_url": "https://www.amazon.com/dp/B005EXOBKI?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08PFKBW7F",
+    "name": "CRAFTSMAN CMHT81647",
+    "price": 9.98,
+    "rating": 4.8,
+    "reviews_count": 1379,
+    "reason": "A 7-inch drop-forged side cutter with induction-hardened edges, bi-material grips and a corrosion-resistant finish, for under $10.",
+    "amazon_url": "https://www.amazon.com/dp/B08PFKBW7F?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B07C5PM8L4",
+    "name": "BOENFU BF-22",
+    "reason": "The title calls it heavy duty, but this is a light spring-loaded flush cutter aimed at crafts, floral wire and zip ties. For electrical work, the Klein D275-5 is the honest version of the same tool, and any of the standard cutters above handles thicker wire.",
+    "amazon_url": "https://www.amazon.com/dp/B07C5PM8L4?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B005EXOBKI",
   "best_budget": "B08PFKBW7F",

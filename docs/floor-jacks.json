@@ -29,6 +29,40 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Jack Boss AS830011L at $169.99, rated 4.5 stars from 1,947 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B099JPWCPC",
+    "name": "Jack Boss AS830011L",
+    "price": 169.99,
+    "rating": 4.5,
+    "reviews_count": 1947,
+    "reason": "An aluminum-and-steel racing jack, each one factory tested to 1.5 times its 3-ton rating, with a dual-piston pump, an 18-inch lift and the ANSI/ASME PASE standard.",
+    "amazon_url": "https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0BCD9JVK4",
+    "name": "DNA Motoring TOOLS-00234",
+    "price": 53.67,
+    "rating": 4.4,
+    "reviews_count": 2017,
+    "reason": "The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.",
+    "amazon_url": "https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0BL7421RJ",
+    "name": "TONDA TD050114",
+    "reason": "A small jack with an unclear rating and too little lift for most vehicles. For $6 more, the DNA Motoring 2-ton has a clear rating, lifts higher and rates better.",
+    "amazon_url": "https://www.amazon.com/dp/B0BL7421RJ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B099JPWCPC",
   "best_budget": "B0BCD9JVK4",

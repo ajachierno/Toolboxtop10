@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/gantry-cranes.html
 Data (JSON): https://toolboxtop10.com/gantry-cranes.json  
 Data (CSV): https://toolboxtop10.com/gantry-cranes.csv
 
+## Quick answer
+
+Our top pick is the JEGS 1-Ton Gantry at $729.99, rated 4.5 stars from 43 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [JEGS 1-Ton Gantry](https://www.amazon.com/dp/B073Y9KBMM?tag=toolboxtop10-20&linkCode=ll1), $729.99, 4.5 stars (43 reviews). The most-reviewed gantry crane we found, from JEGS. A 1-ton frame with adjustable height and span that starts under 8 feet, so it rolls into a standard garage.
+- Best Budget: [Dkenicor 3 Ton with Trolley](https://www.amazon.com/dp/B0DSHWQHBQ?tag=toolboxtop10-20&linkCode=ll1), $694.39, 4.7 stars (14 reviews). A 4.7-star 3-ton gantry with a matching 3-ton manual trolley in the box. A 404-pound welded steel frame on 360-degree wheels.
+- Money No Object: [LYFOO 10.5 ft 4,000 lb](https://www.amazon.com/dp/B0G4LR8713?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 5.0 stars (4 reviews). The widest and tallest gantry here: up to 10.5 feet wide with 115 inches inside and up to 13.9 feet tall, with a hoist, trolley, slings, and an engine-leveling lever included.
+- Skip: HUAGHEE 1 Ton Kit. It's a complete kit like the Yannivia, but the listing gives three different numbers for how much it can lift. The Yannivia 1-ton kit costs the same, states 2,000 lb, and backs it with a 1.5x load test.
+
 A gantry crane straddles the work, so you can lift an engine, transmission, or machine and roll it across the shop without an engine hoist's legs in the way. Amazon's portable gantries run from about $700 for a 3-ton frame to $1,600 for a 10.5-foot-wide kit with hoist. We ranked 10 on star rating, review volume, and features (included trolley, included hoist, published load test, locking casters, and a minimum height that fits under an 8-foot ceiling).
 
 ## Ranking

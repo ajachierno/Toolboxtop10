@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-jobsite-fans.html
 Data (JSON): https://toolboxtop10.com/cordless-jobsite-fans.json  
 Data (CSV): https://toolboxtop10.com/cordless-jobsite-fans.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCE512B at $112.99, rated 4.8 stars from 8,518 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCE512B](https://www.amazon.com/dp/B0989YML7R?tag=toolboxtop10-20&linkCode=ll1), $112.99, 4.8 stars (8,518 reviews). The best-selling and most-reviewed jobsite fan here: up to 650 CFM, a variable speed dial, IP54 dust and water resistance and up to 4.5 hours on a battery, rated 4.8 stars.
+- Best Budget: [CRAFTSMAN CMCE010B](https://www.amazon.com/dp/B0BCHBRPZR?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.8 stars (622 reviews). A small collapsible personal fan with variable speed up to 200 CFM, for about $25.
+- Money No Object: [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1), $159.36, 4.8 stars (167 reviews). Milwaukee's brushless M18 fan that locks into PACKOUT storage, rated 4.8 stars. The listing gives almost no specs.
+- Skip: T-SUNiceM TS-F6410. A 12-inch DEWALT-battery fan that claims more airflow than DEWALT's and FLEX's own jobsite fans.
+
 A cordless jobsite fan runs on the same batteries as your tools, so you can cool an attic, garage or job without an outlet. We ranked 10 best-sellers from DEWALT, FLEX, Klein Tools, CRAFTSMAN, Milwaukee, RYOBI and value brands on rating, review volume and features (600 CFM or more, speed control, AC power and a weather rating).
 
 ## Ranking

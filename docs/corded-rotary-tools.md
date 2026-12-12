@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/corded-rotary-tools.html
 Data (JSON): https://toolboxtop10.com/corded-rotary-tools.json  
 Data (CSV): https://toolboxtop10.com/corded-rotary-tools.csv
 
+## Quick answer
+
+Our top pick is the PHALANX PDM-160D at $39.99, rated 4.6 stars from 129 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [PHALANX PDM-160D](https://www.amazon.com/dp/B0GTYM1QHG?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.6 stars (129 reviews). PHALANX's newer kit fixes the older one's wrench chuck with a keyless chuck, bumps the motor to 200 W and tops out at 38,000 rpm, the fastest here.
+- Best Budget: [WEN 2305](https://www.amazon.com/dp/B003BYRFH8?tag=toolboxtop10-20&linkCode=ll1), $22.54, 4.4 stars (17,519 reviews). The most-reviewed rotary tool here and one of the cheapest: variable speed, a spindle lock, a flex shaft and 80 accessories for about $22.
+- Money No Object: [Dremel 4300-5/40](https://www.amazon.com/dp/B01M1SJNVU?tag=toolboxtop10-20&linkCode=ll1), $98.99, 4.7 stars (9,297 reviews). Dremel's top corded tool: its most powerful motor with electronic feedback, a universal 3-jaw chuck that takes every Dremel shank size without changing collets, a pivoting LED light, ball bearings and replaceable brushes.
+- Skip: HARDELL DM12502SILHD-1. A hanging flex-shaft grinder sold on a power figure that doesn't fit the tool. At the same price, the Dremel 4000 is a proven rotary tool with real speed control.
+
 A rotary tool spins small bits at up to 35,000 rpm or more to cut bolts, sand curves, engrave, polish and sharpen. We ranked 10 corded best-sellers on rating, review volume and features (electronic speed control that holds rpm under load, a keyless chuck, a flex shaft and a big accessory kit). Dremel's tools take the widest range of attachments; the budget kits pack in more bits for less. They run from about $22 for WEN's 2305 to $99 for Dremel's 4300.
 
 ## Ranking

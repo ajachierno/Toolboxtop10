@@ -29,6 +29,40 @@
   "budget_cap_usd": 250,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Makita XSL06PT at $1,139, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0764S2BL6",
+    "name": "Makita XSL06PT",
+    "price": 1139.0,
+    "rating": 4.4,
+    "reviews_count": 214,
+    "reason": "A 10-inch dual-bevel slider that runs on two 18V LXT packs, sold as a complete kit. It's the most capable saw here and priced like it.",
+    "amazon_url": "https://www.amazon.com/dp/B0764S2BL6?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0F296QZPS",
+    "name": "SEESII 8 in sliding kit",
+    "price": 229.99,
+    "rating": 4.1,
+    "reviews_count": 39,
+    "reason": "A brushless 8-inch slider sold with two 5.0Ah batteries, a 12-inch rail, a laser and an LED work light. It weighs 25 lb without batteries, and the box list names no charger.",
+    "amazon_url": "https://www.amazon.com/dp/B0F296QZPS?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0H6HWZV6H",
+    "name": "VEVOR J0XL-DU04-185",
+    "reason": "It's a best-seller and the cheapest complete kit in the search, but the battery fits nothing else, the listing never says how big it is, and it markets a 24-tooth wood blade for metal. The RYOBI PBT01B costs about the same and runs on a battery platform with hundreds of tools.",
+    "amazon_url": "https://www.amazon.com/dp/B0H6HWZV6H?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0764S2BL6",
   "best_budget": "B0F296QZPS",

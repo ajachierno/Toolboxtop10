@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-hand-planers.html
 Data (JSON): https://toolboxtop10.com/cordless-hand-planers.json  
 Data (CSV): https://toolboxtop10.com/cordless-hand-planers.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCP580B at $154.99, rated 4.7 stars from 4,660 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCP580B](https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1), $154.99, 4.7 stars (4,660 reviews). The best-seller of this group: 1,000+ sold last month, ten times any other planer here. A brushless motor drives 30,000 cuts per minute, the depth knob is calibrated in steps of about 0.01 mm, and a kickstand keeps the blades off the work between passes.
+- Best Budget: [MtiolHig 20V Brushless Planer](https://www.amazon.com/dp/B0F2N4YGTM?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.2 stars (299 reviews). The most-reviewed third-party planer here: a brushless 3-1/4 in planer that runs on DEWALT 20V batteries, for well under half the DCP580B's price. It has a dual-switch safety start and a 0 to 2 mm depth knob.
+- Money No Object: [Makita XPK01Z](https://www.amazon.com/dp/B00NOVNV76?tag=toolboxtop10-20&linkCode=ll1), $210.16, 4.8 stars (1,343 reviews). Makita's long-running 18V planer and, at 4.8 stars, the best rated of the well-reviewed planers here. A two-blade head with double-edge carbide blades gives a clean finish, and the click depth knob reads from 0 to 5/64 in.
+- Skip: JEXUGK JEX-DB01. A kit on an unbranded battery that nothing else you own will use, and a listing that reads like it was pasted together from other products. The WEN 20653 kit costs about $28 more and comes from a brand with parts and a warranty.
+
 A cordless hand planer trims doors, scribes cabinets and cleans up edges with no cord to drag around. We ranked 10 best-sellers from DEWALT, Makita, Milwaukee, Bosch, CRAFTSMAN, WEN and three battery-compatible brands on rating, review volume and features (brushless motor, full 3-1/4 in width, a name brand behind it, and whether a battery is included). Most are sold as bare tools, so the right pick usually depends on which batteries you already own.
 
 ## Ranking

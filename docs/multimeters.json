@@ -28,6 +28,50 @@
   "budget_cap_usd": 15,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the ZMIWNIED FS899L at $37.99, rated 4.4 stars from 265 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GRZ9ZJV8",
+    "name": "ZMIWNIED FS899L",
+    "price": 37.99,
+    "rating": 4.4,
+    "reviews_count": 265,
+    "reason": "A 6000-count True RMS auto-ranging meter with non-contact voltage detection, a 4.8 in backlit color screen and a USB-C rechargeable battery, sold with a 20-piece lead and clip kit. It lists CAT III 1000V / CAT IV 600V ratings.",
+    "amazon_url": "https://www.amazon.com/dp/B0GRZ9ZJV8?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08CX9W7G3",
+    "name": "KAIWEETS Basic DMM",
+    "price": 13.99,
+    "rating": 4.5,
+    "reviews_count": 25636,
+    "reason": "The cheapest meter here with a CAT III 600V rating: AC/DC voltage, DC current, resistance, continuity and diodes, with double fuses, a backlight and a case.",
+    "amazon_url": "https://www.amazon.com/dp/B08CX9W7G3?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0779621KZ",
+    "name": "Fluke 17B+",
+    "price": 138.39,
+    "rating": 4.8,
+    "reviews_count": 1110,
+    "reason": "The 15B+ plus temperature measurement to 400°C with an included type K thermocouple, for HVAC work as well as electrical.",
+    "amazon_url": "https://www.amazon.com/dp/B0779621KZ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0BYD32JZV",
+    "name": "ANENG SZ301",
+    "reason": "A $10 meter whose listing describes multimeters in general rather than this one. The KAIWEETS is $4 more with a CAT III 600V rating and 25,214 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B0BYD32JZV?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0GRZ9ZJV8",
   "best_budget": "B08CX9W7G3",

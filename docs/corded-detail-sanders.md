@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/corded-detail-sanders.html
 Data (JSON): https://toolboxtop10.com/corded-detail-sanders.json  
 Data (CSV): https://toolboxtop10.com/corded-detail-sanders.csv
 
+## Quick answer
+
+Our top pick is the SKIL SR232301 at $34, rated 4.5 stars from 7,180 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SKIL SR232301](https://www.amazon.com/dp/B07FDL1TW5?tag=toolboxtop10-20&linkCode=ll1), $34.00, 4.5 stars (7,180 reviews). By far the best-selling detail sander: a 4-in-1 with three tool-free attachments for corners, edges and contours, a micro-filter dust box, a 1-1/4-inch vacuum port and 12 sheets in the box.
+- Best Budget: [WEN 6301](https://www.amazon.com/dp/B000EUH4TG?tag=toolboxtop10-20&linkCode=ll1), $18.11, 4.6 stars (5,774 reviews). One of the cheapest detail sanders here and one of the best rated: a 2 lb sander with a 3.75 x 5.5-inch hook-and-loop pad, an angled tip and a dust port.
+- Skip: DEKOPRO DKPDDSA018C2. A budget mouse sander that sells well but rates worst. For 61 cents less, the GALAX has 4.5 stars and 20 sheets.
+
 A detail sander (often called a mouse sander) has an iron-shaped pad that reaches into corners, along trim and between spindles where a round orbital pad can't. We ranked 10 corded best-sellers on rating, review volume and features (extra detail attachments, a vacuum port and hook-and-loop paper). Most run 12,000 to 16,000 orbits per minute, so the real differences are attachments, dust collection and the sheets in the box. They run from about $21 for WEN's 6301 to $59 for CRAFTSMAN's CMEW210.
 
 ## Ranking

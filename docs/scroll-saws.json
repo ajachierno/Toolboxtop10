@@ -28,6 +28,40 @@
   "budget_cap_usd": 120,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Delta 40-694 at $497, rated 4.6 stars from 590 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00IK8DIU8",
+    "name": "Delta 40-694",
+    "price": 497.0,
+    "rating": 4.6,
+    "reviews_count": 590,
+    "reason": "A 20-inch saw with an upper arm that locks up for blade changes, single-lever tool-free tensioning, a 16 x 24-inch table and the fastest top speed here at 1,750 spm.",
+    "amazon_url": "https://www.amazon.com/dp/B00IK8DIU8?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07MC1HLNP",
+    "name": "WEN 3921",
+    "price": 119.0,
+    "rating": 4.5,
+    "reviews_count": 5168,
+    "reason": "The most-reviewed scroll saw here and the go-to first saw: variable speed, a flex light, an air pump to clear sawdust, a cast iron base, and blades that mount in two directions for unlimited rip length.",
+    "amazon_url": "https://www.amazon.com/dp/B07MC1HLNP?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B01IU77S2C",
+    "name": "RYOBI SC165VS",
+    "reason": "A basic 16-inch saw on a listing that describes something else entirely, priced well above saws with the same specs. Buy the WEN 3921.",
+    "amazon_url": "https://www.amazon.com/dp/B01IU77S2C?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00IK8DIU8",
   "best_budget": "B07MC1HLNP",

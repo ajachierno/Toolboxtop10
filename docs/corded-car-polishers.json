@@ -28,6 +28,50 @@
   "budget_cap_usd": 35,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SPTA DAPSET-US at $102.44, rated 4.7 stars from 1,915 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B089N83CWF",
+    "name": "SPTA DAPSET-US",
+    "price": 102.44,
+    "rating": 4.7,
+    "reviews_count": 1915,
+    "reason": "A complete beginner-friendly correction kit: a 6.5A dual-action polisher with electronic speed control and smooth start, eight pads in two sizes, coarse and fine compound, and a bag.",
+    "amazon_url": "https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0092K1F2Q",
+    "name": "WEN 10PMC",
+    "price": 31.5,
+    "rating": 4.5,
+    "reviews_count": 3443,
+    "reason": "A 10-inch waxer that covers big panels quickly, with three bonnets, a wash mitt and a storage case.",
+    "amazon_url": "https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B01BKT63XM",
+    "name": "Chemical Guys BUF503X",
+    "price": 214.99,
+    "rating": 4.6,
+    "reviews_count": 6425,
+    "reason": "A complete detailing kit: the TORQX 8 mm dual-action polisher plus the pads, polishes and compounds for compounding, polishing and finishing.",
+    "amazon_url": "https://www.amazon.com/dp/B01BKT63XM?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FDJVTTNT",
+    "name": "ZOTA P702",
+    "reason": "A budget buffer that can't decide what kind of polisher it is. For the same $50, the AOBEN is a real dual-action polisher with 1,711 reviews at 4.5 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0FDJVTTNT?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B089N83CWF",
   "best_budget": "B0092K1F2Q",

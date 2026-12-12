@@ -28,6 +28,40 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Fuji Spray 2203G at $561.50, rated 4.7 stars from 1,881 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00D4NPPQY",
+    "name": "Fuji Spray 2203G",
+    "price": 561.5,
+    "rating": 4.7,
+    "reviews_count": 1881,
+    "reason": "A real two-stage turbine HVLP system with a 25-foot hose and a gravity-feed gun. It's what finishers use for cabinets and furniture, and it rates 4.7 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B00D4NPPQY?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B071X9FZ7R",
+    "name": "HomeRight C800971",
+    "price": 57.0,
+    "rating": 4.4,
+    "reviews_count": 10730,
+    "reason": "The best-selling and most-reviewed sprayer here: a handheld HVLP with three brass tips and two air caps for furniture, cabinets, fences and decks. It needs less thinning than HomeRight's older Finish Max but isn't sold as an unthinned sprayer.",
+    "amazon_url": "https://www.amazon.com/dp/B071X9FZ7R?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0HJGHLL65",
+    "name": "LESONJOY lqhs",
+    "reason": "A generic four-nozzle sprayer whose listing data is placeholder text, so you can't trace the model, parts or support. The near-identical VONFORN VF803-Y costs about the same.",
+    "amazon_url": "https://www.amazon.com/dp/B0HJGHLL65?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00D4NPPQY",
   "best_budget": "B071X9FZ7R",

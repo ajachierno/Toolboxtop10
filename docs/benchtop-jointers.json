@@ -28,6 +28,50 @@
   "budget_cap_usd": 300,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Wahuda Tools 50110CC-WHD at $699.99, rated 4.4 stars from 523 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B08B1RBSD1",
+    "name": "Wahuda Tools 50110CC-WHD",
+    "price": 699.99,
+    "rating": 4.4,
+    "reviews_count": 523,
+    "reason": "A 10-inch jointer with four-sided carbide inserts (four fresh edges per insert) and cast iron tables with pull-out extensions.",
+    "amazon_url": "https://www.amazon.com/dp/B08B1RBSD1?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08M6KQ5LX",
+    "name": "WEN JT630H",
+    "price": 273.83,
+    "rating": 4.6,
+    "reviews_count": 1078,
+    "reason": "The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.",
+    "amazon_url": "https://www.amazon.com/dp/B08M6KQ5LX?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B000BHNAJA",
+    "name": "JET JJ-6CSDX",
+    "price": 1199.0,
+    "rating": 4.4,
+    "reviews_count": 89,
+    "reason": "A floor-standing long-bed jointer for straightening long boards, with a 1 HP motor and a rabbeting ledge.",
+    "amazon_url": "https://www.amazon.com/dp/B000BHNAJA?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0H4T162VN",
+    "name": "WOODERS WDS-BJ-6",
+    "reason": "A 6-inch benchtop jointer claiming a 15-amp motor, more than any benchtop here, with a short aluminum table and a 2.4-star rating.",
+    "amazon_url": "https://www.amazon.com/dp/B0H4T162VN?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B08B1RBSD1",
   "best_budget": "B08M6KQ5LX",

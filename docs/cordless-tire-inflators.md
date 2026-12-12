@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/cordless-tire-inflators.html
 Data (JSON): https://toolboxtop10.com/cordless-tire-inflators.json  
 Data (CSV): https://toolboxtop10.com/cordless-tire-inflators.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCC020IB at $125.62, rated 4.6 stars from 18,795 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1), $125.62, 4.6 stars (18,795 reviews). Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.
+- Best Budget: [AstroAI L7](https://www.amazon.com/dp/B0CS3B7MD8?tag=toolboxtop10-20&linkCode=ll1), $22.98, 4.3 stars (21,815 reviews). By far the best-selling inflator here (40,000+ a month): a sub-1-lb pump with presets, auto-off and a 4,000 mAh battery that tops up about 8 tires per charge.
+- Skip: Ziweo PL01. A $14 pump with almost no real specs. For $10 more, the AstroAI L7 lists its battery and runtime and sells 40,000 a month.
+
 A cordless tire inflator tops off a low tire in a minute or two with no gas station and no cord. Set the pressure, clamp it on, and it stops itself. We ranked 10 best-sellers on rating, review volume and features (dual battery and 12V power, ±1 PSI accuracy, a tool battery platform and high airflow). Small built-in-battery units fit a glovebox; tool-battery inflators from DEWALT, Milwaukee and CRAFTSMAN suit the garage. They run from about $24 for AstroAI's L7 to $144 for DEWALT's 3-way inflator.
 
 ## Ranking

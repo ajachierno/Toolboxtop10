@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-pruning-shears.html
 Data (JSON): https://toolboxtop10.com/cordless-pruning-shears.json  
 Data (CSV): https://toolboxtop10.com/cordless-pruning-shears.csv
 
+## Quick answer
+
+Our top pick is the SEESII CS300 at $44.98, rated 4.7 stars from 835 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SEESII CS300](https://www.amazon.com/dp/B0FJ5VPHFW?tag=toolboxtop10-20&linkCode=ll1), $44.98, 4.7 stars (835 reviews). A 2 lb brushless pruner with two 2,000 mAh batteries, a fast charger, a spare SK5 blade and a glove in the box, and a 1.4-inch jaw opening.
+- Best Budget: [MODOFO 1.4 in pruner](https://www.amazon.com/dp/B0D2L8DRJG?tag=toolboxtop10-20&linkCode=ll1), $42.49, 4.7 stars (1,144 reviews). A $42.49 brushless kit with two 2.0Ah batteries, a 1.4-inch cut, a second 0.98-inch setting and an LCD that counts cuts. 4.7 stars on 1,144 ratings.
+- Money No Object: [DEWALT DCPR320B](https://www.amazon.com/dp/B09YTM4F26?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.8 stars (4,174 reviews). The most-reviewed pruner here, with 4.8 stars on 4,174 ratings: a bare DEWALT 20V MAX tool that cuts branches up to 1-1/2 inches, with an LED light and a tool for swapping blades.
+- Skip: SEESII M6 Combo (APS61). A mini chainsaw bundle sold as a pruner, with a rating earned by the chainsaw and two different motor wattages in one listing.
+
 A cordless pruning shear does the squeezing for you, so a day of trimming roses, vines or fruit trees doesn't wear out your hand. We ranked 10 best-sellers from DEWALT, CRAFTSMAN, WORX, BLACK+DECKER, RYOBI and budget brands on rating, review volume and features (a brushless motor, a battery in the box, a cut capacity of 1-1/4 inches or more, and a spare blade). They run from $42.49 for a MODOFO kit with two batteries to $129.99 for Kebtek's 16.8V pruner.
 
 ## Ranking

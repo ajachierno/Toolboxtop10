@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/cordless-oscillating-tools.html
 Data (JSON): https://toolboxtop10.com/cordless-oscillating-tools.json  
 Data (CSV): https://toolboxtop10.com/cordless-oscillating-tools.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCS356C1 at $155, rated 4.8 stars from 12,730 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCS356C1](https://www.amazon.com/dp/B085B253MD?tag=toolboxtop10-20&linkCode=ll1), $155.00, 4.8 stars (12,730 reviews). DEWALT's brushless DCS356 sold as a kit with one battery, a charger and blades. Three speed settings, a variable-speed trigger, an LED and DEWALT's quick-change accessory system that takes most brands' blades.
+- Best Budget: [DEKOPRO DKPOMTA20VA2](https://www.amazon.com/dp/B0FW4VFSD1?tag=toolboxtop10-20&linkCode=ll1), $50.34, 4.5 stars (63 reviews). A brushless 20V kit with a 4Ah battery, 25 accessories and a tool-free blade change for about $55. Its 3.2-degree swing sits between the common 2.8 and 4.0 degree tools.
+- Skip: GALAX PRO 98602-2. A cheap kit whose own listing can't agree on its battery voltage, and it carries the lowest star rating among the current top-40 cordless multi-tools. The AVID kit costs about $23 more and has close to 4,000 reviews at 4.5 stars.
+
 An oscillating multi-tool vibrates a blade side to side thousands of times a minute, which makes it the one tool that can flush-cut a door jamb, plunge-cut a drywall patch, scrape old caulk, or sand into a corner. Cordless models let you do all that anywhere. Most of the best sell as a bare tool (no battery), so check whether a pick is a bare tool or a ready-to-use kit, and which battery platform it rides. One tip: buy a tool that takes standard/universal blades so you're not locked into one brand's accessories.
 
 ## Ranking

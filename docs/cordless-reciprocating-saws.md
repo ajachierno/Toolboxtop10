@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-reciprocating-saws.html
 Data (JSON): https://toolboxtop10.com/cordless-reciprocating-saws.json  
 Data (CSV): https://toolboxtop10.com/cordless-reciprocating-saws.csv
 
+## Quick answer
+
+Our top pick is the BLACK+DECKER BDCR20C at $69.99, rated 4.6 stars from 10,101 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [BLACK+DECKER BDCR20C](https://www.amazon.com/dp/B076HPKK19?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.6 stars (10,101 reviews). BLACK+DECKER's 20V MAX saw sold as a kit with a battery and charger, so it cuts out of the box. Tool-free blade changes, a pivoting shoe and a variable-speed trigger.
+- Best Budget: [SEESII Recip Kit](https://www.amazon.com/dp/B0DPW3VYX5?tag=toolboxtop10-20&linkCode=ll1), $53.99, 4.4 stars (834 reviews). A loaded budget kit — two 4.0Ah batteries, charger, and blades for about $70. No brand pedigree, but a lot of runtime and everything you need to start cutting out of the box.
+- Money No Object: [DEWALT DCS367B](https://www.amazon.com/dp/B01M69K91R?tag=toolboxtop10-20&linkCode=ll1), $199.00, 4.8 stars (10,910 reviews). The best cordless recip money can buy — brushless, compact, and brutally capable, with 10,800 reviews at 4.8 stars. A 1-1/8" stroke rips through nail-embedded lumber like a corded saw. Bare tool.
+- Skip: Olmlmo RS03. A cheap kit whose own listing can't agree on what you're buying: the bullets and the spec table give different wattage, weight and blade material. Buy a saw whose specs you can trust.
+
 A reciprocating saw (the tool everyone calls a Sawzall) pushes a long blade back and forth to rip through wood, metal, nail-embedded lumber, PVC, and tree branches. It's the demolition and rough-cut workhorse. Cordless models let you use it up a ladder, in a crawlspace, or out in the yard with no cord. Most of the best sell as a bare tool, so check whether a pick is a bare tool or a ready-to-use kit, and which battery platform it rides. Need maximum sustained power for the least money? See the corded list.
 
 ## Ranking

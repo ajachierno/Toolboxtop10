@@ -29,6 +29,50 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the VEVOR 9926 at $56.90, rated 4.5 stars from 209 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0H9DJPGDS",
+    "name": "VEVOR 9926",
+    "price": 56.9,
+    "rating": 4.5,
+    "reviews_count": 209,
+    "reason": "A complete kit: 10 belts from 40 to 180 grit, two dust bags, a vacuum adapter and two clamps that turn it into a bench sander.",
+    "amazon_url": "https://www.amazon.com/dp/B0H9DJPGDS?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CYCSVMC1",
+    "name": "WEN HB321V",
+    "price": 46.55,
+    "rating": 4.5,
+    "reviews_count": 229,
+    "reason": "A variable-speed 3x21 for 50 cents more than the SKIL, with a quick-release tension lever, lock-on switch, dust bag and 2-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B0CYCSVMC1?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B000056NOA",
+    "name": "Makita 9404",
+    "price": 383.95,
+    "rating": 4.6,
+    "reviews_count": 902,
+    "reason": "Makita's variable-speed 4x24: auto-tracking, 84 dB, flush sanding on the nose and side, and a 16.4-foot cord.",
+    "amazon_url": "https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GRZM15WP",
+    "name": "DEKOPRO DKPBDSB101C1",
+    "reason": "A bench-mount belt sander kit with too little on the listing to judge. The VEVOR 9926 costs 91 cents more, comes with the same 10-belt kit, and states its belt speed and weight.",
+    "amazon_url": "https://www.amazon.com/dp/B0GRZM15WP?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0H9DJPGDS",
   "best_budget": "B0CYCSVMC1",

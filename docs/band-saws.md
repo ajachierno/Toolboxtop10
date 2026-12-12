@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/band-saws.html
 Data (JSON): https://toolboxtop10.com/band-saws.json  
 Data (CSV): https://toolboxtop10.com/band-saws.csv
 
+## Quick answer
+
+Our top pick is the WEN BA3962 at $391.02, rated 4.4 stars from 599 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [WEN BA3962](https://www.amazon.com/dp/B09X1ZD8MH?tag=toolboxtop10-20&linkCode=ll1), $391.02, 4.4 stars (599 reviews). WEN's 10-inch on a stand: two speeds, a 6-inch cutting depth, a fence and miter gauge in the box, a work light and a 2-year warranty.
+- Best Budget: [WEN BA3959](https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.4 stars (1,424 reviews). The best-selling and most-reviewed band saw here: a 9-inch with 3-1/2 inches of cut depth, a rip fence, a miter gauge, a 2-1/2-inch dust port and an adjustable blade guard, for about $139.
+- Money No Object: [JET 14 in 1.75 HP](https://www.amazon.com/dp/B07H1BBC6Z?tag=toolboxtop10-20&linkCode=ll1), $1,349.00, 4.4 stars (195 reviews). A serious resaw saw: 13 inches of resaw height from a 1.75 HP motor, a ground cast iron table, blades from 1/8 to 3/4 inch, a machined resaw fence, and a 5-year warranty.
+- Skip: VEVOR 9 in. A 9-inch benchtop saw with the same 3-1/2 inch cut height, fence and miter gauge as the WEN BA3959, for about $50 more and with a much weaker review record.
+
 A band saw cuts curves, rips small stock and resaws boards into thinner ones, with a narrow kerf that wastes little wood. We ranked 10 best-sellers on rating, review volume and features (two speeds, a resaw height of 4.5 inches or more, ball-bearing blade guides and a fence in the box). Wheel size sets the class: 9- and 10-inch benchtop saws handle curves and small parts; 14-inch floor saws resaw boards 8 to 13 inches tall. They run from about $139 for WEN's 9-inch to $1,349 for JET's 14-inch.
 
 ## Ranking

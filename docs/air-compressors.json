@@ -29,6 +29,50 @@
   "budget_cap_usd": 160,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Klutch 20-gal 2 HP at $279.99, rated 4.5 stars from 818 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0D95VWQB7",
+    "name": "Klutch 20-gal 2 HP",
+    "price": 279.99,
+    "rating": 4.5,
+    "reviews_count": 818,
+    "reason": "A 20-gallon garage compressor on big rubber wheels: 175 PSI and 4.2 SCFM for impact wrenches, framing nailers and longer air-tool runs, with a 2-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B0D95VWQB7?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08DSCLXSC",
+    "name": "Metabo HPT EC914S",
+    "price": 152.25,
+    "rating": 4.4,
+    "reviews_count": 1538,
+    "reason": "The pancake compressor pros use: 200 PSI and 4 CFM from a 6-gallon tank, enough to run two framing nailers or five brad nailers at once per Metabo HPT, at 42 lbs. The most-reviewed compressor on the page.",
+    "amazon_url": "https://www.amazon.com/dp/B08DSCLXSC?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0DD36XCXB",
+    "name": "Klutch 29-gal 2.5 HP",
+    "price": 379.99,
+    "rating": 4.5,
+    "reviews_count": 818,
+    "reason": "The biggest compressor here that still runs on a normal 120V outlet: 29 gallons, 5.1 SCFM and 175 PSI, on flat-free tires. It keeps up with continuous air-tool use and spray painting.",
+    "amazon_url": "https://www.amazon.com/dp/B0DD36XCXB?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FVS3DRFV",
+    "name": "MZB MZB-1100H-50-A",
+    "reason": "A 13-gallon compressor sold on an airflow figure no 110V compressor can deliver. The VEVOR 13-gallon costs about $16 more, publishes a believable 4.6 SCFM, and is rated 66 dB.",
+    "amazon_url": "https://www.amazon.com/dp/B0FVS3DRFV?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0D95VWQB7",
   "best_budget": "B08DSCLXSC",

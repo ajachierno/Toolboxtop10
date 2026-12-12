@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/drywall-sanders.html
 Data (JSON): https://toolboxtop10.com/drywall-sanders.json  
 Data (CSV): https://toolboxtop10.com/drywall-sanders.csv
 
+## Quick answer
+
+Our top pick is the IMQUALI IM008R at $139.99, rated 4.4 stars from 773 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1), $139.99, 4.4 stars (773 reviews). An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.
+- Best Budget: [ZENY ZENY-800W](https://www.amazon.com/dp/B078S1X5TW?tag=toolboxtop10-20&linkCode=ll1), $75.99, 4.4 stars (416 reviews). A low-cost pole-style sander with six speeds from 1,000 to 2,000 rpm, an 8.8-inch hook-and-loop pad, a removable base for sanding up to an edge, and a hose. It rates 4.4 stars, tied for best here.
+- Money No Object: [DEWALT DWE7800](https://www.amazon.com/dp/B092CFL38K?tag=toolboxtop10-20&linkCode=ll1), $599.00, 4.2 stars (79 reviews). DEWALT's corded pro drywall sander, with an articulating head, a 9-inch hook-and-loop pad, a variable speed dial and a trigger that runs momentary or locked on. It connects tool-free to DEWALT dust extractors through AirLock.
+- Skip: MODOFO TOOL D225-3. The headline number doesn't add up: the title says 1200 W, but the listing's own spec table says 7 A at 110 V, which is about 770 W. The '3x stronger suction' claim has nothing behind it.
+
 A drywall sander spins a round 9-inch pad on the end of a long handle so you can smooth joint compound on walls and ceilings without a ladder for every pass. Most pull the dust through the head into a hose and bag. We ranked 10 corded best-sellers on rating, review volume and features (dust collection, variable speed, an extending handle and a work light). They run from about $70 for VEVOR's handheld 800 W model to $599 for DEWALT's DWE7800, which is built to run off a dust extractor.
 
 ## Ranking

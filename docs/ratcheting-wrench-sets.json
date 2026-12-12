@@ -28,6 +28,50 @@
   "budget_cap_usd": 50,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the CRAFTSMAN CMMT87220 at $69.99, rated 4.8 stars from 665 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DPGJVJZV",
+    "name": "CRAFTSMAN CMMT87220",
+    "price": 69.99,
+    "rating": 4.8,
+    "reviews_count": 665,
+    "reason": "A 90-tooth CRAFTSMAN set that needs only a 4-degree swing, with large size markings and a case, rated 4.8 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0DPGJVJZV?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08T6KW58N",
+    "name": "DISEN 22-piece",
+    "price": 41.87,
+    "rating": 4.7,
+    "reviews_count": 2173,
+    "reason": "A 22-piece metric and SAE set of fixed-head ratcheting wrenches with an organizer bag, rated 4.7 stars, for about $42.",
+    "amazon_url": "https://www.amazon.com/dp/B08T6KW58N?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B09CHJ5XZQ",
+    "name": "GEARWRENCH 86702",
+    "price": 285.57,
+    "rating": 4.7,
+    "reviews_count": 471,
+    "reason": "A 30-piece metric and SAE set with off-corner loading to reduce rounded bolts and a limited lifetime warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B09CHJ5XZQ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B07K73QN1Q",
+    "name": "HORUSDY 22-Piece",
+    "reason": "A popular set whose listing contradicts itself on how many wrenches you get and which sizes they are.",
+    "amazon_url": "https://www.amazon.com/dp/B07K73QN1Q?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0DPGJVJZV",
   "best_budget": "B08T6KW58N",

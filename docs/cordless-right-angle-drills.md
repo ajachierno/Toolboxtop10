@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-right-angle-drills.html
 Data (JSON): https://toolboxtop10.com/cordless-right-angle-drills.json  
 Data (CSV): https://toolboxtop10.com/cordless-right-angle-drills.csv
 
+## Quick answer
+
+Our top pick is the RYOBI PSBRA02B at $92.44, rated 4.7 stars from 661 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [RYOBI PSBRA02B](https://www.amazon.com/dp/B08XF7BWQ4?tag=toolboxtop10-20&linkCode=ll1), $92.44, 4.7 stars (661 reviews). A brushless RYOBI right-angle drill with 350 in-lb of torque, rated 4.7 stars, for RYOBI ONE+ owners.
+- Best Budget: [ADOTOCAM ZJ-001Z](https://www.amazon.com/dp/B0GF7RLJ23?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.8 stars (84 reviews). A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.8 stars on 84 reviews.
+- Money No Object: [Makita XAD01Z](https://www.amazon.com/dp/B00K194TQQ?tag=toolboxtop10-20&linkCode=ll1), $244.00, 4.4 stars (146 reviews). Makita's 18V angle drill with a short 2-5/8-inch head for close quarters and variable speed to 1,800 RPM.
+- Skip: ALLOY POWER AP-ZJDZ-001. Its bullets match the Alloyman kit word for word, it costs about $10 more, and it's rated 4.1 stars.
+
 A right-angle drill puts the chuck at 90 degrees so you can drill and drive between studs, inside cabinets and under sinks. We ranked 10 best-sellers from Milwaukee, RYOBI, Bosch, Makita and value brands on rating, review volume and features (a brushless motor, 300 in-lb or more of torque, a clutch and a battery in the box).
 
 ## Ranking

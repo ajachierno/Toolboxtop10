@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/biscuit-joiners.html
 Data (JSON): https://toolboxtop10.com/biscuit-joiners.json  
 Data (CSV): https://toolboxtop10.com/biscuit-joiners.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCW682B at $265, rated 4.8 stars from 442 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1), $265.00, 4.8 stars (442 reviews). The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.
+- Best Budget: [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1), $57.99, 4.6 stars (2,546 reviews). WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.
+- Money No Object: [Lamello Zeta P2](https://www.amazon.com/dp/B07QWB3N9Q?tag=toolboxtop10-20&linkCode=ll1), $2,175.00, 5.0 stars (16 reviews). Lamello's P-System joiner. It cuts standard biscuit slots and the profiled slots for Lamello's Clamex and Tenso connectors, which pull joints tight or let cabinets knock down and reassemble.
+- Skip: Ecarke FPCAG 001. A Makita-battery joiner whose listing contradicts itself on the fence, and it has the lowest rating of the joiners we looked at.
+
 A biscuit joiner cuts slots for glued wooden biscuits that align and strengthen joints in tabletops, cabinets and frames. We ranked 10 best-sellers from DEWALT, Makita, Lamello, WEN and budget brands on rating, review volume and features (a rack-and-pinion fence, an angle fence, dust collection, cordless power and biscuits in the box).
 
 ## Ranking

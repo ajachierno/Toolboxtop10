@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/cordless-random-orbital-sanders.html
 Data (JSON): https://toolboxtop10.com/cordless-random-orbital-sanders.json  
 Data (CSV): https://toolboxtop10.com/cordless-random-orbital-sanders.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCW210P1 at $187.99, rated 4.6 stars from 485 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCW210P1](https://www.amazon.com/dp/B07JY2MWLF?tag=toolboxtop10-20&linkCode=ll1), $187.99, 4.6 stars (485 reviews). The most complete package on this list. It's the same brushless DCW210B tool below, but sold with a 5.0Ah battery and charger so it's ready to sand out of the box. The variable-speed dial runs 8,000 to 12,000 OPM, and the sander attaches directly to a DEWALT dust collector or the included locking dust bag.
+- Best Budget: [AVID POWER 20V ROS](https://www.amazon.com/dp/B0D17S7D1B?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.4 stars (654 reviews). The budget pick, and the cheapest complete kit on this list. It comes with a 20V 2.0Ah battery, a charger, and 30 sandpapers across three grits, so there's nothing else to buy. Six speed settings from 7,000 to 11,000 RPM cover most light sanding jobs around the house.
+- Skip: Siloon N/A. This listing leans on a name that's designed to be mistaken for DeWalt, and its headline spec is physically out of step with every real brand on this list. Buy a named-brand bare tool instead — the RYOBI P411 costs about the same and its numbers are honest.
+
 A cordless random orbital sander trades a little runtime for the freedom to sand a car hood, a stair rail, or a ladder-top window frame without hunting for an outlet. This list covers bare tools for buyers already on a battery platform (DeWalt, Milwaukee, Makita, Craftsman, Metabo HPT) alongside complete kits that include a battery and charger, sorted by what varies most: variable speed, dust collection, and whether it ships ready to use.
 
 ## Ranking

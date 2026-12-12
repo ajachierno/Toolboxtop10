@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/benchtop-jointers.html
 Data (JSON): https://toolboxtop10.com/benchtop-jointers.json  
 Data (CSV): https://toolboxtop10.com/benchtop-jointers.csv
 
+## Quick answer
+
+Our top pick is the Wahuda Tools 50110CC-WHD at $699.99, rated 4.4 stars from 523 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Wahuda Tools 50110CC-WHD](https://www.amazon.com/dp/B08B1RBSD1?tag=toolboxtop10-20&linkCode=ll1), $699.99, 4.4 stars (523 reviews). A 10-inch jointer with four-sided carbide inserts (four fresh edges per insert) and cast iron tables with pull-out extensions.
+- Best Budget: [WEN JT630H](https://www.amazon.com/dp/B08M6KQ5LX?tag=toolboxtop10-20&linkCode=ll1), $273.83, 4.6 stars (1,078 reviews). The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.
+- Money No Object: [JET JJ-6CSDX](https://www.amazon.com/dp/B000BHNAJA?tag=toolboxtop10-20&linkCode=ll1), $1,199.00, 4.4 stars (89 reviews). A floor-standing long-bed jointer for straightening long boards, with a 1 HP motor and a rabbeting ledge.
+- Skip: WOODERS WDS-BJ-6. A 6-inch benchtop jointer claiming a 15-amp motor, more than any benchtop here, with a short aluminum table and a 2.4-star rating.
+
 A jointer flattens a board's face and squares its edge so it can be planed and glued up straight. We ranked 10 best-sellers from WEN, Cutech, Wahuda, CRAFTSMAN and JET on rating, review volume and features (a spiral cutterhead, cast iron tables, 8-inch or wider capacity and carbide inserts).
 
 ## Ranking

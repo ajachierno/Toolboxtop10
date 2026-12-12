@@ -28,6 +28,50 @@
   "budget_cap_usd": 15,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the ENERTWIST ET-WCS-13 at $36.85, rated 4.7 stars from 455 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B08LGFVNSC",
+    "name": "ENERTWIST ET-WCS-13",
+    "price": 36.85,
+    "rating": 4.7,
+    "reviews_count": 455,
+    "reason": "Eight chisels from 1/4 to 1-1/2 inches, the most sizes here, with strike caps, a sharpening stone, a honing guide and a hard case.",
+    "amazon_url": "https://www.amazon.com/dp/B08LGFVNSC?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07GGYNHSQ",
+    "name": "HURRICANE HK-BBPR-ZWV0",
+    "price": 11.54,
+    "rating": 4.7,
+    "reviews_count": 7056,
+    "reason": "The best-selling chisel set here: four CR-V bevel-edge chisels in the four sizes most people use, with blade guards, for about $13.",
+    "amazon_url": "https://www.amazon.com/dp/B07GGYNHSQ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0165WKKY2",
+    "name": "Narex 853053",
+    "price": 105.25,
+    "rating": 4.6,
+    "reviews_count": 697,
+    "reason": "Czech-made Narex chisels in chrome-manganese steel hardened to Rc 59, a woodworker favorite for fine joinery, in a wooden box.",
+    "amazon_url": "https://www.amazon.com/dp/B0165WKKY2?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CG82NVDX",
+    "name": "MECHEER WC-4P-2",
+    "reason": "A cheap set of plain carbon steel chisels with no heat treatment or hardness listed, sold as fine for heavy pounding with a metal hammer.",
+    "amazon_url": "https://www.amazon.com/dp/B0CG82NVDX?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B08LGFVNSC",
   "best_budget": "B07GGYNHSQ",

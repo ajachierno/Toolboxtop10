@@ -29,6 +29,40 @@
   "budget_cap_usd": 10,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the ARROW AHT06007 at $55.99, rated 4.8 stars from 235 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DF2KGF7K",
+    "name": "ARROW AHT06007",
+    "price": 55.99,
+    "rating": 4.8,
+    "reviews_count": 235,
+    "reason": "Three aluminum levels, a 9-inch torpedo, a 16-inch and a 48-inch, with magnets on the two short ones and a carrying bag.",
+    "amazon_url": "https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B09ZPB3FC7",
+    "name": "WORKPRO W062071AE",
+    "price": 9.99,
+    "rating": 4.7,
+    "reviews_count": 2242,
+    "reason": "A 12-inch aluminum torpedo level with a fourth vial that reads drain-pipe slope in 1/8-inch-per-foot steps.",
+    "amazon_url": "https://www.amazon.com/dp/B09ZPB3FC7?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0D52T336V",
+    "name": "URASISTO YST040919",
+    "reason": "A five-level set that claims an accuracy no ordinary bubble level reaches.",
+    "amazon_url": "https://www.amazon.com/dp/B0D52T336V?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0DF2KGF7K",
   "best_budget": "B09ZPB3FC7",

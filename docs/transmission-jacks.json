@@ -28,6 +28,40 @@
   "budget_cap_usd": 100,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Sunex Tools 7796 at $1,377.99, rated 4.6 stars from 139 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0082LTO10",
+    "name": "Sunex Tools 7796",
+    "price": 1377.99,
+    "rating": 4.6,
+    "reviews_count": 139,
+    "reason": "A shop-grade jack: an air-powered first stage on the foot pedal, a hydraulic second stage on the hand pump, and four ratcheting saddle arms that grab the oil-pan flange.",
+    "amazon_url": "https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GPPRRBNN",
+    "name": "Garvee 450 lb Low Profile",
+    "price": 98.99,
+    "rating": 4.1,
+    "reviews_count": 107,
+    "reason": "A $107 low-profile jack for cars up on jack stands. It rolls under at 7 inches, lifts to 23, and comes with 2-meter straps to hold the transmission down.",
+    "amazon_url": "https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0D12KDMC9",
+    "name": "Lucky Seven Floor jack adapter",
+    "reason": "It shows up among transmission jacks, but it is a tilting saddle that bolts onto a floor jack you already own. You get the floor jack's lift range and footprint, a listing with placeholder specs, and a 3.3-star rating, for about $24 less than the Garvee 450 lb low-profile jack on this page.",
+    "amazon_url": "https://www.amazon.com/dp/B0D12KDMC9?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0082LTO10",
   "best_budget": "B0GPPRRBNN",

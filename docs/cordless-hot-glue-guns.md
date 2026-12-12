@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/cordless-hot-glue-guns.html
 Data (JSON): https://toolboxtop10.com/cordless-hot-glue-guns.json  
 Data (CSV): https://toolboxtop10.com/cordless-hot-glue-guns.csv
 
+## Quick answer
+
+Our top pick is the WORKPRO W125330AC at $39.99, rated 4.5 stars from 331 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [WORKPRO W125330AC](https://www.amazon.com/dp/B0DL9MPB8R?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.5 stars (331 reviews). The only built-in-battery gun here with a temperature switch: 115°C for delicate materials and 165°C for wood, metal and plastic. WORKPRO rates the 2600mAh battery at up to 45 minutes, quotes a 30-second heat-up, and includes 50 sticks and a storage bag. It carries a 1-year warranty.
+- Best Budget: [MONVICT SD-830](https://www.amazon.com/dp/B0FD3C1JHH?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.4 stars (2,717 reviews). A complete kit for $26.99: a mini gun with a 2.2Ah built-in battery (rated up to 100 minutes), a magnetic base to park it on, 40 sticks, 10 craft sticks and a carry case. It charges over USB-C in about 1.25 hours and turns off after 5 idle minutes.
+- Skip: WORKPRO W125259AE. It's sold on being faster than other full-size guns, but two full-size guns on this list are rated for more glue per minute, and it's the lowest-rated battery gun we compared.
+
 A cordless glue gun goes where an extension cord won't: up a ladder, out to the garage, or around a classroom table. They come in two kinds. Mini guns have a built-in battery, charge over USB-C and take 0.27-0.28 inch sticks for crafts. Full-size guns take 0.43 inch sticks, push far more glue, and usually run on a tool battery you already own. We ranked 10 best-sellers on rating, review volume and features (temperature control, full-size sticks, a battery in the box and sticks included). Prices run from about $26 to $60.
 
 ## Ranking

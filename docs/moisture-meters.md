@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/moisture-meters.html
 Data (JSON): https://toolboxtop10.com/moisture-meters.json  
 Data (CSV): https://toolboxtop10.com/moisture-meters.csv
 
+## Quick answer
+
+Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 601 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [LASELION MS03](https://www.amazon.com/dp/B0DRVF2ZXQ?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.6 stars (601 reviews). A cheap meter with both modes: pinless for finished surfaces and pins for exact readings in lumber and drywall, plus an ambient temperature readout.
+- Best Budget: [TopTes TS-630](https://www.amazon.com/dp/B0BF9759C8?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.6 stars (1,899 reviews). A pin meter with seven calibration scales for different wood groups and a backlight that turns green, orange or red for dry, moist or wet.
+- Money No Object: [Tramex ME5](https://www.amazon.com/dp/B07YDYTYPT?tag=toolboxtop10-20&linkCode=ll1), $630.00, 4.5 stars (131 reviews). A professional pinless meter that reads at two depths so you can compare surface and core moisture, with tables to adjust for wood density.
+- Skip: coczow PM6811A. A pin meter whose listing names two different brands and claims an electronic meter needs no power supply.
+
 A moisture meter tells you how wet wood, drywall or flooring is, to find leaks, check firewood or know when lumber is ready to use. We ranked 10 best-sellers from General Tools, Klein, Tramex, LASELION and others on rating, review volume and features (pinless scanning, pins, wood species settings and room temperature or humidity readings).
 
 ## Ranking

@@ -28,6 +28,40 @@
   "budget_cap_usd": 140,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DCS374P2 at $544.99, rated 4.8 stars from 240 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B019CP6WCS",
+    "name": "DEWALT DCS374P2",
+    "price": 544.99,
+    "rating": 4.8,
+    "reviews_count": 240,
+    "reason": "DEWALT's 5-inch deep-cut band saw as a full kit, with two 5.0Ah batteries, a charger and a kit box. It cuts 4-inch Schedule 40 pipe and double strut.",
+    "amazon_url": "https://www.amazon.com/dp/B019CP6WCS?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GSQGB69R",
+    "name": "Ecarke BW2110 (M18 fit)",
+    "price": 139.99,
+    "rating": 4.4,
+    "reviews_count": 51,
+    "reason": "A brushless compact band saw that runs on Milwaukee M18 batteries, with six speeds up to 630 SFPM, a tool-free blade change and an LED.",
+    "amazon_url": "https://www.amazon.com/dp/B0GSQGB69R?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B082P84VLY",
+    "name": "RYOBI P590",
+    "reason": "A RYOBI band saw listing whose only description is a line about Stens lawn and landscape parts, under a garbled 'ONEAND' title.",
+    "amazon_url": "https://www.amazon.com/dp/B082P84VLY?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B019CP6WCS",
   "best_budget": "B0GSQGB69R",

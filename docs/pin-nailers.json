@@ -29,6 +29,50 @@
   "budget_cap_usd": 55,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DWFP2350K at $168.93, rated 4.5 stars from 456 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07K4YTZ4K",
+    "name": "DEWALT DWFP2350K",
+    "price": 168.93,
+    "rating": 4.5,
+    "reviews_count": 456,
+    "reason": "A 2-inch pinner that DEWALT says sinks 2-inch pins into oak, with tool-free jam release and depth adjustment, oil-free operation and a low-nail lockout.",
+    "amazon_url": "https://www.amazon.com/dp/B07K4YTZ4K?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0D95PXDY4",
+    "name": "KEENTECH KT-P635A",
+    "price": 52.99,
+    "rating": 4.5,
+    "reviews_count": 240,
+    "reason": "A budget pinner that ships with 2,160 pins in three lengths, takes pins up to 1-3/8 inch, and comes with a 3-year replacement policy from the seller.",
+    "amazon_url": "https://www.amazon.com/dp/B0D95PXDY4?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0CRNKLMPW",
+    "name": "GREX P635L",
+    "price": 225.0,
+    "rating": 4.4,
+    "reviews_count": 18,
+    "reason": "A pro pinner from Grex with what it calls a proven 20-year design, an auto lock-out when pins run low and an on-board edge guide.",
+    "amazon_url": "https://www.amazon.com/dp/B0CRNKLMPW?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DF5TM56Z",
+    "name": "RYOBI PCL310B",
+    "reason": "A cordless pinner listed under a brand ('ONEAND') that doesn't match the brand Amazon shows (RYOBI), with no product description and only a 30-day warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B0DF5TM56Z?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07K4YTZ4K",
   "best_budget": "B0D95PXDY4",

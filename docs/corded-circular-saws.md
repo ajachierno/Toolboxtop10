@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/corded-circular-saws.html
 Data (JSON): https://toolboxtop10.com/corded-circular-saws.json  
 Data (CSV): https://toolboxtop10.com/corded-circular-saws.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,232 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1), $143.99, 4.8 stars (5,232 reviews). The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.
+- Best Budget: [SKIL 5280-01](https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.6 stars (14,262 reviews). The value legend: 14,000 reviews at 4.6 stars, full 15-amp power, and a laser guide for around $59. The most saw per dollar you can buy.
+- Money No Object: [SKILSAW SPT77WML-01](https://www.amazon.com/dp/B00B7EUS46?tag=toolboxtop10-20&linkCode=ll1), $169.00, 4.8 stars (2,540 reviews). The pro's saw. A worm-drive gearbox puts more torque to the blade for wet lumber and long rips, and the magnesium body keeps it to a light-for-a-worm-drive 11.5 lb. Overkill for a bookshelf; perfect if you frame houses.
+- Skip: Bigheimer 4" 2-in-1. This isn't a circular saw — it's a 4-inch angle grinder with a saw guard bolted on. It cuts 5/8 of an inch deep and spins at grinder speed. Wrong, and genuinely unsafe, for the work a circular saw does.
+
 A corded circular saw plugs in and gives you full, unlimited power for as long as you're cutting — no battery to charge or run flat, and the lowest price for the most muscle. It's the right choice for a fixed shop, long rip cuts, and anyone who'd rather not buy into a battery platform. SKIL and DEWALT own this category; a couple of names here, the SKIL 5280 and the SKILSAW worm drive, are near-legendary. If you want to cut anywhere without a cord, see the cordless list instead.
 
 ## Ranking

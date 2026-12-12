@@ -28,6 +28,50 @@
   "budget_cap_usd": 110,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,669 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00FL2SOXW",
+    "name": "DEWALT DCGG571M1",
+    "price": 249.0,
+    "rating": 4.8,
+    "reviews_count": 6669,
+    "reason": "The same DEWALT grease gun with a 4.0Ah battery and charger in the box, for anyone starting from scratch.",
+    "amazon_url": "https://www.amazon.com/dp/B00FL2SOXW?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0F9PKQBJ2",
+    "name": "TaskStar HNNEW-SL-LD-B001",
+    "price": 66.86,
+    "rating": 4.5,
+    "reviews_count": 460,
+    "reason": "A complete kit with two 2.0Ah batteries, a charger, a case and a shoulder strap. It matches DEWALT's 10,000 PSI and 5 oz per minute, adds a lock-on trigger, and weighs 5.6 lb.",
+    "amazon_url": "https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00D5YL9EE",
+    "name": "Milwaukee 2646-22CT",
+    "price": 338.99,
+    "rating": 4.4,
+    "reviews_count": 834,
+    "reason": "The Milwaukee 2646 as a kit with two compact M18 batteries. The listing itself is thin, with filler bullets, but it's the same 2-speed gun as the bare 2646-20.",
+    "amazon_url": "https://www.amazon.com/dp/B00D5YL9EE?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0H5WC4L6B",
+    "name": "SXBSXB HYQ-002H",
+    "reason": "A bare tool priced above kits that include batteries. The title calls it a 'Grease Gun Kit' and then says '(No Battery)'.",
+    "amazon_url": "https://www.amazon.com/dp/B0H5WC4L6B?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00FL2SOXW",
   "best_budget": "B0F9PKQBJ2",

@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-routers.html
 Data (JSON): https://toolboxtop10.com/cordless-routers.json  
 Data (CSV): https://toolboxtop10.com/cordless-routers.csv
 
+## Quick answer
+
+Our top pick is the SEESII X1 at $89.99, rated 4.3 stars from 64 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SEESII X1](https://www.amazon.com/dp/B0GR4HLXV8?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.3 stars (64 reviews). A brushless kit with two 4Ah batteries, eight bits, an aluminum base, an LED speed display and a vacuum hose.
+- Best Budget: [JEXUGK JCWR-G1](https://www.amazon.com/dp/B0F32P9L82?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.4 stars (83 reviews). A complete brushless kit with two 4Ah batteries, a charger and 10 bits on an aluminum base, for about $80.
+- Money No Object: [DEWALT DCW620B](https://www.amazon.com/dp/B0D484Q8QN?tag=toolboxtop10-20&linkCode=ll1), $274.00, 4.6 stars (185 reviews). A full-size cordless plunge router: 2-1/4 peak HP, a 3-position turret stop, micro-fine depth adjustment, an anti-rotation system that shuts it down if it twists, and AIRLOCK dust collection. DEWALT rates it at 256 feet of 5/8-inch roundover per DCBP520 charge.
+- Skip: HLiePiHa OU-10. A $37 DEWALT-battery body with almost nothing on the listing to back it up. If you're on DEWALT batteries, the SXGSXG RT01 costs more but lists its speed range and comes with 15 bits; the DCW600B is the real thing.
+
 A cordless router is usually a compact (trim) router on a tool battery: perfect for edge profiles, hinge mortises, laminate and quick jobs away from an outlet. Most of the best sellers are bare tools for people already on a platform. We ranked 10 on rating, review volume and features (brushless motor, variable speed, soft start, LED and a battery in the box). They run from about $68 for RYOBI's ONE+ compact to $274 for DEWALT's 2-1/4 HP plunge router.
 
 ## Ranking

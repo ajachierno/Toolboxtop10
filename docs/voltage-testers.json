@@ -28,6 +28,50 @@
   "budget_cap_usd": 12,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the KAIWEETS HT100s at $9.98, rated 4.6 stars from 6,044 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0C2CNC624",
+    "name": "KAIWEETS HT100s",
+    "price": 9.98,
+    "rating": 4.6,
+    "reviews_count": 6044,
+    "reason": "A budget tester with dual ranges, a screen that shows signal strength as a percentage, a flashlight and a CAT IV 600V rating.",
+    "amazon_url": "https://www.amazon.com/dp/B0C2CNC624?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B01JYCVU2Q",
+    "name": "Neoteck PM8908C",
+    "price": 9.5,
+    "rating": 4.5,
+    "reviews_count": 10282,
+    "reason": "A cheap tester with 12-1,000 V detection and a flashlight, rated CAT III 600V. It has 10,282 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B01JYCVU2Q?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B07SLFX6B2",
+    "name": "Klein Tools NCVT6",
+    "price": 54.97,
+    "rating": 4.6,
+    "reviews_count": 2040,
+    "reason": "A Klein voltage pen with a 66-foot laser distance meter built in, CAT IV 1000V rated, for electricians who measure runs as they test.",
+    "amazon_url": "https://www.amazon.com/dp/B07SLFX6B2?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B092LFYTG5",
+    "name": "Mr. Pen NCD01",
+    "reason": "A safety tool sold with no voltage range and no CAT safety rating, from a listing that gets basic facts about how it works wrong.",
+    "amazon_url": "https://www.amazon.com/dp/B092LFYTG5?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0C2CNC624",
   "best_budget": "B01JYCVU2Q",

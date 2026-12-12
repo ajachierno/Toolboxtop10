@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/speed-squares.html
 Data (JSON): https://toolboxtop10.com/speed-squares.json  
 Data (CSV): https://toolboxtop10.com/speed-squares.csv
 
+## Quick answer
+
+Our top pick is the Klein Tools 9357SSQ at $16.98, rated 4.8 stars from 317 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Klein Tools 9357SSQ](https://www.amazon.com/dp/B0DWTDLY69?tag=toolboxtop10-20&linkCode=ll1), $16.98, 4.8 stars (317 reviews). Klein's 7-inch rafter square with 1/4-inch scribe notches and a prop that holds pipe steady for marking and cutting.
+- Best Budget: [Mr. Pen 7 in 2-Pack](https://www.amazon.com/dp/B07RLBJ63S?tag=toolboxtop10-20&linkCode=ll1), $8.95, 4.6 stars (2,700 reviews). Two 7-inch aluminum rafter squares for $8.95, with 1/8-inch graduations and scales for marking 45-degree lines and finding roof pitch.
+- Money No Object: [Johnson Level 1904-0700V](https://www.amazon.com/dp/B0F9JT2BN7?tag=toolboxtop10-20&linkCode=ll1), $32.00, 4.7 stars (313 reviews). A layout square with cutouts at stud, joist and LVL widths, angle slots, and a level vial that reads roof pitch on existing framing.
+- Skip: ALLWIN AL-SJC25. A cheap rafter square that claims it replaces a level and lasts three times longer, with no vial or test behind either claim.
+
 A speed square marks square and angled cuts, guides your circular saw and lays out rafters. We ranked 10 best-sellers from Swanson, Johnson Level, Klein Tools and value brands on rating, review volume and features (aluminum construction, scribe notches, rafter guides and multi-square packs).
 
 ## Ranking

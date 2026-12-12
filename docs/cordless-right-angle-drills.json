@@ -28,6 +28,50 @@
   "budget_cap_usd": 95,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the RYOBI PSBRA02B at $92.44, rated 4.7 stars from 661 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B08XF7BWQ4",
+    "name": "RYOBI PSBRA02B",
+    "price": 92.44,
+    "rating": 4.7,
+    "reviews_count": 661,
+    "reason": "A brushless RYOBI right-angle drill with 350 in-lb of torque, rated 4.7 stars, for RYOBI ONE+ owners.",
+    "amazon_url": "https://www.amazon.com/dp/B08XF7BWQ4?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GF7RLJ23",
+    "name": "ADOTOCAM ZJ-001Z",
+    "price": 79.99,
+    "rating": 4.8,
+    "reviews_count": 84,
+    "reason": "A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.8 stars on 84 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B0GF7RLJ23?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00K194TQQ",
+    "name": "Makita XAD01Z",
+    "price": 244.0,
+    "rating": 4.4,
+    "reviews_count": 146,
+    "reason": "Makita's 18V angle drill with a short 2-5/8-inch head for close quarters and variable speed to 1,800 RPM.",
+    "amazon_url": "https://www.amazon.com/dp/B00K194TQQ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0H145DHPC",
+    "name": "ALLOY POWER AP-ZJDZ-001",
+    "reason": "Its bullets match the Alloyman kit word for word, it costs about $10 more, and it's rated 4.1 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0H145DHPC?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B08XF7BWQ4",
   "best_budget": "B0GF7RLJ23",

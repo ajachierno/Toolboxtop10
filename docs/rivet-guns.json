@@ -29,6 +29,50 @@
   "budget_cap_usd": 20,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the WETOLS WE-888 at $27.97, rated 4.5 stars from 11,192 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B08FR1PDR9",
+    "name": "WETOLS WE-888",
+    "price": 27.97,
+    "rating": 4.5,
+    "reviews_count": 11192,
+    "reason": "Amazon's top-selling riveter: four tool-free nosepieces from 3/32 to 3/16 inch, 200 rivets, matching drill bits and a hard case, with a 24-month warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B08FR1PDR9?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08NWXBCX5",
+    "name": "LIBRATON 900913",
+    "price": 16.99,
+    "rating": 4.4,
+    "reviews_count": 8346,
+    "reason": "An all-steel one-hand riveter with four nosepieces stored on the handle, 80 rivets and four drill bits, for about $11 less than the WETOLS kit.",
+    "amazon_url": "https://www.amazon.com/dp/B08NWXBCX5?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00063Y1F6",
+    "name": "Marson 39000 HP-2",
+    "price": 69.05,
+    "rating": 4.6,
+    "reviews_count": 1333,
+    "reason": "A professional hand riveter with a drop-forged steel handle and a square-shoulder fulcrum pin that keeps the pivot holes from wearing oval, the failure point on cheaper riveters.",
+    "amazon_url": "https://www.amazon.com/dp/B00063Y1F6?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B00004Z2JM",
+    "name": "Arrow RHT300",
+    "reason": "A swivel-head riveter whose listing can't agree on what it's made of, with the lowest rating of the riveters we looked at. Arrow's own RH200 kit costs about $4 more and includes 120 rivets.",
+    "amazon_url": "https://www.amazon.com/dp/B00004Z2JM?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B08FR1PDR9",
   "best_budget": "B08NWXBCX5",

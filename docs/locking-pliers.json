@@ -28,6 +28,50 @@
   "budget_cap_usd": 30,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Crescent CLP5SETN-08 at $26.97, rated 4.6 stars from 872 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B095THVMZV",
+    "name": "Crescent CLP5SETN-08",
+    "price": 26.97,
+    "rating": 4.6,
+    "reviews_count": 872,
+    "reason": "A brand-name five-piece set with curved and long-nose jaws, a wire cutter, padded handles and a limited lifetime warranty, for under $30.",
+    "amazon_url": "https://www.amazon.com/dp/B095THVMZV?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DKF7B8VK",
+    "name": "Evertools HDR10010",
+    "price": 20.69,
+    "rating": 4.6,
+    "reviews_count": 288,
+    "reason": "Six pieces including two needle-nose sizes and a locking C-clamp, for about $23.",
+    "amazon_url": "https://www.amazon.com/dp/B0DKF7B8VK?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00004SBCG",
+    "name": "IRWIN 2077704",
+    "price": 80.65,
+    "rating": 4.8,
+    "reviews_count": 690,
+    "reason": "The full Vise-Grip set with straight, curved and long-nose jaws, rated 4.8 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B00004SBCG?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0C3LZ24BS",
+    "name": "SHALL Numéro du modèle",
+    "reason": "A six-piece set whose listing uses a French placeholder for its model number and lists specs that can't fit the tools.",
+    "amazon_url": "https://www.amazon.com/dp/B0C3LZ24BS?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B095THVMZV",
   "best_budget": "B0DKF7B8VK",

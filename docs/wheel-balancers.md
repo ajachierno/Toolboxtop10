@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/wheel-balancers.html
 Data (JSON): https://toolboxtop10.com/wheel-balancers.json  
 Data (CSV): https://toolboxtop10.com/wheel-balancers.csv
 
+## Quick answer
+
+Our top pick is the XK 580/690 combo at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [XK 580/690 combo](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.5 stars (171 reviews). Two machines in one order: XK's 690 spin balancer (±1 g, dynamic, static, Alu 1-3 and motorcycle modes, 6 to 9 second cycle) and its 580 tire changer.
+- Best Budget: [ATPEAM AP-04-2690](https://www.amazon.com/dp/B093H7NHPF?tag=toolboxtop10-20&linkCode=ll1), $75.99, 4.2 stars (264 reviews). A 24-inch bubble balancer with the longest review record of the ones still in stock. Assembly is three parts: bolt the shaft to the base and drop the cone set on top.
+- Skip: Goplus Motorcycle Bike Wheel Balancer. It shows up in Amazon's wheel balancer results at a fraction of the price of a car balancer, but it is a motorcycle stand. Car and light-truck wheels don't fit it.
+
 A wheel balancer lets you balance car and light-truck tires at home instead of paying a shop every time you swap wheels. Amazon sells two kinds: bubble balancers around $67 to $76 that find static imbalance with a level, and computerized spin balancers from about $650 to $1,200 (more when bundled with a tire changer) that also catch dynamic (side-to-side) imbalance. We ranked 10 on star rating, review volume, and features (electronic readout, automatic rim measurement, alloy-wheel modes, and a stated warranty).
 
 ## Ranking

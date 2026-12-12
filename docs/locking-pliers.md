@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/locking-pliers.html
 Data (JSON): https://toolboxtop10.com/locking-pliers.json  
 Data (CSV): https://toolboxtop10.com/locking-pliers.csv
 
+## Quick answer
+
+Our top pick is the Crescent CLP5SETN-08 at $26.97, rated 4.6 stars from 872 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Crescent CLP5SETN-08](https://www.amazon.com/dp/B095THVMZV?tag=toolboxtop10-20&linkCode=ll1), $26.97, 4.6 stars (872 reviews). A brand-name five-piece set with curved and long-nose jaws, a wire cutter, padded handles and a limited lifetime warranty, for under $30.
+- Best Budget: [Evertools HDR10010](https://www.amazon.com/dp/B0DKF7B8VK?tag=toolboxtop10-20&linkCode=ll1), $20.69, 4.6 stars (288 reviews). Six pieces including two needle-nose sizes and a locking C-clamp, for about $23.
+- Money No Object: [IRWIN 2077704](https://www.amazon.com/dp/B00004SBCG?tag=toolboxtop10-20&linkCode=ll1), $80.65, 4.8 stars (690 reviews). The full Vise-Grip set with straight, curved and long-nose jaws, rated 4.8 stars.
+- Skip: SHALL Numéro du modèle. A six-piece set whose listing uses a French placeholder for its model number and lists specs that can't fit the tools.
+
 Locking pliers clamp down and stay put, so they hold work for welding, grip stripped bolts and act as a third hand. We ranked 10 best-sellers from IRWIN, Crescent, Klein Tools, SK, Amazon Basics and value brands on rating, review volume and features (4 or more pieces, a long-nose plier, a wire cutter and cushioned grips).
 
 ## Ranking

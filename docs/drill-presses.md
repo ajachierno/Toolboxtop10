@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/drill-presses.html
 Data (JSON): https://toolboxtop10.com/drill-presses.json  
 Data (CSV): https://toolboxtop10.com/drill-presses.csv
 
+## Quick answer
+
+Our top pick is the JET JWDP-12 at $626.40, rated 4.5 stars from 250 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [JET JWDP-12](https://www.amazon.com/dp/B01C9TW7LO?tag=toolboxtop10-20&linkCode=ll1), $626.40, 4.5 stars (250 reviews). JET's 12-inch press: change speed with a lever while it runs, read the actual spindle rpm, and work on a cast iron table that tilts 45 degrees under two crosshair lasers. MT2 spindle taper and a 5-year warranty.
+- Best Budget: [WEN 4206T](https://www.amazon.com/dp/B08ZVWRZR9?tag=toolboxtop10-20&linkCode=ll1), $79.76, 4.6 stars (824 reviews). WEN's 8-inch cast iron press: a 2.3 A induction motor, five belt speeds from 750 to 3,200 rpm, 2 inches of spindle travel and a 6.5-inch table that bevels 45 degrees each way.
+- Skip: BACHIN Mini bench drill 710W. A mini drill on a stand whose own numbers don't add up. For about $35 more, the WOODSKIL DP-8 is a real 8-inch cast iron press with a stated swing and spindle travel.
+
 A drill press drills dead-square holes to a set depth, every time, which a handheld drill can't. We ranked 10 benchtop best-sellers on rating, review volume and features (variable speed without moving belts, a laser crosshair, a work light and a digital speed readout). The big split is size: 8-inch machines with 1/2-inch chucks for small parts and hobby work, and 12-inch machines with 5/8-inch chucks and over 3 inches of spindle travel for furniture and metal. They run from about $125 for WOODSKIL's 8-inch to $600 for JET's 12-inch.
 
 ## Ranking

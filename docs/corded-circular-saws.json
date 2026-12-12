@@ -28,6 +28,50 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,232 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B007QUZ16A",
+    "name": "DEWALT DWE575SB",
+    "price": 143.99,
+    "rating": 4.8,
+    "reviews_count": 5232,
+    "reason": "The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.",
+    "amazon_url": "https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B01BD81BLO",
+    "name": "SKIL 5280-01",
+    "price": 59.0,
+    "rating": 4.6,
+    "reviews_count": 14262,
+    "reason": "The value legend: 14,000 reviews at 4.6 stars, full 15-amp power, and a laser guide for around $59. The most saw per dollar you can buy.",
+    "amazon_url": "https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00B7EUS46",
+    "name": "SKILSAW SPT77WML-01",
+    "price": 169.0,
+    "rating": 4.8,
+    "reviews_count": 2540,
+    "reason": "The pro's saw. A worm-drive gearbox puts more torque to the blade for wet lumber and long rips, and the magnesium body keeps it to a light-for-a-worm-drive 11.5 lb. Overkill for a bookshelf; perfect if you frame houses.",
+    "amazon_url": "https://www.amazon.com/dp/B00B7EUS46?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GFMMXRQ9",
+    "name": "Bigheimer 4\" 2-in-1",
+    "reason": "This isn't a circular saw — it's a 4-inch angle grinder with a saw guard bolted on. It cuts 5/8 of an inch deep and spins at grinder speed. Wrong, and genuinely unsafe, for the work a circular saw does.",
+    "amazon_url": "https://www.amazon.com/dp/B0GFMMXRQ9?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B007QUZ16A",
   "best_budget": "B01BD81BLO",

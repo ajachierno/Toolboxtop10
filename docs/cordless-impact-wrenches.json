@@ -27,6 +27,50 @@
   "budget_cap_usd": 80,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DCF900P1 at $252.65, rated 4.8 stars from 2,839 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0B9T821KC",
+    "name": "DEWALT DCF900P1",
+    "price": 252.65,
+    "rating": 4.8,
+    "reviews_count": 2839,
+    "reason": "The strongest wrench on this list, sold as a complete kit. 1,400 ft-lbs of breakaway torque breaks loose truck lug nuts and seized hardware that the budget wrenches just hammer on.",
+    "amazon_url": "https://www.amazon.com/dp/B0B9T821KC?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CGJ8H8K7",
+    "name": "Robustrue RT800B",
+    "price": 69.97,
+    "rating": 4.5,
+    "reviews_count": 1459,
+    "reason": "A light, complete kit at about $90: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.",
+    "amazon_url": "https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0CLF1DHHW",
+    "name": "Milwaukee 2967-20",
+    "price": 277.77,
+    "rating": 4.7,
+    "reviews_count": 1987,
+    "reason": "Milwaukee's full-size high-torque wrench for anyone on the M18 platform. 4-mode drive control, an all-metal drivetrain, and 1,800+ reviews at 4.7 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0CLF1DHHW?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0G3V82QZP",
+    "name": "CloudDream Ratchet-7",
+    "reason": "A $19 unbranded wrench whose listing can't agree with itself on how many speeds it has or even what tool it is, sold to run on batteries from a brand that doesn't make or warranty it.",
+    "amazon_url": "https://www.amazon.com/dp/B0G3V82QZP?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0B9T821KC",
   "best_budget": "B0CGJ8H8K7",

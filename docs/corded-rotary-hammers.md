@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/corded-rotary-hammers.html
 Data (JSON): https://toolboxtop10.com/corded-rotary-hammers.json  
 Data (CSV): https://toolboxtop10.com/corded-rotary-hammers.csv
 
+## Quick answer
+
+Our top pick is the ENEACRO ENRH3201 at $109.95, rated 4.6 stars from 3,550 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [ENEACRO ENRH3201](https://www.amazon.com/dp/B07QW55TPV?tag=toolboxtop10-20&linkCode=ll1), $109.95, 4.6 stars (3,550 reviews). The most-reviewed hammer on the list at 3,500+ ratings, and the hardest hitting at 5.5 ft-lb. A heavy 13-amp tool for breaking tile and chiseling concrete, with bits, chisels, and a case in the box.
+- Best Budget: [DESHUO DS-LD26](https://www.amazon.com/dp/B0F6CK5VC5?tag=toolboxtop10-20&linkCode=ll1), $54.79, 4.5 stars (569 reviews). The best-selling rotary hammer in our search, at 1,000+ sold a month. At 7.2 lb it's the lightest tool here, and it has a clutch, reverse, and a lock-on trigger for about $55.
+- Skip: VEVOR Z1C-DS-50K. The listing can't agree on what this tool is. The title sells a 1-1/4 inch SDS-Plus hammer, the bullets describe an SDS-Max demolition hammer, and it costs about twice the ENEACRO 12.5 A, which publishes one consistent set of specs.
+
 A rotary hammer drills concrete, brick, and block much faster than a regular hammer drill, and most can switch to hammer-only mode for chipping tile or mortar. We ranked 10 corded SDS-Plus best-sellers on rating, review volume, and features (vibration control, a slip clutch, and bits and chisels in the box). They run from a $55 9-amp starter kit to $159 for the Makita HR2641.
 
 ## Ranking

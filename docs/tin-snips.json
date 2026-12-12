@@ -28,6 +28,50 @@
   "budget_cap_usd": 15,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Amazon Basics AMAS01 at $20.99, rated 4.6 stars from 3,646 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07RWV2N8C",
+    "name": "Amazon Basics AMAS01",
+    "price": 20.99,
+    "rating": 4.6,
+    "reviews_count": 3646,
+    "reason": "A complete left, right and straight set rated for 18-gauge cold-rolled steel, for about the price of one name-brand snip.",
+    "amazon_url": "https://www.amazon.com/dp/B07RWV2N8C?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B00002N5KQ",
+    "name": "Crescent Wiss M3R",
+    "price": 12.97,
+    "rating": 4.7,
+    "reviews_count": 8255,
+    "reason": "The most-reviewed snip here and the classic yellow-handled straight cutter, with serrated molybdenum blades rated for 18-gauge cold-rolled steel and a latch you work with one hand.",
+    "amazon_url": "https://www.amazon.com/dp/B00002N5KQ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B07YVRTM7L",
+    "name": "MIDWEST MWT-6510CO-NP",
+    "price": 67.99,
+    "rating": 4.6,
+    "reviews_count": 1036,
+    "reason": "A pro offset set with hot drop-forged blades that cut 18-gauge steel all the way to the tip, so each stroke goes further. Offset handles keep your hand above the sheet.",
+    "amazon_url": "https://www.amazon.com/dp/B07YVRTM7L?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DNX8NCB7",
+    "name": "XUDYVCO Aviation Tin Snips-00",
+    "reason": "It's sold as aviation snips, but the listing says it's not suitable for sheet thicker than 0.5 mm (26 gauge). Most aviation snips here cut 18 gauge.",
+    "amazon_url": "https://www.amazon.com/dp/B0DNX8NCB7?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07RWV2N8C",
   "best_budget": "B00002N5KQ",

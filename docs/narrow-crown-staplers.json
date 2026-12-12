@@ -29,6 +29,40 @@
   "budget_cap_usd": 45,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the BOSTITCH SX1838K at $129.82, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B001QFYD2E",
+    "name": "BOSTITCH SX1838K",
+    "price": 129.82,
+    "rating": 4.7,
+    "reviews_count": 838,
+    "reason": "An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.",
+    "amazon_url": "https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0BFC2KGDR",
+    "name": "WEN 61722K",
+    "price": 41.79,
+    "rating": 4.7,
+    "reviews_count": 326,
+    "reason": "WEN's 2-in-1 brad nailer and stapler with a depth wheel and a fastener gauge, in a case.",
+    "amazon_url": "https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0G13GV4JZ",
+    "name": "POPULO ABN-5040",
+    "reason": "A 2-in-1 brad nailer and stapler that markets itself as a finish nailer for crown molding and door casing, jobs an 18-gauge brad isn't meant to hold.",
+    "amazon_url": "https://www.amazon.com/dp/B0G13GV4JZ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B001QFYD2E",
   "best_budget": "B0BFC2KGDR",

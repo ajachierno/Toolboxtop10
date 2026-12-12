@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/screwdrivers.html
 Data (JSON): https://toolboxtop10.com/screwdrivers.json  
 Data (CSV): https://toolboxtop10.com/screwdrivers.csv
 
+## Quick answer
+
+Our top pick is the JOREST Precision Set at $9.99, rated 4.7 stars from 28,528 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [JOREST Precision Set](https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.7 stars (28,528 reviews). The electronics pick. A magnetic precision driver with the odd bits — Torx, tri-wing, pentalobe — that open phones, laptops, game consoles, and glasses. More than 27,000 ratings and ten dollars for the kit that a full-size set can't replace.
+- Money No Object: [Klein Tools 85076](https://www.amazon.com/dp/B0007ZA29C?tag=toolboxtop10-20&linkCode=ll1), $49.97, 4.8 stars (1,482 reviews). The buy-it-for-life set. Seven individual American-made drivers with Klein's Tip-Ident handles so you can spot the size at a glance. Dedicated drivers beat a multi-bit for grip and torque, and these are built to outlast the job.
+- Skip: SEDY 87073. The set we'd skip. It sells two of its drivers as "VDE insulated" and adds a voltage tester, but the listing never says what voltage they're rated for or what standard they meet, and most of the 101 pieces are bits.
+
 We pulled the best-selling manual screwdriver sets on Amazon — fixed-handle sets, multi-bit and ratcheting drivers, magnetic-tip budget kits, and a precision set for electronics — then scored each on a single 100-point scale built from its star rating, review volume, value, and the features that matter: magnetic tips, a ratcheting mechanism, a nut driver, and a storage case. Cordless power screwdrivers are a separate tool and aren't on this list.
 
 ## Ranking

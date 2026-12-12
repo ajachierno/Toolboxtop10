@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/corded-hammer-drills.html
 Data (JSON): https://toolboxtop10.com/corded-hammer-drills.json  
 Data (CSV): https://toolboxtop10.com/corded-hammer-drills.csv
 
+## Quick answer
+
+Our top pick is the Bosch HD18-2 at $169, rated 4.5 stars from 450 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Bosch HD18-2](https://www.amazon.com/dp/B01AX4AEGM?tag=toolboxtop10-20&linkCode=ll1), $169.00, 4.5 stars (450 reviews). A pro-grade 8.5-amp Bosch with a two-speed gearbox, a metal gear housing and a slip clutch that lets go if the bit binds. The listing's spec table gives only 1,200 rpm, so check the speed before buying for fast wood drilling.
+- Best Budget: [DOVAMAN PHD03B](https://www.amazon.com/dp/B0DL5N42M9?tag=toolboxtop10-20&linkCode=ll1), $56.97, 4.5 stars (258 reviews). A 7.5-amp hammer drill sold with 15 bits (twist, masonry, hole saws, spade and tile), a metal depth gauge and a carrying case, for under $60.
+- Skip: Victeche PAD0019A. A no-name hammer drill whose listing can't agree with itself on how fast it spins, and whose hammer rate is a tenth of the real hammer drills on this page. The GALAX PRO kit costs a few dollars more and comes with 105 accessories.
+
 A hammer drill is a regular drill with a hammer mode that rattles the bit forward while it spins, so it can bore into brick, block and concrete as well as wood and metal. We ranked 10 corded best-sellers on rating, review volume and features (a two-speed gearbox, bits or a case in the box, a depth gauge, a slip clutch and a metal gear housing). They run from about $28 for a DEKOPRO kit to $169 for the Bosch HD18-2. For drilling a lot of concrete, see our rotary hammer list instead.
 
 ## Ranking

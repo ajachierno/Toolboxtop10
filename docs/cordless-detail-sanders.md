@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/cordless-detail-sanders.html
 Data (JSON): https://toolboxtop10.com/cordless-detail-sanders.json  
 Data (CSV): https://toolboxtop10.com/cordless-detail-sanders.csv
 
+## Quick answer
+
+Our top pick is the BLACK+DECKER BDCMS20C at $69.98, rated 4.6 stars from 2,486 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [BLACK+DECKER BDCMS20C](https://www.amazon.com/dp/B06WLJH9TB?tag=toolboxtop10-20&linkCode=ll1), $69.98, 4.6 stars (2,486 reviews). The most-reviewed cordless detail sander, sold as a complete kit with a 1.5Ah battery and charger. It runs at 12,000 opm, has a 2-position grip, and includes a detail finger attachment for slats and tight gaps.
+- Best Budget: [GALAX PRO 20V Detail Sander](https://www.amazon.com/dp/B07Z3M9BWD?tag=toolboxtop10-20&linkCode=ll1), $44.98, 4.2 stars (556 reviews). The cheapest complete kit here: sander, 1.3Ah battery, charger and 20 sheets (60 to 120 grit) for $44.98. Fine for occasional furniture and trim work.
+- Skip: DEKOPRO Cordless Detail Sander. You can't tell from the listing whether it can run when it arrives. The package list includes a charger but no battery, while the product details list a battery pack but no charger.
+
 A cordless detail sander has the same pointed, iron-shaped pad as a corded mouse sander, so it reaches into corners and along trim where a round pad can't, but there's no cord to drag over the finish. We ranked 10 current best-sellers on rating, review volume and features: brushless motor, variable speed, a shop-vac port, and whether a battery and charger come in the box. Most run at about 12,000 orbits per minute, so the bigger choices are battery platform and kit versus bare tool. Prices run from $42.99 for the TRONYAN bare tool to $92.74 for the WORX WX822L kit.
 
 ## Ranking

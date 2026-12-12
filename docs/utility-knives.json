@@ -28,6 +28,40 @@
   "budget_cap_usd": 12,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the VOTREK UK003 at $9.99, rated 4.8 stars from 492 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GJFSCQHZ",
+    "name": "VOTREK UK003",
+    "price": 9.99,
+    "rating": 4.8,
+    "reviews_count": 492,
+    "reason": "A two-pack of metal retractable box cutters that store spare blades in the handle and swap blades without tools. It's #4 in Amazon's utility knife results.",
+    "amazon_url": "https://www.amazon.com/dp/B0GJFSCQHZ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DTZT8VNB",
+    "name": "CRAFTSMAN CMHT10352",
+    "price": 7.98,
+    "rating": 4.6,
+    "reviews_count": 105,
+    "reason": "An all-metal folding knife with a high-visibility handle, push-button blade change and one spare blade stored in the handle, for under $8.",
+    "amazon_url": "https://www.amazon.com/dp/B0DTZT8VNB?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0BZYSTDVG",
+    "name": "Milwaukee 48-22-1540",
+    "reason": "The title says utility knife, but the listing describes a folding pocket knife with a fixed tanto blade and screwdriver bits, not one that takes replaceable utility blades.",
+    "amazon_url": "https://www.amazon.com/dp/B0BZYSTDVG?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0GJFSCQHZ",
   "best_budget": "B0DTZT8VNB",

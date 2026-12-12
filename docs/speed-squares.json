@@ -28,6 +28,50 @@
   "budget_cap_usd": 10,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Klein Tools 9357SSQ at $16.98, rated 4.8 stars from 317 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DWTDLY69",
+    "name": "Klein Tools 9357SSQ",
+    "price": 16.98,
+    "rating": 4.8,
+    "reviews_count": 317,
+    "reason": "Klein's 7-inch rafter square with 1/4-inch scribe notches and a prop that holds pipe steady for marking and cutting.",
+    "amazon_url": "https://www.amazon.com/dp/B0DWTDLY69?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07RLBJ63S",
+    "name": "Mr. Pen 7 in 2-Pack",
+    "price": 8.95,
+    "rating": 4.6,
+    "reviews_count": 2700,
+    "reason": "Two 7-inch aluminum rafter squares for $8.95, with 1/8-inch graduations and scales for marking 45-degree lines and finding roof pitch.",
+    "amazon_url": "https://www.amazon.com/dp/B07RLBJ63S?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0F9JT2BN7",
+    "name": "Johnson Level 1904-0700V",
+    "price": 32.0,
+    "rating": 4.7,
+    "reviews_count": 313,
+    "reason": "A layout square with cutouts at stud, joist and LVL widths, angle slots, and a level vial that reads roof pitch on existing framing.",
+    "amazon_url": "https://www.amazon.com/dp/B0F9JT2BN7?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FGCTFG48",
+    "name": "ALLWIN AL-SJC25",
+    "reason": "A cheap rafter square that claims it replaces a level and lasts three times longer, with no vial or test behind either claim.",
+    "amazon_url": "https://www.amazon.com/dp/B0FGCTFG48?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0DWTDLY69",
   "best_budget": "B07RLBJ63S",

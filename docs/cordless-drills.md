@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/cordless-drills.html
 Data (JSON): https://toolboxtop10.com/cordless-drills.json  
 Data (CSV): https://toolboxtop10.com/cordless-drills.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCD777D1 at $99, rated 4.8 stars from 2,538 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCD777D1](https://www.amazon.com/dp/B0C3TGRLLM?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.8 stars (2,538 reviews). The upgrade pick. Brushless motor, LED, and a bigger 2.0Ah battery on the same DEWALT platform — worth it if you want longer runtime and tool life.
+- Best Budget: [PULITUO 20V](https://www.amazon.com/dp/B0DFXLWYQ9?tag=toolboxtop10-20&linkCode=ll1), $35.97, 4.5 stars (2,028 reviews). Two batteries in the box for under $40, plus two speeds and an LED. Basic build, but a lot of kit for the money.
+- Skip: JH Steady 21V Kit. The lowest-ranked drill we found — and the listing itself is the reason. Skip it.
+
 We pulled the best-selling cordless drills on Amazon, then scored each one on a single 100-point scale built from its star rating, how many people have reviewed it, its value for the price, and its feature set. Two batteries or one, brushless or brushed, heavy-duty or grab-and-go — here is where each lands.
 
 ## Ranking

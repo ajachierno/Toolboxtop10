@@ -8,6 +8,13 @@ Web page: https://toolboxtop10.com/cordless-framing-nailers.html
 Data (JSON): https://toolboxtop10.com/cordless-framing-nailers.json  
 Data (CSV): https://toolboxtop10.com/cordless-framing-nailers.csv
 
+## Quick answer
+
+Our top pick is the Metabo HPT NR1890DRA at $359, rated 4.2 stars from 103 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Metabo HPT NR1890DRA](https://www.amazon.com/dp/B0DV6M6Y6F?tag=toolboxtop10-20&linkCode=ll1), $359.00, 4.2 stars (103 reviews). A complete kit with a 4.0Ah battery and charger. The listing quotes 120 joules of driving power, about 500 nails per charge and 8.4 lb without the battery, and Metabo HPT covers the tool body for life.
+- Skip: Freeman PE20V2183. A $311 kit that costs about what a bare CRAFTSMAN or RYOBI framer does, but buyers rate it 3.1 stars and Freeman backs it for one year. Spend the same on a name-brand bare tool, or on the CRAFTSMAN CMCN621PLB if you need a battery platform with more tools.
+
 Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from DEWALT, Makita, Metabo HPT, CRAFTSMAN and RYOBI on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.
 
 ## Ranking

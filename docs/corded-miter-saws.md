@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/corded-miter-saws.html
 Data (JSON): https://toolboxtop10.com/corded-miter-saws.json  
 Data (CSV): https://toolboxtop10.com/corded-miter-saws.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,556 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DWS780](https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1), $449.00, 4.7 stars (2,556 reviews). The contractor's standard: a 12-inch double-bevel slider that crosscuts a 2x14 and marks the cut with a shadow line that never needs calibrating.
+- Best Budget: [Metabo HPT C10FCG2](https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.6 stars (777 reviews). Amazon's #1 power miter saw right now and the cheapest name-brand saw here: a light 10-inch chop saw with a 5-year warranty for $139.
+- Money No Object: [Makita LS1019L](https://www.amazon.com/dp/B073K99HWJ?tag=toolboxtop10-20&linkCode=ll1), $799.00, 4.6 stars (475 reviews). Makita's 10-inch slider with a two-rail system that runs flush to a wall. It handles 6-5/8-inch nested crown, the same as a typical 12-inch saw.
+- Skip: MarvTool JS-1017C3. The title sells it as a saw for metal, but it spins a 36-tooth blade at 5,000 rpm, and the listing can't agree with itself on which way it bevels or miters. For about $13 more, the Metabo HPT C10FCG2 has none of these problems.
+
 We ranked 10 corded miter saws from Amazon's power miter saw best-sellers on rating, review volume, and three features: sliding rails, dual bevel, and a laser or LED cut guide. They run from $139 for the Metabo HPT C10FCG2 to $799 for the Makita LS1019L. Cordless saws and metal-cutting chop saws are left out.
 
 ## Ranking

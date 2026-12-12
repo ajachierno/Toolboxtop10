@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/mini-chainsaws.html
 Data (JSON): https://toolboxtop10.com/mini-chainsaws.json  
 Data (CSV): https://toolboxtop10.com/mini-chainsaws.csv
 
+## Quick answer
+
+Our top pick is the SEESII M8 Max at $53.99, rated 4.4 stars from 4,310 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SEESII M8 Max](https://www.amazon.com/dp/B0G7DY678V?tag=toolboxtop10-20&linkCode=ll1), $53.99, 4.4 stars (4,310 reviews). SEESII's step-up mini saw: brushless, an auto oiler, both bar sizes and two batteries at 3.2 lb.
+- Best Budget: [Tietoc MNCS-118](https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.4 stars (20,932 reviews). The most-reviewed mini saw here, with 20,932 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $34.99.
+- Money No Object: [Greenworks CS24L210](https://www.amazon.com/dp/B0BML4QZQJ?tag=toolboxtop10-20&linkCode=ll1), $94.99, 4.5 stars (720 reviews). A name-brand mini saw with a brushless motor, tool-free tensioning and a battery that fits Greenworks' 24V tools.
+- Skip: VOTLEMI VT2602. Its power and runtime claims can't both be true on the battery it ships with.
+
 A mini chainsaw is a light, one-handed battery saw for pruning and small branches, and one of Amazon's best-selling gift tools. We ranked 10 best-sellers from SEESII, Tietoc, Greenworks, CRAFTSMAN and others on rating, review volume and features (two batteries, auto oiling, a brushless motor and an 8-inch bar option).
 
 ## Ranking

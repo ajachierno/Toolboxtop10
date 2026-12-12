@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/cordless-portable-band-saws.html
 Data (JSON): https://toolboxtop10.com/cordless-portable-band-saws.json  
 Data (CSV): https://toolboxtop10.com/cordless-portable-band-saws.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCS374P2 at $544.99, rated 4.8 stars from 240 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCS374P2](https://www.amazon.com/dp/B019CP6WCS?tag=toolboxtop10-20&linkCode=ll1), $544.99, 4.8 stars (240 reviews). DEWALT's 5-inch deep-cut band saw as a full kit, with two 5.0Ah batteries, a charger and a kit box. It cuts 4-inch Schedule 40 pipe and double strut.
+- Best Budget: [Ecarke BW2110 (M18 fit)](https://www.amazon.com/dp/B0GSQGB69R?tag=toolboxtop10-20&linkCode=ll1), $139.99, 4.4 stars (51 reviews). A brushless compact band saw that runs on Milwaukee M18 batteries, with six speeds up to 630 SFPM, a tool-free blade change and an LED.
+- Skip: RYOBI P590. A RYOBI band saw listing whose only description is a line about Stens lawn and landscape parts, under a garbled 'ONEAND' title.
+
 A portable band saw cuts metal cleanly and quietly with almost no sparks, which is why electricians and plumbers carry them. We ranked 10 best-sellers from DEWALT, Milwaukee, Makita, FLEX and value brands on rating, review volume and features (a deep cut capacity, a brushless motor, variable speed and a work light).
 
 ## Ranking

@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-leaf-blowers.html
 Data (JSON): https://toolboxtop10.com/cordless-leaf-blowers.json  
 Data (CSV): https://toolboxtop10.com/cordless-leaf-blowers.csv
 
+## Quick answer
+
+Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,732 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [EGO LB5302](https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (6,732 reviews). EGO's long-running blower, with 6,732 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.
+- Best Budget: [MZK ET1613](https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1), $39.98, 4.3 stars (5,797 reviews). A budget 20V blower that claims 600 CFM and 200 mph with a battery in the box, for about $40.
+- Money No Object: [EGO LB8803-2](https://www.amazon.com/dp/B0DSFB2WBB?tag=toolboxtop10-20&linkCode=ll1), $439.00, 4.5 stars (675 reviews). EGO's most powerful handheld here: 880 CFM and 200 mph on turbo, a digital display and two 4.0Ah batteries for up to 90 minutes.
+- Skip: FAOGO RL-008. A tiny handheld blower sold on a '990,000 RPM' motor claim, with no airflow or air-speed figure anywhere in the listing.
+
 A cordless leaf blower clears leaves, clippings and debris without gas, oil or a pull cord. We ranked 10 best-sellers from EGO, DEWALT, Greenworks, BLACK+DECKER and budget brands on rating, review volume and features (450 CFM or more, a battery in the box, variable speed and a turbo boost). Compare CFM and MPH, not motor RPM.
 
 ## Ranking

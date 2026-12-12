@@ -28,6 +28,50 @@
   "budget_cap_usd": 50,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SEESII CS300 at $44.98, rated 4.7 stars from 835 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FJ5VPHFW",
+    "name": "SEESII CS300",
+    "price": 44.98,
+    "rating": 4.7,
+    "reviews_count": 835,
+    "reason": "A 2 lb brushless pruner with two 2,000 mAh batteries, a fast charger, a spare SK5 blade and a glove in the box, and a 1.4-inch jaw opening.",
+    "amazon_url": "https://www.amazon.com/dp/B0FJ5VPHFW?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0D2L8DRJG",
+    "name": "MODOFO 1.4 in pruner",
+    "price": 42.49,
+    "rating": 4.7,
+    "reviews_count": 1144,
+    "reason": "A $42.49 brushless kit with two 2.0Ah batteries, a 1.4-inch cut, a second 0.98-inch setting and an LCD that counts cuts. 4.7 stars on 1,144 ratings.",
+    "amazon_url": "https://www.amazon.com/dp/B0D2L8DRJG?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B09YTM4F26",
+    "name": "DEWALT DCPR320B",
+    "price": 99.0,
+    "rating": 4.8,
+    "reviews_count": 4174,
+    "reason": "The most-reviewed pruner here, with 4.8 stars on 4,174 ratings: a bare DEWALT 20V MAX tool that cuts branches up to 1-1/2 inches, with an LED light and a tool for swapping blades.",
+    "amazon_url": "https://www.amazon.com/dp/B09YTM4F26?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FVDX4FXX",
+    "name": "SEESII M6 Combo (APS61)",
+    "reason": "A mini chainsaw bundle sold as a pruner, with a rating earned by the chainsaw and two different motor wattages in one listing.",
+    "amazon_url": "https://www.amazon.com/dp/B0FVDX4FXX?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0FJ5VPHFW",
   "best_budget": "B0D2L8DRJG",

@@ -75,6 +75,17 @@ def _page_md(twin, cfg):
         meta.append(f"product type: {twin['product_type']}")
     md += ["; ".join(meta) + ". Prices, ratings and review counts change daily; check the listing before relying on a number.", "",
            f"Web page: {twin['page_url']}  ", f"Data (JSON): {twin['json_url']}  ", f"Data (CSV): {twin['csv_url']}", ""]
+    qa = twin.get("quick_answer") or {}
+    if qa.get("picks"):
+        md += ["## Quick answer", ""]
+        if qa.get("lead"):
+            md += [qa["lead"], ""]
+        for p in qa["picks"]:
+            md.append(f"- {p['label']}: [{_link_text(p['name'])}]({p['amazon_url']}), {_money(p.get('price'))}, "
+                      f"{p.get('rating')} stars ({p.get('reviews_count') or 0:,} reviews). {p.get('reason') or ''}".rstrip())
+        for a in qa.get("avoid", []):
+            md.append(f"- Skip: {a['name']}. {a.get('reason') or ''}".rstrip())
+        md.append("")
     if twin.get("intro"):
         md += [twin["intro"], ""]
     md += ["## Ranking", "", "| Rank | Product | Price | Rating | Reviews | Score | Award |",

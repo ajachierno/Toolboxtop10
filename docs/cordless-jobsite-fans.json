@@ -28,6 +28,50 @@
   "budget_cap_usd": 35,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DCE512B at $112.99, rated 4.8 stars from 8,518 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0989YML7R",
+    "name": "DEWALT DCE512B",
+    "price": 112.99,
+    "rating": 4.8,
+    "reviews_count": 8518,
+    "reason": "The best-selling and most-reviewed jobsite fan here: up to 650 CFM, a variable speed dial, IP54 dust and water resistance and up to 4.5 hours on a battery, rated 4.8 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0989YML7R?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0BCHBRPZR",
+    "name": "CRAFTSMAN CMCE010B",
+    "price": 24.99,
+    "rating": 4.8,
+    "reviews_count": 622,
+    "reason": "A small collapsible personal fan with variable speed up to 200 CFM, for about $25.",
+    "amazon_url": "https://www.amazon.com/dp/B0BCHBRPZR?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0DR3914W7",
+    "name": "Milwaukee 0818-20",
+    "price": 159.36,
+    "rating": 4.8,
+    "reviews_count": 167,
+    "reason": "Milwaukee's brushless M18 fan that locks into PACKOUT storage, rated 4.8 stars. The listing gives almost no specs.",
+    "amazon_url": "https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DRG4GW49",
+    "name": "T-SUNiceM TS-F6410",
+    "reason": "A 12-inch DEWALT-battery fan that claims more airflow than DEWALT's and FLEX's own jobsite fans.",
+    "amazon_url": "https://www.amazon.com/dp/B0DRG4GW49?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0989YML7R",
   "best_budget": "B0BCHBRPZR",

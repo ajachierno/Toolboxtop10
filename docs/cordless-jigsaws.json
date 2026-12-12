@@ -28,6 +28,50 @@
   "budget_cap_usd": 90,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Seesii 2x2.0Ah Kit at $67.99, rated 4.7 stars from 284 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DPKRX6Z1",
+    "name": "Seesii 2x2.0Ah Kit",
+    "price": 67.99,
+    "rating": 4.7,
+    "reviews_count": 284,
+    "reason": "The most complete kit in the category for the money — two batteries, a charger, 9 blades, and a carrying bag, all under $80. A legitimate starter kit if you don't already own a battery platform.",
+    "amazon_url": "https://www.amazon.com/dp/B0DPKRX6Z1?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DS268BQX",
+    "name": "DEKOPRO 20V Jigsaw",
+    "price": 49.99,
+    "rating": 4.3,
+    "reviews_count": 135,
+    "reason": "A complete 20V kit for about $38: the saw, a 2.0Ah battery, a charger, two blades and a parallel guide. Variable speed, three orbital settings and a 7/8-inch stroke cover basic DIY cuts.",
+    "amazon_url": "https://www.amazon.com/dp/B0DS268BQX?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0BDGQKRLS",
+    "name": "Makita XVJ04Z",
+    "price": 121.45,
+    "rating": 4.8,
+    "reviews_count": 285,
+    "reason": "The Makita pick — a brushless 18V LXT jigsaw with a soft no-load start that ramps the blade up gradually for a cleaner starting cut, plus three orbital settings and a straight-cut mode. Bare tool on the LXT platform.",
+    "amazon_url": "https://www.amazon.com/dp/B0BDGQKRLS?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FDGR84SH",
+    "name": "CAMXTOOL DeWalt-fit jig saw",
+    "reason": "An unbranded DEWALT-battery clone whose own listing can't agree on how it works. The CRAFTSMAN CMCS600B and DEWALT DCS334B on this page come with listings that agree with themselves, and the BLACK+DECKER BDCJS20C kit includes its battery and charger.",
+    "amazon_url": "https://www.amazon.com/dp/B0FDGR84SH?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0DPKRX6Z1",
   "best_budget": "B0DS268BQX",

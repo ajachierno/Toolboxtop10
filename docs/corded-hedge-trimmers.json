@@ -28,6 +28,50 @@
   "budget_cap_usd": 45,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the BLACK+DECKER BEHT350FF at $59, rated 4.6 stars from 4,146 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07CBYR1DN",
+    "name": "BLACK+DECKER BEHT350FF",
+    "price": 59.0,
+    "rating": 4.6,
+    "reviews_count": 4146,
+    "reason": "The corded hedge trimmer most homeowners should buy: a 22-inch dual-action blade, 3/4-inch branch capacity and a 4.0 A motor for $59, with 4.6 stars on 4,146 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B07CBYR1DN?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B00GLI10C2",
+    "name": "BLACK+DECKER BEHT150",
+    "price": 44.1,
+    "rating": 4.6,
+    "reviews_count": 15461,
+    "reason": "The best-selling corded hedge trimmer on Amazon: 15,461 reviews at 4.6 stars and 2,000+ sold last month. The 17-inch blade and 3.9 lb weight suit small shrubs and foundation plantings.",
+    "amazon_url": "https://www.amazon.com/dp/B00GLI10C2?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B01GJCHG2W",
+    "name": "GARCARE GPHT07",
+    "price": 129.99,
+    "rating": 4.1,
+    "reviews_count": 1183,
+    "reason": "A corded pole hedge trimmer that extends from 6.4 to 8.2 feet, with a two-switch start and a shoulder strap. At $129.99 it is the most expensive pick here.",
+    "amazon_url": "https://www.amazon.com/dp/B01GJCHG2W?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0H11GY76S",
+    "name": "GRASSTIGON Gt-24c-4.5a",
+    "reason": "The listing can't agree on its own motor: the title and bullets say 5 A, the part number says 4.5 A, and the spec table gives a 6.38-inch cutting width for a 24-inch blade.",
+    "amazon_url": "https://www.amazon.com/dp/B0H11GY76S?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07CBYR1DN",
   "best_budget": "B00GLI10C2",

@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-rotary-hammers.html
 Data (JSON): https://toolboxtop10.com/cordless-rotary-hammers.json  
 Data (CSV): https://toolboxtop10.com/cordless-rotary-hammers.csv
 
+## Quick answer
+
+Our top pick is the Seesii EH09P-US at $109.98, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Seesii EH09P-US](https://www.amazon.com/dp/B0GTJ85MYG?tag=toolboxtop10-20&linkCode=ll1), $109.98, 4.5 stars (195 reviews). A complete kit for about $130: 2.5 J brushless hammer, two 4.0Ah batteries, charger, three bits, two chisels, and a case. A good pick for a homeowner who doesn't already own a battery platform.
+- Best Budget: [ACROPOW AC-RH01](https://www.amazon.com/dp/B0F1SGJQJ7?tag=toolboxtop10-20&linkCode=ll1), $76.95, 4.3 stars (148 reviews). A bare tool that runs on DEWALT 20V MAX batteries, for DEWALT owners who drill concrete a few times a year and don't want to pay $259 for the yellow one.
+- Money No Object: [Milwaukee 2912-20](https://www.amazon.com/dp/B09PMSKXRV?tag=toolboxtop10-20&linkCode=ll1), $294.99, 4.6 stars (648 reviews). Milwaukee's M18 FUEL 1" hammer with AUTOSTOP, which senses a bind-up and cuts power before the tool can wrench your arm. Buy it if you're on M18 batteries and drill concrete for a living.
+- Skip: ONEAND HP #P223. The listing can't agree on what it's selling. For less money, the Bosch GBH18V-22N comes from a major brand with a published spec sheet.
+
 We ranked 10 cordless SDS-Plus best-sellers on rating, review volume, and features (vibration control, a clutch or bind-up sensor, and a battery in the box). Most name-brand hammers are sold as bare tools for people who already own the batteries. The list runs from a $77 bare tool for DEWALT packs to a $325 Milwaukee M18, and includes two complete kits under $120.
 
 ## Ranking

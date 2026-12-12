@@ -28,6 +28,50 @@
   "budget_cap_usd": 30,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Leatherman Wingman (831426) at $49.95, rated 4.7 stars from 10,068 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B005DI0XM4",
+    "name": "Leatherman Wingman (831426)",
+    "price": 49.95,
+    "rating": 4.7,
+    "reviews_count": 10068,
+    "reason": "The best-selling Leatherman here and the cheapest way into a 25-year warranty: 14 tools, spring-action pliers and scissors, and every tool opens with one hand.",
+    "amazon_url": "https://www.amazon.com/dp/B005DI0XM4?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B082VBWGTZ",
+    "name": "WETOLS WE-182",
+    "price": 22.97,
+    "rating": 4.6,
+    "reviews_count": 13455,
+    "reason": "A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.",
+    "amazon_url": "https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B079MJ6MLV",
+    "name": "Leatherman Wave+ (832533)",
+    "price": 103.95,
+    "rating": 4.7,
+    "reviews_count": 4700,
+    "reason": "Leatherman's best-selling all-rounder: 18 tools with blades you can open one-handed from the outside, replaceable wire cutters, spring scissors, locking tools and a 25-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B07VW96CVJ",
+    "name": "fangfo A-00123",
+    "reason": "A basic pliers multi-tool whose '14-in-1' count is padded and whose listing data is placeholder text. For about $20 more, the Gerber Suspension NXT has a known brand and 23,830 reviews behind it.",
+    "amazon_url": "https://www.amazon.com/dp/B07VW96CVJ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B005DI0XM4",
   "best_budget": "B082VBWGTZ",

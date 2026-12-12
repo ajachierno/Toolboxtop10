@@ -28,6 +28,40 @@
   "budget_cap_usd": 30,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Hairich 6CVB at $29.99, rated 4.6 stars from 1,642 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0C9BLJYMH",
+    "name": "Hairich 6CVB",
+    "price": 29.99,
+    "rating": 4.6,
+    "reviews_count": 1642,
+    "reason": "The cheapest wrench here, and on paper one of the best equipped: ±3%, measures in both directions, a 72-tooth ratchet, a calibration certificate and a storage box.",
+    "amazon_url": "https://www.amazon.com/dp/B0C9BLJYMH?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0FYHB7XBQ",
+    "name": "TEKTON TRQ51402",
+    "price": 110.0,
+    "rating": 4.6,
+    "reviews_count": 103,
+    "reason": "Calibrated across the full range to the ISO standard, ±3% in both directions, with a serialized certificate listing the actual test results and a 90-tooth head that keeps 9 teeth engaged so it won't skip.",
+    "amazon_url": "https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FTVHQ3WZ",
+    "name": "INGJER Mini 1/4 in",
+    "reason": "A $17 inch-pound wrench whose listing can't keep its own specs straight. If you need inch-pounds, the LEXIVON LX-181 is $21 more and comes with a calibration certificate from a brand with 7,760 reviews on it.",
+    "amazon_url": "https://www.amazon.com/dp/B0FTVHQ3WZ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0C9BLJYMH",
   "best_budget": null,

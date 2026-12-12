@@ -29,6 +29,50 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the ELAFROS UDT252-2 at $109.99, rated 4.8 stars from 1,075 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B09XB5Z5QT",
+    "name": "ELAFROS UDT252-2",
+    "price": 109.99,
+    "rating": 4.8,
+    "reviews_count": 1075,
+    "reason": "The best-rated cart here at 4.8 stars: a 550 lb polypropylene cart with four swivel casters (two lock), rubber-wrapped wheels and a storage compartment in the handle.",
+    "amazon_url": "https://www.amazon.com/dp/B09XB5Z5QT?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CS39GL1D",
+    "name": "Pelnuies 3-tier with drawer",
+    "price": 49.99,
+    "rating": 4.2,
+    "reviews_count": 186,
+    "reason": "The cheapest cart on the page: a cold-rolled steel 3-tier cart with a lockable sliding drawer, side hanging holes and two braking wheels, rated for 400 lbs.",
+    "amazon_url": "https://www.amazon.com/dp/B0CS39GL1D?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00FZ318KS",
+    "name": "Rubbermaid Commercial FG452089BLA",
+    "price": 194.0,
+    "rating": 4.7,
+    "reviews_count": 1225,
+    "reason": "The commercial-grade cart you see in warehouses and schools: structural-foam shelves, molded-in holsters, hooks and a pipe-cutting V-notch, and replacement casters sold as parts. Made in Virginia.",
+    "amazon_url": "https://www.amazon.com/dp/B00FZ318KS?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0HFBSJFWF",
+    "name": "XCX XR-814176C-LAN",
+    "reason": "A steel 3-tier cart that costs $41 more than the VEVOR 4-tier, which has a real lockable drawer. The title promises drawers the description never mentions.",
+    "amazon_url": "https://www.amazon.com/dp/B0HFBSJFWF?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B09XB5Z5QT",
   "best_budget": "B0CS39GL1D",

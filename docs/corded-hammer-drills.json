@@ -29,6 +29,40 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Bosch HD18-2 at $169, rated 4.5 stars from 450 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B01AX4AEGM",
+    "name": "Bosch HD18-2",
+    "price": 169.0,
+    "rating": 4.5,
+    "reviews_count": 450,
+    "reason": "A pro-grade 8.5-amp Bosch with a two-speed gearbox, a metal gear housing and a slip clutch that lets go if the bit binds. The listing's spec table gives only 1,200 rpm, so check the speed before buying for fast wood drilling.",
+    "amazon_url": "https://www.amazon.com/dp/B01AX4AEGM?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DL5N42M9",
+    "name": "DOVAMAN PHD03B",
+    "price": 56.97,
+    "rating": 4.5,
+    "reviews_count": 258,
+    "reason": "A 7.5-amp hammer drill sold with 15 bits (twist, masonry, hole saws, spade and tile), a metal depth gauge and a carrying case, for under $60.",
+    "amazon_url": "https://www.amazon.com/dp/B0DL5N42M9?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0D88T1L8N",
+    "name": "Victeche PAD0019A",
+    "reason": "A no-name hammer drill whose listing can't agree with itself on how fast it spins, and whose hammer rate is a tenth of the real hammer drills on this page. The GALAX PRO kit costs a few dollars more and comes with 105 accessories.",
+    "amazon_url": "https://www.amazon.com/dp/B0D88T1L8N?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B01AX4AEGM",
   "best_budget": "B0DL5N42M9",

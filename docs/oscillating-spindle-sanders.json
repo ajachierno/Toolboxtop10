@@ -28,6 +28,50 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the WEN 6524 at $199, rated 4.4 stars from 1,443 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07MJ7X6D6",
+    "name": "WEN 6524",
+    "price": 199.0,
+    "rating": 4.4,
+    "reviews_count": 1443,
+    "reason": "A belt and spindle combo with a 4 x 24 in. belt, five spindle sizes from 1/2 to 2 inches and a beveling table, with onboard storage for the drums and throat plates. It has far more reviews than any other combo here.",
+    "amazon_url": "https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07VCTPCJQ",
+    "name": "WEN HA5932",
+    "price": 55.72,
+    "rating": 4.5,
+    "reviews_count": 1264,
+    "reason": "The cheapest sander here and the most versatile: use it handheld on work too big to lift, or clamp it upside down to the bench, with variable speed, four spindles, clamps and an edge guide.",
+    "amazon_url": "https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00005A3GW",
+    "name": "JET JBOS-5",
+    "price": 654.5,
+    "rating": 4.3,
+    "reviews_count": 185,
+    "reason": "A shop-grade benchtop: the spindle runs on precision ball bearings with a worm-gear oscillation in a sealed oil bath, on a 14-1/2-inch cast iron table that tilts to 45°.",
+    "amazon_url": "https://www.amazon.com/dp/B00005A3GW?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B01MQGMI95",
+    "name": "RIKON 50-300",
+    "reason": "A $700 sander with a lower rating and a muddled motor spec. For more money you get JET's sealed gearbox; for far less, the WEN 6510T is rated 4.7.",
+    "amazon_url": "https://www.amazon.com/dp/B01MQGMI95?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07MJ7X6D6",
   "best_budget": "B07VCTPCJQ",

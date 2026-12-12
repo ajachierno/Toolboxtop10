@@ -29,6 +29,50 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,857 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BV17VLYG",
+    "name": "DEWALT DCF787D1",
+    "price": 98.99,
+    "rating": 4.8,
+    "reviews_count": 1857,
+    "reason": "The one to buy if you're starting fresh. Brushless DEWALT power, 4.8 stars, and it comes with a battery and charger so you can work the day it arrives.",
+    "amazon_url": "https://www.amazon.com/dp/B0BV17VLYG?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FQNW74FL",
+    "name": "AVID POWER Impact Kit",
+    "price": 39.99,
+    "rating": 4.4,
+    "reviews_count": 1890,
+    "reason": "The value champ. A brushless, two-speed impact driver with the highest torque rating of the budget kits, a battery, charger, and sockets — all for around $40.",
+    "amazon_url": "https://www.amazon.com/dp/B0FQNW74FL?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0DQYPZLMR",
+    "name": "DEWALT DCF870B",
+    "price": 167.99,
+    "rating": 4.6,
+    "reviews_count": 941,
+    "reason": "The quiet one. A hydraulic impact driver trades the machine-gun rattle for a low hum — worth it if you drive fasteners indoors or near sleeping kids. Premium price, bare tool.",
+    "amazon_url": "https://www.amazon.com/dp/B0DQYPZLMR?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CRQXW9QZ",
+    "name": "LAZYLAND 17V Brushless Screwdriver",
+    "reason": "The title says impact driver, but the listing's own item type is \"17V Brushless Screwdriver\" and nothing on the page describes an impact mechanism. If you're shopping for an impact driver, this isn't one.",
+    "amazon_url": "https://www.amazon.com/dp/B0CRQXW9QZ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0BV17VLYG",
   "best_budget": "B0FQNW74FL",

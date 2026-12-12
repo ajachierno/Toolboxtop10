@@ -29,6 +29,50 @@
   "budget_cap_usd": 35,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the TOWKING TK-CR992004 at $99.99, rated 4.4 stars from 58 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GTTWGPLY",
+    "name": "TOWKING TK-CR992004",
+    "price": 99.99,
+    "rating": 4.4,
+    "reviews_count": 58,
+    "reason": "Stackable ramps with the most lift here at 7.3 inches, a 17-degree incline and 18 rubber feet per ramp.",
+    "amazon_url": "https://www.amazon.com/dp/B0GTTWGPLY?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0BVBQ2BMM",
+    "name": "ROBLOCK RBTS265",
+    "price": 31.99,
+    "rating": 4.3,
+    "reviews_count": 1140,
+    "reason": "Short 2.6-inch ramps that lift a low car just enough to slide a floor jack under it.",
+    "amazon_url": "https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0BP5C3749",
+    "name": "MaxxHaul 50709",
+    "price": 132.99,
+    "rating": 4.6,
+    "reviews_count": 313,
+    "reason": "Long, gentle ramps with a 9.5-degree incline for low cars, and a front section that detaches once you're up to free space under the car.",
+    "amazon_url": "https://www.amazon.com/dp/B0BP5C3749?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FTZWYW5Y",
+    "name": "VEVOR TS295DT",
+    "reason": "A ramp set whose listing gives two different lift heights and a capacity that doesn't add up, on a product you'll lie under.",
+    "amazon_url": "https://www.amazon.com/dp/B0FTZWYW5Y?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0GTTWGPLY",
   "best_budget": "B0BVBQ2BMM",

@@ -27,6 +27,50 @@
   "budget_cap_usd": 10,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,027 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CQSZGF35",
+    "name": "JORGENSEN 10 in Double Edge",
+    "price": 24.99,
+    "rating": 4.7,
+    "reviews_count": 1027,
+    "reason": "A 10-inch double-edge pull saw with induction-hardened SK5 teeth: a coarse 7-12 TPI rip edge and an 18 TPI crosscut edge. The blade swaps out with one screw.",
+    "amazon_url": "https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B000B3AR04",
+    "name": "IRWIN 2014400",
+    "price": 8.99,
+    "rating": 4.6,
+    "reviews_count": 5250,
+    "reason": "IRWIN's coping saw: a flat-bar frame with a 5-1/2 inch throat and a 6-1/2 inch, 17-point high-speed steel blade for tight curves and coped trim joints.",
+    "amazon_url": "https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0D2QRLYBN",
+    "name": "SUIZAN Ryoba 9.5 in",
+    "price": 42.8,
+    "rating": 4.7,
+    "reviews_count": 346,
+    "reason": "A made-in-Japan 9.5-inch Ryoba with a 9 TPI rip edge and a 15 TPI crosscut edge on a 0.5 mm blade that leaves a 0.8 mm kerf. When the teeth wear, a replacement blade slides in and locks with one screw.",
+    "amazon_url": "https://www.amazon.com/dp/B0D2QRLYBN?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0H1VN25BZ",
+    "name": "TOLCHENO 20 in 7 TPI",
+    "reason": "A long, thin-bladed saw whose listing sells its coarsest-on-the-page teeth as fine and precise.",
+    "amazon_url": "https://www.amazon.com/dp/B0H1VN25BZ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0CQSZGF35",
   "best_budget": "B000B3AR04",

@@ -28,6 +28,50 @@
   "budget_cap_usd": 90,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the WORKPRO Mini 20V at $109.99, rated 4.5 stars from 674 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0C27CF6JC",
+    "name": "WORKPRO Mini 20V",
+    "price": 109.99,
+    "rating": 4.5,
+    "reviews_count": 674,
+    "reason": "A one-handed mini saw that ships with a big 4.0Ah battery. Great for plywood, laminate, and paneling in tight spots — just not deep enough for framing lumber.",
+    "amazon_url": "https://www.amazon.com/dp/B0C27CF6JC?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07V2919RV",
+    "name": "GALAX PRO Mini 20V",
+    "price": 62.99,
+    "rating": 4.2,
+    "reviews_count": 2524,
+    "reason": "A cheap mini saw that comes with a battery and two blades. Handy one-handed for plywood, PVC, and flooring — know the limit: a 4-1/2\" blade won't cut through a 2x4 in one pass.",
+    "amazon_url": "https://www.amazon.com/dp/B07V2919RV?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0DDDW9GWK",
+    "name": "DEWALT DCS590B",
+    "price": 188.0,
+    "rating": 4.4,
+    "reviews_count": 486,
+    "reason": "The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4\" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)",
+    "amazon_url": "https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GFMMXRQ9",
+    "name": "Bigheimer 4\" 2-in-1",
+    "reason": "This isn't a circular saw — it's a 4-inch angle grinder with a saw guard bolted on. It cuts 5/8 of an inch deep and spins at grinder speed. Wrong, and genuinely unsafe, for the work a circular saw does.",
+    "amazon_url": "https://www.amazon.com/dp/B0GFMMXRQ9?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0C27CF6JC",
   "best_budget": "B07V2919RV",

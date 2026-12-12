@@ -29,6 +29,40 @@
   "budget_cap_usd": 15,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,478 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B08PZBPXLZ",
+    "name": "Liouhoum 936H",
+    "price": 9.98,
+    "rating": 4.5,
+    "reviews_count": 5478,
+    "reason": "The best-selling iron in the search: an 80 W plug-in pencil iron with an LCD temperature readout, a 5-minute auto sleep on the stand and temperature memory, sold as a kit for about $10.",
+    "amazon_url": "https://www.amazon.com/dp/B08PZBPXLZ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0D4DJW54S",
+    "name": "Hakko FX888DX-010",
+    "price": 124.99,
+    "rating": 4.8,
+    "reviews_count": 412,
+    "reason": "Hakko's updated FX-888D with a rotary encoder for setting the temperature and a 50-480°C range. It's the best-rated station on this list at 4.8 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B09XHZJQBG",
+    "name": "GoGoPanda 300WWT",
+    "reason": "A 300 W iron with no temperature control, sold for circuit repair, with a spec table that rates it to only 480°F.",
+    "amazon_url": "https://www.amazon.com/dp/B09XHZJQBG?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B08PZBPXLZ",
   "best_budget": null,

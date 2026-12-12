@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-screwdrivers.html
 Data (JSON): https://toolboxtop10.com/cordless-screwdrivers.json  
 Data (CSV): https://toolboxtop10.com/cordless-screwdrivers.csv
 
+## Quick answer
+
+Our top pick is the SKIL SD5619-02 at $44.99, rated 4.6 stars from 1,970 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SKIL SD5619-02](https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1), $44.99, 4.6 stars (1,970 reviews). The screwdriver here with every feature we score: a head that pivots and locks at 0, 22.5 and 45 degrees, three torque settings, an LED, USB-C charging and 28 bits in a case.
+- Best Budget: [Amazon Basics ASD2401-01](https://www.amazon.com/dp/B09PFCX8Q1?tag=toolboxtop10-20&linkCode=ll1), $30.00, 4.4 stars (4,917 reviews). A slim stick screwdriver made by SKIL under the Amazon Basics name, with three torque settings, an LED and nine bits for about $30. Slim enough to reach into cabinets.
+- Money No Object: [Milwaukee 2101-22](https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1), $155.97, 4.7 stars (690 reviews). Milwaukee's M4 screwdriver kit with two batteries, rated 4.7 stars and selling 1,000+ a month. The Amazon listing gives almost no specs, so check Milwaukee's site for torque and clutch details before buying.
+- Skip: MQFORU TY002. A budget kit whose listing can't keep its own name or numbers straight. The Amazon Basics by SKIL driver costs about $10 more, comes from a known maker and has three torque settings.
+
 A cordless screwdriver is a small, light power driver for the jobs where a drill is overkill: flat-pack furniture, switch plates, cabinet hinges, battery covers. Most run on a built-in 4V battery that charges over USB. We ranked 10 best-sellers on rating, review volume and features (adjustable torque, an LED, a pivoting or two-position grip and a bit set in the box). They run from about $23 to $156 for Milwaukee's M4 kit. For heavier driving, see our impact driver list.
 
 ## Ranking

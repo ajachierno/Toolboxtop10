@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/corded-angle-grinders.html
 Data (JSON): https://toolboxtop10.com/corded-angle-grinders.json  
 Data (CSV): https://toolboxtop10.com/corded-angle-grinders.csv
 
+## Quick answer
+
+Our top pick is the Makita 9557PBX1 at $124, rated 4.8 stars from 3,974 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Makita 9557PBX1](https://www.amazon.com/dp/B0010DHFTK?tag=toolboxtop10-20&linkCode=ll1), $124.00, 4.8 stars (3,974 reviews). The one to buy if you want the whole package. It's the highest-rated grinder on the list at 4.8 stars, and it ships as a real kit: the tool, a diamond blade, five grinding wheels, both a grinding and a cut-off guard, and a case. Labyrinth-sealed motor and a metal gear housing back up the price.
+- Best Budget: [AVID POWER AG589](https://www.amazon.com/dp/B07P5D6M4V?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.5 stars (6,325 reviews). The value pick, and the best-selling grinder on the list at 800+ a month. About $46 gets you a 7.5-amp tool plus two cutting wheels, two grinding wheels, and a flap disc, so you can cut and grind the day it arrives. It's a DIY-grade tool, not a jobsite one, and reviewers say to keep the spare carbon brushes handy.
+- Skip: VEVOR M3120-120-2. This is a 6-inch grinder mixed in with the compact 4-1/2" tools, sold with specs that don't line up and a fixed speed that sits right at the wheel's safe limit. For the same money, any of the 4-1/2" grinders above is the safer, better-understood buy.
+
 A corded angle grinder trades the freedom of a battery for a motor that never fades, which is why these are still the workhorse for cutting, grinding, and rust removal at a bench or anywhere a cord reaches. The price gap is the real story: most of the best-sellers here cost less than a single pro battery. This list covers 4-1/2" grinders (one also takes 5" wheels) from 6 to 13 amps, with a mix of slide and paddle switches and a few that ship as ready-to-use kits with wheels and a case.
 
 ## Ranking

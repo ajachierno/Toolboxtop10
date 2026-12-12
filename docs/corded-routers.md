@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/corded-routers.html
 Data (JSON): https://toolboxtop10.com/corded-routers.json  
 Data (CSV): https://toolboxtop10.com/corded-routers.csv
 
+## Quick answer
+
+Our top pick is the Bosch 1617EVSPK at $239, rated 4.7 stars from 5,012 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1), $239.00, 4.7 stars (5,012 reviews). The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.
+- Best Budget: [AVID POWER Compact router kit](https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.4 stars (4,271 reviews). A complete compact-router starter kit for under $70: 1.25 HP, six speeds, rack-and-pinion depth, twin LEDs, five bits, edge and roller guides and a dust hood.
+- Skip: AKYPACH woodblue7817D375AA. A single-speed trim router that only runs flat out. The WEN RT1460 costs about $23 more and adds variable speed, soft start and a 2-year warranty.
+
 A router spins a shaped bit at high speed to round over edges, cut grooves and dados, trim laminate and copy templates. Compact (palm) routers with 1/4-inch collets handle edge work; full-size 2+ HP routers with 1/2-inch collets drive big bits and live in router tables. We ranked 10 best-sellers on rating, review volume and features (variable speed, soft start, a plunge base, fine depth adjustment and bits or guides in the box). They run from about $50 for a WEN trim router to $230 for Bosch's plunge-and-fixed kit.
 
 ## Ranking

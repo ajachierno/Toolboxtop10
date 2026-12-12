@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/pneumatic-brad-nailers.html
 Data (JSON): https://toolboxtop10.com/pneumatic-brad-nailers.json  
 Data (CSV): https://toolboxtop10.com/pneumatic-brad-nailers.csv
 
+## Quick answer
+
+Our top pick is the BOSTITCH BTFP12233 at $99, rated 4.8 stars from 2,637 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.8 stars (2,637 reviews). Tied for the best rating here at 4.8 stars, with every feature we score: a small Smart Point nose that fires without compressing a contact trip, oil-free operation, dial depth, tool-free jam release and a 7-year warranty.
+- Best Budget: [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1), $41.79, 4.7 stars (326 reviews). WEN's brad nailer and stapler in one, with a depth wheel, fastener gauge, rotating exhaust and a nose latch for clearing jams.
+- Money No Object: [Makita AF506](https://www.amazon.com/dp/B07TGKYN2G?tag=toolboxtop10-20&linkCode=ll1), $134.00, 4.7 stars (3,740 reviews). An aluminum-body Makita (body, magazine and cylinder) with a narrow nose for tight spots and a built-in air duster to blow sawdust off the line before you nail.
+- Skip: NuMax SL31. A 3-in-1 gun that tries to drive two nail gauges and staples through one nose. Buy a dedicated 18-gauge nailer here, or a separate 16-gauge finish nailer if you need one.
+
 A pneumatic brad nailer drives thin 18-gauge brads, 5/8 to 2 inches long, for trim, baseboard, casing and furniture. It needs an air compressor, but even a small pancake runs one, and it's lighter and much cheaper than a cordless model. We ranked 10 best-sellers on rating, review volume and features (tool-free depth adjustment, tool-free jam release, oil-free motor, selectable trigger and a case). They run from about $29 for a bare NuMax to $134 for Makita's aluminum AF506. See our air compressor list if you need one.
 
 ## Ranking

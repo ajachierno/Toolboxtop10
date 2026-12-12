@@ -28,6 +28,50 @@
   "budget_cap_usd": 160,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the STEELITE AZDG851 at $249.99, rated 4.6 stars from 47 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0HHQJ586V",
+    "name": "STEELITE AZDG851",
+    "price": 249.99,
+    "rating": 4.6,
+    "reviews_count": 47,
+    "reason": "A 26 lb walk-behind blower with a 20-inch path, a brushless motor and two 20V 4.0Ah batteries in the box. It lists a 12-inch intake depth, a 25 ft throw and a 180-degree chute.",
+    "amazon_url": "https://www.amazon.com/dp/B0HHQJ586V?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0B1TXSFMK",
+    "name": "VOLTASK SS-20B",
+    "price": 99.99,
+    "rating": 4.4,
+    "reviews_count": 2183,
+    "reason": "The most-reviewed pick on the page: a 9.3 lb powered shovel with a battery and charger in the box, built for steps, decks and walks.",
+    "amazon_url": "https://www.amazon.com/dp/B0B1TXSFMK?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0CHLRYPK1",
+    "name": "EGO SNT2416",
+    "price": 1799.0,
+    "rating": 4.5,
+    "reviews_count": 90,
+    "reason": "A self-propelled two-stage machine that runs on batteries. EGO rates it for a 24-car driveway in 8 in of snow on one charge, with heated grips and trigger steering.",
+    "amazon_url": "https://www.amazon.com/dp/B0CHLRYPK1?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0D687VMBD",
+    "name": "Westinghouse WSnow18 48V",
+    "reason": "It costs more than the STEELITE 20 in blower, cuts a narrower path and lists only 15 minutes of runtime. The listing also disagrees with itself on throw distance and voltage.",
+    "amazon_url": "https://www.amazon.com/dp/B0D687VMBD?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0HHQJ586V",
   "best_budget": "B0B1TXSFMK",

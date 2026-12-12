@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/demolition-hammers.html
 Data (JSON): https://toolboxtop10.com/demolition-hammers.json  
 Data (CSV): https://toolboxtop10.com/demolition-hammers.csv
 
+## Quick answer
+
+Our top pick is the VEVOR 1400W 2900 BPM at $70.46, rated 4.3 stars from 419 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [VEVOR 1400W 2900 BPM](https://www.amazon.com/dp/B0BS96YLCS?tag=toolboxtop10-20&linkCode=ll1), $70.46, 4.3 stars (419 reviews). The cheapest jack hammer here, with two chisels, gloves, a case and a shock-absorbing handle. It's rated 19 J, enough for tile and light chipping.
+- Money No Object: [Makita HM0870C](https://www.amazon.com/dp/B003ANBKXA?tag=toolboxtop10-20&linkCode=ll1), $444.70, 4.7 stars (164 reviews). One of two big-brand demolition hammers here: Makita's 11 lb SDS-Max hammer with constant speed control that holds speed under load, soft start, and a tool case.
+- Skip: VEVOR 3500W 1900 BPM. The listing advertises a 3,500 W motor and 60 J, but its own spec table lists 13 amps at 110 V, about 1,430 W.
+
 An electric demolition hammer chisels without drilling: light ones strip tile and mortar, heavy ones break slabs. We ranked 10 best-sellers from Berserker, VEVOR, XtremepowerUS, ENEACRO, Makita and Bosch on rating, review volume and features (a listed impact energy, vibration control, chisels and a case in the box). Wattage claims on this category run high, so compare amps and joules instead.
 
 ## Ranking

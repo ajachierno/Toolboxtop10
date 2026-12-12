@@ -29,6 +29,50 @@
   "budget_cap_usd": 40,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DWST560104 at $94.98, rated 4.8 stars from 711 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BWSPLN9S",
+    "name": "DEWALT DWST560104",
+    "price": 94.98,
+    "rating": 4.8,
+    "reviews_count": 711,
+    "reason": "DEWALT's large jobsite bag: 33 pockets including one sized for a drill and battery, an IP54 water-resistant zippered compartment, a waterproof hard base and a hi-vis yellow lining so tools are easy to spot.",
+    "amazon_url": "https://www.amazon.com/dp/B0BWSPLN9S?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B017SODKZ2",
+    "name": "WORKPRO W136007A",
+    "price": 25.99,
+    "rating": 4.7,
+    "reviews_count": 17029,
+    "reason": "A wide-mouth zippered bag on a molded waterproof base, with a metal frame that holds the opening wide. 16,000+ reviews at 4.7 stars and a 2-year warranty for about $26.",
+    "amazon_url": "https://www.amazon.com/dp/B017SODKZ2?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00MS16CU6",
+    "name": "Klein Tools 5541610-14",
+    "price": 108.73,
+    "rating": 4.8,
+    "reviews_count": 2013,
+    "reason": "The electrician's bag. Forty pockets, an orange interior so tools stand out, and Klein's build quality — an open-top design for fast grab-and-go access.",
+    "amazon_url": "https://www.amazon.com/dp/B00MS16CU6?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B09PGYCQM8",
+    "name": "WELKINLAND 88-Pocket 17 in",
+    "reason": "The bag we'd skip. Eighty-eight pockets sounds impressive, but at $80 for a no-name brand you're paying Klein or CLC money for an unproven bag.",
+    "amazon_url": "https://www.amazon.com/dp/B09PGYCQM8?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0BWSPLN9S",
   "best_budget": "B017SODKZ2",

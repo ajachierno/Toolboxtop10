@@ -27,6 +27,50 @@
   "budget_cap_usd": 70,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the BUCKTOOL TDS-200C4HL at $206.80, rated 4.7 stars from 330 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B086JYS1Y3",
+    "name": "BUCKTOOL TDS-200C4HL",
+    "price": 206.8,
+    "rating": 4.7,
+    "reviews_count": 330,
+    "reason": "A low-speed 8-inch grinder built for woodturners: a 1-1/2-inch-wide wheel that also fits CBN wheels, a 3/4 HP motor, LED light, magnifying eye shield and cast iron base.",
+    "amazon_url": "https://www.amazon.com/dp/B086JYS1Y3?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FM87ZKTT",
+    "name": "VEVOR MD150",
+    "price": 63.99,
+    "rating": 4.6,
+    "reviews_count": 215,
+    "reason": "A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.",
+    "amazon_url": "https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B07FP5WKK7",
+    "name": "JET JBG-8W",
+    "price": 399.48,
+    "rating": 4.6,
+    "reviews_count": 167,
+    "reason": "A 1 HP, 54 lb shop grinder with cast iron wheel guards and dust chutes, sealed ball bearings and a wire wheel in place of a second stone. UL listed, 2-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B07FP5WKK7?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GG2W5HWG",
+    "name": "Ecarke MDQW011D",
+    "reason": "A 3-inch hobby grinder sold for jobs it isn't built for. For about $16 more, the WEN BG4260 has 6-inch wheels, eye guards, tool rests and a 2-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B0GG2W5HWG?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B086JYS1Y3",
   "best_budget": "B0FM87ZKTT",

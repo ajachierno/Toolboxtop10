@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/corded-snow-blowers.html
 Data (JSON): https://toolboxtop10.com/corded-snow-blowers.json  
 Data (CSV): https://toolboxtop10.com/corded-snow-blowers.csv
 
+## Quick answer
+
+Our top pick is the Westinghouse WSnow22 at $249, rated 4.3 stars from 232 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Westinghouse WSnow22](https://www.amazon.com/dp/B0D686D5JS?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.3 stars (232 reviews). The bigger WSnow20: 2 in wider, 3 in deeper and rated for 840 lb of snow a minute. Worth the extra $69 if your storms regularly top 10 in.
+- Best Budget: [WEN 5670](https://www.amazon.com/dp/B0CJDPDZHJ?tag=toolboxtop10-20&linkCode=ll1), $139.71, 4.4 stars (183 reviews). Rated 4.4 stars, a tenth below the WSnow20, and one of the cheapest 20 in models. Same path as the WSnow20 for $40 less.
+- Skip: STEELITE AZDG850. The first line of the listing describes a corded lawn mower, and the page never says what the auger is made of. For $10 more the Westinghouse WSnow20 lists a steel auger and a 2-year warranty.
+
 Corded snow removal comes in two sizes. Electric snow shovels (10-16 in wide) clear steps, decks and walks; walk-behind blowers (20-22 in) handle driveways. We ranked 10 best-sellers from Westinghouse, Snow Joe, WEN, PowerSmart, DEKOPRO, SENIX and Earthwise on rating, review volume and features (a path 20 in or wider, a steel auger, a 12 in or deeper intake, a throw of 25 ft or more and LED lights). None of them comes with the outdoor-rated extension cord you'll need.
 
 ## Ranking

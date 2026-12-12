@@ -27,6 +27,50 @@
   "budget_cap_usd": 260,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00BGBVJCU",
+    "name": "JET JWL-1221VS",
+    "price": 989.99,
+    "rating": 4.4,
+    "reviews_count": 666,
+    "reason": "The most-reviewed serious lathe here: 1 HP, electronic variable speed down to 60 RPM, smooth forward-to-reverse, a digital speed readout and 24 indexing positions.",
+    "amazon_url": "https://www.amazon.com/dp/B00BGBVJCU?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0B6YDYVZD",
+    "name": "WEN LA3421",
+    "price": 208.12,
+    "rating": 4.3,
+    "reviews_count": 272,
+    "reason": "A small variable-speed lathe for pens, small bowls, cups and chess pieces, with a soft-start motor.",
+    "amazon_url": "https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B01CYS58VQ",
+    "name": "JET JWL-1640EVS",
+    "price": 2999.0,
+    "rating": 4.6,
+    "reviews_count": 91,
+    "reason": "The biggest lathe here: a 377 lb, 1-1/2 HP machine with a 16-inch swing, speed down to 40 RPM, reverse and 36 indexing positions.",
+    "amazon_url": "https://www.amazon.com/dp/B01CYS58VQ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0HHDTZRLY",
+    "name": "Jojoka akU-eQEh-WKxfwBQf-murQo9rb5bc",
+    "reason": "It advertises a 14-inch swing, but its slowest speed is 1,040 RPM, far too fast for a blank that size. Rated 5.0 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0HHDTZRLY?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00BGBVJCU",
   "best_budget": "B0B6YDYVZD",

@@ -27,6 +27,30 @@
   "budget_cap_usd": 310,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Metabo HPT NR1890DRA at $359, rated 4.2 stars from 103 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DV6M6Y6F",
+    "name": "Metabo HPT NR1890DRA",
+    "price": 359.0,
+    "rating": 4.2,
+    "reviews_count": 103,
+    "reason": "A complete kit with a 4.0Ah battery and charger. The listing quotes 120 joules of driving power, about 500 nails per charge and 8.4 lb without the battery, and Metabo HPT covers the tool body for life.",
+    "amazon_url": "https://www.amazon.com/dp/B0DV6M6Y6F?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0BX6ZMV3K",
+    "name": "Freeman PE20V2183",
+    "reason": "A $311 kit that costs about what a bare CRAFTSMAN or RYOBI framer does, but buyers rate it 3.1 stars and Freeman backs it for one year. Spend the same on a name-brand bare tool, or on the CRAFTSMAN CMCN621PLB if you need a battery platform with more tools.",
+    "amazon_url": "https://www.amazon.com/dp/B0BX6ZMV3K?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0DV6M6Y6F",
   "best_budget": null,

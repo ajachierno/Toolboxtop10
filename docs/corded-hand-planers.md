@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/corded-hand-planers.html
 Data (JSON): https://toolboxtop10.com/corded-hand-planers.json  
 Data (CSV): https://toolboxtop10.com/corded-hand-planers.csv
 
+## Quick answer
+
+Our top pick is the WEN 6530 at $42.44, rated 4.5 stars from 8,010 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [WEN 6530](https://www.amazon.com/dp/B00OW5AJTG?tag=toolboxtop10-20&linkCode=ll1), $42.44, 4.5 stars (8,010 reviews). The best-selling and most-reviewed planer here: a 6A, 3-1/4-inch planer with 16 depth stops to 1/8 inch, a rabbeting guide for rabbets up to 1 inch, a kickstand, a dust bag and a 2-year warranty, for about $43.
+- Best Budget: [WEN 6528](https://www.amazon.com/dp/B079FBDPF4?tag=toolboxtop10-20&linkCode=ll1), $31.35, 4.5 stars (2,284 reviews). The cheapest and lightest planer here: a 4.3 lb, 2-3/8-inch planer for edges, doors and small trim, with a kickstand and onboard wrench storage.
+- Money No Object: [Makita KP0800K](https://www.amazon.com/dp/B0033WSK5O?tag=toolboxtop10-20&linkCode=ll1), $202.16, 4.7 stars (823 reviews). The highest-rated planer here: a 17,000 rpm two-blade cutter head, a spring-loaded stand, an easy blade-setting system, a guide rule and a tool case.
+- Skip: Masitke 191. A $65 planer that costs more than the WEN 6530 and can't agree on its own size. Buy the WEN.
+
 An electric hand planer shaves wood down fast: trim a sticking door, flatten a cupped board, or take a beam down to size. We ranked 10 corded best-sellers on rating, review volume and features (a cut depth of 1/8 inch or more, a rabbeting guide, dust ejection to either side and a kickstand that protects the blades). Most cut 3-1/4 inches wide; WEN also sells a narrow 2-3/8-inch model and a wide 4-3/8-inch one for 2x4s. They run from about $31 for WEN's 6528 to $292 for Makita's KP0810.
 
 ## Ranking

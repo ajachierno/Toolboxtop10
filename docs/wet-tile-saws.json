@@ -28,6 +28,50 @@
   "budget_cap_usd": 105,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT D24000S at $999, rated 4.7 stars from 826 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B000J0BG7W",
+    "name": "DEWALT D24000S",
+    "price": 999.0,
+    "rating": 4.7,
+    "reviews_count": 826,
+    "reason": "The highest-rated tile saw here and the pro standard: a 10-inch sliding saw on a stand that cuts within 1/32 inch over 18 inches, with a porcelain blade and submersible pump included.",
+    "amazon_url": "https://www.amazon.com/dp/B000J0BG7W?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B003HIWR08",
+    "name": "SKIL 3540-02",
+    "price": 79.0,
+    "rating": 4.4,
+    "reviews_count": 6505,
+    "reason": "The most-reviewed tile saw here by a wide margin: a 7-inch tabletop with a corrosion-resistant stainless steel top, a rip fence and miter gauge, a water reservoir and 0-45° bevels, for about $79.",
+    "amazon_url": "https://www.amazon.com/dp/B003HIWR08?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B08526D2PK",
+    "name": "DEWALT D36000S",
+    "price": 1456.25,
+    "rating": 4.6,
+    "reviews_count": 441,
+    "reason": "Built for large-format porcelain: a 37-inch rip that handles 36 x 36-inch tile, an 8-1/2-inch crosscut for 8 x 48-inch planks, accurate to 1/32 inch over 30 inches, and still narrow enough to fit through a 30-inch door.",
+    "amazon_url": "https://www.amazon.com/dp/B08526D2PK?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CCJNQVLY",
+    "name": "Hoteche 8 in with stand",
+    "reason": "A $310 tile saw rated 2.0 stars whose listing can't decide what it cuts. The PORTER-CABLE PCE980 costs $40 less with a sliding cart and 4.4 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0CCJNQVLY?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B000J0BG7W",
   "best_budget": "B003HIWR08",

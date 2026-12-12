@@ -29,6 +29,50 @@
   "budget_cap_usd": 85,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SEESII X1 at $89.99, rated 4.3 stars from 64 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GR4HLXV8",
+    "name": "SEESII X1",
+    "price": 89.99,
+    "rating": 4.3,
+    "reviews_count": 64,
+    "reason": "A brushless kit with two 4Ah batteries, eight bits, an aluminum base, an LED speed display and a vacuum hose.",
+    "amazon_url": "https://www.amazon.com/dp/B0GR4HLXV8?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0F32P9L82",
+    "name": "JEXUGK JCWR-G1",
+    "price": 79.99,
+    "rating": 4.4,
+    "reviews_count": 83,
+    "reason": "A complete brushless kit with two 4Ah batteries, a charger and 10 bits on an aluminum base, for about $80.",
+    "amazon_url": "https://www.amazon.com/dp/B0F32P9L82?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0D484Q8QN",
+    "name": "DEWALT DCW620B",
+    "price": 274.0,
+    "rating": 4.6,
+    "reviews_count": 185,
+    "reason": "A full-size cordless plunge router: 2-1/4 peak HP, a 3-position turret stop, micro-fine depth adjustment, an anti-rotation system that shuts it down if it twists, and AIRLOCK dust collection. DEWALT rates it at 256 feet of 5/8-inch roundover per DCBP520 charge.",
+    "amazon_url": "https://www.amazon.com/dp/B0D484Q8QN?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0F18B77V3",
+    "name": "HLiePiHa OU-10",
+    "reason": "A $37 DEWALT-battery body with almost nothing on the listing to back it up. If you're on DEWALT batteries, the SXGSXG RT01 costs more but lists its speed range and comes with 15 bits; the DCW600B is the real thing.",
+    "amazon_url": "https://www.amazon.com/dp/B0F18B77V3?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0GR4HLXV8",
   "best_budget": "B0F32P9L82",

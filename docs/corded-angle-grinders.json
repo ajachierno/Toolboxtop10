@@ -28,6 +28,40 @@
   "budget_cap_usd": 50,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Makita 9557PBX1 at $124, rated 4.8 stars from 3,974 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0010DHFTK",
+    "name": "Makita 9557PBX1",
+    "price": 124.0,
+    "rating": 4.8,
+    "reviews_count": 3974,
+    "reason": "The one to buy if you want the whole package. It's the highest-rated grinder on the list at 4.8 stars, and it ships as a real kit: the tool, a diamond blade, five grinding wheels, both a grinding and a cut-off guard, and a case. Labyrinth-sealed motor and a metal gear housing back up the price.",
+    "amazon_url": "https://www.amazon.com/dp/B0010DHFTK?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07P5D6M4V",
+    "name": "AVID POWER AG589",
+    "price": 39.99,
+    "rating": 4.5,
+    "reviews_count": 6325,
+    "reason": "The value pick, and the best-selling grinder on the list at 800+ a month. About $46 gets you a 7.5-amp tool plus two cutting wheels, two grinding wheels, and a flap disc, so you can cut and grind the day it arrives. It's a DIY-grade tool, not a jobsite one, and reviewers say to keep the spare carbon brushes handy.",
+    "amazon_url": "https://www.amazon.com/dp/B07P5D6M4V?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0HJ17WW12",
+    "name": "VEVOR M3120-120-2",
+    "reason": "This is a 6-inch grinder mixed in with the compact 4-1/2\" tools, sold with specs that don't line up and a fixed speed that sits right at the wheel's safe limit. For the same money, any of the 4-1/2\" grinders above is the safer, better-understood buy.",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ17WW12?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0010DHFTK",
   "best_budget": "B07P5D6M4V",

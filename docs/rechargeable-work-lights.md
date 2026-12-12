@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/rechargeable-work-lights.html
 Data (JSON): https://toolboxtop10.com/rechargeable-work-lights.json  
 Data (CSV): https://toolboxtop10.com/rechargeable-work-lights.csv
 
+## Quick answer
+
+Our top pick is the HOTLIGH 1200 lm at $33.99, rated 4.7 stars from 2,897 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [HOTLIGH 1200 lm](https://www.amazon.com/dp/B0CC51Q3K2?tag=toolboxtop10-20&linkCode=ll1), $33.99, 4.7 stars (2,897 reviews). A machined-aluminum magnetic light with a 5,000 mAh USB-C battery, three light sources and a head that rotates 360° vertically and 180° sideways.
+- Money No Object: [Klein Tools 56416](https://www.amazon.com/dp/B0DSQ5DYBR?tag=toolboxtop10-20&linkCode=ll1), $59.98, 4.5 stars (130 reviews). Klein's MODbox area light with FL1-rated output (1,000 lumens for 9 hours on high), a 360° head, a pivoting kickstand, magnets, hooks and USB-C charging.
+- Skip: DANCINGBOAR RLW008. A $16 solar light sold on numbers it can't physically reach. For real area light, the TRESDA 7000 lists a 100 W system and a 10,800 mAh battery that fit its brightness.
+
 A rechargeable work light puts bright light exactly where you're working (under a hood, in a cabinet, in a crawl space) with no cord to trip on. We ranked 10 best-sellers on rating, review volume and features (a magnetic base, USB-C charging, a water-resistance rating and a tool-battery platform). Pocket mechanic lights stick to the car; tool-battery lights from DEWALT run on packs you already own; flood and tripod lights light a whole area. They run from about $14 for a Coquimbo 2-pack to $75 for a cordless tripod light.
 
 ## Ranking

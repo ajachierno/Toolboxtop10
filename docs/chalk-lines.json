@@ -28,6 +28,40 @@
   "budget_cap_usd": 12,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Tajima CR201C-CP at $48.64, rated 4.7 stars from 2,322 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BR8GJH2H",
+    "name": "Tajima CR201C-CP",
+    "price": 48.64,
+    "rating": 4.7,
+    "reviews_count": 2322,
+    "reason": "A die-cast aluminum chalk box with a 1.0 mm braided nylon line, a 5-gear fast wind and a line lock that releases when you start winding. It has the most reviews and the highest rating on this page.",
+    "amazon_url": "https://www.amazon.com/dp/B0BR8GJH2H?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0C5G7FNHW",
+    "name": "IRWIN IWHT48440BC",
+    "price": 9.5,
+    "rating": 4.4,
+    "reviews_count": 703,
+    "reason": "A pocket-size 30 ft reel with a 3:1 rewind and blue chalk included. It suits drywall, tile and cabinet layout, where long snaps are rare.",
+    "amazon_url": "https://www.amazon.com/dp/B0C5G7FNHW?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0D2GQ4DXB",
+    "name": "Edward Tools ET-CLTS3",
+    "reason": "A cheap set whose feature bullets repeat IRWIN's STRAIT-LINE listing nearly word for word, so the listing doesn't tell you what this reel does. It also states a 1:1 gear, the slowest rewind there is.",
+    "amazon_url": "https://www.amazon.com/dp/B0D2GQ4DXB?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0BR8GJH2H",
   "best_budget": "B0C5G7FNHW",

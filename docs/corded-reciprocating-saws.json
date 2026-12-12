@@ -28,6 +28,40 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DWE305 at $126.93, rated 4.8 stars from 3,938 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00N5FLVM8",
+    "name": "DEWALT DWE305",
+    "price": 126.93,
+    "rating": 4.8,
+    "reviews_count": 3938,
+    "reason": "The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.8 stars. If price is no object and you want a demolition workhorse, this is it.",
+    "amazon_url": "https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B008J1GNEO",
+    "name": "SKIL 9206-02",
+    "price": 54.99,
+    "rating": 4.6,
+    "reviews_count": 1946,
+    "reason": "The value pick — a genuine 7.5-amp corded recip with variable speed and a tool-free blade change for around $55, backed by nearly 2,000 reviews. Everything a homeowner needs to demo and prune, nothing they don't.",
+    "amazon_url": "https://www.amazon.com/dp/B008J1GNEO?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B005MVB506",
+    "name": "Ingersoll Rand 529",
+    "reason": "A quality pro saw — but it's pneumatic. It doesn't plug into a wall outlet; it runs on compressed air and needs a good-sized shop compressor. Buy it only if you already have one.",
+    "amazon_url": "https://www.amazon.com/dp/B005MVB506?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00N5FLVM8",
   "best_budget": "B008J1GNEO",

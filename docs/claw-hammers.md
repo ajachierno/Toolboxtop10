@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/claw-hammers.html
 Data (JSON): https://toolboxtop10.com/claw-hammers.json  
 Data (CSV): https://toolboxtop10.com/claw-hammers.csv
 
+## Quick answer
+
+Our top pick is the JORGENSEN 20 oz Rip Claw at $23.99, rated 4.7 stars from 510 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [JORGENSEN 20 oz Rip Claw](https://www.amazon.com/dp/B0BLYY27BF?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.7 stars (510 reviews). The most feature-loaded hammer on the list for the money. One-piece forged steel, a magnetic nail starter, a shock-absorbing anti-slip grip, and a side nail puller notch — everything the pricier framing hammers have, at a mid-list price.
+- Best Budget: [Mr. Pen 8 oz Magnetic](https://www.amazon.com/dp/B08BJC7FZS?tag=toolboxtop10-20&linkCode=ll1), $6.99, 4.8 stars (10,234 reviews). The best small hammer, and the best-seller of the bunch by review count. At 8 oz it's built for hanging pictures, tacking trim, and drawer-kit jobs — not framing. The magnetic head starts small nails and brads so you don't hit your fingers.
+- Money No Object: [ESTWING E3-16C](https://www.amazon.com/dp/B00002N5NA?tag=toolboxtop10-20&linkCode=ll1), $31.79, 4.9 stars (1,824 reviews). The highest-rated hammer here, at 4.9 stars. Same one-piece forged steel and shock-reduction grip as the rip model, but with a curved claw that gives more leverage for pulling bent nails. A buy-it-once tool with a smooth face safe for finish work.
+- Skip: No-name 32 oz Adjustable. The one to skip. A 32 oz head is the wrong tool for driving nails, and the 'adjustable' rotating claw adds a moving joint to a tool that should be one solid piece.
+
 We pulled the best-selling claw hammers on Amazon — fiberglass all-rounders, one-piece forged steel, and classic wood-handled models — then scored each one on a single 100-point scale built from its star rating, review volume, value, and the features that matter when you're driving and pulling nails all day: a shock-absorbing handle, a magnetic nail starter, one-piece construction, and a side nail puller. Here is where each lands.
 
 ## Ranking

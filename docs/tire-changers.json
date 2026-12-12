@@ -28,6 +28,40 @@
   "budget_cap_usd": 70,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the XK 580-690 at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B076XLNVQB",
+    "name": "XK 580-690",
+    "price": 1599.0,
+    "rating": 4.5,
+    "reviews_count": 171,
+    "reason": "A shop tire changer and a computer wheel balancer sold together for $1,599, with a 5,600 lb bead breaker, rims up to 20 inches and tires up to 37 inches.",
+    "amazon_url": "https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B085FTHNT6",
+    "name": "TUFFIOM TFmtc0304",
+    "price": 60.13,
+    "rating": 4.4,
+    "reviews_count": 519,
+    "reason": "The best-rated manual tire changer with a big review count. It breaks the bead, holds the wheel with a locking collar, and handles car, trailer, and mower tires up to 16 inches.",
+    "amazon_url": "https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0HJCLNYDJ",
+    "name": "CGENWDCH Manual Tire Changer tool",
+    "reason": "A manual changer titled as a \"machine\" whose own listing claims it handles farm tractor tires, on a tool rated for 16 to 21 inch rims.",
+    "amazon_url": "https://www.amazon.com/dp/B0HJCLNYDJ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B076XLNVQB",
   "best_budget": "B085FTHNT6",

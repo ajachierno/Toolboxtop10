@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-shop-vacuums.html
 Data (JSON): https://toolboxtop10.com/cordless-shop-vacuums.json  
 Data (CSV): https://toolboxtop10.com/cordless-shop-vacuums.csv
 
+## Quick answer
+
+Our top pick is the Seesii K-903 at $104.49, rated 4.5 stars from 462 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Seesii K-903](https://www.amazon.com/dp/B0F18SDY67?tag=toolboxtop10-20&linkCode=ll1), $104.49, 4.5 stars (462 reviews). A complete kit: 2.6-gallon wet/dry vac, two 4.0Ah batteries, and a charger for $104.49. It's the pick if you don't own a battery platform and don't want to start one.
+- Best Budget: [CRAFTSMAN CMCV002B](https://www.amazon.com/dp/B07MHZJVM4?tag=toolboxtop10-20&linkCode=ll1), $95.00, 4.6 stars (1,369 reviews). A 2-gallon V20 wet/dry vac with the longest hose of the 2-gallon group. At $95 it costs less than the DEWALT and Milwaukee bare vacs on the list.
+- Money No Object: [EGO WDV0900](https://www.amazon.com/dp/B0CMT9ML47?tag=toolboxtop10-20&linkCode=ll1), $329.99, 4.7 stars (319 reviews). The only full-size cordless shop vac on the list: 9 gallons, 110 CFM, a drain plug, and a wireless remote. It's the one to get if you want a garage vac with no cord at all.
+- Skip: Rueqior Cordless Vacuum. It turns up in shop vac searches and calls itself a shop vacuum in its bullets, but it's a handheld car vac with a 0.7-liter bin, rated for indoor use on carpet and upholstery.
+
 A cordless shop vac handles spills, car interiors, and jobsite dust without hunting for an outlet. Most best-sellers are 2 to 2.6-gallon vacs sold as bare tools for an existing battery platform; a few come as kits with batteries. We ranked 10 on rating, review volume, and features (a HEPA-rated filter, a blower function, a brushless motor, and whether a battery is included).
 
 ## Ranking

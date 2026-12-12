@@ -28,6 +28,50 @@
   "budget_cap_usd": 30,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the MaxWorks 80771 at $44.12, rated 4.7 stars from 1,212 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B077VW227N",
+    "name": "MaxWorks 80771",
+    "price": 44.12,
+    "rating": 4.7,
+    "reviews_count": 1212,
+    "reason": "A pneumatic stool that adjusts from 15 to 20 inches, with five non-marring casters and a built-in tool tray, rated 4.7 stars, for about $36.",
+    "amazon_url": "https://www.amazon.com/dp/B077VW227N?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FTZY993T",
+    "name": "YELLOW JACKET ASLCG-New",
+    "price": 29.99,
+    "rating": 4.2,
+    "reviews_count": 183,
+    "reason": "A 14-inch creeper seat with a three-compartment tray for about $30.",
+    "amazon_url": "https://www.amazon.com/dp/B0FTZY993T?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0D1BHQD2T",
+    "name": "FreekyFit D05-B",
+    "price": 85.99,
+    "rating": 4.6,
+    "reviews_count": 703,
+    "reason": "A taller workbench stool with a backrest and a thick memory foam seat that adjusts from 24.5 to 30 inches.",
+    "amazon_url": "https://www.amazon.com/dp/B0D1BHQD2T?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FL7RBDNG",
+    "name": "JOSTZHXIN H05",
+    "reason": "A small salon-style stool sold as a mechanic stool, with a weight rating higher than any purpose-built garage stool here.",
+    "amazon_url": "https://www.amazon.com/dp/B0FL7RBDNG?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B077VW227N",
   "best_budget": "B0FTZY993T",

@@ -29,6 +29,40 @@
   "budget_cap_usd": 70,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Bosch 1617EVSPK at $239, rated 4.7 stars from 5,012 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00005RHPD",
+    "name": "Bosch 1617EVSPK",
+    "price": 239.0,
+    "rating": 4.7,
+    "reviews_count": 5012,
+    "reason": "The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.",
+    "amazon_url": "https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07CQK4ZL4",
+    "name": "AVID POWER Compact router kit",
+    "price": 69.99,
+    "rating": 4.4,
+    "reviews_count": 4271,
+    "reason": "A complete compact-router starter kit for under $70: 1.25 HP, six speeds, rack-and-pinion depth, twin LEDs, five bits, edge and roller guides and a dust hood.",
+    "amazon_url": "https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B08RDTBZGX",
+    "name": "AKYPACH woodblue7817D375AA",
+    "reason": "A single-speed trim router that only runs flat out. The WEN RT1460 costs about $23 more and adds variable speed, soft start and a 2-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B08RDTBZGX?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00005RHPD",
   "best_budget": "B07CQK4ZL4",

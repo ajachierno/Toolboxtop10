@@ -29,6 +29,40 @@
   "budget_cap_usd": 1300,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the APlusLift 8SXLT at $3,299, rated 4.4 stars from 98 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07QG7JLT6",
+    "name": "APlusLift 8SXLT",
+    "price": 3299.0,
+    "rating": 4.4,
+    "reviews_count": 98,
+    "reason": "A drive-on four-post that lifts 82 inches and runs on 110V. It doubles as parking storage, and the caster kit, jack tray, drip trays, and aluminum ramps are in the box.",
+    "amazon_url": "https://www.amazon.com/dp/B07QG7JLT6?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GD7K2JPW",
+    "name": "Rueekfil RECL1422",
+    "price": 949.99,
+    "rating": 4.5,
+    "reviews_count": 5,
+    "reason": "A lower-priced copy of the two-frame portable design: adjustable columns, 11-inch extension plates, mechanical safety locks and wall-hanging handles for about $950.",
+    "amazon_url": "https://www.amazon.com/dp/B0GD7K2JPW?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GS5DDKFJ",
+    "name": "EliteEdge 7,000 lb Portable Lift",
+    "reason": "It's one of the cheapest two-frame portable lifts here, but the listing contradicts itself on the one number that keeps a car off your chest. The Albott costs about $350 more and gives one consistent rating.",
+    "amazon_url": "https://www.amazon.com/dp/B0GS5DDKFJ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07QG7JLT6",
   "best_budget": "B0GD7K2JPW",

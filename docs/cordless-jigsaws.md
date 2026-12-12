@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-jigsaws.html
 Data (JSON): https://toolboxtop10.com/cordless-jigsaws.json  
 Data (CSV): https://toolboxtop10.com/cordless-jigsaws.csv
 
+## Quick answer
+
+Our top pick is the Seesii 2x2.0Ah Kit at $67.99, rated 4.7 stars from 284 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Seesii 2x2.0Ah Kit](https://www.amazon.com/dp/B0DPKRX6Z1?tag=toolboxtop10-20&linkCode=ll1), $67.99, 4.7 stars (284 reviews). The most complete kit in the category for the money — two batteries, a charger, 9 blades, and a carrying bag, all under $80. A legitimate starter kit if you don't already own a battery platform.
+- Best Budget: [DEKOPRO 20V Jigsaw](https://www.amazon.com/dp/B0DS268BQX?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.3 stars (135 reviews). A complete 20V kit for about $38: the saw, a 2.0Ah battery, a charger, two blades and a parallel guide. Variable speed, three orbital settings and a 7/8-inch stroke cover basic DIY cuts.
+- Money No Object: [Makita XVJ04Z](https://www.amazon.com/dp/B0BDGQKRLS?tag=toolboxtop10-20&linkCode=ll1), $121.45, 4.8 stars (285 reviews). The Makita pick — a brushless 18V LXT jigsaw with a soft no-load start that ramps the blade up gradually for a cleaner starting cut, plus three orbital settings and a straight-cut mode. Bare tool on the LXT platform.
+- Skip: CAMXTOOL DeWalt-fit jig saw. An unbranded DEWALT-battery clone whose own listing can't agree on how it works. The CRAFTSMAN CMCS600B and DEWALT DCS334B on this page come with listings that agree with themselves, and the BLACK+DECKER BDCJS20C kit includes its battery and charger.
+
 A jigsaw is the tool for curves, cutouts, and plunge cuts a circular saw can't make, and a cordless one goes wherever the cut needs to happen. Most of the best-sellers here ship as a bare tool with no battery, so check whether a pick is tool-only or a ready-to-use kit, and which battery platform it rides. Blade speed, orbital action, and bevel range vary more than you'd expect across brands — the buyer's guide below breaks down what each one actually changes about your cut.
 
 ## Ranking

@@ -28,6 +28,50 @@
   "budget_cap_usd": 15,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the PAK 9100-0301 at $31.50, rated 4.8 stars from 73 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GJTCYC2M",
+    "name": "PAK 9100-0301",
+    "price": 31.5,
+    "rating": 4.8,
+    "reviews_count": 73,
+    "reason": "A 16-quart American-made container with two drain holes for faster flow and a tethered cap for transport.",
+    "amazon_url": "https://www.amazon.com/dp/B0GJTCYC2M?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B007RXBU52",
+    "name": "Funnel King 32950",
+    "price": 9.8,
+    "rating": 4.4,
+    "reviews_count": 856,
+    "reason": "A small 4.5-inch-tall pan that slides under mowers, snowblowers and cars, made in the USA for about $10.",
+    "amazon_url": "https://www.amazon.com/dp/B007RXBU52?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0793HN57H",
+    "name": "Performance Tool W4072",
+    "price": 49.0,
+    "rating": 4.8,
+    "reviews_count": 140,
+    "reason": "A 7.5-gallon open tub for transmissions, radiators and other high-volume drains, with a wide opening, a molded pour spout and a flat basin for washing and sorting small parts.",
+    "amazon_url": "https://www.amazon.com/dp/B0793HN57H?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0024G1T9O",
+    "name": "Dorman 95-1371",
+    "reason": "A 15-quart drain pan listed under Dorman with another company's name in the model field and almost no product detail.",
+    "amazon_url": "https://www.amazon.com/dp/B0024G1T9O?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0GJTCYC2M",
   "best_budget": "B007RXBU52",

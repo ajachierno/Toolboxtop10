@@ -28,6 +28,50 @@
   "budget_cap_usd": 100,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Seesii K-903 at $104.49, rated 4.5 stars from 462 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0F18SDY67",
+    "name": "Seesii K-903",
+    "price": 104.49,
+    "rating": 4.5,
+    "reviews_count": 462,
+    "reason": "A complete kit: 2.6-gallon wet/dry vac, two 4.0Ah batteries, and a charger for $104.49. It's the pick if you don't own a battery platform and don't want to start one.",
+    "amazon_url": "https://www.amazon.com/dp/B0F18SDY67?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07MHZJVM4",
+    "name": "CRAFTSMAN CMCV002B",
+    "price": 95.0,
+    "rating": 4.6,
+    "reviews_count": 1369,
+    "reason": "A 2-gallon V20 wet/dry vac with the longest hose of the 2-gallon group. At $95 it costs less than the DEWALT and Milwaukee bare vacs on the list.",
+    "amazon_url": "https://www.amazon.com/dp/B07MHZJVM4?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0CMT9ML47",
+    "name": "EGO WDV0900",
+    "price": 329.99,
+    "rating": 4.7,
+    "reviews_count": 319,
+    "reason": "The only full-size cordless shop vac on the list: 9 gallons, 110 CFM, a drain plug, and a wireless remote. It's the one to get if you want a garage vac with no cord at all.",
+    "amazon_url": "https://www.amazon.com/dp/B0CMT9ML47?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0F3XFCPKZ",
+    "name": "Rueqior Cordless Vacuum",
+    "reason": "It turns up in shop vac searches and calls itself a shop vacuum in its bullets, but it's a handheld car vac with a 0.7-liter bin, rated for indoor use on carpet and upholstery.",
+    "amazon_url": "https://www.amazon.com/dp/B0F3XFCPKZ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0F18SDY67",
   "best_budget": "B07MHZJVM4",

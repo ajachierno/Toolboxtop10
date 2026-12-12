@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/corded-jigsaws.html
 Data (JSON): https://toolboxtop10.com/corded-jigsaws.json  
 Data (CSV): https://toolboxtop10.com/corded-jigsaws.csv
 
+## Quick answer
+
+Our top pick is the SKIL JS314901 at $39, rated 4.7 stars from 2,425 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SKIL JS314901](https://www.amazon.com/dp/B07FD341YS?tag=toolboxtop10-20&linkCode=ll1), $39.00, 4.7 stars (2,425 reviews). The value pick, and the #5 best-seller in the category. About $39 gets you a 6-amp motor, tool-free blade change, 4-stage orbital, a tool-free bevel, and a bright halo LED that lights the cut line. Comes with a wood blade and a metal blade to start.
+- Best Budget: [BLACK+DECKER BDEJS300C](https://www.amazon.com/dp/B00OJ72L84?tag=toolboxtop10-20&linkCode=ll1), $38.38, 4.6 stars (9,186 reviews). BLACK+DECKER's entry-level jigsaw and the #4 best-seller in the category, with 9,186 ratings at 4.6 stars. A 4.5-amp variable-speed motor, a tool-free quick-clamp, a 45-degree bevel base and a built-in dust blower for $38.38. Fine for trim, plywood and occasional cuts.
+- Money No Object: [Bosch JS470E](https://www.amazon.com/dp/B004323NPK?tag=toolboxtop10-20&linkCode=ll1), $173.00, 4.8 stars (1,416 reviews). The one to buy if you want the best cutting jigsaw here. The strongest motor on the list at 7 amps, the highest rating at 4.8 stars, and a precision-machined plunging system that keeps cuts smooth and accurate. Tool-less blade change with an ejection lever so you never touch a hot blade, and it ships with a carrying case.
+- Skip: Extbtfor 78129. It saves about $7 over the DEKOPRO and gives up a lot of motor to do it: 350 watts and 3.5 amps by its own listing, well below every saw above.
+
 A jigsaw is the tool for curves, circles, and cutouts that a straight-cutting saw can't touch, and a corded one gives you steady power for as long as the cut takes. The best-sellers here run 4.5 to 7 amps and cost less than a single pro battery. What separates them is the stuff you use every day: variable speed, orbital settings for faster cuts, and whether you can swap blades without hunting for a wrench. This list covers 10 corded jigsaws from budget kits to pro top-handles.
 
 ## Ranking

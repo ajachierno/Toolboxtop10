@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/cordless-finish-nailers.html
 Data (JSON): https://toolboxtop10.com/cordless-finish-nailers.json  
 Data (CSV): https://toolboxtop10.com/cordless-finish-nailers.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCN660D1 at $418.95, rated 4.7 stars from 841 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1), $418.95, 4.7 stars (841 reviews). The DCN660 as a kit with a 2.0Ah battery, charger and box: the highest-rated cordless finish nailer here.
+- Best Budget: [CRAFTSMAN CMCN616B](https://www.amazon.com/dp/B09NC27Q8B?tag=toolboxtop10-20&linkCode=ll1), $149.00, 4.4 stars (235 reviews). A V20 16-gauge for about $150 less than DEWALT's, with tool-free jam and stall settings and a 3-year warranty, rated for up to 375 nails per charge.
+- Skip: Ecarke 16GA DeWalt-fit. A DEWALT-battery clone that costs more than CRAFTSMAN's CMCN616B and rates far worse. If you're on DEWALT batteries, save for the DCN662B or DCN660B.
+
 A cordless finish nailer drives 15 or 16-gauge trim nails with no compressor, hose or gas cartridge, which makes punch-list and single-room trim jobs far quicker to set up. We ranked 10 best-sellers on rating, review volume and features (a brushless motor, switchable sequential and bump fire, a battery in the box and a 3-year-plus warranty). Expect 6 to 9 lbs, heavier than an air nailer. They run from about $149 for CRAFTSMAN's bare CMCN616B to $412 for the DEWALT DCN660D1 kit.
 
 ## Ranking

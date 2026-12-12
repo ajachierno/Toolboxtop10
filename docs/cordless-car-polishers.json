@@ -28,6 +28,40 @@
   "budget_cap_usd": 45,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 665 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B09QPQN84R",
+    "name": "SPTA LD601US-MIX",
+    "price": 63.15,
+    "rating": 4.4,
+    "reviews_count": 665,
+    "reason": "A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.",
+    "amazon_url": "https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0B59RPC6T",
+    "name": "Milwaukee 2684-20",
+    "price": 244.94,
+    "rating": 4.4,
+    "reviews_count": 386,
+    "reason": "A pro-grade 15 mm long-throw random orbital: an 8-speed dial plus variable trigger, electronic feedback that holds speed under load, and a lock-on switch for long sessions.",
+    "amazon_url": "https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GG9BJQJ6",
+    "name": "BLACKCUBE 230 RPM polisher",
+    "reason": "Sold for scratch removal, but at 230 rpm it's a powered wax applicator. The Avhrit kit costs $4.55 more and runs 2,500-6,000 rpm on two 21V batteries.",
+    "amazon_url": "https://www.amazon.com/dp/B0GG9BJQJ6?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B09QPQN84R",
   "best_budget": null,

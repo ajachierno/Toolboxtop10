@@ -29,6 +29,50 @@
   "budget_cap_usd": 80,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the VEVOR 1,300 lb Stand at $89.99, rated 4.4 stars from 288 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BZTVNRMQ",
+    "name": "VEVOR 1,300 lb Stand",
+    "price": 89.99,
+    "rating": 4.4,
+    "reviews_count": 288,
+    "reason": "The middle VEVOR: 1,300 lb on a U-shaped base with four swivel casters, two of them locking, for about $98.",
+    "amazon_url": "https://www.amazon.com/dp/B0BZTVNRMQ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0BZTYWZ6F",
+    "name": "VEVOR 750 lb Stand",
+    "price": 64.71,
+    "rating": 4.5,
+    "reviews_count": 585,
+    "reason": "One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.",
+    "amazon_url": "https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B078HNR8LF",
+    "name": "Jackco 71000R",
+    "price": 439.95,
+    "rating": 4.4,
+    "reviews_count": 45,
+    "reason": "A pro-shop stand with self-locking rotation: the engine stays put at any angle without a pin. It adds a tool tray and front locking casters on a 95-pound frame.",
+    "amazon_url": "https://www.amazon.com/dp/B078HNR8LF?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GK6RV3JD",
+    "name": "EliteEdge 1,600 lb Stand",
+    "reason": "It claims more capacity than the 1,500 lb stands on our list, on a frame that weighs about the same as a 750 lb stand. The VEVOR 1,300 lb costs about $38 more and publishes a believable rating.",
+    "amazon_url": "https://www.amazon.com/dp/B0GK6RV3JD?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0BZTVNRMQ",
   "best_budget": "B0BZTYWZ6F",

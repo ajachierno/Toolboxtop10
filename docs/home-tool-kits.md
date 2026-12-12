@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/home-tool-kits.html
 Data (JSON): https://toolboxtop10.com/home-tool-kits.json  
 Data (CSV): https://toolboxtop10.com/home-tool-kits.csv
 
+## Quick answer
+
+Our top pick is the STANLEY 94-248 at $55.92, rated 4.7 stars from 3,480 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [STANLEY 94-248](https://www.amazon.com/dp/B000UHMITE?tag=toolboxtop10-20&linkCode=ll1), $55.92, 4.7 stars (3,480 reviews). A smaller kit built around better tools. You get a hammer, tape, snap-off knife, torpedo level, pliers and screwdrivers, plus SAE and metric sockets with drive tools in all three sizes, and STANLEY's full lifetime warranty covers the lot.
+- Best Budget: [Eastvolt EVHT12801](https://www.amazon.com/dp/B082BDDGWC?tag=toolboxtop10-20&linkCode=ll1), $28.99, 4.7 stars (2,769 reviews). A lot of kit for under $30: an 8 oz hammer, 10 ft tape, cutting pliers, 8 in adjustable wrench, eight metric and eight SAE hex keys, nine metric 1/4 in sockets, 30 bits and a mini dual-head ratchet screwdriver for tight spaces.
+- Skip: DEKOPRO DKMHTK094BMC-Orange. The 94-piece count is mostly a bag of screws. Take out the 70 fasteners and 10 bits and what's left is a 4 oz hammer, a 6.5 ft tape and a few small tools, for about the price of a far better starter kit.
+
 We pulled the best-selling household tool kits on Amazon, from $17 starter boxes to 325-piece sets with a drawer, and scored each on one 100-point scale built from its star rating, review volume and the features that make a home kit more useful: a real socket ratchet, both SAE and metric sizes, an adjustable wrench, and a lifetime warranty. Kits built around a cordless drill and mechanics socket sets are different purchases and aren't ranked here.
 
 ## Ranking

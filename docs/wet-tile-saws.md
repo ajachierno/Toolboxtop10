@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/wet-tile-saws.html
 Data (JSON): https://toolboxtop10.com/wet-tile-saws.json  
 Data (CSV): https://toolboxtop10.com/wet-tile-saws.csv
 
+## Quick answer
+
+Our top pick is the DEWALT D24000S at $999, rated 4.7 stars from 826 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT D24000S](https://www.amazon.com/dp/B000J0BG7W?tag=toolboxtop10-20&linkCode=ll1), $999.00, 4.7 stars (826 reviews). The highest-rated tile saw here and the pro standard: a 10-inch sliding saw on a stand that cuts within 1/32 inch over 18 inches, with a porcelain blade and submersible pump included.
+- Best Budget: [SKIL 3540-02](https://www.amazon.com/dp/B003HIWR08?tag=toolboxtop10-20&linkCode=ll1), $79.00, 4.4 stars (6,505 reviews). The most-reviewed tile saw here by a wide margin: a 7-inch tabletop with a corrosion-resistant stainless steel top, a rip fence and miter gauge, a water reservoir and 0-45° bevels, for about $79.
+- Money No Object: [DEWALT D36000S](https://www.amazon.com/dp/B08526D2PK?tag=toolboxtop10-20&linkCode=ll1), $1,456.25, 4.6 stars (441 reviews). Built for large-format porcelain: a 37-inch rip that handles 36 x 36-inch tile, an 8-1/2-inch crosscut for 8 x 48-inch planks, accurate to 1/32 inch over 30 inches, and still narrow enough to fit through a 30-inch door.
+- Skip: Hoteche 8 in with stand. A $310 tile saw rated 2.0 stars whose listing can't decide what it cuts. The PORTER-CABLE PCE980 costs $40 less with a sliding cart and 4.4 stars.
+
 A wet tile saw cuts ceramic, porcelain and stone cleanly with a water-cooled diamond blade that keeps dust down and the blade from overheating. We ranked 10 best-sellers on rating, review volume and features (a sliding cutting cart, capacity for 18-inch tile or larger, water containment and a stand). 7-inch tabletop saws handle backsplashes and bathroom floors; 10-inch sliding saws cut large-format porcelain and planks dead straight. They run from $79 for SKIL's 3540-02 to $1,456 for DEWALT's D36000S.
 
 ## Ranking

@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-circular-saws.html
 Data (JSON): https://toolboxtop10.com/cordless-circular-saws.json  
 Data (CSV): https://toolboxtop10.com/cordless-circular-saws.csv
 
+## Quick answer
+
+Our top pick is the WORKPRO Mini 20V at $109.99, rated 4.5 stars from 674 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [WORKPRO Mini 20V](https://www.amazon.com/dp/B0C27CF6JC?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.5 stars (674 reviews). A one-handed mini saw that ships with a big 4.0Ah battery. Great for plywood, laminate, and paneling in tight spots — just not deep enough for framing lumber.
+- Best Budget: [GALAX PRO Mini 20V](https://www.amazon.com/dp/B07V2919RV?tag=toolboxtop10-20&linkCode=ll1), $62.99, 4.2 stars (2,524 reviews). A cheap mini saw that comes with a battery and two blades. Handy one-handed for plywood, PVC, and flooring — know the limit: a 4-1/2" blade won't cut through a 2x4 in one pass.
+- Money No Object: [DEWALT DCS590B](https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1), $188.00, 4.4 stars (486 reviews). The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)
+- Skip: Bigheimer 4" 2-in-1. This isn't a circular saw — it's a 4-inch angle grinder with a saw guard bolted on. It cuts 5/8 of an inch deep and spins at grinder speed. Wrong, and genuinely unsafe, for the work a circular saw does.
+
 A cordless circular saw trades a little sustained power for the freedom to cut anywhere — up a ladder, out in the yard, on a job site with no outlet. The catch is the battery: most of the best cordless saws sell as a bare tool (no battery or charger), which is a bargain if you already own that brand's packs and a trap if you don't. Each pick below says whether it's a bare tool or a ready-to-use kit, and which battery platform it rides. Want the most power for the least money? See the corded list.
 
 ## Ranking

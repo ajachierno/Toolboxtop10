@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/pneumatic-framing-nailers.html
 Data (JSON): https://toolboxtop10.com/pneumatic-framing-nailers.json  
 Data (CSV): https://toolboxtop10.com/pneumatic-framing-nailers.csv
 
+## Quick answer
+
+Our top pick is the NuMax SFR2190 at $124.73, rated 4.6 stars from 7,392 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [NuMax SFR2190](https://www.amazon.com/dp/B0032JTDPO?tag=toolboxtop10-20&linkCode=ll1), $124.73, 4.6 stars (7,392 reviews). The most-reviewed framing nailer on Amazon: a full-round-head 21° nailer with a dual-mode trigger, tool-free depth, anti-dry-fire mechanism and no-mar tip. Popular for decks, fences and pallets.
+- Best Budget: [3PLUS H2190SP](https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1), $95.80, 4.4 stars (423 reviews). The cheapest framing nailer here, with the full feature list: selectable trigger, tool-free depth, dry-fire lockout and a hardened claw tip for toe-nailing.
+- Money No Object: [Metabo HPT NR83A5](https://www.amazon.com/dp/B07MSW2W1G?tag=toolboxtop10-20&linkCode=ll1), $270.19, 4.5 stars (1,004 reviews). Metabo HPT's long-running pro framer: a cylinder-valve drive for fast, powerful driving, a rafter hook that mounts on either side, a rear-loading magazine and an open nose for jams.
+- Skip: AEROPRO RHF9021. A 21-degree nailer whose listing disagrees with itself on weight, sold under its own label although it appears to be the same tool as a VEVOR model. The 3PLUS costs less and is rated higher.
+
 A pneumatic framing nailer drives 2- to 3-1/2-inch nails for walls, decks, roof sheathing and fences. Most use 21-degree plastic-collated strips; some take 30-degree paper strips or 15-degree wire coils, and the angle decides which nails you can buy. We ranked 10 best-sellers on rating, review volume and features (selectable trigger, tool-free depth, dry-fire lockout and a rafter hook). They run from about $91 to $270. A framing nailer needs a compressor with around 2 to 4 CFM; see our air compressor list.
 
 ## Ranking

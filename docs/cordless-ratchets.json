@@ -28,6 +28,50 @@
   "budget_cap_usd": 70,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the ALLOY POWER JLBS-12V-DM03 at $84.99, rated 4.4 stars from 594 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DLVSJ9KY",
+    "name": "ALLOY POWER JLBS-12V-DM03",
+    "price": 84.99,
+    "rating": 4.4,
+    "reviews_count": 594,
+    "reason": "An extended-reach kit: a 5.5-inch neck and slim head for bolts deep in an engine bay, 60 ft-lb, two batteries and a socket set in a case.",
+    "amazon_url": "https://www.amazon.com/dp/B0DLVSJ9KY?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DHVZ3PN8",
+    "name": "Seesii 21V ratchet",
+    "price": 58.99,
+    "rating": 4.3,
+    "reviews_count": 446,
+    "reason": "The cheapest kit here, and tied for the most torque among the kits: 60 ft-lb, two batteries, a charger, metric sockets, both drive adapters and a hard case, backed by a 3-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B0DHVZ3PN8?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00EQ53HG4",
+    "name": "DEWALT DCF510B",
+    "price": 189.99,
+    "rating": 4.7,
+    "reviews_count": 1521,
+    "reason": "The most torque here at 75 ft-lb, a brushless motor, and an anvil that swaps between 3/8 and 1/2-inch drive, so one ratchet covers small bolts and suspension work.",
+    "amazon_url": "https://www.amazon.com/dp/B00EQ53HG4?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FJD75HWN",
+    "name": "VERVEWAVE VVW-DC5129-AS",
+    "reason": "A $53 DEWALT-battery ratchet that claims to beat DEWALT's $194 flagship on both torque and speed. If you're on DEWALT batteries, the ACROPOW is about $7 more with more modest claims, and the DCF510B is the real thing.",
+    "amazon_url": "https://www.amazon.com/dp/B0FJD75HWN?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0DLVSJ9KY",
   "best_budget": "B0DHVZ3PN8",

@@ -28,6 +28,50 @@
   "budget_cap_usd": 80,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DCK KDJZ05-13 at $80.99, rated 4.6 stars from 837 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B09ZYHHTMK",
+    "name": "DCK KDJZ05-13",
+    "price": 80.99,
+    "rating": 4.6,
+    "reviews_count": 837,
+    "reason": "A complete brushless kit with a 4.0Ah battery, a charger, bits and a bag for under $80, and the highest blow rate on the page at 36,000 bpm.",
+    "amazon_url": "https://www.amazon.com/dp/B09ZYHHTMK?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0F1F6WD1P",
+    "name": "DCA ADJZ2055i",
+    "price": 50.69,
+    "rating": 4.5,
+    "reviews_count": 272,
+    "reason": "One of the cheapest kits on the page: a brushless hammer drill with a 2.0Ah battery, a charger, 28 bits, a flexible shaft and a bag, and a 2-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B0F1F6WD1P?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B01DR90MM6",
+    "name": "DEWALT DCD996B",
+    "price": 209.0,
+    "rating": 4.7,
+    "reviews_count": 7248,
+    "reason": "DEWALT's flagship 20V hammer drill and the best seller here by review count: brushless, three speeds, a carbide-insert ratcheting chuck and a three-mode LED. Bare tool with a 3-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B01DR90MM6?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GV42NW1K",
+    "name": "GoYwato ID01",
+    "reason": "A no-name kit whose headline numbers don't add up. The Dong Cheng kit costs the same, comes with two batteries, and is rated 4.6.",
+    "amazon_url": "https://www.amazon.com/dp/B0GV42NW1K?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B09ZYHHTMK",
   "best_budget": "B0F1F6WD1P",

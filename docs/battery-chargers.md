@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/battery-chargers.html
 Data (JSON): https://toolboxtop10.com/battery-chargers.json  
 Data (CSV): https://toolboxtop10.com/battery-chargers.csv
 
+## Quick answer
+
+Our top pick is the NOCO GENIUS5 at $69.95, rated 4.6 stars from 21,588 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [NOCO GENIUS5](https://www.amazon.com/dp/B07W8KJH44?tag=toolboxtop10-20&linkCode=ll1), $69.95, 4.6 stars (21,588 reviews). The all-rounder: 5 amps is enough to charge a flat car battery overnight and gentle enough to maintain one all winter. It handles lead-acid and lithium, 6V and 12V, and adjusts for temperature.
+- Best Budget: [NOCO GENIUS1](https://www.amazon.com/dp/B07W46BX31?tag=toolboxtop10-20&linkCode=ll1), $29.95, 4.4 stars (64,612 reviews). The best-selling and most-reviewed charger here: a small 1-amp maintainer for keeping a stored car, motorcycle, mower or boat battery topped up, lithium included.
+- Money No Object: [CTEK MXS 5.0](https://www.amazon.com/dp/B00CD44RQO?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.7 stars (6,921 reviews). A premium 8-step charger from CTEK with a reconditioning mode, built to charge marine, car and bike batteries in all conditions.
+- Skip: KASPARMP KP02. A cheap charger whose listing contradicts itself on which batteries it can maintain, the one job a maintainer has.
+
 A smart battery charger refills a flat battery and then holds it at full charge without overcharging. We ranked 10 best-sellers from NOCO, Battery Tender, Schumacher, CTEK and MOTOPOWER on rating, review volume and features (4 A or more charging, lithium support, a 5-year or longer warranty and 6V support). Pick the amps for the battery: small for bikes and mowers, bigger for cars and trucks.
 
 ## Ranking

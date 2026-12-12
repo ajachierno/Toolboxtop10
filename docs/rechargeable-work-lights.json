@@ -28,6 +28,40 @@
   "budget_cap_usd": 15,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the HOTLIGH 1200 lm at $33.99, rated 4.7 stars from 2,897 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CC51Q3K2",
+    "name": "HOTLIGH 1200 lm",
+    "price": 33.99,
+    "rating": 4.7,
+    "reviews_count": 2897,
+    "reason": "A machined-aluminum magnetic light with a 5,000 mAh USB-C battery, three light sources and a head that rotates 360° vertically and 180° sideways.",
+    "amazon_url": "https://www.amazon.com/dp/B0CC51Q3K2?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0DSQ5DYBR",
+    "name": "Klein Tools 56416",
+    "price": 59.98,
+    "rating": 4.5,
+    "reviews_count": 130,
+    "reason": "Klein's MODbox area light with FL1-rated output (1,000 lumens for 9 hours on high), a 360° head, a pivoting kickstand, magnets, hooks and USB-C charging.",
+    "amazon_url": "https://www.amazon.com/dp/B0DSQ5DYBR?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0C9MCCCS4",
+    "name": "DANCINGBOAR RLW008",
+    "reason": "A $16 solar light sold on numbers it can't physically reach. For real area light, the TRESDA 7000 lists a 100 W system and a 10,800 mAh battery that fit its brightness.",
+    "amazon_url": "https://www.amazon.com/dp/B0C9MCCCS4?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0CC51Q3K2",
   "best_budget": null,

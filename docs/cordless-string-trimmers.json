@@ -28,6 +28,50 @@
   "budget_cap_usd": 90,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the BLACK+DECKER LST136 at $159, rated 4.4 stars from 8,409 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00I2F51SG",
+    "name": "BLACK+DECKER LST136",
+    "price": 159.0,
+    "rating": 4.4,
+    "reviews_count": 8409,
+    "reason": "A 40V trimmer with a dial that trades power for runtime, auto feed and a telescoping pole that suits taller users.",
+    "amazon_url": "https://www.amazon.com/dp/B00I2F51SG?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B00HH4K4HQ",
+    "name": "BLACK+DECKER LST300",
+    "price": 79.0,
+    "rating": 4.4,
+    "reviews_count": 9784,
+    "reason": "A cheap, popular trimmer-edger with BLACK+DECKER's automatic feed spool, so you never bump for line, and a 2-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B00HH4K4HQ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B09RND55QM",
+    "name": "EGO ST1623T",
+    "price": 359.0,
+    "rating": 4.4,
+    "reviews_count": 2339,
+    "reason": "EGO's top trimmer: a 16-inch swath, LINE IQ that feeds line automatically as it senses wear, POWERLOAD winding and a carbon fiber shaft.",
+    "amazon_url": "https://www.amazon.com/dp/B09RND55QM?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0HCNKSC7X",
+    "name": "Houselife HL-DST30A-0DB",
+    "reason": "A DEWALT-battery knockoff sold as a 'professional-grade' 3-in-1 that runs thinner line than anything we rank and feeds line every time you start it.",
+    "amazon_url": "https://www.amazon.com/dp/B0HCNKSC7X?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00I2F51SG",
   "best_budget": "B00HH4K4HQ",

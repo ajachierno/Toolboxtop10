@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/hand-saws.html
 Data (JSON): https://toolboxtop10.com/hand-saws.json  
 Data (CSV): https://toolboxtop10.com/hand-saws.csv
 
+## Quick answer
+
+Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,027 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.7 stars (1,027 reviews). A 10-inch double-edge pull saw with induction-hardened SK5 teeth: a coarse 7-12 TPI rip edge and an 18 TPI crosscut edge. The blade swaps out with one screw.
+- Best Budget: [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.6 stars (5,250 reviews). IRWIN's coping saw: a flat-bar frame with a 5-1/2 inch throat and a 6-1/2 inch, 17-point high-speed steel blade for tight curves and coped trim joints.
+- Money No Object: [SUIZAN Ryoba 9.5 in](https://www.amazon.com/dp/B0D2QRLYBN?tag=toolboxtop10-20&linkCode=ll1), $42.80, 4.7 stars (346 reviews). A made-in-Japan 9.5-inch Ryoba with a 9 TPI rip edge and a 15 TPI crosscut edge on a 0.5 mm blade that leaves a 0.8 mm kerf. When the teeth wear, a replacement blade slides in and locks with one screw.
+- Skip: TOLCHENO 20 in 7 TPI. A long, thin-bladed saw whose listing sells its coarsest-on-the-page teeth as fine and precise.
+
 A hand saw is still the quickest way to make one cut without dragging out a power tool. We ranked 10 best-sellers from IRWIN, SUIZAN, JORGENSEN and value brands on rating, review volume and features (triple-ground teeth, double-edge blades and replaceable blades). The list mixes push-stroke Western saws for lumber with Japanese pull saws for joinery and flush trimming, plus a coping saw for curves, from about $9 to $43.
 
 ## Ranking

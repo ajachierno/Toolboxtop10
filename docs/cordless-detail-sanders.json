@@ -28,6 +28,40 @@
   "budget_cap_usd": 50,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the BLACK+DECKER BDCMS20C at $69.98, rated 4.6 stars from 2,486 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B06WLJH9TB",
+    "name": "BLACK+DECKER BDCMS20C",
+    "price": 69.98,
+    "rating": 4.6,
+    "reviews_count": 2486,
+    "reason": "The most-reviewed cordless detail sander, sold as a complete kit with a 1.5Ah battery and charger. It runs at 12,000 opm, has a 2-position grip, and includes a detail finger attachment for slats and tight gaps.",
+    "amazon_url": "https://www.amazon.com/dp/B06WLJH9TB?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07Z3M9BWD",
+    "name": "GALAX PRO 20V Detail Sander",
+    "price": 44.98,
+    "rating": 4.2,
+    "reviews_count": 556,
+    "reason": "The cheapest complete kit here: sander, 1.3Ah battery, charger and 20 sheets (60 to 120 grit) for $44.98. Fine for occasional furniture and trim work.",
+    "amazon_url": "https://www.amazon.com/dp/B07Z3M9BWD?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DSBNLPLP",
+    "name": "DEKOPRO Cordless Detail Sander",
+    "reason": "You can't tell from the listing whether it can run when it arrives. The package list includes a charger but no battery, while the product details list a battery pack but no charger.",
+    "amazon_url": "https://www.amazon.com/dp/B0DSBNLPLP?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B06WLJH9TB",
   "best_budget": "B07Z3M9BWD",

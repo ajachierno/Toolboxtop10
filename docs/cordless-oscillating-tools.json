@@ -29,6 +29,40 @@
   "budget_cap_usd": 70,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DCS356C1 at $155, rated 4.8 stars from 12,730 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B085B253MD",
+    "name": "DEWALT DCS356C1",
+    "price": 155.0,
+    "rating": 4.8,
+    "reviews_count": 12730,
+    "reason": "DEWALT's brushless DCS356 sold as a kit with one battery, a charger and blades. Three speed settings, a variable-speed trigger, an LED and DEWALT's quick-change accessory system that takes most brands' blades.",
+    "amazon_url": "https://www.amazon.com/dp/B085B253MD?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FW4VFSD1",
+    "name": "DEKOPRO DKPOMTA20VA2",
+    "price": 50.34,
+    "rating": 4.5,
+    "reviews_count": 63,
+    "reason": "A brushless 20V kit with a 4Ah battery, 25 accessories and a tool-free blade change for about $55. Its 3.2-degree swing sits between the common 2.8 and 4.0 degree tools.",
+    "amazon_url": "https://www.amazon.com/dp/B0FW4VFSD1?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DP6KPL4P",
+    "name": "GALAX PRO 98602-2",
+    "reason": "A cheap kit whose own listing can't agree on its battery voltage, and it carries the lowest star rating among the current top-40 cordless multi-tools. The AVID kit costs about $23 more and has close to 4,000 reviews at 4.5 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0DP6KPL4P?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B085B253MD",
   "best_budget": "B0FW4VFSD1",

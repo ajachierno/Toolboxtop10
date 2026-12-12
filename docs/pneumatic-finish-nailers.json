@@ -28,6 +28,50 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Metabo HPT NT65MA4 at $129, rated 4.7 stars from 2,295 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07M62L77L",
+    "name": "Metabo HPT NT65MA4",
+    "price": 129.0,
+    "rating": 4.7,
+    "reviews_count": 2295,
+    "reason": "The most-reviewed finish nailer here: a 15-gauge angled nailer for crown, door and window casing and chair rail, with an angled magazine that reaches into corners, a 360° exhaust and a 5-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B07M62L77L?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07ZWXHN38",
+    "name": "HBT HBT64P",
+    "price": 57.88,
+    "rating": 4.5,
+    "reviews_count": 340,
+    "reason": "A magnesium-housed 16-gauge with a flip switch between bump and sequential fire, tool-free depth and jam release, a spare no-mar tip and a case, for under $60.",
+    "amazon_url": "https://www.amazon.com/dp/B07ZWXHN38?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00JTYO2AW",
+    "name": "BOSTITCH BTFP72156",
+    "price": 203.97,
+    "rating": 4.6,
+    "reviews_count": 332,
+    "reason": "A pro 15-gauge kit with an integrated air blower to clear dust before you nail, a flip-out 16-inch on-center gauge for wall trim, Smart Point nose, Dial-A-Depth and a 7-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B00JTYO2AW?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B01JZ0NZX4",
+    "name": "NuMax SL31",
+    "reason": "A do-everything gun that's short on the one thing a finish nailer is for. For about the same money, the 3PLUS HT64SP drives 16-gauge nails to 2-1/2 inches.",
+    "amazon_url": "https://www.amazon.com/dp/B01JZ0NZX4?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07M62L77L",
   "best_budget": "B07ZWXHN38",

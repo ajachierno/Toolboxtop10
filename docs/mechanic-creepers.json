@@ -28,6 +28,50 @@
   "budget_cap_usd": 45,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DNA MOTORING TOOLS-00005 at $43.99, rated 4.4 stars from 1,461 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0856T9M1M",
+    "name": "DNA MOTORING TOOLS-00005",
+    "price": 43.99,
+    "rating": 4.4,
+    "reviews_count": 1461,
+    "reason": "A one-piece plastic creeper with a shoulder recess, padded headrest, two tool trays and big 3-inch casters that roll over cracks and cords.",
+    "amazon_url": "https://www.amazon.com/dp/B0856T9M1M?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0D886C5LJ",
+    "name": "Auto Dynasty ADTOOLS00005",
+    "price": 42.88,
+    "rating": 4.4,
+    "reviews_count": 326,
+    "reason": "A cheaper take on the one-piece plastic creeper with 3-inch casters and a 350 lb capacity.",
+    "amazon_url": "https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B01HZ6BRF8",
+    "name": "Lisle 99102",
+    "price": 105.55,
+    "rating": 4.8,
+    "reviews_count": 257,
+    "reason": "A pro creeper that sits just 7/8 inch off the floor, with a body shaped on many body types and pop-in replaceable rollers. It's the best-rated creeper here.",
+    "amazon_url": "https://www.amazon.com/dp/B01HZ6BRF8?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FXLFM1YS",
+    "name": "YQCQWL Rolling Creeper Mechanic Mat 2026",
+    "reason": "It's titled a 'Rolling Creeper', but the listing itself says it has no wheels: you push yourself along on a mat.",
+    "amazon_url": "https://www.amazon.com/dp/B0FXLFM1YS?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0856T9M1M",
   "best_budget": "B0D886C5LJ",

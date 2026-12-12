@@ -28,6 +28,50 @@
   "budget_cap_usd": 15,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,945 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B087BP39S5",
+    "name": "WORKPRO W023035",
+    "price": 25.99,
+    "rating": 4.5,
+    "reviews_count": 6945,
+    "reason": "A 6-in-1 gun that takes T50 staples and five other fastener types with no adjustment, a high/low power lever and a handle lock for storage.",
+    "amazon_url": "https://www.amazon.com/dp/B087BP39S5?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0C93X6XPH",
+    "name": "THINKWORK W6150",
+    "price": 9.99,
+    "rating": 4.2,
+    "reviews_count": 2044,
+    "reason": "A light-duty squeeze stapler for JT21 staples, with 1,600 staples in three sizes, a magnetic staple remover and a handle lock. The gun weighs about 5 oz.",
+    "amazon_url": "https://www.amazon.com/dp/B0C93X6XPH?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B017ROH41Y",
+    "name": "DEWALT DWHTTR510",
+    "price": 32.45,
+    "rating": 4.5,
+    "reviews_count": 1455,
+    "reason": "A die-cast aluminum multi-tacker with easy-squeeze action and an anti-jam magazine that takes T50 and TRA700 staples plus 18-gauge brads, with a 3-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B017ROH41Y?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B08D3YNTSF",
+    "name": "PHITRIC PTHT-010",
+    "reason": "A 4-in-1 kit that can't say how many staples you get. The YEAHOME 4-in-1 is $2 more with 4,000 staples and nearly five times the reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B08D3YNTSF?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B087BP39S5",
   "best_budget": "B0C93X6XPH",

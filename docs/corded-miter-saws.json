@@ -27,6 +27,50 @@
   "budget_cap_usd": 150,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,556 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00540JS7C",
+    "name": "DEWALT DWS780",
+    "price": 449.0,
+    "rating": 4.7,
+    "reviews_count": 2556,
+    "reason": "The contractor's standard: a 12-inch double-bevel slider that crosscuts a 2x14 and marks the cut with a shadow line that never needs calibrating.",
+    "amazon_url": "https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FBPB1MJ8",
+    "name": "Metabo HPT C10FCG2",
+    "price": 139.0,
+    "rating": 4.6,
+    "reviews_count": 777,
+    "reason": "Amazon's #1 power miter saw right now and the cheapest name-brand saw here: a light 10-inch chop saw with a 5-year warranty for $139.",
+    "amazon_url": "https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B073K99HWJ",
+    "name": "Makita LS1019L",
+    "price": 799.0,
+    "rating": 4.6,
+    "reviews_count": 475,
+    "reason": "Makita's 10-inch slider with a two-rail system that runs flush to a wall. It handles 6-5/8-inch nested crown, the same as a typical 12-inch saw.",
+    "amazon_url": "https://www.amazon.com/dp/B073K99HWJ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0F9KL8F96",
+    "name": "MarvTool JS-1017C3",
+    "reason": "The title sells it as a saw for metal, but it spins a 36-tooth blade at 5,000 rpm, and the listing can't agree with itself on which way it bevels or miters. For about $13 more, the Metabo HPT C10FCG2 has none of these problems.",
+    "amazon_url": "https://www.amazon.com/dp/B0F9KL8F96?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00540JS7C",
   "best_budget": "B0FBPB1MJ8",

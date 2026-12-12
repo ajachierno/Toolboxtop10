@@ -28,6 +28,50 @@
   "budget_cap_usd": 30,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 407 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FHX128X8",
+    "name": "Dremel 8150",
+    "price": 59.98,
+    "rating": 4.7,
+    "reviews_count": 407,
+    "reason": "Dremel's new 8V brushless rotary tool, #2 in Amazon's cordless rotary tool results. It charges over USB-C, has an LED at the nose and takes standard Dremel accessories.",
+    "amazon_url": "https://www.amazon.com/dp/B0FHX128X8?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08VHYX96W",
+    "name": "HARDELL Mini 3.7V",
+    "price": 26.99,
+    "rating": 4.3,
+    "reviews_count": 13377,
+    "reason": "The best-selling rotary tool here: a pen-size 3.7V tool with five speeds, an LED and 69 accessories for resin, 3D prints and crafts.",
+    "amazon_url": "https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B09SKFVSMZ",
+    "name": "Dremel 8240-5",
+    "price": 77.0,
+    "rating": 4.5,
+    "reviews_count": 2449,
+    "reason": "A real Dremel without the cord: 5,000 to 35,000 rpm on a 12V 2Ah battery, a wrench-free EZ Twist nose cap, a battery gauge and full compatibility with Dremel accessories and attachments.",
+    "amazon_url": "https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0D6V4NQ4P",
+    "name": "Esakoya 3.7V rotary",
+    "reason": "A pen-size clone with a listing that can't agree on its own speed. The HARDELL mini is about $8 more, with more reviews and its limits stated honestly.",
+    "amazon_url": "https://www.amazon.com/dp/B0D6V4NQ4P?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0FHX128X8",
   "best_budget": "B08VHYX96W",

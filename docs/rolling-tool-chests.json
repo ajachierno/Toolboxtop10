@@ -29,6 +29,40 @@
   "budget_cap_usd": 200,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,572 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CSQYFQ5C",
+    "name": "Keter 259676",
+    "price": 118.99,
+    "rating": 4.6,
+    "reviews_count": 1572,
+    "reason": "The budget answer to PACKOUT. A rolling cart, toolbox, and clear-lid parts organizer that latch together, for under $90.",
+    "amazon_url": "https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0CX16FF1D",
+    "name": "WORKPRO W009068A",
+    "price": 799.99,
+    "rating": 4.2,
+    "reviews_count": 59,
+    "reason": "The whole garage in one unit. A 62 in workbench with a wood top, seven drawers, two locking doors, and a built-in power strip — the money-no-object shop centerpiece.",
+    "amazon_url": "https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0H1HDZ998",
+    "name": "Garvee 5-Drawer",
+    "reason": "The rolling chest we'd skip. Its own listing can't agree on how many drawers it has, it gives no real model number or load rating, and it costs more than better-rated five-drawer chests on this page.",
+    "amazon_url": "https://www.amazon.com/dp/B0H1HDZ998?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0CSQYFQ5C",
   "best_budget": null,

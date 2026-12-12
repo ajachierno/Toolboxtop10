@@ -28,6 +28,40 @@
   "budget_cap_usd": 25,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 491 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07HNRQF2Z",
+    "name": "Bora 571550",
+    "price": 165.98,
+    "rating": 4.7,
+    "reviews_count": 491,
+    "reason": "A four-clamp parallel set with 3.5-inch wide padded jaws that spread pressure evenly, a passive lock that holds the jaw while you tighten, and reversible jaws for spreading.",
+    "amazon_url": "https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0875RW1Y6",
+    "name": "WORKPRO W001413AR",
+    "price": 21.99,
+    "rating": 4.7,
+    "reviews_count": 5875,
+    "reason": "Two 12-inch trigger clamps that convert to spreaders with a red button, with nylon bodies on hardened steel bars and non-marring pads.",
+    "amazon_url": "https://www.amazon.com/dp/B0875RW1Y6?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CY899V9V",
+    "name": "Generic 1",
+    "reason": "Five tiny clamps with nothing on the listing to tell you what they can hold. The WORKPRO pair costs more but lists 150 lbs and has 5,795 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B0CY899V9V?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07HNRQF2Z",
   "best_budget": "B0875RW1Y6",

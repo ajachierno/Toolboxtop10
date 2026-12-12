@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-impact-drivers.html
 Data (JSON): https://toolboxtop10.com/cordless-impact-drivers.json  
 Data (CSV): https://toolboxtop10.com/cordless-impact-drivers.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,857 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCF787D1](https://www.amazon.com/dp/B0BV17VLYG?tag=toolboxtop10-20&linkCode=ll1), $98.99, 4.8 stars (1,857 reviews). The one to buy if you're starting fresh. Brushless DEWALT power, 4.8 stars, and it comes with a battery and charger so you can work the day it arrives.
+- Best Budget: [AVID POWER Impact Kit](https://www.amazon.com/dp/B0FQNW74FL?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.4 stars (1,890 reviews). The value champ. A brushless, two-speed impact driver with the highest torque rating of the budget kits, a battery, charger, and sockets — all for around $40.
+- Money No Object: [DEWALT DCF870B](https://www.amazon.com/dp/B0DQYPZLMR?tag=toolboxtop10-20&linkCode=ll1), $167.99, 4.6 stars (941 reviews). The quiet one. A hydraulic impact driver trades the machine-gun rattle for a low hum — worth it if you drive fasteners indoors or near sleeping kids. Premium price, bare tool.
+- Skip: LAZYLAND 17V Brushless Screwdriver. The title says impact driver, but the listing's own item type is "17V Brushless Screwdriver" and nothing on the page describes an impact mechanism. If you're shopping for an impact driver, this isn't one.
+
 An impact driver is the tool you reach for when a drill starts to stall: it adds rotational hammer blows to power long screws, deck fasteners, and lag bolts with almost no arm strain, all through a quick-change 1/4-inch hex. DEWALT dominates this category on Amazon, so the list leans that way, but there are strong value picks too. One thing to watch, and the biggest gotcha here: many impact drivers sell as a bare tool (no battery), which is great if you already own a battery platform and a trap if you don't. Each pick below says which it is.
 
 ## Ranking

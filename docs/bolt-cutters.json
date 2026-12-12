@@ -28,6 +28,40 @@
   "budget_cap_usd": 25,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the RIDGID 14223 at $152.56, rated 4.7 stars from 162 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00140X8W2",
+    "name": "RIDGID 14223",
+    "price": 152.56,
+    "rating": 4.7,
+    "reviews_count": 162,
+    "reason": "A pro-grade 24-inch RIDGID with hardened alloy jaws, an internal cam that keeps blades aligned, and ratings for soft, medium and hard metal.",
+    "amazon_url": "https://www.amazon.com/dp/B00140X8W2?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B015W3BAW6",
+    "name": "WORKPRO W017004A",
+    "price": 16.5,
+    "rating": 4.4,
+    "reviews_count": 14657,
+    "reason": "The best-selling bolt cutter here: a 14-inch cutter with forged Cr-Mo jaws and rubber grips that handles wire, chain and small bolts for under $20.",
+    "amazon_url": "https://www.amazon.com/dp/B015W3BAW6?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0H4QQQBGH",
+    "name": "GRENPRO GRENPRO-071366",
+    "reason": "A 14-inch cutter marketed as ideal for padlocks, though its own listing limits it to 4 mm on hard steel.",
+    "amazon_url": "https://www.amazon.com/dp/B0H4QQQBGH?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00140X8W2",
   "best_budget": "B015W3BAW6",

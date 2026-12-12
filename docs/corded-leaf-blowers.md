@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/corded-leaf-blowers.html
 Data (JSON): https://toolboxtop10.com/corded-leaf-blowers.json  
 Data (CSV): https://toolboxtop10.com/corded-leaf-blowers.csv
 
+## Quick answer
+
+Our top pick is the BLACK+DECKER BV6000 at $99, rated 4.2 stars from 6,184 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [BLACK+DECKER BV6000](https://www.amazon.com/dp/B00FREQC10?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.2 stars (6,184 reviews). A 12-amp 3-in-1 with a metal fan that resists clogging when mulching, 250 mph air speed and two speeds. It ships with a reusable bag and two disposable bags you can tie off and throw away.
+- Best Budget: [Sun Joe SBJ601E](https://www.amazon.com/dp/B01BJ2YRPQ?tag=toolboxtop10-20&linkCode=ll1), $41.36, 4.4 stars (3,250 reviews). A light 10-amp blower with two speeds and a concentrator nozzle, for under $42. It's the cheapest pick here with a speed control.
+- Skip: Generic 3000W turbine. A no-name corded blower that claims 3,000 watts. A standard 15-amp, 120-volt household outlet tops out around 1,800 watts, so the headline number can't be true, and the listing also describes a lithium-ion battery on a corded tool.
+
 A corded leaf blower runs as long as the outlet does, weighs less than a battery model with the same airflow, and costs less. We ranked 10 best-sellers from WORX, BLACK+DECKER, Sun Joe and CRAFTSMAN on rating, review volume and features (400 CFM or more, a speed control, and a vacuum/mulcher mode). Compare CFM first: it says how much air moves, while MPH only says how fast. None of them comes with the outdoor extension cord you'll need.
 
 ## Ranking

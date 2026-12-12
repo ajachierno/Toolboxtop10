@@ -28,6 +28,40 @@
   "budget_cap_usd": 100,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DCK265D2 at $344.82, rated 4.4 stars from 419 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BZ3VDDBL",
+    "name": "DEWALT DCK265D2",
+    "price": 344.82,
+    "rating": 4.4,
+    "reviews_count": 419,
+    "reason": "A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.",
+    "amazon_url": "https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07MHML6K9",
+    "name": "RYOBI P225",
+    "price": 99.99,
+    "rating": 4.4,
+    "reviews_count": 366,
+    "reason": "A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.",
+    "amazon_url": "https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DKXD29PH",
+    "name": "MAXXT 8504+1901",
+    "reason": "A 2-in-1 screw gun and router whose listing contradicts itself on what's in the box, with the lowest rating of the guns we looked at.",
+    "amazon_url": "https://www.amazon.com/dp/B0DKXD29PH?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0BZ3VDDBL",
   "best_budget": "B07MHML6K9",

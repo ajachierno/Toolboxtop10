@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/corded-car-polishers.html
 Data (JSON): https://toolboxtop10.com/corded-car-polishers.json  
 Data (CSV): https://toolboxtop10.com/corded-car-polishers.csv
 
+## Quick answer
+
+Our top pick is the SPTA DAPSET-US at $102.44, rated 4.7 stars from 1,915 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1), $102.44, 4.7 stars (1,915 reviews). A complete beginner-friendly correction kit: a 6.5A dual-action polisher with electronic speed control and smooth start, eight pads in two sizes, coarse and fine compound, and a bag.
+- Best Budget: [WEN 10PMC](https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1), $31.50, 4.5 stars (3,443 reviews). A 10-inch waxer that covers big panels quickly, with three bonnets, a wash mitt and a storage case.
+- Money No Object: [Chemical Guys BUF503X](https://www.amazon.com/dp/B01BKT63XM?tag=toolboxtop10-20&linkCode=ll1), $214.99, 4.6 stars (6,425 reviews). A complete detailing kit: the TORQX 8 mm dual-action polisher plus the pads, polishes and compounds for compounding, polishing and finishing.
+- Skip: ZOTA P702. A budget buffer that can't decide what kind of polisher it is. For the same $50, the AOBEN is a real dual-action polisher with 1,711 reviews at 4.5 stars.
+
 A car polisher spreads wax in minutes and, with the right pads and compound, removes swirls and light scratches that hand polishing can't. We ranked 10 best-sellers on rating, review volume and features (dual-action motion, variable speed, a soft start and a 2-year-plus warranty). The type matters most: dual-action (random orbital) polishers are hard to damage paint with and suit beginners; rotary buffers cut faster but can burn paint in inexperienced hands. Simple orbital waxers just apply and buff wax. They run from about $27 for WEN's 6-inch waxer to $215 for Chemical Guys' TORQX kit.
 
 ## Ranking

@@ -28,6 +28,50 @@
   "budget_cap_usd": 70,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DCP580B at $154.99, rated 4.7 stars from 4,660 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B01FHOWQQO",
+    "name": "DEWALT DCP580B",
+    "price": 154.99,
+    "rating": 4.7,
+    "reviews_count": 4660,
+    "reason": "The best-seller of this group: 1,000+ sold last month, ten times any other planer here. A brushless motor drives 30,000 cuts per minute, the depth knob is calibrated in steps of about 0.01 mm, and a kickstand keeps the blades off the work between passes.",
+    "amazon_url": "https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0F2N4YGTM",
+    "name": "MtiolHig 20V Brushless Planer",
+    "price": 69.99,
+    "rating": 4.2,
+    "reviews_count": 299,
+    "reason": "The most-reviewed third-party planer here: a brushless 3-1/4 in planer that runs on DEWALT 20V batteries, for well under half the DCP580B's price. It has a dual-switch safety start and a 0 to 2 mm depth knob.",
+    "amazon_url": "https://www.amazon.com/dp/B0F2N4YGTM?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00NOVNV76",
+    "name": "Makita XPK01Z",
+    "price": 210.16,
+    "rating": 4.8,
+    "reviews_count": 1343,
+    "reason": "Makita's long-running 18V planer and, at 4.8 stars, the best rated of the well-reviewed planers here. A two-blade head with double-edge carbide blades gives a clean finish, and the click depth knob reads from 0 to 5/64 in.",
+    "amazon_url": "https://www.amazon.com/dp/B00NOVNV76?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0H5NYNPT1",
+    "name": "JEXUGK JEX-DB01",
+    "reason": "A kit on an unbranded battery that nothing else you own will use, and a listing that reads like it was pasted together from other products. The WEN 20653 kit costs about $28 more and comes from a brand with parts and a warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B0H5NYNPT1?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B01FHOWQQO",
   "best_budget": "B0F2N4YGTM",

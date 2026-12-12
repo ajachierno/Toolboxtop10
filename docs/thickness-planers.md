@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/thickness-planers.html
 Data (JSON): https://toolboxtop10.com/thickness-planers.json  
 Data (CSV): https://toolboxtop10.com/thickness-planers.csv
 
+## Quick answer
+
+Our top pick is the JET JWP-13BT at $934.99, rated 4.1 stars from 176 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [JET JWP-13BT](https://www.amazon.com/dp/B07QSCZR6D?tag=toolboxtop10-20&linkCode=ll1), $934.99, 4.1 stars (176 reviews). A premium benchtop planer with a helical head, two speeds, a cast iron bed and four-post head support to keep boards flat and reduce snipe.
+- Best Budget: [WEN PL1252](https://www.amazon.com/dp/B09486BBLJ?tag=toolboxtop10-20&linkCode=ll1), $296.12, 4.6 stars (529 reviews). A basic WEN planer with two reversible blades and a 12.5-inch width for boards up to 6 inches thick.
+- Skip: WOODERS PL13-15AB. The listing's power and blade claims don't add up, and it rates 4.1 stars on 66 reviews. The WEN PL1252 and CRAFTSMAN CMEW320 cost about the same with hundreds more reviews.
+
 A benchtop thickness planer turns rough or uneven boards into flat, parallel stock at the exact thickness you want. We ranked 10 best-sellers from DEWALT, WEN, CRAFTSMAN, JET, RIKON and Cutech on rating, review volume and features (a helical cutterhead, two feed speeds, snipe control and 13-inch capacity). The DEWALT DW735X is the long-running favorite; helical heads cost more but cut quieter and smoother.
 
 ## Ranking

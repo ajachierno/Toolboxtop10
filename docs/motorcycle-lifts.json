@@ -28,6 +28,50 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the OTC 1545 at $476, rated 4.5 stars from 925 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B000OCHCIW",
+    "name": "OTC 1545",
+    "price": 476.0,
+    "rating": 4.5,
+    "reviews_count": 925,
+    "reason": "The shop-grade jack: it slides under at 3.5 inches, lifts to 16.75, and has 17-inch skids for the biggest touring bikes. It has an automatic safety lock, locking casters, and two ratchet straps.",
+    "amazon_url": "https://www.amazon.com/dp/B000OCHCIW?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0C4KQGQ92",
+    "name": "VEVOR 1,100 lb Scissor Jack",
+    "price": 48.37,
+    "rating": 4.7,
+    "reviews_count": 1453,
+    "reason": "The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.",
+    "amazon_url": "https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B075HTDCJQ",
+    "name": "APlusLift MT1500X",
+    "price": 1589.0,
+    "rating": 4.6,
+    "reviews_count": 417,
+    "reason": "A full 48-inch-wide lift table that puts the bike at standing work height. It includes a service jack, traction tape, and residential liftgate delivery.",
+    "amazon_url": "https://www.amazon.com/dp/B075HTDCJQ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DCS4P8H7",
+    "name": "Goplus Hydraulic Jack",
+    "reason": "It's an ordinary 1,500 lb hydraulic jack sold under a 15,000 lb headline. The VEVOR hydraulic jack has the same lift range and real capacity, costs about $10 less, and has 80 times the reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B0DCS4P8H7?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B000OCHCIW",
   "best_budget": "B0C4KQGQ92",

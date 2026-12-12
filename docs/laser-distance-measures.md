@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/laser-distance-measures.html
 Data (JSON): https://toolboxtop10.com/laser-distance-measures.json  
 Data (CSV): https://toolboxtop10.com/laser-distance-measures.csv
 
+## Quick answer
+
+Our top pick is the MILESEEY D5 at $29.99, rated 4.5 stars from 9,867 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [MILESEEY D5](https://www.amazon.com/dp/B085NX87K3?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.5 stars (9,867 reviews). A budget laser measure with an electronic angle sensor, 229 ft range and ±1/16 inch accuracy, rated IP54 with a 2-year assurance.
+- Best Budget: [RockSeed S2](https://www.amazon.com/dp/B0FPLD3LL7?tag=toolboxtop10-20&linkCode=ll1), $20.38, 4.4 stars (22,852 reviews). Tied for the best seller and the most-reviewed laser measure here: 165 ft range, ±1/16 inch, two bubble levels, area and volume modes, IP54, for about $24.
+- Money No Object: [Bosch GLM400C](https://www.amazon.com/dp/B07L8LWXZB?tag=toolboxtop10-20&linkCode=ll1), $265.34, 4.5 stars (585 reviews). Bosch's outdoor meter uses a 5-megapixel zoom viewfinder to find the dot at 400 ft, with Bluetooth to send measurements to your phone and a 360-degree inclinometer.
+- Skip: ACEGMET 229LMT-0902. The listing can't agree on how far the laser reaches, which is the main spec of a laser measure.
+
 A laser distance measure reads distance with a button press, then works out area, volume and height for you. We ranked 10 best-sellers from Bosch, Klein, MILESEEY, RockSeed, DTAPE and Fanttik on rating, review volume and features (±1/16 inch accuracy, 165 ft or more range, a green beam and angle or app functions). Even the cheap ones are accurate enough for most home projects.
 
 ## Ranking

@@ -28,6 +28,50 @@
   "budget_cap_usd": 40,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the NOCO GENIUS5 at $69.95, rated 4.6 stars from 21,588 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07W8KJH44",
+    "name": "NOCO GENIUS5",
+    "price": 69.95,
+    "rating": 4.6,
+    "reviews_count": 21588,
+    "reason": "The all-rounder: 5 amps is enough to charge a flat car battery overnight and gentle enough to maintain one all winter. It handles lead-acid and lithium, 6V and 12V, and adjusts for temperature.",
+    "amazon_url": "https://www.amazon.com/dp/B07W8KJH44?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07W46BX31",
+    "name": "NOCO GENIUS1",
+    "price": 29.95,
+    "rating": 4.4,
+    "reviews_count": 64612,
+    "reason": "The best-selling and most-reviewed charger here: a small 1-amp maintainer for keeping a stored car, motorcycle, mower or boat battery topped up, lithium included.",
+    "amazon_url": "https://www.amazon.com/dp/B07W46BX31?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00CD44RQO",
+    "name": "CTEK MXS 5.0",
+    "price": 99.99,
+    "rating": 4.7,
+    "reviews_count": 6921,
+    "reason": "A premium 8-step charger from CTEK with a reconditioning mode, built to charge marine, car and bike batteries in all conditions.",
+    "amazon_url": "https://www.amazon.com/dp/B00CD44RQO?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GTZ4CQWN",
+    "name": "KASPARMP KP02",
+    "reason": "A cheap charger whose listing contradicts itself on which batteries it can maintain, the one job a maintainer has.",
+    "amazon_url": "https://www.amazon.com/dp/B0GTZ4CQWN?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07W8KJH44",
   "best_budget": "B07W46BX31",

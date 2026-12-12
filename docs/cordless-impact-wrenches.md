@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-impact-wrenches.html
 Data (JSON): https://toolboxtop10.com/cordless-impact-wrenches.json  
 Data (CSV): https://toolboxtop10.com/cordless-impact-wrenches.csv
 
+## Quick answer
+
+Our top pick is the DEWALT DCF900P1 at $252.65, rated 4.8 stars from 2,839 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [DEWALT DCF900P1](https://www.amazon.com/dp/B0B9T821KC?tag=toolboxtop10-20&linkCode=ll1), $252.65, 4.8 stars (2,839 reviews). The strongest wrench on this list, sold as a complete kit. 1,400 ft-lbs of breakaway torque breaks loose truck lug nuts and seized hardware that the budget wrenches just hammer on.
+- Best Budget: [Robustrue RT800B](https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1), $69.97, 4.5 stars (1,459 reviews). A light, complete kit at about $90: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.
+- Money No Object: [Milwaukee 2967-20](https://www.amazon.com/dp/B0CLF1DHHW?tag=toolboxtop10-20&linkCode=ll1), $277.77, 4.7 stars (1,987 reviews). Milwaukee's full-size high-torque wrench for anyone on the M18 platform. 4-mode drive control, an all-metal drivetrain, and 1,800+ reviews at 4.7 stars.
+- Skip: CloudDream Ratchet-7. A $19 unbranded wrench whose listing can't agree with itself on how many speeds it has or even what tool it is, sold to run on batteries from a brand that doesn't make or warranty it.
+
 These are the best-selling cordless impact wrenches on Amazon right now, scored on rating, review volume, and a few features that matter on this tool: a complete kit, a hog ring anvil for quick socket changes, and selectable speed modes. The list splits into two camps: DEWALT and Milwaukee tools with up to 1,400 ft-lbs of breakaway torque, and $70-100 kits that include batteries but lock you into their own battery. Torque figures on the budget listings are the maker's own claims, not independent tests.
 
 ## Ranking

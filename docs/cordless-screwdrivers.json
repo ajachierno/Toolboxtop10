@@ -28,6 +28,50 @@
   "budget_cap_usd": 30,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SKIL SD5619-02 at $44.99, rated 4.6 stars from 1,970 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CGLPL4PS",
+    "name": "SKIL SD5619-02",
+    "price": 44.99,
+    "rating": 4.6,
+    "reviews_count": 1970,
+    "reason": "The screwdriver here with every feature we score: a head that pivots and locks at 0, 22.5 and 45 degrees, three torque settings, an LED, USB-C charging and 28 bits in a case.",
+    "amazon_url": "https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B09PFCX8Q1",
+    "name": "Amazon Basics ASD2401-01",
+    "price": 30.0,
+    "rating": 4.4,
+    "reviews_count": 4917,
+    "reason": "A slim stick screwdriver made by SKIL under the Amazon Basics name, with three torque settings, an LED and nine bits for about $30. Slim enough to reach into cabinets.",
+    "amazon_url": "https://www.amazon.com/dp/B09PFCX8Q1?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00BYFN9FI",
+    "name": "Milwaukee 2101-22",
+    "price": 155.97,
+    "rating": 4.7,
+    "reviews_count": 690,
+    "reason": "Milwaukee's M4 screwdriver kit with two batteries, rated 4.7 stars and selling 1,000+ a month. The Amazon listing gives almost no specs, so check Milwaukee's site for torque and clutch details before buying.",
+    "amazon_url": "https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B09RZCQXYK",
+    "name": "MQFORU TY002",
+    "reason": "A budget kit whose listing can't keep its own name or numbers straight. The Amazon Basics by SKIL driver costs about $10 more, comes from a known maker and has three torque settings.",
+    "amazon_url": "https://www.amazon.com/dp/B09RZCQXYK?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0CGLPL4PS",
   "best_budget": "B09PFCX8Q1",

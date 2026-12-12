@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/wood-lathes.html
 Data (JSON): https://toolboxtop10.com/wood-lathes.json  
 Data (CSV): https://toolboxtop10.com/wood-lathes.csv
 
+## Quick answer
+
+Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [JET JWL-1221VS](https://www.amazon.com/dp/B00BGBVJCU?tag=toolboxtop10-20&linkCode=ll1), $989.99, 4.4 stars (666 reviews). The most-reviewed serious lathe here: 1 HP, electronic variable speed down to 60 RPM, smooth forward-to-reverse, a digital speed readout and 24 indexing positions.
+- Best Budget: [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1), $208.12, 4.3 stars (272 reviews). A small variable-speed lathe for pens, small bowls, cups and chess pieces, with a soft-start motor.
+- Money No Object: [JET JWL-1640EVS](https://www.amazon.com/dp/B01CYS58VQ?tag=toolboxtop10-20&linkCode=ll1), $2,999.00, 4.6 stars (91 reviews). The biggest lathe here: a 377 lb, 1-1/2 HP machine with a 16-inch swing, speed down to 40 RPM, reverse and 36 indexing positions.
+- Skip: Jojoka akU-eQEh-WKxfwBQf-murQo9rb5bc. It advertises a 14-inch swing, but its slowest speed is 1,040 RPM, far too fast for a blank that size. Rated 5.0 stars.
+
 A wood lathe spins the wood while you shape it with handheld tools, for bowls, pens, spindles and table legs. We ranked 10 best-sellers from JET, WEN, VEVOR and ArtyMaster on rating, review volume and features (electronic variable speed, cast iron construction and spindle indexing). Match the swing to what you'll turn, and check the slowest speed before buying for bowls.
 
 ## Ranking

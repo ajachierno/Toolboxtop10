@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/cordless-chainsaws.html
 Data (JSON): https://toolboxtop10.com/cordless-chainsaws.json  
 Data (CSV): https://toolboxtop10.com/cordless-chainsaws.csv
 
+## Quick answer
+
+Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,229 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Greenworks 20312](https://www.amazon.com/dp/B00DRBBRU6?tag=toolboxtop10-20&linkCode=ll1), $179.99, 4.4 stars (6,229 reviews). The most-reviewed saw here with its own review count (6,229): a 16-inch brushless Greenworks with a 4.0Ah battery and automatic oiler.
+- Best Budget: [SEESII M12 Studio](https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1), $84.54, 4.5 stars (17,705 reviews). A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 17,705 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.
+- Money No Object: [Husqvarna Power Axe 350i](https://www.amazon.com/dp/B0CFBJPPQ5?tag=toolboxtop10-20&linkCode=ll1), $479.00, 4.3 stars (418 reviews). Husqvarna's 18-inch battery saw with an X-Cut chain, tool-less tensioning and a brushless motor, which Husqvarna says out-cuts similar gas saws.
+- Skip: TEEANEES WS12-Y2. A 12-inch saw sold as a full kit for under $50 whose listing can't agree with itself on chain speed and never says what voltage its batteries are.
+
 A cordless chainsaw starts with a trigger, needs no gas or pull cord, and is quiet enough for the neighbors. We ranked 10 best-sellers from EGO, Greenworks, DEWALT, CRAFTSMAN, WORX, BLACK+DECKER, Husqvarna and SEESII on rating, review volume and features (a 14-inch or longer bar, a battery in the box, a brushless motor, tool-free tensioning and auto oiling). For mini pruning saws, see our mini chainsaw page.
 
 ## Ranking

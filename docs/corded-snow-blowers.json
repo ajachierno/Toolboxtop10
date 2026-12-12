@@ -29,6 +29,40 @@
   "budget_cap_usd": 140,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Westinghouse WSnow22 at $249, rated 4.3 stars from 232 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0D686D5JS",
+    "name": "Westinghouse WSnow22",
+    "price": 249.0,
+    "rating": 4.3,
+    "reviews_count": 232,
+    "reason": "The bigger WSnow20: 2 in wider, 3 in deeper and rated for 840 lb of snow a minute. Worth the extra $69 if your storms regularly top 10 in.",
+    "amazon_url": "https://www.amazon.com/dp/B0D686D5JS?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CJDPDZHJ",
+    "name": "WEN 5670",
+    "price": 139.71,
+    "rating": 4.4,
+    "reviews_count": 183,
+    "reason": "Rated 4.4 stars, a tenth below the WSnow20, and one of the cheapest 20 in models. Same path as the WSnow20 for $40 less.",
+    "amazon_url": "https://www.amazon.com/dp/B0CJDPDZHJ?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0HHRWMMSG",
+    "name": "STEELITE AZDG850",
+    "reason": "The first line of the listing describes a corded lawn mower, and the page never says what the auger is made of. For $10 more the Westinghouse WSnow20 lists a steel auger and a 2-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B0HHRWMMSG?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0D686D5JS",
   "best_budget": "B0CJDPDZHJ",

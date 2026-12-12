@@ -28,6 +28,40 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DCW210P1 at $187.99, rated 4.6 stars from 485 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07JY2MWLF",
+    "name": "DEWALT DCW210P1",
+    "price": 187.99,
+    "rating": 4.6,
+    "reviews_count": 485,
+    "reason": "The most complete package on this list. It's the same brushless DCW210B tool below, but sold with a 5.0Ah battery and charger so it's ready to sand out of the box. The variable-speed dial runs 8,000 to 12,000 OPM, and the sander attaches directly to a DEWALT dust collector or the included locking dust bag.",
+    "amazon_url": "https://www.amazon.com/dp/B07JY2MWLF?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0D17S7D1B",
+    "name": "AVID POWER 20V ROS",
+    "price": 49.99,
+    "rating": 4.4,
+    "reviews_count": 654,
+    "reason": "The budget pick, and the cheapest complete kit on this list. It comes with a 20V 2.0Ah battery, a charger, and 30 sandpapers across three grits, so there's nothing else to buy. Six speed settings from 7,000 to 11,000 RPM cover most light sanding jobs around the house.",
+    "amazon_url": "https://www.amazon.com/dp/B0D17S7D1B?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GL1SZTMM",
+    "name": "Siloon N/A",
+    "reason": "This listing leans on a name that's designed to be mistaken for DeWalt, and its headline spec is physically out of step with every real brand on this list. Buy a named-brand bare tool instead — the RYOBI P411 costs about the same and its numbers are honest.",
+    "amazon_url": "https://www.amazon.com/dp/B0GL1SZTMM?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07JY2MWLF",
   "best_budget": "B0D17S7D1B",

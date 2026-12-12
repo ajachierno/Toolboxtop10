@@ -27,6 +27,40 @@
   "budget_cap_usd": 30,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SKIL SR232301 at $34, rated 4.5 stars from 7,180 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07FDL1TW5",
+    "name": "SKIL SR232301",
+    "price": 34.0,
+    "rating": 4.5,
+    "reviews_count": 7180,
+    "reason": "By far the best-selling detail sander: a 4-in-1 with three tool-free attachments for corners, edges and contours, a micro-filter dust box, a 1-1/4-inch vacuum port and 12 sheets in the box.",
+    "amazon_url": "https://www.amazon.com/dp/B07FDL1TW5?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B000EUH4TG",
+    "name": "WEN 6301",
+    "price": 18.11,
+    "rating": 4.6,
+    "reviews_count": 5774,
+    "reason": "One of the cheapest detail sanders here and one of the best rated: a 2 lb sander with a 3.75 x 5.5-inch hook-and-loop pad, an angled tip and a dust port.",
+    "amazon_url": "https://www.amazon.com/dp/B000EUH4TG?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GZWD9BQY",
+    "name": "DEKOPRO DKPDDSA018C2",
+    "reason": "A budget mouse sander that sells well but rates worst. For 61 cents less, the GALAX has 4.5 stars and 20 sheets.",
+    "amazon_url": "https://www.amazon.com/dp/B0GZWD9BQY?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07FDL1TW5",
   "best_budget": "B000EUH4TG",

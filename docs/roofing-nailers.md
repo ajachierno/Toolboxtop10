@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/roofing-nailers.html
 Data (JSON): https://toolboxtop10.com/roofing-nailers.json  
 Data (CSV): https://toolboxtop10.com/roofing-nailers.csv
 
+## Quick answer
+
+Our top pick is the BOSTITCH RN46-1 at $199, rated 4.6 stars from 2,471 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [BOSTITCH RN46-1](https://www.amazon.com/dp/B0000AMK5F?tag=toolboxtop10-20&linkCode=ll1), $199.00, 4.6 stars (2,471 reviews). The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,471 reviews.
+- Best Budget: [HBT HBCN45P](https://www.amazon.com/dp/B07BHRCX9M?tag=toolboxtop10-20&linkCode=ll1), $103.48, 4.5 stars (233 reviews). A magnesium-bodied budget nailer with a selectable trigger, tool-free depth and a shingle guide, rated 4.5 stars.
+- Money No Object: [DEWALT DCN45RND1](https://www.amazon.com/dp/B088Y413MP?tag=toolboxtop10-20&linkCode=ll1), $374.90, 4.4 stars (221 reviews). DEWALT's cordless roofing nailer kit, with no compressor or hose to drag across the roof. The listing gives almost no detail.
+- Skip: UPWOOD CN55. A coil nailer built for pallets and fencing that shows up in roofing searches, with an exaggerated speed claim.
+
 A coil roofing nailer drives shingle nails fast and to a consistent depth, which matters for a roof that keeps water out. We ranked 10 best-sellers from BOSTITCH, Metabo HPT, DEWALT, WEN and value brands on rating, review volume and features (depth adjustment, a selectable trigger, a shingle guide, dry-fire lockout and carbide nose inserts).
 
 ## Ranking

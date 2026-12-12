@@ -28,6 +28,50 @@
   "budget_cap_usd": 13,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Klein Tools D5072 at $29.98, rated 4.8 stars from 211 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CVMFY8PM",
+    "name": "Klein Tools D5072",
+    "price": 29.98,
+    "rating": 4.8,
+    "reviews_count": 211,
+    "reason": "The two-wrench pro pick. The 6 and 10-inch pairing covers most jobs, with the same extra-capacity jaws, smooth adjusting knurl, and dipped handles as the 3-piece — the highest-rated set on the list. Buy this if you don't need the 8-inch.",
+    "amazon_url": "https://www.amazon.com/dp/B0CVMFY8PM?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08L6WJ5SM",
+    "name": "Amazon Basics 6-Inch",
+    "price": 9.4,
+    "rating": 4.5,
+    "reviews_count": 5214,
+    "reason": "The cheap single done right. A drop-forged 6-inch with a wide jaw, soft grip, and SAE/metric scales for under ten dollars — more features than most budget singles, in the compact size that lives in a kitchen drawer or glovebox.",
+    "amazon_url": "https://www.amazon.com/dp/B08L6WJ5SM?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0CYHLQ7FW",
+    "name": "Klein Tools D5073",
+    "price": 39.98,
+    "rating": 4.7,
+    "reviews_count": 270,
+    "reason": "The pro set. Klein's extra-capacity jaws open wider than a normal wrench of the same length, so a compact 8-inch grips a nut you'd otherwise need a 10 for — a real advantage in tight spaces. Dipped handles, laser SAE/metric marks, forged alloy steel.",
+    "amazon_url": "https://www.amazon.com/dp/B0CYHLQ7FW?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GPVVLXDY",
+    "name": "WORKPRO 9-in-1 Mini",
+    "reason": "The one to skip if you want a real wrench. Cramming nine functions into a 4-inch body makes a novelty, not a tool that turns a stuck nut — and it costs more than a proper full-size wrench.",
+    "amazon_url": "https://www.amazon.com/dp/B0GPVVLXDY?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0CVMFY8PM",
   "best_budget": "B08L6WJ5SM",

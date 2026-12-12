@@ -28,6 +28,50 @@
   "budget_cap_usd": 160,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Milwaukee 2892-22CT at $259, rated 4.6 stars from 1,013 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07JND2WZ9",
+    "name": "Milwaukee 2892-22CT",
+    "price": 259.0,
+    "rating": 4.6,
+    "reviews_count": 1013,
+    "reason": "Milwaukee's compact brushless M18 pair: a 1/2-inch drill/driver and a 1/4-inch impact driver with two 2Ah batteries, a charger that also takes M12 packs, and a carrying case.",
+    "amazon_url": "https://www.amazon.com/dp/B07JND2WZ9?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0F91652KM",
+    "name": "Greenworks CK321",
+    "price": 119.99,
+    "rating": 4.5,
+    "reviews_count": 248,
+    "reason": "A brushless kit with a 400 in-lb drill and a 1,950 in-lb impact driver, plus two batteries that also work as USB-C power banks.",
+    "amazon_url": "https://www.amazon.com/dp/B0F91652KM?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0FKKKVN7M",
+    "name": "DEWALT DCK250QQ2",
+    "price": 320.81,
+    "rating": 4.8,
+    "reviews_count": 226,
+    "reason": "DEWALT's strongest 20V pair here: the brushless DCD806 hammer drill, which DEWALT calls its most powerful 20V MAX hammer drill, and the 1,825 in-lb DCF845 impact driver, with two 4Ah POWERPACK batteries.",
+    "amazon_url": "https://www.amazon.com/dp/B0FKKKVN7M?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DZN2DPRK",
+    "name": "MICWELL MW-XHDW-ZH",
+    "reason": "It's sold as a combo kit but includes no battery or charger, and claims more impact torque than DEWALT's own impact driver.",
+    "amazon_url": "https://www.amazon.com/dp/B0DZN2DPRK?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B07JND2WZ9",
   "best_budget": "B0F91652KM",

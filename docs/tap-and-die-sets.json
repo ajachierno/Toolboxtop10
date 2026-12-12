@@ -28,6 +28,50 @@
   "budget_cap_usd": 45,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the GEARWRENCH 3887 at $169, rated 4.7 stars from 4,662 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B000HBDW48",
+    "name": "GEARWRENCH 3887",
+    "price": 169.0,
+    "rating": 4.7,
+    "reviews_count": 4662,
+    "reason": "The best-rated set here at 4.7 stars: ratcheting T-handles that wind taps and dies with a 5-degree swing, and a Twist Lock guide that keeps dies centered so threads start straight.",
+    "amazon_url": "https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B00NY5K9P4",
+    "name": "Hi-Spec 39-piece",
+    "price": 29.99,
+    "rating": 4.4,
+    "reviews_count": 1141,
+    "reason": "A compact SAE and metric set with plug and taper taps and a 16-blade pitch gauge, for about $30.",
+    "amazon_url": "https://www.amazon.com/dp/B00NY5K9P4?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0C338LLFC",
+    "name": "toolant 127-piece",
+    "price": 189.99,
+    "rating": 4.5,
+    "reviews_count": 836,
+    "reason": "A big ratcheting set that includes the correct drill bit for each tap, in a drawer case, so you don't hunt for tap drill sizes.",
+    "amazon_url": "https://www.amazon.com/dp/B0C338LLFC?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FXXHGB87",
+    "name": "KJE 86-piece",
+    "reason": "A titanium-coated set that claims high-speed steel in its bullets while its spec table also lists bearing steel, with the lowest rating of the sets we looked at.",
+    "amazon_url": "https://www.amazon.com/dp/B0FXXHGB87?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B000HBDW48",
   "best_budget": "B00NY5K9P4",

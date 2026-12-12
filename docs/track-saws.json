@@ -28,6 +28,50 @@
   "budget_cap_usd": 140,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Makita SP6000J1 at $589, rated 4.6 stars from 1,290 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00CHN6L74",
+    "name": "Makita SP6000J1",
+    "price": 589.0,
+    "rating": 4.6,
+    "reviews_count": 1290,
+    "reason": "A complete pro kit: Makita's 12-amp plunge saw with variable speed, a 55-inch guide rail and a stackable case, so you can start cutting out of the box.",
+    "amazon_url": "https://www.amazon.com/dp/B00CHN6L74?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07T4CZP31",
+    "name": "Evolution R185CCSX",
+    "price": 135.0,
+    "rating": 4.3,
+    "reviews_count": 325,
+    "reason": "A budget kit with a 40-inch track and a multi-material blade that cuts wood, plastic and metal without a blade change.",
+    "amazon_url": "https://www.amazon.com/dp/B07T4CZP31?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0897YPSF8",
+    "name": "Festool TS 55 FEQ",
+    "price": 818.0,
+    "rating": 4.8,
+    "reviews_count": 479,
+    "reason": "The track saw others are measured against: Festool's TS 55 with a 55-inch rail and a splinter guard for clean edges on both sides.",
+    "amazon_url": "https://www.amazon.com/dp/B0897YPSF8?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GKJBJ3RS",
+    "name": "VEVOR M1Y-4ZTH-160",
+    "reason": "It's called a track saw kit, but the listing tells you to buy VEVOR's track separately, and it's rated 3.8 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0GKJBJ3RS?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00CHN6L74",
   "best_budget": "B07T4CZP31",

@@ -28,6 +28,40 @@
   "budget_cap_usd": 30,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 742 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B08NTW1613",
+    "name": "Bosch HSBIM9",
+    "price": 47.49,
+    "rating": 4.4,
+    "reviews_count": 742,
+    "reason": "A compact name-brand starter kit: six 8% cobalt bi-metal hole saws, two SpinLOCK universal arbors that fit any brand's saws, a pilot bit and a case.",
+    "amazon_url": "https://www.amazon.com/dp/B08NTW1613?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08JCHY2DM",
+    "name": "KATA 25-piece",
+    "price": 21.99,
+    "rating": 4.3,
+    "reviews_count": 3814,
+    "reason": "The best-selling hole saw kit on Amazon: saws from 3/4 to 6 in for recessed lights, speakers and drywall, in a case. It's carbon steel, so it's for wood, drywall and plastic, not metal.",
+    "amazon_url": "https://www.amazon.com/dp/B08JCHY2DM?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B086D57RPK",
+    "name": "PETUOL 22-piece",
+    "reason": "The title calls it a \"Metal Hole Saw Kit\", but the listing's own bullets say the saws are carbon steel, not suitable for hard metal, and meant for softwood, plastic, drywall and thin PVC.",
+    "amazon_url": "https://www.amazon.com/dp/B086D57RPK?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B08NTW1613",
   "best_budget": "B08JCHY2DM",

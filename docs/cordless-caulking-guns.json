@@ -28,6 +28,50 @@
   "budget_cap_usd": 70,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SEESII CG120 at $65.99, rated 4.4 stars from 734 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FR9BCKVQ",
+    "name": "SEESII CG120",
+    "price": 65.99,
+    "rating": 4.4,
+    "reviews_count": 734,
+    "reason": "SEESII's brushless version, with stepless speed instead of four steps, a ring-shaped LED around the nozzle and a drip-proof plunger. It shares its review count with the CG100.",
+    "amazon_url": "https://www.amazon.com/dp/B0FR9BCKVQ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0C4GH9Y2P",
+    "name": "Uaoaii CZ100",
+    "price": 63.99,
+    "rating": 4.4,
+    "reviews_count": 562,
+    "reason": "A kit with two batteries, four speeds, anti-drip and an LED aimed at the nozzle, at one of the lowest prices for a battery kit here.",
+    "amazon_url": "https://www.amazon.com/dp/B0C4GH9Y2P?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B01J6KTBI6",
+    "name": "DEWALT DCE560B",
+    "price": 209.98,
+    "rating": 4.5,
+    "reviews_count": 1830,
+    "reason": "The most-reviewed cordless caulk gun here: a variable speed trigger plus a dial that sets the minimum and maximum flow, anti-drip, an LED and quick-change trays for different cartridge sizes.",
+    "amazon_url": "https://www.amazon.com/dp/B01J6KTBI6?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FY31P9KN",
+    "name": "byczone Ccg-2000",
+    "reason": "A DEWALT-battery caulk gun that claims 800 kg of thrust and has the lowest rating of the guns we looked at, 3.7 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0FY31P9KN?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0FR9BCKVQ",
   "best_budget": "B0C4GH9Y2P",

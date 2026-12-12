@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/air-die-grinders.html
 Data (JSON): https://toolboxtop10.com/air-die-grinders.json  
 Data (CSV): https://toolboxtop10.com/air-die-grinders.csv
 
+## Quick answer
+
+Our top pick is the Chicago Pneumatic CP875 at $67.98, rated 4.7 stars from 1,025 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Chicago Pneumatic CP875](https://www.amazon.com/dp/B0002SRORM?tag=toolboxtop10-20&linkCode=ll1), $67.98, 4.7 stars (1,025 reviews). A short right-angle grinder: 4.88 in long, 0.99 lb, 22,500 rpm from a 0.3 hp motor, with a safety throttle and a built-in air regulator.
+- Best Budget: [Ingersoll Rand 3107G](https://www.amazon.com/dp/B000VZC9PI?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.6 stars (1,765 reviews). The straight version of Ingersoll Rand's best-seller: 27,000 rpm from a 0.33 hp motor in a 1 lb body, with a self-locking throttle.
+- Skip: YoShin CU1-FHL-6RO642. The same idea as the TOOLPEAK kit (a 20,000 rpm angle grinder with 22 roll-lock discs) at about the same price, but rated 3.8 stars against TOOLPEAK's 4.6, with a power figure that makes no sense.
+
 An air die grinder runs 18,000 to 27,000 rpm off shop air for as long as your compressor keeps up, in a body that weighs about a pound. We ranked 10 best-sellers from Ingersoll Rand, Chicago Pneumatic, AIRCAT, WORKPRO, TOOLPEAK and NEIKO on rating, review volume and features (a safety throttle, a speed regulator, rear exhaust and a spindle lock). The list mixes right-angle and straight models, from under $20 to $165.
 
 ## Ranking

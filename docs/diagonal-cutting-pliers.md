@@ -8,6 +8,14 @@ Web page: https://toolboxtop10.com/diagonal-cutting-pliers.html
 Data (JSON): https://toolboxtop10.com/diagonal-cutting-pliers.json  
 Data (CSV): https://toolboxtop10.com/diagonal-cutting-pliers.csv
 
+## Quick answer
+
+Our top pick is the KNIPEX 74 22 200 at $41.99, rated 4.8 stars from 1,747 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [KNIPEX 74 22 200](https://www.amazon.com/dp/B005EXOBKI?tag=toolboxtop10-20&linkCode=ll1), $41.99, 4.8 stars (1,747 reviews). KNIPEX's 8-inch high-leverage cutter with a 12-degree angled head for hand clearance, edges induction hardened to about 64 HRC that cut piano wire, and comfort handles. KNIPEX says it needs 20% less effort than a standard cutter of the same length.
+- Best Budget: [CRAFTSMAN CMHT81647](https://www.amazon.com/dp/B08PFKBW7F?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.8 stars (1,379 reviews). A 7-inch drop-forged side cutter with induction-hardened edges, bi-material grips and a corrosion-resistant finish, for under $10.
+- Skip: BOENFU BF-22. The title calls it heavy duty, but this is a light spring-loaded flush cutter aimed at crafts, floral wire and zip ties. For electrical work, the Klein D275-5 is the honest version of the same tool, and any of the standard cutters above handles thicker wire.
+
 We ranked 10 of Amazon's best-selling diagonal cutting pliers (side cutters, or dikes) on star rating, review volume and the features that change how they cut: a high-leverage joint, hardened edges, a comfort grip and a flush-cut blade. They run from a $9.98 CRAFTSMAN to the $41.15 KNIPEX 74 22 200, and include standard 6- to 8-inch cutters, a 9-inch ironworkers' pair and a 5-inch flush cutter. Mixed pliers sets and needle-nose pliers have their own pages.
 
 ## Ranking

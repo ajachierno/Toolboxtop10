@@ -29,6 +29,40 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the DEWALT DCD777D1 at $99, rated 4.8 stars from 2,538 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0C3TGRLLM",
+    "name": "DEWALT DCD777D1",
+    "price": 99.0,
+    "rating": 4.8,
+    "reviews_count": 2538,
+    "reason": "The upgrade pick. Brushless motor, LED, and a bigger 2.0Ah battery on the same DEWALT platform — worth it if you want longer runtime and tool life.",
+    "amazon_url": "https://www.amazon.com/dp/B0C3TGRLLM?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DFXLWYQ9",
+    "name": "PULITUO 20V",
+    "price": 35.97,
+    "rating": 4.5,
+    "reviews_count": 2028,
+    "reason": "Two batteries in the box for under $40, plus two speeds and an LED. Basic build, but a lot of kit for the money.",
+    "amazon_url": "https://www.amazon.com/dp/B0DFXLWYQ9?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0G4QS4RK4",
+    "name": "JH Steady 21V Kit",
+    "reason": "The lowest-ranked drill we found — and the listing itself is the reason. Skip it.",
+    "amazon_url": "https://www.amazon.com/dp/B0G4QS4RK4?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0C3TGRLLM",
   "best_budget": "B0DFXLWYQ9",

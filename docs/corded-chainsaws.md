@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/corded-chainsaws.html
 Data (JSON): https://toolboxtop10.com/corded-chainsaws.json  
 Data (CSV): https://toolboxtop10.com/corded-chainsaws.csv
 
+## Quick answer
+
+Our top pick is the Oregon CS1500 at $133, rated 4.4 stars from 9,430 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Oregon CS1500](https://www.amazon.com/dp/B00OIZ1XHW?tag=toolboxtop10-20&linkCode=ll1), $133.00, 4.4 stars (9,430 reviews). The most-reviewed saw on this page and the only one that sharpens its own chain. Pull the PowerSharp lever for 3 to 5 seconds and the chain is back in shape without a file.
+- Best Budget: [WEN CP1518](https://www.amazon.com/dp/B0FCZRMWYF?tag=toolboxtop10-20&linkCode=ll1), $72.00, 4.1 stars (137 reviews). The WEN CP1216's bigger sibling: an 18-inch bar and a 15 A motor with the same tensioning, oiling and kickback brake, for about $2 more.
+- Money No Object: [Makita UC4051A](https://www.amazon.com/dp/B00YFTA84U?tag=toolboxtop10-20&linkCode=ll1), $335.27, 4.6 stars (861 reviews). The highest-rated saw here at 4.6 stars. Makita adds a soft-start trigger and a current limiter that cuts power before the motor burns out under load.
+- Skip: KAKEI KR-405AZ. A 16-inch saw that sells wrench-only chain tensioning as an upgrade and lists power ratings that don't agree, for more money than an 18-inch WEN with tool-free tensioning.
+
 A corded chainsaw starts with a trigger, never needs a charge or a gas mix, and costs less than a battery saw of the same size. We ranked 10 best-sellers from Oregon, CRAFTSMAN, BLACK+DECKER, WEN, SENIX and Makita on rating, review volume and features (an 18-inch bar, a 15 A motor, tool-free chain tensioning and automatic oiling). For battery saws, see our cordless chainsaw page.
 
 ## Ranking

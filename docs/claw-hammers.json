@@ -28,6 +28,50 @@
   "budget_cap_usd": 15,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the JORGENSEN 20 oz Rip Claw at $23.99, rated 4.7 stars from 510 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BLYY27BF",
+    "name": "JORGENSEN 20 oz Rip Claw",
+    "price": 23.99,
+    "rating": 4.7,
+    "reviews_count": 510,
+    "reason": "The most feature-loaded hammer on the list for the money. One-piece forged steel, a magnetic nail starter, a shock-absorbing anti-slip grip, and a side nail puller notch — everything the pricier framing hammers have, at a mid-list price.",
+    "amazon_url": "https://www.amazon.com/dp/B0BLYY27BF?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08BJC7FZS",
+    "name": "Mr. Pen 8 oz Magnetic",
+    "price": 6.99,
+    "rating": 4.8,
+    "reviews_count": 10234,
+    "reason": "The best small hammer, and the best-seller of the bunch by review count. At 8 oz it's built for hanging pictures, tacking trim, and drawer-kit jobs — not framing. The magnetic head starts small nails and brads so you don't hit your fingers.",
+    "amazon_url": "https://www.amazon.com/dp/B08BJC7FZS?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00002N5NA",
+    "name": "ESTWING E3-16C",
+    "price": 31.79,
+    "rating": 4.9,
+    "reviews_count": 1824,
+    "reason": "The highest-rated hammer here, at 4.9 stars. Same one-piece forged steel and shock-reduction grip as the rip model, but with a curved claw that gives more leverage for pulling bent nails. A buy-it-once tool with a smooth face safe for finish work.",
+    "amazon_url": "https://www.amazon.com/dp/B00002N5NA?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0H5VNY7XP",
+    "name": "No-name 32 oz Adjustable",
+    "reason": "The one to skip. A 32 oz head is the wrong tool for driving nails, and the 'adjustable' rotating claw adds a moving joint to a tool that should be one solid piece.",
+    "amazon_url": "https://www.amazon.com/dp/B0H5VNY7XP?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0BLYY27BF",
   "best_budget": "B08BJC7FZS",

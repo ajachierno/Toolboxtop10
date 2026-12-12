@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/rolling-tool-carts.html
 Data (JSON): https://toolboxtop10.com/rolling-tool-carts.json  
 Data (CSV): https://toolboxtop10.com/rolling-tool-carts.csv
 
+## Quick answer
+
+Our top pick is the ELAFROS UDT252-2 at $109.99, rated 4.8 stars from 1,075 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [ELAFROS UDT252-2](https://www.amazon.com/dp/B09XB5Z5QT?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.8 stars (1,075 reviews). The best-rated cart here at 4.8 stars: a 550 lb polypropylene cart with four swivel casters (two lock), rubber-wrapped wheels and a storage compartment in the handle.
+- Best Budget: [Pelnuies 3-tier with drawer](https://www.amazon.com/dp/B0CS39GL1D?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.2 stars (186 reviews). The cheapest cart on the page: a cold-rolled steel 3-tier cart with a lockable sliding drawer, side hanging holes and two braking wheels, rated for 400 lbs.
+- Money No Object: [Rubbermaid Commercial FG452089BLA](https://www.amazon.com/dp/B00FZ318KS?tag=toolboxtop10-20&linkCode=ll1), $194.00, 4.7 stars (1,225 reviews). The commercial-grade cart you see in warehouses and schools: structural-foam shelves, molded-in holsters, hooks and a pipe-cutting V-notch, and replacement casters sold as parts. Made in Virginia.
+- Skip: XCX XR-814176C-LAN. A steel 3-tier cart that costs $41 more than the VEVOR 4-tier, which has a real lockable drawer. The title promises drawers the description never mentions.
+
 A tool cart is an open, rolling shelf unit you push to the job: plastic service carts with deep trays, steel mechanic carts with a locking drawer, and a few specialty carts. If you want a stack of drawers instead, see our rolling tool chests. We ranked 10 best-sellers on rating, review volume and features (locking casters, a lockable drawer, a rust-proof body, storage in the handle and places to hang tools). They run from about $50 for a steel 3-tier cart to $194 for a Rubbermaid commercial cart.
 
 ## Ranking

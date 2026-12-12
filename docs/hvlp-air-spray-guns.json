@@ -28,6 +28,50 @@
   "budget_cap_usd": 36,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the AEROPRO R500/A610 at $74.99, rated 4.5 stars from 1,222 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BMNWDL3X",
+    "name": "AEROPRO R500/A610",
+    "price": 74.99,
+    "rating": 4.5,
+    "reviews_count": 1222,
+    "reason": "An LVLP gun that runs on 3.0 to 3.9 CFM, so it works on smaller compressors, with three nozzles for basecoat, primer and high-build coatings, rated 4.5 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0BMNWDL3X?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08JGGDLYN",
+    "name": "Hotorda H-2000/H-827",
+    "price": 34.3,
+    "rating": 4.4,
+    "reviews_count": 1259,
+    "reason": "A full-size 1.4 mm gun and a small 0.8 mm touch-up gun with a locking regulator, for about $35.",
+    "amazon_url": "https://www.amazon.com/dp/B08JGGDLYN?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0CD1RNPWK",
+    "name": "InoKraft D1",
+    "price": 92.99,
+    "rating": 4.6,
+    "reviews_count": 1286,
+    "reason": "The best-selling gun here and tied for the best rating: an LVLP kit with regulators, oil-water separators and spare nozzles, plus marked scales and videos for first-time painters.",
+    "amazon_url": "https://www.amazon.com/dp/B0CD1RNPWK?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FWJSKZ5R",
+    "name": "SRQLNTT SRQ-001",
+    "reason": "A gun sold as HVLP whose air specs say 'low air volume' and match another brand's LVLP gun word for word.",
+    "amazon_url": "https://www.amazon.com/dp/B0FWJSKZ5R?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0BMNWDL3X",
   "best_budget": "B08JGGDLYN",

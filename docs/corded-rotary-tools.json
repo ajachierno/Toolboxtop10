@@ -28,6 +28,50 @@
   "budget_cap_usd": 25,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the PHALANX PDM-160D at $39.99, rated 4.6 stars from 129 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GTYM1QHG",
+    "name": "PHALANX PDM-160D",
+    "price": 39.99,
+    "rating": 4.6,
+    "reviews_count": 129,
+    "reason": "PHALANX's newer kit fixes the older one's wrench chuck with a keyless chuck, bumps the motor to 200 W and tops out at 38,000 rpm, the fastest here.",
+    "amazon_url": "https://www.amazon.com/dp/B0GTYM1QHG?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B003BYRFH8",
+    "name": "WEN 2305",
+    "price": 22.54,
+    "rating": 4.4,
+    "reviews_count": 17519,
+    "reason": "The most-reviewed rotary tool here and one of the cheapest: variable speed, a spindle lock, a flex shaft and 80 accessories for about $22.",
+    "amazon_url": "https://www.amazon.com/dp/B003BYRFH8?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B01M1SJNVU",
+    "name": "Dremel 4300-5/40",
+    "price": 98.99,
+    "rating": 4.7,
+    "reviews_count": 9297,
+    "reason": "Dremel's top corded tool: its most powerful motor with electronic feedback, a universal 3-jaw chuck that takes every Dremel shank size without changing collets, a pivoting LED light, ball bearings and replaceable brushes.",
+    "amazon_url": "https://www.amazon.com/dp/B01M1SJNVU?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0F4XS1WS1",
+    "name": "HARDELL DM12502SILHD-1",
+    "reason": "A hanging flex-shaft grinder sold on a power figure that doesn't fit the tool. At the same price, the Dremel 4000 is a proven rotary tool with real speed control.",
+    "amazon_url": "https://www.amazon.com/dp/B0F4XS1WS1?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0GTYM1QHG",
   "best_budget": "B003BYRFH8",

@@ -28,6 +28,50 @@
   "budget_cap_usd": 45,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the WEN 6530 at $42.44, rated 4.5 stars from 8,010 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00OW5AJTG",
+    "name": "WEN 6530",
+    "price": 42.44,
+    "rating": 4.5,
+    "reviews_count": 8010,
+    "reason": "The best-selling and most-reviewed planer here: a 6A, 3-1/4-inch planer with 16 depth stops to 1/8 inch, a rabbeting guide for rabbets up to 1 inch, a kickstand, a dust bag and a 2-year warranty, for about $43.",
+    "amazon_url": "https://www.amazon.com/dp/B00OW5AJTG?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B079FBDPF4",
+    "name": "WEN 6528",
+    "price": 31.35,
+    "rating": 4.5,
+    "reviews_count": 2284,
+    "reason": "The cheapest and lightest planer here: a 4.3 lb, 2-3/8-inch planer for edges, doors and small trim, with a kickstand and onboard wrench storage.",
+    "amazon_url": "https://www.amazon.com/dp/B079FBDPF4?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0033WSK5O",
+    "name": "Makita KP0800K",
+    "price": 202.16,
+    "rating": 4.7,
+    "reviews_count": 823,
+    "reason": "The highest-rated planer here: a 17,000 rpm two-blade cutter head, a spring-loaded stand, an easy blade-setting system, a guide rule and a tool case.",
+    "amazon_url": "https://www.amazon.com/dp/B0033WSK5O?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0G3FNMLG2",
+    "name": "Masitke 191",
+    "reason": "A $65 planer that costs more than the WEN 6530 and can't agree on its own size. Buy the WEN.",
+    "amazon_url": "https://www.amazon.com/dp/B0G3FNMLG2?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00OW5AJTG",
   "best_budget": "B079FBDPF4",

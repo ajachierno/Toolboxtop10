@@ -28,6 +28,50 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the BLACK+DECKER LHT2220 at $99, rated 4.7 stars from 7,428 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00602J27E",
+    "name": "BLACK+DECKER LHT2220",
+    "price": 99.0,
+    "rating": 4.7,
+    "reviews_count": 7428,
+    "reason": "The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,428 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B00602J27E?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DQPB23MB",
+    "name": "DocSmart HT02-B",
+    "price": 59.98,
+    "rating": 4.5,
+    "reviews_count": 1358,
+    "reason": "A brushless budget trimmer with two batteries the seller says give 120 minutes combined.",
+    "amazon_url": "https://www.amazon.com/dp/B0DQPB23MB?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0BRXK7NT2",
+    "name": "EGO HT2601",
+    "price": 254.0,
+    "rating": 4.6,
+    "reviews_count": 2039,
+    "reason": "The most capable trimmer here: 26-inch dual-action blades that cut up to 1.2-inch branches, a carbon fiber rail with a lifetime warranty and up to 60 minutes per charge.",
+    "amazon_url": "https://www.amazon.com/dp/B0BRXK7NT2?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0H447WZYT",
+    "name": "Supleap LLJFXIN260602",
+    "reason": "A $20 handheld shear sold as a hedge trimmer, with no blade length or cutting capacity anywhere in the listing.",
+    "amazon_url": "https://www.amazon.com/dp/B0H447WZYT?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B00602J27E",
   "best_budget": "B0DQPB23MB",

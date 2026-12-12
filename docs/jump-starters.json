@@ -29,6 +29,50 @@
   "budget_cap_usd": 60,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the WOLFBOX MegaVolt24 at $107.99, rated 4.6 stars from 6,436 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CRRKRJ2S",
+    "name": "WOLFBOX MegaVolt24",
+    "price": 107.99,
+    "rating": 4.6,
+    "reviews_count": 6436,
+    "reason": "A large pack with an LCD status screen, a 65 W USB-C port that recharges it in 1.3 hours with the included charger, a one-touch boost, IP64 sealing and UL testing, rated for 10-liter engines.",
+    "amazon_url": "https://www.amazon.com/dp/B0CRRKRJ2S?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0C42Y5TPD",
+    "name": "S ZEVZO ET03",
+    "price": 53.99,
+    "rating": 4.6,
+    "reviews_count": 6903,
+    "reason": "A best-selling budget pack rated for engines as big as the GB70's for well under half the price, with a force-start button for 0-volt batteries, a 74 Wh power bank, a 500-lumen light and a 2-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B0C42Y5TPD?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B015TKSSB8",
+    "name": "NOCO GB150",
+    "price": 299.95,
+    "rating": 4.6,
+    "reviews_count": 13192,
+    "reason": "NOCO's heavy-duty pack for big diesels and fleets: rated for 9.0L gas and 7.0L diesel with up to 80 starts per charge, a 500-lumen light and the same IP65 spark-proof design.",
+    "amazon_url": "https://www.amazon.com/dp/B015TKSSB8?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FWR22FR7",
+    "name": "AIMAPOW A20",
+    "reason": "A small pack sold on a giant number. For about $13 more, the AstroAI S8 is a similar size and lists modest, believable ratings with a 2-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B0FWR22FR7?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B0CRRKRJ2S",
   "best_budget": "B0C42Y5TPD",

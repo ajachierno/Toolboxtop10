@@ -28,6 +28,50 @@
   "budget_cap_usd": 200,
   "method_url": "https://toolboxtop10.com/about.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Greenworks MO60L424 at $449.99, rated 4.4 stars from 703 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B09SY912MK",
+    "name": "Greenworks MO60L424",
+    "price": 449.99,
+    "rating": 4.4,
+    "reviews_count": 703,
+    "reason": "A full-size 21-inch self-propelled mower with a brushless motor, rear-wheel drive and two 4.0Ah batteries, for well under EGO's self-propelled price.",
+    "amazon_url": "https://www.amazon.com/dp/B09SY912MK?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GT4WP24L",
+    "name": "WORX WG733.1",
+    "price": 149.98,
+    "rating": 4.2,
+    "reviews_count": 120,
+    "reason": "A compact 14-inch WORX mower with a brushless motor, a 20V 5.0Ah battery and charger, and a deck that cuts close to fences and bed edges. It runs on WORX's PowerShare batteries.",
+    "amazon_url": "https://www.amazon.com/dp/B0GT4WP24L?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0CVSG63DG",
+    "name": "EGO LM2134SP-2",
+    "price": 879.99,
+    "rating": 4.4,
+    "reviews_count": 422,
+    "reason": "EGO's 800 Series self-propelled mower with two 6.0Ah batteries for up to 100 minutes of mowing and Touch Drive speed control.",
+    "amazon_url": "https://www.amazon.com/dp/B0CVSG63DG?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CXJ2XFP5",
+    "name": "Litheli EGT010172",
+    "reason": "The listing itself says it mows about 1,300 sq ft per charge, a tiny fraction of what the mowers we rank cover, and it's rated 3.7 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0CXJ2XFP5?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
  "picks": {
   "best_overall": "B09SY912MK",
   "best_budget": "B0GT4WP24L",

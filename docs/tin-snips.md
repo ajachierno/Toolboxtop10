@@ -8,6 +8,15 @@ Web page: https://toolboxtop10.com/tin-snips.html
 Data (JSON): https://toolboxtop10.com/tin-snips.json  
 Data (CSV): https://toolboxtop10.com/tin-snips.csv
 
+## Quick answer
+
+Our top pick is the Amazon Basics AMAS01 at $20.99, rated 4.6 stars from 3,646 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Amazon Basics AMAS01](https://www.amazon.com/dp/B07RWV2N8C?tag=toolboxtop10-20&linkCode=ll1), $20.99, 4.6 stars (3,646 reviews). A complete left, right and straight set rated for 18-gauge cold-rolled steel, for about the price of one name-brand snip.
+- Best Budget: [Crescent Wiss M3R](https://www.amazon.com/dp/B00002N5KQ?tag=toolboxtop10-20&linkCode=ll1), $12.97, 4.7 stars (8,255 reviews). The most-reviewed snip here and the classic yellow-handled straight cutter, with serrated molybdenum blades rated for 18-gauge cold-rolled steel and a latch you work with one hand.
+- Money No Object: [MIDWEST MWT-6510CO-NP](https://www.amazon.com/dp/B07YVRTM7L?tag=toolboxtop10-20&linkCode=ll1), $67.99, 4.6 stars (1,036 reviews). A pro offset set with hot drop-forged blades that cut 18-gauge steel all the way to the tip, so each stroke goes further. Offset handles keep your hand above the sheet.
+- Skip: XUDYVCO Aviation Tin Snips-00. It's sold as aviation snips, but the listing says it's not suitable for sheet thicker than 0.5 mm (26 gauge). Most aviation snips here cut 18 gauge.
+
 Aviation tin snips use compound leverage to cut sheet metal by hand. We ranked 10 best-sellers from Crescent Wiss, Midwest, STANLEY, CRAFTSMAN, HURRICANE and Amazon Basics on rating, review volume and features (a full left/right/straight set, an 18-gauge rating, a one-hand latch and a lifetime warranty). Start with a yellow straight-cut snip, then add red and green for curves.
 
 ## Ranking
