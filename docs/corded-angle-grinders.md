@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-angle-grinders.csv
 
 ## Quick answer
 
-Our top pick is the Makita 9557PBX1 at $124, rated 4.8 stars from 3,974 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Makita 9557PBX1 at $124, rated 4.8 stars from 3,974 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Makita 9557PBX1](https://www.amazon.com/dp/B0010DHFTK?tag=toolboxtop10-20&linkCode=ll1), $124.00, 4.8 stars (3,974 reviews). The one to buy if you want the whole package. It's the highest-rated grinder on the list at 4.8 stars, and it ships as a real kit: the tool, a diamond blade, five grinding wheels, both a grinding and a cut-off guard, and a case. Labyrinth-sealed motor and a metal gear housing back up the price.
 - Best Budget: [AVID POWER AG589](https://www.amazon.com/dp/B07P5D6M4V?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.5 stars (6,325 reviews). The value pick, and the best-selling grinder on the list at 800+ a month. About $46 gets you a 7.5-amp tool plus two cutting wheels, two grinding wheels, and a flap disc, so you can cut and grind the day it arrives. It's a DIY-grade tool, not a jobsite one, and reviewers say to keep the spare carbon brushes handy.

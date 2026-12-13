@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-impact-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the CRAFTSMAN CMEF901 at $129, rated 4.6 stars from 723 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the CRAFTSMAN CMEF901 at $129, rated 4.6 stars from 723 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [CRAFTSMAN CMEF901](https://www.amazon.com/dp/B07QH3MBQ2?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.6 stars (723 reviews). The best corded impact wrench you can buy new right now. 450 ft-lbs from a wall outlet, a hog-ring anvil, a variable-speed trigger, and 723 reviews at 4.6 stars. It costs more than the off-brand 7.5-amp wrenches, and the brand and track record are what you're paying for.
 - Best Budget: [Eastvolt 800W](https://www.amazon.com/dp/B08K9MRX8Q?tag=toolboxtop10-20&linkCode=ll1), $42.99, 4.2 stars (1,228 reviews). The value pick: a genuine 7.5-amp corded impact wrench for about $43, rated for 450 ft-lbs, with 1,200 reviews behind it. It plugs into the wall and breaks loose lug nuts for a third of the CRAFTSMAN's price.

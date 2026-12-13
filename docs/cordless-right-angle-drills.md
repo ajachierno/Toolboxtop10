@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-right-angle-drills.csv
 
 ## Quick answer
 
-Our top pick is the RYOBI PSBRA02B at $92.44, rated 4.7 stars from 661 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the RYOBI PSBRA02B at $92.44, rated 4.7 stars from 661 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [RYOBI PSBRA02B](https://www.amazon.com/dp/B08XF7BWQ4?tag=toolboxtop10-20&linkCode=ll1), $92.44, 4.7 stars (661 reviews). A brushless RYOBI right-angle drill with 350 in-lb of torque, rated 4.7 stars, for RYOBI ONE+ owners.
 - Best Budget: [ADOTOCAM ZJ-001Z](https://www.amazon.com/dp/B0GF7RLJ23?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.8 stars (84 reviews). A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.8 stars on 84 reviews.

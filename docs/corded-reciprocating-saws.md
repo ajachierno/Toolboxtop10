@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-reciprocating-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE305 at $127.62, rated 4.8 stars from 3,938 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the DEWALT DWE305 at $127.62, rated 4.8 stars from 3,938 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [DEWALT DWE305](https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1), $127.62, 4.8 stars (3,938 reviews). The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.8 stars. If price is no object and you want a demolition workhorse, this is it.
 - Best Budget: [SKIL 9206-02](https://www.amazon.com/dp/B008J1GNEO?tag=toolboxtop10-20&linkCode=ll1), $54.99, 4.6 stars (1,946 reviews). The value pick — a genuine 7.5-amp corded recip with variable speed and a tool-free blade change for around $55, backed by nearly 2,000 reviews. Everything a homeowner needs to demo and prune, nothing they don't.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/narrow-crown-staplers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH SX1838K at $129.82, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the BOSTITCH SX1838K at $129.82, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1), $129.82, 4.7 stars (838 reviews). An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.
 - Best Budget: [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1), $41.79, 4.7 stars (326 reviews). WEN's 2-in-1 brad nailer and stapler with a depth wheel and a fastener gauge, in a case.
@@ -29,9 +29,9 @@ A narrow crown stapler drives 1/4-inch crown staples that hold thin panels and t
 | 5 | [3PLUS H9040SP](https://www.amazon.com/dp/B015W10UAG?tag=toolboxtop10-20&linkCode=ll1) | $38.88 | 4.6 | 364 | 84 |  |
 | 6 | [WORKPRO W181004A](https://www.amazon.com/dp/B08TBM7RCS?tag=toolboxtop10-20&linkCode=ll1) | $38.69 | 4.5 | 1765 | 80 |  |
 | 7 | [Freeman PST9040Q](https://www.amazon.com/dp/B00VVFD99W?tag=toolboxtop10-20&linkCode=ll1) | $71.59 | 4.7 | 134 | 80 |  |
-| 8 | [RYOBI P361](https://www.amazon.com/dp/B0BHX4WVGX?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.5 | 365 | 76 |  |
-| 9 | [Senco LS61H1P](https://www.amazon.com/dp/B0CZVCLB1T?tag=toolboxtop10-20&linkCode=ll1) | $124.43 | 4.8 | 17 | 76 |  |
-| 10 | [CRAFTSMAN CMCN618NB](https://www.amazon.com/dp/B09NC1KX2R?tag=toolboxtop10-20&linkCode=ll1) | $112.89 | 4.3 | 95 | 74 |  |
+| 8 | [RYOBI P361](https://www.amazon.com/dp/B0BHX4WVGX?tag=toolboxtop10-20&linkCode=ll1) | $134.99 | 4.5 | 365 | 76 |  |
+| 9 | [Senco LS61H1P](https://www.amazon.com/dp/B0CZVCLB1T?tag=toolboxtop10-20&linkCode=ll1) | $123.76 | 4.8 | 17 | 76 |  |
+| 10 | [CRAFTSMAN CMCN618NB](https://www.amazon.com/dp/B09NC1KX2R?tag=toolboxtop10-20&linkCode=ll1) | $128.70 | 4.3 | 95 | 74 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -214,7 +214,7 @@ Review: https://toolboxtop10.com/narrow-crown-staplers.html#B00VVFD99W
 
 RYOBI ONE+ 18V Cordless AirStrike 18-Gauge Narrow Crown Stapler (P361)
 
-Price $129.99, 4.5 stars from 365 Amazon reviews, score 76. 100+/mo.
+Price $134.99, 4.5 stars from 365 Amazon reviews, score 76. 100+/mo.
 
 RYOBI's cordless AirStrike stapler for ONE+ owners. This is an international listing with almost no detail.
 
@@ -239,7 +239,7 @@ Review: https://toolboxtop10.com/narrow-crown-staplers.html#B0BHX4WVGX
 
 SENCO LS61H1P 18-Gauge 1/4 in Crown Pneumatic Finish Stapler, 1-1/2 in
 
-Price $124.43, 4.8 stars from 17 Amazon reviews, score 76. 50+/mo.
+Price $123.76, 4.8 stars from 17 Amazon reviews, score 76. 50+/mo.
 
 Senco's current 18-gauge finish stapler: oil-free, with a selectable trigger, tool-free depth adjustment and a 360-degree exhaust, sold by Amazon with a case.
 
@@ -253,7 +253,7 @@ Pros:
 
 Cons:
 
-- $124.43, more than most staplers here
+- $123.76, more than most staplers here
 - No dry-fire lockout listed
 
 Specs: fasteners: 18 ga, 1/4 in crown, up to 1-1/2 in; power: Pneumatic; trigger: Selectable (contact or sequential); extras: Oil-free, tool-free depth, 360° exhaust, case
@@ -265,7 +265,7 @@ Review: https://toolboxtop10.com/narrow-crown-staplers.html#B0CZVCLB1T
 
 CRAFTSMAN V20 Cordless 18 Gauge Narrow Crown Stapler, Tool Only (CMCN618NB)
 
-Price $112.89, 4.3 stars from 95 Amazon reviews, score 74.
+Price $128.70, 4.3 stars from 95 Amazon reviews, score 74.
 
 A cordless narrow crown stapler with no hose or compressor, up to 425 staples per charge and LED work lights.
 
@@ -327,6 +327,7 @@ Pneumatic staplers are lighter and cheaper but need a compressor. Cordless ones 
 
 ## What changed
 
+- 2026-12-13: Prices re-checked on 9 of 11 listings. Biggest price moves: the CRAFTSMAN CMCN618NB rose from $112.89 to $128.70.
 - 2026-12-12: Replaced the Senco 1W0002N, which has dropped out of Amazon's top stapler results, with Senco's current LS61H1P ($124.43). The CRAFTSMAN CMCN618NB dropped from $128.70 to $112.89.
 - 2026-12-11: Prices re-checked on 9 of 11 listings. Biggest price moves: the CRAFTSMAN CMCN618NB rose from $117.84 to $128.70.
 - 2026-12-10: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the CRAFTSMAN CMCN618NB dropped from $128.70 to $117.84.

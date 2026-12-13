@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/multitools.csv
 
 ## Quick answer
 
-Our top pick is the Leatherman Wingman (831426) at $49.95, rated 4.7 stars from 10,068 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Leatherman Wingman (831426) at $49.95, rated 4.7 stars from 10,068 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Leatherman Wingman (831426)](https://www.amazon.com/dp/B005DI0XM4?tag=toolboxtop10-20&linkCode=ll1), $49.95, 4.7 stars (10,068 reviews). The best-selling Leatherman here and the cheapest way into a 25-year warranty: 14 tools, spring-action pliers and scissors, and every tool opens with one hand.
 - Best Budget: [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1), $21.97, 4.6 stars (13,455 reviews). A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.
@@ -32,7 +32,7 @@ A multi-tool folds pliers, a knife, screwdrivers and more into one pocket-size t
 | 7 | [Leatherman Skeletool CX (70101003)](https://www.amazon.com/dp/B000059GTH?tag=toolboxtop10-20&linkCode=ll1) | $79.95 | 4.6 | 3398 | 82 |  |
 | 8 | [SOG PP1001-CP](https://www.amazon.com/dp/B077LYXB6B?tag=toolboxtop10-20&linkCode=ll1) | $31.94 | 4.6 | 2089 | 82 |  |
 | 9 | [Gerber 30-001364N](https://www.amazon.com/dp/B07DD69QN3?tag=toolboxtop10-20&linkCode=ll1) | $37.96 | 4.6 | 23942 | 81 |  |
-| 10 | [Gerber 30-000469N](https://www.amazon.com/dp/B006M9NIDO?tag=toolboxtop10-20&linkCode=ll1) | $24.49 | 4.4 | 22380 | 81 |  |
+| 10 | [Gerber 30-000469N](https://www.amazon.com/dp/B006M9NIDO?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 22380 | 81 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -272,7 +272,7 @@ Review: https://toolboxtop10.com/multitools.html#B07DD69QN3
 
 Gerber Dime 12-in-1 Mini Multitool Pliers, Pocket Knife, Bottle Opener, Black
 
-Price $24.49, 4.4 stars from 22380 Amazon reviews, score 81. 5K+/mo.
+Price $34.99, 4.4 stars from 22380 Amazon reviews, score 81. 5K+/mo.
 
 A keychain-size multi-tool at 2.2 oz with spring-loaded pliers, scissors and tweezers, and 22,380 reviews.
 
@@ -334,6 +334,7 @@ Not in carry-on luggage in the US if it has a knife blade. Pack it in checked lu
 
 ## What changed
 
+- 2026-12-13: Prices re-checked on 11 of 11 listings. Biggest price moves: the Gerber 30-000469N rose from $24.49 to $34.99.
 - 2026-12-10: Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%.
 - 2026-12-09: Prices re-checked on 9 of 11 listings. Biggest price moves: the WETOLS WE-182 dropped from $38.99 to $23.95; the Gerber 30-000469N dropped from $34.99 to $24.49; the Mossy Oak MO19012 dropped from $27.97 to $21.99.
 - 2026-12-05: Prices re-checked on 10 of 11 listings. Biggest price moves: the Gerber 30-001364N rose from $31.12 to $40.76.

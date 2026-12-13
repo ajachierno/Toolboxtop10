@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-hedge-trimmers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER LHT2220 at $99, rated 4.7 stars from 7,428 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the BLACK+DECKER LHT2220 at $99, rated 4.7 stars from 7,428 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [BLACK+DECKER LHT2220](https://www.amazon.com/dp/B00602J27E?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.7 stars (7,428 reviews). The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,428 reviews.
 - Best Budget: [DocSmart HT02-B](https://www.amazon.com/dp/B0DQPB23MB?tag=toolboxtop10-20&linkCode=ll1), $59.98, 4.5 stars (1,358 reviews). A brushless budget trimmer with two batteries the seller says give 120 minutes combined.
-- Money No Object: [EGO HT2601](https://www.amazon.com/dp/B0BRXK7NT2?tag=toolboxtop10-20&linkCode=ll1), $254.00, 4.6 stars (2,039 reviews). The most capable trimmer here: 26-inch dual-action blades that cut up to 1.2-inch branches, a carbon fiber rail with a lifetime warranty and up to 60 minutes per charge.
+- Money No Object: [EGO HT2601](https://www.amazon.com/dp/B0BRXK7NT2?tag=toolboxtop10-20&linkCode=ll1), $279.00, 4.6 stars (2,039 reviews). The most capable trimmer here: 26-inch dual-action blades that cut up to 1.2-inch branches, a carbon fiber rail with a lifetime warranty and up to 60 minutes per charge.
 - Skip: Supleap LLJFXIN260602. A $20 handheld shear sold as a hedge trimmer, with no blade length or cutting capacity anywhere in the listing.
 
 A cordless hedge trimmer shapes shrubs and hedges with no cord to cut and no engine to start. We ranked 10 best-sellers from BLACK+DECKER, WORX, EGO, Greenworks, CRAFTSMAN and budget brands on rating, review volume and features (a 22-inch or longer blade, a battery in the box, 3/4-inch or bigger cut capacity and dual-action blades).
@@ -25,7 +25,7 @@ A cordless hedge trimmer shapes shrubs and hedges with no cord to cut and no eng
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [BLACK+DECKER LHT2220](https://www.amazon.com/dp/B00602J27E?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 7428 | 97 | Best Overall |
 | 2 | [KOMASTY kom-GYHT](https://www.amazon.com/dp/B0G64CMJJQ?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.7 | 568 | 97 |  |
-| 3 | [EGO HT2601](https://www.amazon.com/dp/B0BRXK7NT2?tag=toolboxtop10-20&linkCode=ll1) | $254.00 | 4.6 | 2039 | 96 | Money No Object |
+| 3 | [EGO HT2601](https://www.amazon.com/dp/B0BRXK7NT2?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.6 | 2039 | 96 | Money No Object |
 | 4 | [CRAFTSMAN CMCHT810C1](https://www.amazon.com/dp/B08T6BJ2HS?tag=toolboxtop10-20&linkCode=ll1) | $104.00 | 4.7 | 798 | 92 |  |
 | 5 | [WORX WG261](https://www.amazon.com/dp/B07MVLYF7L?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.6 | 6614 | 91 |  |
 | 6 | [Greenworks HT40L210-00](https://www.amazon.com/dp/B0FBRBVQF4?tag=toolboxtop10-20&linkCode=ll1) | $209.99 | 4.6 | 977 | 91 |  |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/cordless-hedge-trimmers.html#B0G64CMJJQ
 
 EGO POWER+ 26" Cordless Hedge Trimmer with 56V 2.5Ah Battery (HT2601)
 
-Price $254.00, 4.6 stars from 2039 Amazon reviews, score 96. 200+/mo.
+Price $279.00, 4.6 stars from 2039 Amazon reviews, score 96. 200+/mo.
 
 The most capable trimmer here: 26-inch dual-action blades that cut up to 1.2-inch branches, a carbon fiber rail with a lifetime warranty and up to 60 minutes per charge.
 
@@ -333,6 +333,7 @@ Wipe off sap and spray a lubricant after each use. Sharp, clean blades cut clean
 
 ## What changed
 
+- 2026-12-13: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO HT2601 rose from $254 to $279.
 - 2026-12-11: Prices re-checked on 10 of 11 listings. Biggest price moves: the BLACK+DECKER LHT2220 rose from $79 to $99.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the Greenworks HT2002 rose from $85 to $129.99; the BLACK+DECKER LHT2220 dropped from $99 to $79; the WORX WG261 rose from $68.75 to $79.99.
 - 2026-12-05: Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER LHT2220 rose from $79 to $99.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-pole-saws.csv
 
 ## Quick answer
 
-Our top pick is the Supstable S5 Sky at $122.99, rated 4.3 stars from 5,922 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Supstable S5 Sky at $122.99, rated 4.3 stars from 5,922 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1), $122.99, 4.3 stars (5,922 reviews). A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
 - Best Budget: [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1), $89.98, 4.4 stars (5,892 reviews). A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
@@ -27,7 +27,7 @@ A cordless pole saw cuts branches high in a tree from the ground, no ladder need
 | 2 | [TIETOC MNCS-168](https://www.amazon.com/dp/B0H7RW5VKS?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.4 | 20851 | 89 |  |
 | 3 | [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1) | $89.98 | 4.4 | 5892 | 89 | Best Budget |
 | 4 | [WORX WG323](https://www.amazon.com/dp/B075MZ7Y6K?tag=toolboxtop10-20&linkCode=ll1) | $123.48 | 4.4 | 4523 | 86 |  |
-| 5 | [CRAFTSMAN CMCCSP20M1](https://www.amazon.com/dp/B07KMPXLWR?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.4 | 3087 | 86 |  |
+| 5 | [CRAFTSMAN CMCCSP20M1](https://www.amazon.com/dp/B07KMPXLWR?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.4 | 3087 | 86 |  |
 | 6 | [EGO PS1001](https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1) | $389.00 | 4.5 | 407 | 86 | Money No Object |
 | 7 | [SEESII P8 Ace](https://www.amazon.com/dp/B0C5L18PKM?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 4290 | 85 |  |
 | 8 | [Greenworks PS40B210](https://www.amazon.com/dp/B07M9YC1CZ?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.5 | 2567 | 84 |  |
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B075MZ7Y6K
 
 CRAFTSMAN V20 Cordless Pole Saw, 14-Foot Reach, 4.0Ah Battery (CMCCSP20M1)
 
-Price $179.00, 4.4 stars from 3087 Amazon reviews, score 86. 300+/mo.
+Price $169.00, 4.4 stars from 3087 Amazon reviews, score 86. 300+/mo.
 
 A CRAFTSMAN pole saw with a big 4.0Ah battery for up to 325 cuts per charge, up to 14 feet of reach and an angled head.
 

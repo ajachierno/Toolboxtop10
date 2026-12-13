@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-car-polishers.csv
 
 ## Quick answer
 
-Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 665 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 665 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1), $63.15, 4.4 stars (665 reviews). A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.
 - Money No Object: [Milwaukee 2684-20](https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1), $245.00, 4.4 stars (386 reviews). A pro-grade 15 mm long-throw random orbital: an 8-speed dial plus variable trigger, electronic feedback that holds speed under load, and a lock-on switch for long sessions.
@@ -27,7 +27,7 @@ A cordless polisher does the same waxing and swirl removal as a corded one witho
 | 3 | [VERVEWAVE WT8633](https://www.amazon.com/dp/B0DC69VJJL?tag=toolboxtop10-20&linkCode=ll1) | $72.98 | 4.6 | 434 | 87 |  |
 | 4 | [BATOCA S3 (B02PO37)](https://www.amazon.com/dp/B08SJXDZBZ?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 2207 | 86 |  |
 | 5 | [BATOCA S5 (B02PO62)](https://www.amazon.com/dp/B0DB5K1PXG?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.4 | 657 | 86 |  |
-| 6 | [cotaros 8-speed 21V polisher](https://www.amazon.com/dp/B0GC63N21P?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 200 | 86 |  |
+| 6 | [cotaros 8-speed 21V polisher](https://www.amazon.com/dp/B0GC63N21P?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.4 | 200 | 86 |  |
 | 7 | [Protmex 21V polisher](https://www.amazon.com/dp/B0F8Z1CMXY?tag=toolboxtop10-20&linkCode=ll1) | $45.99 | 4.3 | 3217 | 85 |  |
 | 8 | [DEWALT DCM849B](https://www.amazon.com/dp/B07YQJLYNR?tag=toolboxtop10-20&linkCode=ll1) | $225.00 | 4.4 | 2061 | 84 |  |
 | 9 | [Milwaukee 2738-20](https://www.amazon.com/dp/B01N909O6H?tag=toolboxtop10-20&linkCode=ll1) | $215.87 | 4.4 | 1747 | 84 |  |
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/cordless-car-polishers.html#B0DB5K1PXG
 
 cotaros Cordless Car Buffer Polisher, 8-Speed, 2 x 21V 2000mAh Batteries, Random Orbital, 5-Inch Back Plate, LED Display, 18 Pads
 
-Price $49.99, 4.4 stars from 200 Amazon reviews, score 86. 700+/mo.
+Price $56.99, 4.4 stars from 200 Amazon reviews, score 86. 700+/mo.
 
 A 3 lb random orbital kit with eight speeds, an LED speed and battery display, two batteries, a fast charger and 18 pads, bonnets and sanding discs.
 
@@ -335,6 +335,7 @@ Use cutting pads with compound for swirls, polishing pads with polish to refine,
 
 ## What changed
 
+- 2026-12-13: Prices re-checked on 11 of 11 listings. Biggest price moves: the cotaros 8-speed 21V polisher rose from $49.99 to $56.99.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACKCUBE 230 RPM polisher rose from $36.99 to $39.99.
 - 2026-12-03: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-03: Prices re-checked on 11 of 11 listings. Biggest price moves: the Avhrit ZHP0052MG rose from $39.99 to $45.99.

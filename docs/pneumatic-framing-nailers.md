@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pneumatic-framing-nailers.csv
 
 ## Quick answer
 
-Our top pick is the NuMax SFR2190 at $124.73, rated 4.6 stars from 7,392 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the NuMax SFR2190 at $124.73, rated 4.6 stars from 7,392 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [NuMax SFR2190](https://www.amazon.com/dp/B0032JTDPO?tag=toolboxtop10-20&linkCode=ll1), $124.73, 4.6 stars (7,392 reviews). The most-reviewed framing nailer on Amazon: a full-round-head 21° nailer with a dual-mode trigger, tool-free depth, anti-dry-fire mechanism and no-mar tip. Popular for decks, fences and pallets.
 - Best Budget: [3PLUS H2190SP](https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1), $95.80, 4.4 stars (423 reviews). The cheapest framing nailer here, with the full feature list: selectable trigger, tool-free depth, dry-fire lockout and a hardened claw tip for toe-nailing.

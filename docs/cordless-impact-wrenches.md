@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-impact-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCF900P1 at $252.65, rated 4.8 stars from 2,839 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the DEWALT DCF900P1 at $252.65, rated 4.8 stars from 2,839 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [DEWALT DCF900P1](https://www.amazon.com/dp/B0B9T821KC?tag=toolboxtop10-20&linkCode=ll1), $252.65, 4.8 stars (2,839 reviews). The strongest wrench on this list, sold as a complete kit. 1,400 ft-lbs of breakaway torque breaks loose truck lug nuts and seized hardware that the budget wrenches just hammer on.
 - Best Budget: [Robustrue RT800B](https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1), $69.97, 4.5 stars (1,459 reviews). A light, complete kit at about $90: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.
@@ -26,10 +26,10 @@ These are the best-selling cordless impact wrenches on Amazon right now, scored 
 | 1 | [DEWALT DCF900P1](https://www.amazon.com/dp/B0B9T821KC?tag=toolboxtop10-20&linkCode=ll1) | $252.65 | 4.8 | 2839 | 98 | Best Overall |
 | 2 | [Milwaukee 2854-20](https://www.amazon.com/dp/B08P3SRT5P?tag=toolboxtop10-20&linkCode=ll1) | $138.50 | 4.8 | 2063 | 90 |  |
 | 3 | [JESIMAIK Z1320](https://www.amazon.com/dp/B0G42F9TRM?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 351 | 90 |  |
-| 4 | [DEWALT DCF900B](https://www.amazon.com/dp/B0B9T68W3B?tag=toolboxtop10-20&linkCode=ll1) | $247.38 | 4.7 | 2727 | 89 |  |
+| 4 | [DEWALT DCF900B](https://www.amazon.com/dp/B0B9T68W3B?tag=toolboxtop10-20&linkCode=ll1) | $229.95 | 4.7 | 2727 | 89 |  |
 | 5 | [Milwaukee 2967-20](https://www.amazon.com/dp/B0CLF1DHHW?tag=toolboxtop10-20&linkCode=ll1) | $277.77 | 4.7 | 1987 | 89 | Money No Object |
 | 6 | [Robustrue RT800B](https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1) | $69.97 | 4.5 | 1459 | 89 | Best Budget |
-| 7 | [DEWALT DCF921B](https://www.amazon.com/dp/B09M3TL9BB?tag=toolboxtop10-20&linkCode=ll1) | $142.60 | 4.7 | 1094 | 89 |  |
+| 7 | [DEWALT DCF921B](https://www.amazon.com/dp/B09M3TL9BB?tag=toolboxtop10-20&linkCode=ll1) | $147.99 | 4.7 | 1094 | 89 |  |
 | 8 | [MAGSEN 21V 1/2" kit](https://www.amazon.com/dp/B0F8NYXVJP?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.5 | 798 | 89 |  |
 | 9 | [Coranex 21V 1/2" kit](https://www.amazon.com/dp/B0FDVXVJCN?tag=toolboxtop10-20&linkCode=ll1) | $63.99 | 4.5 | 310 | 89 |  |
 | 10 | [Seesii WH9 Pro](https://www.amazon.com/dp/B09ZTVZG2T?tag=toolboxtop10-20&linkCode=ll1) | $79.98 | 4.4 | 1870 | 82 |  |
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0G42F9TRM
 
 DEWALT 20V MAX XR Brushless High Torque 1/2" Impact Wrench with Hog Ring Anvil, Tool Only (DCF900B)
 
-Price $247.38, 4.7 stars from 2727 Amazon reviews, score 89. 1K+/mo.
+Price $229.95, 4.7 stars from 2727 Amazon reviews, score 89. 1K+/mo.
 
 The same DCF900 as the kit above, without the battery and charger. The best-selling cordless impact wrench on Amazon this month, and the right buy if you already have DEWALT 20V batteries.
 
@@ -201,7 +201,7 @@ Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0CGJ8H8K7
 
 DEWALT ATOMIC 20V MAX 1/2" Compact Impact Wrench with Hog Ring Anvil, Tool Only (DCF921B)
 
-Price $142.60, 4.7 stars from 1094 Amazon reviews, score 89. 700+/mo.
+Price $147.99, 4.7 stars from 1094 Amazon reviews, score 89. 700+/mo.
 
 A compact 1/2-inch wrench for tight engine bays, suspension work, and general assembly. At 300 ft-lbs it is not a lug-nut breaker for trucks, but it fits where the full-size tools don't.
 

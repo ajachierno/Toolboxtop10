@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-snow-blowers.csv
 
 ## Quick answer
 
-Our top pick is the STEELITE AZDG851 at $249.99, rated 4.6 stars from 47 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the STEELITE AZDG851 at $249.99, rated 4.6 stars from 47 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [STEELITE AZDG851](https://www.amazon.com/dp/B0HHQJ586V?tag=toolboxtop10-20&linkCode=ll1), $249.99, 4.6 stars (47 reviews). A 26 lb walk-behind blower with a 20-inch path, a brushless motor and two 20V 4.0Ah batteries in the box. It lists a 12-inch intake depth, a 25 ft throw and a 180-degree chute.
 - Best Budget: [VOLTASK SS-20B](https://www.amazon.com/dp/B0B1TXSFMK?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.4 stars (2,183 reviews). The most-reviewed pick on the page: a 9.3 lb powered shovel with a battery and charger in the box, built for steps, decks and walks.

@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/battery-chargers.csv
 
 ## Quick answer
 
-Our top pick is the NOCO GENIUS5 at $69.95, rated 4.6 stars from 21,588 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the NOCO GENIUS5 at $69.95, rated 4.6 stars from 21,588 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [NOCO GENIUS5](https://www.amazon.com/dp/B07W8KJH44?tag=toolboxtop10-20&linkCode=ll1), $69.95, 4.6 stars (21,588 reviews). The all-rounder: 5 amps is enough to charge a flat car battery overnight and gentle enough to maintain one all winter. It handles lead-acid and lithium, 6V and 12V, and adjusts for temperature.
 - Best Budget: [NOCO GENIUS1](https://www.amazon.com/dp/B07W46BX31?tag=toolboxtop10-20&linkCode=ll1), $29.87, 4.4 stars (64,612 reviews). The best-selling and most-reviewed charger here: a small 1-amp maintainer for keeping a stored car, motorcycle, mower or boat battery topped up, lithium included.
-- Money No Object: [CTEK MXS 5.0](https://www.amazon.com/dp/B00CD44RQO?tag=toolboxtop10-20&linkCode=ll1), $99.98, 4.7 stars (6,921 reviews). A premium 8-step charger from CTEK with a reconditioning mode, built to charge marine, car and bike batteries in all conditions.
+- Money No Object: [CTEK MXS 5.0](https://www.amazon.com/dp/B00CD44RQO?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.7 stars (6,921 reviews). A premium 8-step charger from CTEK with a reconditioning mode, built to charge marine, car and bike batteries in all conditions.
 - Skip: KASPARMP KP02. A cheap charger whose listing contradicts itself on which batteries it can maintain, the one job a maintainer has.
 
 A smart battery charger refills a flat battery and then holds it at full charge without overcharging. We ranked 10 best-sellers from NOCO, Battery Tender, Schumacher, CTEK and MOTOPOWER on rating, review volume and features (4 A or more charging, lithium support, a 5-year or longer warranty and 6V support). Pick the amps for the battery: small for bikes and mowers, bigger for cars and trucks.
@@ -29,9 +29,9 @@ A smart battery charger refills a flat battery and then holds it at full charge 
 | 4 | [Schumacher SC1445](https://www.amazon.com/dp/B08PQ28NPB?tag=toolboxtop10-20&linkCode=ll1) | $161.49 | 4.4 | 1243 | 85 |  |
 | 5 | [NOCO GENIUS1](https://www.amazon.com/dp/B07W46BX31?tag=toolboxtop10-20&linkCode=ll1) | $29.87 | 4.4 | 64612 | 84 | Best Budget |
 | 6 | [Battery Tender 021-0123](https://www.amazon.com/dp/B000CITK8S?tag=toolboxtop10-20&linkCode=ll1) | $37.95 | 4.8 | 50208 | 83 |  |
-| 7 | [CTEK MXS 5.0](https://www.amazon.com/dp/B00CD44RQO?tag=toolboxtop10-20&linkCode=ll1) | $99.98 | 4.7 | 6921 | 83 | Money No Object |
+| 7 | [CTEK MXS 5.0](https://www.amazon.com/dp/B00CD44RQO?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.7 | 6921 | 83 | Money No Object |
 | 8 | [Battery Tender 021-0128](https://www.amazon.com/dp/B00068XCQU?tag=toolboxtop10-20&linkCode=ll1) | $51.21 | 4.7 | 21800 | 82 |  |
-| 9 | [Schumacher SC1355](https://www.amazon.com/dp/B078962VRM?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.5 | 3170 | 80 |  |
+| 9 | [Schumacher SC1355](https://www.amazon.com/dp/B078962VRM?tag=toolboxtop10-20&linkCode=ll1) | $37.98 | 4.5 | 3170 | 80 |  |
 | 10 | [MOTOPOWER MP00205A](https://www.amazon.com/dp/B06XWDZ2KQ?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.5 | 17098 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/battery-chargers.html#B000CITK8S
 
 CTEK MXS 5.0 Fully Automatic 4.3 Amp Battery Charger and Maintainer, 12V (40-206)
 
-Price $99.98, 4.7 stars from 6921 Amazon reviews, score 83. 3K+/mo.
+Price $99.99, 4.7 stars from 6921 Amazon reviews, score 83. 3K+/mo.
 
 A premium 8-step charger from CTEK with a reconditioning mode, built to charge marine, car and bike batteries in all conditions.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/battery-chargers.html#B00068XCQU
 
 Schumacher Electric 1.5A Car Battery Charger and Maintainer, 6V/12V (SC1355)
 
-Price $35.99, 4.5 stars from 3170 Amazon reviews, score 80. 2K+/mo.
+Price $37.98, 4.5 stars from 3170 Amazon reviews, score 80. 2K+/mo.
 
 A cheap 1.5-amp maintainer from Schumacher with desulfation and automatic 6V/12V detection.
 

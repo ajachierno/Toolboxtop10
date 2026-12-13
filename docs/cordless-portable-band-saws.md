@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-portable-band-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCS374P2 at $545.58, rated 4.8 stars from 240 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the DEWALT DCS374P2 at $545.81, rated 4.8 stars from 240 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [DEWALT DCS374P2](https://www.amazon.com/dp/B019CP6WCS?tag=toolboxtop10-20&linkCode=ll1), $545.58, 4.8 stars (240 reviews). DEWALT's 5-inch deep-cut band saw as a full kit, with two 5.0Ah batteries, a charger and a kit box. It cuts 4-inch Schedule 40 pipe and double strut.
+- Best Overall: [DEWALT DCS374P2](https://www.amazon.com/dp/B019CP6WCS?tag=toolboxtop10-20&linkCode=ll1), $545.81, 4.8 stars (240 reviews). DEWALT's 5-inch deep-cut band saw as a full kit, with two 5.0Ah batteries, a charger and a kit box. It cuts 4-inch Schedule 40 pipe and double strut.
 - Best Budget: [Ecarke BW2110 (M18 fit)](https://www.amazon.com/dp/B0GSQGB69R?tag=toolboxtop10-20&linkCode=ll1), $139.99, 4.4 stars (51 reviews). A brushless compact band saw that runs on Milwaukee M18 batteries, with six speeds up to 630 SFPM, a tool-free blade change and an LED.
 - Skip: RYOBI P590. A RYOBI band saw listing whose only description is a line about Stens lawn and landscape parts, under a garbled 'ONEAND' title.
 
@@ -22,9 +22,9 @@ A portable band saw cuts metal cleanly and quietly with almost no sparks, which 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCS374P2](https://www.amazon.com/dp/B019CP6WCS?tag=toolboxtop10-20&linkCode=ll1) | $545.58 | 4.8 | 240 | 93 | Best Overall |
+| 1 | [DEWALT DCS374P2](https://www.amazon.com/dp/B019CP6WCS?tag=toolboxtop10-20&linkCode=ll1) | $545.81 | 4.8 | 240 | 93 | Best Overall |
 | 2 | [Makita XBP02Z](https://www.amazon.com/dp/B00LIV0QOU?tag=toolboxtop10-20&linkCode=ll1) | $428.07 | 4.8 | 372 | 89 |  |
-| 3 | [DEWALT DCS378B](https://www.amazon.com/dp/B0CYNVGBFH?tag=toolboxtop10-20&linkCode=ll1) | $347.99 | 4.8 | 294 | 89 |  |
+| 3 | [DEWALT DCS378B](https://www.amazon.com/dp/B0CYNVGBFH?tag=toolboxtop10-20&linkCode=ll1) | $341.62 | 4.8 | 294 | 89 |  |
 | 4 | [Milwaukee 2929-20](https://www.amazon.com/dp/B0F3VWZZT8?tag=toolboxtop10-20&linkCode=ll1) | $325.50 | 4.7 | 105 | 86 |  |
 | 5 | [Ecarke BW2110 (M18 fit)](https://www.amazon.com/dp/B0GSQGB69R?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.4 | 51 | 84 | Best Budget |
 | 6 | [ONEMANA bw2110 (Makita fit)](https://www.amazon.com/dp/B0CR7JR231?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.6 | 37 | 79 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX Deep Cut Band Saw Kit with Two 5.0Ah Batteries (DCS374P2)
 
-Price $545.58, 4.8 stars from 240 Amazon reviews, score 93.
+Price $545.81, 4.8 stars from 240 Amazon reviews, score 93.
 
 DEWALT's 5-inch deep-cut band saw as a full kit, with two 5.0Ah batteries, a charger and a kit box. It cuts 4-inch Schedule 40 pipe and double strut.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $545.58, the most expensive saw here
+- $545.81, the most expensive saw here
 - 25 lb shipping weight with the kit
 
 Specs: capacity: 5 in; speed: Variable; platform: DEWALT 20V MAX, two 5.0Ah batteries included; extras: LED with 20-second delay, hang hook, kit box
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/cordless-portable-band-saws.html#B00LIV0QOU
 
 DEWALT 20V MAX XR Brushless Band Saw, 3-3/8" Capacity, Tool Only (DCS378B)
 
-Price $347.99, 4.8 stars from 294 Amazon reviews, score 89. 300+/mo.
+Price $341.62, 4.8 stars from 294 Amazon reviews, score 89. 300+/mo.
 
 DEWALT's newer brushless XR band saw, smaller than the DCS374P2 with a 3-3/8-inch capacity and 535 watts out at 570 SFPM.
 

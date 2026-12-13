@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/drywall-sanders.csv
 
 ## Quick answer
 
-Our top pick is the IMQUALI IM008R at $139.99, rated 4.4 stars from 773 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the IMQUALI IM008R at $139.99, rated 4.4 stars from 773 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1), $139.99, 4.4 stars (773 reviews). An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.
 - Best Budget: [ZENY ZENY-800W](https://www.amazon.com/dp/B078S1X5TW?tag=toolboxtop10-20&linkCode=ll1), $75.99, 4.4 stars (416 reviews). A low-cost pole-style sander with six speeds from 1,000 to 2,000 rpm, an 8.8-inch hook-and-loop pad, a removable base for sanding up to an edge, and a hose. It rates 4.4 stars, tied for best here.
@@ -26,7 +26,7 @@ A drywall sander spins a round 9-inch pad on the end of a long handle so you can
 | 1 | [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.4 | 773 | 95 | Best Overall |
 | 2 | [Gioventù SZB-225FV-2](https://www.amazon.com/dp/B099ZBD4SP?tag=toolboxtop10-20&linkCode=ll1) | $179.97 | 4.2 | 454 | 93 |  |
 | 3 | [KUPERIA KU1Y](https://www.amazon.com/dp/B0F5HWT6RB?tag=toolboxtop10-20&linkCode=ll1) | $129.96 | 4.2 | 381 | 93 |  |
-| 4 | [POPULO 810](https://www.amazon.com/dp/B0H2VLYNVQ?tag=toolboxtop10-20&linkCode=ll1) | $109.97 | 4.1 | 420 | 92 |  |
+| 4 | [POPULO 810](https://www.amazon.com/dp/B0H2VLYNVQ?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.1 | 420 | 92 |  |
 | 5 | [WEN 6369](https://www.amazon.com/dp/B01HRL9XYI?tag=toolboxtop10-20&linkCode=ll1) | $143.19 | 4.4 | 5227 | 91 |  |
 | 6 | [Bosch GTR55-85](https://www.amazon.com/dp/B0C2WVM1PD?tag=toolboxtop10-20&linkCode=ll1) | $549.00 | 4.3 | 127 | 87 |  |
 | 7 | [ZENY ZENY-800W](https://www.amazon.com/dp/B078S1X5TW?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.4 | 416 | 86 | Best Budget |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/drywall-sanders.html#B0F5HWT6RB
 
 POPULO 9-Inch Drywall Sander with Dust Collection, Variable Speed, LED Light and Foldable Extending Handle for Walls and Ceilings
 
-Price $109.97, 4.1 stars from 420 Amazon reviews, score 92. 300+/mo.
+Price $139.99, 4.1 stars from 420 Amazon reviews, score 92. 300+/mo.
 
 A 7.5 A, 9-inch pole sander that measures 63 inches fully extended, with variable speed, an LED light and a foldable handle. The listing is plain about its limits: inside corners still need a hand sander.
 
@@ -336,6 +336,7 @@ Start low. High speed with coarse paper can tear the drywall paper. Most of thes
 
 ## What changed
 
+- 2026-12-13: Prices re-checked on 11 of 11 listings. Biggest price moves: the POPULO 810 rose from $109.97 to $139.99.
 - 2026-12-11: Prices re-checked on 10 of 11 listings. Biggest price moves: the IMQUALI IM008R dropped from $209.99 to $139.99.
 - 2026-12-09: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-03: Prices re-checked on 10 of 11 listings. Biggest price moves: the IMQUALI IM008R rose from $159.99 to $209.99.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mechanic-creepers.csv
 
 ## Quick answer
 
-Our top pick is the DNA MOTORING TOOLS-00005 at $43.99, rated 4.4 stars from 1,461 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the DNA MOTORING TOOLS-00005 at $43.99, rated 4.4 stars from 1,461 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [DNA MOTORING TOOLS-00005](https://www.amazon.com/dp/B0856T9M1M?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.4 stars (1,461 reviews). A one-piece plastic creeper with a shoulder recess, padded headrest, two tool trays and big 3-inch casters that roll over cracks and cords.
 - Best Budget: [Auto Dynasty ADTOOLS00005](https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1), $42.88, 4.4 stars (326 reviews). A cheaper take on the one-piece plastic creeper with 3-inch casters and a 350 lb capacity.
@@ -24,7 +24,7 @@ A mechanic creeper lets you roll under a car on your back instead of dragging yo
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DNA MOTORING TOOLS-00005](https://www.amazon.com/dp/B0856T9M1M?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.4 | 1461 | 90 | Best Overall |
-| 2 | [Pro-LifT PL9400](https://www.amazon.com/dp/B09SRJPWT1?tag=toolboxtop10-20&linkCode=ll1) | $113.34 | 4.7 | 3477 | 87 |  |
+| 2 | [Pro-LifT PL9400](https://www.amazon.com/dp/B09SRJPWT1?tag=toolboxtop10-20&linkCode=ll1) | $113.31 | 4.7 | 3477 | 87 |  |
 | 3 | [Auto Dynasty ADTOOLS00005](https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1) | $42.88 | 4.4 | 326 | 85 | Best Budget |
 | 4 | [M-AUTO A03-CP-003-36](https://www.amazon.com/dp/B0BPSPKNMX?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.1 | 2094 | 82 |  |
 | 5 | [MAXWORKS 50874](https://www.amazon.com/dp/B0CNY5D9KJ?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.6 | 302 | 81 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/mechanic-creepers.html#B0856T9M1M
 
 Pro-LifT Mechanic Plastic Creeper 40 Inch, Orange
 
-Price $113.34, 4.7 stars from 3477 Amazon reviews, score 87. 200+/mo.
+Price $113.31, 4.7 stars from 3477 Amazon reviews, score 87. 200+/mo.
 
 A blow-molded HDPE creeper with six 3-inch multi-terrain casters and a 350 lb capacity, rated 4.7 stars.
 

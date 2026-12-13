@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/impact-socket-sets.csv
 
 ## Quick answer
 
-Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,673 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,673 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [NEIKO 02448A](https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1), $126.94, 4.8 stars (5,673 reviews). The third most-reviewed set here: 65 pieces of deep and shallow 1/2-inch impact sockets from 3/8 to 1-1/4 inches and 10 to 24 mm, in a labeled case with lever locks, rated 4.8 stars on 5,673 reviews.
 - Best Budget: [SEDY 84018](https://www.amazon.com/dp/B0CC1Z35Y7?tag=toolboxtop10-20&linkCode=ll1), $39.98, 4.8 stars (1,445 reviews). A 29-piece 1/2-inch set with deep and shallow sockets to 1 inch and 24 mm and three extensions, rated 4.8 stars, for about $40.
@@ -25,7 +25,7 @@ Impact sockets are built to survive the hammering of an impact wrench without cr
 | 1 | [NEIKO 02448A](https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1) | $126.94 | 4.8 | 5673 | 98 | Best Overall |
 | 2 | [SEDY 84018](https://www.amazon.com/dp/B0CC1Z35Y7?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.8 | 1445 | 98 | Best Budget |
 | 3 | [VEVOR 69300004](https://www.amazon.com/dp/B0G4LBWPKK?tag=toolboxtop10-20&linkCode=ll1) | $125.90 | 4.7 | 4262 | 97 |  |
-| 4 | [DEWALT DWMT74739](https://www.amazon.com/dp/B01IFSX9M4?tag=toolboxtop10-20&linkCode=ll1) | $64.74 | 4.8 | 9390 | 93 |  |
+| 4 | [DEWALT DWMT74739](https://www.amazon.com/dp/B01IFSX9M4?tag=toolboxtop10-20&linkCode=ll1) | $65.99 | 4.8 | 9390 | 93 |  |
 | 5 | [OTLOOMTBT 32-piece](https://www.amazon.com/dp/B0F8BKVY1S?tag=toolboxtop10-20&linkCode=ll1) | $46.99 | 4.8 | 1709 | 93 |  |
 | 6 | [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1) | $39.97 | 4.7 | 5902 | 92 |  |
 | 7 | [VEVOR 65-piece plastic case](https://www.amazon.com/dp/B0CQYKL24F?tag=toolboxtop10-20&linkCode=ll1) | $88.90 | 4.7 | 2502 | 92 |  |
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/impact-socket-sets.html#B0G4LBWPKK
 
 DEWALT Impact Socket Set with Ratchet, SAE/Metric, 1/2-Inch Drive, 23-Piece (DWMT74739)
 
-Price $64.74, 4.8 stars from 9390 Amazon reviews, score 93. 5K+/mo.
+Price $65.99, 4.8 stars from 9390 Amazon reviews, score 93. 5K+/mo.
 
 DEWALT's 23-piece impact set in CR-440 steel with DirectTorque sockets that grip the flats to prevent rounding, plus a ratchet and case.
 

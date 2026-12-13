@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-car-polishers.csv
 
 ## Quick answer
 
-Our top pick is the SPTA DAPSET-US at $102.44, rated 4.7 stars from 1,929 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the SPTA DAPSET-US at $102.44, rated 4.7 stars from 1,929 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1), $102.44, 4.7 stars (1,929 reviews). A complete beginner-friendly correction kit: a 6.5A dual-action polisher with electronic speed control and smooth start, eight pads in two sizes, coarse and fine compound, and a bag.
 - Best Budget: [WEN 10PMC](https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1), $31.50, 4.5 stars (3,445 reviews). A 10-inch waxer that covers big panels quickly, with three bonnets, a wash mitt and a storage case.
@@ -26,7 +26,7 @@ A car polisher spreads wax in minutes and, with the right pads and compound, rem
 | 1 | [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1) | $102.44 | 4.7 | 1929 | 93 | Best Overall |
 | 2 | [DEWALT DWP849X](https://www.amazon.com/dp/B004W1WGIC?tag=toolboxtop10-20&linkCode=ll1) | $249.00 | 4.7 | 6940 | 91 |  |
 | 3 | [Chemical Guys BUF503X](https://www.amazon.com/dp/B01BKT63XM?tag=toolboxtop10-20&linkCode=ll1) | $214.99 | 4.6 | 6430 | 88 | Money No Object |
-| 4 | [AOBEN At-35001](https://www.amazon.com/dp/B0BM5VMBHC?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.5 | 1823 | 88 |  |
+| 4 | [AOBEN At-35001](https://www.amazon.com/dp/B0BM5VMBHC?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.5 | 1823 | 88 |  |
 | 5 | [LDHTHOPI 980W DA](https://www.amazon.com/dp/B0B5MMPQWX?tag=toolboxtop10-20&linkCode=ll1) | $53.86 | 4.3 | 485 | 86 |  |
 | 6 | [BLACK+DECKER WP900](https://www.amazon.com/dp/B000077CPT?tag=toolboxtop10-20&linkCode=ll1) | $71.99 | 4.4 | 10615 | 85 |  |
 | 7 | [AVID POWER Rotary 1200W](https://www.amazon.com/dp/B0DKHDHNF5?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 902 | 81 |  |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/corded-car-polishers.html#B01BKT63XM
 
 AOBEN Car Buffer Polisher, 6 inch Dual Action, 6 Variable Speed 1000-4500rpm (At-35001)
 
-Price $44.99, 4.5 stars from 1823 Amazon reviews, score 88. 2K+/mo.
+Price $49.99, 4.5 stars from 1823 Amazon reviews, score 88. 2K+/mo.
 
 The best-selling polisher here: a 6-inch dual-action machine with six speeds, a detachable side or top handle and four pads, for about $50.
 
@@ -336,6 +336,7 @@ Yes. Polishers restore cloudy headlights with the right compound, and rotary buf
 
 ## What changed
 
+- 2026-12-13: Prices re-checked on 10 of 11 listings. Biggest price moves: the AOBEN At-35001 rose from $44.99 to $49.99.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the LDHTHOPI 1600W rotary rose from $53.98 to $64.99.
 - 2026-12-04: Prices re-checked on 11 of 11 listings. Biggest price moves: the AOBEN At-35001 dropped from $49.99 to $44.99.

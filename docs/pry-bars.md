@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pry-bars.csv
 
 ## Quick answer
 
-Our top pick is the Mayhew 61366 at $129.99, rated 4.8 stars from 1,425 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Mayhew 61366 at $129.99, rated 4.8 stars from 1,425 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.8 stars (1,425 reviews). Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.
 - Best Budget: [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1), $14.65, 4.8 stars (3,230 reviews). A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.

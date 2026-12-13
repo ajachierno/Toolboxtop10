@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-compressors.csv
 
 ## Quick answer
 
-Our top pick is the Klutch 20-gal 2 HP at $279.99, rated 4.5 stars from 818 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Klutch 20-gal 2 HP at $279.99, rated 4.5 stars from 818 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Klutch 20-gal 2 HP](https://www.amazon.com/dp/B0D95VWQB7?tag=toolboxtop10-20&linkCode=ll1), $279.99, 4.5 stars (818 reviews). A 20-gallon garage compressor on big rubber wheels: 175 PSI and 4.2 SCFM for impact wrenches, framing nailers and longer air-tool runs, with a 2-year warranty.
 - Best Budget: [Metabo HPT EC914S](https://www.amazon.com/dp/B08DSCLXSC?tag=toolboxtop10-20&linkCode=ll1), $152.25, 4.4 stars (1,538 reviews). The pancake compressor pros use: 200 PSI and 4 CFM from a 6-gallon tank, enough to run two framing nailers or five brad nailers at once per Metabo HPT, at 42 lbs. The most-reviewed compressor on the page.

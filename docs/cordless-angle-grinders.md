@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-angle-grinders.csv
 
 ## Quick answer
 
-Our top pick is the SEESII AG0200S at $68.39, rated 4.4 stars from 745 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the SEESII AG0200S at $68.39, rated 4.4 stars from 745 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [SEESII AG0200S](https://www.amazon.com/dp/B0DQ8T1JPN?tag=toolboxtop10-20&linkCode=ll1), $68.39, 4.4 stars (745 reviews). A second complete kit option — two 4.0Ah batteries, a charger, cutting and flap wheels, and a carrying bag, with three speeds up to 10,000 RPM. Priced a little below the AOBEN kit, with a faster top speed.
 - Best Budget: [CRAFTSMAN CMCG400B](https://www.amazon.com/dp/B07MFD6N3L?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.7 stars (3,032 reviews). A straightforward, well-reviewed bare tool on the CRAFTSMAN V20 platform — 8,500 RPM, a tool-free guard, and a cast metal gear housing to dissipate heat, backed by nearly 3,032 reviews at 4.7 stars.
@@ -23,16 +23,16 @@ An angle grinder is the tool that cuts, grinds, deburrs, and polishes metal, til
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCG413B](https://www.amazon.com/dp/B07457BXJW?tag=toolboxtop10-20&linkCode=ll1) | $153.95 | 4.8 | 9691 | 89 |  |
+| 1 | [DEWALT DCG413B](https://www.amazon.com/dp/B07457BXJW?tag=toolboxtop10-20&linkCode=ll1) | $149.98 | 4.8 | 9691 | 89 |  |
 | 2 | [Makita XAG04Z](https://www.amazon.com/dp/B071KD1CHB?tag=toolboxtop10-20&linkCode=ll1) | $107.99 | 4.7 | 3169 | 89 |  |
-| 3 | [Milwaukee 2880-20](https://www.amazon.com/dp/B09RX4R3TR?tag=toolboxtop10-20&linkCode=ll1) | $135.62 | 4.8 | 2609 | 89 |  |
-| 4 | [Milwaukee 2888-20](https://www.amazon.com/dp/B0CDQQMY6Q?tag=toolboxtop10-20&linkCode=ll1) | $144.47 | 4.8 | 299 | 89 |  |
+| 3 | [Milwaukee 2880-20](https://www.amazon.com/dp/B09RX4R3TR?tag=toolboxtop10-20&linkCode=ll1) | $120.00 | 4.8 | 2609 | 89 |  |
+| 4 | [Milwaukee 2888-20](https://www.amazon.com/dp/B0CDQQMY6Q?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.8 | 299 | 89 |  |
 | 5 | [SEESII AG0200S](https://www.amazon.com/dp/B0DQ8T1JPN?tag=toolboxtop10-20&linkCode=ll1) | $68.39 | 4.4 | 745 | 88 | Best Overall |
-| 6 | [DEWALT DCG408B](https://www.amazon.com/dp/B0DQYLSHKF?tag=toolboxtop10-20&linkCode=ll1) | $121.72 | 4.7 | 440 | 88 |  |
+| 6 | [DEWALT DCG408B](https://www.amazon.com/dp/B0DQYLSHKF?tag=toolboxtop10-20&linkCode=ll1) | $116.84 | 4.7 | 440 | 88 |  |
 | 7 | [DEWALT DCG416B](https://www.amazon.com/dp/B08J8GNNTW?tag=toolboxtop10-20&linkCode=ll1) | $139.87 | 4.6 | 3097 | 87 | Money No Object |
 | 8 | [AOBEN AT-102D](https://www.amazon.com/dp/B0D256FJXF?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.3 | 1028 | 87 |  |
 | 9 | [CRAFTSMAN CMCG400B](https://www.amazon.com/dp/B07MFD6N3L?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.7 | 3032 | 77 | Best Budget |
-| 10 | [RYOBI PCL445B](https://www.amazon.com/dp/B0DQVRYQMJ?tag=toolboxtop10-20&linkCode=ll1) | $57.10 | 4.5 | 405 | 76 |  |
+| 10 | [RYOBI PCL445B](https://www.amazon.com/dp/B0DQVRYQMJ?tag=toolboxtop10-20&linkCode=ll1) | $56.00 | 4.5 | 405 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX Angle Grinder Tool Cordless Brushless, 4-1/2 Inch, Paddle Switch and Kickback Brake, Tool Only (DCG413B)
 
-Price $153.95, 4.8 stars from 9691 Amazon reviews, score 89. 3K+/mo.
+Price $149.98, 4.8 stars from 9691 Amazon reviews, score 89. 3K+/mo.
 
 The best cordless angle grinder here by a wide margin — 9,500+ reviews at 4.8 stars and 2,000+ bought last month. A brushless DEWALT with a paddle switch and a Kickback Brake that engages with maximum force when it senses a bind-up. Bare tool, so you'll need a 20V MAX battery.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/cordless-angle-grinders.html#B071KD1CHB
 
 Milwaukee 2880-20 M18 FUEL Brushless Lithium-Ion 4-1/2 in. / 5 in. Cordless Small Angle Grinder with No-Lock Paddle Switch (Tool Only)
 
-Price $135.62, 4.8 stars from 2609 Amazon reviews, score 89. 2K+/mo.
+Price $120.00, 4.8 stars from 2609 Amazon reviews, score 89. 2K+/mo.
 
 The M18 FUEL pick — a brushless grinder with an Electronic Clutch for kickback protection and a no-lock paddle switch, backed by 2,609 reviews at 4.8 stars. The pick if you're already on Milwaukee M18 batteries.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/cordless-angle-grinders.html#B09RX4R3TR
 
 Milwaukee 2888-20 18V Cordless 4.5"/5" Grinder w/ Variable Speed, Tool Only
 
-Price $144.47, 4.8 stars from 299 Amazon reviews, score 89. 1K+/mo.
+Price $129.00, 4.8 stars from 299 Amazon reviews, score 89. 1K+/mo.
 
 The one to reach for when the job needs a dialed-in speed — five settings from 3,500 to 8,500 RPM, a paddle switch, and a brake that stops the wheel in under 2 seconds. 4.8 stars across 299 reviews.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/cordless-angle-grinders.html#B0DQ8T1JPN
 
 DEWALT 20V MAX Cordless 4-1/2 Inch Paddle-Switch Grinder, Bare Tool Only (DCG408B)
 
-Price $121.72, 4.7 stars from 440 Amazon reviews, score 88. 3K+/mo.
+Price $116.84, 4.7 stars from 440 Amazon reviews, score 88. 3K+/mo.
 
 A newer DEWALT paddle-switch grinder that maintains constant speed under load, with up to 850 MWO and 9,000 RPM no-load. Anti-rotation Kickback Brake and E-Clutch, and 1,000+ bought last month despite a smaller review base so far.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/cordless-angle-grinders.html#B07MFD6N3L
 
 RYOBI PCL445B 18V ONE+ Cordless 4-1/2 in. Angle Grinder, Tool Only
 
-Price $57.10, 4.5 stars from 405 Amazon reviews, score 76. 800+/mo.
+Price $56.00, 4.5 stars from 405 Amazon reviews, score 76. 800+/mo.
 
 The pick if you're on RYOBI ONE+. A 9,000 RPM motor, spindle lock for fast wheel changes, and a die-cast metal gear case, all for under $60 — just add a ONE+ battery.
 
@@ -342,6 +342,7 @@ Most cordless angle grinders run 8,500-10,000 RPM, which is plenty for cutting, 
 
 ## What changed
 
+- 2026-12-13: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2880-20 dropped from $135.62 to $120; the Milwaukee 2888-20 dropped from $144.47 to $129.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the TEENO T-3608 dropped from $39.99 to $35.98.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2880-20 rose from $120 to $132.99.
 - 2026-12-05: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL445B rose from $50 to $56; the Milwaukee 2880-20 dropped from $131.67 to $120.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/track-saws.csv
 
 ## Quick answer
 
-Our top pick is the Makita SP6000J1 at $589, rated 4.6 stars from 1,290 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Makita SP6000J1 at $589, rated 4.6 stars from 1,290 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Makita SP6000J1](https://www.amazon.com/dp/B00CHN6L74?tag=toolboxtop10-20&linkCode=ll1), $589.00, 4.6 stars (1,290 reviews). A complete pro kit: Makita's 12-amp plunge saw with variable speed, a 55-inch guide rail and a stackable case, so you can start cutting out of the box.
 - Best Budget: [Evolution R185CCSX](https://www.amazon.com/dp/B07T4CZP31?tag=toolboxtop10-20&linkCode=ll1), $135.00, 4.3 stars (325 reviews). A budget kit with a 40-inch track and a multi-material blade that cuts wood, plastic and metal without a blade change.

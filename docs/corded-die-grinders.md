@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/corded-die-grinders.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE4887 at $159.33, rated 4.7 stars from 963 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the DEWALT DWE4887 at $158.33, rated 4.7 stars from 963 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1), $159.33, 4.7 stars (963 reviews). The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.
+- Best Overall: [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1), $158.33, 4.7 stars (963 reviews). The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.
 - Best Budget: [AOBEN AT3504C](https://www.amazon.com/dp/B0GKZPL1JY?tag=toolboxtop10-20&linkCode=ll1), $64.99, 4.2 stars (32 reviews). A variable-speed straight grinder with a six-position dial up to 30,000 rpm, a metal gear housing and a rubber-covered grip. Bits are not included.
 - Money No Object: [DEWALT DWE4997VS](https://www.amazon.com/dp/B086XLM6BP?tag=toolboxtop10-20&linkCode=ll1), $339.99, 4.5 stars (24 reviews). DEWALT's top corded die grinder: a brushless motor, a variable-speed paddle from 7,500 to 25,000 rpm, a spindle lock for one-wrench accessory changes, and a 1/8 in reducing sleeve in the box.
 - Skip: VEVOR Die Grinder, 1/4". A listing that can't agree with itself on speed or power, sold under a SKU instead of a model number. The SENCAN SC-702517, for about $11 more, publishes one consistent set of figures.
@@ -23,10 +23,10 @@ A corded die grinder spins 1/4 in burrs and stones at 25,000 to 33,000 rpm for a
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1) | $159.33 | 4.7 | 963 | 90 | Best Overall |
+| 1 | [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1) | $158.33 | 4.7 | 963 | 90 | Best Overall |
 | 2 | [Makita GD0600](https://www.amazon.com/dp/B000I6PIQ2?tag=toolboxtop10-20&linkCode=ll1) | $195.00 | 4.4 | 1008 | 88 |  |
 | 3 | [DEWALT DWE4887N](https://www.amazon.com/dp/B00SHAW3VY?tag=toolboxtop10-20&linkCode=ll1) | $156.50 | 4.7 | 82 | 84 |  |
-| 4 | [Makita GD0601](https://www.amazon.com/dp/B001ASC73E?tag=toolboxtop10-20&linkCode=ll1) | $151.39 | 4.6 | 1151 | 82 |  |
+| 4 | [Makita GD0601](https://www.amazon.com/dp/B001ASC73E?tag=toolboxtop10-20&linkCode=ll1) | $150.58 | 4.6 | 1151 | 82 |  |
 | 5 | [Makita GD0603](https://www.amazon.com/dp/B01C3WPX6I?tag=toolboxtop10-20&linkCode=ll1) | $128.50 | 4.5 | 322 | 82 |  |
 | 6 | [DEWALT DWE4997VS](https://www.amazon.com/dp/B086XLM6BP?tag=toolboxtop10-20&linkCode=ll1) | $339.99 | 4.5 | 24 | 82 | Money No Object |
 | 7 | [AOBEN AT3504C](https://www.amazon.com/dp/B0GKZPL1JY?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.2 | 32 | 72 | Best Budget |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT Die Grinder, Corded, 1-1/2-Inch, 4.2-Amp, 25,000 RPM, AC/DC Capacity (DWE4887)
 
-Price $159.33, 4.7 stars from 963 Amazon reviews, score 90. 200+/mo.
+Price $158.33, 4.7 stars from 963 Amazon reviews, score 90. 200+/mo.
 
 The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/corded-die-grinders.html#B00SHAW3VY
 
 Makita GD0601 1/4" Die Grinder, with AC/DC Switch
 
-Price $151.39, 4.6 stars from 1151 Amazon reviews, score 82. 50+/mo.
+Price $150.58, 4.6 stars from 1151 Amazon reviews, score 82. 50+/mo.
 
 Makita's long-running straight die grinder and the most-reviewed tool here. A 3.5 A motor runs 25,000 rpm at a quoted 73 dB(A), the barrel is slim, and vents push exhaust air away from your face.
 

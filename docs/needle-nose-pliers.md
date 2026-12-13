@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/needle-nose-pliers.csv
 
 ## Quick answer
 
-Our top pick is the ZUZUAN 6 in & 8 in 2-Piece at $9.99, rated 4.6 stars from 1,577 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the ZUZUAN 6 in & 8 in 2-Piece at $9.99, rated 4.6 stars from 1,577 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [ZUZUAN 6 in & 8 in 2-Piece](https://www.amazon.com/dp/B0B5CQ6KNS?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (1,577 reviews). The two-pair starter. A 6-inch and an 8-inch long-nose, both with a wire cutter, for the price of one value pair. The 6-inch has a spring that opens the jaws for you; the 8-inch adds reach and leverage.
 - Best Budget: [Dykes 6-Inch](https://www.amazon.com/dp/B0733NWRCS?tag=toolboxtop10-20&linkCode=ll1), $4.99, 4.5 stars (3,817 reviews). The cheap hobby pair. Long tempered jaws with fine tips and a leaf-spring that opens the pliers for you — made for bending wire, jewelry, electronics, and gripping tiny parts in tight spots. Five dollars, and a repeat best-seller with crafters.
@@ -24,11 +24,11 @@ We pulled the best-selling needle-nose (long-nose) pliers on Amazon — standard
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [ZUZUAN 6 in & 8 in 2-Piece](https://www.amazon.com/dp/B0B5CQ6KNS?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 1577 | 91 | Best Overall |
-| 2 | [Amazon Basics 3-Piece Long Reach](https://www.amazon.com/dp/B07TWFCV44?tag=toolboxtop10-20&linkCode=ll1) | $12.59 | 4.7 | 5560 | 90 |  |
+| 2 | [Amazon Basics 3-Piece Long Reach](https://www.amazon.com/dp/B07TWFCV44?tag=toolboxtop10-20&linkCode=ll1) | $16.79 | 4.7 | 5560 | 90 |  |
 | 3 | [IRWIN 2078216](https://www.amazon.com/dp/B000A0OW2M?tag=toolboxtop10-20&linkCode=ll1) | $10.85 | 4.8 | 9332 | 89 |  |
 | 4 | [CRAFTSMAN CMHT81645](https://www.amazon.com/dp/B08PFK8YWQ?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.8 | 4070 | 89 |  |
 | 5 | [KNIPEX 26 11 200](https://www.amazon.com/dp/B000I1LMDU?tag=toolboxtop10-20&linkCode=ll1) | $32.25 | 4.8 | 2626 | 89 | Money No Object |
-| 6 | [Channellock 317](https://www.amazon.com/dp/B000RY7PXY?tag=toolboxtop10-20&linkCode=ll1) | $28.47 | 4.8 | 936 | 89 |  |
+| 6 | [Channellock 317](https://www.amazon.com/dp/B000RY7PXY?tag=toolboxtop10-20&linkCode=ll1) | $28.68 | 4.8 | 936 | 89 |  |
 | 7 | [WORKPRO W031269](https://www.amazon.com/dp/B08F7F5C8N?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 3374 | 88 |  |
 | 8 | [Klein Tools D203-8](https://www.amazon.com/dp/B0000302WQ?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.7 | 858 | 88 |  |
 | 9 | [Dykes 6-Inch](https://www.amazon.com/dp/B0733NWRCS?tag=toolboxtop10-20&linkCode=ll1) | $4.99 | 4.5 | 3817 | 84 | Best Budget |
@@ -68,7 +68,7 @@ Review: https://toolboxtop10.com/needle-nose-pliers.html#B0B5CQ6KNS
 
 Amazon Basics Extra Long Reach Needle Nose Pliers, 3-Piece Set
 
-Price $12.59, 4.7 stars from 5560 Amazon reviews, score 90. 3K+/mo.
+Price $16.79, 4.7 stars from 5560 Amazon reviews, score 90. 3K+/mo.
 
 The tight-spaces set. Three extra-long pliers — straight, 45-degree, and 90-degree noses — for reaching around obstacles and into narrow cavities where a normal pair can't go. The set to grab for automotive and appliance work.
 
@@ -180,7 +180,7 @@ Review: https://toolboxtop10.com/needle-nose-pliers.html#B000I1LMDU
 
 Channellock 317 Long Nose Plier with Side Cutter, 8 in
 
-Price $28.47, 4.8 stars from 936 Amazon reviews, score 89. 100+/mo.
+Price $28.68, 4.8 stars from 936 Amazon reviews, score 89. 100+/mo.
 
 The American-made workhorse. Channellock's 317 has a crosshatched jaw forged from high-carbon steel for maximum grip, a knife-and-anvil side cutter, and a rust-preventive coating. A no-nonsense, long-lasting long-nose from a name synonymous with pliers.
 
@@ -357,6 +357,7 @@ If you use them daily, yes. Knipex and Klein grind the jaws so the tips meet per
 
 ## What changed
 
+- 2026-12-13: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics 3-Piece Long Reach rose from $12.59 to $16.79.
 - 2026-12-10: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2078216 dropped from $14.98 to $10.85.
 - 2026-12-05: Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2078216 rose from $10.85 to $14.98.
