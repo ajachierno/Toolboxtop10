@@ -1,0 +1,51 @@
+{
+ "slug": "pirate-ship",
+ "title": "Pearl Builds a Pirate Ship",
+ "checked": "2026-12-13",
+ "hook": "Pearl is an otter and she has outgrown the kiddie pool, so she spent $650.92 on four tools and built a pirate ship in the backyard. The nearest ocean is six hundred miles away.",
+ "extra": "Not included: one ship's worth of plywood, a mast, a flag, an ocean.",
+ "total": 650.92,
+ "tools": [
+  {
+   "label": "DEWALT DCS334B Jigsaw",
+   "model": "DCS334B 20V MAX XR brushless jig saw (bare tool)",
+   "role": "cuts the porthole",
+   "price": 122.99,
+   "asin": "B07JPFHQKG",
+   "review": "cordless-jigsaws"
+  },
+  {
+   "label": "DEWALT DCW210P1 Sander",
+   "model": "DCW210P1 20V MAX 5 in. random orbital sander kit (battery + charger)",
+   "role": "sands the panel, and its battery runs the jigsaw",
+   "price": 187.99,
+   "asin": "B07JY2MWLF",
+   "review": "cordless-random-orbital-sanders"
+  },
+  {
+   "label": "DEWALT DW088K Laser",
+   "model": "DW088K self-leveling cross line laser",
+   "role": "projects the level line",
+   "price": 120.94,
+   "asin": "B009O94W3E",
+   "review": "laser-levels"
+  },
+  {
+   "label": "CRAFTSMAN CMCN618C1 Nailer",
+   "model": "V20 CMCN618C1 cordless 18 ga brad nailer kit (battery + charger)",
+   "role": "nails the trim on the line",
+   "price": 219.0,
+   "asin": "B07KHBZ2BP",
+   "review": "cordless-brad-nailers"
+  }
+ ],
+ "notes": [
+  "The DEWALT DCS334B jigsaw is sold as a bare tool with no battery. The DCW210P1 sander kit comes with a DEWALT 20V MAX 5.0Ah battery (DCB205) and a charger, and that battery runs the jigsaw too, which is why the kit is on this list.",
+  "The CRAFTSMAN V20 brad nailer kit has its own 1.5Ah battery and charger. CRAFTSMAN and DEWALT packs both say 20V MAX, but each brand's manual lists only its own batteries, so don't swap them.",
+  "The DEWALT DW088K laser runs on three AA batteries, which come in the box.",
+  "For a round cutout with a jigsaw, drill a starter hole inside the line or make a plunge cut.",
+  "Wear eye protection with every tool here. Pearl does.",
+  "Fourteen minutes is a lie. A real plywood ship this size takes a lot of weekends."
+ ],
+ "video": ""
+}
