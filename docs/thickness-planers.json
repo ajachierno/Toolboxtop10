@@ -6,9 +6,9 @@
  "slug": "thickness-planers",
  "title": "The 10 Best Benchtop Thickness Planers",
  "subtitle": "Benchtop planers for milling rough lumber to thickness, ranked from live Amazon data.",
- "intro": "A benchtop thickness planer turns rough or uneven boards into flat, parallel stock at the exact thickness you want. We ranked 10 best-sellers from DEWALT, WEN, CRAFTSMAN, JET, RIKON and Cutech on rating, review volume and features (a helical cutterhead, two feed speeds, snipe control and 13-inch capacity). The DEWALT DW735X is the long-running favorite; helical heads cost more but cut quieter and smoother.",
- "data_captured": "2026-12-11",
- "audited": "2026-10-10",
+ "intro": "A benchtop thickness planer turns rough or uneven boards into flat, parallel stock at the exact thickness you want. We ranked 10 best-sellers from DEWALT, WEN, CRAFTSMAN, JET, RIKON, Cutech and VEVOR on rating, review volume and features (a helical cutterhead, two feed speeds, snipe control and 13-inch capacity). The DEWALT DW735X is the long-running favorite; helical heads cost more but cut quieter and smoother.",
+ "data_captured": "2026-12-13",
+ "audited": "2026-12-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,85 +30,56 @@
  },
  "quick_answer": {
   "as_of": "2026-12-13",
-  "lead": "Our top pick is the JET JWP-13BT at $934.99, rated 4.1 stars from 176 Amazon reviews (prices checked Dec 13, 2026).",
+  "lead": "Our top pick is the DEWALT DW735X at $649, rated 4.7 stars from 7,541 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
-    "asin": "B07QSCZR6D",
-    "name": "JET JWP-13BT",
-    "price": 934.99,
-    "rating": 4.1,
-    "reviews_count": 176,
-    "reason": "A premium benchtop planer with a helical head, two speeds, a cast iron bed and four-post head support to keep boards flat and reduce snipe.",
-    "amazon_url": "https://www.amazon.com/dp/B07QSCZR6D?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B003OX9KME",
+    "name": "DEWALT DW735X",
+    "price": 649.0,
+    "rating": 4.7,
+    "reviews_count": 7541,
+    "reason": "The best-selling and most-reviewed planer here. It has a two-speed gearbox, a three-knife head, fan-assisted chip ejection, an automatic carriage lock against snipe, and the X kit adds infeed and outfeed tables and a spare set of knives.",
+    "amazon_url": "https://www.amazon.com/dp/B003OX9KME?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B09486BBLJ",
-    "name": "WEN PL1252",
-    "price": 296.12,
-    "rating": 4.6,
-    "reviews_count": 529,
-    "reason": "A basic WEN planer with two reversible blades and a 12.5-inch width for boards up to 6 inches thick.",
-    "amazon_url": "https://www.amazon.com/dp/B09486BBLJ?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B09BHY57WH",
+    "name": "VEVOR 13-inch with stand",
+    "price": 306.99,
+    "rating": 4.3,
+    "reviews_count": 290,
+    "reason": "A 15-amp, 13-inch planer that comes with its own iron stand and folding extension tables, so it doesn't need a bench. It cuts boards from 0.2 to 6.3 inches thick with two HSS blades.",
+    "amazon_url": "https://www.amazon.com/dp/B09BHY57WH?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0HJ4ZVRGT",
+    "name": "JET JWP-13BTHH",
+    "price": 699.0,
+    "rating": 4.8,
+    "reviews_count": 21,
+    "reason": "JET's helical benchtop planer: 30 four-sided carbide inserts, a 2 HP motor, a four-post head support, a depth stop and folding infeed and outfeed tables. Turn a dull insert 90 degrees instead of replacing a knife set.",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ4ZVRGT?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
    {
     "asin": "B0G1XGPYM2",
     "name": "WOODERS PL13-15AB",
-    "reason": "The listing's power and blade claims don't add up, and it rates 4.1 stars on 66 reviews. The WEN PL1252 and CRAFTSMAN CMEW320 cost about the same with hundreds more reviews.",
+    "reason": "The listing's power and blade claims don't add up, and it rates 4.1 stars on 67 reviews. The WEN PL1252 and CRAFTSMAN CMEW320 cost about the same with hundreds more reviews.",
     "amazon_url": "https://www.amazon.com/dp/B0G1XGPYM2?tag=toolboxtop10-20&linkCode=ll1"
    }
   ]
  },
  "picks": {
-  "best_overall": "B07QSCZR6D",
-  "best_budget": "B09486BBLJ",
-  "money_no_object": null
+  "best_overall": "B003OX9KME",
+  "best_budget": "B09BHY57WH",
+  "money_no_object": "B0HJ4ZVRGT"
  },
  "products": [
   {
    "rank": 1,
-   "asin": "B07QSCZR6D",
-   "name": "JET JWP-13BT 13-Inch Benchtop Thickness Planer, Helical Cutterhead, 2-Speed, 2 HP",
-   "brand": "JET",
-   "model": "JWP-13BT",
-   "price": 934.99,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 176,
-   "score": 91,
-   "award": "Best Overall",
-   "best_for": "Shops that want the most solid benchtop planer here.",
-   "bought_last_month": null,
-   "verdict": "A premium benchtop planer with a helical head, two speeds, a cast iron bed and four-post head support to keep boards flat and reduce snipe.",
-   "pros": [
-    "Helical head, two speeds",
-    "Cast iron bed, four posts"
-   ],
-   "cons": [
-    "Most expensive here",
-    "4.1 stars"
-   ],
-   "specs": {
-    "width": "13 in",
-    "cutterhead": "Helical, 26 HSS inserts",
-    "feed": "2 speeds (18 / 26 ft/min)",
-    "extras": "Cast iron bed, four-post design"
-   },
-   "features": {
-    "helical": true,
-    "two_speed": true,
-    "snipe_control": true,
-    "width_13": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71oZhYjzetL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B07QSCZR6D?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/thickness-planers.html#B07QSCZR6D"
-  },
-  {
-   "rank": 2,
    "asin": "B003OX9KME",
    "name": "DEWALT 13-Inch Two-Speed Thickness Planer with Tables and Extra Knives (DW735X)",
    "brand": "DEWALT",
@@ -116,14 +87,14 @@
    "price": 649.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 7542,
+   "reviews_count": 7541,
    "score": 90,
-   "award": null,
+   "award": "Best Overall",
    "best_for": "Serious hobby shops that mill rough lumber regularly.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "The best-selling and most-reviewed planer here. It has a two-speed gearbox, a three-knife head, fan-assisted chip ejection, an automatic carriage lock against snipe, and the X kit adds infeed and outfeed tables and a spare set of knives.",
    "pros": [
-    "7,542 reviews; 500+ sold last month",
+    "7,541 reviews; 500+ sold last month",
     "Tables and spare knives included",
     "Automatic carriage lock, 3-year warranty"
    ],
@@ -148,7 +119,7 @@
    "page_url": "https://toolboxtop10.com/thickness-planers.html#B003OX9KME"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "asin": "B0000CCXU8",
    "name": "DEWALT 13-Inch Two-Speed Thickness Planer, 3 Knife (DW735)",
    "brand": "DEWALT",
@@ -156,7 +127,7 @@
    "price": 769.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2233,
+   "reviews_count": 2234,
    "score": 90,
    "award": null,
    "best_for": "Buyers who find the DW735 cheaper than the DW735X at the time they shop.",
@@ -164,11 +135,11 @@
    "verdict": "The same DW735 planer without the tables and spare knives of the X kit. At this capture it costs $120 more than the DW735X, so the X kit is the better buy.",
    "pros": [
     "Same planer as the DW735X",
-    "2,233 reviews"
+    "2,234 reviews"
    ],
    "cons": [
     "No tables or spare knives",
-    "Same price as the DW735X when captured"
+    "Costs $120 more than the DW735X when captured"
    ],
    "specs": {
     "width": "13 in",
@@ -187,7 +158,7 @@
    "page_url": "https://toolboxtop10.com/thickness-planers.html#B0000CCXU8"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B08WT6V674",
    "name": "RIKON 25-135H 13-Inch Portable Planer with Helical-Style Cutterhead",
    "brand": "RIKON",
@@ -198,9 +169,9 @@
    "reviews_count": 54,
    "score": 88,
    "award": null,
-   "best_for": "Woodworkers who want JET-level features for less money.",
+   "best_for": "Woodworkers who want a helical head and two feed speeds.",
    "bought_last_month": null,
-   "verdict": "A helical, two-speed planer with a threaded four-post head, depth gauge and repeat-cut stops, for less than the JET.",
+   "verdict": "A helical, two-speed planer with a threaded four-post head, depth gauge and repeat-cut stops, at the same price as the JET JWP-13BTHH.",
    "pros": [
     "Helical head, two speeds",
     "Four-post head support",
@@ -226,47 +197,7 @@
    "page_url": "https://toolboxtop10.com/thickness-planers.html#B08WT6V674"
   },
   {
-   "rank": 5,
-   "asin": "B08NWF6P3Q",
-   "name": "WEN PL1326 15-Amp 13-Inch Spiral Benchtop Thickness Planer",
-   "brand": "WEN",
-   "model": "PL1326",
-   "price": 417.0,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 747,
-   "score": 87,
-   "award": null,
-   "best_for": "Woodworkers who want a spiral head's smoother finish and easier blade care on a budget.",
-   "bought_last_month": "200+/mo",
-   "verdict": "The cheapest 13-inch helical-style planer here: a spiral cutterhead with 26 staggered, rotatable HSS inserts, a 13-inch width and an onboard removal gauge.",
-   "pros": [
-    "Spiral head with 26 rotatable inserts",
-    "13 in width",
-    "4.7 stars"
-   ],
-   "cons": [
-    "Single speed",
-    "HSS, not carbide inserts"
-   ],
-   "specs": {
-    "width": "13 in",
-    "cutterhead": "Spiral, 26 HSS inserts",
-    "feed": "1 speed (26 ft/min)",
-    "extras": "Material removal gauge"
-   },
-   "features": {
-    "helical": true,
-    "two_speed": false,
-    "snipe_control": false,
-    "width_13": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71tM87icxvL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B08NWF6P3Q?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/thickness-planers.html#B08NWF6P3Q"
-  },
-  {
-   "rank": 6,
+   "rank": 4,
    "asin": "B0C1PY7L4L",
    "name": "WEN PL1337 Two-Speed 13-Inch Spiral Benchtop Thickness Planer",
    "brand": "WEN",
@@ -279,7 +210,7 @@
    "award": null,
    "best_for": "Woodworkers who want helical and two speeds for less than JET or RIKON.",
    "bought_last_month": null,
-   "verdict": "WEN's two-speed spiral planer: the same 26-insert head as the PL1326 plus a slow 16 ft/min feed for a finer finish.",
+   "verdict": "WEN's two-speed spiral planer: a 26-insert spiral head plus a slow 16 ft/min feed for a finer finish.",
    "pros": [
     "Spiral head plus 2 speeds",
     "13 in width"
@@ -305,47 +236,89 @@
    "page_url": "https://toolboxtop10.com/thickness-planers.html#B0C1PY7L4L"
   },
   {
-   "rank": 7,
-   "asin": "B0000CCXU6",
-   "name": "DEWALT 12-1/2-Inch Benchtop Planer, 15-Amp, 3-Knife Cutter (DW734)",
-   "brand": "DEWALT",
-   "model": "DW734",
-   "price": 429.0,
+   "rank": 5,
+   "asin": "B0HJ4ZVRGT",
+   "name": "JET 13\" Benchtop Thickness Planer, Helical Cutterhead, 30 Carbide Inserts, 2 HP (JWP-13BTHH)",
+   "brand": "JET",
+   "model": "JWP-13BTHH",
+   "price": 699.0,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 2769,
-   "score": 81,
-   "award": null,
-   "best_for": "Hobby woodworkers who want DEWALT quality and don't need two speeds.",
-   "bought_last_month": "100+/mo",
-   "verdict": "DEWALT's smaller single-speed planer, with a three-knife head that gives 96 cuts per inch and a four-column carriage lock to reduce snipe.",
+   "rating": 4.8,
+   "reviews_count": 21,
+   "score": 78,
+   "award": "Money No Object",
+   "best_for": "Small shops that plane hardwood often and want carbide inserts and a 5-year warranty.",
+   "bought_last_month": "300+/mo",
+   "verdict": "JET's helical benchtop planer: 30 four-sided carbide inserts, a 2 HP motor, a four-post head support, a depth stop and folding infeed and outfeed tables. Turn a dull insert 90 degrees instead of replacing a knife set.",
    "pros": [
-    "2,769 reviews; 4.7 stars",
-    "Four-column carriage lock",
-    "Reversible knives"
+    "30 four-sided carbide inserts, 5 spares included",
+    "Four-post head support and depth stop",
+    "5-year limited warranty, 4.8 stars"
    ],
    "cons": [
-    "Single speed",
-    "12-1/2 in width"
+    "$699",
+    "Single feed speed",
+    "Only 21 reviews so far"
    ],
    "specs": {
-    "width": "12-1/2 in",
-    "cutterhead": "3 knives",
-    "feed": "1 speed (96 CPI)",
-    "extras": "Four-column carriage lock, reversible knives"
+    "width": "13 in",
+    "cutterhead": "Helical, 30 carbide inserts",
+    "feed": "1 speed (24.6 ft/min)",
+    "extras": "Four-post head, depth stop, folding tables, 5 spare inserts, 5-year warranty"
+   },
+   "features": {
+    "helical": true,
+    "two_speed": false,
+    "snipe_control": true,
+    "width_13": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71y29l-q3IL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HJ4ZVRGT?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/thickness-planers.html#B0HJ4ZVRGT"
+  },
+  {
+   "rank": 6,
+   "asin": "B09BHY57WH",
+   "name": "VEVOR 13-Inch Thickness Planer with Foldable Iron Stand, 15 Amp 1800W, Two HSS Blades, Dust Exhaust",
+   "brand": "VEVOR",
+   "model": "13-inch with stand",
+   "price": 306.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 290,
+   "score": 77,
+   "award": "Best Budget",
+   "best_for": "Shops without bench space that want a planer and stand in one box.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A 15-amp, 13-inch planer that comes with its own iron stand and folding extension tables, so it doesn't need a bench. It cuts boards from 0.2 to 6.3 inches thick with two HSS blades.",
+   "pros": [
+    "Stand and folding tables included",
+    "13 in width, up to 6.3 in thick",
+    "Overload protection and magnetic switch"
+   ],
+   "cons": [
+    "Two straight blades, no helical head",
+    "Single feed speed",
+    "4.3 stars, below the name brands here"
+   ],
+   "specs": {
+    "width": "13 in",
+    "cutterhead": "2 HSS blades",
+    "feed": "1 speed (236 in/min)",
+    "extras": "Detachable stand, folding extension tables, overload protection"
    },
    "features": {
     "helical": false,
     "two_speed": false,
-    "snipe_control": true,
-    "width_13": false
+    "snipe_control": false,
+    "width_13": true
    },
-   "image": "https://m.media-amazon.com/images/I/61RNgusg6zL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0000CCXU6?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/thickness-planers.html#B0000CCXU6"
+   "image": "https://m.media-amazon.com/images/I/61fOVZRluAL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B09BHY57WH?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/thickness-planers.html#B09BHY57WH"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B0BRTGYZB7",
    "name": "Cutech 40700H 12-1/2-Inch Spiral Cutterhead Benchtop Planer with Carbide Inserts",
    "brand": "Cutech",
@@ -358,7 +331,7 @@
    "award": null,
    "best_for": "Woodworkers planing hardwoods who hate changing blades.",
    "bought_last_month": null,
-   "verdict": "The only planer here with tungsten carbide inserts, which stay sharp far longer than HSS. Four lead screws minimize snipe, and rollers on top return boards to the front.",
+   "verdict": "One of two planers here with tungsten carbide inserts (the JET JWP-13BTHH is the other), which stay sharp far longer than HSS. Four lead screws minimize snipe, and rollers on top return boards to the front.",
    "pros": [
     "Carbide inserts",
     "Snipe minimizer",
@@ -385,7 +358,7 @@
    "page_url": "https://toolboxtop10.com/thickness-planers.html#B0BRTGYZB7"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B07Y47LFH5",
    "name": "CRAFTSMAN 12.25 In. Benchtop Thickness Planer, 15 Amp, Two Knife (CMEW320)",
    "brand": "CRAFTSMAN",
@@ -424,7 +397,7 @@
    "page_url": "https://toolboxtop10.com/thickness-planers.html#B07Y47LFH5"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B09486BBLJ",
    "name": "WEN PL1252 15-Amp 12.5-Inch Two-Blade Benchtop Thickness Planer",
    "brand": "WEN",
@@ -434,7 +407,7 @@
    "rating": 4.6,
    "reviews_count": 529,
    "score": 76,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Occasional planing on a budget.",
    "bought_last_month": null,
    "verdict": "A basic WEN planer with two reversible blades and a 12.5-inch width for boards up to 6 inches thick.",
@@ -461,6 +434,47 @@
    "image": "https://m.media-amazon.com/images/I/71+Y-IhDKBS._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B09486BBLJ?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/thickness-planers.html#B09486BBLJ"
+  },
+  {
+   "rank": 10,
+   "asin": "B0FNX6WRLD",
+   "name": "VEVOR 13-Inch Benchtop Thickness Planer, Two-Blade HSS Cutterhead, 1800W Motor, Dual Rollers (M1B-LS-3301)",
+   "brand": "VEVOR",
+   "model": "M1B-LS-3301",
+   "price": 260.1,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 40,
+   "score": 71,
+   "award": null,
+   "best_for": "Occasional milling of softwood and hardwood boards on a tight budget.",
+   "bought_last_month": null,
+   "verdict": "The cheapest 13-inch planer here: an 1,800 W benchtop machine with two HSS blades, dual feed rollers and a dust port that takes 2-inch or 4-inch hoses.",
+   "pros": [
+    "$260.10 for 13 in capacity",
+    "4.5 stars",
+    "Dust port fits 2 in and 4 in hoses"
+   ],
+   "cons": [
+    "The title says two-speed, the spec table says single speed",
+    "Two straight blades, no helical head",
+    "Only 40 reviews so far"
+   ],
+   "specs": {
+    "width": "13 in",
+    "cutterhead": "2 HSS blades",
+    "feed": "Listing conflicts (title says two-speed, specs say single speed)",
+    "extras": "Dual feed rollers, 2 in and 4 in dust port"
+   },
+   "features": {
+    "helical": false,
+    "two_speed": false,
+    "snipe_control": false,
+    "width_13": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71ngs53xqdL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FNX6WRLD?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/thickness-planers.html#B0FNX6WRLD"
   }
  ],
  "avoid": [
@@ -472,13 +486,13 @@
    "price": 319.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 66,
+   "reviews_count": 67,
    "flag": "2,000 W from a 15 A motor; '4 blades' is 2 plus spares",
-   "verdict": "The listing's power and blade claims don't add up, and it rates 4.1 stars on 66 reviews. The WEN PL1252 and CRAFTSMAN CMEW320 cost about the same with hundreds more reviews.",
+   "verdict": "The listing's power and blade claims don't add up, and it rates 4.1 stars on 67 reviews. The WEN PL1252 and CRAFTSMAN CMEW320 cost about the same with hundreds more reviews.",
    "reasons": [
     "It claims a '15-AMP 2000W' motor. On a 120V outlet, 15 amps is 1,800 watts, so the 2,000 W figure can't be a continuous rating.",
     "The title says '4 HSS Blades', but the bullets describe a 'dual-blade system' and the included-parts list shows 2 spare blades: it's a two-knife planer with a spare set, not a four-knife head.",
-    "It has 66 reviews, far fewer than the similarly priced WEN and CRAFTSMAN planers."
+    "It has 67 reviews, far fewer than the similarly priced WEN and CRAFTSMAN planers."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/71RkUs5yB7L._AC_SL1500_.jpg",
@@ -509,6 +523,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-13",
+   "note": "Full audit. Replaced the DEWALT DW734 and WEN PL1326, which no longer have a buy box on Amazon, with the VEVOR M1B-LS-3301 ($260.10) and VEVOR's 13-inch planer with stand ($306.99). The JET JWP-13BT dropped out of Amazon's best-sellers; JET's carbide-insert JWP-13BTHH ($699) takes its place."
+  },
+  {
+   "date": "2026-12-13",
+   "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-11",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

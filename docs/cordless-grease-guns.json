@@ -7,8 +7,8 @@
  "title": "The 10 Best Cordless Grease Guns",
  "subtitle": "Battery-powered grease guns for tractors, trucks, mowers and equipment, ranked from live Amazon data.",
  "intro": "A cordless grease gun pumps grease with a motor instead of your hand, which saves hours on farm, fleet and equipment maintenance. We ranked 10 best-sellers on rating, review volume and features (a battery in the box, a hose of 40 inches or more, speed control and a work light).",
- "data_captured": "2026-12-04",
- "audited": "2026-10-10",
+ "data_captured": "2026-12-13",
+ "audited": "2026-12-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -48,7 +48,7 @@
     "name": "TaskStar HNNEW-SL-LD-B001",
     "price": 66.86,
     "rating": 4.5,
-    "reviews_count": 460,
+    "reviews_count": 437,
     "reason": "A complete kit with two 2.0Ah batteries, a charger, a case and a shoulder strap. It matches DEWALT's 10,000 PSI and 5 oz per minute, adds a lock-on trigger, and weighs 5.6 lb.",
     "amazon_url": "https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -128,14 +128,14 @@
    "price": 194.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 6420,
+   "reviews_count": 6429,
    "score": 92,
    "award": null,
    "best_for": "DEWALT owners greasing tractors, mowers, trailers and equipment.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The best-selling cordless grease gun here: 10,000 PSI to push through clogged fittings, 5 oz per minute, a variable speed trigger and a 42-inch hose, for DEWALT 20V MAX owners.",
    "pros": [
-    "4,000+ sold last month; 6,420 reviews",
+    "4,000+ sold last month; 6,429 reviews",
     "Variable speed trigger",
     "42 in hose"
    ],
@@ -210,7 +210,7 @@
    "price": 66.86,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 460,
+   "reviews_count": 437,
    "score": 90,
    "award": "Best Budget",
    "best_for": "Occasional greasers without a battery platform who want everything in one box.",
@@ -250,8 +250,8 @@
    "model": "SE-SL-LD-B003",
    "price": 89.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 196,
+   "rating": 4.5,
+   "reviews_count": 197,
    "score": 90,
    "award": null,
    "best_for": "Farm and equipment owners who want a full kit on a budget.",
@@ -264,7 +264,7 @@
    ],
    "cons": [
     "Proprietary batteries",
-    "4.4 stars"
+    "4.5 stars"
    ],
    "specs": {
     "pressure": "12,000 PSI",
@@ -291,9 +291,9 @@
    "model": "CMCGG001B",
    "price": 149.0,
    "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 137,
-   "score": 90,
+   "rating": 4.7,
+   "reviews_count": 139,
+   "score": 89,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners who want a fast-flowing grease gun.",
    "bought_last_month": "100+/mo",
@@ -301,10 +301,10 @@
    "pros": [
     "Up to 9 oz/min (claimed)",
     "Two speeds plus variable trigger",
-    "4.8 stars"
+    "4.7 stars"
    ],
    "cons": [
-    "Only 137 reviews",
+    "Only 139 reviews",
     "Bare tool"
    ],
    "specs": {
@@ -333,11 +333,11 @@
    "price": 190.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3662,
+   "reviews_count": 3664,
    "score": 86,
    "award": null,
    "best_for": "Milwaukee M18 owners and anyone who greases equipment daily.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "Milwaukee's M18 grease gun with two speeds, a 48-inch hose, an air bleeder valve for quick priming and a lock-on trigger. Milwaukee lists a 5-year tool warranty.",
    "pros": [
     "2-speed, lock-on trigger",
@@ -373,9 +373,9 @@
    "model": "HYQ-03",
    "price": 99.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 119,
-   "score": 83,
+   "rating": 4.4,
+   "reviews_count": 136,
+   "score": 85,
    "award": null,
    "best_for": "Long greasing sessions with no tool batteries to share.",
    "bought_last_month": "100+/mo",
@@ -383,11 +383,11 @@
    "pros": [
     "2 x 4.0Ah batteries",
     "Pistol or straight grip",
-    "4.3 stars"
+    "4.4 stars"
    ],
    "cons": [
     "Proprietary batteries",
-    "Only 119 reviews"
+    "Only 136 reviews"
    ],
    "specs": {
     "pressure": "12,000 PSI",
@@ -412,14 +412,14 @@
    "name": "RYOBI 18V ONE+ Cordless Grease Gun P3410 (Tool Only)",
    "brand": "RYOBI",
    "model": "P3410",
-   "price": 133.29,
+   "price": 132.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1294,
    "score": 81,
    "award": null,
    "best_for": "RYOBI owners greasing mowers, ATVs and trailers.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "RYOBI's ONE+ grease gun claims a fast 7.5 oz per minute at 10,000 PSI, with a steel grease tube and an LED light. The 30-inch hose is the shortest here.",
    "pros": [
     "7.5 oz/min flow",
@@ -456,11 +456,11 @@
    "price": 87.95,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 461,
+   "reviews_count": 489,
    "score": 79,
    "award": null,
    "best_for": "DEWALT battery owners who want a powered grease gun for well under the DCGG571B's price.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A bare tool that runs on DEWALT 20V MAX batteries, with a handle that turns between pistol and straight grips and a listed 8 oz/min flow. It loads cartridges or bulk grease and comes in a hard case with four couplers.",
    "pros": [
     "Runs on DEWALT 20V MAX batteries",
@@ -536,6 +536,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-13",
+   "note": "Full audit. All 10 picks kept and still best-sellers. The SXBSXB HYQ-002H we warn against now shows only a used offer from Amazon Resale at $38.60."
+  },
+  {
+   "date": "2026-12-13",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Alloyman HYQ-03 dropped from $109.99 to $99.99."

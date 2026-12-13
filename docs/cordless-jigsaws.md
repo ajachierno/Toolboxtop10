@@ -2,7 +2,7 @@
 
 Battery-powered jigsaws ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.
 
-Data captured 2026-12-05 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-jigsaws.html  
 Data (JSON): https://toolboxtop10.com/cordless-jigsaws.json  
@@ -10,11 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-jigsaws.csv
 
 ## Quick answer
 
-Our top pick is the Seesii 2x2.0Ah Kit at $67.99, rated 4.7 stars from 284 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the DEKOPRO 20V Jigsaw at $49.99, rated 4.5 stars from 949 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [Seesii 2x2.0Ah Kit](https://www.amazon.com/dp/B0DPKRX6Z1?tag=toolboxtop10-20&linkCode=ll1), $67.99, 4.7 stars (284 reviews). The most complete kit in the category for the money — two batteries, a charger, 9 blades, and a carrying bag, all under $80. A legitimate starter kit if you don't already own a battery platform.
-- Best Budget: [DEKOPRO 20V Jigsaw](https://www.amazon.com/dp/B0DS268BQX?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.3 stars (135 reviews). A complete 20V kit for about $38: the saw, a 2.0Ah battery, a charger, two blades and a parallel guide. Variable speed, three orbital settings and a 7/8-inch stroke cover basic DIY cuts.
-- Money No Object: [Makita XVJ04Z](https://www.amazon.com/dp/B0BDGQKRLS?tag=toolboxtop10-20&linkCode=ll1), $121.45, 4.8 stars (285 reviews). The Makita pick — a brushless 18V LXT jigsaw with a soft no-load start that ramps the blade up gradually for a cleaner starting cut, plus three orbital settings and a straight-cut mode. Bare tool on the LXT platform.
+- Best Overall: [DEKOPRO 20V Jigsaw](https://www.amazon.com/dp/B0DS268BQX?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.5 stars (949 reviews). A complete 20V kit for about $38: the saw, a 2.0Ah battery, a charger, two blades and a parallel guide. Variable speed, three orbital settings and a 7/8-inch stroke cover basic DIY cuts.
+- Money No Object: [Makita XVJ04Z](https://www.amazon.com/dp/B0BDGQKRLS?tag=toolboxtop10-20&linkCode=ll1), $119.92, 4.8 stars (287 reviews). The Makita pick — a brushless 18V LXT jigsaw with a soft no-load start that ramps the blade up gradually for a cleaner starting cut, plus three orbital settings and a straight-cut mode. Bare tool on the LXT platform.
 - Skip: CAMXTOOL DeWalt-fit jig saw. An unbranded DEWALT-battery clone whose own listing can't agree on how it works. The CRAFTSMAN CMCS600B and DEWALT DCS334B on this page come with listings that agree with themselves, and the BLACK+DECKER BDCJS20C kit includes its battery and charger.
 
 A jigsaw is the tool for curves, cutouts, and plunge cuts a circular saw can't make, and a cordless one goes wherever the cut needs to happen. Most of the best-sellers here ship as a bare tool with no battery, so check whether a pick is tool-only or a ready-to-use kit, and which battery platform it rides. Blade speed, orbital action, and bevel range vary more than you'd expect across brands — the buyer's guide below breaks down what each one actually changes about your cut.
@@ -23,16 +22,16 @@ A jigsaw is the tool for curves, cutouts, and plunge cuts a circular saw can't m
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCS334B](https://www.amazon.com/dp/B07JPFHQKG?tag=toolboxtop10-20&linkCode=ll1) | $119.95 | 4.8 | 9770 | 92 |  |
-| 2 | [DEWALT DCS335B](https://www.amazon.com/dp/B07KSS2BGF?tag=toolboxtop10-20&linkCode=ll1) | $182.05 | 4.7 | 2447 | 91 |  |
-| 3 | [Makita XVJ04Z](https://www.amazon.com/dp/B0BDGQKRLS?tag=toolboxtop10-20&linkCode=ll1) | $121.45 | 4.8 | 285 | 88 | Money No Object |
-| 4 | [Seesii 2x2.0Ah Kit](https://www.amazon.com/dp/B0DPKRX6Z1?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.7 | 284 | 87 | Best Overall |
-| 5 | [BLACK+DECKER BDCJS20C](https://www.amazon.com/dp/B078C5S3NC?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.6 | 3804 | 86 |  |
-| 6 | [CRAFTSMAN CMCS600D1](https://www.amazon.com/dp/B07KGMR1J1?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.6 | 479 | 86 |  |
-| 7 | [DEKOPRO 20V Jigsaw](https://www.amazon.com/dp/B0DS268BQX?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.3 | 135 | 85 | Best Budget |
-| 8 | [Milwaukee 2737-20](https://www.amazon.com/dp/B07H7DQ3DK?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.8 | 2997 | 84 |  |
-| 9 | [DEWALT DCS331B](https://www.amazon.com/dp/B007NVSSFS?tag=toolboxtop10-20&linkCode=ll1) | $138.04 | 4.8 | 8016 | 82 |  |
-| 10 | [CRAFTSMAN CMCS600B](https://www.amazon.com/dp/B07KKB4M9F?tag=toolboxtop10-20&linkCode=ll1) | $69.50 | 4.8 | 1410 | 82 |  |
+| 1 | [DEWALT DCS334B](https://www.amazon.com/dp/B07JPFHQKG?tag=toolboxtop10-20&linkCode=ll1) | $123.85 | 4.8 | 9794 | 92 |  |
+| 2 | [DEWALT DCS335B](https://www.amazon.com/dp/B07KSS2BGF?tag=toolboxtop10-20&linkCode=ll1) | $182.05 | 4.7 | 2448 | 91 |  |
+| 3 | [DEKOPRO 20V Jigsaw](https://www.amazon.com/dp/B0DS268BQX?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.5 | 949 | 90 | Best Overall |
+| 4 | [Makita XVJ04Z](https://www.amazon.com/dp/B0BDGQKRLS?tag=toolboxtop10-20&linkCode=ll1) | $119.92 | 4.8 | 287 | 88 | Money No Object |
+| 5 | [Seesii 2x2.0Ah Kit](https://www.amazon.com/dp/B0DPKRX6Z1?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.7 | 289 | 87 |  |
+| 6 | [BLACK+DECKER BDCJS20C](https://www.amazon.com/dp/B078C5S3NC?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.6 | 3806 | 86 |  |
+| 7 | [CRAFTSMAN CMCS600D1](https://www.amazon.com/dp/B07KGMR1J1?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.6 | 479 | 86 |  |
+| 8 | [Milwaukee 2737-20](https://www.amazon.com/dp/B07H7DQ3DK?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.8 | 3026 | 84 |  |
+| 9 | [DEWALT DCS331B](https://www.amazon.com/dp/B007NVSSFS?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.8 | 8020 | 82 |  |
+| 10 | [CRAFTSMAN CMCS600B](https://www.amazon.com/dp/B07KKB4M9F?tag=toolboxtop10-20&linkCode=ll1) | $70.05 | 4.7 | 1411 | 81 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX XR Jig Saw, 3,200 Blade Speed, Cordless, Brushless Motor, LED Light, Bare Tool Only (DCS334B)
 
-Price $119.95, 4.8 stars from 9770 Amazon reviews, score 92. 7K+/mo.
+Price $123.85, 4.8 stars from 9794 Amazon reviews, score 92. 8K+/mo.
 
 The most-reviewed, highest-rated cordless jigsaw on Amazon, carrying an actual 'Overall Pick' badge on the listing — a brushless XR motor at 3,200 SPM, all-metal keyless blade and bevel adjustments, and a dust blower to keep the cut line clear. Bare tool, so budget for a 20V MAX battery.
 
@@ -48,7 +47,7 @@ Best for: DEWALT 20V MAX owners who want the best all-round jigsaw.
 
 Pros:
 
-- 9,770 reviews at 4.8 stars — more than any other jigsaw here, with 3,000+ bought in the past month
+- 9,794 reviews at 4.8 stars — more than any other jigsaw here, with 3,000+ bought in the past month
 - Brushless motor rated for longer runtime than DEWALT's own DCS331
 - All-metal keyless blade change and keyless bevel adjustment (0°/15°/30°/45°)
 
@@ -66,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-jigsaws.html#B07JPFHQKG
 
 DEWALT 20V MAX Jig Saw, Cordless, Barrel Grip, 3,200 Blade Speed, Bare Tool Only (DCS335B)
 
-Price $182.05, 4.7 stars from 2447 Amazon reviews, score 91. 300+/mo.
+Price $182.05, 4.7 stars from 2448 Amazon reviews, score 91. 300+/mo.
 
 The barrel-grip version of DEWALT's brushless jigsaw, built for one-handed control on detail and curve cuts. Same 3,200 SPM brushless motor and keyless blade/bevel adjustments as the DCS334B, in a grip style some users prefer for finer work.
 
@@ -74,7 +73,7 @@ Best for: Detail and curve work where you want one-handed, low-grip control.
 
 Pros:
 
-- 2,447 reviews at 4.7 stars, 400+ bought in the past month
+- 2,448 reviews at 4.7 stars, 400+ bought in the past month
 - Brushless motor at 3,200 SPM with a bright LED and integrated dust blower
 - Keyless bevel shoe with detents at 0°/15°/30°/45°
 
@@ -88,115 +87,11 @@ Specs: battery: 20V MAX; max spm: 3,200 SPM; bevel: 0°, 15°, 30°, 45°; blade
 Buy on Amazon: https://www.amazon.com/dp/B07KSS2BGF?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-jigsaws.html#B07KSS2BGF
 
-### 3. Makita XVJ04Z (Money No Object)
-
-Makita XVJ04Z 18V LXT Lithium-Ion Brushless Cordless Jig Saw, Tool Only
-
-Price $121.45, 4.8 stars from 285 Amazon reviews, score 88. 600+/mo.
-
-The Makita pick — a brushless 18V LXT jigsaw with a soft no-load start that ramps the blade up gradually for a cleaner starting cut, plus three orbital settings and a straight-cut mode. Bare tool on the LXT platform.
-
-Best for: Makita 18V LXT owners who want clean starts on finish cuts.
-
-Pros:
-
-- 285 reviews at 4.8 stars, the highest rating of any bare tool here
-- Brushless motor at 0-3,000 SPM with soft no-load start for accurate starting cuts
-- 3 orbital settings plus straight cutting for a wide range of materials
-
-Cons:
-
-- Smallest review base of the bare tools in this lineup
-- Bare tool — battery and charger sold separately, and Amazon hides the buy-box price until checkout
-
-Specs: battery: 18V LXT; max spm: 0-3,000 SPM (variable); orbital settings: 3-position + straight; accessories: Bare tool
-
-Buy on Amazon: https://www.amazon.com/dp/B0BDGQKRLS?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-jigsaws.html#B0BDGQKRLS
-
-### 4. Seesii 2x2.0Ah Kit (Best Overall)
-
-SEESII Jig Saw, Cordless Jigsaw Tool with 2x2.0Ah Batteries and Charger
-
-Price $67.99, 4.7 stars from 284 Amazon reviews, score 87. 200+/mo.
-
-The most complete kit in the category for the money — two batteries, a charger, 9 blades, and a carrying bag, all under $80. A legitimate starter kit if you don't already own a battery platform.
-
-Best for: A starter kit with two batteries and 9 blades, if you don't own a platform yet.
-
-Pros:
-
-- Two 21V 2.0Ah batteries and a charger included, so you're never waiting on a recharge
-- 9 blades covering wood, metal, and curves included in the box
-- Variable speed to 2,800 SPM with 4 orbital settings and an adjustable 0-45° bevel
-
-Cons:
-
-- Off-brand 21V battery with no wider tool ecosystem
-- Smaller review base (284) than the BLACK+DECKER kit
-
-Specs: battery: 21V (2x2.0Ah); max spm: 0-2,800 SPM (variable); orbital settings: 4-position; bevel: 0-45°; accessories: 2 batteries, charger, 9 blades, bag
-
-Buy on Amazon: https://www.amazon.com/dp/B0DPKRX6Z1?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-jigsaws.html#B0DPKRX6Z1
-
-### 5. BLACK+DECKER BDCJS20C
-
-BLACK+DECKER 20V MAX POWERCONNECT Cordless Jig Saw (BDCJS20C)
-
-Price $79.99, 4.6 stars from 3804 Amazon reviews, score 86. 200+/mo.
-
-The most-reviewed complete kit in this category by a wide margin — a jig saw, blade, POWERCONNECT battery, and charger for $81. Not the fastest or most powerful jigsaw here, but no other kit has as long a review record.
-
-Best for: A first jigsaw with battery and charger included at under $90.
-
-Pros:
-
-- 3,804 reviews at 4.6 stars — more reviews than every other kit in this category combined
-- Includes the saw, a blade, a 20V MAX POWERCONNECT battery, and a charger
-- Wire guard and built-in dust blower keep the cut line visible
-
-Cons:
-
-- Brushed motor, not brushless
-- 2,500 RPM ceiling is on the slower end for a cordless jigsaw
-
-Specs: battery: 20V MAX POWERCONNECT; max spm: 0-2,500 RPM (variable); bevel: 0-45°; blade type: T & U shank; accessories: 1 blade, battery, charger
-
-Buy on Amazon: https://www.amazon.com/dp/B078C5S3NC?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-jigsaws.html#B078C5S3NC
-
-### 6. CRAFTSMAN CMCS600D1
-
-CRAFTSMAN V20 Cordless Jig Saw Kit, 3 Orbital Settings, Up to 2,500 SPM, Battery and Charger Included (CMCS600D1)
-
-Price $119.00, 4.6 stars from 479 Amazon reviews, score 86. 200+/mo.
-
-The ready-to-cut version of the CMCS600B — same 2,500 SPM motor and 3 orbital settings, with a V20 battery and charger in the box. Priced like a premium kit, but it's the only CRAFTSMAN jigsaw here you can use straight out of the package.
-
-Best for: Starting on CRAFTSMAN V20 and wanting to cut on day one.
-
-Pros:
-
-- Battery and charger included — cut on day one
-- Same 3 orbital settings, 45° bevel, and T/U shank blade compatibility as the bare CMCS600B
-- 479 reviews at 4.6 stars
-
-Cons:
-
-- At $119, it costs about $51 more than the bare CMCS600B tool
-- Brushed motor, not brushless
-
-Specs: battery: V20; max spm: 0-2,500 SPM (variable); orbital settings: 3-position; bevel: 0-45°; blade type: T & U shank; accessories: Battery, charger
-
-Buy on Amazon: https://www.amazon.com/dp/B07KGMR1J1?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-jigsaws.html#B07KGMR1J1
-
-### 7. DEKOPRO 20V Jigsaw (Best Budget)
+### 3. DEKOPRO 20V Jigsaw (Best Overall)
 
 DEKOPRO 20V Cordless Jig Saw Kit with 2.0Ah Battery, LED Light, 3 Orbital Settings
 
-Price $49.99, 4.3 stars from 135 Amazon reviews, score 85. 100+/mo.
+Price $49.99, 4.5 stars from 949 Amazon reviews, score 90. 100+/mo.
 
 A complete 20V kit for about $38: the saw, a 2.0Ah battery, a charger, two blades and a parallel guide. Variable speed, three orbital settings and a 7/8-inch stroke cover basic DIY cuts.
 
@@ -219,11 +114,115 @@ Specs: battery: 20V (1x2.0Ah); max spm: 800-3,000 SPM (variable); orbital settin
 Buy on Amazon: https://www.amazon.com/dp/B0DS268BQX?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-jigsaws.html#B0DS268BQX
 
+### 4. Makita XVJ04Z (Money No Object)
+
+Makita XVJ04Z 18V LXT Lithium-Ion Brushless Cordless Jig Saw, Tool Only
+
+Price $119.92, 4.8 stars from 287 Amazon reviews, score 88. 600+/mo.
+
+The Makita pick — a brushless 18V LXT jigsaw with a soft no-load start that ramps the blade up gradually for a cleaner starting cut, plus three orbital settings and a straight-cut mode. Bare tool on the LXT platform.
+
+Best for: Makita 18V LXT owners who want clean starts on finish cuts.
+
+Pros:
+
+- 287 reviews at 4.8 stars, tied for the top rating among the bare tools here
+- Brushless motor at 0-3,000 SPM with soft no-load start for accurate starting cuts
+- 3 orbital settings plus straight cutting for a wide range of materials
+
+Cons:
+
+- Smallest review base of the bare tools in this lineup
+- Bare tool: battery and charger sold separately
+
+Specs: battery: 18V LXT; max spm: 0-3,000 SPM (variable); orbital settings: 3-position + straight; accessories: Bare tool
+
+Buy on Amazon: https://www.amazon.com/dp/B0BDGQKRLS?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-jigsaws.html#B0BDGQKRLS
+
+### 5. Seesii 2x2.0Ah Kit
+
+SEESII Jig Saw, Cordless Jigsaw Tool with 2x2.0Ah Batteries and Charger
+
+Price $67.99, 4.7 stars from 289 Amazon reviews, score 87. 300+/mo.
+
+The most complete kit in the category for the money — two batteries, a charger, 9 blades, and a carrying bag, all under $80. A legitimate starter kit if you don't already own a battery platform.
+
+Best for: A starter kit with two batteries and 9 blades, if you don't own a platform yet.
+
+Pros:
+
+- Two 21V 2.0Ah batteries and a charger included, so you're never waiting on a recharge
+- 9 blades covering wood, metal, and curves included in the box
+- Variable speed to 2,800 SPM with 4 orbital settings and an adjustable 0-45° bevel
+
+Cons:
+
+- Off-brand 21V battery with no wider tool ecosystem
+- Smaller review base (289) than the BLACK+DECKER kit
+
+Specs: battery: 21V (2x2.0Ah); max spm: 0-2,800 SPM (variable); orbital settings: 4-position; bevel: 0-45°; accessories: 2 batteries, charger, 9 blades, bag
+
+Buy on Amazon: https://www.amazon.com/dp/B0DPKRX6Z1?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-jigsaws.html#B0DPKRX6Z1
+
+### 6. BLACK+DECKER BDCJS20C
+
+BLACK+DECKER 20V MAX POWERCONNECT Cordless Jig Saw (BDCJS20C)
+
+Price $79.99, 4.6 stars from 3806 Amazon reviews, score 86. 200+/mo.
+
+The most-reviewed complete kit in this category by a wide margin — a jig saw, blade, POWERCONNECT battery, and charger for $81. Not the fastest or most powerful jigsaw here, but no other kit has as long a review record.
+
+Best for: A first jigsaw with battery and charger included at under $90.
+
+Pros:
+
+- 3,806 reviews at 4.6 stars — more reviews than every other kit in this category combined
+- Includes the saw, a blade, a 20V MAX POWERCONNECT battery, and a charger
+- Wire guard and built-in dust blower keep the cut line visible
+
+Cons:
+
+- Brushed motor, not brushless
+- 2,500 RPM ceiling is on the slower end for a cordless jigsaw
+
+Specs: battery: 20V MAX POWERCONNECT; max spm: 0-2,500 RPM (variable); bevel: 0-45°; blade type: T & U shank; accessories: 1 blade, battery, charger
+
+Buy on Amazon: https://www.amazon.com/dp/B078C5S3NC?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-jigsaws.html#B078C5S3NC
+
+### 7. CRAFTSMAN CMCS600D1
+
+CRAFTSMAN V20 Cordless Jig Saw Kit, 3 Orbital Settings, Up to 2,500 SPM, Battery and Charger Included (CMCS600D1)
+
+Price $119.00, 4.6 stars from 479 Amazon reviews, score 86. 300+/mo.
+
+The ready-to-cut version of the CMCS600B — same 2,500 SPM motor and 3 orbital settings, with a V20 battery and charger in the box. Priced like a premium kit, but it's the only CRAFTSMAN jigsaw here you can use straight out of the package.
+
+Best for: Starting on CRAFTSMAN V20 and wanting to cut on day one.
+
+Pros:
+
+- Battery and charger included — cut on day one
+- Same 3 orbital settings, 45° bevel, and T/U shank blade compatibility as the bare CMCS600B
+- 479 reviews at 4.6 stars
+
+Cons:
+
+- At $119, it costs about $51 more than the bare CMCS600B tool
+- Brushed motor, not brushless
+
+Specs: battery: V20; max spm: 0-2,500 SPM (variable); orbital settings: 3-position; bevel: 0-45°; blade type: T & U shank; accessories: Battery, charger
+
+Buy on Amazon: https://www.amazon.com/dp/B07KGMR1J1?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-jigsaws.html#B07KGMR1J1
+
 ### 8. Milwaukee 2737-20
 
 Milwaukee M18 FUEL D-Handle Jig Saw, Bare Tool (2737-20)
 
-Price $149.99, 4.8 stars from 2997 Amazon reviews, score 84. 1K+/mo.
+Price $149.99, 4.8 stars from 3026 Amazon reviews, score 84. 1K+/mo.
 
 Milwaukee's brushless M18 FUEL top-handle jigsaw, sold as a bare tool. It has nearly 3,000 reviews at 4.8 stars and sells about 400 a month on Amazon.
 
@@ -232,7 +231,7 @@ Best for: Milwaukee M18 owners who want a brushless top-handle jigsaw.
 Pros:
 
 - Brushless M18 FUEL motor
-- 4.8 stars from 2,997 reviews
+- 4.8 stars from 3,026 reviews
 - Bevels to 45 degrees; 5.4 lb
 
 Cons:
@@ -250,7 +249,7 @@ Review: https://toolboxtop10.com/cordless-jigsaws.html#B07H7DQ3DK
 
 DEWALT 20V MAX Jig Saw, Tool Only (DCS331B)
 
-Price $138.04, 4.8 stars from 8016 Amazon reviews, score 82. 200+/mo.
+Price $139.00, 4.8 stars from 8020 Amazon reviews, score 82. 400+/mo.
 
 DEWALT's original 20V MAX jigsaw and still one of the best-reviewed on Amazon — a motor with variable speed to 3,000 SPM, an all-metal keyless blade clamp, and a keyless bevel shoe. A dependable, no-surprises pick for anyone already on 20V MAX batteries.
 
@@ -258,7 +257,7 @@ Best for: DEWALT 20V MAX owners who want a proven jigsaw for occasional cuts.
 
 Pros:
 
-- 8,016 reviews at 4.8 stars
+- 8,020 reviews at 4.8 stars
 - Variable speed 0-3,000 SPM with 4-position orbital action for control across materials
 - Accepts standard T-shank blades with an anti-slip comfort grip
 
@@ -276,7 +275,7 @@ Review: https://toolboxtop10.com/cordless-jigsaws.html#B007NVSSFS
 
 CRAFTSMAN V20 Cordless Jig Saw, 3 Orbital Settings, Up to 2,500 SPM, Bare Tool Only (CMCS600B)
 
-Price $69.50, 4.8 stars from 1410 Amazon reviews, score 82. 400+/mo.
+Price $70.05, 4.7 stars from 1411 Amazon reviews, score 81. 500+/mo.
 
 A straightforward bare-tool jigsaw on the CRAFTSMAN V20 platform — variable speed to 2,500 SPM, 3 orbital settings, and a dust blower, for well under $100. A dependable pick if you already own V20 batteries.
 
@@ -284,7 +283,7 @@ Best for: CRAFTSMAN V20 owners who want a cheap bare jigsaw that takes T or U bl
 
 Pros:
 
-- 1,410 reviews at 4.8 stars
+- 1,411 reviews at 4.7 stars
 - Accepts both T and U shank blades for wider blade availability
 - 45° beveling shoe and a dust blower for cut-line visibility
 
@@ -343,6 +342,8 @@ T-shank is the modern standard and what most tool-free blade clamps are designed
 
 ## What changed
 
+- 2026-12-13: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
+- 2026-12-13: Full audit. All 10 picks kept and still best-sellers. The DEWALT DCS331B is now sold by a third-party seller rather than Amazon, at $139.
 - 2026-12-12: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCS335B rose from $175.28 to $194.95; the CAMXTOOL DeWalt-fit jig saw rose from $44.99 to $49.99.
 - 2026-12-09: Prices re-checked on 9 of 11 listings. Biggest price moves: the Seesii 2x2.0Ah Kit dropped from $79.99 to $67.99.
 - 2026-12-05: Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%.
