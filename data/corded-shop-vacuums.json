@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded Shop Vacuums",
   "subtitle": "Plug-in wet/dry shop vacs ranked from live Amazon data, from 2.5-gallon car vacs to 16-gallon garage vacs.",
   "intro": "A shop vac picks up sawdust, drywall dust, water, and whatever else would wreck a house vacuum. The best-sellers run from 2.5-gallon carry vacs under $50 to 16-gallon garage vacs around $120. We ranked 10 corded wet/dry vacs on rating, review volume, and features (a blower port, a hose 1-7/8 in. or wider, a drain port, and a stainless tank). Every one of them handles both wet and dry pickup.",
-  "data_captured": "2026-12-04",
+  "data_captured": "2026-12-13",
   "audited": "2026-12-04",
   "changelog": [
+    {"date": "2026-12-13", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-10", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Vacmaster VBVB611PF 1101 dropped from $89.99 to $78.98."},
     {"date": "2026-12-09", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Vacmaster VOC508S 1101 dropped from $74.99 to $62.98."},
     {"date": "2026-12-04", "note": "Replaced the Armor All AA255W, which has dropped out of Amazon's shop vac best-sellers, with the Shop-Vac 5922805 8-gallon vac ($67.99). Prices, ratings and review counts re-checked on the rest."},
@@ -94,8 +95,8 @@
       "price_checked": "2026-12-11",
       "price": 57.39,
       "rating": 4.6,
-      "reviews_count": 14643,
-      "bought": "4K+/mo",
+      "reviews_count": 14669,
+      "bought": "5K+/mo",
       "specs": {
         "capacity": "6 gal",
         "peak_hp": "4 HP",
@@ -132,7 +133,7 @@
       "price_checked": "2026-12-13",
       "price": 37.99,
       "rating": 4.4,
-      "reviews_count": 10392,
+      "reviews_count": 10427,
       "bought": "10K+/mo",
       "specs": {
         "capacity": "2.5 gal",
@@ -170,8 +171,8 @@
       "price_checked": "2026-12-13",
       "price": 127.49,
       "rating": 4.7,
-      "reviews_count": 8653,
-      "bought": "1K+/mo",
+      "reviews_count": 8662,
+      "bought": "2K+/mo",
       "specs": {
         "capacity": "16 gal",
         "peak_hp": "6.5 HP",
@@ -208,7 +209,7 @@
       "price_checked": "2026-12-13",
       "price": 109.99,
       "rating": 4.7,
-      "reviews_count": 5774,
+      "reviews_count": 5784,
       "bought": "400+/mo",
       "specs": {
         "capacity": "6 gal",
@@ -246,8 +247,8 @@
       "price_checked": "2026-12-13",
       "price": 62.98,
       "rating": 4.5,
-      "reviews_count": 3074,
-      "bought": "900+/mo",
+      "reviews_count": 3084,
+      "bought": "1K+/mo",
       "specs": {
         "capacity": "5 gal",
         "peak_hp": "4 HP",
@@ -284,7 +285,7 @@
       "price_checked": "2026-12-13",
       "price": 58.49,
       "rating": 4.4,
-      "reviews_count": 2818,
+      "reviews_count": 2840,
       "bought": "2K+/mo",
       "specs": {
         "capacity": "4 gal",
@@ -322,7 +323,7 @@
       "price_checked": "2026-12-13",
       "price": 67.98,
       "rating": 4.5,
-      "reviews_count": 601,
+      "reviews_count": 609,
       "bought": "2K+/mo",
       "specs": {
         "capacity": "8 gal",
@@ -361,7 +362,7 @@
       "price_checked": "2026-12-13",
       "price": 119.00,
       "rating": 4.7,
-      "reviews_count": 2184,
+      "reviews_count": 2196,
       "bought": "1K+/mo",
       "specs": {
         "capacity": "12 gal",
@@ -400,7 +401,7 @@
       "price_checked": "2026-12-13",
       "price": 76.48,
       "rating": 4.4,
-      "reviews_count": 3556,
+      "reviews_count": 3564,
       "bought": "1K+/mo",
       "specs": {
         "capacity": "5 gal",
@@ -438,8 +439,8 @@
       "price_checked": "2026-12-13",
       "price": 78.98,
       "rating": 4.5,
-      "reviews_count": 2306,
-      "bought": "400+/mo",
+      "reviews_count": 2316,
+      "bought": "300+/mo",
       "specs": {
         "capacity": "6 gal",
         "peak_hp": "5 HP",
@@ -477,8 +478,8 @@
       "image": "https://m.media-amazon.com/images/I/71+67cqev9L._AC_SX425_.jpg",
       "price_checked": "2026-12-13",
       "price": 43.99,
-      "rating": 4.4,
-      "reviews_count": 68,
+      "rating": 4.5,
+      "reviews_count": 75,
       "flag": "Dry-only vac sold as a shop vac",
       "verdict": "It shows up in wet/dry shop vac searches at shop vac prices, but it's a dry-only vacuum. It can't handle the spills and flooded floors most people buy a shop vac for, and the CRAFTSMAN 2.5-gallon does wet, dry, and blowing for about $14 more.",
       "reasons": [

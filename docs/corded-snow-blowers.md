@@ -2,7 +2,7 @@
 
 Plug-in snow blowers and electric snow shovels for driveways, walks and decks, ranked from live Amazon data.
 
-Data captured 2026-12-04 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-snow-blowers.html  
 Data (JSON): https://toolboxtop10.com/corded-snow-blowers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/corded-snow-blowers.csv
 
 ## Quick answer
 
-Our top pick is the Westinghouse WSnow22 at $249, rated 4.3 stars from 232 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Westinghouse WSnow22 at $249, rated 4.3 stars from 239 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [Westinghouse WSnow22](https://www.amazon.com/dp/B0D686D5JS?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.3 stars (232 reviews). The bigger WSnow20: 2 in wider, 3 in deeper and rated for 840 lb of snow a minute. Worth the extra $69 if your storms regularly top 10 in.
+- Best Overall: [Westinghouse WSnow22](https://www.amazon.com/dp/B0D686D5JS?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.3 stars (239 reviews). The bigger WSnow20: 2 in wider, 3 in deeper and rated for 840 lb of snow a minute. Worth the extra $69 if your storms regularly top 10 in.
 - Best Budget: [WEN 5670](https://www.amazon.com/dp/B0CJDPDZHJ?tag=toolboxtop10-20&linkCode=ll1), $139.71, 4.4 stars (183 reviews). Rated 4.4 stars, a tenth below the WSnow20, and one of the cheapest 20 in models. Same path as the WSnow20 for $40 less.
 - Skip: STEELITE AZDG850. The first line of the listing describes a corded lawn mower, and the page never says what the auger is made of. For $10 more the Westinghouse WSnow20 lists a steel auger and a 2-year warranty.
 
@@ -22,16 +22,16 @@ Corded snow removal comes in two sizes. Electric snow shovels (10-16 in wide) cl
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Westinghouse WSnow22](https://www.amazon.com/dp/B0D686D5JS?tag=toolboxtop10-20&linkCode=ll1) | $249.00 | 4.3 | 232 | 94 | Best Overall |
-| 2 | [Westinghouse WSnow20](https://www.amazon.com/dp/B0D67Z7KZF?tag=toolboxtop10-20&linkCode=ll1) | $179.98 | 4.5 | 690 | 92 |  |
+| 1 | [Westinghouse WSnow22](https://www.amazon.com/dp/B0D686D5JS?tag=toolboxtop10-20&linkCode=ll1) | $249.00 | 4.3 | 239 | 94 | Best Overall |
+| 2 | [Westinghouse WSnow20](https://www.amazon.com/dp/B0D67Z7KZF?tag=toolboxtop10-20&linkCode=ll1) | $179.98 | 4.5 | 712 | 92 |  |
 | 3 | [DEKOPRO DKPGSRA020C1-K1UL-GEAZ](https://www.amazon.com/dp/B0FNM1776Q?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.0 | 266 | 91 |  |
-| 4 | [SENIX ST15-M](https://www.amazon.com/dp/B0FWX1LNNT?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.3 | 162 | 89 |  |
-| 5 | [Snow Joe SJ627E](https://www.amazon.com/dp/B075NMXLSS?tag=toolboxtop10-20&linkCode=ll1) | $224.99 | 3.9 | 5853 | 85 |  |
-| 6 | [PowerSmart DB7521](https://www.amazon.com/dp/B0FXM4FXWD?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.3 | 412 | 85 |  |
-| 7 | [WEN 5670](https://www.amazon.com/dp/B0CJDPDZHJ?tag=toolboxtop10-20&linkCode=ll1) | $139.71 | 4.4 | 183 | 85 | Best Budget |
-| 8 | [Snow Joe 324E](https://www.amazon.com/dp/B008U2LRDY?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.1 | 4879 | 74 |  |
-| 9 | [Earthwise SN70016](https://www.amazon.com/dp/B073V482GY?tag=toolboxtop10-20&linkCode=ll1) | $104.99 | 3.9 | 2738 | 73 |  |
-| 10 | [DEKOPRO DKPGSRA180C1-K1UL-GGAZ](https://www.amazon.com/dp/B0HD79QCL1?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.2 | 10 | 64 |  |
+| 4 | [SENIX ST15-M](https://www.amazon.com/dp/B0FWX1LNNT?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.2 | 166 | 88 |  |
+| 5 | [Snow Joe SJ627E](https://www.amazon.com/dp/B075NMXLSS?tag=toolboxtop10-20&linkCode=ll1) | $224.99 | 3.9 | 5860 | 85 |  |
+| 6 | [WEN 5670](https://www.amazon.com/dp/B0CJDPDZHJ?tag=toolboxtop10-20&linkCode=ll1) | $139.71 | 4.4 | 183 | 85 | Best Budget |
+| 7 | [Snow Joe 324E](https://www.amazon.com/dp/B008U2LRDY?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.1 | 4882 | 74 |  |
+| 8 | [Earthwise SN70016](https://www.amazon.com/dp/B073V482GY?tag=toolboxtop10-20&linkCode=ll1) | $104.99 | 3.9 | 2738 | 73 |  |
+| 9 | [DEKOPRO DKPGSRA180C1-K1UL-GGAZ](https://www.amazon.com/dp/B0HD79QCL1?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.3 | 12 | 66 |  |
+| 10 | [PowerSmart DB7521](https://www.amazon.com/dp/B0FXM4FXWD?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 5.0 | 1 | 61 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Westinghouse WSnow22 Corded Snow Blower 22 Inch, Steel Auger, Dual LED Lights, 25ft Throwing Distance, Plows 840lbs/min
 
-Price $249.00, 4.3 stars from 232 Amazon reviews, score 94. 400+/mo.
+Price $249.00, 4.3 stars from 239 Amazon reviews, score 94. 400+/mo.
 
 The bigger WSnow20: 2 in wider, 3 in deeper and rated for 840 lb of snow a minute. Worth the extra $69 if your storms regularly top 10 in.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/corded-snow-blowers.html#B0D686D5JS
 
 Westinghouse WSnow20 Corded Snow Blower 20 Inch, Steel Auger, Dual LED Lights, 1800 Watt Motor, 25ft Throwing Distance
 
-Price $179.98, 4.5 stars from 690 Amazon reviews, score 92. 2K+/mo.
+Price $179.98, 4.5 stars from 712 Amazon reviews, score 92. 2K+/mo.
 
 The best-selling corded snow blower on Amazon right now. A rubber-tipped steel auger, a 20 in path and a 2-year warranty for under $180.
 
@@ -93,7 +93,7 @@ Review: https://toolboxtop10.com/corded-snow-blowers.html#B0D67Z7KZF
 
 DEKOPRO Corded Snow Blower, 15A Motor, 20-Inch Electric Snow Blower with 25ft Throwing Distance, Dual LED Lights, 3300rpm
 
-Price $159.99, 4.0 stars from 266 Amazon reviews, score 91. 300+/mo.
+Price $159.99, 4.0 stars from 266 Amazon reviews, score 91. 200+/mo.
 
 The cheapest blower here with a steel auger and a 12 in intake. The listing can't decide whether it's 20 or 21 in wide.
 
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/corded-snow-blowers.html#B0FNM1776Q
 
 SENIX Corded Snow Blower, 21in, 15Amp, 880lbs/min, 33ft Throw
 
-Price $169.99, 4.3 stars from 162 Amazon reviews, score 89. 50+/mo.
+Price $169.99, 4.2 stars from 166 Amazon reviews, score 88. 100+/mo.
 
 The longest listed throw on this page at 33 ft, with a 21 in by 12 in path and an LED light bar.
 
@@ -148,9 +148,9 @@ Review: https://toolboxtop10.com/corded-snow-blowers.html#B0FWX1LNNT
 
 Snow Joe Corded Electric Snow Blower, 22 Clearing Path, Dual LEDs, SJ627E
 
-Price $224.99, 3.9 stars from 5853 Amazon reviews, score 85. 200+/mo.
+Price $224.99, 3.9 stars from 5860 Amazon reviews, score 85. 200+/mo.
 
-The most-reviewed corded blower on Amazon, with 5,853 ratings. It cuts a 22 in by 13 in path, the same as the WSnow22, for about the same price.
+The most-reviewed corded blower on Amazon, with 5,860 ratings. It cuts a 22 in by 13 in path, the same as the WSnow22, for about the same price.
 
 Best for: Buyers who want the longest track record in this class.
 
@@ -158,7 +158,7 @@ Pros:
 
 - 22 in by 13 in intake
 - Moves up to 25 tons of snow per hour
-- 5,853 ratings, the most on this page
+- 5,860 ratings, the most on this page
 - 2-year limited warranty
 
 Cons:
@@ -171,34 +171,7 @@ Specs: type: Single-stage, 22 in; width: 22 in; depth: 13 in; throw: 25 ft; moto
 Buy on Amazon: https://www.amazon.com/dp/B075NMXLSS?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-snow-blowers.html#B075NMXLSS
 
-### 6. PowerSmart DB7521
-
-PowerSmart 21 Inch Corded Electric Snow Blower, 15 Amp, with LED Light
-
-Price $199.00, 4.3 stars from 412 Amazon reviews, score 85. 50+/mo.
-
-A 21 in blower with the highest listed capacity here, 1,020 lb of snow a minute, and a 30 ft throw. It's also the heaviest pick at 41.7 lb.
-
-Best for: Light, frequent snowfalls on a mid-size driveway.
-
-Pros:
-
-- Rated for up to 1,020 lb of snow per minute
-- Throws up to 30 ft
-- Push-button start and overload protection
-
-Cons:
-
-- 41.7 lb, the heaviest blower here
-- Listing gives the clearing depth as 6 in in one place and 15 cm in another, and a 25 ft throw next to the 30 ft claim
-- Auger material not stated
-
-Specs: type: Single-stage, 21 in; width: 21 in; depth: 6 in (listed); throw: 30 ft; motor: 15 A; weight: 41.7 lb
-
-Buy on Amazon: https://www.amazon.com/dp/B0FXM4FXWD?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/corded-snow-blowers.html#B0FXM4FXWD
-
-### 7. WEN 5670 (Best Budget)
+### 6. WEN 5670 (Best Budget)
 
 WEN Snow Thrower, 15-Amp 20-Inch Electric Snow Blaster with Dual LED Lights (5670)
 
@@ -225,13 +198,13 @@ Specs: type: Single-stage, 20 in; width: 20 in; depth: 10 in; throw: 29 ft; moto
 Buy on Amazon: https://www.amazon.com/dp/B0CJDPDZHJ?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-snow-blowers.html#B0CJDPDZHJ
 
-### 8. Snow Joe 324E
+### 7. Snow Joe 324E
 
 Snow Joe 324E Electric Snow Shovel with LED Headlight, 10 Amp, 11 Inches
 
-Price $124.99, 4.1 stars from 4879 Amazon reviews, score 74. 50+/mo.
+Price $124.99, 4.1 stars from 4882 Amazon reviews, score 74. 50+/mo.
 
-The most-reviewed corded snow shovel here, with 4,879 ratings at 4.1 stars. It's light enough to carry around and clears steps and decks a blower can't reach.
+The most-reviewed corded snow shovel here, with 4,882 ratings at 4.1 stars. It's light enough to carry around and clears steps and decks a blower can't reach.
 
 Best for: Steps, decks, patios and short walks.
 
@@ -239,7 +212,7 @@ Pros:
 
 - 13.6 lb
 - LED headlight
-- 4,879 ratings
+- 4,882 ratings
 - 2-year warranty
 
 Cons:
@@ -252,7 +225,7 @@ Specs: type: Snow shovel, 11 in; width: 11 in; depth: 6 in; throw: 20 ft; motor:
 Buy on Amazon: https://www.amazon.com/dp/B008U2LRDY?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-snow-blowers.html#B008U2LRDY
 
-### 9. Earthwise SN70016
+### 8. Earthwise SN70016
 
 Earthwise SN70016 12-Amp Corded Snow Shovel, 16" Width
 
@@ -279,11 +252,11 @@ Specs: type: Snow shovel, 16 in; width: 16 in; depth: 8 in; throw: 30 ft; motor:
 Buy on Amazon: https://www.amazon.com/dp/B073V482GY?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-snow-blowers.html#B073V482GY
 
-### 10. DEKOPRO DKPGSRA180C1-K1UL-GGAZ
+### 9. DEKOPRO DKPGSRA180C1-K1UL-GGAZ
 
 DEKOPRO 18-Inch Corded Electric Snow Blower, 15A Motor, 25 ft Throw, Dual LED Lights
 
-Price $139.99, 4.2 stars from 10 Amazon reviews, score 64. 200+/mo.
+Price $139.99, 4.3 stars from 12 Amazon reviews, score 66. 200+/mo.
 
 A compact 18-inch single-stage blower with a 15-amp motor, a two-blade steel auger, a 180-degree chute and two LED headlights. DEKOPRO rates it at up to 800 lb of snow a minute.
 
@@ -298,13 +271,40 @@ Pros:
 Cons:
 
 - 18 in by 9 in path
-- New listing with 10 reviews
+- New listing with 12 reviews
 - Weight not listed
 
 Specs: type: Single-stage, 18 in; width: 18 in; depth: 9 in; throw: 25 ft; motor: 15 A
 
 Buy on Amazon: https://www.amazon.com/dp/B0HD79QCL1?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-snow-blowers.html#B0HD79QCL1
+
+### 10. PowerSmart DB7521
+
+PowerSmart 21 Inch Corded Electric Snow Blower, 15 Amp, with LED Light
+
+Price $159.99, 5.0 stars from 1 Amazon reviews, score 61. 50+/mo.
+
+A 21 in blower with the highest listed capacity here, 1,020 lb of snow a minute, and a 30 ft throw. It's also the heaviest pick at 41.7 lb.
+
+Best for: Light, frequent snowfalls on a mid-size driveway.
+
+Pros:
+
+- Rated for up to 1,020 lb of snow per minute
+- Throws up to 30 ft
+- Push-button start and overload protection
+
+Cons:
+
+- 41.7 lb, the heaviest blower here
+- Listing gives the clearing depth as 6 in in one place and 15 cm in another, and a 25 ft throw next to the 30 ft claim
+- Auger material not stated
+
+Specs: type: Single-stage, 21 in; width: 21 in; depth: 6 in (listed); throw: 30 ft; motor: 15 A; weight: 41.7 lb
+
+Buy on Amazon: https://www.amazon.com/dp/B0FXM4FXWD?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/corded-snow-blowers.html#B0FXM4FXWD
 
 ## Listing to avoid
 
@@ -347,6 +347,7 @@ The listed intake depth is the limit for one pass: 6-8 in for the snow shovels, 
 
 ## What changed
 
+- 2026-12-13: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the PowerSmart DB7521 dropped from $199 to $159.99.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEKOPRO DKPGSRA020C1-K1UL-GEAZ rose from $139.99 to $159.99.
 - 2026-12-04: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-04: Prices re-checked on 10 of 11 listings. Biggest price moves: the SENIX ST15-M dropped from $199.99 to $179.96.

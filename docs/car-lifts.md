@@ -96,7 +96,7 @@ Price $1,599.90, 4.0 stars from 131 Amazon reviews, score 72.
 
 VEVOR's two-frame portable lift: four adjustable columns, 11-inch extension plates for long-wheelbase trucks and SUVs, mechanical safety locks and handles for hanging it on a wall.
 
-Best for: A portable lift with the most reviews of the portables here.
+Best for: A portable lift with 131 reviews, more than all but one of the portables here.
 
 Pros:
 

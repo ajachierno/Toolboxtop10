@@ -208,7 +208,7 @@ Pros:
 Cons:
 
 - Bare tool
-- Most expensive Milwaukee here
+- Second-priciest Milwaukee here, after the 2807-20
 
 Specs: chuck: 7/16 in QUIK-LOK; platform: Milwaukee M18, not included; extras: Brushless FUEL
 

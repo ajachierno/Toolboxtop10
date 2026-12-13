@@ -7,7 +7,7 @@
  "title": "The 10 Best Soldering Irons",
  "subtitle": "Soldering irons and stations for electronics and wiring, ranked from live Amazon data.",
  "intro": "We ranked 10 corded best-sellers, from $10 pencil-iron kits to Hakko and Weller stations, on rating, review volume and features (temperature control, a display, auto sleep, spare tips and a ready-to-use kit). Most picks are aimed at electronics; the Weller gun is for heavy wire and stained glass.",
- "data_captured": "2026-12-03",
+ "data_captured": "2026-12-13",
  "audited": "2026-11-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-13",
-  "lead": "Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,478 Amazon reviews (prices checked Dec 13, 2026).",
+  "lead": "Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,532 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "Liouhoum 936H",
     "price": 9.98,
     "rating": 4.5,
-    "reviews_count": 5478,
+    "reviews_count": 5532,
     "reason": "The best-selling iron in the search: an 80 W plug-in pencil iron with an LCD temperature readout, a 5-minute auto sleep on the stand and temperature memory, sold as a kit for about $10.",
     "amazon_url": "https://www.amazon.com/dp/B08PZBPXLZ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "Hakko FX888DX-010",
     "price": 121.47,
     "rating": 4.8,
-    "reviews_count": 412,
+    "reviews_count": 422,
     "reason": "Hakko's updated FX-888D with a rotary encoder for setting the temperature and a 50-480°C range. It's the best-rated station on this list at 4.8 stars.",
     "amazon_url": "https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -78,11 +78,11 @@
    "price": 9.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 5478,
+   "reviews_count": 5532,
    "score": 96,
    "award": "Best Overall",
    "best_for": "First-time solderers and occasional repairs on a tight budget.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "The best-selling iron in the search: an 80 W plug-in pencil iron with an LCD temperature readout, a 5-minute auto sleep on the stand and temperature memory, sold as a kit for about $10.",
    "pros": [
     "9,000+ sold last month",
@@ -119,14 +119,14 @@
    "price": 50.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 4224,
+   "reviews_count": 4232,
    "score": 96,
    "award": null,
    "best_for": "Regular solderers who want a sturdier station than the 926 III.",
    "bought_last_month": "1K+/mo",
    "verdict": "A transformer-based station with a brushed aluminum panel, three temperature memories, sleep and auto shutdown, and a detachable 907F iron. YIHUA pitches it at people who solder regularly.",
    "pros": [
-    "4.5 stars; 4,224 reviews",
+    "4.5 stars; 4,232 reviews",
     "Built-in transformer, ESD safe",
     "3 temperature memories"
    ],
@@ -164,7 +164,7 @@
    "score": 96,
    "award": null,
    "best_for": "DIYers who want a full kit with a carrying case.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A 90 W digital pencil iron with temperature calibration, 15-minute auto sleep, temperature memory and six 900M tips, packed in a case with a desoldering pump and magnifier.",
    "pros": [
     "4.6 stars; 3,033 reviews",
@@ -200,14 +200,14 @@
    "price": 38.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 7338,
+   "reviews_count": 7362,
    "score": 95,
    "award": null,
    "best_for": "Hobbyists who solder often and want a proper station without spending $100+.",
-   "bought_last_month": "5K+/mo",
+   "bought_last_month": "6K+/mo",
    "verdict": "A compact digital station with a built-in iron holder, adjustable sleep mode (5, 10 or 30 minutes), temperature calibration and a full set of accessories including two helping hands.",
    "pros": [
-    "7,338 reviews; 3,000+ sold last month",
+    "7,362 reviews; 3,000+ sold last month",
     "Adjustable sleep mode and calibration",
     "Helping hands and 6 tips included"
    ],
@@ -241,14 +241,14 @@
    "price": 139.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 4715,
+   "reviews_count": 4720,
    "score": 93,
    "award": null,
    "best_for": "Shops and classrooms that want a name-brand station with locked settings.",
    "bought_last_month": "1K+/mo",
    "verdict": "Weller's digital station holds temperature within plus or minus 4°F, with standby, auto setback, a temperature lock and password protection, and a silicone cable on the 70 W iron.",
    "pros": [
-    "4.6 stars; 4,715 reviews",
+    "4.6 stars; 4,720 reviews",
     "Temperature lock and password protection",
     "Silicone iron cable"
    ],
@@ -282,14 +282,14 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 6463,
+   "reviews_count": 6507,
    "score": 92,
    "award": null,
    "best_for": "A cheap first kit with a temperature readout.",
    "bought_last_month": "8K+/mo",
    "verdict": "An 80 W plug-in pencil iron with an LCD temperature readout, a 356-896°F range and a ceramic heater, sold as a starter kit with five tips, solder and flux for about $10.",
    "pros": [
-    "4.5 stars on 6,463 reviews; 8,000+ sold last month",
+    "4.5 stars on 6,507 reviews; 8,000+ sold last month",
     "LCD shows the set temperature",
     "Five tips, solder wire and flux in the kit"
    ],
@@ -324,7 +324,7 @@
    "price": 121.47,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 412,
+   "reviews_count": 422,
    "score": 91,
    "award": "Money No Object",
    "best_for": "Serious hobbyists and pros who want a proven Hakko station.",
@@ -366,14 +366,14 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2607,
+   "reviews_count": 2623,
    "score": 90,
    "award": null,
    "best_for": "Makers who want a small, fast iron for the bench or the road.",
    "bought_last_month": "3K+/mo",
    "verdict": "A pocket-size smart iron with a RISC-V chip and a screen, powered by a USB-C PD/QC charger or a DC barrel jack. It reaches working temperature in 12 seconds and drops into standby when idle.",
    "pros": [
-    "4.6 stars; 2,607 reviews",
+    "4.6 stars; 2,623 reviews",
     "12-second heat-up",
     "USB-C or DC barrel power"
    ],
@@ -407,14 +407,14 @@
    "price": 12.59,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 9568,
+   "reviews_count": 9625,
    "score": 88,
    "award": null,
    "best_for": "Beginners who want a no-frills kit with the basics.",
-   "bought_last_month": "8K+/mo",
+   "bought_last_month": "10K+/mo",
    "verdict": "A simple 60 W pencil iron with a temperature dial and a ceramic heater, packed with five tips, fine 0.6 mm solder and flux.",
    "pros": [
-    "9,568 reviews; 8,000+ sold last month",
+    "9,625 reviews; 8,000+ sold last month",
     "Fine 0.6 mm solder included",
     "Under $15"
    ],
@@ -448,14 +448,14 @@
    "price": 85.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1795,
+   "reviews_count": 1796,
    "score": 82,
    "award": null,
    "best_for": "People who want Hakko-quality temperature control without a base station.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A plug-in Hakko pencil iron with closed-loop temperature control: a sensor in the heater keeps the tip at the temperature you dial in, with a lock key to fix the setting.",
    "pros": [
-    "4.6 stars; 1,795 reviews",
+    "4.6 stars; 1,796 reviews",
     "Closed-loop temperature control",
     "Up to 540°C"
    ],
@@ -490,7 +490,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 78,
+   "reviews_count": 79,
    "flag": "300 W, no temperature control, 480°F listed",
    "verdict": "A 300 W iron with no temperature control, sold for circuit repair, with a spec table that rates it to only 480°F.",
    "reasons": [
@@ -531,6 +531,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-13",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-11",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Q-MING 80W-BLUE dropped from $11.68 to $9.99; the HANDSKIT F Series rose from $33.99 to $36.99."

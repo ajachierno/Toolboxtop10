@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded Snow Blowers",
   "subtitle": "Plug-in snow blowers and electric snow shovels for driveways, walks and decks, ranked from live Amazon data.",
   "intro": "Corded snow removal comes in two sizes. Electric snow shovels (10-16 in wide) clear steps, decks and walks; walk-behind blowers (20-22 in) handle driveways. We ranked 10 best-sellers from Westinghouse, Snow Joe, WEN, PowerSmart, DEKOPRO, SENIX and Earthwise on rating, review volume and features (a path 20 in or wider, a steel auger, a 12 in or deeper intake, a throw of 25 ft or more and LED lights). None of them comes with the outdoor-rated extension cord you'll need.",
-  "data_captured": "2026-12-04",
+  "data_captured": "2026-12-13",
   "audited": "2026-11-15",
   "changelog": [
+    {"date": "2026-12-13", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the PowerSmart DB7521 dropped from $199 to $159.99."},
     {"date": "2026-12-09", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEKOPRO DKPGSRA020C1-K1UL-GEAZ rose from $139.99 to $159.99."},
     {"date": "2026-12-04", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-04", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SENIX ST15-M dropped from $199.99 to $179.96."},
@@ -92,7 +93,7 @@
       "price_checked": "2026-12-13",
       "price": 179.98,
       "rating": 4.5,
-      "reviews_count": 690,
+      "reviews_count": 712,
       "bought": "2K+/mo",
       "specs": {
         "type": "Single-stage, 20 in",
@@ -133,7 +134,7 @@
       "price_checked": "2026-12-13",
       "price": 249.00,
       "rating": 4.3,
-      "reviews_count": 232,
+      "reviews_count": 239,
       "bought": "400+/mo",
       "specs": {
         "type": "Single-stage, 22 in",
@@ -173,7 +174,7 @@
       "price_checked": "2026-12-13",
       "price": 224.99,
       "rating": 3.9,
-      "reviews_count": 5853,
+      "reviews_count": 5860,
       "bought": "200+/mo",
       "specs": {
         "type": "Single-stage, 22 in",
@@ -190,13 +191,13 @@
         "long_throw": true,
         "led_lights": true
       },
-      "verdict": "The most-reviewed corded blower on Amazon, with 5,853 ratings. It cuts a 22 in by 13 in path, the same as the WSnow22, for about the same price.",
+      "verdict": "The most-reviewed corded blower on Amazon, with 5,860 ratings. It cuts a 22 in by 13 in path, the same as the WSnow22, for about the same price.",
       "best_for": "Buyers who want the longest track record in this class.",
       "skip_if": "You want a confirmed steel auger: the listing says both steel and plastic.",
       "pros": [
         "22 in by 13 in intake",
         "Moves up to 25 tons of snow per hour",
-        "5,853 ratings, the most on this page",
+        "5,860 ratings, the most on this page",
         "2-year limited warranty"
       ],
       "cons": [
@@ -211,9 +212,9 @@
       "model": "DB7521",
       "image": "https://m.media-amazon.com/images/I/61Iu8U2pN7L._AC_SL1500_.jpg",
       "price_checked": "2026-12-01",
-      "price": 199.00,
-      "rating": 4.3,
-      "reviews_count": 412,
+      "price": 159.99,
+      "rating": 5.0,
+      "reviews_count": 1,
       "bought": "50+/mo",
       "specs": {
         "type": "Single-stage, 21 in",
@@ -294,7 +295,7 @@
       "price": 159.99,
       "rating": 4.0,
       "reviews_count": 266,
-      "bought": "300+/mo",
+      "bought": "200+/mo",
       "specs": {
         "type": "Single-stage, 20-21 in",
         "width": "21 in (title says 20 in)",
@@ -333,9 +334,9 @@
       "image": "https://m.media-amazon.com/images/I/71rVzsTJjeL._AC_SL1500_.jpg",
       "price_checked": "2026-12-13",
       "price": 169.99,
-      "rating": 4.3,
-      "reviews_count": 162,
-      "bought": "50+/mo",
+      "rating": 4.2,
+      "reviews_count": 166,
+      "bought": "100+/mo",
       "specs": {
         "type": "Single-stage, 21 in",
         "width": "21 in",
@@ -414,7 +415,7 @@
       "price_checked": "2026-12-13",
       "price": 124.99,
       "rating": 4.1,
-      "reviews_count": 4879,
+      "reviews_count": 4882,
       "bought": "50+/mo",
       "specs": {
         "type": "Snow shovel, 11 in",
@@ -431,13 +432,13 @@
         "long_throw": false,
         "led_lights": true
       },
-      "verdict": "The most-reviewed corded snow shovel here, with 4,879 ratings at 4.1 stars. It's light enough to carry around and clears steps and decks a blower can't reach.",
+      "verdict": "The most-reviewed corded snow shovel here, with 4,882 ratings at 4.1 stars. It's light enough to carry around and clears steps and decks a blower can't reach.",
       "best_for": "Steps, decks, patios and short walks.",
       "skip_if": "You want it for a driveway; an 11 in path makes that slow.",
       "pros": [
         "13.6 lb",
         "LED headlight",
-        "4,879 ratings",
+        "4,882 ratings",
         "2-year warranty"
       ],
       "cons": [
@@ -451,14 +452,14 @@
       "brand": "DEKOPRO", "model": "DKPGSRA180C1-K1UL-GGAZ",
       "image": "https://m.media-amazon.com/images/I/71rJ+lgYXBL._AC_SL1500_.jpg",
       "price_checked": "2026-12-13",
-      "price": 139.99, "rating": 4.2, "reviews_count": 10, "bought": "200+/mo",
+      "price": 139.99, "rating": 4.3, "reviews_count": 12, "bought": "200+/mo",
       "specs": { "type": "Single-stage, 18 in", "width": "18 in", "depth": "9 in", "throw": "25 ft", "motor": "15 A", "weight": null },
       "features": { "wide_path": false, "steel_auger": true, "deep_intake": false, "long_throw": true, "led_lights": true },
       "verdict": "A compact 18-inch single-stage blower with a 15-amp motor, a two-blade steel auger, a 180-degree chute and two LED headlights. DEKOPRO rates it at up to 800 lb of snow a minute.",
       "best_for": "Short driveways and walks where a 20-inch machine is more than you need.",
       "skip_if": "You clear deep drifts; it takes a 9 in bite.",
       "pros": ["Steel auger", "Two LED headlights", "180° adjustable chute, 25 ft throw"],
-      "cons": ["18 in by 9 in path", "New listing with 10 reviews", "Weight not listed"]
+      "cons": ["18 in by 9 in path", "New listing with 12 reviews", "Weight not listed"]
     }
   ],
   "avoid": [
@@ -471,7 +472,7 @@
       "price_checked": "2026-12-13",
       "price": 139.99,
       "rating": 4.6,
-      "reviews_count": 47,
+      "reviews_count": 52,
       "flag": "Listing calls it a lawn mower",
       "verdict": "The first line of the listing describes a corded lawn mower, and the page never says what the auger is made of. For $10 more the Westinghouse WSnow20 lists a steel auger and a 2-year warranty.",
       "reasons": [

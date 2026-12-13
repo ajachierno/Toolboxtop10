@@ -131,7 +131,7 @@ Pros:
 
 Cons:
 
-- Most expensive here
+- Second-priciest here, after the Protimeter BLD5375
 
 Specs: type: Pinless, dual depth; depth: 0.4 in and 1.25 in; range: 5-30% wood; 0-100 relative; extras: Wood density adjustment tables
 

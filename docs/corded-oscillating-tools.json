@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Oscillating Tools",
  "subtitle": "Wired multi-tools ranked from live Amazon data — full power for flush cuts, plunge cuts, and scraping.",
  "intro": "An oscillating multi-tool vibrates a blade side to side thousands of times a minute to flush-cut trim, plunge-cut drywall, scrape caulk, and sand into corners. Corded models give you full, sustained power for the least money and never run out of charge — ideal for a workbench or long remodeling sessions. Amps are the thing to watch: around 3 amps and up cuts confidently, while sub-2-amp 'mini' tools stall on anything tough. Buy one that takes standard/universal blades so you're not locked into a brand's accessories.",
- "data_captured": "2026-12-04",
+ "data_captured": "2026-12-13",
  "audited": "2026-11-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-13",
-  "lead": "Our top pick is the DEWALT DWE315K at $199, rated 4.8 stars from 2,699 Amazon reviews (prices checked Dec 13, 2026).",
+  "lead": "Our top pick is the DEWALT DWE315K at $199, rated 4.8 stars from 2,700 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "DEWALT DWE315K",
     "price": 199.0,
     "rating": 4.8,
-    "reviews_count": 2699,
+    "reviews_count": 2700,
     "reason": "The pro's corded pick. A refined DEWALT with a dual-grip body, tool-free blade change, and a big accessory kit — 4.8 stars over 2,600 reviews. Expensive, but the one to buy if price is no object.",
     "amazon_url": "https://www.amazon.com/dp/B00DQH1K2Q?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "WEN 3.5A",
     "price": 44.99,
     "rating": 4.4,
-    "reviews_count": 362,
+    "reviews_count": 361,
     "reason": "A value pick. WEN's usual formula of real power for a low price: a 3.5-amp motor with variable speed and an accessory set for about $50, from a brand that specializes in value tools.",
     "amazon_url": "https://www.amazon.com/dp/B0BVSKCNLC?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 199.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2699,
+   "reviews_count": 2700,
    "score": 98,
    "award": "Best Overall",
    "best_for": "Remodelers who use a multi-tool weekly and want DEWALT build and a big kit.",
@@ -118,12 +118,12 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 968,
+   "reviews_count": 973,
    "score": 97,
    "award": null,
    "best_for": "A safe mid-price kit with 7 speeds and a 4.7-star rating.",
-   "bought_last_month": "300+/mo",
-   "verdict": "A well-rounded 3-amp kit with seven variable speeds and a tool-free blade change. 968 reviews at 4.7 stars make it a safe mid-price choice.",
+   "bought_last_month": "200+/mo",
+   "verdict": "A well-rounded 3-amp kit with seven variable speeds and a tool-free blade change. 973 reviews at 4.7 stars make it a safe mid-price choice.",
    "pros": [
     "3-amp motor, 7 variable speeds",
     "Tool-free blade change, 4.7 stars",
@@ -163,7 +163,7 @@
    "score": 96,
    "award": null,
    "best_for": "Buyers who want a CRAFTSMAN corded tool with a universal tool-free system.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A solid name-brand corded tool with a universal tool-free accessory system and a 3-amp motor. CRAFTSMAN build at 4.6 stars, a step down in price from the DEWALT.",
    "pros": [
     "3-amp motor, universal tool-free system",
@@ -200,7 +200,7 @@
    "price": 54.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2649,
+   "reviews_count": 2651,
    "score": 95,
    "award": null,
    "best_for": "Starting out with 28 accessories in the box for under $60.",
@@ -241,7 +241,7 @@
    "price": 53.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4021,
+   "reviews_count": 4028,
    "score": 94,
    "award": null,
    "best_for": "Most DIY cutting: fast 4.5° swing, variable speed and tool-free blades for about $54.",
@@ -282,7 +282,7 @@
    "price": 56.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2029,
+   "reviews_count": 2031,
    "score": 94,
    "award": null,
    "best_for": "The most motor (4.2 amps) of the value kits, with 33 accessories.",
@@ -323,7 +323,7 @@
    "price": 75.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 117,
+   "reviews_count": 118,
    "score": 93,
    "award": null,
    "best_for": "A smooth, low-vibration tool from the brand that started the category.",
@@ -364,7 +364,7 @@
    "price": 157.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 86,
+   "reviews_count": 87,
    "score": 92,
    "award": null,
    "best_for": "Real DEWALT quality under $100, with a smaller kit.",
@@ -405,11 +405,11 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 362,
+   "reviews_count": 361,
    "score": 91,
    "award": "Best Budget",
    "best_for": "3.5 amps of power for under $45 from a value brand.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A value pick. WEN's usual formula of real power for a low price: a 3.5-amp motor with variable speed and an accessory set for about $50, from a brand that specializes in value tools.",
    "pros": [
     "3.5-amp motor under $45",
@@ -446,7 +446,7 @@
    "price": 34.93,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2470,
+   "reviews_count": 2479,
    "score": 89,
    "award": null,
    "best_for": "Light trim and drywall cuts with a well-reviewed, simple tool.",
@@ -527,6 +527,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-13",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Hammerhead 2.2A rose from $24.63 to $35.38."

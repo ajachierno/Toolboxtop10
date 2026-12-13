@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Hammer Drills",
  "subtitle": "Plug-in 1/2-inch hammer drills for brick, block and the odd concrete anchor, ranked from live Amazon data.",
  "intro": "A hammer drill is a regular drill with a hammer mode that rattles the bit forward while it spins, so it can bore into brick, block and concrete as well as wood and metal. We ranked 10 corded best-sellers on rating, review volume and features (a two-speed gearbox, bits or a case in the box, a depth gauge, a slip clutch and a metal gear housing). They run from about $28 for a DEKOPRO kit to $169 for the Bosch HD18-2. For drilling a lot of concrete, see our rotary hammer list instead.",
- "data_captured": "2026-12-03",
+ "data_captured": "2026-12-13",
  "audited": "2026-11-08",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-13",
-  "lead": "Our top pick is the Bosch HD18-2 at $169, rated 4.5 stars from 450 Amazon reviews (prices checked Dec 13, 2026).",
+  "lead": "Our top pick is the Bosch HD18-2 at $169, rated 4.5 stars from 451 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,19 +39,19 @@
     "name": "Bosch HD18-2",
     "price": 169.0,
     "rating": 4.5,
-    "reviews_count": 450,
+    "reviews_count": 451,
     "reason": "A pro-grade 8.5-amp Bosch with a two-speed gearbox, a metal gear housing and a slip clutch that lets go if the bit binds. The listing's spec table gives only 1,200 rpm, so check the speed before buying for fast wood drilling.",
     "amazon_url": "https://www.amazon.com/dp/B01AX4AEGM?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B0DL5N42M9",
-    "name": "DOVAMAN PHD03B",
-    "price": 56.97,
-    "rating": 4.5,
-    "reviews_count": 258,
-    "reason": "A 7.5-amp hammer drill sold with 15 bits (twist, masonry, hole saws, spade and tile), a metal depth gauge and a carrying case, for under $60.",
-    "amazon_url": "https://www.amazon.com/dp/B0DL5N42M9?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B07Z1BTGK8",
+    "name": "GALAX PRO 5A kit",
+    "price": 49.99,
+    "rating": 4.4,
+    "reviews_count": 999,
+    "reason": "A 5-amp drill with a speed-setting dial, 105 accessories (bits, anchors and screws) and a case for about $43.",
+    "amazon_url": "https://www.amazon.com/dp/B07Z1BTGK8?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -65,7 +65,7 @@
  },
  "picks": {
   "best_overall": "B01AX4AEGM",
-  "best_budget": "B0DL5N42M9",
+  "best_budget": "B07Z1BTGK8",
   "money_no_object": null
  },
  "products": [
@@ -78,7 +78,7 @@
    "price": 169.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 450,
+   "reviews_count": 451,
    "score": 90,
    "award": "Best Overall",
    "best_for": "Big holes and hard use, with a slip clutch that protects your wrist.",
@@ -115,49 +115,6 @@
   },
   {
    "rank": 2,
-   "asin": "B0DL5N42M9",
-   "name": "DOVAMAN 7.5A Corded Hammer Drill, 1/2'' with 15 Bits and Case (PHD03B)",
-   "brand": "DOVAMAN",
-   "model": "PHD03B",
-   "price": 56.97,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 258,
-   "score": 84,
-   "award": "Best Budget",
-   "best_for": "A complete starter kit with bits, depth gauge and case for under $60.",
-   "bought_last_month": "100+/mo",
-   "verdict": "A 7.5-amp hammer drill sold with 15 bits (twist, masonry, hole saws, spade and tile), a metal depth gauge and a carrying case, for under $60.",
-   "pros": [
-    "15 bits including hole saws, plus a case",
-    "Metal depth gauge and 360-degree side handle",
-    "4.6 lb"
-   ],
-   "cons": [
-    "Smaller review count than the name brands",
-    "The listing doesn't state a warranty term"
-   ],
-   "specs": {
-    "amps": "7.5 A",
-    "max_rpm": 3000,
-    "bpm": null,
-    "chuck": "1/2 in keyed metal",
-    "gears": "Single, variable speed",
-    "weight": "4.6 lb"
-   },
-   "features": {
-    "two_speed": false,
-    "kit": true,
-    "depth_gauge": true,
-    "slip_clutch": false,
-    "metal_gear_case": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71ylVcCmH9L._AC_SL1254_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DL5N42M9?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-hammer-drills.html#B0DL5N42M9"
-  },
-  {
-   "rank": 3,
    "asin": "B07Z1BTGK8",
    "name": "GALAX PRO 5Amp 1/2-inch Hammer Drill with 105pcs Accessories",
    "brand": "GALAX PRO",
@@ -165,9 +122,9 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 995,
+   "reviews_count": 999,
    "score": 83,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Light home jobs like wall anchors, with everything in the box for about $43.",
    "bought_last_month": "100+/mo",
    "verdict": "A 5-amp drill with a speed-setting dial, 105 accessories (bits, anchors and screws) and a case for about $43.",
@@ -200,7 +157,7 @@
    "page_url": "https://toolboxtop10.com/corded-hammer-drills.html#B07Z1BTGK8"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B000VZJGAO",
    "name": "Bosch 1191VSRK 120-Volt 1/2-Inch Single-Speed Hammer Drill",
    "brand": "Bosch",
@@ -208,7 +165,7 @@
    "price": 89.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 704,
+   "reviews_count": 703,
    "score": 83,
    "award": null,
    "best_for": "Small anchor holes with a light drill that comes in a case.",
@@ -243,6 +200,49 @@
    "page_url": "https://toolboxtop10.com/corded-hammer-drills.html#B000VZJGAO"
   },
   {
+   "rank": 4,
+   "asin": "B0DL5N42M9",
+   "name": "DOVAMAN 7.5A Corded Hammer Drill, 1/2'' with 15 Bits and Case (PHD03B)",
+   "brand": "DOVAMAN",
+   "model": "PHD03B",
+   "price": 56.97,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 261,
+   "score": 83,
+   "award": null,
+   "best_for": "A complete starter kit with bits, depth gauge and case for under $60.",
+   "bought_last_month": "50+/mo",
+   "verdict": "A 7.5-amp hammer drill sold with 15 bits (twist, masonry, hole saws, spade and tile), a metal depth gauge and a carrying case, for under $60.",
+   "pros": [
+    "15 bits including hole saws, plus a case",
+    "Metal depth gauge and 360-degree side handle",
+    "4.6 lb"
+   ],
+   "cons": [
+    "Smaller review count than the name brands",
+    "The listing doesn't state a warranty term"
+   ],
+   "specs": {
+    "amps": "7.5 A",
+    "max_rpm": 3000,
+    "bpm": null,
+    "chuck": "1/2 in keyed metal",
+    "gears": "Single, variable speed",
+    "weight": "4.6 lb"
+   },
+   "features": {
+    "two_speed": false,
+    "kit": true,
+    "depth_gauge": true,
+    "slip_clutch": false,
+    "metal_gear_case": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71ylVcCmH9L._AC_SL1254_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DL5N42M9?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-hammer-drills.html#B0DL5N42M9"
+  },
+  {
    "rank": 5,
    "asin": "B0GSZNKPFW",
    "name": "DEKOPRO 6-Amp 1/2-Inch Corded Hammer Drill, Variable Speed, Keyed Metal Chuck, 360° Side Handle, 12 Bits (DKPDIDE071C1)",
@@ -250,12 +250,12 @@
    "model": "DKPDIDE071C1",
    "price": 32.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 101,
-   "score": 79,
+   "rating": 4.1,
+   "reviews_count": 109,
+   "score": 80,
    "award": null,
    "best_for": "Occasional holes in brick or concrete on a small budget.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "One of the two cheapest hammer drills here: a 6-amp drill with a 1/2-inch keyed metal chuck, a drill/hammer selector, a 360° side handle, a depth gauge and 12 bits for wood, metal and concrete, for about $30.",
    "pros": [
     "Hammer mode for masonry, up to 48,000 bpm per the listing",
@@ -263,8 +263,8 @@
     "Side handle, depth gauge and 12 bits"
    ],
    "cons": [
-    "4.0 stars, lowest of the 10",
-    "Only 101 reviews so far"
+    "4.1 stars, lowest of the 10",
+    "Only 109 reviews so far"
    ],
    "specs": {
     "amps": "6 A",
@@ -291,10 +291,10 @@
    "name": "Hammerhead 7.5-Amp 1/2 Inch Variable Speed Hammer Drill with 6pcs Bit (HAHD075)",
    "brand": "Hammerhead",
    "model": "HAHD075",
-   "price": 27.99,
+   "price": 31.32,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2358,
+   "reviews_count": 2372,
    "score": 78,
    "award": null,
    "best_for": "Wall anchors and occasional brick or block holes on a tight budget.",
@@ -339,7 +339,7 @@
    "price": 113.58,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 724,
+   "reviews_count": 725,
    "score": 78,
    "award": null,
    "best_for": "Overhead anchor holes, where a light 4.3 lb body saves your arms.",
@@ -383,7 +383,7 @@
    "price": 64.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 917,
+   "reviews_count": 919,
    "score": 77,
    "award": null,
    "best_for": "Owners of a bit set who want a 7.5-amp hammer drill from a known brand.",
@@ -424,10 +424,10 @@
    "name": "CRAFTSMAN 1/2-in Hammer Drill, 7 Amp (CMED741)",
    "brand": "CRAFTSMAN",
    "model": "CMED741",
-   "price": 78.0,
+   "price": 79.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 752,
+   "reviews_count": 754,
    "score": 75,
    "award": null,
    "best_for": "Masonry work where a fast 52,700 blows per minute speeds things up.",
@@ -470,14 +470,14 @@
    "price": 54.0,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2320,
+   "reviews_count": 2323,
    "score": 74,
    "award": null,
    "best_for": "A few masonry holes a year from a name brand, for about $54.",
    "bought_last_month": "100+/mo",
    "verdict": "One of the two most-reviewed hammer drills on the page and the cheapest name brand. A 6.5-amp motor at 48,000 blows per minute and a single-sleeve chuck that changes bits by hand.",
    "pros": [
-    "2,320 reviews, second most on the page",
+    "2,323 reviews, second most on the page",
     "Single-sleeve chuck, no key to lose",
     "3-position side handle"
    ],
@@ -514,15 +514,15 @@
    "model": "PAD0019A",
    "price": 34.99,
    "currency": "USD",
-   "rating": 3.3,
-   "reviews_count": 35,
+   "rating": 3.4,
+   "reviews_count": 37,
    "flag": "Listing contradicts itself on speed; 4,500 bpm hammer rate",
    "verdict": "A no-name hammer drill whose listing can't agree with itself on how fast it spins, and whose hammer rate is a tenth of the real hammer drills on this page. The GALAX PRO kit costs a few dollars more and comes with 105 accessories.",
    "reasons": [
     "The title says 0-3000 RPM; the bullet points say 0-2700 RPM.",
     "It claims 0-4,500 blows per minute. The BLACK+DECKER BEHD201 lists 48,000 and the CRAFTSMAN CMED741 lists 52,700. At a tenth of that rate, hammer mode will crawl through concrete.",
     "The cord is 52 inches long, according to the listing, so you'll need an extension cord for almost every job.",
-    "It's rated 3.3 stars, the lowest of any hammer drill we looked at."
+    "It's rated 3.4 stars, the lowest of any hammer drill we looked at."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/71dcB16fT2L._AC_SL1500_.jpg",
@@ -553,6 +553,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-13",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Hammerhead HAHD075 rose from $27.99 to $31.32."
+  },
   {
    "date": "2026-12-11",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Hammerhead HAHD075 dropped from $31.33 to $27.99."

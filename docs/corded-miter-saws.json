@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Miter Saws",
  "subtitle": "Plug-in miter saws from 10 to 12 inches, sliding and fixed, ranked from live Amazon data.",
  "intro": "We ranked 10 corded miter saws from Amazon's power miter saw best-sellers on rating, review volume, and three features: sliding rails, dual bevel, and a laser or LED cut guide. They run from $139 for the Metabo HPT C10FCG2 to $799 for the Makita LS1019L. Cordless saws and metal-cutting chop saws are left out.",
- "data_captured": "2026-12-03",
+ "data_captured": "2026-12-13",
  "audited": "2026-10-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -29,7 +29,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-13",
-  "lead": "Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,556 Amazon reviews (prices checked Dec 13, 2026).",
+  "lead": "Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,561 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -37,7 +37,7 @@
     "name": "DEWALT DWS780",
     "price": 449.0,
     "rating": 4.7,
-    "reviews_count": 2556,
+    "reviews_count": 2561,
     "reason": "The contractor's standard: a 12-inch double-bevel slider that crosscuts a 2x14 and marks the cut with a shadow line that never needs calibrating.",
     "amazon_url": "https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -47,7 +47,7 @@
     "name": "Metabo HPT C10FCG2",
     "price": 139.0,
     "rating": 4.6,
-    "reviews_count": 777,
+    "reviews_count": 795,
     "reason": "Amazon's #1 power miter saw right now and the cheapest name-brand saw here: a light 10-inch chop saw with a 5-year warranty for $139.",
     "amazon_url": "https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -86,7 +86,7 @@
    "price": 449.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2556,
+   "reviews_count": 2561,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Contractors who crosscut 2x14 and want a shadow-line guide.",
@@ -132,11 +132,11 @@
    "price": 229.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2295,
+   "reviews_count": 2304,
    "score": 96,
    "award": null,
    "best_for": "Sliding, dual-bevel and a shadow line for $229.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "Amazon's #2 power miter saw and the cheapest saw here with all three upgrades: sliding rails, dual bevel, and an LED shadow line. It crosscuts a 2x12 for $229.",
    "pros": [
     "Crosscuts 2x12 at 90° and 2x8 at 45°",
@@ -223,7 +223,7 @@
    "price": 422.74,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1111,
+   "reviews_count": 1112,
    "score": 93,
    "award": null,
    "best_for": "Crown and bevels both ways without flipping boards.",
@@ -268,12 +268,12 @@
    "price": 189.96,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 792,
+   "reviews_count": 809,
    "score": 89,
    "award": null,
    "best_for": "The cheapest slider with a real following and a low speed for plastic.",
    "bought_last_month": "100+/mo",
-   "verdict": "The cheapest slider with a real following: 792 ratings, a 13-inch rail, and a low 3,200 rpm setting for plastic and soft metal. It's a budget brand sold by a third-party storefront.",
+   "verdict": "The cheapest slider with a real following: 809 ratings, a 13-inch rail, and a low 3,200 rpm setting for plastic and soft metal. It's a budget brand sold by a third-party storefront.",
    "pros": [
     "Sliding rails for about a 13\" crosscut at $190",
     "Two speeds, 4,500 and 3,200 rpm",
@@ -314,7 +314,7 @@
    "price": 170.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 175,
+   "reviews_count": 181,
    "score": 84,
    "award": null,
    "best_for": "A light 10-inch chop saw with a cut-line guide for trim and DIY work.",
@@ -358,12 +358,12 @@
    "price": 299.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 6947,
+   "reviews_count": 6952,
    "score": 83,
    "award": null,
    "best_for": "Most people: a proven 12-inch chop saw that cuts a 2x8.",
-   "bought_last_month": "400+/mo",
-   "verdict": "The most-reviewed miter saw on Amazon, with 6,947 ratings at 4.8 stars. A 12-inch blade on a fixed arm, so it cuts a 2x8 square without the cost or bulk of a slider.",
+   "bought_last_month": "500+/mo",
+   "verdict": "The most-reviewed miter saw on Amazon, with 6,952 ratings at 4.8 stars. A 12-inch blade on a fixed arm, so it cuts a 2x8 square without the cost or bulk of a slider.",
    "pros": [
     "14 positive stops on a stainless-steel miter detent plate",
     "Tall sliding fence holds 5-1/2\" base molding upright",
@@ -403,7 +403,7 @@
    "price": 289.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1389,
+   "reviews_count": 1390,
    "score": 83,
    "award": null,
    "best_for": "A light, cheap-to-feed 10-inch DEWALT for trim and 2x6 cuts.",
@@ -448,7 +448,7 @@
    "price": 369.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 662,
+   "reviews_count": 663,
    "score": 82,
    "award": null,
    "best_for": "A light Makita chop saw with a direct-drive motor.",
@@ -493,7 +493,7 @@
    "price": 139.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 777,
+   "reviews_count": 795,
    "score": 81,
    "award": "Best Budget",
    "best_for": "A light, cheap chop saw with a 5-year warranty.",
@@ -538,8 +538,8 @@
    "model": "JS-1017C3",
    "price": 113.39,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 357,
+   "rating": 4.6,
+   "reviews_count": 359,
    "flag": "Sold \"for Metal\" with a 36T wood blade at 5,000 rpm; listing contradicts itself on bevel and miter",
    "verdict": "The title sells it as a saw for metal, but it spins a 36-tooth blade at 5,000 rpm, and the listing can't agree with itself on which way it bevels or miters. For about $13 more, the Metabo HPT C10FCG2 has none of these problems.",
    "reasons": [
@@ -581,6 +581,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-13",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-11",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the MarvTool JS-1017C3 dropped from $139.99 to $113.39."

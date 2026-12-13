@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Drills",
  "subtitle": "Wired drills ranked from live Amazon data — endless power for the least money, no battery to die.",
  "intro": "Cordless drills get all the attention, but a corded drill still wins on two things: it never runs out of charge, and it delivers full torque for the least money. Plug it in and it just keeps going — ideal for big mixing jobs, long sessions, or a drill you leave on the bench for years without worrying about a dead battery. This list covers corded drill/drivers and hammer drills (which add a pounding action for masonry). If you want to drill anywhere with no cord, see the cordless drills instead.",
- "data_captured": "2026-12-03",
+ "data_captured": "2026-12-13",
  "audited": "2026-11-07",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -29,16 +29,16 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-03",
-  "lead": "Our top pick is the BLACK+DECKER DR260C at $49.99, rated 4.6 stars from 7,753 Amazon reviews (prices checked Dec 3, 2026).",
+  "as_of": "2026-12-13",
+  "lead": "Our top pick is the BLACK+DECKER DR260C at $50.38, rated 4.6 stars from 7,758 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B00T2VJ93C",
     "name": "BLACK+DECKER DR260C",
-    "price": 49.99,
+    "price": 50.38,
     "rating": 4.6,
-    "reviews_count": 7753,
+    "reviews_count": 7758,
     "reason": "The value legend, and the highest-scoring corded drill here. 7,700 reviews at 4.6 stars, a keyless chuck, and variable-speed reversible control for around $48. The one to buy if you just need a reliable drill.",
     "amazon_url": "https://www.amazon.com/dp/B00T2VJ93C?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "SKIL DL181901",
     "price": 44.0,
     "rating": 4.5,
-    "reviews_count": 472,
+    "reviews_count": 478,
     "reason": "A 7.5-amp, 1/2-inch corded drill that takes bigger bits than the 3/8\" models — good for spade bits and hole saws. Solid SKIL value at just over $50.",
     "amazon_url": "https://www.amazon.com/dp/B08WCN3KGR?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -57,7 +57,7 @@
    {
     "asin": "B0D88T1L8N",
     "name": "Generic 9A 1050W",
-    "reason": "The lowest-rated corded drill here at 3.3 stars, from a no-name seller, with a '9 AMP / 1050W' spec that outruns every name-brand drill here on paper — but not in the reviews, where buyers report weak, rough performance.",
+    "reason": "The lowest-rated corded drill here at 3.4 stars, from a no-name seller, with a '9 AMP / 1050W' spec that outruns every name-brand drill here on paper — but not in the reviews, where buyers report weak, rough performance.",
     "amazon_url": "https://www.amazon.com/dp/B0D88T1L8N?tag=toolboxtop10-20&linkCode=ll1"
    }
   ]
@@ -74,10 +74,10 @@
    "name": "BLACK+DECKER DR260C 5.5-Amp 3/8\" Corded Drill",
    "brand": "BLACK+DECKER",
    "model": "DR260C",
-   "price": 49.99,
+   "price": 50.38,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 7753,
+   "reviews_count": 7758,
    "score": 93,
    "award": "Best Overall",
    "best_for": "A reliable, cheap drill for everyday jobs around the house.",
@@ -161,7 +161,7 @@
    "price": 44.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 472,
+   "reviews_count": 478,
    "score": 92,
    "award": "Best Budget",
    "best_for": "Spade bits and hole saws on a budget, thanks to the 1/2 in chuck.",
@@ -203,7 +203,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 995,
+   "reviews_count": 999,
    "score": 90,
    "award": null,
    "best_for": "Hanging shelves and setting wall anchors, with bits, anchors and a case in the box.",
@@ -247,7 +247,7 @@
    "price": 54.0,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2320,
+   "reviews_count": 2323,
    "score": 89,
    "award": null,
    "best_for": "An occasional concrete anchor or brick hole for about $54.",
@@ -289,7 +289,7 @@
    "price": 64.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 917,
+   "reviews_count": 919,
    "score": 89,
    "award": null,
    "best_for": "A mid-priced hammer drill with more motor than the BLACK+DECKER.",
@@ -328,15 +328,15 @@
    "name": "Hammerhead 7.5-Amp 1/2\" Corded Hammer Drill (6-pc)",
    "brand": "Hammerhead",
    "model": "7.5A",
-   "price": 27.99,
+   "price": 31.32,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2358,
+   "reviews_count": 2372,
    "score": 88,
    "award": null,
    "best_for": "Occasional drilling and light masonry on the smallest budget.",
    "bought_last_month": "700+/mo",
-   "verdict": "At $27.99, a 7.5-amp hammer drill with a 6-piece bit set and 2,300 reviews behind it. Not refined, but fine for occasional drilling and light masonry.",
+   "verdict": "At $31.32, a 7.5-amp hammer drill with a 6-piece bit set and 2,300 reviews behind it. Not refined, but fine for occasional drilling and light masonry.",
    "pros": [
     "7.5-amp hammer drill for under $40",
     "Comes with a 6-piece bit set",
@@ -373,7 +373,7 @@
    "price": 33.9,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 492,
+   "reviews_count": 493,
    "score": 85,
    "award": null,
    "best_for": "Screws, pilot holes and light household jobs.",
@@ -414,12 +414,12 @@
    "model": "DKPDIDE071C1",
    "price": 32.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 101,
-   "score": 82,
+   "rating": 4.1,
+   "reviews_count": 109,
+   "score": 83,
    "award": null,
    "best_for": "Occasional holes in brick or concrete on a small budget.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "One of the two cheapest hammer drills here: a 6-amp drill with a 1/2-inch keyed metal chuck, a drill/hammer selector, a 360° side handle, a depth gauge and 12 bits for wood, metal and concrete, for about $30.",
    "pros": [
     "Hammer mode for masonry",
@@ -427,7 +427,7 @@
     "Side handle, depth gauge and 12 bits"
    ],
    "cons": [
-    "4.0 stars, lowest of the 10",
+    "4.1 stars, lowest of the 10",
     "Reverse not listed"
    ],
    "specs": {
@@ -456,9 +456,9 @@
    "model": "DP4020",
    "price": 85.88,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 48,
-   "score": 75,
+   "rating": 4.4,
+   "reviews_count": 50,
+   "score": 74,
    "award": null,
    "best_for": "Steady drilling in wood and metal from a brand with parts and service.",
    "bought_last_month": "100+/mo",
@@ -466,7 +466,7 @@
    "pros": [
     "All-ball-bearing construction",
     "Variable speed and reverse",
-    "Makita build, 4.5 stars"
+    "Makita build, 4.4 stars"
    ],
    "cons": [
     "No hammer mode",
@@ -500,13 +500,13 @@
    "model": "9A 1050W",
    "price": 34.99,
    "currency": "USD",
-   "rating": 3.3,
-   "reviews_count": 35,
+   "rating": 3.4,
+   "reviews_count": 37,
    "flag": "Lowest-rated, with a 9A/1050W claim its reviews don't back up",
-   "verdict": "The lowest-rated corded drill here at 3.3 stars, from a no-name seller, with a '9 AMP / 1050W' spec that outruns every name-brand drill here on paper — but not in the reviews, where buyers report weak, rough performance.",
+   "verdict": "The lowest-rated corded drill here at 3.4 stars, from a no-name seller, with a '9 AMP / 1050W' spec that outruns every name-brand drill here on paper — but not in the reviews, where buyers report weak, rough performance.",
    "reasons": [
-    "3.3 stars is the lowest rating in the category — buyers report it bogs down, rattles, and doesn't match its numbers.",
-    "The '9 amp / 1050W' headline is bigger than any name-brand drill on this list, which is a red flag on a $35 tool: the spec is doing marketing work the motor can't.",
+    "3.4 stars is the lowest rating in the category — buyers report it bogs down, rattles, and doesn't match its numbers.",
+    "The '9 amp / 1050W' headline is bigger than any name-brand drill on this list, which is a red flag on a $37 tool: the spec is doing marketing work the motor can't.",
     "No brand, no warranty, no support — listings like this appear and vanish under new names.",
     "For about $5 less, the Hammerhead 7.5A gives you a real hammer drill with 2,300 reviews behind it."
    ],
@@ -539,6 +539,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-13",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Hammerhead 7.5A rose from $27.99 to $31.32."
+  },
   {
    "date": "2026-12-11",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Hammerhead 7.5A dropped from $31.33 to $27.99."

@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Reciprocating Saws",
  "subtitle": "Wired demo saws ranked from live Amazon data — endless power for cutting, pruning, and tear-out.",
  "intro": "A reciprocating saw (a.k.a. Sawzall) rips a long blade back and forth through wood, metal, PVC, nail-embedded lumber, and tree branches — the go-to for demolition and rough cuts. Corded models give you full, sustained power for the least money and never run flat, which matters when you're tearing out a wall or bucking a pile of branches. Amps are the number to watch: 7-8 amps handles most jobs, and 10-13 amps is heavy demolition. Want to cut anywhere with no cord? See the cordless list.",
- "data_captured": "2026-12-04",
+ "data_captured": "2026-12-13",
  "audited": "2026-11-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,16 +30,16 @@
  },
  "quick_answer": {
   "as_of": "2026-12-13",
-  "lead": "Our top pick is the DEWALT DWE305 at $127.62, rated 4.8 stars from 3,938 Amazon reviews (prices checked Dec 13, 2026).",
+  "lead": "Our top pick is the DEWALT DWE305 at $127.62, rated 4.7 stars from 3,943 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B00N5FLVM8",
     "name": "DEWALT DWE305",
     "price": 127.62,
-    "rating": 4.8,
-    "reviews_count": 3938,
-    "reason": "The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.8 stars. If price is no object and you want a demolition workhorse, this is it.",
+    "rating": 4.7,
+    "reviews_count": 3943,
+    "reason": "The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.7 stars. If price is no object and you want a demolition workhorse, this is it.",
     "amazon_url": "https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
@@ -48,7 +48,7 @@
     "name": "SKIL 9206-02",
     "price": 54.99,
     "rating": 4.6,
-    "reviews_count": 1946,
+    "reviews_count": 1948,
     "reason": "The value pick — a genuine 7.5-amp corded recip with variable speed and a tool-free blade change for around $55, backed by nearly 2,000 reviews. Everything a homeowner needs to demo and prune, nothing they don't.",
     "amazon_url": "https://www.amazon.com/dp/B008J1GNEO?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -76,15 +76,15 @@
    "model": "DWE305",
    "price": 127.62,
    "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 3938,
-   "score": 95,
+   "rating": 4.7,
+   "reviews_count": 3943,
+   "score": 94,
    "award": "Best Overall",
    "best_for": "Demolition work, with a 12-amp motor and a blade clamp for flush cuts.",
    "bought_last_month": "500+/mo",
-   "verdict": "The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.8 stars. If price is no object and you want a demolition workhorse, this is it.",
+   "verdict": "The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.7 stars. If price is no object and you want a demolition workhorse, this is it.",
    "pros": [
-    "Big 12-amp motor, 4.8 stars over 3,900+ reviews",
+    "Big 12-amp motor, 4.7 stars over 3,900+ reviews",
     "4-position blade clamp for flush and angled cuts",
     "1-1/8\" stroke, tool-free"
    ],
@@ -118,7 +118,7 @@
    "price": 99.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 980,
+   "reviews_count": 981,
    "score": 94,
    "award": null,
    "best_for": "Long cutting sessions where anti-vibration saves your hands.",
@@ -152,6 +152,47 @@
   },
   {
    "rank": 3,
+   "asin": "B07MBS7MTT",
+   "name": "CRAFTSMAN CMES300 7.5-Amp Corded Reciprocating Saw",
+   "brand": "CRAFTSMAN",
+   "model": "CMES300",
+   "price": 89.0,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 625,
+   "score": 94,
+   "award": null,
+   "best_for": "Pruning and remodeling with a balanced, well-rated corded saw.",
+   "bought_last_month": "50+/mo",
+   "verdict": "The best all-around corded recip for most people. A balanced 7.5-amp CRAFTSMAN with a full 1-1/8\" stroke, tool-free blade change, and 4.7 stars — enough power for pruning and remodeling without the weight of a demolition saw.",
+   "pros": [
+    "7.5-amp motor, 3,200 SPM, 1-1/8\" stroke",
+    "Tool-free blade change, 4.7 stars",
+    "CRAFTSMAN build, plug-and-go"
+   ],
+   "cons": [
+    "Less amps than heavy-demo saws",
+    "Mid-range price"
+   ],
+   "specs": {
+    "type": "Corded",
+    "power": "7.5 amp",
+    "max_rpm": "0-3,200 SPM",
+    "stroke": "1-1/8 in",
+    "blade_change": "Tool-free"
+   },
+   "features": {
+    "kit": true,
+    "variable_speed": true,
+    "tool_free": true,
+    "orbital": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61bbCO1SsHL._AC_SX425_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B07MBS7MTT?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-reciprocating-saws.html#B07MBS7MTT"
+  },
+  {
+   "rank": 4,
    "asin": "B008J1GNEO",
    "name": "SKIL 9206-02 7.5-Amp Variable Speed Reciprocating Saw",
    "brand": "SKIL",
@@ -159,7 +200,7 @@
    "price": 54.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1946,
+   "reviews_count": 1948,
    "score": 93,
    "award": "Best Budget",
    "best_for": "Homeowner demo and pruning for about $55.",
@@ -167,7 +208,7 @@
    "verdict": "The value pick — a genuine 7.5-amp corded recip with variable speed and a tool-free blade change for around $55, backed by nearly 2,000 reviews. Everything a homeowner needs to demo and prune, nothing they don't.",
    "pros": [
     "7.5-amp motor for about $55",
-    "1,946 reviews at 4.6 stars",
+    "1,948 reviews at 4.6 stars",
     "Tool-free blade change, variable speed"
    ],
    "cons": [
@@ -192,7 +233,7 @@
    "page_url": "https://toolboxtop10.com/corded-reciprocating-saws.html#B008J1GNEO"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "asin": "B004W5ZAFO",
    "name": "SKIL 9216-01 9-Amp Reciprocating Saw",
    "brand": "SKIL",
@@ -200,11 +241,11 @@
    "price": 69.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 642,
+   "reviews_count": 643,
    "score": 93,
    "award": null,
    "best_for": "More motor than the budget saws for under $75.",
-   "bought_last_month": "50+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "More motor than the budget saws for a small step up in price — a 9-amp SKIL with variable speed and a tool-free blade change. A smart middle ground under $75.",
    "pros": [
     "9-amp motor, more power for the price",
@@ -233,47 +274,6 @@
    "page_url": "https://toolboxtop10.com/corded-reciprocating-saws.html#B004W5ZAFO"
   },
   {
-   "rank": 5,
-   "asin": "B07MBS7MTT",
-   "name": "CRAFTSMAN CMES300 7.5-Amp Corded Reciprocating Saw",
-   "brand": "CRAFTSMAN",
-   "model": "CMES300",
-   "price": 89.0,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 624,
-   "score": 93,
-   "award": null,
-   "best_for": "Pruning and remodeling with a balanced, well-rated corded saw.",
-   "bought_last_month": "50+/mo",
-   "verdict": "The best all-around corded recip for most people. A balanced 7.5-amp CRAFTSMAN with a full 1-1/8\" stroke, tool-free blade change, and 4.6 stars — enough power for pruning and remodeling without the weight of a demolition saw.",
-   "pros": [
-    "7.5-amp motor, 3,200 SPM, 1-1/8\" stroke",
-    "Tool-free blade change, 4.6 stars",
-    "CRAFTSMAN build, plug-and-go"
-   ],
-   "cons": [
-    "Less amps than heavy-demo saws",
-    "Mid-range price"
-   ],
-   "specs": {
-    "type": "Corded",
-    "power": "7.5 amp",
-    "max_rpm": "0-3,200 SPM",
-    "stroke": "1-1/8 in",
-    "blade_change": "Tool-free"
-   },
-   "features": {
-    "kit": true,
-    "variable_speed": true,
-    "tool_free": true,
-    "orbital": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61bbCO1SsHL._AC_SX425_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B07MBS7MTT?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-reciprocating-saws.html#B07MBS7MTT"
-  },
-  {
    "rank": 6,
    "asin": "B0CH88DTPH",
    "name": "GALAX PRO 120V 6.0-Amp Corded Reciprocating Saw",
@@ -282,7 +282,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 596,
+   "reviews_count": 598,
    "score": 91,
    "award": null,
    "best_for": "Occasional pruning, PVC and pallet breakdown for under $40.",
@@ -364,7 +364,7 @@
    "price": 66.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 231,
+   "reviews_count": 232,
    "score": 91,
    "award": null,
    "best_for": "Light pruning, PVC and small demo jobs with a light saw.",
@@ -402,14 +402,14 @@
    "name": "EZUVITA 7 Amp Corded Reciprocating Saw for Wood, Metal, PVC & Tree Pruning",
    "brand": "EZUVITA",
    "model": "EZ114001",
-   "price": 45.99,
+   "price": 52.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 74,
+   "reviews_count": 77,
    "score": 84,
    "award": null,
    "best_for": "Occasional demolition and pruning on a small budget, blades included.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "A 7 amp saw sold as a kit: six blades (wood, bi-metal and 9.5 in pruning), a carry bag and spare brushes. The handle rotates 90 degrees each way for overhead and corner cuts.",
    "pros": [
     "Six blades, bag and spare brushes in the box",
@@ -419,7 +419,7 @@
    "cons": [
     "7 amp motor",
     "No stated variable speed or orbital action",
-    "Newer listing with 74 reviews"
+    "Newer listing with 77 reviews"
    ],
    "specs": {
     "type": "Corded",
@@ -447,8 +447,8 @@
    "price": 145.0,
    "currency": "USD",
    "rating": 4.9,
-   "reviews_count": 11,
-   "score": 77,
+   "reviews_count": 12,
+   "score": 78,
    "award": null,
    "best_for": "Aggressive demo cuts with a long 1-3/16 in stroke and Bosch build.",
    "bought_last_month": "50+/mo",
@@ -489,7 +489,7 @@
    "price": 242.05,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 242,
+   "reviews_count": 243,
    "flag": "It's a pneumatic AIR saw — needs a compressor, no wall plug",
    "verdict": "A quality pro saw — but it's pneumatic. It doesn't plug into a wall outlet; it runs on compressed air and needs a good-sized shop compressor. Buy it only if you already have one.",
    "reasons": [
@@ -527,6 +527,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-13",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the EZUVITA EZ114001 rose from $45.99 to $52.99."
+  },
   {
    "date": "2026-12-04",
    "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the GALAX PRO 77112 rose from $32.29 to $39.99; the EZUVITA EZ114001 rose from $42.39 to $45.99."

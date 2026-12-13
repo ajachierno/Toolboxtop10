@@ -2,7 +2,7 @@
 
 Wired angle grinders ranked from live Amazon data — full power for the least money, with no battery to run down.
 
-Data captured 2026-12-04 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-angle-grinders.html  
 Data (JSON): https://toolboxtop10.com/corded-angle-grinders.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/corded-angle-grinders.csv
 
 ## Quick answer
 
-Our top pick is the Makita 9557PBX1 at $124, rated 4.8 stars from 3,974 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Makita 9557PBX1 at $124, rated 4.8 stars from 3,976 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [Makita 9557PBX1](https://www.amazon.com/dp/B0010DHFTK?tag=toolboxtop10-20&linkCode=ll1), $124.00, 4.8 stars (3,974 reviews). The one to buy if you want the whole package. It's the highest-rated grinder on the list at 4.8 stars, and it ships as a real kit: the tool, a diamond blade, five grinding wheels, both a grinding and a cut-off guard, and a case. Labyrinth-sealed motor and a metal gear housing back up the price.
-- Best Budget: [AVID POWER AG589](https://www.amazon.com/dp/B07P5D6M4V?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.5 stars (6,325 reviews). The value pick, and the best-selling grinder on the list at 800+ a month. About $46 gets you a 7.5-amp tool plus two cutting wheels, two grinding wheels, and a flap disc, so you can cut and grind the day it arrives. It's a DIY-grade tool, not a jobsite one, and reviewers say to keep the spare carbon brushes handy.
+- Best Overall: [Makita 9557PBX1](https://www.amazon.com/dp/B0010DHFTK?tag=toolboxtop10-20&linkCode=ll1), $124.00, 4.8 stars (3,976 reviews). The one to buy if you want the whole package. It's the highest-rated grinder on the list at 4.8 stars, and it ships as a real kit: the tool, a diamond blade, five grinding wheels, both a grinding and a cut-off guard, and a case. Labyrinth-sealed motor and a metal gear housing back up the price.
+- Best Budget: [AVID POWER AG589](https://www.amazon.com/dp/B07P5D6M4V?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.5 stars (6,332 reviews). The value pick, and the best-selling grinder on the list at 800+ a month. About $46 gets you a 7.5-amp tool plus two cutting wheels, two grinding wheels, and a flap disc, so you can cut and grind the day it arrives. It's a DIY-grade tool, not a jobsite one, and reviewers say to keep the spare carbon brushes handy.
 - Skip: VEVOR M3120-120-2. This is a 6-inch grinder mixed in with the compact 4-1/2" tools, sold with specs that don't line up and a fixed speed that sits right at the wheel's safe limit. For the same money, any of the 4-1/2" grinders above is the safer, better-understood buy.
 
 A corded angle grinder trades the freedom of a battery for a motor that never fades, which is why these are still the workhorse for cutting, grinding, and rust removal at a bench or anywhere a cord reaches. The price gap is the real story: most of the best-sellers here cost less than a single pro battery. This list covers 4-1/2" grinders (one also takes 5" wheels) from 6 to 13 amps, with a mix of slide and paddle switches and a few that ship as ready-to-use kits with wheels and a case.
@@ -22,16 +22,16 @@ A corded angle grinder trades the freedom of a battery for a motor that never fa
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Makita 9557PBX1](https://www.amazon.com/dp/B0010DHFTK?tag=toolboxtop10-20&linkCode=ll1) | $124.00 | 4.8 | 3974 | 93 | Best Overall |
-| 2 | [AVID POWER AG589](https://www.amazon.com/dp/B07P5D6M4V?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 6325 | 86 | Best Budget |
-| 3 | [SKIL 9295-01](https://www.amazon.com/dp/B0036WBGI4?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.6 | 1948 | 86 |  |
-| 4 | [Metabo HPT G12SR4](https://www.amazon.com/dp/B07L21GNHL?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.6 | 5000 | 81 |  |
-| 5 | [CRAFTSMAN CMEG100](https://www.amazon.com/dp/B07KKB4C78?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 3022 | 81 |  |
-| 6 | [PORTER-CABLE PC750AG](https://www.amazon.com/dp/B001EYU8TO?tag=toolboxtop10-20&linkCode=ll1) | $67.31 | 4.6 | 2807 | 81 |  |
-| 7 | [DEWALT DWE4011](https://www.amazon.com/dp/B009ELXH1K?tag=toolboxtop10-20&linkCode=ll1) | $55.18 | 4.6 | 2508 | 81 |  |
-| 8 | [Bosch GWS8-45](https://www.amazon.com/dp/B01HD4EH4A?tag=toolboxtop10-20&linkCode=ll1) | $66.00 | 4.6 | 2211 | 81 |  |
-| 9 | [DEWALT DWE43116](https://www.amazon.com/dp/B06WW85XHR?tag=toolboxtop10-20&linkCode=ll1) | $134.99 | 4.5 | 1424 | 76 |  |
-| 10 | [WEN 944](https://www.amazon.com/dp/B01FJLKS1K?tag=toolboxtop10-20&linkCode=ll1) | $25.88 | 4.5 | 922 | 76 |  |
+| 1 | [Makita 9557PBX1](https://www.amazon.com/dp/B0010DHFTK?tag=toolboxtop10-20&linkCode=ll1) | $124.00 | 4.8 | 3976 | 93 | Best Overall |
+| 2 | [AVID POWER AG589](https://www.amazon.com/dp/B07P5D6M4V?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 6332 | 86 | Best Budget |
+| 3 | [SKIL 9295-01](https://www.amazon.com/dp/B0036WBGI4?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.6 | 1955 | 86 |  |
+| 4 | [Metabo HPT G12SR4](https://www.amazon.com/dp/B07L21GNHL?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.6 | 5001 | 81 |  |
+| 5 | [CRAFTSMAN CMEG100](https://www.amazon.com/dp/B07KKB4C78?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 3025 | 81 |  |
+| 6 | [PORTER-CABLE PC750AG](https://www.amazon.com/dp/B001EYU8TO?tag=toolboxtop10-20&linkCode=ll1) | $67.31 | 4.6 | 2806 | 81 |  |
+| 7 | [DEWALT DWE4011](https://www.amazon.com/dp/B009ELXH1K?tag=toolboxtop10-20&linkCode=ll1) | $73.71 | 4.6 | 2519 | 81 |  |
+| 8 | [Bosch GWS8-45](https://www.amazon.com/dp/B01HD4EH4A?tag=toolboxtop10-20&linkCode=ll1) | $66.00 | 4.6 | 2223 | 81 |  |
+| 9 | [WEN 944](https://www.amazon.com/dp/B01FJLKS1K?tag=toolboxtop10-20&linkCode=ll1) | $25.88 | 4.5 | 925 | 76 |  |
+| 10 | [DEWALT DWE43116](https://www.amazon.com/dp/B06WW85XHR?tag=toolboxtop10-20&linkCode=ll1) | $134.99 | 4.4 | 1425 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Makita 9557PBX1 4-1/2" Paddle Switch Cut-Off/Angle Grinder Kit
 
-Price $124.00, 4.8 stars from 3974 Amazon reviews, score 93. 100+/mo.
+Price $124.00, 4.8 stars from 3976 Amazon reviews, score 93. 100+/mo.
 
 The one to buy if you want the whole package. It's the highest-rated grinder on the list at 4.8 stars, and it ships as a real kit: the tool, a diamond blade, five grinding wheels, both a grinding and a cut-off guard, and a case. Labyrinth-sealed motor and a metal gear housing back up the price.
 
@@ -47,7 +47,7 @@ Best for: Buying once: top rating plus diamond blade, wheels, guards and a case.
 
 Pros:
 
-- 4.8 stars across 3,974 reviews, the best on the list
+- 4.8 stars across 3,976 reviews, the best on the list
 - Ships with a diamond blade, 5 wheels, 2 guards, and a case
 - Labyrinth-sealed motor and metal gear housing for tool life
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/corded-angle-grinders.html#B0010DHFTK
 
 AVID POWER Angle Grinder, 7.5-Amp 4-1/2 inch, with Grinding & Cutting Wheels, Flap Disc and Handle
 
-Price $39.99, 4.5 stars from 6325 Amazon reviews, score 86. 400+/mo.
+Price $39.99, 4.5 stars from 6332 Amazon reviews, score 86. 400+/mo.
 
 The value pick, and the best-selling grinder on the list at 800+ a month. About $46 gets you a 7.5-amp tool plus two cutting wheels, two grinding wheels, and a flap disc, so you can cut and grind the day it arrives. It's a DIY-grade tool, not a jobsite one, and reviewers say to keep the spare carbon brushes handy.
 
@@ -73,7 +73,7 @@ Best for: Cutting and grinding the day it arrives, about $46 with wheels include
 
 Pros:
 
-- 6,325 reviews at 4.5 stars, most of any grinder here
+- 6,332 reviews at 4.5 stars, most of any grinder here
 - About $46 with 4 wheels and a flap disc included
 - Tool-free guard and a light 3.6-pound body
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/corded-angle-grinders.html#B07P5D6M4V
 
 SKIL 6 Amp 4-1/2-Inch Corded Angle Grinder (9295-01)
 
-Price $32.99, 4.6 stars from 1948 Amazon reviews, score 86. 500+/mo.
+Price $32.99, 4.6 stars from 1955 Amazon reviews, score 86. 500+/mo.
 
 A dependable $33 grinder that punches above its price: a metal gear housing, a tool-less guard, and a vibration-reducing handle with onboard wrench storage. The 6-amp motor keeps it to light and medium jobs, but the build is better than the number suggests.
 
@@ -99,7 +99,7 @@ Best for: A $33 grinder with a metal gear housing for light and medium jobs.
 
 Pros:
 
-- 1,948 reviews at 4.6 stars for $33
+- 1,955 reviews at 4.6 stars for $33
 - Heavy-duty metal gear housing
 - Tool-less guard and a handle that stores the wrench
 
@@ -117,15 +117,15 @@ Review: https://toolboxtop10.com/corded-angle-grinders.html#B0036WBGI4
 
 Metabo HPT 4-1/2-Inch Angle Grinder, 5 Grinding Wheels & Hard Case, 6.2-Amp (G12SR4)
 
-Price $49.00, 4.6 stars from 5000 Amazon reviews, score 81. 1K+/mo.
+Price $49.00, 4.6 stars from 5001 Amazon reviews, score 81. 1K+/mo.
 
-One of the most-reviewed value picks: 5,000 ratings at 4.6 stars for a $49 tool that comes with five grinding wheels and a hard case. At 4 pounds with a slide switch and a low-profile gear case, it's a clean, cheap grinder for occasional and light shop use.
+One of the most-reviewed value picks: 5,001 ratings at 4.6 stars for a $49 tool that comes with five grinding wheels and a hard case. At 4 pounds with a slide switch and a low-profile gear case, it's a clean, cheap grinder for occasional and light shop use.
 
 Best for: Occasional jobs with 5 wheels and a case included, about $49.
 
 Pros:
 
-- 5,000 reviews at 4.6 stars for under $50
+- 5,001 reviews at 4.6 stars for under $50
 - Ships with 5 grinding wheels and a hard case
 - Only 4 pounds, with a quick-off slide switch
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/corded-angle-grinders.html#B07L21GNHL
 
 CRAFTSMAN Small Angle Grinder Tool 4-1/2 inch, 6 Amp, 12,000 RPM, Corded (CMEG100)
 
-Price $59.00, 4.6 stars from 3022 Amazon reviews, score 81. 100+/mo.
+Price $59.00, 4.6 stars from 3025 Amazon reviews, score 81. 100+/mo.
 
 A solid budget CRAFTSMAN with a genuinely useful tool-free guard and a spindle lock for fast wheel changes, backed by a 3-year warranty that's rare at this price. Works with the VERSATRACK wall system if you hang your tools.
 
@@ -151,7 +151,7 @@ Best for: Budget buyers who want a 3-year warranty and a tool-free guard.
 
 Pros:
 
-- 3,022 reviews at 4.6 stars
+- 3,025 reviews at 4.6 stars
 - Tool-free guard and spindle lock for quick changes
 - 3-year limited warranty, long for a grinder under $50
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/corded-angle-grinders.html#B07KKB4C78
 
 PORTER-CABLE Angle Grinder Tool, 4-1/2-Inch, 7.5-Amp (PC750AG)
 
-Price $67.31, 4.6 stars from 2807 Amazon reviews, score 81. 50+/mo.
+Price $67.31, 4.6 stars from 2806 Amazon reviews, score 81. 100+/mo.
 
 A 7.5-amp grinder built around a cast metal gear housing, which is where a corded grinder takes the most abuse and heat. The 3-position handle and spindle lock are standard, and the 3-year warranty plus 90-day money-back is generous.
 
@@ -177,7 +177,7 @@ Best for: Hard use where a cast metal gear housing handles the heat.
 
 Pros:
 
-- 2,807 reviews at 4.6 stars
+- 2,806 reviews at 4.6 stars
 - Cast metal gear housing for durability and heat
 - 3-year warranty and 90-day money-back guarantee
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/corded-angle-grinders.html#B001EYU8TO
 
 DEWALT Angle Grinder, One-Touch Guard, 4-1/2-Inch (DWE4011)
 
-Price $55.18, 4.6 stars from 2508 Amazon reviews, score 81. 1K+/mo.
+Price $73.71, 4.6 stars from 2519 Amazon reviews, score 81. 1K+/mo.
 
 The default pick for most people: a light 3.9-pound DEWALT with a One-Touch guard you rotate by hand, at 1,000+ sold a month. The 7-amp motor is smaller than the 11-amp tools here, but for cutting bolts, grinding welds, and stripping rust it has the power you'll actually use.
 
@@ -203,7 +203,7 @@ Best for: Most DIY cutting and grinding with a light, well-rated DEWALT.
 
 Pros:
 
-- 2,508 reviews at 4.6 stars, and 1K+ bought last month
+- 2,519 reviews at 4.6 stars, and 1K+ bought last month
 - One-Touch guard rotates 360 degrees without a tool
 - Only 3.9 pounds, so it stays comfortable overhead
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/corded-angle-grinders.html#B009ELXH1K
 
 Bosch GWS8-45 4-1/2 In. Angle Grinder
 
-Price $66.00, 4.6 stars from 2211 Amazon reviews, score 81. 900+/mo.
+Price $66.00, 4.6 stars from 2223 Amazon reviews, score 81. 1K+/mo.
 
 A pro-grade 7.5-amp Bosch with a slim grip and Service Minder brushes that shut the tool off when the brushes are due, so you replace them before they take the motor with them. A quiet, well-built option if you'd rather buy Bosch than DEWALT.
 
@@ -229,7 +229,7 @@ Best for: Bosch fans who want brushes that stop the tool before the motor dies.
 
 Pros:
 
-- 2,211 reviews at 4.6 stars
+- 2,223 reviews at 4.6 stars
 - Service Minder brushes stop the tool before the motor is damaged
 - Slim grip and a quick-adjust burst-protection guard
 
@@ -243,11 +243,37 @@ Specs: amps: 7.5 A; wheel size: 4-1/2"; max rpm: 11000; switch: Slide; weight: 4
 Buy on Amazon: https://www.amazon.com/dp/B01HD4EH4A?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-angle-grinders.html#B01HD4EH4A
 
-### 9. DEWALT DWE43116
+### 9. WEN 944
+
+WEN 7-Amp Angle Grinder with 4-1/2-Inch Wheel and Reversible Handle (944)
+
+Price $25.88, 4.5 stars from 925 Amazon reviews, score 76. 300+/mo.
+
+The cheapest name-brand grinder here and a strong seller at 500+ a month. The 7-amp motor and reversible handle cover basic cutting and grinding, and an arbor adapter fits both 5/8" and 7/8" wheels. A fine first grinder or a spare you won't cry over.
+
+Best for: A first grinder or a spare for under $26.
+
+Pros:
+
+- Under $26, the lowest price on the list
+- 7-amp motor with a reversible left/right handle
+- Arbor adapter fits both 5/8" and 7/8" wheels
+
+Cons:
+
+- No tool-free guard
+- 2-year warranty, shorter than the DEWALT and CRAFTSMAN picks
+
+Specs: amps: 7 A; wheel size: 4-1/2"; max rpm: 11000; switch: Slide; weight: 4.6 lb; accessories: Wheel, wrench, handle
+
+Buy on Amazon: https://www.amazon.com/dp/B01FJLKS1K?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/corded-angle-grinders.html#B01FJLKS1K
+
+### 10. DEWALT DWE43116
 
 DEWALT Angle Grinder Tool, 4-1/2-Inch to 5-Inch, Trigger Switch (DWE43116)
 
-Price $134.99, 4.5 stars from 1424 Amazon reviews, score 76. 500+/mo.
+Price $134.99, 4.4 stars from 1425 Amazon reviews, score 75. 500+/mo.
 
 DEWALT's 13-amp grinder takes 4-1/2 or 5 in wheels and ships with three Type 27 guards, including a 6 in guard. It is the most powerful motor on this list, with a Dust Ejection System that clears grit from the air intake.
 
@@ -270,32 +296,6 @@ Specs: amps: 13 A; wheel size: 4-1/2" to 5"; max rpm: 9000; switch: Trigger; wei
 
 Buy on Amazon: https://www.amazon.com/dp/B06WW85XHR?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-angle-grinders.html#B06WW85XHR
-
-### 10. WEN 944
-
-WEN 7-Amp Angle Grinder with 4-1/2-Inch Wheel and Reversible Handle (944)
-
-Price $25.88, 4.5 stars from 922 Amazon reviews, score 76. 300+/mo.
-
-The cheapest name-brand grinder here and a strong seller at 500+ a month. The 7-amp motor and reversible handle cover basic cutting and grinding, and an arbor adapter fits both 5/8" and 7/8" wheels. A fine first grinder or a spare you won't cry over.
-
-Best for: A first grinder or a spare for under $26.
-
-Pros:
-
-- Under $26, the lowest price on the list
-- 7-amp motor with a reversible left/right handle
-- Arbor adapter fits both 5/8" and 7/8" wheels
-
-Cons:
-
-- No tool-free guard
-- 2-year warranty, shorter than the DEWALT and CRAFTSMAN picks
-
-Specs: amps: 7 A; wheel size: 4-1/2"; max rpm: 11000; switch: Slide; weight: 4.6 lb; accessories: Wheel, wrench, handle
-
-Buy on Amazon: https://www.amazon.com/dp/B01FJLKS1K?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/corded-angle-grinders.html#B01FJLKS1K
 
 ## Listing to avoid
 
@@ -342,6 +342,7 @@ No. The guard and the tool's rated speed are matched to the 4-1/2" wheel size. A
 
 ## What changed
 
+- 2026-12-13: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the DEWALT DWE4011 rose from $55.18 to $73.71.
 - 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWE4011 dropped from $78.99 to $55.18.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita 9557PBX1 rose from $109 to $124.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita 9557PBX1 dropped from $124 to $109.
