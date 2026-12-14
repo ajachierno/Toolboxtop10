@@ -2,7 +2,7 @@
 
 Push-cable drain and sewer cameras for homeowners and plumbers, ranked from live Amazon data.
 
-Data captured 2026-12-11 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/sewer-inspection-cameras.html  
 Data (JSON): https://toolboxtop10.com/sewer-inspection-cameras.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/sewer-inspection-cameras.csv
 
 ## Quick answer
 
-Our top pick is the ChoosePRO HD1080P 100 ft at $299.99, rated 4.3 stars from 133 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the ChoosePRO HD1080P 100 ft at $299.99, rated 4.3 stars from 134 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [ChoosePRO HD1080P 100 ft](https://www.amazon.com/dp/B0FFGFV5J8?tag=toolboxtop10-20&linkCode=ll1), $299.99, 4.3 stars (133 reviews). The most-reviewed dedicated sewer camera we found, with a 4.3-star average. A 1080p head, a 7-inch screen that clamps to the reel, and a twist-lock reel brake that's easier to use than the usual thumb screws.
-- Best Budget: [VEVOR 98 ft Sewer Camera](https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1), $219.90, 4.1 stars (131 reviews). The cheapest real sewer camera with a solid review count. It records to a 16GB card and has distance markings on a 98-foot fiberglass cable.
+- Best Overall: [ChoosePRO HD1080P 100 ft](https://www.amazon.com/dp/B0FFGFV5J8?tag=toolboxtop10-20&linkCode=ll1), $299.99, 4.3 stars (134 reviews). The most-reviewed dedicated sewer camera we found, with a 4.3-star average. A 1080p head, a 7-inch screen that clamps to the reel, and a twist-lock reel brake that's easier to use than the usual thumb screws.
+- Best Budget: [VEVOR 98 ft Sewer Camera](https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1), $219.90, 4.0 stars (132 reviews). The cheapest real sewer camera with a solid review count. It records to a 16GB card and has distance markings on a 98-foot fiberglass cable.
 - Skip: TGJOR 16.4 ft Dual-Lens Borescope. It's a handy $30 borescope for looking behind walls and into engines, but the title sells it as a sewer camera, and it can't do that job. For sewer lines, the VEVOR 98 ft camera is the cheapest real option.
 
 A sewer camera shows you what's inside a drain or main line, whether that's roots, a belly, a crushed pipe, or a lost toy, before you pay for a dig. Amazon's sewer cameras run from about $175 for a basic 100-foot camera to about $1,100 for self-leveling systems with a locator that pinpoints the problem from above ground. We ranked 10 on star rating, review volume, and features (self-leveling head, locator, recording, distance markings, and a 7-inch or larger screen).
@@ -23,14 +23,14 @@ A sewer camera shows you what's inside a drain or main line, whether that's root
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Sanyipace 100 ft with Locator](https://www.amazon.com/dp/B0DPFF56XL?tag=toolboxtop10-20&linkCode=ll1) | $1,099.88 | 4.5 | 27 | 83 |  |
-| 2 | [ChoosePRO HD1080P 100 ft](https://www.amazon.com/dp/B0FFGFV5J8?tag=toolboxtop10-20&linkCode=ll1) | $299.99 | 4.3 | 133 | 80 | Best Overall |
-| 3 | [VEVOR 98 ft Sewer Camera](https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1) | $219.90 | 4.1 | 131 | 78 | Best Budget |
-| 4 | [Anysun 165 ft with Locator](https://www.amazon.com/dp/B0D5M8PB92?tag=toolboxtop10-20&linkCode=ll1) | $900.00 | 4.0 | 26 | 78 |  |
-| 5 | [Powerwill 165 ft Self-Leveling](https://www.amazon.com/dp/B0G5PDSZPV?tag=toolboxtop10-20&linkCode=ll1) | $379.99 | 4.6 | 21 | 77 |  |
+| 2 | [ChoosePRO HD1080P 100 ft](https://www.amazon.com/dp/B0FFGFV5J8?tag=toolboxtop10-20&linkCode=ll1) | $299.99 | 4.3 | 134 | 80 | Best Overall |
+| 3 | [Anysun 165 ft with Locator](https://www.amazon.com/dp/B0D5M8PB92?tag=toolboxtop10-20&linkCode=ll1) | $900.00 | 4.0 | 26 | 78 |  |
+| 4 | [VEVOR 98 ft Sewer Camera](https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1) | $219.90 | 4.0 | 132 | 77 | Best Budget |
+| 5 | [Powerwill 165 ft Self-Leveling](https://www.amazon.com/dp/B0G5PDSZPV?tag=toolboxtop10-20&linkCode=ll1) | $379.99 | 4.6 | 23 | 77 |  |
 | 6 | [VISIOPROBE F2529PDOC23-30M-K](https://www.amazon.com/dp/B0FVLGW7XL?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.2 | 77 | 76 |  |
-| 7 | [KCapyn 100 ft Toolbox Camera](https://www.amazon.com/dp/B0G15X3PZ2?tag=toolboxtop10-20&linkCode=ll1) | $249.99 | 4.3 | 68 | 74 |  |
-| 8 | [ESANHAO F964DBC23-30M-K](https://www.amazon.com/dp/B0FJL8WJG5?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.5 | 34 | 72 |  |
-| 9 | [Anysun L09D1-5C](https://www.amazon.com/dp/B0FK294Z6X?tag=toolboxtop10-20&linkCode=ll1) | $299.99 | 3.5 | 7 | 60 |  |
+| 7 | [KCapyn 100 ft Toolbox Camera](https://www.amazon.com/dp/B0G15X3PZ2?tag=toolboxtop10-20&linkCode=ll1) | $249.99 | 4.3 | 69 | 74 |  |
+| 8 | [ESANHAO F964DBC23-30M-K](https://www.amazon.com/dp/B0FJL8WJG5?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.6 | 36 | 74 |  |
+| 9 | [HLPIPE WP9640-30M](https://www.amazon.com/dp/B0HFM6C885?tag=toolboxtop10-20&linkCode=ll1) | $239.99 | 4.8 | 20 | 70 |  |
 | 10 | [Holdwells 30 m with Locator](https://www.amazon.com/dp/B0GK78HJ9C?tag=toolboxtop10-20&linkCode=ll1) | $557.99 | 3.2 | 7 | 58 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/sewer-inspection-cameras.html#B0DPFF56XL
 
 ChoosePRO HD 1080P Sewer Camera 100 ft, 7 in. Screen, 32GB DVR
 
-Price $299.99, 4.3 stars from 133 Amazon reviews, score 80. 300+/mo.
+Price $299.99, 4.3 stars from 134 Amazon reviews, score 80. 300+/mo.
 
 The most-reviewed dedicated sewer camera we found, with a 4.3-star average. A 1080p head, a 7-inch screen that clamps to the reel, and a twist-lock reel brake that's easier to use than the usual thumb screws.
 
@@ -88,34 +88,7 @@ Specs: cable: 100 ft; screen: 7 in.; resolution: 1080p; battery: 8+ hr; head: 0.
 Buy on Amazon: https://www.amazon.com/dp/B0FFGFV5J8?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/sewer-inspection-cameras.html#B0FFGFV5J8
 
-### 3. VEVOR 98 ft Sewer Camera (Best Budget)
-
-VEVOR Sewer Camera, 98 ft, 4.3 in. Drain Inspection Tool, IP68, 16GB Card
-
-Price $219.90, 4.1 stars from 131 Amazon reviews, score 78.
-
-The cheapest real sewer camera with a solid review count. It records to a 16GB card and has distance markings on a 98-foot fiberglass cable.
-
-Best for: A cheap camera with distance markings for occasional checks.
-
-Pros:
-
-- Lowest price on the list (about $220)
-- Distance markings on the cable
-- Metal reel; 131° viewing angle
-
-Cons:
-
-- 720p video, the lowest resolution here
-- Small 4.3 in. screen
-- Up to 5 hours of battery, about half the others
-
-Specs: cable: 98 ft; screen: 4.3 in.; resolution: 720p; battery: 4,500 mAh, up to 5 hr
-
-Buy on Amazon: https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/sewer-inspection-cameras.html#B0FPBZ2R5N
-
-### 4. Anysun 165 ft with Locator
+### 3. Anysun 165 ft with Locator
 
 Anysun Self-Leveling Sewer Camera with 512Hz Locator, 165 ft, 7mm Cable, 9 in.
 
@@ -142,11 +115,38 @@ Specs: cable: 165 ft, 7 mm; screen: 9 in.; resolution: 1080p
 Buy on Amazon: https://www.amazon.com/dp/B0D5M8PB92?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/sewer-inspection-cameras.html#B0D5M8PB92
 
+### 4. VEVOR 98 ft Sewer Camera (Best Budget)
+
+VEVOR Sewer Camera, 98 ft, 4.3 in. Drain Inspection Tool, IP68, 16GB Card
+
+Price $219.90, 4.0 stars from 132 Amazon reviews, score 77.
+
+The cheapest real sewer camera with a solid review count. It records to a 16GB card and has distance markings on a 98-foot fiberglass cable.
+
+Best for: A cheap camera with distance markings for occasional checks.
+
+Pros:
+
+- Lowest price on the list (about $220)
+- Distance markings on the cable
+- Metal reel; 132° viewing angle
+
+Cons:
+
+- 720p video, the lowest resolution here
+- Small 4.3 in. screen
+- Up to 5 hours of battery, about half the others
+
+Specs: cable: 98 ft; screen: 4.3 in.; resolution: 720p; battery: 4,500 mAh, up to 5 hr
+
+Buy on Amazon: https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/sewer-inspection-cameras.html#B0FPBZ2R5N
+
 ### 5. Powerwill 165 ft Self-Leveling
 
 Powerwill Self-Leveling Drain Camera, 165 ft, 9 in. 1080P, 5mm Meter-Marked Cable
 
-Price $379.99, 4.6 stars from 21 Amazon reviews, score 77.
+Price $379.99, 4.6 stars from 23 Amazon reviews, score 77.
 
 The longest cable for the money: 165 feet, a self-leveling head, and a 9-inch screen for about $380. Good for main lines and long runs to the city tap.
 
@@ -198,7 +198,7 @@ Review: https://toolboxtop10.com/sewer-inspection-cameras.html#B0FVLGW7XL
 
 KCapyn Sewer Camera 100 ft, 5 in. IPS Screen, 17mm Head, 1080P, Toolbox Case
 
-Price $249.99, 4.3 stars from 68 Amazon reviews, score 74. 100+/mo.
+Price $249.99, 4.3 stars from 69 Amazon reviews, score 74. 100+/mo.
 
 A 1080p camera built into an orange toolbox: the monitor and reel live in the case, with storage for the head guards and hooks.
 
@@ -224,7 +224,7 @@ Review: https://toolboxtop10.com/sewer-inspection-cameras.html#B0G15X3PZ2
 
 ESANHAO Sewer Camera 100 ft, 12 LEDs, 4.3 in. IPS, 32GB, 23mm, 8,500mAh
 
-Price $219.99, 4.5 stars from 34 Amazon reviews, score 72.
+Price $219.99, 4.6 stars from 36 Amazon reviews, score 74.
 
 A 4.5-star camera with a stainless 23mm head, 12 LEDs, a meter-marked 5mm cable, and 6 to 8 hours of battery. Good value for checking a house drain to the street.
 
@@ -232,7 +232,7 @@ Best for: Checking a house drain to the street with a well-rated camera.
 
 Pros:
 
-- 4.5 stars, second-best rating here
+- 4.6 stars, second-best rating here
 - Meter-marked 5 mm fiberglass cable
 - 1-year warranty
 
@@ -246,32 +246,32 @@ Specs: cable: 100 ft, 5 mm; screen: 4.3 in.; resolution: 1080p (AHD); battery: 8
 Buy on Amazon: https://www.amazon.com/dp/B0FJL8WJG5?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/sewer-inspection-cameras.html#B0FJL8WJG5
 
-### 9. Anysun L09D1-5C
+### 9. HLPIPE WP9640-30M
 
-Anysun 9 in. Self-Leveling Sewer Camera, 100 ft, Length Marker, 1080P DVR
+HLPIPE Sewer Camera 98FT, 7" HD 1080P Drain Inspection Camera with 32GB DVR, 8500mAh Battery (WP9640-30M)
 
-Price $299.99, 3.5 stars from 7 Amazon reviews, score 60.
+Price $239.99, 4.8 stars from 20 Amazon reviews, score 70. 50+/mo.
 
-A self-leveling camera with a 9-inch screen and a length-marked cable for about $300. It's the cheapest way to get an upright picture and know how far down the line a problem is.
+A 98-foot camera with a 7-inch 1080p screen, a 32GB DVR and an 8,500 mAh battery for about $240. It's the cheapest camera here with a 7-inch or larger screen.
 
-Best for: An upright picture and distance markings for about $300.
+Best for: Homeowners and inspectors who want a big screen and recording without paying for a locator.
 
 Pros:
 
-- Self-leveling head keeps the image upright
-- Length-marked 100 ft push cable
-- 9 in. IPS screen and up to 10 hours per charge
+- 7 in. 1080p screen
+- 32GB DVR records video and photos
+- 8,500 mAh battery rated for 8 hours
 
 Cons:
 
-- 3.5 stars, lower than the ChoosePRO
-- No locator; you'll know the distance but not the exact spot in the yard
-- Stock was low when we checked
+- No self-leveling head or locator
+- The title says 98 ft but a bullet says 100 ft
+- A short review history so far
 
-Specs: cable: 100 ft, 5 mm; screen: 9 in.; resolution: 1080p; battery: 5,100 mAh, up to 10 hr
+Specs: cable: 98 ft (30 m); screen: 7 in.; resolution: 1080p; battery: 8,500 mAh, 8 hr; head: 23 mm
 
-Buy on Amazon: https://www.amazon.com/dp/B0FK294Z6X?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/sewer-inspection-cameras.html#B0FK294Z6X
+Buy on Amazon: https://www.amazon.com/dp/B0HFM6C885?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/sewer-inspection-cameras.html#B0HFM6C885
 
 ### 10. Holdwells 30 m with Locator
 
@@ -340,6 +340,7 @@ For a sink trap or a few feet of drain, maybe. For a sewer line, no: borescopes 
 
 ## What changed
 
+- 2026-12-14: Replaced the Anysun L09D1-5C, whose sales have dropped off, with the HLPIPE WP9640-30M, a 98 ft camera with a 7 in. screen and DVR at $239.99. Prices and ratings re-checked.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-01: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the KCapyn 100 ft Toolbox Camera rose from $207.19 to $258.99; the Anysun L09D1-5C dropped from $369.99 to $299.99; the ChoosePRO HD1080P 100 ft rose from $254.99 to $299.99.

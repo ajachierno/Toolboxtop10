@@ -7,8 +7,8 @@
  "title": "The 10 Best Corded Shop Vacuums",
  "subtitle": "Plug-in wet/dry shop vacs ranked from live Amazon data, from 2.5-gallon car vacs to 16-gallon garage vacs.",
  "intro": "A shop vac picks up sawdust, drywall dust, water, and whatever else would wreck a house vacuum. The best-sellers run from 2.5-gallon carry vacs under $50 to 16-gallon garage vacs around $120. We ranked 10 corded wet/dry vacs on rating, review volume, and features (a blower port, a hose 1-7/8 in. or wider, a drain port, and a stainless tank). Every one of them handles both wet and dry pickup.",
- "data_captured": "2026-12-13",
- "audited": "2026-12-04",
+ "data_captured": "2026-12-14",
+ "audited": "2026-12-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-14",
-  "lead": "Our top pick is the CRAFTSMAN CMXEVBE17595 at $127.49, rated 4.7 stars from 8,662 Amazon reviews (prices checked Dec 14, 2026).",
+  "lead": "Our top pick is the CRAFTSMAN CMXEVBE17595 at $127.49, rated 4.7 stars from 8,663 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "CRAFTSMAN CMXEVBE17595",
     "price": 127.49,
     "rating": 4.7,
-    "reviews_count": 8662,
+    "reviews_count": 8663,
     "reason": "The big garage vac: 16 gallons, 6.5 peak HP, a 2-1/2 in. hose, and an oversized drain for flooded basements. It's 26 lb and needs floor space, but it swallows sawdust and water that would choke a small vac.",
     "amazon_url": "https://www.amazon.com/dp/B07H84CNG9?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "STANLEY SL18116P",
     "price": 57.39,
     "rating": 4.6,
-    "reviews_count": 14669,
+    "reviews_count": 14671,
     "reason": "The most-reviewed shop vac on Amazon: a 6-gallon, 4 peak HP vac with a rear blower port for under $60. It suits garage, car, and small-shop cleanup where you don't need a big tank.",
     "amazon_url": "https://www.amazon.com/dp/B00IS94BWS?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 127.49,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 8662,
+   "reviews_count": 8663,
    "score": 94,
    "award": "Best Overall",
    "best_for": "Sawdust, debris and flooded basements.",
@@ -119,7 +119,7 @@
    "price": 119.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2196,
+   "reviews_count": 2197,
    "score": 94,
    "award": null,
    "best_for": "Shops and jobsites where you move around and pick up heavy debris.",
@@ -161,7 +161,7 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5784,
+   "reviews_count": 5785,
    "score": 90,
    "award": null,
    "best_for": "A jobsite-size hose on a vac you can lift into a truck.",
@@ -207,7 +207,7 @@
    "score": 85,
    "award": null,
    "best_for": "A stainless vac from the original brand with a 3-year warranty.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "A 5-gallon stainless vac from the brand that named the category, with a full dolly, rear blower port, and three extension wands.",
    "pros": [
     "Stainless steel tank with a full-circumference dolly",
@@ -245,7 +245,7 @@
    "price": 57.39,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 14669,
+   "reviews_count": 14671,
    "score": 83,
    "award": "Best Budget",
    "best_for": "Garage, car and small-shop cleanup for under $60.",
@@ -287,7 +287,7 @@
    "price": 37.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 10427,
+   "reviews_count": 10430,
    "score": 82,
    "award": null,
    "best_for": "Carrying to the car or upstairs, with a 3-year warranty.",
@@ -456,7 +456,7 @@
    "price": 58.49,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2840,
+   "reviews_count": 2845,
    "score": 78,
    "award": null,
    "best_for": "Home and garage cleanup with a stainless tank.",
@@ -537,6 +537,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-14",
+   "note": "Full audit: all 10 picks and the avoid kept. Prices and ratings re-checked."
+  },
   {
    "date": "2026-12-13",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
