@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Pole Saws",
  "subtitle": "Battery-powered pole saws and 2-in-1 pole chainsaws for trimming high branches, ranked from live Amazon data.",
  "intro": "A cordless pole saw cuts branches high in a tree from the ground, no ladder needed. We ranked 10 best-sellers from Greenworks, EGO, CRAFTSMAN, WORX and budget brands on rating, review volume and features (12 ft or more reach, a battery in the box, auto oiling and detaching for handheld use).",
- "data_captured": "2026-12-05",
+ "data_captured": "2026-12-14",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,15 +30,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-14",
-  "lead": "Our top pick is the Supstable S5 Sky at $122.99, rated 4.3 stars from 5,922 Amazon reviews (prices checked Dec 14, 2026).",
+  "lead": "Our top pick is the Supstable S5 Sky at $129.99, rated 4.4 stars from 5,450 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0FH4MDXK1",
     "name": "Supstable S5 Sky",
-    "price": 122.99,
-    "rating": 4.3,
-    "reviews_count": 5922,
+    "price": 129.99,
+    "rating": 4.4,
+    "reviews_count": 5450,
     "reason": "A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.",
     "amazon_url": "https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "SEESII P6 Plus",
     "price": 89.98,
     "rating": 4.4,
-    "reviews_count": 5892,
+    "reviews_count": 5948,
     "reason": "A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.",
     "amazon_url": "https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "EGO PS1001",
     "price": 389.0,
     "rating": 4.5,
-    "reviews_count": 407,
+    "reviews_count": 412,
     "reason": "The premium pick: a telescoping carbon fiber shaft for up to 13 feet of reach, an LED that shows the cut line, and up to 100 cuts per charge.",
     "amazon_url": "https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -84,23 +84,23 @@
    "name": "Supstable 2-in-1 Pole Saw and Mini Chainsaw, 8/6\" Bars, 16 ft Reach, 2 x 4.0Ah (S5 Sky)",
    "brand": "Supstable",
    "model": "S5 Sky",
-   "price": 122.99,
+   "price": 129.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 5922,
-   "score": 94,
+   "rating": 4.4,
+   "reviews_count": 5450,
+   "score": 95,
    "award": "Best Overall",
    "best_for": "Tall trees on a budget.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.",
    "pros": [
     "Up to 16 ft reach",
     "Two bars, two batteries",
-    "5,922 reviews"
+    "5,450 reviews"
    ],
    "cons": [
     "Unknown brand",
-    "4.3 stars"
+    "4.4 stars"
    ],
    "specs": {
     "bar": "8 in and 6 in bars",
@@ -127,7 +127,7 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 20851,
+   "reviews_count": 20996,
    "score": 89,
    "award": null,
    "best_for": "DIYers who want both bar sizes in one kit.",
@@ -167,7 +167,7 @@
    "price": 89.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 5892,
+   "reviews_count": 5948,
    "score": 89,
    "award": "Best Budget",
    "best_for": "Budget buyers pruning branches within 10 feet of the ground.",
@@ -208,16 +208,16 @@
    "price": 123.48,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4523,
+   "reviews_count": 4529,
    "score": 86,
    "award": null,
    "best_for": "WORX owners who want one saw for the ground and the trees.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "A WORX chainsaw that clips onto a pole in minutes without tools, for up to 12 feet of reach, with automatic chain tensioning.",
    "pros": [
     "Chainsaw plus pole saw",
     "Auto chain tension",
-    "4,523 reviews"
+    "4,529 reviews"
    ],
    "cons": [
     "10 lb on the pole"
@@ -247,7 +247,7 @@
    "price": 179.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 3087,
+   "reviews_count": 3088,
    "score": 86,
    "award": null,
    "best_for": "Pruning lots of branches in one session.",
@@ -256,7 +256,7 @@
    "pros": [
     "Up to 325 cuts per charge",
     "14 ft reach",
-    "3,087 reviews"
+    "3,088 reviews"
    ],
    "cons": [
     "4.4 stars"
@@ -286,11 +286,11 @@
    "price": 389.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 407,
+   "reviews_count": 412,
    "score": 86,
    "award": "Money No Object",
    "best_for": "Homeowners with tall trees who want the best pole saw.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "The premium pick: a telescoping carbon fiber shaft for up to 13 feet of reach, an LED that shows the cut line, and up to 100 cuts per charge.",
    "pros": [
     "Up to 13 ft reach",
@@ -325,7 +325,7 @@
    "price": 119.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4290,
+   "reviews_count": 4326,
    "score": 85,
    "award": null,
    "best_for": "Mid-height pruning and ground cleanup.",
@@ -334,7 +334,7 @@
    "pros": [
     "8 in bar",
     "Two batteries",
-    "4,290 reviews"
+    "4,326 reviews"
    ],
    "cons": [
     "10 ft pole"
@@ -364,14 +364,14 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2567,
+   "reviews_count": 2571,
    "score": 84,
    "award": null,
    "best_for": "Pruning branches just out of reach.",
    "bought_last_month": "1K+/mo",
    "verdict": "A popular 40V pole saw with an automatic oiler and a 3-piece aluminum shaft that extends to 9 feet, rated 4.5 stars.",
    "pros": [
-    "4.5 stars, 2,567 reviews",
+    "4.5 stars, 2,571 reviews",
     "Automatic oiler",
     "Battery included"
    ],
@@ -403,16 +403,16 @@
    "price": 159.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3432,
+   "reviews_count": 3435,
    "score": 83,
    "award": null,
    "best_for": "Yards with both tall hedges and trees.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "Two tools on one pole: an 8-inch pole saw and a 20-inch hedge trimmer head that pivots to 7 positions, for tall hedges and branches.",
    "pros": [
     "Pole saw plus pole hedge trimmer",
     "Automatic oiler",
-    "3,432 reviews"
+    "3,435 reviews"
    ],
    "cons": [
     "4.3 stars"
@@ -442,7 +442,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1075,
+   "reviews_count": 1076,
    "score": 83,
    "award": null,
    "best_for": "Light pruning on a budget.",
@@ -451,7 +451,7 @@
    "pros": [
     "Automatic oiler",
     "Under $100",
-    "1,075 reviews"
+    "1,076 reviews"
    ],
    "cons": [
     "4.3 stars"
@@ -519,6 +519,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-14",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Supstable S5 Sky rose from $108.29 to $122.99."

@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Finish Nailers",
  "subtitle": "Battery-powered 15- and 16-gauge finish nailers for trim with no compressor or hose, ranked from live Amazon data.",
  "intro": "A cordless finish nailer drives 15 or 16-gauge trim nails with no compressor, hose or gas cartridge, which makes punch-list and single-room trim jobs far quicker to set up. We ranked 10 best-sellers on rating, review volume and features (a brushless motor, switchable sequential and bump fire, a battery in the box and a 3-year-plus warranty). Expect 6 to 9 lbs, heavier than an air nailer. They run from about $149 for CRAFTSMAN's bare CMCN616B to $412 for the DEWALT DCN660D1 kit.",
- "data_captured": "2026-12-04",
+ "data_captured": "2026-12-14",
  "audited": "2026-11-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-14",
-  "lead": "Our top pick is the DEWALT DCN660D1 at $418.95, rated 4.7 stars from 841 Amazon reviews (prices checked Dec 14, 2026).",
+  "lead": "Our top pick is the DEWALT DCN660D1 at $418.95, rated 4.7 stars from 844 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "DEWALT DCN660D1",
     "price": 418.95,
     "rating": 4.7,
-    "reviews_count": 841,
+    "reviews_count": 844,
     "reason": "The DCN660 as a kit with a 2.0Ah battery, charger and box: the highest-rated cordless finish nailer here.",
     "amazon_url": "https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -77,7 +77,7 @@
    "price": 418.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 841,
+   "reviews_count": 844,
    "score": 93,
    "award": "Best Overall",
    "best_for": "Starting on DEWALT 20V with a finish nailer.",
@@ -115,17 +115,17 @@
    "name": "DEWALT 20V MAX Finish Nailer, Angled, 16GA, Tool Only (DCN660B)",
    "brand": "DEWALT",
    "model": "DCN660B",
-   "price": 349.99,
+   "price": 357.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1916,
+   "reviews_count": 1918,
    "score": 88,
    "award": null,
    "best_for": "DEWALT 20V owners doing trim regularly.",
    "bought_last_month": "300+/mo",
    "verdict": "The most-reviewed cordless finish nailer here: a brushless 16-gauge angled nailer with a tool-free sequential/contact switch, depth adjustment and jam release.",
    "pros": [
-    "1,916 reviews at 4.6 stars",
+    "1,918 reviews at 4.6 stars",
     "Brushless",
     "Tool-free mode, depth and jam release"
    ],
@@ -156,14 +156,14 @@
    "name": "DEWALT 20V MAX XR Cordless 15-Gauge Angled Finish Nailer, Tool Only (DCN650B)",
    "brand": "DEWALT",
    "model": "DCN650B",
-   "price": 315.92,
+   "price": 315.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 859,
+   "reviews_count": 860,
    "score": 88,
    "award": null,
    "best_for": "Heavy trim and door casing on DEWALT 20V.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "DEWALT's 15-gauge for crown, casing and hardwood flooring, with a micro nose for seeing where the nail goes.",
    "pros": [
     "15-gauge, brushless",
@@ -398,47 +398,6 @@
   },
   {
    "rank": 9,
-   "asin": "B0DDJ57P8B",
-   "name": "Milwaukee 3020-20 M18 FUEL Gen II 16-Gauge Straight Finish Nailer (Tool Only)",
-   "brand": "Milwaukee",
-   "model": "3020-20",
-   "price": 379.0,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 45,
-   "score": 79,
-   "award": null,
-   "best_for": "M18 owners doing full trim packages.",
-   "bought_last_month": "50+/mo",
-   "verdict": "Milwaukee's second-generation M18 FUEL 16-gauge fires three nails a second with sequential and contact modes, tool-free depth and jam clearing, and an LED.",
-   "pros": [
-    "Brushless, 3 nails per second",
-    "Sequential and contact modes",
-    "700 nails per 2.0Ah charge"
-   ],
-   "cons": [
-    "$379 bare tool",
-    "45 reviews"
-   ],
-   "specs": {
-    "battery": "Milwaukee M18",
-    "gauge": "16, straight",
-    "nails": "1 to 2-1/2 in",
-    "weight": "8.1 lb",
-    "per_charge": "700 (M18 CP2.0)"
-   },
-   "features": {
-    "brushless": true,
-    "selective": true,
-    "kit": false,
-    "long_warranty": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61iVeYotSLL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DDJ57P8B?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-finish-nailers.html#B0DDJ57P8B"
-  },
-  {
-   "rank": 10,
    "asin": "B01JOX9EJG",
    "name": "Makita XNB02Z 18V LXT Straight Finish Nailer, 16 Gauge, 2-1/2\"",
    "brand": "Makita",
@@ -477,6 +436,47 @@
    "image": "https://m.media-amazon.com/images/I/61L8GkNwPxL._AC_SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B01JOX9EJG?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/cordless-finish-nailers.html#B01JOX9EJG"
+  },
+  {
+   "rank": 10,
+   "asin": "B0DDJ57P8B",
+   "name": "Milwaukee 3020-20 M18 FUEL Gen II 16-Gauge Straight Finish Nailer (Tool Only)",
+   "brand": "Milwaukee",
+   "model": "3020-20",
+   "price": 379.0,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 46,
+   "score": 78,
+   "award": null,
+   "best_for": "M18 owners doing full trim packages.",
+   "bought_last_month": "50+/mo",
+   "verdict": "Milwaukee's second-generation M18 FUEL 16-gauge fires three nails a second with sequential and contact modes, tool-free depth and jam clearing, and an LED.",
+   "pros": [
+    "Brushless, 3 nails per second",
+    "Sequential and contact modes",
+    "700 nails per 2.0Ah charge"
+   ],
+   "cons": [
+    "$379 bare tool",
+    "46 reviews"
+   ],
+   "specs": {
+    "battery": "Milwaukee M18",
+    "gauge": "16, straight",
+    "nails": "1 to 2-1/2 in",
+    "weight": "8.1 lb",
+    "per_charge": "700 (M18 CP2.0)"
+   },
+   "features": {
+    "brushless": true,
+    "selective": true,
+    "kit": false,
+    "long_warranty": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61iVeYotSLL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DDJ57P8B?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-finish-nailers.html#B0DDJ57P8B"
   }
  ],
  "avoid": [
@@ -525,6 +525,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-14",
+   "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the DEWALT DCN660D1 rose from $379 to $418.95."

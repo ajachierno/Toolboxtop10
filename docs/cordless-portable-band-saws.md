@@ -2,7 +2,7 @@
 
 Battery-powered deep-cut and compact band saws for conduit, pipe and strut, ranked from live Amazon data.
 
-Data captured 2026-12-05 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-portable-band-saws.html  
 Data (JSON): https://toolboxtop10.com/cordless-portable-band-saws.json  
@@ -23,14 +23,14 @@ A portable band saw cuts metal cleanly and quietly with almost no sparks, which 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCS374P2](https://www.amazon.com/dp/B019CP6WCS?tag=toolboxtop10-20&linkCode=ll1) | $544.99 | 4.8 | 240 | 93 | Best Overall |
-| 2 | [Makita XBP02Z](https://www.amazon.com/dp/B00LIV0QOU?tag=toolboxtop10-20&linkCode=ll1) | $428.07 | 4.8 | 372 | 89 |  |
-| 3 | [DEWALT DCS378B](https://www.amazon.com/dp/B0CYNVGBFH?tag=toolboxtop10-20&linkCode=ll1) | $349.00 | 4.8 | 294 | 89 |  |
-| 4 | [Milwaukee 2929-20](https://www.amazon.com/dp/B0F3VWZZT8?tag=toolboxtop10-20&linkCode=ll1) | $325.50 | 4.7 | 105 | 86 |  |
+| 2 | [Makita XBP02Z](https://www.amazon.com/dp/B00LIV0QOU?tag=toolboxtop10-20&linkCode=ll1) | $428.07 | 4.8 | 373 | 89 |  |
+| 3 | [DEWALT DCS378B](https://www.amazon.com/dp/B0CYNVGBFH?tag=toolboxtop10-20&linkCode=ll1) | $349.00 | 4.8 | 298 | 89 |  |
+| 4 | [Milwaukee 2929-20](https://www.amazon.com/dp/B0F3VWZZT8?tag=toolboxtop10-20&linkCode=ll1) | $325.50 | 4.7 | 112 | 86 |  |
 | 5 | [Ecarke BW2110 (M18 fit)](https://www.amazon.com/dp/B0GSQGB69R?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.4 | 51 | 84 | Best Budget |
 | 6 | [ONEMANA bw2110 (Makita fit)](https://www.amazon.com/dp/B0CR7JR231?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.6 | 37 | 79 |  |
 | 7 | [VEVOR BW2111 bare](https://www.amazon.com/dp/B0FF211QCT?tag=toolboxtop10-20&linkCode=ll1) | $120.71 | 4.2 | 15 | 76 |  |
 | 8 | [VEVOR BW2110 kit](https://www.amazon.com/dp/B0FCBP3YN4?tag=toolboxtop10-20&linkCode=ll1) | $121.01 | 4.6 | 14 | 73 |  |
-| 9 | [Ecarke BDJZ021D0A01](https://www.amazon.com/dp/B0G6CRNHH5?tag=toolboxtop10-20&linkCode=ll1) | $132.99 | 4.4 | 51 | 70 |  |
+| 9 | [Ecarke BDJZ021D0A01](https://www.amazon.com/dp/B0G6CRNHH5?tag=toolboxtop10-20&linkCode=ll1) | $132.99 | 4.4 | 53 | 70 |  |
 | 10 | [FLEX FX2331-Z](https://www.amazon.com/dp/B0CT1QX7HW?tag=toolboxtop10-20&linkCode=ll1) | $209.97 | 5.0 | 18 | 69 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-portable-band-saws.html#B019CP6WCS
 
 Makita XBP02Z 18V LXT Portable Band Saw, 4-3/4" Capacity, Tool Only
 
-Price $428.07, 4.8 stars from 372 Amazon reviews, score 89. 50+/mo.
+Price $428.07, 4.8 stars from 373 Amazon reviews, score 89. 50+/mo.
 
 Makita's deep-cut 18V saw with a 4-3/4-inch capacity, variable speed and an over-torque warning light.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/cordless-portable-band-saws.html#B00LIV0QOU
 
 DEWALT 20V MAX XR Brushless Band Saw, 3-3/8" Capacity, Tool Only (DCS378B)
 
-Price $349.00, 4.8 stars from 294 Amazon reviews, score 89. 300+/mo.
+Price $349.00, 4.8 stars from 298 Amazon reviews, score 89. 300+/mo.
 
 DEWALT's newer brushless XR band saw, smaller than the DCS374P2 with a 3-3/8-inch capacity and 535 watts out at 570 SFPM.
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/cordless-portable-band-saws.html#B0CYNVGBFH
 
 Milwaukee M18 FUEL Deep Cut Band Saw with Cut-Brake, Tool Only (2929-20)
 
-Price $325.50, 4.7 stars from 105 Amazon reviews, score 86. 300+/mo.
+Price $325.50, 4.7 stars from 112 Amazon reviews, score 86. 400+/mo.
 
 Milwaukee's M18 FUEL deep-cut saw: 5 x 5-inch capacity, 550 SFPM and a Cut-Brake that stops the blade fast after a cut.
 
@@ -132,7 +132,7 @@ Pros:
 Cons:
 
 - Bare tool
-- Only 105 reviews
+- Only 112 reviews
 
 Specs: capacity: 5 x 5 in; speed: 550 SFPM; platform: Milwaukee M18, not included; extras: Cut-Brake, up to 78 cuts in 1-5/8 in strut per charge
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/cordless-portable-band-saws.html#B0FCBP3YN4
 
 Ecarke 2-1/2" Cordless Band Saw for DEWALT 20V Battery, Tool Only
 
-Price $132.99, 4.4 stars from 51 Amazon reviews, score 70. 50+/mo.
+Price $132.99, 4.4 stars from 53 Amazon reviews, score 70. 50+/mo.
 
 A DEWALT-battery compact band saw with tool-free blade changes, for much less than DEWALT's own saws.
 
@@ -261,7 +261,7 @@ Pros:
 Cons:
 
 - Third-party tool
-- 51 reviews
+- 53 reviews
 
 Specs: capacity: 2.5 in; platform: DEWALT 20V, not included; extras: Tool-free blade change, dual-bearing guide
 
@@ -333,6 +333,7 @@ Yes, but these saws are designed for metal. For wood curves, use a jigsaw or a s
 
 ## What changed
 
+- 2026-12-14: Prices, ratings and review counts re-checked on 8 of 11 listings. Price changes were all under 8%.
 - 2026-12-14: Prices re-checked on 8 of 11 listings. Biggest price moves: the FLEX FX2331-Z dropped from $269.50 to $209.97.
 - 2026-12-12: Prices re-checked on 10 of 11 listings. Biggest price moves: the FLEX FX2331-Z rose from $209.97 to $269.50; the DEWALT DCS378B rose from $319.47 to $347.99.
 - 2026-12-11: Prices re-checked on 10 of 11 listings. Biggest price moves: the FLEX FX2331-Z dropped from $249.97 to $209.97.

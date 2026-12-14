@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Leaf Blowers",
  "subtitle": "Battery-powered leaf blowers and sweepers for yards, driveways and decks, ranked from live Amazon data.",
  "intro": "A cordless leaf blower clears leaves, clippings and debris without gas, oil or a pull cord. We ranked 10 best-sellers from EGO, DEWALT, Greenworks, BLACK+DECKER and budget brands on rating, review volume and features (450 CFM or more, a battery in the box, variable speed and a turbo boost). Compare CFM and MPH, not motor RPM.",
- "data_captured": "2026-12-04",
+ "data_captured": "2026-12-14",
  "audited": "2026-11-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-14",
-  "lead": "Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,732 Amazon reviews (prices checked Dec 14, 2026).",
+  "lead": "Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,740 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,8 +38,8 @@
     "name": "EGO LB5302",
     "price": 199.99,
     "rating": 4.5,
-    "reviews_count": 6732,
-    "reason": "EGO's long-running blower, with 6,732 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.",
+    "reviews_count": 6740,
+    "reason": "EGO's long-running blower, with 6,740 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.",
     "amazon_url": "https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
@@ -48,7 +48,7 @@
     "name": "MZK ET1613",
     "price": 39.98,
     "rating": 4.3,
-    "reviews_count": 5797,
+    "reviews_count": 5810,
     "reason": "A budget 20V blower that claims 600 CFM and 200 mph with a battery in the box, for about $40.",
     "amazon_url": "https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -57,8 +57,8 @@
     "asin": "B0DSFB2WBB",
     "name": "EGO LB8803-2",
     "price": 414.0,
-    "rating": 4.5,
-    "reviews_count": 675,
+    "rating": 4.6,
+    "reviews_count": 690,
     "reason": "EGO's most powerful handheld here: 880 CFM and 200 mph on turbo, a digital display and two 4.0Ah batteries for up to 90 minutes.",
     "amazon_url": "https://www.amazon.com/dp/B0DSFB2WBB?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,14 +87,14 @@
    "price": 199.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 6732,
+   "reviews_count": 6740,
    "score": 96,
    "award": "Best Overall",
    "best_for": "Homeowners who want a proven EGO for a typical lot.",
    "bought_last_month": "3K+/mo",
-   "verdict": "EGO's long-running blower, with 6,732 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.",
+   "verdict": "EGO's long-running blower, with 6,740 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.",
    "pros": [
-    "6,732 reviews",
+    "6,740 reviews",
     "Battery included",
     "Variable speed"
    ],
@@ -120,14 +120,54 @@
   },
   {
    "rank": 2,
+   "asin": "B08VRZ172R",
+   "name": "EGO POWER+ 615 CFM Cordless Leaf Blower with 2.5Ah Battery (LB6151)",
+   "brand": "EGO",
+   "model": "LB6151",
+   "price": 194.0,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 1578,
+   "score": 96,
+   "award": null,
+   "best_for": "Most suburban yards: leaves, grass clippings and driveways.",
+   "bought_last_month": "4K+/mo",
+   "verdict": "The best-value EGO: 615 CFM on turbo, a speed dial with cruise lock and up to 75 minutes on the included 2.5Ah battery.",
+   "pros": [
+    "615 CFM turbo",
+    "Battery and charger included",
+    "Cruise-control speed lock"
+   ],
+   "cons": [
+    "Joins the EGO 56V system only"
+   ],
+   "specs": {
+    "cfm": "Up to 615 (turbo)",
+    "mph": "Up to 170",
+    "battery": "56V 2.5Ah, included",
+    "runtime": "Up to 75 min",
+    "extras": "Speed dial 200-480 CFM with lock-on button"
+   },
+   "features": {
+    "high_cfm": true,
+    "battery_included": true,
+    "variable_speed": true,
+    "turbo": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61NzovTQ6vL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B08VRZ172R?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-leaf-blowers.html#B08VRZ172R"
+  },
+  {
+   "rank": 3,
    "asin": "B0DSFB2WBB",
    "name": "EGO POWER+ 880 CFM Cordless Leaf Blower with Two 4.0Ah Batteries (LB8803-2)",
    "brand": "EGO",
    "model": "LB8803-2",
    "price": 414.0,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 675,
+   "rating": 4.6,
+   "reviews_count": 690,
    "score": 96,
    "award": "Money No Object",
    "best_for": "Large properties and wet, matted leaves where gas used to be the only option.",
@@ -160,7 +200,7 @@
    "page_url": "https://toolboxtop10.com/cordless-leaf-blowers.html#B0DSFB2WBB"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "asin": "B09RNDQCV3",
    "name": "EGO POWER+ 765 CFM Cordless Leaf Blower with 5.0Ah Battery (LB7654)",
    "brand": "EGO",
@@ -168,7 +208,7 @@
    "price": 334.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 3611,
+   "reviews_count": 3633,
    "score": 95,
    "award": null,
    "best_for": "Bigger yards and fall cleanups.",
@@ -177,7 +217,7 @@
    "pros": [
     "765 CFM",
     "5.0Ah battery",
-    "3,611 reviews"
+    "3,633 reviews"
    ],
    "cons": [
     "4.4 stars",
@@ -201,46 +241,6 @@
    "page_url": "https://toolboxtop10.com/cordless-leaf-blowers.html#B09RNDQCV3"
   },
   {
-   "rank": 4,
-   "asin": "B08VRZ172R",
-   "name": "EGO POWER+ 615 CFM Cordless Leaf Blower with 2.5Ah Battery (LB6151)",
-   "brand": "EGO",
-   "model": "LB6151",
-   "price": 194.0,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 1543,
-   "score": 95,
-   "award": null,
-   "best_for": "Most suburban yards: leaves, grass clippings and driveways.",
-   "bought_last_month": "3K+/mo",
-   "verdict": "The best-value EGO: 615 CFM on turbo, a speed dial with cruise lock and up to 75 minutes on the included 2.5Ah battery.",
-   "pros": [
-    "615 CFM turbo",
-    "Battery and charger included",
-    "Cruise-control speed lock"
-   ],
-   "cons": [
-    "Joins the EGO 56V system only"
-   ],
-   "specs": {
-    "cfm": "Up to 615 (turbo)",
-    "mph": "Up to 170",
-    "battery": "56V 2.5Ah, included",
-    "runtime": "Up to 75 min",
-    "extras": "Speed dial 200-480 CFM with lock-on button"
-   },
-   "features": {
-    "high_cfm": true,
-    "battery_included": true,
-    "variable_speed": true,
-    "turbo": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61NzovTQ6vL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B08VRZ172R?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-leaf-blowers.html#B08VRZ172R"
-  },
-  {
    "rank": 5,
    "asin": "B0FLX45THX",
    "name": "YOOVL Cordless Leaf Blower, 650 CFM, 2 x 5.2Ah Batteries, 3 Speeds (LB-8184)",
@@ -249,7 +249,7 @@
    "price": 89.98,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1665,
+   "reviews_count": 1781,
    "score": 90,
    "award": null,
    "best_for": "Budget buyers who want long runtime from two big packs.",
@@ -290,7 +290,7 @@
    "price": 39.98,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 5797,
+   "reviews_count": 5810,
    "score": 85,
    "award": "Best Budget",
    "best_for": "Budget buyers who don't own a battery platform.",
@@ -299,7 +299,7 @@
    "pros": [
     "Very low price",
     "Battery included",
-    "5,797 reviews"
+    "5,810 reviews"
    ],
    "cons": [
     "CFM claim not independently verified",
@@ -331,7 +331,7 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 13223,
+   "reviews_count": 13239,
    "score": 83,
    "award": null,
    "best_for": "Hard surfaces and light leaves around the house.",
@@ -339,7 +339,7 @@
    "verdict": "A light 40V sweeper for patios, decks, porches and garage floors, with a variable speed dial and a 3-year warranty, for about $101.",
    "pros": [
     "Battery included, low price",
-    "13,223 reviews",
+    "13,239 reviews",
     "3-year warranty"
    ],
    "cons": [
@@ -369,17 +369,17 @@
    "name": "DEWALT 20V MAX Compact Blower, 100 CFM, Variable Speed, Tool Only (DCE100B)",
    "brand": "DEWALT",
    "model": "DCE100B",
-   "price": 99.9,
+   "price": 98.0,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 15848,
+   "reviews_count": 15874,
    "score": 79,
    "award": null,
    "best_for": "DEWALT owners clearing sawdust, workbenches and car interiors.",
    "bought_last_month": "5K+/mo",
    "verdict": "Not a leaf blower so much as a jobsite and shop blower: 100 CFM for blowing out joints, benches, cars and garages on a DEWALT battery. It's the best seller here.",
    "pros": [
-    "5,000+ sold last month; 15,848 reviews",
+    "5,000+ sold last month; 15,874 reviews",
     "Compact",
     "Variable speed"
    ],
@@ -453,9 +453,9 @@
    "model": "LB-8197",
    "price": 99.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 16,
-   "score": 71,
+   "rating": 4.1,
+   "reviews_count": 17,
+   "score": 72,
    "award": null,
    "best_for": "Small yards on a budget, with a spare battery.",
    "bought_last_month": null,
@@ -463,10 +463,10 @@
    "pros": [
     "Two batteries",
     "450 CFM",
-    "16 reviews"
+    "17 reviews"
    ],
    "cons": [
-    "4.0 stars",
+    "4.1 stars",
     "Only 2 speeds"
    ],
    "specs": {
@@ -533,6 +533,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-14",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-14",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO LB6151 dropped from $219 to $194."

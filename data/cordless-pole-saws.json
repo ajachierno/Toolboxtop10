@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Pole Saws",
   "subtitle": "Battery-powered pole saws and 2-in-1 pole chainsaws for trimming high branches, ranked from live Amazon data.",
   "intro": "A cordless pole saw cuts branches high in a tree from the ground, no ladder needed. We ranked 10 best-sellers from Greenworks, EGO, CRAFTSMAN, WORX and budget brands on rating, review volume and features (12 ft or more reach, a battery in the box, auto oiling and detaching for handheld use).",
-  "data_captured": "2026-12-05",
+  "data_captured": "2026-12-14",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-14", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-05", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Supstable S5 Sky rose from $108.29 to $122.99."},
     {"date": "2026-12-03", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the TIETOC MNCS-168 dropped from $119.99 to $109.99."},
     {"date": "2026-12-02", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the AVADA Pole Saws for Tree Trimming rose from $140.41 to $167.40."},
@@ -84,7 +85,7 @@
       "price_checked": "2026-12-14",
       "price": 139.99,
       "rating": 4.5,
-      "reviews_count": 2567,
+      "reviews_count": 2571,
       "bought": "1K+/mo",
       "specs": {
         "bar": "8 in",
@@ -102,7 +103,7 @@
       "best_for": "Pruning branches just out of reach.",
       "skip_if": "You need to reach high limbs; the shaft stops at 9 ft.",
       "pros": [
-        "4.5 stars, 2,567 reviews",
+        "4.5 stars, 2,571 reviews",
         "Automatic oiler",
         "Battery included"
       ],
@@ -120,8 +121,8 @@
       "price_checked": "2026-12-14",
       "price": 389.00,
       "rating": 4.5,
-      "reviews_count": 407,
-      "bought": "200+/mo",
+      "reviews_count": 412,
+      "bought": "300+/mo",
       "specs": {
         "bar": "10 in",
         "reach": "Up to 13 ft (17 ft with extension)",
@@ -155,7 +156,7 @@
       "price_checked": "2026-12-14",
       "price": 179.00,
       "rating": 4.4,
-      "reviews_count": 3087,
+      "reviews_count": 3088,
       "bought": "300+/mo",
       "specs": {
         "bar": "8 in",
@@ -175,7 +176,7 @@
       "pros": [
         "Up to 325 cuts per charge",
         "14 ft reach",
-        "3,087 reviews"
+        "3,088 reviews"
       ],
       "cons": [
         "4.4 stars"
@@ -190,8 +191,8 @@
       "price_checked": "2026-12-14",
       "price": 123.48,
       "rating": 4.4,
-      "reviews_count": 4523,
-      "bought": "700+/mo",
+      "reviews_count": 4529,
+      "bought": "800+/mo",
       "specs": {
         "bar": "10 in",
         "reach": "Up to 12 ft",
@@ -210,7 +211,7 @@
       "pros": [
         "Chainsaw plus pole saw",
         "Auto chain tension",
-        "4,523 reviews"
+        "4,529 reviews"
       ],
       "cons": [
         "10 lb on the pole"
@@ -225,7 +226,7 @@
       "price_checked": "2026-12-14",
       "price": 149.99,
       "rating": 4.3,
-      "reviews_count": 1075,
+      "reviews_count": 1076,
       "bought": "50+/mo",
       "specs": {
         "bar": "8 in",
@@ -245,7 +246,7 @@
       "pros": [
         "Automatic oiler",
         "Under $100",
-        "1,075 reviews"
+        "1,076 reviews"
       ],
       "cons": [
         "4.3 stars"
@@ -257,7 +258,7 @@
       "brand": "SEESII", "model": "P6 Plus",
       "image": "https://m.media-amazon.com/images/I/71bCcYIgA9L._AC_SL1500_.jpg",
       "price_checked": "2026-12-14",
-      "price": 89.98, "rating": 4.4, "reviews_count": 5892, "bought": "2K+/mo",
+      "price": 89.98, "rating": 4.4, "reviews_count": 5948, "bought": "2K+/mo",
       "specs": { "bar": "6 in", "reach": "Reaches up to 10 ft", "battery": "Two 21V 2.0Ah, included", "extras": "Auto oiling, adjustable head angle; detaches as a mini chainsaw" },
       "features": { "reach_12": false, "battery_included": true, "auto_oil": true, "detaches": true },
       "verdict": "A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.",
@@ -275,7 +276,7 @@
       "price_checked": "2026-12-14",
       "price": 109.99,
       "rating": 4.4,
-      "reviews_count": 20851,
+      "reviews_count": 20996,
       "bought": "50+/mo",
       "specs": {
         "bar": "8 in and 6 in bars",
@@ -311,7 +312,7 @@
       "price_checked": "2026-12-14",
       "price": 119.99,
       "rating": 4.4,
-      "reviews_count": 4290,
+      "reviews_count": 4326,
       "bought": "1K+/mo",
       "specs": {
         "bar": "8 in",
@@ -331,7 +332,7 @@
       "pros": [
         "8 in bar",
         "Two batteries",
-        "4,290 reviews"
+        "4,326 reviews"
       ],
       "cons": [
         "10 ft pole"
@@ -343,10 +344,10 @@
       "brand": "Supstable",
       "model": "S5 Sky",
       "image": "https://m.media-amazon.com/images/I/71o4Iu9bAgL._AC_SL1500_.jpg",
-      "price": 122.99,
-      "rating": 4.3,
-      "reviews_count": 5922,
-      "bought": "2K+/mo",
+      "price": 129.99,
+      "rating": 4.4,
+      "reviews_count": 5450,
+      "bought": "3K+/mo",
       "specs": {
         "bar": "8 in and 6 in bars",
         "reach": "Up to 16 ft",
@@ -365,11 +366,11 @@
       "pros": [
         "Up to 16 ft reach",
         "Two bars, two batteries",
-        "5,922 reviews"
+        "5,450 reviews"
       ],
       "cons": [
         "Unknown brand",
-        "4.3 stars"
+        "4.4 stars"
       ]
     },
     {
@@ -381,8 +382,8 @@
       "price_checked": "2026-12-14",
       "price": 159.99,
       "rating": 4.3,
-      "reviews_count": 3432,
-      "bought": "300+/mo",
+      "reviews_count": 3435,
+      "bought": "400+/mo",
       "specs": {
         "bar": "8 in saw + 20 in hedge head",
         "reach": null,
@@ -401,7 +402,7 @@
       "pros": [
         "Pole saw plus pole hedge trimmer",
         "Automatic oiler",
-        "3,432 reviews"
+        "3,435 reviews"
       ],
       "cons": [
         "4.3 stars"

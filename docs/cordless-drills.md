@@ -2,7 +2,7 @@
 
 Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.
 
-Data captured 2026-12-05 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-drills.html  
 Data (JSON): https://toolboxtop10.com/cordless-drills.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-drills.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCD777D1 at $89, rated 4.8 stars from 2,538 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the DEWALT DCD777D1 at $89, rated 4.8 stars from 2,590 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [DEWALT DCD777D1](https://www.amazon.com/dp/B0C3TGRLLM?tag=toolboxtop10-20&linkCode=ll1), $89.00, 4.8 stars (2,538 reviews). The upgrade pick. Brushless motor, LED, and a bigger 2.0Ah battery on the same DEWALT platform — worth it if you want longer runtime and tool life.
-- Best Budget: [PULITUO 20V](https://www.amazon.com/dp/B0DFXLWYQ9?tag=toolboxtop10-20&linkCode=ll1), $35.97, 4.5 stars (2,028 reviews). Two batteries in the box for under $40, plus two speeds and an LED. Basic build, but a lot of kit for the money.
+- Best Overall: [DEWALT DCD777D1](https://www.amazon.com/dp/B0C3TGRLLM?tag=toolboxtop10-20&linkCode=ll1), $89.00, 4.8 stars (2,590 reviews). The upgrade pick. Brushless motor, LED, and a bigger 2.0Ah battery on the same DEWALT platform — worth it if you want longer runtime and tool life.
+- Best Budget: [PULITUO 20V](https://www.amazon.com/dp/B0DFXLWYQ9?tag=toolboxtop10-20&linkCode=ll1), $35.97, 4.5 stars (2,048 reviews). Two batteries in the box for under $40, plus two speeds and an LED. Basic build, but a lot of kit for the money.
 - Skip: JH Steady 21V Kit. The lowest-ranked drill we found — and the listing itself is the reason. Skip it.
 
 We pulled the best-selling cordless drills on Amazon, then scored each one on a single 100-point scale built from its star rating, how many people have reviewed it, its value for the price, and its feature set. Two batteries or one, brushless or brushed, heavy-duty or grab-and-go — here is where each lands.
@@ -22,16 +22,16 @@ We pulled the best-selling cordless drills on Amazon, then scored each one on a 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCD777D1](https://www.amazon.com/dp/B0C3TGRLLM?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.8 | 2538 | 95 | Best Overall |
-| 2 | [DEWALT DCD771C2](https://www.amazon.com/dp/B00ET5VMTU?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 50091 | 88 |  |
-| 3 | [PULITUO 20V](https://www.amazon.com/dp/B0DFXLWYQ9?tag=toolboxtop10-20&linkCode=ll1) | $35.97 | 4.5 | 2028 | 88 | Best Budget |
-| 4 | [CRAFTSMAN CMCD700C1](https://www.amazon.com/dp/B07KKGXFF5?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.7 | 6095 | 87 |  |
-| 5 | [CRAFTSMAN CMCD702D1](https://www.amazon.com/dp/B0GNB4XT2G?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.7 | 178 | 87 |  |
-| 6 | [COMOWARE 20V](https://www.amazon.com/dp/B08YJTYDD4?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 9236 | 85 |  |
-| 7 | [AVID POWER ACD305](https://www.amazon.com/dp/B07CR1GPBQ?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 23757 | 82 |  |
-| 8 | [FADAKWALT 12V](https://www.amazon.com/dp/B0C4L88ZFW?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.5 | 1925 | 82 |  |
-| 9 | [BLACK+DECKER BDC120VA100](https://www.amazon.com/dp/B0079IRIG0?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 4.6 | 5681 | 79 |  |
-| 10 | [DEKOPRO 20V](https://www.amazon.com/dp/B0CC1RHJY1?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.5 | 8098 | 78 |  |
+| 1 | [DEWALT DCD777D1](https://www.amazon.com/dp/B0C3TGRLLM?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.8 | 2590 | 95 | Best Overall |
+| 2 | [DEWALT DCD771C2](https://www.amazon.com/dp/B00ET5VMTU?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 50122 | 88 |  |
+| 3 | [PULITUO 20V](https://www.amazon.com/dp/B0DFXLWYQ9?tag=toolboxtop10-20&linkCode=ll1) | $35.97 | 4.5 | 2048 | 88 | Best Budget |
+| 4 | [CRAFTSMAN CMCD700C1](https://www.amazon.com/dp/B07KKGXFF5?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.7 | 6106 | 87 |  |
+| 5 | [CRAFTSMAN CMCD702D1](https://www.amazon.com/dp/B0GNB4XT2G?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.7 | 188 | 87 |  |
+| 6 | [COMOWARE 20V](https://www.amazon.com/dp/B08YJTYDD4?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 9285 | 85 |  |
+| 7 | [AVID POWER ACD305](https://www.amazon.com/dp/B07CR1GPBQ?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 23786 | 82 |  |
+| 8 | [FADAKWALT 12V](https://www.amazon.com/dp/B0C4L88ZFW?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.5 | 1934 | 82 |  |
+| 9 | [BLACK+DECKER BDC120VA100](https://www.amazon.com/dp/B0079IRIG0?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 4.6 | 5692 | 79 |  |
+| 10 | [DEKOPRO 20V](https://www.amazon.com/dp/B0CC1RHJY1?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.5 | 8152 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT DCD777D1 20V MAX Brushless Drill/Driver
 
-Price $89.00, 4.8 stars from 2538 Amazon reviews, score 95. 7K+/mo.
+Price $89.00, 4.8 stars from 2590 Amazon reviews, score 95. 8K+/mo.
 
 The upgrade pick. Brushless motor, LED, and a bigger 2.0Ah battery on the same DEWALT platform — worth it if you want longer runtime and tool life.
 
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/cordless-drills.html#B0C3TGRLLM
 
 DEWALT DCD771C2 20V MAX Cordless Drill/Driver Kit
 
-Price $99.00, 4.8 stars from 50091 Amazon reviews, score 88. 5K+/mo.
+Price $99.00, 4.8 stars from 50122 Amazon reviews, score 88. 7K+/mo.
 
 The safe default. Nearly 50,000 reviews at 4.8 stars, two batteries in the box, and enough power for almost any home job.
 
@@ -75,7 +75,7 @@ Best for: Most homeowners: a proven drill with two batteries in the box.
 
 Pros:
 
-- Most-reviewed drill here by a mile — 50,091 ratings at 4.8 stars
+- Most-reviewed drill here by a mile — 50,122 ratings at 4.8 stars
 - Two speeds (0-450 / 1500 rpm) cover both driving and drilling
 - Ships with two 1.3Ah batteries, so one is always charging
 - 1/2 in ratcheting chuck grips bits tightly
@@ -95,7 +95,7 @@ Review: https://toolboxtop10.com/cordless-drills.html#B00ET5VMTU
 
 PULITUO 20V Cordless Drill/Driver (2 batteries)
 
-Price $35.97, 4.5 stars from 2028 Amazon reviews, score 88. 2K+/mo.
+Price $35.97, 4.5 stars from 2048 Amazon reviews, score 88. 2K+/mo.
 
 Two batteries in the box for under $40, plus two speeds and an LED. Basic build, but a lot of kit for the money.
 
@@ -122,15 +122,15 @@ Review: https://toolboxtop10.com/cordless-drills.html#B0DFXLWYQ9
 
 CRAFTSMAN V20 Cordless Drill/Driver Kit, 1/2 inch, Battery and Charger Included (CMCD700C1)
 
-Price $59.00, 4.7 stars from 6095 Amazon reviews, score 87. 800+/mo.
+Price $59.00, 4.7 stars from 6106 Amazon reviews, score 87. 3K+/mo.
 
-CRAFTSMAN's basic V20 drill kit: two speeds (0-350 and 0-1,500 rpm), a 1/2 in keyless chuck, an LED and a 1.3Ah battery with charger, rated 4.7 stars on 6,095 reviews.
+CRAFTSMAN's basic V20 drill kit: two speeds (0-350 and 0-1,500 rpm), a 1/2 in keyless chuck, an LED and a 1.3Ah battery with charger, rated 4.7 stars on 6,106 reviews.
 
 Best for: Starting on the CRAFTSMAN V20 platform with a well-reviewed drill.
 
 Pros:
 
-- 4.7 stars on 6,095 reviews
+- 4.7 stars on 6,106 reviews
 - Battery and charger in the box
 - 1/2 in keyless chuck
 
@@ -149,7 +149,7 @@ Review: https://toolboxtop10.com/cordless-drills.html#B07KKGXFF5
 
 CRAFTSMAN V20 1/2 in Cordless Drill With Battery and Charger (CMCD702D1)
 
-Price $59.00, 4.7 stars from 178 Amazon reviews, score 87. 2K+/mo.
+Price $59.00, 4.7 stars from 188 Amazon reviews, score 87. 3K+/mo.
 
 CRAFTSMAN's current V20 drill kit: a 1/2 in chuck, two speeds up to 1,700 rpm, a 15-position clutch and a 2Ah battery with a fuel gauge, for $59.
 
@@ -165,7 +165,7 @@ Cons:
 
 - Brushed motor
 - One battery in the box
-- Only 178 reviews so far
+- Only 188 reviews so far
 
 Specs: voltage: 20V MAX; chuck: 1/2 in keyless; max rpm: 1700; speeds: 2-speed; torque: 300 UWO; clutch: 15-position; battery: 2Ah Li-ion; weight: 4.39 lb
 
@@ -176,7 +176,7 @@ Review: https://toolboxtop10.com/cordless-drills.html#B0GNB4XT2G
 
 COMOWARE 20V Cordless Drill (34-pc bit set)
 
-Price $29.99, 4.4 stars from 9236 Amazon reviews, score 85. 4K+/mo.
+Price $29.99, 4.4 stars from 9285 Amazon reviews, score 85. 4K+/mo.
 
 A lot of drill for about $32 — two speeds, a 25+1 clutch, and a 34-piece bit set. Fine for occasional DIY.
 
@@ -187,7 +187,7 @@ Pros:
 - Two variable speeds up to 1300 rpm
 - 266 in-lbs torque with a 25+1 clutch
 - LED light plus a 34-piece bit set included
-- 9,236 reviews
+- 9,285 reviews
 
 Cons:
 
@@ -204,7 +204,7 @@ Review: https://toolboxtop10.com/cordless-drills.html#B08YJTYDD4
 
 AVID POWER 20V Cordless Drill Set (22 accessories)
 
-Price $39.99, 4.6 stars from 23757 Amazon reviews, score 82. 4K+/mo.
+Price $39.99, 4.6 stars from 23786 Amazon reviews, score 82. 4K+/mo.
 
 The value champ. 23,000+ reviews at 4.6 stars for under $50, light in the hand, and it comes ready to work with a 22-piece bit set.
 
@@ -212,7 +212,7 @@ Best for: Light jobs at home: furniture, shelves, picture hooks, under $50.
 
 Pros:
 
-- 23,757 reviews at 4.6 stars — enormous trust for the price
+- 23,786 reviews at 4.6 stars — enormous trust for the price
 - Only 2.5 lb with a rubber grip and LED light
 - 15+1 clutch plus a 22-piece bit set, ready out of the box
 - Battery has a real-time charge-level display
@@ -233,7 +233,7 @@ Review: https://toolboxtop10.com/cordless-drills.html#B07CR1GPBQ
 
 FADAKWALT 12V Cordless Drill Set
 
-Price $20.99, 4.5 stars from 1925 Amazon reviews, score 82. 1K+/mo.
+Price $20.99, 4.5 stars from 1934 Amazon reviews, score 82. 2K+/mo.
 
 The budget floor. Lowest price on the list, with an LED and a bit set — fine for hanging shelves and flat-pack furniture.
 
@@ -260,7 +260,7 @@ Review: https://toolboxtop10.com/cordless-drills.html#B0C4L88ZFW
 
 BLACK+DECKER 20V MAX Drill + 100-piece Kit
 
-Price $74.99, 4.6 stars from 5681 Amazon reviews, score 79. 8K+/mo.
+Price $74.99, 4.6 stars from 5692 Amazon reviews, score 79. 8K+/mo.
 
 Buy it for the 100-piece bit and socket kit as much as the drill. A complete starter set for a first home toolbox.
 
@@ -270,7 +270,7 @@ Pros:
 
 - 100-piece bit and socket set included — instant starter kit
 - 20V MAX battery platform
-- 5,681 reviews at 4.6 stars
+- 5,692 reviews at 4.6 stars
 
 Cons:
 
@@ -287,7 +287,7 @@ Review: https://toolboxtop10.com/cordless-drills.html#B0079IRIG0
 
 DEKOPRO 20V Cordless Drill Set
 
-Price $32.99, 4.5 stars from 8098 Amazon reviews, score 78. 6K+/mo.
+Price $32.99, 4.5 stars from 8152 Amazon reviews, score 78. 6K+/mo.
 
 Among the cheapest 20V drills here, and it sells hard — 4,000+ bought a month. Bare-bones but gets light jobs done.
 
@@ -297,7 +297,7 @@ Pros:
 
 - Under $30 for a 20V drill
 - 18+1 clutch, 1350 rpm, only 2.5 lb
-- 8,098 reviews; noted for battery life
+- 8,152 reviews; noted for battery life
 
 Cons:
 
@@ -351,6 +351,7 @@ The chuck holds the bit. A 3/8 in chuck fits most home bits; a 1/2 in chuck acce
 
 ## What changed
 
+- 2026-12-14: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the JH Steady 21V Kit dropped from $69.99 to $36.99.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCD777D1 dropped from $99 to $89.
 - 2026-12-05: Replaced the BLACK+DECKER BLD782D1, which has dropped out of Amazon's cordless drill best-sellers, with the CRAFTSMAN CMCD700C1 kit ($59). The other picks are still best-sellers; prices and ratings re-checked.
 - 2026-12-05: Prices re-checked on 10 of 11 listings. Biggest price moves: the PULITUO 20V dropped from $49.99 to $35.97.

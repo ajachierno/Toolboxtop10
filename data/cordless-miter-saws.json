@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Miter Saws",
   "subtitle": "Battery-powered miter saws from 6-1/2 to 12 inches, sliding and fixed, ranked from live Amazon data.",
   "intro": "We ranked 10 cordless miter saws from Amazon's miter saw search results on rating, review volume, and five features: sliding rails, dual bevel, a brushless motor, a cut-line guide, and a battery in the box. Most name-brand saws are sold as bare tools for people who already own the batteries. Prices run from $165 for the RYOBI P553 to $1,139 for the Makita XSL06PT kit.",
-  "data_captured": "2026-12-05",
+  "data_captured": "2026-12-14",
   "audited": "2026-11-29",
   "changelog": [
+    {"date": "2026-12-14", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-10", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCS785B dropped from $699 to $559.17; the SEESII 8 in sliding kit dropped from $249.99 to $229.99."},
     {"date": "2026-12-05", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-05", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P553 dropped from $175 to $155."},
@@ -121,7 +122,7 @@
       "price_checked": "2026-12-14",
       "price": 229.99,
       "rating": 4.1,
-      "reviews_count": 39,
+      "reviews_count": 41,
       "bought": null,
       "specs": {"blade": "8\"", "voltage": "21V", "type": "Sliding compound", "bevel": "0-45° single", "crosscut": "2.5 x 12 in", "speed": "4,200 rpm", "weight": "25 lb (saw only)", "battery": "2 x 5.0Ah batteries"},
       "features": {"sliding": true, "dual_bevel": false, "brushless": true, "cut_guide": true, "kit": true},
@@ -129,7 +130,7 @@
       "best_for": "A first cordless miter saw with batteries in the box, for trim and flooring.",
       "skip_if": "You already own a pro battery platform; these packs fit only SEESII tools.",
       "pros": ["Two 5.0Ah batteries included", "12-inch sliding rail, laser guide and LED light", "9 miter detents and a two-hand start switch"],
-      "cons": ["Proprietary 21V batteries", "The package contents list no charger; check before buying", "4.1 stars on 39 ratings"]
+      "cons": ["Proprietary 21V batteries", "The package contents list no charger; check before buying", "4.1 stars on 41 ratings"]
     },
     {
       "asin": "B004HASE0W",
@@ -140,8 +141,8 @@
       "price_checked": "2026-12-14",
       "price": 559.17,
       "rating": 4.7,
-      "reviews_count": 87,
-      "bought": "200+/mo",
+      "reviews_count": 88,
+      "bought": "100+/mo",
       "specs": {
         "blade": "12\"",
         "voltage": "20V MAX / FLEXVOLT",
@@ -171,7 +172,7 @@
       "cons": [
         "$559.17 without a battery",
         "51.7 lb tool only, heavy to carry between rooms",
-        "Only 87 ratings so far"
+        "Only 88 ratings so far"
       ],
       "premium": true
     },
@@ -184,8 +185,8 @@
       "price_checked": "2026-12-14",
       "price": 299.00,
       "rating": 4.7,
-      "reviews_count": 74,
-      "bought": "300+/mo",
+      "reviews_count": 77,
+      "bought": "400+/mo",
       "specs": {
         "blade": "10\"",
         "voltage": "20V MAX / FLEXVOLT",
@@ -313,7 +314,7 @@
       "price_checked": "2026-12-14",
       "price": 669.00,
       "rating": 4.9,
-      "reviews_count": 96,
+      "reviews_count": 97,
       "bought": null,
       "specs": {
         "blade": "6-1/2\"",
@@ -354,9 +355,9 @@
       "model": "PBT01B",
       "image": "https://m.media-amazon.com/images/I/61rE0aaz+nL._AC_SL1500_.jpg",
       "price_checked": "2026-12-14",
-      "price": 229.99,
+      "price": 238.99,
       "rating": 4.7,
-      "reviews_count": 93,
+      "reviews_count": 94,
       "bought": "50+/mo",
       "specs": {
         "blade": "7-1/4\"",
@@ -397,10 +398,10 @@
       "model": "P553",
       "image": "https://m.media-amazon.com/images/I/71QsrhkyKTL._SL1500_.jpg",
       "price_checked": "2026-12-14",
-      "price": 150.00,
+      "price": 155.94,
       "rating": 4.5,
-      "reviews_count": 420,
-      "bought": "50+/mo",
+      "reviews_count": 419,
+      "bought": "100+/mo",
       "specs": {
         "blade": "7-1/4\"",
         "voltage": "18V ONE+",
@@ -422,10 +423,10 @@
       "best_for": "Occasional trim and 2x4 cuts on RYOBI batteries.",
       "skip_if": "You want published specs or a long warranty.",
       "pros": [
-        "Lowest price here at $150",
+        "Lowest price here at $155.94",
         "19 lb, easy to carry",
         "Works with any RYOBI ONE+ 18V battery",
-        "420 ratings at 4.5 stars"
+        "419 ratings at 4.5 stars"
       ],
       "cons": [
         "The listing has no bullets and no published bevel, crosscut, or speed figures",
@@ -441,8 +442,8 @@
       "image": "https://m.media-amazon.com/images/I/61GWUoFH48L._AC_SL1000_.jpg",
       "price_checked": "2026-12-14",
       "price": 299.00,
-      "rating": 4.4,
-      "reviews_count": 73,
+      "rating": 4.5,
+      "reviews_count": 75,
       "bought": null,
       "specs": {
         "blade": "7-1/4\"",
@@ -487,7 +488,7 @@
       "price_checked": "2026-12-14",
       "price": 201.37,
       "rating": 4.4,
-      "reviews_count": 177,
+      "reviews_count": 181,
       "flag": "Proprietary 18.5V battery of unstated size; sold for metal with a 24T blade",
       "verdict": "It's a best-seller and the cheapest complete kit in the search, but the battery fits nothing else, the listing never says how big it is, and it markets a 24-tooth wood blade for metal. The RYOBI PBT01B costs about the same and runs on a battery platform with hundreds of tools.",
       "reasons": [

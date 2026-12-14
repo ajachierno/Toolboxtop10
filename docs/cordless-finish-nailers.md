@@ -2,7 +2,7 @@
 
 Battery-powered 15- and 16-gauge finish nailers for trim with no compressor or hose, ranked from live Amazon data.
 
-Data captured 2026-12-04 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-finish-nailers.html  
 Data (JSON): https://toolboxtop10.com/cordless-finish-nailers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-finish-nailers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCN660D1 at $418.95, rated 4.7 stars from 841 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the DEWALT DCN660D1 at $418.95, rated 4.7 stars from 844 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1), $418.95, 4.7 stars (841 reviews). The DCN660 as a kit with a 2.0Ah battery, charger and box: the highest-rated cordless finish nailer here.
+- Best Overall: [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1), $418.95, 4.7 stars (844 reviews). The DCN660 as a kit with a 2.0Ah battery, charger and box: the highest-rated cordless finish nailer here.
 - Best Budget: [CRAFTSMAN CMCN616B](https://www.amazon.com/dp/B09NC27Q8B?tag=toolboxtop10-20&linkCode=ll1), $149.00, 4.4 stars (235 reviews). A V20 16-gauge for about $150 less than DEWALT's, with tool-free jam and stall settings and a 3-year warranty, rated for up to 375 nails per charge.
 - Skip: Ecarke 16GA DeWalt-fit. A DEWALT-battery clone that costs more than CRAFTSMAN's CMCN616B and rates far worse. If you're on DEWALT batteries, save for the DCN662B or DCN660B.
 
@@ -22,16 +22,16 @@ A cordless finish nailer drives 15 or 16-gauge trim nails with no compressor, ho
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1) | $418.95 | 4.7 | 841 | 93 | Best Overall |
-| 2 | [DEWALT DCN660B](https://www.amazon.com/dp/B0195KBAVI?tag=toolboxtop10-20&linkCode=ll1) | $349.99 | 4.6 | 1916 | 88 |  |
-| 3 | [DEWALT DCN650B](https://www.amazon.com/dp/B073GVKSM3?tag=toolboxtop10-20&linkCode=ll1) | $315.92 | 4.5 | 859 | 88 |  |
+| 1 | [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1) | $418.95 | 4.7 | 844 | 93 | Best Overall |
+| 2 | [DEWALT DCN660B](https://www.amazon.com/dp/B0195KBAVI?tag=toolboxtop10-20&linkCode=ll1) | $357.95 | 4.6 | 1918 | 88 |  |
+| 3 | [DEWALT DCN650B](https://www.amazon.com/dp/B073GVKSM3?tag=toolboxtop10-20&linkCode=ll1) | $315.99 | 4.5 | 860 | 88 |  |
 | 4 | [DEWALT DCN662B](https://www.amazon.com/dp/B07K75LZKX?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 338 | 88 |  |
 | 5 | [Metabo HPT NT1865DAA](https://www.amazon.com/dp/B0DWZ5WT5W?tag=toolboxtop10-20&linkCode=ll1) | $399.00 | 4.4 | 59 | 87 |  |
 | 6 | [Metabo HPT NT1865DMST](https://www.amazon.com/dp/B0BTTYJWF3?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.6 | 39 | 86 |  |
 | 7 | [CRAFTSMAN CMCN616C1](https://www.amazon.com/dp/B07KH6P3D2?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.5 | 483 | 80 |  |
 | 8 | [CRAFTSMAN CMCN616B](https://www.amazon.com/dp/B09NC27Q8B?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.4 | 235 | 79 | Best Budget |
-| 9 | [Milwaukee 3020-20](https://www.amazon.com/dp/B0DDJ57P8B?tag=toolboxtop10-20&linkCode=ll1) | $379.00 | 4.6 | 45 | 79 |  |
-| 10 | [Makita XNB02Z](https://www.amazon.com/dp/B01JOX9EJG?tag=toolboxtop10-20&linkCode=ll1) | $265.08 | 4.3 | 985 | 78 |  |
+| 9 | [Makita XNB02Z](https://www.amazon.com/dp/B01JOX9EJG?tag=toolboxtop10-20&linkCode=ll1) | $265.08 | 4.3 | 985 | 78 |  |
+| 10 | [Milwaukee 3020-20](https://www.amazon.com/dp/B0DDJ57P8B?tag=toolboxtop10-20&linkCode=ll1) | $379.00 | 4.5 | 46 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX XR Finish Nailer, Angled, 16GA, Kit (DCN660D1)
 
-Price $418.95, 4.7 stars from 841 Amazon reviews, score 93.
+Price $418.95, 4.7 stars from 844 Amazon reviews, score 93.
 
 The DCN660 as a kit with a 2.0Ah battery, charger and box: the highest-rated cordless finish nailer here.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-finish-nailers.html#B016ERLYE8
 
 DEWALT 20V MAX Finish Nailer, Angled, 16GA, Tool Only (DCN660B)
 
-Price $349.99, 4.6 stars from 1916 Amazon reviews, score 88. 300+/mo.
+Price $357.95, 4.6 stars from 1918 Amazon reviews, score 88. 300+/mo.
 
 The most-reviewed cordless finish nailer here: a brushless 16-gauge angled nailer with a tool-free sequential/contact switch, depth adjustment and jam release.
 
@@ -73,7 +73,7 @@ Best for: DEWALT 20V owners doing trim regularly.
 
 Pros:
 
-- 1,916 reviews at 4.6 stars
+- 1,918 reviews at 4.6 stars
 - Brushless
 - Tool-free mode, depth and jam release
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/cordless-finish-nailers.html#B0195KBAVI
 
 DEWALT 20V MAX XR Cordless 15-Gauge Angled Finish Nailer, Tool Only (DCN650B)
 
-Price $315.92, 4.5 stars from 859 Amazon reviews, score 88. 400+/mo.
+Price $315.99, 4.5 stars from 860 Amazon reviews, score 88. 300+/mo.
 
 DEWALT's 15-gauge for crown, casing and hardwood flooring, with a micro nose for seeing where the nail goes.
 
@@ -243,33 +243,7 @@ Specs: battery: CRAFTSMAN V20; gauge: 16; weight: 7.6 lb; per charge: Up to 375
 Buy on Amazon: https://www.amazon.com/dp/B09NC27Q8B?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-finish-nailers.html#B09NC27Q8B
 
-### 9. Milwaukee 3020-20
-
-Milwaukee 3020-20 M18 FUEL Gen II 16-Gauge Straight Finish Nailer (Tool Only)
-
-Price $379.00, 4.6 stars from 45 Amazon reviews, score 79. 50+/mo.
-
-Milwaukee's second-generation M18 FUEL 16-gauge fires three nails a second with sequential and contact modes, tool-free depth and jam clearing, and an LED.
-
-Best for: M18 owners doing full trim packages.
-
-Pros:
-
-- Brushless, 3 nails per second
-- Sequential and contact modes
-- 700 nails per 2.0Ah charge
-
-Cons:
-
-- $379 bare tool
-- 45 reviews
-
-Specs: battery: Milwaukee M18; gauge: 16, straight; nails: 1 to 2-1/2 in; weight: 8.1 lb; per charge: 700 (M18 CP2.0)
-
-Buy on Amazon: https://www.amazon.com/dp/B0DDJ57P8B?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-finish-nailers.html#B0DDJ57P8B
-
-### 10. Makita XNB02Z
+### 9. Makita XNB02Z
 
 Makita XNB02Z 18V LXT Straight Finish Nailer, 16 Gauge, 2-1/2"
 
@@ -294,6 +268,32 @@ Specs: battery: Makita 18V LXT; gauge: 16, straight; nails: 1 to 2-1/2 in; weigh
 
 Buy on Amazon: https://www.amazon.com/dp/B01JOX9EJG?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-finish-nailers.html#B01JOX9EJG
+
+### 10. Milwaukee 3020-20
+
+Milwaukee 3020-20 M18 FUEL Gen II 16-Gauge Straight Finish Nailer (Tool Only)
+
+Price $379.00, 4.5 stars from 46 Amazon reviews, score 78. 50+/mo.
+
+Milwaukee's second-generation M18 FUEL 16-gauge fires three nails a second with sequential and contact modes, tool-free depth and jam clearing, and an LED.
+
+Best for: M18 owners doing full trim packages.
+
+Pros:
+
+- Brushless, 3 nails per second
+- Sequential and contact modes
+- 700 nails per 2.0Ah charge
+
+Cons:
+
+- $379 bare tool
+- 46 reviews
+
+Specs: battery: Milwaukee M18; gauge: 16, straight; nails: 1 to 2-1/2 in; weight: 8.1 lb; per charge: 700 (M18 CP2.0)
+
+Buy on Amazon: https://www.amazon.com/dp/B0DDJ57P8B?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-finish-nailers.html#B0DDJ57P8B
 
 ## Listing to avoid
 
@@ -335,6 +335,7 @@ No. Finish nailers drive 15 or 16-gauge nails for trim. Framing, sheathing and s
 
 ## What changed
 
+- 2026-12-14: Prices, ratings and review counts re-checked on 8 of 11 listings. Price changes were all under 8%.
 - 2026-12-09: Prices re-checked on 8 of 11 listings. Biggest price moves: the DEWALT DCN660D1 rose from $379 to $418.95.
 - 2026-12-05: Prices re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DCN660D1 dropped from $418.95 to $379.
 - 2026-12-04: Prices, ratings and review counts re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DCN660D1 rose from $379 to $418.95.

@@ -2,7 +2,7 @@
 
 Battery-powered miter saws from 6-1/2 to 12 inches, sliding and fixed, ranked from live Amazon data.
 
-Data captured 2026-12-05 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-miter-saws.html  
 Data (JSON): https://toolboxtop10.com/cordless-miter-saws.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/cordless-miter-saws.csv
 Our top pick is the Makita XSL06PT at $1,139, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Makita XSL06PT](https://www.amazon.com/dp/B0764S2BL6?tag=toolboxtop10-20&linkCode=ll1), $1,139.00, 4.4 stars (214 reviews). A 10-inch dual-bevel slider that runs on two 18V LXT packs, sold as a complete kit. It's the most capable saw here and priced like it.
-- Best Budget: [SEESII 8 in sliding kit](https://www.amazon.com/dp/B0F296QZPS?tag=toolboxtop10-20&linkCode=ll1), $229.99, 4.1 stars (39 reviews). A brushless 8-inch slider sold with two 5.0Ah batteries, a 12-inch rail, a laser and an LED work light. It weighs 25 lb without batteries, and the box list names no charger.
+- Best Budget: [SEESII 8 in sliding kit](https://www.amazon.com/dp/B0F296QZPS?tag=toolboxtop10-20&linkCode=ll1), $229.99, 4.1 stars (41 reviews). A brushless 8-inch slider sold with two 5.0Ah batteries, a 12-inch rail, a laser and an LED work light. It weighs 25 lb without batteries, and the box list names no charger.
 - Skip: VEVOR J0XL-DU04-185. It's a best-seller and the cheapest complete kit in the search, but the battery fits nothing else, the listing never says how big it is, and it markets a 24-tooth wood blade for metal. The RYOBI PBT01B costs about the same and runs on a battery platform with hundreds of tools.
 
 We ranked 10 cordless miter saws from Amazon's miter saw search results on rating, review volume, and five features: sliding rails, dual bevel, a brushless motor, a cut-line guide, and a battery in the box. Most name-brand saws are sold as bare tools for people who already own the batteries. Prices run from $165 for the RYOBI P553 to $1,139 for the Makita XSL06PT kit.
@@ -23,14 +23,14 @@ We ranked 10 cordless miter saws from Amazon's miter saw search results on ratin
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Makita XSL06PT](https://www.amazon.com/dp/B0764S2BL6?tag=toolboxtop10-20&linkCode=ll1) | $1,139.00 | 4.4 | 214 | 95 | Best Overall |
-| 2 | [Makita XSL05Z](https://www.amazon.com/dp/B0794FNP1N?tag=toolboxtop10-20&linkCode=ll1) | $669.00 | 4.9 | 96 | 86 |  |
-| 3 | [DEWALT DCS785B](https://www.amazon.com/dp/B004HASE0W?tag=toolboxtop10-20&linkCode=ll1) | $559.17 | 4.7 | 87 | 86 |  |
+| 2 | [Makita XSL05Z](https://www.amazon.com/dp/B0794FNP1N?tag=toolboxtop10-20&linkCode=ll1) | $669.00 | 4.9 | 97 | 86 |  |
+| 3 | [DEWALT DCS785B](https://www.amazon.com/dp/B004HASE0W?tag=toolboxtop10-20&linkCode=ll1) | $559.17 | 4.7 | 88 | 86 |  |
 | 4 | [Makita XSL02Z](https://www.amazon.com/dp/B017ZBCMQ6?tag=toolboxtop10-20&linkCode=ll1) | $819.00 | 4.4 | 162 | 83 |  |
-| 5 | [DEWALT DCS714B](https://www.amazon.com/dp/B0FCHG4YJL?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.7 | 74 | 81 |  |
-| 6 | [RYOBI PBT01B](https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.7 | 93 | 78 |  |
-| 7 | [Bosch GCM18V-07SN](https://www.amazon.com/dp/B0BCXG16GG?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.4 | 73 | 78 |  |
-| 8 | [SEESII 8 in sliding kit](https://www.amazon.com/dp/B0F296QZPS?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.1 | 39 | 78 | Best Budget |
-| 9 | [RYOBI P553](https://www.amazon.com/dp/B081LNF6VF?tag=toolboxtop10-20&linkCode=ll1) | $150.00 | 4.5 | 420 | 76 |  |
+| 5 | [DEWALT DCS714B](https://www.amazon.com/dp/B0FCHG4YJL?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.7 | 77 | 81 |  |
+| 6 | [Bosch GCM18V-07SN](https://www.amazon.com/dp/B0BCXG16GG?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.5 | 75 | 79 |  |
+| 7 | [RYOBI PBT01B](https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1) | $238.99 | 4.7 | 94 | 78 |  |
+| 8 | [SEESII 8 in sliding kit](https://www.amazon.com/dp/B0F296QZPS?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.1 | 41 | 78 | Best Budget |
+| 9 | [RYOBI P553](https://www.amazon.com/dp/B081LNF6VF?tag=toolboxtop10-20&linkCode=ll1) | $155.94 | 4.5 | 419 | 76 |  |
 | 10 | [Baikemon BM10A](https://www.amazon.com/dp/B0H9KFCP88?tag=toolboxtop10-20&linkCode=ll1) | $199.97 | 4.3 | 9 | 67 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/cordless-miter-saws.html#B0764S2BL6
 
 Makita XSL05Z 18V LXT Brushless 6-1/2-Inch Compact Dual-Bevel Miter Saw with Laser, Tool Only
 
-Price $669.00, 4.9 stars from 96 Amazon reviews, score 86.
+Price $669.00, 4.9 stars from 97 Amazon reviews, score 86.
 
 A trim saw small enough to set on a stair tread. It runs on one 18V LXT battery and bevels both ways, which is rare at this size.
 
@@ -95,7 +95,7 @@ Review: https://toolboxtop10.com/cordless-miter-saws.html#B0794FNP1N
 
 DEWALT 20V MAX XR 12-Inch Double Bevel Sliding Miter Saw, Tool Only (DCS785B)
 
-Price $559.17, 4.7 stars from 87 Amazon reviews, score 86. 200+/mo.
+Price $559.17, 4.7 stars from 88 Amazon reviews, score 86. 100+/mo.
 
 A full-size 12-inch dual-bevel slider that runs on a single 20V MAX or FLEXVOLT battery. It cuts 14 inches wide and 6-1/2-inch base standing up, which covers almost everything a corded 12-inch saw does.
 
@@ -112,7 +112,7 @@ Cons:
 
 - $559.17 without a battery
 - 51.7 lb tool only, heavy to carry between rooms
-- Only 87 ratings so far
+- Only 88 ratings so far
 
 Specs: blade: 12"; voltage: 20V MAX / FLEXVOLT; type: Sliding compound; bevel: Dual; crosscut: 14" horizontal; weight: 51.7 lb; battery: Tool only
 
@@ -151,7 +151,7 @@ Review: https://toolboxtop10.com/cordless-miter-saws.html#B017ZBCMQ6
 
 DEWALT 20V MAX XR 10-Inch Double Bevel Fixed Miter Saw, Tool Only (DCS714B)
 
-Price $299.00, 4.7 stars from 74 Amazon reviews, score 81. 300+/mo.
+Price $299.00, 4.7 stars from 77 Amazon reviews, score 81. 400+/mo.
 
 A compact 10-inch dual-bevel saw without rails. It's the trim carpenter's option in the DEWALT lineup: 5-1/4-inch base and crown capacity at 34 pounds.
 
@@ -175,39 +175,11 @@ Specs: blade: 10"; voltage: 20V MAX / FLEXVOLT; type: Fixed compound; bevel: Dua
 Buy on Amazon: https://www.amazon.com/dp/B0FCHG4YJL?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-miter-saws.html#B0FCHG4YJL
 
-### 6. RYOBI PBT01B
-
-RYOBI ONE+ 18V Cordless 7-1/4-Inch Sliding Compound Miter Saw (PBT01B)
-
-Price $229.99, 4.7 stars from 93 Amazon reviews, score 78. 50+/mo.
-
-The cheapest name-brand slider here, and it crosscuts a 2x10. If you already own RYOBI ONE+ batteries, it costs about $70 less than DEWALT's non-sliding DCS714B.
-
-Best for: RYOBI ONE+ owners who want a slider that cuts a 2x10.
-
-Pros:
-
-- Crosscuts a nominal 2x10
-- RYOBI rates it at up to 800 cuts per charge on a 9.0Ah pack
-- Runs on any RYOBI ONE+ 18V battery
-- Miters 47° both ways with stops at common angles
-
-Cons:
-
-- Battery and charger sold separately
-- Bevels left only
-- No laser or shadow line
-
-Specs: blade: 7-1/4"; voltage: 18V ONE+; type: Sliding compound; bevel: 0-45° L; crosscut: 2x10; speed: 3,600 rpm; weight: 30.2 lb; battery: Tool only
-
-Buy on Amazon: https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-miter-saws.html#B09SNK2SBL
-
-### 7. Bosch GCM18V-07SN
+### 6. Bosch GCM18V-07SN
 
 BOSCH PROFACTOR 18V 7-1/4-Inch Single-Bevel Slide Miter Saw, Bare Tool (GCM18V-07SN)
 
-Price $299.00, 4.4 stars from 73 Amazon reviews, score 78.
+Price $299.00, 4.5 stars from 75 Amazon reviews, score 79.
 
 Bosch's brushless 7-1/4-inch slider for its PROFACTOR system. Light at 26 pounds, with a tall fence and centered slide bars.
 
@@ -231,11 +203,39 @@ Specs: blade: 7-1/4"; voltage: 18V (CORE18V); type: Sliding compound; bevel: Sin
 Buy on Amazon: https://www.amazon.com/dp/B0BCXG16GG?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-miter-saws.html#B0BCXG16GG
 
+### 7. RYOBI PBT01B
+
+RYOBI ONE+ 18V Cordless 7-1/4-Inch Sliding Compound Miter Saw (PBT01B)
+
+Price $238.99, 4.7 stars from 94 Amazon reviews, score 78. 50+/mo.
+
+The cheapest name-brand slider here, and it crosscuts a 2x10. If you already own RYOBI ONE+ batteries, it costs about $70 less than DEWALT's non-sliding DCS714B.
+
+Best for: RYOBI ONE+ owners who want a slider that cuts a 2x10.
+
+Pros:
+
+- Crosscuts a nominal 2x10
+- RYOBI rates it at up to 800 cuts per charge on a 9.0Ah pack
+- Runs on any RYOBI ONE+ 18V battery
+- Miters 47° both ways with stops at common angles
+
+Cons:
+
+- Battery and charger sold separately
+- Bevels left only
+- No laser or shadow line
+
+Specs: blade: 7-1/4"; voltage: 18V ONE+; type: Sliding compound; bevel: 0-45° L; crosscut: 2x10; speed: 3,600 rpm; weight: 30.2 lb; battery: Tool only
+
+Buy on Amazon: https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-miter-saws.html#B09SNK2SBL
+
 ### 8. SEESII 8 in sliding kit (Best Budget)
 
 SEESII 8-Inch Cordless Sliding Compound Miter Saw, 21V Brushless, 2 x 5000mAh Batteries, 24T TCT Blade, Laser Guide
 
-Price $229.99, 4.1 stars from 39 Amazon reviews, score 78.
+Price $229.99, 4.1 stars from 41 Amazon reviews, score 78.
 
 A brushless 8-inch slider sold with two 5.0Ah batteries, a 12-inch rail, a laser and an LED work light. It weighs 25 lb without batteries, and the box list names no charger.
 
@@ -251,7 +251,7 @@ Cons:
 
 - Proprietary 21V batteries
 - The package contents list no charger; check before buying
-- 4.1 stars on 39 ratings
+- 4.1 stars on 41 ratings
 
 Specs: blade: 8"; voltage: 21V; type: Sliding compound; bevel: 0-45° single; crosscut: 2.5 x 12 in; speed: 4,200 rpm; weight: 25 lb (saw only); battery: 2 x 5.0Ah batteries
 
@@ -262,7 +262,7 @@ Review: https://toolboxtop10.com/cordless-miter-saws.html#B0F296QZPS
 
 RYOBI 18V ONE+ Cordless 7-1/4-Inch Compound Miter Saw, Tool Only (P553)
 
-Price $150.00, 4.5 stars from 420 Amazon reviews, score 76. 50+/mo.
+Price $155.94, 4.5 stars from 419 Amazon reviews, score 76. 100+/mo.
 
 RYOBI's basic 7-1/4-inch chop saw, listed under the seller name ONEAND. The lowest price on the list, for occasional trim and 2x4 cuts on ONE+ batteries.
 
@@ -270,10 +270,10 @@ Best for: Occasional trim and 2x4 cuts on RYOBI batteries.
 
 Pros:
 
-- Lowest price here at $150
+- Lowest price here at $155.94
 - 19 lb, easy to carry
 - Works with any RYOBI ONE+ 18V battery
-- 420 ratings at 4.5 stars
+- 419 ratings at 4.5 stars
 
 Cons:
 
@@ -358,6 +358,7 @@ A single-bevel saw tilts one way, so for the opposite bevel you flip the board. 
 
 ## What changed
 
+- 2026-12-14: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCS785B dropped from $699 to $559.17; the SEESII 8 in sliding kit dropped from $249.99 to $229.99.
 - 2026-12-05: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-05: Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P553 dropped from $175 to $155.

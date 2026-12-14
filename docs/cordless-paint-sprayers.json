@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Paint Sprayers",
  "subtitle": "Battery-powered paint and stain sprayers for furniture, fences, cabinets and trim, ranked from live Amazon data.",
  "intro": "We pulled the top cordless paint sprayers from a live Amazon search and ranked 10 of them on star rating, review volume and features: a battery and charger in the box, a brushless motor, adjustable paint flow and spraying without thinning. Most of this list are handheld HVLP guns that take DEWALT 20V or RYOBI 18V batteries you may already own; the two airless sprayers from Graco and Titan cost ten times more and are built for bigger jobs.",
- "data_captured": "2026-12-05",
+ "data_captured": "2026-12-14",
  "audited": "2026-10-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,7 +48,7 @@
     "name": "DTEZTECH DW SG05-1",
     "price": 39.99,
     "rating": 3.9,
-    "reviews_count": 1730,
+    "reviews_count": 824,
     "reason": "The cheapest brushless sprayer on the list, with four copper nozzles, three patterns and a flow knob. Its 3.9-star rating trails the Tilswall guns, and the listing rates it for coatings only up to 40 DIN/s, so plan on thinning.",
     "amazon_url": "https://www.amazon.com/dp/B0G6JRY18D?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -165,7 +165,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1730,
+   "reviews_count": 824,
    "score": 79,
    "award": "Best Budget",
    "best_for": "DEWALT 20V owners who want four nozzle sizes for under $45.",
@@ -208,14 +208,14 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1736,
+   "reviews_count": 1737,
    "score": 77,
    "award": null,
    "best_for": "DEWALT 20V owners painting furniture, cabinets and small fences.",
    "bought_last_month": "200+/mo",
    "verdict": "The most-reviewed cordless sprayer in the search: a light handheld HVLP gun that runs on DEWALT 20V packs, with three spray patterns and a 0 to 450 ml/min flow dial. It's sold tool-only, so it's the cheap way in only if you already own the batteries.",
    "pros": [
-    "1,736 reviews, the most on this page",
+    "1,737 reviews, the most on this page",
     "1.3 lb listed weight",
     "Adjustable flow from 0 to 450 ml/min and 3 spray patterns",
     "2-year manufacturer warranty listed"
@@ -252,7 +252,7 @@
    "price": 56.26,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 123,
+   "reviews_count": 128,
    "score": 77,
    "award": null,
    "best_for": "DEWALT 20V owners who want the most nozzle sizes and the largest cup.",
@@ -267,7 +267,7 @@
    "cons": [
     "Tool only at nearly $70",
     "Motor isn't listed as brushless",
-    "Only 123 reviews"
+    "Only 128 reviews"
    ],
    "specs": {
     "battery": "DEWALT 20V MAX (tool only)",
@@ -296,7 +296,7 @@
    "price": 47.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 360,
+   "reviews_count": 362,
    "score": 76,
    "award": null,
    "best_for": "RYOBI ONE+ owners who want a complete set of cleaning and masking extras.",
@@ -339,14 +339,14 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 614,
+   "reviews_count": 616,
    "score": 75,
    "award": null,
    "best_for": "RYOBI ONE+ owners who want a brushless sprayer for fences, doors and furniture.",
    "bought_last_month": null,
    "verdict": "The most-reviewed sprayer for RYOBI 18V ONE+ batteries. It has a brushless motor, four copper nozzles and a listed 80 DIN/s viscosity limit, twice the DTEZTECH's.",
    "pros": [
-    "614 reviews at 4.0 stars",
+    "616 reviews at 4.0 stars",
     "Brushless motor",
     "Handles coatings up to 80 DIN/s per the listing",
     "4 nozzle sizes and 3 spray patterns"
@@ -425,9 +425,9 @@
    "model": "WMD73",
    "price": 64.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 61,
-   "score": 72,
+   "rating": 3.9,
+   "reviews_count": 64,
+   "score": 71,
    "award": null,
    "best_for": "First-time sprayer buyers who don't own DEWALT or RYOBI batteries.",
    "bought_last_month": null,
@@ -440,7 +440,7 @@
    "cons": [
     "Batteries are NANWEI's own, not a major tool platform",
     "No flow control or brushless motor listed",
-    "61 reviews"
+    "64 reviews"
    ],
    "specs": {
     "battery": "2 x 20V 4.0Ah + charger (included)",
@@ -514,11 +514,11 @@
    "price": 47.99,
    "currency": "USD",
    "rating": 3.1,
-   "reviews_count": 47,
+   "reviews_count": 48,
    "flag": "1200 W claim on 2.0Ah 20V batteries",
    "verdict": "Its headline number doesn't hold up: 1200 W from two small 20V 2.0Ah packs isn't physically workable, and the listing also says it's compatible with Makita while shipping its own batteries. The NANWEI kit costs $5 more and includes twice the battery capacity.",
    "reasons": [
-    "The listing claims a 1200 W motor powered by 20V 2000mAh batteries. A 20V 2.0Ah pack holds about 47 watt-hours, so a true 1200 W draw (about 60 amps) would empty it in roughly two minutes and is far beyond what a compact pack can deliver.",
+    "The listing claims a 1200 W motor powered by 20V 2000mAh batteries. A 20V 2.0Ah pack holds about 48 watt-hours, so a true 1200 W draw (about 60 amps) would empty it in roughly two minutes and is far beyond what a compact pack can deliver.",
     "The item highlight says 'Compatible with Makita', but the kit ships with two PUCAITR 20V batteries; the listing never names which Makita packs fit.",
     "It has 3 nozzles where most sprayers here have 4 to 6, and its 3.1-star rating is lower than all 10 ranked picks.",
     "The NANWEI kit costs $59.99 with two 4.0Ah batteries, double the capacity, plus a fourth nozzle."
@@ -556,6 +556,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-14",
+   "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-05",
    "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Biggest price moves: the NANWEI WMD73 rose from $59.99 to $64.99."

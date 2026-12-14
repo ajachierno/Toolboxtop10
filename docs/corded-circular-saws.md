@@ -2,7 +2,7 @@
 
 Wired saws ranked from live Amazon data — full power for the least money, no batteries.
 
-Data captured 2026-12-05 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-circular-saws.html  
 Data (JSON): https://toolboxtop10.com/corded-circular-saws.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/corded-circular-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,232 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,236 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1), $143.99, 4.8 stars (5,232 reviews). The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.
-- Best Budget: [SKIL 5280-01](https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.6 stars (14,262 reviews). The value legend: 14,000 reviews at 4.6 stars, full 15-amp power, and a laser guide for around $59. The most saw per dollar you can buy.
-- Money No Object: [SKILSAW SPT77WML-01](https://www.amazon.com/dp/B00B7EUS46?tag=toolboxtop10-20&linkCode=ll1), $169.00, 4.8 stars (2,540 reviews). The pro's saw. A worm-drive gearbox puts more torque to the blade for wet lumber and long rips, and the magnesium body keeps it to a light-for-a-worm-drive 11.5 lb. Overkill for a bookshelf; perfect if you frame houses.
+- Best Overall: [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1), $143.99, 4.8 stars (5,236 reviews). The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.
+- Best Budget: [SKIL 5280-01](https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.6 stars (14,270 reviews). The value legend: 14,000 reviews at 4.6 stars, full 15-amp power, and a laser guide for around $59. The most saw per dollar you can buy.
+- Money No Object: [SKILSAW SPT77WML-01](https://www.amazon.com/dp/B00B7EUS46?tag=toolboxtop10-20&linkCode=ll1), $169.00, 4.8 stars (2,543 reviews). The pro's saw. A worm-drive gearbox puts more torque to the blade for wet lumber and long rips, and the magnesium body keeps it to a light-for-a-worm-drive 11.5 lb. Overkill for a bookshelf; perfect if you frame houses.
 - Skip: Bigheimer 4" 2-in-1. This isn't a circular saw — it's a 4-inch angle grinder with a saw guard bolted on. It cuts 5/8 of an inch deep and spins at grinder speed. Wrong, and genuinely unsafe, for the work a circular saw does.
 
 A corded circular saw plugs in and gives you full, unlimited power for as long as you're cutting — no battery to charge or run flat, and the lowest price for the most muscle. It's the right choice for a fixed shop, long rip cuts, and anyone who'd rather not buy into a battery platform. SKIL and DEWALT own this category; a couple of names here, the SKIL 5280 and the SKILSAW worm drive, are near-legendary. If you want to cut anywhere without a cord, see the cordless list instead.
@@ -23,16 +23,16 @@ A corded circular saw plugs in and gives you full, unlimited power for as long a
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1) | $143.99 | 4.8 | 5232 | 95 | Best Overall |
-| 2 | [SKIL 5280-01](https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 14262 | 92 | Best Budget |
-| 3 | [SKILSAW SPT77WML-01](https://www.amazon.com/dp/B00B7EUS46?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.8 | 2540 | 91 | Money No Object |
-| 4 | [DEWALT DWE575](https://www.amazon.com/dp/B007QUZ106?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.7 | 2221 | 90 |  |
-| 5 | [SKILSAW SPT67WL-01](https://www.amazon.com/dp/B00OKGAURI?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.7 | 535 | 90 |  |
-| 6 | [SKIL 5080-01](https://www.amazon.com/dp/B01KJJQ1MC?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.6 | 5511 | 89 |  |
-| 7 | [Makita 5007F](https://www.amazon.com/dp/B004YIALZI?tag=toolboxtop10-20&linkCode=ll1) | $159.00 | 4.6 | 1536 | 89 |  |
-| 8 | [SKIL 5180-01](https://www.amazon.com/dp/B01BD81C36?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.6 | 869 | 89 |  |
-| 9 | [GALAX PRO 11A](https://www.amazon.com/dp/B0CW2XVXSB?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.5 | 289 | 85 |  |
-| 10 | [DEKOPRO DKPCCS0014](https://www.amazon.com/dp/B0GJ57D2TB?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.2 | 163 | 82 |  |
+| 1 | [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1) | $143.99 | 4.8 | 5236 | 95 | Best Overall |
+| 2 | [SKIL 5280-01](https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 14270 | 92 | Best Budget |
+| 3 | [SKILSAW SPT77WML-01](https://www.amazon.com/dp/B00B7EUS46?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.8 | 2543 | 91 | Money No Object |
+| 4 | [DEWALT DWE575](https://www.amazon.com/dp/B007QUZ106?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.7 | 2227 | 90 |  |
+| 5 | [SKILSAW SPT67WL-01](https://www.amazon.com/dp/B00OKGAURI?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.7 | 538 | 90 |  |
+| 6 | [SKIL 5080-01](https://www.amazon.com/dp/B01KJJQ1MC?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.6 | 5528 | 89 |  |
+| 7 | [Makita 5007F](https://www.amazon.com/dp/B004YIALZI?tag=toolboxtop10-20&linkCode=ll1) | $159.00 | 4.6 | 1541 | 89 |  |
+| 8 | [SKIL 5180-01](https://www.amazon.com/dp/B01BD81C36?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.6 | 871 | 89 |  |
+| 9 | [GALAX PRO 11A](https://www.amazon.com/dp/B0CW2XVXSB?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.5 | 292 | 85 |  |
+| 10 | [DEKOPRO DKPCCS0014](https://www.amazon.com/dp/B0GJ57D2TB?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.2 | 168 | 82 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT DWE575SB 7-1/4" Circular Saw (electric brake)
 
-Price $143.99, 4.8 stars from 5232 Amazon reviews, score 95. 800+/mo.
+Price $143.99, 4.8 stars from 5236 Amazon reviews, score 95. 900+/mo.
 
 The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/corded-circular-saws.html#B007QUZ16A
 
 SKIL 5280-01 15 Amp 7-1/4" Circular Saw
 
-Price $59.00, 4.6 stars from 14262 Amazon reviews, score 92. 2K+/mo.
+Price $59.00, 4.6 stars from 14270 Amazon reviews, score 92. 3K+/mo.
 
 The value legend: 14,000 reviews at 4.6 stars, full 15-amp power, and a laser guide for around $59. The most saw per dollar you can buy.
 
@@ -74,7 +74,7 @@ Best for: The most saw per dollar: 15 amps and a laser guide for about $59.
 
 Pros:
 
-- Most-reviewed saw here — 14,262 ratings at 4.6 stars
+- Most-reviewed saw here — 14,270 ratings at 4.6 stars
 - Full 15-amp power under $70
 - Single-beam laser guide
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/corded-circular-saws.html#B01BD81BLO
 
 SKILSAW SPT77WML-01 15 Amp 7-1/4" Worm Drive Saw
 
-Price $169.00, 4.8 stars from 2540 Amazon reviews, score 91. 500+/mo.
+Price $169.00, 4.8 stars from 2543 Amazon reviews, score 91. 600+/mo.
 
 The pro's saw. A worm-drive gearbox puts more torque to the blade for wet lumber and long rips, and the magnesium body keeps it to a light-for-a-worm-drive 11.5 lb. Overkill for a bookshelf; perfect if you frame houses.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/corded-circular-saws.html#B00B7EUS46
 
 DEWALT DWE575 7-1/4" Lightweight Circular Saw
 
-Price $169.00, 4.7 stars from 2221 Amazon reviews, score 90. 100+/mo.
+Price $169.00, 4.7 stars from 2227 Amazon reviews, score 90. 100+/mo.
 
 The DWE575SB without the electric brake, for a bit less. Same light 8.8 lb chassis, 15-amp motor, and 57° bevel — a great DEWALT corded saw if you don't need the brake.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/corded-circular-saws.html#B007QUZ106
 
 SKILSAW SPT67WL-01 15 Amp 7-1/4" Sidewinder Saw
 
-Price $109.00, 4.7 stars from 535 Amazon reviews, score 90. 100+/mo.
+Price $109.00, 4.7 stars from 538 Amazon reviews, score 90. 100+/mo.
 
 Worm-drive power in a lighter sidewinder body. The Dual-Field motor runs cooler under load and the 56° bevel is generous — a great middle ground between the budget SKIL and the full worm drive.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/corded-circular-saws.html#B00OKGAURI
 
 Skil 5080-01 13 Amp 7-1/4" Circular Saw
 
-Price $39.00, 4.6 stars from 5511 Amazon reviews, score 89. 2K+/mo.
+Price $39.00, 4.6 stars from 5528 Amazon reviews, score 89. 2K+/mo.
 
 The cheapest name-brand 7-1/4" saw here. A 13-amp motor is a touch less muscle than the 15-amp models, but for occasional cuts around the house it's hard to argue with $44 and 5,000+ reviews.
 
@@ -179,7 +179,7 @@ Best for: Occasional cuts around the house at the lowest price for a name-brand 
 Pros:
 
 - Cheapest name-brand full-size saw here
-- 13-amp power, 5,511 reviews at 4.6 stars
+- 13-amp power, 5,528 reviews at 4.6 stars
 - Just plug in and cut
 
 Cons:
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/corded-circular-saws.html#B01KJJQ1MC
 
 Makita 5007F 7-1/4" Circular Saw
 
-Price $159.00, 4.6 stars from 1536 Amazon reviews, score 89. 200+/mo.
+Price $159.00, 4.6 stars from 1541 Amazon reviews, score 89. 200+/mo.
 
 A pro-grade corded classic — smooth, fast (5,800 rpm), and built to last, with twin LED lights on the cut line. A favorite of tradespeople who don't want a worm drive.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/corded-circular-saws.html#B004YIALZI
 
 SKIL 5180-01 14 Amp 7-1/4" Circular Saw
 
-Price $59.98, 4.6 stars from 869 Amazon reviews, score 89. 50+/mo.
+Price $59.98, 4.6 stars from 871 Amazon reviews, score 89. 50+/mo.
 
 SKIL's mid-tier corded saw — a 14-amp motor that splits the difference between the budget 5080 and the 15-amp 5280. A solid, no-drama pick under $60.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/corded-circular-saws.html#B01BD81C36
 
 GALAX PRO 11A 7-1/4" Corded Circular Saw
 
-Price $42.99, 4.5 stars from 289 Amazon reviews, score 85. 50+/mo.
+Price $42.99, 4.5 stars from 292 Amazon reviews, score 85. 50+/mo.
 
 The budget floor for a full-size corded saw. An 11-amp motor is modest, but you get a real 7-1/4" blade, bevel adjustment, and dust collection for around $40.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/corded-circular-saws.html#B0CW2XVXSB
 
 DEKOPRO 1200W Corded Circular Saw with 165mm 24T Blade, 4800 RPM, Steel Base and Guide Rail
 
-Price $39.99, 4.2 stars from 163 Amazon reviews, score 82. 200+/mo.
+Price $39.99, 4.2 stars from 168 Amazon reviews, score 82. 200+/mo.
 
 A 1200-watt saw with a 6-1/2 in (165 mm) blade, a steel base and a straight-cut guide rail in the box. It cuts 55 mm deep at 90 degrees and 33 mm at 45, enough for 2x lumber in one pass, at the lowest price on the page.
 
@@ -340,6 +340,7 @@ An electric brake stops the spinning blade in a second or two when you release t
 
 ## What changed
 
+- 2026-12-14: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the Bigheimer 4" 2-in-1 rose from $49.79 to $54.99.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the Bigheimer 4" 2-in-1 rose from $41.99 to $49.79.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWE575SB dropped from $160.54 to $143.99.
