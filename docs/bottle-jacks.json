@@ -1,0 +1,557 @@
+{
+ "site": "ToolboxTop10",
+ "page_url": "https://toolboxtop10.com/bottle-jacks.html",
+ "json_url": "https://toolboxtop10.com/bottle-jacks.json",
+ "csv_url": "https://toolboxtop10.com/bottle-jacks.csv",
+ "slug": "bottle-jacks",
+ "title": "The 10 Best Bottle Jacks",
+ "subtitle": "4-ton to 20-ton hydraulic bottle jacks for cars, trucks and equipment, ranked from live Amazon data.",
+ "intro": "A bottle jack lifts heavy loads from a small footprint, and it's the usual jack for trucks, trailers and equipment that a floor jack can't reach. Amazon's best-sellers run from about $24 for a 4-ton jack to $120 for a 20-ton air-hydraulic model. We ranked 10 on rating, review volume and features (a stated ASME or ANSI safety standard, a lift of 17 inches or more, a low starting height, an air pump and a carrying case).",
+ "data_captured": "2026-12-14",
+ "audited": "2026-12-14",
+ "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
+ "scoring": {
+  "scale": "0-100",
+  "weights": {
+   "rating": 0.45,
+   "reviews": 0.35,
+   "features": 0.2
+  },
+  "feature_weights": {
+   "safety_std": 0.3,
+   "high_lift": 0.25,
+   "low_profile": 0.2,
+   "air_pump": 0.1,
+   "case": 0.15
+  },
+  "reviews_ceiling": 200,
+  "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
+  "budget_cap_usd": 30,
+  "method_url": "https://toolboxtop10.com/about.html"
+ },
+ "quick_answer": {
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the Powerbuilt 620471 at $78.30, rated 4.5 stars from 3,233 Amazon reviews (prices checked Dec 14, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00GJJZ5NI",
+    "name": "Powerbuilt 620471",
+    "price": 78.3,
+    "rating": 4.5,
+    "reviews_count": 3233,
+    "reason": "A bottle jack with a built-in jack stand: a ratcheting safety bar locks it in the raised position. It lifts from 11 to 21 inches on a wide base and meets ANSI standards.",
+    "amazon_url": "https://www.amazon.com/dp/B00GJJZ5NI?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B00NOWOGYC",
+    "name": "BIG RED T90413",
+    "price": 26.99,
+    "rating": 4.4,
+    "reviews_count": 4530,
+    "reason": "A 4-ton welded bottle jack with a screw-top extension and a carrying case, rated to the ASME standard. At 6.22 lb it's easy to keep in a trunk.",
+    "amazon_url": "https://www.amazon.com/dp/B00NOWOGYC?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B00026Z3HC",
+    "name": "BIG RED TA92006",
+    "price": 119.99,
+    "rating": 4.5,
+    "reviews_count": 1793,
+    "reason": "BIG RED's air-and-hand 20-ton jack, with an aluminum pump, a chrome-plated rod and a lift to 20-1/16 inches. It costs about $24 more than the VEVOR air jack.",
+    "amazon_url": "https://www.amazon.com/dp/B00026Z3HC?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FCMDQX6P",
+    "name": "Jack Boss AS91004D-G",
+    "reason": "The cheapest 10-ton jack in the results, but its rating isn't its own and its spec table leaves out the numbers that matter. The DNA Motoring 6-ton costs $10 more and rates higher.",
+    "amazon_url": "https://www.amazon.com/dp/B0FCMDQX6P?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
+ "picks": {
+  "best_overall": "B00GJJZ5NI",
+  "best_budget": "B00NOWOGYC",
+  "money_no_object": "B00026Z3HC"
+ },
+ "products": [
+  {
+   "rank": 1,
+   "asin": "B00GJJZ5NI",
+   "name": "Powerbuilt 3 Ton Bottle Jack and Jack Stand in One, 6000 Pound Capacity, All-in-One Car Lift, Wide Base (620471)",
+   "brand": "Powerbuilt",
+   "model": "620471",
+   "price": 78.3,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 3233,
+   "score": 86,
+   "award": "Best Overall",
+   "best_for": "Trucks, SUVs and RVs where you want a stand built into the jack.",
+   "bought_last_month": "800+/mo",
+   "verdict": "A bottle jack with a built-in jack stand: a ratcheting safety bar locks it in the raised position. It lifts from 11 to 21 inches on a wide base and meets ANSI standards.",
+   "pros": [
+    "Built-in ratcheting jack stand",
+    "Lifts to 21 in., the highest here",
+    "Meets ANSI standards; 3,200+ reviews"
+   ],
+   "cons": [
+    "Starts at 11 in.",
+    "The title says 6,000 lb but a bullet says 3,000 lb"
+   ],
+   "specs": {
+    "capacity": "3 ton (6,000 lb)",
+    "range": "11 to 21 in.",
+    "pump": "Manual",
+    "weight": "22.7 lb",
+    "warranty": "1 year"
+   },
+   "features": {
+    "safety_std": true,
+    "high_lift": true,
+    "low_profile": false,
+    "air_pump": false,
+    "case": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71TIOc1FQKL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00GJJZ5NI?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/bottle-jacks.html#B00GJJZ5NI"
+  },
+  {
+   "rank": 2,
+   "asin": "B000234IT4",
+   "name": "BIG RED T92003B Torin Hydraulic Welded Bottle Jack, 20 Ton (40,000 lb) Capacity, Red",
+   "brand": "BIG RED",
+   "model": "T92003B",
+   "price": 57.7,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 2106,
+   "score": 86,
+   "award": null,
+   "best_for": "Trucks, trailers and farm equipment.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A 20-ton welded jack that lifts from 9-7/16 to 17-5/8 inches, with an oil bypass and overload valve. It meets the ASME PASE standard.",
+   "pros": [
+    "20-ton rating",
+    "Lifts to 17-5/8 in.",
+    "ASME PASE standard, overload valve"
+   ],
+   "cons": [
+    "18 lb",
+    "Needs 9-7/16 in. of clearance"
+   ],
+   "specs": {
+    "capacity": "20 ton (40,000 lb)",
+    "range": "9-7/16 to 17-5/8 in.",
+    "pump": "Manual",
+    "weight": "18 lb",
+    "warranty": "1 year"
+   },
+   "features": {
+    "safety_std": true,
+    "high_lift": true,
+    "low_profile": false,
+    "air_pump": false,
+    "case": false
+   },
+   "image": "https://m.media-amazon.com/images/I/81vGKSeQR-L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B000234IT4?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/bottle-jacks.html#B000234IT4"
+  },
+  {
+   "rank": 3,
+   "asin": "B00NOWOGYC",
+   "name": "BIG RED 4 Ton (8,000 LBs) Hydraulic Welded Bottle Jack with Storage Case (T90413)",
+   "brand": "BIG RED",
+   "model": "T90413",
+   "price": 26.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 4530,
+   "score": 84,
+   "award": "Best Budget",
+   "best_for": "A trunk jack for cars and small SUVs.",
+   "bought_last_month": null,
+   "verdict": "A 4-ton welded bottle jack with a screw-top extension and a carrying case, rated to the ASME standard. At 6.22 lb it's easy to keep in a trunk.",
+   "pros": [
+    "Meets ASME safety standards",
+    "Storage case included",
+    "4,500+ reviews"
+   ],
+   "cons": [
+    "Tops out at 14.29 in.",
+    "Needs 7.4 in. of clearance to fit under"
+   ],
+   "specs": {
+    "capacity": "4 ton (8,000 lb)",
+    "range": "7.4 to 14.29 in.",
+    "pump": "Manual",
+    "weight": "6.22 lb",
+    "warranty": "1 year"
+   },
+   "features": {
+    "safety_std": true,
+    "high_lift": false,
+    "low_profile": false,
+    "air_pump": false,
+    "case": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71Vpc+pSxDL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00NOWOGYC?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/bottle-jacks.html#B00NOWOGYC"
+  },
+  {
+   "rank": 4,
+   "asin": "B00E2P00LI",
+   "name": "Pro-Lift B-S12D Hydraulic Bottle Jack, 12 Ton Capacity",
+   "brand": "Pro-Lift",
+   "model": "B-S12D",
+   "price": 46.5,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 1136,
+   "score": 83,
+   "award": null,
+   "best_for": "Low clearance jobs under trucks and equipment.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A short 12-ton jack that starts at 6 inches, with a carrying handle, a bypass system and a two-year warranty.",
+   "pros": [
+    "Starts at 6 in., the lowest here",
+    "2-year warranty, ANSI/PALD standard",
+    "Carrying handle"
+   ],
+   "cons": [
+    "Reaches only 10-5/8 in.",
+    "The spec table says 8 in. max height; the bullets say 10-5/8 in."
+   ],
+   "specs": {
+    "capacity": "12 ton",
+    "range": "6 to 10-5/8 in.",
+    "pump": "Manual",
+    "weight": "13.64 lb",
+    "warranty": "2 years"
+   },
+   "features": {
+    "safety_std": true,
+    "high_lift": false,
+    "low_profile": true,
+    "air_pump": false,
+    "case": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71JKomeIggL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00E2P00LI?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/bottle-jacks.html#B00E2P00LI"
+  },
+  {
+   "rank": 5,
+   "asin": "B00026Z3HC",
+   "name": "BIG RED 20 Ton Hydraulic Aluminum Alloy Pump/Pneumatic Quick Lift Welded Car Bottle Jack (TA92006)",
+   "brand": "BIG RED",
+   "model": "TA92006",
+   "price": 119.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 1793,
+   "score": 82,
+   "award": "Money No Object",
+   "best_for": "Shops that want a name-brand air jack.",
+   "bought_last_month": "50+/mo",
+   "verdict": "BIG RED's air-and-hand 20-ton jack, with an aluminum pump, a chrome-plated rod and a lift to 20-1/16 inches. It costs about $24 more than the VEVOR air jack.",
+   "pros": [
+    "Air or manual pumping",
+    "Lifts to 20-1/16 in.",
+    "Overload safety valve"
+   ],
+   "cons": [
+    "$119.99, the most expensive here",
+    "32 lb"
+   ],
+   "specs": {
+    "capacity": "20 ton",
+    "range": "10-7/16 to 20-1/16 in.",
+    "pump": "Air or manual",
+    "weight": "32 lb",
+    "warranty": "1 year"
+   },
+   "features": {
+    "safety_std": false,
+    "high_lift": true,
+    "low_profile": false,
+    "air_pump": true,
+    "case": false
+   },
+   "image": "https://m.media-amazon.com/images/I/710IP9BeHZL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00026Z3HC?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/bottle-jacks.html#B00026Z3HC"
+  },
+  {
+   "rank": 6,
+   "asin": "B0D93XV8M9",
+   "name": "VEVOR Air Hydraulic Bottle Jack, 20 Ton/40000 LBS All Welded Bottle Jack, 10.4-19.7 inch Lifting Range, Manual Handle and Air Pump (QJD-Q01-020A)",
+   "brand": "VEVOR",
+   "model": "QJD-Q01-020A",
+   "price": 95.9,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 347,
+   "score": 82,
+   "award": null,
+   "best_for": "Shops with a compressor that lift trucks and RVs often.",
+   "bought_last_month": "900+/mo",
+   "verdict": "A 20-ton jack that lifts on shop air through a quick-connect fitting or by hand when there's no compressor. It reaches 19.7 inches.",
+   "pros": [
+    "Air or manual pumping",
+    "Lifts to 19.7 in.",
+    "900+ bought in the past month"
+   ],
+   "cons": [
+    "29.7 lb",
+    "The title says 10.4 to 19.7 in. but a bullet says 10.2 to 19.5 in.",
+    "No warranty listed"
+   ],
+   "specs": {
+    "capacity": "20 ton",
+    "range": "10.4 to 19.7 in.",
+    "pump": "Air or manual",
+    "weight": "29.7 lb",
+    "warranty": null
+   },
+   "features": {
+    "safety_std": false,
+    "high_lift": true,
+    "low_profile": false,
+    "air_pump": true,
+    "case": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71xZEVOUSJL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D93XV8M9?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/bottle-jacks.html#B0D93XV8M9"
+  },
+  {
+   "rank": 7,
+   "asin": "B00DGXVVHE",
+   "name": "Pro-Lift B-004D Grey Hydraulic Bottle Jack for Truck - 4 Ton Capacity",
+   "brand": "Pro-Lift",
+   "model": "B-004D",
+   "price": 24.43,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 4777,
+   "score": 81,
+   "award": null,
+   "best_for": "A spare jack at the lowest price here.",
+   "bought_last_month": "50+/mo",
+   "verdict": "The cheapest jack here and the most reviewed, with a two-year warranty and an extension screw. The listing doesn't give a usable lift range.",
+   "pros": [
+    "$24.43",
+    "4,700+ reviews",
+    "2-year warranty, ANSI/PALD standard"
+   ],
+   "cons": [
+    "Spec table lists 8 in. as both the minimum and maximum height",
+    "No case"
+   ],
+   "specs": {
+    "capacity": "4 ton",
+    "range": null,
+    "pump": "Manual",
+    "weight": "7.92 lb",
+    "warranty": "2 years"
+   },
+   "features": {
+    "safety_std": true,
+    "high_lift": false,
+    "low_profile": false,
+    "air_pump": false,
+    "case": false
+   },
+   "image": "https://m.media-amazon.com/images/I/81qPY3PDIXL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00DGXVVHE?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/bottle-jacks.html#B00DGXVVHE"
+  },
+  {
+   "rank": 8,
+   "asin": "B0CT8P98NX",
+   "name": "DNA Motoring 6 Tons Hydraulic Car Bottle Jack, Blue, 12000 lbs Capacity (TOOLS-00356)",
+   "brand": "DNA Motoring",
+   "model": "TOOLS-00356",
+   "price": 29.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 567,
+   "score": 81,
+   "award": null,
+   "best_for": "SUV and pickup owners who want height on a budget.",
+   "bought_last_month": "300+/mo",
+   "verdict": "A 6-ton jack that reaches 17.1 inches for $29.99, with a detachable handle and a wide base. It has the highest star rating on this list.",
+   "pros": [
+    "4.6 stars",
+    "Lifts to 17.1 in.",
+    "$29.99"
+   ],
+   "cons": [
+    "No safety standard or warranty listed",
+    "Needs 8.6 in. of clearance"
+   ],
+   "specs": {
+    "capacity": "6 ton (12,000 lb)",
+    "range": "8.6 to 17.1 in.",
+    "pump": "Manual",
+    "weight": "9.9 lb",
+    "warranty": null
+   },
+   "features": {
+    "safety_std": false,
+    "high_lift": true,
+    "low_profile": false,
+    "air_pump": false,
+    "case": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71YKTteK7RL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CT8P98NX?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/bottle-jacks.html#B0CT8P98NX"
+  },
+  {
+   "rank": 9,
+   "asin": "B0CCHZ4NLR",
+   "name": "YELLOW JACKET 4 Ton Multi-Directional Welded Bottle Jack (8,000lb) with Carrying Case (AS90404CS)",
+   "brand": "YELLOW JACKET",
+   "model": "AS90404CS",
+   "price": 29.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 339,
+   "score": 78,
+   "award": null,
+   "best_for": "Pushing or spreading jobs as well as lifting a car.",
+   "bought_last_month": "300+/mo",
+   "verdict": "A 4-ton jack that also works lying on its side, so it can push as well as lift. It comes with a carrying case.",
+   "pros": [
+    "Works horizontally",
+    "Carrying case",
+    "1-year warranty"
+   ],
+   "cons": [
+    "Tops out at 14-5/16 in.",
+    "No safety standard listed"
+   ],
+   "specs": {
+    "capacity": "4 ton (8,000 lb)",
+    "range": "7-3/8 to 14-5/16 in.",
+    "pump": "Manual",
+    "weight": "7.05 lb",
+    "warranty": "1 year"
+   },
+   "features": {
+    "safety_std": false,
+    "high_lift": false,
+    "low_profile": false,
+    "air_pump": false,
+    "case": true
+   },
+   "image": "https://m.media-amazon.com/images/I/81cwkGliMvL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CCHZ4NLR?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/bottle-jacks.html#B0CCHZ4NLR"
+  },
+  {
+   "rank": 10,
+   "asin": "B0DRNBXMGQ",
+   "name": "VEVOR Low Profile Hydraulic Bottle Jack 20 Ton 44092Lbs 6.69''-12.6'' Lift (QJD-020S-01)",
+   "brand": "VEVOR",
+   "model": "QJD-020S-01",
+   "price": 36.99,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 257,
+   "score": 77,
+   "award": null,
+   "best_for": "Heavy loads with little room underneath.",
+   "bought_last_month": "500+/mo",
+   "verdict": "A squat 20-ton jack that starts at 6.69 inches, so it fits under lower frames than most bottle jacks. It has a three-section handle and an overload valve, but it only reaches 12.6 inches.",
+   "pros": [
+    "Starts at 6.69 in.",
+    "20-ton rating with overload valve",
+    "Three-section handle"
+   ],
+   "cons": [
+    "Only reaches 12.6 in.",
+    "4.2 stars, tied for the lowest here"
+   ],
+   "specs": {
+    "capacity": "20 ton (44,092 lb)",
+    "range": "6.69 to 12.6 in.",
+    "pump": "Manual",
+    "weight": "17.2 lb",
+    "warranty": null
+   },
+   "features": {
+    "safety_std": false,
+    "high_lift": false,
+    "low_profile": true,
+    "air_pump": false,
+    "case": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61o6f8ByNEL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DRNBXMGQ?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/bottle-jacks.html#B0DRNBXMGQ"
+  }
+ ],
+ "avoid": [
+  {
+   "asin": "B0FCMDQX6P",
+   "name": "Jack Boss Bottle Jack 10 Ton (20,000 LBs) Hydraulic Car Jack, Green (AS91004D-G)",
+   "brand": "Jack Boss",
+   "model": "AS91004D-G",
+   "price": 19.99,
+   "currency": "USD",
+   "rating": 4.1,
+   "reviews_count": 139,
+   "flag": "Rating shared with a 12-ton listing",
+   "verdict": "The cheapest 10-ton jack in the results, but its rating isn't its own and its spec table leaves out the numbers that matter. The DNA Motoring 6-ton costs $10 more and rates higher.",
+   "reasons": [
+    "Its 4.1 stars and 139 reviews also appear on the Jack Boss 12-ton listing, so you can't tell which jack the reviews are about.",
+    "The spec table gives no capacity, lift height or safety standard; those figures appear only in the bullets.",
+    "It claims no ASME or ANSI standard, while the 4-ton BIG RED and Pro-Lift jacks here state one."
+   ],
+   "bought_last_month": null,
+   "image": "https://m.media-amazon.com/images/I/61jMDcaoKNL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FCMDQX6P?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/bottle-jacks.html#avoid-B0FCMDQX6P"
+  }
+ ],
+ "buyers_guide": [
+  {
+   "q": "What size bottle jack do I need?",
+   "a": "A bottle jack lifts one point, so it carries part of the vehicle's weight, not all of it. A 4-ton jack covers cars and small SUVs; 6 to 12 tons suits pickups and vans; 20 tons is for heavy trucks, trailers and equipment. A higher rating doesn't hurt, but bigger jacks are heavier and start taller."
+  },
+  {
+   "q": "Will it fit under my vehicle?",
+   "a": "Check the minimum height against the clearance at the lift point. The jacks here start between 6 and 11 inches. Low-profile models like the VEVOR 20-ton (6.69 in.) and the Pro-Lift B-S12D (6 in.) fit under lower frames but don't lift as high."
+  },
+  {
+   "q": "How high does it need to lift?",
+   "a": "Enough to get the tire clear of the ground plus room for a stand. Trucks and lifted SUVs often need 17 inches or more; the BIG RED T92003B, the DNA Motoring 6-ton, both air jacks and the Powerbuilt reach that."
+  },
+  {
+   "q": "Is an air-hydraulic jack worth it?",
+   "a": "Only if you have a compressor and lift heavy vehicles often. The air jacks here pump on shop air through a quick-connect fitting and still work by hand, but they weigh 29.7 to 32 lb and cost two to four times a manual jack."
+  },
+  {
+   "q": "Can I work under a vehicle on a bottle jack?",
+   "a": "No. A jack is for lifting; set jack stands under the frame before you get under it. The Powerbuilt 620471 is the exception here: it has a ratcheting stand built in that locks once raised."
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2026-12-14",
+   "note": "Page published with 10 ranked picks and 1 tool to avoid."
+  }
+ ],
+ "affiliate_disclosure": "Amazon links carry ToolboxTop10's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
+}

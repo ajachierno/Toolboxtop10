@@ -44,7 +44,7 @@
       "link_template": ""
     }
   },
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "categories": [
     {
       "slug": "cordless-jigsaws",
@@ -1016,6 +1016,13 @@
       "slug": "jack-stands",
       "title": "Jack Stands",
       "blurb": "10 best jack stands, from 2-ton pairs to 10-ton shop stands.",
+      "count": 10,
+      "power": "garage"
+    },
+    {
+      "slug": "bottle-jacks",
+      "title": "Bottle Jacks",
+      "blurb": "10 best hydraulic bottle jacks, from 4-ton trunk jacks to 20-ton air jacks.",
       "count": 10,
       "power": "garage"
     },
