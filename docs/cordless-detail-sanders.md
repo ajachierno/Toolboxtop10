@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-detail-sanders.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BDCMS20C at $69.98, rated 4.6 stars from 2,486 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the BLACK+DECKER BDCMS20C at $69.98, rated 4.6 stars from 2,486 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [BLACK+DECKER BDCMS20C](https://www.amazon.com/dp/B06WLJH9TB?tag=toolboxtop10-20&linkCode=ll1), $69.98, 4.6 stars (2,486 reviews). The most-reviewed cordless detail sander, sold as a complete kit with a 1.5Ah battery and charger. It runs at 12,000 opm, has a 2-position grip, and includes a detail finger attachment for slats and tight gaps.
 - Best Budget: [GALAX PRO 20V Detail Sander](https://www.amazon.com/dp/B07Z3M9BWD?tag=toolboxtop10-20&linkCode=ll1), $44.98, 4.2 stars (556 reviews). The cheapest complete kit here: sander, 1.3Ah battery, charger and 20 sheets (60 to 120 grit) for $44.98. Fine for occasional furniture and trim work.

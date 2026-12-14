@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/band-saws.csv
 
 ## Quick answer
 
-Our top pick is the WEN BA3962 at $391.02, rated 4.4 stars from 599 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the WEN BA3962 at $391.02, rated 4.4 stars from 599 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [WEN BA3962](https://www.amazon.com/dp/B09X1ZD8MH?tag=toolboxtop10-20&linkCode=ll1), $391.02, 4.4 stars (599 reviews). WEN's 10-inch on a stand: two speeds, a 6-inch cutting depth, a fence and miter gauge in the box, a work light and a 2-year warranty.
 - Best Budget: [WEN BA3959](https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.4 stars (1,424 reviews). The best-selling and most-reviewed band saw here: a 9-inch with 3-1/2 inches of cut depth, a rip fence, a miter gauge, a 2-1/2-inch dust port and an adjustable blade guard, for about $139.
@@ -31,7 +31,7 @@ A band saw cuts curves, rips small stock and resaws boards into thinner ones, wi
 | 6 | [JET 14 in 1.75 HP](https://www.amazon.com/dp/B07H1BBC6Z?tag=toolboxtop10-20&linkCode=ll1) | $1,349.00 | 4.4 | 195 | 84 | Money No Object |
 | 7 | [WEN BA1487](https://www.amazon.com/dp/B09XWWPY17?tag=toolboxtop10-20&linkCode=ll1) | $891.88 | 4.2 | 67 | 81 |  |
 | 8 | [WOODSKIL 9 in](https://www.amazon.com/dp/B08SK9W4Q5?tag=toolboxtop10-20&linkCode=ll1) | $222.77 | 4.4 | 528 | 75 |  |
-| 9 | [JET JWB-10](https://www.amazon.com/dp/B01C9TW75U?tag=toolboxtop10-20&linkCode=ll1) | $626.40 | 3.9 | 72 | 68 |  |
+| 9 | [JET JWB-10](https://www.amazon.com/dp/B01C9TW75U?tag=toolboxtop10-20&linkCode=ll1) | $736.99 | 3.9 | 72 | 68 |  |
 | 10 | [SHOPMAX 10 in](https://www.amazon.com/dp/B0CPM9PV3L?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.1 | 47 | 68 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/band-saws.html#B08SK9W4Q5
 
 JET 10-Inch Woodworking Band Saw with Stand, 1/2 HP (JWB-10)
 
-Price $626.40, 3.9 stars from 72 Amazon reviews, score 68.
+Price $736.99, 3.9 stars from 72 Amazon reviews, score 68.
 
 JET's 10-inch benchtop that moves to the floor on its steel stand, with a Poly-V drive that cuts vibration and ball-bearing guides above and below.
 
@@ -262,7 +262,7 @@ Pros:
 
 Cons:
 
-- $626.40
+- $736.99
 - 3.9 stars, the lowest here
 
 Specs: size: 10 in, with stand; motor: 1/2 HP induction
@@ -336,6 +336,7 @@ Yes. Bearing guides above and below the table keep the blade from drifting and t
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 8 of 11 listings. Biggest price moves: the JET JWB-10 rose from $626.40 to $736.99.
 - 2026-12-09: Prices re-checked on 9 of 11 listings. Biggest price moves: the SKIL BW9501-00 rose from $169 to $219.
 - 2026-12-09: Full audit. Replaced the avoid pick, the DEWALT 9 in, which Amazon lists as currently unavailable, with the VEVOR 9-inch ($188.90, 3.8 stars on 32 reviews), which costs about $50 more than the WEN BA3959 for the same cut height. All 10 picks kept; prices, ratings and review counts re-checked.
 - 2026-12-02: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

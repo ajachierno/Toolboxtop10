@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tool-cabinets.csv
 
 ## Quick answer
 
-Our top pick is the Reemoon EJ-N1D-DB-NB at $189.99, rated 4.2 stars from 409 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Reemoon EJ-N1D-DB-NB at $189.99, rated 4.2 stars from 409 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Reemoon EJ-N1D-DB-NB](https://www.amazon.com/dp/B0FLX8DK84?tag=toolboxtop10-20&linkCode=ll1), $189.99, 4.2 stars (409 reviews). A 71-inch cabinet with a full rear pegboard and hooks, a center drawer, two adjustable shelves, a keyed lock and four removable casters with brakes, in a 15-inch-deep frame that fits a narrow garage.
 - Best Budget: [GREATMEET Rolling Cabinet](https://www.amazon.com/dp/B0H8D8K9L3?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.6 stars (135 reviews). One of the two cheapest cabinets here: a compact 32-inch rolling cabinet with a push handle, side hanging holes with 6 hooks, a raised-edge top and an anti-tip kit.
@@ -32,7 +32,7 @@ A tool cabinet is a tall, lockable cupboard for power tools, cases, paint and su
 | 7 | [Yizosh XGG-BLACK-1](https://www.amazon.com/dp/B0B3MB5F56?tag=toolboxtop10-20&linkCode=ll1) | $144.99 | 4.4 | 7338 | 79 |  |
 | 8 | [Letaya 72 in 2-door](https://www.amazon.com/dp/B0C39QL3XY?tag=toolboxtop10-20&linkCode=ll1) | $174.99 | 4.4 | 3868 | 79 |  |
 | 9 | [Sterilite 01423V01](https://www.amazon.com/dp/B01H48094C?tag=toolboxtop10-20&linkCode=ll1) | $123.99 | 4.4 | 6995 | 75 |  |
-| 10 | [COFaR COFaR-GJ02](https://www.amazon.com/dp/B0GKFMFBDS?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.1 | 37 | 75 |  |
+| 10 | [COFaR COFaR-GJ02](https://www.amazon.com/dp/B0GKFMFBDS?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.1 | 37 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -275,15 +275,15 @@ Review: https://toolboxtop10.com/tool-cabinets.html#B01H48094C
 
 COFaR Heavy-Duty Rolling Storage Cabinet, 2-Door Metal Garage Cabinet with 2 Adjustable Shelves and Lockable Wheels, 35"H (COFaR-GJ02)
 
-Price $89.99, 4.1 stars from 37 Amazon reviews, score 75. 100+/mo.
+Price $99.99, 4.1 stars from 37 Amazon reviews, score 75. 100+/mo.
 
-A waist-high rolling cabinet for $89.99: two adjustable shelves rated 120 lbs each, keyed doors, a top rated for 200 lbs with a guardrail, and four swivel casters, two with brakes.
+A waist-high rolling cabinet for $99.99: two adjustable shelves rated 120 lbs each, keyed doors, a top rated for 200 lbs with a guardrail, and four swivel casters, two with brakes.
 
 Best for: A rolling, waist-high cabinet that doubles as a work surface.
 
 Pros:
 
-- $89.99, the cheapest cabinet here
+- $99.99, tied for the cheapest cabinet here
 - Top holds 200 lbs, with a guardrail
 - Locking casters and a side handle
 
@@ -337,6 +337,7 @@ A 3-point lock bolts the door at the top, middle and bottom when you turn the ke
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the COFaR COFaR-GJ02 rose from $89.99 to $99.99.
 - 2026-12-11: Full audit. Replaced the SISESOL TSJ, Wanfu B920H-2D and GangMei WH-ZED-B, which no longer show in Amazon's tool cabinet best-sellers, with the Reemoon EJ-N1D-DB-NB, COFaR GJ02 and SISESOL wide-and-deep cabinet. The Yizosh listing we warn against now sells a 35.5-inch cabinet at $92.99 under the same reviews. Prices, ratings and review counts re-checked.
 - 2026-12-10: Prices re-checked on 9 of 11 listings. Biggest price moves: the Letaya R694 rose from $139 to $169.99.
 - 2026-12-09: Prices re-checked on 9 of 11 listings. Biggest price moves: the Letaya R694 dropped from $169.99 to $139.

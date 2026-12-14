@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/drill-presses.csv
 
 ## Quick answer
 
-Our top pick is the JET JWDP-12 at $626.40, rated 4.5 stars from 250 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the JET JWDP-12 at $736.99, rated 4.5 stars from 250 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [JET JWDP-12](https://www.amazon.com/dp/B01C9TW7LO?tag=toolboxtop10-20&linkCode=ll1), $626.40, 4.5 stars (250 reviews). JET's 12-inch press: change speed with a lever while it runs, read the actual spindle rpm, and work on a cast iron table that tilts 45 degrees under two crosshair lasers. MT2 spindle taper and a 5-year warranty.
+- Best Overall: [JET JWDP-12](https://www.amazon.com/dp/B01C9TW7LO?tag=toolboxtop10-20&linkCode=ll1), $736.99, 4.5 stars (250 reviews). JET's 12-inch press: change speed with a lever while it runs, read the actual spindle rpm, and work on a cast iron table that tilts 45 degrees under two crosshair lasers. MT2 spindle taper and a 5-year warranty.
 - Best Budget: [WEN 4206T](https://www.amazon.com/dp/B08ZVWRZR9?tag=toolboxtop10-20&linkCode=ll1), $79.76, 4.6 stars (824 reviews). WEN's 8-inch cast iron press: a 2.3 A induction motor, five belt speeds from 750 to 3,200 rpm, 2 inches of spindle travel and a 6.5-inch table that bevels 45 degrees each way.
 - Skip: BACHIN Mini bench drill 710W. A mini drill on a stand whose own numbers don't add up. For about $35 more, the WOODSKIL DP-8 is a real 8-inch cast iron press with a stated swing and spindle travel.
 
@@ -22,7 +22,7 @@ A drill press drills dead-square holes to a set depth, every time, which a handh
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [JET JWDP-12](https://www.amazon.com/dp/B01C9TW7LO?tag=toolboxtop10-20&linkCode=ll1) | $626.40 | 4.5 | 250 | 96 | Best Overall |
+| 1 | [JET JWDP-12](https://www.amazon.com/dp/B01C9TW7LO?tag=toolboxtop10-20&linkCode=ll1) | $736.99 | 4.5 | 250 | 96 | Best Overall |
 | 2 | [VEVOR 1016BVS](https://www.amazon.com/dp/B0GGGTFPYF?tag=toolboxtop10-20&linkCode=ll1) | $247.90 | 4.4 | 170 | 95 |  |
 | 3 | [VEVOR 12 in 5 A variable](https://www.amazon.com/dp/B0C6XW4JY2?tag=toolboxtop10-20&linkCode=ll1) | $305.90 | 4.4 | 170 | 94 |  |
 | 4 | [SKIL DP9505-00](https://www.amazon.com/dp/B0BFQYZPQK?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.3 | 543 | 84 |  |
@@ -31,7 +31,7 @@ A drill press drills dead-square holes to a set depth, every time, which a handh
 | 7 | [VEVOR DP103L](https://www.amazon.com/dp/B0DGG33HZP?tag=toolboxtop10-20&linkCode=ll1) | $179.54 | 4.3 | 73 | 72 |  |
 | 8 | [VEVOR DP1006L](https://www.amazon.com/dp/B0DY7DR3XV?tag=toolboxtop10-20&linkCode=ll1) | $141.90 | 4.3 | 98 | 70 |  |
 | 9 | [JET JWDP-10](https://www.amazon.com/dp/B0HHKYBDXR?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.2 | 24 | 59 |  |
-| 10 | [RYOBI DP103L-A](https://www.amazon.com/dp/B0C5G9D49P?tag=toolboxtop10-20&linkCode=ll1) | $213.00 | 4.3 | 12 | 56 |  |
+| 10 | [RYOBI DP103L-A](https://www.amazon.com/dp/B0C5G9D49P?tag=toolboxtop10-20&linkCode=ll1) | $214.99 | 4.3 | 12 | 56 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 JET 12" Benchtop Drill Press, Variable Speed, Digital RPM Readout (JWDP-12)
 
-Price $626.40, 4.5 stars from 250 Amazon reviews, score 96. 50+/mo.
+Price $736.99, 4.5 stars from 250 Amazon reviews, score 96. 50+/mo.
 
 JET's 12-inch press: change speed with a lever while it runs, read the actual spindle rpm, and work on a cast iron table that tilts 45 degrees under two crosshair lasers. MT2 spindle taper and a 5-year warranty.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $626.40
+- $736.99
 - Must be bolted to a bench or stand; bolts not included
 
 Specs: swing: 12 in; speed: 530-3,100 rpm, variable; chuck: 5/8 in keyed, MT2; travel: 3-1/8 in; motor: 1/2 HP, 5 A; weight: 85 lb
@@ -276,7 +276,7 @@ Review: https://toolboxtop10.com/drill-presses.html#B0HHKYBDXR
 
 RYOBI 10 in. 5 Speed Drill Press with EXACTLINE Alignment System
 
-Price $213.00, 4.3 stars from 12 Amazon reviews, score 56.
+Price $214.99, 4.3 stars from 12 Amazon reviews, score 56.
 
 RYOBI's 10-inch benchtop press with five speeds up to 3,100 rpm, a 1/2-inch chuck and RYOBI's EXACTLINE alignment system. The listing is thin: no description, motor amps or spindle travel.
 
@@ -290,7 +290,7 @@ Pros:
 
 Cons:
 
-- $213, one of the pricier 10-inch presses here
+- $214.99, one of the pricier 10-inch presses here
 - Sold by a third-party seller
 - No spindle travel or motor amps listed
 
@@ -339,6 +339,7 @@ Yes. They're top-heavy, and JET's listing says its press must be bolted down. Bo
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the JET JWDP-12 rose from $626.40 to $736.99; the BACHIN Mini bench drill 710W rose from $89.99 to $99.99.
 - 2026-12-13: Prices re-checked on 9 of 11 listings. Biggest price moves: the RYOBI DP103L-A rose from $189.99 to $213.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI DP103L-A dropped from $214.99 to $189.99; the VEVOR DP1006L rose from $127.70 to $141.90.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI DP103L-A rose from $189.99 to $214.99.

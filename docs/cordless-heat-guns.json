@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-13",
-  "lead": "Our top pick is the WORKPRO W125372AE at $34.99, rated 4.2 stars from 338 Amazon reviews (prices checked Dec 13, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the WORKPRO W125372AE at $34.99, rated 4.2 stars from 338 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -118,7 +118,7 @@
    "name": "DEWALT 20V MAX Heat Gun Kit, Cordless, Up to 990 Degrees, 42 Minutes of Run Time, LED Light, Battery and Charger Included (DCE530P1)",
    "brand": "DEWALT",
    "model": "DCE530P1",
-   "price": 239.0,
+   "price": 159.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 725,
@@ -135,7 +135,7 @@
    ],
    "cons": [
     "One temperature; the listing shows no low setting",
-    "$239 is a lot if you only shrink tubing now and then"
+    "$159.99 is a lot if you only shrink tubing now and then"
    ],
    "specs": {
     "battery": "DEWALT 20V MAX 5.0Ah + charger (included)",
@@ -204,7 +204,7 @@
    "name": "DEWALT 20V MAX Cordless Heat Gun, Up to 990 Degrees, 42 Minutes of Run Time, LED Light, Flat and Hook Nozzles, Tool Only (DCE530B)",
    "brand": "DEWALT",
    "model": "DCE530B",
-   "price": 91.2,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 6260,
@@ -553,6 +553,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-14",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCE530P1 dropped from $239 to $159.99."
+  },
   {
    "date": "2026-12-12",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Performance Tool W2082 dropped from $33.81 to $28.99."

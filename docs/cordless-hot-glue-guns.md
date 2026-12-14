@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-hot-glue-guns.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO W125330AC at $39.99, rated 4.5 stars from 331 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the WORKPRO W125330AC at $39.99, rated 4.5 stars from 331 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [WORKPRO W125330AC](https://www.amazon.com/dp/B0DL9MPB8R?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.5 stars (331 reviews). The only built-in-battery gun here with a temperature switch: 115°C for delicate materials and 165°C for wood, metal and plastic. WORKPRO rates the 2600mAh battery at up to 45 minutes, quotes a 30-second heat-up, and includes 50 sticks and a storage bag. It carries a 1-year warranty.
 - Best Budget: [MONVICT SD-830](https://www.amazon.com/dp/B0FD3C1JHH?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.4 stars (2,717 reviews). A complete kit for $26.99: a mini gun with a 2.2Ah built-in battery (rated up to 100 minutes), a magnetic base to park it on, 40 sticks, 10 craft sticks and a carry case. It charges over USB-C in about 1.25 hours and turns off after 5 idle minutes.
@@ -28,7 +28,7 @@ A cordless glue gun goes where an extension cord won't: up a ladder, out to the 
 | 4 | [THINKWORK W6117](https://www.amazon.com/dp/B0BZS2BY8T?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 300 | 90 |  |
 | 5 | [Mellif Glue Gun-DW](https://www.amazon.com/dp/B09KXGV2JX?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 3744 | 85 |  |
 | 6 | [MONVICT SD-830](https://www.amazon.com/dp/B0FD3C1JHH?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.4 | 2717 | 84 | Best Budget |
-| 7 | [RYOBI P307](https://www.amazon.com/dp/B09MDLTYFX?tag=toolboxtop10-20&linkCode=ll1) | $55.00 | 4.7 | 255 | 83 |  |
+| 7 | [RYOBI P307](https://www.amazon.com/dp/B09MDLTYFX?tag=toolboxtop10-20&linkCode=ll1) | $61.68 | 4.7 | 255 | 83 |  |
 | 8 | [GoGonova GGU4-Li](https://www.amazon.com/dp/B0CF5HMR69?tag=toolboxtop10-20&linkCode=ll1) | $20.88 | 4.2 | 5710 | 82 |  |
 | 9 | [Surebonder PRO2-60](https://www.amazon.com/dp/B016J05NN8?tag=toolboxtop10-20&linkCode=ll1) | $30.73 | 4.6 | 505 | 81 |  |
 | 10 | [HOTO QWRJQ001](https://www.amazon.com/dp/B09MR82F8M?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.0 | 1862 | 80 |  |
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/cordless-hot-glue-guns.html#B0FD3C1JHH
 
 RYOBI ONE+ 18V Cordless Dual Temperature Glue Gun (Tool Only) with Tips
 
-Price $55.00, 4.7 stars from 255 Amazon reviews, score 83. 400+/mo.
+Price $61.68, 4.7 stars from 255 Amazon reviews, score 83. 400+/mo.
 
 RYOBI's own glue gun for its ONE+ 18V platform, with high and low temperature settings and interchangeable tips. It ties for the top rating here at 4.7 stars. The Amazon listing is thin on specs, and this offer costs about twice what the Surebonder does.
 
@@ -341,6 +341,7 @@ Most of the tool-battery guns here are made by third parties to fit DeWalt or Ry
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P307 rose from $55 to $61.68.
 - 2026-12-13: Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P307 dropped from $64 to $55.
 - 2026-12-05: Prices re-checked on 11 of 11 listings. Biggest price moves: the Surebonder PRO2-60 dropped from $34.12 to $31.01; the RYOBI P307 rose from $62.80 to $68.18.
 - 2026-12-04: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI P307 dropped from $69.07 to $62.80.

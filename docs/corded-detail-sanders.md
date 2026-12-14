@@ -10,13 +10,13 @@ Data (CSV): https://toolboxtop10.com/corded-detail-sanders.csv
 
 ## Quick answer
 
-Our top pick is the SKIL SR232301 at $34, rated 4.5 stars from 7,194 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the SKIL SR232301 at $34, rated 4.5 stars from 7,194 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [SKIL SR232301](https://www.amazon.com/dp/B07FDL1TW5?tag=toolboxtop10-20&linkCode=ll1), $34.00, 4.5 stars (7,194 reviews). By far the best-selling detail sander: a 4-in-1 with three tool-free attachments for corners, edges and contours, a micro-filter dust box, a 1-1/4-inch vacuum port and 12 sheets in the box.
 - Best Budget: [WEN 6301](https://www.amazon.com/dp/B000EUH4TG?tag=toolboxtop10-20&linkCode=ll1), $18.11, 4.6 stars (5,785 reviews). One of the cheapest detail sanders here and one of the best rated: a 2 lb sander with a 3.75 x 5.5-inch hook-and-loop pad, an angled tip and a dust port.
 - Skip: DEKOPRO DKPDDSA018C2. A budget mouse sander that sells well but rates worst. For 73 cents less, the GALAX has 4.5 stars and 20 sheets.
 
-A detail sander (often called a mouse sander) has an iron-shaped pad that reaches into corners, along trim and between spindles where a round orbital pad can't. We ranked 10 corded best-sellers on rating, review volume and features (extra detail attachments, a vacuum port and hook-and-loop paper). Most run 12,000 to 16,000 orbits per minute, so the real differences are attachments, dust collection and the sheets in the box. They run from about $21 for WEN's 6301 to $59 for CRAFTSMAN's CMEW210.
+A detail sander (often called a mouse sander) has an iron-shaped pad that reaches into corners, along trim and between spindles where a round orbital pad can't. We ranked 10 corded best-sellers on rating, review volume and features (extra detail attachments, a vacuum port and hook-and-loop paper). Most run 12,000 to 16,000 orbits per minute, so the real differences are attachments, dust collection and the sheets in the box. They run from about $18 for WEN's 6301 to $69 for CRAFTSMAN's CMEW210.
 
 ## Ranking
 
@@ -28,7 +28,7 @@ A detail sander (often called a mouse sander) has an iron-shaped pad that reache
 | 4 | [BLACK+DECKER BDEMS600](https://www.amazon.com/dp/B00OJWLNMO?tag=toolboxtop10-20&linkCode=ll1) | $53.21 | 4.5 | 19126 | 82 |  |
 | 5 | [HYCHIKA TX104](https://www.amazon.com/dp/B0CZ3GP76F?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.4 | 319 | 82 |  |
 | 6 | [WORKPRO W125171AE](https://www.amazon.com/dp/B0B3J2N53F?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.4 | 300 | 82 |  |
-| 7 | [CRAFTSMAN CMEW210](https://www.amazon.com/dp/B0C6V4C641?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 166 | 82 |  |
+| 7 | [CRAFTSMAN CMEW210](https://www.amazon.com/dp/B0C6V4C641?tag=toolboxtop10-20&linkCode=ll1) | $69.39 | 4.6 | 166 | 82 |  |
 | 8 | [HYCHIKA MS200W](https://www.amazon.com/dp/B08HQ59Q91?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.3 | 2146 | 81 |  |
 | 9 | [THINKLEARN Detail Sander 1.2A](https://www.amazon.com/dp/B0FV7SLXGV?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.3 | 129 | 81 |  |
 | 10 | [GALAX PRO 119](https://www.amazon.com/dp/B0D4DS1RLB?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.5 | 289 | 76 |  |
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/corded-detail-sanders.html#B0B3J2N53F
 
 CRAFTSMAN Detail Sander, Corded Mouse Sander, 2 Attachments, Sandpaper and Dust Bag (CMEW210)
 
-Price $59.00, 4.6 stars from 166 Amazon reviews, score 82. 50+/mo.
+Price $69.39, 4.6 stars from 166 Amazon reviews, score 82. 50+/mo.
 
 CRAFTSMAN's mouse sander with two detail attachments, a dust bag and a dust-sealed switch. The most expensive here.
 
@@ -209,7 +209,7 @@ Pros:
 
 Cons:
 
-- $59.00, the most expensive here
+- $69.39, the most expensive here
 - Amp rating and warranty not listed
 
 Specs: opm: 14,000; weight: 2.8 lb; in box: 2 detail attachments, 120 and 240 grit sheets, dust bag
@@ -336,6 +336,7 @@ It will for small areas like window frames and trim, with 60 or 80 grit. For lar
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMEW210 rose from $59 to $69.39.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEKOPRO DKPDDSA018C2 rose from $20.92 to $26.99.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the HYCHIKA MS200W rose from $16.99 to $29.99.

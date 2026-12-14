@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-rotary-tools.csv
 
 ## Quick answer
 
-Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 412 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 412 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Dremel 8150](https://www.amazon.com/dp/B0FHX128X8?tag=toolboxtop10-20&linkCode=ll1), $59.98, 4.7 stars (412 reviews). Dremel's new 8V brushless rotary tool, #2 in Amazon's cordless rotary tool results. It charges over USB-C, has an LED at the nose and takes standard Dremel accessories.
 - Best Budget: [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.3 stars (13,395 reviews). The best-selling rotary tool here: a pen-size 3.7V tool with five speeds, an LED and 69 accessories for resin, 3D prints and crafts.
-- Money No Object: [Dremel 8240-5](https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1), $79.00, 4.5 stars (2,455 reviews). A real Dremel without the cord: 5,000 to 35,000 rpm on a 12V 2Ah battery, a wrench-free EZ Twist nose cap, a battery gauge and full compatibility with Dremel accessories and attachments.
+- Money No Object: [Dremel 8240-5](https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1), $77.00, 4.5 stars (2,455 reviews). A real Dremel without the cord: 5,000 to 35,000 rpm on a 12V 2Ah battery, a wrench-free EZ Twist nose cap, a battery gauge and full compatibility with Dremel accessories and attachments.
 - Skip: Esakoya 3.7V rotary. A pen-size clone with a listing that can't agree on its own speed. The HARDELL mini is about $8 more, with more reviews and its limits stated honestly.
 
 A cordless rotary tool does the same cutting, sanding, engraving and polishing as a corded one, without a cord to drag over the work. We ranked 10 best-sellers on rating, review volume and features (30,000 rpm or more, a brand battery platform, a brushless motor and a big accessory kit). There are two classes: 12V tools from Dremel, Milwaukee and others that can cut metal, and 4V pen-size tools for crafts, engraving and 3D-print cleanup that their makers say aren't for heavy work. They run from about $17 for GINELSON's mini to $135 for Dremel's brushless 8250.
@@ -24,14 +24,14 @@ A cordless rotary tool does the same cutting, sanding, engraving and polishing a
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Dremel 8150](https://www.amazon.com/dp/B0FHX128X8?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.7 | 412 | 87 | Best Overall |
-| 2 | [WORKPRO W123015](https://www.amazon.com/dp/B0911ZJQSK?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 2911 | 86 |  |
-| 3 | [Dremel 8240-5](https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.5 | 2455 | 86 | Money No Object |
+| 2 | [WORKPRO W123015](https://www.amazon.com/dp/B0911ZJQSK?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 2911 | 86 |  |
+| 3 | [Dremel 8240-5](https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1) | $77.00 | 4.5 | 2455 | 86 | Money No Object |
 | 4 | [HARDELL 12V](https://www.amazon.com/dp/B0CP1RLY7F?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.3 | 1259 | 85 |  |
 | 5 | [Fanttik F2 Master](https://www.amazon.com/dp/B0DN1GBTDG?tag=toolboxtop10-20&linkCode=ll1) | $52.99 | 4.5 | 3488 | 84 |  |
 | 6 | [Fanttik F2 Pro](https://www.amazon.com/dp/B0DRXRH9DQ?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.5 | 1225 | 80 |  |
 | 7 | [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.3 | 13395 | 79 | Best Budget |
 | 8 | [GINELSON YJ007](https://www.amazon.com/dp/B0BBWKKQWV?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.3 | 1108 | 79 |  |
-| 9 | [Dremel 7760-N/10](https://www.amazon.com/dp/B07R9PNRBD?tag=toolboxtop10-20&linkCode=ll1) | $64.97 | 4.6 | 10932 | 76 |  |
+| 9 | [Dremel 7760-N/10](https://www.amazon.com/dp/B07R9PNRBD?tag=toolboxtop10-20&linkCode=ll1) | $62.97 | 4.6 | 10932 | 76 |  |
 | 10 | [Dremel 7350-5](https://www.amazon.com/dp/B08YKH9JRH?tag=toolboxtop10-20&linkCode=ll1) | $36.97 | 4.4 | 4141 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -68,7 +68,7 @@ Review: https://toolboxtop10.com/cordless-rotary-tools.html#B0FHX128X8
 
 WORKPRO 12V Cordless Rotary Tool Kit for DIY Crafts (W123015)
 
-Price $49.99, 4.4 stars from 2911 Amazon reviews, score 86. 300+/mo.
+Price $39.99, 4.4 stars from 2911 Amazon reviews, score 86. 300+/mo.
 
 A 12V tool with 114 accessories and a universal chuck that takes both shank sizes, reaching 32,000 rpm, for well under the Dremel 8240's price.
 
@@ -94,7 +94,7 @@ Review: https://toolboxtop10.com/cordless-rotary-tools.html#B0911ZJQSK
 
 Dremel 8240-5 12V Cordless Rotary Tool Kit with Tool Fabric Carry Bag
 
-Price $79.00, 4.5 stars from 2455 Amazon reviews, score 86. 3K+/mo.
+Price $77.00, 4.5 stars from 2455 Amazon reviews, score 86. 3K+/mo.
 
 A real Dremel without the cord: 5,000 to 35,000 rpm on a 12V 2Ah battery, a wrench-free EZ Twist nose cap, a battery gauge and full compatibility with Dremel accessories and attachments.
 
@@ -253,7 +253,7 @@ Review: https://toolboxtop10.com/cordless-rotary-tools.html#B0BBWKKQWV
 
 Dremel Lite 7760-N/10 4V Cordless Rotary Tool Kit with Variable Speed
 
-Price $64.97, 4.6 stars from 10932 Amazon reviews, score 76. 1K+/mo.
+Price $62.97, 4.6 stars from 10932 Amazon reviews, score 76. 1K+/mo.
 
 A light 4V Dremel with variable speed, USB charging and a 2-year warranty. Dremel says plainly it's not for cutting, drilling or routing.
 
@@ -341,6 +341,7 @@ Eye protection every time; cut-off wheels can shatter. Wear a dust mask when san
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W123015 dropped from $49.99 to $39.99.
 - 2026-12-13: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-13: Full audit. All 10 picks kept and still best-sellers. Prices, ratings and review counts re-checked.
 - 2026-12-10: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

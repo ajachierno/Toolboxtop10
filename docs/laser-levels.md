@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/laser-levels.csv
 
 ## Quick answer
 
-Our top pick is the Alloyman ALT16-20 at $69.99, rated 4.3 stars from 881 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Alloyman ALT16-20 at $69.99, rated 4.3 stars from 881 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Alloyman ALT16-20](https://www.amazon.com/dp/B0F626NYWM?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.3 stars (881 reviews). The most complete kit here: 4x360 green lines (including a floor plane), two rechargeable batteries, a tripod, a magnetic swivel stand, a remote and a target plate, for the same price as the IKOVWUK.
 - Best Budget: [Fanttik D2](https://www.amazon.com/dp/B0CFF83CWW?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.5 stars (1,195 reviews). A pocket-size 0.56 lb green laser that charges by USB-C and runs about 10 hours, with a magnetic bracket and a pulse mode that reaches 164 feet with a receiver.
@@ -25,11 +25,11 @@ A self-leveling laser projects a level (and plumb) line across a wall or a whole
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Alloyman ALT16-20](https://www.amazon.com/dp/B0F626NYWM?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 881 | 94 | Best Overall |
 | 2 | [DEWALT DW089LG](https://www.amazon.com/dp/B017LTFSSG?tag=toolboxtop10-20&linkCode=ll1) | $499.00 | 4.6 | 3666 | 93 | Money No Object |
-| 3 | [IKOVWUK 3x360](https://www.amazon.com/dp/B09SKJSXRC?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.6 | 2120 | 93 |  |
+| 3 | [IKOVWUK 3x360](https://www.amazon.com/dp/B09SKJSXRC?tag=toolboxtop10-20&linkCode=ll1) | $66.44 | 4.6 | 2120 | 93 |  |
 | 4 | [Klein Tools 93CPLG](https://www.amazon.com/dp/B0CMDHC899?tag=toolboxtop10-20&linkCode=ll1) | $169.98 | 4.4 | 482 | 89 |  |
 | 5 | [Fanttik D2](https://www.amazon.com/dp/B0CFF83CWW?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.5 | 1195 | 88 | Best Budget |
 | 6 | [Motovera LL-T2](https://www.amazon.com/dp/B0DX1T6D1M?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.3 | 4333 | 85 |  |
-| 7 | [DEWALT DW088K](https://www.amazon.com/dp/B009O94W3E?tag=toolboxtop10-20&linkCode=ll1) | $120.71 | 4.7 | 7970 | 80 |  |
+| 7 | [DEWALT DW088K](https://www.amazon.com/dp/B009O94W3E?tag=toolboxtop10-20&linkCode=ll1) | $120.94 | 4.7 | 7970 | 80 |  |
 | 8 | [BOSCH GLL50-20G](https://www.amazon.com/dp/B0CKKK3CK1?tag=toolboxtop10-20&linkCode=ll1) | $101.88 | 4.5 | 421 | 80 |  |
 | 9 | [Lusweimi Green cross line](https://www.amazon.com/dp/B0FL7BCX8Z?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.1 | 365 | 80 |  |
 | 10 | [RockSeed LV1GT](https://www.amazon.com/dp/B0GTNZBMFH?tag=toolboxtop10-20&linkCode=ll1) | $32.29 | 4.4 | 6258 | 78 |  |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/laser-levels.html#B017LTFSSG
 
 IKOVWUK Laser Level with 12 Green Lines, 3x360°, Built-in 5200 mAh Li-ion Battery
 
-Price $79.99, 4.6 stars from 2120 Amazon reviews, score 93. 200+/mo.
+Price $66.44, 4.6 stars from 2120 Amazon reviews, score 93. 200+/mo.
 
 The best-rated budget 3x360: one horizontal and two vertical 360-degree green planes that wrap the room, a remote, pulse mode, a 5,200 mAh battery and an 18-month warranty.
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/laser-levels.html#B0DX1T6D1M
 
 DEWALT Line Laser, Self-Leveling, Cross Line, Red Beam (DW088K)
 
-Price $120.71, 4.7 stars from 7970 Amazon reviews, score 80. 1K+/mo.
+Price $120.94, 4.7 stars from 7970 Amazon reviews, score 80. 1K+/mo.
 
 The highest-rated and most-reviewed laser here: a tough cross-line laser with a 1-meter drop rating, IP54 sealing, a built-in magnetic bracket, 1/8-inch accuracy at 30 feet and a 3-year warranty. Works with a detector out to 165 feet.
 
@@ -336,6 +336,7 @@ About 1/8 inch at 30 feet is the common standard and fine for cabinets and tile.
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the IKOVWUK 3x360 dropped from $79.99 to $66.44.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the BOSCH GLL50-20G rose from $76.99 to $101.88; the Fanttik D2 dropped from $49.97 to $34.99; the IKOVWUK 3x360 dropped from $89.99 to $79.99.
 - 2026-12-04: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-02: Prices re-checked on 11 of 11 listings. Biggest price moves: the Fanttik D2 rose from $41.99 to $49.97; the Lusweimi Green cross line dropped from $34.99 to $31.99.

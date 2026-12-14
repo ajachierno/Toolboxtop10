@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pneumatic-brad-nailers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH BTFP12233 at $99, rated 4.8 stars from 2,637 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the BOSTITCH BTFP12233 at $99, rated 4.8 stars from 2,637 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.8 stars (2,637 reviews). Tied for the best rating here at 4.8 stars, with every feature we score: a small Smart Point nose that fires without compressing a contact trip, oil-free operation, dial depth, tool-free jam release and a 7-year warranty.
 - Best Budget: [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1), $41.79, 4.7 stars (326 reviews). WEN's brad nailer and stapler in one, with a depth wheel, fastener gauge, rotating exhaust and a nose latch for clearing jams.
@@ -24,13 +24,13 @@ A pneumatic brad nailer drives thin 18-gauge brads, 5/8 to 2 inches long, for tr
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 2637 | 98 | Best Overall |
-| 2 | [DEWALT DWFP12231](https://www.amazon.com/dp/B00AK4CY7S?tag=toolboxtop10-20&linkCode=ll1) | $66.00 | 4.7 | 5043 | 93 |  |
+| 2 | [DEWALT DWFP12231](https://www.amazon.com/dp/B00AK4CY7S?tag=toolboxtop10-20&linkCode=ll1) | $87.78 | 4.7 | 5043 | 93 |  |
 | 3 | [Metabo HPT NT50AE2](https://www.amazon.com/dp/B07MK88Q33?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 3707 | 92 |  |
 | 4 | [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1) | $41.79 | 4.7 | 326 | 89 | Best Budget |
 | 5 | [WEN 61723K](https://www.amazon.com/dp/B09JV7977X?tag=toolboxtop10-20&linkCode=ll1) | $39.16 | 4.6 | 773 | 88 |  |
 | 6 | [Makita AF506](https://www.amazon.com/dp/B07TGKYN2G?tag=toolboxtop10-20&linkCode=ll1) | $134.00 | 4.7 | 3740 | 85 | Money No Object |
-| 7 | [NEU MASTER NPT5040](https://www.amazon.com/dp/B08CRQVXQ3?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.5 | 3941 | 84 |  |
-| 8 | [WORKPRO W181004A](https://www.amazon.com/dp/B08TBM7RCS?tag=toolboxtop10-20&linkCode=ll1) | $38.69 | 4.5 | 1762 | 84 |  |
+| 7 | [NEU MASTER NPT5040](https://www.amazon.com/dp/B08CRQVXQ3?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 3941 | 84 |  |
+| 8 | [WORKPRO W181004A](https://www.amazon.com/dp/B08TBM7RCS?tag=toolboxtop10-20&linkCode=ll1) | $37.83 | 4.5 | 1762 | 84 |  |
 | 9 | [meite F50C](https://www.amazon.com/dp/B0DM5FMKKX?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.7 | 71 | 79 |  |
 | 10 | [NuMax SBR50](https://www.amazon.com/dp/B0032JTDPY?tag=toolboxtop10-20&linkCode=ll1) | $29.49 | 4.4 | 870 | 75 |  |
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B00JTYO248
 
 DEWALT Brad Nailer Kit, 18GA, 5/8-Inch to 2-Inch, Pneumatic (DWFP12231)
 
-Price $66.00, 4.7 stars from 5043 Amazon reviews, score 93. 700+/mo.
+Price $87.78, 4.7 stars from 5043 Amazon reviews, score 93. 700+/mo.
 
 The most-reviewed brad nailer here: a maintenance-free (oil-free) DEWALT with tool-free depth and jam release, rear exhaust, a belt hook and a non-marring tip that stores on the tool.
 
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B07TGKYN2G
 
 NEU MASTER 2-in-1 Pneumatic Brad Nailer / Staple Gun, 18GA, 1000-Piece Kit (NPT5040)
 
-Price $37.99, 4.5 stars from 3941 Amazon reviews, score 84. 600+/mo.
+Price $39.99, 4.5 stars from 3941 Amazon reviews, score 84. 600+/mo.
 
 A best-selling budget nailer that also fires 1/4-inch crown staples, sold with 1,000 fasteners and a case for about $40.
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B08CRQVXQ3
 
 WORKPRO 2-in-1 Pneumatic Brad Nailer / Staple Gun, 18 GA (W181004A)
 
-Price $38.69, 4.5 stars from 1762 Amazon reviews, score 84. 400+/mo.
+Price $37.83, 4.5 stars from 1762 Amazon reviews, score 84. 400+/mo.
 
 A 2-in-1 brad nailer and stapler with a depth wheel, tool-free jam clearing and 700 fasteners. Popular for upholstery as well as trim.
 
@@ -337,6 +337,7 @@ If you'll staple upholstery, drawer bottoms or screen as well as nail trim, yes.
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWFP12231 rose from $66 to $87.78.
 - 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWFP12231 dropped from $96.41 to $66.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-01: Prices, ratings and review counts re-checked on every listing. No price changes.

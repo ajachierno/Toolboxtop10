@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pliers.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,241 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,241 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [WORKPRO 5-Piece Cr-V](https://www.amazon.com/dp/B087CN1ZDJ?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.6 stars (2,241 reviews). The value set that comes rolled up. Five Cr-V pliers covering long-nose, diagonal, groove-joint, slip-joint, and linesman, in a storage pouch that keeps them together in a bag or drawer. A step up in steel from the base WORKPRO set.
 - Best Budget: [CRAFTSMAN CMHT82547](https://www.amazon.com/dp/B07QN1PYYM?tag=toolboxtop10-20&linkCode=ll1), $14.98, 4.7 stars (11,915 reviews). The two you'll grab most. A pair of Craftsman groove-joint (tongue-and-groove) pliers in 8 and 10 inch — the go-to for plumbing, nuts, bolts, and anything round. If you don't need a whole mixed set, these two cover most gripping jobs.
@@ -31,7 +31,7 @@ We pulled the best-selling pliers sets on Amazon — mixed sets that cover the e
 | 6 | [KNIPEX 00 20 06 US1](https://www.amazon.com/dp/B000X4KNTG?tag=toolboxtop10-20&linkCode=ll1) | $115.49 | 4.9 | 3998 | 90 | Money No Object |
 | 7 | [CRAFTSMAN CMHT84103R](https://www.amazon.com/dp/B0BDSV2SJQ?tag=toolboxtop10-20&linkCode=ll1) | $23.89 | 4.8 | 1120 | 89 |  |
 | 8 | [CRAFTSMAN CMHT82547](https://www.amazon.com/dp/B07QN1PYYM?tag=toolboxtop10-20&linkCode=ll1) | $14.98 | 4.7 | 11915 | 88 | Best Budget |
-| 9 | [Amazon Basics 4-Piece](https://www.amazon.com/dp/B015X2NHOK?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.6 | 3311 | 87 |  |
+| 9 | [Amazon Basics 4-Piece](https://www.amazon.com/dp/B015X2NHOK?tag=toolboxtop10-20&linkCode=ll1) | $13.48 | 4.6 | 3311 | 87 |  |
 | 10 | [Amazon Basics 3-Piece Groove](https://www.amazon.com/dp/B08L6R4MWQ?tag=toolboxtop10-20&linkCode=ll1) | $20.22 | 4.4 | 1583 | 86 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -264,7 +264,7 @@ Review: https://toolboxtop10.com/pliers.html#B07QN1PYYM
 
 Amazon Basics 4-Piece Pliers Set
 
-Price $13.99, 4.6 stars from 3311 Amazon reviews, score 87. 2K+/mo.
+Price $13.48, 4.6 stars from 3311 Amazon reviews, score 87. 2K+/mo.
 
 The cheap starter set. Four full-size pliers — slip-joint, long-nose, linesman, and diagonal cutters — with induction-hardened cutting edges that meet ANSI specs, for about $13. Everything a first tool kit needs except a groove-joint.
 

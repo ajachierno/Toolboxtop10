@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/motorcycle-lifts.csv
 
 ## Quick answer
 
-Our top pick is the OTC 1545 at $476, rated 4.5 stars from 925 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the OTC 1545 at $476, rated 4.5 stars from 925 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [OTC 1545](https://www.amazon.com/dp/B000OCHCIW?tag=toolboxtop10-20&linkCode=ll1), $476.00, 4.5 stars (925 reviews). The shop-grade jack: it slides under at 3.5 inches, lifts to 16.75, and has 17-inch skids for the biggest touring bikes. It has an automatic safety lock, locking casters, and two ratchet straps.
 - Best Budget: [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1), $48.37, 4.7 stars (1,453 reviews). The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.
@@ -30,7 +30,7 @@ A motorcycle lift gets both wheels off the ground for tire, chain, and suspensio
 | 5 | [APlusLift MT1500X](https://www.amazon.com/dp/B075HTDCJQ?tag=toolboxtop10-20&linkCode=ll1) | $1,589.00 | 4.6 | 417 | 88 | Money No Object |
 | 6 | [VEVOR 350 lb Dirt Bike Lift](https://www.amazon.com/dp/B0CQ2DMK86?tag=toolboxtop10-20&linkCode=ll1) | $152.90 | 4.0 | 408 | 87 |  |
 | 7 | [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1) | $48.37 | 4.7 | 1453 | 77 | Best Budget |
-| 8 | [Orion Motor Tech 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0B3X85X4Q?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 4757 | 76 |  |
+| 8 | [Orion Motor Tech 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0B3X85X4Q?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 4757 | 76 |  |
 | 9 | [Extreme Max 5001.5044](https://www.amazon.com/dp/B0196PAZ1S?tag=toolboxtop10-20&linkCode=ll1) | $105.82 | 4.6 | 2717 | 76 |  |
 | 10 | [VIVOHOME 1,100 lb Scissor Jack](https://www.amazon.com/dp/B06X9CYNJF?tag=toolboxtop10-20&linkCode=ll1) | $55.98 | 4.6 | 2649 | 76 |  |
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/motorcycle-lifts.html#B0C4KQGQ92
 
 OMT 1,100 lb Motorcycle Scissor Lift Jack, Wide Deck
 
-Price $79.99, 4.5 stars from 4757 Amazon reviews, score 76. 100+/mo.
+Price $69.99, 4.5 stars from 4757 Amazon reviews, score 76. 100+/mo.
 
 The most-reviewed motorcycle lift we found, with 4,700+ ratings at 4.5 stars. A wide-deck scissor jack that cranks with the included T-handle or a 3/8-inch ratchet and locks with a safety bar in five positions.
 
@@ -336,6 +336,7 @@ For nearly every motorcycle, yes. Big touring bikes run around 900 lb wet. The 1
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the Orion Motor Tech 1,100 lb Scissor Jack dropped from $79.99 to $69.99.
 - 2026-12-10: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 350 lb Dirt Bike Lift rose from $137.61 to $152.90.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the VIVOHOME 1,100 lb Scissor Jack dropped from $66.49 to $55.98; the Orion Motor Tech 1,100 lb Scissor Jack rose from $69.99 to $79.99.

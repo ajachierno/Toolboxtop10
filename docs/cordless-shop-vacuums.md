@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-shop-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the Seesii K-903 at $104.49, rated 4.5 stars from 462 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Seesii K-903 at $104.49, rated 4.5 stars from 462 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Seesii K-903](https://www.amazon.com/dp/B0F18SDY67?tag=toolboxtop10-20&linkCode=ll1), $104.49, 4.5 stars (462 reviews). A complete kit: 2.6-gallon wet/dry vac, two 4.0Ah batteries, and a charger for $104.49. It's the pick if you don't own a battery platform and don't want to start one.
 - Best Budget: [CRAFTSMAN CMCV002B](https://www.amazon.com/dp/B07MHZJVM4?tag=toolboxtop10-20&linkCode=ll1), $95.00, 4.6 stars (1,369 reviews). A 2-gallon V20 wet/dry vac with the longest hose of the 2-gallon group. At $95 it costs less than the DEWALT and Milwaukee bare vacs on the list.
@@ -24,7 +24,7 @@ A cordless shop vac handles spills, car interiors, and jobsite dust without hunt
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Seesii K-903](https://www.amazon.com/dp/B0F18SDY67?tag=toolboxtop10-20&linkCode=ll1) | $104.49 | 4.5 | 462 | 96 | Best Overall |
-| 2 | [Milwaukee 0880-20](https://www.amazon.com/dp/B001AHMQ90?tag=toolboxtop10-20&linkCode=ll1) | $147.98 | 4.7 | 3217 | 89 |  |
+| 2 | [Milwaukee 0880-20](https://www.amazon.com/dp/B001AHMQ90?tag=toolboxtop10-20&linkCode=ll1) | $157.98 | 4.7 | 3217 | 89 |  |
 | 3 | [DEWALT DCV580H](https://www.amazon.com/dp/B00CP8DF3O?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.4 | 8838 | 87 |  |
 | 4 | [Milwaukee M18FPOVCL](https://www.amazon.com/dp/B09RQ6WNZ8?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.7 | 404 | 84 |  |
 | 5 | [JESIMAIK Cordless Shop Vac 4.2 gal](https://www.amazon.com/dp/B0HBQK35V3?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.8 | 23 | 84 |  |
@@ -68,7 +68,7 @@ Review: https://toolboxtop10.com/cordless-shop-vacuums.html#B0F18SDY67
 
 Milwaukee 0880-20 M18 18-Volt Cordless Wet/Dry Vacuum (Tool Only)
 
-Price $147.98, 4.7 stars from 3217 Amazon reviews, score 89. 2K+/mo.
+Price $157.98, 4.7 stars from 3217 Amazon reviews, score 89. 2K+/mo.
 
 Milwaukee's long-running M18 wet/dry vac in a toolbox-style body. It has the highest rating on this list among vacs with 1,000+ reviews and a 5-year warranty.
 

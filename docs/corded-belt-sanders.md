@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-belt-sanders.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 9926 at $56.90, rated 4.5 stars from 213 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the VEVOR 9926 at $56.90, rated 4.5 stars from 213 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [VEVOR 9926](https://www.amazon.com/dp/B0H9DJPGDS?tag=toolboxtop10-20&linkCode=ll1), $56.90, 4.5 stars (213 reviews). A complete kit: 10 belts from 40 to 180 grit, two dust bags, a vacuum adapter and two clamps that turn it into a bench sander.
 - Best Budget: [WEN HB321V](https://www.amazon.com/dp/B0CYCSVMC1?tag=toolboxtop10-20&linkCode=ll1), $46.55, 4.5 stars (231 reviews). A variable-speed 3x21 for 50 cents more than the SKIL, with a quick-release tension lever, lock-on switch, dust bag and 2-year warranty.

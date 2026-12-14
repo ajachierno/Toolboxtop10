@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wood-lathes.csv
 
 ## Quick answer
 
-Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [JET JWL-1221VS](https://www.amazon.com/dp/B00BGBVJCU?tag=toolboxtop10-20&linkCode=ll1), $989.99, 4.4 stars (666 reviews). The most-reviewed serious lathe here: 1 HP, electronic variable speed down to 60 RPM, smooth forward-to-reverse, a digital speed readout and 24 indexing positions.
 - Best Budget: [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1), $208.12, 4.3 stars (273 reviews). A small variable-speed lathe for pens, small bowls, cups and chess pieces, with a soft-start motor.
@@ -26,7 +26,7 @@ A wood lathe spins the wood while you shape it with handheld tools, for bowls, p
 | 1 | [JET JWL-1221VS](https://www.amazon.com/dp/B00BGBVJCU?tag=toolboxtop10-20&linkCode=ll1) | $989.99 | 4.4 | 666 | 95 | Best Overall |
 | 2 | [JET JWL-1015VS](https://www.amazon.com/dp/B00F2ZC48E?tag=toolboxtop10-20&linkCode=ll1) | $607.70 | 4.7 | 111 | 93 |  |
 | 3 | [JET JWL-1640EVS](https://www.amazon.com/dp/B01CYS58VQ?tag=toolboxtop10-20&linkCode=ll1) | $3,519.00 | 4.6 | 91 | 91 | Money No Object |
-| 4 | [JET JWL-1440VS](https://www.amazon.com/dp/B00OC6WN9Y?tag=toolboxtop10-20&linkCode=ll1) | $1,779.00 | 4.5 | 38 | 85 |  |
+| 4 | [JET JWL-1440VS](https://www.amazon.com/dp/B00OC6WN9Y?tag=toolboxtop10-20&linkCode=ll1) | $1,940.00 | 4.5 | 38 | 85 |  |
 | 5 | [VEVOR WL1218V](https://www.amazon.com/dp/B0FH45FQDB?tag=toolboxtop10-20&linkCode=ll1) | $389.90 | 3.9 | 589 | 84 |  |
 | 6 | [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1) | $208.12 | 4.3 | 273 | 82 | Best Budget |
 | 7 | [WEN 34035](https://www.amazon.com/dp/B0992RZXK9?tag=toolboxtop10-20&linkCode=ll1) | $779.30 | 4.4 | 111 | 79 |  |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/wood-lathes.html#B01CYS58VQ
 
 JET 14" x 40" Variable Speed Woodworking Lathe, 1 HP, 115/230V (JWL-1440VS)
 
-Price $1,779.00, 4.5 stars from 38 Amazon reviews, score 85.
+Price $1,940.00, 4.5 stars from 38 Amazon reviews, score 85.
 
 A full-size floor-capacity lathe with a 40-inch bed, a sliding headstock that pivots to seven positions for outboard bowl turning, and variable speed.
 
@@ -337,6 +337,7 @@ Turning tools (a spindle gouge, bowl gouge, skew and parting tool), a face shiel
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the JET JWL-1440VS rose from $1,779 to $1,940.
 - 2026-12-13: Prices re-checked on 11 of 11 listings. Biggest price moves: the JET JWL-1640EVS rose from $2,999 to $3,519.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR MCS1000 rose from $217.88 to $242.90.

@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-13",
-  "lead": "Our top pick is the SEESII X1 at $89.99, rated 4.3 stars from 64 Amazon reviews (prices checked Dec 13, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the SEESII X1 at $89.99, rated 4.3 stars from 64 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -85,7 +85,7 @@
    "name": "DEWALT 20V Max XR Cordless Router, Brushless, Tool Only (DCW600B)",
    "brand": "DEWALT",
    "model": "DCW600B",
-   "price": 114.75,
+   "price": 114.98,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 10888,
@@ -127,7 +127,7 @@
    "name": "CRAFTSMAN V20 Cordless Router, Variable Speed, Fixed Base, Bare Tool (CMCW400B)",
    "brand": "CRAFTSMAN",
    "model": "CMCW400B",
-   "price": 94.41,
+   "price": 80.45,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 440,
@@ -253,7 +253,7 @@
    "name": "RYOBI ONE+ 18V Cordless Compact Fixed Base Router, Tool Only (PCL424B)",
    "brand": "RYOBI",
    "model": "PCL424B",
-   "price": 64.5,
+   "price": 59.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 646,
@@ -551,6 +551,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-14",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the CRAFTSMAN CMCW400B dropped from $94.41 to $80.45; the RYOBI PCL424B dropped from $64.50 to $59."
+  },
   {
    "date": "2026-12-12",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Milwaukee 2723-20 rose from $179 to $199."

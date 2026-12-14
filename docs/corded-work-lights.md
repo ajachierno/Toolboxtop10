@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-work-lights.csv
 
 ## Quick answer
 
-Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.3 stars from 199 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.3 stars from 199 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Szwbee 4-head tripod](https://www.amazon.com/dp/B0FCF85D97?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.3 stars (199 reviews). A 4-head, 280 W IP66 tripod light with a remote that switches it on and off, dims it and changes color temperature from warm 3000K to daylight 6500K. The heads detach.
 - Best Budget: [Wufoty 2-head tripod](https://www.amazon.com/dp/B0D3HZP3B9?tag=toolboxtop10-20&linkCode=ll1), $49.98, 4.7 stars (496 reviews). Tied for the best rating here: a 2-head stand light with heads that rotate 360°.
@@ -24,14 +24,14 @@ A corded LED work light floods a room, garage or job site with daylight-white li
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Szwbee 4-head tripod](https://www.amazon.com/dp/B0FCF85D97?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 199 | 94 | Best Overall |
 | 2 | [Zetunlo 3-head tripod](https://www.amazon.com/dp/B0CYWSWZ71?tag=toolboxtop10-20&linkCode=ll1) | $59.52 | 4.5 | 1003 | 92 |  |
-| 3 | [LUTEC 15000 lm tripod](https://www.amazon.com/dp/B0881GX5KM?tag=toolboxtop10-20&linkCode=ll1) | $107.99 | 4.6 | 1001 | 92 |  |
+| 3 | [LUTEC 15000 lm tripod](https://www.amazon.com/dp/B0881GX5KM?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.6 | 1001 | 92 |  |
 | 4 | [GUWELL 3-head tripod](https://www.amazon.com/dp/B0C6DCVDND?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 713 | 86 |  |
 | 5 | [Jefedana 3-head tripod](https://www.amazon.com/dp/B0DNQDQ5RK?tag=toolboxtop10-20&linkCode=ll1) | $56.69 | 4.5 | 375 | 86 |  |
 | 6 | [NS 150W high bay](https://www.amazon.com/dp/B07VL22CZX?tag=toolboxtop10-20&linkCode=ll1) | $107.99 | 4.6 | 78 | 82 |  |
 | 7 | [Wufoty 2-head tripod](https://www.amazon.com/dp/B0D3HZP3B9?tag=toolboxtop10-20&linkCode=ll1) | $49.98 | 4.7 | 496 | 81 | Best Budget |
 | 8 | [SOARFLY 3-head tripod](https://www.amazon.com/dp/B0DHZVRHBV?tag=toolboxtop10-20&linkCode=ll1) | $49.97 | 4.5 | 434 | 80 |  |
 | 9 | [JDZKOMKE 3-head tripod](https://www.amazon.com/dp/B0D3HW56DF?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.6 | 220 | 80 |  |
-| 10 | [JC-LGL 100W temporary](https://www.amazon.com/dp/B07FB8ZBGC?tag=toolboxtop10-20&linkCode=ll1) | $77.99 | 4.5 | 112 | 78 |  |
+| 10 | [JC-LGL 100W temporary](https://www.amazon.com/dp/B07FB8ZBGC?tag=toolboxtop10-20&linkCode=ll1) | $87.99 | 4.5 | 112 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/corded-work-lights.html#B0CYWSWZ71
 
 LUTEC 5000K 15000 LM 105 W LED Work Light with Telescoping Tripod
 
-Price $107.99, 4.6 stars from 1001 Amazon reviews, score 92. 500+/mo.
+Price $99.99, 4.6 stars from 1001 Amazon reviews, score 92. 500+/mo.
 
 The most-reviewed light here with believable numbers: 15,000 lumens from 105 W, ETL-listed for wet locations, a die-cast aluminum housing and a telescoping tripod to 5 ft 6 in.
 
@@ -105,7 +105,7 @@ Pros:
 
 Cons:
 
-- $107.99
+- $99.99
 - Not dimmable
 
 Specs: lumens: 15,000; watts: 105 W; style: 2-head tripod, to 5 ft 6 in; rating: ETL wet location; extras: 8-ft cord, heads rotate 330°
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/corded-work-lights.html#B0D3HW56DF
 
 JC-LGL LED Temporary Work Light 100W 12000LM 5000K LED Construction Light
 
-Price $77.99, 4.5 stars from 112 Amazon reviews, score 78. 100+/mo.
+Price $87.99, 4.5 stars from 112 Amazon reviews, score 78. 100+/mo.
 
 A caged hanging construction light that replaces a 450 W metal halide: 12,000 lumens from 100 W, a stainless hook and cage, surge protection and a 5-year warranty.
 
@@ -335,6 +335,7 @@ Far less than halogen, which is why they replaced them. Aluminum housings still 
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 6 of 11 listings. Biggest price moves: the JC-LGL 100W temporary rose from $77.99 to $87.99.
 - 2026-12-13: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 6 of 11 listings. Biggest price moves: the Wufoty 2-head tripod dropped from $61.98 to $49.98; the Jefedana 3-head tripod dropped from $62.99 to $56.69.
 - 2026-12-04: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Szwbee 4-head tripod rose from $59.49 to $69.99; the SOARFLY 3-head tripod dropped from $59.99 to $49.97; the Zetunlo 3-head tripod dropped from $64.99 to $59.52.

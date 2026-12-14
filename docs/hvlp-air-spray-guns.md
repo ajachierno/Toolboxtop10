@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hvlp-air-spray-guns.csv
 
 ## Quick answer
 
-Our top pick is the AEROPRO R500/A610 at $74.99, rated 4.5 stars from 1,222 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the AEROPRO R500/A610 at $74.99, rated 4.5 stars from 1,222 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [AEROPRO R500/A610](https://www.amazon.com/dp/B0BMNWDL3X?tag=toolboxtop10-20&linkCode=ll1), $74.99, 4.5 stars (1,222 reviews). An LVLP gun that runs on 3.0 to 3.9 CFM, so it works on smaller compressors, with three nozzles for basecoat, primer and high-build coatings, rated 4.5 stars.
 - Best Budget: [Hotorda H-2000/H-827](https://www.amazon.com/dp/B08JGGDLYN?tag=toolboxtop10-20&linkCode=ll1), $34.30, 4.4 stars (1,259 reviews). A full-size 1.4 mm gun and a small 0.8 mm touch-up gun with a locking regulator, for about $35.
@@ -32,7 +32,7 @@ A gravity-feed spray gun atomizes paint finely for a smooth finish on cars, cabi
 | 7 | [BANG4BUCK HVLP gravity](https://www.amazon.com/dp/B07YS54VBD?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.3 | 1734 | 80 |  |
 | 8 | [KCNKCN H827](https://www.amazon.com/dp/B0GVSSFZKC?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.0 | 33 | 80 |  |
 | 9 | [Zeinlenx 827-4 nozzle](https://www.amazon.com/dp/B0CPL2QX9L?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.3 | 180 | 79 |  |
-| 10 | [NEIKO 31216A](https://www.amazon.com/dp/B000UVHM3W?tag=toolboxtop10-20&linkCode=ll1) | $37.39 | 4.2 | 877 | 73 |  |
+| 10 | [NEIKO 31216A](https://www.amazon.com/dp/B000UVHM3W?tag=toolboxtop10-20&linkCode=ll1) | $37.38 | 4.2 | 877 | 73 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/hvlp-air-spray-guns.html#B0CPL2QX9L
 
 NEIKO 31216A HVLP Gravity Feed Air Spray Gun, 2.0 mm, 600 cc
 
-Price $37.39, 4.2 stars from 877 Amazon reviews, score 73.
+Price $37.38, 4.2 stars from 877 Amazon reviews, score 73.
 
 A simple all-steel HVLP gun with a 2.0 mm nozzle for primer, clearcoat and household projects.
 

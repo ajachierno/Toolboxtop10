@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mig-welders.csv
 
 ## Quick answer
 
-Our top pick is the ARCCAPTAIN MIG250 at $499.97, rated 4.7 stars from 203 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the ARCCAPTAIN MIG250 at $499.97, rated 4.7 stars from 203 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [ARCCAPTAIN MIG250](https://www.amazon.com/dp/B0DKHCFZXV?tag=toolboxtop10-20&linkCode=ll1), $499.97, 4.7 stars (203 reviews). The most powerful welder here: 250 amps on 220V, six processes including spool-gun aluminum, and pre/post-flow gas control. It's tied for the best rating here at 4.7 stars.
 - Best Budget: [BESTMIG FLUX-135](https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.6 stars (477 reviews). A beginner flux-core welder that ships with a helmet and gloves, so you can start welding with one purchase.
@@ -31,7 +31,7 @@ A MIG welder feeds wire through a gun to join steel quickly, the easiest kind of
 | 7 | [BESTMIG FLUX-135](https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 477 | 80 | Best Budget |
 | 8 | [YESWELDER FLUX-135PRO](https://www.amazon.com/dp/B08CBBHFX5?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.4 | 3122 | 79 |  |
 | 9 | [Lincoln Electric K5255-1](https://www.amazon.com/dp/B0BTV38YKM?tag=toolboxtop10-20&linkCode=ll1) | $328.00 | 4.6 | 595 | 76 |  |
-| 10 | [FEMEROL MIG 130A](https://www.amazon.com/dp/B0D2226R5Q?tag=toolboxtop10-20&linkCode=ll1) | $59.49 | 4.0 | 17 | 59 |  |
+| 10 | [FEMEROL MIG 130A](https://www.amazon.com/dp/B0D2226R5Q?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.0 | 17 | 59 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -272,7 +272,7 @@ Review: https://toolboxtop10.com/mig-welders.html#B0BTV38YKM
 
 FEMEROL 130A Gasless Flux Core MIG/Stick Welder, 110V, Synergic IGBT Inverter
 
-Price $59.49, 4.0 stars from 17 Amazon reviews, score 59. 50+/mo.
+Price $59.99, 4.0 stars from 17 Amazon reviews, score 59. 50+/mo.
 
 The cheapest welder here: a 130-amp flux-core and stick inverter with synergic control for small repairs.
 

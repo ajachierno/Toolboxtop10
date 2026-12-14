@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-impact-drivers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,857 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,857 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [DEWALT DCF787D1](https://www.amazon.com/dp/B0BV17VLYG?tag=toolboxtop10-20&linkCode=ll1), $98.99, 4.8 stars (1,857 reviews). The one to buy if you're starting fresh. Brushless DEWALT power, 4.8 stars, and it comes with a battery and charger so you can work the day it arrives.
 - Best Budget: [AVID POWER Impact Kit](https://www.amazon.com/dp/B0FQNW74FL?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.4 stars (1,890 reviews). The value champ. A brushless, two-speed impact driver with the highest torque rating of the budget kits, a battery, charger, and sockets — all for around $40.

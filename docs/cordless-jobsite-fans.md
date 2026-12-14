@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-jobsite-fans.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCE512B at $107, rated 4.8 stars from 8,538 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the DEWALT DCE512B at $105.69, rated 4.8 stars from 8,538 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [DEWALT DCE512B](https://www.amazon.com/dp/B0989YML7R?tag=toolboxtop10-20&linkCode=ll1), $107.00, 4.8 stars (8,538 reviews). The best-selling and most-reviewed jobsite fan here: up to 650 CFM, a variable speed dial, IP54 dust and water resistance and up to 4.5 hours on a battery, rated 4.8 stars.
+- Best Overall: [DEWALT DCE512B](https://www.amazon.com/dp/B0989YML7R?tag=toolboxtop10-20&linkCode=ll1), $105.69, 4.8 stars (8,538 reviews). The best-selling and most-reviewed jobsite fan here: up to 650 CFM, a variable speed dial, IP54 dust and water resistance and up to 4.5 hours on a battery, rated 4.8 stars.
 - Best Budget: [CRAFTSMAN CMCE010B](https://www.amazon.com/dp/B0BCHBRPZR?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.7 stars (626 reviews). A small collapsible personal fan with variable speed up to 200 CFM, for about $25.
-- Money No Object: [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1), $154.29, 4.8 stars (174 reviews). Milwaukee's brushless M18 fan that locks into PACKOUT storage, rated 4.8 stars. The listing gives almost no specs.
+- Money No Object: [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1), $163.36, 4.8 stars (174 reviews). Milwaukee's brushless M18 fan that locks into PACKOUT storage, rated 4.8 stars. The listing gives almost no specs.
 - Skip: T-SUNiceM TS-F6410. A 12-inch DEWALT-battery fan that claims more airflow than DEWALT's and FLEX's own jobsite fans.
 
 A cordless jobsite fan runs on the same batteries as your tools, so you can cool an attic, garage or job without an outlet. We ranked 10 best-sellers from DEWALT, FLEX, Klein Tools, CRAFTSMAN, Milwaukee, RYOBI and value brands on rating, review volume and features (600 CFM or more, speed control, AC power and a weather rating).
@@ -23,7 +23,7 @@ A cordless jobsite fan runs on the same batteries as your tools, so you can cool
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCE512B](https://www.amazon.com/dp/B0989YML7R?tag=toolboxtop10-20&linkCode=ll1) | $107.00 | 4.8 | 8538 | 93 | Best Overall |
+| 1 | [DEWALT DCE512B](https://www.amazon.com/dp/B0989YML7R?tag=toolboxtop10-20&linkCode=ll1) | $105.69 | 4.8 | 8538 | 93 | Best Overall |
 | 2 | [Paxwrenx DDTI-F12-003](https://www.amazon.com/dp/B0H14XSGSL?tag=toolboxtop10-20&linkCode=ll1) | $59.79 | 4.6 | 101 | 92 |  |
 | 3 | [CRAFTSMAN CMCE001B](https://www.amazon.com/dp/B07Y46YNMG?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 1610 | 86 |  |
 | 4 | [CRAFTSMAN CMCE010B](https://www.amazon.com/dp/B0BCHBRPZR?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.7 | 626 | 82 | Best Budget |
@@ -31,7 +31,7 @@ A cordless jobsite fan runs on the same batteries as your tools, so you can cool
 | 6 | [Ecarke SKU067800008-US-FBA-5](https://www.amazon.com/dp/B0GHF5LL2R?tag=toolboxtop10-20&linkCode=ll1) | $32.48 | 4.4 | 628 | 80 |  |
 | 7 | [FLEX FX5471-Z](https://www.amazon.com/dp/B0CT17X4BF?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.9 | 93 | 80 |  |
 | 8 | [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1) | $32.00 | 4.7 | 1219 | 77 |  |
-| 9 | [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1) | $154.29 | 4.8 | 174 | 77 | Money No Object |
+| 9 | [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1) | $163.36 | 4.8 | 174 | 77 | Money No Object |
 | 10 | [Klein Tools PJSFM1](https://www.amazon.com/dp/B088CGFY1S?tag=toolboxtop10-20&linkCode=ll1) | $59.97 | 4.5 | 963 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX Cordless Jobsite Fan, 650 CFM, Variable Speed, Tool Only (DCE512B)
 
-Price $107.00, 4.8 stars from 8538 Amazon reviews, score 93. 1K+/mo.
+Price $105.69, 4.8 stars from 8538 Amazon reviews, score 93. 1K+/mo.
 
 The best-selling and most-reviewed jobsite fan here: up to 650 CFM, a variable speed dial, IP54 dust and water resistance and up to 4.5 hours on a battery, rated 4.8 stars.
 
@@ -245,7 +245,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B09QQLTMHM
 
 Milwaukee M18 Brushless PACKOUT Fan, Tool Only (0818-20)
 
-Price $154.29, 4.8 stars from 174 Amazon reviews, score 77. 400+/mo.
+Price $163.36, 4.8 stars from 174 Amazon reviews, score 77. 400+/mo.
 
 Milwaukee's brushless M18 fan that locks into PACKOUT storage, rated 4.8 stars. The listing gives almost no specs.
 

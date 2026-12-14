@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-13",
-  "lead": "Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 412 Amazon reviews (prices checked Dec 13, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 412 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -56,7 +56,7 @@
     "label": "Money No Object",
     "asin": "B09SKFVSMZ",
     "name": "Dremel 8240-5",
-    "price": 79.0,
+    "price": 77.0,
     "rating": 4.5,
     "reviews_count": 2455,
     "reason": "A real Dremel without the cord: 5,000 to 35,000 rpm on a 12V 2Ah battery, a wrench-free EZ Twist nose cap, a battery gauge and full compatibility with Dremel accessories and attachments.",
@@ -127,7 +127,7 @@
    "name": "WORKPRO 12V Cordless Rotary Tool Kit for DIY Crafts (W123015)",
    "brand": "WORKPRO",
    "model": "W123015",
-   "price": 49.99,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 2911,
@@ -168,7 +168,7 @@
    "name": "Dremel 8240-5 12V Cordless Rotary Tool Kit with Tool Fabric Carry Bag",
    "brand": "Dremel",
    "model": "8240-5",
-   "price": 79.0,
+   "price": 77.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2455,
@@ -417,7 +417,7 @@
    "name": "Dremel Lite 7760-N/10 4V Cordless Rotary Tool Kit with Variable Speed",
    "brand": "Dremel",
    "model": "7760-N/10",
-   "price": 64.97,
+   "price": 62.97,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 10932,
@@ -540,6 +540,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-14",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W123015 dropped from $49.99 to $39.99."
+  },
   {
    "date": "2026-12-13",
    "note": "Full audit. All 10 picks kept and still best-sellers. Prices, ratings and review counts re-checked."

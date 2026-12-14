@@ -30,14 +30,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-13",
-  "lead": "Our top pick is the DEWALT DCD777D1 at $99, rated 4.8 stars from 2,538 Amazon reviews (prices checked Dec 13, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the DEWALT DCD777D1 at $89, rated 4.8 stars from 2,538 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0C3TGRLLM",
     "name": "DEWALT DCD777D1",
-    "price": 99.0,
+    "price": 89.0,
     "rating": 4.8,
     "reviews_count": 2538,
     "reason": "The upgrade pick. Brushless motor, LED, and a bigger 2.0Ah battery on the same DEWALT platform — worth it if you want longer runtime and tool life.",
@@ -75,7 +75,7 @@
    "name": "DEWALT DCD777D1 20V MAX Brushless Drill/Driver",
    "brand": "DEWALT",
    "model": "DCD777D1",
-   "price": 99.0,
+   "price": 89.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2538,
@@ -91,7 +91,7 @@
    ],
    "cons": [
     "One battery in the box, where the DCD771 ships with two",
-    "The price moves a lot ($138 to $99 between our last two checks), so check it before you buy",
+    "The price moves ($99 at every check from early November to Dec 13, $89 now), so check it before you buy",
     "Only ~2,400 reviews vs the DCD771's 49K",
     "Heavier than a compact 12V drill"
    ],
@@ -494,7 +494,7 @@
    "name": "DEKOPRO 20V Cordless Drill Set",
    "brand": "DEKOPRO",
    "model": "20V",
-   "price": 31.99,
+   "price": 32.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 8098,
@@ -582,6 +582,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-14",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCD777D1 dropped from $99 to $89."
+  },
   {
    "date": "2026-12-05",
    "note": "Replaced the BLACK+DECKER BLD782D1, which has dropped out of Amazon's cordless drill best-sellers, with the CRAFTSMAN CMCD700C1 kit ($59). The other picks are still best-sellers; prices and ratings re-checked."

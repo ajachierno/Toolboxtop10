@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-13",
-  "lead": "Our top pick is the DEWALT DCC020IB at $125.62, rated 4.6 stars from 18,894 Amazon reviews (prices checked Dec 13, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the DEWALT DCC020IB at $124.96, rated 4.6 stars from 18,894 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B07H39S9JQ",
     "name": "DEWALT DCC020IB",
-    "price": 125.62,
+    "price": 124.96,
     "rating": 4.6,
     "reviews_count": 18894,
     "reason": "Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.",
@@ -74,7 +74,7 @@
    "name": "DEWALT 20V MAX Tire Inflator Portable Air Compressor, Auto Shut Off, LED Light, Tool Only (DCC020IB)",
    "brand": "DEWALT",
    "model": "DCC020IB",
-   "price": 125.62,
+   "price": 124.96,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 18894,
@@ -90,7 +90,7 @@
    ],
    "cons": [
     "6.4 lbs",
-    "$125.62 bare tool"
+    "$124.96 bare tool"
    ],
    "specs": {
     "power": "DEWALT 20V MAX, 12V car plug or 110V wall",
@@ -279,7 +279,7 @@
    "name": "AstroAI H2 Pro Cordless Tire Inflator Portable Air Compressor, 12VDC and Battery",
    "brand": "AstroAI",
    "model": "AIRUN H2 Pro",
-   "price": 62.99,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 3741,
@@ -524,6 +524,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-14",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AstroAI AIRUN H2 Pro dropped from $62.99 to $39.99."
+  },
   {
    "date": "2026-12-12",
    "note": "Replaced the Milwaukee 2475-20, which has dropped out of Amazon's top inflator results, with the KeenPower KPYC218 ($49.98). The Ziweo PL01 we warned against is no longer sold; the OlarHike TIC3V401 takes its place on the avoid list because its listing claims 160 psi but limits it to 51 PSI tires. Other prices and ratings re-checked."

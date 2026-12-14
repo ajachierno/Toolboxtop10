@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,229 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,229 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Greenworks 20312](https://www.amazon.com/dp/B00DRBBRU6?tag=toolboxtop10-20&linkCode=ll1), $179.99, 4.4 stars (6,229 reviews). The most-reviewed saw here with its own review count (6,229): a 16-inch brushless Greenworks with a 4.0Ah battery and automatic oiler.
 - Best Budget: [SEESII M12 Studio](https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1), $84.54, 4.5 stars (17,705 reviews). A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 17,705 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.
@@ -24,7 +24,7 @@ A cordless chainsaw starts with a trigger, needs no gas or pull cord, and is qui
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Greenworks 20312](https://www.amazon.com/dp/B00DRBBRU6?tag=toolboxtop10-20&linkCode=ll1) | $179.99 | 4.4 | 6229 | 92 | Best Overall |
-| 2 | [EGO CS1611](https://www.amazon.com/dp/B09X26ZHPV?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.6 | 686 | 92 |  |
+| 2 | [EGO CS1611](https://www.amazon.com/dp/B09X26ZHPV?tag=toolboxtop10-20&linkCode=ll1) | $254.00 | 4.6 | 686 | 92 |  |
 | 3 | [Husqvarna Power Axe 350i](https://www.amazon.com/dp/B0CFBJPPQ5?tag=toolboxtop10-20&linkCode=ll1) | $479.00 | 4.3 | 418 | 91 | Money No Object |
 | 4 | [SEESII M16 Ace](https://www.amazon.com/dp/B0H9S39MHZ?tag=toolboxtop10-20&linkCode=ll1) | $159.87 | 4.5 | 1567 | 90 |  |
 | 5 | [EGO CS1613](https://www.amazon.com/dp/B09SBX1MW6?tag=toolboxtop10-20&linkCode=ll1) | $329.99 | 4.6 | 1014 | 90 |  |
@@ -32,7 +32,7 @@ A cordless chainsaw starts with a trigger, needs no gas or pull cord, and is qui
 | 7 | [SEESII M12 Studio](https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1) | $84.54 | 4.5 | 17705 | 84 | Best Budget |
 | 8 | [BLACK+DECKER LCS1020B](https://www.amazon.com/dp/B00SSLE0QS?tag=toolboxtop10-20&linkCode=ll1) | $74.79 | 4.5 | 2842 | 82 |  |
 | 9 | [WORX WG322](https://www.amazon.com/dp/B075MYLPQS?tag=toolboxtop10-20&linkCode=ll1) | $111.99 | 4.4 | 3932 | 78 |  |
-| 10 | [DEWALT DCCS621B](https://www.amazon.com/dp/B0DVJ3F6J5?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.4 | 566 | 75 |  |
+| 10 | [DEWALT DCCS621B](https://www.amazon.com/dp/B0DVJ3F6J5?tag=toolboxtop10-20&linkCode=ll1) | $166.99 | 4.4 | 566 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-chainsaws.html#B00DRBBRU6
 
 EGO POWER+ 16" Cordless Chainsaw with 56V 2.5Ah Battery and Charger (CS1611)
 
-Price $279.00, 4.6 stars from 686 Amazon reviews, score 92. 300+/mo.
+Price $254.00, 4.6 stars from 686 Amazon reviews, score 92. 300+/mo.
 
 A 16-inch EGO that the maker rates as equal to a 40cc gas saw, with tool-free chain tensioning, automatic oiling and up to 130 cuts on a 4x4 per charge.
 
@@ -269,7 +269,7 @@ Review: https://toolboxtop10.com/cordless-chainsaws.html#B075MYLPQS
 
 DEWALT 20V MAX 12 in. Cordless Chainsaw, Tool Only (DCCS621B)
 
-Price $159.99, 4.4 stars from 566 Amazon reviews, score 75. 1K+/mo.
+Price $166.99, 4.4 stars from 566 Amazon reviews, score 75. 1K+/mo.
 
 DEWALT's 12-inch 20V chainsaw, the best seller among the brand-name saws here. The listing is a single line, so check DEWALT's site for specs.
 
@@ -331,6 +331,7 @@ Eye and ear protection, cut-resistant chaps, gloves and boots. Never cut above s
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO CS1611 dropped from $279 to $254.
 - 2026-12-04: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO CS1613 rose from $269 to $345.06; the Greenworks 20312 rose from $159.99 to $179.99; the DEWALT DCCS621B dropped from $171.99 to $157.97.
 - 2026-11-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCCS621B rose from $161.18 to $180; the EGO CS1611 rose from $249.99 to $279.

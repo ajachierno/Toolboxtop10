@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/hot-glue-guns.csv
 
 ## Quick answer
 
-Our top pick is the ROMECH 60/100W at $26.99, rated 4.8 stars from 4,946 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the ROMECH 60/100W at $26.99, rated 4.8 stars from 4,946 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [ROMECH 60/100W](https://www.amazon.com/dp/B09MRNT9WY?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.8 stars (4,946 reviews). The highest-rated glue gun here: a full-size 60/100 W dual-temp gun with a no-drip copper nozzle, 21 high-viscosity sticks and a carrying case.
-- Best Budget: [SHJADE LFT-A601](https://www.amazon.com/dp/B0DSK5PHZ7?tag=toolboxtop10-20&linkCode=ll1), $12.99, 4.6 stars (6,513 reviews). A $10 mini gun and 30 sticks that sells over 10,000 a month, with a fold-up stand and a 1-3 minute warm-up.
+- Best Budget: [SHJADE LFT-A601](https://www.amazon.com/dp/B0DSK5PHZ7?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (6,513 reviews). A $10 mini gun and 30 sticks that sells over 10,000 a month, with a fold-up stand and a 1-3 minute warm-up.
 - Money No Object: [AdTech Pro200 (0189)](https://www.amazon.com/dp/B002KVB0EM?tag=toolboxtop10-20&linkCode=ll1), $44.97, 4.5 stars (1,230 reviews). A professional high-output gun with a 200 W PTC heater at 410°F and a light-pull trigger, for carpentry, remodeling and long production runs.
 - Skip: Assark HL-E 20W. A mini gun sold on a wattage its own model number contradicts. The SHJADE is a dollar cheaper, rated higher and honest about being 20 W.
 
@@ -30,7 +30,7 @@ A hot glue gun bonds wood, fabric, foam, plastic and paper in under a minute. We
 | 5 | [BOSWELL 150W](https://www.amazon.com/dp/B07PGDLHBQ?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 3167 | 86 |  |
 | 6 | [Surebonder Cordless 60W](https://www.amazon.com/dp/B001AH5EXK?tag=toolboxtop10-20&linkCode=ll1) | $15.75 | 4.4 | 15126 | 84 |  |
 | 7 | [Tilswall W106s](https://www.amazon.com/dp/B0FXQZLVMC?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.2 | 2119 | 82 |  |
-| 8 | [SHJADE LFT-A601](https://www.amazon.com/dp/B0DSK5PHZ7?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.6 | 6513 | 81 | Best Budget |
+| 8 | [SHJADE LFT-A601](https://www.amazon.com/dp/B0DSK5PHZ7?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 6513 | 81 | Best Budget |
 | 9 | [Krightlink 21](https://www.amazon.com/dp/B0BC878ZRG?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.6 | 5062 | 81 |  |
 | 10 | [AdTech Pro200 (0189)](https://www.amazon.com/dp/B002KVB0EM?tag=toolboxtop10-20&linkCode=ll1) | $44.97 | 4.5 | 1230 | 80 | Money No Object |
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/hot-glue-guns.html#B0FXQZLVMC
 
 SHJADE Hot Glue Gun with 30 Glue Sticks, 20W Mini Hot Melt Gun Kit
 
-Price $12.99, 4.6 stars from 6513 Amazon reviews, score 81. 20K+/mo.
+Price $9.99, 4.6 stars from 6513 Amazon reviews, score 81. 20K+/mo.
 
 A $10 mini gun and 30 sticks that sells over 10,000 a month, with a fold-up stand and a 1-3 minute warm-up.
 
@@ -230,7 +230,7 @@ Best for: Kids' crafts and a cheap backup gun.
 
 Pros:
 
-- $12.99 with 30 sticks
+- $9.99 with 30 sticks
 - 10,000+ sold last month
 - Fold-up stand
 
@@ -336,6 +336,7 @@ Use the stand, keep fingers clear of the nozzle, and try low temperature for del
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the SHJADE LFT-A601 dropped from $12.99 to $9.99.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the Krightlink 21 rose from $8.53 to $12.99; the MAXDONE NL-237US dropped from $27.99 to $22.99.
 - 2026-12-05: Prices re-checked on 11 of 11 listings. Biggest price moves: the MAXDONE NL-237US rose from $22.99 to $27.99.

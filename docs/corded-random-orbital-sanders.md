@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-random-orbital-sanders.csv
 
 ## Quick answer
 
-Our top pick is the Bosch ROS20VSC at $69, rated 4.6 stars from 5,053 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Bosch ROS20VSC at $69, rated 4.6 stars from 5,053 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Bosch ROS20VSC](https://www.amazon.com/dp/B00BD5G9VA?tag=toolboxtop10-20&linkCode=ll1), $69.00, 4.6 stars (5,053 reviews). The most feature-complete sander here. Variable speed, a pad-dampening system that fights swirl marks on lift-off, and a twist-off dust canister with a microfilter that traps particles down to half a micron. Comes with the canister, a vacuum adapter, and a carrying bag, so it does everything out of the box.
 - Best Budget: [SKIL SR211601](https://www.amazon.com/dp/B07FKBDNNQ?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.5 stars (7,874 reviews). The value pick, and the best-selling random orbital sander on Amazon at 5,000+ a month. Under $40 gets you variable speed and a clear cyclonic dust box that snaps off to empty, plus three sanding sheets to start. A lot of tool for the money, and the reason it's the category's #1 seller.
@@ -31,7 +31,7 @@ A random orbital sander spins and orbits its pad at the same time, so it smooths
 | 6 | [DEKOPRO DKOS30A125Y](https://www.amazon.com/dp/B0D9VTX51B?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 3571 | 86 |  |
 | 7 | [HYCHIKA OS300W](https://www.amazon.com/dp/B098L66VWW?tag=toolboxtop10-20&linkCode=ll1) | $29.15 | 4.5 | 1958 | 86 |  |
 | 8 | [Makita BO5041](https://www.amazon.com/dp/B0076I69H2?tag=toolboxtop10-20&linkCode=ll1) | $84.99 | 4.7 | 1819 | 83 | Money No Object |
-| 9 | [CRAFTSMAN CMEW231](https://www.amazon.com/dp/B07KHJT6P8?tag=toolboxtop10-20&linkCode=ll1) | $69.00 | 4.7 | 1704 | 82 |  |
+| 9 | [CRAFTSMAN CMEW231](https://www.amazon.com/dp/B07KHJT6P8?tag=toolboxtop10-20&linkCode=ll1) | $68.39 | 4.7 | 1704 | 82 |  |
 | 10 | [BLACK+DECKER BDERO100](https://www.amazon.com/dp/B00MLSS1SW?tag=toolboxtop10-20&linkCode=ll1) | $52.98 | 4.6 | 15655 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -249,9 +249,9 @@ Review: https://toolboxtop10.com/corded-random-orbital-sanders.html#B0076I69H2
 
 CRAFTSMAN Orbital Sander, 5 inch, 12,000 OPM, 3 Amp, Corded (CMEW231)
 
-Price $69.00, 4.7 stars from 1704 Amazon reviews, score 82. 100+/mo.
+Price $68.39, 4.7 stars from 1704 Amazon reviews, score 82. 100+/mo.
 
-A solid 3-amp CRAFTSMAN with an on-board dust bag plus a port for a 1-3/4" vacuum hose, backed by a 3-year warranty. Single speed keeps it simple, and at $69 it slots between the budget kits and the $99 DEWALT DWE6423.
+A solid 3-amp CRAFTSMAN with an on-board dust bag plus a port for a 1-3/4" vacuum hose, backed by a 3-year warranty. Single speed keeps it simple, and at $68.39 it slots between the budget kits and the $99 DEWALT DWE6423.
 
 Best for: A simple 3-amp sander with a vac port and a 3-year warranty.
 

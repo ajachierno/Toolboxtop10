@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bar-clamps.csv
 
 ## Quick answer
 
-Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 491 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 491 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1), $165.98, 4.7 stars (491 reviews). A four-clamp parallel set with 3.5-inch wide padded jaws that spread pressure evenly, a passive lock that holds the jaw while you tighten, and reversible jaws for spreading.
 - Best Budget: [WORKPRO W001413AR](https://www.amazon.com/dp/B0875RW1Y6?tag=toolboxtop10-20&linkCode=ll1), $21.99, 4.7 stars (5,875 reviews). Two 12-inch trigger clamps that convert to spreaders with a red button, with nylon bodies on hardened steel bars and non-marring pads.
@@ -24,7 +24,7 @@ Clamps are the tool you never have enough of. We ranked 10 best-selling bar clam
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1) | $165.98 | 4.7 | 491 | 97 | Best Overall |
 | 2 | [JORGENSEN 99036AC](https://www.amazon.com/dp/B0DPLXQGDZ?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 382 | 96 |  |
-| 3 | [Jorgensen 93724A](https://www.amazon.com/dp/B07KB1PYH5?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.7 | 1159 | 88 |  |
+| 3 | [Jorgensen 93724A](https://www.amazon.com/dp/B07KB1PYH5?tag=toolboxtop10-20&linkCode=ll1) | $33.59 | 4.7 | 1159 | 88 |  |
 | 4 | [Jorgensen 93424A](https://www.amazon.com/dp/B07K9ZV8MZ?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.8 | 2726 | 87 |  |
 | 5 | [VEVOR 36 in F clamp 8-pack](https://www.amazon.com/dp/B0H5DWCXXW?tag=toolboxtop10-20&linkCode=ll1) | $65.90 | 4.6 | 1318 | 87 |  |
 | 6 | [JORGENSEN 370612KITAM](https://www.amazon.com/dp/B07W61GJ87?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.8 | 1148 | 84 |  |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B0DPLXQGDZ
 
 Jorgensen 24" Medium-Duty Steel Bar Clamp Set, 600 lbs Load Limit, 2-Pack (93724A)
 
-Price $37.99, 4.7 stars from 1159 Amazon reviews, score 88. 400+/mo.
+Price $33.59, 4.7 stars from 1159 Amazon reviews, score 88. 400+/mo.
 
 Two 24-inch steel bar clamps with 600 lbs of capacity, a 2-1/2-inch reach and a zinc-plated high-carbon bar, for about $20 each.
 
@@ -335,6 +335,7 @@ Steel jaws can dent softwood and stain wood with glue. Use the built-in pads, or
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the Jorgensen 93724A dropped from $37.99 to $33.59.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W001413AR rose from $18.69 to $21.99.
 - 2026-12-03: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR 36 in F clamp 8-pack rose from $60.25 to $65.90.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rolling-tool-chests.csv
 
 ## Quick answer
 
-Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,594 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,594 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1), $118.99, 4.6 stars (1,594 reviews). The budget answer to PACKOUT. A rolling cart, toolbox, and clear-lid parts organizer that latch together, for under $90.
 - Money No Object: [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1), $799.99, 4.2 stars (59 reviews). The whole garage in one unit. A 62 in workbench with a wood top, seven drawers, two locking doors, and a built-in power strip — the money-no-object shop centerpiece.
@@ -29,7 +29,7 @@ We pulled the best-selling rolling tool chests and cabinets on Amazon, then scor
 | 5 | [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1) | $799.99 | 4.2 | 59 | 82 | Money No Object |
 | 6 | [LARBANKE 020507C](https://www.amazon.com/dp/B0H494TL8S?tag=toolboxtop10-20&linkCode=ll1) | $215.99 | 4.1 | 152 | 81 |  |
 | 7 | [Goplus 5-Drawer Tool Chest](https://www.amazon.com/dp/B0DLBKHXLS?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.0 | 2757 | 80 |  |
-| 8 | [VEVOR TBC112015](https://www.amazon.com/dp/B0FNP7X1P1?tag=toolboxtop10-20&linkCode=ll1) | $136.90 | 4.2 | 198 | 79 |  |
+| 8 | [VEVOR TBC112015](https://www.amazon.com/dp/B0FNP7X1P1?tag=toolboxtop10-20&linkCode=ll1) | $131.99 | 4.2 | 198 | 79 |  |
 | 9 | [Eltean YDGZT-01](https://www.amazon.com/dp/B0F93RF25S?tag=toolboxtop10-20&linkCode=ll1) | $279.99 | 4.0 | 105 | 76 |  |
 | 10 | [WEN GG532B](https://www.amazon.com/dp/B0DF37XDBB?tag=toolboxtop10-20&linkCode=ll1) | $660.14 | 4.4 | 43 | 76 |  |
 
@@ -235,7 +235,7 @@ Review: https://toolboxtop10.com/rolling-tool-chests.html#B0DLBKHXLS
 
 VEVOR 2-in-1 Rolling Tool Chest, 5 Drawers with Detachable Top Toolbox
 
-Price $136.90, 4.2 stars from 198 Amazon reviews, score 79. 300+/mo.
+Price $131.99, 4.2 stars from 198 Amazon reviews, score 79. 300+/mo.
 
 A close rival to the Goplus with a better rating. Same two-piece layout and a pegboard side panel, but the lock bar only keeps drawers shut in transit; there's no key.
 

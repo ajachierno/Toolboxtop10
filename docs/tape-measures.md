@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tape-measures.csv
 
 ## Quick answer
 
-Our top pick is the DURATECH 25 ft Magnetic at $13.99, rated 4.6 stars from 2,387 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the DURATECH 25 ft Magnetic at $13.99, rated 4.6 stars from 2,387 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [DURATECH 25 ft Magnetic](https://www.amazon.com/dp/B09F92S5VB?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.6 stars (2,387 reviews). The most feature-loaded tape for the money. A magnetic hook grabs steel studs and lets you measure solo, and the blade is printed on both edges with easy-read 1/8-inch fractions. A lot of tape for fourteen dollars.
 - Best Budget: [Mr. Pen 25 ft](https://www.amazon.com/dp/B09K4G8NX6?tag=toolboxtop10-20&linkCode=ll1), $7.99, 4.7 stars (3,801 reviews). The cheap everyday tape. A rubberized 25-footer with both imperial and metric markings and printed fractions, for about seven dollars. Nothing fancy, but it's accurate, reads easily, and it's a fraction of the price of a pro tape.
@@ -32,7 +32,7 @@ We pulled the best-selling retractable steel tape measures on Amazon — jobsite
 | 7 | [Milwaukee 48-22-0325](https://www.amazon.com/dp/B082L6Q7WV?tag=toolboxtop10-20&linkCode=ll1) | $26.50 | 4.6 | 1154 | 81 | Money No Object |
 | 8 | [CRAFTSMAN CMHT38225LW](https://www.amazon.com/dp/B0CP67QWLY?tag=toolboxtop10-20&linkCode=ll1) | $7.98 | 4.6 | 225 | 81 |  |
 | 9 | [Amazon Basics 16 ft](https://www.amazon.com/dp/B08KTV51W9?tag=toolboxtop10-20&linkCode=ll1) | $5.97 | 4.8 | 8714 | 78 |  |
-| 10 | [STANLEY 33-725](https://www.amazon.com/dp/B00002PV66?tag=toolboxtop10-20&linkCode=ll1) | $24.50 | 4.6 | 8722 | 76 |  |
+| 10 | [STANLEY 33-725](https://www.amazon.com/dp/B00002PV66?tag=toolboxtop10-20&linkCode=ll1) | $22.25 | 4.6 | 8722 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -288,7 +288,7 @@ Review: https://toolboxtop10.com/tape-measures.html#B08KTV51W9
 
 STANLEY FATMAX Tape Measure, 25-Foot (33-725)
 
-Price $24.50, 4.6 stars from 8722 Amazon reviews, score 76. 2K+/mo.
+Price $22.25, 4.6 stars from 8722 Amazon reviews, score 76. 2K+/mo.
 
 The classic FATMAX: a 1-1/4-inch blade with 11 feet of standout, Blade Armor coating on the first 3 inches and a rubber-covered ABS case, with a limited lifetime warranty.
 
@@ -355,6 +355,7 @@ It does. The first few inches of a tape take the most abuse — dragged across c
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the STANLEY 33-725 dropped from $24.50 to $22.25.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-11: Prices re-checked on 10 of 11 listings. Biggest price moves: the STANLEY 33-725 rose from $21.13 to $24.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the CRAFTSMAN CMHT37225S rose from $13.01 to $14.98.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/infrared-thermometers.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools IR10 at $114.99, rated 4.7 stars from 372 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Klein Tools IR10 at $114.99, rated 4.7 stars from 372 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Klein Tools IR10](https://www.amazon.com/dp/B07K1JB9TQ?tag=toolboxtop10-20&linkCode=ll1), $114.99, 4.7 stars (372 reviews). Klein's top model: 20:1 for small or distant targets, a range to 1200°F, and a K-type probe for measuring air, gas and liquid that IR can't read.
 - Best Budget: [TempPro TP-30](https://www.amazon.com/dp/B07VTPJXH9?tag=toolboxtop10-20&linkCode=ll1), $19.74, 4.6 stars (11,313 reviews). Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,313 reviews.
@@ -28,7 +28,7 @@ An infrared thermometer reads surface temperature instantly from a distance, for
 | 3 | [TempPro TP-30](https://www.amazon.com/dp/B07VTPJXH9?tag=toolboxtop10-20&linkCode=ll1) | $19.74 | 4.6 | 11313 | 96 | Best Budget |
 | 4 | [TempPro TP450](https://www.amazon.com/dp/B099WXX9DL?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 11313 | 96 |  |
 | 5 | [Klein Tools IR5](https://www.amazon.com/dp/B01DR066WU?tag=toolboxtop10-20&linkCode=ll1) | $61.95 | 4.6 | 1316 | 91 |  |
-| 6 | [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1) | $16.17 | 4.6 | 2522 | 86 |  |
+| 6 | [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1) | $17.97 | 4.6 | 2522 | 86 |  |
 | 7 | [Etekcity Lasergrip 774](https://www.amazon.com/dp/B0B71HFH9K?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.7 | 9494 | 82 |  |
 | 8 | [Fluke 62 Max](https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1) | $122.39 | 4.7 | 2109 | 81 | Money No Object |
 | 9 | [Soonkoda GM50](https://www.amazon.com/dp/B0BN317X6Z?tag=toolboxtop10-20&linkCode=ll1) | $8.98 | 4.6 | 6749 | 76 |  |
@@ -165,7 +165,7 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B01DR066WU
 
 KNINE OUTDOORS Infrared Thermometer Gun, -58 to 1112°F (TG-2024-OG)
 
-Price $16.17, 4.6 stars from 2522 Amazon reviews, score 86. 5K+/mo.
+Price $17.97, 4.6 stars from 2522 Amazon reviews, score 86. 5K+/mo.
 
 A 12:1 thermometer that reads up to 1112°F, high enough for pizza ovens, for under $20.
 
@@ -330,6 +330,7 @@ These are surface thermometers for objects. They aren't calibrated for body temp
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the KNINE OUTDOORS TG-2024-OG rose from $16.17 to $17.97.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the Etekcity Lasergrip 774 dropped from $18.99 to $16.99.
 - 2026-12-05: Prices re-checked on 11 of 11 listings. Biggest price moves: the Fluke 62 Max rose from $102.34 to $122.39.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/socket-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWMT75049 at $159.98, rated 4.8 stars from 8,078 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the DEWALT DWMT75049 at $159.98, rated 4.8 stars from 8,078 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [DEWALT DWMT75049](https://www.amazon.com/dp/B01BHJE0J4?tag=toolboxtop10-20&linkCode=ll1), $159.98, 4.8 stars (8,078 reviews). The set to buy once. Three drive sizes, SAE and metric, 6-point DirectTorque sockets, combination wrenches and hex keys in one hard case, backed by DEWALT's limited lifetime warranty and 8,000 reviews at 4.8 stars.
 - Best Budget: [EPAuto ST-03A-1](https://www.amazon.com/dp/B01LZEMYOD?tag=toolboxtop10-20&linkCode=ll1), $29.97, 4.6 stars (13,040 reviews). The best cheap socket set. Chrome-vanadium sockets in SAE and metric, a 72-tooth reversible 3/8 in ratchet, and a plastic organizer case, made in Taiwan, for about $30.
@@ -32,7 +32,7 @@ We pulled the best-selling socket sets on Amazon, from $25 starter kits to 230-p
 | 7 | [NEIKO 02448A](https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1) | $126.94 | 4.8 | 5671 | 88 |  |
 | 8 | [CRAFTSMAN CMMT45256](https://www.amazon.com/dp/B0D5TTKNZD?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 541 | 88 |  |
 | 9 | [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1) | $39.97 | 4.7 | 5887 | 87 |  |
-| 10 | [DEWALT DWMT73801](https://www.amazon.com/dp/B00U0P0GHM?tag=toolboxtop10-20&linkCode=ll1) | $71.95 | 4.8 | 7610 | 84 |  |
+| 10 | [DEWALT DWMT73801](https://www.amazon.com/dp/B00U0P0GHM?tag=toolboxtop10-20&linkCode=ll1) | $70.81 | 4.8 | 7610 | 84 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -293,7 +293,7 @@ Review: https://toolboxtop10.com/socket-sets.html#B07RGBXTQ2
 
 DEWALT Mechanics Tools Kit and Socket Set, 1/4 & 3/8 in Drive, 108-Piece (DWMT73801)
 
-Price $71.95, 4.8 stars from 7610 Amazon reviews, score 84. 1K+/mo.
+Price $70.81, 4.8 stars from 7610 Amazon reviews, score 84. 1K+/mo.
 
 A mid-size DEWALT set for household and light car work. Two pear-head ratchets, DirectTorque sockets, extensions and adapters in a compact case, rated 4.8 across 7,500 reviews.
 

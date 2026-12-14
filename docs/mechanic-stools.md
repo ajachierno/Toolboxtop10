@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mechanic-stools.csv
 
 ## Quick answer
 
-Our top pick is the MaxWorks 80771 at $44.12, rated 4.7 stars from 1,212 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the MaxWorks 80771 at $44.12, rated 4.7 stars from 1,212 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [MaxWorks 80771](https://www.amazon.com/dp/B077VW227N?tag=toolboxtop10-20&linkCode=ll1), $44.12, 4.7 stars (1,212 reviews). A pneumatic stool that adjusts from 15 to 20 inches, with five non-marring casters and a built-in tool tray, rated 4.7 stars, for about $36.
 - Best Budget: [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1), $29.55, 4.4 stars (2,463 reviews). A low, fixed-height creeper seat with a three-section tray, for about $27.
@@ -24,7 +24,7 @@ A rolling mechanic stool saves your knees and back on brake jobs, detailing and 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [MaxWorks 80771](https://www.amazon.com/dp/B077VW227N?tag=toolboxtop10-20&linkCode=ll1) | $44.12 | 4.7 | 1212 | 97 | Best Overall |
-| 2 | [Pro-LifT PL9300H](https://www.amazon.com/dp/B0BX4VSVD8?tag=toolboxtop10-20&linkCode=ll1) | $52.90 | 4.6 | 7466 | 96 |  |
+| 2 | [Pro-LifT PL9300H](https://www.amazon.com/dp/B0BX4VSVD8?tag=toolboxtop10-20&linkCode=ll1) | $52.64 | 4.6 | 7466 | 96 |  |
 | 3 | [WEN 73012T](https://www.amazon.com/dp/B08ZWDP7SC?tag=toolboxtop10-20&linkCode=ll1) | $37.36 | 4.6 | 4600 | 91 |  |
 | 4 | [DNA Motoring TOOLS-00253](https://www.amazon.com/dp/B0BM4C2L13?tag=toolboxtop10-20&linkCode=ll1) | $45.87 | 4.2 | 440 | 89 |  |
 | 5 | [BIG RED TR6350](https://www.amazon.com/dp/B000COC67O?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.7 | 1716 | 88 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/mechanic-stools.html#B077VW227N
 
 Pro-LifT PL9300H Pneumatic Rolling Mechanic Chair
 
-Price $52.90, 4.6 stars from 7466 Amazon reviews, score 96. 1K+/mo.
+Price $52.64, 4.6 stars from 7466 Amazon reviews, score 96. 1K+/mo.
 
 The most-reviewed stool here: a pneumatic seat that adjusts 5 inches, five casters, a segmented tool tray and a 300 lb rating, rated 4.6 stars on 7,466 reviews.
 

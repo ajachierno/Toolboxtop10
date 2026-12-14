@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/scroll-saws.csv
 
 ## Quick answer
 
-Our top pick is the Delta 40-694 at $497, rated 4.6 stars from 590 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Delta 40-694 at $497, rated 4.6 stars from 590 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Delta 40-694](https://www.amazon.com/dp/B00IK8DIU8?tag=toolboxtop10-20&linkCode=ll1), $497.00, 4.6 stars (590 reviews). A 20-inch saw with an upper arm that locks up for blade changes, single-lever tool-free tensioning, a 16 x 24-inch table and the fastest top speed here at 1,750 spm.
 - Best Budget: [WEN 3921](https://www.amazon.com/dp/B07MC1HLNP?tag=toolboxtop10-20&linkCode=ll1), $119.00, 4.5 stars (5,169 reviews). The most-reviewed scroll saw here and the go-to first saw: variable speed, a flex light, an air pump to clear sawdust, a cast iron base, and blades that mount in two directions for unlimited rip length.
@@ -28,10 +28,10 @@ A scroll saw cuts tight curves and interior cutouts in wood, plastic and thin me
 | 4 | [WEN 3923](https://www.amazon.com/dp/B09XWV7FJT?tag=toolboxtop10-20&linkCode=ll1) | $158.46 | 4.4 | 425 | 84 |  |
 | 5 | [SKIL SS9503-00](https://www.amazon.com/dp/B0BFQY114K?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.4 | 200 | 84 |  |
 | 6 | [DEWALT DW788](https://www.amazon.com/dp/B000022313?tag=toolboxtop10-20&linkCode=ll1) | $459.00 | 4.6 | 1650 | 82 |  |
-| 7 | [Dremel MS20-01](https://www.amazon.com/dp/B00AFELU6O?tag=toolboxtop10-20&linkCode=ll1) | $111.97 | 4.4 | 1525 | 80 |  |
-| 8 | [JET JWSS-18B](https://www.amazon.com/dp/B07H1BBC6Y?tag=toolboxtop10-20&linkCode=ll1) | $822.80 | 4.4 | 41 | 75 |  |
+| 7 | [Dremel MS20-01](https://www.amazon.com/dp/B00AFELU6O?tag=toolboxtop10-20&linkCode=ll1) | $112.00 | 4.4 | 1525 | 80 |  |
+| 8 | [JET JWSS-18B](https://www.amazon.com/dp/B07H1BBC6Y?tag=toolboxtop10-20&linkCode=ll1) | $886.14 | 4.4 | 41 | 75 |  |
 | 9 | [JET JWSS-22B](https://www.amazon.com/dp/B01G4VTYAU?tag=toolboxtop10-20&linkCode=ll1) | $990.20 | 4.4 | 41 | 75 |  |
-| 10 | [Towallmark 16-inch](https://www.amazon.com/dp/B0D2Y2HV6P?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.8 | 11 | 64 |  |
+| 10 | [Towallmark 16-inch](https://www.amazon.com/dp/B0D2Y2HV6P?tag=toolboxtop10-20&linkCode=ll1) | $126.99 | 4.8 | 11 | 64 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/scroll-saws.html#B000022313
 
 Dremel MS20-01 Moto-Saw Variable Speed Compact Scroll Saw Kit
 
-Price $111.97, 4.4 stars from 1525 Amazon reviews, score 80. 600+/mo.
+Price $112.00, 4.4 stars from 1525 Amazon reviews, score 80. 600+/mo.
 
 A compact scroll saw that clamps to any table and detaches into a handheld coping saw, with auto-tensioning quick-change blades and a 2-year warranty.
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/scroll-saws.html#B00AFELU6O
 
 JET 18-Inch Variable-Speed Scroll Saw, 120V 1Ph (JWSS-18B)
 
-Price $822.80, 4.4 stars from 41 Amazon reviews, score 75.
+Price $886.14, 4.4 stars from 41 Amazon reviews, score 75.
 
 JET's 18-inch saw tilts the arm instead of the table, so the work stays flat on a 1/4 in steel table. The spring-loaded arm lifts 10 in and stays up for threading blades through interior cuts.
 
@@ -238,7 +238,7 @@ Pros:
 
 Cons:
 
-- $822.80
+- $886.14
 - No work light listed
 - Blade changes still need the clamp, not a tool-free holder
 
@@ -277,7 +277,7 @@ Review: https://toolboxtop10.com/scroll-saws.html#B01G4VTYAU
 
 Towallmark 16-Inch Variable Speed Scroll Saw with Extra-Large Tilting Work Table and LED Work Light
 
-Price $124.99, 4.8 stars from 11 Amazon reviews, score 64.
+Price $126.99, 4.8 stars from 11 Amazon reviews, score 64.
 
 A 16-inch variable-speed saw with an LED work light, a dust port and a table that tilts to 45 degrees, priced close to the WEN 3921.
 
@@ -312,7 +312,7 @@ Why we flag it: Listing describes lawn parts; costs far more than equal saws
 A basic 16-inch saw on a listing that describes something else entirely, priced well above saws with the same specs. Buy the WEN 3921.
 
 - The listing's only bullet describes Stens lawn-and-landscape replacement parts, not this scroll saw, so you get no description of what you're buying.
-- At $194 it costs about $75 more than the WEN 3921, a 16-inch variable-speed saw with a light, air pump and cast iron base.
+- At $193.69 it costs about $75 more than the WEN 3921, a 16-inch variable-speed saw with a light, air pump and cast iron base.
 - The listing showed only 3 left and gives no warranty information.
 
 Amazon listing: https://www.amazon.com/dp/B01IU77S2C?tag=toolboxtop10-20&linkCode=ll1

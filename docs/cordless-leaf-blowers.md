@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-leaf-blowers.csv
 
 ## Quick answer
 
-Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,732 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,732 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [EGO LB5302](https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (6,732 reviews). EGO's long-running blower, with 6,732 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.
 - Best Budget: [MZK ET1613](https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1), $39.98, 4.3 stars (5,797 reviews). A budget 20V blower that claims 600 CFM and 200 mph with a battery in the box, for about $40.
@@ -26,11 +26,11 @@ A cordless leaf blower clears leaves, clippings and debris without gas, oil or a
 | 1 | [EGO LB5302](https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 6732 | 96 | Best Overall |
 | 2 | [EGO LB8803-2](https://www.amazon.com/dp/B0DSFB2WBB?tag=toolboxtop10-20&linkCode=ll1) | $414.00 | 4.5 | 675 | 96 | Money No Object |
 | 3 | [EGO LB7654](https://www.amazon.com/dp/B09RNDQCV3?tag=toolboxtop10-20&linkCode=ll1) | $334.00 | 4.4 | 3611 | 95 |  |
-| 4 | [EGO LB6151](https://www.amazon.com/dp/B08VRZ172R?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.4 | 1543 | 95 |  |
+| 4 | [EGO LB6151](https://www.amazon.com/dp/B08VRZ172R?tag=toolboxtop10-20&linkCode=ll1) | $194.00 | 4.4 | 1543 | 95 |  |
 | 5 | [YOOVL LB-8184](https://www.amazon.com/dp/B0FLX45THX?tag=toolboxtop10-20&linkCode=ll1) | $89.98 | 4.3 | 1665 | 90 |  |
 | 6 | [MZK ET1613](https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.3 | 5797 | 85 | Best Budget |
 | 7 | [Greenworks 40V Sweeper](https://www.amazon.com/dp/B00AW72V4O?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.2 | 13223 | 83 |  |
-| 8 | [DEWALT DCE100B](https://www.amazon.com/dp/B016NZGL9O?tag=toolboxtop10-20&linkCode=ll1) | $100.00 | 4.3 | 15848 | 79 |  |
+| 8 | [DEWALT DCE100B](https://www.amazon.com/dp/B016NZGL9O?tag=toolboxtop10-20&linkCode=ll1) | $99.90 | 4.3 | 15848 | 79 |  |
 | 9 | [BLACK+DECKER LSW221](https://www.amazon.com/dp/B01BNMP6CU?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.1 | 18551 | 77 |  |
 | 10 | [WOLFMEN LB-8197](https://www.amazon.com/dp/B0HKN2STZZ?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.0 | 16 | 71 |  |
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B09RNDQCV3
 
 EGO POWER+ 615 CFM Cordless Leaf Blower with 2.5Ah Battery (LB6151)
 
-Price $219.00, 4.4 stars from 1543 Amazon reviews, score 95. 3K+/mo.
+Price $194.00, 4.4 stars from 1543 Amazon reviews, score 95. 3K+/mo.
 
 The best-value EGO: 615 CFM on turbo, a speed dial with cruise lock and up to 75 minutes on the included 2.5Ah battery.
 
@@ -220,7 +220,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B00AW72V4O
 
 DEWALT 20V MAX Compact Blower, 100 CFM, Variable Speed, Tool Only (DCE100B)
 
-Price $100.00, 4.3 stars from 15848 Amazon reviews, score 79. 5K+/mo.
+Price $99.90, 4.3 stars from 15848 Amazon reviews, score 79. 5K+/mo.
 
 Not a leaf blower so much as a jobsite and shop blower: 100 CFM for blowing out joints, benches, cars and garages on a DEWALT battery. It's the best seller here.
 
@@ -334,6 +334,7 @@ On turbo, minutes, not hours. EGO lists up to 75 to 90 minutes at low speed. Use
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO LB6151 dropped from $219 to $194.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER LSW221 rose from $82.30 to $99; the FAOGO RL-008 rose from $64.99 to $75.99; the EGO LB6151 rose from $194 to $219.
 - 2026-12-05: Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO LB7654 rose from $299 to $334; the FAOGO RL-008 rose from $59.99 to $64.99.
 - 2026-12-04: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

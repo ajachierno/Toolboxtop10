@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/car-ramps.csv
 
 ## Quick answer
 
-Our top pick is the TOWKING TK-CR992004 at $99.99, rated 4.5 stars from 62 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the TOWKING TK-CR992004 at $99.99, rated 4.5 stars from 62 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [TOWKING TK-CR992004](https://www.amazon.com/dp/B0GTTWGPLY?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.5 stars (62 reviews). Stackable ramps with the most lift here at 7.3 inches, a 17-degree incline and 18 rubber feet per ramp.
 - Best Budget: [ROBLOCK RBTS265](https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1), $31.99, 4.3 stars (1,146 reviews). Short 2.6-inch ramps that lift a low car just enough to slide a floor jack under it.
@@ -32,7 +32,7 @@ Car ramps lift the front of your car in seconds so you can change the oil or ins
 | 7 | [ROBLOCK RBTS295AU](https://www.amazon.com/dp/B0C5T2XLJK?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.3 | 1146 | 83 |  |
 | 8 | [ROBLOCK RBTS265](https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.3 | 1146 | 81 | Best Budget |
 | 9 | [WINMAX WT04J1290](https://www.amazon.com/dp/B0F8B8GNGQ?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.2 | 52 | 75 |  |
-| 10 | [Florety HONGZIEN12](https://www.amazon.com/dp/B0GYK3Q6LM?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.4 | 57 | 71 |  |
+| 10 | [Florety HONGZIEN12](https://www.amazon.com/dp/B0GYK3Q6LM?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 57 | 71 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -266,7 +266,7 @@ Review: https://toolboxtop10.com/car-ramps.html#B0F8B8GNGQ
 
 Florety Heavy Duty Car Ramp, 1-Pack, 5.5-Inch Lift, 20,000 lb
 
-Price $35.99, 4.4 stars from 57 Amazon reviews, score 71. 50+/mo.
+Price $34.99, 4.4 stars from 57 Amazon reviews, score 71. 50+/mo.
 
 A single short ramp with a handle, for leveling a trailer or RV or lifting one wheel.
 

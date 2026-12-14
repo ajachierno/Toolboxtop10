@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-jigsaws.csv
 
 ## Quick answer
 
-Our top pick is the SKIL JS314901 at $39, rated 4.7 stars from 2,437 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the SKIL JS314901 at $39, rated 4.7 stars from 2,437 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [SKIL JS314901](https://www.amazon.com/dp/B07FD341YS?tag=toolboxtop10-20&linkCode=ll1), $39.00, 4.7 stars (2,437 reviews). The value pick, and the #5 best-seller in the category. About $39 gets you a 6-amp motor, tool-free blade change, 4-stage orbital, a tool-free bevel, and a bright halo LED that lights the cut line. Comes with a wood blade and a metal blade to start.
 - Best Budget: [BLACK+DECKER BDEJS300C](https://www.amazon.com/dp/B00OJ72L84?tag=toolboxtop10-20&linkCode=ll1), $38.38, 4.6 stars (9,186 reviews). BLACK+DECKER's entry-level jigsaw and the #4 best-seller in the category, with 9,186 ratings at 4.6 stars. A 4.5-amp variable-speed motor, a tool-free quick-clamp, a 45-degree bevel base and a built-in dust blower for $38.38. Fine for trim, plywood and occasional cuts.
@@ -27,10 +27,10 @@ A jigsaw is the tool for curves, circles, and cutouts that a straight-cutting sa
 | 2 | [WORKPRO W124748A](https://www.amazon.com/dp/B09PD3ZFW5?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 403 | 95 |  |
 | 3 | [Bosch JS470E](https://www.amazon.com/dp/B004323NPK?tag=toolboxtop10-20&linkCode=ll1) | $173.00 | 4.8 | 1418 | 92 | Money No Object |
 | 4 | [Bosch JS260](https://www.amazon.com/dp/B004323NQY?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 1645 | 91 |  |
-| 5 | [Makita JV0600K](https://www.amazon.com/dp/B00608ZSI0?tag=toolboxtop10-20&linkCode=ll1) | $133.69 | 4.7 | 1210 | 91 |  |
-| 6 | [DEWALT DW317K](https://www.amazon.com/dp/B0006FIOE8?tag=toolboxtop10-20&linkCode=ll1) | $140.60 | 4.7 | 1078 | 85 |  |
+| 5 | [Makita JV0600K](https://www.amazon.com/dp/B00608ZSI0?tag=toolboxtop10-20&linkCode=ll1) | $122.70 | 4.7 | 1210 | 91 |  |
+| 6 | [DEWALT DW317K](https://www.amazon.com/dp/B0006FIOE8?tag=toolboxtop10-20&linkCode=ll1) | $127.74 | 4.7 | 1078 | 85 |  |
 | 7 | [BLACK+DECKER BDEJS300C](https://www.amazon.com/dp/B00OJ72L84?tag=toolboxtop10-20&linkCode=ll1) | $38.38 | 4.6 | 9186 | 84 | Best Budget |
-| 8 | [DEKOPRO Corded Jigsaw](https://www.amazon.com/dp/B0DRF78461?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.5 | 949 | 84 |  |
+| 8 | [DEKOPRO Corded Jigsaw](https://www.amazon.com/dp/B0DRF78461?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.5 | 949 | 84 |  |
 | 9 | [BLACK+DECKER BDEJS600C](https://www.amazon.com/dp/B00OJ72LHK?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.7 | 11152 | 77 |  |
 | 10 | [CRAFTSMAN CMES612](https://www.amazon.com/dp/B07KKB9KS5?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.7 | 441 | 77 |  |
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/corded-jigsaws.html#B004323NQY
 
 Makita JV0600K Top Handle Jig Saw, with Tool Case
 
-Price $133.69, 4.7 stars from 1210 Amazon reviews, score 91. 50+/mo.
+Price $122.70, 4.7 stars from 1210 Amazon reviews, score 91. 50+/mo.
 
 The pro's pick if dust matters. A 6.5-amp Makita with a through-the-body dust port that hooks to a vacuum, a counterbalance system that keeps vibration low, and tool-less blade changes. Three orbital settings plus a straight-cut mode, and it comes in a tool case.
 
@@ -170,9 +170,9 @@ Review: https://toolboxtop10.com/corded-jigsaws.html#B00608ZSI0
 
 DEWALT Jig Saw, Top Handle, 5.5-Amp, Corded (DW317K)
 
-Price $140.60, 4.7 stars from 1078 Amazon reviews, score 85.
+Price $127.74, 4.7 stars from 1078 Amazon reviews, score 85.
 
-DEWALT's top-handle jigsaw with a 5.5-amp motor, a keyless lever blade clamp, 4-position orbital action and an all-metal gear case. A solid pro-grade saw, but at $140.60 it costs more than the Bosch JS260, which has a stronger 6-amp motor and comes with a carrying bag.
+DEWALT's top-handle jigsaw with a 5.5-amp motor, a keyless lever blade clamp, 4-position orbital action and an all-metal gear case. A solid pro-grade saw, but at $127.74 it costs more than the Bosch JS260, which has a stronger 6-amp motor and comes with a carrying bag.
 
 Best for: DEWALT fans who want a keyless top-handle saw with a metal gear case.
 
@@ -224,9 +224,9 @@ Review: https://toolboxtop10.com/corded-jigsaws.html#B00OJ72L84
 
 DEKOPRO Corded Jig Saw, 6 Variable Speeds, 4 Orbital Settings, ±45° Bevel, Tool-less Blade Release
 
-Price $31.99, 4.5 stars from 949 Amazon reviews, score 84. 1K+/mo.
+Price $32.99, 4.5 stars from 949 Amazon reviews, score 84. 1K+/mo.
 
-The cheapest pick here at $31.99 and one of Amazon's top-selling corded jigsaws, at about 1,000 a month. Six speeds, four orbital settings, a tool-less blade clamp and a metal base that bevels to 45 degrees.
+The cheapest pick here at $32.99 and one of Amazon's top-selling corded jigsaws, at about 1,000 a month. Six speeds, four orbital settings, a tool-less blade clamp and a metal base that bevels to 45 degrees.
 
 Best for: Occasional DIY cuts in wood on the smallest budget.
 
@@ -345,6 +345,7 @@ A corded jigsaw gives constant power for long or heavy cuts and costs far less, 
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DW317K dropped from $140.60 to $127.74; the Makita JV0600K dropped from $133.69 to $122.70.
 - 2026-12-13: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Makita JV0600K rose from $122.70 to $133.69; the DEWALT DW317K rose from $129.99 to $140.60.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the Extbtfor 78129 dropped from $33.79 to $25.99.
 - 2026-12-05: Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita JV0600K rose from $121.99 to $133.

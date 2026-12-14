@@ -30,14 +30,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-13",
-  "lead": "Our top pick is the BOSTITCH SX1838K at $129.82, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 13, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the BOSTITCH SX1838K at $122.86, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B001QFYD2E",
     "name": "BOSTITCH SX1838K",
-    "price": 129.82,
+    "price": 122.86,
     "rating": 4.7,
     "reviews_count": 838,
     "reason": "An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.",
@@ -52,6 +52,16 @@
     "reviews_count": 326,
     "reason": "WEN's 2-in-1 brad nailer and stapler with a depth wheel and a fastener gauge, in a case.",
     "amazon_url": "https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B09NC1KX2R",
+    "name": "CRAFTSMAN CMCN618NB",
+    "price": 123.9,
+    "rating": 4.3,
+    "reviews_count": 95,
+    "reason": "A cordless narrow crown stapler with no hose or compressor, up to 425 staples per charge and LED work lights.",
+    "amazon_url": "https://www.amazon.com/dp/B09NC1KX2R?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -66,7 +76,7 @@
  "picks": {
   "best_overall": "B001QFYD2E",
   "best_budget": "B0BFC2KGDR",
-  "money_no_object": null
+  "money_no_object": "B09NC1KX2R"
  },
  "products": [
   {
@@ -75,7 +85,7 @@
    "name": "BOSTITCH 18 Gauge Narrow Crown Stapler Kit (SX1838K)",
    "brand": "BOSTITCH",
    "model": "SX1838K",
-   "price": 129.82,
+   "price": 122.86,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 838,
@@ -276,7 +286,7 @@
    "name": "WORKPRO 2-in-1 18 GA Pneumatic Brad Nailer and Stapler (W181004A)",
    "brand": "WORKPRO",
    "model": "W181004A",
-   "price": 38.69,
+   "price": 37.83,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1765,
@@ -355,7 +365,7 @@
    "name": "RYOBI ONE+ 18V Cordless AirStrike 18-Gauge Narrow Crown Stapler (P361)",
    "brand": "RYOBI",
    "model": "P361",
-   "price": 134.99,
+   "price": 126.09,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 365,
@@ -395,7 +405,7 @@
    "name": "SENCO LS61H1P 18-Gauge 1/4 in Crown Pneumatic Finish Stapler, 1-1/2 in",
    "brand": "Senco",
    "model": "LS61H1P",
-   "price": 123.76,
+   "price": 108.67,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 17,
@@ -410,7 +420,7 @@
     "Tool-free depth, case included"
    ],
    "cons": [
-    "$123.76, more than most staplers here",
+    "$108.67, in the pricier half of this list",
     "No dry-fire lockout listed"
    ],
    "specs": {
@@ -436,12 +446,12 @@
    "name": "CRAFTSMAN V20 Cordless 18 Gauge Narrow Crown Stapler, Tool Only (CMCN618NB)",
    "brand": "CRAFTSMAN",
    "model": "CMCN618NB",
-   "price": 128.7,
+   "price": 123.9,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 95,
    "score": 74,
-   "award": null,
+   "award": "Money No Object",
    "best_for": "CRAFTSMAN V20 owners doing punch-list and trim work.",
    "bought_last_month": null,
    "verdict": "A cordless narrow crown stapler with no hose or compressor, up to 425 staples per charge and LED work lights.",
@@ -518,6 +528,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-14",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Senco LS61H1P dropped from $123.76 to $108.67."
+  },
   {
    "date": "2026-12-13",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the CRAFTSMAN CMCN618NB rose from $112.89 to $128.70."

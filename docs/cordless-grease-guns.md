@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-grease-guns.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,669 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,669 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [DEWALT DCGG571M1](https://www.amazon.com/dp/B00FL2SOXW?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.8 stars (6,669 reviews). The same DEWALT grease gun with a 4.0Ah battery and charger in the box, for anyone starting from scratch.
 - Best Budget: [TaskStar HNNEW-SL-LD-B001](https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1), $66.86, 4.5 stars (437 reviews). A complete kit with two 2.0Ah batteries, a charger, a case and a shoulder strap. It matches DEWALT's 10,000 PSI and 5 oz per minute, adds a lock-on trigger, and weighs 5.6 lb.
@@ -24,7 +24,7 @@ A cordless grease gun pumps grease with a motor instead of your hand, which save
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCGG571M1](https://www.amazon.com/dp/B00FL2SOXW?tag=toolboxtop10-20&linkCode=ll1) | $249.00 | 4.8 | 6669 | 98 | Best Overall |
-| 2 | [DEWALT DCGG571B](https://www.amazon.com/dp/B00G1X2HPG?tag=toolboxtop10-20&linkCode=ll1) | $194.99 | 4.8 | 6429 | 92 |  |
+| 2 | [DEWALT DCGG571B](https://www.amazon.com/dp/B00G1X2HPG?tag=toolboxtop10-20&linkCode=ll1) | $171.82 | 4.8 | 6429 | 92 |  |
 | 3 | [Milwaukee 2646-22CT](https://www.amazon.com/dp/B00D5YL9EE?tag=toolboxtop10-20&linkCode=ll1) | $338.99 | 4.4 | 834 | 91 | Money No Object |
 | 4 | [TaskStar HNNEW-SL-LD-B001](https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1) | $66.86 | 4.5 | 437 | 90 | Best Budget |
 | 5 | [Seesii SE-SL-LD-B003](https://www.amazon.com/dp/B0D3FW4VMY?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.5 | 197 | 90 |  |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-grease-guns.html#B00FL2SOXW
 
 DEWALT 20V MAX Cordless Grease Gun, 42" Hose, 10,000 PSI, Variable Speed Trigger, Tool Only (DCGG571B)
 
-Price $194.99, 4.8 stars from 6429 Amazon reviews, score 92. 1K+/mo.
+Price $171.82, 4.8 stars from 6429 Amazon reviews, score 92. 1K+/mo.
 
 The best-selling cordless grease gun here: 10,000 PSI to push through clogged fittings, 5 oz per minute, a variable speed trigger and a 42-inch hose, for DEWALT 20V MAX owners.
 
@@ -337,6 +337,7 @@ Forty inches or more lets you reach fittings under a mower deck or up on a loade
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCGG571B dropped from $194.99 to $171.82.
 - 2026-12-13: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-13: Full audit. All 10 picks kept and still best-sellers. The SXBSXB HYQ-002H we warn against now shows only a used offer from Amazon Resale at $38.60.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the Alloyman HYQ-03 dropped from $109.99 to $99.99.

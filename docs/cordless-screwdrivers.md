@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-screwdrivers.csv
 
 ## Quick answer
 
-Our top pick is the SKIL SD5619-02 at $34.99, rated 4.6 stars from 1,970 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the SKIL SD5619-02 at $34.99, rated 4.6 stars from 1,970 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [SKIL SD5619-02](https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.6 stars (1,970 reviews). The screwdriver here with every feature we score: a head that pivots and locks at 0, 22.5 and 45 degrees, three torque settings, an LED, USB-C charging and 28 bits in a case.
 - Best Budget: [Amazon Basics ASD2401-01](https://www.amazon.com/dp/B09PFCX8Q1?tag=toolboxtop10-20&linkCode=ll1), $24.97, 4.4 stars (4,917 reviews). A slim stick screwdriver made by SKIL under the Amazon Basics name, with three torque settings, an LED and nine bits for about $25. Slim enough to reach into cabinets.
-- Money No Object: [Milwaukee 2101-22](https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1), $148.17, 4.7 stars (690 reviews). Milwaukee's M4 screwdriver kit with two batteries, rated 4.7 stars and selling 1,000+ a month. The Amazon listing gives almost no specs, so check Milwaukee's site for torque and clutch details before buying.
+- Money No Object: [Milwaukee 2101-22](https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1), $151.62, 4.7 stars (690 reviews). Milwaukee's M4 screwdriver kit with two batteries, rated 4.7 stars and selling 1,000+ a month. The Amazon listing gives almost no specs, so check Milwaukee's site for torque and clutch details before buying.
 - Skip: MQFORU TY002. A budget kit whose listing can't keep its own name or numbers straight. The Amazon Basics by SKIL driver costs about $10 more, comes from a known maker and has three torque settings.
 
 A cordless screwdriver is a small, light power driver for the jobs where a drill is overkill: flat-pack furniture, switch plates, cabinet hinges, battery covers. Most run on a built-in 4V battery that charges over USB. We ranked 10 best-sellers on rating, review volume and features (adjustable torque, an LED, a pivoting or two-position grip and a bit set in the box). They run from about $23 to $156 for Milwaukee's M4 kit. For heavier driving, see our impact driver list.
@@ -26,13 +26,13 @@ A cordless screwdriver is a small, light power driver for the jobs where a drill
 | 1 | [SKIL SD5619-02](https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.6 | 1970 | 96 | Best Overall |
 | 2 | [ENERTWIST ET-CS-8](https://www.amazon.com/dp/B0812ZHY5N?tag=toolboxtop10-20&linkCode=ll1) | $41.99 | 4.3 | 5764 | 94 |  |
 | 3 | [HOTO QWLSD011](https://www.amazon.com/dp/B0BLMQ8BXB?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.7 | 2874 | 93 |  |
-| 4 | [Fanttik S1 Pro](https://www.amazon.com/dp/B0C141QZVL?tag=toolboxtop10-20&linkCode=ll1) | $38.99 | 4.7 | 2615 | 93 |  |
+| 4 | [Fanttik S1 Pro](https://www.amazon.com/dp/B0C141QZVL?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.7 | 2615 | 93 |  |
 | 5 | [WORX WX242L](https://www.amazon.com/dp/B0DV3XNC3C?tag=toolboxtop10-20&linkCode=ll1) | $31.26 | 4.5 | 2973 | 92 |  |
 | 6 | [Amazon Basics ASD2401-01](https://www.amazon.com/dp/B09PFCX8Q1?tag=toolboxtop10-20&linkCode=ll1) | $24.97 | 4.4 | 4917 | 91 | Best Budget |
 | 7 | [DEWALT DWHT66719](https://www.amazon.com/dp/B0DJBQ9ZBF?tag=toolboxtop10-20&linkCode=ll1) | $82.12 | 4.4 | 2469 | 91 |  |
 | 8 | [SKIL SD561201](https://www.amazon.com/dp/B07C4916LS?tag=toolboxtop10-20&linkCode=ll1) | $22.79 | 4.5 | 9083 | 86 |  |
 | 9 | [BLACK+DECKER BDCSFL20C](https://www.amazon.com/dp/B0753F9HK9?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 15159 | 84 |  |
-| 10 | [Milwaukee 2101-22](https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1) | $148.17 | 4.7 | 690 | 77 | Money No Object |
+| 10 | [Milwaukee 2101-22](https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1) | $151.62 | 4.7 | 690 | 77 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -119,7 +119,7 @@ Review: https://toolboxtop10.com/cordless-screwdrivers.html#B0BLMQ8BXB
 
 Fanttik S1 Pro Electric Screwdriver, 16 S2 Steel Bits, 3 Torque Settings, LED Light
 
-Price $38.99, 4.7 stars from 2615 Amazon reviews, score 93. 10K+/mo.
+Price $44.99, 4.7 stars from 2615 Amazon reviews, score 93. 10K+/mo.
 
 A stick-style electric screwdriver with three torque settings (1.5, 3 and 4.2 N·m), a 220 rpm motor, an LED and 16 S2 steel bits stored in a magnetic aluminum case. It charges over USB-C, and the cable is in the box.
 
@@ -278,7 +278,7 @@ Review: https://toolboxtop10.com/cordless-screwdrivers.html#B0753F9HK9
 
 Milwaukee 2101-22 M4 1/4" Hex Screwdriver Kit with 2 Batteries
 
-Price $148.17, 4.7 stars from 690 Amazon reviews, score 77. 1K+/mo.
+Price $151.62, 4.7 stars from 690 Amazon reviews, score 77. 1K+/mo.
 
 Milwaukee's M4 screwdriver kit with two batteries, rated 4.7 stars and selling 1,000+ a month. The Amazon listing gives almost no specs, so check Milwaukee's site for torque and clutch details before buying.
 
@@ -292,7 +292,7 @@ Pros:
 
 Cons:
 
-- $148.17, the most expensive here
+- $151.62, the most expensive here
 - The listing has three generic bullets and no torque, speed or clutch figures
 
 Specs: voltage: M4 (4V); charging: Kit with 2 batteries; in box: 2 batteries
@@ -341,6 +341,7 @@ A pivoting or two-position handle lets you switch between a straight stick grip 
 
 ## What changed
 
+- 2026-12-14: Prices re-checked on 9 of 11 listings. Biggest price moves: the Fanttik S1 Pro rose from $38.99 to $44.99.
 - 2026-12-12: Prices re-checked on 10 of 11 listings. Biggest price moves: the SKIL SD5619-02 dropped from $44.99 to $34.99; the Amazon Basics ASD2401-01 dropped from $30 to $24.97.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WX242L dropped from $42.10 to $31.26; the Fanttik S1 Pro rose from $34.99 to $37.99.
 - 2026-12-09: Prices re-checked on 8 of 11 listings. Biggest price moves: the Amazon Basics ASD2401-01 rose from $24.97 to $30.
