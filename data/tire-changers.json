@@ -3,9 +3,10 @@
   "title": "The 10 Best Tire Changers",
   "subtitle": "Manual, air-assisted, and shop tire changers for the home garage, ranked from live Amazon data.",
   "intro": "A tire changer pays for itself fast if you swap your own tires, run a trailer, or keep a second set of wheels. Amazon's range runs from $60 manual stands for wheels up to 16 inches, to air-assisted portable changers around $400, to 500-pound shop machines from about $1,050 that handle 24-inch rims. We ranked 10 on star rating, review volume, and features (bead breaker, powered operation, rim protection, and a bead blaster).",
-  "data_captured": "2026-12-05",
+  "data_captured": "2026-12-15",
   "audited": "2026-11-28",
   "changelog": [
+    {"date": "2026-12-15", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."},
     {"date": "2026-12-12", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Rabaconda Street Bike Tire Changer rose from $673 to $759."},
     {"date": "2026-12-09", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the VEVOR Manual Tire Changer rose from $59.42 to $69.90."},
     {"date": "2026-12-05", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
@@ -84,8 +85,8 @@
       "price_checked": "2026-12-15",
       "price": 60.13,
       "rating": 4.4,
-      "reviews_count": 519,
-      "bought": "200+/mo",
+      "reviews_count": 524,
+      "bought": "100+/mo",
       "specs": {
         "type": "Manual stand",
         "range": "8 to 16 in. tires",
@@ -121,8 +122,8 @@
       "price_checked": "2026-12-15",
       "price": 69.90,
       "rating": 4.0,
-      "reviews_count": 725,
-      "bought": "900+/mo",
+      "reviews_count": 843,
+      "bought": "1K+/mo",
       "specs": {
         "type": "Manual stand",
         "range": "8 to 16 in. tires",
@@ -158,7 +159,7 @@
       "price_checked": "2026-12-15",
       "price": 88.99,
       "rating": 4.1,
-      "reviews_count": 228,
+      "reviews_count": 229,
       "bought": "50+/mo",
       "specs": {
         "type": "Manual stand",
@@ -267,7 +268,7 @@
       "price_checked": "2026-12-15",
       "price": 2169.00,
       "rating": 4.6,
-      "reviews_count": 53,
+      "reviews_count": 55,
       "bought": "50+/mo",
       "specs": {
         "type": "Shop machine + wheel balancer",
@@ -303,8 +304,8 @@
       "image": "https://m.media-amazon.com/images/I/61nhsHekcbL._AC_SX425_.jpg",
       "price_checked": "2026-12-15",
       "price": 439.99,
-      "rating": 4.7,
-      "reviews_count": 12,
+      "rating": 4.2,
+      "reviews_count": 14,
       "specs": {
         "type": "Air-assisted stand",
         "range": "12 to 21 in. rims, 39 in. max tire",
@@ -322,7 +323,7 @@
       "skip_if": "You don't have a compressor that delivers 120 psi or more.",
       "pros": [
         "Air-powered bead breaker (foot pedal) does the hardest part of the job",
-        "12 to 21 in. rims, including low-profile tires",
+        "14 to 21 in. rims, including low-profile tires",
         "83 lb, light enough to move between garage and driveway"
       ],
       "cons": [

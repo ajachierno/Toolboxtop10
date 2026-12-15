@@ -2,7 +2,7 @@
 
 Battery-powered mouse and detail sanders for corners, trim and furniture, ranked from live Amazon data.
 
-Data captured 2026-12-09 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-detail-sanders.html  
 Data (JSON): https://toolboxtop10.com/cordless-detail-sanders.json  
@@ -16,21 +16,21 @@ Our top pick is the BLACK+DECKER BDCMS20C at $69.98, rated 4.6 stars from 2,486 
 - Best Budget: [GALAX PRO 20V Detail Sander](https://www.amazon.com/dp/B07Z3M9BWD?tag=toolboxtop10-20&linkCode=ll1), $44.98, 4.2 stars (556 reviews). The cheapest complete kit here: sander, 1.3Ah battery, charger and 20 sheets (60 to 120 grit) for $44.98. Fine for occasional furniture and trim work.
 - Skip: DEKOPRO Cordless Detail Sander. You can't tell from the listing whether it can run when it arrives. The package list includes a charger but no battery, while the product details list a battery pack but no charger.
 
-A cordless detail sander has the same pointed, iron-shaped pad as a corded mouse sander, so it reaches into corners and along trim where a round pad can't, but there's no cord to drag over the finish. We ranked 10 current best-sellers on rating, review volume and features: brushless motor, variable speed, a shop-vac port, and whether a battery and charger come in the box. Most run at about 12,000 orbits per minute, so the bigger choices are battery platform and kit versus bare tool. Prices run from $42.99 for the TRONYAN bare tool to $91.59 for the WORX WX822L kit.
+A cordless detail sander has the same pointed, iron-shaped pad as a corded mouse sander, so it reaches into corners and along trim where a round pad can't, but there's no cord to drag over the finish. We ranked 10 current best-sellers on rating, review volume and features: brushless motor, variable speed, a shop-vac port, and whether a battery and charger come in the box. Most run at about 12,000 orbits per minute, so the bigger choices are battery platform and kit versus bare tool. Prices run from $42.99 for the TRONYAN bare tool to $93.98 for the WORX WX822L kit.
 
 ## Ranking
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [CRAFTSMAN CMCW221B](https://www.amazon.com/dp/B09X2C6VP3?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 472 | 85 |  |
+| 1 | [CRAFTSMAN CMCW221B](https://www.amazon.com/dp/B09X2C6VP3?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 473 | 85 |  |
 | 2 | [BLACK+DECKER BDCMS20C](https://www.amazon.com/dp/B06WLJH9TB?tag=toolboxtop10-20&linkCode=ll1) | $69.98 | 4.6 | 2486 | 82 | Best Overall |
-| 3 | [WORX WX822L](https://www.amazon.com/dp/B087RB82VN?tag=toolboxtop10-20&linkCode=ll1) | $91.59 | 4.5 | 287 | 82 |  |
-| 4 | [Mellif Detail Sander (DeWalt 20V)](https://www.amazon.com/dp/B0FMNDM8X5?tag=toolboxtop10-20&linkCode=ll1) | $46.99 | 4.4 | 151 | 80 |  |
+| 3 | [WORX WX822L](https://www.amazon.com/dp/B087RB82VN?tag=toolboxtop10-20&linkCode=ll1) | $93.98 | 4.5 | 287 | 82 |  |
+| 4 | [Mellif Detail Sander (DeWalt 20V)](https://www.amazon.com/dp/B0FMNDM8X5?tag=toolboxtop10-20&linkCode=ll1) | $46.99 | 4.5 | 155 | 80 |  |
 | 5 | [GALAX PRO 20V Detail Sander](https://www.amazon.com/dp/B07Z3M9BWD?tag=toolboxtop10-20&linkCode=ll1) | $44.98 | 4.2 | 556 | 79 | Best Budget |
 | 6 | [THINKLEARN 20V Detail Sander](https://www.amazon.com/dp/B0D1Y3K7HB?tag=toolboxtop10-20&linkCode=ll1) | $66.49 | 4.3 | 188 | 79 |  |
-| 7 | [WORX WX822L.9](https://www.amazon.com/dp/B08DY85PD9?tag=toolboxtop10-20&linkCode=ll1) | $61.73 | 4.6 | 515 | 76 |  |
+| 7 | [WORX WX822L.9](https://www.amazon.com/dp/B08DY85PD9?tag=toolboxtop10-20&linkCode=ll1) | $61.73 | 4.6 | 516 | 76 |  |
 | 8 | [BLACK+DECKER BDCMS20B](https://www.amazon.com/dp/B07798Q9G5?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.6 | 502 | 76 |  |
-| 9 | [TRONYAN Detail Sander (DeWalt 20V)](https://www.amazon.com/dp/B0DM4KNR5S?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.2 | 155 | 71 |  |
+| 9 | [TRONYAN Detail Sander (DeWalt 20V)](https://www.amazon.com/dp/B0DM4KNR5S?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.2 | 156 | 71 |  |
 | 10 | [GALAX PRO 20V Detail Sander (sealed switch)](https://www.amazon.com/dp/B0H2M5TXW6?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.3 | 20 | 65 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 CRAFTSMAN 20V MAX Cordless Detail Sander, Tool Only (CMCW221B)
 
-Price $59.00, 4.6 stars from 472 Amazon reviews, score 85. 700+/mo.
+Price $59.00, 4.6 stars from 473 Amazon reviews, score 85. 800+/mo.
 
 The only sander here with variable speed (9,000 to 12,000 opm) and a 1-1/4-inch shop-vac connection. A D-handle grip helps when sanding walls and other vertical surfaces.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/cordless-detail-sanders.html#B06WLJH9TB
 
 WORX 20V Cordless Detail Sander, Finger Sander Kit with 2.0Ah Battery and Charger (WX822L)
 
-Price $91.59, 4.5 stars from 287 Amazon reviews, score 82.
+Price $93.98, 4.5 stars from 287 Amazon reviews, score 82.
 
 The kit version of the WORX finger sander, with a 2.0Ah battery and charger. The battery also runs WORX's 75+ Power Share tools, so it's a reasonable way into that platform.
 
@@ -105,7 +105,7 @@ Pros:
 
 Cons:
 
-- $91.59, the priciest sander on this page
+- $93.98, the priciest sander on this page
 - Single speed, no vacuum port
 
 Specs: voltage: WORX 20V Power Share (2.0Ah included); opm: 12,000; dust: Dust canister + dust bag; weight: 1.8 lb (tool only); in box: Sander, 2.0Ah battery, charger, finger attachment, 6 sheets, dust bag
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/cordless-detail-sanders.html#B087RB82VN
 
 Mellif Brushless Cordless Detail Sander for DeWalt 20V MAX Battery, Tool Only
 
-Price $46.99, 4.4 stars from 151 Amazon reviews, score 80. 300+/mo.
+Price $46.99, 4.5 stars from 155 Amazon reviews, score 80. 300+/mo.
 
 A third-party brushless detail sander built for DeWalt 20V MAX batteries. DeWalt doesn't sell a mouse sander, so this fills that gap for DeWalt owners. Mellif says it is not affiliated with DeWalt.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/cordless-detail-sanders.html#B0D1Y3K7HB
 
 WORX 20V Cordless Detail Sander, Finger Sander, Tool Only (WX822L.9)
 
-Price $61.73, 4.6 stars from 515 Amazon reviews, score 76. 50+/mo.
+Price $61.73, 4.6 stars from 516 Amazon reviews, score 76. 50+/mo.
 
 WORX's finger sander as a bare tool for about $61. It weighs 1.8 lb without a battery and runs on the same 20V Power Share packs as WORX's yard and power tools.
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/cordless-detail-sanders.html#B07798Q9G5
 
 TRONYAN Cordless Detail Sander for DeWalt 20V Max Battery, Tool Only, 12,000 OPM
 
-Price $42.99, 4.2 stars from 155 Amazon reviews, score 71. 200+/mo.
+Price $42.99, 4.2 stars from 156 Amazon reviews, score 71. 200+/mo.
 
 A cheaper, brushed alternative to the Mellif for DeWalt 20V owners. It runs at 12,000 opm and ships with 10 sheets from 60 to 220 grit.
 
@@ -336,6 +336,7 @@ For small jobs the dust bag is enough. For long sessions indoors, a shop-vac con
 
 ## What changed
 
+- 2026-12-15: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the GALAX PRO 20V Detail Sander rose from $40.84 to $44.98.
 - 2026-12-09: Full audit: every pick and the avoid pick checked against live Amazon listings and search results; all kept. Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-04: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.

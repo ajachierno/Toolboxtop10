@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Routers",
  "subtitle": "Compact, fixed-base and plunge routers for edges, dados and joinery, ranked from live Amazon data.",
  "intro": "A router spins a shaped bit at high speed to round over edges, cut grooves and dados, trim laminate and copy templates. Compact (palm) routers with 1/4-inch collets handle edge work; full-size 2+ HP routers with 1/2-inch collets drive big bits and live in router tables. We ranked 10 best-sellers on rating, review volume and features (variable speed, soft start, a plunge base, fine depth adjustment and bits or guides in the box). They run from about $50 for a WEN trim router to $230 for Bosch's plunge-and-fixed kit.",
- "data_captured": "2026-12-09",
+ "data_captured": "2026-12-15",
  "audited": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-15",
-  "lead": "Our top pick is the Bosch 1617EVSPK at $239, rated 4.7 stars from 5,012 Amazon reviews (prices checked Dec 15, 2026).",
+  "lead": "Our top pick is the Bosch 1617EVSPK at $239, rated 4.7 stars from 5,013 Amazon reviews (prices checked Dec 15, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "Bosch 1617EVSPK",
     "price": 239.0,
     "rating": 4.7,
-    "reviews_count": 5012,
+    "reviews_count": 5013,
     "reason": "The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.",
     "amazon_url": "https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -78,14 +78,14 @@
    "price": 239.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5012,
+   "reviews_count": 5013,
    "score": 97,
    "award": "Best Overall",
    "best_for": "One router for everything: edges, plunge cuts, templates and a router table.",
    "bought_last_month": "900+/mo",
    "verdict": "The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.",
    "pros": [
-    "5,012 reviews, the most here",
+    "5,013 reviews, the most here",
     "Fixed and plunge bases plus a case",
     "Constant-response speed control and microfine depth"
    ],
@@ -118,17 +118,17 @@
    "name": "Makita RT0701C 1-1/4 HP Compact Router, Fixed Base",
    "brand": "Makita",
    "model": "RT0701C",
-   "price": 108.96,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3943,
+   "reviews_count": 3946,
    "score": 90,
    "award": null,
    "best_for": "Edge profiles, hinge mortises and laminate with a pro compact router.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "The compact router trim carpenters reach for: 1.25 HP in a slim aluminum body with electronic speed control, soft start and a rack-and-pinion depth adjuster. Takes standard template guides.",
    "pros": [
-    "3,943 reviews at 4.7 stars",
+    "3,946 reviews at 4.7 stars",
     "Electronic speed control and soft start",
     "Rack-and-pinion fine depth; aluminum motor housing"
    ],
@@ -164,7 +164,7 @@
    "price": 216.4,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3571,
+   "reviews_count": 3574,
    "score": 90,
    "award": null,
    "best_for": "A first full-size router that can also go in a router table.",
@@ -207,11 +207,11 @@
    "price": 139.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2010,
+   "reviews_count": 2013,
    "score": 90,
    "award": null,
    "best_for": "Big bits and plunge cuts at a lower price than the Bosch combo.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "The most powerful router here at 14 amps, with both bases and an LCD that suggests a speed for your bit and material. Electronic feedback holds speed under load.",
    "pros": [
     "14 A, 2.5 HP, the most power here",
@@ -250,11 +250,11 @@
    "price": 89.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1350,
+   "reviews_count": 1351,
    "score": 90,
    "award": null,
    "best_for": "A full-size router with 1/2 in bits for around $100.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A 2 HP full-size router for about $89, tied for the best rating here, with soft start, speed control, a live-tool light and a parallel guide and dust adaptor in the box.",
    "pros": [
     "4.8 stars, tied for the best here",
@@ -293,7 +293,7 @@
    "price": 214.62,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1386,
+   "reviews_count": 1390,
    "score": 88,
    "award": null,
    "best_for": "DEWALT fans who want variable speed and a 3-year warranty.",
@@ -340,7 +340,7 @@
    "score": 87,
    "award": "Best Budget",
    "best_for": "A first router with bits and guides in the box for under $70.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A complete compact-router starter kit for under $70: 1.25 HP, six speeds, rack-and-pinion depth, twin LEDs, five bits, edge and roller guides and a dust hood.",
    "pros": [
     "Five bits, edge guide, roller guide and dust hood",
@@ -378,9 +378,9 @@
    "model": "RT1460",
    "price": 49.67,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 356,
-   "score": 86,
+   "rating": 4.4,
+   "reviews_count": 358,
+   "score": 87,
    "award": null,
    "best_for": "Laminate trimming and small edge work for about $50.",
    "bought_last_month": "100+/mo",
@@ -392,7 +392,7 @@
    ],
    "cons": [
     "No fine depth adjuster",
-    "4.3 stars"
+    "4.4 stars"
    ],
    "specs": {
     "type": "Compact trim",
@@ -422,7 +422,7 @@
    "price": 109.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3529,
+   "reviews_count": 3531,
    "score": 85,
    "award": null,
    "best_for": "One-handed edge and laminate work with a light palm router.",
@@ -464,8 +464,8 @@
    "model": "DW616",
    "price": 146.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 2748,
+   "rating": 4.5,
+   "reviews_count": 2749,
    "score": 80,
    "award": null,
    "best_for": "Straight bits and edge work where one speed is fine.",
@@ -546,6 +546,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Makita RT0701C rose from $108.96 to $119.99."
+  },
   {
    "date": "2026-12-09",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."

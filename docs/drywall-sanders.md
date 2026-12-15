@@ -2,7 +2,7 @@
 
 Electric drywall and ceiling sanders with dust collection, ranked from live Amazon data.
 
-Data captured 2026-12-09 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/drywall-sanders.html  
 Data (JSON): https://toolboxtop10.com/drywall-sanders.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/drywall-sanders.csv
 
 ## Quick answer
 
-Our top pick is the IMQUALI IM008R at $135.98, rated 4.4 stars from 773 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the IMQUALI IM008R at $135.98, rated 4.4 stars from 780 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1), $135.98, 4.4 stars (773 reviews). An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.
+- Best Overall: [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1), $135.98, 4.4 stars (780 reviews). An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.
 - Best Budget: [ZENY ZENY-800W](https://www.amazon.com/dp/B078S1X5TW?tag=toolboxtop10-20&linkCode=ll1), $75.99, 4.4 stars (416 reviews). A low-cost pole-style sander with six speeds from 1,000 to 2,000 rpm, an 8.8-inch hook-and-loop pad, a removable base for sanding up to an edge, and a hose. It rates 4.4 stars, tied for best here.
-- Money No Object: [DEWALT DWE7800](https://www.amazon.com/dp/B092CFL38K?tag=toolboxtop10-20&linkCode=ll1), $599.00, 4.2 stars (79 reviews). DEWALT's corded pro drywall sander, with an articulating head, a 9-inch hook-and-loop pad, a variable speed dial and a trigger that runs momentary or locked on. It connects tool-free to DEWALT dust extractors through AirLock.
+- Money No Object: [DEWALT DWE7800](https://www.amazon.com/dp/B092CFL38K?tag=toolboxtop10-20&linkCode=ll1), $599.00, 4.2 stars (80 reviews). DEWALT's corded pro drywall sander, with an articulating head, a 9-inch hook-and-loop pad, a variable speed dial and a trigger that runs momentary or locked on. It connects tool-free to DEWALT dust extractors through AirLock.
 - Skip: MODOFO TOOL D225-3. The headline number doesn't add up: the title says 1200 W, but the listing's own spec table says 7 A at 110 V, which is about 770 W. The '3x stronger suction' claim has nothing behind it.
 
 A drywall sander spins a round 9-inch pad on the end of a long handle so you can smooth joint compound on walls and ceilings without a ladder for every pass. Most pull the dust through the head into a hose and bag. We ranked 10 corded best-sellers on rating, review volume and features (dust collection, variable speed, an extending handle and a work light). They run from about $70 for VEVOR's handheld 800 W model to $599 for DEWALT's DWE7800, which is built to run off a dust extractor.
@@ -23,16 +23,16 @@ A drywall sander spins a round 9-inch pad on the end of a long handle so you can
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1) | $135.98 | 4.4 | 773 | 95 | Best Overall |
-| 2 | [Gioventù SZB-225FV-2](https://www.amazon.com/dp/B099ZBD4SP?tag=toolboxtop10-20&linkCode=ll1) | $179.97 | 4.2 | 454 | 93 |  |
-| 3 | [KUPERIA KU1Y](https://www.amazon.com/dp/B0F5HWT6RB?tag=toolboxtop10-20&linkCode=ll1) | $210.00 | 4.2 | 381 | 93 |  |
-| 4 | [POPULO 810](https://www.amazon.com/dp/B0H2VLYNVQ?tag=toolboxtop10-20&linkCode=ll1) | $109.97 | 4.1 | 420 | 92 |  |
-| 5 | [WEN 6369](https://www.amazon.com/dp/B01HRL9XYI?tag=toolboxtop10-20&linkCode=ll1) | $143.19 | 4.4 | 5227 | 91 |  |
+| 1 | [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1) | $135.98 | 4.4 | 780 | 95 | Best Overall |
+| 2 | [Gioventù SZB-225FV-2](https://www.amazon.com/dp/B099ZBD4SP?tag=toolboxtop10-20&linkCode=ll1) | $179.97 | 4.2 | 455 | 93 |  |
+| 3 | [KUPERIA KU1Y](https://www.amazon.com/dp/B0F5HWT6RB?tag=toolboxtop10-20&linkCode=ll1) | $210.00 | 4.2 | 389 | 93 |  |
+| 4 | [POPULO 810](https://www.amazon.com/dp/B0H2VLYNVQ?tag=toolboxtop10-20&linkCode=ll1) | $109.97 | 4.1 | 423 | 92 |  |
+| 5 | [WEN 6369](https://www.amazon.com/dp/B01HRL9XYI?tag=toolboxtop10-20&linkCode=ll1) | $143.19 | 4.4 | 5230 | 91 |  |
 | 6 | [Bosch GTR55-85](https://www.amazon.com/dp/B0C2WVM1PD?tag=toolboxtop10-20&linkCode=ll1) | $549.00 | 4.3 | 127 | 87 |  |
 | 7 | [ZENY ZENY-800W](https://www.amazon.com/dp/B078S1X5TW?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.4 | 416 | 86 | Best Budget |
-| 8 | [VEVOR 800W handheld](https://www.amazon.com/dp/B0CCV7YSY9?tag=toolboxtop10-20&linkCode=ll1) | $69.90 | 4.2 | 160 | 86 |  |
-| 9 | [WEN DW5084](https://www.amazon.com/dp/B0B4F598S7?tag=toolboxtop10-20&linkCode=ll1) | $154.19 | 3.8 | 301 | 80 |  |
-| 10 | [DEWALT DWE7800](https://www.amazon.com/dp/B092CFL38K?tag=toolboxtop10-20&linkCode=ll1) | $599.00 | 4.2 | 79 | 78 | Money No Object |
+| 8 | [VEVOR 800W handheld](https://www.amazon.com/dp/B0CCV7YSY9?tag=toolboxtop10-20&linkCode=ll1) | $69.90 | 4.2 | 162 | 86 |  |
+| 9 | [WEN DW5084](https://www.amazon.com/dp/B0B4F598S7?tag=toolboxtop10-20&linkCode=ll1) | $154.19 | 3.7 | 302 | 79 |  |
+| 10 | [DEWALT DWE7800](https://www.amazon.com/dp/B092CFL38K?tag=toolboxtop10-20&linkCode=ll1) | $599.00 | 4.2 | 80 | 78 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 IMQUALI Drywall Sander, 8-Amp Popcorn Ceiling Removal Tool with Vacuum Dust Collector, 7 Variable Speed 800-1800RPM, LED Light, Extendable Handle
 
-Price $135.98, 4.4 stars from 773 Amazon reviews, score 95. 500+/mo.
+Price $135.98, 4.4 stars from 780 Amazon reviews, score 95. 200+/mo.
 
 An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/drywall-sanders.html#B0GJZ1G942
 
 Gioventù Drywall Sander with Vacuum, 780W, 7 Variable Speed 900-1800RPM, 26 ft Power Cord, Extendable Handle and LED Light
 
-Price $179.97, 4.2 stars from 454 Amazon reviews, score 93. 100+/mo.
+Price $179.97, 4.2 stars from 455 Amazon reviews, score 93. 100+/mo.
 
 A 780 W pole sander with the longest reach here: the handle extends to 6.2 ft and the power cord is 26 ft. It has seven speeds, an LED ring and a lock that keeps the head level for ceiling work.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/drywall-sanders.html#B099ZBD4SP
 
 KUPERIA Drywall Sander Tool, 8.5 Amp Popcorn Ceiling Removal Tool, 7 Variable Speed 800-1800RPM with Extendable Handle and LED Light, Yellow
 
-Price $210.00, 4.2 stars from 381 Amazon reviews, score 93. 200+/mo.
+Price $210.00, 4.2 stars from 389 Amazon reviews, score 93. 200+/mo.
 
 The most powerful motor here at 8.5 A, with a dual-channel vacuum, seven speeds, an LED strip and a detachable corner edge. At 8.5 lb it is lighter than most pole sanders on this list.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/drywall-sanders.html#B0F5HWT6RB
 
 POPULO 9-Inch Drywall Sander with Dust Collection, Variable Speed, LED Light and Foldable Extending Handle for Walls and Ceilings
 
-Price $109.97, 4.1 stars from 420 Amazon reviews, score 92. 300+/mo.
+Price $109.97, 4.1 stars from 423 Amazon reviews, score 92. 200+/mo.
 
 A 7.5 A, 9-inch pole sander that measures 63 inches fully extended, with variable speed, an LED light and a foldable handle. The listing is plain about its limits: inside corners still need a hand sander.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/drywall-sanders.html#B0H2VLYNVQ
 
 WEN Drywall Sander, Variable Speed with 15 ft. Hose (6369)
 
-Price $143.19, 4.4 stars from 5227 Amazon reviews, score 91. 50+/mo.
+Price $143.19, 4.4 stars from 5230 Amazon reviews, score 91. 50+/mo.
 
 The most-reviewed drywall sander here: a 9.2 lb telescoping pole sander with a 5 A head-mounted motor, 600 to 1,500 rpm, automatic dust removal and a 15 ft hose. It comes with six discs from 60 to 240 grit.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/drywall-sanders.html#B078S1X5TW
 
 VEVOR Drywall Sander, 800W Electric Sander with 12 Sanding Discs, Variable Speed 1200-2300 RPM Wall Sander with Automatic Vacuum System
 
-Price $69.90, 4.2 stars from 160 Amazon reviews, score 86. 100+/mo.
+Price $69.90, 4.2 stars from 162 Amazon reviews, score 86. 100+/mo.
 
 A handheld drywall sander rather than a pole sander: 800 W, 1,200 to 2,300 rpm, a 180 mm pad, a double-layer LED and a side handle you can mount left or right. It weighs 7.4 lb and comes with 12 discs.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/drywall-sanders.html#B0CCV7YSY9
 
 WEN DW5084 5-Amp 2-in-1 Variable Speed Dual-Head Drywall Sander with 15-Foot Dust Hose
 
-Price $154.19, 3.8 stars from 301 Amazon reviews, score 80. 100+/mo.
+Price $154.19, 3.7 stars from 302 Amazon reviews, score 79. 100+/mo.
 
 WEN's two-head sander: a 9-inch round pad for flat runs and an 11-1/4 inch triangular pad that swaps on without tools for getting into corners. It has a 5 A motor, 600 to 1,500 rpm, a 15 ft hose and a 2-year warranty.
 
@@ -262,7 +262,7 @@ Pros:
 
 Cons:
 
-- 3.8 stars, the lowest here
+- 3.7 stars, the lowest here
 - Round head needs WEN DW-series paper
 
 Specs: motor: 5 A, head-mounted; speed: 600-1,500 rpm; pad: 9 in round + 11-1/4 in triangle; in box: 15 ft hose, six round discs, six triangle sheets
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/drywall-sanders.html#B0B4F598S7
 
 DEWALT DWE7800 4.7 Amp Electric Drywall Sander
 
-Price $599.00, 4.2 stars from 79 Amazon reviews, score 78.
+Price $599.00, 4.2 stars from 80 Amazon reviews, score 78.
 
 DEWALT's corded pro drywall sander, with an articulating head, a 9-inch hook-and-loop pad, a variable speed dial and a trigger that runs momentary or locked on. It connects tool-free to DEWALT dust extractors through AirLock.
 
@@ -336,6 +336,7 @@ Start low. High speed with coarse paper can tear the drywall paper. Most of thes
 
 ## What changed
 
+- 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the KUPERIA KU1Y rose from $129.96 to $210; the POPULO 810 dropped from $139.99 to $109.97.
 - 2026-12-13: Prices re-checked on 11 of 11 listings. Biggest price moves: the POPULO 810 rose from $109.97 to $139.99.
 - 2026-12-11: Prices re-checked on 10 of 11 listings. Biggest price moves: the IMQUALI IM008R dropped from $209.99 to $139.99.

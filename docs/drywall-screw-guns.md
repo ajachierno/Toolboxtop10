@@ -2,7 +2,7 @@
 
 Cordless and corded drywall screw guns for hanging sheetrock, ranked from live Amazon data.
 
-Data captured 2026-12-09 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/drywall-screw-guns.html  
 Data (JSON): https://toolboxtop10.com/drywall-screw-guns.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/drywall-screw-guns.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCK265D2 at $344.79, rated 4.4 stars from 419 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the DEWALT DCK265D2 at $344.79, rated 4.4 stars from 421 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1), $344.79, 4.4 stars (419 reviews). A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.
-- Best Budget: [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1), $95.00, 4.4 stars (366 reviews). A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.
+- Best Overall: [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1), $344.79, 4.4 stars (421 reviews). A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.
+- Best Budget: [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1), $89.97, 4.4 stars (366 reviews). A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.
 - Skip: MAXXT 8504+1901. A 2-in-1 screw gun and router whose listing contradicts itself on what's in the box, with the lowest rating of the guns we looked at.
 
 A drywall screw gun sets every screw at the same depth so you don't tear the paper or leave screws proud. We ranked 10 best-sellers from DEWALT, Milwaukee, RYOBI and a budget brand on rating, review volume and features (a brushless motor, cordless power, push or auto start and a battery in the box).
@@ -22,11 +22,11 @@ A drywall screw gun sets every screw at the same depth so you don't tear the pap
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1) | $344.79 | 4.4 | 419 | 95 | Best Overall |
-| 2 | [Milwaukee 2866-20](https://www.amazon.com/dp/B01M1UQ7NJ?tag=toolboxtop10-20&linkCode=ll1) | $168.00 | 4.6 | 1455 | 93 |  |
-| 3 | [DEWALT DCF630B](https://www.amazon.com/dp/B0BPY8L57P?tag=toolboxtop10-20&linkCode=ll1) | $121.00 | 4.5 | 2259 | 92 |  |
+| 1 | [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1) | $344.79 | 4.4 | 421 | 95 | Best Overall |
+| 2 | [Milwaukee 2866-20](https://www.amazon.com/dp/B01M1UQ7NJ?tag=toolboxtop10-20&linkCode=ll1) | $168.00 | 4.6 | 1457 | 93 |  |
+| 3 | [DEWALT DCF630B](https://www.amazon.com/dp/B0BPY8L57P?tag=toolboxtop10-20&linkCode=ll1) | $123.00 | 4.5 | 2267 | 92 |  |
 | 4 | [DEWALT DCF630E1](https://www.amazon.com/dp/B0BVXQJW1L?tag=toolboxtop10-20&linkCode=ll1) | $246.57 | 4.6 | 68 | 89 |  |
-| 5 | [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1) | $95.00 | 4.4 | 366 | 87 | Best Budget |
+| 5 | [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1) | $89.97 | 4.4 | 366 | 87 | Best Budget |
 | 6 | [DEWALT DW268](https://www.amazon.com/dp/B0000224J5?tag=toolboxtop10-20&linkCode=ll1) | $197.85 | 4.6 | 180 | 76 |  |
 | 7 | [DEWALT DW255](https://www.amazon.com/dp/B00004W5PY?tag=toolboxtop10-20&linkCode=ll1) | $101.02 | 4.3 | 646 | 74 |  |
 | 8 | [DEWALT DW276](https://www.amazon.com/dp/B00004RH3X?tag=toolboxtop10-20&linkCode=ll1) | $179.98 | 4.5 | 162 | 74 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX XR Brushless Drywall Screw Gun and Cut-Out Tool Combo Kit (DCK265D2)
 
-Price $344.79, 4.4 stars from 419 Amazon reviews, score 95. 50+/mo.
+Price $344.79, 4.4 stars from 421 Amazon reviews, score 95. 50+/mo.
 
 A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.
 
@@ -64,7 +64,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B0BZ3VDDBL
 
 Milwaukee M18 FUEL Drywall Screw Gun, Tool Only (2866-20)
 
-Price $168.00, 4.6 stars from 1455 Amazon reviews, score 93. 100+/mo.
+Price $168.00, 4.6 stars from 1457 Amazon reviews, score 93. 100+/mo.
 
 Milwaukee's M18 FUEL screw gun with an Auto Start mode that keeps the motor off until the screw touches the board, which Milwaukee says triples runtime.
 
@@ -73,7 +73,7 @@ Best for: Milwaukee M18 crews.
 Pros:
 
 - Auto Start mode
-- 4.6 stars; 1,455 reviews
+- 4.6 stars; 1,457 reviews
 - Up to 64 sheets per charge (XC5.0)
 
 Cons:
@@ -89,7 +89,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B01M1UQ7NJ
 
 DEWALT 20V MAX XR Brushless Drywall Screwgun, Tool Only (DCF630B)
 
-Price $121.00, 4.5 stars from 2259 Amazon reviews, score 92. 1K+/mo.
+Price $123.00, 4.5 stars from 2267 Amazon reviews, score 92. 1K+/mo.
 
 The best-selling and most-reviewed drywall screw gun here: brushless, 2.6 lb, with four modes including PushStart, where the motor only spins when the screw meets the board.
 
@@ -97,7 +97,7 @@ Best for: DEWALT owners hanging drywall, from one room to a whole house.
 
 Pros:
 
-- 2,259 reviews; 1,000+ sold last month
+- 2,267 reviews; 1,000+ sold last month
 - PushStart and lock-on modes
 - 2.6 lb
 
@@ -140,7 +140,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B0BVXQJW1L
 
 RYOBI ONE+ 18V Cordless Brushless Drywall Screw Gun, Tool Only (P225)
 
-Price $95.00, 4.4 stars from 366 Amazon reviews, score 87. 100+/mo.
+Price $89.97, 4.4 stars from 366 Amazon reviews, score 87. 100+/mo.
 
 A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.
 
@@ -330,6 +330,7 @@ For whole houses, a collated (strip-fed) attachment speeds up hanging a lot. For
 
 ## What changed
 
+- 2026-12-15: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DW276 rose from $153.58 to $179.98.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI P225 rose from $89.97 to $99.99.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI P225 dropped from $99.99 to $89.97.

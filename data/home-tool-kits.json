@@ -3,9 +3,10 @@
   "title": "The 10 Best Home Tool Kits",
   "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
   "intro": "We pulled the best-selling household tool kits on Amazon, from $17 starter boxes to 325-piece sets with a drawer, and scored each on one 100-point scale built from its star rating, review volume and the features that make a home kit more useful: a real socket ratchet, both SAE and metric sizes, an adjustable wrench, and a lifetime warranty. Kits built around a cordless drill and mechanics socket sets are different purchases and aren't ranked here.",
-  "data_captured": "2026-12-09",
+  "data_captured": "2026-12-15",
   "audited": "2026-12-09",
   "changelog": [
+    {"date": "2026-12-15", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-15", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics LTK002 dropped from $30.21 to $25.22."},
     {"date": "2026-12-13", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the KingTool DS-HDT001 rose from $80.99 to $89.99."},
     {
@@ -50,7 +51,7 @@
       "price_checked": "2026-12-15",
       "price": 55.92,
       "rating": 4.7,
-      "reviews_count": 3480,
+      "reviews_count": 3481,
       "bought": "1K+/mo",
       "specs": {
         "pieces": "65",
@@ -89,8 +90,8 @@
       "image": "https://m.media-amazon.com/images/I/81tWR8sNgzL._AC_SL1500_.jpg",
       "price_checked": "2026-12-15",
       "price": 62.98,
-      "rating": 4.7,
-      "reviews_count": 931,
+      "rating": 4.8,
+      "reviews_count": 935,
       "bought": "2K+/mo",
       "specs": {
         "pieces": "57",
@@ -129,7 +130,7 @@
       "price_checked": "2026-12-15",
       "price": 25.22,
       "rating": 4.8,
-      "reviews_count": 4688,
+      "reviews_count": 4710,
       "bought": "4K+/mo",
       "specs": {
         "pieces": "142",
@@ -149,7 +150,7 @@
       "best_for": "Hanging pictures, assembling furniture and small fixes in an apartment or dorm.",
       "skip_if": "You need to turn nuts or bolts; there are no sockets or wrenches.",
       "pros": [
-        "4.8 stars across 4,688 reviews",
+        "4.8 stars across 4,710 reviews",
         "Includes a torpedo level, which many starter kits skip",
         "Compact 13.4 x 9.3 x 3 in case"
       ],
@@ -168,8 +169,8 @@
       "price_checked": "2026-12-15",
       "price": 29.99,
       "rating": 4.7,
-      "reviews_count": 23812,
-      "bought": "700+/mo",
+      "reviews_count": 23815,
+      "bought": "1K+/mo",
       "specs": {
         "pieces": "148",
         "drive": "1/4 in (bit driver)",
@@ -207,7 +208,7 @@
       "price_checked": "2026-12-15",
       "price": 17.46,
       "rating": 4.7,
-      "reviews_count": 21304,
+      "reviews_count": 21306,
       "bought": "1K+/mo",
       "specs": {
         "pieces": "39",
@@ -246,7 +247,7 @@
       "price_checked": "2026-12-15",
       "price": 89.99,
       "rating": 4.6,
-      "reviews_count": 2390,
+      "reviews_count": 2392,
       "bought": "3K+/mo",
       "specs": {
         "pieces": "325",
@@ -285,7 +286,7 @@
       "price_checked": "2026-12-15",
       "price": 66.99,
       "rating": 4.6,
-      "reviews_count": 7789,
+      "reviews_count": 7792,
       "bought": "1K+/mo",
       "specs": {
         "pieces": "228",
@@ -307,7 +308,7 @@
       "pros": [
         "Three kinds of pliers plus an adjustable wrench",
         "72-tooth ratchet",
-        "7,789 reviews at 4.6 stars"
+        "7,792 reviews at 4.6 stars"
       ],
       "cons": [
         "Sockets are metric only",
@@ -324,8 +325,8 @@
       "price_checked": "2026-12-15",
       "price": 69.97,
       "rating": 4.7,
-      "reviews_count": 4775,
-      "bought": "900+/mo",
+      "reviews_count": 4778,
+      "bought": "1K+/mo",
       "specs": {
         "pieces": "259",
         "drive": "1/4, 3/8 in",
@@ -363,8 +364,8 @@
       "price_checked": "2026-12-15",
       "price": 53.99,
       "rating": 4.8,
-      "reviews_count": 5139,
-      "bought": "500+/mo",
+      "reviews_count": 5140,
+      "bought": "600+/mo",
       "specs": {
         "pieces": "220",
         "drive": "No sockets",
@@ -402,8 +403,8 @@
       "price_checked": "2026-12-15",
       "price": 28.99,
       "rating": 4.7,
-      "reviews_count": 2769,
-      "bought": "700+/mo",
+      "reviews_count": 2772,
+      "bought": "1K+/mo",
       "specs": {
         "pieces": "128",
         "drive": "1/4 in (bit driver)",
@@ -442,8 +443,8 @@
       "image": "https://m.media-amazon.com/images/I/71q2ygMZBoL._AC_SL1500_.jpg",
       "price_checked": "2026-12-15",
       "price": 16.99,
-      "rating": 4.4,
-      "reviews_count": 276,
+      "rating": 4.3,
+      "reviews_count": 296,
       "flag": "70 of 94 pieces are fasteners; 4 oz hammer",
       "verdict": "The 94-piece count is mostly a bag of screws. Take out the 70 fasteners and 10 bits and what's left is a 4 oz hammer, a 6.5 ft tape and a few small tools, for about the price of a far better starter kit.",
       "reasons": [

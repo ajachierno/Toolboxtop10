@@ -2,7 +2,7 @@
 
 Mini and full-size, dual-temp and cordless hot glue guns for crafts, repairs and woodworking, ranked from live Amazon data.
 
-Data captured 2026-12-09 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/hot-glue-guns.html  
 Data (JSON): https://toolboxtop10.com/hot-glue-guns.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/hot-glue-guns.csv
 
 ## Quick answer
 
-Our top pick is the ROMECH 60/100W at $26.99, rated 4.8 stars from 4,946 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the ROMECH 60/100W at $26.99, rated 4.8 stars from 4,971 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [ROMECH 60/100W](https://www.amazon.com/dp/B09MRNT9WY?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.8 stars (4,946 reviews). The highest-rated glue gun here: a full-size 60/100 W dual-temp gun with a no-drip copper nozzle, 21 high-viscosity sticks and a carrying case.
-- Best Budget: [SHJADE LFT-A601](https://www.amazon.com/dp/B0DSK5PHZ7?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (6,513 reviews). A $10 mini gun and 30 sticks that sells over 10,000 a month, with a fold-up stand and a 1-3 minute warm-up.
-- Money No Object: [AdTech Pro200 (0189)](https://www.amazon.com/dp/B002KVB0EM?tag=toolboxtop10-20&linkCode=ll1), $44.97, 4.5 stars (1,230 reviews). A professional high-output gun with a 200 W PTC heater at 410°F and a light-pull trigger, for carpentry, remodeling and long production runs.
+- Best Overall: [ROMECH 60/100W](https://www.amazon.com/dp/B09MRNT9WY?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.8 stars (4,971 reviews). The highest-rated glue gun here: a full-size 60/100 W dual-temp gun with a no-drip copper nozzle, 21 high-viscosity sticks and a carrying case.
+- Best Budget: [SHJADE LFT-A601](https://www.amazon.com/dp/B0DSK5PHZ7?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (6,558 reviews). A $10 mini gun and 30 sticks that sells over 10,000 a month, with a fold-up stand and a 1-3 minute warm-up.
+- Money No Object: [AdTech Pro200 (0189)](https://www.amazon.com/dp/B002KVB0EM?tag=toolboxtop10-20&linkCode=ll1), $44.97, 4.5 stars (1,232 reviews). A professional high-output gun with a 200 W PTC heater at 410°F and a light-pull trigger, for carpentry, remodeling and long production runs.
 - Skip: Assark HL-E 20W. A mini gun sold on a wattage its own model number contradicts. The SHJADE is a dollar cheaper, rated higher and honest about being 20 W.
 
 A hot glue gun bonds wood, fabric, foam, plastic and paper in under a minute. We ranked 10 best-sellers on rating, review volume and features (dual or adjustable temperature, full-size sticks, cordless use and sticks in the box). Mini guns take 0.27-inch (7 mm) sticks for crafts; full-size guns take 0.43-0.44-inch (11 mm) sticks and push more glue for repairs and woodworking. They run from about $10 for SHJADE's mini kit to $45 for AdTech's 200 W professional gun.
@@ -23,16 +23,16 @@ A hot glue gun bonds wood, fabric, foam, plastic and paper in under a minute. We
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [ROMECH 60/100W](https://www.amazon.com/dp/B09MRNT9WY?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.8 | 4946 | 94 | Best Overall |
-| 2 | [MAXDONE NL-237US](https://www.amazon.com/dp/B0CBPJK2VZ?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.4 | 5789 | 89 |  |
-| 3 | [Gorilla Mini Dual Temp](https://www.amazon.com/dp/B07K791YRP?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.7 | 27521 | 88 |  |
-| 4 | [Gorilla Full Size Dual Temp](https://www.amazon.com/dp/B087418ZDN?tag=toolboxtop10-20&linkCode=ll1) | $19.82 | 4.6 | 6017 | 87 |  |
-| 5 | [BOSWELL 150W](https://www.amazon.com/dp/B07PGDLHBQ?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 3167 | 86 |  |
-| 6 | [Surebonder Cordless 60W](https://www.amazon.com/dp/B001AH5EXK?tag=toolboxtop10-20&linkCode=ll1) | $15.75 | 4.4 | 15126 | 84 |  |
-| 7 | [Tilswall W106s](https://www.amazon.com/dp/B0FXQZLVMC?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.2 | 2119 | 82 |  |
-| 8 | [SHJADE LFT-A601](https://www.amazon.com/dp/B0DSK5PHZ7?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 6513 | 81 | Best Budget |
-| 9 | [Krightlink 21](https://www.amazon.com/dp/B0BC878ZRG?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.6 | 5062 | 81 |  |
-| 10 | [AdTech Pro200 (0189)](https://www.amazon.com/dp/B002KVB0EM?tag=toolboxtop10-20&linkCode=ll1) | $44.97 | 4.5 | 1230 | 80 | Money No Object |
+| 1 | [ROMECH 60/100W](https://www.amazon.com/dp/B09MRNT9WY?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.8 | 4971 | 94 | Best Overall |
+| 2 | [MAXDONE NL-237US](https://www.amazon.com/dp/B0CBPJK2VZ?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.4 | 5813 | 89 |  |
+| 3 | [Gorilla Mini Dual Temp](https://www.amazon.com/dp/B07K791YRP?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.7 | 27532 | 88 |  |
+| 4 | [Gorilla Full Size Dual Temp](https://www.amazon.com/dp/B087418ZDN?tag=toolboxtop10-20&linkCode=ll1) | $19.82 | 4.6 | 6024 | 87 |  |
+| 5 | [BOSWELL 150W](https://www.amazon.com/dp/B07PGDLHBQ?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 3184 | 86 |  |
+| 6 | [Surebonder Cordless 60W](https://www.amazon.com/dp/B001AH5EXK?tag=toolboxtop10-20&linkCode=ll1) | $15.75 | 4.4 | 15141 | 84 |  |
+| 7 | [Tilswall W106s](https://www.amazon.com/dp/B0FXQZLVMC?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.2 | 2168 | 82 |  |
+| 8 | [SHJADE LFT-A601](https://www.amazon.com/dp/B0DSK5PHZ7?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 6558 | 81 | Best Budget |
+| 9 | [Krightlink 21](https://www.amazon.com/dp/B0BC878ZRG?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.6 | 5084 | 81 |  |
+| 10 | [AdTech Pro200 (0189)](https://www.amazon.com/dp/B002KVB0EM?tag=toolboxtop10-20&linkCode=ll1) | $44.97 | 4.5 | 1232 | 80 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 ROMECH 60/100W Dual Temp Hot Glue Gun and Sticks Set, Full Size with Case
 
-Price $26.99, 4.8 stars from 4946 Amazon reviews, score 94. 6K+/mo.
+Price $26.99, 4.8 stars from 4971 Amazon reviews, score 94. 6K+/mo.
 
 The highest-rated glue gun here: a full-size 60/100 W dual-temp gun with a no-drip copper nozzle, 21 high-viscosity sticks and a carrying case.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/hot-glue-guns.html#B09MRNT9WY
 
 MAXDONE 100W Cordless Hot Glue Gun for DeWalt 20V MAX Battery, Tool Only (NL-237US)
 
-Price $22.99, 4.4 stars from 5789 Amazon reviews, score 89. 900+/mo.
+Price $22.99, 4.4 stars from 5813 Amazon reviews, score 89. 800+/mo.
 
 A full-size 100 W gun that runs on DEWALT 20V batteries, so you can glue on a ladder or job site with no cord. Third-party, so DEWALT doesn't warrant it.
 
@@ -76,7 +76,7 @@ Pros:
 
 - Full size, cordless
 - Runs on DEWALT 20V
-- 5,789 reviews
+- 5,813 reviews
 
 Cons:
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/hot-glue-guns.html#B0CBPJK2VZ
 
 Gorilla Mini Hot Glue Gun Kit, Dual Temp, Includes 30 Sticks
 
-Price $20.99, 4.7 stars from 27521 Amazon reviews, score 88. 10K+/mo.
+Price $20.99, 4.7 stars from 27532 Amazon reviews, score 88. 10K+/mo.
 
 The most-reviewed glue gun here: a mini gun with a low setting for foam, fabric and floral work, a high setting for wood and plastic, a safety fuse, a built-in stand, and 30 of Gorilla's weather-resistant sticks.
 
@@ -100,7 +100,7 @@ Best for: Crafts and household fixes.
 
 Pros:
 
-- 27,521 reviews at 4.7 stars
+- 27,532 reviews at 4.7 stars
 - Low and high temperature
 - 30 weather-resistant sticks
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/hot-glue-guns.html#B07K791YRP
 
 Gorilla Dual Temp Full Size Hot Glue Gun, Precision Nozzle
 
-Price $19.82, 4.6 stars from 6017 Amazon reviews, score 87. 800+/mo.
+Price $19.82, 4.6 stars from 6024 Amazon reviews, score 87. 900+/mo.
 
 The full-size version of Gorilla's dual-temp gun with a precision nozzle, for bigger repairs and woodworking.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/hot-glue-guns.html#B087418ZDN
 
 BOSWELL 150W Full Size Hot Glue Gun with 6 Copper Nozzles
 
-Price $39.99, 4.5 stars from 3167 Amazon reviews, score 86. 1K+/mo.
+Price $39.99, 4.5 stars from 3184 Amazon reviews, score 86. 1K+/mo.
 
 A 150 W full-size gun with a temperature dial from 284 to 428°F and six interchangeable copper nozzles for different bead sizes.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/hot-glue-guns.html#B07PGDLHBQ
 
 Surebonder Cordless Hot Glue Gun, High Temperature, Full Size, 60W
 
-Price $15.75, 4.4 stars from 15126 Amazon reviews, score 84. 10K+/mo.
+Price $15.75, 4.4 stars from 15141 Amazon reviews, score 84. 20K+/mo.
 
 A full-size 60 W high-temp gun that lifts off its heating base for about 3 minutes of cordless gluing, hot enough to bond metal, wood, ceramics and leather.
 
@@ -180,7 +180,7 @@ Pros:
 
 - 380°F high temp
 - Cordless for short bursts
-- 15,126 reviews
+- 15,141 reviews
 
 Cons:
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/hot-glue-guns.html#B001AH5EXK
 
 Tilswall Cordless Hot Glue Gun W106s with Rechargeable 2Ah Battery
 
-Price $19.99, 4.2 stars from 2119 Amazon reviews, score 82. 3K+/mo.
+Price $19.99, 4.2 stars from 2168 Amazon reviews, score 82. 3K+/mo.
 
 A truly cordless mini gun with a built-in 2,000 mAh battery, a 90-second preheat and USB-C charging.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/hot-glue-guns.html#B0FXQZLVMC
 
 SHJADE Hot Glue Gun with 30 Glue Sticks, 20W Mini Hot Melt Gun Kit
 
-Price $9.99, 4.6 stars from 6513 Amazon reviews, score 81. 20K+/mo.
+Price $9.99, 4.6 stars from 6558 Amazon reviews, score 81. 20K+/mo.
 
 A $10 mini gun and 30 sticks that sells over 10,000 a month, with a fold-up stand and a 1-3 minute warm-up.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/hot-glue-guns.html#B0DSK5PHZ7
 
 Krightlink Mini Hot Glue Gun Kit with 30 Glue Sticks, 20W Fast Preheating
 
-Price $12.99, 4.6 stars from 5062 Amazon reviews, score 81. 20K+/mo.
+Price $12.99, 4.6 stars from 5084 Amazon reviews, score 81. 20K+/mo.
 
 A mini gun with a PTC ceramic heater that warms up in about a minute, an anti-drip precision nozzle and 30 sticks.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/hot-glue-guns.html#B0BC878ZRG
 
 AdTech Pro200 Industrial Strength Full Size High-Output Hot Melt Glue Gun, 200 W
 
-Price $44.97, 4.5 stars from 1230 Amazon reviews, score 80. 200+/mo.
+Price $44.97, 4.5 stars from 1232 Amazon reviews, score 80. 300+/mo.
 
 A professional high-output gun with a 200 W PTC heater at 410°F and a light-pull trigger, for carpentry, remodeling and long production runs.
 
@@ -336,6 +336,7 @@ Use the stand, keep fingers clear of the nozzle, and try low temperature for del
 
 ## What changed
 
+- 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the SHJADE LFT-A601 dropped from $12.99 to $9.99.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the Krightlink 21 rose from $8.53 to $12.99; the MAXDONE NL-237US dropped from $27.99 to $22.99.

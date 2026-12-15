@@ -7,7 +7,7 @@
  "title": "The 10 Best Rolling Tool Carts",
  "subtitle": "Service carts, mechanic carts and power-tool carts for the garage and shop, ranked from live Amazon data.",
  "intro": "A tool cart is an open, rolling shelf unit you push to the job: plastic service carts with deep trays, steel mechanic carts with a locking drawer, and a few specialty carts. If you want a stack of drawers instead, see our rolling tool chests. We ranked 10 best-sellers on rating, review volume and features (locking casters, a lockable drawer, a rust-proof body, storage in the handle and places to hang tools). They run from about $50 for a steel 3-tier cart to $194 for a Rubbermaid commercial cart.",
- "data_captured": "2026-12-05",
+ "data_captured": "2026-12-15",
  "audited": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-15",
-  "lead": "Our top pick is the ELAFROS UDT252-2 at $109.99, rated 4.8 stars from 1,075 Amazon reviews (prices checked Dec 15, 2026).",
+  "lead": "Our top pick is the ELAFROS UDT252-2 at $109.99, rated 4.8 stars from 1,077 Amazon reviews (prices checked Dec 15, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "ELAFROS UDT252-2",
     "price": 109.99,
     "rating": 4.8,
-    "reviews_count": 1075,
+    "reviews_count": 1077,
     "reason": "The best-rated cart here at 4.8 stars: a 550 lb polypropylene cart with four swivel casters (two lock), rubber-wrapped wheels and a storage compartment in the handle.",
     "amazon_url": "https://www.amazon.com/dp/B09XB5Z5QT?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "Pelnuies 3-tier with drawer",
     "price": 49.99,
     "rating": 4.2,
-    "reviews_count": 186,
+    "reviews_count": 188,
     "reason": "The cheapest cart on the page: a cold-rolled steel 3-tier cart with a lockable sliding drawer, side hanging holes and two braking wheels, rated for 400 lbs.",
     "amazon_url": "https://www.amazon.com/dp/B0CS39GL1D?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -59,7 +59,7 @@
     "name": "Rubbermaid Commercial FG452089BLA",
     "price": 203.99,
     "rating": 4.7,
-    "reviews_count": 1225,
+    "reviews_count": 1226,
     "reason": "The commercial-grade cart you see in warehouses and schools: structural-foam shelves, molded-in holsters, hooks and a pipe-cutting V-notch, and replacement casters sold as parts. Made in Virginia.",
     "amazon_url": "https://www.amazon.com/dp/B00FZ318KS?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -88,7 +88,7 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1075,
+   "reviews_count": 1077,
    "score": 90,
    "award": "Best Overall",
    "best_for": "Tight spaces: four swivel casters, two with locks, in a 34-inch cart.",
@@ -132,11 +132,11 @@
    "price": 203.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1225,
+   "reviews_count": 1226,
    "score": 88,
    "award": "Money No Object",
    "best_for": "Heavy daily use, with replaceable parts and molded-in tool holsters.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "The commercial-grade cart you see in warehouses and schools: structural-foam shelves, molded-in holsters, hooks and a pipe-cutting V-notch, and replacement casters sold as parts. Made in Virginia.",
    "pros": [
     "Structural foam won't rust, dent, chip or peel",
@@ -177,16 +177,16 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 797,
+   "reviews_count": 818,
    "score": 87,
    "award": null,
    "best_for": "Moving tools and parts around a small garage, then folding the cart away.",
    "bought_last_month": "1K+/mo",
-   "verdict": "A three-tray service cart that unfolds with no assembly and folds flat for storage, on four swivel casters with two brakes, rated 4.8 stars on 797 reviews.",
+   "verdict": "A three-tray service cart that unfolds with no assembly and folds flat for storage, on four swivel casters with two brakes, rated 4.8 stars on 818 reviews.",
    "pros": [
     "Folds flat, no assembly",
     "Four swivel casters, two with brakes",
-    "4.8 stars on 797 reviews"
+    "4.8 stars on 818 reviews"
    ],
    "cons": [
     "70 lbs per shelf, 210 lbs total",
@@ -220,12 +220,12 @@
    "model": "T271401",
    "price": 88.9,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 338,
-   "score": 85,
+   "rating": 4.2,
+   "reviews_count": 372,
+   "score": 86,
    "award": null,
    "best_for": "Mechanics who want a lockable drawer and pegboard on a steel cart.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A steel mechanic cart with three trays, a lockable drawer lined with EVA foam, and pegboard sides with hooks, for about $89.",
    "pros": [
     "Lockable drawer with EVA liner",
@@ -233,7 +233,7 @@
     "Two braking casters"
    ],
    "cons": [
-    "4.1 stars, the lowest here",
+    "4.2 stars, the lowest here",
     "Steel can rust if the coating chips"
    ],
    "specs": {
@@ -265,7 +265,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 186,
+   "reviews_count": 188,
    "score": 85,
    "award": "Best Budget",
    "best_for": "A steel cart with a locking drawer for about $50.",
@@ -309,14 +309,14 @@
    "price": 79.19,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 4483,
+   "reviews_count": 4488,
    "score": 84,
    "award": null,
    "best_for": "Most garages: a proven 500 lb service cart that won't rust or dent.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "The classic garage service cart: two 4-inch-deep trays rated for 500 lbs together, a handle with small compartments and a cup holder, and 5-inch casters that won't scuff floors. Nearly 4,500 reviews at 4.7 stars.",
    "pros": [
-    "4,483 reviews at 4.7 stars",
+    "4,488 reviews at 4.7 stars",
     "Two deep trays, 500 lb total",
     "Compartments and a cup holder in the handle",
     "Polypropylene won't rust, chip or dent"
@@ -354,7 +354,7 @@
    "price": 85.53,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2678,
+   "reviews_count": 2679,
    "score": 84,
    "award": null,
    "best_for": "The WEN-style service cart for a little less money.",
@@ -398,7 +398,7 @@
    "price": 120.68,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2587,
+   "reviews_count": 2590,
    "score": 83,
    "award": null,
    "best_for": "Big loads: trays wide enough for a toolbox and parts side by side.",
@@ -442,11 +442,11 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 880,
+   "reviews_count": 898,
    "score": 80,
    "award": null,
    "best_for": "Cordless tool owners who want drills and chargers on one rolling rack.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "6K+/mo",
    "verdict": "A rolling rack for cordless tools: a holder for 8 drills, side pockets, and an 8-outlet power strip with a circuit breaker for charging batteries in one spot.",
    "pros": [
     "8-outlet power strip with a circuit breaker",
@@ -486,14 +486,14 @@
    "price": 114.43,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 7003,
+   "reviews_count": 7009,
    "score": 76,
    "award": null,
    "best_for": "Small garages and mobile work, where the cart folds flat to 8 inches.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "The most-reviewed cart on the page: three shelves that fold down to 8 inches so it hangs on a wall or rides in a trunk. Rated for 150 lbs, so it's for light tools and supplies.",
    "pros": [
-    "7,003 reviews, the most here",
+    "7,009 reviews, the most here",
     "Folds to 8 in deep for storage",
     "Locking mechanism keeps it from collapsing"
    ],
@@ -568,6 +568,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-14",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 3-tier collapsible dropped from $99.99 to $89.99."

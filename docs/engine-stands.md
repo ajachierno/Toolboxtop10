@@ -2,7 +2,7 @@
 
 Rotating engine stands for rebuilds and swaps, ranked from live Amazon data.
 
-Data captured 2026-12-09 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/engine-stands.html  
 Data (JSON): https://toolboxtop10.com/engine-stands.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/engine-stands.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 1,300 lb Stand at $105.90, rated 4.4 stars from 288 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the VEVOR 1,500 lb Folding Stand at $101.07, rated 4.2 stars from 1,218 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [VEVOR 1,300 lb Stand](https://www.amazon.com/dp/B0BZTVNRMQ?tag=toolboxtop10-20&linkCode=ll1), $105.90, 4.4 stars (288 reviews). The middle VEVOR: 1,300 lb on a U-shaped base with four swivel casters, two of them locking, for about $98.
-- Best Budget: [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1), $60.90, 4.5 stars (585 reviews). One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.
+- Best Overall: [VEVOR 1,500 lb Folding Stand](https://www.amazon.com/dp/B0CJ9KLTWM?tag=toolboxtop10-20&linkCode=ll1), $101.07, 4.2 stars (1,218 reviews). VEVOR's heavy stand: twice the capacity, five casters with four brakes, and a frame that folds to under 15 inches wide for storage.
+- Best Budget: [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1), $60.90, 4.2 stars (1,218 reviews). One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.
 - Money No Object: [Jackco 71000R](https://www.amazon.com/dp/B078HNR8LF?tag=toolboxtop10-20&linkCode=ll1), $439.95, 4.4 stars (45 reviews). A pro-shop stand with self-locking rotation: the engine stays put at any angle without a pin. It adds a tool tray and front locking casters on a 95-pound frame.
 - Skip: EliteEdge 1,600 lb Stand. It claims more capacity than the 1,500 lb stands on our list, on a frame that weighs about the same as a 750 lb stand. The VEVOR 1,300 lb costs about $38 more and publishes a believable rating.
 
@@ -23,20 +23,44 @@ An engine stand holds a pulled engine at working height and lets you roll it ove
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [VEVOR 1,300 lb Stand](https://www.amazon.com/dp/B0BZTVNRMQ?tag=toolboxtop10-20&linkCode=ll1) | $105.90 | 4.4 | 288 | 85 | Best Overall |
-| 2 | [VEVOR 1,500 lb Folding Stand](https://www.amazon.com/dp/B0CJ9KLTWM?tag=toolboxtop10-20&linkCode=ll1) | $101.07 | 3.6 | 336 | 82 |  |
-| 3 | [BIG RED T25671](https://www.amazon.com/dp/B00A54H71G?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.3 | 299 | 82 |  |
-| 4 | [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1) | $60.90 | 4.5 | 585 | 80 | Best Budget |
-| 5 | [Performance Tool W41025](https://www.amazon.com/dp/B001DKSQX4?tag=toolboxtop10-20&linkCode=ll1) | $161.77 | 4.3 | 288 | 80 |  |
-| 6 | [Jackco 71000R](https://www.amazon.com/dp/B078HNR8LF?tag=toolboxtop10-20&linkCode=ll1) | $439.95 | 4.4 | 45 | 80 | Money No Object |
+| 1 | [VEVOR 1,500 lb Folding Stand](https://www.amazon.com/dp/B0CJ9KLTWM?tag=toolboxtop10-20&linkCode=ll1) | $101.07 | 4.2 | 1218 | 88 | Best Overall |
+| 2 | [VEVOR 1,300 lb Stand](https://www.amazon.com/dp/B0BZTVNRMQ?tag=toolboxtop10-20&linkCode=ll1) | $105.90 | 4.4 | 288 | 85 |  |
+| 3 | [BIG RED T25671](https://www.amazon.com/dp/B00A54H71G?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.3 | 298 | 82 |  |
+| 4 | [Performance Tool W41025](https://www.amazon.com/dp/B001DKSQX4?tag=toolboxtop10-20&linkCode=ll1) | $161.77 | 4.3 | 288 | 80 |  |
+| 5 | [Jackco 71000R](https://www.amazon.com/dp/B078HNR8LF?tag=toolboxtop10-20&linkCode=ll1) | $439.95 | 4.4 | 45 | 80 | Money No Object |
+| 6 | [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1) | $60.90 | 4.2 | 1218 | 77 | Best Budget |
 | 7 | [Maxority MAX1110-4A](https://www.amazon.com/dp/B0FSKJYK19?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.4 | 22 | 71 |  |
 | 8 | [Hantec HNTSM1](https://www.amazon.com/dp/B08MHSBP7H?tag=toolboxtop10-20&linkCode=ll1) | $99.95 | 4.6 | 15 | 66 |  |
-| 9 | [Tolpassa Y-2000LBSFDJZJ-RED](https://www.amazon.com/dp/B0GTQGKS5J?tag=toolboxtop10-20&linkCode=ll1) | $164.99 | 3.9 | 10 | 62 |  |
+| 9 | [Tolpassa Y-2000LBSFDJZJ-RED](https://www.amazon.com/dp/B0GTQGKS5J?tag=toolboxtop10-20&linkCode=ll1) | $164.99 | 3.6 | 11 | 60 |  |
 | 10 | [YELLOW JACKET 1/2 ton stand](https://www.amazon.com/dp/B0G7ZGFSZY?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 5.0 | 1 | 56 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
-### 1. VEVOR 1,300 lb Stand (Best Overall)
+### 1. VEVOR 1,500 lb Folding Stand (Best Overall)
+
+VEVOR Engine Stand 1,500 lb Capacity, 360 Degree Rotating Head, 5 Casters, Folding
+
+Price $101.07, 4.2 stars from 1218 Amazon reviews, score 88. 200+/mo.
+
+VEVOR's heavy stand: twice the capacity, five casters with four brakes, and a frame that folds to under 15 inches wide for storage.
+
+Pros:
+
+- 1,500 lb rating covers big-block V8s and many diesels
+- Five casters, four with brakes
+- Folds to 14.8 in. wide
+
+Cons:
+
+- 4.2 stars, the lowest rating on this list
+- 62 lb; heavier to set up than the 750 lb stands
+
+Specs: capacity: 1,500 lb; casters: 5 (4 locking); storage: Folds to 14.8 in. wide; weight: 62.2 lb
+
+Buy on Amazon: https://www.amazon.com/dp/B0CJ9KLTWM?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/engine-stands.html#B0CJ9KLTWM
+
+### 2. VEVOR 1,300 lb Stand
 
 VEVOR Engine Stand, 1,300 lb Rotating Engine Motor Stand, U-Base, 4 Casters
 
@@ -60,35 +84,11 @@ Specs: capacity: 1,300 lb; casters: 4 (2 locking); storage: Fixed frame; weight:
 Buy on Amazon: https://www.amazon.com/dp/B0BZTVNRMQ?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/engine-stands.html#B0BZTVNRMQ
 
-### 2. VEVOR 1,500 lb Folding Stand
-
-VEVOR Engine Stand 1,500 lb Capacity, 360 Degree Rotating Head, 5 Casters, Folding
-
-Price $101.07, 3.6 stars from 336 Amazon reviews, score 82. 200+/mo.
-
-VEVOR's heavy stand: twice the capacity, five casters with four brakes, and a frame that folds to under 15 inches wide for storage.
-
-Pros:
-
-- 1,500 lb rating covers big-block V8s and many diesels
-- Five casters, four with brakes
-- Folds to 14.8 in. wide
-
-Cons:
-
-- 3.6 stars, the lowest rating on this list
-- 62 lb; heavier to set up than the 750 lb stands
-
-Specs: capacity: 1,500 lb; casters: 5 (4 locking); storage: Folds to 14.8 in. wide; weight: 62.2 lb
-
-Buy on Amazon: https://www.amazon.com/dp/B0CJ9KLTWM?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/engine-stands.html#B0CJ9KLTWM
-
 ### 3. BIG RED T25671
 
 BIG RED T25671 Torin Steel Rotating Engine Stand with Tool Storage Tray, 5/8 Ton (1,250 lb)
 
-Price $159.99, 4.3 stars from 299 Amazon reviews, score 82.
+Price $159.99, 4.3 stars from 298 Amazon reviews, score 82.
 
 A 1,250 lb Big Red with a tool tray built into the frame, so bolts and small parts stay with the engine.
 
@@ -108,31 +108,7 @@ Specs: capacity: 1,250 lb; casters: Front swivel casters; storage: Fixed frame; 
 Buy on Amazon: https://www.amazon.com/dp/B00A54H71G?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/engine-stands.html#B00A54H71G
 
-### 4. VEVOR 750 lb Stand (Best Budget)
-
-VEVOR Engine Stand, 750 lb Rotating Engine Motor Stand with 360 Degree Head, H-Base
-
-Price $60.90, 4.5 stars from 585 Amazon reviews, score 80. 900+/mo.
-
-One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.
-
-Pros:
-
-- 600+ sold a month; #2 in Engine Hoists & Stands
-- H-shaped base is steadier than a T-base at the same price
-- 20 in. handle and six lock holes make rotating a loaded block easier
-
-Cons:
-
-- 750 lb is tight for big-block and diesel engines with heads and accessories
-- Only one caster brakes
-
-Specs: capacity: 750 lb; casters: 4 (1 locking); storage: Fixed frame; weight: 41.4 lb
-
-Buy on Amazon: https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/engine-stands.html#B0BZTYWZ6F
-
-### 5. Performance Tool W41025
+### 4. Performance Tool W41025
 
 Performance Tool W41025 1,000 lb Rotating Vehicle Engine Stand
 
@@ -156,7 +132,7 @@ Specs: capacity: 1,000 lb; casters: Swivel casters; storage: Fixed frame; weight
 Buy on Amazon: https://www.amazon.com/dp/B001DKSQX4?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/engine-stands.html#B001DKSQX4
 
-### 6. Jackco 71000R (Money No Object)
+### 5. Jackco 71000R (Money No Object)
 
 Jackco Professional 1,000 lb Rotating Engine Stand with Tool Tray, 71000R
 
@@ -179,6 +155,30 @@ Specs: capacity: 1,000 lb; casters: Front locking swivel; storage: Fixed frame; 
 
 Buy on Amazon: https://www.amazon.com/dp/B078HNR8LF?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/engine-stands.html#B078HNR8LF
+
+### 6. VEVOR 750 lb Stand (Best Budget)
+
+VEVOR Engine Stand, 750 lb Rotating Engine Motor Stand with 360 Degree Head, H-Base
+
+Price $60.90, 4.2 stars from 1218 Amazon reviews, score 77. 900+/mo.
+
+One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.
+
+Pros:
+
+- 600+ sold a month; #2 in Engine Hoists & Stands
+- H-shaped base is steadier than a T-base at the same price
+- 20 in. handle and six lock holes make rotating a loaded block easier
+
+Cons:
+
+- 750 lb is tight for big-block and diesel engines with heads and accessories
+- Only one caster brakes
+
+Specs: capacity: 750 lb; casters: 4 (1 locking); storage: Fixed frame; weight: 41.4 lb
+
+Buy on Amazon: https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/engine-stands.html#B0BZTYWZ6F
 
 ### 7. Maxority MAX1110-4A
 
@@ -234,7 +234,7 @@ Review: https://toolboxtop10.com/engine-stands.html#B08MHSBP7H
 
 Tolpassa 2,000 lb Folding Rotating Engine Stand, 6 Swivel Casters, 360° Adjustable Head, Q235 Steel (Y-2000LBSFDJZJ-RED)
 
-Price $164.99, 3.9 stars from 10 Amazon reviews, score 62.
+Price $164.99, 3.6 stars from 11 Amazon reviews, score 60.
 
 The highest-capacity stand here: a powder-coated Q235 steel folding stand rated for 2,000 lb, on six swivel casters with a U-shaped base and a 360° head turned by a twist handle.
 
@@ -323,6 +323,7 @@ On a basic stand you pull a pin, rotate, and re-pin; the engine can swing if it'
 
 ## What changed
 
+- 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 1,300 lb Stand rose from $89.99 to $105.90.
 - 2026-12-12: Prices re-checked on 10 of 11 listings. Biggest price moves: the Hantec HNTSM1 dropped from $119.99 to $99.95.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. No price changes.

@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Impact Wrenches",
  "subtitle": "Wired impact wrenches ranked from live Amazon data — the corded impact tool for lug nuts and bolts.",
  "intro": "Quick note on names: there is no such thing as a corded impact driver — the impact-driver format (1/4-inch hex, for screws) is inherently cordless. The corded impact tool that actually exists is the impact wrench: a 1/2-inch square drive that spins sockets to break loose and tighten lug nuts, suspension bolts, and rusted hardware. This list covers electric corded impact wrenches — the ones that plug into a wall outlet (120V) or a car's 12V socket. If you want to drive screws, you want an impact driver from the cordless list; if you want to wrench on a car without an air compressor, you're in the right place.",
- "data_captured": "2026-12-09",
+ "data_captured": "2026-12-15",
  "audited": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -29,7 +29,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-15",
-  "lead": "Our top pick is the CRAFTSMAN CMEF901 at $129, rated 4.6 stars from 723 Amazon reviews (prices checked Dec 15, 2026).",
+  "lead": "Our top pick is the CRAFTSMAN CMEF901 at $129, rated 4.6 stars from 724 Amazon reviews (prices checked Dec 15, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -37,8 +37,8 @@
     "name": "CRAFTSMAN CMEF901",
     "price": 129.0,
     "rating": 4.6,
-    "reviews_count": 723,
-    "reason": "The best corded impact wrench you can buy new right now. 450 ft-lbs from a wall outlet, a hog-ring anvil, a variable-speed trigger, and 723 reviews at 4.6 stars. It costs more than the off-brand 7.5-amp wrenches, and the brand and track record are what you're paying for.",
+    "reviews_count": 724,
+    "reason": "The best corded impact wrench you can buy new right now. 450 ft-lbs from a wall outlet, a hog-ring anvil, a variable-speed trigger, and 724 reviews at 4.6 stars. It costs more than the off-brand 7.5-amp wrenches, and the brand and track record are what you're paying for.",
     "amazon_url": "https://www.amazon.com/dp/B07QH3MBQ2?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
@@ -47,7 +47,7 @@
     "name": "Eastvolt 800W",
     "price": 42.99,
     "rating": 4.2,
-    "reviews_count": 1228,
+    "reviews_count": 1229,
     "reason": "The value pick: a genuine 7.5-amp corded impact wrench for about $43, rated for 450 ft-lbs, with 1,200 reviews behind it. It plugs into the wall and breaks loose lug nuts for a third of the CRAFTSMAN's price.",
     "amazon_url": "https://www.amazon.com/dp/B08K9MRX8Q?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -76,15 +76,15 @@
    "price": 129.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 723,
+   "reviews_count": 724,
    "score": 96,
    "award": "Best Overall",
    "best_for": "Garage use where you want 450 ft-lbs and a CRAFTSMAN warranty.",
    "bought_last_month": "100+/mo",
-   "verdict": "The best corded impact wrench you can buy new right now. 450 ft-lbs from a wall outlet, a hog-ring anvil, a variable-speed trigger, and 723 reviews at 4.6 stars. It costs more than the off-brand 7.5-amp wrenches, and the brand and track record are what you're paying for.",
+   "verdict": "The best corded impact wrench you can buy new right now. 450 ft-lbs from a wall outlet, a hog-ring anvil, a variable-speed trigger, and 724 reviews at 4.6 stars. It costs more than the off-brand 7.5-amp wrenches, and the brand and track record are what you're paying for.",
    "pros": [
     "450 ft-lbs of breakaway torque from a wall outlet",
-    "723 reviews at 4.6 stars, CRAFTSMAN warranty",
+    "724 reviews at 4.6 stars, CRAFTSMAN warranty",
     "Hog-ring anvil and variable-speed trigger"
    ],
    "cons": [
@@ -116,14 +116,14 @@
    "price": 109.97,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 686,
+   "reviews_count": 687,
    "score": 95,
    "award": null,
    "best_for": "Normal lug nuts with a well-reviewed metal-gearbox wrench.",
    "bought_last_month": null,
-   "verdict": "A well-reviewed 7.5-amp wrench with a metal gearbox and a friction-ring anvil, 686 reviews at 4.5 stars. Its 240 ft-lbs rating is lower than the 400-450 ft-lb wrenches here, so it suits normal lug nuts better than seized suspension bolts.",
+   "verdict": "A well-reviewed 7.5-amp wrench with a metal gearbox and a friction-ring anvil, 687 reviews at 4.5 stars. Its 240 ft-lbs rating is lower than the 400-450 ft-lb wrenches here, so it suits normal lug nuts better than seized suspension bolts.",
    "pros": [
-    "686 reviews at 4.5 stars",
+    "687 reviews at 4.5 stars",
     "Metal gearbox, friction-ring anvil",
     "Two-finger forward/reverse rocker switch"
    ],
@@ -156,7 +156,7 @@
    "price": 42.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1228,
+   "reviews_count": 1229,
    "score": 92,
    "award": "Best Budget",
    "best_for": "Breaking lug nuts loose at home for about $43.",
@@ -235,9 +235,9 @@
    "model": "EL2257",
    "price": 61.74,
    "currency": "USD",
-   "rating": 4.1,
+   "rating": 4.0,
    "reviews_count": 1342,
-   "score": 86,
+   "score": 85,
    "award": null,
    "best_for": "Keeping in the trunk for flat tires far from an outlet.",
    "bought_last_month": "200+/mo",
@@ -276,7 +276,7 @@
    "price": 50.16,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 56,
+   "reviews_count": 57,
    "score": 84,
    "award": null,
    "best_for": "A budget AC wrench with a hog-ring anvil from a known value brand.",
@@ -396,9 +396,9 @@
    "model": "4A",
    "price": 49.99,
    "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 19,
-   "score": 66,
+   "rating": 3.8,
+   "reviews_count": 22,
+   "score": 68,
    "award": null,
    "best_for": "Light automotive and household bolts with a compact wrench.",
    "bought_last_month": "50+/mo",
@@ -517,6 +517,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Wagan EL2257 dropped from $82.79 to $61.74."

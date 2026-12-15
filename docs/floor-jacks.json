@@ -7,7 +7,7 @@
  "title": "The 10 Best Floor Jacks",
  "subtitle": "2-ton to 3-ton hydraulic floor jacks for cars, SUVs and trucks, low-profile and high-lift, ranked from live Amazon data.",
  "intro": "A floor jack lifts one corner or end of a vehicle so you can set jack stands under it. We ranked 10 best-sellers on rating, review volume and features (a dual-piston pump for faster lifting, a low entry height, at least 18 inches of lift, 3-ton capacity and a stated ANSI/ASME safety standard). Match the jack to the vehicle: low-profile jacks slide under sports cars and sedans, high-lift jacks reach SUVs and trucks. They run from about $46 for DNA Motoring's 2-ton to $170 for Jack Boss's aluminum 3-ton. Never work under a car held only by a jack.",
- "data_captured": "2026-12-09",
+ "data_captured": "2026-12-15",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,17 +31,17 @@
  },
  "quick_answer": {
   "as_of": "2026-12-15",
-  "lead": "Our top pick is the Jack Boss AS830011L at $169.99, rated 4.5 stars from 1,947 Amazon reviews (prices checked Dec 15, 2026).",
+  "lead": "Our top pick is the AV Steel AV-300102F at $169.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 15, 2026).",
   "picks": [
    {
     "label": "Best Overall",
-    "asin": "B099JPWCPC",
-    "name": "Jack Boss AS830011L",
+    "asin": "B0DJMM1Q7S",
+    "name": "AV Steel AV-300102F",
     "price": 169.99,
-    "rating": 4.5,
-    "reviews_count": 1947,
-    "reason": "An aluminum-and-steel racing jack, each one factory tested to 1.5 times its 3-ton rating, with a dual-piston pump, an 18-inch lift and the ANSI/ASME PASE standard.",
-    "amazon_url": "https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1"
+    "rating": 4.6,
+    "reviews_count": 262,
+    "reason": "The widest lift range here: a 3-1/8-inch entry that slides under low cars and a 19-7/8-inch top that reaches SUVs, with a dual-piston pump, a 3-ton rating and the ANSI/ASME PASE standard.",
+    "amazon_url": "https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
@@ -49,7 +49,7 @@
     "name": "DNA Motoring TOOLS-00234",
     "price": 53.67,
     "rating": 4.4,
-    "reviews_count": 2017,
+    "reviews_count": 2033,
     "reason": "The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.",
     "amazon_url": "https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -64,55 +64,13 @@
   ]
  },
  "picks": {
-  "best_overall": "B099JPWCPC",
+  "best_overall": "B0DJMM1Q7S",
   "best_budget": "B0BCD9JVK4",
   "money_no_object": null
  },
  "products": [
   {
    "rank": 1,
-   "asin": "B099JPWCPC",
-   "name": "Jack Boss 3 Ton Low Profile Aluminum and Steel Racing Floor Jack with Dual Pistons, 3-15/16\" to 18-5/16\" (AS830011L)",
-   "brand": "Jack Boss",
-   "model": "AS830011L",
-   "price": 169.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 1947,
-   "score": 96,
-   "award": "Best Overall",
-   "best_for": "Track days and anyone who moves the jack around a lot.",
-   "bought_last_month": "900+/mo",
-   "verdict": "An aluminum-and-steel racing jack, each one factory tested to 1.5 times its 3-ton rating, with a dual-piston pump, an 18-inch lift and the ANSI/ASME PASE standard.",
-   "pros": [
-    "Aluminum body, steel frame",
-    "Tested to 1.5x rated load",
-    "Dual piston, ANSI/ASME PASE, 1-year warranty"
-   ],
-   "cons": [
-    "$169.99",
-    "58.5 lbs even with aluminum"
-   ],
-   "specs": {
-    "capacity": "3 ton (6,600 lb)",
-    "range": "3-15/16 to 18-5/16 in",
-    "pump": "Dual piston",
-    "weight": "58.5 lb",
-    "warranty": "1 year"
-   },
-   "features": {
-    "dual_piston": true,
-    "low_profile": true,
-    "high_lift": true,
-    "three_ton": true,
-    "ansi": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61jOZurKjJL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/floor-jacks.html#B099JPWCPC"
-  },
-  {
-   "rank": 2,
    "asin": "B0DJMM1Q7S",
    "name": "AV Steel Low Profile Floor Jack 3 Ton (6600 lbs), Dual Pistons Quick Lift Pump, 3-1/8\" to 19-7/8\" (AV-300102F)",
    "brand": "AV Steel",
@@ -120,9 +78,9 @@
    "price": 169.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 260,
+   "reviews_count": 262,
    "score": 96,
-   "award": null,
+   "award": "Best Overall",
    "best_for": "One jack for both the sports car and the SUV.",
    "bought_last_month": "100+/mo",
    "verdict": "The widest lift range here: a 3-1/8-inch entry that slides under low cars and a 19-7/8-inch top that reaches SUVs, with a dual-piston pump, a 3-ton rating and the ANSI/ASME PASE standard.",
@@ -154,6 +112,48 @@
    "page_url": "https://toolboxtop10.com/floor-jacks.html#B0DJMM1Q7S"
   },
   {
+   "rank": 2,
+   "asin": "B099JPWCPC",
+   "name": "Jack Boss 3 Ton Low Profile Aluminum and Steel Racing Floor Jack with Dual Pistons, 3-15/16\" to 18-5/16\" (AS830011L)",
+   "brand": "Jack Boss",
+   "model": "AS830011L",
+   "price": 169.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 899,
+   "score": 95,
+   "award": null,
+   "best_for": "Track days and anyone who moves the jack around a lot.",
+   "bought_last_month": "900+/mo",
+   "verdict": "An aluminum-and-steel racing jack, each one factory tested to 1.5 times its 3-ton rating, with a dual-piston pump, an 18-inch lift and the ANSI/ASME PASE standard.",
+   "pros": [
+    "Aluminum body, steel frame",
+    "Tested to 1.5x rated load",
+    "Dual piston, ANSI/ASME PASE, 1-year warranty"
+   ],
+   "cons": [
+    "$169.99",
+    "58.5 lbs even with aluminum"
+   ],
+   "specs": {
+    "capacity": "3 ton (6,600 lb)",
+    "range": "3-15/16 to 18-5/16 in",
+    "pump": "Dual piston",
+    "weight": "58.5 lb",
+    "warranty": "1 year"
+   },
+   "features": {
+    "dual_piston": true,
+    "low_profile": true,
+    "high_lift": true,
+    "three_ton": true,
+    "ansi": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61jOZurKjJL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/floor-jacks.html#B099JPWCPC"
+  },
+  {
    "rank": 3,
    "asin": "B0BR55WLJH",
    "name": "VEVOR 3 Ton Low Profile Floor Jack, Dual Pump, 3.35\"-19.69\" (K500)",
@@ -162,7 +162,7 @@
    "price": 159.56,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 490,
+   "reviews_count": 493,
    "score": 95,
    "award": null,
    "best_for": "Frequent lifting of everything from low cars to SUVs.",
@@ -204,11 +204,11 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 360,
+   "reviews_count": 361,
    "score": 87,
    "award": null,
    "best_for": "SUVs, minivans and pickups.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A heavy 63.8 lb steel jack for cars, SUVs, minivans and standard pickups, meeting ANSI/ASME PASE, with a note recommending a jack-point adapter for EVs.",
    "pros": [
     "18.5-in lift",
@@ -246,7 +246,7 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 650,
+   "reviews_count": 652,
    "score": 85,
    "award": null,
    "best_for": "A 3-ton dual-piston jack under $150.",
@@ -288,11 +288,11 @@
    "price": 67.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1708,
+   "reviews_count": 1750,
    "score": 82,
    "award": null,
    "best_for": "Low cars on a budget.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "A low-profile 2.5-ton jack that slides under lowered cars at 3.35 inches, with a 360-degree saddle, a foam handle bumper and CE and ASME PALD certifications, for about $64.",
    "pros": [
     "3.35-in entry height",
@@ -330,11 +330,11 @@
    "price": 119.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 335,
+   "reviews_count": 337,
    "score": 82,
    "award": null,
    "best_for": "SUVs and standard-height cars.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "A 3-ton carbon-steel jack with an 18-inch lift, padded saddle and handle, and steel casters, and at 46 lbs it's the lightest of the 3-ton jacks here that list a weight.",
    "pros": [
     "18.11-in lift",
@@ -372,15 +372,15 @@
    "price": 89.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3960,
+   "reviews_count": 3962,
    "score": 81,
    "award": null,
    "best_for": "Trucks and SUVs.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "The most-reviewed jack here and the highest lift: an extra-long saddle neck reaches 20-7/8 inches for trucks and SUVs, with a 3-ton rating for about $90.",
    "pros": [
     "20-7/8-in max lift, the highest here",
-    "3,960 reviews",
+    "3,962 reviews",
     "3 ton for $89.90"
    ],
    "cons": [
@@ -414,7 +414,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 557,
+   "reviews_count": 561,
    "score": 80,
    "award": null,
    "best_for": "Cars, coupes and lowered sedans.",
@@ -456,11 +456,11 @@
    "price": 53.67,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2017,
+   "reviews_count": 2033,
    "score": 75,
    "award": "Best Budget",
    "best_for": "Tire swaps and brake jobs on a sedan.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.",
    "pros": [
     "2,000+ sold last month",
@@ -499,7 +499,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1390,
+   "reviews_count": 1394,
    "flag": "Capacity contradicts itself; 11.8-in max lift",
    "verdict": "A small jack with an unclear rating and too little lift for most vehicles. For $6 more, the DNA Motoring 2-ton has a clear rating, lifts higher and rates better.",
    "reasons": [
@@ -536,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the LARBANKE S460-X rose from $95.99 to $119.99; the AV Steel AV-300101F rose from $134.99 to $149.99."

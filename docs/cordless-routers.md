@@ -76,7 +76,7 @@ Pros:
 
 - Brushless, variable speed, LED
 - Edge guide and dust port included
-- About $24 less than the DEWALT DCW600B
+- About $26 less than the DEWALT DCW600B
 
 Cons:
 

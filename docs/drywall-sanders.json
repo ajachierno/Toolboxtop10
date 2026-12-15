@@ -7,7 +7,7 @@
  "title": "The 10 Best Drywall Sanders",
  "subtitle": "Electric drywall and ceiling sanders with dust collection, ranked from live Amazon data.",
  "intro": "A drywall sander spins a round 9-inch pad on the end of a long handle so you can smooth joint compound on walls and ceilings without a ladder for every pass. Most pull the dust through the head into a hose and bag. We ranked 10 corded best-sellers on rating, review volume and features (dust collection, variable speed, an extending handle and a work light). They run from about $70 for VEVOR's handheld 800 W model to $599 for DEWALT's DWE7800, which is built to run off a dust extractor.",
- "data_captured": "2026-12-09",
+ "data_captured": "2026-12-15",
  "audited": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-15",
-  "lead": "Our top pick is the IMQUALI IM008R at $135.98, rated 4.4 stars from 773 Amazon reviews (prices checked Dec 15, 2026).",
+  "lead": "Our top pick is the IMQUALI IM008R at $135.98, rated 4.4 stars from 780 Amazon reviews (prices checked Dec 15, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "IMQUALI IM008R",
     "price": 135.98,
     "rating": 4.4,
-    "reviews_count": 773,
+    "reviews_count": 780,
     "reason": "An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.",
     "amazon_url": "https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "DEWALT DWE7800",
     "price": 599.0,
     "rating": 4.2,
-    "reviews_count": 79,
+    "reviews_count": 80,
     "reason": "DEWALT's corded pro drywall sander, with an articulating head, a 9-inch hook-and-loop pad, a variable speed dial and a trigger that runs momentary or locked on. It connects tool-free to DEWALT dust extractors through AirLock.",
     "amazon_url": "https://www.amazon.com/dp/B092CFL38K?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,11 +87,11 @@
    "price": 135.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 773,
+   "reviews_count": 780,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Ceilings and popcorn removal where you want light on the work and a lot of power.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.",
    "pros": [
     "8 A motor",
@@ -128,7 +128,7 @@
    "price": 179.97,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 454,
+   "reviews_count": 455,
    "score": 93,
    "award": null,
    "best_for": "High ceilings, where the 6.2 ft handle and 26 ft cord save moving the ladder.",
@@ -169,7 +169,7 @@
    "price": 210.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 381,
+   "reviews_count": 389,
    "score": 93,
    "award": null,
    "best_for": "Heavy ceiling work where you want the most motor for the money.",
@@ -210,11 +210,11 @@
    "price": 109.97,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 420,
+   "reviews_count": 423,
    "score": 92,
    "award": null,
    "best_for": "Wall and ceiling prep on a mid-range budget, with a light for spotting ridges.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "A 7.5 A, 9-inch pole sander that measures 63 inches fully extended, with variable speed, an LED light and a foldable handle. The listing is plain about its limits: inside corners still need a hand sander.",
    "pros": [
     "63 in long fully extended",
@@ -251,7 +251,7 @@
    "price": 143.19,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 5227,
+   "reviews_count": 5230,
    "score": 91,
    "award": null,
    "best_for": "Sanding a few rooms of new drywall with a proven, well-reviewed tool.",
@@ -374,7 +374,7 @@
    "price": 69.9,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 160,
+   "reviews_count": 162,
    "score": 86,
    "award": null,
    "best_for": "Patch jobs and walls you can reach from the floor or a step stool.",
@@ -414,9 +414,9 @@
    "model": "DW5084",
    "price": 154.19,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 301,
-   "score": 80,
+   "rating": 3.7,
+   "reviews_count": 302,
+   "score": 79,
    "award": null,
    "best_for": "Rooms with lots of inside corners, where the triangle head saves hand sanding.",
    "bought_last_month": "100+/mo",
@@ -427,7 +427,7 @@
     "Six of each sheet type included"
    ],
    "cons": [
-    "3.8 stars, the lowest here",
+    "3.7 stars, the lowest here",
     "Round head needs WEN DW-series paper"
    ],
    "specs": {
@@ -456,7 +456,7 @@
    "price": 599.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 79,
+   "reviews_count": 80,
    "score": 78,
    "award": "Money No Object",
    "best_for": "Pros who already run a DEWALT dust extractor.",
@@ -497,8 +497,8 @@
    "model": "D225-3",
    "price": 95.99,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 66,
+   "rating": 3.9,
+   "reviews_count": 69,
    "flag": "1200 W claim doesn't match its 7 A rating",
    "verdict": "The headline number doesn't add up: the title says 1200 W, but the listing's own spec table says 7 A at 110 V, which is about 770 W. The '3x stronger suction' claim has nothing behind it.",
    "reasons": [
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-14",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the KUPERIA KU1Y rose from $129.96 to $210; the POPULO 810 dropped from $139.99 to $109.97."

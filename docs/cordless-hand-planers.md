@@ -107,7 +107,7 @@ Pros:
 Cons:
 
 - Brushed motor
-- Costs about $29 more than the DEWALT
+- Costs about $37 more than the DEWALT
 
 Specs: battery: Makita 18V LXT (not included); width: 3-1/4 in; depth: 5/64 in; speed: 14,000 rpm; extras: 2-blade head with double-edge carbide blades, click depth knob
 

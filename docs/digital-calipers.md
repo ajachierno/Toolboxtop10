@@ -2,7 +2,7 @@
 
 6-inch digital calipers for woodworking, 3D printing, machining and DIY, ranked from live Amazon data.
 
-Data captured 2026-12-05 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/digital-calipers.html  
 Data (JSON): https://toolboxtop10.com/digital-calipers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/digital-calipers.csv
 
 ## Quick answer
 
-Our top pick is the VINCA DCLA-0605 at $21.45, rated 4.6 stars from 8,896 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the VINCA DCLA-0605 at $21.45, rated 4.6 stars from 8,899 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [VINCA DCLA-0605](https://www.amazon.com/dp/B017KUC6XQ?tag=toolboxtop10-20&linkCode=ll1), $21.45, 4.6 stars (8,896 reviews). The best value here: stainless steel with a glass scale, IP54 sealing, fraction readout and an RS232 data port, for about $21.
-- Best Budget: [Adoric 0-6 in](https://www.amazon.com/dp/B07DFFYCXS?tag=toolboxtop10-20&linkCode=ll1), $9.49, 4.5 stars (38,346 reviews). The most-reviewed caliper here, for under $10, and fine for rough household measuring. It's plastic and reads only to ±0.01 inch, ten times coarser than a steel caliper.
-- Money No Object: [Starrett Electronic slide caliper 0-6 in](https://www.amazon.com/dp/B00WSOU772?tag=toolboxtop10-20&linkCode=ll1), $139.99, 4.5 stars (397 reviews). Starrett's electronic caliper: hardened stainless measuring surfaces, a fine-adjustment thumbwheel and 0.0005-inch resolution from the best-known name in American precision tools.
+- Best Overall: [VINCA DCLA-0605](https://www.amazon.com/dp/B017KUC6XQ?tag=toolboxtop10-20&linkCode=ll1), $21.45, 4.6 stars (8,899 reviews). The best value here: stainless steel with a glass scale, IP54 sealing, fraction readout and an RS232 data port, for about $21.
+- Best Budget: [Adoric 0-6 in](https://www.amazon.com/dp/B07DFFYCXS?tag=toolboxtop10-20&linkCode=ll1), $9.49, 4.5 stars (38,395 reviews). The most-reviewed caliper here, for under $10, and fine for rough household measuring. It's plastic and reads only to ±0.01 inch, ten times coarser than a steel caliper.
+- Money No Object: [Starrett Electronic slide caliper 0-6 in](https://www.amazon.com/dp/B00WSOU772?tag=toolboxtop10-20&linkCode=ll1), $139.99, 4.6 stars (414 reviews). Starrett's electronic caliper: hardened stainless measuring surfaces, a fine-adjustment thumbwheel and 0.0005-inch resolution from the best-known name in American precision tools.
 - Skip: Viecam VC6.0. A $6 caliper sold as carbon fiber with plastic-caliper accuracy. If you want a cheap one, the Adoric is $3 more with 60 times the reviews; if you need precision, buy steel.
 
 A digital caliper measures outside, inside, depth and step dimensions to a thousandth of an inch: bolt diameters, board thickness, 3D-print tolerances and drill bits. We ranked 10 best-sellers on rating, review volume and features (a stainless steel body, IP54 shop-dust and coolant protection, fraction readout and a data output port). The big divide is material: stainless steel calipers are accurate to about ±0.001 inch, while plastic ones read to ±0.01 inch, ten times coarser. They run from about $9 for Adoric's plastic caliper to $140 for Starrett's.
@@ -23,16 +23,16 @@ A digital caliper measures outside, inside, depth and step dimensions to a thous
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [VINCA DCLA-0605](https://www.amazon.com/dp/B017KUC6XQ?tag=toolboxtop10-20&linkCode=ll1) | $21.45 | 4.6 | 8896 | 96 | Best Overall |
-| 2 | [iGaging IP54 0-6 in](https://www.amazon.com/dp/B001AQEZ2W?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.6 | 3365 | 92 |  |
-| 3 | [iGAGING Absolute Origin](https://www.amazon.com/dp/B00INL0BTS?tag=toolboxtop10-20&linkCode=ll1) | $47.77 | 4.5 | 1909 | 92 |  |
-| 4 | [General Tools 147](https://www.amazon.com/dp/B000UCIGCW?tag=toolboxtop10-20&linkCode=ll1) | $37.39 | 4.7 | 904 | 88 |  |
-| 5 | [Kynup 170](https://www.amazon.com/dp/B07X8JQ8L5?tag=toolboxtop10-20&linkCode=ll1) | $21.58 | 4.6 | 12102 | 87 |  |
-| 6 | [NEIKO 01407A](https://www.amazon.com/dp/B000GSLKIW?tag=toolboxtop10-20&linkCode=ll1) | $27.99 | 4.4 | 23198 | 86 |  |
-| 7 | [Jiavarry 6 in](https://www.amazon.com/dp/B08Y8M54M9?tag=toolboxtop10-20&linkCode=ll1) | $17.98 | 4.5 | 9945 | 86 |  |
-| 8 | [Fowler 54-101-150-2](https://www.amazon.com/dp/B0015S6GMM?tag=toolboxtop10-20&linkCode=ll1) | $78.05 | 4.6 | 856 | 83 |  |
-| 9 | [Starrett Electronic slide caliper 0-6 in](https://www.amazon.com/dp/B00WSOU772?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.5 | 397 | 82 | Money No Object |
-| 10 | [Adoric 0-6 in](https://www.amazon.com/dp/B07DFFYCXS?tag=toolboxtop10-20&linkCode=ll1) | $9.49 | 4.5 | 38346 | 76 | Best Budget |
+| 1 | [VINCA DCLA-0605](https://www.amazon.com/dp/B017KUC6XQ?tag=toolboxtop10-20&linkCode=ll1) | $21.45 | 4.6 | 8899 | 96 | Best Overall |
+| 2 | [iGaging IP54 0-6 in](https://www.amazon.com/dp/B001AQEZ2W?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.6 | 3368 | 92 |  |
+| 3 | [iGAGING Absolute Origin](https://www.amazon.com/dp/B00INL0BTS?tag=toolboxtop10-20&linkCode=ll1) | $47.77 | 4.5 | 1911 | 92 |  |
+| 4 | [General Tools 147](https://www.amazon.com/dp/B000UCIGCW?tag=toolboxtop10-20&linkCode=ll1) | $37.39 | 4.7 | 905 | 88 |  |
+| 5 | [Kynup 170](https://www.amazon.com/dp/B07X8JQ8L5?tag=toolboxtop10-20&linkCode=ll1) | $21.58 | 4.6 | 12157 | 87 |  |
+| 6 | [NEIKO 01407A](https://www.amazon.com/dp/B000GSLKIW?tag=toolboxtop10-20&linkCode=ll1) | $27.99 | 4.4 | 23222 | 86 |  |
+| 7 | [Jiavarry 6 in](https://www.amazon.com/dp/B08Y8M54M9?tag=toolboxtop10-20&linkCode=ll1) | $17.98 | 4.5 | 9987 | 86 |  |
+| 8 | [Fowler 54-101-150-2](https://www.amazon.com/dp/B0015S6GMM?tag=toolboxtop10-20&linkCode=ll1) | $78.05 | 4.6 | 857 | 83 |  |
+| 9 | [Starrett Electronic slide caliper 0-6 in](https://www.amazon.com/dp/B00WSOU772?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.6 | 414 | 83 | Money No Object |
+| 10 | [Adoric 0-6 in](https://www.amazon.com/dp/B07DFFYCXS?tag=toolboxtop10-20&linkCode=ll1) | $9.49 | 4.5 | 38395 | 76 | Best Budget |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 VINCA IP54 Grade Digital Caliper DCLA-0605, 6 Inch, Inch/Millimeter/Fraction, Stainless Steel
 
-Price $21.45, 4.6 stars from 8896 Amazon reviews, score 96. 1K+/mo.
+Price $21.45, 4.6 stars from 8899 Amazon reviews, score 96. 1K+/mo.
 
 The best value here: stainless steel with a glass scale, IP54 sealing, fraction readout and an RS232 data port, for about $21.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/digital-calipers.html#B017KUC6XQ
 
 iGaging IP54 Electronic Digital Caliper 0-6", Inch/Metric/Fractions, Stainless Steel
 
-Price $37.99, 4.6 stars from 3365 Amazon reviews, score 92. 700+/mo.
+Price $37.99, 4.6 stars from 3368 Amazon reviews, score 92. 900+/mo.
 
 The best all-round caliper for the money: hardened stainless steel, ±0.001-inch accuracy with 0.0005-inch resolution, an extra-large display, fraction readout and IP54 protection against shop dust and coolant.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/digital-calipers.html#B001AQEZ2W
 
 iGAGING Absolute Origin 0-6" Digital Caliper, IP54, SPC/USB Output Port, Case
 
-Price $47.77, 4.5 stars from 1909 Amazon reviews, score 92. 1K+/mo.
+Price $47.77, 4.5 stars from 1911 Amazon reviews, score 92. 1K+/mo.
 
 An absolute-origin caliper that remembers its zero even after power-off, so you never re-zero at startup, with IP54 sealing and an SPC/USB port for sending readings to a spreadsheet or CAD.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/digital-calipers.html#B00INL0BTS
 
 General Tools Digital Caliper #147, 6", Stainless Steel
 
-Price $37.39, 4.7 stars from 904 Amazon reviews, score 88. 200+/mo.
+Price $37.39, 4.7 stars from 905 Amazon reviews, score 88. 200+/mo.
 
 The highest-rated caliper here: stainless steel with non-marring carbon fiber, an extra-large display and three modes, from a long-established precision tool maker.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/digital-calipers.html#B000UCIGCW
 
 Kynup Digital Caliper, Stainless Steel, 6 Inch (170)
 
-Price $21.58, 4.6 stars from 12102 Amazon reviews, score 87. 3K+/mo.
+Price $21.58, 4.6 stars from 12157 Amazon reviews, score 87. 3K+/mo.
 
 A widely reviewed steel caliper: polished stainless steel, ±0.001-inch accuracy, three units including fractions, and spare batteries and a case in the box, for about $24.
 
@@ -152,7 +152,7 @@ Best for: 3D printing, woodworking and general shop use on a budget.
 
 Pros:
 
-- 12,102 reviews at 4.6 stars
+- 12,157 reviews at 4.6 stars
 - Stainless steel, ±0.001 in
 - Spare batteries and case
 
@@ -170,15 +170,15 @@ Review: https://toolboxtop10.com/digital-calipers.html#B07X8JQ8L5
 
 NEIKO 01407A Electronic Digital Caliper, 0-6 Inches, Stainless Steel, Inch/Fraction/mm
 
-Price $27.99, 4.4 stars from 23198 Amazon reviews, score 86.
+Price $27.99, 4.4 stars from 23222 Amazon reviews, score 86.
 
-A long-time best seller with 23,198 reviews: stainless steel, a knurled thumb roller, three units including fractions and a case.
+A long-time best seller with 23,222 reviews: stainless steel, a knurled thumb roller, three units including fractions and a case.
 
 Best for: A proven steel caliper with a case.
 
 Pros:
 
-- 23,198 reviews
+- 23,222 reviews
 - Inch, fraction and mm
 - Case included
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/digital-calipers.html#B000GSLKIW
 
 Jiavarry Digital Caliper, Stainless Steel, Inch/Metric/Fraction, 6 Inch
 
-Price $17.98, 4.5 stars from 9945 Amazon reviews, score 86. 10K+/mo.
+Price $17.98, 4.5 stars from 9987 Amazon reviews, score 86. 10K+/mo.
 
 One of the best-selling steel calipers: stainless body, fraction readout and four measuring modes.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/digital-calipers.html#B08Y8M54M9
 
 Fowler 54-101-150-2 Xtra-Value Cal Digital Caliper, 0-6"/150mm
 
-Price $78.05, 4.6 stars from 856 Amazon reviews, score 83. 200+/mo.
+Price $78.05, 4.6 stars from 857 Amazon reviews, score 83. 200+/mo.
 
 A machinist-brand caliper with 0.0005-inch resolution, CR2032 batteries that last longer than button cells, a protective case and a full 1-year warranty.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/digital-calipers.html#B0015S6GMM
 
 Starrett Stainless Steel Electronic Slide Caliper, 0-6" Range, .0005" Res
 
-Price $139.99, 4.5 stars from 397 Amazon reviews, score 82. 500+/mo.
+Price $139.99, 4.6 stars from 414 Amazon reviews, score 83. 600+/mo.
 
 Starrett's electronic caliper: hardened stainless measuring surfaces, a fine-adjustment thumbwheel and 0.0005-inch resolution from the best-known name in American precision tools.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/digital-calipers.html#B00WSOU772
 
 Adoric Digital Caliper 0-6 Inch, Inch/mm Conversion, Large LCD
 
-Price $9.49, 4.5 stars from 38346 Amazon reviews, score 76. 10K+/mo.
+Price $9.49, 4.5 stars from 38395 Amazon reviews, score 76. 10K+/mo.
 
 The most-reviewed caliper here, for under $10, and fine for rough household measuring. It's plastic and reads only to ±0.01 inch, ten times coarser than a steel caliper.
 
@@ -283,7 +283,7 @@ Best for: Household measuring, crafts and a junk drawer.
 Pros:
 
 - $9.49
-- 38,346 reviews; 8,000+ sold last month
+- 38,395 reviews; 8,000+ sold last month
 - Measures inside, outside, depth and step
 
 Cons:
@@ -336,6 +336,7 @@ Clean the jaws, close them and zero before measuring, use light consistent press
 
 ## What changed
 
+- 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the Viecam VC6.0 rose from $5.99 to $6.49.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the Jiavarry 6 in dropped from $21.98 to $17.98.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the Kynup 170 dropped from $24.99 to $21.58; the Jiavarry 6 in rose from $19.98 to $21.98.

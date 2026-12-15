@@ -3,9 +3,10 @@
   "title": "The 10 Best Drywall Screw Guns",
   "subtitle": "Cordless and corded drywall screw guns for hanging sheetrock, ranked from live Amazon data.",
   "intro": "A drywall screw gun sets every screw at the same depth so you don't tear the paper or leave screws proud. We ranked 10 best-sellers from DEWALT, Milwaukee, RYOBI and a budget brand on rating, review volume and features (a brushless motor, cordless power, push or auto start and a battery in the box).",
-  "data_captured": "2026-12-09",
+  "data_captured": "2026-12-15",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-15", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-15", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DW276 rose from $153.58 to $179.98."},
     {"date": "2026-12-10", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI P225 rose from $89.97 to $99.99."},
     {"date": "2026-12-09", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI P225 dropped from $99.99 to $89.97."},
@@ -86,9 +87,9 @@
       "model": "DCF630B",
       "image": "https://m.media-amazon.com/images/I/51FsCRlKaBL._AC_SL1000_.jpg",
       "price_checked": "2026-12-15",
-      "price": 121.00,
+      "price": 123.00,
       "rating": 4.5,
-      "reviews_count": 2259,
+      "reviews_count": 2267,
       "bought": "1K+/mo",
       "specs": {
         "power": "DEWALT 20V MAX (not included)",
@@ -106,7 +107,7 @@
       "best_for": "DEWALT owners hanging drywall, from one room to a whole house.",
       "skip_if": "You don't own DEWALT batteries.",
       "pros": [
-        "2,259 reviews; 1,000+ sold last month",
+        "2,267 reviews; 1,000+ sold last month",
         "PushStart and lock-on modes",
         "2.6 lb"
       ],
@@ -159,7 +160,7 @@
       "price_checked": "2026-12-15",
       "price": 168.00,
       "rating": 4.6,
-      "reviews_count": 1455,
+      "reviews_count": 1457,
       "bought": "100+/mo",
       "specs": {
         "power": "Milwaukee M18 (not included)",
@@ -178,7 +179,7 @@
       "skip_if": "You don't own M18 batteries.",
       "pros": [
         "Auto Start mode",
-        "4.6 stars; 1,455 reviews",
+        "4.6 stars; 1,457 reviews",
         "Up to 64 sheets per charge (XC5.0)"
       ],
       "cons": [
@@ -192,7 +193,7 @@
       "model": "P225",
       "image": "https://m.media-amazon.com/images/I/616+REoZMnL._AC_SL1000_.jpg",
       "price_checked": "2026-12-15",
-      "price": 95.00,
+      "price": 89.97,
       "rating": 4.4,
       "reviews_count": 366,
       "bought": "100+/mo",
@@ -231,7 +232,7 @@
       "price_checked": "2026-12-15",
       "price": 344.79,
       "rating": 4.4,
-      "reviews_count": 419,
+      "reviews_count": 421,
       "bought": "50+/mo",
       "specs": {
         "power": "DEWALT 20V MAX, two 2.0Ah batteries and charger included",

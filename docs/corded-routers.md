@@ -2,7 +2,7 @@
 
 Compact, fixed-base and plunge routers for edges, dados and joinery, ranked from live Amazon data.
 
-Data captured 2026-12-09 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-routers.html  
 Data (JSON): https://toolboxtop10.com/corded-routers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/corded-routers.csv
 
 ## Quick answer
 
-Our top pick is the Bosch 1617EVSPK at $239, rated 4.7 stars from 5,012 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Bosch 1617EVSPK at $239, rated 4.7 stars from 5,013 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1), $239.00, 4.7 stars (5,012 reviews). The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.
+- Best Overall: [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1), $239.00, 4.7 stars (5,013 reviews). The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.
 - Best Budget: [AVID POWER Compact router kit](https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.4 stars (4,271 reviews). A complete compact-router starter kit for under $70: 1.25 HP, six speeds, rack-and-pinion depth, twin LEDs, five bits, edge and roller guides and a dust hood.
 - Skip: AKYPACH woodblue7817D375AA. A single-speed trim router that only runs flat out. The WEN RT1460 costs about $23 more and adds variable speed, soft start and a 2-year warranty.
 
@@ -22,16 +22,16 @@ A router spins a shaped bit at high speed to round over edges, cut grooves and d
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1) | $239.00 | 4.7 | 5012 | 97 | Best Overall |
-| 2 | [Makita RT0701C](https://www.amazon.com/dp/B00E7D3V4S?tag=toolboxtop10-20&linkCode=ll1) | $108.96 | 4.7 | 3943 | 90 |  |
-| 3 | [Bosch 1617EVS](https://www.amazon.com/dp/B00004TKHV?tag=toolboxtop10-20&linkCode=ll1) | $216.40 | 4.7 | 3571 | 90 |  |
-| 4 | [SKIL RT1322-00](https://www.amazon.com/dp/B082CKWGXK?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.7 | 2010 | 90 |  |
-| 5 | [SKIL RT1323-00](https://www.amazon.com/dp/B082CLN8H5?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.8 | 1350 | 90 |  |
-| 6 | [DEWALT DW618](https://www.amazon.com/dp/B00006JKXB?tag=toolboxtop10-20&linkCode=ll1) | $214.62 | 4.4 | 1386 | 88 |  |
+| 1 | [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1) | $239.00 | 4.7 | 5013 | 97 | Best Overall |
+| 2 | [Makita RT0701C](https://www.amazon.com/dp/B00E7D3V4S?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.7 | 3946 | 90 |  |
+| 3 | [Bosch 1617EVS](https://www.amazon.com/dp/B00004TKHV?tag=toolboxtop10-20&linkCode=ll1) | $216.40 | 4.7 | 3574 | 90 |  |
+| 4 | [SKIL RT1322-00](https://www.amazon.com/dp/B082CKWGXK?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.7 | 2013 | 90 |  |
+| 5 | [SKIL RT1323-00](https://www.amazon.com/dp/B082CLN8H5?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.8 | 1351 | 90 |  |
+| 6 | [DEWALT DW618](https://www.amazon.com/dp/B00006JKXB?tag=toolboxtop10-20&linkCode=ll1) | $214.62 | 4.4 | 1390 | 88 |  |
 | 7 | [AVID POWER Compact router kit](https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 4271 | 87 | Best Budget |
-| 8 | [WEN RT1460](https://www.amazon.com/dp/B0BK2Z9D69?tag=toolboxtop10-20&linkCode=ll1) | $49.67 | 4.3 | 356 | 86 |  |
-| 9 | [Bosch PR20EVS](https://www.amazon.com/dp/B01M0J08MF?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.6 | 3529 | 85 |  |
-| 10 | [DEWALT DW616](https://www.amazon.com/dp/B00006JKX9?tag=toolboxtop10-20&linkCode=ll1) | $146.99 | 4.6 | 2748 | 80 |  |
+| 8 | [WEN RT1460](https://www.amazon.com/dp/B0BK2Z9D69?tag=toolboxtop10-20&linkCode=ll1) | $49.67 | 4.4 | 358 | 87 |  |
+| 9 | [Bosch PR20EVS](https://www.amazon.com/dp/B01M0J08MF?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.6 | 3531 | 85 |  |
+| 10 | [DEWALT DW616](https://www.amazon.com/dp/B00006JKX9?tag=toolboxtop10-20&linkCode=ll1) | $146.99 | 4.5 | 2749 | 80 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Bosch 1617EVSPK 2.25 HP Combination Plunge- and Fixed-Base Router
 
-Price $239.00, 4.7 stars from 5012 Amazon reviews, score 97. 900+/mo.
+Price $239.00, 4.7 stars from 5013 Amazon reviews, score 97. 900+/mo.
 
 The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.
 
@@ -47,7 +47,7 @@ Best for: One router for everything: edges, plunge cuts, templates and a router 
 
 Pros:
 
-- 5,012 reviews, the most here
+- 5,013 reviews, the most here
 - Fixed and plunge bases plus a case
 - Constant-response speed control and microfine depth
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B00005RHPD
 
 Makita RT0701C 1-1/4 HP Compact Router, Fixed Base
 
-Price $108.96, 4.7 stars from 3943 Amazon reviews, score 90. 300+/mo.
+Price $119.99, 4.7 stars from 3946 Amazon reviews, score 90. 400+/mo.
 
 The compact router trim carpenters reach for: 1.25 HP in a slim aluminum body with electronic speed control, soft start and a rack-and-pinion depth adjuster. Takes standard template guides.
 
@@ -73,7 +73,7 @@ Best for: Edge profiles, hinge mortises and laminate with a pro compact router.
 
 Pros:
 
-- 3,943 reviews at 4.7 stars
+- 3,946 reviews at 4.7 stars
 - Electronic speed control and soft start
 - Rack-and-pinion fine depth; aluminum motor housing
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B00E7D3V4S
 
 Bosch 1617EVS 2.25 HP Electronic Fixed-Base Router
 
-Price $216.40, 4.7 stars from 3571 Amazon reviews, score 90. 400+/mo.
+Price $216.40, 4.7 stars from 3574 Amazon reviews, score 90. 400+/mo.
 
 The full-size router woodworkers have bought for decades: 2.25 HP with constant-response speed control, microfine depth adjustment, hardwood handles and a three-hole base pattern for router tables. One of the best-rated routers here, with 900+ sold last month.
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B00004TKHV
 
 SKIL 14 Amp Plunge and Fixed Base Router Combo (RT1322-00)
 
-Price $139.00, 4.7 stars from 2010 Amazon reviews, score 90. 800+/mo.
+Price $139.00, 4.7 stars from 2013 Amazon reviews, score 90. 900+/mo.
 
 The most powerful router here at 14 amps, with both bases and an LCD that suggests a speed for your bit and material. Electronic feedback holds speed under load.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B082CKWGXK
 
 SKIL 10 Amp Fixed Base Corded Router (RT1323-00)
 
-Price $89.00, 4.8 stars from 1350 Amazon reviews, score 90. 600+/mo.
+Price $89.00, 4.8 stars from 1351 Amazon reviews, score 90. 700+/mo.
 
 A 2 HP full-size router for about $89, tied for the best rating here, with soft start, speed control, a live-tool light and a parallel guide and dust adaptor in the box.
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B082CLN8H5
 
 DEWALT Router, Fixed Base, 12-Amp, 24,000 RPM Variable Speed, 2-1/4 HP (DW618)
 
-Price $214.62, 4.4 stars from 1386 Amazon reviews, score 88. 100+/mo.
+Price $214.62, 4.4 stars from 1390 Amazon reviews, score 88. 100+/mo.
 
 The variable-speed DEWALT: 2.25 HP with full-feedback speed control, soft start, micro-fine depth and a 3-year warranty, for about $68 more than the single-speed DW616.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B00006JKXB
 
 AVID POWER 6.5 Amp 1.25 HP Compact Router, Fixed Base, Trim Bits, Edge Guide, Roller Guide, Dust Hood
 
-Price $69.99, 4.4 stars from 4271 Amazon reviews, score 87. 300+/mo.
+Price $69.99, 4.4 stars from 4271 Amazon reviews, score 87. 400+/mo.
 
 A complete compact-router starter kit for under $70: 1.25 HP, six speeds, rack-and-pinion depth, twin LEDs, five bits, edge and roller guides and a dust hood.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B07CQK4ZL4
 
 WEN RT1460 6-Amp Handheld 1/4-Inch Variable Speed Laminate Trim Router
 
-Price $49.67, 4.3 stars from 356 Amazon reviews, score 86. 100+/mo.
+Price $49.67, 4.4 stars from 358 Amazon reviews, score 87. 100+/mo.
 
 The cheapest router here: a 6-amp trim router with a soft-start motor, speed dial, a clear base with a depth scale, a guide fence and a trim guide, and a 2-year warranty.
 
@@ -236,7 +236,7 @@ Pros:
 Cons:
 
 - No fine depth adjuster
-- 4.3 stars
+- 4.4 stars
 
 Specs: type: Compact trim; power: 6 A; speed: 12,000-30,000 rpm; collets: 1/4 in; in box: Guide fence, trim guide
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B0BK2Z9D69
 
 BOSCH PR20EVS Colt 1.0 HP Variable-Speed Palm Router
 
-Price $109.00, 4.6 stars from 3529 Amazon reviews, score 85. 600+/mo.
+Price $109.00, 4.6 stars from 3531 Amazon reviews, score 85. 600+/mo.
 
 Bosch's Colt palm router: 1 HP, macro and micro depth adjustment, a quick-clamp motor that moves between bases and an edge guide in the box. Lighter than the Makita, and the same price at our latest check.
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B01M0J08MF
 
 DEWALT Router, Fixed Base, 1-3/4-HP, 11.0 Amp Motor (DW616)
 
-Price $146.99, 4.6 stars from 2748 Amazon reviews, score 80. 200+/mo.
+Price $146.99, 4.5 stars from 2749 Amazon reviews, score 80. 200+/mo.
 
 A single-speed DEWALT with micro-fine depth adjustment in 1/64-inch steps, a tool-free steel cam lock and a sub-base concentricity gauge for accurate bit centering.
 
@@ -335,6 +335,7 @@ A big router twists in your hands when it starts. Soft start ramps the motor up 
 
 ## What changed
 
+- 2026-12-15: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Makita RT0701C rose from $108.96 to $119.99.
 - 2026-12-09: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-01: Prices re-checked on 9 of 11 listings. Biggest price moves: the Bosch 1617EVSPK rose from $212.42 to $239; the Bosch 1617EVS rose from $194.99 to $219; the AVID POWER Compact router kit rose from $63.99 to $69.99.
 - 2026-11-30: All 10 picks kept; every one is still in Amazon's top corded router results. Prices and ratings re-checked.

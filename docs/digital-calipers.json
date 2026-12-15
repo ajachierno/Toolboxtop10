@@ -7,7 +7,7 @@
  "title": "The 10 Best Digital Calipers",
  "subtitle": "6-inch digital calipers for woodworking, 3D printing, machining and DIY, ranked from live Amazon data.",
  "intro": "A digital caliper measures outside, inside, depth and step dimensions to a thousandth of an inch: bolt diameters, board thickness, 3D-print tolerances and drill bits. We ranked 10 best-sellers on rating, review volume and features (a stainless steel body, IP54 shop-dust and coolant protection, fraction readout and a data output port). The big divide is material: stainless steel calipers are accurate to about ±0.001 inch, while plastic ones read to ±0.01 inch, ten times coarser. They run from about $9 for Adoric's plastic caliper to $140 for Starrett's.",
- "data_captured": "2026-12-05",
+ "data_captured": "2026-12-15",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-15",
-  "lead": "Our top pick is the VINCA DCLA-0605 at $21.45, rated 4.6 stars from 8,896 Amazon reviews (prices checked Dec 15, 2026).",
+  "lead": "Our top pick is the VINCA DCLA-0605 at $21.45, rated 4.6 stars from 8,899 Amazon reviews (prices checked Dec 15, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "VINCA DCLA-0605",
     "price": 21.45,
     "rating": 4.6,
-    "reviews_count": 8896,
+    "reviews_count": 8899,
     "reason": "The best value here: stainless steel with a glass scale, IP54 sealing, fraction readout and an RS232 data port, for about $21.",
     "amazon_url": "https://www.amazon.com/dp/B017KUC6XQ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "Adoric 0-6 in",
     "price": 9.49,
     "rating": 4.5,
-    "reviews_count": 38346,
+    "reviews_count": 38395,
     "reason": "The most-reviewed caliper here, for under $10, and fine for rough household measuring. It's plastic and reads only to ±0.01 inch, ten times coarser than a steel caliper.",
     "amazon_url": "https://www.amazon.com/dp/B07DFFYCXS?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -57,8 +57,8 @@
     "asin": "B00WSOU772",
     "name": "Starrett Electronic slide caliper 0-6 in",
     "price": 139.99,
-    "rating": 4.5,
-    "reviews_count": 397,
+    "rating": 4.6,
+    "reviews_count": 414,
     "reason": "Starrett's electronic caliper: hardened stainless measuring surfaces, a fine-adjustment thumbwheel and 0.0005-inch resolution from the best-known name in American precision tools.",
     "amazon_url": "https://www.amazon.com/dp/B00WSOU772?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,7 +87,7 @@
    "price": 21.45,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 8896,
+   "reviews_count": 8899,
    "score": 96,
    "award": "Best Overall",
    "best_for": "Getting every feature for the lowest price.",
@@ -128,11 +128,11 @@
    "price": 37.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3365,
+   "reviews_count": 3368,
    "score": 92,
    "award": null,
    "best_for": "Woodworking and machining where shop dust and oil are everywhere.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "The best all-round caliper for the money: hardened stainless steel, ±0.001-inch accuracy with 0.0005-inch resolution, an extra-large display, fraction readout and IP54 protection against shop dust and coolant.",
    "pros": [
     "IP54 sealed",
@@ -169,7 +169,7 @@
    "price": 47.77,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1909,
+   "reviews_count": 1911,
    "score": 92,
    "award": null,
    "best_for": "Machinists and anyone logging measurements.",
@@ -210,7 +210,7 @@
    "price": 37.39,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 904,
+   "reviews_count": 905,
    "score": 88,
    "award": null,
    "best_for": "Woodworkers who don't want steel jaws marring workpieces.",
@@ -251,14 +251,14 @@
    "price": 21.58,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 12102,
+   "reviews_count": 12157,
    "score": 87,
    "award": null,
    "best_for": "3D printing, woodworking and general shop use on a budget.",
    "bought_last_month": "3K+/mo",
    "verdict": "A widely reviewed steel caliper: polished stainless steel, ±0.001-inch accuracy, three units including fractions, and spare batteries and a case in the box, for about $24.",
    "pros": [
-    "12,102 reviews at 4.6 stars",
+    "12,157 reviews at 4.6 stars",
     "Stainless steel, ±0.001 in",
     "Spare batteries and case"
    ],
@@ -292,14 +292,14 @@
    "price": 27.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 23198,
+   "reviews_count": 23222,
    "score": 86,
    "award": null,
    "best_for": "A proven steel caliper with a case.",
    "bought_last_month": null,
-   "verdict": "A long-time best seller with 23,198 reviews: stainless steel, a knurled thumb roller, three units including fractions and a case.",
+   "verdict": "A long-time best seller with 23,222 reviews: stainless steel, a knurled thumb roller, three units including fractions and a case.",
    "pros": [
-    "23,198 reviews",
+    "23,222 reviews",
     "Inch, fraction and mm",
     "Case included"
    ],
@@ -333,7 +333,7 @@
    "price": 17.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 9945,
+   "reviews_count": 9987,
    "score": 86,
    "award": null,
    "best_for": "General shop measuring.",
@@ -374,7 +374,7 @@
    "price": 78.05,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 856,
+   "reviews_count": 857,
    "score": 83,
    "award": null,
    "best_for": "Machine shops that want a known metrology brand.",
@@ -414,12 +414,12 @@
    "model": "Electronic slide caliper 0-6 in",
    "price": 139.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 397,
-   "score": 82,
+   "rating": 4.6,
+   "reviews_count": 414,
+   "score": 83,
    "award": "Money No Object",
    "best_for": "Machinists who want Starrett on the bench.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "Starrett's electronic caliper: hardened stainless measuring surfaces, a fine-adjustment thumbwheel and 0.0005-inch resolution from the best-known name in American precision tools.",
    "pros": [
     "Starrett build quality",
@@ -456,7 +456,7 @@
    "price": 9.49,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 38346,
+   "reviews_count": 38395,
    "score": 76,
    "award": "Best Budget",
    "best_for": "Household measuring, crafts and a junk drawer.",
@@ -464,7 +464,7 @@
    "verdict": "The most-reviewed caliper here, for under $10, and fine for rough household measuring. It's plastic and reads only to ±0.01 inch, ten times coarser than a steel caliper.",
    "pros": [
     "$9.49",
-    "38,346 reviews; 8,000+ sold last month",
+    "38,395 reviews; 8,000+ sold last month",
     "Measures inside, outside, depth and step"
    ],
    "cons": [
@@ -498,7 +498,7 @@
    "price": 6.49,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 678,
+   "reviews_count": 686,
    "flag": "Sold as carbon fiber; reads only to ±0.01 in",
    "verdict": "A $6 caliper sold as carbon fiber with plastic-caliper accuracy. If you want a cheap one, the Adoric is $3 more with 60 times the reviews; if you need precision, buy steel.",
    "reasons": [
@@ -506,7 +506,7 @@
     "The spec table lists the model as 'nys' and says nothing is included, so the listing details aren't reliable.",
     "It doesn't do anything the Adoric doesn't, with far less track record."
    ],
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "600+/mo",
    "image": "https://m.media-amazon.com/images/I/51ng6i3Bi9L._SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B09M225ZP9?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/digital-calipers.html#avoid-B09M225ZP9"
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Viecam VC6.0 rose from $5.99 to $6.49."

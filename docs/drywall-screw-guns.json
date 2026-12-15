@@ -7,7 +7,7 @@
  "title": "The 10 Best Drywall Screw Guns",
  "subtitle": "Cordless and corded drywall screw guns for hanging sheetrock, ranked from live Amazon data.",
  "intro": "A drywall screw gun sets every screw at the same depth so you don't tear the paper or leave screws proud. We ranked 10 best-sellers from DEWALT, Milwaukee, RYOBI and a budget brand on rating, review volume and features (a brushless motor, cordless power, push or auto start and a battery in the box).",
- "data_captured": "2026-12-09",
+ "data_captured": "2026-12-15",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-15",
-  "lead": "Our top pick is the DEWALT DCK265D2 at $344.79, rated 4.4 stars from 419 Amazon reviews (prices checked Dec 15, 2026).",
+  "lead": "Our top pick is the DEWALT DCK265D2 at $344.79, rated 4.4 stars from 421 Amazon reviews (prices checked Dec 15, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "DEWALT DCK265D2",
     "price": 344.79,
     "rating": 4.4,
-    "reviews_count": 419,
+    "reviews_count": 421,
     "reason": "A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.",
     "amazon_url": "https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -46,7 +46,7 @@
     "label": "Best Budget",
     "asin": "B07MHML6K9",
     "name": "RYOBI P225",
-    "price": 95.0,
+    "price": 89.97,
     "rating": 4.4,
     "reviews_count": 366,
     "reason": "A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.",
@@ -77,7 +77,7 @@
    "price": 344.79,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 419,
+   "reviews_count": 421,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Anyone starting from scratch who wants both drywall tools.",
@@ -116,7 +116,7 @@
    "price": 168.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1455,
+   "reviews_count": 1457,
    "score": 93,
    "award": null,
    "best_for": "Milwaukee M18 crews.",
@@ -124,7 +124,7 @@
    "verdict": "Milwaukee's M18 FUEL screw gun with an Auto Start mode that keeps the motor off until the screw touches the board, which Milwaukee says triples runtime.",
    "pros": [
     "Auto Start mode",
-    "4.6 stars; 1,455 reviews",
+    "4.6 stars; 1,457 reviews",
     "Up to 64 sheets per charge (XC5.0)"
    ],
    "cons": [
@@ -152,17 +152,17 @@
    "name": "DEWALT 20V MAX XR Brushless Drywall Screwgun, Tool Only (DCF630B)",
    "brand": "DEWALT",
    "model": "DCF630B",
-   "price": 121.0,
+   "price": 123.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2259,
+   "reviews_count": 2267,
    "score": 92,
    "award": null,
    "best_for": "DEWALT owners hanging drywall, from one room to a whole house.",
    "bought_last_month": "1K+/mo",
    "verdict": "The best-selling and most-reviewed drywall screw gun here: brushless, 2.6 lb, with four modes including PushStart, where the motor only spins when the screw meets the board.",
    "pros": [
-    "2,259 reviews; 1,000+ sold last month",
+    "2,267 reviews; 1,000+ sold last month",
     "PushStart and lock-on modes",
     "2.6 lb"
    ],
@@ -231,7 +231,7 @@
    "name": "RYOBI ONE+ 18V Cordless Brushless Drywall Screw Gun, Tool Only (P225)",
    "brand": "RYOBI",
    "model": "P225",
-   "price": 95.0,
+   "price": 89.97,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 366,
@@ -510,6 +510,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DW276 rose from $153.58 to $179.98."

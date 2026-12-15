@@ -7,7 +7,7 @@
  "title": "The 10 Best Tire Changers",
  "subtitle": "Manual, air-assisted, and shop tire changers for the home garage, ranked from live Amazon data.",
  "intro": "A tire changer pays for itself fast if you swap your own tires, run a trailer, or keep a second set of wheels. Amazon's range runs from $60 manual stands for wheels up to 16 inches, to air-assisted portable changers around $400, to 500-pound shop machines from about $1,050 that handle 24-inch rims. We ranked 10 on star rating, review volume, and features (bead breaker, powered operation, rim protection, and a bead blaster).",
- "data_captured": "2026-12-05",
+ "data_captured": "2026-12-15",
  "audited": "2026-11-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,7 +48,7 @@
     "name": "TUFFIOM TFmtc0304",
     "price": 60.13,
     "rating": 4.4,
-    "reviews_count": 519,
+    "reviews_count": 524,
     "reason": "The best-rated manual tire changer with a big review count. It breaks the bead, holds the wheel with a locking collar, and handles car, trailer, and mower tires up to 16 inches.",
     "amazon_url": "https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -118,7 +118,7 @@
    "price": 2169.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 53,
+   "reviews_count": 55,
    "score": 88,
    "award": null,
    "best_for": "A home or small shop that wants to mount and balance tires itself.",
@@ -240,11 +240,11 @@
    "price": 60.13,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 519,
+   "reviews_count": 524,
    "score": 80,
    "award": "Best Budget",
    "best_for": "Car, trailer and mower tires up to 16 in, with the best-rated manual stand.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "The best-rated manual tire changer with a big review count. It breaks the bead, holds the wheel with a locking collar, and handles car, trailer, and mower tires up to 16 inches.",
    "pros": [
     "4.4 stars across 500+ reviews",
@@ -322,7 +322,7 @@
    "price": 88.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 228,
+   "reviews_count": 229,
    "score": 77,
    "award": null,
    "best_for": "ATV, trailer and mower rims down to 4 in.",
@@ -362,11 +362,11 @@
    "price": 69.9,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 725,
+   "reviews_count": 843,
    "score": 76,
    "award": null,
    "best_for": "The best-selling manual stand, bolted to the floor.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The best-selling tire changer on Amazon by volume. It's the same classic stand-and-bar design as the TUFFIOM, with rounded contact points and an X-shaped base you can bolt to the floor.",
    "pros": [
     "Most-reviewed and best-selling tire changer we found (400+ bought a month)",
@@ -396,47 +396,6 @@
   },
   {
    "rank": 9,
-   "asin": "B0FQC1882K",
-   "name": "LCTX Manual Tire Changer for Home Use, Bead Breaker and Tire Mounting Tool, 12 to 21 in. Rims",
-   "brand": "LCTX",
-   "model": "JYM009",
-   "price": 439.99,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 12,
-   "score": 71,
-   "award": null,
-   "best_for": "Low-profile tires up to 21 in with an air-powered bead breaker.",
-   "bought_last_month": null,
-   "verdict": "A portable changer with an air-cylinder bead breaker worked by a foot pedal, rated at up to 5,600 lb of bead-breaking force. It handles low-profile tires on rims up to 21 inches.",
-   "pros": [
-    "Air-powered bead breaker (foot pedal) does the hardest part of the job",
-    "12 to 21 in. rims, including low-profile tires",
-    "83 lb, light enough to move between garage and driveway"
-   ],
-   "cons": [
-    "Needs a compressor that delivers 120 to 145 psi",
-    "Assembly has many parts; the seller asks you to watch its video first",
-    "Sold under a generic brand listing"
-   ],
-   "specs": {
-    "type": "Air-assisted stand",
-    "range": "12 to 21 in. rims, 39 in. max tire",
-    "power": "Shop air, 120 to 145 psi",
-    "weight": "83 lb"
-   },
-   "features": {
-    "bead_breaker": true,
-    "powered": true,
-    "rim_protection": false,
-    "bead_blaster": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61nhsHekcbL._AC_SX425_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FQC1882K?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/tire-changers.html#B0FQC1882K"
-  },
-  {
-   "rank": 10,
    "asin": "B0FYFGBHC4",
    "name": "KATOOL KT-T810 2.0HP Tire Changer Machine",
    "brand": "KATOOL",
@@ -474,6 +433,47 @@
    "image": "https://m.media-amazon.com/images/I/61yQVukRl0L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FYFGBHC4?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/tire-changers.html#B0FYFGBHC4"
+  },
+  {
+   "rank": 10,
+   "asin": "B0FQC1882K",
+   "name": "LCTX Manual Tire Changer for Home Use, Bead Breaker and Tire Mounting Tool, 12 to 21 in. Rims",
+   "brand": "LCTX",
+   "model": "JYM009",
+   "price": 439.99,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 14,
+   "score": 68,
+   "award": null,
+   "best_for": "Low-profile tires up to 21 in with an air-powered bead breaker.",
+   "bought_last_month": null,
+   "verdict": "A portable changer with an air-cylinder bead breaker worked by a foot pedal, rated at up to 5,600 lb of bead-breaking force. It handles low-profile tires on rims up to 21 inches.",
+   "pros": [
+    "Air-powered bead breaker (foot pedal) does the hardest part of the job",
+    "14 to 21 in. rims, including low-profile tires",
+    "83 lb, light enough to move between garage and driveway"
+   ],
+   "cons": [
+    "Needs a compressor that delivers 120 to 145 psi",
+    "Assembly has many parts; the seller asks you to watch its video first",
+    "Sold under a generic brand listing"
+   ],
+   "specs": {
+    "type": "Air-assisted stand",
+    "range": "12 to 21 in. rims, 39 in. max tire",
+    "power": "Shop air, 120 to 145 psi",
+    "weight": "83 lb"
+   },
+   "features": {
+    "bead_breaker": true,
+    "powered": true,
+    "rim_protection": false,
+    "bead_blaster": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61nhsHekcbL._AC_SX425_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FQC1882K?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/tire-changers.html#B0FQC1882K"
   }
  ],
  "avoid": [
@@ -522,6 +522,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-12",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Rabaconda Street Bike Tire Changer rose from $673 to $759."

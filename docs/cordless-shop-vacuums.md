@@ -189,7 +189,7 @@ Pros:
 - 7 ft 8 in. hose, longer than the DEWALT and Milwaukee 2-gallon vacs
 - HEPA filter, wide nozzle, and crevice tool included
 - On-board hose and accessory storage
-- $95, about $53 less than the Milwaukee 0880-20
+- $95, about $63 less than the Milwaukee 0880-20
 
 Cons:
 
