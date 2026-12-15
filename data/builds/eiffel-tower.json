@@ -1,0 +1,50 @@
+{
+ "slug": "eiffel-tower",
+ "title": "Hank Builds the Eiffel Tower",
+ "checked": "2026-12-15",
+ "hook": "Hank is a raccoon and he wanted a better view of the neighborhood, so he spent $416.96 on four tools and built the Eiffel Tower on the front lawn. The homeowners association meets tonight.",
+ "extra": "Not included: one tower's worth of 2x4s, a box of 3 in. wood screws, a driver bit, HOA approval.",
+ "total": 416.96,
+ "tools": [
+  {
+   "label": "Komelon SL2825 Tape",
+   "model": "SL2825 Self-Lock 25 ft power tape",
+   "role": "measures 31 in. on the 2x4",
+   "price": 9.99,
+   "asin": "B000BQKXLE",
+   "review": "tape-measures"
+  },
+  {
+   "label": "DEWALT DWS715 Miter Saw",
+   "model": "DWS715 12 in. single bevel compound miter saw (corded, 15 amp)",
+   "role": "cuts the 2x4 at 45 degrees",
+   "price": 299.99,
+   "asin": "B07P8QTFRC",
+   "review": "corded-miter-saws"
+  },
+  {
+   "label": "IRWIN IWHT48441BC Chalk Line",
+   "model": "STRAIT-LINE Classic chalk reel, 100 ft, blue chalk",
+   "role": "snaps the layout line on the base",
+   "price": 7.99,
+   "asin": "B0BWL62GNJ",
+   "review": "chalk-lines"
+  },
+  {
+   "label": "DEWALT DCF787D1 Impact Driver",
+   "model": "DCF787D1 20V MAX brushless 1/4 in. impact driver kit (battery + charger)",
+   "role": "drives the screws along the line",
+   "price": 98.99,
+   "asin": "B0BV17VLYG",
+   "review": "cordless-impact-drivers"
+  }
+ ],
+ "notes": [
+  "The DEWALT DWS715 miter saw is corded (15 amp). It needs a 120 V outlet or a properly sized extension cord; the manual has the gauge table. Keep your hands at least 4 inches from the blade, hold the board against the fence (the saw comes with a clamp) and let the blade stop before you lift the head.",
+  "The DEWALT DCF787D1 impact driver kit comes with a 20V MAX 2.0Ah battery (DCB203) and a charger. It doesn't come with bits, so get a driver bit that matches your screws.",
+  "The Komelon tape and the IRWIN chalk reel need no batteries. The chalk reel comes with blue chalk.",
+  "Wear eye protection with every tool here. Hank does.",
+  "Nine minutes is a lie. A real 2x4 tower this size takes a lot of weekends, and a permit."
+ ],
+ "video": ""
+}
