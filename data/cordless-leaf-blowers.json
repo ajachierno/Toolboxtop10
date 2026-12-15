@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Leaf Blowers",
   "subtitle": "Battery-powered leaf blowers and sweepers for yards, driveways and decks, ranked from live Amazon data.",
   "intro": "A cordless leaf blower clears leaves, clippings and debris without gas, oil or a pull cord. We ranked 10 best-sellers from EGO, DEWALT, Greenworks, BLACK+DECKER and budget brands on rating, review volume and features (450 CFM or more, a battery in the box, variable speed and a turbo boost). Compare CFM and MPH, not motor RPM.",
-  "data_captured": "2026-12-14",
-  "audited": "2026-11-27",
+  "data_captured": "2026-12-15",
+  "audited": "2026-12-15",
   "changelog": [
+    {"date": "2026-12-15", "note": "Full audit. All 10 picks kept. The FAOGO RL-008 we warned about is gone from Amazon; the warning now covers the YUQUESEN RL-008 ($69.99), the same 980,000 RPM blower under another brand, which gives no airflow figure and lists two different weights."},
     {"date": "2026-12-14", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-14", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO LB6151 dropped from $219 to $194."},
     {"date": "2026-12-09", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER LSW221 rose from $82.30 to $99; the FAOGO RL-008 rose from $64.99 to $75.99; the EGO LB6151 rose from $194 to $219."},
@@ -93,7 +94,7 @@
       "price_checked": "2026-12-15",
       "price": 194.00,
       "rating": 4.5,
-      "reviews_count": 1578,
+      "reviews_count": 1582,
       "bought": "4K+/mo",
       "specs": {
         "cfm": "Up to 615 (turbo)",
@@ -129,7 +130,7 @@
       "price_checked": "2026-12-15",
       "price": 199.99,
       "rating": 4.5,
-      "reviews_count": 6740,
+      "reviews_count": 6741,
       "bought": "3K+/mo",
       "specs": {
         "cfm": "Up to 530 (turbo)",
@@ -144,11 +145,11 @@
         "variable_speed": true,
         "turbo": true
       },
-      "verdict": "EGO's long-running blower, with 6,740 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.",
+      "verdict": "EGO's long-running blower, with 6,741 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.",
       "best_for": "Homeowners who want a proven EGO for a typical lot.",
       "skip_if": "The LB6151 is the same price or less with more airflow; check both.",
       "pros": [
-        "6,740 reviews",
+        "6,741 reviews",
         "Battery included",
         "Variable speed"
       ],
@@ -166,7 +167,7 @@
       "price_checked": "2026-12-15",
       "price": 439.00,
       "rating": 4.6,
-      "reviews_count": 690,
+      "reviews_count": 691,
       "bought": "2K+/mo",
       "specs": {
         "cfm": "Up to 880 (turbo)",
@@ -203,7 +204,7 @@
       "price_checked": "2026-12-15",
       "price": 359.00,
       "rating": 4.4,
-      "reviews_count": 3633,
+      "reviews_count": 3639,
       "bought": "3K+/mo",
       "specs": {
         "cfm": "Up to 765 (turbo)",
@@ -224,7 +225,7 @@
       "pros": [
         "765 CFM",
         "5.0Ah battery",
-        "3,633 reviews"
+        "3,639 reviews"
       ],
       "cons": [
         "4.4 stars",
@@ -238,9 +239,9 @@
       "model": "DCE100B",
       "image": "https://m.media-amazon.com/images/I/51vRkTpbgRL._AC_SL1200_.jpg",
       "price_checked": "2026-12-15",
-      "price": 101.45,
+      "price": 106.89,
       "rating": 4.3,
-      "reviews_count": 15874,
+      "reviews_count": 15877,
       "bought": "5K+/mo",
       "specs": {
         "cfm": "100",
@@ -259,7 +260,7 @@
       "best_for": "DEWALT owners clearing sawdust, workbenches and car interiors.",
       "skip_if": "You need to clear a yard of leaves; 100 CFM is too little.",
       "pros": [
-        "5,000+ sold last month; 15,874 reviews",
+        "5,000+ sold last month; 15,877 reviews",
         "Compact",
         "Variable speed"
       ],
@@ -277,7 +278,7 @@
       "price_checked": "2026-12-15",
       "price": 89.99,
       "rating": 4.2,
-      "reviews_count": 13239,
+      "reviews_count": 13238,
       "bought": "1K+/mo",
       "specs": {
         "cfm": "135",
@@ -297,7 +298,7 @@
       "skip_if": "You have a full yard of leaves.",
       "pros": [
         "Battery included, low price",
-        "13,239 reviews",
+        "13,238 reviews",
         "3-year warranty"
       ],
       "cons": [
@@ -314,7 +315,7 @@
       "price_checked": "2026-12-15",
       "price": 99.00,
       "rating": 4.1,
-      "reviews_count": 18551,
+      "reviews_count": 18550,
       "bought": "2K+/mo",
       "specs": {
         "cfm": "100",
@@ -333,7 +334,7 @@
       "best_for": "Quick cleanups of hard surfaces.",
       "skip_if": "You need real leaf-moving power.",
       "pros": [
-        "18,551 reviews",
+        "18,550 reviews",
         "Just 3.7 lb",
         "Battery included"
       ],
@@ -351,7 +352,7 @@
       "price_checked": "2026-12-15",
       "price": 39.98,
       "rating": 4.3,
-      "reviews_count": 5810,
+      "reviews_count": 5811,
       "specs": {
         "cfm": "Up to 600 (claimed)",
         "mph": "Up to 200 (claimed)",
@@ -371,7 +372,7 @@
       "pros": [
         "Very low price",
         "Battery included",
-        "5,810 reviews"
+        "5,811 reviews"
       ],
       "cons": [
         "CFM claim not independently verified",
@@ -423,7 +424,7 @@
       "price_checked": "2026-12-15",
       "price": 89.98,
       "rating": 4.3,
-      "reviews_count": 1781,
+      "reviews_count": 1798,
       "bought": "8K+/mo",
       "specs": {
         "cfm": "650 (claimed)",
@@ -453,24 +454,7 @@
     }
   ],
   "avoid": [
-    {
-      "asin": "B0GX4T18J1",
-      "name": "990,000 RPM Cordless Leaf Blower with 2 Batteries and Charger, Electric Handheld Blower",
-      "brand": "FAOGO",
-      "model": "RL-008",
-      "image": "https://m.media-amazon.com/images/I/71eeden--1L._AC_SL1500_.jpg",
-      "price_checked": "2026-12-11",
-      "price": 79.99,
-      "rating": 4.7,
-      "reviews_count": 895,
-      "flag": "Claims 990,000 RPM; gives no CFM or air speed",
-      "verdict": "A tiny handheld blower sold on a '990,000 RPM' motor claim, with no airflow or air-speed figure anywhere in the listing.",
-      "reasons": [
-        "990,000 RPM is a meaningless number for a blower; what moves leaves is airflow (CFM) and air speed (MPH), and the listing gives neither.",
-        "It lists '26+ mins total runtime' from two batteries combined, about 13 minutes per battery.",
-        "The 4.8-star rating sits on 895 reviews. For about the same money, the MZK and WOLFMEN blowers state their airflow, and EGO's LB6151 is rated at 615 CFM."
-      ]
-    }
+    {"asin": "B0GLF6YGB5", "name": "YUQUESEN Cordless Leaf Blower, 980,000 RPM Handheld Leaf Blower with 2 Batteries and Charger (RL-008)", "brand": "YUQUESEN", "model": "RL-008", "image": "https://m.media-amazon.com/images/I/71baikKdrCL._AC_SL1500_.jpg", "price": 69.99, "rating": 4.4, "reviews_count": 1599, "flag": "Sells a 980,000 RPM claim; no CFM, weight claims disagree", "verdict": "A small handheld blower sold on a '980,000 RPM' motor claim. It gives an air speed but no airflow figure, and its weight claims contradict each other.", "reasons": ["980,000 RPM says nothing about clearing leaves; airflow (CFM) does, and the listing doesn't give one. The MZK and WOLFMEN blowers state theirs, and EGO's LB6151 is rated at 615 CFM.", "The bullets call it 2.8 lb, while the listing's own spec table says 4.93 lb.", "Runtime is about 13 minutes per battery; the '26+ minutes' figure counts both batteries together."]}
   ],
   "buyers_guide": [
     {

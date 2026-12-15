@@ -3,9 +3,10 @@
   "title": "The 10 Best Scroll Saws",
   "subtitle": "16- to 22-inch variable-speed scroll saws for fretwork, puzzles, inlay and intricate curves, ranked from live Amazon data.",
   "intro": "A scroll saw cuts tight curves and interior cutouts in wood, plastic and thin metal that no other saw can reach. We ranked 10 best-sellers on rating, review volume and features (tool-free blade changes, a work light, an upper arm that lifts for inside cuts and a throat of 20 inches or more). The throat size sets the largest piece you can turn: 16-inch saws suit hobby work, 20-22-inch saws handle big panels. They run from about $110 for Dremel's compact Moto-Saw to $900 for JET's 22-inch.",
-  "data_captured": "2026-12-13",
-  "audited": "2026-11-26",
+  "data_captured": "2026-12-15",
+  "audited": "2026-12-15",
   "changelog": [
+    {"date": "2026-12-15", "note": "Full audit. Replaced the Towallmark 16-inch saw, which Amazon lists as unavailable, with the WEN 3922 ($95, 4.5 stars on 1,285 reviews), Amazon's #2 power scroll saw."},
     {"date": "2026-12-13", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-05", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SKIL SS9503-00 rose from $169 to $219.99."},
     {"date": "2026-12-03", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -152,7 +153,7 @@
       "price_checked": "2026-12-15",
       "price": 112.00,
       "rating": 4.4,
-      "reviews_count": 1525,
+      "reviews_count": 1526,
       "bought": "600+/mo",
       "specs": {
         "throat": "Compact",
@@ -190,7 +191,7 @@
       "price": 219.00,
       "rating": 4.4,
       "reviews_count": 200,
-      "bought": "100+/mo",
+      "bought": "200+/mo",
       "specs": {
         "throat": "16 in",
         "speed": "Electronic variable",
@@ -281,33 +282,7 @@
         "Blade changes still need the clamp, not a tool-free holder"
       ]
     },
-    {
-      "asin": "B0D2Y2HV6P",
-      "name": "Towallmark 16-Inch Variable Speed Scroll Saw with Extra-Large Tilting Work Table and LED Work Light",
-      "brand": "Towallmark",
-      "model": "16-inch",
-      "image": "https://m.media-amazon.com/images/I/71Nt3AoCcdL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-14",
-      "price": 126.99,
-      "rating": 4.8,
-      "reviews_count": 11,
-      "specs": {"throat": "16 in", "speed": "Variable", "thickness": null, "table": "16.3 x 9.8 in, tilts 0-45°", "extras": "LED work light, dust port"},
-      "features": {"tool_free": false, "light": true, "arm_lift": false, "large_throat": false},
-      "verdict": "A 16-inch variable-speed saw with an LED work light, a dust port and a table that tilts to 45 degrees, priced close to the WEN 3921.",
-      "best_for": "A 16-inch saw with a light for occasional craft projects.",
-      "skip_if": "You want a published speed range and cut depth; the WEN 3921 lists both.",
-      "pros": [
-        "LED work light",
-        "Variable speed",
-        "Table tilts 0-45 degrees",
-        "25.6 lb, easy to move"
-      ],
-      "cons": [
-        "No speed range, cut depth or warranty length published",
-        "No tool-free blade holder listed",
-        "About $6 more than the WEN 3921"
-      ]
-    },
+    {"asin": "B084LKTV6Y", "name": "WEN 3922 16-inch Variable Speed Scroll Saw with Easy-Access Blade Changes", "brand": "WEN", "model": "3922", "image": "https://m.media-amazon.com/images/I/811o3zpjiwL._AC_SL1500_.jpg", "price": 95.0, "rating": 4.5, "reviews_count": 1285, "bought": "200+/mo", "specs": {"throat": "16 in", "speed": "550-1,600 spm", "thickness": "2 in", "table": "16 x 10 in, bevels to 45°", "extras": "Flip-open side panel, air pump, dust port, cast iron base"}, "features": {"tool_free": true, "light": false, "arm_lift": false, "large_throat": false}, "verdict": "WEN's 16-inch variable-speed saw with a side panel that flips open for blade changes and a thumb-screw blade adapter. It cuts wood up to 2 inches thick and is rated 4.5 stars on 1,285 reviews.", "best_for": "Beginners who want easy blade changes for under $100.", "skip_if": "You want a work light; the listing doesn't include one.", "pros": ["Thumb-screw blade adapter and flip-open side panel", "550-1,600 strokes per minute", "Air pump and dust port", "Cast iron base"], "cons": ["No work light", "16 in throat"]},
     {
       "asin": "B00IK8DIU8",
       "name": "Delta Power Tools 40-694 20 In. Variable Speed Scroll Saw",
@@ -427,14 +402,14 @@
       "model": "SC165VS",
       "image": "https://m.media-amazon.com/images/I/61kqsSvSc-L._AC_SL1000_.jpg",
       "price_checked": "2026-12-15",
-      "price": 193.69,
+      "price": 194.00,
       "rating": 4.6,
       "reviews_count": 170,
       "flag": "Listing describes lawn parts; costs far more than equal saws",
       "verdict": "A basic 16-inch saw on a listing that describes something else entirely, priced well above saws with the same specs. Buy the WEN 3921.",
       "reasons": [
         "The listing's only bullet describes Stens lawn-and-landscape replacement parts, not this scroll saw, so you get no description of what you're buying.",
-        "At $193.69 it costs about $75 more than the WEN 3921, a 16-inch variable-speed saw with a light, air pump and cast iron base.",
+        "At $194 it costs about $75 more than the WEN 3921, a 16-inch variable-speed saw with a light, air pump and cast iron base.",
         "The listing showed only 3 left and gives no warranty information."
       ]
     }

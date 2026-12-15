@@ -2,10 +2,11 @@
   "slug": "mechanic-stools",
   "title": "The 10 Best Mechanic Stools",
   "subtitle": "Pneumatic and low rolling mechanic stools and creeper seats, ranked from live Amazon data.",
-  "intro": "A rolling mechanic stool saves your knees and back on brake jobs, detailing and anything at wheel height. We ranked 10 best-sellers from Pro-LifT, MaxWorks, WEN, BIG RED, VEVOR and others on rating, review volume and features (pneumatic height, a tool tray, a 300 lb rating and five casters).",
-  "data_captured": "2026-12-10",
-  "audited": "2026-10-10",
+  "intro": "A rolling mechanic stool saves your knees and back on brake jobs, detailing and anything at wheel height. We ranked 10 best-sellers from MaxWorks, WEN, BIG RED, VEVOR and others on rating, review volume and features (pneumatic height, a tool tray, a 300 lb rating and five casters).",
+  "data_captured": "2026-12-15",
+  "audited": "2026-12-15",
   "changelog": [
+    {"date": "2026-12-15", "note": "Full audit. Replaced the Pro-LifT PL9300H, which Amazon lists as unavailable, with the MaxWorks 50875 roller seat ($26.99, 4.5 stars on 214 reviews)."},
     {"date": "2026-12-10", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-10", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR creeper seat rose from $21.20 to $29.55."},
     {"date": "2026-12-09", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Pro-LifT PL9300H rose from $37.10 to $53.03."},
@@ -81,42 +82,7 @@
     }
   ],
   "products": [
-    {
-      "asin": "B0BX4VSVD8",
-      "name": "Pro-LifT PL9300H Pneumatic Rolling Mechanic Chair",
-      "brand": "Pro-LifT",
-      "model": "PL9300H",
-      "image": "https://m.media-amazon.com/images/I/6121acLXsJL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-14",
-      "price": 52.64,
-      "rating": 4.6,
-      "reviews_count": 7466,
-      "bought": "1K+/mo",
-      "specs": {
-        "height": "Adjusts 5 in",
-        "capacity": "300 lb",
-        "casters": "5 swivel",
-        "storage": "Large segmented tool tray",
-        "extras": "Padded vinyl seat, steel frame"
-      },
-      "features": {
-        "pneumatic": true,
-        "tool_tray": true,
-        "capacity_300": true,
-        "five_casters": true
-      },
-      "verdict": "The most-reviewed stool here: a pneumatic seat that adjusts 5 inches, five casters, a segmented tool tray and a 300 lb rating, rated 4.6 stars on 7,466 reviews.",
-      "best_for": "Brake jobs, detailing and any work at wheel height.",
-      "skip_if": "You want a backrest.",
-      "pros": [
-        "7,466 reviews; 4.6 stars",
-        "Pneumatic lift",
-        "Tool tray"
-      ],
-      "cons": [
-        "No backrest"
-      ]
-    },
+    {"asin": "B0CSCLMBZQ", "name": "MaxWorks Mechanics Roller Seat, 250 lb Capacity Rolling Creeper Stool with Padded Seat and 3-Section Tool Tray (50875)", "brand": "MaxWorks", "model": "50875", "image": "https://m.media-amazon.com/images/I/81q5C9aGNJL._AC_SL1500_.jpg", "price": 26.99, "rating": 4.5, "reviews_count": 214, "bought": "200+/mo", "specs": {"height": null, "capacity": "250 lb", "casters": "2 in swivel", "storage": "3-section tool tray", "extras": "Padded seat, tubular steel frame"}, "features": {"pneumatic": false, "tool_tray": true, "capacity_300": false, "five_casters": false}, "verdict": "A low roller seat with a padded top, a 3-section tool tray underneath and a 250 lb rating, rated 4.5 stars on 214 reviews.", "best_for": "Brake and wheel work on a small budget.", "skip_if": "You need to adjust the height or carry more than 250 lb.", "pros": ["Low price", "3-section tool tray", "Tubular steel frame"], "cons": ["Fixed height", "250 lb limit"]},
     {
       "asin": "B077VW227N",
       "name": "MaxWorks 80771 Pneumatic Roller Seat with Tool Tray, 300 lb",
@@ -126,7 +92,7 @@
       "price_checked": "2026-12-15",
       "price": 44.12,
       "rating": 4.7,
-      "reviews_count": 1212,
+      "reviews_count": 1223,
       "bought": "1K+/mo",
       "specs": {
         "height": "15 to 20 in",
@@ -162,7 +128,7 @@
       "price_checked": "2026-12-15",
       "price": 37.36,
       "rating": 4.6,
-      "reviews_count": 4600,
+      "reviews_count": 4607,
       "bought": "1K+/mo",
       "specs": {
         "height": "15 to 20 in",
@@ -177,11 +143,11 @@
         "capacity_300": true,
         "five_casters": true
       },
-      "verdict": "A pneumatic stool that adjusts from 15 to 20 inches with five casters and thick padding, with 4,600 reviews.",
+      "verdict": "A pneumatic stool that adjusts from 15 to 20 inches with five casters and thick padding, with 4,607 reviews.",
       "best_for": "Anyone who wants a simple, padded rolling stool.",
       "skip_if": "You want a tool tray; none is listed.",
       "pros": [
-        "4,600 reviews",
+        "4,607 reviews",
         "15-20 in pneumatic",
         "Five casters"
       ],
@@ -235,7 +201,7 @@
       "price_checked": "2026-12-15",
       "price": 45.87,
       "rating": 4.2,
-      "reviews_count": 440,
+      "reviews_count": 444,
       "bought": "400+/mo",
       "specs": {
         "height": "40 to 54 cm (about 15.7 to 21.3 in)",
@@ -272,7 +238,7 @@
       "price_checked": "2026-12-15",
       "price": 59.90,
       "rating": 4.3,
-      "reviews_count": 1535,
+      "reviews_count": 1555,
       "bought": "2K+/mo",
       "specs": {
         "height": null,
@@ -309,7 +275,7 @@
       "price_checked": "2026-12-15",
       "price": 29.55,
       "rating": 4.4,
-      "reviews_count": 2463,
+      "reviews_count": 2471,
       "bought": "2K+/mo",
       "specs": {
         "height": null,
@@ -330,7 +296,7 @@
       "pros": [
         "About $27",
         "Tool tray",
-        "2,463 reviews"
+        "2,471 reviews"
       ],
       "cons": [
         "Fixed height",
@@ -346,8 +312,8 @@
       "price_checked": "2026-12-15",
       "price": 31.11,
       "rating": 4.8,
-      "reviews_count": 170,
-      "bought": "500+/mo",
+      "reviews_count": 172,
+      "bought": "700+/mo",
       "specs": {
         "height": "15 in",
         "capacity": "250 lb",
@@ -371,7 +337,7 @@
       ],
       "cons": [
         "Fixed height",
-        "Only 170 reviews"
+        "Only 172 reviews"
       ]
     },
     {
@@ -420,7 +386,7 @@
       "price_checked": "2026-12-15",
       "price": 85.99,
       "rating": 4.6,
-      "reviews_count": 703,
+      "reviews_count": 710,
       "bought": "900+/mo",
       "specs": {
         "height": "24.5 to 30 in",
@@ -458,12 +424,12 @@
       "image": "https://m.media-amazon.com/images/I/61-9CgOE7DL._AC_SL1200_.jpg",
       "price_checked": "2026-12-15",
       "price": 39.99,
-      "rating": 4.1,
-      "reviews_count": 314,
+      "rating": 4.2,
+      "reviews_count": 318,
       "flag": "Salon stool claiming 400 lb; no tray",
       "verdict": "A small salon-style stool sold as a mechanic stool, with a weight rating higher than any purpose-built garage stool here.",
       "reasons": [
-        "Its spec table lists a 400 lb maximum on a small round seat, more than the 300 lb steel-framed mechanic stools from Pro-LifT, MaxWorks and WEN.",
+        "Its spec table lists a 400 lb maximum on a small round seat, more than the 300 lb steel-framed mechanic stools from MaxWorks and WEN.",
         "It's pitched for 'salon, spa, home office' as much as the garage, and has no tool tray.",
         "It says it 'can be a low rolling stool, also can be a high stool', but adjusts only from 16.1 to 18.7 inches. The MaxWorks 80771 costs less with a tray and a 15 to 20 inch range."
       ]

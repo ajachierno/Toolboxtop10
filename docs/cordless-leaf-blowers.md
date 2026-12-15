@@ -2,7 +2,7 @@
 
 Battery-powered leaf blowers and sweepers for yards, driveways and decks, ranked from live Amazon data.
 
-Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-leaf-blowers.html  
 Data (JSON): https://toolboxtop10.com/cordless-leaf-blowers.json  
@@ -10,12 +10,12 @@ Data (CSV): https://toolboxtop10.com/cordless-leaf-blowers.csv
 
 ## Quick answer
 
-Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,740 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,741 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [EGO LB5302](https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (6,740 reviews). EGO's long-running blower, with 6,740 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.
-- Best Budget: [MZK ET1613](https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1), $39.98, 4.3 stars (5,810 reviews). A budget 20V blower that claims 600 CFM and 200 mph with a battery in the box, for about $40.
-- Money No Object: [EGO LB8803-2](https://www.amazon.com/dp/B0DSFB2WBB?tag=toolboxtop10-20&linkCode=ll1), $439.00, 4.6 stars (690 reviews). EGO's most powerful handheld here: 880 CFM and 200 mph on turbo, a digital display and two 4.0Ah batteries for up to 90 minutes.
-- Skip: FAOGO RL-008. A tiny handheld blower sold on a '990,000 RPM' motor claim, with no airflow or air-speed figure anywhere in the listing.
+- Best Overall: [EGO LB5302](https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (6,741 reviews). EGO's long-running blower, with 6,741 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.
+- Best Budget: [MZK ET1613](https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1), $39.98, 4.3 stars (5,811 reviews). A budget 20V blower that claims 600 CFM and 200 mph with a battery in the box, for about $40.
+- Money No Object: [EGO LB8803-2](https://www.amazon.com/dp/B0DSFB2WBB?tag=toolboxtop10-20&linkCode=ll1), $439.00, 4.6 stars (691 reviews). EGO's most powerful handheld here: 880 CFM and 200 mph on turbo, a digital display and two 4.0Ah batteries for up to 90 minutes.
+- Skip: YUQUESEN RL-008. A small handheld blower sold on a '980,000 RPM' motor claim. It gives an air speed but no airflow figure, and its weight claims contradict each other.
 
 A cordless leaf blower clears leaves, clippings and debris without gas, oil or a pull cord. We ranked 10 best-sellers from EGO, DEWALT, Greenworks, BLACK+DECKER and budget brands on rating, review volume and features (450 CFM or more, a battery in the box, variable speed and a turbo boost). Compare CFM and MPH, not motor RPM.
 
@@ -23,15 +23,15 @@ A cordless leaf blower clears leaves, clippings and debris without gas, oil or a
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [EGO LB5302](https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 6740 | 96 | Best Overall |
-| 2 | [EGO LB6151](https://www.amazon.com/dp/B08VRZ172R?tag=toolboxtop10-20&linkCode=ll1) | $194.00 | 4.5 | 1578 | 96 |  |
-| 3 | [EGO LB8803-2](https://www.amazon.com/dp/B0DSFB2WBB?tag=toolboxtop10-20&linkCode=ll1) | $439.00 | 4.6 | 690 | 96 | Money No Object |
-| 4 | [EGO LB7654](https://www.amazon.com/dp/B09RNDQCV3?tag=toolboxtop10-20&linkCode=ll1) | $359.00 | 4.4 | 3633 | 95 |  |
-| 5 | [YOOVL LB-8184](https://www.amazon.com/dp/B0FLX45THX?tag=toolboxtop10-20&linkCode=ll1) | $89.98 | 4.3 | 1781 | 90 |  |
-| 6 | [MZK ET1613](https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.3 | 5810 | 85 | Best Budget |
-| 7 | [Greenworks 40V Sweeper](https://www.amazon.com/dp/B00AW72V4O?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.2 | 13239 | 83 |  |
-| 8 | [DEWALT DCE100B](https://www.amazon.com/dp/B016NZGL9O?tag=toolboxtop10-20&linkCode=ll1) | $101.45 | 4.3 | 15874 | 79 |  |
-| 9 | [BLACK+DECKER LSW221](https://www.amazon.com/dp/B01BNMP6CU?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.1 | 18551 | 77 |  |
+| 1 | [EGO LB5302](https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 6741 | 96 | Best Overall |
+| 2 | [EGO LB6151](https://www.amazon.com/dp/B08VRZ172R?tag=toolboxtop10-20&linkCode=ll1) | $194.00 | 4.5 | 1582 | 96 |  |
+| 3 | [EGO LB8803-2](https://www.amazon.com/dp/B0DSFB2WBB?tag=toolboxtop10-20&linkCode=ll1) | $439.00 | 4.6 | 691 | 96 | Money No Object |
+| 4 | [EGO LB7654](https://www.amazon.com/dp/B09RNDQCV3?tag=toolboxtop10-20&linkCode=ll1) | $359.00 | 4.4 | 3639 | 95 |  |
+| 5 | [YOOVL LB-8184](https://www.amazon.com/dp/B0FLX45THX?tag=toolboxtop10-20&linkCode=ll1) | $89.98 | 4.3 | 1798 | 90 |  |
+| 6 | [MZK ET1613](https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.3 | 5811 | 85 | Best Budget |
+| 7 | [Greenworks 40V Sweeper](https://www.amazon.com/dp/B00AW72V4O?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.2 | 13238 | 83 |  |
+| 8 | [DEWALT DCE100B](https://www.amazon.com/dp/B016NZGL9O?tag=toolboxtop10-20&linkCode=ll1) | $106.89 | 4.3 | 15877 | 79 |  |
+| 9 | [BLACK+DECKER LSW221](https://www.amazon.com/dp/B01BNMP6CU?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.1 | 18550 | 77 |  |
 | 10 | [WOLFMEN LB-8197](https://www.amazon.com/dp/B0HKN2STZZ?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.1 | 17 | 72 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -40,15 +40,15 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 EGO POWER+ 530 CFM Cordless Leaf Blower with 2.5Ah Battery (LB5302)
 
-Price $199.99, 4.5 stars from 6740 Amazon reviews, score 96. 3K+/mo.
+Price $199.99, 4.5 stars from 6741 Amazon reviews, score 96. 3K+/mo.
 
-EGO's long-running blower, with 6,740 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.
+EGO's long-running blower, with 6,741 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.
 
 Best for: Homeowners who want a proven EGO for a typical lot.
 
 Pros:
 
-- 6,740 reviews
+- 6,741 reviews
 - Battery included
 - Variable speed
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B06Y52TZB2
 
 EGO POWER+ 615 CFM Cordless Leaf Blower with 2.5Ah Battery (LB6151)
 
-Price $194.00, 4.5 stars from 1578 Amazon reviews, score 96. 4K+/mo.
+Price $194.00, 4.5 stars from 1582 Amazon reviews, score 96. 4K+/mo.
 
 The best-value EGO: 615 CFM on turbo, a speed dial with cruise lock and up to 75 minutes on the included 2.5Ah battery.
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B08VRZ172R
 
 EGO POWER+ 880 CFM Cordless Leaf Blower with Two 4.0Ah Batteries (LB8803-2)
 
-Price $439.00, 4.6 stars from 690 Amazon reviews, score 96. 2K+/mo.
+Price $439.00, 4.6 stars from 691 Amazon reviews, score 96. 2K+/mo.
 
 EGO's most powerful handheld here: 880 CFM and 200 mph on turbo, a digital display and two 4.0Ah batteries for up to 90 minutes.
 
@@ -116,7 +116,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B0DSFB2WBB
 
 EGO POWER+ 765 CFM Cordless Leaf Blower with 5.0Ah Battery (LB7654)
 
-Price $359.00, 4.4 stars from 3633 Amazon reviews, score 95. 3K+/mo.
+Price $359.00, 4.4 stars from 3639 Amazon reviews, score 95. 3K+/mo.
 
 A step below the 880 with 765 CFM and a 5.0Ah battery for up to 90 minutes, for half-acre-plus yards.
 
@@ -126,7 +126,7 @@ Pros:
 
 - 765 CFM
 - 5.0Ah battery
-- 3,633 reviews
+- 3,639 reviews
 
 Cons:
 
@@ -142,7 +142,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B09RNDQCV3
 
 YOOVL Cordless Leaf Blower, 650 CFM, 2 x 5.2Ah Batteries, 3 Speeds (LB-8184)
 
-Price $89.98, 4.3 stars from 1781 Amazon reviews, score 90. 8K+/mo.
+Price $89.98, 4.3 stars from 1798 Amazon reviews, score 90. 8K+/mo.
 
 A budget kit with two 5.2Ah batteries, three speeds and a shoulder strap, and one of the best sellers here.
 
@@ -168,7 +168,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B0FLX45THX
 
 MZK 20V Cordless Leaf Blower, Lightweight (ET1613)
 
-Price $39.98, 4.3 stars from 5810 Amazon reviews, score 85.
+Price $39.98, 4.3 stars from 5811 Amazon reviews, score 85.
 
 A budget 20V blower that claims 600 CFM and 200 mph with a battery in the box, for about $40.
 
@@ -178,7 +178,7 @@ Pros:
 
 - Very low price
 - Battery included
-- 5,810 reviews
+- 5,811 reviews
 
 Cons:
 
@@ -194,7 +194,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B0HL861DDW
 
 Greenworks 40V Cordless Leaf Blower, 135 CFM, 2.0Ah Battery and Charger
 
-Price $89.99, 4.2 stars from 13239 Amazon reviews, score 83. 1K+/mo.
+Price $89.99, 4.2 stars from 13238 Amazon reviews, score 83. 1K+/mo.
 
 A light 40V sweeper for patios, decks, porches and garage floors, with a variable speed dial and a 3-year warranty, for about $101.
 
@@ -203,7 +203,7 @@ Best for: Hard surfaces and light leaves around the house.
 Pros:
 
 - Battery included, low price
-- 13,239 reviews
+- 13,238 reviews
 - 3-year warranty
 
 Cons:
@@ -220,7 +220,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B00AW72V4O
 
 DEWALT 20V MAX Compact Blower, 100 CFM, Variable Speed, Tool Only (DCE100B)
 
-Price $101.45, 4.3 stars from 15874 Amazon reviews, score 79. 5K+/mo.
+Price $106.89, 4.3 stars from 15877 Amazon reviews, score 79. 5K+/mo.
 
 Not a leaf blower so much as a jobsite and shop blower: 100 CFM for blowing out joints, benches, cars and garages on a DEWALT battery. It's the best seller here.
 
@@ -228,7 +228,7 @@ Best for: DEWALT owners clearing sawdust, workbenches and car interiors.
 
 Pros:
 
-- 5,000+ sold last month; 15,874 reviews
+- 5,000+ sold last month; 15,877 reviews
 - Compact
 - Variable speed
 
@@ -246,7 +246,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B016NZGL9O
 
 BLACK+DECKER 20V MAX Cordless Sweeper Blower with Battery and Charger (LSW221)
 
-Price $99.00, 4.1 stars from 18551 Amazon reviews, score 77. 2K+/mo.
+Price $99.00, 4.1 stars from 18550 Amazon reviews, score 77. 2K+/mo.
 
 The most-reviewed blower here: a 3.7 lb sweeper for driveways, decks and garages, with a battery and charger in the box.
 
@@ -254,7 +254,7 @@ Best for: Quick cleanups of hard surfaces.
 
 Pros:
 
-- 18,551 reviews
+- 18,550 reviews
 - Just 3.7 lb
 - Battery included
 
@@ -296,19 +296,19 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B0HKN2STZZ
 
 ## Listing to avoid
 
-### FAOGO RL-008
+### YUQUESEN RL-008
 
-990,000 RPM Cordless Leaf Blower with 2 Batteries and Charger, Electric Handheld Blower
+YUQUESEN Cordless Leaf Blower, 980,000 RPM Handheld Leaf Blower with 2 Batteries and Charger (RL-008)
 
-Why we flag it: Claims 990,000 RPM; gives no CFM or air speed
+Why we flag it: Sells a 980,000 RPM claim; no CFM, weight claims disagree
 
-A tiny handheld blower sold on a '990,000 RPM' motor claim, with no airflow or air-speed figure anywhere in the listing.
+A small handheld blower sold on a '980,000 RPM' motor claim. It gives an air speed but no airflow figure, and its weight claims contradict each other.
 
-- 990,000 RPM is a meaningless number for a blower; what moves leaves is airflow (CFM) and air speed (MPH), and the listing gives neither.
-- It lists '26+ mins total runtime' from two batteries combined, about 13 minutes per battery.
-- The 4.8-star rating sits on 895 reviews. For about the same money, the MZK and WOLFMEN blowers state their airflow, and EGO's LB6151 is rated at 615 CFM.
+- 980,000 RPM says nothing about clearing leaves; airflow (CFM) does, and the listing doesn't give one. The MZK and WOLFMEN blowers state theirs, and EGO's LB6151 is rated at 615 CFM.
+- The bullets call it 2.8 lb, while the listing's own spec table says 4.93 lb.
+- Runtime is about 13 minutes per battery; the '26+ minutes' figure counts both batteries together.
 
-Amazon listing: https://www.amazon.com/dp/B0GX4T18J1?tag=toolboxtop10-20&linkCode=ll1
+Amazon listing: https://www.amazon.com/dp/B0GLF6YGB5?tag=toolboxtop10-20&linkCode=ll1
 
 ## Buyer's guide
 
@@ -334,6 +334,7 @@ On turbo, minutes, not hours. EGO lists up to 75 to 90 minutes at low speed. Use
 
 ## What changed
 
+- 2026-12-15: Full audit. All 10 picks kept. The FAOGO RL-008 we warned about is gone from Amazon; the warning now covers the YUQUESEN RL-008 ($69.99), the same 980,000 RPM blower under another brand, which gives no airflow figure and lists two different weights.
 - 2026-12-14: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO LB6151 dropped from $219 to $194.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER LSW221 rose from $82.30 to $99; the FAOGO RL-008 rose from $64.99 to $75.99; the EGO LB6151 rose from $194 to $219.
