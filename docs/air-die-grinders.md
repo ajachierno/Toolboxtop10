@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-die-grinders.csv
 
 ## Quick answer
 
-Our top pick is the Chicago Pneumatic CP875 at $67.98, rated 4.7 stars from 1,025 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Chicago Pneumatic CP875 at $67.98, rated 4.7 stars from 1,025 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Chicago Pneumatic CP875](https://www.amazon.com/dp/B0002SRORM?tag=toolboxtop10-20&linkCode=ll1), $67.98, 4.7 stars (1,025 reviews). A short right-angle grinder: 4.88 in long, 0.99 lb, 22,500 rpm from a 0.3 hp motor, with a safety throttle and a built-in air regulator.
 - Best Budget: [Ingersoll Rand 3107G](https://www.amazon.com/dp/B000VZC9PI?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.6 stars (1,765 reviews). The straight version of Ingersoll Rand's best-seller: 27,000 rpm from a 0.33 hp motor in a 1 lb body, with a self-locking throttle.
@@ -25,12 +25,12 @@ An air die grinder runs 18,000 to 27,000 rpm off shop air for as long as your co
 | 1 | [Chicago Pneumatic CP875](https://www.amazon.com/dp/B0002SRORM?tag=toolboxtop10-20&linkCode=ll1) | $67.98 | 4.7 | 1025 | 92 | Best Overall |
 | 2 | [Chicago Pneumatic CP872](https://www.amazon.com/dp/B000HT6L20?tag=toolboxtop10-20&linkCode=ll1) | $90.57 | 4.7 | 326 | 92 |  |
 | 3 | [AIRCAT 6280](https://www.amazon.com/dp/B01N1N64V2?tag=toolboxtop10-20&linkCode=ll1) | $111.18 | 4.8 | 417 | 88 |  |
-| 4 | [Ingersoll Rand 3101G](https://www.amazon.com/dp/B000VYZ1HW?tag=toolboxtop10-20&linkCode=ll1) | $56.98 | 4.6 | 2617 | 86 |  |
+| 4 | [Ingersoll Rand 3101G](https://www.amazon.com/dp/B000VYZ1HW?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 2617 | 86 |  |
 | 5 | [Ingersoll Rand 3107G](https://www.amazon.com/dp/B000VZC9PI?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.6 | 1765 | 86 | Best Budget |
 | 6 | [WORKPRO W182004A](https://www.amazon.com/dp/B08ZH9YBY5?tag=toolboxtop10-20&linkCode=ll1) | $26.59 | 4.5 | 848 | 86 |  |
 | 7 | [Ingersoll Rand 5108MAX](https://www.amazon.com/dp/B00866KMX0?tag=toolboxtop10-20&linkCode=ll1) | $164.99 | 4.7 | 210 | 86 |  |
 | 8 | [TOOLPEAK 315-22](https://www.amazon.com/dp/B0918CSK8N?tag=toolboxtop10-20&linkCode=ll1) | $35.58 | 4.6 | 1058 | 85 |  |
-| 9 | [Ingersoll Rand 301B](https://www.amazon.com/dp/B008JYRDEU?tag=toolboxtop10-20&linkCode=ll1) | $74.74 | 4.6 | 2256 | 82 |  |
+| 9 | [Ingersoll Rand 301B](https://www.amazon.com/dp/B008JYRDEU?tag=toolboxtop10-20&linkCode=ll1) | $73.82 | 4.6 | 2256 | 82 |  |
 | 10 | [NEIKO 30062A](https://www.amazon.com/dp/B001423NWA?tag=toolboxtop10-20&linkCode=ll1) | $20.56 | 4.4 | 467 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -119,7 +119,7 @@ Review: https://toolboxtop10.com/air-die-grinders.html#B01N1N64V2
 
 Ingersoll Rand 3101G 1/4" Collet Air Die Grinder
 
-Price $56.98, 4.6 stars from 2617 Amazon reviews, score 86. 1K+/mo.
+Price $59.99, 4.6 stars from 2617 Amazon reviews, score 86. 1K+/mo.
 
 One of Amazon's top sellers in power die grinders: a right-angle Ingersoll Rand with a 0.33 hp motor, 20,000 rpm and a self-locking throttle, at 1.3 lb.
 
@@ -253,7 +253,7 @@ Review: https://toolboxtop10.com/air-die-grinders.html#B0918CSK8N
 
 Ingersoll Rand 301B 1/4" Collet Air Die Grinder
 
-Price $74.74, 4.6 stars from 2256 Amazon reviews, score 82. 500+/mo.
+Price $73.82, 4.6 stars from 2256 Amazon reviews, score 82. 500+/mo.
 
 A compact right-angle grinder with an aluminum housing, 21,000 rpm and a self-locking throttle. It comes with both 1/4 in and 6 mm collets.
 

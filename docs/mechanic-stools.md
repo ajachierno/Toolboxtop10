@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mechanic-stools.csv
 
 ## Quick answer
 
-Our top pick is the MaxWorks 80771 at $44.12, rated 4.7 stars from 1,212 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the MaxWorks 80771 at $44.12, rated 4.7 stars from 1,212 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [MaxWorks 80771](https://www.amazon.com/dp/B077VW227N?tag=toolboxtop10-20&linkCode=ll1), $44.12, 4.7 stars (1,212 reviews). A pneumatic stool that adjusts from 15 to 20 inches, with five non-marring casters and a built-in tool tray, rated 4.7 stars, for about $36.
 - Best Budget: [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1), $29.55, 4.4 stars (2,463 reviews). A low, fixed-height creeper seat with a three-section tray, for about $27.
@@ -30,7 +30,7 @@ A rolling mechanic stool saves your knees and back on brake jobs, detailing and 
 | 5 | [BIG RED TR6350](https://www.amazon.com/dp/B000COC67O?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.7 | 1716 | 88 |  |
 | 6 | [FreekyFit D05-B](https://www.amazon.com/dp/B0D1BHQD2T?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.6 | 703 | 87 | Money No Object |
 | 7 | [VEVOR 3-tray stool](https://www.amazon.com/dp/B097DGQTLP?tag=toolboxtop10-20&linkCode=ll1) | $59.90 | 4.3 | 1535 | 84 |  |
-| 8 | [BIG RED TR63002](https://www.amazon.com/dp/B0FLCR3GDS?tag=toolboxtop10-20&linkCode=ll1) | $31.10 | 4.8 | 170 | 83 |  |
+| 8 | [BIG RED TR63002](https://www.amazon.com/dp/B0FLCR3GDS?tag=toolboxtop10-20&linkCode=ll1) | $31.11 | 4.8 | 170 | 83 |  |
 | 9 | [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1) | $29.55 | 4.4 | 2463 | 80 | Best Budget |
 | 10 | [YELLOW JACKET ASLCG-New](https://www.amazon.com/dp/B0FTZY993T?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.2 | 183 | 78 |  |
 
@@ -219,7 +219,7 @@ Review: https://toolboxtop10.com/mechanic-stools.html#B097DGQTLP
 
 BIG RED TR63002 Mechanic Stool with Wheels, Rolling Creeper Seat
 
-Price $31.10, 4.8 stars from 170 Amazon reviews, score 83. 500+/mo.
+Price $31.11, 4.8 stars from 170 Amazon reviews, score 83. 500+/mo.
 
 A low creeper seat with a three-zone tray and locknut-secured casters, rated 4.8 stars.
 

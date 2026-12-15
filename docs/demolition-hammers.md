@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/demolition-hammers.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 1400W 2900 BPM at $70.46, rated 4.3 stars from 419 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the VEVOR 1400W 2900 BPM at $70.46, rated 4.3 stars from 419 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [VEVOR 1400W 2900 BPM](https://www.amazon.com/dp/B0BS96YLCS?tag=toolboxtop10-20&linkCode=ll1), $70.46, 4.3 stars (419 reviews). The cheapest jack hammer here, with two chisels, gloves, a case and a shock-absorbing handle. It's rated 19 J, enough for tile and light chipping.
-- Money No Object: [Makita HM0870C](https://www.amazon.com/dp/B003ANBKXA?tag=toolboxtop10-20&linkCode=ll1), $444.70, 4.7 stars (164 reviews). One of two big-brand demolition hammers here: Makita's 11 lb SDS-Max hammer with constant speed control that holds speed under load, soft start, and a tool case.
+- Money No Object: [Makita HM0870C](https://www.amazon.com/dp/B003ANBKXA?tag=toolboxtop10-20&linkCode=ll1), $444.30, 4.7 stars (164 reviews). One of two big-brand demolition hammers here: Makita's 11 lb SDS-Max hammer with constant speed control that holds speed under load, soft start, and a tool case.
 - Skip: VEVOR 3500W 1900 BPM. The listing advertises a 3,500 W motor and 60 J, but its own spec table lists 13 amps at 110 V, about 1,430 W.
 
 An electric demolition hammer chisels without drilling: light ones strip tile and mortar, heavy ones break slabs. We ranked 10 best-sellers from Berserker, VEVOR, XtremepowerUS, ENEACRO, Makita and Bosch on rating, review volume and features (a listed impact energy, vibration control, chisels and a case in the box). Wattage claims on this category run high, so compare amps and joules instead.
@@ -29,7 +29,7 @@ An electric demolition hammer chisels without drilling: light ones strip tile an
 | 5 | [Bosch 11316EVS](https://www.amazon.com/dp/B00004SUPW?tag=toolboxtop10-20&linkCode=ll1) | $779.00 | 4.8 | 262 | 89 |  |
 | 6 | [Berserker 65F](https://www.amazon.com/dp/B08QR5W1FZ?tag=toolboxtop10-20&linkCode=ll1) | $249.79 | 4.7 | 278 | 88 |  |
 | 7 | [Berserker 45HM](https://www.amazon.com/dp/B08QRT91YK?tag=toolboxtop10-20&linkCode=ll1) | $109.79 | 4.6 | 520 | 86 |  |
-| 8 | [Makita HM0870C](https://www.amazon.com/dp/B003ANBKXA?tag=toolboxtop10-20&linkCode=ll1) | $444.70 | 4.7 | 164 | 86 | Money No Object |
+| 8 | [Makita HM0870C](https://www.amazon.com/dp/B003ANBKXA?tag=toolboxtop10-20&linkCode=ll1) | $444.30 | 4.7 | 164 | 86 | Money No Object |
 | 9 | [XtremepowerUS 61108-XP](https://www.amazon.com/dp/B00IO3Z5MS?tag=toolboxtop10-20&linkCode=ll1) | $149.95 | 4.5 | 4714 | 84 |  |
 | 10 | [ENEACRO ENDH45](https://www.amazon.com/dp/B0CH4D9HX4?tag=toolboxtop10-20&linkCode=ll1) | $119.93 | 4.7 | 373 | 83 |  |
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/demolition-hammers.html#B08QRT91YK
 
 Makita HM0870C 11-Pound Demolition Hammer, SDS-Max
 
-Price $444.70, 4.7 stars from 164 Amazon reviews, score 86.
+Price $444.30, 4.7 stars from 164 Amazon reviews, score 86.
 
 One of two big-brand demolition hammers here: Makita's 11 lb SDS-Max hammer with constant speed control that holds speed under load, soft start, and a tool case.
 
@@ -235,7 +235,7 @@ Pros:
 
 Cons:
 
-- $444.70, the second most expensive here
+- $444.30, the second most expensive here
 - Lower impact energy than the cheap breakers claim
 
 Specs: impact: 8.4 ft-lb (about 11 J); weight: 11 lb; shank: SDS-Max; motor: 10 A, constant speed

@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/hvlp-air-spray-guns.csv
 
 ## Quick answer
 
-Our top pick is the AEROPRO R500/A610 at $74.99, rated 4.5 stars from 1,222 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the AEROPRO R500/A610 at $74.99, rated 4.5 stars from 1,222 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [AEROPRO R500/A610](https://www.amazon.com/dp/B0BMNWDL3X?tag=toolboxtop10-20&linkCode=ll1), $74.99, 4.5 stars (1,222 reviews). An LVLP gun that runs on 3.0 to 3.9 CFM, so it works on smaller compressors, with three nozzles for basecoat, primer and high-build coatings, rated 4.5 stars.
 - Best Budget: [Hotorda H-2000/H-827](https://www.amazon.com/dp/B08JGGDLYN?tag=toolboxtop10-20&linkCode=ll1), $34.30, 4.4 stars (1,259 reviews). A full-size 1.4 mm gun and a small 0.8 mm touch-up gun with a locking regulator, for about $35.
-- Money No Object: [InoKraft D1](https://www.amazon.com/dp/B0CD1RNPWK?tag=toolboxtop10-20&linkCode=ll1), $92.99, 4.6 stars (1,286 reviews). The best-selling gun here and tied for the best rating: an LVLP kit with regulators, oil-water separators and spare nozzles, plus marked scales and videos for first-time painters.
+- Money No Object: [InoKraft D1](https://www.amazon.com/dp/B0CD1RNPWK?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.6 stars (1,286 reviews). The best-selling gun here and tied for the best rating: an LVLP kit with regulators, oil-water separators and spare nozzles, plus marked scales and videos for first-time painters.
 - Skip: SRQLNTT SRQ-001. A gun sold as HVLP whose air specs say 'low air volume' and match another brand's LVLP gun word for word.
 
 A gravity-feed spray gun atomizes paint finely for a smooth finish on cars, cabinets and furniture. We ranked 10 best-sellers from AEROPRO, InoKraft, TCP Global, REFINE, NEIKO and value brands on rating, review volume and features (multiple nozzles, an included regulator, stated air use and two-gun sets).
@@ -25,8 +25,8 @@ A gravity-feed spray gun atomizes paint finely for a smooth finish on cars, cabi
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [AEROPRO R500/A610](https://www.amazon.com/dp/B0BMNWDL3X?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 4.5 | 1222 | 92 | Best Overall |
 | 2 | [Hotorda H-2000/H-827](https://www.amazon.com/dp/B08JGGDLYN?tag=toolboxtop10-20&linkCode=ll1) | $34.30 | 4.4 | 1259 | 90 | Best Budget |
-| 3 | [REFINE RF601AG/RF602AG](https://www.amazon.com/dp/B0C77G52JM?tag=toolboxtop10-20&linkCode=ll1) | $76.49 | 4.5 | 248 | 90 |  |
-| 4 | [InoKraft D1](https://www.amazon.com/dp/B0CD1RNPWK?tag=toolboxtop10-20&linkCode=ll1) | $92.99 | 4.6 | 1286 | 87 | Money No Object |
+| 3 | [REFINE RF601AG/RF602AG](https://www.amazon.com/dp/B0C77G52JM?tag=toolboxtop10-20&linkCode=ll1) | $65.99 | 4.5 | 248 | 90 |  |
+| 4 | [InoKraft D1](https://www.amazon.com/dp/B0CD1RNPWK?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.6 | 1286 | 87 | Money No Object |
 | 5 | [ENDOZER H827](https://www.amazon.com/dp/B0C72GFK66?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.4 | 753 | 81 |  |
 | 6 | [TCP Global G6600-20](https://www.amazon.com/dp/B002PK2TD4?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 2300 | 80 |  |
 | 7 | [BANG4BUCK HVLP gravity](https://www.amazon.com/dp/B07YS54VBD?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.3 | 1734 | 80 |  |
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/hvlp-air-spray-guns.html#B08JGGDLYN
 
 REFINE HVLP Air Spray Gun Set, 2 Guns, 1.0/1.4/1.7 mm Nozzles and Regulator (RF601AG/RF602AG)
 
-Price $76.49, 4.5 stars from 248 Amazon reviews, score 90. 100+/mo.
+Price $65.99, 4.5 stars from 248 Amazon reviews, score 90. 100+/mo.
 
 Two die-cast aluminum HVLP guns with brass air caps, three nozzles and a regulator, rated 4.5 stars.
 
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/hvlp-air-spray-guns.html#B0C77G52JM
 
 InoKraft D1 Drizzle LVLP Air Spray Gun Premium Kit
 
-Price $92.99, 4.6 stars from 1286 Amazon reviews, score 87. 900+/mo.
+Price $119.99, 4.6 stars from 1286 Amazon reviews, score 87. 900+/mo.
 
 The best-selling gun here and tied for the best rating: an LVLP kit with regulators, oil-water separators and spare nozzles, plus marked scales and videos for first-time painters.
 
@@ -329,6 +329,7 @@ Run the right solvent through the gun after every use and take apart the nozzle 
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the InoKraft D1 rose from $92.99 to $119.99; the REFINE RF601AG/RF602AG dropped from $76.49 to $65.99.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the BANG4BUCK HVLP gravity dropped from $39.99 to $35.99.
 - 2026-12-03: Prices re-checked on 11 of 11 listings. Biggest price moves: the REFINE RF601AG/RF602AG dropped from $89.99 to $76.49.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/adjustable-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools D5072 at $29.98, rated 4.8 stars from 211 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Klein Tools D5072 at $29.98, rated 4.8 stars from 211 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Klein Tools D5072](https://www.amazon.com/dp/B0CVMFY8PM?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.8 stars (211 reviews). The two-wrench pro pick. The 6 and 10-inch pairing covers most jobs, with the same extra-capacity jaws, smooth adjusting knurl, and dipped handles as the 3-piece — the highest-rated set on the list. Buy this if you don't need the 8-inch.
 - Best Budget: [Amazon Basics 6-Inch](https://www.amazon.com/dp/B08L6WJ5SM?tag=toolboxtop10-20&linkCode=ll1), $9.40, 4.5 stars (5,214 reviews). The cheap single done right. A drop-forged 6-inch with a wide jaw, soft grip, and SAE/metric scales for under ten dollars — more features than most budget singles, in the compact size that lives in a kitchen drawer or glovebox.
@@ -32,7 +32,7 @@ We pulled the best-selling adjustable wrenches on Amazon — the tool everyone c
 | 7 | [WORKPRO 6-Inch Compact](https://www.amazon.com/dp/B0BFZLHR6W?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 5062 | 86 |  |
 | 8 | [WORKPRO 8-Inch](https://www.amazon.com/dp/B0CXWV2KGW?tag=toolboxtop10-20&linkCode=ll1) | $8.97 | 4.5 | 5462 | 76 |  |
 | 9 | [Crescent AT24VS](https://www.amazon.com/dp/B0091A5G22?tag=toolboxtop10-20&linkCode=ll1) | $9.97 | 4.6 | 4769 | 76 |  |
-| 10 | [Amazon Basics 10-Inch Locking](https://www.amazon.com/dp/B08L6V5WV8?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.4 | 2860 | 75 |  |
+| 10 | [Amazon Basics 10-Inch Locking](https://www.amazon.com/dp/B08L6V5WV8?tag=toolboxtop10-20&linkCode=ll1) | $13.69 | 4.4 | 2860 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -292,7 +292,7 @@ Review: https://toolboxtop10.com/adjustable-wrenches.html#B0091A5G22
 
 Amazon Basics 10-Inch Locking Adjustable Wrench
 
-Price $20.99, 4.4 stars from 2860 Amazon reviews, score 75. 1K+/mo.
+Price $13.69, 4.4 stars from 2860 Amazon reviews, score 75. 1K+/mo.
 
 The one that locks. A 10-inch adjustable with a locking jaw that clamps to your set width so it won't creep loose and round off the nut mid-turn — the most common complaint about ordinary adjustable wrenches. A useful twist on the standard tool.
 
@@ -357,6 +357,7 @@ They're a nice convenience, not essential. Laser-etched scales let you dial the 
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the Amazon Basics 10-Inch Locking dropped from $20.99 to $13.69.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the Amazon Basics 10-Inch Locking rose from $18.93 to $20.99.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the Amazon Basics 10-Inch Locking rose from $15.74 to $18.93.

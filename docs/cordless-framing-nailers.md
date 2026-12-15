@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-framing-nailers.csv
 
 ## Quick answer
 
-Our top pick is the Metabo HPT NR1890DRA at $359, rated 4.2 stars from 103 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Metabo HPT NR1890DRA at $355.74, rated 4.2 stars from 103 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [Metabo HPT NR1890DRA](https://www.amazon.com/dp/B0DV6M6Y6F?tag=toolboxtop10-20&linkCode=ll1), $359.00, 4.2 stars (103 reviews). A complete kit with a 4.0Ah battery and charger. The listing quotes 120 joules of driving power, about 500 nails per charge and 8.4 lb without the battery, and Metabo HPT covers the tool body for life.
+- Best Overall: [Metabo HPT NR1890DRA](https://www.amazon.com/dp/B0DV6M6Y6F?tag=toolboxtop10-20&linkCode=ll1), $355.74, 4.2 stars (103 reviews). A complete kit with a 4.0Ah battery and charger. The listing quotes 120 joules of driving power, about 500 nails per charge and 8.4 lb without the battery, and Metabo HPT covers the tool body for life.
 - Skip: Freeman PE20V2183. A $311 kit that costs about what a bare CRAFTSMAN or RYOBI framer does, but buyers rate it 3.1 stars and Freeman backs it for one year. Spend the same on a name-brand bare tool, or on the CRAFTSMAN CMCN621PLB if you need a battery platform with more tools.
 
 Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from DEWALT, Makita, Metabo HPT, CRAFTSMAN and RYOBI on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.
@@ -21,14 +21,14 @@ Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Metabo HPT NR1890DRA](https://www.amazon.com/dp/B0DV6M6Y6F?tag=toolboxtop10-20&linkCode=ll1) | $359.00 | 4.2 | 103 | 89 | Best Overall |
+| 1 | [Metabo HPT NR1890DRA](https://www.amazon.com/dp/B0DV6M6Y6F?tag=toolboxtop10-20&linkCode=ll1) | $355.74 | 4.2 | 103 | 89 | Best Overall |
 | 2 | [Metabo HPT NR1890DCA](https://www.amazon.com/dp/B0DV6R1FVF?tag=toolboxtop10-20&linkCode=ll1) | $359.00 | 4.4 | 60 | 87 |  |
 | 3 | [CRAFTSMAN CMCN621PLB](https://www.amazon.com/dp/B0B9T45MH8?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 180 | 82 |  |
 | 4 | [FLEX FX4351A-1C](https://www.amazon.com/dp/B0DN8GWXMV?tag=toolboxtop10-20&linkCode=ll1) | $389.00 | 4.4 | 21 | 80 |  |
 | 5 | [DEWALT DCN930B](https://www.amazon.com/dp/B0D45VCFCS?tag=toolboxtop10-20&linkCode=ll1) | $349.00 | 4.4 | 175 | 74 |  |
-| 6 | [Makita XNB03M1](https://www.amazon.com/dp/B0GQX9RBLL?tag=toolboxtop10-20&linkCode=ll1) | $462.87 | 5.0 | 14 | 71 |  |
+| 6 | [Makita XNB03M1](https://www.amazon.com/dp/B0GQX9RBLL?tag=toolboxtop10-20&linkCode=ll1) | $525.83 | 5.0 | 14 | 71 |  |
 | 7 | [CRAFTSMAN CMCN630PTB](https://www.amazon.com/dp/B0FBXC9L4G?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 56 | 70 |  |
-| 8 | [RYOBI PBL345B](https://www.amazon.com/dp/B0CF3HS7ZP?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 64 | 69 |  |
+| 8 | [RYOBI PBL345B](https://www.amazon.com/dp/B0CF3HS7ZP?tag=toolboxtop10-20&linkCode=ll1) | $320.00 | 4.6 | 64 | 69 |  |
 | 9 | [RYOBI PBL350B](https://www.amazon.com/dp/B0CM9QFS4V?tag=toolboxtop10-20&linkCode=ll1) | $328.00 | 4.2 | 42 | 63 |  |
 | 10 | [Makita XNB07Z](https://www.amazon.com/dp/B0G1NCXJQX?tag=toolboxtop10-20&linkCode=ll1) | $399.00 | 4.6 | 24 | 63 |  |
 
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Metabo HPT 18V MultiVolt Cordless 21° Framing Nailer Kit (NR1890DRA)
 
-Price $359.00, 4.2 stars from 103 Amazon reviews, score 89. 200+/mo.
+Price $355.74, 4.2 stars from 103 Amazon reviews, score 89. 200+/mo.
 
 A complete kit with a 4.0Ah battery and charger. The listing quotes 120 joules of driving power, about 500 nails per charge and 8.4 lb without the battery, and Metabo HPT covers the tool body for life.
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0D45VCFCS
 
 Makita XNB03M1 18V LXT Brushless Cordless 21° Full Round Head 3-1/2" Framing Nailer Kit (4.0Ah)
 
-Price $462.87, 5.0 stars from 14 Amazon reviews, score 71. 50+/mo.
+Price $525.83, 5.0 stars from 14 Amazon reviews, score 71. 50+/mo.
 
 The XNB03Z nailer sold as a kit with a 4.0Ah battery, Makita's rapid charger and a tool case. The listing claims up to 1,000 framing nails per charge, sequential or bump fire, and tool-free depth adjustment.
 
@@ -183,7 +183,7 @@ Pros:
 
 Cons:
 
-- $462.87, the most expensive nailer here
+- $525.83, the most expensive nailer here
 - Only 14 reviews so far
 - Tool weight not listed for the kit
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0FBXC9L4G
 
 RYOBI ONE+ HP 18V Brushless Cordless AirStrike 21° Framing Nailer, Tool Only (PBL345B)
 
-Price $329.00, 4.6 stars from 64 Amazon reviews, score 69.
+Price $320.00, 4.6 stars from 64 Amazon reviews, score 69.
 
 The 21-degree version of RYOBI's brushless ONE+ HP AirStrike framer, for RYOBI 18V owners who use plastic-strip nails. The listing gives little beyond the model, the angle and an 11 lb weight.
 
@@ -339,6 +339,7 @@ The listings here claim about 500 to 1,100 per charge, depending on the battery.
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the Makita XNB03M1 rose from $462.87 to $525.83.
 - 2026-12-10: Full audit. Replaced the Makita XNB03Z, which Amazon lists as currently unavailable, with the RYOBI PBL345B ($329, 4.6 stars on 64 reviews). The Freeman PE20V2183 rose from $280.26 to $349.
 - 2026-12-03: Full audit. Replaced the DEWALT DCN920B, which Amazon lists as currently unavailable, with the Makita XNB03M1 kit ($453.59, 4.8 stars, battery and charger included). The other nine picks are still best-sellers and were kept; prices, ratings and review counts re-checked.
 - 2026-11-28: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

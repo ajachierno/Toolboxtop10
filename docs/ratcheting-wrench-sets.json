@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-14",
-  "lead": "Our top pick is the CRAFTSMAN CMMT87220 at $69.99, rated 4.8 stars from 665 Amazon reviews (prices checked Dec 14, 2026).",
+  "as_of": "2026-12-15",
+  "lead": "Our top pick is the CRAFTSMAN CMMT87220 at $69.99, rated 4.8 stars from 665 Amazon reviews (prices checked Dec 15, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,19 +44,19 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B08T6KW58N",
-    "name": "DISEN 22-piece",
-    "price": 41.87,
+    "asin": "B0CN2DBC1M",
+    "name": "ELEAD E70031",
+    "price": 49.99,
     "rating": 4.7,
-    "reviews_count": 2173,
-    "reason": "A 22-piece metric and SAE set of fixed-head ratcheting wrenches with an organizer bag, rated 4.7 stars, for about $42.",
-    "amazon_url": "https://www.amazon.com/dp/B08T6KW58N?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 565,
+    "reason": "A 22-wrench metric and SAE set with four adapters and seven bits in a hard organizer case.",
+    "amazon_url": "https://www.amazon.com/dp/B0CN2DBC1M?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
     "asin": "B09CHJ5XZQ",
     "name": "GEARWRENCH 86702",
-    "price": 285.61,
+    "price": 285.59,
     "rating": 4.7,
     "reviews_count": 471,
     "reason": "A 30-piece metric and SAE set with off-corner loading to reduce rounded bolts and a limited lifetime warranty.",
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B0DPGJVJZV",
-  "best_budget": "B08T6KW58N",
+  "best_budget": "B0CN2DBC1M",
   "money_no_object": "B09CHJ5XZQ"
  },
  "products": [
@@ -165,12 +165,12 @@
    "name": "DISEN 22-Piece Ratcheting Wrench Set, SAE and Metric, 1/4-3/4 in and 6-18 mm",
    "brand": "DISEN",
    "model": "22-piece",
-   "price": 41.87,
+   "price": 58.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2173,
    "score": 88,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "DIYers and car owners who want both sizes on a budget.",
    "bought_last_month": "600+/mo",
    "verdict": "A 22-piece metric and SAE set of fixed-head ratcheting wrenches with an organizer bag, rated 4.7 stars, for about $42.",
@@ -250,7 +250,7 @@
    "rating": 4.7,
    "reviews_count": 565,
    "score": 88,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Starter mechanics who want a case and extras.",
    "bought_last_month": "600+/mo",
    "verdict": "A 22-wrench metric and SAE set with four adapters and seven bits in a hard organizer case.",
@@ -285,7 +285,7 @@
    "name": "WORKPRO 22-Piece Ratcheting Wrench Set with 180° Flex Head",
    "brand": "WORKPRO",
    "model": "W003377AE",
-   "price": 99.99,
+   "price": 84.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 516,
@@ -449,7 +449,7 @@
    "name": "GEARWRENCH 30-Piece 12-Point SAE/Metric Ratcheting Combination Wrench Set (86702)",
    "brand": "GEARWRENCH",
    "model": "86702",
-   "price": 285.61,
+   "price": 285.59,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 471,
@@ -531,6 +531,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DISEN 22-piece rose from $41.87 to $58.99; the WORKPRO W003377AE dropped from $99.99 to $84.99."
+  },
   {
    "date": "2026-12-12",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR J0030H rose from $75.49 to $83.20; the HORUSDY 22-Piece rose from $49.99 to $54.99."

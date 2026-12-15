@@ -10,13 +10,13 @@ Data (CSV): https://toolboxtop10.com/cordless-miter-saws.csv
 
 ## Quick answer
 
-Our top pick is the Makita XSL06PT at $1,139, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Makita XSL06PT at $1,139, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Makita XSL06PT](https://www.amazon.com/dp/B0764S2BL6?tag=toolboxtop10-20&linkCode=ll1), $1,139.00, 4.4 stars (214 reviews). A 10-inch dual-bevel slider that runs on two 18V LXT packs, sold as a complete kit. It's the most capable saw here and priced like it.
 - Best Budget: [SEESII 8 in sliding kit](https://www.amazon.com/dp/B0F296QZPS?tag=toolboxtop10-20&linkCode=ll1), $229.99, 4.1 stars (41 reviews). A brushless 8-inch slider sold with two 5.0Ah batteries, a 12-inch rail, a laser and an LED work light. It weighs 25 lb without batteries, and the box list names no charger.
 - Skip: VEVOR J0XL-DU04-185. It's a best-seller and the cheapest complete kit in the search, but the battery fits nothing else, the listing never says how big it is, and it markets a 24-tooth wood blade for metal. The RYOBI PBT01B costs about the same and runs on a battery platform with hundreds of tools.
 
-We ranked 10 cordless miter saws from Amazon's miter saw search results on rating, review volume, and five features: sliding rails, dual bevel, a brushless motor, a cut-line guide, and a battery in the box. Most name-brand saws are sold as bare tools for people who already own the batteries. Prices run from $165 for the RYOBI P553 to $1,139 for the Makita XSL06PT kit.
+We ranked 10 cordless miter saws from Amazon's miter saw search results on rating, review volume, and five features: sliding rails, dual bevel, a brushless motor, a cut-line guide, and a battery in the box. Most name-brand saws are sold as bare tools for people who already own the batteries. Prices run from $150 for the RYOBI P553 to $1,139 for the Makita XSL06PT kit.
 
 ## Ranking
 
@@ -28,9 +28,9 @@ We ranked 10 cordless miter saws from Amazon's miter saw search results on ratin
 | 4 | [Makita XSL02Z](https://www.amazon.com/dp/B017ZBCMQ6?tag=toolboxtop10-20&linkCode=ll1) | $819.00 | 4.4 | 162 | 83 |  |
 | 5 | [DEWALT DCS714B](https://www.amazon.com/dp/B0FCHG4YJL?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.7 | 77 | 81 |  |
 | 6 | [Bosch GCM18V-07SN](https://www.amazon.com/dp/B0BCXG16GG?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.5 | 75 | 79 |  |
-| 7 | [RYOBI PBT01B](https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1) | $238.99 | 4.7 | 94 | 78 |  |
+| 7 | [RYOBI PBT01B](https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.7 | 94 | 78 |  |
 | 8 | [SEESII 8 in sliding kit](https://www.amazon.com/dp/B0F296QZPS?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.1 | 41 | 78 | Best Budget |
-| 9 | [RYOBI P553](https://www.amazon.com/dp/B081LNF6VF?tag=toolboxtop10-20&linkCode=ll1) | $155.94 | 4.5 | 419 | 76 |  |
+| 9 | [RYOBI P553](https://www.amazon.com/dp/B081LNF6VF?tag=toolboxtop10-20&linkCode=ll1) | $150.00 | 4.5 | 419 | 76 |  |
 | 10 | [Baikemon BM10A](https://www.amazon.com/dp/B0H9KFCP88?tag=toolboxtop10-20&linkCode=ll1) | $199.97 | 4.3 | 9 | 67 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -207,7 +207,7 @@ Review: https://toolboxtop10.com/cordless-miter-saws.html#B0BCXG16GG
 
 RYOBI ONE+ 18V Cordless 7-1/4-Inch Sliding Compound Miter Saw (PBT01B)
 
-Price $238.99, 4.7 stars from 94 Amazon reviews, score 78. 50+/mo.
+Price $229.99, 4.7 stars from 94 Amazon reviews, score 78. 50+/mo.
 
 The cheapest name-brand slider here, and it crosscuts a 2x10. If you already own RYOBI ONE+ batteries, it costs about $70 less than DEWALT's non-sliding DCS714B.
 
@@ -262,7 +262,7 @@ Review: https://toolboxtop10.com/cordless-miter-saws.html#B0F296QZPS
 
 RYOBI 18V ONE+ Cordless 7-1/4-Inch Compound Miter Saw, Tool Only (P553)
 
-Price $155.94, 4.5 stars from 419 Amazon reviews, score 76. 100+/mo.
+Price $150.00, 4.5 stars from 419 Amazon reviews, score 76. 100+/mo.
 
 RYOBI's basic 7-1/4-inch chop saw, listed under the seller name ONEAND. The lowest price on the list, for occasional trim and 2x4 cuts on ONE+ batteries.
 
@@ -270,7 +270,7 @@ Best for: Occasional trim and 2x4 cuts on RYOBI batteries.
 
 Pros:
 
-- Lowest price here at $155.94
+- Lowest price here at $150
 - 19 lb, easy to carry
 - Works with any RYOBI ONE+ 18V battery
 - 419 ratings at 4.5 stars

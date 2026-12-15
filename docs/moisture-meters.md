@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/moisture-meters.csv
 
 ## Quick answer
 
-Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 617 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 617 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [LASELION MS03](https://www.amazon.com/dp/B0DRVF2ZXQ?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.6 stars (617 reviews). A cheap meter with both modes: pinless for finished surfaces and pins for exact readings in lumber and drywall, plus an ambient temperature readout.
 - Best Budget: [TopTes TS-630](https://www.amazon.com/dp/B0BF9759C8?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.6 stars (1,917 reviews). A pin meter with seven calibration scales for different wood groups and a backlight that turns green, orange or red for dry, moist or wet.
@@ -331,6 +331,7 @@ For inspections, yes. High room humidity explains damp readings and helps you ju
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the coczow PM6811A rose from $15.29 to $17.99.
 - 2026-12-12: Removed the Klein Tools ET140, which Amazon now shows only as a used listing, and added the Protimeter Survey Master BLD5375 ($759), a pin and non-invasive meter with Bluetooth logging. Other prices and ratings re-checked.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the TopTes TS-630 dropped from $31.99 to $26.99.
 - 2026-12-02: All 10 picks kept; every one still ranks in Amazon's current best-sellers. Prices and ratings re-checked.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-rotary-tools.csv
 
 ## Quick answer
 
-Our top pick is the PHALANX PDM-160D at $39.98, rated 4.6 stars from 141 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the PHALANX PDM-160D at $39.98, rated 4.6 stars from 141 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [PHALANX PDM-160D](https://www.amazon.com/dp/B0GTYM1QHG?tag=toolboxtop10-20&linkCode=ll1), $39.98, 4.6 stars (141 reviews). PHALANX's newer kit fixes the older one's wrench chuck with a keyless chuck, bumps the motor to 200 W and tops out at 38,000 rpm, the fastest here.
 - Best Budget: [WEN 2305](https://www.amazon.com/dp/B003BYRFH8?tag=toolboxtop10-20&linkCode=ll1), $22.54, 4.4 stars (17,522 reviews). The most-reviewed rotary tool here and one of the cheapest: variable speed, a spindle lock, a flex shaft and 80 accessories for about $22.
@@ -27,10 +27,10 @@ A rotary tool spins small bits at up to 35,000 rpm or more to cut bolts, sand cu
 | 2 | [DEKOPRO DKRT170Y1](https://www.amazon.com/dp/B0D2W2RP3Q?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 2291 | 89 |  |
 | 3 | [Dremel 4300-5/40](https://www.amazon.com/dp/B01M1SJNVU?tag=toolboxtop10-20&linkCode=ll1) | $98.99 | 4.7 | 9304 | 87 | Money No Object |
 | 4 | [WEN 2305](https://www.amazon.com/dp/B003BYRFH8?tag=toolboxtop10-20&linkCode=ll1) | $22.54 | 4.4 | 17522 | 85 | Best Budget |
-| 5 | [PHALANX 180W](https://www.amazon.com/dp/B09QXBC6XL?tag=toolboxtop10-20&linkCode=ll1) | $49.97 | 4.4 | 4072 | 85 |  |
+| 5 | [PHALANX 180W](https://www.amazon.com/dp/B09QXBC6XL?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.4 | 4072 | 85 |  |
 | 6 | [DEKOPRO Rotary Tool Kit (1.4 A)](https://www.amazon.com/dp/B0FH1MPWWC?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.3 | 271 | 84 |  |
 | 7 | [HYCHIKA E0224US](https://www.amazon.com/dp/B0G8JRYFBD?tag=toolboxtop10-20&linkCode=ll1) | $34.05 | 4.4 | 96 | 84 |  |
-| 8 | [Dremel 4000-2/32](https://www.amazon.com/dp/B0CWBM23HD?tag=toolboxtop10-20&linkCode=ll1) | $74.34 | 4.7 | 969 | 83 |  |
+| 8 | [Dremel 4000-2/32](https://www.amazon.com/dp/B0CWBM23HD?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 969 | 83 |  |
 | 9 | [ValueMax V004148](https://www.amazon.com/dp/B0C3V71FCH?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.4 | 314 | 80 |  |
 | 10 | [Dremel 3100-1/15](https://www.amazon.com/dp/B0CWBLTK5Y?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.6 | 907 | 76 |  |
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/corded-rotary-tools.html#B003BYRFH8
 
 PHALANX 180W Rotary Tool Kit, 1.5-Amp, 6 Variable Speed, Flex Shaft, 8000-32000RPM, 139pcs Accessories
 
-Price $49.97, 4.4 stars from 4072 Amazon reviews, score 85. 2K+/mo.
+Price $37.99, 4.4 stars from 4072 Amazon reviews, score 85. 2K+/mo.
 
 One of the best-selling rotary kits: a 1.5A motor, six speeds, four collet sizes, a flex shaft and 139 accessories.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/corded-rotary-tools.html#B0G8JRYFBD
 
 Dremel 4000-2/32 Rotary Tool Kit, Engraver, Polisher & Sander
 
-Price $74.34, 4.7 stars from 969 Amazon reviews, score 83. 1K+/mo.
+Price $99.00, 4.7 stars from 969 Amazon reviews, score 83. 1K+/mo.
 
 The rotary tool to buy if you'll use it for years: a 1.6A motor with electronic speed control that holds rpm under load, a 360-degree grip and access to Dremel's full range of attachments and accessories.
 
@@ -336,6 +336,7 @@ Eye protection always: cut-off wheels shatter. Use a dust mask for sanding and g
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the Dremel 4000-2/32 rose from $74.34 to $99; the PHALANX 180W dropped from $49.97 to $37.99.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the PHALANX 180W rose from $37.99 to $49.97.
 - 2026-12-13: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-13: Prices re-checked on 11 of 11 listings. Biggest price moves: the Dremel 4000-2/32 dropped from $84.99 to $74.42.

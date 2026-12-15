@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/obd2-scanners.csv
 
 ## Quick answer
 
-Our top pick is the Innova 5610 at $349.99, rated 4.4 stars from 4,379 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Innova 5610 at $349.99, rated 4.4 stars from 4,379 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1), $349.99, 4.4 stars (4,379 reviews). The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.
 - Best Budget: [Autel AL319](https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.6 stars (26,283 reviews). A $30 reader from a pro-tool brand that adds live data, a color screen and a one-click smog readiness check with LED and speaker, plus a 12-month warranty.
@@ -25,7 +25,7 @@ An OBD2 scanner plugs into the port under your dash and tells you why the check 
 | 1 | [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1) | $349.99 | 4.4 | 4379 | 95 | Best Overall |
 | 2 | [BlueDriver Pro (LSB2)](https://www.amazon.com/dp/B00652G4TS?tag=toolboxtop10-20&linkCode=ll1) | $139.95 | 4.5 | 63531 | 92 |  |
 | 3 | [OBDLink MX+](https://www.amazon.com/dp/B07JFRFJG6?tag=toolboxtop10-20&linkCode=ll1) | $139.95 | 4.6 | 15941 | 92 |  |
-| 4 | [FOXWELL NT604 Elite](https://www.amazon.com/dp/B08PFJMTY3?tag=toolboxtop10-20&linkCode=ll1) | $135.99 | 4.4 | 5317 | 88 |  |
+| 4 | [FOXWELL NT604 Elite](https://www.amazon.com/dp/B08PFJMTY3?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.4 | 5317 | 88 |  |
 | 5 | [Veepeak OBDCheck BLE](https://www.amazon.com/dp/B073XKQQQW?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.5 | 24629 | 84 |  |
 | 6 | [FOXWELL NT301](https://www.amazon.com/dp/B00UJV3E12?tag=toolboxtop10-20&linkCode=ll1) | $55.94 | 4.5 | 30432 | 82 |  |
 | 7 | [Autel AL319](https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.6 | 26283 | 82 | Best Budget |
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/obd2-scanners.html#B07JFRFJG6
 
 FOXWELL NT604 Elite OBD2 Scanner ABS SRS Transmission
 
-Price $135.99, 4.4 stars from 5317 Amazon reviews, score 88. 2K+/mo.
+Price $169.99, 4.4 stars from 5317 Amazon reviews, score 88. 2K+/mo.
 
 A handheld that reads engine, ABS, airbag and transmission codes with AutoVIN, a hard case and lifetime updates, for people who'd rather not use a phone.
 
@@ -335,6 +335,7 @@ A bidirectional tool can send commands to the car, such as turning on the fuel p
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT604 Elite rose from $135.99 to $169.99.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT301 dropped from $69.99 to $55.94.
 - 2026-12-10: Full audit. All 10 picks kept; every one is still in Amazon's top 25 OBD2 scanner results. Prices, ratings and review counts re-checked.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the ANCEL AD410 dropped from $44.99 to $38.96.

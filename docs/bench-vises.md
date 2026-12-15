@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bench-vises.csv
 
 ## Quick answer
 
-Our top pick is the Wilton 674U at $149.99, rated 4.7 stars from 204 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Wilton 674U at $149.99, rated 4.7 stars from 204 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Wilton 674U](https://www.amazon.com/dp/B07V7YFRJK?tag=toolboxtop10-20&linkCode=ll1), $149.99, 4.7 stars (204 reviews). Wilton's utility vise: dual lockdowns on a 360° swivel, built-in pipe jaws, replaceable hardened serrated jaws and Wilton's lifetime warranty.
 - Best Budget: [Yost LV-4](https://www.amazon.com/dp/B00YS401X0?tag=toolboxtop10-20&linkCode=ll1), $27.16, 4.5 stars (10,830 reviews). The most-reviewed vise here: a light homeowner's vise in 30,000 psi gray iron with a 240° swivel, a 3.5 x 2.7-inch anvil and pipe capacity up to 1.85 inches.
@@ -26,8 +26,8 @@ A bench vise holds metal, pipe and wood rock-steady while you cut, file, drill o
 | 1 | [Wilton 674U](https://www.amazon.com/dp/B07V7YFRJK?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.7 | 204 | 97 | Best Overall |
 | 2 | [Wilton 880M](https://www.amazon.com/dp/B07FPCCHVC?tag=toolboxtop10-20&linkCode=ll1) | $628.54 | 4.7 | 308 | 94 | Money No Object |
 | 3 | [VEVOR 6.5 in. rotating bench vise](https://www.amazon.com/dp/B0DRFHX9KD?tag=toolboxtop10-20&linkCode=ll1) | $97.58 | 4.8 | 498 | 92 |  |
-| 4 | [Forward DT08125A](https://www.amazon.com/dp/B07G58RDHV?tag=toolboxtop10-20&linkCode=ll1) | $111.99 | 4.7 | 2286 | 91 |  |
-| 5 | [VEVOR 6 in bench vise](https://www.amazon.com/dp/B0BVRBP127?tag=toolboxtop10-20&linkCode=ll1) | $53.02 | 4.7 | 1634 | 91 |  |
+| 4 | [Forward DT08125A](https://www.amazon.com/dp/B07G58RDHV?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.7 | 2286 | 91 |  |
+| 5 | [VEVOR 6 in bench vise](https://www.amazon.com/dp/B0BVRBP127?tag=toolboxtop10-20&linkCode=ll1) | $59.59 | 4.7 | 1634 | 91 |  |
 | 6 | [PONY 29055A](https://www.amazon.com/dp/B09XM36H9L?tag=toolboxtop10-20&linkCode=ll1) | $101.99 | 4.6 | 309 | 90 |  |
 | 7 | [Forward CR40A](https://www.amazon.com/dp/B085RH87VZ?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.8 | 1465 | 88 |  |
 | 8 | [Forward CR60A](https://www.amazon.com/dp/B07G595JQ7?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.8 | 1465 | 88 |  |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/bench-vises.html#B0DRFHX9KD
 
 Forward DT08125A 5 Inch Heavy Duty Bench Vise with 360° Swivel Base and Head
 
-Price $111.99, 4.7 stars from 2286 Amazon reviews, score 91. 100+/mo.
+Price $139.99, 4.7 stars from 2286 Amazon reviews, score 91. 100+/mo.
 
 A ductile iron vise whose head rotates 360 degrees as well as the base, so you can clamp work at any angle, with three jaw sets (microgroove, pipe and V-jaws) and at least 5,500 lbs of clamping force.
 
@@ -132,7 +132,7 @@ Pros:
 
 Cons:
 
-- $111.99
+- $139.99
 - 33 lbs
 
 Specs: jaw: 5 in; opening: 5 in; throat: 2.6 in; material: Ductile iron (60,000 psi); weight: 33 lb
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/bench-vises.html#B07G58RDHV
 
 VEVOR Bench Vise, 6-inch Jaw Width, 5.9-inch Jaw Opening, 360-Degree Swivel Locking Base, Ductile Iron
 
-Price $53.02, 4.7 stars from 1634 Amazon reviews, score 91. 2K+/mo.
+Price $59.59, 4.7 stars from 1634 Amazon reviews, score 91. 2K+/mo.
 
 The best-selling vise here: a 6-inch ductile iron vise with a 360-degree swivel base, pipe jaws for 0.6 to 2.9-inch tube, a 2.9 x 3-inch anvil, and magnetic jaw pads and mounting bolts in the box.
 
@@ -336,6 +336,7 @@ Light hammering, bending and riveting, yes. A vise anvil isn't a blacksmith's an
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the Forward DT08125A rose from $111.99 to $139.99; the VEVOR 6 in bench vise rose from $53.02 to $59.59.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Forward CR60A dropped from $149.99 to $79.99.
 - 2026-12-11: Prices re-checked on 10 of 11 listings. Biggest price moves: the Forward DT08125A dropped from $139.99 to $111.99.
 - 2026-12-04: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 6 in bench vise dropped from $59.59 to $53.97.

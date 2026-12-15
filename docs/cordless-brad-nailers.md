@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-brad-nailers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCN680D1 at $409.98, rated 4.7 stars from 3,450 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the DEWALT DCN680D1 at $419.99, rated 4.7 stars from 3,450 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [DEWALT DCN680D1](https://www.amazon.com/dp/B06XF8KV58?tag=toolboxtop10-20&linkCode=ll1), $409.98, 4.7 stars (3,450 reviews). The DCN680 with a battery and charger. Same 4.8-star tool as the bare version, for buyers starting on DEWALT 20V.
+- Best Overall: [DEWALT DCN680D1](https://www.amazon.com/dp/B06XF8KV58?tag=toolboxtop10-20&linkCode=ll1), $419.99, 4.7 stars (3,450 reviews). The DCN680 with a battery and charger. Same 4.8-star tool as the bare version, for buyers starting on DEWALT 20V.
 - Best Budget: [WEN 20512](https://www.amazon.com/dp/B0CH3R5G59?tag=toolboxtop10-20&linkCode=ll1), $108.00, 4.2 stars (721 reviews). The cheapest real kit on the list: battery, charger, and 400 brads for $108. Fine for occasional trim work.
 - Skip: VEVOR J-120. A small USB-C stapler sold as a brad nailer. It only takes 5/8 in brads, yet the listing recommends it for framing, flooring, and drywall.
 
@@ -22,14 +22,14 @@ These are the best-selling cordless 18-gauge brad nailers on Amazon right now, s
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCN680D1](https://www.amazon.com/dp/B06XF8KV58?tag=toolboxtop10-20&linkCode=ll1) | $409.98 | 4.7 | 3450 | 97 | Best Overall |
+| 1 | [DEWALT DCN680D1](https://www.amazon.com/dp/B06XF8KV58?tag=toolboxtop10-20&linkCode=ll1) | $419.99 | 4.7 | 3450 | 97 | Best Overall |
 | 2 | [CRAFTSMAN CMCN618C1](https://www.amazon.com/dp/B07KHBZ2BP?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.6 | 3157 | 92 |  |
-| 3 | [Metabo HPT NT1850DFT](https://www.amazon.com/dp/B0BRTC5VN7?tag=toolboxtop10-20&linkCode=ll1) | $278.98 | 4.5 | 256 | 92 |  |
+| 3 | [Metabo HPT NT1850DFT](https://www.amazon.com/dp/B0BRTC5VN7?tag=toolboxtop10-20&linkCode=ll1) | $279.80 | 4.5 | 256 | 92 |  |
 | 4 | [DEWALT DCN680B](https://www.amazon.com/dp/B06XF6MZJ5?tag=toolboxtop10-20&linkCode=ll1) | $295.99 | 4.7 | 3780 | 90 |  |
 | 5 | [SKIL NA1800B-10](https://www.amazon.com/dp/B0CRYYLPZC?tag=toolboxtop10-20&linkCode=ll1) | $138.99 | 4.5 | 236 | 88 |  |
 | 6 | [Milwaukee 2746-20](https://www.amazon.com/dp/B07VYJQ1KP?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.6 | 827 | 86 |  |
 | 7 | [WORX WX842L](https://www.amazon.com/dp/B0C9FV7SJ9?tag=toolboxtop10-20&linkCode=ll1) | $169.23 | 4.5 | 769 | 85 |  |
-| 8 | [Metabo HPT NT1850DG](https://www.amazon.com/dp/B0D19V5RTY?tag=toolboxtop10-20&linkCode=ll1) | $151.35 | 4.7 | 1023 | 84 |  |
+| 8 | [Metabo HPT NT1850DG](https://www.amazon.com/dp/B0D19V5RTY?tag=toolboxtop10-20&linkCode=ll1) | $141.14 | 4.7 | 1023 | 84 |  |
 | 9 | [WEN 20512](https://www.amazon.com/dp/B0CH3R5G59?tag=toolboxtop10-20&linkCode=ll1) | $108.00 | 4.2 | 721 | 79 | Best Budget |
 | 10 | [RYOBI P322](https://www.amazon.com/dp/B0BXQZ1QFK?tag=toolboxtop10-20&linkCode=ll1) | $158.01 | 4.4 | 118 | 77 |  |
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX* Cordless Brad Nailer Kit, 18GA (DCN680D1)
 
-Price $409.98, 4.7 stars from 3450 Amazon reviews, score 97. 200+/mo.
+Price $419.99, 4.7 stars from 3450 Amazon reviews, score 97. 200+/mo.
 
 The DCN680 with a battery and charger. Same 4.8-star tool as the bare version, for buyers starting on DEWALT 20V.
 
@@ -94,7 +94,7 @@ Review: https://toolboxtop10.com/cordless-brad-nailers.html#B07KHBZ2BP
 
 Metabo HPT 18 Gauge Brushless Cordless Brad Nailer Kit (NT1850DFT)
 
-Price $278.98, 4.5 stars from 256 Amazon reviews, score 92. 50+/mo.
+Price $279.80, 4.5 stars from 256 Amazon reviews, score 92. 50+/mo.
 
 Metabo HPT's brushless air-spring nailer: lighter and faster than the NT1850DG, with a firing-mode switch.
 
@@ -109,7 +109,7 @@ Pros:
 
 Cons:
 
-- $278.98 against $151.35 for the NT1850DG
+- $279.80 against $141.14 for the NT1850DG
 - Sold by a third-party seller (AB Promise)
 
 Specs: voltage: 18V (MultiVolt); nails: 5/8 to 2 in; battery: 2.0Ah battery + charger; mechanism: Air spring
@@ -231,9 +231,9 @@ Review: https://toolboxtop10.com/cordless-brad-nailers.html#B0C9FV7SJ9
 
 Metabo HPT 18 Gauge Cordless Brad Nailer, 18V Kit (NT1850DG)
 
-Price $151.35, 4.7 stars from 1023 Amazon reviews, score 84. 2K+/mo.
+Price $141.14, 4.7 stars from 1023 Amazon reviews, score 84. 2K+/mo.
 
-A $151.35 kit from a nailer specialist, rated 4.7 stars. The value pick if you want a name brand without paying DEWALT prices.
+A $141.14 kit from a nailer specialist, rated 4.7 stars. The value pick if you want a name brand without paying DEWALT prices.
 
 Best for: A name-brand kit from a nailer specialist without DEWALT prices.
 
@@ -248,7 +248,7 @@ Cons:
 
 - Listing doesn't claim a brushless motor
 - No selectable firing mode listed
-- The price moves: $239, $169, $119, $99, $151.90 and $147.55 at earlier checks, $151.35 now
+- The price moves: $239, $169, $119, $99, $151.90, $147.55 and $151.35 at earlier checks, $141.14 now
 
 Specs: voltage: 18V (MultiVolt); nails: 5/8 to 2 in; battery: 2.0Ah battery + charger; mechanism: Mechanical spring
 

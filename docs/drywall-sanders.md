@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/drywall-sanders.csv
 
 ## Quick answer
 
-Our top pick is the IMQUALI IM008R at $139.99, rated 4.4 stars from 773 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the IMQUALI IM008R at $135.98, rated 4.4 stars from 773 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1), $139.99, 4.4 stars (773 reviews). An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.
+- Best Overall: [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1), $135.98, 4.4 stars (773 reviews). An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.
 - Best Budget: [ZENY ZENY-800W](https://www.amazon.com/dp/B078S1X5TW?tag=toolboxtop10-20&linkCode=ll1), $75.99, 4.4 stars (416 reviews). A low-cost pole-style sander with six speeds from 1,000 to 2,000 rpm, an 8.8-inch hook-and-loop pad, a removable base for sanding up to an edge, and a hose. It rates 4.4 stars, tied for best here.
 - Money No Object: [DEWALT DWE7800](https://www.amazon.com/dp/B092CFL38K?tag=toolboxtop10-20&linkCode=ll1), $599.00, 4.2 stars (79 reviews). DEWALT's corded pro drywall sander, with an articulating head, a 9-inch hook-and-loop pad, a variable speed dial and a trigger that runs momentary or locked on. It connects tool-free to DEWALT dust extractors through AirLock.
 - Skip: MODOFO TOOL D225-3. The headline number doesn't add up: the title says 1200 W, but the listing's own spec table says 7 A at 110 V, which is about 770 W. The '3x stronger suction' claim has nothing behind it.
@@ -23,7 +23,7 @@ A drywall sander spins a round 9-inch pad on the end of a long handle so you can
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.4 | 773 | 95 | Best Overall |
+| 1 | [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1) | $135.98 | 4.4 | 773 | 95 | Best Overall |
 | 2 | [Gioventù SZB-225FV-2](https://www.amazon.com/dp/B099ZBD4SP?tag=toolboxtop10-20&linkCode=ll1) | $179.97 | 4.2 | 454 | 93 |  |
 | 3 | [KUPERIA KU1Y](https://www.amazon.com/dp/B0F5HWT6RB?tag=toolboxtop10-20&linkCode=ll1) | $210.00 | 4.2 | 381 | 93 |  |
 | 4 | [POPULO 810](https://www.amazon.com/dp/B0H2VLYNVQ?tag=toolboxtop10-20&linkCode=ll1) | $109.97 | 4.1 | 420 | 92 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 IMQUALI Drywall Sander, 8-Amp Popcorn Ceiling Removal Tool with Vacuum Dust Collector, 7 Variable Speed 800-1800RPM, LED Light, Extendable Handle
 
-Price $139.99, 4.4 stars from 773 Amazon reviews, score 95. 500+/mo.
+Price $135.98, 4.4 stars from 773 Amazon reviews, score 95. 500+/mo.
 
 An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.
 

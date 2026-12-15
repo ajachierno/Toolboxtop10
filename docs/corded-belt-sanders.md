@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/corded-belt-sanders.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 9926 at $56.90, rated 4.5 stars from 213 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the VEVOR 9926 at $56.90, rated 4.5 stars from 213 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [VEVOR 9926](https://www.amazon.com/dp/B0H9DJPGDS?tag=toolboxtop10-20&linkCode=ll1), $56.90, 4.5 stars (213 reviews). A complete kit: 10 belts from 40 to 180 grit, two dust bags, a vacuum adapter and two clamps that turn it into a bench sander.
-- Best Budget: [WEN HB321V](https://www.amazon.com/dp/B0CYCSVMC1?tag=toolboxtop10-20&linkCode=ll1), $46.55, 4.5 stars (231 reviews). A variable-speed 3x21 for 50 cents more than the SKIL, with a quick-release tension lever, lock-on switch, dust bag and 2-year warranty.
+- Best Budget: [WEN HB321V](https://www.amazon.com/dp/B0CYCSVMC1?tag=toolboxtop10-20&linkCode=ll1), $54.99, 4.5 stars (231 reviews). A variable-speed 3x21 for 50 cents more than the SKIL, with a quick-release tension lever, lock-on switch, dust bag and 2-year warranty.
 - Money No Object: [Makita 9404](https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1), $383.95, 4.6 stars (904 reviews). Makita's variable-speed 4x24: auto-tracking, 84 dB, flush sanding on the nose and side, and a 16.4-foot cord.
 - Skip: DEKOPRO DKPBDSB101C1. A bench-mount belt sander kit with too little on the listing to judge. The VEVOR 9926 costs 91 cents more, comes with the same 10-belt kit, and states its belt speed and weight.
 
@@ -28,7 +28,7 @@ A belt sander is the fastest way to flatten boards, strip finishes and level doo
 | 3 | [WEN HB424V](https://www.amazon.com/dp/B0CKDCHNF9?tag=toolboxtop10-20&linkCode=ll1) | $82.00 | 4.4 | 231 | 91 |  |
 | 4 | [Makita 9903](https://www.amazon.com/dp/B000056NOC?tag=toolboxtop10-20&linkCode=ll1) | $269.00 | 4.6 | 950 | 86 |  |
 | 5 | [Makita 9404](https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1) | $383.95 | 4.6 | 904 | 86 | Money No Object |
-| 6 | [WEN HB321V](https://www.amazon.com/dp/B0CYCSVMC1?tag=toolboxtop10-20&linkCode=ll1) | $46.55 | 4.5 | 231 | 86 | Best Budget |
+| 6 | [WEN HB321V](https://www.amazon.com/dp/B0CYCSVMC1?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.5 | 231 | 86 | Best Budget |
 | 7 | [SKIL 7510-01](https://www.amazon.com/dp/B007A9TD3E?tag=toolboxtop10-20&linkCode=ll1) | $48.98 | 4.4 | 4578 | 83 |  |
 | 8 | [Metabo HPT SB8V2](https://www.amazon.com/dp/B07MG8LDZG?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.1 | 990 | 78 |  |
 | 9 | [WEN 6321](https://www.amazon.com/dp/B012VQCCRY?tag=toolboxtop10-20&linkCode=ll1) | $38.79 | 4.4 | 3257 | 75 |  |
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/corded-belt-sanders.html#B000056NOA
 
 WEN 7.5-Amp 3-by-21-Inch Variable Speed Handheld Belt Sander (HB321V)
 
-Price $46.55, 4.5 stars from 231 Amazon reviews, score 86. 400+/mo.
+Price $54.99, 4.5 stars from 231 Amazon reviews, score 86. 400+/mo.
 
 A variable-speed 3x21 for 50 cents more than the SKIL, with a quick-release tension lever, lock-on switch, dust bag and 2-year warranty.
 
@@ -338,6 +338,7 @@ Some can be clamped upside down to a bench for shaping small parts. The VEVOR, J
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 9 of 11 listings. Biggest price moves: the WEN HB321V rose from $46.55 to $54.99.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-09: Prices re-checked on 9 of 11 listings. Biggest price moves: the CRAFTSMAN CMEW213 rose from $69.99 to $99.
 - 2026-12-04: Prices re-checked on 9 of 11 listings. Biggest price moves: the CRAFTSMAN CMEW213 dropped from $97 to $69.99.

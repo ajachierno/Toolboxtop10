@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-14",
-  "lead": "Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,673 Amazon reviews (prices checked Dec 14, 2026).",
+  "as_of": "2026-12-15",
+  "lead": "Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,673 Amazon reviews (prices checked Dec 15, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0CC1Z35Y7",
-    "name": "SEDY 84018",
-    "price": 39.98,
-    "rating": 4.8,
-    "reviews_count": 1445,
-    "reason": "A 29-piece 1/2-inch set with deep and shallow sockets to 1 inch and 24 mm and three extensions, rated 4.8 stars, for about $40.",
-    "amazon_url": "https://www.amazon.com/dp/B0CC1Z35Y7?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B07RGBXTQ2",
+    "name": "CASOMAN CS041",
+    "price": 39.97,
+    "rating": 4.7,
+    "reviews_count": 5902,
+    "reason": "A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,902 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B07MXB85S3",
-  "best_budget": "B0CC1Z35Y7",
+  "best_budget": "B07RGBXTQ2",
   "money_no_object": null
  },
  "products": [
@@ -114,12 +114,12 @@
    "name": "SEDY 29-Piece 1/2-Inch Drive Impact Socket Set, SAE 3/8 to 1 Inch and Metric 10-24 mm (84018)",
    "brand": "SEDY",
    "model": "84018",
-   "price": 39.98,
+   "price": 46.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1445,
    "score": 98,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "DIYers who want a solid 1/2-inch set on a budget.",
    "bought_last_month": "1K+/mo",
    "verdict": "A 29-piece 1/2-inch set with deep and shallow sockets to 1 inch and 24 mm and three extensions, rated 4.8 stars, for about $40.",
@@ -281,7 +281,7 @@
    "rating": 4.7,
    "reviews_count": 5902,
    "score": 92,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "3/8-inch impact drivers and wrenches on smaller bolts.",
    "bought_last_month": "1K+/mo",
    "verdict": "A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,902 reviews.",
@@ -316,7 +316,7 @@
    "name": "VEVOR 1/2-Inch Drive Impact Socket Set, 65 Piece, SAE 3/8 to 1-1/4 Inch and Metric 10-24 mm",
    "brand": "VEVOR",
    "model": "65-piece plastic case",
-   "price": 88.9,
+   "price": 82.9,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2502,
@@ -479,7 +479,7 @@
    "name": "VEVOR 1/2-Inch Drive Impact Socket Set, 65 Piece, 3/8 to 1-1/4 Inch and 10-24 mm, Metal Box",
    "brand": "VEVOR",
    "model": "SS213878655",
-   "price": 85.9,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 4215,
@@ -519,6 +519,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SEDY 84018 rose from $39.98 to $46.99."
+  },
   {
    "date": "2026-12-10",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR SS213878655 rose from $79.99 to $88.90."

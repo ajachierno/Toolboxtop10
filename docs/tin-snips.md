@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tin-snips.csv
 
 ## Quick answer
 
-Our top pick is the Amazon Basics AMAS01 at $20.99, rated 4.6 stars from 3,646 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Amazon Basics AMAS01 at $20.99, rated 4.6 stars from 3,646 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Amazon Basics AMAS01](https://www.amazon.com/dp/B07RWV2N8C?tag=toolboxtop10-20&linkCode=ll1), $20.99, 4.6 stars (3,646 reviews). A complete left, right and straight set rated for 18-gauge cold-rolled steel, for about the price of one name-brand snip.
 - Best Budget: [Crescent Wiss M3R](https://www.amazon.com/dp/B00002N5KQ?tag=toolboxtop10-20&linkCode=ll1), $12.97, 4.7 stars (8,255 reviews). The most-reviewed snip here and the classic yellow-handled straight cutter, with serrated molybdenum blades rated for 18-gauge cold-rolled steel and a latch you work with one hand.
@@ -29,7 +29,7 @@ Aviation tin snips use compound leverage to cut sheet metal by hand. We ranked 1
 | 4 | [MIDWEST MWT-6510CO-NP](https://www.amazon.com/dp/B07YVRTM7L?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.6 | 1036 | 88 | Money No Object |
 | 5 | [Crescent Wiss M3R](https://www.amazon.com/dp/B00002N5KQ?tag=toolboxtop10-20&linkCode=ll1) | $12.97 | 4.7 | 8255 | 87 | Best Budget |
 | 6 | [STANLEY 14-563](https://www.amazon.com/dp/B00009OYFY?tag=toolboxtop10-20&linkCode=ll1) | $11.19 | 4.7 | 1556 | 87 |  |
-| 7 | [Amazon Basics AMAS04](https://www.amazon.com/dp/B07RWV14KP?tag=toolboxtop10-20&linkCode=ll1) | $10.04 | 4.6 | 5170 | 86 |  |
+| 7 | [Amazon Basics AMAS04](https://www.amazon.com/dp/B07RWV14KP?tag=toolboxtop10-20&linkCode=ll1) | $9.46 | 4.6 | 5170 | 86 |  |
 | 8 | [HURRICANE 02-003](https://www.amazon.com/dp/B07CTJLRT2?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.4 | 2174 | 85 |  |
 | 9 | [Midwest Snips MWT-6510C](https://www.amazon.com/dp/B01J9IC5D8?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.8 | 824 | 84 |  |
 | 10 | [HURRICANE 02-024](https://www.amazon.com/dp/B07GDDF5JB?tag=toolboxtop10-20&linkCode=ll1) | $11.25 | 4.6 | 4759 | 76 |  |
@@ -191,7 +191,7 @@ Review: https://toolboxtop10.com/tin-snips.html#B00009OYFY
 
 Amazon Basics Straight Cut Aviation Tin Snips with Safety Latch
 
-Price $10.04, 4.6 stars from 5170 Amazon reviews, score 86. 1K+/mo.
+Price $9.46, 4.6 stars from 5170 Amazon reviews, score 86. 1K+/mo.
 
 The cheapest snip here rated for 18-gauge steel, with chrome vanadium blades and a one-handed auto release.
 

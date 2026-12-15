@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-shop-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the Seesii K-903 at $104.49, rated 4.5 stars from 462 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Seesii K-903 at $104.49, rated 4.5 stars from 462 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Seesii K-903](https://www.amazon.com/dp/B0F18SDY67?tag=toolboxtop10-20&linkCode=ll1), $104.49, 4.5 stars (462 reviews). A complete kit: 2.6-gallon wet/dry vac, two 4.0Ah batteries, and a charger for $104.49. It's the pick if you don't own a battery platform and don't want to start one.
 - Best Budget: [CRAFTSMAN CMCV002B](https://www.amazon.com/dp/B07MHZJVM4?tag=toolboxtop10-20&linkCode=ll1), $95.00, 4.6 stars (1,369 reviews). A 2-gallon V20 wet/dry vac with the longest hose of the 2-gallon group. At $95 it costs less than the DEWALT and Milwaukee bare vacs on the list.
@@ -30,7 +30,7 @@ A cordless shop vac handles spills, car interiors, and jobsite dust without hunt
 | 5 | [JESIMAIK Cordless Shop Vac 4.2 gal](https://www.amazon.com/dp/B0HBQK35V3?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.8 | 23 | 84 |  |
 | 6 | [CRAFTSMAN CMCV002B](https://www.amazon.com/dp/B07MHZJVM4?tag=toolboxtop10-20&linkCode=ll1) | $95.00 | 4.6 | 1369 | 83 | Best Budget |
 | 7 | [ReliaRoads RCSV-20](https://www.amazon.com/dp/B0CLS6VPYH?tag=toolboxtop10-20&linkCode=ll1) | $71.96 | 4.6 | 659 | 83 |  |
-| 8 | [DEWALT DCV581H](https://www.amazon.com/dp/B00DD1UQ3Y?tag=toolboxtop10-20&linkCode=ll1) | $150.99 | 4.4 | 8741 | 82 |  |
+| 8 | [DEWALT DCV581H](https://www.amazon.com/dp/B00DD1UQ3Y?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.4 | 8741 | 82 |  |
 | 9 | [EGO WDV0900](https://www.amazon.com/dp/B0CMT9ML47?tag=toolboxtop10-20&linkCode=ll1) | $329.99 | 4.7 | 319 | 81 | Money No Object |
 | 10 | [Vacmaster DVOM202P](https://www.amazon.com/dp/B0FVFKJWC5?tag=toolboxtop10-20&linkCode=ll1) | $56.98 | 4.1 | 161 | 77 |  |
 
@@ -234,7 +234,7 @@ Review: https://toolboxtop10.com/cordless-shop-vacuums.html#B0CLS6VPYH
 
 DEWALT 20V MAX Shop Vacuum Wet and Dry, 2 Gallon, Cordless and Corded, HEPA Filter, Tool Only (DCV581H)
 
-Price $150.99, 4.4 stars from 8741 Amazon reviews, score 82. 1K+/mo.
+Price $149.00, 4.4 stars from 8741 Amazon reviews, score 82. 1K+/mo.
 
 The same 2-gallon DEWALT vac as the DCV580H, plus a cord so it keeps running on wall power when the battery dies. You pay $20 more for that.
 

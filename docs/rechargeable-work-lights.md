@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rechargeable-work-lights.csv
 
 ## Quick answer
 
-Our top pick is the HOTLIGH 1200 lm at $33.99, rated 4.7 stars from 2,897 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the HOTLIGH 1200 lm at $33.99, rated 4.7 stars from 2,897 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [HOTLIGH 1200 lm](https://www.amazon.com/dp/B0CC51Q3K2?tag=toolboxtop10-20&linkCode=ll1), $33.99, 4.7 stars (2,897 reviews). A machined-aluminum magnetic light with a 5,000 mAh USB-C battery, three light sources and a head that rotates 360° vertically and 180° sideways.
 - Money No Object: [Klein Tools 56416](https://www.amazon.com/dp/B0DSQ5DYBR?tag=toolboxtop10-20&linkCode=ll1), $59.98, 4.5 stars (130 reviews). Klein's MODbox area light with FL1-rated output (1,000 lumens for 9 hours on high), a 360° head, a pivoting kickstand, magnets, hooks and USB-C charging.
@@ -23,15 +23,15 @@ A rechargeable work light puts bright light exactly where you're working (under 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [HOTLIGH 1200 lm](https://www.amazon.com/dp/B0CC51Q3K2?tag=toolboxtop10-20&linkCode=ll1) | $33.99 | 4.7 | 2897 | 87 | Best Overall |
-| 2 | [TRESDA 3000 lm](https://www.amazon.com/dp/B0B6BCSKBV?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.4 | 1459 | 86 |  |
-| 3 | [Coquimbo 2-pack](https://www.amazon.com/dp/B07G9X19G1?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.3 | 24952 | 84 |  |
+| 2 | [TRESDA 3000 lm](https://www.amazon.com/dp/B0B6BCSKBV?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.4 | 1459 | 86 |  |
+| 3 | [Coquimbo 2-pack](https://www.amazon.com/dp/B07G9X19G1?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.3 | 24952 | 84 |  |
 | 4 | [DEWALT DCL050](https://www.amazon.com/dp/B00KWRM78E?tag=toolboxtop10-20&linkCode=ll1) | $49.50 | 4.8 | 13809 | 83 |  |
 | 5 | [Klein Tools 56416](https://www.amazon.com/dp/B0DSQ5DYBR?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.5 | 130 | 83 | Money No Object |
 | 6 | [DEWALT DCL040](https://www.amazon.com/dp/B0052MILZM?tag=toolboxtop10-20&linkCode=ll1) | $41.95 | 4.7 | 11323 | 82 |  |
 | 7 | [Ruboliy WL02](https://www.amazon.com/dp/B0FR8D6RBZ?tag=toolboxtop10-20&linkCode=ll1) | $35.95 | 4.6 | 458 | 82 |  |
 | 8 | [Samyoung 2400 lm](https://www.amazon.com/dp/B0DD437BRD?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.4 | 618 | 81 |  |
 | 9 | [TRESDA 7000 lm](https://www.amazon.com/dp/B086QSKL4J?tag=toolboxtop10-20&linkCode=ll1) | $57.99 | 4.4 | 1039 | 80 |  |
-| 10 | [PARTPHONER Cordless tripod](https://www.amazon.com/dp/B0BHN322QV?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 714 | 76 |  |
+| 10 | [PARTPHONER Cordless tripod](https://www.amazon.com/dp/B0BHN322QV?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.6 | 714 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/rechargeable-work-lights.html#B0CC51Q3K2
 
 TRESDA 3000LM Rechargeable Work Light, Magnetic LED, Foldable & Portable
 
-Price $42.99, 4.4 stars from 1459 Amazon reviews, score 86. 2K+/mo.
+Price $44.99, 4.4 stars from 1459 Amazon reviews, score 86. 2K+/mo.
 
 A folding three-panel light that shapes a wide beam around an engine bay, with four magnets, five modes, an IP65 rating and a believable 30 W / 3,000-lumen spec.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/rechargeable-work-lights.html#B0B6BCSKBV
 
 Coquimbo 2 Pack Rechargeable Work Light, Magnetic, 5 Modes
 
-Price $16.99, 4.3 stars from 24952 Amazon reviews, score 84. 20K+/mo.
+Price $18.99, 4.3 stars from 24952 Amazon reviews, score 84. 20K+/mo.
 
 Two pocket-size magnetic lights for $14, the best seller here, with a hook, five modes and USB-C charging.
 
@@ -99,7 +99,7 @@ Best for: Glovebox, toolbox and stocking stuffers.
 
 Pros:
 
-- 2 lights for $16.99
+- 2 lights for $18.99
 - 24,952 reviews; 8,000+ sold last month
 - Magnet, hook, USB-C
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/rechargeable-work-lights.html#B086QSKL4J
 
 PARTPHONER Rechargeable LED Work Light with Stand, 67" Cordless, 8Ah Battery, 500/1500/2500 Lumen
 
-Price $59.99, 4.6 stars from 714 Amazon reviews, score 76. 400+/mo.
+Price $62.99, 4.6 stars from 714 Amazon reviews, score 76. 400+/mo.
 
 A cordless tripod light: three adjustable heads on a 67-inch aluminum tripod, three brightness levels, warm or daylight color and an 8 Ah battery, with a carry bag.
 
@@ -288,7 +288,7 @@ Pros:
 Cons:
 
 - 2,500 lumens max
-- $59.99
+- $62.99
 
 Specs: lumens: 500 / 1,500 / 2,500; battery: 8 Ah; mount: 67-in telescoping tripod; style: 3-head tripod; extras: 4000/6500K, dimmable, carry bag
 
@@ -335,6 +335,7 @@ Runtime drops sharply on high. Pocket lights run 2-4 hours on high; tool-battery
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the Coquimbo 2-pack rose from $16.99 to $18.99; the DANCINGBOAR RLW008 rose from $18.89 to $20.99.
 - 2026-12-11: Prices re-checked on 10 of 11 listings. Biggest price moves: the Coquimbo 2-pack rose from $14.99 to $16.99.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the Ruboliy WL02 dropped from $42.99 to $35.95.

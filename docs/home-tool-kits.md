@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/home-tool-kits.csv
 
 ## Quick answer
 
-Our top pick is the STANLEY 94-248 at $55.92, rated 4.7 stars from 3,480 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the STANLEY 94-248 at $55.92, rated 4.7 stars from 3,480 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [STANLEY 94-248](https://www.amazon.com/dp/B000UHMITE?tag=toolboxtop10-20&linkCode=ll1), $55.92, 4.7 stars (3,480 reviews). A smaller kit built around better tools. You get a hammer, tape, snap-off knife, torpedo level, pliers and screwdrivers, plus SAE and metric sockets with drive tools in all three sizes, and STANLEY's full lifetime warranty covers the lot.
 - Best Budget: [Eastvolt EVHT12801](https://www.amazon.com/dp/B082BDDGWC?tag=toolboxtop10-20&linkCode=ll1), $28.99, 4.7 stars (2,769 reviews). A lot of kit for under $30: an 8 oz hammer, 10 ft tape, cutting pliers, 8 in adjustable wrench, eight metric and eight SAE hex keys, nine metric 1/4 in sockets, 30 bits and a mini dual-head ratchet screwdriver for tight spaces.
@@ -30,7 +30,7 @@ We pulled the best-selling household tool kits on Amazon, from $17 starter boxes
 | 6 | [Apollo Tools DT9706P](https://www.amazon.com/dp/B001GXPZEQ?tag=toolboxtop10-20&linkCode=ll1) | $17.46 | 4.7 | 21304 | 82 |  |
 | 7 | [FASTPRO F00716](https://www.amazon.com/dp/B09N997YWY?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.8 | 5139 | 82 |  |
 | 8 | [KingTool DS-HDT001](https://www.amazon.com/dp/B08VWCZ9H8?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 2390 | 82 |  |
-| 9 | [Amazon Basics LTK002](https://www.amazon.com/dp/B08KTV3VB8?tag=toolboxtop10-20&linkCode=ll1) | $30.21 | 4.8 | 4688 | 78 |  |
+| 9 | [Amazon Basics LTK002](https://www.amazon.com/dp/B08KTV3VB8?tag=toolboxtop10-20&linkCode=ll1) | $25.22 | 4.8 | 4688 | 78 |  |
 | 10 | [CARTMAN CM-TK148-16](https://www.amazon.com/dp/B01NCJTSW7?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.7 | 23812 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -256,7 +256,7 @@ Review: https://toolboxtop10.com/home-tool-kits.html#B08VWCZ9H8
 
 Amazon Basics 142-Piece Household Tool Kit for Home Repair, Hand Tools with Storage Case, Turquoise
 
-Price $30.21, 4.8 stars from 4688 Amazon reviews, score 78. 4K+/mo.
+Price $25.22, 4.8 stars from 4688 Amazon reviews, score 78. 4K+/mo.
 
 The everyday apartment kit: an 8 oz hammer, 10 ft tape, 9 in torpedo level, slip-joint pliers, a magnetic bit driver with 20 bits, five precision screwdrivers, scissors and a utility knife. 100 of the 142 pieces are a hardware assortment.
 
@@ -352,6 +352,7 @@ For tools you'll keep for years, it helps. STANLEY and CRAFTSMAN back their tool
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics LTK002 dropped from $30.21 to $25.22.
 - 2026-12-13: Prices re-checked on 10 of 11 listings. Biggest price moves: the KingTool DS-HDT001 rose from $80.99 to $89.99.
 - 2026-12-09: Page published with 10 ranked picks and 1 tool to avoid.
 

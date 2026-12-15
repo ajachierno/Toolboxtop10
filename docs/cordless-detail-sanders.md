@@ -10,13 +10,13 @@ Data (CSV): https://toolboxtop10.com/cordless-detail-sanders.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BDCMS20C at $69.98, rated 4.6 stars from 2,486 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the BLACK+DECKER BDCMS20C at $69.98, rated 4.6 stars from 2,486 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [BLACK+DECKER BDCMS20C](https://www.amazon.com/dp/B06WLJH9TB?tag=toolboxtop10-20&linkCode=ll1), $69.98, 4.6 stars (2,486 reviews). The most-reviewed cordless detail sander, sold as a complete kit with a 1.5Ah battery and charger. It runs at 12,000 opm, has a 2-position grip, and includes a detail finger attachment for slats and tight gaps.
 - Best Budget: [GALAX PRO 20V Detail Sander](https://www.amazon.com/dp/B07Z3M9BWD?tag=toolboxtop10-20&linkCode=ll1), $44.98, 4.2 stars (556 reviews). The cheapest complete kit here: sander, 1.3Ah battery, charger and 20 sheets (60 to 120 grit) for $44.98. Fine for occasional furniture and trim work.
 - Skip: DEKOPRO Cordless Detail Sander. You can't tell from the listing whether it can run when it arrives. The package list includes a charger but no battery, while the product details list a battery pack but no charger.
 
-A cordless detail sander has the same pointed, iron-shaped pad as a corded mouse sander, so it reaches into corners and along trim where a round pad can't, but there's no cord to drag over the finish. We ranked 10 current best-sellers on rating, review volume and features: brushless motor, variable speed, a shop-vac port, and whether a battery and charger come in the box. Most run at about 12,000 orbits per minute, so the bigger choices are battery platform and kit versus bare tool. Prices run from $42.99 for the TRONYAN bare tool to $92.74 for the WORX WX822L kit.
+A cordless detail sander has the same pointed, iron-shaped pad as a corded mouse sander, so it reaches into corners and along trim where a round pad can't, but there's no cord to drag over the finish. We ranked 10 current best-sellers on rating, review volume and features: brushless motor, variable speed, a shop-vac port, and whether a battery and charger come in the box. Most run at about 12,000 orbits per minute, so the bigger choices are battery platform and kit versus bare tool. Prices run from $42.99 for the TRONYAN bare tool to $91.59 for the WORX WX822L kit.
 
 ## Ranking
 
@@ -30,7 +30,7 @@ A cordless detail sander has the same pointed, iron-shaped pad as a corded mouse
 | 6 | [THINKLEARN 20V Detail Sander](https://www.amazon.com/dp/B0D1Y3K7HB?tag=toolboxtop10-20&linkCode=ll1) | $66.49 | 4.3 | 188 | 79 |  |
 | 7 | [WORX WX822L.9](https://www.amazon.com/dp/B08DY85PD9?tag=toolboxtop10-20&linkCode=ll1) | $61.73 | 4.6 | 515 | 76 |  |
 | 8 | [BLACK+DECKER BDCMS20B](https://www.amazon.com/dp/B07798Q9G5?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.6 | 502 | 76 |  |
-| 9 | [TRONYAN Detail Sander (DeWalt 20V)](https://www.amazon.com/dp/B0DM4KNR5S?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.2 | 155 | 71 |  |
+| 9 | [TRONYAN Detail Sander (DeWalt 20V)](https://www.amazon.com/dp/B0DM4KNR5S?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.2 | 155 | 71 |  |
 | 10 | [GALAX PRO 20V Detail Sander (sealed switch)](https://www.amazon.com/dp/B0H2M5TXW6?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.3 | 20 | 65 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/cordless-detail-sanders.html#B07798Q9G5
 
 TRONYAN Cordless Detail Sander for DeWalt 20V Max Battery, Tool Only, 12,000 OPM
 
-Price $39.99, 4.2 stars from 155 Amazon reviews, score 71. 200+/mo.
+Price $42.99, 4.2 stars from 155 Amazon reviews, score 71. 200+/mo.
 
 A cheaper, brushed alternative to the Mellif for DeWalt 20V owners. It runs at 12,000 opm and ships with 10 sheets from 60 to 220 grit.
 
@@ -255,7 +255,7 @@ Best for: DeWalt 20V owners who want the lowest price.
 
 Pros:
 
-- $39.99, the cheapest DeWalt-battery option here
+- $42.99, the cheapest DeWalt-battery option here
 - 10 sheets from 60 to 220 grit
 - Uses standard-size sandpaper
 

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-snow-blowers.csv
 
 ## Quick answer
 
-Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,146 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,146 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [VOLTASK CSS004-160ARO](https://www.amazon.com/dp/B0HJ1C59F9?tag=toolboxtop10-20&linkCode=ll1), $206.99, 4.3 stars (1,146 reviews). A powered shovel that rolls on small wheels and runs two 24V packs as 48V. It's wider than the usual 12-13 in shovel, and it's Amazon's Choice for cordless snow blowers.
 - Best Budget: [Vibekio CSS012-120](https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1), $99.98, 4.4 stars (388 reviews). The cheapest kit on the list: an 11.5 lb brushless shovel with a 4.0Ah battery that charges in about 1.5 hours.
@@ -32,7 +32,7 @@ Battery snow removal splits into two kinds of tool. Powered snow shovels (12-16 
 | 7 | [EGO SNS1200](https://www.amazon.com/dp/B0DLQHWY77?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.4 | 137 | 80 |  |
 | 8 | [WORX WG461](https://www.amazon.com/dp/B0GYDZVVJF?tag=toolboxtop10-20&linkCode=ll1) | $369.99 | 4.3 | 26 | 80 |  |
 | 9 | [Snow Joe 24V-SS13-TV1](https://www.amazon.com/dp/B09SBVD81J?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 3.9 | 1244 | 76 |  |
-| 10 | [EGO SNT2122](https://www.amazon.com/dp/B0H7RHDZ7B?tag=toolboxtop10-20&linkCode=ll1) | $749.00 | 4.2 | 21 | 74 |  |
+| 10 | [EGO SNT2122](https://www.amazon.com/dp/B0H7RHDZ7B?tag=toolboxtop10-20&linkCode=ll1) | $749.99 | 4.2 | 21 | 74 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/cordless-snow-blowers.html#B09SBVD81J
 
 EGO Power+ SNT2122 21" Single-Stage Snow Blower with Peak Power, (2) 4.0Ah Batteries and 320W Charger
 
-Price $749.00, 4.2 stars from 21 Amazon reviews, score 74. 1K+/mo.
+Price $749.99, 4.2 stars from 21 Amazon reviews, score 74. 1K+/mo.
 
 EGO's 21-inch single-stage blower with a 6-inch steel auger, variable auger speed and two 4.0Ah batteries in the box. EGO says it clears a 10-car driveway of 8 inches of snow on a charge.
 
@@ -288,7 +288,7 @@ Pros:
 
 Cons:
 
-- $749
+- $749.99
 - Single-stage: rated for 8 in of snow
 
 Specs: type: Single-stage, 21 in; width: 21 in; depth: 8 in; throw: Up to 42 ft; battery: 2x 56V 4.0Ah, included

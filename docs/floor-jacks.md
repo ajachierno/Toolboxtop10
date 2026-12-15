@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/floor-jacks.csv
 
 ## Quick answer
 
-Our top pick is the Jack Boss AS830011L at $169.99, rated 4.5 stars from 1,947 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Jack Boss AS830011L at $169.99, rated 4.5 stars from 1,947 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Jack Boss AS830011L](https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1), $169.99, 4.5 stars (1,947 reviews). An aluminum-and-steel racing jack, each one factory tested to 1.5 times its 3-ton rating, with a dual-piston pump, an 18-inch lift and the ANSI/ASME PASE standard.
 - Best Budget: [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1), $53.67, 4.4 stars (2,017 reviews). The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.
@@ -25,10 +25,10 @@ A floor jack lifts one corner or end of a vehicle so you can set jack stands und
 | 1 | [Jack Boss AS830011L](https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.5 | 1947 | 96 | Best Overall |
 | 2 | [AV Steel AV-300102F](https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.6 | 260 | 96 |  |
 | 3 | [VEVOR K500](https://www.amazon.com/dp/B0BR55WLJH?tag=toolboxtop10-20&linkCode=ll1) | $159.56 | 4.4 | 490 | 95 |  |
-| 4 | [AV Steel AV-300101F](https://www.amazon.com/dp/B0D2V3L271?tag=toolboxtop10-20&linkCode=ll1) | $134.99 | 4.6 | 360 | 87 |  |
+| 4 | [AV Steel AV-300101F](https://www.amazon.com/dp/B0D2V3L271?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.6 | 360 | 87 |  |
 | 5 | [Maxority MAX1901-20MIX](https://www.amazon.com/dp/B0DP7QCCMX?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.7 | 650 | 85 |  |
 | 6 | [VEVOR S385](https://www.amazon.com/dp/B0BT8XB4MK?tag=toolboxtop10-20&linkCode=ll1) | $67.90 | 4.3 | 1708 | 82 |  |
-| 7 | [LARBANKE S460-X](https://www.amazon.com/dp/B0GY3MRZG2?tag=toolboxtop10-20&linkCode=ll1) | $95.99 | 4.4 | 335 | 82 |  |
+| 7 | [LARBANKE S460-X](https://www.amazon.com/dp/B0GY3MRZG2?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 335 | 82 |  |
 | 8 | [BIG RED T83006](https://www.amazon.com/dp/B0028JW4PU?tag=toolboxtop10-20&linkCode=ll1) | $89.90 | 4.3 | 3960 | 81 |  |
 | 9 | [AV Steel AV-250102F](https://www.amazon.com/dp/B0D2J99MFG?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 557 | 80 |  |
 | 10 | [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1) | $53.67 | 4.4 | 2017 | 75 | Best Budget |
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/floor-jacks.html#B0BR55WLJH
 
 AV Steel 3 Ton Floor Jack (6000 lbs), Single Piston, Lift Range 5.5" to 18.5" (AV-300101F)
 
-Price $134.99, 4.6 stars from 360 Amazon reviews, score 87. 200+/mo.
+Price $149.99, 4.6 stars from 360 Amazon reviews, score 87. 200+/mo.
 
 A heavy 63.8 lb steel jack for cars, SUVs, minivans and standard pickups, meeting ANSI/ASME PASE, with a note recommending a jack-point adapter for EVs.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/floor-jacks.html#B0BT8XB4MK
 
 LARBANKE 3 Ton Hydraulic Floor Jack, 6600 LBS, Lift Range 5.31"-18.11" (S460-X)
 
-Price $95.99, 4.4 stars from 335 Amazon reviews, score 82. 500+/mo.
+Price $119.99, 4.4 stars from 335 Amazon reviews, score 82. 500+/mo.
 
 A 3-ton carbon-steel jack with an 18-inch lift, padded saddle and handle, and steel casters, and at 46 lbs it's the lightest of the 3-ton jacks here that list a weight.
 
@@ -335,6 +335,7 @@ Aluminum jacks weigh less to carry around but cost more. Steel jacks are heavier
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the LARBANKE S460-X rose from $95.99 to $119.99; the AV Steel AV-300101F rose from $134.99 to $149.99.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR S385 rose from $51.99 to $64.31; the VEVOR K500 rose from $135.91 to $159.90.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the DNA Motoring TOOLS-00234 rose from $48.59 to $53.67.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/car-lifts.csv
 
 ## Quick answer
 
-Our top pick is the APlusLift 8SXLT at $3,299, rated 4.4 stars from 98 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the APlusLift 8SXLT at $3,299, rated 4.4 stars from 98 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [APlusLift 8SXLT](https://www.amazon.com/dp/B07QG7JLT6?tag=toolboxtop10-20&linkCode=ll1), $3,299.00, 4.4 stars (98 reviews). A drive-on four-post that lifts 82 inches and runs on 110V. It doubles as parking storage, and the caster kit, jack tray, drip trays, and aluminum ramps are in the box.
 - Best Budget: [Rueekfil RECL1422](https://www.amazon.com/dp/B0GD7K2JPW?tag=toolboxtop10-20&linkCode=ll1), $949.99, 4.5 stars (5 reviews). A lower-priced copy of the two-frame portable design: adjustable columns, 11-inch extension plates, mechanical safety locks and wall-hanging handles for about $950.
@@ -29,7 +29,7 @@ A car lift replaces jack stands and lets you work under the car in comfort. Amaz
 | 5 | [Motool Technology LM1100S](https://www.amazon.com/dp/B0CZRQ1LT3?tag=toolboxtop10-20&linkCode=ll1) | $2,048.00 | 4.3 | 23 | 69 |  |
 | 6 | [KATOOL 4-Post 8,500 lb](https://www.amazon.com/dp/B0CPJ4CYJ1?tag=toolboxtop10-20&linkCode=ll1) | $2,899.00 | 4.2 | 15 | 69 |  |
 | 7 | [KATOOL Mid-Rise 7,000 lb](https://www.amazon.com/dp/B0GYS1XXQ7?tag=toolboxtop10-20&linkCode=ll1) | $1,898.00 | 4.5 | 11 | 65 |  |
-| 8 | [KATOOL 12000 lb 2-Post](https://www.amazon.com/dp/B0F9WTMVL4?tag=toolboxtop10-20&linkCode=ll1) | $2,168.00 | 4.3 | 14 | 63 |  |
+| 8 | [KATOOL 12000 lb 2-Post](https://www.amazon.com/dp/B0F9WTMVL4?tag=toolboxtop10-20&linkCode=ll1) | $2,198.00 | 4.3 | 14 | 63 |  |
 | 9 | [Albott JSJ111](https://www.amazon.com/dp/B0HFNTZ1Q2?tag=toolboxtop10-20&linkCode=ll1) | $1,424.99 | 4.1 | 14 | 59 |  |
 | 10 | [Rueekfil RECL1422](https://www.amazon.com/dp/B0GD7K2JPW?tag=toolboxtop10-20&linkCode=ll1) | $949.99 | 4.5 | 5 | 56 | Best Budget |
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/car-lifts.html#B0GYS1XXQ7
 
 KATOOL 2 Post Lift 4.0HP 12000lbs Single Point Lock Release Car Lift
 
-Price $2,168.00, 4.3 stars from 14 Amazon reviews, score 63.
+Price $2,198.00, 4.3 stars from 14 Amazon reviews, score 63.
 
 A 12,000 lb two-post with a 4 HP motor, dual hydraulic chain-drive cylinders, and a single-point lock release so one person can lower it from one side.
 

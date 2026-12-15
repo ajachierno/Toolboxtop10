@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/scroll-saws.csv
 
 ## Quick answer
 
-Our top pick is the Delta 40-694 at $497, rated 4.6 stars from 590 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Delta 40-694 at $497, rated 4.6 stars from 590 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Delta 40-694](https://www.amazon.com/dp/B00IK8DIU8?tag=toolboxtop10-20&linkCode=ll1), $497.00, 4.6 stars (590 reviews). A 20-inch saw with an upper arm that locks up for blade changes, single-lever tool-free tensioning, a 16 x 24-inch table and the fastest top speed here at 1,750 spm.
 - Best Budget: [WEN 3921](https://www.amazon.com/dp/B07MC1HLNP?tag=toolboxtop10-20&linkCode=ll1), $119.00, 4.5 stars (5,169 reviews). The most-reviewed scroll saw here and the go-to first saw: variable speed, a flex light, an air pump to clear sawdust, a cast iron base, and blades that mount in two directions for unlimited rip length.
@@ -29,7 +29,7 @@ A scroll saw cuts tight curves and interior cutouts in wood, plastic and thin me
 | 5 | [SKIL SS9503-00](https://www.amazon.com/dp/B0BFQY114K?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.4 | 200 | 84 |  |
 | 6 | [DEWALT DW788](https://www.amazon.com/dp/B000022313?tag=toolboxtop10-20&linkCode=ll1) | $459.00 | 4.6 | 1650 | 82 |  |
 | 7 | [Dremel MS20-01](https://www.amazon.com/dp/B00AFELU6O?tag=toolboxtop10-20&linkCode=ll1) | $112.00 | 4.4 | 1525 | 80 |  |
-| 8 | [JET JWSS-18B](https://www.amazon.com/dp/B07H1BBC6Y?tag=toolboxtop10-20&linkCode=ll1) | $886.14 | 4.4 | 41 | 75 |  |
+| 8 | [JET JWSS-18B](https://www.amazon.com/dp/B07H1BBC6Y?tag=toolboxtop10-20&linkCode=ll1) | $822.80 | 4.4 | 41 | 75 |  |
 | 9 | [JET JWSS-22B](https://www.amazon.com/dp/B01G4VTYAU?tag=toolboxtop10-20&linkCode=ll1) | $990.20 | 4.4 | 41 | 75 |  |
 | 10 | [Towallmark 16-inch](https://www.amazon.com/dp/B0D2Y2HV6P?tag=toolboxtop10-20&linkCode=ll1) | $126.99 | 4.8 | 11 | 64 |  |
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/scroll-saws.html#B00AFELU6O
 
 JET 18-Inch Variable-Speed Scroll Saw, 120V 1Ph (JWSS-18B)
 
-Price $886.14, 4.4 stars from 41 Amazon reviews, score 75.
+Price $822.80, 4.4 stars from 41 Amazon reviews, score 75.
 
 JET's 18-inch saw tilts the arm instead of the table, so the work stays flat on a 1/4 in steel table. The spring-loaded arm lifts 10 in and stays up for threading blades through interior cuts.
 
@@ -238,7 +238,7 @@ Pros:
 
 Cons:
 
-- $886.14
+- $822.80
 - No work light listed
 - Blade changes still need the clamp, not a tool-free holder
 

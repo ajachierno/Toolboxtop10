@@ -28,14 +28,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-14",
-  "lead": "Our top pick is the Metabo HPT NR1890DRA at $359, rated 4.2 stars from 103 Amazon reviews (prices checked Dec 14, 2026).",
+  "as_of": "2026-12-15",
+  "lead": "Our top pick is the Metabo HPT NR1890DRA at $355.74, rated 4.2 stars from 103 Amazon reviews (prices checked Dec 15, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0DV6M6Y6F",
     "name": "Metabo HPT NR1890DRA",
-    "price": 359.0,
+    "price": 355.74,
     "rating": 4.2,
     "reviews_count": 103,
     "reason": "A complete kit with a 4.0Ah battery and charger. The listing quotes 120 joules of driving power, about 500 nails per charge and 8.4 lb without the battery, and Metabo HPT covers the tool body for life.",
@@ -63,7 +63,7 @@
    "name": "Metabo HPT 18V MultiVolt Cordless 21° Framing Nailer Kit (NR1890DRA)",
    "brand": "Metabo HPT",
    "model": "NR1890DRA",
-   "price": 359.0,
+   "price": 355.74,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 103,
@@ -264,7 +264,7 @@
    "name": "Makita XNB03M1 18V LXT Brushless Cordless 21° Full Round Head 3-1/2\" Framing Nailer Kit (4.0Ah)",
    "brand": "Makita",
    "model": "XNB03M1",
-   "price": 462.87,
+   "price": 525.83,
    "currency": "USD",
    "rating": 5.0,
    "reviews_count": 14,
@@ -279,7 +279,7 @@
     "Anti-dry-fire lockout"
    ],
    "cons": [
-    "$462.87, the most expensive nailer here",
+    "$525.83, the most expensive nailer here",
     "Only 14 reviews so far",
     "Tool weight not listed for the kit"
    ],
@@ -345,7 +345,7 @@
    "name": "RYOBI ONE+ HP 18V Brushless Cordless AirStrike 21° Framing Nailer, Tool Only (PBL345B)",
    "brand": "RYOBI",
    "model": "PBL345B",
-   "price": 329.0,
+   "price": 320.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 64,
@@ -509,6 +509,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Makita XNB03M1 rose from $462.87 to $525.83."
+  },
   {
    "date": "2026-12-10",
    "note": "Full audit. Replaced the Makita XNB03Z, which Amazon lists as currently unavailable, with the RYOBI PBL345B ($329, 4.6 stars on 64 reviews). The Freeman PE20V2183 rose from $280.26 to $349."

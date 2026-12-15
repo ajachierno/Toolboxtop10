@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/corded-car-polishers.csv
 
 ## Quick answer
 
-Our top pick is the SPTA DAPSET-US at $119.83, rated 4.7 stars from 1,929 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the SPTA DAPSET-US at $119.78, rated 4.7 stars from 1,929 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1), $119.83, 4.7 stars (1,929 reviews). A complete beginner-friendly correction kit: a 6.5A dual-action polisher with electronic speed control and smooth start, eight pads in two sizes, coarse and fine compound, and a bag.
+- Best Overall: [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1), $119.78, 4.7 stars (1,929 reviews). A complete beginner-friendly correction kit: a 6.5A dual-action polisher with electronic speed control and smooth start, eight pads in two sizes, coarse and fine compound, and a bag.
 - Best Budget: [WEN 10PMC](https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1), $31.50, 4.5 stars (3,445 reviews). A 10-inch waxer that covers big panels quickly, with three bonnets, a wash mitt and a storage case.
 - Money No Object: [Chemical Guys BUF503X](https://www.amazon.com/dp/B01BKT63XM?tag=toolboxtop10-20&linkCode=ll1), $214.99, 4.6 stars (6,430 reviews). A complete detailing kit: the TORQX 8 mm dual-action polisher plus the pads, polishes and compounds for compounding, polishing and finishing.
 - Skip: ZOTA P702. A budget buffer that can't decide what kind of polisher it is. For the same $50, the AOBEN is a real dual-action polisher with 1,711 reviews at 4.5 stars.
@@ -23,7 +23,7 @@ A car polisher spreads wax in minutes and, with the right pads and compound, rem
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1) | $119.83 | 4.7 | 1929 | 93 | Best Overall |
+| 1 | [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1) | $119.78 | 4.7 | 1929 | 93 | Best Overall |
 | 2 | [DEWALT DWP849X](https://www.amazon.com/dp/B004W1WGIC?tag=toolboxtop10-20&linkCode=ll1) | $249.00 | 4.7 | 6940 | 91 |  |
 | 3 | [Chemical Guys BUF503X](https://www.amazon.com/dp/B01BKT63XM?tag=toolboxtop10-20&linkCode=ll1) | $214.99 | 4.6 | 6430 | 88 | Money No Object |
 | 4 | [AOBEN At-35001](https://www.amazon.com/dp/B0BM5VMBHC?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.5 | 1823 | 88 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 SPTA 5-Inch 125mm Dual Action Random Orbital Car Polisher, Detailing Kit (DAPSET-US)
 
-Price $119.83, 4.7 stars from 1929 Amazon reviews, score 93. 1K+/mo.
+Price $119.78, 4.7 stars from 1929 Amazon reviews, score 93. 1K+/mo.
 
 A complete beginner-friendly correction kit: a 6.5A dual-action polisher with electronic speed control and smooth start, eight pads in two sizes, coarse and fine compound, and a bag.
 
@@ -55,7 +55,7 @@ Pros:
 Cons:
 
 - Warranty not listed
-- $119.83
+- $119.78
 
 Specs: type: Dual action; pad: 5 and 6 in pads; speed: 6 speeds, to 5,200 rpm; power: 6.5 A; in box: 8 pads, coarse and fine compound, apron, bag
 
@@ -336,6 +336,7 @@ Yes. Polishers restore cloudy headlights with the right compound, and rotary buf
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the ZOTA P702 dropped from $69.99 to $49.99.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the SPTA DAPSET-US rose from $102.44 to $119.83.
 - 2026-12-13: Prices re-checked on 10 of 11 listings. Biggest price moves: the AOBEN At-35001 rose from $44.99 to $49.99.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. No price changes.

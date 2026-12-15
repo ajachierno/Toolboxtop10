@@ -10,13 +10,13 @@ Data (CSV): https://toolboxtop10.com/hole-saw-kits.csv
 
 ## Quick answer
 
-Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 742 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 742 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Bosch HSBIM9](https://www.amazon.com/dp/B08NTW1613?tag=toolboxtop10-20&linkCode=ll1), $47.49, 4.4 stars (742 reviews). A compact name-brand starter kit: six 8% cobalt bi-metal hole saws, two SpinLOCK universal arbors that fit any brand's saws, a pilot bit and a case.
 - Best Budget: [KATA 25-piece](https://www.amazon.com/dp/B08JCHY2DM?tag=toolboxtop10-20&linkCode=ll1), $21.99, 4.3 stars (3,814 reviews). The best-selling hole saw kit on Amazon: saws from 3/4 to 6 in for recessed lights, speakers and drywall, in a case. It's carbon steel, so it's for wood, drywall and plastic, not metal.
 - Skip: PETUOL 22-piece. The title calls it a "Metal Hole Saw Kit", but the listing's own bullets say the saws are carbon steel, not suitable for hard metal, and meant for softwood, plastic, drywall and thin PVC.
 
-A hole saw kit cuts clean round holes for door locks, recessed lights, pipes and wiring. We ranked 10 best-selling kits from Diablo, Milwaukee, Lenox, Bosch, Amazon Basics and value brands on rating, review volume and features: bi-metal or carbide teeth that can cut metal, sizes up to 4 in or more, a quick-change arbor, and a case. Carbon steel kits are cheap and cover big sizes but only cut wood, drywall and plastic. Prices run from $21.69 for KATA's 25-piece kit to $169 for Milwaukee's 28-piece contractor kit.
+A hole saw kit cuts clean round holes for door locks, recessed lights, pipes and wiring. We ranked 10 best-selling kits from Diablo, Milwaukee, Lenox, Bosch, Amazon Basics and value brands on rating, review volume and features: bi-metal or carbide teeth that can cut metal, sizes up to 4 in or more, a quick-change arbor, and a case. Carbon steel kits are cheap and cover big sizes but only cut wood, drywall and plastic. Prices run from $21.99 for KATA's 25-piece kit to $159.97 for Milwaukee's 28-piece contractor kit.
 
 ## Ranking
 
@@ -25,7 +25,7 @@ A hole saw kit cuts clean round holes for door locks, recessed lights, pipes and
 | 1 | [Bosch HSBIM9](https://www.amazon.com/dp/B08NTW1613?tag=toolboxtop10-20&linkCode=ll1) | $47.49 | 4.4 | 742 | 91 | Best Overall |
 | 2 | [Diablo DHS14SGP](https://www.amazon.com/dp/B01NCMMTQY?tag=toolboxtop10-20&linkCode=ll1) | $101.99 | 4.8 | 1039 | 89 |  |
 | 3 | [HYCHIKA 17-piece](https://www.amazon.com/dp/B086SQWZK5?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.5 | 1575 | 88 |  |
-| 4 | [Milwaukee 49-22-4185](https://www.amazon.com/dp/B0017WOBLE?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.6 | 890 | 87 |  |
+| 4 | [Milwaukee 49-22-4185](https://www.amazon.com/dp/B0017WOBLE?tag=toolboxtop10-20&linkCode=ll1) | $159.97 | 4.6 | 890 | 87 |  |
 | 5 | [Amazon Basics 9-piece](https://www.amazon.com/dp/B08YGFGRBX?tag=toolboxtop10-20&linkCode=ll1) | $35.69 | 4.4 | 586 | 87 |  |
 | 6 | [Milwaukee 49-22-4025](https://www.amazon.com/dp/B0045CSOIY?tag=toolboxtop10-20&linkCode=ll1) | $96.95 | 4.6 | 533 | 87 |  |
 | 7 | [KATA 25-piece](https://www.amazon.com/dp/B08JCHY2DM?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.3 | 3814 | 83 | Best Budget |
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/hole-saw-kits.html#B086SQWZK5
 
 Milwaukee 49-22-4185 All Purpose Professional Ice Hardened Hole Saw Kit, 28 Piece
 
-Price $169.00, 4.6 stars from 890 Amazon reviews, score 87. 100+/mo.
+Price $159.97, 4.6 stars from 890 Amazon reviews, score 87. 100+/mo.
 
 The big contractor kit: 22 bi-metal hole saws from 3/4 to 4-3/4 in plus three arbors, with Milwaukee's Ice Hardened teeth. It covers almost every hole a plumber or electrician cuts.
 
@@ -131,7 +131,7 @@ Pros:
 
 Cons:
 
-- $169, the most expensive set here
+- $159.97, the most expensive set here
 - Cutting depth not stated on the listing
 
 Specs: pieces: 28; sizes: 3/4 to 4-3/4 in; material: Bi-metal, Ice Hardened; arbor: 3 arbors

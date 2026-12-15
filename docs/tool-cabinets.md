@@ -10,14 +10,14 @@ Data (CSV): https://toolboxtop10.com/tool-cabinets.csv
 
 ## Quick answer
 
-Our top pick is the Reemoon EJ-N1D-DB-NB at $189.99, rated 4.2 stars from 409 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Reemoon EJ-N1D-DB-NB at $189.99, rated 4.2 stars from 409 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Reemoon EJ-N1D-DB-NB](https://www.amazon.com/dp/B0FLX8DK84?tag=toolboxtop10-20&linkCode=ll1), $189.99, 4.2 stars (409 reviews). A 71-inch cabinet with a full rear pegboard and hooks, a center drawer, two adjustable shelves, a keyed lock and four removable casters with brakes, in a 15-inch-deep frame that fits a narrow garage.
 - Best Budget: [GREATMEET Rolling Cabinet](https://www.amazon.com/dp/B0H8D8K9L3?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.6 stars (135 reviews). One of the two cheapest cabinets here: a compact 32-inch rolling cabinet with a push handle, side hanging holes with 6 hooks, a raised-edge top and an anti-tip kit.
 - Money No Object: [SISESOL DBUSCK25024B](https://www.amazon.com/dp/B0FSDXNMDC?tag=toolboxtop10-20&linkCode=ll1), $289.99, 4.3 stars (994 reviews). The biggest cabinet here: 43.3 inches wide and 20 deep, with four adjustable shelves, two pegboards, a 3-point keyed lock and detachable locking casters.
 - Skip: Yizosh LCS-22232. A 35.5-inch, two-shelf office cabinet that shows the star rating and 7,338 reviews of Yizosh's 71-inch, five-shelf cabinet.
 
-A tool cabinet is a tall, lockable cupboard for power tools, cases, paint and supplies, the things that don't fit in a drawer chest. Most of Amazon's best sellers are 71- to 75-inch steel cabinets with two locking doors and adjustable shelves, plus a few shorter and rolling models. We ranked 10 on rating, review volume and features (casters, pegboard and hooks, a drawer and a keyed lock). They run from $89.99 for a waist-high rolling cabinet to $289.99 for an extra-wide rolling cabinet with pegboards. For drawer chests, see our rolling tool chests.
+A tool cabinet is a tall, lockable cupboard for power tools, cases, paint and supplies, the things that don't fit in a drawer chest. Most of Amazon's best sellers are 71- to 75-inch steel cabinets with two locking doors and adjustable shelves, plus a few shorter and rolling models. We ranked 10 on rating, review volume and features (casters, pegboard and hooks, a drawer and a keyed lock). They run from $99.99 for a waist-high rolling cabinet to $289.99 for an extra-wide rolling cabinet with pegboards. For drawer chests, see our rolling tool chests.
 
 ## Ranking
 
@@ -337,6 +337,7 @@ A 3-point lock bolts the door at the top, middle and bottom when you turn the ke
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the Yizosh LCS-22232 rose from $92.99 to $294.99.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the COFaR COFaR-GJ02 rose from $89.99 to $99.99.
 - 2026-12-11: Full audit. Replaced the SISESOL TSJ, Wanfu B920H-2D and GangMei WH-ZED-B, which no longer show in Amazon's tool cabinet best-sellers, with the Reemoon EJ-N1D-DB-NB, COFaR GJ02 and SISESOL wide-and-deep cabinet. The Yizosh listing we warn against now sells a 35.5-inch cabinet at $92.99 under the same reviews. Prices, ratings and review counts re-checked.
 - 2026-12-10: Prices re-checked on 9 of 11 listings. Biggest price moves: the Letaya R694 rose from $139 to $169.99.

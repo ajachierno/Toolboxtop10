@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/sewer-inspection-cameras.csv
 
 ## Quick answer
 
-Our top pick is the ChoosePRO HD1080P 100 ft at $299.99, rated 4.3 stars from 134 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the ChoosePRO HD1080P 100 ft at $299.99, rated 4.3 stars from 134 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [ChoosePRO HD1080P 100 ft](https://www.amazon.com/dp/B0FFGFV5J8?tag=toolboxtop10-20&linkCode=ll1), $299.99, 4.3 stars (134 reviews). The most-reviewed dedicated sewer camera we found, with a 4.3-star average. A 1080p head, a 7-inch screen that clamps to the reel, and a twist-lock reel brake that's easier to use than the usual thumb screws.
 - Best Budget: [VEVOR 98 ft Sewer Camera](https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1), $219.90, 4.0 stars (132 reviews). The cheapest real sewer camera with a solid review count. It records to a 16GB card and has distance markings on a 98-foot fiberglass cable.
@@ -24,7 +24,7 @@ A sewer camera shows you what's inside a drain or main line, whether that's root
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Sanyipace 100 ft with Locator](https://www.amazon.com/dp/B0DPFF56XL?tag=toolboxtop10-20&linkCode=ll1) | $1,099.88 | 4.5 | 27 | 83 |  |
 | 2 | [ChoosePRO HD1080P 100 ft](https://www.amazon.com/dp/B0FFGFV5J8?tag=toolboxtop10-20&linkCode=ll1) | $299.99 | 4.3 | 134 | 80 | Best Overall |
-| 3 | [Anysun 165 ft with Locator](https://www.amazon.com/dp/B0D5M8PB92?tag=toolboxtop10-20&linkCode=ll1) | $900.00 | 4.0 | 26 | 78 |  |
+| 3 | [Anysun 165 ft with Locator](https://www.amazon.com/dp/B0D5M8PB92?tag=toolboxtop10-20&linkCode=ll1) | $1,199.99 | 4.0 | 26 | 78 |  |
 | 4 | [VEVOR 98 ft Sewer Camera](https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1) | $219.90 | 4.0 | 132 | 77 | Best Budget |
 | 5 | [Powerwill 165 ft Self-Leveling](https://www.amazon.com/dp/B0G5PDSZPV?tag=toolboxtop10-20&linkCode=ll1) | $379.99 | 4.6 | 23 | 77 |  |
 | 6 | [VISIOPROBE F2529PDOC23-30M-K](https://www.amazon.com/dp/B0FVLGW7XL?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.2 | 77 | 76 |  |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/sewer-inspection-cameras.html#B0FFGFV5J8
 
 Anysun Self-Leveling Sewer Camera with 512Hz Locator, 165 ft, 7mm Cable, 9 in.
 
-Price $900.00, 4.0 stars from 26 Amazon reviews, score 78.
+Price $1,199.99, 4.0 stars from 26 Amazon reviews, score 78.
 
 A full sewer inspection system: self-leveling camera, a 512Hz sonde with a handheld locator, an on-screen distance counter, a microphone for voice notes, and a stiff 7mm push cable for 165-foot runs.
 
@@ -340,6 +340,7 @@ For a sink trap or a few feet of drain, maybe. For a sewer line, no: borescopes 
 
 ## What changed
 
+- 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the Anysun 165 ft with Locator rose from $900 to $1,199.99; the TGJOR 16.4 ft Dual-Lens Borescope rose from $29.99 to $37.99.
 - 2026-12-14: Replaced the Anysun L09D1-5C, whose sales have dropped off, with the HLPIPE WP9640-30M, a 98 ft camera with a 7 in. screen and DVR at $239.99. Prices and ratings re-checked.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-01: Prices, ratings and review counts re-checked on every listing. No price changes.

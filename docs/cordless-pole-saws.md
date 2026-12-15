@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-pole-saws.csv
 
 ## Quick answer
 
-Our top pick is the Supstable S5 Sky at $129.99, rated 4.4 stars from 5,450 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Supstable S5 Sky at $129.99, rated 4.4 stars from 5,450 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.4 stars (5,450 reviews). A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
-- Best Budget: [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1), $89.98, 4.4 stars (5,948 reviews). A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
+- Best Budget: [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.4 stars (5,948 reviews). A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
 - Money No Object: [EGO PS1001](https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1), $389.00, 4.5 stars (412 reviews). The premium pick: a telescoping carbon fiber shaft for up to 13 feet of reach, an LED that shows the cut line, and up to 100 cuts per charge.
 - Skip: AVADA Pole Saws for Tree Trimming. A DEWALT-battery pole saw whose 'model number' is just 'Pole Saws for Tree Trimming' and whose 1,200 W claim isn't backed by any runtime or cut count.
 
@@ -25,11 +25,11 @@ A cordless pole saw cuts branches high in a tree from the ground, no ladder need
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.4 | 5450 | 95 | Best Overall |
 | 2 | [TIETOC MNCS-168](https://www.amazon.com/dp/B0H7RW5VKS?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.4 | 20996 | 89 |  |
-| 3 | [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1) | $89.98 | 4.4 | 5948 | 89 | Best Budget |
+| 3 | [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.4 | 5948 | 89 | Best Budget |
 | 4 | [WORX WG323](https://www.amazon.com/dp/B075MZ7Y6K?tag=toolboxtop10-20&linkCode=ll1) | $123.48 | 4.4 | 4529 | 86 |  |
 | 5 | [CRAFTSMAN CMCCSP20M1](https://www.amazon.com/dp/B07KMPXLWR?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.4 | 3088 | 86 |  |
 | 6 | [EGO PS1001](https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1) | $389.00 | 4.5 | 412 | 86 | Money No Object |
-| 7 | [SEESII P8 Ace](https://www.amazon.com/dp/B0C5L18PKM?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 4326 | 85 |  |
+| 7 | [SEESII P8 Ace](https://www.amazon.com/dp/B0C5L18PKM?tag=toolboxtop10-20&linkCode=ll1) | $119.98 | 4.4 | 4326 | 85 |  |
 | 8 | [Greenworks PS40B210](https://www.amazon.com/dp/B07M9YC1CZ?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.5 | 2571 | 84 |  |
 | 9 | [Greenworks PSPH40B210](https://www.amazon.com/dp/B01ID88KUW?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.3 | 3435 | 83 |  |
 | 10 | [Greenworks PS24B210](https://www.amazon.com/dp/B07MNZH7K1?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.3 | 1076 | 83 |  |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B0H7RW5VKS
 
 SEESII 2-in-1 Cordless Pole Saw and 6-Inch Mini Chainsaw, 10 ft Reach, 2 Batteries (P6 Plus)
 
-Price $89.98, 4.4 stars from 5948 Amazon reviews, score 89. 2K+/mo.
+Price $89.99, 4.4 stars from 5948 Amazon reviews, score 89. 2K+/mo.
 
 A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
 
@@ -194,7 +194,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B0BRXJKRLP
 
 SEESII 2-in-1 Cordless 8 Inch Pole Saw and Mini Chainsaw, 2 x 4.0Ah Batteries (P8 Ace)
 
-Price $119.99, 4.4 stars from 4326 Amazon reviews, score 85. 1K+/mo.
+Price $119.98, 4.4 stars from 4326 Amazon reviews, score 85. 1K+/mo.
 
 An 8-inch SEESII 2-in-1 with a pole that telescopes from 6 to 10 feet and two batteries.
 
