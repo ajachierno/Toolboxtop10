@@ -7,7 +7,7 @@
  "title": "The 10 Best Screwdriver Sets",
  "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
  "intro": "We pulled the best-selling manual screwdriver sets on Amazon — fixed-handle sets, multi-bit and ratcheting drivers, magnetic-tip budget kits, and a precision set for electronics — then scored each on a single 100-point scale built from its star rating, review volume, value, and the features that matter: magnetic tips, a ratcheting mechanism, a nut driver, and a storage case. Cordless power screwdrivers are a separate tool and aren't on this list.",
- "data_captured": "2026-12-09",
+ "data_captured": "2026-12-16",
  "audited": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-16",
-  "lead": "Our top pick is the JOREST Precision Set at $9.99, rated 4.7 stars from 28,528 Amazon reviews (prices checked Dec 16, 2026).",
+  "lead": "Our top pick is the JOREST Precision Set at $9.99, rated 4.7 stars from 28,685 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "JOREST Precision Set",
     "price": 9.99,
     "rating": 4.7,
-    "reviews_count": 28528,
+    "reviews_count": 28685,
     "reason": "The electronics pick. A magnetic precision driver with the odd bits — Torx, tri-wing, pentalobe — that open phones, laptops, game consoles, and glasses. More than 27,000 ratings and ten dollars for the kit that a full-size set can't replace.",
     "amazon_url": "https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "Klein Tools 85076",
     "price": 49.97,
     "rating": 4.8,
-    "reviews_count": 1482,
+    "reviews_count": 1484,
     "reason": "The buy-it-for-life set. Seven individual American-made drivers with Klein's Tip-Ident handles so you can spot the size at a glance. Dedicated drivers beat a multi-bit for grip and torque, and these are built to outlast the job.",
     "amazon_url": "https://www.amazon.com/dp/B0007ZA29C?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 28528,
+   "reviews_count": 28685,
    "score": 87,
    "award": "Best Overall",
    "best_for": "Opening phones, laptops, consoles and glasses.",
@@ -161,11 +161,11 @@
    "price": 15.97,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 28683,
+   "reviews_count": 28703,
    "score": 83,
    "award": null,
    "best_for": "Most people: one pocket driver that replaces a drawer of screwdrivers.",
-   "bought_last_month": "7K+/mo",
+   "bought_last_month": "8K+/mo",
    "verdict": "The one screwdriver to keep in your pocket. Eight bits and three nut driver sizes live in one cushion-grip handle, so it replaces a whole drawer of drivers. With 28,000-plus ratings it's the most-trusted driver on the list — and it's sixteen dollars.",
    "pros": [
     "8 bits plus 3 nut driver sizes in one tool",
@@ -203,7 +203,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 13345,
+   "reviews_count": 13378,
    "score": 82,
    "award": null,
    "best_for": "A cheap magnetic starter set for the drawer.",
@@ -245,11 +245,11 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 6916,
+   "reviews_count": 6945,
    "score": 82,
    "award": null,
    "best_for": "The six sizes you use most, for a car or first tool kit.",
-   "bought_last_month": "5K+/mo",
+   "bought_last_month": "6K+/mo",
    "verdict": "The simplest cheap set. Three Phillips and three flat-head drivers with magnetic tips and comfortable handles — the essentials, nothing more, for ten dollars. Good for a car, a kitchen drawer, or a first tool kit.",
    "pros": [
     "Covers the six most-used driver sizes",
@@ -287,11 +287,11 @@
    "price": 16.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 7828,
+   "reviews_count": 7836,
    "score": 81,
    "award": null,
    "best_for": "Four fastener types and a ratchet for about $16.98.",
-   "bought_last_month": "6K+/mo",
+   "bought_last_month": "7K+/mo",
    "verdict": "The value ratcheting driver. A ratcheting handle with 25 stored bits covering Phillips, slotted, Torx, and square — a lot of driving versatility for sixteen dollars from a name-brand tool.",
    "pros": [
     "Ratchet speeds up repetitive driving",
@@ -329,11 +329,11 @@
    "price": 24.98,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 7499,
+   "reviews_count": 7502,
    "score": 78,
    "award": null,
    "best_for": "Household and shop work with a full range of fixed drivers.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The trusted-name fixed set. Twelve individual Phillips and slotted drivers with Craftsman's bi-material handles — a full range of sizes for everyday household and shop work from a brand most people already own.",
    "pros": [
     "12 sizes cover most household screws",
@@ -371,11 +371,11 @@
    "price": 48.98,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 3722,
+   "reviews_count": 3724,
    "score": 78,
    "award": null,
    "best_for": "One set of 25 fixed drivers that covers almost every screw.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "The big fixed set. Twenty-five individual drivers spanning Phillips, slotted, and Torx in a wide size range — the pick if you'd rather grab a dedicated, full-torque driver than swap bits, and you want one set to cover almost everything.",
    "pros": [
     "25 dedicated drivers across three tip types",
@@ -413,14 +413,14 @@
    "price": 24.98,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2111,
+   "reviews_count": 2119,
    "score": 78,
    "award": null,
    "best_for": "Stocking a first toolbox with the common Phillips and slotted sizes.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "A plain eight-driver set of four Phillips and four slotted screwdrivers, including stubby 1-1/2 inch sizes for tight spots and a 6-inch #3 for big screws. Black oxide tips and a handle with a textured torque zone. It's one of the best-selling screwdriver sets on Amazon right now.",
    "pros": [
-    "4.8 stars on 2,111 reviews",
+    "4.8 stars on 2,119 reviews",
     "Two stubby drivers for cramped spaces",
     "Black oxide tips grip screw heads",
     "$24.98 for eight full-size drivers"
@@ -455,11 +455,11 @@
    "price": 49.97,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1482,
+   "reviews_count": 1484,
    "score": 78,
    "award": "Money No Object",
    "best_for": "A buy-it-for-life set of dedicated drivers made in the USA.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The buy-it-for-life set. Seven individual American-made drivers with Klein's Tip-Ident handles so you can spot the size at a glance. Dedicated drivers beat a multi-bit for grip and torque, and these are built to outlast the job.",
    "pros": [
     "Made in the USA with a lifetime reputation",
@@ -498,7 +498,7 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 69,
+   "reviews_count": 71,
    "flag": "Unrated 'VDE insulated' claim",
    "verdict": "The set we'd skip. It sells two of its drivers as \"VDE insulated\" and adds a voltage tester, but the listing never says what voltage they're rated for or what standard they meet, and most of the 101 pieces are bits.",
    "reasons": [
@@ -536,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-16",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-09",
    "note": "Full audit: every pick and the avoid pick checked against live Amazon listings and search results; all kept. Prices, ratings and review counts re-checked on every listing. No price changes."

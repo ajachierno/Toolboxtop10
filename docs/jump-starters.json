@@ -7,7 +7,7 @@
  "title": "The 10 Best Jump Starters",
  "subtitle": "Portable lithium and lead-acid jump starters that start a dead battery without a second car, ranked from live Amazon data.",
  "intro": "A jump starter is a battery pack with clamps that starts your car on its own, no second vehicle needed. We ranked 10 best-sellers on rating, review volume and features (weather sealing, a boost or override mode for fully dead batteries, a 2-year warranty, a USB power bank and a status display). One warning: 'peak amps' isn't a standardized rating, so a cheap pack claiming 4000A isn't necessarily stronger than a NOCO rated 1000A. The engine size each maker lists is a better guide. They run from about $58 for AstroAI's S8 to $300 for NOCO's GB150.",
- "data_captured": "2026-12-09",
+ "data_captured": "2026-12-16",
  "audited": "2026-11-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-16",
-  "lead": "Our top pick is the WOLFBOX MegaVolt24 at $107.99, rated 4.6 stars from 6,436 Amazon reviews (prices checked Dec 16, 2026).",
+  "lead": "Our top pick is the WOLFBOX MegaVolt24 at $107.99, rated 4.6 stars from 6,498 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "WOLFBOX MegaVolt24",
     "price": 107.99,
     "rating": 4.6,
-    "reviews_count": 6436,
+    "reviews_count": 6498,
     "reason": "A large pack with an LCD status screen, a 65 W USB-C port that recharges it in 1.3 hours with the included charger, a one-touch boost, IP64 sealing and UL testing, rated for 10-liter engines.",
     "amazon_url": "https://www.amazon.com/dp/B0CRRKRJ2S?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "S ZEVZO ET03",
     "price": 53.99,
     "rating": 4.6,
-    "reviews_count": 6903,
+    "reviews_count": 6943,
     "reason": "A best-selling budget pack rated for engines as big as the GB70's for well under half the price, with a force-start button for 0-volt batteries, a 74 Wh power bank, a 500-lumen light and a 2-year warranty.",
     "amazon_url": "https://www.amazon.com/dp/B0C42Y5TPD?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -59,7 +59,7 @@
     "name": "NOCO GB150",
     "price": 299.95,
     "rating": 4.6,
-    "reviews_count": 13192,
+    "reviews_count": 13215,
     "reason": "NOCO's heavy-duty pack for big diesels and fleets: rated for 9.0L gas and 7.0L diesel with up to 80 starts per charge, a 500-lumen light and the same IP65 spark-proof design.",
     "amazon_url": "https://www.amazon.com/dp/B015TKSSB8?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -88,11 +88,11 @@
    "price": 107.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 6436,
+   "reviews_count": 6498,
    "score": 96,
    "award": "Best Overall",
    "best_for": "Big trucks and diesels with fast USB-C recharging.",
-   "bought_last_month": "8K+/mo",
+   "bought_last_month": "9K+/mo",
    "verdict": "A large pack with an LCD status screen, a 65 W USB-C port that recharges it in 1.3 hours with the included charger, a one-touch boost, IP64 sealing and UL testing, rated for 10-liter engines.",
    "pros": [
     "65 W USB-C, charger included",
@@ -130,14 +130,14 @@
    "price": 109.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 13465,
+   "reviews_count": 13477,
    "score": 92,
    "award": null,
    "best_for": "Owners who want clear status and a pack that holds its charge.",
    "bought_last_month": "2K+/mo",
    "verdict": "The highest-rated jump starter here: a 3.3-inch screen shows status and errors, 65 W charging reaches 80% in an hour, it holds charge for up to 18 months, and it adds a 15 V 10 A DC output for tire pumps and coolers.",
    "pros": [
-    "4.7 stars across 13,465 reviews",
+    "4.7 stars across 13,477 reviews",
     "Smart 3.3-in display, IP65",
     "Holds charge up to 18 months; 2-year warranty"
    ],
@@ -172,7 +172,7 @@
    "price": 53.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 6903,
+   "reviews_count": 6943,
    "score": 88,
    "award": "Best Budget",
    "best_for": "Big-engine coverage on a budget.",
@@ -214,7 +214,7 @@
    "price": 42.19,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 11516,
+   "reviews_count": 11557,
    "score": 87,
    "award": null,
    "best_for": "A GB40-class pack for about $58 less.",
@@ -249,57 +249,15 @@
   },
   {
    "rank": 5,
-   "asin": "B015TKUPIC",
-   "name": "NOCO Boost GB40 12V 1000A UltraSafe Portable Lithium Jump Starter",
-   "brand": "NOCO",
-   "model": "GB40",
-   "price": 99.95,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 131409,
-   "score": 84,
-   "award": null,
-   "best_for": "Most cars and small SUVs: the glovebox standard.",
-   "bought_last_month": "100K+/mo",
-   "verdict": "The most-reviewed jump starter here by far, with nearly 130,000 reviews: spark-proof and reverse-polarity protected clamps, up to 20 starts per charge, an IP65 housing, a 100-lumen light and a USB power bank, at 2.4 lbs.",
-   "pros": [
-    "131,409 reviews; 9,000+ sold last month",
-    "Spark-proof, reverse-polarity protected; IP65",
-    "2.4 lbs with power bank and light"
-   ],
-   "cons": [
-    "Rated to 6.0L gas / 3.0L diesel",
-    "1-year warranty"
-   ],
-   "specs": {
-    "peak": "1000 A",
-    "engines": "6.0L gas / 3.0L diesel",
-    "battery": "Lithium, 2,150 mAh",
-    "weight": "2.4 lb",
-    "warranty": "1 year"
-   },
-   "features": {
-    "weatherproof": true,
-    "boost": false,
-    "warranty_2yr": false,
-    "power_bank": true,
-    "display": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71hJgp07X1L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B015TKUPIC?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/jump-starters.html#B015TKUPIC"
-  },
-  {
-   "rank": 6,
    "asin": "B016UG6PWE",
    "name": "NOCO Boost GB70 2000A UltraSafe Jump Starter, 12V Lithium Battery Booster",
    "brand": "NOCO",
    "model": "GB70",
    "price": 196.5,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 31401,
-   "score": 84,
+   "rating": 4.7,
+   "reviews_count": 31478,
+   "score": 85,
    "award": null,
    "best_for": "Pickups, V8s and mid-size diesels.",
    "bought_last_month": "30K+/mo",
@@ -332,6 +290,48 @@
    "page_url": "https://toolboxtop10.com/jump-starters.html#B016UG6PWE"
   },
   {
+   "rank": 6,
+   "asin": "B015TKUPIC",
+   "name": "NOCO Boost GB40 12V 1000A UltraSafe Portable Lithium Jump Starter",
+   "brand": "NOCO",
+   "model": "GB40",
+   "price": 99.95,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 131697,
+   "score": 84,
+   "award": null,
+   "best_for": "Most cars and small SUVs: the glovebox standard.",
+   "bought_last_month": "100K+/mo",
+   "verdict": "The most-reviewed jump starter here by far, with nearly 130,000 reviews: spark-proof and reverse-polarity protected clamps, up to 20 starts per charge, an IP65 housing, a 100-lumen light and a USB power bank, at 2.4 lbs.",
+   "pros": [
+    "131,697 reviews; 9,000+ sold last month",
+    "Spark-proof, reverse-polarity protected; IP65",
+    "2.4 lbs with power bank and light"
+   ],
+   "cons": [
+    "Rated to 6.0L gas / 3.0L diesel",
+    "1-year warranty"
+   ],
+   "specs": {
+    "peak": "1000 A",
+    "engines": "6.0L gas / 3.0L diesel",
+    "battery": "Lithium, 2,150 mAh",
+    "weight": "2.4 lb",
+    "warranty": "1 year"
+   },
+   "features": {
+    "weatherproof": true,
+    "boost": false,
+    "warranty_2yr": false,
+    "power_bank": true,
+    "display": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71hJgp07X1L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B015TKUPIC?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/jump-starters.html#B015TKUPIC"
+  },
+  {
    "rank": 7,
    "asin": "B07MVY7K43",
    "name": "NOCO Boost GB50 1500A UltraSafe Jump Starter, 12V Lithium Battery Booster",
@@ -340,7 +340,7 @@
    "price": 149.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 17173,
+   "reviews_count": 17199,
    "score": 84,
    "award": null,
    "best_for": "V6 and small V8 owners who want NOCO's protection in a small pack.",
@@ -382,7 +382,7 @@
    "price": 299.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 13192,
+   "reviews_count": 13215,
    "score": 84,
    "award": "Money No Object",
    "best_for": "Heavy trucks, farm equipment and fleets.",
@@ -424,11 +424,11 @@
    "price": 69.96,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 5723,
+   "reviews_count": 5789,
    "score": 81,
    "award": null,
    "best_for": "One box for dead batteries and low tires.",
-   "bought_last_month": "30K+/mo",
+   "bought_last_month": "40K+/mo",
    "verdict": "A jump starter with a built-in tire inflator: set the pressure on the LED screen and it stops automatically, with five nozzles for cars, bikes and balls. Rated for 9.0L gas engines.",
    "pros": [
     "Built-in air compressor with auto shutoff",
@@ -466,7 +466,7 @@
    "price": 126.02,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 20057,
+   "reviews_count": 20075,
    "score": 76,
    "award": null,
    "best_for": "Shops, tow trucks and repeated jumps in a day.",
@@ -475,7 +475,7 @@
    "pros": [
     "22 Ah AGM battery",
     "46-in #2 AWG cables",
-    "20,057 reviews at 4.6 stars"
+    "20,075 reviews at 4.6 stars"
    ],
    "cons": [
     "18 lbs",
@@ -509,7 +509,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 873,
+   "reviews_count": 901,
    "flag": "8000A claim from a 0.9 lb, 7,200 mAh pack",
    "verdict": "A small pack sold on a giant number. For about $13 more, the AstroAI S8 is a similar size and lists modest, believable ratings with a 2-year warranty.",
    "reasons": [
@@ -546,6 +546,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-16",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-16",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the NOCO GB70 rose from $176.76 to $196.50."

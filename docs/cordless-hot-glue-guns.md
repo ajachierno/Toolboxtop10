@@ -132,7 +132,7 @@ Pros:
 
 Cons:
 
-- Most expensive gun on the list
+- Second-priciest gun on the list, after the RYOBI P307
 - Battery is THINKWORK's own pack, not a major tool brand's
 
 Specs: size: Full size, 0.43 in; watts: 100 W; source: 20V 2Ah pack + charger (included); in box: Gun, 2Ah battery, charger, 30 sticks, 2 sealing wax sticks, drip mat, bag

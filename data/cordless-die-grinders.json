@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Die Grinders",
   "subtitle": "Battery-powered straight and right-angle die grinders for grinding, porting and weld cleanup, ranked from live Amazon data.",
   "intro": "A cordless die grinder spins small bits and wheels fast for grinding, porting and deburring, without the air hose. We ranked 10 best-sellers from DEWALT, Milwaukee, Makita and value brands on rating, review volume and features (a brushless motor, speed control, batteries in the box and a brake).",
-  "data_captured": "2026-12-10",
+  "data_captured": "2026-12-16",
   "audited": "2026-12-10",
   "changelog": [
+    {"date": "2026-12-16", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the VERVEWAVE WT8801-02 rose from $28.49 to $69.99; the DEWALT DCG426B rose from $148 to $179.95."},
     {"date": "2026-12-14", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the SEESII DG21 Pro dropped from $109.99 to $99.99."},
     {"date": "2026-12-11", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SEESII DG21 Pro rose from $99.99 to $109.99."},
     {"date": "2026-12-10", "note": "Full audit. Amazon's old listing for the Milwaukee 2486-20 went unavailable, so the page now links to its current listing ($189.99, 4.5 stars on 209 reviews). The DEWALT DCG426B rose from $147.47 to $160."},
@@ -87,9 +88,9 @@
       "model": "DCG426B",
       "image": "https://m.media-amazon.com/images/I/519Qi24LJoL._AC_SL1000_.jpg",
       "price_checked": "2026-12-16",
-      "price": 148.00,
+      "price": 179.95,
       "rating": 4.7,
-      "reviews_count": 2702,
+      "reviews_count": 2701,
       "bought": "700+/mo",
       "specs": {
         "style": "Straight, 1/4 in",
@@ -107,7 +108,7 @@
       "best_for": "DEWALT owners porting, deburring and cleaning welds.",
       "skip_if": "You need a right-angle head for tight spots.",
       "pros": [
-        "4.7 stars; 2,702 reviews",
+        "4.7 stars; 2,701 reviews",
         "Brushless, variable speed",
         "LED lights"
       ],
@@ -160,7 +161,7 @@
       "price_checked": "2026-12-16",
       "price": 183.38,
       "rating": 4.6,
-      "reviews_count": 263,
+      "reviews_count": 265,
       "bought": "1K+/mo",
       "specs": {
         "style": "Right angle, 1/4 in",
@@ -228,7 +229,7 @@
       "model": "2984-20",
       "image": "https://m.media-amazon.com/images/I/51hWNknqNfL._AC_SL1500_.jpg",
       "price_checked": "2026-12-16",
-      "price": 240.00,
+      "price": 231.00,
       "rating": 4.5,
       "reviews_count": 195,
       "bought": "200+/mo",
@@ -265,16 +266,16 @@
       "image": "https://m.media-amazon.com/images/I/61x26v3gh0L._AC_SL1500_.jpg",
       "price_checked": "2026-12-16",
       "price": 69.99,
-      "rating": 4.1,
-      "reviews_count": 98,
+      "rating": 4.0,
+      "reviews_count": 99,
       "bought": "100+/mo",
       "specs": {"style": "Straight, 1/4 in", "speed": "4 speeds, up to 25,000 RPM", "platform": "DEWALT 20V MAX / 60V FLEX, not included", "extras": "Brushless, carbide bit included"},
       "features": {"brushless": true, "speed_control": true, "battery_included": false, "brake": false},
       "verdict": "A brushless 1/4-inch straight grinder that runs on DEWALT 20V MAX and FLEXVOLT packs, with four speeds and a carbide bit included.",
       "best_for": "DEWALT owners who want a standard 1/4-inch collet without paying for DEWALT's own grinder.",
-      "skip_if": "You want a proven brand; this one has 95 reviews and 4.1 stars.",
+      "skip_if": "You want a proven brand; this one has 95 reviews and 4.0 stars.",
       "pros": ["Standard 1/4 in collet", "Brushless with 4 speeds", "Takes DEWALT 20V MAX and 60V FLEX batteries"],
-      "cons": ["4.1 stars", "Third-party tool with no brand track record"]
+      "cons": ["4.0 stars", "Third-party tool with no brand track record"]
     },
     {
       "asin": "B0HQMZFNDK",
@@ -285,7 +286,7 @@
       "price_checked": "2026-12-16",
       "price": 55.90,
       "rating": 4.0,
-      "reviews_count": 156,
+      "reviews_count": 1,
       "specs": {"style": "Straight, 1/4 in", "speed": "4 speeds, up to 23,000 RPM", "platform": "12V, battery not included", "extras": "360 W brushless, paddle switch, LED light"},
       "features": {"brushless": true, "speed_control": true, "battery_included": false, "brake": false},
       "verdict": "A light 12V straight grinder (1.3 lb) with a brushless motor, a paddle switch and an LED, for rust removal and polishing in tight spots.",
@@ -337,7 +338,7 @@
       "price_checked": "2026-12-16",
       "price": 99.99,
       "rating": 4.4,
-      "reviews_count": 73,
+      "reviews_count": 74,
       "bought": "100+/mo",
       "specs": {
         "style": "Right angle, 1/4 in",
@@ -360,7 +361,7 @@
         "Low price"
       ],
       "cons": [
-        "Only 73 reviews",
+        "Only 74 reviews",
         "4.4 stars"
       ]
     },
@@ -371,16 +372,16 @@
       "model": "WT8801-02",
       "image": "https://m.media-amazon.com/images/I/61TGAyrwJGL._AC_SL1500_.jpg",
       "price_checked": "2026-12-15",
-      "price": 28.49,
-      "rating": 4.5,
-      "reviews_count": 89,
+      "price": 69.99,
+      "rating": 4.6,
+      "reviews_count": 91,
       "specs": {"style": "Straight", "speed": "6 speeds, 10,000-26,000 RPM", "platform": "DEWALT 20V MAX, not included", "extras": "Brushless, 10 ceramic grinding bits"},
       "features": {"brushless": true, "speed_control": true, "battery_included": false, "brake": false},
       "verdict": "VERVEWAVE's updated DEWALT-battery die grinder, now brushless with six speeds and ten ceramic bits in the box. The earlier WT8801-01 listing is no longer sold.",
       "best_for": "DEWALT 20V owners who grind or deburr now and then.",
       "skip_if": "You run a die grinder daily; the DCG426B has a far longer record.",
       "pros": ["Brushless motor with 6 speeds", "Uses DEWALT 20V MAX batteries", "Ten ceramic bits included"],
-      "cons": ["89 reviews", "Collet size isn't stated on the listing"]
+      "cons": ["91 reviews", "Collet size isn't stated on the listing"]
     }
   ],
   "avoid": [

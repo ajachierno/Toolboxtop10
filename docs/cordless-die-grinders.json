@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Die Grinders",
  "subtitle": "Battery-powered straight and right-angle die grinders for grinding, porting and weld cleanup, ranked from live Amazon data.",
  "intro": "A cordless die grinder spins small bits and wheels fast for grinding, porting and deburring, without the air hose. We ranked 10 best-sellers from DEWALT, Milwaukee, Makita and value brands on rating, review volume and features (a brushless motor, speed control, batteries in the box and a brake).",
- "data_captured": "2026-12-10",
+ "data_captured": "2026-12-16",
  "audited": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,13 +30,13 @@
  },
  "quick_answer": {
   "as_of": "2026-12-16",
-  "lead": "Our top pick is the Milwaukee 2984-20 at $240, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 16, 2026).",
+  "lead": "Our top pick is the Milwaukee 2984-20 at $231, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0C2JRG2MZ",
     "name": "Milwaukee 2984-20",
-    "price": 240.0,
+    "price": 231.0,
     "rating": 4.5,
     "reviews_count": 195,
     "reason": "An 18V FUEL die grinder with a brake that stops the bit fast, a paddle switch and five speeds, for heavy grinding.",
@@ -46,9 +46,9 @@
     "label": "Best Budget",
     "asin": "B0GR4HRXTR",
     "name": "VERVEWAVE WT8801-02",
-    "price": 28.49,
-    "rating": 4.5,
-    "reviews_count": 89,
+    "price": 69.99,
+    "rating": 4.6,
+    "reviews_count": 91,
     "reason": "VERVEWAVE's updated DEWALT-battery die grinder, now brushless with six speeds and ten ceramic bits in the box. The earlier WT8801-01 listing is no longer sold.",
     "amazon_url": "https://www.amazon.com/dp/B0GR4HRXTR?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -74,7 +74,7 @@
    "name": "Milwaukee M18 FUEL Braking Die Grinder, Paddle Switch, ONE-KEY, Tool Only (2984-20)",
    "brand": "Milwaukee",
    "model": "2984-20",
-   "price": 240.0,
+   "price": 231.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 195,
@@ -114,17 +114,17 @@
    "name": "DEWALT 20V MAX Brushless Variable Speed Die Grinder, Tool Only (DCG426B)",
    "brand": "DEWALT",
    "model": "DCG426B",
-   "price": 148.0,
+   "price": 179.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2702,
+   "reviews_count": 2701,
    "score": 89,
    "award": null,
    "best_for": "DEWALT owners porting, deburring and cleaning welds.",
    "bought_last_month": "700+/mo",
    "verdict": "The most-reviewed and best-rated cordless die grinder here: brushless, up to 25,000 RPM with a variable trigger, and LEDs at the nose.",
    "pros": [
-    "4.7 stars; 2,702 reviews",
+    "4.7 stars; 2,701 reviews",
     "Brushless, variable speed",
     "LED lights"
    ],
@@ -193,11 +193,11 @@
    "name": "VERVEWAVE Cordless Die Grinder for DEWALT 20V MAX Battery, 6 Speeds, 10,000-26,000 RPM, 10 Ceramic Bits, Tool Only (WT8801-02)",
    "brand": "VERVEWAVE",
    "model": "WT8801-02",
-   "price": 28.49,
+   "price": 69.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 89,
-   "score": 87,
+   "rating": 4.6,
+   "reviews_count": 91,
+   "score": 88,
    "award": "Best Budget",
    "best_for": "DEWALT 20V owners who grind or deburr now and then.",
    "bought_last_month": null,
@@ -208,7 +208,7 @@
     "Ten ceramic bits included"
    ],
    "cons": [
-    "89 reviews",
+    "91 reviews",
     "Collet size isn't stated on the listing"
    ],
    "specs": {
@@ -268,46 +268,6 @@
   },
   {
    "rank": 6,
-   "asin": "B0HQMZFNDK",
-   "name": "VEVOR Cordless Die Grinder, 12V 4-Speed 23000RPM Straight Power Grinder, 1/4 in Collet, Tool Only (DGD802)",
-   "brand": "VEVOR",
-   "model": "DGD802",
-   "price": 55.9,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 156,
-   "score": 83,
-   "award": null,
-   "best_for": "Small grinding and polishing jobs where a big 18V tool is overkill.",
-   "bought_last_month": null,
-   "verdict": "A light 12V straight grinder (1.3 lb) with a brushless motor, a paddle switch and an LED, for rust removal and polishing in tight spots.",
-   "pros": [
-    "1.3 lb",
-    "Paddle switch guards against accidental starts",
-    "Brushless, 4 speeds"
-   ],
-   "cons": [
-    "4.0 stars",
-    "Bare tool; bits not included either"
-   ],
-   "specs": {
-    "style": "Straight, 1/4 in",
-    "speed": "4 speeds, up to 23,000 RPM",
-    "platform": "12V, battery not included",
-    "extras": "360 W brushless, paddle switch, LED light"
-   },
-   "features": {
-    "brushless": true,
-    "speed_control": true,
-    "battery_included": false,
-    "brake": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61DVm8XWmYL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0HQMZFNDK?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-die-grinders.html#B0HQMZFNDK"
-  },
-  {
-   "rank": 7,
    "asin": "B0HBX5B3QF",
    "name": "SEESII 1/4\" Brushless Right Angle Die Grinder Kit with 2 Batteries and 23 Accessories (DG21 Pro)",
    "brand": "SEESII",
@@ -315,7 +275,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 73,
+   "reviews_count": 74,
    "score": 83,
    "award": null,
    "best_for": "Occasional users who want a right-angle grinder cheaply.",
@@ -327,7 +287,7 @@
     "Low price"
    ],
    "cons": [
-    "Only 73 reviews",
+    "Only 74 reviews",
     "4.4 stars"
    ],
    "specs": {
@@ -347,7 +307,7 @@
    "page_url": "https://toolboxtop10.com/cordless-die-grinders.html#B0HBX5B3QF"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B0FHH943FJ",
    "name": "Milwaukee M12 FUEL 1/4\" Right Angle Die Grinder, Tool Only (3485-20)",
    "brand": "Milwaukee",
@@ -355,7 +315,7 @@
    "price": 183.38,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 263,
+   "reviews_count": 265,
    "score": 82,
    "award": null,
    "best_for": "Auto and fab work in tight spaces.",
@@ -386,16 +346,16 @@
    "page_url": "https://toolboxtop10.com/cordless-die-grinders.html#B0FHH943FJ"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0FJ1TFP4Z",
    "name": "PropeLannt Cordless Die Grinder for DEWALT 20V MAX Battery, 1/4 in Collet, 25,000 RPM, Brushless, 4 Speeds (DG460ES)",
    "brand": "PropeLannt",
    "model": "DG460ES",
    "price": 69.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 98,
-   "score": 82,
+   "rating": 4.0,
+   "reviews_count": 99,
+   "score": 81,
    "award": null,
    "best_for": "DEWALT owners who want a standard 1/4-inch collet without paying for DEWALT's own grinder.",
    "bought_last_month": "100+/mo",
@@ -406,7 +366,7 @@
     "Takes DEWALT 20V MAX and 60V FLEX batteries"
    ],
    "cons": [
-    "4.1 stars",
+    "4.0 stars",
     "Third-party tool with no brand track record"
    ],
    "specs": {
@@ -426,7 +386,7 @@
    "page_url": "https://toolboxtop10.com/cordless-die-grinders.html#B0FJ1TFP4Z"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B00LIV0R6W",
    "name": "Makita XDG01Z 18V LXT 1/4\" Die Grinder, Tool Only",
    "brand": "Makita",
@@ -463,6 +423,46 @@
    "image": "https://m.media-amazon.com/images/I/61kHa4eK3PL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B00LIV0R6W?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/cordless-die-grinders.html#B00LIV0R6W"
+  },
+  {
+   "rank": 10,
+   "asin": "B0HQMZFNDK",
+   "name": "VEVOR Cordless Die Grinder, 12V 4-Speed 23000RPM Straight Power Grinder, 1/4 in Collet, Tool Only (DGD802)",
+   "brand": "VEVOR",
+   "model": "DGD802",
+   "price": 55.9,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 1,
+   "score": 53,
+   "award": null,
+   "best_for": "Small grinding and polishing jobs where a big 18V tool is overkill.",
+   "bought_last_month": null,
+   "verdict": "A light 12V straight grinder (1.3 lb) with a brushless motor, a paddle switch and an LED, for rust removal and polishing in tight spots.",
+   "pros": [
+    "1.3 lb",
+    "Paddle switch guards against accidental starts",
+    "Brushless, 4 speeds"
+   ],
+   "cons": [
+    "4.0 stars",
+    "Bare tool; bits not included either"
+   ],
+   "specs": {
+    "style": "Straight, 1/4 in",
+    "speed": "4 speeds, up to 23,000 RPM",
+    "platform": "12V, battery not included",
+    "extras": "360 W brushless, paddle switch, LED light"
+   },
+   "features": {
+    "brushless": true,
+    "speed_control": true,
+    "battery_included": false,
+    "brake": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61DVm8XWmYL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HQMZFNDK?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-die-grinders.html#B0HQMZFNDK"
   }
  ],
  "avoid": [
@@ -511,6 +511,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-16",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the VERVEWAVE WT8801-02 rose from $28.49 to $69.99; the DEWALT DCG426B rose from $148 to $179.95."
+  },
   {
    "date": "2026-12-14",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the SEESII DG21 Pro dropped from $109.99 to $99.99."

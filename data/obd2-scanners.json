@@ -3,9 +3,10 @@
   "title": "The 10 Best OBD2 Scanners",
   "subtitle": "Code readers, Bluetooth adapters and ABS/SRS scan tools for 1996-and-newer vehicles, ranked from live Amazon data.",
   "intro": "An OBD2 scanner plugs into the port under your dash and tells you why the check engine light is on, before you pay a shop to tell you. We ranked 10 best-sellers on rating, review volume and features (live data, ABS and airbag codes, Bluetooth to a phone app, and bidirectional tests). Basic code readers cover the engine and emissions; full scan tools also read brakes, airbags and the transmission. They run from about $24 for MOTOPOWER's code reader to $350 for Innova's bidirectional 5610.",
-  "data_captured": "2026-12-10",
+  "data_captured": "2026-12-16",
   "audited": "2026-12-10",
   "changelog": [
+    {"date": "2026-12-16", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-16", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Innova 5610 dropped from $349.99 to $269."},
     {"date": "2026-12-15", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT604 Elite rose from $135.99 to $169.99."},
     {"date": "2026-12-10", "note": "Full audit. All 10 picks kept; every one is still in Amazon's top 25 OBD2 scanner results. Prices, ratings and review counts re-checked."},
@@ -93,7 +94,7 @@
       "price_checked": "2026-12-16",
       "price": 139.95,
       "rating": 4.5,
-      "reviews_count": 63531,
+      "reviews_count": 63571,
       "bought": "2K+/mo",
       "specs": {
         "type": "Bluetooth adapter + app",
@@ -114,7 +115,7 @@
       "pros": [
         "Engine, ABS, SRS, TPMS and transmission codes",
         "VIN-matched repair reports",
-        "63,531 reviews; no subscription"
+        "63,571 reviews; no subscription"
       ],
       "cons": [
         "$139.95",
@@ -130,7 +131,7 @@
       "price_checked": "2026-12-16",
       "price": 25.19,
       "rating": 4.6,
-      "reviews_count": 68237,
+      "reviews_count": 68351,
       "bought": "30K+/mo",
       "specs": {
         "type": "Handheld code reader",
@@ -149,7 +150,7 @@
       "best_for": "Finding out why the check engine light is on.",
       "skip_if": "You have an ABS or airbag light; it reads emissions codes only.",
       "pros": [
-        "68,237 reviews; 30,000+ sold last month",
+        "68,351 reviews; 30,000+ sold last month",
         "Supports all five OBD2 protocols",
         "No batteries or app needed"
       ],
@@ -167,7 +168,7 @@
       "price_checked": "2026-12-16",
       "price": 23.99,
       "rating": 4.6,
-      "reviews_count": 52946,
+      "reviews_count": 53006,
       "bought": "6K+/mo",
       "specs": {
         "type": "Handheld code reader",
@@ -187,7 +188,7 @@
       "skip_if": "You need ABS or airbag codes; the listing says plainly it can't read them.",
       "pros": [
         "$23.99",
-        "52,946 reviews at 4.6 stars",
+        "53,006 reviews at 4.6 stars",
         "Built-in code definitions"
       ],
       "cons": [
@@ -204,7 +205,7 @@
       "price_checked": "2026-12-16",
       "price": 29.98,
       "rating": 4.6,
-      "reviews_count": 26283,
+      "reviews_count": 26296,
       "bought": "2K+/mo",
       "specs": {
         "type": "Handheld code reader",
@@ -241,8 +242,8 @@
       "price_checked": "2026-12-16",
       "price": 55.94,
       "rating": 4.5,
-      "reviews_count": 30432,
-      "bought": "5K+/mo",
+      "reviews_count": 30455,
+      "bought": "6K+/mo",
       "specs": {
         "type": "Handheld scanner",
         "systems": "Engine / emissions",
@@ -262,7 +263,7 @@
       "pros": [
         "Live data graphing and logging",
         "O2 and EVAP tests",
-        "30,432 reviews"
+        "30,455 reviews"
       ],
       "cons": [
         "Engine and emissions only",
@@ -278,7 +279,7 @@
       "price_checked": "2026-12-16",
       "price": 38.96,
       "rating": 4.5,
-      "reviews_count": 16056,
+      "reviews_count": 16091,
       "bought": "9K+/mo",
       "specs": {
         "type": "Handheld code reader",
@@ -299,7 +300,7 @@
       "pros": [
         "Live data and freeze frame",
         "I/M readiness",
-        "16,056 reviews"
+        "16,091 reviews"
       ],
       "cons": [
         "Engine and emissions only",
@@ -315,7 +316,7 @@
       "price_checked": "2026-12-16",
       "price": 31.99,
       "rating": 4.5,
-      "reviews_count": 24629,
+      "reviews_count": 24669,
       "bought": "5K+/mo",
       "specs": {
         "type": "Bluetooth adapter",
@@ -336,7 +337,7 @@
       "pros": [
         "Works with many apps",
         "Bluetooth LE for iPhone and Android",
-        "24,629 reviews"
+        "24,669 reviews"
       ],
       "cons": [
         "Needs a third-party app",
@@ -352,7 +353,7 @@
       "price_checked": "2026-12-16",
       "price": 139.95,
       "rating": 4.6,
-      "reviews_count": 15941,
+      "reviews_count": 15962,
       "bought": "5K+/mo",
       "specs": {
         "type": "Bluetooth adapter",
@@ -389,7 +390,7 @@
       "price_checked": "2026-12-16",
       "price": 169.99,
       "rating": 4.4,
-      "reviews_count": 5317,
+      "reviews_count": 5326,
       "bought": "2K+/mo",
       "specs": {
         "type": "Handheld scan tool",
@@ -427,7 +428,7 @@
       "price_checked": "2026-12-16",
       "price": 269.00,
       "rating": 4.4,
-      "reviews_count": 4379,
+      "reviews_count": 4413,
       "bought": "3K+/mo",
       "specs": {
         "type": "Handheld bidirectional scan tool",
@@ -466,7 +467,7 @@
       "price_checked": "2026-12-16",
       "price": 8.99,
       "rating": 4.2,
-      "reviews_count": 199,
+      "reviews_count": 203,
       "bought": "300+/mo",
       "flag": "Model number doesn't match; overstated battery testing",
       "verdict": "A $9 reader whose listing can't agree on which model it is. For about $15 more, the MOTOPOWER is a known reader with 52,419 reviews.",

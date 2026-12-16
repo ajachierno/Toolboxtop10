@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "products_json": "https://toolboxtop10.com/products.json",
@@ -21,7 +21,7 @@
    "title": "The 10 Best 23-Gauge Pin Nailers",
    "url": "https://toolboxtop10.com/pin-nailers.html",
    "json": "https://toolboxtop10.com/pin-nailers.json",
-   "data_captured": "2026-12-10",
+   "data_captured": "2026-12-16",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -276,7 +276,7 @@
    "title": "The 10 Best Band Saws",
    "url": "https://toolboxtop10.com/band-saws.html",
    "json": "https://toolboxtop10.com/band-saws.json",
-   "data_captured": "2026-12-09",
+   "data_captured": "2026-12-16",
    "audited": "2026-12-09",
    "products": 10,
    "best_overall": {
@@ -379,7 +379,7 @@
    "title": "The 10 Best Benchtop Drill Presses",
    "url": "https://toolboxtop10.com/drill-presses.html",
    "json": "https://toolboxtop10.com/drill-presses.json",
-   "data_captured": "2026-12-10",
+   "data_captured": "2026-12-16",
    "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
@@ -1489,19 +1489,19 @@
    "title": "The 10 Best Cordless Die Grinders",
    "url": "https://toolboxtop10.com/cordless-die-grinders.html",
    "json": "https://toolboxtop10.com/cordless-die-grinders.json",
-   "data_captured": "2026-12-10",
+   "data_captured": "2026-12-16",
    "audited": "2026-12-10",
    "products": 10,
    "best_overall": {
     "asin": "B0C2JRG2MZ",
     "name": "Milwaukee 2984-20",
-    "price": 240.0,
+    "price": 231.0,
     "amazon_url": "https://www.amazon.com/dp/B0C2JRG2MZ?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
     "asin": "B0GR4HRXTR",
     "name": "VERVEWAVE WT8801-02",
-    "price": 28.49,
+    "price": 69.99,
     "amazon_url": "https://www.amazon.com/dp/B0GR4HRXTR?tag=toolboxtop10-20&linkCode=ll1"
    },
    "money_no_object": null
@@ -1511,13 +1511,13 @@
    "title": "The 10 Best Cordless Drill and Impact Driver Combo Kits",
    "url": "https://toolboxtop10.com/cordless-combo-kits.html",
    "json": "https://toolboxtop10.com/cordless-combo-kits.json",
-   "data_captured": "2026-12-10",
+   "data_captured": "2026-12-16",
    "audited": "2026-12-10",
    "products": 10,
    "best_overall": {
     "asin": "B07JND2WZ9",
     "name": "Milwaukee 2892-22CT",
-    "price": 243.04,
+    "price": 250.17,
     "amazon_url": "https://www.amazon.com/dp/B07JND2WZ9?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -1529,7 +1529,7 @@
    "money_no_object": {
     "asin": "B0FKKKVN7M",
     "name": "DEWALT DCK250QQ2",
-    "price": 293.55,
+    "price": 309.0,
     "amazon_url": "https://www.amazon.com/dp/B0FKKKVN7M?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -1582,7 +1582,7 @@
    "title": "The 10 Best Cordless Framing Nailers",
    "url": "https://toolboxtop10.com/cordless-framing-nailers.html",
    "json": "https://toolboxtop10.com/cordless-framing-nailers.json",
-   "data_captured": "2026-12-10",
+   "data_captured": "2026-12-16",
    "audited": "2026-12-10",
    "products": 10,
    "best_overall": {
@@ -2278,7 +2278,7 @@
    "title": "The 10 Best Cordless Shop Vacuums",
    "url": "https://toolboxtop10.com/cordless-shop-vacuums.html",
    "json": "https://toolboxtop10.com/cordless-shop-vacuums.json",
-   "data_captured": "2026-12-10",
+   "data_captured": "2026-12-16",
    "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
@@ -2430,7 +2430,7 @@
    "title": "The 10 Best Digital Multimeters",
    "url": "https://toolboxtop10.com/multimeters.html",
    "json": "https://toolboxtop10.com/multimeters.json",
-   "data_captured": "2026-12-10",
+   "data_captured": "2026-12-16",
    "audited": "2026-11-09",
    "products": 10,
    "best_overall": {
@@ -2854,7 +2854,7 @@
    "title": "The 10 Best HVLP Paint Sprayers",
    "url": "https://toolboxtop10.com/hvlp-paint-sprayers.html",
    "json": "https://toolboxtop10.com/hvlp-paint-sprayers.json",
-   "data_captured": "2026-12-09",
+   "data_captured": "2026-12-16",
    "audited": "2026-11-13",
    "products": 10,
    "best_overall": {
@@ -2876,13 +2876,13 @@
    "title": "The 10 Best Impact Driver Bit Sets",
    "url": "https://toolboxtop10.com/impact-driver-bit-sets.html",
    "json": "https://toolboxtop10.com/impact-driver-bit-sets.json",
-   "data_captured": "2026-12-09",
+   "data_captured": "2026-12-16",
    "audited": "2026-11-06",
    "products": 10,
    "best_overall": {
     "asin": "B00VQCBTXS",
     "name": "DEWALT DWA2FTS100",
-    "price": 64.55,
+    "price": 66.18,
     "amazon_url": "https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -2898,7 +2898,7 @@
    "title": "The 10 Best Impact Socket Sets",
    "url": "https://toolboxtop10.com/impact-socket-sets.html",
    "json": "https://toolboxtop10.com/impact-socket-sets.json",
-   "data_captured": "2026-12-09",
+   "data_captured": "2026-12-16",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2925,7 +2925,7 @@
    "title": "The 10 Best Infrared Thermometers",
    "url": "https://toolboxtop10.com/infrared-thermometers.html",
    "json": "https://toolboxtop10.com/infrared-thermometers.json",
-   "data_captured": "2026-12-09",
+   "data_captured": "2026-12-16",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2952,7 +2952,7 @@
    "title": "The 10 Best Jack Stands",
    "url": "https://toolboxtop10.com/jack-stands.html",
    "json": "https://toolboxtop10.com/jack-stands.json",
-   "data_captured": "2026-12-09",
+   "data_captured": "2026-12-16",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -2979,7 +2979,7 @@
    "title": "The 10 Best Jobsite Radios",
    "url": "https://toolboxtop10.com/jobsite-radios.html",
    "json": "https://toolboxtop10.com/jobsite-radios.json",
-   "data_captured": "2026-12-09",
+   "data_captured": "2026-12-16",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2991,7 +2991,7 @@
    "best_budget": {
     "asin": "B0CMB5DQN2",
     "name": "RYOBI PCL600B",
-    "price": 52.99,
+    "price": 54.1,
     "amazon_url": "https://www.amazon.com/dp/B0CMB5DQN2?tag=toolboxtop10-20&linkCode=ll1"
    },
    "money_no_object": null
@@ -3001,7 +3001,7 @@
    "title": "The 10 Best Jump Starters",
    "url": "https://toolboxtop10.com/jump-starters.html",
    "json": "https://toolboxtop10.com/jump-starters.json",
-   "data_captured": "2026-12-09",
+   "data_captured": "2026-12-16",
    "audited": "2026-11-14",
    "products": 10,
    "best_overall": {
@@ -3028,7 +3028,7 @@
    "title": "The 10 Best Laser Distance Measures",
    "url": "https://toolboxtop10.com/laser-distance-measures.html",
    "json": "https://toolboxtop10.com/laser-distance-measures.json",
-   "data_captured": "2026-12-09",
+   "data_captured": "2026-12-16",
    "audited": "2026-11-08",
    "products": 10,
    "best_overall": {
@@ -3082,7 +3082,7 @@
    "title": "The 10 Best Locking Pliers Sets",
    "url": "https://toolboxtop10.com/locking-pliers.html",
    "json": "https://toolboxtop10.com/locking-pliers.json",
-   "data_captured": "2026-12-09",
+   "data_captured": "2026-12-16",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3109,7 +3109,7 @@
    "title": "The 10 Best Mechanic Creepers",
    "url": "https://toolboxtop10.com/mechanic-creepers.html",
    "json": "https://toolboxtop10.com/mechanic-creepers.json",
-   "data_captured": "2026-12-10",
+   "data_captured": "2026-12-16",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3163,7 +3163,7 @@
    "title": "The 10 Best MIG Welders",
    "url": "https://toolboxtop10.com/mig-welders.html",
    "json": "https://toolboxtop10.com/mig-welders.json",
-   "data_captured": "2026-12-10",
+   "data_captured": "2026-12-16",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3185,7 +3185,7 @@
    "title": "The 10 Best Mini Chainsaws",
    "url": "https://toolboxtop10.com/mini-chainsaws.html",
    "json": "https://toolboxtop10.com/mini-chainsaws.json",
-   "data_captured": "2026-12-10",
+   "data_captured": "2026-12-16",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3266,7 +3266,7 @@
    "title": "The 10 Best Multi-Tools",
    "url": "https://toolboxtop10.com/multitools.html",
    "json": "https://toolboxtop10.com/multitools.json",
-   "data_captured": "2026-12-10",
+   "data_captured": "2026-12-16",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3315,7 +3315,7 @@
    "title": "The 10 Best Needle-Nose Pliers",
    "url": "https://toolboxtop10.com/needle-nose-pliers.html",
    "json": "https://toolboxtop10.com/needle-nose-pliers.json",
-   "data_captured": "2026-12-10",
+   "data_captured": "2026-12-16",
    "audited": "2026-10-15",
    "products": 10,
    "best_overall": {
@@ -3369,7 +3369,7 @@
    "title": "The 10 Best OBD2 Scanners",
    "url": "https://toolboxtop10.com/obd2-scanners.html",
    "json": "https://toolboxtop10.com/obd2-scanners.json",
-   "data_captured": "2026-12-10",
+   "data_captured": "2026-12-16",
    "audited": "2026-12-10",
    "products": 10,
    "best_overall": {
@@ -3798,7 +3798,7 @@
    "title": "The 10 Best Screwdriver Sets",
    "url": "https://toolboxtop10.com/screwdrivers.html",
    "json": "https://toolboxtop10.com/screwdrivers.json",
-   "data_captured": "2026-12-09",
+   "data_captured": "2026-12-16",
    "audited": "2026-12-09",
    "products": 10,
    "best_overall": {
@@ -4320,7 +4320,7 @@
    "title": "The 10 Best Utility Knives",
    "url": "https://toolboxtop10.com/utility-knives.html",
    "json": "https://toolboxtop10.com/utility-knives.json",
-   "data_captured": "2026-12-09",
+   "data_captured": "2026-12-16",
    "audited": "2026-12-09",
    "products": 10,
    "best_overall": {

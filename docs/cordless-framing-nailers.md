@@ -2,7 +2,7 @@
 
 Battery-powered framing nailers for decks, sheds and remodels, ranked from live Amazon data.
 
-Data captured 2026-12-10 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-framing-nailers.html  
 Data (JSON): https://toolboxtop10.com/cordless-framing-nailers.json  
@@ -23,14 +23,14 @@ Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Metabo HPT NR1890DRA](https://www.amazon.com/dp/B0DV6M6Y6F?tag=toolboxtop10-20&linkCode=ll1) | $355.74 | 4.2 | 103 | 89 | Best Overall |
 | 2 | [Metabo HPT NR1890DCA](https://www.amazon.com/dp/B0DV6R1FVF?tag=toolboxtop10-20&linkCode=ll1) | $359.00 | 4.4 | 60 | 87 |  |
-| 3 | [CRAFTSMAN CMCN621PLB](https://www.amazon.com/dp/B0B9T45MH8?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 180 | 82 |  |
+| 3 | [CRAFTSMAN CMCN621PLB](https://www.amazon.com/dp/B0B9T45MH8?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 181 | 82 |  |
 | 4 | [FLEX FX4351A-1C](https://www.amazon.com/dp/B0DN8GWXMV?tag=toolboxtop10-20&linkCode=ll1) | $389.00 | 4.4 | 21 | 80 |  |
 | 5 | [DEWALT DCN930B](https://www.amazon.com/dp/B0D45VCFCS?tag=toolboxtop10-20&linkCode=ll1) | $349.00 | 4.4 | 175 | 74 |  |
 | 6 | [Makita XNB03M1](https://www.amazon.com/dp/B0GQX9RBLL?tag=toolboxtop10-20&linkCode=ll1) | $529.00 | 5.0 | 14 | 71 |  |
-| 7 | [CRAFTSMAN CMCN630PTB](https://www.amazon.com/dp/B0FBXC9L4G?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 56 | 70 |  |
-| 8 | [RYOBI PBL345B](https://www.amazon.com/dp/B0CF3HS7ZP?tag=toolboxtop10-20&linkCode=ll1) | $320.00 | 4.6 | 64 | 69 |  |
-| 9 | [RYOBI PBL350B](https://www.amazon.com/dp/B0CM9QFS4V?tag=toolboxtop10-20&linkCode=ll1) | $311.00 | 4.2 | 42 | 63 |  |
-| 10 | [Makita XNB07Z](https://www.amazon.com/dp/B0G1NCXJQX?tag=toolboxtop10-20&linkCode=ll1) | $399.00 | 4.6 | 24 | 63 |  |
+| 7 | [RYOBI PBL345B](https://www.amazon.com/dp/B0CF3HS7ZP?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 64 | 69 |  |
+| 8 | [CRAFTSMAN CMCN630PTB](https://www.amazon.com/dp/B0FBXC9L4G?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.4 | 58 | 68 |  |
+| 9 | [RYOBI PBL350B](https://www.amazon.com/dp/B0CM9QFS4V?tag=toolboxtop10-20&linkCode=ll1) | $328.00 | 4.3 | 44 | 64 |  |
+| 10 | [Makita XNB07Z](https://www.amazon.com/dp/B0G1NCXJQX?tag=toolboxtop10-20&linkCode=ll1) | $399.00 | 4.6 | 25 | 63 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0DV6R1FVF
 
 CRAFTSMAN V20 Cordless Framing Nailer, 21 Degree, up to 3-1/4 inch Nails, Tool Only (CMCN621PLB)
 
-Price $329.00, 4.6 stars from 180 Amazon reviews, score 82. 50+/mo.
+Price $329.00, 4.6 stars from 181 Amazon reviews, score 82. 50+/mo.
 
 A 21-degree framing nailer for CRAFTSMAN V20 owners that the listing says will drive 3-1/4 inch round head nails into LVL. It has tool-free depth adjustment, a rafter hook and a 3-year warranty.
 
@@ -192,37 +192,11 @@ Specs: angle: 21°; nails: 2 to 3-1/2 in full round head, .113 to .148 in; platf
 Buy on Amazon: https://www.amazon.com/dp/B0GQX9RBLL?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0GQX9RBLL
 
-### 7. CRAFTSMAN CMCN630PTB
-
-CRAFTSMAN V20 Brushless Cordless 30° Framing Nailer, Tool Only (CMCN630PTB)
-
-Price $329.00, 4.6 stars from 56 Amazon reviews, score 70. 50+/mo.
-
-CRAFTSMAN's brushless 30-degree framing nailer, with tool-free depth adjustment, a rapid sequential firing mode and an adjustable rafter hook.
-
-Best for: CRAFTSMAN V20 owners who use 30° paper-tape nails.
-
-Pros:
-
-- Brushless motor
-- Tool-free depth adjustment
-- 9.83 lb
-
-Cons:
-
-- Bare tool
-- Fewer reviews than the 21° CRAFTSMAN
-
-Specs: angle: 30°; weight: 9.83 lb; platform: CRAFTSMAN V20; included: Nailer only
-
-Buy on Amazon: https://www.amazon.com/dp/B0FBXC9L4G?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0FBXC9L4G
-
-### 8. RYOBI PBL345B
+### 7. RYOBI PBL345B
 
 RYOBI ONE+ HP 18V Brushless Cordless AirStrike 21° Framing Nailer, Tool Only (PBL345B)
 
-Price $320.00, 4.6 stars from 64 Amazon reviews, score 69.
+Price $329.00, 4.6 stars from 64 Amazon reviews, score 69.
 
 The 21-degree version of RYOBI's brushless ONE+ HP AirStrike framer, for RYOBI 18V owners who use plastic-strip nails. The listing gives little beyond the model, the angle and an 11 lb weight.
 
@@ -245,11 +219,37 @@ Specs: angle: 21°; weight: 11 lb; platform: RYOBI ONE+ 18V; included: Nailer on
 Buy on Amazon: https://www.amazon.com/dp/B0CF3HS7ZP?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0CF3HS7ZP
 
+### 8. CRAFTSMAN CMCN630PTB
+
+CRAFTSMAN V20 Brushless Cordless 30° Framing Nailer, Tool Only (CMCN630PTB)
+
+Price $329.00, 4.4 stars from 58 Amazon reviews, score 68. 50+/mo.
+
+CRAFTSMAN's brushless 30-degree framing nailer, with tool-free depth adjustment, a rapid sequential firing mode and an adjustable rafter hook.
+
+Best for: CRAFTSMAN V20 owners who use 30° paper-tape nails.
+
+Pros:
+
+- Brushless motor
+- Tool-free depth adjustment
+- 9.83 lb
+
+Cons:
+
+- Bare tool
+- Fewer reviews than the 21° CRAFTSMAN
+
+Specs: angle: 30°; weight: 9.83 lb; platform: CRAFTSMAN V20; included: Nailer only
+
+Buy on Amazon: https://www.amazon.com/dp/B0FBXC9L4G?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0FBXC9L4G
+
 ### 9. RYOBI PBL350B
 
 RYOBI ONE+ HP 18V Brushless Cordless AirStrike 30° Framing Nailer, Tool Only (PBL350B)
 
-Price $311.00, 4.2 stars from 42 Amazon reviews, score 63. 50+/mo.
+Price $328.00, 4.3 stars from 44 Amazon reviews, score 64. 50+/mo.
 
 RYOBI's brushless ONE+ HP framer for people already on RYOBI 18V batteries. The listing claims up to 750 nails per charge on a 4.0Ah battery, with sequential and contact modes and tool-free depth adjustment.
 
@@ -259,12 +259,12 @@ Pros:
 
 - Takes clipped or full head nails up to 3-1/2 in
 - Sequential and contact modes
-- $311, the cheapest bare framer here
+- $328, the cheapest bare framer here
 
 Cons:
 
 - Sold by a third-party seller, not Amazon
-- 4.2 stars
+- 4.3 stars
 - Bare tool
 
 Specs: angle: 30°; nails: Up to 3-1/2 in clipped or full head; platform: RYOBI ONE+ 18V; included: Nailer only
@@ -276,7 +276,7 @@ Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0CM9QFS4V
 
 Makita XNB07Z 18V LXT Brushless Cordless 30º Clipped Head 3-1/2" Framing Nailer, Tool Only
 
-Price $399.00, 4.6 stars from 24 Amazon reviews, score 63. 50+/mo.
+Price $399.00, 4.6 stars from 25 Amazon reviews, score 63. 50+/mo.
 
 Makita's brushless 30-degree clipped-head framer for 18V LXT owners. The listing claims up to 1,000 nails per charge, a two-mode selector for sequential or bump fire, and tool-less depth adjustment.
 
@@ -291,7 +291,7 @@ Pros:
 Cons:
 
 - 11.9 lb with a battery
-- Only 24 reviews so far
+- Only 25 reviews so far
 
 Specs: angle: 30°; nails: Up to 3-1/2 in clipped head; weight: 11.9 lb with battery; platform: Makita 18V LXT; included: Nailer only
 
@@ -339,6 +339,7 @@ The listings here claim about 500 to 1,100 per charge, depending on the battery.
 
 ## What changed
 
+- 2026-12-16: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the Makita XNB03M1 rose from $462.87 to $525.83.
 - 2026-12-10: Full audit. Replaced the Makita XNB03Z, which Amazon lists as currently unavailable, with the RYOBI PBL345B ($329, 4.6 stars on 64 reviews). The Freeman PE20V2183 rose from $280.26 to $349.
 - 2026-12-03: Full audit. Replaced the DEWALT DCN920B, which Amazon lists as currently unavailable, with the Makita XNB03M1 kit ($453.59, 4.8 stars, battery and charger included). The other nine picks are still best-sellers and were kept; prices, ratings and review counts re-checked.

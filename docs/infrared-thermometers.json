@@ -7,7 +7,7 @@
  "title": "The 10 Best Infrared Thermometers",
  "subtitle": "Infrared temperature guns for HVAC, electrical, automotive and cooking, ranked from live Amazon data.",
  "intro": "An infrared thermometer reads surface temperature instantly from a distance, for anything from a breaker panel to a pizza stone. We ranked 10 best-sellers from Fluke, Klein Tools, Etekcity, TempPro and value brands on rating, review volume and features (adjustable emissivity, 12:1 or better distance-to-spot, a range over 1,000°F and max/min readings).",
- "data_captured": "2026-12-09",
+ "data_captured": "2026-12-16",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,8 +48,8 @@
     "name": "TempPro TP-30",
     "price": 19.74,
     "rating": 4.6,
-    "reviews_count": 11313,
-    "reason": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,313 reviews.",
+    "reviews_count": 11344,
+    "reason": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,344 reviews.",
     "amazon_url": "https://www.amazon.com/dp/B07VTPJXH9?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
@@ -58,7 +58,7 @@
     "name": "Fluke 62 Max",
     "price": 122.39,
     "rating": 4.7,
-    "reviews_count": 2109,
+    "reviews_count": 2111,
     "reason": "Fluke's industrial thermometer: IP54 dust and water resistance, a stated ±1.5% accuracy, and a 3-year warranty, rated 4.7 stars.",
     "amazon_url": "https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -126,7 +126,7 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 32941,
+   "reviews_count": 32992,
    "score": 96,
    "award": null,
    "best_for": "Cooks, mechanics and HVAC DIYers who want accurate readings on any surface.",
@@ -135,7 +135,7 @@
    "pros": [
     "Adjustable emissivity",
     "Up to 1130°F",
-    "32,941 reviews"
+    "32,992 reviews"
    ],
    "cons": [
     "Reviews shared with the Lasergrip 800"
@@ -165,12 +165,12 @@
    "price": 19.74,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 11313,
+   "reviews_count": 11344,
    "score": 96,
    "award": "Best Budget",
    "best_for": "Pizza oven and griddle cooks who also check HVAC vents.",
    "bought_last_month": "10K+/mo",
-   "verdict": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,313 reviews.",
+   "verdict": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,344 reviews.",
    "pros": [
     "Adjustable emissivity",
     "MAX/MIN/AVG",
@@ -204,11 +204,11 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 11313,
+   "reviews_count": 11344,
    "score": 96,
    "award": null,
    "best_for": "Grill and pizza oven cooks who want a tighter spot.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "TempPro's upgraded gun with dual lasers that frame the spot, a tighter 16:1 ratio, adjustable emissivity and MAX/MIN/AVG.",
    "pros": [
     "16:1 ratio",
@@ -247,7 +247,7 @@
    "score": 91,
    "award": null,
    "best_for": "HVAC and electrical techs who want alarms and statistics.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A pro Klein with dual lasers, adjustable emissivity, max/min/avg/difference readings and high and low alarms.",
    "pros": [
     "High/low alarm",
@@ -282,11 +282,11 @@
    "price": 17.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2522,
+   "reviews_count": 2534,
    "score": 86,
    "award": null,
    "best_for": "Pizza oven cooks on a budget.",
-   "bought_last_month": "5K+/mo",
+   "bought_last_month": "7K+/mo",
    "verdict": "A 12:1 thermometer that reads up to 1112°F, high enough for pizza ovens, for under $20.",
    "pros": [
     "Up to 1112°F",
@@ -321,14 +321,14 @@
    "price": 16.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 9494,
+   "reviews_count": 9530,
    "score": 82,
    "award": null,
    "best_for": "Checking griddles, ovens, AC vents and engines at home.",
    "bought_last_month": "10K+/mo",
    "verdict": "One of the two best-selling thermometers here: 12:1 distance-to-spot, -58 to 842°F and a backlit screen, for under $20.",
    "pros": [
-    "9,494 reviews; 10,000+ sold last month",
+    "9,530 reviews; 10,000+ sold last month",
     "Under $20",
     "12:1"
    ],
@@ -361,7 +361,7 @@
    "price": 122.39,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2109,
+   "reviews_count": 2111,
    "score": 81,
    "award": "Money No Object",
    "best_for": "Maintenance techs who need a thermometer that survives the job.",
@@ -394,58 +394,18 @@
   },
   {
    "rank": 9,
-   "asin": "B0BN317X6Z",
-   "name": "Soonkoda GM50 Digital Infrared Thermometer, -58 to 932°F",
-   "brand": "Soonkoda",
-   "model": "GM50",
-   "price": 8.98,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 6749,
-   "score": 76,
-   "award": null,
-   "best_for": "Occasional kitchen or garage checks on a tight budget.",
-   "bought_last_month": "7K+/mo",
-   "verdict": "A basic IR thermometer with a backlight and data hold for under $10, with 6,749 reviews.",
-   "pros": [
-    "Under $10",
-    "7,000+ sold last month",
-    "Data hold"
-   ],
-   "cons": [
-    "D:S not listed",
-    "Fixed emissivity"
-   ],
-   "specs": {
-    "range": "-58 to 932°F",
-    "ds": null,
-    "emissivity": "Fixed 0.95",
-    "extras": "Backlight, data hold, 0.1° resolution"
-   },
-   "features": {
-    "adj_emissivity": false,
-    "ds_12": false,
-    "wide_range": false,
-    "max_min": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61w0Tef0rCL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0BN317X6Z?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/infrared-thermometers.html#B0BN317X6Z"
-  },
-  {
-   "rank": 10,
    "asin": "B0873T6SGR",
    "name": "Klein Tools IR1 Infrared Thermometer with Targeting Laser",
    "brand": "Klein Tools",
    "model": "IR1",
    "price": 39.98,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 3745,
-   "score": 76,
+   "rating": 4.7,
+   "reviews_count": 3753,
+   "score": 77,
    "award": null,
    "best_for": "Electricians checking breakers, connections and motors.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "Klein's basic IR thermometer for electricians and HVAC techs: 10:1, -4 to 752°F, and a fixed 0.95 emissivity that suits most non-shiny surfaces.",
    "pros": [
     "Klein build",
@@ -471,6 +431,46 @@
    "image": "https://m.media-amazon.com/images/I/51EaG80fqdL._SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0873T6SGR?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/infrared-thermometers.html#B0873T6SGR"
+  },
+  {
+   "rank": 10,
+   "asin": "B0BN317X6Z",
+   "name": "Soonkoda GM50 Digital Infrared Thermometer, -58 to 932°F",
+   "brand": "Soonkoda",
+   "model": "GM50",
+   "price": 8.98,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 6860,
+   "score": 76,
+   "award": null,
+   "best_for": "Occasional kitchen or garage checks on a tight budget.",
+   "bought_last_month": "7K+/mo",
+   "verdict": "A basic IR thermometer with a backlight and data hold for under $10, with 6,860 reviews.",
+   "pros": [
+    "Under $10",
+    "7,000+ sold last month",
+    "Data hold"
+   ],
+   "cons": [
+    "D:S not listed",
+    "Fixed emissivity"
+   ],
+   "specs": {
+    "range": "-58 to 932°F",
+    "ds": null,
+    "emissivity": "Fixed 0.95",
+    "extras": "Backlight, data hold, 0.1° resolution"
+   },
+   "features": {
+    "adj_emissivity": false,
+    "ds_12": false,
+    "wide_range": false,
+    "max_min": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61w0Tef0rCL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0BN317X6Z?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/infrared-thermometers.html#B0BN317X6Z"
   }
  ],
  "avoid": [
@@ -482,7 +482,7 @@
    "price": 37.77,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 130,
+   "reviews_count": 153,
    "flag": "Claims 50:1 for $40",
    "verdict": "A $40 thermometer claiming a 50:1 distance-to-spot ratio, two and a half times Klein's $115 IR10 and five times Fluke's 62 Max.",
    "reasons": [
@@ -519,6 +519,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-16",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-14",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the KNINE OUTDOORS TG-2024-OG rose from $16.17 to $17.97."

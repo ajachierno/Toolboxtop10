@@ -52,7 +52,7 @@ Pros:
 
 Cons:
 
-- 4.2 stars, the lowest rating on this list
+- 4.2 stars, tied for the second-lowest rating on this list
 - 62 lb; heavier to set up than the 750 lb stands
 
 Specs: capacity: 1,500 lb; casters: 5 (4 locking); storage: Folds to 14.8 in. wide; weight: 62.2 lb

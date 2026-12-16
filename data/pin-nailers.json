@@ -3,9 +3,10 @@
   "title": "The 10 Best 23-Gauge Pin Nailers",
   "subtitle": "Pneumatic 23-gauge pin nailers for trim, cabinets, crafts and glue-ups, ranked from live Amazon data.",
   "intro": "A 23-gauge pin nailer drives headless pins that leave nearly invisible holes, ideal for holding trim and glued parts. We ranked 10 best-sellers from Metabo HPT, DEWALT, Arrow, PORTER-CABLE, Grex and value brands on rating, review volume and features (1-3/8 inch or longer pins, oil-free operation, a dry-fire lockout, depth adjustment and a case). All need an air compressor.",
-  "data_captured": "2026-12-10",
+  "data_captured": "2026-12-16",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-16", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the PORTER-CABLE PIN138 rose from $92 to $131.18."},
     {"date": "2026-12-16", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the meite MP635B rose from $52.18 to $57.98."},
     {"date": "2026-12-15", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the meite MP635B dropped from $57.98 to $52.18."},
     {"date": "2026-12-10", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -198,7 +199,7 @@
       "price_checked": "2026-12-16",
       "price": 52.74,
       "rating": 4.4,
-      "reviews_count": 1523,
+      "reviews_count": 1522,
       "bought": "100+/mo",
       "specs": {
         "pins": "3/8 to 1 in",
@@ -213,13 +214,13 @@
         "depth_adjust": false,
         "case": false
       },
-      "verdict": "A compact, oil-free pinner for crafts, trim and hobby work, with an easy side-load magazine and a two-step safety trigger, rated 4.4 on 1,523 reviews.",
+      "verdict": "A compact, oil-free pinner for crafts, trim and hobby work, with an easy side-load magazine and a two-step safety trigger, rated 4.4 on 1,522 reviews.",
       "best_for": "Crafters and DIYers doing light trim.",
       "skip_if": "You need pins over 1 inch.",
       "pros": [
         "Oil-free",
         "Compact",
-        "1,523 reviews"
+        "1,522 reviews"
       ],
       "cons": [
         "1 in max pins"
@@ -234,7 +235,7 @@
       "price_checked": "2026-12-16",
       "price": 52.99,
       "rating": 4.5,
-      "reviews_count": 240,
+      "reviews_count": 242,
       "bought": "200+/mo",
       "specs": {
         "pins": "1/2 to 1-3/8 in",
@@ -268,9 +269,9 @@
       "brand": "PORTER-CABLE",
       "model": "PIN138",
       "image": "https://m.media-amazon.com/images/I/71-WiNIMRLL._AC_SL1500_.jpg",
-      "price": 92.00,
+      "price": 131.18,
       "rating": 4.2,
-      "reviews_count": 664,
+      "reviews_count": 665,
       "specs": {
         "pins": "Up to 1-3/8 in",
         "pressure": null,
@@ -290,7 +291,7 @@
       "pros": [
         "Brand name",
         "Up to 1-3/8 in",
-        "664 reviews"
+        "665 reviews"
       ],
       "cons": [
         "4.2 stars",
@@ -306,7 +307,7 @@
       "price_checked": "2026-12-16",
       "price": 57.98,
       "rating": 4.3,
-      "reviews_count": 67,
+      "reviews_count": 68,
       "specs": {
         "pins": "1/2 to 1-3/8 in",
         "pressure": null,
@@ -329,7 +330,7 @@
         "360° exhaust"
       ],
       "cons": [
-        "Only 67 reviews"
+        "Only 68 reviews"
       ]
     },
     {
@@ -376,7 +377,7 @@
       "price_checked": "2026-12-16",
       "price": 37.89,
       "rating": 4.2,
-      "reviews_count": 304,
+      "reviews_count": 305,
       "specs": {
         "pins": "15/32 to 1 in",
         "pressure": null,
@@ -413,7 +414,7 @@
       "price_checked": "2026-12-16",
       "price": 225.00,
       "rating": 4.4,
-      "reviews_count": 18,
+      "reviews_count": 19,
       "specs": {
         "pins": "Up to 1-3/8 in",
         "pressure": null,
@@ -437,7 +438,7 @@
       ],
       "cons": [
         "Expensive",
-        "Only 18 reviews"
+        "Only 19 reviews"
       ]
     }
   ],
@@ -449,15 +450,15 @@
       "model": "PCL310B",
       "image": "https://m.media-amazon.com/images/I/51AmR-fD24L._SL1226_.jpg",
       "price_checked": "2026-12-16",
-      "price": 146.99,
-      "rating": 3.8,
-      "reviews_count": 118,
+      "price": 138.00,
+      "rating": 3.9,
+      "reviews_count": 119,
       "flag": "Sold as 'ONEAND'; listing has no description and a 30-day warranty",
       "verdict": "A cordless pinner listed under a brand ('ONEAND') that doesn't match the brand Amazon shows (RYOBI), with no product description and only a 30-day warranty.",
       "reasons": [
         "The title says 'ONEAND' while the brand and model fields say RYOBI PCL310B, so it's unclear who is selling it or whether RYOBI stands behind it.",
         "The listing has no feature bullets at all, so pin range, depth control and lockout aren't stated.",
-        "Its warranty field says '30 day limited warranty'. It's rated 3.8 stars, tied for the lowest of the pinners we looked at."
+        "Its warranty field says '30 day limited warranty'. It's rated 3.9 stars, tied for the lowest of the pinners we looked at."
       ]
     }
   ],
