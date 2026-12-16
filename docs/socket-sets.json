@@ -6,9 +6,9 @@
  "slug": "socket-sets",
  "title": "The 10 Best Socket Sets",
  "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
- "intro": "We pulled the best-selling socket sets on Amazon, from $25 starter kits to 230-piece mechanics sets and dedicated impact sets, and scored each on one 100-point scale built from its star rating, review volume and the features that matter: both SAE and metric sizes, more than one drive size, impact-rated sockets, and a lifetime warranty. Hex bit socket sets and nut driver sets are different tools and aren't ranked here.",
- "data_captured": "2026-12-15",
- "audited": "2026-12-05",
+ "intro": "We pulled the best-selling socket sets on Amazon, from $25 starter kits to 262-piece mechanics sets and dedicated impact sets, and scored each on one 100-point scale built from its star rating, review volume and the features that matter: both SAE and metric sizes, more than one drive size, impact-rated sockets, and a lifetime warranty. Hex bit socket sets and nut driver sets are different tools and aren't ranked here.",
+ "data_captured": "2026-12-16",
+ "audited": "2026-12-16",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-16",
-  "lead": "Our top pick is the DEWALT DWMT75049 at $159.98, rated 4.8 stars from 8,086 Amazon reviews (prices checked Dec 16, 2026).",
+  "lead": "Our top pick is the DEWALT DWMT75049 at $159.98, rated 4.8 stars from 8,085 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "DEWALT DWMT75049",
     "price": 159.98,
     "rating": 4.8,
-    "reviews_count": 8086,
+    "reviews_count": 8085,
     "reason": "The set to buy once. Three drive sizes, SAE and metric, 6-point DirectTorque sockets, combination wrenches and hex keys in one hard case, backed by DEWALT's limited lifetime warranty and 8,000 reviews at 4.8 stars.",
     "amazon_url": "https://www.amazon.com/dp/B01BHJE0J4?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,19 +48,9 @@
     "name": "EPAuto ST-03A-1",
     "price": 29.97,
     "rating": 4.6,
-    "reviews_count": 13043,
+    "reviews_count": 13045,
     "reason": "The best cheap socket set. Chrome-vanadium sockets in SAE and metric, a 72-tooth reversible 3/8 in ratchet, and a plastic organizer case, made in Taiwan, for about $30.",
     "amazon_url": "https://www.amazon.com/dp/B01LZEMYOD?tag=toolboxtop10-20&linkCode=ll1"
-   },
-   {
-    "label": "Money No Object",
-    "asin": "B07TBH736Z",
-    "name": "TEKTON SKT15311",
-    "price": 186.66,
-    "rating": 4.8,
-    "reviews_count": 1687,
-    "reason": "The set to buy if you care about complete size runs. Every 3/8 in drive size from 1/4 to 1 in and 6 to 24 mm, in both shallow and deep, plus an 18 in breaker bar and TEKTON's no-receipt lifetime warranty.",
-    "amazon_url": "https://www.amazon.com/dp/B07TBH736Z?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -75,7 +65,7 @@
  "picks": {
   "best_overall": "B01BHJE0J4",
   "best_budget": "B01LZEMYOD",
-  "money_no_object": "B07TBH736Z"
+  "money_no_object": null
  },
  "products": [
   {
@@ -87,11 +77,11 @@
    "price": 159.98,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 8086,
+   "reviews_count": 8085,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Buying one set for life: three drive sizes, wrenches and a lifetime warranty.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "5K+/mo",
    "verdict": "The set to buy once. Three drive sizes, SAE and metric, 6-point DirectTorque sockets, combination wrenches and hex keys in one hard case, backed by DEWALT's limited lifetime warranty and 8,000 reviews at 4.8 stars.",
    "pros": [
     "Covers 1/4, 3/8 and 1/2 in drive in SAE and metric",
@@ -122,45 +112,43 @@
   },
   {
    "rank": 2,
-   "asin": "B01IFSX9M4",
-   "name": "DEWALT Impact Socket Set with Ratchet, Metric/SAE, 1/2 in Drive, 23-Piece (DWMT74739)",
-   "brand": "DEWALT",
-   "model": "DWMT74739",
-   "price": 65.99,
+   "asin": "B0CNKXHGZT",
+   "name": "CRAFTSMAN 262-Piece Mechanic Tool Set with 3-Drawer VERSASTACK Box, SAE and Metric, 90-Tooth (CMMT45309)",
+   "brand": "CRAFTSMAN",
+   "model": "CMMT45309",
+   "price": 129.0,
    "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 9383,
-   "score": 92,
+   "rating": 4.6,
+   "reviews_count": 1599,
+   "score": 93,
    "award": null,
-   "best_for": "Impact wrench owners who need 1/2 in sockets that won't crack.",
-   "bought_last_month": "5K+/mo",
-   "verdict": "A focused 1/2 in drive set for people who own an impact wrench. Heat-treated CR-440 impact sockets with laser-etched sizes, plus a ratchet for hand work, backed by a lifetime warranty.",
+   "best_for": "Someone setting up a first garage tool kit who wants storage included.",
+   "bought_last_month": "10K+/mo",
+   "verdict": "A 262-piece set that comes in a 3-drawer VERSASTACK box: 118 sockets, 3 ratchets, 24 wrenches, 44 hex keys and 66 bits, with a thinner-head 90-tooth ratchet.",
    "pros": [
-    "Impact-rated CR-440 steel, safe on an impact wrench",
-    "Includes a ratchet so it works by hand too",
-    "Laser-etched sizes are easy to read",
-    "Lifetime warranty"
+    "10K+ bought in the past month",
+    "3-drawer stackable box included",
+    "24 combination wrenches and spark plug sockets"
    ],
    "cons": [
-    "Only 23 pieces, big fasteners only",
-    "1/2 in drive is too large for small engine-bay work",
-    "Not a replacement for a general mechanics set"
+    "No 1/2 in drive",
+    "27.5 lb with the box"
    ],
    "specs": {
-    "drive": "1/2 in",
-    "pieces": "23",
+    "drive": "1/4, 3/8 in",
+    "pieces": "262",
     "standards": "SAE & Metric",
-    "finish": "Polished"
+    "finish": null
    },
    "features": {
     "sae_metric": true,
-    "multi_drive": false,
-    "impact_rated": true,
+    "multi_drive": true,
+    "impact_rated": false,
     "lifetime_warranty": true
    },
-   "image": "https://m.media-amazon.com/images/I/71j7st1PmDL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B01IFSX9M4?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/socket-sets.html#B01IFSX9M4"
+   "image": "https://m.media-amazon.com/images/I/81hooRVuSIL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CNKXHGZT?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/socket-sets.html#B0CNKXHGZT"
   },
   {
    "rank": 3,
@@ -171,7 +159,7 @@
    "price": 69.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 13382,
+   "reviews_count": 13383,
    "score": 90,
    "award": null,
    "best_for": "A big three-drive set for under $70.",
@@ -214,7 +202,7 @@
    "price": 29.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 13043,
+   "reviews_count": 13045,
    "score": 89,
    "award": "Best Budget",
    "best_for": "A cheap starter set with a smooth 72-tooth ratchet.",
@@ -256,11 +244,11 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5441,
+   "reviews_count": 5444,
    "score": 89,
    "award": null,
    "best_for": "Small fasteners around the house for under $25.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "The cheapest set here that's still worth owning. Mostly 1/4 in drive sockets from 5/32 in and 4 mm up, a quick-release 3/8 in ratchet, a spinner handle and an extension bar.",
    "pros": [
     "Under $25",
@@ -291,48 +279,6 @@
   },
   {
    "rank": 6,
-   "asin": "B07TBH736Z",
-   "name": "TEKTON 3/8 in Drive 6-Point Socket and Ratchet Set, 73-Piece, 1/4-1 in and 6-24 mm (SKT15311)",
-   "brand": "TEKTON",
-   "model": "SKT15311",
-   "price": 186.66,
-   "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 1687,
-   "score": 89,
-   "award": "Money No Object",
-   "best_for": "People who hate gaps in their size run, with a no-receipt lifetime warranty.",
-   "bought_last_month": "200+/mo",
-   "verdict": "The set to buy if you care about complete size runs. Every 3/8 in drive size from 1/4 to 1 in and 6 to 24 mm, in both shallow and deep, plus an 18 in breaker bar and TEKTON's no-receipt lifetime warranty.",
-   "pros": [
-    "No gaps: 1/4-1 in and 6-24 mm, shallow and deep",
-    "18 in breaker bar for stuck bolts",
-    "Warranty with no time limit and no receipt needed",
-    "6-point sockets throughout"
-   ],
-   "cons": [
-    "3/8 in drive only at this price",
-    "Only one ratchet",
-    "Costs more than the 192-piece DEWALT"
-   ],
-   "specs": {
-    "drive": "3/8 in",
-    "pieces": "73",
-    "standards": "SAE & Metric",
-    "finish": "Polished"
-   },
-   "features": {
-    "sae_metric": true,
-    "multi_drive": false,
-    "impact_rated": false,
-    "lifetime_warranty": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71CqL9iV3GL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B07TBH736Z?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/socket-sets.html#B07TBH736Z"
-  },
-  {
-   "rank": 7,
    "asin": "B07MXB85S3",
    "name": "NEIKO 02448A 1/2 in Drive Master Impact Socket Set, 65-Piece, SAE 3/8-1-1/4 in and Metric 10-24 mm",
    "brand": "NEIKO",
@@ -374,6 +320,46 @@
    "page_url": "https://toolboxtop10.com/socket-sets.html#B07MXB85S3"
   },
   {
+   "rank": 7,
+   "asin": "B0D8SDFVJY",
+   "name": "CRAFTSMAN Socket Set, 159 Piece Mechanics Tools, 1/4, 3/8 and 1/2 in Drive, 6 and 12 Point, 90-Tooth (CMMT12125)",
+   "brand": "CRAFTSMAN",
+   "model": "CMMT12125",
+   "price": 99.0,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 849,
+   "score": 88,
+   "award": null,
+   "best_for": "Home mechanics who want one set covering 1/4, 3/8 and 1/2 in drive.",
+   "bought_last_month": "500+/mo",
+   "verdict": "A 159-piece mechanics set in all three drive sizes, with 6- and 12-point sockets, 90-tooth ratchets, wrenches and bits in a blow-molded case.",
+   "pros": [
+    "4.8 stars on 849 reviews",
+    "All three drive sizes",
+    "Full lifetime warranty"
+   ],
+   "cons": [
+    "The listing doesn't list socket sizes",
+    "23.3 lb with the case"
+   ],
+   "specs": {
+    "drive": "1/4, 3/8, 1/2 in",
+    "pieces": "159",
+    "standards": null,
+    "finish": "Full polish chrome"
+   },
+   "features": {
+    "sae_metric": false,
+    "multi_drive": true,
+    "impact_rated": false,
+    "lifetime_warranty": true
+   },
+   "image": "https://m.media-amazon.com/images/I/81Uz8gvu8DL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D8SDFVJY?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/socket-sets.html#B0D8SDFVJY"
+  },
+  {
    "rank": 8,
    "asin": "B07RGBXTQ2",
    "name": "CASOMAN 3/8 in Drive Impact Socket Set, 49-Piece, SAE 5/16-3/4 in and Metric 8-22 mm, 6-Point Cr-V (CS041)",
@@ -382,7 +368,7 @@
    "price": 39.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5917,
+   "reviews_count": 5920,
    "score": 87,
    "award": null,
    "best_for": "Owners of a 3/8 in impact wrench who need deep and shallow sockets.",
@@ -424,7 +410,7 @@
    "price": 99.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 558,
+   "reviews_count": 559,
    "score": 87,
    "award": null,
    "best_for": "A big starter kit with sockets, wrenches, hex keys and bits in one drawer box.",
@@ -463,7 +449,7 @@
    "name": "DEWALT Mechanics Tools Kit and Socket Set, 1/4 & 3/8 in Drive, 108-Piece (DWMT73801)",
    "brand": "DEWALT",
    "model": "DWMT73801",
-   "price": 70.8,
+   "price": 72.97,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 7613,
@@ -551,6 +537,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-16",
+   "note": "Full audit. Replaced the DEWALT DWMT74739, which Amazon lists as currently unavailable, with the CRAFTSMAN CMMT12125 159-piece set ($99, 4.8 stars on 849 reviews), and the TEKTON SKT15311, which dropped out of Amazon's socket set results, with the CRAFTSMAN CMMT45309 262-piece set with a 3-drawer box ($129, 4.6 stars on 1,599 reviews). The other 8 picks and the tool to avoid stay."
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."

@@ -2,7 +2,7 @@
 
 Open drain pans and sealed oil drain containers for oil changes and coolant, ranked from live Amazon data.
 
-Data captured 2026-12-10 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/oil-drain-pans.html  
 Data (JSON): https://toolboxtop10.com/oil-drain-pans.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/oil-drain-pans.csv
 
 ## Quick answer
 
-Our top pick is the PAK 9100-0301 at $31.50, rated 4.8 stars from 73 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the MaxWorks 50965 at $27.99, rated 4.3 stars from 394 Amazon reviews (prices checked Dec 16, 2026).
 
-- Best Overall: [PAK 9100-0301](https://www.amazon.com/dp/B0GJTCYC2M?tag=toolboxtop10-20&linkCode=ll1), $31.50, 4.8 stars (73 reviews). A 16-quart American-made container with two drain holes for faster flow and a tethered cap for transport.
-- Best Budget: [Funnel King 32950](https://www.amazon.com/dp/B007RXBU52?tag=toolboxtop10-20&linkCode=ll1), $9.80, 4.4 stars (856 reviews). A small 4.5-inch-tall pan that slides under mowers, snowblowers and cars, made in the USA for about $10.
-- Money No Object: [Performance Tool W4072](https://www.amazon.com/dp/B0793HN57H?tag=toolboxtop10-20&linkCode=ll1), $49.00, 4.8 stars (140 reviews). A 7.5-gallon open tub for transmissions, radiators and other high-volume drains, with a wide opening, a molded pour spout and a flat basin for washing and sorting small parts.
+- Best Overall: [MaxWorks 50965](https://www.amazon.com/dp/B0D1QMFRMP?tag=toolboxtop10-20&linkCode=ll1), $27.99, 4.3 stars (394 reviews). A low 12 cm container that fits under ATVs, mowers and low cars, with sealed wing plugs for carrying oil away.
+- Best Budget: [Funnel King 32950](https://www.amazon.com/dp/B007RXBU52?tag=toolboxtop10-20&linkCode=ll1), $9.80, 4.4 stars (860 reviews). A small 4.5-inch-tall pan that slides under mowers, snowblowers and cars, made in the USA for about $10.
+- Money No Object: [Performance Tool W4072](https://www.amazon.com/dp/B0793HN57H?tag=toolboxtop10-20&linkCode=ll1), $49.00, 4.8 stars (141 reviews). A 7.5-gallon open tub for transmissions, radiators and other high-volume drains, with a wide opening, a molded pour spout and a flat basin for washing and sorting small parts.
 - Skip: Dorman 95-1371. A 15-quart drain pan listed under Dorman with another company's name in the model field and almost no product detail.
 
 A good drain pan catches every drop of an oil change and gets it to the recycling center without a spill. We ranked 10 best-sellers from NEIKO, Performance Tool, CHAPIN, Scepter and others on rating, review volume and features (a sealed container, 12 quarts or more, a low profile and a drain-plug screen).
@@ -23,49 +23,24 @@ A good drain pan catches every drop of an oil change and gets it to the recyclin
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [PAK 9100-0301](https://www.amazon.com/dp/B0GJTCYC2M?tag=toolboxtop10-20&linkCode=ll1) | $31.50 | 4.8 | 73 | 87 | Best Overall |
-| 2 | [MaxWorks 50965](https://www.amazon.com/dp/B0D1QMFRMP?tag=toolboxtop10-20&linkCode=ll1) | $27.99 | 4.3 | 361 | 85 |  |
-| 3 | [CHAPIN 78005](https://www.amazon.com/dp/B09N9R6BT1?tag=toolboxtop10-20&linkCode=ll1) | $35.07 | 4.2 | 2177 | 83 |  |
-| 4 | [Performance Tool W4071](https://www.amazon.com/dp/B075Z6H3XC?tag=toolboxtop10-20&linkCode=ll1) | $22.30 | 4.7 | 664 | 82 |  |
-| 5 | [Performance Tool W4078](https://www.amazon.com/dp/B0D7N4P3T1?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 3.9 | 243 | 81 |  |
-| 6 | [Performance Tool W4072](https://www.amazon.com/dp/B0793HN57H?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.8 | 140 | 81 | Money No Object |
-| 7 | [Funnel King 32950](https://www.amazon.com/dp/B007RXBU52?tag=toolboxtop10-20&linkCode=ll1) | $9.80 | 4.4 | 856 | 80 | Best Budget |
-| 8 | [Capri Tools CP21023](https://www.amazon.com/dp/B00JJ63QF2?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.8 | 2618 | 78 |  |
-| 9 | [Scepter AM07029](https://www.amazon.com/dp/B0D54RZCQ9?tag=toolboxtop10-20&linkCode=ll1) | $25.40 | 3.7 | 1314 | 78 |  |
-| 10 | [NEIKO 20762A](https://www.amazon.com/dp/B00JJ63MDS?tag=toolboxtop10-20&linkCode=ll1) | $23.92 | 4.7 | 4376 | 77 |  |
+| 1 | [MaxWorks 50965](https://www.amazon.com/dp/B0D1QMFRMP?tag=toolboxtop10-20&linkCode=ll1) | $27.99 | 4.3 | 394 | 85 | Best Overall |
+| 2 | [CHAPIN 78005](https://www.amazon.com/dp/B09N9R6BT1?tag=toolboxtop10-20&linkCode=ll1) | $35.07 | 4.2 | 2180 | 83 |  |
+| 3 | [Performance Tool W4071](https://www.amazon.com/dp/B075Z6H3XC?tag=toolboxtop10-20&linkCode=ll1) | $22.30 | 4.7 | 668 | 82 |  |
+| 4 | [Performance Tool W4078](https://www.amazon.com/dp/B0D7N4P3T1?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 3.9 | 249 | 81 |  |
+| 5 | [Performance Tool W4072](https://www.amazon.com/dp/B0793HN57H?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.8 | 141 | 81 | Money No Object |
+| 6 | [Funnel King 32950](https://www.amazon.com/dp/B007RXBU52?tag=toolboxtop10-20&linkCode=ll1) | $9.80 | 4.4 | 860 | 80 | Best Budget |
+| 7 | [Performance Tool W4076](https://www.amazon.com/dp/B0D7N12S29?tag=toolboxtop10-20&linkCode=ll1) | $14.99 | 4.2 | 567 | 79 |  |
+| 8 | [Capri Tools CP21023](https://www.amazon.com/dp/B00JJ63QF2?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.8 | 2617 | 78 |  |
+| 9 | [Scepter AM07029](https://www.amazon.com/dp/B0D54RZCQ9?tag=toolboxtop10-20&linkCode=ll1) | $25.40 | 3.7 | 1322 | 78 |  |
+| 10 | [NEIKO 20762A](https://www.amazon.com/dp/B00JJ63MDS?tag=toolboxtop10-20&linkCode=ll1) | $23.92 | 4.7 | 4385 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
-### 1. PAK 9100-0301 (Best Overall)
-
-PAK Premium 16 Quart Oil Drain Pan, Made in USA (9100-0301)
-
-Price $31.50, 4.8 stars from 73 Amazon reviews, score 87. 1K+/mo.
-
-A 16-quart American-made container with two drain holes for faster flow and a tethered cap for transport.
-
-Best for: Trucks and multiple changes between recycling trips.
-
-Pros:
-
-- 16 qt
-- Made in USA
-- Tethered cap
-
-Cons:
-
-- Only 73 reviews
-
-Specs: capacity: 16 qt; type: Closed container; extras: Two drain holes, tethered cap, angled neck
-
-Buy on Amazon: https://www.amazon.com/dp/B0GJTCYC2M?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/oil-drain-pans.html#B0GJTCYC2M
-
-### 2. MaxWorks 50965
+### 1. MaxWorks 50965 (Best Overall)
 
 MaxWorks 50965 Low Profile 8.5 Quart Oil Drain Container
 
-Price $27.99, 4.3 stars from 361 Amazon reviews, score 85. 400+/mo.
+Price $27.99, 4.3 stars from 394 Amazon reviews, score 85. 300+/mo.
 
 A low 12 cm container that fits under ATVs, mowers and low cars, with sealed wing plugs for carrying oil away.
 
@@ -85,11 +60,11 @@ Specs: capacity: 8.5 qt (8 L); type: Closed container; size: 58 x 33 x 12 cm; ex
 Buy on Amazon: https://www.amazon.com/dp/B0D1QMFRMP?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/oil-drain-pans.html#B0D1QMFRMP
 
-### 3. CHAPIN 78005
+### 2. CHAPIN 78005
 
 CHAPIN 78005 12-Quart Low-Profile Oil Drain Pan
 
-Price $35.07, 4.2 stars from 2177 Amazon reviews, score 83. 500+/mo.
+Price $35.07, 4.2 stars from 2180 Amazon reviews, score 83. 500+/mo.
 
 A 12-quart pan under 5 inches tall, so it holds a full oil change and still slides under ATVs and lawn tractors.
 
@@ -98,7 +73,7 @@ Best for: Low vehicles that need a big capacity.
 Pros:
 
 - 12 qt, under 5 in tall
-- 2,177 reviews
+- 2,180 reviews
 
 Cons:
 
@@ -110,11 +85,11 @@ Specs: capacity: 12 qt; type: Low-profile pan; size: Under 5 in tall; extras: La
 Buy on Amazon: https://www.amazon.com/dp/B09N9R6BT1?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/oil-drain-pans.html#B09N9R6BT1
 
-### 4. Performance Tool W4071
+### 3. Performance Tool W4071
 
 Performance Tool W4071 4.5 Gallon Oil Drain Pan
 
-Price $22.30, 4.7 stars from 664 Amazon reviews, score 82. 700+/mo.
+Price $22.30, 4.7 stars from 668 Amazon reviews, score 82. 700+/mo.
 
 A big 4.5-gallon open pan with a wide opening and an internal lip that keeps fluid in while you carry it, rated 4.7 stars.
 
@@ -135,11 +110,11 @@ Specs: capacity: 4.5 gal; type: Open pan; extras: Wide opening, internal anti-sp
 Buy on Amazon: https://www.amazon.com/dp/B075Z6H3XC?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/oil-drain-pans.html#B075Z6H3XC
 
-### 5. Performance Tool W4078
+### 4. Performance Tool W4078
 
 Performance Tool W4078 24-Quart Oil Drain Container
 
-Price $49.99, 3.9 stars from 243 Amazon reviews, score 81. 1K+/mo.
+Price $49.99, 3.9 stars from 249 Amazon reviews, score 81. 900+/mo.
 
 A 24-quart container that catches oil and then seals with gasketed caps, so you can store several changes and haul them to recycling.
 
@@ -160,11 +135,11 @@ Specs: capacity: 24 qt; type: Closed container; extras: Deep drain well, tethere
 Buy on Amazon: https://www.amazon.com/dp/B0D7N4P3T1?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/oil-drain-pans.html#B0D7N4P3T1
 
-### 6. Performance Tool W4072 (Money No Object)
+### 5. Performance Tool W4072 (Money No Object)
 
 Performance Tool W4072 7.5 Gallon Polyethylene Oil Drain Tub
 
-Price $49.00, 4.8 stars from 140 Amazon reviews, score 81. 200+/mo.
+Price $49.00, 4.8 stars from 141 Amazon reviews, score 81. 200+/mo.
 
 A 7.5-gallon open tub for transmissions, radiators and other high-volume drains, with a wide opening, a molded pour spout and a flat basin for washing and sorting small parts.
 
@@ -180,18 +155,18 @@ Cons:
 
 - Open, no cap
 - 32.5 in long, needs storage space
-- 140 reviews
+- 141 reviews
 
 Specs: capacity: 7.5 gal (30 qt); type: Open tub; size: 32.5 x 21.5 x 7.5 in; extras: Built-in parts basin, molded spout
 
 Buy on Amazon: https://www.amazon.com/dp/B0793HN57H?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/oil-drain-pans.html#B0793HN57H
 
-### 7. Funnel King 32950 (Best Budget)
+### 6. Funnel King 32950 (Best Budget)
 
 Funnel King 32950 Oil Drain Pan, 6.5 Quart, Made in USA
 
-Price $9.80, 4.4 stars from 856 Amazon reviews, score 80. 1K+/mo.
+Price $9.80, 4.4 stars from 860 Amazon reviews, score 80. 1K+/mo.
 
 A small 4.5-inch-tall pan that slides under mowers, snowblowers and cars, made in the USA for about $10.
 
@@ -212,19 +187,45 @@ Specs: capacity: 6.5 qt; type: Open pan; size: 13.5 x 4.5 in tall; extras: Polyp
 Buy on Amazon: https://www.amazon.com/dp/B007RXBU52?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/oil-drain-pans.html#B007RXBU52
 
+### 7. Performance Tool W4076
+
+Performance Tool W4076 10-Quart Black Automotive Oil Drain Container
+
+Price $14.99, 4.2 stars from 567 Amazon reviews, score 79. 2K+/mo.
+
+A 10-quart closed container that catches the oil and then caps shut with gasketed, tethered caps for the drive to the recycling center.
+
+Best for: Car owners who want one container to drain into and carry to recycling.
+
+Pros:
+
+- $14.99
+- Gasketed caps tethered to the body
+- 2K+ bought in the past month
+
+Cons:
+
+- 10 qt, smaller than the 24 qt W4078
+- 4.2 stars
+
+Specs: capacity: 10 qt; type: Closed container; size: 16.5 x 13.8 x 5.5 in; extras: Deep drain well with angled sides, tethered caps with rubber gaskets, carry handle
+
+Buy on Amazon: https://www.amazon.com/dp/B0D7N12S29?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/oil-drain-pans.html#B0D7N12S29
+
 ### 8. Capri Tools CP21023
 
 Capri Tools CP21023 Portable Oil Drain Pan, Anti-Freeze, Green
 
-Price $34.99, 4.8 stars from 2618 Amazon reviews, score 78. 300+/mo.
+Price $34.99, 4.8 stars from 2617 Amazon reviews, score 78. 300+/mo.
 
-A green open pan for coolant with an anti-splash lip, rated 4.8 stars on 2,618 reviews.
+A green open pan for coolant with an anti-splash lip, rated 4.8 stars on 2,617 reviews.
 
 Best for: Keeping coolant separate from oil.
 
 Pros:
 
-- 4.8 stars; 2,618 reviews
+- 4.8 stars; 2,617 reviews
 - Anti-splash lip
 
 Cons:
@@ -240,7 +241,7 @@ Review: https://toolboxtop10.com/oil-drain-pans.html#B00JJ63QF2
 
 Scepter 7.3 Qt Oil Drain Pan with Lid, Filter Drain Screen and Pour Spout (AM07029)
 
-Price $25.40, 3.7 stars from 1314 Amazon reviews, score 78. 900+/mo.
+Price $25.40, 3.7 stars from 1322 Amazon reviews, score 78. 800+/mo.
 
 A 7.3-quart pan with a screw-on lid, a removable screen that catches the drain plug and holds a filter while it drains, and a gasketed spout cap tethered to the pan.
 
@@ -266,7 +267,7 @@ Review: https://toolboxtop10.com/oil-drain-pans.html#B0D54RZCQ9
 
 NEIKO 20762A Oil Drain Pan, 2 Gallon, Anti-Splash
 
-Price $23.92, 4.7 stars from 4376 Amazon reviews, score 77. 6K+/mo.
+Price $23.92, 4.7 stars from 4385 Amazon reviews, score 77. 6K+/mo.
 
 The best-selling and most-reviewed drain pan here: a 2-gallon open pan with a curled anti-splash lip, handles on both sides and a spout, rated 4.7 stars.
 
@@ -274,7 +275,7 @@ Best for: Most car oil changes.
 
 Pros:
 
-- 4,376 reviews; 4.7 stars
+- 4,385 reviews; 4.7 stars
 - 4,000+ sold last month
 - Anti-splash lip
 
@@ -299,7 +300,7 @@ A 15-quart drain pan listed under Dorman with another company's name in the mode
 
 - The model field reads 'JEGS', a separate parts retailer, while the title and brand say Dorman.
 - The listing gives no dimensions, material or spout details; one of its four bullets only says other sizes are available.
-- It's rated 3.8 stars on 1,672 reviews. The Performance Tool W4071 holds more, costs less and is rated 4.7.
+- It's rated 3.8 stars on 1,673 reviews. The Performance Tool W4071 holds more, costs less and is rated 4.7.
 
 Amazon listing: https://www.amazon.com/dp/B0024G1T9O?tag=toolboxtop10-20&linkCode=ll1
 
@@ -327,7 +328,9 @@ Most auto parts stores and many recycling centers take used oil and filters for 
 
 ## What changed
 
+- 2026-12-16: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-16: Prices re-checked on 10 of 11 listings. Biggest price moves: the Performance Tool W4078 rose from $40.81 to $49.99.
+- 2026-12-16: Full audit. Replaced the PAK 9100-0301 16-quart pan, which Amazon lists as currently unavailable, with the Performance Tool W4076 10-quart container ($14.99, 4.2 stars on 567 reviews). The other 9 picks and the tool to avoid stay.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the Performance Tool W4078 dropped from $49.99 to $40.81.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-11-30: Prices, ratings and review counts re-checked on every listing. No price changes.

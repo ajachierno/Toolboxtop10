@@ -7,8 +7,8 @@
  "title": "The 10 Best Drywall Screw Guns",
  "subtitle": "Cordless and corded drywall screw guns for hanging sheetrock, ranked from live Amazon data.",
  "intro": "A drywall screw gun sets every screw at the same depth so you don't tear the paper or leave screws proud. We ranked 10 best-sellers from DEWALT, Milwaukee, RYOBI and a budget brand on rating, review volume and features (a brushless motor, cordless power, push or auto start and a battery in the box).",
- "data_captured": "2026-12-15",
- "audited": "2026-10-10",
+ "data_captured": "2026-12-16",
+ "audited": "2026-12-16",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -46,11 +46,21 @@
     "label": "Best Budget",
     "asin": "B07MHML6K9",
     "name": "RYOBI P225",
-    "price": 95.0,
+    "price": 89.97,
     "rating": 4.4,
     "reviews_count": 366,
     "reason": "A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.",
     "amazon_url": "https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0858KY2RN",
+    "name": "DEWALT DCF620CM2",
+    "price": 444.0,
+    "rating": 4.5,
+    "reviews_count": 242,
+    "reason": "A complete cordless kit for hanging a lot of board: the screw gun, a collated attachment that feeds strips of drywall screws, two 4.0Ah batteries, a charger and a bag.",
+    "amazon_url": "https://www.amazon.com/dp/B0858KY2RN?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -65,7 +75,7 @@
  "picks": {
   "best_overall": "B0BZ3VDDBL",
   "best_budget": "B07MHML6K9",
-  "money_no_object": null
+  "money_no_object": "B0858KY2RN"
  },
  "products": [
   {
@@ -152,7 +162,7 @@
    "name": "DEWALT 20V MAX XR Brushless Drywall Screwgun, Tool Only (DCF630B)",
    "brand": "DEWALT",
    "model": "DCF630B",
-   "price": 122.0,
+   "price": 123.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2267,
@@ -231,7 +241,7 @@
    "name": "RYOBI ONE+ 18V Cordless Brushless Drywall Screw Gun, Tool Only (P225)",
    "brand": "RYOBI",
    "model": "P225",
-   "price": 95.0,
+   "price": 89.97,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 366,
@@ -267,6 +277,47 @@
   },
   {
    "rank": 6,
+   "asin": "B0858KY2RN",
+   "name": "DEWALT 20V MAX Drywall Screw Gun Kit with Collated Drywall Attachment, 2 Batteries and Charger (DCF620CM2)",
+   "brand": "DEWALT",
+   "model": "DCF620CM2",
+   "price": 444.0,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 242,
+   "score": 84,
+   "award": "Money No Object",
+   "best_for": "Drywall crews who want collated screws and spare batteries in one box.",
+   "bought_last_month": null,
+   "verdict": "A complete cordless kit for hanging a lot of board: the screw gun, a collated attachment that feeds strips of drywall screws, two 4.0Ah batteries, a charger and a bag.",
+   "pros": [
+    "Collated attachment included, with tool-free length and depth adjustment",
+    "Two 4.0Ah batteries and a charger",
+    "4.5 stars on 242 reviews"
+   ],
+   "cons": [
+    "$444, the most expensive pick here",
+    "Sold by a third-party store when we checked",
+    "The listing doesn't say whether the motor is brushless"
+   ],
+   "specs": {
+    "power": "DEWALT 20V MAX, two 4.0Ah batteries and charger included",
+    "speed": "3,500 RPM (listed)",
+    "weight": "8.8 lb (listed, kit)",
+    "extras": "Collated drywall attachment, lock-on trigger, 360-degree attachment rotation, kit bag"
+   },
+   "features": {
+    "brushless": false,
+    "cordless": true,
+    "auto_start": false,
+    "battery_included": true
+   },
+   "image": "https://m.media-amazon.com/images/I/618YD5VQMSL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0858KY2RN?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/drywall-screw-guns.html#B0858KY2RN"
+  },
+  {
+   "rank": 7,
    "asin": "B0000224J5",
    "name": "DEWALT VSR Versa-Clutch Screw Gun, 6.5-Amp (DW268)",
    "brand": "DEWALT",
@@ -304,46 +355,6 @@
    "image": "https://m.media-amazon.com/images/I/71zDxzM7fzL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0000224J5?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/drywall-screw-guns.html#B0000224J5"
-  },
-  {
-   "rank": 7,
-   "asin": "B00004W5PY",
-   "name": "DEWALT Drywall Screw Gun, 6.0-Amp (DW255)",
-   "brand": "DEWALT",
-   "model": "DW255",
-   "price": 101.02,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 646,
-   "score": 74,
-   "award": null,
-   "best_for": "Drywall hangers who want a cheap, proven corded gun.",
-   "bought_last_month": "200+/mo",
-   "verdict": "DEWALT's classic corded drywall gun: 5,300 RPM for fast production hanging and a set-and-forget nosepiece for consistent screw depth.",
-   "pros": [
-    "Lowest price of the brand-name corded guns",
-    "5,300 RPM",
-    "Set-and-forget depth"
-   ],
-   "cons": [
-    "Corded",
-    "4.3 stars"
-   ],
-   "specs": {
-    "power": "Corded, 6.0 A",
-    "speed": "5,300 RPM",
-    "weight": "4.2 lb",
-    "extras": "Depth-sensitive nosepiece, two-finger trigger"
-   },
-   "features": {
-    "brushless": false,
-    "cordless": false,
-    "auto_start": false,
-    "battery_included": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51yfxaxvMqL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B00004W5PY?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/drywall-screw-guns.html#B00004W5PY"
   },
   {
    "rank": 8,
@@ -510,6 +521,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-16",
+   "note": "Full audit. Replaced the DEWALT DW255, which Amazon lists as currently unavailable, with the DEWALT DCF620CM2 kit ($444, 4.5 stars on 242 reviews), which adds a collated screw attachment and two batteries. The other 9 picks and the tool to avoid stay."
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."

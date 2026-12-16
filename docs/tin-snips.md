@@ -2,7 +2,7 @@
 
 Aviation tin snips and snip sets for sheet metal, flashing and ductwork, ranked from live Amazon data.
 
-Data captured 2026-12-11 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/tin-snips.html  
 Data (JSON): https://toolboxtop10.com/tin-snips.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/tin-snips.csv
 
 ## Quick answer
 
-Our top pick is the Amazon Basics AMAS01 at $20.99, rated 4.6 stars from 3,646 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Amazon Basics AMAS01 at $20.99, rated 4.6 stars from 3,654 Amazon reviews (prices checked Dec 16, 2026).
 
-- Best Overall: [Amazon Basics AMAS01](https://www.amazon.com/dp/B07RWV2N8C?tag=toolboxtop10-20&linkCode=ll1), $20.99, 4.6 stars (3,646 reviews). A complete left, right and straight set rated for 18-gauge cold-rolled steel, for about the price of one name-brand snip.
-- Best Budget: [Crescent Wiss M3R](https://www.amazon.com/dp/B00002N5KQ?tag=toolboxtop10-20&linkCode=ll1), $12.97, 4.7 stars (8,255 reviews). The most-reviewed snip here and the classic yellow-handled straight cutter, with serrated molybdenum blades rated for 18-gauge cold-rolled steel and a latch you work with one hand.
-- Money No Object: [MIDWEST MWT-6510CO-NP](https://www.amazon.com/dp/B07YVRTM7L?tag=toolboxtop10-20&linkCode=ll1), $67.99, 4.6 stars (1,036 reviews). A pro offset set with hot drop-forged blades that cut 18-gauge steel all the way to the tip, so each stroke goes further. Offset handles keep your hand above the sheet.
+- Best Overall: [Amazon Basics AMAS01](https://www.amazon.com/dp/B07RWV2N8C?tag=toolboxtop10-20&linkCode=ll1), $20.99, 4.6 stars (3,654 reviews). A complete left, right and straight set rated for 18-gauge cold-rolled steel, for about the price of one name-brand snip.
+- Best Budget: [Crescent Wiss M3R](https://www.amazon.com/dp/B00002N5KQ?tag=toolboxtop10-20&linkCode=ll1), $12.97, 4.7 stars (8,257 reviews). The most-reviewed snip here and the classic yellow-handled straight cutter, with serrated molybdenum blades rated for 18-gauge cold-rolled steel and a latch you work with one hand.
+- Money No Object: [MIDWEST MWT-6510CO-NP](https://www.amazon.com/dp/B07YVRTM7L?tag=toolboxtop10-20&linkCode=ll1), $67.99, 4.6 stars (1,038 reviews). A pro offset set with hot drop-forged blades that cut 18-gauge steel all the way to the tip, so each stroke goes further. Offset handles keep your hand above the sheet.
 - Skip: XUDYVCO Aviation Tin Snips-00. It's sold as aviation snips, but the listing says it's not suitable for sheet thicker than 0.5 mm (26 gauge). Most aviation snips here cut 18 gauge.
 
 Aviation tin snips use compound leverage to cut sheet metal by hand. We ranked 10 best-sellers from Crescent Wiss, Midwest, STANLEY, CRAFTSMAN, HURRICANE and Amazon Basics on rating, review volume and features (a full left/right/straight set, an 18-gauge rating, a one-hand latch and a lifetime warranty). Start with a yellow straight-cut snip, then add red and green for curves.
@@ -23,16 +23,16 @@ Aviation tin snips use compound leverage to cut sheet metal by hand. We ranked 1
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Amazon Basics AMAS01](https://www.amazon.com/dp/B07RWV2N8C?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.6 | 3646 | 92 | Best Overall |
-| 2 | [CRAFTSMAN CMHT73756](https://www.amazon.com/dp/B07R69YBJB?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.7 | 2798 | 91 |  |
-| 3 | [Crescent Wiss M123R](https://www.amazon.com/dp/B01N0QGAN0?tag=toolboxtop10-20&linkCode=ll1) | $41.99 | 4.7 | 390 | 89 |  |
-| 4 | [MIDWEST MWT-6510CO-NP](https://www.amazon.com/dp/B07YVRTM7L?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.6 | 1036 | 88 | Money No Object |
-| 5 | [Crescent Wiss M3R](https://www.amazon.com/dp/B00002N5KQ?tag=toolboxtop10-20&linkCode=ll1) | $12.97 | 4.7 | 8255 | 87 | Best Budget |
-| 6 | [STANLEY 14-563](https://www.amazon.com/dp/B00009OYFY?tag=toolboxtop10-20&linkCode=ll1) | $11.19 | 4.7 | 1556 | 87 |  |
-| 7 | [Amazon Basics AMAS04](https://www.amazon.com/dp/B07RWV14KP?tag=toolboxtop10-20&linkCode=ll1) | $9.46 | 4.6 | 5170 | 86 |  |
-| 8 | [HURRICANE 02-003](https://www.amazon.com/dp/B07CTJLRT2?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.4 | 2174 | 85 |  |
-| 9 | [Midwest Snips MWT-6510C](https://www.amazon.com/dp/B01J9IC5D8?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.8 | 824 | 84 |  |
-| 10 | [HURRICANE 02-024](https://www.amazon.com/dp/B07GDDF5JB?tag=toolboxtop10-20&linkCode=ll1) | $11.25 | 4.6 | 4759 | 76 |  |
+| 1 | [Amazon Basics AMAS01](https://www.amazon.com/dp/B07RWV2N8C?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.6 | 3654 | 92 | Best Overall |
+| 2 | [CRAFTSMAN CMHT73756](https://www.amazon.com/dp/B07R69YBJB?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.7 | 2796 | 91 |  |
+| 3 | [Crescent Wiss M123R](https://www.amazon.com/dp/B01N0QGAN0?tag=toolboxtop10-20&linkCode=ll1) | $41.99 | 4.7 | 394 | 89 |  |
+| 4 | [MIDWEST MWT-6510CO-NP](https://www.amazon.com/dp/B07YVRTM7L?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.6 | 1038 | 88 | Money No Object |
+| 5 | [Crescent Wiss M3R](https://www.amazon.com/dp/B00002N5KQ?tag=toolboxtop10-20&linkCode=ll1) | $12.97 | 4.7 | 8257 | 87 | Best Budget |
+| 6 | [STANLEY 14-563](https://www.amazon.com/dp/B00009OYFY?tag=toolboxtop10-20&linkCode=ll1) | $11.19 | 4.7 | 1560 | 87 |  |
+| 7 | [Amazon Basics AMAS04](https://www.amazon.com/dp/B07RWV14KP?tag=toolboxtop10-20&linkCode=ll1) | $9.46 | 4.6 | 5192 | 86 |  |
+| 8 | [HURRICANE 02-003](https://www.amazon.com/dp/B07CTJLRT2?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.4 | 2178 | 85 |  |
+| 9 | [Midwest Snips MWT-6510C](https://www.amazon.com/dp/B01J9IC5D8?tag=toolboxtop10-20&linkCode=ll1) | $62.57 | 4.8 | 827 | 84 |  |
+| 10 | [HURRICANE 02-024](https://www.amazon.com/dp/B07GDDF5JB?tag=toolboxtop10-20&linkCode=ll1) | $11.25 | 4.6 | 4770 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Amazon Basics 3-Piece Aviation Snip Set, Left, Right and Straight Cut
 
-Price $20.99, 4.6 stars from 3646 Amazon reviews, score 92. 600+/mo.
+Price $20.99, 4.6 stars from 3654 Amazon reviews, score 92. 600+/mo.
 
 A complete left, right and straight set rated for 18-gauge cold-rolled steel, for about the price of one name-brand snip.
 
@@ -50,7 +50,7 @@ Pros:
 
 - Full 3-snip set
 - 18-gauge capacity
-- 3,646 reviews
+- 3,654 reviews
 
 Cons:
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/tin-snips.html#B07RWV2N8C
 
 CRAFTSMAN Aviation Snips, Straight Cut (CMHT73756)
 
-Price $16.99, 4.7 stars from 2798 Amazon reviews, score 91. 50+/mo.
+Price $16.99, 4.7 stars from 2796 Amazon reviews, score 91. 50+/mo.
 
 A CRAFTSMAN straight snip with induction-hardened edges, 1/4-inch markings on the blade for measured cuts, a spring-assisted latch and a full lifetime warranty.
 
@@ -75,7 +75,7 @@ Pros:
 
 - Full lifetime warranty
 - Blade markings
-- 2,798 reviews
+- 2,796 reviews
 
 Cons:
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/tin-snips.html#B07R69YBJB
 
 Crescent Wiss 3 Piece MetalMaster Compound Action Aviation Snip Set (M123R)
 
-Price $41.99, 4.7 stars from 390 Amazon reviews, score 89. 200+/mo.
+Price $41.99, 4.7 stars from 394 Amazon reviews, score 89. 200+/mo.
 
 The Wiss M1R, M2R and M3R together: left, right and straight snips rated for 18-gauge steel, with blades designed to stop tearing at the end of a cut.
 
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/tin-snips.html#B01N0QGAN0
 
 MIDWEST Blackout Aviation Snip Set, Left and Right Offset
 
-Price $67.99, 4.6 stars from 1036 Amazon reviews, score 88. 1K+/mo.
+Price $67.99, 4.6 stars from 1038 Amazon reviews, score 88. 1K+/mo.
 
 A pro offset set with hot drop-forged blades that cut 18-gauge steel all the way to the tip, so each stroke goes further. Offset handles keep your hand above the sheet.
 
@@ -141,7 +141,7 @@ Review: https://toolboxtop10.com/tin-snips.html#B07YVRTM7L
 
 Crescent Wiss M3R 9-3/4" Straight Cut Aviation Snips
 
-Price $12.97, 4.7 stars from 8255 Amazon reviews, score 87. 500+/mo.
+Price $12.97, 4.7 stars from 8257 Amazon reviews, score 87. 600+/mo.
 
 The most-reviewed snip here and the classic yellow-handled straight cutter, with serrated molybdenum blades rated for 18-gauge cold-rolled steel and a latch you work with one hand.
 
@@ -149,7 +149,7 @@ Best for: Anyone who needs one good pair of snips for ductwork, flashing and tri
 
 Pros:
 
-- 8,255 reviews; 4.7 stars
+- 8,257 reviews; 4.7 stars
 - 18-gauge capacity
 - One-hand latch
 
@@ -166,7 +166,7 @@ Review: https://toolboxtop10.com/tin-snips.html#B00002N5KQ
 
 STANLEY Straight Cut Aviation Snips, 10 in (14-563)
 
-Price $11.19, 4.7 stars from 1556 Amazon reviews, score 87. 1K+/mo.
+Price $11.19, 4.7 stars from 1560 Amazon reviews, score 87. 2K+/mo.
 
 A cheap name-brand straight snip rated for 18-gauge cold-rolled steel with serrated jaws and a quick release.
 
@@ -191,7 +191,7 @@ Review: https://toolboxtop10.com/tin-snips.html#B00009OYFY
 
 Amazon Basics Straight Cut Aviation Tin Snips with Safety Latch
 
-Price $9.46, 4.6 stars from 5170 Amazon reviews, score 86. 1K+/mo.
+Price $9.46, 4.6 stars from 5192 Amazon reviews, score 86. 1K+/mo.
 
 The cheapest snip here rated for 18-gauge steel, with chrome vanadium blades and a one-handed auto release.
 
@@ -201,7 +201,7 @@ Pros:
 
 - Lowest price here
 - 18-gauge capacity
-- 5,170 reviews
+- 5,192 reviews
 
 Cons:
 
@@ -216,7 +216,7 @@ Review: https://toolboxtop10.com/tin-snips.html#B07RWV14KP
 
 HURRICANE 3 pc Aviation Tin Snips Set, 10 Inch, Straight, Left and Right
 
-Price $20.99, 4.4 stars from 2174 Amazon reviews, score 85. 1K+/mo.
+Price $20.99, 4.4 stars from 2178 Amazon reviews, score 85. 1K+/mo.
 
 HURRICANE's three-snip set with color-coded handles, each rated for 20-gauge cold-rolled steel.
 
@@ -226,7 +226,7 @@ Pros:
 
 - Full set
 - Color-coded handles
-- 2,174 reviews
+- 2,178 reviews
 
 Cons:
 
@@ -242,7 +242,7 @@ Review: https://toolboxtop10.com/tin-snips.html#B07CTJLRT2
 
 Midwest Snips MWT-6510C Forged Blade Offset Aviation Snips Set (2 Pack)
 
-Price $69.99, 4.8 stars from 824 Amazon reviews, score 84. 50+/mo.
+Price $62.57, 4.8 stars from 827 Amazon reviews, score 84. 100+/mo.
 
 Midwest's forged offset pair, rated 4.8 stars and a favorite of sheet-metal workers, with blades that cut right to the tip.
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/tin-snips.html#B01J9IC5D8
 
 HURRICANE 10 inch Aviation Tin Snips, Straight Cut, Cr-V Blades
 
-Price $11.25, 4.6 stars from 4759 Amazon reviews, score 76. 5K+/mo.
+Price $11.25, 4.6 stars from 4770 Amazon reviews, score 76. 5K+/mo.
 
 The best seller here: a cheap 10-inch straight-cut snip for thin, soft sheet like aluminum, flashing and 20-gauge steel.
 
@@ -330,6 +330,8 @@ Wear cut-resistant gloves. Sheet metal edges are razor sharp, and the waste stri
 
 ## What changed
 
+- 2026-12-16: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Midwest Snips MWT-6510C dropped from $69.99 to $62.57.
+- 2026-12-16: Full audit. All 10 picks and the tool to avoid kept: every one is still in stock and in Amazon's tin snips results. Prices and ratings re-checked.
 - 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the Midwest Snips MWT-6510C rose from $62.57 to $69.99.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Midwest Snips MWT-6510C dropped from $69.99 to $62.57.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the Midwest Snips MWT-6510C rose from $62.57 to $75.92.
