@@ -14,7 +14,7 @@
  "openapi": "https://toolboxtop10.com/openapi.json",
  "page_markdown": "Every ranking page also has a markdown twin with .md in place of .html.",
  "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.",
- "page_count": 179,
+ "page_count": 180,
  "pages": [
   {
    "slug": "pin-nailers",
@@ -3596,6 +3596,28 @@
     "price": 267.99,
     "amazon_url": "https://www.amazon.com/dp/B07MSW2W1G?tag=toolboxtop10-20&linkCode=ll1"
    }
+  },
+  {
+   "slug": "pocket-hole-jigs",
+   "title": "The 10 Best Pocket Hole Jigs",
+   "url": "https://toolboxtop10.com/pocket-hole-jigs.html",
+   "json": "https://toolboxtop10.com/pocket-hole-jigs.json",
+   "data_captured": "2026-12-16",
+   "audited": "2026-12-16",
+   "products": 10,
+   "best_overall": {
+    "asin": "B08BQC8TGZ",
+    "name": "Kreg KPHJ720PRO",
+    "price": 129.0,
+    "amazon_url": "https://www.amazon.com/dp/B08BQC8TGZ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   "best_budget": {
+    "asin": "B09HK73PMZ",
+    "name": "TBVHOMM PT-XKGDQM",
+    "price": 26.99,
+    "amazon_url": "https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   "money_no_object": null
   },
   {
    "slug": "portable-tool-boxes",

@@ -1,0 +1,473 @@
+{
+  "slug": "pocket-hole-jigs",
+  "title": "The 10 Best Pocket Hole Jigs",
+  "subtitle": "Pocket hole jigs and kits for cabinets, face frames and furniture, ranked from live Amazon data.",
+  "intro": "A pocket hole jig guides a stepped bit into the board at about 15 degrees, so a screw can pull two pieces tight with no dowels or biscuits. We ranked 10 best-sellers from Kreg, Trend, VEVOR, Milescraft, Massca and a budget brand on rating, review volume and features (a clamp in the box, thickness settings, screws included and a dust port).",
+  "data_captured": "2026-12-16",
+  "audited": "2026-12-16",
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "note": "Page published with 10 ranked picks and 1 tool to avoid."
+    }
+  ],
+  "budget_cap": 35,
+  "weights": {
+    "rating": 0.45,
+    "reviews": 0.35,
+    "features": 0.2
+  },
+  "feature_weights": {
+    "clamp_included": 0.3,
+    "thickness_settings": 0.3,
+    "screws_included": 0.2,
+    "dust_port": 0.2
+  },
+  "reviews_ceiling": 8000,
+  "spec_fields": [
+    {
+      "key": "thickness",
+      "label": "Stock thickness"
+    },
+    {
+      "key": "guides",
+      "label": "Drill guides"
+    },
+    {
+      "key": "clamp",
+      "label": "Clamp"
+    },
+    {
+      "key": "body",
+      "label": "Body"
+    },
+    {
+      "key": "extras",
+      "label": "In the box"
+    }
+  ],
+  "table_columns": [
+    {
+      "key": "thickness",
+      "label": "Thickness"
+    },
+    {
+      "key": "clamp_included",
+      "label": "Clamp",
+      "type": "bool"
+    },
+    {
+      "key": "thickness_settings",
+      "label": "Thickness settings",
+      "type": "bool"
+    },
+    {
+      "key": "screws_included",
+      "label": "Screws",
+      "type": "bool"
+    }
+  ],
+  "products": [
+    {
+      "asin": "B001DYFISG",
+      "name": "Kreg Pocket Hole Jig K4, 3-Hole Drill Guide for 1/2 to 1-1/2 in Stock",
+      "brand": "Kreg",
+      "model": "K4",
+      "image": "https://m.media-amazon.com/images/I/61adJ2M7Q8L._AC_SL1500_.jpg",
+      "price": 69.98,
+      "rating": 4.8,
+      "reviews_count": 7510,
+      "bought": "6K+/mo",
+      "specs": {
+        "thickness": "1/2 to 1-1/2 in",
+        "guides": "3",
+        "clamp": "Clamping recess; clamp not listed",
+        "body": "Metal and plastic",
+        "extras": "Drill guide lifts out for portable use"
+      },
+      "features": {
+        "clamp_included": false,
+        "thickness_settings": true,
+        "screws_included": false,
+        "dust_port": false
+      },
+      "verdict": "Kreg's best-selling benchtop jig: a 3-hole drill guide for stock from 1/2 to 1-1/2 in thick that also lifts out of the base for work you can't bring to the bench.",
+      "best_for": "Building cabinets, face frames and furniture at a workbench.",
+      "skip_if": "You only need a few pocket holes a year; the $34 Kreg R3 does that.",
+      "pros": [
+        "4.8 stars on 7,510 reviews",
+        "6K+ bought in the past month",
+        "3 hole spacings to choose from"
+      ],
+      "cons": [
+        "The listing doesn't list a clamp, screws or a dust port",
+        "Benchtop base takes bench space"
+      ]
+    },
+    {
+      "asin": "B08BQC8TGZ",
+      "name": "Kreg Pocket-Hole Jig 720PRO with Self-Adjusting Clamp, for 1/2 to 1-1/2 in Material (KPHJ720PRO)",
+      "brand": "Kreg",
+      "model": "KPHJ720PRO",
+      "image": "https://m.media-amazon.com/images/I/71s+fHQT8EL._AC_SL1500_.jpg",
+      "price": 129.0,
+      "rating": 4.8,
+      "reviews_count": 2958,
+      "bought": "2K+/mo",
+      "specs": {
+        "thickness": "1/2 to 1-1/2 in",
+        "guides": null,
+        "clamp": "Built-in, adjusts to the board",
+        "body": "Polymer with hardened steel",
+        "extras": "Easy-Set drill bit, 6 in square driver bit, starter screws"
+      },
+      "features": {
+        "clamp_included": true,
+        "thickness_settings": true,
+        "screws_included": true,
+        "dust_port": false
+      },
+      "verdict": "Kreg's 720PRO benchtop jig, with a clamp that sets itself to the board and an anti-slip drill guide, plus the bit, driver and screws to start.",
+      "best_for": "Woodworkers who drill hundreds of pocket holes and want fast clamping.",
+      "skip_if": "You work on site; at 9.45 lb (listed) it is a bench tool.",
+      "pros": [
+        "4.8 stars on 2,958 reviews",
+        "Clamp adjusts to the workpiece",
+        "Bit, driver and screws included"
+      ],
+      "cons": [
+        "$129",
+        "9.45 lb listed weight"
+      ]
+    },
+    {
+      "asin": "B003G2Z626",
+      "name": "Trend Pocket Hole Jig Kit with Dual Column Jig, Face Clamp, HSS Drill Bit, 2 Square Drive Bits and 100 Screws (PH/JIG)",
+      "brand": "Trend",
+      "model": "PH/JIG",
+      "image": "https://m.media-amazon.com/images/I/71UcE938ohL._AC_SL1500_.jpg",
+      "price": 82.35,
+      "rating": 4.7,
+      "reviews_count": 1606,
+      "specs": {
+        "thickness": null,
+        "guides": "2, adjustable centers 1.14 to 2.48 in",
+        "clamp": "Face clamp",
+        "body": "All metal, hardened bushings",
+        "extras": "100 screws, HSS bit with depth collar, 2 square drive bits"
+      },
+      "features": {
+        "clamp_included": true,
+        "thickness_settings": false,
+        "screws_included": true,
+        "dust_port": false
+      },
+      "verdict": "An all-metal two-guide jig from the British router-bit maker, with a face clamp, a drill bit with depth collar and 100 screws in the box.",
+      "best_for": "Buyers who want a metal jig with the clamp and screws included.",
+      "skip_if": "You want marked thickness settings; the listing gives guide spacing, not board thickness.",
+      "pros": [
+        "All-metal body",
+        "Face clamp and 100 screws included",
+        "Takes stock as narrow as 1.5 in"
+      ],
+      "cons": [
+        "The listing gives no board-thickness range",
+        "3.83 lb listed weight"
+      ]
+    },
+    {
+      "asin": "B0C8NKDQKD",
+      "name": "VEVOR Pocket Hole Jig Kit, 34 Pcs, Adjustable Depth with C-Clamp, 1/2 to 1-1/2 in (XRS040)",
+      "brand": "VEVOR",
+      "model": "XRS040",
+      "image": "https://m.media-amazon.com/images/I/71gI3ZOGvmL._AC_SL1500_.jpg",
+      "price": 46.71,
+      "rating": 4.5,
+      "reviews_count": 1427,
+      "bought": "2K+/mo",
+      "specs": {
+        "thickness": "1/2 to 1-1/2 in",
+        "guides": "2 fixtures",
+        "clamp": "C-clamp",
+        "body": "CNC-machined aluminum",
+        "extras": "2 step drills, 2 stop rings, screws and plugs, toolbox"
+      },
+      "features": {
+        "clamp_included": true,
+        "thickness_settings": true,
+        "screws_included": true,
+        "dust_port": false
+      },
+      "verdict": "A 34-piece aluminum kit with two fixtures, two step drills, a C-clamp, screws and plugs, adjustable for stock from 1/2 to 1-1/2 in.",
+      "best_for": "First-time buyers who want everything in one box under $50.",
+      "skip_if": "You want a dust port; this only has a chip outlet.",
+      "pros": [
+        "Clamp, screws and plugs included",
+        "Aluminum body",
+        "2K+ bought in the past month"
+      ],
+      "cons": [
+        "4.5 stars, below the Kreg jigs",
+        "8.4 lb listed weight for the kit"
+      ]
+    },
+    {
+      "asin": "B0B15KFCDW",
+      "name": "Kreg Pocket-Hole Jig 320 with Classic 2 Inch Face Clamp, for 1/2 to 1-1/2 in Material (KPHJ320-22)",
+      "brand": "Kreg",
+      "model": "KPHJ320-22",
+      "image": "https://m.media-amazon.com/images/I/71YHud3c-xL._AC_SL1500_.jpg",
+      "price": 49.0,
+      "rating": 4.7,
+      "reviews_count": 2634,
+      "bought": "2K+/mo",
+      "specs": {
+        "thickness": "1/2 to 1-1/2 in",
+        "guides": null,
+        "clamp": "2 in face clamp",
+        "body": "Polymer and steel",
+        "extras": null
+      },
+      "features": {
+        "clamp_included": true,
+        "thickness_settings": true,
+        "screws_included": false,
+        "dust_port": false
+      },
+      "verdict": "Kreg's small portable jig bundled with its 2-inch face clamp, for drilling pocket holes in tight spots and on assembled work.",
+      "best_for": "Repairs and small builds where you take the jig to the work.",
+      "skip_if": "You build big batches at a bench; the K4 or 720PRO is faster.",
+      "pros": [
+        "Face clamp included",
+        "2K+ bought in the past month",
+        "Adjustable drill guides for 1/2 to 1-1/2 in"
+      ],
+      "cons": [
+        "No screws listed in the box",
+        "The listing doesn't say how many guides it has"
+      ]
+    },
+    {
+      "asin": "B000J43A7W",
+      "name": "Kreg R3 Pocket-Hole Jig System with Stepped Bit, Clamp Pad Adapter and Case (R3)",
+      "brand": "Kreg",
+      "model": "R3",
+      "image": "https://m.media-amazon.com/images/I/51wso+CeqaL._AC_SL1100_.jpg",
+      "price": 34.0,
+      "rating": 4.7,
+      "reviews_count": 9309,
+      "bought": "700+/mo",
+      "specs": {
+        "thickness": "9 depth settings, up to 1-1/2 in",
+        "guides": null,
+        "clamp": "Clamp pad adapter; clamp not included",
+        "body": "Plastic",
+        "extras": "Stepped bit, depth collar, 6 in driver bit, plug set, starter screws, case"
+      },
+      "features": {
+        "clamp_included": false,
+        "thickness_settings": true,
+        "screws_included": true,
+        "dust_port": false
+      },
+      "verdict": "The most-reviewed jig here: a pocket-sized guide with nine depth settings, a stepped bit, starter screws and an adapter that lets most clamps hold it.",
+      "best_for": "DIYers who already own clamps and want a cheap, proven jig.",
+      "skip_if": "You don't own a clamp; it needs one and none is included.",
+      "pros": [
+        "4.7 stars on 9,309 reviews",
+        "Nine depth settings",
+        "Starter screws and plugs included"
+      ],
+      "cons": [
+        "No clamp in the box",
+        "Plastic body"
+      ]
+    },
+    {
+      "asin": "B09HK73PMZ",
+      "name": "TBVHOMM Pocket Hole Jig System Kit with 11 Inch C-Clamp, Step Drill Bit, Depth Stop Collar and Screws (PT-XKGDQM)",
+      "brand": "TBVHOMM",
+      "model": "PT-XKGDQM",
+      "image": "https://m.media-amazon.com/images/I/71zQl8oz9-L._AC_SL1500_.jpg",
+      "price": 26.99,
+      "rating": 4.2,
+      "reviews_count": 1478,
+      "bought": "400+/mo",
+      "specs": {
+        "thickness": "9 position settings",
+        "guides": null,
+        "clamp": "11 in C-clamp",
+        "body": "Nylon with hardened steel core",
+        "extras": "Step bit, depth collar, 20 1 in screws, case; magnets hold the clamp"
+      },
+      "features": {
+        "clamp_included": true,
+        "thickness_settings": true,
+        "screws_included": true,
+        "dust_port": false
+      },
+      "verdict": "A budget copy of the portable-jig idea that includes the clamp: nine positions, an 11-inch C-clamp held by magnets, a step bit and 20 screws.",
+      "best_for": "Occasional projects where a $27 kit with a clamp is enough.",
+      "skip_if": "You want consistent results; it's rated 4.2 stars, the lowest of the 10.",
+      "pros": [
+        "11 in C-clamp included",
+        "Nine thickness positions",
+        "$26.99 with screws"
+      ],
+      "cons": [
+        "4.2 stars",
+        "Nylon body"
+      ]
+    },
+    {
+      "asin": "B00065WPP2",
+      "name": "Kreg MKJKIT Mini Jig Kit, Compact Pocket-Hole Jig with Stepped Bit and Stop Collar",
+      "brand": "Kreg",
+      "model": "MKJKIT",
+      "image": "https://m.media-amazon.com/images/I/6191+G3Zv5L._AC_SL1500_.jpg",
+      "price": 18.0,
+      "rating": 4.7,
+      "reviews_count": 5516,
+      "bought": "400+/mo",
+      "specs": {
+        "thickness": "Any thickness (no positioning fence)",
+        "guides": "1",
+        "clamp": "Not included",
+        "body": "Alloy steel guide",
+        "extras": "Stepped bit, stop collar, hex wrench"
+      },
+      "features": {
+        "clamp_included": false,
+        "thickness_settings": false,
+        "screws_included": false,
+        "dust_port": false
+      },
+      "verdict": "A single steel-lined guide with a stepped bit and stop collar, for the odd pocket hole in a cramped spot.",
+      "best_for": "Repairs, tight spaces and trying pocket holes for $18.",
+      "skip_if": "You plan to build furniture; without a fence you set every hole by eye.",
+      "pros": [
+        "$18",
+        "4.7 stars on 5,516 reviews",
+        "Fits where bigger jigs won't"
+      ],
+      "cons": [
+        "No fence or thickness settings",
+        "One hole at a time, no clamp"
+      ]
+    },
+    {
+      "asin": "B084SW48T6",
+      "name": "Milescraft Pocket Jig 200XCJ Bundle with Double Barrel and Single Barrel Jigs, 2 in Face Clamp and Accessories (7336)",
+      "brand": "Milescraft",
+      "model": "7336",
+      "image": "https://m.media-amazon.com/images/I/71LtO9xU9WL._AC_SL1500_.jpg",
+      "price": 38.12,
+      "rating": 4.6,
+      "reviews_count": 1850,
+      "bought": "100+/mo",
+      "specs": {
+        "thickness": "1/2, 3/4, 1 and 1-1/2 in settings",
+        "guides": "Double barrel and single barrel jigs",
+        "clamp": "2 in face clamp",
+        "body": "Plastic",
+        "extras": "3/8 in HSS bit, split stop collar, metric and imperial scales"
+      },
+      "features": {
+        "clamp_included": true,
+        "thickness_settings": true,
+        "screws_included": false,
+        "dust_port": false
+      },
+      "verdict": "Two jigs, a double barrel and a single barrel, plus a 2-inch face clamp, with four marked thickness settings and a magnet that keeps the clamp in place.",
+      "best_for": "Buyers who want a clamp and two jig sizes for under $40.",
+      "skip_if": "You want screws in the box; none are listed.",
+      "pros": [
+        "Two jigs and a face clamp",
+        "Four marked thickness settings",
+        "3-year limited warranty (listed)"
+      ],
+      "cons": [
+        "Plastic body",
+        "No screws listed"
+      ]
+    },
+    {
+      "asin": "B0855F6QQ5",
+      "name": "Massca Pro M2 Pocket Hole Jig, Aluminum, with Dust Spout, Adjustable Depth Knob and Support Bars",
+      "brand": "Massca",
+      "model": "Pro M2",
+      "image": "https://m.media-amazon.com/images/I/61+v0sfCI4L._AC_SL1500_.jpg",
+      "price": 95.99,
+      "rating": 4.7,
+      "reviews_count": 805,
+      "bought": "100+/mo",
+      "specs": {
+        "thickness": "Adjustable depth knob, 1/2 in plywood and up",
+        "guides": null,
+        "clamp": "T-track slot; clamp not included",
+        "body": "Aluminum",
+        "extras": "Dust spout, support bars for long boards, stepped bit, screws"
+      },
+      "features": {
+        "clamp_included": false,
+        "thickness_settings": true,
+        "screws_included": true,
+        "dust_port": true
+      },
+      "verdict": "An aluminum benchtop jig with a depth knob, a dust spout for a shop vac and support bars for long boards.",
+      "best_for": "Shop users who want metal construction and dust collection.",
+      "skip_if": "You don't have clamps or T-track hardware; no clamp comes with it.",
+      "pros": [
+        "Aluminum frame",
+        "Dust spout",
+        "Support bars for long boards"
+      ],
+      "cons": [
+        "$95.99 without a clamp",
+        "Sold by Massca's own store, not Amazon"
+      ]
+    }
+  ],
+  "avoid": [
+    {
+      "asin": "B08G46NCBV",
+      "name": "LIBERHAUS 14 Pcs Pocket Hole Jig Kit, Aluminum 15 Degree Angle Drill Guide",
+      "brand": "LIBERHAUS",
+      "model": "14 Pcs Pocket Hole Jig Kit",
+      "image": "https://m.media-amazon.com/images/I/817KBLSRHnL._AC_SL1500_.jpg",
+      "price": 9.95,
+      "rating": 3.7,
+      "reviews_count": 630,
+      "flag": "No clamp, no fence, single-size bits; 3.7 stars",
+      "verdict": "A 2.6-inch aluminum block with threaded guides and plain drill bits. There is no clamp, no fence and no thickness setting, so lining up each hole is up to you.",
+      "reasons": [
+        "The listing says the clamp is not included and that the block is a guide, not a clamp, so you hold it on the board by hand or supply your own clamp.",
+        "There is no fence or board-thickness setting, so nothing centers the pocket on 1/2 in versus 1-1/2 in stock. The Kreg 320, Milescraft and VEVOR jigs on this page all have one.",
+        "It comes with three single-size bits (1/4, 5/16 and 3/8 in). The Kreg R3, Kreg Mini and VEVOR kits use a stepped bit that drills the pilot and the pocket in one pass.",
+        "It's rated 3.7 stars, lower than any pick on this page."
+      ]
+    }
+  ],
+  "buyers_guide": [
+    {
+      "q": "What does a pocket hole jig do?",
+      "a": "It holds a drill bit at a steep angle, about 15 degrees, so you can bore a pocket into the face of one board and drive a screw through it into the next. The joint goes together without glue-up clamps or dowels, which is why it's common on cabinets, face frames and shelving."
+    },
+    {
+      "q": "Do I need a clamp?",
+      "a": "Yes. The jig has to stay put while the bit spins. Some kits include one (the Kreg 720PRO has it built in; the Kreg 320, Trend, VEVOR, Milescraft and TBVHOMM kits include a face clamp or C-clamp). The Kreg R3, Kreg Mini and Massca Pro M2 expect you to use your own."
+    },
+    {
+      "q": "Why do thickness settings matter?",
+      "a": "The pocket has to land in the middle of the board's edge. A jig with marked settings for 1/2, 3/4 and 1-1/2 in stock does that for you. Without a fence, as on the Kreg Mini, you position each hole by eye."
+    },
+    {
+      "q": "Which screws should I use?",
+      "a": "Pocket hole screws have a flat washer head that seats in the flat bottom of the pocket. Use coarse thread for softwoods and plywood and fine thread for hardwoods, and match the length to the board thickness. Several kits here include a starter pack."
+    },
+    {
+      "q": "Benchtop or portable?",
+      "a": "A benchtop jig like the Kreg K4 or 720PRO is faster for batches of parts. A portable jig like the Kreg 320 or R3 goes to the work, which helps with repairs and assembled pieces."
+    }
+  ]
+}
