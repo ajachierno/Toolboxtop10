@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mechanic-creepers.csv
 
 ## Quick answer
 
-Our top pick is the DNA MOTORING TOOLS-00005 at $43.99, rated 4.4 stars from 1,461 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the DNA MOTORING TOOLS-00005 at $43.99, rated 4.4 stars from 1,461 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [DNA MOTORING TOOLS-00005](https://www.amazon.com/dp/B0856T9M1M?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.4 stars (1,461 reviews). A one-piece plastic creeper with a shoulder recess, padded headrest, two tool trays and big 3-inch casters that roll over cracks and cords.
 - Best Budget: [Auto Dynasty ADTOOLS00005](https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1), $35.99, 4.4 stars (326 reviews). A cheaper take on the one-piece plastic creeper with 3-inch casters and a 350 lb capacity.

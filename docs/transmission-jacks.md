@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/transmission-jacks.csv
 
 ## Quick answer
 
-Our top pick is the Sunex Tools 7796 at $1,267.05, rated 4.6 stars from 142 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Sunex Tools 7796 at $1,267.05, rated 4.6 stars from 142 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Sunex Tools 7796](https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1), $1,267.05, 4.6 stars (142 reviews). A shop-grade jack: an air-powered first stage on the foot pedal, a hydraulic second stage on the hand pump, and four ratcheting saddle arms that grab the oil-pan flange.
 - Best Budget: [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1), $93.99, 4.2 stars (109 reviews). A $109 low-profile jack for cars up on jack stands. It rolls under at 7 inches, lifts to 23, and comes with 2-meter straps to hold the transmission down.
@@ -26,7 +26,7 @@ A transmission jack holds a transmission level while you unbolt it and lower it 
 | 2 | [VEVOR 1,322 lb Telescoping](https://www.amazon.com/dp/B0CLLM96VP?tag=toolboxtop10-20&linkCode=ll1) | $178.42 | 4.2 | 225 | 89 |  |
 | 3 | [JustSmart Dual Plunger 1,322 lb](https://www.amazon.com/dp/B0DB8JJ2LZ?tag=toolboxtop10-20&linkCode=ll1) | $239.99 | 4.5 | 72 | 89 |  |
 | 4 | [Sunex Tools 7793B](https://www.amazon.com/dp/B00AC8KGV8?tag=toolboxtop10-20&linkCode=ll1) | $1,040.14 | 4.6 | 225 | 87 |  |
-| 5 | [KAFLLA 1,660 lb Telescoping](https://www.amazon.com/dp/B0CJY5R8W3?tag=toolboxtop10-20&linkCode=ll1) | $123.99 | 4.6 | 126 | 84 |  |
+| 5 | [KAFLLA 1,660 lb Telescoping](https://www.amazon.com/dp/B0CJY5R8W3?tag=toolboxtop10-20&linkCode=ll1) | $127.99 | 4.6 | 126 | 84 |  |
 | 6 | [LARBANKE 1,322 lb Telescoping](https://www.amazon.com/dp/B0DHRQM4YD?tag=toolboxtop10-20&linkCode=ll1) | $175.99 | 4.3 | 43 | 84 |  |
 | 7 | [VEVOR 1,100 lb Telescoping](https://www.amazon.com/dp/B0D4M4MNH8?tag=toolboxtop10-20&linkCode=ll1) | $174.16 | 4.3 | 159 | 83 |  |
 | 8 | [VEVOR 1,660 lb Telescoping](https://www.amazon.com/dp/B0FRP4N2ZQ?tag=toolboxtop10-20&linkCode=ll1) | $189.90 | 4.4 | 30 | 82 |  |
@@ -145,7 +145,7 @@ Review: https://toolboxtop10.com/transmission-jacks.html#B00AC8KGV8
 
 KAFLLA High Lift Hydraulic Transmission Jack, 1,660 lb, 35 to 72 in.
 
-Price $123.99, 4.6 stars from 126 Amazon reviews, score 84. 100+/mo.
+Price $127.99, 4.6 stars from 126 Amazon reviews, score 84. 100+/mo.
 
 The best value telescoping jack here: 1,660 lb and a 72-inch reach for about $126, with a 4.6-star average across more than 100 reviews.
 

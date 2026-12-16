@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/biscuit-joiners.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCW682B at $269, rated 4.8 stars from 445 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the DEWALT DCW682B at $269, rated 4.8 stars from 445 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1), $269.00, 4.8 stars (445 reviews). The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.
 - Best Budget: [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1), $57.99, 4.5 stars (2,550 reviews). WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.
@@ -25,7 +25,7 @@ A biscuit joiner cuts slots for glued wooden biscuits that align and strengthen 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1) | $269.00 | 4.8 | 445 | 91 | Best Overall |
 | 2 | [Makita XJP03Z](https://www.amazon.com/dp/B00Z04WRXY?tag=toolboxtop10-20&linkCode=ll1) | $319.00 | 4.8 | 382 | 91 |  |
-| 3 | [DEWALT DW682K](https://www.amazon.com/dp/B00002232S?tag=toolboxtop10-20&linkCode=ll1) | $225.38 | 4.7 | 2859 | 87 |  |
+| 3 | [DEWALT DW682K](https://www.amazon.com/dp/B00002232S?tag=toolboxtop10-20&linkCode=ll1) | $224.99 | 4.7 | 2859 | 87 |  |
 | 4 | [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1) | $57.99 | 4.5 | 2550 | 82 | Best Budget |
 | 5 | [AOBEN 3705](https://www.amazon.com/dp/B0D3D13976?tag=toolboxtop10-20&linkCode=ll1) | $76.99 | 4.5 | 1219 | 82 |  |
 | 6 | [Makita PJ7000](https://www.amazon.com/dp/B00608ZTD4?tag=toolboxtop10-20&linkCode=ll1) | $228.99 | 4.7 | 1013 | 81 |  |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/biscuit-joiners.html#B00Z04WRXY
 
 DEWALT 6.5 Amp Biscuit Joiner Kit with Retractable 45° Notch (DW682K)
 
-Price $225.38, 4.7 stars from 2859 Amazon reviews, score 87. 100+/mo.
+Price $224.99, 4.7 stars from 2859 Amazon reviews, score 87. 100+/mo.
 
 The classic biscuit joiner and the most-reviewed here, with 2,859 reviews: a dual rack-and-pinion fence that stays parallel to the blade for accurate slots every time.
 

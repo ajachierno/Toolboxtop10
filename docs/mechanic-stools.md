@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/mechanic-stools.csv
 
 ## Quick answer
 
-Our top pick is the MaxWorks 80771 at $44.12, rated 4.7 stars from 1,223 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the MaxWorks 80771 at $44.12, rated 4.7 stars from 1,223 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [MaxWorks 80771](https://www.amazon.com/dp/B077VW227N?tag=toolboxtop10-20&linkCode=ll1), $44.12, 4.7 stars (1,223 reviews). A pneumatic stool that adjusts from 15 to 20 inches, with five non-marring casters and a built-in tool tray, rated 4.7 stars, for about $36.
-- Best Budget: [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1), $29.55, 4.4 stars (2,471 reviews). A low, fixed-height creeper seat with a three-section tray, for about $27.
+- Best Budget: [MaxWorks 50875](https://www.amazon.com/dp/B0CSCLMBZQ?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.5 stars (214 reviews). A low roller seat with a padded top, a 3-section tool tray underneath and a 250 lb rating, rated 4.5 stars on 214 reviews.
 - Money No Object: [FreekyFit D05-B](https://www.amazon.com/dp/B0D1BHQD2T?tag=toolboxtop10-20&linkCode=ll1), $85.99, 4.6 stars (710 reviews). A taller workbench stool with a backrest and a thick memory foam seat that adjusts from 24.5 to 30 inches.
 - Skip: JOSTZHXIN H05. A small salon-style stool sold as a mechanic stool, with a weight rating higher than any purpose-built garage stool here.
 
@@ -30,8 +30,8 @@ A rolling mechanic stool saves your knees and back on brake jobs, detailing and 
 | 5 | [FreekyFit D05-B](https://www.amazon.com/dp/B0D1BHQD2T?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.6 | 710 | 87 | Money No Object |
 | 6 | [VEVOR 3-tray stool](https://www.amazon.com/dp/B097DGQTLP?tag=toolboxtop10-20&linkCode=ll1) | $59.90 | 4.3 | 1555 | 84 |  |
 | 7 | [BIG RED TR63002](https://www.amazon.com/dp/B0FLCR3GDS?tag=toolboxtop10-20&linkCode=ll1) | $31.11 | 4.8 | 172 | 83 |  |
-| 8 | [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1) | $29.55 | 4.4 | 2471 | 80 | Best Budget |
-| 9 | [MaxWorks 50875](https://www.amazon.com/dp/B0CSCLMBZQ?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.5 | 214 | 80 |  |
+| 8 | [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1) | $31.90 | 4.4 | 2471 | 80 |  |
+| 9 | [MaxWorks 50875](https://www.amazon.com/dp/B0CSCLMBZQ?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.5 | 214 | 80 | Best Budget |
 | 10 | [YELLOW JACKET ASLCG-New](https://www.amazon.com/dp/B0FTZY993T?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.2 | 183 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -216,11 +216,11 @@ Specs: height: 15 in; capacity: 250 lb; casters: 2.5 in ball-bearing; storage: 3
 Buy on Amazon: https://www.amazon.com/dp/B0FLCR3GDS?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/mechanic-stools.html#B0FLCR3GDS
 
-### 8. VEVOR creeper seat (Best Budget)
+### 8. VEVOR creeper seat
 
 VEVOR Rolling Creeper Seat, 250 lb, Padded with Tool Tray
 
-Price $29.55, 4.4 stars from 2471 Amazon reviews, score 80. 2K+/mo.
+Price $31.90, 4.4 stars from 2471 Amazon reviews, score 80. 2K+/mo.
 
 A low, fixed-height creeper seat with a three-section tray, for about $27.
 
@@ -242,7 +242,7 @@ Specs: capacity: 250 lb; casters: 4 ball-bearing, 2.5 in; storage: Three-section
 Buy on Amazon: https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/mechanic-stools.html#B0BZTT3M68
 
-### 9. MaxWorks 50875
+### 9. MaxWorks 50875 (Best Budget)
 
 MaxWorks Mechanics Roller Seat, 250 lb Capacity Rolling Creeper Stool with Padded Seat and 3-Section Tool Tray (50875)
 

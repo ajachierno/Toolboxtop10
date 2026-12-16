@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-detail-sanders.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BDCMS20C at $69.98, rated 4.6 stars from 2,486 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the BLACK+DECKER BDCMS20C at $69.99, rated 4.6 stars from 2,486 Amazon reviews (prices checked Dec 16, 2026).
 
-- Best Overall: [BLACK+DECKER BDCMS20C](https://www.amazon.com/dp/B06WLJH9TB?tag=toolboxtop10-20&linkCode=ll1), $69.98, 4.6 stars (2,486 reviews). The most-reviewed cordless detail sander, sold as a complete kit with a 1.5Ah battery and charger. It runs at 12,000 opm, has a 2-position grip, and includes a detail finger attachment for slats and tight gaps.
+- Best Overall: [BLACK+DECKER BDCMS20C](https://www.amazon.com/dp/B06WLJH9TB?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.6 stars (2,486 reviews). The most-reviewed cordless detail sander, sold as a complete kit with a 1.5Ah battery and charger. It runs at 12,000 opm, has a 2-position grip, and includes a detail finger attachment for slats and tight gaps.
 - Best Budget: [GALAX PRO 20V Detail Sander](https://www.amazon.com/dp/B07Z3M9BWD?tag=toolboxtop10-20&linkCode=ll1), $44.98, 4.2 stars (556 reviews). The cheapest complete kit here: sander, 1.3Ah battery, charger and 20 sheets (60 to 120 grit) for $44.98. Fine for occasional furniture and trim work.
 - Skip: DEKOPRO Cordless Detail Sander. You can't tell from the listing whether it can run when it arrives. The package list includes a charger but no battery, while the product details list a battery pack but no charger.
 
@@ -23,8 +23,8 @@ A cordless detail sander has the same pointed, iron-shaped pad as a corded mouse
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [CRAFTSMAN CMCW221B](https://www.amazon.com/dp/B09X2C6VP3?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 473 | 85 |  |
-| 2 | [BLACK+DECKER BDCMS20C](https://www.amazon.com/dp/B06WLJH9TB?tag=toolboxtop10-20&linkCode=ll1) | $69.98 | 4.6 | 2486 | 82 | Best Overall |
-| 3 | [WORX WX822L](https://www.amazon.com/dp/B087RB82VN?tag=toolboxtop10-20&linkCode=ll1) | $93.98 | 4.5 | 287 | 82 |  |
+| 2 | [BLACK+DECKER BDCMS20C](https://www.amazon.com/dp/B06WLJH9TB?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 2486 | 82 | Best Overall |
+| 3 | [WORX WX822L](https://www.amazon.com/dp/B087RB82VN?tag=toolboxtop10-20&linkCode=ll1) | $91.59 | 4.5 | 287 | 82 |  |
 | 4 | [Mellif Detail Sander (DeWalt 20V)](https://www.amazon.com/dp/B0FMNDM8X5?tag=toolboxtop10-20&linkCode=ll1) | $46.99 | 4.5 | 155 | 80 |  |
 | 5 | [GALAX PRO 20V Detail Sander](https://www.amazon.com/dp/B07Z3M9BWD?tag=toolboxtop10-20&linkCode=ll1) | $44.98 | 4.2 | 556 | 79 | Best Budget |
 | 6 | [THINKLEARN 20V Detail Sander](https://www.amazon.com/dp/B0D1Y3K7HB?tag=toolboxtop10-20&linkCode=ll1) | $66.49 | 4.3 | 188 | 79 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-detail-sanders.html#B09X2C6VP3
 
 BLACK+DECKER 20V MAX Mouse Detail Sander Kit with 1.5Ah Battery and Charger (BDCMS20C)
 
-Price $69.98, 4.6 stars from 2486 Amazon reviews, score 82. 50+/mo.
+Price $69.99, 4.6 stars from 2486 Amazon reviews, score 82. 50+/mo.
 
 The most-reviewed cordless detail sander, sold as a complete kit with a 1.5Ah battery and charger. It runs at 12,000 opm, has a 2-position grip, and includes a detail finger attachment for slats and tight gaps.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/cordless-detail-sanders.html#B06WLJH9TB
 
 WORX 20V Cordless Detail Sander, Finger Sander Kit with 2.0Ah Battery and Charger (WX822L)
 
-Price $93.98, 4.5 stars from 287 Amazon reviews, score 82.
+Price $91.59, 4.5 stars from 287 Amazon reviews, score 82.
 
 The kit version of the WORX finger sander, with a 2.0Ah battery and charger. The battery also runs WORX's 75+ Power Share tools, so it's a reasonable way into that platform.
 
@@ -105,7 +105,7 @@ Pros:
 
 Cons:
 
-- $93.98, the priciest sander on this page
+- $91.59, the priciest sander on this page
 - Single speed, no vacuum port
 
 Specs: voltage: WORX 20V Power Share (2.0Ah included); opm: 12,000; dust: Dust canister + dust bag; weight: 1.8 lb (tool only); in box: Sander, 2.0Ah battery, charger, finger attachment, 6 sheets, dust bag

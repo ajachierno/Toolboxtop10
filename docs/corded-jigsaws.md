@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-jigsaws.csv
 
 ## Quick answer
 
-Our top pick is the SKIL JS314901 at $39, rated 4.7 stars from 2,437 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the SKIL JS314901 at $39, rated 4.7 stars from 2,437 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [SKIL JS314901](https://www.amazon.com/dp/B07FD341YS?tag=toolboxtop10-20&linkCode=ll1), $39.00, 4.7 stars (2,437 reviews). The value pick, and the #5 best-seller in the category. About $39 gets you a 6-amp motor, tool-free blade change, 4-stage orbital, a tool-free bevel, and a bright halo LED that lights the cut line. Comes with a wood blade and a metal blade to start.
 - Best Budget: [DEKOPRO Corded Jigsaw](https://www.amazon.com/dp/B0DRF78461?tag=toolboxtop10-20&linkCode=ll1), $32.99, 4.5 stars (949 reviews). The cheapest pick here at $32.99 and one of Amazon's top-selling corded jigsaws, at about 1,000 a month. Six speeds, four orbital settings, a tool-less blade clamp and a metal base that bevels to 45 degrees.

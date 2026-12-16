@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-snow-blowers.csv
 
 ## Quick answer
 
-Our top pick is the Westinghouse WSnow22 at $249, rated 4.3 stars from 239 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Westinghouse WSnow22 at $249, rated 4.3 stars from 239 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Westinghouse WSnow22](https://www.amazon.com/dp/B0D686D5JS?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.3 stars (239 reviews). The bigger WSnow20: 2 in wider, 3 in deeper and rated for 840 lb of snow a minute. Worth the extra $69 if your storms regularly top 10 in.
 - Best Budget: [WEN 5670](https://www.amazon.com/dp/B0CJDPDZHJ?tag=toolboxtop10-20&linkCode=ll1), $139.71, 4.4 stars (183 reviews). Rated 4.4 stars, a tenth below the WSnow20, and one of the cheapest 20 in models. Same path as the WSnow20 for $40 less.
@@ -31,7 +31,7 @@ Corded snow removal comes in two sizes. Electric snow shovels (10-16 in wide) cl
 | 7 | [Snow Joe 324E](https://www.amazon.com/dp/B008U2LRDY?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.1 | 4882 | 74 |  |
 | 8 | [Earthwise SN70016](https://www.amazon.com/dp/B073V482GY?tag=toolboxtop10-20&linkCode=ll1) | $104.99 | 3.9 | 2738 | 73 |  |
 | 9 | [DEKOPRO DKPGSRA180C1-K1UL-GGAZ](https://www.amazon.com/dp/B0HD79QCL1?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.3 | 12 | 66 |  |
-| 10 | [PowerSmart DB7521](https://www.amazon.com/dp/B0FXM4FXWD?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 5.0 | 1 | 61 |  |
+| 10 | [PowerSmart DB7521](https://www.amazon.com/dp/B0FXM4FXWD?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 5.0 | 1 | 61 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -283,7 +283,7 @@ Review: https://toolboxtop10.com/corded-snow-blowers.html#B0HD79QCL1
 
 PowerSmart 21 Inch Corded Electric Snow Blower, 15 Amp, with LED Light
 
-Price $159.99, 5.0 stars from 1 Amazon reviews, score 61. 50+/mo.
+Price $199.99, 5.0 stars from 1 Amazon reviews, score 61. 50+/mo.
 
 A 21 in blower with the highest listed capacity here, 1,020 lb of snow a minute, and a 30 ft throw. It's also the heaviest pick at 41.7 lb.
 
@@ -347,6 +347,7 @@ The listed intake depth is the limit for one pass: 6-8 in for the snow shovels, 
 
 ## What changed
 
+- 2026-12-16: Prices re-checked on 10 of 11 listings. Biggest price moves: the PowerSmart DB7521 rose from $159.99 to $199.99.
 - 2026-12-13: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the PowerSmart DB7521 dropped from $199 to $159.99.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEKOPRO DKPGSRA020C1-K1UL-GEAZ rose from $139.99 to $159.99.
 - 2026-12-04: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

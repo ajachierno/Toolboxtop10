@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rolling-tool-chests.csv
 
 ## Quick answer
 
-Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,594 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,594 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1), $118.99, 4.6 stars (1,594 reviews). The budget answer to PACKOUT. A rolling cart, toolbox, and clear-lid parts organizer that latch together, for under $90.
 - Money No Object: [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1), $799.99, 4.2 stars (59 reviews). The whole garage in one unit. A 62 in workbench with a wood top, seven drawers, two locking doors, and a built-in power strip — the money-no-object shop centerpiece.
@@ -24,13 +24,13 @@ We pulled the best-selling rolling tool chests and cabinets on Amazon, then scor
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1) | $118.99 | 4.6 | 1594 | 83 | Best Overall |
 | 2 | [INTERGREAT 8-Drawer](https://www.amazon.com/dp/B0FJLDXC87?tag=toolboxtop10-20&linkCode=ll1) | $174.99 | 4.3 | 444 | 83 |  |
-| 3 | [LARBANKE 7-Drawer](https://www.amazon.com/dp/B0FPFRW31P?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.4 | 131 | 82 |  |
-| 4 | [Maxority AMAX2207-PRO](https://www.amazon.com/dp/B0FFSJBBR9?tag=toolboxtop10-20&linkCode=ll1) | $184.99 | 4.1 | 119 | 82 |  |
+| 3 | [LARBANKE 7-Drawer](https://www.amazon.com/dp/B0FPFRW31P?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.4 | 131 | 82 |  |
+| 4 | [Maxority AMAX2207-PRO](https://www.amazon.com/dp/B0FFSJBBR9?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.1 | 119 | 82 |  |
 | 5 | [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1) | $799.99 | 4.2 | 59 | 82 | Money No Object |
 | 6 | [LARBANKE 020507C](https://www.amazon.com/dp/B0H494TL8S?tag=toolboxtop10-20&linkCode=ll1) | $215.99 | 4.1 | 152 | 81 |  |
 | 7 | [Goplus 5-Drawer Tool Chest](https://www.amazon.com/dp/B0DLBKHXLS?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.0 | 2757 | 80 |  |
 | 8 | [VEVOR TBC112015](https://www.amazon.com/dp/B0FNP7X1P1?tag=toolboxtop10-20&linkCode=ll1) | $131.99 | 4.2 | 198 | 79 |  |
-| 9 | [Eltean YDGZT-01](https://www.amazon.com/dp/B0F93RF25S?tag=toolboxtop10-20&linkCode=ll1) | $279.99 | 4.0 | 105 | 76 |  |
+| 9 | [Eltean YDGZT-01](https://www.amazon.com/dp/B0F93RF25S?tag=toolboxtop10-20&linkCode=ll1) | $289.99 | 4.0 | 105 | 76 |  |
 | 10 | [WEN GG532B](https://www.amazon.com/dp/B0DF37XDBB?tag=toolboxtop10-20&linkCode=ll1) | $660.14 | 4.4 | 43 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -95,7 +95,7 @@ Review: https://toolboxtop10.com/rolling-tool-chests.html#B0FJLDXC87
 
 LARBANKE 7-Drawer Rolling Tool Chest with Wheels and Lock, Blue
 
-Price $189.99, 4.4 stars from 131 Amazon reviews, score 82. 300+/mo.
+Price $199.99, 4.4 stars from 131 Amazon reviews, score 82. 300+/mo.
 
 A 24.6 in steel chest with seven foam-lined drawers in two depths, a keyed lock and an anti-tip design. Connecting rods let it stack on the matching LARBANKE 5-drawer cabinet later.
 
@@ -123,7 +123,7 @@ Review: https://toolboxtop10.com/rolling-tool-chests.html#B0FPFRW31P
 
 Maxority 7-Drawer Heavy-Duty Rolling Tool Chest with Lock
 
-Price $184.99, 4.1 stars from 119 Amazon reviews, score 82. 100+/mo.
+Price $189.99, 4.1 stars from 119 Amazon reviews, score 82. 100+/mo.
 
 The cheapest ball-bearing drawers on the page. Seven drawers on real ball-bearing slides with a keyed lock, all under $170.
 
@@ -263,7 +263,7 @@ Review: https://toolboxtop10.com/rolling-tool-chests.html#B0FNP7X1P1
 
 Eltean 55 in. Rolling Workbench with 6 Drawers and Storage Cabinet
 
-Price $279.99, 4.0 stars from 105 Amazon reviews, score 76. 100+/mo.
+Price $289.99, 4.0 stars from 105 Amazon reviews, score 76. 100+/mo.
 
 A rolling workbench for a third of the WORKPRO's price. Fifty-five inches of bench with six drawers, a keyed cabinet, and a pegboard, rated for 1,000 lb.
 

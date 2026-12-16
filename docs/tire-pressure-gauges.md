@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tire-pressure-gauges.csv
 
 ## Quick answer
 
-Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,306 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,306 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [JACO JSP-045](https://www.amazon.com/dp/B07VV78RZ1?tag=toolboxtop10-20&linkCode=ll1), $29.90, 4.7 stars (7,306 reviews). A pro digital gauge with dual sensors certified to ±0.5% of full scale, a reading that locks until you reset it, a bleed valve, and solid brass and steel parts.
 - Best Budget: [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1), $5.48, 4.7 stars (6,482 reviews). Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.
@@ -27,7 +27,7 @@ A good tire gauge takes the guesswork out of tire pressure, which affects grip, 
 | 3 | [AstroAI 250PSI-M](https://www.amazon.com/dp/B07D3PVBJ4?tag=toolboxtop10-20&linkCode=ll1) | $23.73 | 4.6 | 34944 | 90 |  |
 | 4 | [JACO JSP-014](https://www.amazon.com/dp/B016R9KKCU?tag=toolboxtop10-20&linkCode=ll1) | $22.90 | 4.5 | 9394 | 90 |  |
 | 5 | [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1) | $5.48 | 4.7 | 6482 | 88 | Best Budget |
-| 6 | [ETENWOLF T300](https://www.amazon.com/dp/B0BY2GD9VC?tag=toolboxtop10-20&linkCode=ll1) | $7.99 | 4.6 | 10234 | 86 |  |
+| 6 | [ETENWOLF T300](https://www.amazon.com/dp/B0BY2GD9VC?tag=toolboxtop10-20&linkCode=ll1) | $7.98 | 4.6 | 10234 | 86 |  |
 | 7 | [TIRETEK TT-GS06-QBR2](https://www.amazon.com/dp/B00PT18QAQ?tag=toolboxtop10-20&linkCode=ll1) | $9.77 | 4.5 | 9935 | 86 |  |
 | 8 | [AstroAI GL-0801A](https://www.amazon.com/dp/B01J8DLGU2?tag=toolboxtop10-20&linkCode=ll1) | $7.59 | 4.4 | 73327 | 84 |  |
 | 9 | [AstroAI GL-1203](https://www.amazon.com/dp/B07X8GLGK3?tag=toolboxtop10-20&linkCode=ll1) | $5.45 | 4.6 | 15602 | 83 |  |
@@ -166,7 +166,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B09YYJ58R6
 
 ETENWOLF T300 Digital Tire Pressure Gauge, 200 PSI
 
-Price $7.99, 4.6 stars from 10234 Amazon reviews, score 86. 20K+/mo.
+Price $7.98, 4.6 stars from 10234 Amazon reviews, score 86. 20K+/mo.
 
 A digital gauge calibrated to ANSI Grade 2A (±1 PSI) with temperature compensation and a range to 200 PSI for RV and truck tires.
 

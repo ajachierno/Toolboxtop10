@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/jump-starters.csv
 
 ## Quick answer
 
-Our top pick is the WOLFBOX MegaVolt24 at $107.99, rated 4.6 stars from 6,436 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the WOLFBOX MegaVolt24 at $107.99, rated 4.6 stars from 6,436 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [WOLFBOX MegaVolt24](https://www.amazon.com/dp/B0CRRKRJ2S?tag=toolboxtop10-20&linkCode=ll1), $107.99, 4.6 stars (6,436 reviews). A large pack with an LCD status screen, a 65 W USB-C port that recharges it in 1.3 hours with the included charger, a one-touch boost, IP64 sealing and UL testing, rated for 10-liter engines.
 - Best Budget: [S ZEVZO ET03](https://www.amazon.com/dp/B0C42Y5TPD?tag=toolboxtop10-20&linkCode=ll1), $53.99, 4.6 stars (6,903 reviews). A best-selling budget pack rated for engines as big as the GB70's for well under half the price, with a force-start button for 0-volt batteries, a 74 Wh power bank, a 500-lumen light and a 2-year warranty.
@@ -28,7 +28,7 @@ A jump starter is a battery pack with clamps that starts your car on its own, no
 | 3 | [S ZEVZO ET03](https://www.amazon.com/dp/B0C42Y5TPD?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.6 | 6903 | 88 | Best Budget |
 | 4 | [AstroAI S8](https://www.amazon.com/dp/B0BZP6HCVS?tag=toolboxtop10-20&linkCode=ll1) | $42.19 | 4.4 | 11516 | 87 |  |
 | 5 | [NOCO GB40](https://www.amazon.com/dp/B015TKUPIC?tag=toolboxtop10-20&linkCode=ll1) | $99.95 | 4.6 | 131409 | 84 |  |
-| 6 | [NOCO GB70](https://www.amazon.com/dp/B016UG6PWE?tag=toolboxtop10-20&linkCode=ll1) | $176.76 | 4.6 | 31401 | 84 |  |
+| 6 | [NOCO GB70](https://www.amazon.com/dp/B016UG6PWE?tag=toolboxtop10-20&linkCode=ll1) | $196.50 | 4.6 | 31401 | 84 |  |
 | 7 | [NOCO GB50](https://www.amazon.com/dp/B07MVY7K43?tag=toolboxtop10-20&linkCode=ll1) | $149.95 | 4.6 | 17173 | 84 |  |
 | 8 | [NOCO GB150](https://www.amazon.com/dp/B015TKSSB8?tag=toolboxtop10-20&linkCode=ll1) | $299.95 | 4.6 | 13192 | 84 | Money No Object |
 | 9 | [GOOLOO A3 (JS-506)](https://www.amazon.com/dp/B0D4DLXNR1?tag=toolboxtop10-20&linkCode=ll1) | $69.96 | 4.4 | 5723 | 81 |  |
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/jump-starters.html#B015TKUPIC
 
 NOCO Boost GB70 2000A UltraSafe Jump Starter, 12V Lithium Battery Booster
 
-Price $176.76, 4.6 stars from 31401 Amazon reviews, score 84. 30K+/mo.
+Price $196.50, 4.6 stars from 31401 Amazon reviews, score 84. 30K+/mo.
 
 The GB40's bigger brother for trucks: rated for 8.0L gas and 6.0L diesel engines, up to 40 starts per charge, a 400-lumen light and the same IP65 spark-proof design.
 
@@ -184,7 +184,7 @@ Pros:
 
 Cons:
 
-- $176.76
+- $196.50
 - 1-year warranty
 
 Specs: peak: 2000 A; engines: 8.0L gas / 6.0L diesel; battery: Lithium, 5,000 mAh; weight: 5 lb; warranty: 1 year
@@ -336,6 +336,7 @@ No. A jump starter gives a short burst to crank the engine; the car's alternator
 
 ## What changed
 
+- 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the NOCO GB70 rose from $176.76 to $196.50.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the GOOLOO A3 (JS-506) dropped from $89.99 to $69.99; the NOCO GB70 dropped from $199.95 to $173.50; the S ZEVZO ET03 dropped from $59.99 to $53.99.
 - 2026-12-05: Prices re-checked on 11 of 11 listings. Biggest price moves: the Hulkman Alpha 85 dropped from $119.99 to $109.98.

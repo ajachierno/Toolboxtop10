@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-15",
-  "lead": "Our top pick is the Innova 5610 at $349.99, rated 4.4 stars from 4,379 Amazon reviews (prices checked Dec 15, 2026).",
+  "as_of": "2026-12-16",
+  "lead": "Our top pick is the Innova 5610 at $269, rated 4.4 stars from 4,379 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B07Z481NJM",
     "name": "Innova 5610",
-    "price": 349.99,
+    "price": 269.0,
     "rating": 4.4,
     "reviews_count": 4379,
     "reason": "The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.",
@@ -74,7 +74,7 @@
    "name": "Innova 5610 OBD2 Bidirectional Scan Tool",
    "brand": "Innova",
    "model": "5610",
-   "price": 349.99,
+   "price": 269.0,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 4379,
@@ -89,7 +89,7 @@
     "US-based ASE-certified support"
    ],
    "cons": [
-    "$349.99",
+    "$269",
     "Listing says coverage to 2023 models, 2024 coming"
    ],
    "specs": {
@@ -525,6 +525,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-16",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Innova 5610 dropped from $349.99 to $269."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT604 Elite rose from $135.99 to $169.99."

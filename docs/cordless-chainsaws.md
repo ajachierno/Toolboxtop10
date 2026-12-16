@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,233 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,233 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Greenworks 20312](https://www.amazon.com/dp/B00DRBBRU6?tag=toolboxtop10-20&linkCode=ll1), $179.99, 4.4 stars (6,233 reviews). The most-reviewed saw here with its own review count (6,233): a 16-inch brushless Greenworks with a 4.0Ah battery and automatic oiler.
 - Best Budget: [SEESII M12 Studio](https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1), $84.54, 4.5 stars (17,949 reviews). A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 17,949 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.
@@ -24,7 +24,7 @@ A cordless chainsaw starts with a trigger, needs no gas or pull cord, and is qui
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Greenworks 20312](https://www.amazon.com/dp/B00DRBBRU6?tag=toolboxtop10-20&linkCode=ll1) | $179.99 | 4.4 | 6233 | 92 | Best Overall |
-| 2 | [EGO CS1611](https://www.amazon.com/dp/B09X26ZHPV?tag=toolboxtop10-20&linkCode=ll1) | $254.00 | 4.6 | 693 | 92 |  |
+| 2 | [EGO CS1611](https://www.amazon.com/dp/B09X26ZHPV?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.6 | 693 | 92 |  |
 | 3 | [Husqvarna Power Axe 350i](https://www.amazon.com/dp/B0CFBJPPQ5?tag=toolboxtop10-20&linkCode=ll1) | $479.00 | 4.3 | 420 | 91 | Money No Object |
 | 4 | [EGO CS1613](https://www.amazon.com/dp/B09SBX1MW6?tag=toolboxtop10-20&linkCode=ll1) | $329.99 | 4.6 | 1020 | 90 |  |
 | 5 | [SEESII M16 Ace](https://www.amazon.com/dp/B0H9S39MHZ?tag=toolboxtop10-20&linkCode=ll1) | $159.87 | 4.4 | 1594 | 89 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-chainsaws.html#B00DRBBRU6
 
 EGO POWER+ 16" Cordless Chainsaw with 56V 2.5Ah Battery and Charger (CS1611)
 
-Price $254.00, 4.6 stars from 693 Amazon reviews, score 92. 400+/mo.
+Price $279.00, 4.6 stars from 693 Amazon reviews, score 92. 400+/mo.
 
 A 16-inch EGO that the maker rates as equal to a 40cc gas saw, with tool-free chain tensioning, automatic oiling and up to 130 cuts on a 4x4 per charge.
 
@@ -331,6 +331,7 @@ Eye and ear protection, cut-resistant chaps, gloves and boots. Never cut above s
 
 ## What changed
 
+- 2026-12-16: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO CS1611 rose from $254 to $279.
 - 2026-12-14: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO CS1611 dropped from $279 to $254.
 - 2026-12-04: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

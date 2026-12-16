@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/electric-pressure-washers.csv
 
 ## Quick answer
 
-Our top pick is the Westinghouse WPX3000e at $279, rated 4.6 stars from 1,487 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Westinghouse WPX3000e at $279, rated 4.6 stars from 1,487 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Westinghouse WPX3000e](https://www.amazon.com/dp/B0CQMZ4BG5?tag=toolboxtop10-20&linkCode=ll1), $279.00, 4.6 stars (1,487 reviews). A step up to an induction motor (quieter and longer-lived than the usual universal motor), 2,600 rated PSI, a steel frame with 10-inch never-flat wheels and a 35-foot GFCI cord.
 - Best Budget: [Westinghouse ePX3100](https://www.amazon.com/dp/B083B2M9NT?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.5 stars (7,657 reviews). The ePX3500's slightly smaller sibling, with the same 25-foot hose, soap tank and compact body at 1,900 rated PSI.
@@ -25,7 +25,7 @@ An electric pressure washer plugs into the wall: no gas, no oil, and it starts w
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Westinghouse WPX3000e](https://www.amazon.com/dp/B0CQMZ4BG5?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.6 | 1487 | 91 | Best Overall |
 | 2 | [Westinghouse WPX3400e](https://www.amazon.com/dp/B0CQMHSPSG?tag=toolboxtop10-20&linkCode=ll1) | $365.00 | 4.4 | 926 | 90 | Money No Object |
-| 3 | [Greenworks GPW3002A](https://www.amazon.com/dp/B0D9C524DD?tag=toolboxtop10-20&linkCode=ll1) | $449.99 | 4.5 | 529 | 90 |  |
+| 3 | [Greenworks GPW3002A](https://www.amazon.com/dp/B0D9C524DD?tag=toolboxtop10-20&linkCode=ll1) | $449.00 | 4.5 | 529 | 90 |  |
 | 4 | [Westinghouse ePX3500](https://www.amazon.com/dp/B0BVGSX46M?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.6 | 8609 | 86 |  |
 | 5 | [Westinghouse ePX3100](https://www.amazon.com/dp/B083B2M9NT?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.5 | 7657 | 86 | Best Budget |
 | 6 | [Sun Joe SPX3000](https://www.amazon.com/dp/B00CPGMUXW?tag=toolboxtop10-20&linkCode=ll1) | $152.10 | 4.4 | 58101 | 80 |  |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/electric-pressure-washers.html#B0CQMHSPSG
 
 Greenworks 3000 PSI (2.0 GPM Max) Brushless Electric Pressure Washer
 
-Price $449.99, 4.5 stars from 529 Amazon reviews, score 90. 1K+/mo.
+Price $449.00, 4.5 stars from 529 Amazon reviews, score 90. 1K+/mo.
 
 A 14-amp brushless washer whose 3,000 PSI and 2.0 GPM figures were tested by an independent lab, according to the listing. It has a metal gun and a 25-foot kink-resistant hose.
 

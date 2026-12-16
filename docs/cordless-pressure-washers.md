@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-pressure-washers.csv
 
 ## Quick answer
 
-Our top pick is the EGO HPW3204-2 at $879, rated 4.3 stars from 560 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the EGO HPW3204-2 at $879, rated 4.3 stars from 560 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [EGO HPW3204-2](https://www.amazon.com/dp/B0CTJ7V9D5?tag=toolboxtop10-20&linkCode=ll1), $879.00, 4.3 stars (560 reviews). The only battery washer here that matches a full-size plug-in machine: two 56V batteries drive it to 3,200 PSI at 1.2 GPM, with ECO, High and Turbo modes and up to 60 minutes per charge. It's a 65.6 lb cart with a 5-year tool warranty and costs as much as a gas washer.
 - Best Budget: [Sun Joe WA24C-LTE](https://www.amazon.com/dp/B07FV12KP7?tag=toolboxtop10-20&linkCode=ll1), $84.99, 4.0 stars (1,278 reviews). A 5-gallon bucket with a battery pump and spray gun, rated 116 PSI with up to 38 minutes of runtime. It's a rinse station for camping, pets, muddy boots and cars, not a pressure washer in the usual sense, and its spec table is honest about that.
@@ -23,7 +23,7 @@ A cordless pressure washer runs on a battery and can pull water from a bucket, a
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [EGO HPW3204-2](https://www.amazon.com/dp/B0CTJ7V9D5?tag=toolboxtop10-20&linkCode=ll1) | $879.00 | 4.3 | 560 | 90 | Best Overall |
-| 2 | [WORX WG647](https://www.amazon.com/dp/B0FHPRZPQV?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.0 | 118 | 90 |  |
+| 2 | [WORX WG647](https://www.amazon.com/dp/B0FHPRZPQV?tag=toolboxtop10-20&linkCode=ll1) | $191.99 | 4.0 | 118 | 90 |  |
 | 3 | [WORX WG620](https://www.amazon.com/dp/B089F8LZ57?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.0 | 1532 | 87 |  |
 | 4 | [Sun Joe WA24C-LTE](https://www.amazon.com/dp/B07FV12KP7?tag=toolboxtop10-20&linkCode=ll1) | $84.99 | 4.0 | 1278 | 87 | Best Budget |
 | 5 | [SEESII S005](https://www.amazon.com/dp/B0GV3YL59M?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.2 | 397 | 87 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-pressure-washers.html#B0CTJ7V9D5
 
 WORX Cordless Pressure Washer, 40V 609 PSI Power Washer, WG647
 
-Price $199.99, 4.0 stars from 118 Amazon reviews, score 90. 50+/mo.
+Price $191.99, 4.0 stars from 118 Amazon reviews, score 90. 50+/mo.
 
 The step up from the Hydroshot: a brushless 40V WORX cleaner that runs on two batteries and roughly doubles the Hydroshot's pressure and flow, at 609 PSI and 1.0 GPM, with a high/low switch. It weighs 5.3 lbs.
 
@@ -79,7 +79,7 @@ Pros:
 
 Cons:
 
-- $199.99 for 609 PSI
+- $191.99 for 609 PSI
 - Amazon's spec table lists 800 PSI max while the title says 609; we use 609
 
 Specs: psi: 609; gpm: 1.0; battery: WORX 40V Power Share (2 x 2.0Ah); hose: 20 ft; in box: 2 x 2.0Ah batteries, charger, 5-in-1 nozzle

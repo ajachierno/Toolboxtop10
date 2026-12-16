@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/chalk-lines.csv
 
 ## Quick answer
 
-Our top pick is the Tajima CR201C-CP at $48.64, rated 4.7 stars from 2,324 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Tajima CR201C-CP at $48.64, rated 4.7 stars from 2,324 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Tajima CR201C-CP](https://www.amazon.com/dp/B0BR8GJH2H?tag=toolboxtop10-20&linkCode=ll1), $48.64, 4.7 stars (2,324 reviews). A die-cast aluminum chalk box with a 1.0 mm braided nylon line, a 5-gear fast wind and a line lock that releases when you start winding. It has the most reviews and the highest rating on this page.
-- Best Budget: [IRWIN IWHT48440BC](https://www.amazon.com/dp/B0C5G7FNHW?tag=toolboxtop10-20&linkCode=ll1), $9.47, 4.4 stars (715 reviews). A pocket-size 30 ft reel with a 3:1 rewind and blue chalk included. It suits drywall, tile and cabinet layout, where long snaps are rare.
+- Best Budget: [IRWIN IWHT48440BC](https://www.amazon.com/dp/B0C5G7FNHW?tag=toolboxtop10-20&linkCode=ll1), $9.70, 4.4 stars (715 reviews). A pocket-size 30 ft reel with a 3:1 rewind and blue chalk included. It suits drywall, tile and cabinet layout, where long snaps are rare.
 - Skip: Edward Tools ET-CLTS3. A cheap set whose feature bullets repeat IRWIN's STRAIT-LINE listing nearly word for word, so the listing doesn't tell you what this reel does. It also states a 1:1 gear, the slowest rewind there is.
 
 A chalk line snaps a long, straight mark that a tape and pencil can't. We ranked 10 best-sellers from IRWIN, Tajima, OX, Klein Tools, Milwaukee, Lufkin and Keson on rating, review volume and features (rewind gear ratio, line length, chalk in the box and a metal case). Prices run from $9.47 to $48.64.
@@ -25,13 +25,13 @@ A chalk line snaps a long, straight mark that a tape and pencil can't. We ranked
 | 1 | [Tajima CR201C-CP](https://www.amazon.com/dp/B0BR8GJH2H?tag=toolboxtop10-20&linkCode=ll1) | $48.64 | 4.7 | 2324 | 92 | Best Overall |
 | 2 | [OX OX-P503502](https://www.amazon.com/dp/B08PZD2L48?tag=toolboxtop10-20&linkCode=ll1) | $23.94 | 4.4 | 1369 | 91 |  |
 | 3 | [OX OX-P027731](https://www.amazon.com/dp/B07DGH4SM2?tag=toolboxtop10-20&linkCode=ll1) | $21.07 | 4.4 | 1369 | 87 |  |
-| 4 | [IRWIN IWHT48440BC](https://www.amazon.com/dp/B0C5G7FNHW?tag=toolboxtop10-20&linkCode=ll1) | $9.47 | 4.4 | 715 | 86 | Best Budget |
+| 4 | [IRWIN IWHT48440BC](https://www.amazon.com/dp/B0C5G7FNHW?tag=toolboxtop10-20&linkCode=ll1) | $9.70 | 4.4 | 715 | 86 | Best Budget |
 | 5 | [Klein Tools CHLK150](https://www.amazon.com/dp/B0GKJBPYBH?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.2 | 165 | 85 |  |
 | 6 | [IRWIN IWHT48443BC](https://www.amazon.com/dp/B0BWL3BMJ2?tag=toolboxtop10-20&linkCode=ll1) | $10.98 | 4.3 | 383 | 83 |  |
-| 7 | [Keson P100](https://www.amazon.com/dp/B0001VNY4M?tag=toolboxtop10-20&linkCode=ll1) | $17.25 | 4.6 | 886 | 81 |  |
+| 7 | [Keson P100](https://www.amazon.com/dp/B0001VNY4M?tag=toolboxtop10-20&linkCode=ll1) | $17.65 | 4.6 | 886 | 81 |  |
 | 8 | [IRWIN IWHT48441BC](https://www.amazon.com/dp/B0BWL62GNJ?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 682 | 80 |  |
 | 9 | [Crescent Lufkin CL50](https://www.amazon.com/dp/B085SQ2GD7?tag=toolboxtop10-20&linkCode=ll1) | $9.49 | 4.4 | 707 | 79 |  |
-| 10 | [Milwaukee 48-22-3986](https://www.amazon.com/dp/B07RNKWL2P?tag=toolboxtop10-20&linkCode=ll1) | $23.66 | 4.1 | 152 | 70 |  |
+| 10 | [Milwaukee 48-22-3986](https://www.amazon.com/dp/B07RNKWL2P?tag=toolboxtop10-20&linkCode=ll1) | $23.10 | 4.1 | 152 | 70 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -122,7 +122,7 @@ Review: https://toolboxtop10.com/chalk-lines.html#B07DGH4SM2
 
 IRWIN Tools STRAIT-LINE COMPACT Chalk Reel, with Blue Chalk, 30 ft. (IWHT48440BC)
 
-Price $9.47, 4.4 stars from 715 Amazon reviews, score 86. 800+/mo.
+Price $9.70, 4.4 stars from 715 Amazon reviews, score 86. 800+/mo.
 
 A pocket-size 30 ft reel with a 3:1 rewind and blue chalk included. It suits drywall, tile and cabinet layout, where long snaps are rare.
 
@@ -205,7 +205,7 @@ Review: https://toolboxtop10.com/chalk-lines.html#B0BWL3BMJ2
 
 Keson P100 Octagonal Chalk Line Reel, 1.5mm String, 2-4-Ounce Capacity, 100-Foot
 
-Price $17.25, 4.6 stars from 886 Amazon reviews, score 81. 100+/mo.
+Price $17.65, 4.6 stars from 886 Amazon reviews, score 81. 100+/mo.
 
 A long-running octagonal reel with a 1.5 mm bold cord, a steel crank and a self-sealing refill grommet. The flat sides sit square in corners.
 
@@ -289,7 +289,7 @@ Review: https://toolboxtop10.com/chalk-lines.html#B085SQ2GD7
 
 Milwaukee 48-22-3986 Bold Line Chalk Reel (2-Pack)
 
-Price $23.66, 4.1 stars from 152 Amazon reviews, score 70. 300+/mo.
+Price $23.10, 4.1 stars from 152 Amazon reviews, score 70. 300+/mo.
 
 Two Milwaukee bold-line reels for about $12.50 each, handy for a crew or for keeping two chalk colors loaded. The listing has almost no specs.
 

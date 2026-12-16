@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-15",
-  "lead": "Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 670 Amazon reviews (prices checked Dec 15, 2026).",
+  "as_of": "2026-12-16",
+  "lead": "Our top pick is the SPTA LD601US-MIX at $80.33, rated 4.4 stars from 670 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B09QPQN84R",
     "name": "SPTA LD601US-MIX",
-    "price": 63.15,
+    "price": 80.33,
     "rating": 4.4,
     "reviews_count": 670,
     "reason": "A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.",
@@ -46,7 +46,7 @@
     "label": "Money No Object",
     "asin": "B0B59RPC6T",
     "name": "Milwaukee 2684-20",
-    "price": 244.95,
+    "price": 245.0,
     "rating": 4.4,
     "reviews_count": 389,
     "reason": "A pro-grade 15 mm long-throw random orbital: an 8-speed dial plus variable trigger, electronic feedback that holds speed under load, and a lock-on switch for long sessions.",
@@ -74,7 +74,7 @@
    "name": "SPTA Cordless Car Buffer Polisher, 12V Brushless, 2 Batteries, Variable Speed (LD601US-MIX)",
    "brand": "SPTA",
    "model": "LD601US-MIX",
-   "price": 63.15,
+   "price": 80.33,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 670,
@@ -90,7 +90,7 @@
    ],
    "cons": [
     "12V batteries",
-    "$63.15"
+    "$80.33"
    ],
    "specs": {
     "type": "Dual action, 8 mm throw",
@@ -115,7 +115,7 @@
    "name": "Milwaukee M18 FUEL 15mm Random Orbital Polisher, Bare Tool (2684-20)",
    "brand": "Milwaukee",
    "model": "2684-20",
-   "price": 244.95,
+   "price": 245.0,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 389,
@@ -130,7 +130,7 @@
     "8 speeds plus variable trigger"
    ],
    "cons": [
-    "$244.95 bare tool",
+    "$245 bare tool",
     "Listing showed only 4 left"
    ],
    "specs": {
@@ -361,7 +361,7 @@
    "name": "DEWALT 20V MAX XR Cordless Polisher, Rotary, Variable Speed, 7-Inch, Tool Only (DCM849B)",
    "brand": "DEWALT",
    "model": "DCM849B",
-   "price": 225.0,
+   "price": 229.55,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 2071,
@@ -376,7 +376,7 @@
     "2,071 reviews"
    ],
    "cons": [
-    "$225 bare tool",
+    "$229.55 bare tool",
     "Rotary takes practice"
    ],
    "specs": {
@@ -525,6 +525,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-16",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SPTA LD601US-MIX rose from $63.15 to $80.33."
+  },
   {
    "date": "2026-12-13",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

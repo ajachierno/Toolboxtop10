@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-jobsite-fans.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCE512B at $105.69, rated 4.8 stars from 8,538 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the DEWALT DCE512B at $105.69, rated 4.8 stars from 8,538 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [DEWALT DCE512B](https://www.amazon.com/dp/B0989YML7R?tag=toolboxtop10-20&linkCode=ll1), $105.69, 4.8 stars (8,538 reviews). The best-selling and most-reviewed jobsite fan here: up to 650 CFM, a variable speed dial, IP54 dust and water resistance and up to 4.5 hours on a battery, rated 4.8 stars.
 - Best Budget: [CRAFTSMAN CMCE010B](https://www.amazon.com/dp/B0BCHBRPZR?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.7 stars (626 reviews). A small collapsible personal fan with variable speed up to 200 CFM, for about $25.

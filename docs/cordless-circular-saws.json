@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-15",
-  "lead": "Our top pick is the WORKPRO Mini 20V at $109.98, rated 4.6 stars from 683 Amazon reviews (prices checked Dec 15, 2026).",
+  "as_of": "2026-12-16",
+  "lead": "Our top pick is the WORKPRO Mini 20V at $99.99, rated 4.6 stars from 683 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0C27CF6JC",
     "name": "WORKPRO Mini 20V",
-    "price": 109.98,
+    "price": 99.99,
     "rating": 4.6,
     "reviews_count": 683,
     "reason": "A one-handed mini saw that ships with a big 4.0Ah battery. Great for plywood, laminate, and paneling in tight spots — just not deep enough for framing lumber.",
@@ -56,7 +56,7 @@
     "label": "Money No Object",
     "asin": "B0DDDW9GWK",
     "name": "DEWALT DCS590B",
-    "price": 190.51,
+    "price": 190.27,
     "rating": 4.4,
     "reviews_count": 502,
     "reason": "The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4\" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)",
@@ -84,7 +84,7 @@
    "name": "WORKPRO 20V 4-1/2\" Cordless Mini Circular Saw Kit",
    "brand": "WORKPRO",
    "model": "Mini 20V",
-   "price": 109.98,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 683,
@@ -126,7 +126,7 @@
    "name": "DEWALT DCS590B 20V MAX XR Brushless 7-1/4\" Saw (tool only)",
    "brand": "DEWALT",
    "model": "DCS590B",
-   "price": 190.51,
+   "price": 190.27,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 502,
@@ -379,7 +379,7 @@
    "name": "RYOBI ONE+ P505 18V 5-1/2\" Circular Saw (tool only)",
    "brand": "RYOBI",
    "model": "P505",
-   "price": 43.04,
+   "price": 42.97,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3575,
@@ -463,7 +463,7 @@
    "name": "CRAFTSMAN V20 RP 7-1/4\" Brushless Circular Saw (tool only)",
    "brand": "CRAFTSMAN",
    "model": "CMCS551B",
-   "price": 144.36,
+   "price": 144.43,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 427,
@@ -506,7 +506,7 @@
    "name": "Bigheimer 4\" \"Mini Circular Saw\" / Cut-Off Tool",
    "brand": "Bigheimer",
    "model": "4\" 2-in-1",
-   "price": 54.99,
+   "price": 56.99,
    "currency": "USD",
    "rating": 3.7,
    "reviews_count": 33,
@@ -547,6 +547,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-16",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the WORKPRO Mini 20V dropped from $109.98 to $99.99."
+  },
   {
    "date": "2026-12-14",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."

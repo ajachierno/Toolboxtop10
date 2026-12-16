@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-brad-nailers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCN680D1 at $419.99, rated 4.7 stars from 3,450 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the DEWALT DCN680D1 at $419.99, rated 4.7 stars from 3,450 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [DEWALT DCN680D1](https://www.amazon.com/dp/B06XF8KV58?tag=toolboxtop10-20&linkCode=ll1), $419.99, 4.7 stars (3,450 reviews). The DCN680 with a battery and charger. Same 4.8-star tool as the bare version, for buyers starting on DEWALT 20V.
 - Best Budget: [WEN 20512](https://www.amazon.com/dp/B0CH3R5G59?tag=toolboxtop10-20&linkCode=ll1), $108.00, 4.2 stars (721 reviews). The cheapest real kit on the list: battery, charger, and 400 brads for $108. Fine for occasional trim work.
@@ -31,7 +31,7 @@ These are the best-selling cordless 18-gauge brad nailers on Amazon right now, s
 | 7 | [WORX WX842L](https://www.amazon.com/dp/B0C9FV7SJ9?tag=toolboxtop10-20&linkCode=ll1) | $169.23 | 4.5 | 769 | 85 |  |
 | 8 | [Metabo HPT NT1850DG](https://www.amazon.com/dp/B0D19V5RTY?tag=toolboxtop10-20&linkCode=ll1) | $141.14 | 4.7 | 1023 | 84 |  |
 | 9 | [WEN 20512](https://www.amazon.com/dp/B0CH3R5G59?tag=toolboxtop10-20&linkCode=ll1) | $108.00 | 4.2 | 721 | 79 | Best Budget |
-| 10 | [RYOBI P322](https://www.amazon.com/dp/B0BXQZ1QFK?tag=toolboxtop10-20&linkCode=ll1) | $158.01 | 4.4 | 118 | 77 |  |
+| 10 | [RYOBI P322](https://www.amazon.com/dp/B0BXQZ1QFK?tag=toolboxtop10-20&linkCode=ll1) | $166.08 | 4.4 | 118 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -286,7 +286,7 @@ Review: https://toolboxtop10.com/cordless-brad-nailers.html#B0CH3R5G59
 
 RYOBI P322 ONE+ HP 18V 18-Gauge Brushless Cordless AirStrike Brad Nailer (Tool Only)
 
-Price $158.01, 4.4 stars from 118 Amazon reviews, score 77. 50+/mo.
+Price $166.08, 4.4 stars from 118 Amazon reviews, score 77. 50+/mo.
 
 The brushless version of Ryobi's AirStrike nailer. Worth a look if you already own ONE+ batteries.
 

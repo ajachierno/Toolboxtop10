@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/obd2-scanners.csv
 
 ## Quick answer
 
-Our top pick is the Innova 5610 at $349.99, rated 4.4 stars from 4,379 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Innova 5610 at $269, rated 4.4 stars from 4,379 Amazon reviews (prices checked Dec 16, 2026).
 
-- Best Overall: [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1), $349.99, 4.4 stars (4,379 reviews). The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.
+- Best Overall: [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1), $269.00, 4.4 stars (4,379 reviews). The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.
 - Best Budget: [Autel AL319](https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.6 stars (26,283 reviews). A $30 reader from a pro-tool brand that adds live data, a color screen and a one-click smog readiness check with LED and speaker, plus a 12-month warranty.
 - Skip: OnRetul V100 / V310. A $9 reader whose listing can't agree on which model it is. For about $15 more, the MOTOPOWER is a known reader with 52,419 reviews.
 
@@ -22,7 +22,7 @@ An OBD2 scanner plugs into the port under your dash and tells you why the check 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1) | $349.99 | 4.4 | 4379 | 95 | Best Overall |
+| 1 | [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1) | $269.00 | 4.4 | 4379 | 95 | Best Overall |
 | 2 | [BlueDriver Pro (LSB2)](https://www.amazon.com/dp/B00652G4TS?tag=toolboxtop10-20&linkCode=ll1) | $139.95 | 4.5 | 63531 | 92 |  |
 | 3 | [OBDLink MX+](https://www.amazon.com/dp/B07JFRFJG6?tag=toolboxtop10-20&linkCode=ll1) | $139.95 | 4.6 | 15941 | 92 |  |
 | 4 | [FOXWELL NT604 Elite](https://www.amazon.com/dp/B08PFJMTY3?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.4 | 5317 | 88 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Innova 5610 OBD2 Bidirectional Scan Tool
 
-Price $349.99, 4.4 stars from 4379 Amazon reviews, score 95. 3K+/mo.
+Price $269.00, 4.4 stars from 4379 Amazon reviews, score 95. 3K+/mo.
 
 The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $349.99
+- $269
 - Listing says coverage to 2023 models, 2024 coming
 
 Specs: type: Handheld bidirectional scan tool; systems: Engine, ABS, SRS, transmission; display: Color screen; extras: Bidirectional tests, special resets, RepairSolutions2 app; warranty: Free updates; ASE-certified support
@@ -335,6 +335,7 @@ A bidirectional tool can send commands to the car, such as turning on the fuel p
 
 ## What changed
 
+- 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the Innova 5610 dropped from $349.99 to $269.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT604 Elite rose from $135.99 to $169.99.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT301 dropped from $69.99 to $55.94.
 - 2026-12-10: Full audit. All 10 picks kept; every one is still in Amazon's top 25 OBD2 scanner results. Prices, ratings and review counts re-checked.

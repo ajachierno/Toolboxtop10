@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-15",
-  "lead": "Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,673 Amazon reviews (prices checked Dec 15, 2026).",
+  "as_of": "2026-12-16",
+  "lead": "Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,673 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -51,6 +51,16 @@
     "reviews_count": 5902,
     "reason": "A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,902 reviews.",
     "amazon_url": "https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0G4LBWPKK",
+    "name": "VEVOR 69300004",
+    "price": 129.9,
+    "rating": 4.7,
+    "reviews_count": 4262,
+    "reason": "The biggest set here at 91 pieces, with deep and shallow sockets, extensions and a universal joint in a carrying case.",
+    "amazon_url": "https://www.amazon.com/dp/B0G4LBWPKK?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -65,7 +75,7 @@
  "picks": {
   "best_overall": "B07MXB85S3",
   "best_budget": "B07RGBXTQ2",
-  "money_no_object": null
+  "money_no_object": "B0G4LBWPKK"
  },
  "products": [
   {
@@ -114,7 +124,7 @@
    "name": "SEDY 29-Piece 1/2-Inch Drive Impact Socket Set, SAE 3/8 to 1 Inch and Metric 10-24 mm (84018)",
    "brand": "SEDY",
    "model": "84018",
-   "price": 46.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1445,
@@ -154,12 +164,12 @@
    "name": "VEVOR 91-Piece 1/2-Inch Drive Impact Socket Set, Deep and Shallow",
    "brand": "VEVOR",
    "model": "69300004",
-   "price": 125.9,
+   "price": 129.9,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 4262,
    "score": 97,
-   "award": null,
+   "award": "Money No Object",
    "best_for": "Shops that want every size and accessory.",
    "bought_last_month": "1K+/mo",
    "verdict": "The biggest set here at 91 pieces, with deep and shallow sockets, extensions and a universal joint in a carrying case.",

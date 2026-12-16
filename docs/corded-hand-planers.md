@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-hand-planers.csv
 
 ## Quick answer
 
-Our top pick is the WEN 6530 at $42.44, rated 4.5 stars from 8,015 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the WEN 6530 at $42.44, rated 4.5 stars from 8,015 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [WEN 6530](https://www.amazon.com/dp/B00OW5AJTG?tag=toolboxtop10-20&linkCode=ll1), $42.44, 4.5 stars (8,015 reviews). The best-selling and most-reviewed planer here: a 6A, 3-1/4-inch planer with 16 depth stops to 1/8 inch, a rabbeting guide for rabbets up to 1 inch, a kickstand, a dust bag and a 2-year warranty, for about $43.
 - Best Budget: [WEN 6528](https://www.amazon.com/dp/B079FBDPF4?tag=toolboxtop10-20&linkCode=ll1), $31.35, 4.5 stars (2,298 reviews). The cheapest and lightest planer here: a 4.3 lb, 2-3/8-inch planer for edges, doors and small trim, with a kickstand and onboard wrench storage.
@@ -29,7 +29,7 @@ An electric hand planer shaves wood down fast: trim a sticking door, flatten a c
 | 4 | [Makita KP0810](https://www.amazon.com/dp/B001ASDU7G?tag=toolboxtop10-20&linkCode=ll1) | $290.74 | 4.7 | 388 | 87 |  |
 | 5 | [Makita KP0800K](https://www.amazon.com/dp/B0033WSK5O?tag=toolboxtop10-20&linkCode=ll1) | $199.67 | 4.7 | 826 | 82 | Money No Object |
 | 6 | [WEN 6528](https://www.amazon.com/dp/B079FBDPF4?tag=toolboxtop10-20&linkCode=ll1) | $31.35 | 4.5 | 2298 | 80 | Best Budget |
-| 7 | [CRAFTSMAN CMEW300](https://www.amazon.com/dp/B07Y4867BB?tag=toolboxtop10-20&linkCode=ll1) | $103.21 | 4.5 | 791 | 80 |  |
+| 7 | [CRAFTSMAN CMEW300](https://www.amazon.com/dp/B07Y4867BB?tag=toolboxtop10-20&linkCode=ll1) | $104.00 | 4.5 | 791 | 80 |  |
 | 8 | [DEKOPRO DKPEHP0006](https://www.amazon.com/dp/B0H8RSZGW7?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.2 | 42 | 77 |  |
 | 9 | [WOODSTARTER HP15K](https://www.amazon.com/dp/B0DXK4R82T?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.3 | 54 | 76 |  |
 | 10 | [VEVOR 2822C](https://www.amazon.com/dp/B0CGX5Q7X9?tag=toolboxtop10-20&linkCode=ll1) | $46.37 | 4.4 | 236 | 75 |  |
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/corded-hand-planers.html#B079FBDPF4
 
 CRAFTSMAN Hand Planer, 6-Amp, 5/64-Inch (CMEW300)
 
-Price $103.21, 4.5 stars from 791 Amazon reviews, score 80.
+Price $104.00, 4.5 stars from 791 Amazon reviews, score 80.
 
 A 6A planer with an 11.5-inch cast aluminum shoe for steadier, flatter cuts, dual-side dust extraction and a 10-step depth knob.
 
@@ -210,7 +210,7 @@ Pros:
 
 Cons:
 
-- $103.21
+- $104
 - 4.5 stars
 
 Specs: width: 3-1/4 in; depth: 5/64 in (10 stops); motor: 6 A; speed: 16,500 rpm; weight: 7.3 lb

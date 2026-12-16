@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mini-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,310 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,310 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [SEESII M8 Max](https://www.amazon.com/dp/B0G7DY678V?tag=toolboxtop10-20&linkCode=ll1), $49.98, 4.4 stars (4,310 reviews). SEESII's step-up mini saw: brushless, an auto oiler, both bar sizes and two batteries at 3.2 lb.
 - Best Budget: [Tietoc MNCS-118](https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.4 stars (20,932 reviews). The most-reviewed mini saw here, with 20,932 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $34.99.
@@ -25,7 +25,7 @@ A mini chainsaw is a light, one-handed battery saw for pruning and small branche
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SEESII M8 Max](https://www.amazon.com/dp/B0G7DY678V?tag=toolboxtop10-20&linkCode=ll1) | $49.98 | 4.4 | 4310 | 95 | Best Overall |
 | 2 | [SEESII M8 Boost](https://www.amazon.com/dp/B0FJS7GG29?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.5 | 17849 | 90 |  |
-| 3 | [DEJUNPIOOL JY-CH0701](https://www.amazon.com/dp/B0DSJ7KL9L?tag=toolboxtop10-20&linkCode=ll1) | $72.99 | 4.4 | 1006 | 90 |  |
+| 3 | [DEJUNPIOOL JY-CH0701](https://www.amazon.com/dp/B0DSJ7KL9L?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 1006 | 90 |  |
 | 4 | [Supstable BL-168](https://www.amazon.com/dp/B0FLDGFDB6?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.3 | 5963 | 89 |  |
 | 5 | [Tietoc MNCS-118](https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 20932 | 80 | Best Budget |
 | 6 | [SEESII M6 Lite](https://www.amazon.com/dp/B0B3LVT3CD?tag=toolboxtop10-20&linkCode=ll1) | $33.29 | 4.5 | 17849 | 80 |  |
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/mini-chainsaws.html#B0FJS7GG29
 
 DEJUNPIOOL Cordless Mini Chainsaw for DeWalt 20V MAX Battery, 6 and 8 Inch, Brushless, Auto Oiler (No Battery)
 
-Price $72.99, 4.4 stars from 1006 Amazon reviews, score 90. 2K+/mo.
+Price $69.99, 4.4 stars from 1006 Amazon reviews, score 90. 2K+/mo.
 
 A bare brushless saw that runs on DEWALT 20V MAX batteries and ships with both 6- and 8-inch bars' worth of chains, automatic oiling and tool-free tensioning. It's a third-party tool, not a DEWALT.
 

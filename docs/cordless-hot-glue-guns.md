@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-hot-glue-guns.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO W125330AC at $39.99, rated 4.6 stars from 346 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the WORKPRO W125330AC at $41.99, rated 4.6 stars from 346 Amazon reviews (prices checked Dec 16, 2026).
 
-- Best Overall: [WORKPRO W125330AC](https://www.amazon.com/dp/B0DL9MPB8R?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.6 stars (346 reviews). The only built-in-battery gun here with a temperature switch: 115°C for delicate materials and 165°C for wood, metal and plastic. WORKPRO rates the 2600mAh battery at up to 45 minutes, quotes a 30-second heat-up, and includes 50 sticks and a storage bag. It carries a 1-year warranty.
+- Best Overall: [WORKPRO W125330AC](https://www.amazon.com/dp/B0DL9MPB8R?tag=toolboxtop10-20&linkCode=ll1), $41.99, 4.6 stars (346 reviews). The only built-in-battery gun here with a temperature switch: 115°C for delicate materials and 165°C for wood, metal and plastic. WORKPRO rates the 2600mAh battery at up to 45 minutes, quotes a 30-second heat-up, and includes 50 sticks and a storage bag. It carries a 1-year warranty.
 - Best Budget: [MONVICT SD-830](https://www.amazon.com/dp/B0FD3C1JHH?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.4 stars (2,732 reviews). A complete kit for $26.99: a mini gun with a 2.2Ah built-in battery (rated up to 100 minutes), a magnetic base to park it on, 40 sticks, 10 craft sticks and a carry case. It charges over USB-C in about 1.25 hours and turns off after 5 idle minutes.
 - Skip: WORKPRO W125259AE. It's sold on being faster than other full-size guns, but two full-size guns on this list are rated for more glue per minute, and it's the lowest-rated battery gun we compared.
 
@@ -22,7 +22,7 @@ A cordless glue gun goes where an extension cord won't: up a ladder, out to the 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [WORKPRO W125330AC](https://www.amazon.com/dp/B0DL9MPB8R?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 346 | 91 | Best Overall |
+| 1 | [WORKPRO W125330AC](https://www.amazon.com/dp/B0DL9MPB8R?tag=toolboxtop10-20&linkCode=ll1) | $41.99 | 4.6 | 346 | 91 | Best Overall |
 | 2 | [Liumai SY-01](https://www.amazon.com/dp/B0DS7BRFX5?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.5 | 3708 | 90 |  |
 | 3 | [MONVICT SD-840](https://www.amazon.com/dp/B0D7TDPH6Y?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.5 | 679 | 90 |  |
 | 4 | [THINKWORK W6117](https://www.amazon.com/dp/B0BZS2BY8T?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 328 | 89 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 WORKPRO 7.2V Cordless Hot Glue Gun, Dual Temperature, 2600mAh Battery, 50 Sticks, Storage Bag
 
-Price $39.99, 4.6 stars from 346 Amazon reviews, score 91. 2K+/mo.
+Price $41.99, 4.6 stars from 346 Amazon reviews, score 91. 2K+/mo.
 
 The only built-in-battery gun here with a temperature switch: 115°C for delicate materials and 165°C for wood, metal and plastic. WORKPRO rates the 2600mAh battery at up to 45 minutes, quotes a 30-second heat-up, and includes 50 sticks and a storage bag. It carries a 1-year warranty.
 

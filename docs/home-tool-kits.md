@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/home-tool-kits.csv
 
 ## Quick answer
 
-Our top pick is the STANLEY 94-248 at $55.92, rated 4.7 stars from 3,481 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the STANLEY 94-248 at $55.92, rated 4.7 stars from 3,481 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [STANLEY 94-248](https://www.amazon.com/dp/B000UHMITE?tag=toolboxtop10-20&linkCode=ll1), $55.92, 4.7 stars (3,481 reviews). A smaller kit built around better tools. You get a hammer, tape, snap-off knife, torpedo level, pliers and screwdrivers, plus SAE and metric sockets with drive tools in all three sizes, and STANLEY's full lifetime warranty covers the lot.
 - Best Budget: [Eastvolt EVHT12801](https://www.amazon.com/dp/B082BDDGWC?tag=toolboxtop10-20&linkCode=ll1), $28.99, 4.7 stars (2,772 reviews). A lot of kit for under $30: an 8 oz hammer, 10 ft tape, cutting pliers, 8 in adjustable wrench, eight metric and eight SAE hex keys, nine metric 1/4 in sockets, 30 bits and a mini dual-head ratchet screwdriver for tight spaces.
@@ -25,7 +25,7 @@ We pulled the best-selling household tool kits on Amazon, from $17 starter boxes
 | 1 | [STANLEY 94-248](https://www.amazon.com/dp/B000UHMITE?tag=toolboxtop10-20&linkCode=ll1) | $55.92 | 4.7 | 3481 | 93 | Best Overall |
 | 2 | [CRAFTSMAN CMMT99447](https://www.amazon.com/dp/B0D2PN4785?tag=toolboxtop10-20&linkCode=ll1) | $62.98 | 4.8 | 935 | 89 |  |
 | 3 | [Prostormer PPPTHT249D](https://www.amazon.com/dp/B07JYZVPKP?tag=toolboxtop10-20&linkCode=ll1) | $69.97 | 4.7 | 4778 | 87 |  |
-| 4 | [DEKOPRO ET00654](https://www.amazon.com/dp/B0723914V1?tag=toolboxtop10-20&linkCode=ll1) | $66.99 | 4.6 | 7792 | 86 |  |
+| 4 | [DEKOPRO ET00654](https://www.amazon.com/dp/B0723914V1?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 7792 | 86 |  |
 | 5 | [Eastvolt EVHT12801](https://www.amazon.com/dp/B082BDDGWC?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.7 | 2772 | 86 | Best Budget |
 | 6 | [Apollo Tools DT9706P](https://www.amazon.com/dp/B001GXPZEQ?tag=toolboxtop10-20&linkCode=ll1) | $17.46 | 4.7 | 21306 | 82 |  |
 | 7 | [FASTPRO F00716](https://www.amazon.com/dp/B09N997YWY?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.8 | 5140 | 82 |  |
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/home-tool-kits.html#B07JYZVPKP
 
 DEKOPRO 228 Piece Socket Wrench Auto Repair Tool Combination Package Mixed Tool Set Hand Tool Kit with Plastic Toolbox Storage Case
 
-Price $66.99, 4.6 stars from 7792 Amazon reviews, score 86. 1K+/mo.
+Price $69.99, 4.6 stars from 7792 Amazon reviews, score 86. 1K+/mo.
 
 A household kit with a real socket set inside: 1/4 and 3/8 in metric sockets on a 72-tooth ratchet, plus slip-joint, long nose and diagonal cutting pliers, a 7 in adjustable wrench, hammer, tape measure and precision screwdrivers.
 

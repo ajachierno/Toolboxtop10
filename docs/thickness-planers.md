@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/thickness-planers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DW735X at $649, rated 4.7 stars from 7,541 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the DEWALT DW735X at $649, rated 4.7 stars from 7,541 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [DEWALT DW735X](https://www.amazon.com/dp/B003OX9KME?tag=toolboxtop10-20&linkCode=ll1), $649.00, 4.7 stars (7,541 reviews). The best-selling and most-reviewed planer here. It has a two-speed gearbox, a three-knife head, fan-assisted chip ejection, an automatic carriage lock against snipe, and the X kit adds infeed and outfeed tables and a spare set of knives.
 - Best Budget: [VEVOR 13-inch with stand](https://www.amazon.com/dp/B09BHY57WH?tag=toolboxtop10-20&linkCode=ll1), $306.99, 4.3 stars (290 reviews). A 15-amp, 13-inch planer that comes with its own iron stand and folding extension tables, so it doesn't need a bench. It cuts boards from 0.2 to 6.3 inches thick with two HSS blades.

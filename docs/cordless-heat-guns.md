@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-heat-guns.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO W125372AE at $34.99, rated 4.2 stars from 338 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the WORKPRO W125372AE at $34.99, rated 4.2 stars from 338 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [WORKPRO W125372AE](https://www.amazon.com/dp/B0F59R37B9?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.2 stars (338 reviews). A pocket-size craft heat gun with its own USB-C battery, so it needs no tool platform at all. It handles shrink tubing, resin and vinyl, and it's the best-selling gun in this search, but it tops out at 842°F and isn't meant for paint stripping or soldering.
 - Money No Object: [Makita XGH02ZK](https://www.amazon.com/dp/B0B2FCXXX7?tag=toolboxtop10-20&linkCode=ll1), $229.00, 4.4 stars (140 reviews). The only name-brand cordless gun here with variable temperature and two airflow speeds, and it comes with four nozzles in a case. It's the one to buy if you do vinyl, plastics, or paint work on battery power.
@@ -31,7 +31,7 @@ A cordless heat gun runs on the same battery pack as your drill, which makes it 
 | 7 | [CRAFTSMAN CMCE530B](https://www.amazon.com/dp/B07Y47CKZX?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.4 | 334 | 79 |  |
 | 8 | [RIWELF R-Heat Gun-01](https://www.amazon.com/dp/B0HMWGNKFK?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.5 | 35 | 79 |  |
 | 9 | [RYOBI P3150](https://www.amazon.com/dp/B07SGYWXRY?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.2 | 1324 | 77 |  |
-| 10 | [Milwaukee M18 BHG-0](https://www.amazon.com/dp/B07BKZGLCP?tag=toolboxtop10-20&linkCode=ll1) | $156.00 | 4.4 | 472 | 75 |  |
+| 10 | [Milwaukee M18 BHG-0](https://www.amazon.com/dp/B07BKZGLCP?tag=toolboxtop10-20&linkCode=ll1) | $150.00 | 4.4 | 472 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -284,7 +284,7 @@ Review: https://toolboxtop10.com/cordless-heat-guns.html#B07SGYWXRY
 
 Milwaukee M18 BHG-0 Cordless Heat Gun 18V Bare Unit, RED
 
-Price $156.00, 4.4 stars from 472 Amazon reviews, score 75. 300+/mo.
+Price $150.00, 4.4 stars from 472 Amazon reviews, score 75. 300+/mo.
 
 Milwaukee's own M18 heat gun, sold here under its international part number (4933459771). It's the pick for M18 owners who want the battery maker's tool rather than a compatible one, but the listing is thin: no temperature, airflow or runtime figures.
 
@@ -353,6 +353,7 @@ Take it off when you're done. The LIVOWALNY listing warns that the gun drains th
 
 ## What changed
 
+- 2026-12-16: Prices re-checked on 10 of 11 listings. Biggest price moves: the Performance Tool W2082 rose from $28.99 to $34.97.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCE530P1 dropped from $239 to $159.99.
 - 2026-12-12: Prices re-checked on 10 of 11 listings. Biggest price moves: the Performance Tool W2082 dropped from $33.81 to $28.99.
 - 2026-12-11: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCE530P1 rose from $159.99 to $239; the Performance Tool W2082 rose from $28.99 to $33.81; the Milwaukee M18 BHG-0 dropped from $169.99 to $156.

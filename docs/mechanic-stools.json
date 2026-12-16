@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-15",
-  "lead": "Our top pick is the MaxWorks 80771 at $44.12, rated 4.7 stars from 1,223 Amazon reviews (prices checked Dec 15, 2026).",
+  "as_of": "2026-12-16",
+  "lead": "Our top pick is the MaxWorks 80771 at $44.12, rated 4.7 stars from 1,223 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0BZTT3M68",
-    "name": "VEVOR creeper seat",
-    "price": 29.55,
-    "rating": 4.4,
-    "reviews_count": 2471,
-    "reason": "A low, fixed-height creeper seat with a three-section tray, for about $27.",
-    "amazon_url": "https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0CSCLMBZQ",
+    "name": "MaxWorks 50875",
+    "price": 26.99,
+    "rating": 4.5,
+    "reviews_count": 214,
+    "reason": "A low roller seat with a padded top, a 3-section tool tray underneath and a 250 lb rating, rated 4.5 stars on 214 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B0CSCLMBZQ?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B077VW227N",
-  "best_budget": "B0BZTT3M68",
+  "best_budget": "B0CSCLMBZQ",
   "money_no_object": "B0D1BHQD2T"
  },
  "products": [
@@ -369,12 +369,12 @@
    "name": "VEVOR Rolling Creeper Seat, 250 lb, Padded with Tool Tray",
    "brand": "VEVOR",
    "model": "creeper seat",
-   "price": 29.55,
+   "price": 31.9,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 2471,
    "score": 80,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Wheel and brake work on a budget.",
    "bought_last_month": "2K+/mo",
    "verdict": "A low, fixed-height creeper seat with a three-section tray, for about $27.",
@@ -415,7 +415,7 @@
    "rating": 4.5,
    "reviews_count": 214,
    "score": 80,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Brake and wheel work on a small budget.",
    "bought_last_month": "200+/mo",
    "verdict": "A low roller seat with a padded top, a 3-section tool tray underneath and a 250 lb rating, rated 4.5 stars on 214 reviews.",

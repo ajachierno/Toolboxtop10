@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-leaf-blowers.csv
 
 ## Quick answer
 
-Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,741 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,741 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [EGO LB5302](https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (6,741 reviews). EGO's long-running blower, with 6,741 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.
 - Best Budget: [MZK ET1613](https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1), $39.98, 4.3 stars (5,811 reviews). A budget 20V blower that claims 600 CFM and 200 mph with a battery in the box, for about $40.
-- Money No Object: [EGO LB8803-2](https://www.amazon.com/dp/B0DSFB2WBB?tag=toolboxtop10-20&linkCode=ll1), $439.00, 4.6 stars (691 reviews). EGO's most powerful handheld here: 880 CFM and 200 mph on turbo, a digital display and two 4.0Ah batteries for up to 90 minutes.
+- Money No Object: [EGO LB8803-2](https://www.amazon.com/dp/B0DSFB2WBB?tag=toolboxtop10-20&linkCode=ll1), $414.00, 4.6 stars (691 reviews). EGO's most powerful handheld here: 880 CFM and 200 mph on turbo, a digital display and two 4.0Ah batteries for up to 90 minutes.
 - Skip: YUQUESEN RL-008. A small handheld blower sold on a '980,000 RPM' motor claim. It gives an air speed but no airflow figure, and its weight claims contradict each other.
 
 A cordless leaf blower clears leaves, clippings and debris without gas, oil or a pull cord. We ranked 10 best-sellers from EGO, DEWALT, Greenworks, BLACK+DECKER and budget brands on rating, review volume and features (450 CFM or more, a battery in the box, variable speed and a turbo boost). Compare CFM and MPH, not motor RPM.
@@ -25,12 +25,12 @@ A cordless leaf blower clears leaves, clippings and debris without gas, oil or a
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [EGO LB5302](https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 6741 | 96 | Best Overall |
 | 2 | [EGO LB6151](https://www.amazon.com/dp/B08VRZ172R?tag=toolboxtop10-20&linkCode=ll1) | $194.00 | 4.5 | 1582 | 96 |  |
-| 3 | [EGO LB8803-2](https://www.amazon.com/dp/B0DSFB2WBB?tag=toolboxtop10-20&linkCode=ll1) | $439.00 | 4.6 | 691 | 96 | Money No Object |
+| 3 | [EGO LB8803-2](https://www.amazon.com/dp/B0DSFB2WBB?tag=toolboxtop10-20&linkCode=ll1) | $414.00 | 4.6 | 691 | 96 | Money No Object |
 | 4 | [EGO LB7654](https://www.amazon.com/dp/B09RNDQCV3?tag=toolboxtop10-20&linkCode=ll1) | $359.00 | 4.4 | 3639 | 95 |  |
 | 5 | [YOOVL LB-8184](https://www.amazon.com/dp/B0FLX45THX?tag=toolboxtop10-20&linkCode=ll1) | $89.98 | 4.3 | 1798 | 90 |  |
 | 6 | [MZK ET1613](https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.3 | 5811 | 85 | Best Budget |
 | 7 | [Greenworks 40V Sweeper](https://www.amazon.com/dp/B00AW72V4O?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.2 | 13238 | 83 |  |
-| 8 | [DEWALT DCE100B](https://www.amazon.com/dp/B016NZGL9O?tag=toolboxtop10-20&linkCode=ll1) | $106.89 | 4.3 | 15877 | 79 |  |
+| 8 | [DEWALT DCE100B](https://www.amazon.com/dp/B016NZGL9O?tag=toolboxtop10-20&linkCode=ll1) | $101.45 | 4.3 | 15877 | 79 |  |
 | 9 | [BLACK+DECKER LSW221](https://www.amazon.com/dp/B01BNMP6CU?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.1 | 18550 | 77 |  |
 | 10 | [WOLFMEN LB-8197](https://www.amazon.com/dp/B0HKN2STZZ?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.1 | 17 | 72 |  |
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B08VRZ172R
 
 EGO POWER+ 880 CFM Cordless Leaf Blower with Two 4.0Ah Batteries (LB8803-2)
 
-Price $439.00, 4.6 stars from 691 Amazon reviews, score 96. 2K+/mo.
+Price $414.00, 4.6 stars from 691 Amazon reviews, score 96. 2K+/mo.
 
 EGO's most powerful handheld here: 880 CFM and 200 mph on turbo, a digital display and two 4.0Ah batteries for up to 90 minutes.
 
@@ -220,7 +220,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B00AW72V4O
 
 DEWALT 20V MAX Compact Blower, 100 CFM, Variable Speed, Tool Only (DCE100B)
 
-Price $106.89, 4.3 stars from 15877 Amazon reviews, score 79. 5K+/mo.
+Price $101.45, 4.3 stars from 15877 Amazon reviews, score 79. 5K+/mo.
 
 Not a leaf blower so much as a jobsite and shop blower: 100 CFM for blowing out joints, benches, cars and garages on a DEWALT battery. It's the best seller here.
 

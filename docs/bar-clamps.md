@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bar-clamps.csv
 
 ## Quick answer
 
-Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 491 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 491 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1), $165.98, 4.7 stars (491 reviews). A four-clamp parallel set with 3.5-inch wide padded jaws that spread pressure evenly, a passive lock that holds the jaw while you tighten, and reversible jaws for spreading.
 - Best Budget: [WORKPRO W001413AR](https://www.amazon.com/dp/B0875RW1Y6?tag=toolboxtop10-20&linkCode=ll1), $21.99, 4.7 stars (5,875 reviews). Two 12-inch trigger clamps that convert to spreaders with a red button, with nylon bodies on hardened steel bars and non-marring pads.
@@ -25,7 +25,7 @@ Clamps are the tool you never have enough of. We ranked 10 best-selling bar clam
 | 1 | [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1) | $165.98 | 4.7 | 491 | 97 | Best Overall |
 | 2 | [JORGENSEN 99036AC](https://www.amazon.com/dp/B0DPLXQGDZ?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 382 | 96 |  |
 | 3 | [Jorgensen 93724A](https://www.amazon.com/dp/B07KB1PYH5?tag=toolboxtop10-20&linkCode=ll1) | $33.59 | 4.7 | 1159 | 88 |  |
-| 4 | [Jorgensen 93424A](https://www.amazon.com/dp/B07K9ZV8MZ?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.8 | 2726 | 87 |  |
+| 4 | [Jorgensen 93424A](https://www.amazon.com/dp/B07K9ZV8MZ?tag=toolboxtop10-20&linkCode=ll1) | $61.74 | 4.8 | 2726 | 87 |  |
 | 5 | [VEVOR 36 in F clamp 8-pack](https://www.amazon.com/dp/B0H5DWCXXW?tag=toolboxtop10-20&linkCode=ll1) | $65.90 | 4.6 | 1318 | 87 |  |
 | 6 | [JORGENSEN 370612KITAM](https://www.amazon.com/dp/B07W61GJ87?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.8 | 1148 | 84 |  |
 | 7 | [WORKPRO W001413AR](https://www.amazon.com/dp/B0875RW1Y6?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.7 | 5875 | 81 | Best Budget |
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B07KB1PYH5
 
 Jorgensen 24" E-Z Hold Medium-Duty Bar Clamps, 400 lbs Load Limit, 2-Pack (93424A)
 
-Price $64.99, 4.8 stars from 2726 Amazon reviews, score 87. 600+/mo.
+Price $61.74, 4.8 stars from 2726 Amazon reviews, score 87. 600+/mo.
 
 One-handed clamps with nearly three times the force of a Quick-Grip: 400 lbs, a 3-3/8-inch reach, conversion to spreaders, and two that join into one longer clamp.
 

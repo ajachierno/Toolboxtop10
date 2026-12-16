@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-string-trimmers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BESTA510 at $44.99, rated 4.4 stars from 16,395 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the BLACK+DECKER BESTA510 at $44.99, rated 4.4 stars from 16,395 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [BLACK+DECKER BESTA510](https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1), $44.99, 4.4 stars (16,395 reviews). The best seller and the most-reviewed corded trimmer on Amazon, with 16,395 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $44.99.
 - Best Budget: [BLACK+DECKER BEST935](https://www.amazon.com/dp/B08W2BKMX6?tag=toolboxtop10-20&linkCode=ll1), $39.00, 4.3 stars (749 reviews). The cheapest BLACK+DECKER corded trimmer here at $39.00, with a 4-amp motor, a 13-inch swath and automatic line feed. It rates 4.3 stars on 749 reviews.
@@ -29,8 +29,8 @@ A corded string trimmer never needs a charge or a gas mix, and it costs less tha
 | 4 | [CRAFTSMAN CMEST913](https://www.amazon.com/dp/B083WPHY59?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.0 | 526 | 91 |  |
 | 5 | [BLACK+DECKER ST8600](https://www.amazon.com/dp/B01MUDO55B?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.4 | 5129 | 90 |  |
 | 6 | [BLACK+DECKER BESTA512CM](https://www.amazon.com/dp/B078YYPWLY?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.1 | 9765 | 87 | Money No Object |
-| 7 | [Sun Joe TRJ13STE](https://www.amazon.com/dp/B017D4TNOY?tag=toolboxtop10-20&linkCode=ll1) | $59.97 | 4.0 | 2135 | 80 |  |
-| 8 | [BLACK+DECKER ST4500](https://www.amazon.com/dp/B000YJ9LFC?tag=toolboxtop10-20&linkCode=ll1) | $54.48 | 4.4 | 1282 | 79 |  |
+| 7 | [Sun Joe TRJ13STE](https://www.amazon.com/dp/B017D4TNOY?tag=toolboxtop10-20&linkCode=ll1) | $53.97 | 4.0 | 2135 | 80 |  |
+| 8 | [BLACK+DECKER ST4500](https://www.amazon.com/dp/B000YJ9LFC?tag=toolboxtop10-20&linkCode=ll1) | $53.92 | 4.4 | 1282 | 79 |  |
 | 9 | [BLACK+DECKER BEST935](https://www.amazon.com/dp/B08W2BKMX6?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.3 | 749 | 79 | Best Budget |
 | 10 | [WEN ET1003](https://www.amazon.com/dp/B0FCZ4VWHN?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.0 | 125 | 75 |  |
 
@@ -202,7 +202,7 @@ Review: https://toolboxtop10.com/corded-string-trimmers.html#B078YYPWLY
 
 Sun Joe 13-Inch Corded Electric Grass Trimmer and Edger with Telescoping Pole, 4 Amp (TRJ13STE)
 
-Price $59.97, 4.0 stars from 2135 Amazon reviews, score 80.
+Price $53.97, 4.0 stars from 2135 Amazon reviews, score 80.
 
 A 4-amp trimmer-edger with a pole that telescopes from 41 to 50 inches, a flower guard and a head that rotates in 15-degree steps for edging. It has 2,135 reviews at 4.0 stars.
 
@@ -229,9 +229,9 @@ Review: https://toolboxtop10.com/corded-string-trimmers.html#B017D4TNOY
 
 BLACK+DECKER 12-Inch Corded String Trimmer/Edger, 3.5 Amp (ST4500)
 
-Price $54.48, 4.4 stars from 1282 Amazon reviews, score 79.
+Price $53.92, 4.4 stars from 1282 Amazon reviews, score 79.
 
-A light 4 lb trimmer with a 3.5-amp motor and a 12-inch swath, rated 4.4 stars on 1,282 reviews. It uses bump feed, and at $54.48 it costs more than the bigger BESTA510.
+A light 4 lb trimmer with a 3.5-amp motor and a 12-inch swath, rated 4.4 stars on 1,282 reviews. It uses bump feed, and at $53.92 it costs more than the bigger BESTA510.
 
 Best for: Post-mow touch-ups where light weight matters most.
 
@@ -245,7 +245,7 @@ Cons:
 
 - Bump feed, not automatic
 - 3.5-amp motor, 12-inch swath
-- Sold by a third-party store at $54.48
+- Sold by a third-party store at $53.92
 
 Specs: swath: 12 in; motor: 3.5 A; line: Bump feed; weight: 4 lb; extras: Head spins 180° for edging
 
@@ -352,6 +352,7 @@ On a trimmer-edger the head rotates 90 degrees so the line cuts vertically along
 
 ## What changed
 
+- 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the Sun Joe TRJ13STE dropped from $59.97 to $53.97.
 - 2026-12-13: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-05: Prices re-checked on 10 of 11 listings. Biggest price moves: the BLACK+DECKER BESTA510 dropped from $52 to $44.99.
 - 2026-12-04: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.

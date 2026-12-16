@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/laser-distance-measures.csv
 
 ## Quick answer
 
-Our top pick is the MILESEEY D5 at $29.99, rated 4.5 stars from 9,867 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the MILESEEY D5 at $29.99, rated 4.5 stars from 9,867 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [MILESEEY D5](https://www.amazon.com/dp/B085NX87K3?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.5 stars (9,867 reviews). A budget laser measure with an electronic angle sensor, 229 ft range and ±1/16 inch accuracy, rated IP54 with a 2-year assurance.
 - Best Budget: [RockSeed S2](https://www.amazon.com/dp/B0FPLD3LL7?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.4 stars (22,852 reviews). Tied for the best seller and the most-reviewed laser measure here: 165 ft range, ±1/16 inch, two bubble levels, area and volume modes, IP54, for about $24.

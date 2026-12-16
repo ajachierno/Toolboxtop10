@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/car-ramps.csv
 
 ## Quick answer
 
-Our top pick is the TOWKING TK-CR992004 at $99.99, rated 4.5 stars from 62 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the TOWKING TK-CR992004 at $99.99, rated 4.5 stars from 62 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [TOWKING TK-CR992004](https://www.amazon.com/dp/B0GTTWGPLY?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.5 stars (62 reviews). Stackable ramps with the most lift here at 7.3 inches, a 17-degree incline and 18 rubber feet per ramp.
 - Best Budget: [ROBLOCK RBTS265](https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1), $28.25, 4.3 stars (1,146 reviews). Short 2.6-inch ramps that lift a low car just enough to slide a floor jack under it.

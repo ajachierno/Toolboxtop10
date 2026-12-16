@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pipe-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the RIDGID 31100 at $79.99, rated 4.8 stars from 1,218 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the RIDGID 31100 at $79.99, rated 4.8 stars from 1,218 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [RIDGID 31100](https://www.amazon.com/dp/B0000224JF?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.8 stars (1,218 reviews). The plumber's standard: an 18-inch aluminum RIDGID that's about 40% lighter than cast iron, handles pipe up to 2-1/2 inches, and takes replacement jaws.
 - Best Budget: [DURATECH DTAHDPW10](https://www.amazon.com/dp/B08G8TKYJ3?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.5 stars (2,558 reviews). A light 10-inch aluminum pipe wrench for under-sink work, for about $17.
@@ -23,7 +23,7 @@ A pipe wrench grips round pipe and fittings with teeth that bite harder as you t
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [RIDGID 31100](https://www.amazon.com/dp/B0000224JF?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.8 | 1218 | 93 | Best Overall |
-| 2 | [RIDGID 814](https://www.amazon.com/dp/B0000224JE?tag=toolboxtop10-20&linkCode=ll1) | $51.99 | 4.8 | 847 | 93 |  |
+| 2 | [RIDGID 814](https://www.amazon.com/dp/B0000224JE?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.8 | 847 | 93 |  |
 | 3 | [HURRICANE 02-185](https://www.amazon.com/dp/B0D8NYVZLJ?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.5 | 186 | 91 |  |
 | 4 | [DURATECH 3-piece](https://www.amazon.com/dp/B08G8S3NCF?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.5 | 2558 | 90 |  |
 | 5 | [RIDGID 31025](https://www.amazon.com/dp/B0000224J9?tag=toolboxtop10-20&linkCode=ll1) | $59.97 | 4.8 | 548 | 87 |  |
@@ -64,7 +64,7 @@ Review: https://toolboxtop10.com/pipe-wrenches.html#B0000224JF
 
 RIDGID 31095 Model 814 Aluminum Straight Pipe Wrench, 14-Inch, Made in the USA
 
-Price $51.99, 4.8 stars from 847 Amazon reviews, score 93. 300+/mo.
+Price $64.99, 4.8 stars from 847 Amazon reviews, score 93. 300+/mo.
 
 The 14-inch version of RIDGID's aluminum wrench, made in the USA, with a 2-inch capacity.
 
@@ -329,6 +329,7 @@ On RIDGID and DURATECH-style wrenches, the hook jaw, heel jaw and spring can be 
 
 ## What changed
 
+- 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the RIDGID 814 rose from $51.99 to $64.99.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the RIDGID 814 dropped from $64.99 to $51.99; the Zmwjyxx SGQ5 dropped from $36.99 to $33.29.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the HORUSDY 97653 dropped from $29.99 to $26.59.

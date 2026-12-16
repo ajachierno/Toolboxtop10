@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/corded-reciprocating-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE305 at $126.90, rated 4.7 stars from 3,943 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the DEWALT DWE305 at $122.01, rated 4.7 stars from 3,943 Amazon reviews (prices checked Dec 16, 2026).
 
-- Best Overall: [DEWALT DWE305](https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1), $126.90, 4.7 stars (3,943 reviews). The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.7 stars. If price is no object and you want a demolition workhorse, this is it.
+- Best Overall: [DEWALT DWE305](https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1), $122.01, 4.7 stars (3,943 reviews). The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.7 stars. If price is no object and you want a demolition workhorse, this is it.
 - Best Budget: [SKIL 9206-02](https://www.amazon.com/dp/B008J1GNEO?tag=toolboxtop10-20&linkCode=ll1), $54.99, 4.6 stars (1,948 reviews). The value pick — a genuine 7.5-amp corded recip with variable speed and a tool-free blade change for around $55, backed by nearly 2,000 reviews. Everything a homeowner needs to demo and prune, nothing they don't.
 - Skip: Ingersoll Rand 529. A quality pro saw — but it's pneumatic. It doesn't plug into a wall outlet; it runs on compressed air and needs a good-sized shop compressor. Buy it only if you already have one.
 
@@ -22,7 +22,7 @@ A reciprocating saw (a.k.a. Sawzall) rips a long blade back and forth through wo
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DWE305](https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1) | $126.90 | 4.7 | 3943 | 94 | Best Overall |
+| 1 | [DEWALT DWE305](https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1) | $122.01 | 4.7 | 3943 | 94 | Best Overall |
 | 2 | [SKIL RAS900](https://www.amazon.com/dp/B075LPPW87?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 981 | 94 |  |
 | 3 | [CRAFTSMAN CMES300](https://www.amazon.com/dp/B07MBS7MTT?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.7 | 625 | 94 |  |
 | 4 | [SKIL 9206-02](https://www.amazon.com/dp/B008J1GNEO?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.6 | 1948 | 93 | Best Budget |
@@ -30,7 +30,7 @@ A reciprocating saw (a.k.a. Sawzall) rips a long blade back and forth through wo
 | 6 | [GALAX PRO 77112](https://www.amazon.com/dp/B0CH88DTPH?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 598 | 91 |  |
 | 7 | [WEN 3630](https://www.amazon.com/dp/B072FR2BXM?tag=toolboxtop10-20&linkCode=ll1) | $52.99 | 4.4 | 420 | 91 |  |
 | 8 | [BLACK+DECKER BES301](https://www.amazon.com/dp/B08T6C614X?tag=toolboxtop10-20&linkCode=ll1) | $66.99 | 4.4 | 232 | 91 |  |
-| 9 | [EZUVITA EZ114001](https://www.amazon.com/dp/B0G6ZRYJYM?tag=toolboxtop10-20&linkCode=ll1) | $52.99 | 4.3 | 77 | 84 |  |
+| 9 | [EZUVITA EZ114001](https://www.amazon.com/dp/B0G6ZRYJYM?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.3 | 77 | 84 |  |
 | 10 | [BOSCH GSA12-30](https://www.amazon.com/dp/B0FT64PHJ6?tag=toolboxtop10-20&linkCode=ll1) | $145.00 | 4.9 | 12 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT DWE305 12-Amp Corded Reciprocating Saw
 
-Price $126.90, 4.7 stars from 3943 Amazon reviews, score 94. 500+/mo.
+Price $122.01, 4.7 stars from 3943 Amazon reviews, score 94. 500+/mo.
 
 The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.7 stars. If price is no object and you want a demolition workhorse, this is it.
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/corded-reciprocating-saws.html#B08T6C614X
 
 EZUVITA 7 Amp Corded Reciprocating Saw for Wood, Metal, PVC & Tree Pruning
 
-Price $52.99, 4.3 stars from 77 Amazon reviews, score 84. 200+/mo.
+Price $49.99, 4.3 stars from 77 Amazon reviews, score 84. 200+/mo.
 
 A 7 amp saw sold as a kit: six blades (wood, bi-metal and 9.5 in pruning), a carry bag and spare brushes. The handle rotates 90 degrees each way for overhead and corner cuts.
 

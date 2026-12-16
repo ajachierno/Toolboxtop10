@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wheel-balancers.csv
 
 ## Quick answer
 
-Our top pick is the XK 580/690 combo at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the XK 580/690 combo at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [XK 580/690 combo](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.5 stars (171 reviews). Two machines in one order: XK's 690 spin balancer (±1 g, dynamic, static, Alu 1-3 and motorcycle modes, 6 to 9 second cycle) and its 580 tire changer.
 - Best Budget: [ATPEAM AP-04-2690](https://www.amazon.com/dp/B093H7NHPF?tag=toolboxtop10-20&linkCode=ll1), $75.99, 4.2 stars (264 reviews). A 24-inch bubble balancer with the longest review record of the ones still in stock. Assembly is three parts: bolt the shaft to the base and drop the cone set on top.
@@ -28,7 +28,7 @@ A wheel balancer lets you balance car and light-truck tires at home instead of p
 | 4 | [ATPEAM AP-04-2690](https://www.amazon.com/dp/B093H7NHPF?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.2 | 264 | 73 | Best Budget |
 | 5 | [KATOOL KT-T800 + KT-B700](https://www.amazon.com/dp/B0D1Y5QZBR?tag=toolboxtop10-20&linkCode=ll1) | $1,748.00 | 4.3 | 15 | 73 |  |
 | 6 | [KATOOL KT-B760](https://www.amazon.com/dp/B0GD6ZDN54?tag=toolboxtop10-20&linkCode=ll1) | $1,199.00 | 4.3 | 11 | 68 |  |
-| 7 | [KATOOL ME-T500 + ME-B620](https://www.amazon.com/dp/B0D3TDWN5P?tag=toolboxtop10-20&linkCode=ll1) | $1,699.00 | 4.0 | 29 | 67 |  |
+| 7 | [KATOOL ME-T500 + ME-B620](https://www.amazon.com/dp/B0D3TDWN5P?tag=toolboxtop10-20&linkCode=ll1) | $1,599.00 | 4.0 | 29 | 67 |  |
 | 8 | [KATOOL KT-B700](https://www.amazon.com/dp/B0G7G9D79R?tag=toolboxtop10-20&linkCode=ll1) | $999.00 | 5.0 | 1 | 63 |  |
 | 9 | [MOTOOS Balancer-G2010](https://www.amazon.com/dp/B07XDT6MMY?tag=toolboxtop10-20&linkCode=ll1) | $66.99 | 4.7 | 15 | 61 |  |
 | 10 | [Motool KT-710G](https://www.amazon.com/dp/B0HBBK3CWP?tag=toolboxtop10-20&linkCode=ll1) | $679.00 | 4.6 | 3 | 60 |  |
@@ -200,7 +200,7 @@ Review: https://toolboxtop10.com/wheel-balancers.html#B0GD6ZDN54
 
 KATOOL ME-T500 2.0HP Tire Changer and ME-B620 Wheel Balancer Combo
 
-Price $1,699.00, 4.0 stars from 29 Amazon reviews, score 67.
+Price $1,599.00, 4.0 stars from 29 Amazon reviews, score 67.
 
 KATOOL's ME-series combo: a 2.0 HP tire changer with a 24 in. turntable and the ME-B620 balancer, which covers 10 to 24 in. rims and calibrates itself.
 

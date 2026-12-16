@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/combination-wrench-sets.csv
 
 ## Quick answer
 
-Our top pick is the EFFICERE MA-24PC-MULTI-COMBO-ES at $24.95, rated 4.6 stars from 7,393 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the EFFICERE MA-24PC-MULTI-COMBO-ES at $24.95, rated 4.6 stars from 7,393 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [EFFICERE MA-24PC-MULTI-COMBO-ES](https://www.amazon.com/dp/B0745LSPRD?tag=toolboxtop10-20&linkCode=ll1), $24.95, 4.6 stars (7,393 reviews). The best-selling and most-reviewed set here: 24 drop-forged chrome vanadium wrenches in SAE and metric, raised-panel bodies, a heavy-duty roll pouch and a lifetime guarantee, for very little money.
 - Best Budget: [CRAFTSMAN CMMT21085](https://www.amazon.com/dp/B09D951XQ9?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.7 stars (895 reviews). A small, cheap CRAFTSMAN SAE set with full polish chrome, 12-point box ends and a pouch, for a kitchen drawer or a bike bag.
@@ -25,10 +25,10 @@ A combination wrench has an open end on one side and a closed box end on the oth
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [EFFICERE MA-24PC-MULTI-COMBO-ES](https://www.amazon.com/dp/B0745LSPRD?tag=toolboxtop10-20&linkCode=ll1) | $24.95 | 4.6 | 7393 | 92 | Best Overall |
 | 2 | [SEDY 81061](https://www.amazon.com/dp/B0D9VM25JD?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.7 | 293 | 88 |  |
-| 3 | [HORUSDY 26-Piece](https://www.amazon.com/dp/B09BYWBHRT?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.6 | 1437 | 87 |  |
+| 3 | [HORUSDY 26-Piece](https://www.amazon.com/dp/B09BYWBHRT?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 1437 | 87 |  |
 | 4 | [CRAFTSMAN CMMT12080](https://www.amazon.com/dp/B07KH6F8WL?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.6 | 681 | 87 |  |
 | 5 | [VEVOR L0032BGY](https://www.amazon.com/dp/B0GHBX2G91?tag=toolboxtop10-20&linkCode=ll1) | $41.31 | 4.6 | 628 | 87 |  |
-| 6 | [EFFICERE WR-009](https://www.amazon.com/dp/B07Y7ZTDMM?tag=toolboxtop10-20&linkCode=ll1) | $24.95 | 4.7 | 4129 | 86 |  |
+| 6 | [EFFICERE WR-009](https://www.amazon.com/dp/B07Y7ZTDMM?tag=toolboxtop10-20&linkCode=ll1) | $29.95 | 4.7 | 4129 | 86 |  |
 | 7 | [GEARWRENCH 81919](https://www.amazon.com/dp/B00H2W7LVK?tag=toolboxtop10-20&linkCode=ll1) | $263.33 | 4.6 | 1276 | 86 | Money No Object |
 | 8 | [TEKTON WCB91202](https://www.amazon.com/dp/B08FSGSNYQ?tag=toolboxtop10-20&linkCode=ll1) | $115.00 | 4.8 | 315 | 83 |  |
 | 9 | [NEIKO 03574A](https://www.amazon.com/dp/B0013VBIXS?tag=toolboxtop10-20&linkCode=ll1) | $44.19 | 4.7 | 1712 | 82 |  |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/combination-wrench-sets.html#B0D9VM25JD
 
 HORUSDY 26-Piece Combination Wrench Set with Roll-up Pouch, SAE 1/4"-1" and Metric
 
-Price $26.99, 4.6 stars from 1437 Amazon reviews, score 87. 800+/mo.
+Price $29.99, 4.6 stars from 1437 Amazon reviews, score 87. 800+/mo.
 
 A budget SAE and metric set in drop-forged, heat-treated chrome vanadium with a roll-up pouch, and 1,437 reviews behind it.
 
@@ -168,7 +168,7 @@ Review: https://toolboxtop10.com/combination-wrench-sets.html#B0GHBX2G91
 
 EFFICERE Max Torque 15-Piece Long Pattern Combination Wrench Set, Metric 8-22 mm
 
-Price $24.95, 4.7 stars from 4129 Amazon reviews, score 86. 100+/mo.
+Price $29.95, 4.7 stars from 4129 Amazon reviews, score 86. 100+/mo.
 
 A metric set with long-pattern bodies for more leverage and a V-cut open end that grips four flats of a nut, plus a folding storage rack.
 
@@ -333,6 +333,7 @@ CRAFTSMAN lists a full lifetime warranty on the 32-piece set, and EFFICERE backs
 
 ## What changed
 
+- 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE WR-009 rose from $24.95 to $29.95; the HORUSDY 26-Piece rose from $26.99 to $29.99.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR L0032BGY dropped from $45.90 to $41.31.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR L0032BGY rose from $41.31 to $45.90; the HORUSDY 26-Piece dropped from $29.99 to $26.99.

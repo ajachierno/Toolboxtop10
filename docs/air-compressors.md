@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-compressors.csv
 
 ## Quick answer
 
-Our top pick is the Klutch 20-gal 2 HP at $279.99, rated 4.5 stars from 818 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Klutch 20-gal 2 HP at $279.99, rated 4.5 stars from 818 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Klutch 20-gal 2 HP](https://www.amazon.com/dp/B0D95VWQB7?tag=toolboxtop10-20&linkCode=ll1), $279.99, 4.5 stars (818 reviews). A 20-gallon garage compressor on big rubber wheels: 175 PSI and 4.2 SCFM for impact wrenches, framing nailers and longer air-tool runs, with a 2-year warranty.
 - Best Budget: [Metabo HPT EC914S](https://www.amazon.com/dp/B08DSCLXSC?tag=toolboxtop10-20&linkCode=ll1), $152.25, 4.4 stars (1,538 reviews). The pancake compressor pros use: 200 PSI and 4 CFM from a 6-gallon tank, enough to run two framing nailers or five brad nailers at once per Metabo HPT, at 42 lbs. The most-reviewed compressor on the page.
@@ -28,8 +28,8 @@ A shop air compressor stores air in a tank so it can run nail guns, inflate tire
 | 3 | [VEVOR DOF1500-50V-I](https://www.amazon.com/dp/B0FB2T1NNF?tag=toolboxtop10-20&linkCode=ll1) | $235.90 | 4.4 | 272 | 87 |  |
 | 4 | [Limodot LJ8120K](https://www.amazon.com/dp/B0FM3JBX6Z?tag=toolboxtop10-20&linkCode=ll1) | $170.99 | 4.5 | 964 | 86 |  |
 | 5 | [Metabo HPT EC914S](https://www.amazon.com/dp/B08DSCLXSC?tag=toolboxtop10-20&linkCode=ll1) | $152.25 | 4.4 | 1538 | 84 | Best Budget |
-| 6 | [ECOMAX 0210673A](https://www.amazon.com/dp/B0D7322DB2?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.6 | 344 | 84 |  |
-| 7 | [DEWALT DWFP55130](https://www.amazon.com/dp/B00HQYFZGM?tag=toolboxtop10-20&linkCode=ll1) | $254.70 | 4.3 | 922 | 78 |  |
+| 6 | [ECOMAX 0210673A](https://www.amazon.com/dp/B0D7322DB2?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.6 | 344 | 84 |  |
+| 7 | [DEWALT DWFP55130](https://www.amazon.com/dp/B00HQYFZGM?tag=toolboxtop10-20&linkCode=ll1) | $278.00 | 4.3 | 922 | 78 |  |
 | 8 | [Limodot 6-gal 150 PSI quiet](https://www.amazon.com/dp/B0H829K3TN?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.7 | 16 | 76 |  |
 | 9 | [CRAFTSMAN CMXECXA0200244A](https://www.amazon.com/dp/B0DLKSR6LD?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.0 | 259 | 75 |  |
 | 10 | [CRAFTSMAN CMXECXA0210641C](https://www.amazon.com/dp/B0FYCLKJQT?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.4 | 60 | 75 |  |
@@ -171,7 +171,7 @@ Review: https://toolboxtop10.com/air-compressors.html#B08DSCLXSC
 
 ECOMAX 6 Gallon 150 PSI Pancake Oil-Free Air Compressor with 10-Piece Accessory Kit
 
-Price $189.99, 4.6 stars from 344 Amazon reviews, score 84. 300+/mo.
+Price $169.99, 4.6 stars from 344 Amazon reviews, score 84. 300+/mo.
 
 The best-selling pancake here: 150 PSI, a 6-gallon tank, dual couplers and a 25 ft hose with a blow gun, tire chuck and gauge in the box.
 
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/air-compressors.html#B0D7322DB2
 
 DEWALT 2.5 Gallon Portable Electric Air Compressor, 200 PSI Max, Quiet Operation (DWFP55130)
 
-Price $254.70, 4.3 stars from 922 Amazon reviews, score 78. 200+/mo.
+Price $278.00, 4.3 stars from 922 Amazon reviews, score 78. 200+/mo.
 
 DEWALT's trim compressor: a 2.5-gallon tank at 200 PSI max, 3.0 SCFM at 90 PSI and 71.5 dB, in a 12.5-inch-thin body that runs upright or flat.
 
@@ -339,6 +339,7 @@ Standard pancake compressors are loud, often 80 dB or more. Quiet models with in
 
 ## What changed
 
+- 2026-12-16: Prices re-checked on 8 of 11 listings. Biggest price moves: the ECOMAX 0210673A dropped from $189.99 to $169.99; the DEWALT DWFP55130 rose from $254.70 to $278.
 - 2026-12-11: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-11: Prices re-checked on 10 of 11 listings. Biggest price moves: the Klutch 20-gal 2 HP rose from $249.99 to $279.99.
 - 2026-12-10: Prices re-checked on 9 of 11 listings. Biggest price moves: the Limodot LJ8120K dropped from $189.99 to $170.99.

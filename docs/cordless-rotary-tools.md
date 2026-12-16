@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-rotary-tools.csv
 
 ## Quick answer
 
-Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 412 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 412 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Dremel 8150](https://www.amazon.com/dp/B0FHX128X8?tag=toolboxtop10-20&linkCode=ll1), $59.98, 4.7 stars (412 reviews). Dremel's new 8V brushless rotary tool, #2 in Amazon's cordless rotary tool results. It charges over USB-C, has an LED at the nose and takes standard Dremel accessories.
-- Best Budget: [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.3 stars (13,395 reviews). The best-selling rotary tool here: a pen-size 3.7V tool with five speeds, an LED and 69 accessories for resin, 3D prints and crafts.
+- Best Budget: [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1), $27.99, 4.3 stars (13,395 reviews). The best-selling rotary tool here: a pen-size 3.7V tool with five speeds, an LED and 69 accessories for resin, 3D prints and crafts.
 - Money No Object: [Dremel 8240-5](https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1), $79.00, 4.5 stars (2,455 reviews). A real Dremel without the cord: 5,000 to 35,000 rpm on a 12V 2Ah battery, a wrench-free EZ Twist nose cap, a battery gauge and full compatibility with Dremel accessories and attachments.
 - Skip: Esakoya 3.7V rotary. A pen-size clone with a listing that can't agree on its own speed. The HARDELL mini is about $8 more, with more reviews and its limits stated honestly.
 
@@ -29,7 +29,7 @@ A cordless rotary tool does the same cutting, sanding, engraving and polishing a
 | 4 | [HARDELL 12V](https://www.amazon.com/dp/B0CP1RLY7F?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.3 | 1259 | 85 |  |
 | 5 | [Fanttik F2 Master](https://www.amazon.com/dp/B0DN1GBTDG?tag=toolboxtop10-20&linkCode=ll1) | $52.99 | 4.5 | 3488 | 84 |  |
 | 6 | [Fanttik F2 Pro](https://www.amazon.com/dp/B0DRXRH9DQ?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.5 | 1225 | 80 |  |
-| 7 | [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.3 | 13395 | 79 | Best Budget |
+| 7 | [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1) | $27.99 | 4.3 | 13395 | 79 | Best Budget |
 | 8 | [GINELSON YJ007](https://www.amazon.com/dp/B0BBWKKQWV?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.3 | 1108 | 79 |  |
 | 9 | [Dremel 7760-N/10](https://www.amazon.com/dp/B07R9PNRBD?tag=toolboxtop10-20&linkCode=ll1) | $64.97 | 4.6 | 10932 | 76 |  |
 | 10 | [Dremel 7350-5](https://www.amazon.com/dp/B08YKH9JRH?tag=toolboxtop10-20&linkCode=ll1) | $36.97 | 4.4 | 4141 | 75 |  |
@@ -199,7 +199,7 @@ Review: https://toolboxtop10.com/cordless-rotary-tools.html#B0DRXRH9DQ
 
 HARDELL Mini Cordless Rotary Tool, 5-Speed 69pcs Kit for 3D Printer Sanding
 
-Price $26.99, 4.3 stars from 13395 Amazon reviews, score 79. 10K+/mo.
+Price $27.99, 4.3 stars from 13395 Amazon reviews, score 79. 10K+/mo.
 
 The best-selling rotary tool here: a pen-size 3.7V tool with five speeds, an LED and 69 accessories for resin, 3D prints and crafts.
 
@@ -209,7 +209,7 @@ Pros:
 
 - 8,000+ sold last month; 13,395 reviews
 - 69 accessories
-- $26.99
+- $27.99
 
 Cons:
 

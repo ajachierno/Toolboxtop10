@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/motorcycle-lifts.csv
 
 ## Quick answer
 
-Our top pick is the Black Widow Hydraulic Lift Jack at $199.99, rated 4.5 stars from 264 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Black Widow Hydraulic Lift Jack at $199.99, rated 4.5 stars from 264 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Black Widow Hydraulic Lift Jack](https://www.amazon.com/dp/B00NJ3GFPE?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (264 reviews). A hydraulic jack that lifts a little higher than the imports (16 inches), with lock stops at 9.25, 12.5, and 15 inches and a 1-year warranty.
-- Best Budget: [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1), $48.37, 4.7 stars (1,456 reviews). The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.
+- Best Budget: [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1), $59.90, 4.7 stars (1,456 reviews). The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.
 - Money No Object: [APlusLift MT1500X](https://www.amazon.com/dp/B075HTDCJQ?tag=toolboxtop10-20&linkCode=ll1), $1,589.00, 4.6 stars (417 reviews). A full 48-inch-wide lift table that puts the bike at standing work height. It includes a service jack, traction tape, and residential liftgate delivery.
 - Skip: SEKAM SK-MOLPF-ORANGE-1. A crank scissor jack whose own listing can't agree on how much it lifts. The VEVOR 1,200 lb scissor jack costs about $2 more, states one rating, and rates far better with its buyers.
 
@@ -29,7 +29,7 @@ A motorcycle lift gets both wheels off the ground for tire, chain, and suspensio
 | 4 | [VIVOHOME 1,500 lb Hydraulic Jack](https://www.amazon.com/dp/B0732WP8D9?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.3 | 1924 | 89 |  |
 | 5 | [APlusLift MT1500X](https://www.amazon.com/dp/B075HTDCJQ?tag=toolboxtop10-20&linkCode=ll1) | $1,589.00 | 4.6 | 417 | 88 | Money No Object |
 | 6 | [VEVOR 350 lb Dirt Bike Lift](https://www.amazon.com/dp/B0CQ2DMK86?tag=toolboxtop10-20&linkCode=ll1) | $152.90 | 4.0 | 409 | 87 |  |
-| 7 | [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1) | $48.37 | 4.7 | 1456 | 77 | Best Budget |
+| 7 | [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1) | $59.90 | 4.7 | 1456 | 77 | Best Budget |
 | 8 | [Orion Motor Tech 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0B3X85X4Q?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 4759 | 76 |  |
 | 9 | [VIVOHOME 1,100 lb Scissor Jack](https://www.amazon.com/dp/B06X9CYNJF?tag=toolboxtop10-20&linkCode=ll1) | $55.98 | 4.6 | 2653 | 76 |  |
 | 10 | [VEVOR JL-M01101](https://www.amazon.com/dp/B0F4WYQ62Q?tag=toolboxtop10-20&linkCode=ll1) | $71.90 | 4.6 | 211 | 76 |  |
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/motorcycle-lifts.html#B0CQ2DMK86
 
 VEVOR Motorcycle Lift, 1,100 lb Scissor Lift Jack with Wide Deck and Safety Pin
 
-Price $48.37, 4.7 stars from 1456 Amazon reviews, score 77. 1K+/mo.
+Price $59.90, 4.7 stars from 1456 Amazon reviews, score 77. 1K+/mo.
 
 The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.
 
@@ -338,6 +338,7 @@ For nearly every motorcycle, yes. Big touring bikes run around 900 lb wet. The 1
 
 ## What changed
 
+- 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR 1,100 lb Scissor Jack rose from $48.37 to $59.90.
 - 2026-12-14: Replaced the OTC 1545 and Extreme Max 5001.5044, which have fallen down Amazon's sales list, with the VEVOR JL-M03108 lift table ($877.90) and the VEVOR 1,200 lb scissor jack ($71.90). The Goplus avoid pick is no longer sold; the SEKAM scissor jack, whose listing gives two different capacities, replaces it.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the Orion Motor Tech 1,100 lb Scissor Jack dropped from $79.99 to $69.99.
 - 2026-12-10: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
