@@ -7,8 +7,8 @@
  "title": "The 10 Best Cordless Drills",
  "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
  "intro": "We pulled the best-selling cordless drills on Amazon, then scored each one on a single 100-point scale built from its star rating, how many people have reviewed it, its value for the price, and its feature set. Two batteries or one, brushless or brushed, heavy-duty or grab-and-go — here is where each lands.",
- "data_captured": "2026-12-14",
- "audited": "2026-12-05",
+ "data_captured": "2026-12-17",
+ "audited": "2026-12-17",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-17",
-  "lead": "Our top pick is the DEWALT DCD777D1 at $89, rated 4.8 stars from 2,590 Amazon reviews (prices checked Dec 17, 2026).",
+  "lead": "Our top pick is the DEWALT DCD777D1 at $89, rated 4.8 stars from 2,619 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "DEWALT DCD777D1",
     "price": 89.0,
     "rating": 4.8,
-    "reviews_count": 2590,
+    "reviews_count": 2619,
     "reason": "The upgrade pick. Brushless motor, LED, and a bigger 2.0Ah battery on the same DEWALT platform — worth it if you want longer runtime and tool life.",
     "amazon_url": "https://www.amazon.com/dp/B0C3TGRLLM?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "PULITUO 20V",
     "price": 35.97,
     "rating": 4.5,
-    "reviews_count": 2048,
+    "reviews_count": 2055,
     "reason": "Two batteries in the box for under $40, plus two speeds and an LED. Basic build, but a lot of kit for the money.",
     "amazon_url": "https://www.amazon.com/dp/B0DFXLWYQ9?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -78,7 +78,7 @@
    "price": 89.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2590,
+   "reviews_count": 2619,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Buyers who want brushless runtime and an LED on DEWALT 20V MAX.",
@@ -125,14 +125,14 @@
    "price": 99.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 50122,
+   "reviews_count": 50132,
    "score": 88,
    "award": null,
    "best_for": "Most homeowners: a proven drill with two batteries in the box.",
-   "bought_last_month": "7K+/mo",
+   "bought_last_month": "8K+/mo",
    "verdict": "The safe default. Nearly 50,000 reviews at 4.8 stars, two batteries in the box, and enough power for almost any home job.",
    "pros": [
-    "Most-reviewed drill here by a mile — 50,122 ratings at 4.8 stars",
+    "Most-reviewed drill here by a mile — 50,132 ratings at 4.8 stars",
     "Two speeds (0-450 / 1500 rpm) cover both driving and drilling",
     "Ships with two 1.3Ah batteries, so one is always charging",
     "1/2 in ratcheting chuck grips bits tightly"
@@ -172,7 +172,7 @@
    "price": 35.97,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2048,
+   "reviews_count": 2055,
    "score": 88,
    "award": "Best Budget",
    "best_for": "Budget buyers who want two batteries so one is always charged.",
@@ -211,6 +211,52 @@
   },
   {
    "rank": 4,
+   "asin": "B0GNB4XT2G",
+   "name": "CRAFTSMAN V20 1/2 in Cordless Drill With Battery and Charger (CMCD702D1)",
+   "brand": "CRAFTSMAN",
+   "model": "CMCD702D1",
+   "price": 59.0,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 196,
+   "score": 88,
+   "award": null,
+   "best_for": "Starting on the CRAFTSMAN V20 battery platform without paying for brushless.",
+   "bought_last_month": "3K+/mo",
+   "verdict": "CRAFTSMAN's current V20 drill kit: a 1/2 in chuck, two speeds up to 1,700 rpm, a 15-position clutch and a 2Ah battery with a fuel gauge, for $59.",
+   "pros": [
+    "1/2 in keyless chuck and 2 speeds up to 1,700 rpm",
+    "2Ah battery with a fuel gauge",
+    "3-year limited warranty"
+   ],
+   "cons": [
+    "Brushed motor",
+    "One battery in the box",
+    "Only 196 reviews so far"
+   ],
+   "specs": {
+    "voltage": "20V MAX",
+    "chuck": "1/2 in keyless",
+    "max_rpm": 1700,
+    "speeds": "2-speed",
+    "torque": "300 UWO",
+    "clutch": "15-position",
+    "battery": "2Ah Li-ion",
+    "weight": "4.39 lb"
+   },
+   "features": {
+    "brushless": false,
+    "two_speed": true,
+    "led": true,
+    "dual_battery": false,
+    "kit": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71qaYA2dT-L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GNB4XT2G?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-drills.html#B0GNB4XT2G"
+  },
+  {
+   "rank": 5,
    "asin": "B07KKGXFF5",
    "name": "CRAFTSMAN V20 Cordless Drill/Driver Kit, 1/2 inch, Battery and Charger Included (CMCD700C1)",
    "brand": "CRAFTSMAN",
@@ -222,7 +268,7 @@
    "score": 87,
    "award": null,
    "best_for": "Starting on the CRAFTSMAN V20 platform with a well-reviewed drill.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "CRAFTSMAN's basic V20 drill kit: two speeds (0-350 and 0-1,500 rpm), a 1/2 in keyless chuck, an LED and a 1.3Ah battery with charger, rated 4.7 stars on 6,106 reviews.",
    "pros": [
     "4.7 stars on 6,106 reviews",
@@ -256,52 +302,6 @@
    "page_url": "https://toolboxtop10.com/cordless-drills.html#B07KKGXFF5"
   },
   {
-   "rank": 5,
-   "asin": "B0GNB4XT2G",
-   "name": "CRAFTSMAN V20 1/2 in Cordless Drill With Battery and Charger (CMCD702D1)",
-   "brand": "CRAFTSMAN",
-   "model": "CMCD702D1",
-   "price": 59.0,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 188,
-   "score": 87,
-   "award": null,
-   "best_for": "Starting on the CRAFTSMAN V20 battery platform without paying for brushless.",
-   "bought_last_month": "3K+/mo",
-   "verdict": "CRAFTSMAN's current V20 drill kit: a 1/2 in chuck, two speeds up to 1,700 rpm, a 15-position clutch and a 2Ah battery with a fuel gauge, for $59.",
-   "pros": [
-    "1/2 in keyless chuck and 2 speeds up to 1,700 rpm",
-    "2Ah battery with a fuel gauge",
-    "3-year limited warranty"
-   ],
-   "cons": [
-    "Brushed motor",
-    "One battery in the box",
-    "Only 188 reviews so far"
-   ],
-   "specs": {
-    "voltage": "20V MAX",
-    "chuck": "1/2 in keyless",
-    "max_rpm": 1700,
-    "speeds": "2-speed",
-    "torque": "300 UWO",
-    "clutch": "15-position",
-    "battery": "2Ah Li-ion",
-    "weight": "4.39 lb"
-   },
-   "features": {
-    "brushless": false,
-    "two_speed": true,
-    "led": true,
-    "dual_battery": false,
-    "kit": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71qaYA2dT-L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GNB4XT2G?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-drills.html#B0GNB4XT2G"
-  },
-  {
    "rank": 6,
    "asin": "B08YJTYDD4",
    "name": "COMOWARE 20V Cordless Drill (34-pc bit set)",
@@ -310,7 +310,7 @@
    "price": 27.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 9285,
+   "reviews_count": 9294,
    "score": 85,
    "award": null,
    "best_for": "Occasional DIY on the tightest budget, with a big bit set included.",
@@ -320,7 +320,7 @@
     "Two variable speeds up to 1300 rpm",
     "266 in-lbs torque with a 25+1 clutch",
     "LED light plus a 34-piece bit set included",
-    "9,285 reviews"
+    "9,294 reviews"
    ],
    "cons": [
     "One battery and charger only",
@@ -357,14 +357,14 @@
    "price": 46.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 23786,
+   "reviews_count": 23795,
    "score": 82,
    "award": null,
    "best_for": "Light jobs at home: furniture, shelves, picture hooks, under $50.",
    "bought_last_month": "4K+/mo",
    "verdict": "The value champ. 23,000+ reviews at 4.6 stars for under $50, light in the hand, and it comes ready to work with a 22-piece bit set.",
    "pros": [
-    "23,786 reviews at 4.6 stars — enormous trust for the price",
+    "23,795 reviews at 4.6 stars — enormous trust for the price",
     "Only 2.5 lb with a rubber grip and LED light",
     "15+1 clutch plus a 22-piece bit set, ready out of the box",
     "Battery has a real-time charge-level display"
@@ -405,7 +405,7 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1934,
+   "reviews_count": 1944,
    "score": 82,
    "award": null,
    "best_for": "Flat-pack furniture and hanging shelves for under $25.",
@@ -451,7 +451,7 @@
    "price": 74.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5692,
+   "reviews_count": 5694,
    "score": 79,
    "award": null,
    "best_for": "A first toolbox: drill plus a 100-piece bit and socket set.",
@@ -460,7 +460,7 @@
    "pros": [
     "100-piece bit and socket set included — instant starter kit",
     "20V MAX battery platform",
-    "5,692 reviews at 4.6 stars"
+    "5,694 reviews at 4.6 stars"
    ],
    "cons": [
     "650 rpm single-speed is low on power",
@@ -496,8 +496,8 @@
    "model": "20V",
    "price": 32.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 8152,
+   "rating": 4.4,
+   "reviews_count": 8170,
    "score": 78,
    "award": null,
    "best_for": "A 20V drill under $30 with an 18+1 clutch.",
@@ -506,7 +506,7 @@
    "pros": [
     "Under $30 for a 20V drill",
     "18+1 clutch, 1350 rpm, only 2.5 lb",
-    "8,152 reviews; noted for battery life"
+    "8,170 reviews; noted for battery life"
    ],
    "cons": [
     "No LED work light",
@@ -544,7 +544,7 @@
    "price": 36.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 114,
+   "reviews_count": 115,
    "flag": "Listing contradicts itself on core specs",
    "verdict": "The lowest-ranked drill we found — and the listing itself is the reason. Skip it.",
    "reasons": [
@@ -582,6 +582,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "All 10 picks kept. Prices and ratings re-checked."
+  },
   {
    "date": "2026-12-17",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AVID POWER ACD305 rose from $39.99 to $46.99."

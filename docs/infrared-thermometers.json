@@ -7,8 +7,8 @@
  "title": "The 10 Best Infrared Thermometers",
  "subtitle": "Infrared temperature guns for HVAC, electrical, automotive and cooking, ranked from live Amazon data.",
  "intro": "An infrared thermometer reads surface temperature instantly from a distance, for anything from a breaker panel to a pizza stone. We ranked 10 best-sellers from Fluke, Klein Tools, Etekcity, TempPro and value brands on rating, review volume and features (adjustable emissivity, 12:1 or better distance-to-spot, a range over 1,000°F and max/min readings).",
- "data_captured": "2026-12-16",
- "audited": "2026-10-10",
+ "data_captured": "2026-12-17",
+ "audited": "2026-12-17",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,17 +30,17 @@
  },
  "quick_answer": {
   "as_of": "2026-12-17",
-  "lead": "Our top pick is the Klein Tools IR10 at $114.99, rated 4.7 stars from 372 Amazon reviews (prices checked Dec 17, 2026).",
+  "lead": "Our top pick is the Etekcity Lasergrip 1080 at $24.99, rated 4.6 stars from 32,995 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
-    "asin": "B07K1JB9TQ",
-    "name": "Klein Tools IR10",
-    "price": 114.99,
-    "rating": 4.7,
-    "reviews_count": 372,
-    "reason": "Klein's top model: 20:1 for small or distant targets, a range to 1200°F, and a K-type probe for measuring air, gas and liquid that IR can't read.",
-    "amazon_url": "https://www.amazon.com/dp/B07K1JB9TQ?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B00DMI632G",
+    "name": "Etekcity Lasergrip 1080",
+    "price": 24.99,
+    "rating": 4.6,
+    "reviews_count": 32995,
+    "reason": "Etekcity's step up: adjustable emissivity for accurate readings on different surfaces, a range to 1130°F for pizza ovens, and a max-temperature display.",
+    "amazon_url": "https://www.amazon.com/dp/B00DMI632G?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
@@ -48,8 +48,8 @@
     "name": "TempPro TP-30",
     "price": 19.74,
     "rating": 4.6,
-    "reviews_count": 11344,
-    "reason": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,344 reviews.",
+    "reviews_count": 11351,
+    "reason": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,351 reviews.",
     "amazon_url": "https://www.amazon.com/dp/B07VTPJXH9?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
@@ -67,58 +67,19 @@
    {
     "asin": "B0CCYRWHB4",
     "name": "SURPEER IR-1796",
-    "reason": "A $40 thermometer claiming a 50:1 distance-to-spot ratio, two and a half times Klein's $115 IR10 and five times Fluke's 62 Max.",
+    "reason": "A $38 thermometer claiming a 50:1 distance-to-spot ratio, five times Fluke's industrial 62 Max and three times the best ratio on this page.",
     "amazon_url": "https://www.amazon.com/dp/B0CCYRWHB4?tag=toolboxtop10-20&linkCode=ll1"
    }
   ]
  },
  "picks": {
-  "best_overall": "B07K1JB9TQ",
+  "best_overall": "B00DMI632G",
   "best_budget": "B07VTPJXH9",
   "money_no_object": "B008EW837S"
  },
  "products": [
   {
    "rank": 1,
-   "asin": "B07K1JB9TQ",
-   "name": "Klein Tools IR10 Infrared Thermometer with Dual Targeting Laser, 20:1, K-Type Probe",
-   "brand": "Klein Tools",
-   "model": "IR10",
-   "price": 114.99,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 372,
-   "score": 97,
-   "award": "Best Overall",
-   "best_for": "HVAC techs measuring duct air and refrigerant lines.",
-   "bought_last_month": "100+/mo",
-   "verdict": "Klein's top model: 20:1 for small or distant targets, a range to 1200°F, and a K-type probe for measuring air, gas and liquid that IR can't read.",
-   "pros": [
-    "20:1 ratio",
-    "K-type probe",
-    "Up to 1200°F"
-   ],
-   "cons": [
-    "Only 372 reviews"
-   ],
-   "specs": {
-    "range": "-40 to 1200°F (IR and probe)",
-    "ds": "20:1",
-    "emissivity": "Adjustable 0.1-1.0",
-    "extras": "K-type probe for air, gas and liquid; alarms; max/min/avg/diff"
-   },
-   "features": {
-    "adj_emissivity": true,
-    "ds_12": true,
-    "wide_range": true,
-    "max_min": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61xEHGCLoHL._SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B07K1JB9TQ?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/infrared-thermometers.html#B07K1JB9TQ"
-  },
-  {
-   "rank": 2,
    "asin": "B00DMI632G",
    "name": "Etekcity Lasergrip 1080 Infrared Thermometer, -58 to 1130°F",
    "brand": "Etekcity",
@@ -126,16 +87,16 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 32992,
+   "reviews_count": 32995,
    "score": 96,
-   "award": null,
+   "award": "Best Overall",
    "best_for": "Cooks, mechanics and HVAC DIYers who want accurate readings on any surface.",
    "bought_last_month": "2K+/mo",
    "verdict": "Etekcity's step up: adjustable emissivity for accurate readings on different surfaces, a range to 1130°F for pizza ovens, and a max-temperature display.",
    "pros": [
     "Adjustable emissivity",
     "Up to 1130°F",
-    "32,992 reviews"
+    "32,995 reviews"
    ],
    "cons": [
     "Reviews shared with the Lasergrip 800"
@@ -157,7 +118,7 @@
    "page_url": "https://toolboxtop10.com/infrared-thermometers.html#B00DMI632G"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "asin": "B07VTPJXH9",
    "name": "TempPro TempScan Infrared Thermometer Gun (TP30)",
    "brand": "TempPro",
@@ -165,12 +126,12 @@
    "price": 19.74,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 11344,
+   "reviews_count": 11351,
    "score": 96,
    "award": "Best Budget",
    "best_for": "Pizza oven and griddle cooks who also check HVAC vents.",
    "bought_last_month": "10K+/mo",
-   "verdict": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,344 reviews.",
+   "verdict": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,351 reviews.",
    "pros": [
     "Adjustable emissivity",
     "MAX/MIN/AVG",
@@ -196,7 +157,7 @@
    "page_url": "https://toolboxtop10.com/infrared-thermometers.html#B07VTPJXH9"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B099WXX9DL",
    "name": "TempPro TempScan PLUS TP450 Infrared Thermometer with 2 Lasers",
    "brand": "TempPro",
@@ -204,7 +165,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 11344,
+   "reviews_count": 11351,
    "score": 96,
    "award": null,
    "best_for": "Grill and pizza oven cooks who want a tighter spot.",
@@ -233,6 +194,47 @@
    "image": "https://m.media-amazon.com/images/I/615QxY5eX-L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B099WXX9DL?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/infrared-thermometers.html#B099WXX9DL"
+  },
+  {
+   "rank": 4,
+   "asin": "B09Q8MPNWG",
+   "name": "TempPro TempScan PLUS TP420 2-in-1 Infrared Thermometer Gun with Meat Probe, 12:1 D:S",
+   "brand": "TempPro",
+   "model": "TP420",
+   "price": 28.49,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 1520,
+   "score": 96,
+   "award": null,
+   "best_for": "Cooks who want an IR gun and a probe thermometer in one.",
+   "bought_last_month": "2K+/mo",
+   "verdict": "A 12:1 infrared gun with a fold-out meat probe, so one tool reads a griddle's surface and a steak's center.",
+   "pros": [
+    "Built-in meat probe",
+    "Adjustable emissivity",
+    "Wakes when picked up, sleeps when set down"
+   ],
+   "cons": [
+    "12:1 ratio",
+    "4.5 stars",
+    "Kitchen-focused; the probe adds little for HVAC or auto work"
+   ],
+   "specs": {
+    "range": "Up to 1022°F",
+    "ds": "12:1",
+    "emissivity": "Adjustable",
+    "extras": "Fold-out meat probe, MAX/MIN/AVG, motion-sensing wake"
+   },
+   "features": {
+    "adj_emissivity": true,
+    "ds_12": true,
+    "wide_range": true,
+    "max_min": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61iqRI1iywL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B09Q8MPNWG?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/infrared-thermometers.html#B09Q8MPNWG"
   },
   {
    "rank": 5,
@@ -282,7 +284,7 @@
    "price": 17.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2534,
+   "reviews_count": 2537,
    "score": 86,
    "award": null,
    "best_for": "Pizza oven cooks on a budget.",
@@ -321,14 +323,14 @@
    "price": 16.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 9530,
+   "reviews_count": 9532,
    "score": 82,
    "award": null,
    "best_for": "Checking griddles, ovens, AC vents and engines at home.",
    "bought_last_month": "10K+/mo",
    "verdict": "One of the two best-selling thermometers here: 12:1 distance-to-spot, -58 to 842°F and a backlit screen, for under $20.",
    "pros": [
-    "9,530 reviews; 10,000+ sold last month",
+    "9,532 reviews; 10,000+ sold last month",
     "Under $20",
     "12:1"
    ],
@@ -365,7 +367,7 @@
    "score": 81,
    "award": "Money No Object",
    "best_for": "Maintenance techs who need a thermometer that survives the job.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "Fluke's industrial thermometer: IP54 dust and water resistance, a stated ±1.5% accuracy, and a 3-year warranty, rated 4.7 stars.",
    "pros": [
     "IP54",
@@ -401,7 +403,7 @@
    "price": 39.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3753,
+   "reviews_count": 3756,
    "score": 77,
    "award": null,
    "best_for": "Electricians checking breakers, connections and motors.",
@@ -441,12 +443,12 @@
    "price": 8.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 6860,
+   "reviews_count": 6872,
    "score": 76,
    "award": null,
    "best_for": "Occasional kitchen or garage checks on a tight budget.",
    "bought_last_month": "7K+/mo",
-   "verdict": "A basic IR thermometer with a backlight and data hold for under $10, with 6,860 reviews.",
+   "verdict": "A basic IR thermometer with a backlight and data hold for under $10, with 6,872 reviews.",
    "pros": [
     "Under $10",
     "7,000+ sold last month",
@@ -482,11 +484,11 @@
    "price": 37.77,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 153,
+   "reviews_count": 154,
    "flag": "Claims 50:1 for $40",
-   "verdict": "A $40 thermometer claiming a 50:1 distance-to-spot ratio, two and a half times Klein's $115 IR10 and five times Fluke's 62 Max.",
+   "verdict": "A $38 thermometer claiming a 50:1 distance-to-spot ratio, five times Fluke's industrial 62 Max and three times the best ratio on this page.",
    "reasons": [
-    "It claims '50:1 distance-to-spot ratio'. Klein's top IR10 is 20:1 and Fluke's industrial 62 Max is 10:1.",
+    "It claims '50:1 distance-to-spot ratio'. Fluke's industrial 62 Max is 10:1 and the TempPro TP450 is 16:1.",
     "No accuracy figure is given to back the 50:1 or the 1796°F range.",
     "The model number is written in decorative bold Unicode characters and the part number is a random string, so the exact product is hard to identify. The TempPro TP450 lists a 16:1 ratio and ±1.5% accuracy for less."
    ],
@@ -507,7 +509,7 @@
   },
   {
    "q": "Can it read air or liquid temperature?",
-   "a": "No. IR reads surfaces only. For air in a duct or liquid in a pot, use a probe; Klein's IR10 includes one."
+   "a": "No. IR reads surfaces only. For air in a duct or liquid in a pot, use a probe; the TempPro TP420 includes one."
   },
   {
    "q": "What range do I need?",
@@ -519,6 +521,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Replaced the Klein Tools IR10, which Amazon lists as currently unavailable, with the TempPro TP420, an infrared gun with a built-in meat probe ($28.49)."
+  },
   {
    "date": "2026-12-16",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

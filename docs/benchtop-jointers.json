@@ -6,9 +6,9 @@
  "slug": "benchtop-jointers",
  "title": "The 10 Best Benchtop Jointers",
  "subtitle": "Benchtop and compact jointers for flattening and squaring boards, ranked from live Amazon data.",
- "intro": "A jointer flattens a board's face and squares its edge so it can be planed and glued up straight. We ranked 10 best-sellers from WEN, Cutech, Wahuda, CRAFTSMAN and JET on rating, review volume and features (a spiral cutterhead, cast iron tables, 8-inch or wider capacity and carbide inserts).",
- "data_captured": "2026-12-12",
- "audited": "2026-10-10",
+ "intro": "A jointer flattens a board's face and squares its edge so it can be planed and glued up straight. We ranked 10 best-sellers from WEN, Cutech, Wahuda, CRAFTSMAN and VEVOR on rating, review volume and features (a spiral cutterhead, cast iron tables, 8-inch or wider capacity and carbide inserts).",
+ "data_captured": "2026-12-17",
+ "audited": "2026-12-17",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-17",
-  "lead": "Our top pick is the Wahuda Tools 50110CC-WHD at $699.99, rated 4.4 stars from 523 Amazon reviews (prices checked Dec 17, 2026).",
+  "lead": "Our top pick is the Wahuda Tools 50110CC-WHD at $699.99, rated 4.4 stars from 524 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Wahuda Tools 50110CC-WHD",
     "price": 699.99,
     "rating": 4.4,
-    "reviews_count": 523,
+    "reviews_count": 524,
     "reason": "A 10-inch jointer with four-sided carbide inserts (four fresh edges per insert) and cast iron tables with pull-out extensions.",
     "amazon_url": "https://www.amazon.com/dp/B08B1RBSD1?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,26 +48,26 @@
     "name": "WEN JT630H",
     "price": 273.83,
     "rating": 4.6,
-    "reviews_count": 1080,
+    "reviews_count": 1081,
     "reason": "The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.",
     "amazon_url": "https://www.amazon.com/dp/B08M6KQ5LX?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
-    "asin": "B000BHNAJA",
-    "name": "JET JJ-6CSDX",
-    "price": 1199.0,
-    "rating": 4.4,
-    "reviews_count": 89,
-    "reason": "A floor-standing long-bed jointer for straightening long boards, with a 1 HP motor and a rabbeting ledge.",
-    "amazon_url": "https://www.amazon.com/dp/B000BHNAJA?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0DTM4DYTX",
+    "name": "Cutech 401120HI-IF",
+    "price": 849.99,
+    "rating": 4.7,
+    "reviews_count": 59,
+    "reason": "A 12-inch benchtop jointer with carbide inserts, cast iron tables and a cast iron fence, wide enough to flatten most furniture boards in one pass.",
+    "amazon_url": "https://www.amazon.com/dp/B0DTM4DYTX?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
    {
     "asin": "B0H4T162VN",
     "name": "WOODERS WDS-BJ-6",
-    "reason": "A 6-inch benchtop jointer claiming a 15-amp motor, more than any benchtop here, with a short aluminum table and a 2.4-star rating.",
+    "reason": "A 7-inch benchtop jointer claiming a 15-amp motor, more than any benchtop here, with a short aluminum table and a 2.4-star rating.",
     "amazon_url": "https://www.amazon.com/dp/B0H4T162VN?tag=toolboxtop10-20&linkCode=ll1"
    }
   ]
@@ -75,7 +75,7 @@
  "picks": {
   "best_overall": "B08B1RBSD1",
   "best_budget": "B08M6KQ5LX",
-  "money_no_object": "B000BHNAJA"
+  "money_no_object": "B0DTM4DYTX"
  },
  "products": [
   {
@@ -87,7 +87,7 @@
    "price": 699.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 523,
+   "reviews_count": 524,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Woodworkers who want long insert life.",
@@ -168,9 +168,9 @@
    "price": 849.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 58,
+   "reviews_count": 59,
    "score": 89,
-   "award": null,
+   "award": "Money No Object",
    "best_for": "Woodworkers who mill wide boards in a small shop.",
    "bought_last_month": "50+/mo",
    "verdict": "A 12-inch benchtop jointer with carbide inserts, cast iron tables and a cast iron fence, wide enough to flatten most furniture boards in one pass.",
@@ -181,7 +181,7 @@
    ],
    "cons": [
     "Expensive",
-    "Only 58 reviews"
+    "Only 59 reviews"
    ],
    "specs": {
     "width": "12 in",
@@ -249,7 +249,7 @@
    "price": 463.79,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 444,
+   "reviews_count": 445,
    "score": 86,
    "award": null,
    "best_for": "Budget buyers who want 8-inch capacity.",
@@ -258,7 +258,7 @@
    "pros": [
     "8 in width",
     "Extends to 51 in",
-    "444 reviews"
+    "445 reviews"
    ],
    "cons": [
     "4.4 stars",
@@ -290,14 +290,14 @@
    "price": 273.83,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1080,
+   "reviews_count": 1081,
    "score": 83,
    "award": "Best Budget",
    "best_for": "Hobby shops flattening and edging boards on a budget.",
    "bought_last_month": "200+/mo",
    "verdict": "The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.",
    "pros": [
-    "1,080 reviews; 4.6 stars",
+    "1,081 reviews; 4.6 stars",
     "Spiral cutterhead",
     "Low price for spiral"
    ],
@@ -331,7 +331,7 @@
    "price": 319.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 65,
+   "reviews_count": 66,
    "score": 80,
    "award": null,
    "best_for": "Small shops that want carbide on a budget.",
@@ -343,7 +343,7 @@
    ],
    "cons": [
     "Aluminum tables",
-    "Only 65 reviews"
+    "Only 66 reviews"
    ],
    "specs": {
     "width": "6 in",
@@ -371,7 +371,7 @@
    "price": 314.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 221,
+   "reviews_count": 220,
    "score": 77,
    "award": null,
    "best_for": "Occasional jointing on a budget.",
@@ -443,34 +443,35 @@
   },
   {
    "rank": 10,
-   "asin": "B000BHNAJA",
-   "name": "JET 6-Inch Long Bed Jointer, 1 HP (JJ-6CSDX)",
-   "brand": "JET",
-   "model": "JJ-6CSDX",
-   "price": 1199.0,
+   "asin": "B0G9NDBZPV",
+   "name": "VEVOR 6-Inch Benchtop Jointer, 2 HSS Blades, 6 x 23 in Cast Aluminum Table, 2 HP, 12000 RPM",
+   "brand": "VEVOR",
+   "model": "M1B-LS-1558",
+   "price": 199.52,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 89,
-   "score": 69,
-   "award": "Money No Object",
-   "best_for": "Shops that joint long boards and want a full-size machine.",
-   "bought_last_month": null,
-   "verdict": "A floor-standing long-bed jointer for straightening long boards, with a 1 HP motor and a rabbeting ledge.",
+   "rating": 4.2,
+   "reviews_count": 32,
+   "score": 65,
+   "award": null,
+   "best_for": "Occasional users who want a jointer for under $200.",
+   "bought_last_month": "50+/mo",
+   "verdict": "The lowest-priced pick here: a 6-inch straight-knife benchtop with two HSS blades, a 23-inch cast aluminum table and a dust port.",
    "pros": [
-    "Long bed",
-    "1 HP",
-    "Rabbeting ledge"
+    "$199.52, the lowest-priced pick here",
+    "Cuts up to 1/8 in per pass",
+    "Dust port"
    ],
    "cons": [
-    "Most expensive here",
-    "Straight knives"
+    "Straight knives, not a spiral head",
+    "23 in table is short for long boards",
+    "4.2 stars"
    ],
    "specs": {
     "width": "6 in",
-    "cutterhead": "3 HSS knives, quick-change",
-    "table": "Long bed",
-    "motor": "1 HP, 115/230V",
-    "extras": "1/2 in rabbeting ledge, center-mounted fence"
+    "cutterhead": "Straight, 2 HSS blades",
+    "table": "23 x 6 in cast aluminum",
+    "motor": "2 HP (listed), 12,000 RPM",
+    "extras": "Up to 1/8 in per pass, dust port"
    },
    "features": {
     "helical": false,
@@ -478,9 +479,9 @@
     "width_8": false,
     "carbide": false
    },
-   "image": "https://m.media-amazon.com/images/I/71sdzqPKjUL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B000BHNAJA?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/benchtop-jointers.html#B000BHNAJA"
+   "image": "https://m.media-amazon.com/images/I/71ZEbA9P6+L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0G9NDBZPV?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/benchtop-jointers.html#B0G9NDBZPV"
   }
  ],
  "avoid": [
@@ -491,14 +492,14 @@
    "model": "WDS-BJ-6",
    "price": 159.99,
    "currency": "USD",
-   "rating": 3.0,
-   "reviews_count": 6,
-   "flag": "Claims a 15 A motor; 3.0 stars",
-   "verdict": "A 6-inch benchtop jointer claiming a 15-amp motor, more than any benchtop here, with a short aluminum table and a 2.4-star rating.",
+   "rating": 3.2,
+   "reviews_count": 7,
+   "flag": "Claims a 15 A motor; 3.2 stars",
+   "verdict": "A 7-inch benchtop jointer claiming a 15-amp motor, more than any benchtop here, with a short aluminum table and a 2.4-star rating.",
    "reasons": [
     "It claims a '15A' motor, while Cutech calls its 12-amp benchtop motors the most powerful available and the WEN jointers run 10 amps.",
-    "Its 22.8-inch table is shorter than the 30-inch tables on WEN's 6-inch jointers, and shorter tables make straightening boards harder.",
-    "It's rated 3.0 stars. The WEN JT630H costs more but has a spiral head and 1,073 reviews."
+    "Its 22.8-inch table is shorter than the 30-inch tables on WEN's 7-inch jointers, and shorter tables make straightening boards harder.",
+    "It's rated 3.2 stars. The WEN JT630H costs more but has a spiral head and 1,073 reviews."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/61-CU5xb4cL._AC_SL1500_.jpg",
@@ -529,6 +530,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Replaced the JET JJ-6CSDX, which Amazon lists as currently unavailable, with the VEVOR 6-inch benchtop jointer ($199.52)."
+  },
   {
    "date": "2026-12-12",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
