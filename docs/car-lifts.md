@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/car-lifts.csv
 
 ## Quick answer
 
-Our top pick is the APlusLift 8SXLT at $3,299, rated 4.4 stars from 98 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the APlusLift 8SXLT at $3,299, rated 4.4 stars from 98 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [APlusLift 8SXLT](https://www.amazon.com/dp/B07QG7JLT6?tag=toolboxtop10-20&linkCode=ll1), $3,299.00, 4.4 stars (98 reviews). A drive-on four-post that lifts 82 inches and runs on 110V. It doubles as parking storage, and the caster kit, jack tray, drip trays, and aluminum ramps are in the box.
 - Best Budget: [Rueekfil RECL1422](https://www.amazon.com/dp/B0GD7K2JPW?tag=toolboxtop10-20&linkCode=ll1), $949.99, 4.5 stars (5 reviews). A lower-priced copy of the two-frame portable design: adjustable columns, 11-inch extension plates, mechanical safety locks and wall-hanging handles for about $950.
@@ -30,7 +30,7 @@ A car lift replaces jack stands and lets you work under the car in comfort. Amaz
 | 6 | [KATOOL 4-Post 8,500 lb](https://www.amazon.com/dp/B0CPJ4CYJ1?tag=toolboxtop10-20&linkCode=ll1) | $2,899.00 | 4.2 | 15 | 69 |  |
 | 7 | [KATOOL Mid-Rise 7,000 lb](https://www.amazon.com/dp/B0GYS1XXQ7?tag=toolboxtop10-20&linkCode=ll1) | $1,898.00 | 4.5 | 11 | 65 |  |
 | 8 | [KATOOL 12000 lb 2-Post](https://www.amazon.com/dp/B0F9WTMVL4?tag=toolboxtop10-20&linkCode=ll1) | $2,198.00 | 4.3 | 14 | 63 |  |
-| 9 | [Albott JSJ111](https://www.amazon.com/dp/B0HFNTZ1Q2?tag=toolboxtop10-20&linkCode=ll1) | $1,424.99 | 4.1 | 14 | 59 |  |
+| 9 | [Albott JSJ111](https://www.amazon.com/dp/B0HFNTZ1Q2?tag=toolboxtop10-20&linkCode=ll1) | $1,399.99 | 4.1 | 14 | 59 |  |
 | 10 | [Rueekfil RECL1422](https://www.amazon.com/dp/B0GD7K2JPW?tag=toolboxtop10-20&linkCode=ll1) | $949.99 | 4.5 | 5 | 56 | Best Budget |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/car-lifts.html#B0F9WTMVL4
 
 Albott 8000 LBS Portable Car Lift for Home Garage Use (JSJ111)
 
-Price $1,424.99, 4.1 stars from 14 Amazon reviews, score 59.
+Price $1,399.99, 4.1 stars from 14 Amazon reviews, score 59.
 
 Albott's heavier-duty portable lift: 8,000 lb on Q355B steel frames, dual locking pins, and 8.3-inch extension plates for up to 75 inches of overall length.
 

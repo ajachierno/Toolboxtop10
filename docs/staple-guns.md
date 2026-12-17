@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/staple-guns.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,945 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,945 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [WORKPRO W023035](https://www.amazon.com/dp/B087BP39S5?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.5 stars (6,945 reviews). A 6-in-1 gun that takes T50 staples and five other fastener types with no adjustment, a high/low power lever and a handle lock for storage.
 - Best Budget: [YEAHOME ST12](https://www.amazon.com/dp/B082R1PJTD?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.2 stars (15,866 reviews). The most-reviewed staple gun here: a steel gun with adjustable power that takes four fastener types, including small brad-style pins, with 4,000 in the box.
@@ -32,7 +32,7 @@ A manual staple gun fastens fabric, screen, insulation, wire and house wrap with
 | 7 | [Spec Ops Heavy duty](https://www.amazon.com/dp/B089SQYPMC?tag=toolboxtop10-20&linkCode=ll1) | $25.88 | 4.4 | 1115 | 80 |  |
 | 8 | [THINKWORK W6150](https://www.amazon.com/dp/B0C93X6XPH?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.2 | 2044 | 78 |  |
 | 9 | [Arrow T50](https://www.amazon.com/dp/B00002ND61?tag=toolboxtop10-20&linkCode=ll1) | $19.63 | 4.5 | 5283 | 76 |  |
-| 10 | [CRAFTSMAN CMHT82643](https://www.amazon.com/dp/B0B5VVNZCW?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 1362 | 75 |  |
+| 10 | [CRAFTSMAN CMHT82643](https://www.amazon.com/dp/B0B5VVNZCW?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.4 | 1362 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/staple-guns.html#B00002ND61
 
 CRAFTSMAN Heavy Duty Reverse Squeeze Stapler (CMHT82643)
 
-Price $29.99, 4.4 stars from 1362 Amazon reviews, score 75. 500+/mo.
+Price $31.99, 4.4 stars from 1362 Amazon reviews, score 75. 500+/mo.
 
 A reverse-squeeze heavy-duty stapler: PUSHFIRE puts the leverage over the staple for less kickback and more control, with a pinch-latch bottom load and a lock for storage.
 
@@ -284,7 +284,7 @@ Pros:
 
 - Less kickback
 - Bottom load, locks closed
-- $29.99
+- $31.99
 
 Cons:
 

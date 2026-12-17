@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wire-strippers.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,276 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,276 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [Klein Tools 11063W](https://www.amazon.com/dp/B00BC39YFQ?tag=toolboxtop10-20&linkCode=ll1), $30.97, 4.8 stars (11,276 reviews). A heavy-duty automatic stripper with a cast alloy body that strips 8-20 AWG solid wire in one squeeze and rates 4.8 stars.
 - Best Budget: [haisstronica HX1519](https://www.amazon.com/dp/B0B2NWK1QX?tag=toolboxtop10-20&linkCode=ll1), $12.49, 4.6 stars (4,145 reviews). A self-adjusting stripper with a built-in crimper and cutter for 24-10 AWG, for about $9 less than the Klein 11061.
@@ -27,7 +27,7 @@ A wire stripper removes insulation without nicking the copper, which a knife can
 | 2 | [haisstronica HX1519](https://www.amazon.com/dp/B0B2NWK1QX?tag=toolboxtop10-20&linkCode=ll1) | $12.49 | 4.6 | 4145 | 88 | Best Budget |
 | 3 | [Klein Tools 11061](https://www.amazon.com/dp/B00CXKOEQ6?tag=toolboxtop10-20&linkCode=ll1) | $22.97 | 4.6 | 10663 | 87 |  |
 | 4 | [IRWIN 2078309](https://www.amazon.com/dp/B000JNNWQ2?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.7 | 21349 | 86 |  |
-| 5 | [Klein Tools 11055](https://www.amazon.com/dp/B00080DPNQ?tag=toolboxtop10-20&linkCode=ll1) | $18.87 | 4.8 | 9191 | 86 |  |
+| 5 | [Klein Tools 11055](https://www.amazon.com/dp/B00080DPNQ?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.8 | 9191 | 86 |  |
 | 6 | [KNIPEX 13 72 8](https://www.amazon.com/dp/B08L8D54FB?tag=toolboxtop10-20&linkCode=ll1) | $59.51 | 4.8 | 3882 | 86 | Money No Object |
 | 7 | [Amazon Basics DS-SWP](https://www.amazon.com/dp/B07TS6KCXD?tag=toolboxtop10-20&linkCode=ll1) | $13.11 | 4.2 | 5169 | 85 |  |
 | 8 | [VCELINK GJ702BL-1P](https://www.amazon.com/dp/B08G48R47N?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 4496 | 82 |  |
@@ -142,7 +142,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B000JNNWQ2
 
 Klein Tools 11055EP Wire Cutter and Stripper, Made in USA, Solid and Stranded
 
-Price $18.87, 4.8 stars from 9191 Amazon reviews, score 86. 3K+/mo.
+Price $20.99, 4.8 stars from 9191 Amazon reviews, score 86. 3K+/mo.
 
 The classic electrician's stripper: made in the USA, with precision-ground holes marked for solid and stranded wire, a serrated nose for bending loops, and screw shears for 6-32 and 8-32 screws.
 
@@ -329,6 +329,7 @@ Holes for 6-32 and 8-32 screws let you cut outlet and switch screws to length wi
 
 ## What changed
 
+- 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the Klein Tools 11055 rose from $18.87 to $20.99.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the haisstronica HX1519 dropped from $13.99 to $12.49.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics DS-SWP rose from $10.49 to $13.24.

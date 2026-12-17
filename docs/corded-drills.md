@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/corded-drills.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER DR260C at $51.18, rated 4.6 stars from 7,758 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the BLACK+DECKER DR260C at $49.23, rated 4.6 stars from 7,758 Amazon reviews (prices checked Dec 17, 2026).
 
-- Best Overall: [BLACK+DECKER DR260C](https://www.amazon.com/dp/B00T2VJ93C?tag=toolboxtop10-20&linkCode=ll1), $51.18, 4.6 stars (7,758 reviews). The value legend, and the highest-scoring corded drill here. 7,700 reviews at 4.6 stars, a keyless chuck, and variable-speed reversible control for around $48. The one to buy if you just need a reliable drill.
+- Best Overall: [BLACK+DECKER DR260C](https://www.amazon.com/dp/B00T2VJ93C?tag=toolboxtop10-20&linkCode=ll1), $49.23, 4.6 stars (7,758 reviews). The value legend, and the highest-scoring corded drill here. 7,700 reviews at 4.6 stars, a keyless chuck, and variable-speed reversible control for around $48. The one to buy if you just need a reliable drill.
 - Best Budget: [SKIL DL181901](https://www.amazon.com/dp/B08WCN3KGR?tag=toolboxtop10-20&linkCode=ll1), $44.00, 4.5 stars (478 reviews). A 7.5-amp, 1/2-inch corded drill that takes bigger bits than the 3/8" models — good for spade bits and hole saws. Solid SKIL value at just over $50.
 - Skip: Generic 9A 1050W. The lowest-rated corded drill here at 3.4 stars, from a no-name seller, with a '9 AMP / 1050W' spec that outruns every name-brand drill here on paper — but not in the reviews, where buyers report weak, rough performance.
 
@@ -22,13 +22,13 @@ Cordless drills get all the attention, but a corded drill still wins on two thin
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [BLACK+DECKER DR260C](https://www.amazon.com/dp/B00T2VJ93C?tag=toolboxtop10-20&linkCode=ll1) | $51.18 | 4.6 | 7758 | 93 | Best Overall |
+| 1 | [BLACK+DECKER DR260C](https://www.amazon.com/dp/B00T2VJ93C?tag=toolboxtop10-20&linkCode=ll1) | $49.23 | 4.6 | 7758 | 93 | Best Overall |
 | 2 | [BLACK+DECKER DR560](https://www.amazon.com/dp/B004I1QILC?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 690 | 93 |  |
 | 3 | [SKIL DL181901](https://www.amazon.com/dp/B08WCN3KGR?tag=toolboxtop10-20&linkCode=ll1) | $44.00 | 4.5 | 478 | 92 | Best Budget |
 | 4 | [GALAX PRO 5A kit](https://www.amazon.com/dp/B07Z1BTGK8?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 999 | 90 |  |
 | 5 | [BLACK+DECKER BEHD201](https://www.amazon.com/dp/B07GKWQJV2?tag=toolboxtop10-20&linkCode=ll1) | $54.00 | 4.3 | 2323 | 89 |  |
 | 6 | [SKIL HD182001](https://www.amazon.com/dp/B086D1MDPD?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.3 | 919 | 89 |  |
-| 7 | [Hammerhead 7.5A](https://www.amazon.com/dp/B08433C5J4?tag=toolboxtop10-20&linkCode=ll1) | $31.36 | 4.2 | 2372 | 88 |  |
+| 7 | [Hammerhead 7.5A](https://www.amazon.com/dp/B08433C5J4?tag=toolboxtop10-20&linkCode=ll1) | $32.52 | 4.2 | 2372 | 88 |  |
 | 8 | [Genesis GD38B](https://www.amazon.com/dp/B00E3LQ5B0?tag=toolboxtop10-20&linkCode=ll1) | $33.90 | 4.2 | 493 | 85 |  |
 | 9 | [DEKOPRO DKPDIDE071C1](https://www.amazon.com/dp/B0GSZNKPFW?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.1 | 109 | 83 |  |
 | 10 | [Makita DP4020](https://www.amazon.com/dp/B0DL7C6WXC?tag=toolboxtop10-20&linkCode=ll1) | $85.88 | 4.4 | 50 | 74 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 BLACK+DECKER DR260C 5.5-Amp 3/8" Corded Drill
 
-Price $51.18, 4.6 stars from 7758 Amazon reviews, score 93. 1K+/mo.
+Price $49.23, 4.6 stars from 7758 Amazon reviews, score 93. 1K+/mo.
 
 The value legend, and the highest-scoring corded drill here. 7,700 reviews at 4.6 stars, a keyless chuck, and variable-speed reversible control for around $48. The one to buy if you just need a reliable drill.
 
@@ -197,9 +197,9 @@ Review: https://toolboxtop10.com/corded-drills.html#B086D1MDPD
 
 Hammerhead 7.5-Amp 1/2" Corded Hammer Drill (6-pc)
 
-Price $31.36, 4.2 stars from 2372 Amazon reviews, score 88. 700+/mo.
+Price $32.52, 4.2 stars from 2372 Amazon reviews, score 88. 700+/mo.
 
-At $31.36, a 7.5-amp hammer drill with a 6-piece bit set and 2,300 reviews behind it. Not refined, but fine for occasional drilling and light masonry.
+At $32.52, a 7.5-amp hammer drill with a 6-piece bit set and 2,300 reviews behind it. Not refined, but fine for occasional drilling and light masonry.
 
 Best for: Occasional drilling and light masonry on the smallest budget.
 

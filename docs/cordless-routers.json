@@ -30,14 +30,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-16",
-  "lead": "Our top pick is the SEESII X1 at $89.99, rated 4.4 stars from 66 Amazon reviews (prices checked Dec 16, 2026).",
+  "as_of": "2026-12-17",
+  "lead": "Our top pick is the SEESII X1 at $99.99, rated 4.4 stars from 66 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0GR4HLXV8",
     "name": "SEESII X1",
-    "price": 89.99,
+    "price": 99.99,
     "rating": 4.4,
     "reviews_count": 66,
     "reason": "A brushless kit with two 4Ah batteries, eight bits, an aluminum base, an LED speed display and a vacuum hose.",
@@ -57,7 +57,7 @@
     "label": "Money No Object",
     "asin": "B0D484Q8QN",
     "name": "DEWALT DCW620B",
-    "price": 274.0,
+    "price": 271.71,
     "rating": 4.6,
     "reviews_count": 186,
     "reason": "A full-size cordless plunge router: 2-1/4 peak HP, a 3-position turret stop, micro-fine depth adjustment, an anti-rotation system that shuts it down if it twists, and AIRLOCK dust collection. DEWALT rates it at 256 feet of 5/8-inch roundover per DCBP520 charge.",
@@ -85,7 +85,7 @@
    "name": "DEWALT 20V Max XR Cordless Router, Brushless, Tool Only (DCW600B)",
    "brand": "DEWALT",
    "model": "DCW600B",
-   "price": 114.98,
+   "price": 117.95,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 10906,
@@ -127,7 +127,7 @@
    "name": "CRAFTSMAN V20 Cordless Router, Variable Speed, Fixed Base, Bare Tool (CMCW400B)",
    "brand": "CRAFTSMAN",
    "model": "CMCW400B",
-   "price": 90.27,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 442,
@@ -169,7 +169,7 @@
    "name": "SEESII Cordless Wood Router, 21V Brushless Compact Palm Router, 2x 4.0Ah Batteries (X1)",
    "brand": "SEESII",
    "model": "X1",
-   "price": 89.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 66,
@@ -338,7 +338,7 @@
    "name": "DEWALT 20V MAX XR 2-1/4 Peak HP Plunge Router, Tool Only (DCW620B)",
    "brand": "DEWALT",
    "model": "DCW620B",
-   "price": 274.0,
+   "price": 271.71,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 186,
@@ -353,7 +353,7 @@
     "AIRLOCK dust collection"
    ],
    "cons": [
-    "$274 for the bare tool",
+    "$271.71 for the bare tool",
     "Needs a big DEWALT battery for full output"
    ],
    "specs": {
@@ -466,7 +466,7 @@
    "name": "SXGSXG Cordless Compact Router for DEWALT 20V Battery, 800W Brushless, 5 Speeds, 15 Bits (RT01, Tool Only)",
    "brand": "SXGSXG",
    "model": "RT01",
-   "price": 59.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 19,
@@ -476,7 +476,7 @@
    "bought_last_month": "100+/mo",
    "verdict": "A bare-tool trim router built to run on DEWALT 20V batteries, with an 800 W brushless motor and 15 quarter-inch bits in the box. It's new on Amazon, ranked #6 in cordless router results.",
    "pros": [
-    "$59.99 with 15 bits, edge guide and roller guide",
+    "$49.99 with 15 bits, edge guide and roller guide",
     "Brushless motor and LED",
     "Runs on DEWALT 20V batteries",
     "100+ bought last month"
@@ -551,6 +551,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the SXGSXG RT01 dropped from $59.99 to $49.99; the CRAFTSMAN CMCW400B dropped from $90.27 to $79.99; the SEESII X1 rose from $89.99 to $99.99."
+  },
   {
    "date": "2026-12-16",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Milwaukee 2723-20 dropped from $199 to $176.85."

@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/engine-stands.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 1,500 lb Folding Stand at $101.07, rated 4.2 stars from 1,218 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the VEVOR 1,500 lb Folding Stand at $101.07, rated 4.2 stars from 1,218 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [VEVOR 1,500 lb Folding Stand](https://www.amazon.com/dp/B0CJ9KLTWM?tag=toolboxtop10-20&linkCode=ll1), $101.07, 4.2 stars (1,218 reviews). VEVOR's heavy stand: twice the capacity, five casters with four brakes, and a frame that folds to under 15 inches wide for storage.
-- Best Budget: [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1), $60.90, 4.2 stars (1,218 reviews). One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.
+- Best Budget: [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1), $65.90, 4.2 stars (1,218 reviews). One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.
 - Money No Object: [Jackco 71000R](https://www.amazon.com/dp/B078HNR8LF?tag=toolboxtop10-20&linkCode=ll1), $439.95, 4.4 stars (45 reviews). A pro-shop stand with self-locking rotation: the engine stays put at any angle without a pin. It adds a tool tray and front locking casters on a 95-pound frame.
 - Skip: EliteEdge 1,600 lb Stand. It claims more capacity than the 1,500 lb stands on our list, on a frame that weighs about the same as a 750 lb stand. The VEVOR 1,300 lb costs about $38 more and publishes a believable rating.
 
@@ -28,7 +28,7 @@ An engine stand holds a pulled engine at working height and lets you roll it ove
 | 3 | [BIG RED T25671](https://www.amazon.com/dp/B00A54H71G?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.3 | 298 | 82 |  |
 | 4 | [Performance Tool W41025](https://www.amazon.com/dp/B001DKSQX4?tag=toolboxtop10-20&linkCode=ll1) | $161.77 | 4.3 | 288 | 80 |  |
 | 5 | [Jackco 71000R](https://www.amazon.com/dp/B078HNR8LF?tag=toolboxtop10-20&linkCode=ll1) | $439.95 | 4.4 | 45 | 80 | Money No Object |
-| 6 | [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1) | $60.90 | 4.2 | 1218 | 77 | Best Budget |
+| 6 | [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1) | $65.90 | 4.2 | 1218 | 77 | Best Budget |
 | 7 | [Maxority MAX1110-4A](https://www.amazon.com/dp/B0FSKJYK19?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.4 | 22 | 71 |  |
 | 8 | [Hantec HNTSM1](https://www.amazon.com/dp/B08MHSBP7H?tag=toolboxtop10-20&linkCode=ll1) | $99.95 | 4.6 | 15 | 66 |  |
 | 9 | [Tolpassa Y-2000LBSFDJZJ-RED](https://www.amazon.com/dp/B0GTQGKS5J?tag=toolboxtop10-20&linkCode=ll1) | $164.99 | 3.6 | 11 | 60 |  |
@@ -160,7 +160,7 @@ Review: https://toolboxtop10.com/engine-stands.html#B078HNR8LF
 
 VEVOR Engine Stand, 750 lb Rotating Engine Motor Stand with 360 Degree Head, H-Base
 
-Price $60.90, 4.2 stars from 1218 Amazon reviews, score 77. 900+/mo.
+Price $65.90, 4.2 stars from 1218 Amazon reviews, score 77. 900+/mo.
 
 One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.
 
@@ -323,6 +323,7 @@ On a basic stand you pull a pin, rotate, and re-pin; the engine can swing if it'
 
 ## What changed
 
+- 2026-12-17: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 750 lb Stand rose from $60.90 to $65.90.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 1,300 lb Stand rose from $89.99 to $105.90.
 - 2026-12-12: Prices re-checked on 10 of 11 listings. Biggest price moves: the Hantec HNTSM1 dropped from $119.99 to $99.95.

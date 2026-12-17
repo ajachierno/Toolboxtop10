@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/scroll-saws.csv
 
 ## Quick answer
 
-Our top pick is the Delta 40-694 at $497, rated 4.6 stars from 590 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Delta 40-694 at $497, rated 4.6 stars from 590 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [Delta 40-694](https://www.amazon.com/dp/B00IK8DIU8?tag=toolboxtop10-20&linkCode=ll1), $497.00, 4.6 stars (590 reviews). A 20-inch saw with an upper arm that locks up for blade changes, single-lever tool-free tensioning, a 16 x 24-inch table and the fastest top speed here at 1,750 spm.
 - Best Budget: [WEN 3921](https://www.amazon.com/dp/B07MC1HLNP?tag=toolboxtop10-20&linkCode=ll1), $119.00, 4.5 stars (5,169 reviews). The most-reviewed scroll saw here and the go-to first saw: variable speed, a flex light, an air pump to clear sawdust, a cast iron base, and blades that mount in two directions for unlimited rip length.
@@ -311,7 +311,7 @@ Why we flag it: Listing describes lawn parts; costs far more than equal saws
 A basic 16-inch saw on a listing that describes something else entirely, priced well above saws with the same specs. Buy the WEN 3921.
 
 - The listing's only bullet describes Stens lawn-and-landscape replacement parts, not this scroll saw, so you get no description of what you're buying.
-- At $193.69 it costs about $75 more than the WEN 3921, a 16-inch variable-speed saw with a light, air pump and cast iron base.
+- At $192 it costs about $75 more than the WEN 3921, a 16-inch variable-speed saw with a light, air pump and cast iron base.
 - The listing showed only 3 left and gives no warranty information.
 
 Amazon listing: https://www.amazon.com/dp/B01IU77S2C?tag=toolboxtop10-20&linkCode=ll1

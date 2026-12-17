@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wood-lathes.csv
 
 ## Quick answer
 
-Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [JET JWL-1221VS](https://www.amazon.com/dp/B00BGBVJCU?tag=toolboxtop10-20&linkCode=ll1), $989.99, 4.4 stars (666 reviews). The most-reviewed serious lathe here: 1 HP, electronic variable speed down to 60 RPM, smooth forward-to-reverse, a digital speed readout and 24 indexing positions.
 - Best Budget: [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1), $208.12, 4.3 stars (273 reviews). A small variable-speed lathe for pens, small bowls, cups and chess pieces, with a soft-start motor.
@@ -30,7 +30,7 @@ A wood lathe spins the wood while you shape it with handheld tools, for bowls, p
 | 5 | [VEVOR WL1218V](https://www.amazon.com/dp/B0FH45FQDB?tag=toolboxtop10-20&linkCode=ll1) | $389.90 | 3.9 | 589 | 84 |  |
 | 6 | [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1) | $208.12 | 4.3 | 273 | 82 | Best Budget |
 | 7 | [WEN 34035](https://www.amazon.com/dp/B0992RZXK9?tag=toolboxtop10-20&linkCode=ll1) | $779.30 | 4.4 | 111 | 79 |  |
-| 8 | [ArtyMaster WM101A Plus](https://www.amazon.com/dp/B0CPF111ZR?tag=toolboxtop10-20&linkCode=ll1) | $251.80 | 4.2 | 104 | 77 |  |
+| 8 | [ArtyMaster WM101A Plus](https://www.amazon.com/dp/B0CPF111ZR?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.2 | 104 | 77 |  |
 | 9 | [WEN LA3424](https://www.amazon.com/dp/B07MQ2VM7Q?tag=toolboxtop10-20&linkCode=ll1) | $362.29 | 4.5 | 298 | 76 |  |
 | 10 | [VEVOR MCS1000](https://www.amazon.com/dp/B0CW5LLB2R?tag=toolboxtop10-20&linkCode=ll1) | $242.90 | 3.9 | 589 | 70 |  |
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/wood-lathes.html#B0992RZXK9
 
 ArtyMaster WM101A-Plus Mini Wood Lathe, 24VDC 96W, Variable Speed, with Turning Tools
 
-Price $251.80, 4.2 stars from 104 Amazon reviews, score 77. 100+/mo.
+Price $279.00, 4.2 stars from 104 Amazon reviews, score 77. 100+/mo.
 
 A tabletop mini lathe with a 96 W DC motor, variable speed and a set of turning tools, for pens, beads and very small parts.
 
@@ -337,6 +337,7 @@ Turning tools (a spindle gouge, bowl gouge, skew and parting tool), a face shiel
 
 ## What changed
 
+- 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the ArtyMaster WM101A Plus rose from $251.80 to $279.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the JET JWL-1440VS rose from $1,779 to $1,940.
 - 2026-12-13: Prices re-checked on 11 of 11 listings. Biggest price moves: the JET JWL-1640EVS rose from $2,999 to $3,519.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. No price changes.

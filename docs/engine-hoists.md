@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/engine-hoists.csv
 
 ## Quick answer
 
-Our top pick is the GarveeTech 2-Ton Hoist with Leveler at $215.99, rated 4.0 stars from 83 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the GarveeTech 2-Ton Hoist with Leveler at $225.99, rated 4.0 stars from 83 Amazon reviews (prices checked Dec 17, 2026).
 
-- Best Overall: [GarveeTech 2-Ton Hoist with Leveler](https://www.amazon.com/dp/B0GWPY7JF9?tag=toolboxtop10-20&linkCode=ll1), $215.99, 4.0 stars (83 reviews). A 2-ton hoist with a 1,500 lb leveler included, and the second-largest review count on the page.
+- Best Overall: [GarveeTech 2-Ton Hoist with Leveler](https://www.amazon.com/dp/B0GWPY7JF9?tag=toolboxtop10-20&linkCode=ll1), $225.99, 4.0 stars (83 reviews). A 2-ton hoist with a 1,500 lb leveler included, and the second-largest review count on the page.
 - Best Budget: [Parts-Diyer SD-G33001972-2307](https://www.amazon.com/dp/B0D25Z84XZ?tag=toolboxtop10-20&linkCode=ll1), $179.99, 4.0 stars (250 reviews). The most-reviewed hoist here, with a 4.0-star average: a 128 lb folding frame with retractable outriggers and locking casters.
 - Money No Object: [Sunex Tools 5222](https://www.amazon.com/dp/B00YTNC7NC?tag=toolboxtop10-20&linkCode=ll1), $808.99, 3.9 stars (18 reviews). A name-brand shop crane with a dual-piston pump that Sunex says reaches full height 25% faster, low 4.7-inch legs that slide under sports cars, and a chainless swivel hook that doesn't sway.
 - Skip: VORTEXTOVE 2-Ton Hoist. It's priced above most of the ranked hoists without adding anything, and its listing encourages moving a loaded crane over gravel and uneven ground. The MAXSA with leveler costs less and publishes its reach.
@@ -23,11 +23,11 @@ An engine hoist (also called a cherry picker or shop crane) lifts an engine or t
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [GarveeTech 2-Ton Hoist with Leveler](https://www.amazon.com/dp/B0GWPY7JF9?tag=toolboxtop10-20&linkCode=ll1) | $215.99 | 4.0 | 83 | 79 | Best Overall |
-| 2 | [Garvee 2-Ton Hoist with Leveler (6 casters)](https://www.amazon.com/dp/B0H699LTM3?tag=toolboxtop10-20&linkCode=ll1) | $245.99 | 4.1 | 34 | 74 |  |
+| 1 | [GarveeTech 2-Ton Hoist with Leveler](https://www.amazon.com/dp/B0GWPY7JF9?tag=toolboxtop10-20&linkCode=ll1) | $225.99 | 4.0 | 83 | 79 | Best Overall |
+| 2 | [Garvee 2-Ton Hoist with Leveler (6 casters)](https://www.amazon.com/dp/B0H699LTM3?tag=toolboxtop10-20&linkCode=ll1) | $250.99 | 4.1 | 34 | 74 |  |
 | 3 | [MAXSA 2-Ton Telescopic Hoist with Leveler](https://www.amazon.com/dp/B0HMHC4TX3?tag=toolboxtop10-20&linkCode=ll1) | $197.99 | 4.6 | 19 | 74 |  |
 | 4 | [Parts-Diyer SD-G33001972-2307](https://www.amazon.com/dp/B0D25Z84XZ?tag=toolboxtop10-20&linkCode=ll1) | $179.99 | 4.0 | 250 | 71 | Best Budget |
-| 5 | [DEXSO 2-Ton Hoist (yellow)](https://www.amazon.com/dp/B0H265WT26?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.9 | 19 | 64 |  |
+| 5 | [DEXSO 2-Ton Hoist (yellow)](https://www.amazon.com/dp/B0H265WT26?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.9 | 19 | 64 |  |
 | 6 | [Sunex Tools 5222](https://www.amazon.com/dp/B00YTNC7NC?tag=toolboxtop10-20&linkCode=ll1) | $808.99 | 3.9 | 18 | 62 | Money No Object |
 | 7 | [TBVECHI 2-Ton Folding Hoist (6 wheels)](https://www.amazon.com/dp/B0CQ4NYHBB?tag=toolboxtop10-20&linkCode=ll1) | $107.99 | 5.0 | 4 | 60 |  |
 | 8 | [Garvee 2-Ton Hoist + 3/4-Ton Stand Combo](https://www.amazon.com/dp/B0H44XRHF9?tag=toolboxtop10-20&linkCode=ll1) | $249.99 | 4.8 | 5 | 55 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 GarveeTech Engine Hoist with Leveler, 2 Ton Folding Cherry Picker with Telescopic Boom
 
-Price $215.99, 4.0 stars from 83 Amazon reviews, score 79.
+Price $225.99, 4.0 stars from 83 Amazon reviews, score 79.
 
 A 2-ton hoist with a 1,500 lb leveler included, and the second-largest review count on the page.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/engine-hoists.html#B0GWPY7JF9
 
 Garvee 2 Ton Engine Hoist with Leveler, Hydraulic Cherry Picker Engine Crane, Folding, 6 Casters, Red
 
-Price $245.99, 4.1 stars from 34 Amazon reviews, score 74. 50+/mo.
+Price $250.99, 4.1 stars from 34 Amazon reviews, score 74. 50+/mo.
 
 The top organic result for engine hoists on Amazon right now and #6 in Engine Hoists & Stands. A 2-ton folding crane with an 8-ton pump, a leveler and six casters.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/engine-hoists.html#B0D25Z84XZ
 
 DEXSO 2 Ton Hydraulic Engine Hoist Cherry Picker, 4,400 lb, Yellow
 
-Price $189.99, 4.9 stars from 19 Amazon reviews, score 64.
+Price $199.99, 4.9 stars from 19 Amazon reviews, score 64.
 
 A plain 2-ton folding crane with metal 360-degree casters and a corrosion-resistant coat. At 4.9 stars it has one of the highest averages on the page.
 

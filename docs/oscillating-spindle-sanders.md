@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/oscillating-spindle-sanders.csv
 
 ## Quick answer
 
-Our top pick is the WEN 6524 at $188.49, rated 4.4 stars from 1,450 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the WEN 6524 at $188.49, rated 4.4 stars from 1,450 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1), $188.49, 4.4 stars (1,450 reviews). A belt and spindle combo with a 4 x 24 in. belt, five spindle sizes from 1/2 to 2 inches and a beveling table, with onboard storage for the drums and throat plates. It has far more reviews than any other combo here.
 - Best Budget: [WEN HA5932](https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1), $55.72, 4.5 stars (1,268 reviews). The cheapest sander here and the most versatile: use it handheld on work too big to lift, or clamp it upside down to the bench, with variable speed, four spindles, clamps and an edge guide.
@@ -336,6 +336,7 @@ Yes. Spindle sanders throw fine dust. Connect a shop vac to the dust port and we
 
 ## What changed
 
+- 2026-12-17: Prices re-checked on 10 of 11 listings. Biggest price moves: the RIKON 50-300 rose from $594.99 to $699.99.
 - 2026-12-15: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-05: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-11-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR Belt and spindle dropped from $151.90 to $106.81; the Woodskil OSM-1V rose from $136 to $150.

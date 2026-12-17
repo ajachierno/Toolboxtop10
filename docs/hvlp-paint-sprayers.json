@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-16",
-  "lead": "Our top pick is the Fuji Spray 2203G at $560.55, rated 4.7 stars from 1,881 Amazon reviews (prices checked Dec 16, 2026).",
+  "as_of": "2026-12-17",
+  "lead": "Our top pick is the Fuji Spray 2203G at $560.55, rated 4.7 stars from 1,881 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -194,7 +194,7 @@
    "name": "Wagner Spraytech Control Spray Max Electric HVLP Paint Sprayer",
    "brand": "Wagner",
    "model": "Control Spray Max (0518080)",
-   "price": 150.99,
+   "price": 129.0,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 4030,
@@ -234,7 +234,7 @@
    "name": "Wagner Spraytech FLEXiO 595 Handheld HVLP Paint and Stain Sprayer",
    "brand": "Wagner",
    "model": "FLEXiO 595 (2419307)",
-   "price": 187.53,
+   "price": 180.72,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 422,
@@ -515,6 +515,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Wagner Control Spray Max (0518080) dropped from $150.99 to $129."
+  },
   {
    "date": "2026-12-16",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."

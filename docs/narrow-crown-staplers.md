@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/narrow-crown-staplers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH SX1838K at $129.95, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the BOSTITCH SX1838K at $129.95, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1), $129.95, 4.7 stars (838 reviews). An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.
 - Best Budget: [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1), $41.79, 4.7 stars (326 reviews). WEN's 2-in-1 brad nailer and stapler with a depth wheel and a fastener gauge, in a case.
@@ -29,7 +29,7 @@ A narrow crown stapler drives 1/4-inch crown staples that hold thin panels and t
 | 5 | [3PLUS H9040SP](https://www.amazon.com/dp/B015W10UAG?tag=toolboxtop10-20&linkCode=ll1) | $38.88 | 4.6 | 364 | 84 |  |
 | 6 | [WORKPRO W181004A](https://www.amazon.com/dp/B08TBM7RCS?tag=toolboxtop10-20&linkCode=ll1) | $37.83 | 4.5 | 1765 | 80 |  |
 | 7 | [Freeman PST9040Q](https://www.amazon.com/dp/B00VVFD99W?tag=toolboxtop10-20&linkCode=ll1) | $71.59 | 4.7 | 134 | 80 |  |
-| 8 | [RYOBI P361](https://www.amazon.com/dp/B0BHX4WVGX?tag=toolboxtop10-20&linkCode=ll1) | $114.00 | 4.5 | 365 | 76 |  |
+| 8 | [RYOBI P361](https://www.amazon.com/dp/B0BHX4WVGX?tag=toolboxtop10-20&linkCode=ll1) | $125.00 | 4.5 | 365 | 76 |  |
 | 9 | [Senco LS61H1P](https://www.amazon.com/dp/B0CZVCLB1T?tag=toolboxtop10-20&linkCode=ll1) | $108.67 | 4.8 | 17 | 76 |  |
 | 10 | [CRAFTSMAN CMCN618NB](https://www.amazon.com/dp/B09NC1KX2R?tag=toolboxtop10-20&linkCode=ll1) | $123.90 | 4.3 | 95 | 74 |  |
 
@@ -214,7 +214,7 @@ Review: https://toolboxtop10.com/narrow-crown-staplers.html#B00VVFD99W
 
 RYOBI ONE+ 18V Cordless AirStrike 18-Gauge Narrow Crown Stapler (P361)
 
-Price $114.00, 4.5 stars from 365 Amazon reviews, score 76. 100+/mo.
+Price $125.00, 4.5 stars from 365 Amazon reviews, score 76. 100+/mo.
 
 RYOBI's cordless AirStrike stapler for ONE+ owners. This is an international listing with almost no detail.
 
@@ -327,6 +327,7 @@ Pneumatic staplers are lighter and cheaper but need a compressor. Cordless ones 
 
 ## What changed
 
+- 2026-12-17: Prices re-checked on 9 of 11 listings. Biggest price moves: the RYOBI P361 rose from $114 to $125.
 - 2026-12-16: Prices re-checked on 9 of 11 listings. Biggest price moves: the RYOBI P361 dropped from $125 to $114.
 - 2026-12-14: Prices re-checked on 9 of 11 listings. Biggest price moves: the Senco LS61H1P dropped from $123.76 to $108.67.
 - 2026-12-13: Prices re-checked on 9 of 11 listings. Biggest price moves: the CRAFTSMAN CMCN618NB rose from $112.89 to $128.70.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hacksaws.csv
 
 ## Quick answer
 
-Our top pick is the LENOX HT50 at $34.35, rated 4.8 stars from 1,484 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the LENOX HT50 at $34.35, rated 4.8 stars from 1,484 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [LENOX HT50](https://www.amazon.com/dp/B000LGBZDE?tag=toolboxtop10-20&linkCode=ll1), $34.35, 4.8 stars (1,484 reviews). The best-rated hacksaw here at 4.8 stars: an I-beam frame that tensions blades to 50,000 psi, stores five spares and doubles as a jab saw with reciprocating saw blades.
 - Best Budget: [CRAFTSMAN CMHT20138](https://www.amazon.com/dp/B07R92S9YZ?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (4,834 reviews). The most-reviewed hacksaw here: a solid metal frame that tensions the blade to 225 lb, with 90- and 180-degree blade positions for flush cuts, for about $10.
@@ -29,7 +29,7 @@ A hacksaw holds a thin blade under tension for clean, controlled cuts in metal, 
 | 5 | [DOWELL 3-piece](https://www.amazon.com/dp/B09B3BY5XF?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.5 | 539 | 86 |  |
 | 6 | [LENOX 1213188300](https://www.amazon.com/dp/B0024OW0F8?tag=toolboxtop10-20&linkCode=ll1) | $21.49 | 4.5 | 152 | 85 |  |
 | 7 | [Klein Tools 31430](https://www.amazon.com/dp/B0F1Z2RS83?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.7 | 73 | 83 |  |
-| 8 | [KATA 10-inch](https://www.amazon.com/dp/B09PYHS642?tag=toolboxtop10-20&linkCode=ll1) | $10.04 | 4.4 | 2053 | 80 |  |
+| 8 | [KATA 10-inch](https://www.amazon.com/dp/B09PYHS642?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.4 | 2053 | 80 |  |
 | 9 | [HAUTMEC HT0398](https://www.amazon.com/dp/B0D8VFQZ77?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 138 | 79 |  |
 | 10 | [Milwaukee 48-22-0012](https://www.amazon.com/dp/B003VY8WA2?tag=toolboxtop10-20&linkCode=ll1) | $17.97 | 4.6 | 1692 | 76 |  |
 
@@ -215,7 +215,7 @@ Review: https://toolboxtop10.com/hacksaws.html#B0F1Z2RS83
 
 KATA 10-Inch Mini Hacksaw with 3 Bi-Metal Blades
 
-Price $10.04, 4.4 stars from 2053 Amazon reviews, score 80. 2K+/mo.
+Price $9.99, 4.4 stars from 2053 Amazon reviews, score 80. 2K+/mo.
 
 A compact aluminum mini hacksaw with two spare blades for light cuts in PVC, rod and bolts.
 

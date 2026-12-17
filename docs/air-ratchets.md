@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-ratchets.csv
 
 ## Quick answer
 
-Our top pick is the Ingersoll Rand 107XPA at $136.50, rated 4.6 stars from 532 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Ingersoll Rand 107XPA at $136.50, rated 4.6 stars from 532 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [Ingersoll Rand 107XPA](https://www.amazon.com/dp/B0000AXBNT?tag=toolboxtop10-20&linkCode=ll1), $136.50, 4.6 stars (532 reviews). The shop-standard 3/8-inch with a variable-speed lever throttle, a 360° adjustable exhaust and a reinforced head.
 - Best Budget: [AEROPRO AP17411](https://www.amazon.com/dp/B0BZ3NRD2C?tag=toolboxtop10-20&linkCode=ll1), $42.99, 4.3 stars (192 reviews). A budget set with a 360° adjustable exhaust, orbital trigger and a slim 2.6 lb composite body.
@@ -31,7 +31,7 @@ An air ratchet spins nuts and bolts on and off far faster than a hand ratchet on
 | 6 | [CRAFTSMAN CMXPTSG1007NB](https://www.amazon.com/dp/B082995Z16?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 252 | 81 |  |
 | 7 | [Dynamic Power 43237-2](https://www.amazon.com/dp/B07785XTVH?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.4 | 920 | 80 |  |
 | 8 | [AIRCAT 807](https://www.amazon.com/dp/B01N2TUGYJ?tag=toolboxtop10-20&linkCode=ll1) | $94.00 | 4.5 | 286 | 80 |  |
-| 9 | [Astro Pneumatic 1111A](https://www.amazon.com/dp/B01JBNM9NC?tag=toolboxtop10-20&linkCode=ll1) | $55.11 | 4.5 | 238 | 80 |  |
+| 9 | [Astro Pneumatic 1111A](https://www.amazon.com/dp/B01JBNM9NC?tag=toolboxtop10-20&linkCode=ll1) | $52.51 | 4.5 | 238 | 80 |  |
 | 10 | [Ingersoll Rand 170G](https://www.amazon.com/dp/B000UVR4W6?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.6 | 1022 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/air-ratchets.html#B01N2TUGYJ
 
 Astro Pneumatic Tool 1111A ONYX 1/4" Palm Ratchet Wrench
 
-Price $55.11, 4.5 stars from 238 Amazon reviews, score 80.
+Price $52.51, 4.5 stars from 238 Amazon reviews, score 80.
 
 A 1.1 lb palm ratchet for under-dash and other cramped work, with needle bearings and a silenced rear exhaust.
 

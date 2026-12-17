@@ -24,13 +24,13 @@ A jobsite radio is built to take drops and dust and to run on the same batteries
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Milwaukee 2950-20](https://www.amazon.com/dp/B07YVDLDLR?tag=toolboxtop10-20&linkCode=ll1) | $349.00 | 4.4 | 507 | 95 | Best Overall |
 | 2 | [DEWALT DCR025](https://www.amazon.com/dp/B01H9BLN3K?tag=toolboxtop10-20&linkCode=ll1) | $254.18 | 4.5 | 2523 | 92 |  |
-| 3 | [Milwaukee 2951-20](https://www.amazon.com/dp/B08CL27W51?tag=toolboxtop10-20&linkCode=ll1) | $132.99 | 4.7 | 1387 | 92 |  |
+| 3 | [Milwaukee 2951-20](https://www.amazon.com/dp/B08CL27W51?tag=toolboxtop10-20&linkCode=ll1) | $130.41 | 4.7 | 1387 | 92 |  |
 | 4 | [Bosch GPB18V-2CN](https://www.amazon.com/dp/B091MXJGZ5?tag=toolboxtop10-20&linkCode=ll1) | $160.00 | 4.3 | 300 | 89 |  |
-| 5 | [DEWALT DCR028B](https://www.amazon.com/dp/B088XW3HND?tag=toolboxtop10-20&linkCode=ll1) | $169.87 | 4.7 | 4282 | 88 |  |
+| 5 | [DEWALT DCR028B](https://www.amazon.com/dp/B088XW3HND?tag=toolboxtop10-20&linkCode=ll1) | $169.90 | 4.7 | 4282 | 88 |  |
 | 6 | [Bosch GPB18V-5CN](https://www.amazon.com/dp/B09FYP4GQ3?tag=toolboxtop10-20&linkCode=ll1) | $214.00 | 4.6 | 400 | 87 |  |
-| 7 | [Milwaukee 2952-20](https://www.amazon.com/dp/B0F2GPCFDR?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.6 | 277 | 87 |  |
-| 8 | [Makita XRM06B](https://www.amazon.com/dp/B01J40QHFS?tag=toolboxtop10-20&linkCode=ll1) | $202.93 | 4.5 | 901 | 86 |  |
-| 9 | [Sangean LB-100](https://www.amazon.com/dp/B0033WSDY2?tag=toolboxtop10-20&linkCode=ll1) | $113.95 | 4.6 | 2360 | 85 |  |
+| 7 | [Milwaukee 2952-20](https://www.amazon.com/dp/B0F2GPCFDR?tag=toolboxtop10-20&linkCode=ll1) | $138.43 | 4.6 | 277 | 87 |  |
+| 8 | [Makita XRM06B](https://www.amazon.com/dp/B01J40QHFS?tag=toolboxtop10-20&linkCode=ll1) | $206.32 | 4.5 | 901 | 86 |  |
+| 9 | [Sangean LB-100](https://www.amazon.com/dp/B0033WSDY2?tag=toolboxtop10-20&linkCode=ll1) | $113.00 | 4.6 | 2360 | 85 |  |
 | 10 | [RYOBI PCL600B](https://www.amazon.com/dp/B0CMB5DQN2?tag=toolboxtop10-20&linkCode=ll1) | $54.10 | 4.0 | 154 | 75 | Best Budget |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/jobsite-radios.html#B01H9BLN3K
 
 Milwaukee 2951-20 M12 Lithium-Ion Cordless Radio + Charger (Tool Only)
 
-Price $132.99, 4.7 stars from 1387 Amazon reviews, score 92. 400+/mo.
+Price $130.41, 4.7 stars from 1387 Amazon reviews, score 92. 400+/mo.
 
 A small M12 radio and charger that's rated IP54 against water and dust. The listing claims up to 10 hours on an M12 2.0Ah battery, and it hangs from a keyhole or its hollow handle.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/jobsite-radios.html#B091MXJGZ5
 
 DEWALT 12V/20V MAX Portable Bluetooth Radio, Cordless, 100 ft Range, 3.5" Subwoofers (DCR028B)
 
-Price $169.87, 4.7 stars from 4282 Amazon reviews, score 88. 1K+/mo.
+Price $169.90, 4.7 stars from 4282 Amazon reviews, score 88. 1K+/mo.
 
 The best seller and the most-reviewed radio here. It runs on any DEWALT 12V, 20V MAX or FLEXVOLT battery or the included AC cord, with dual 3.5-inch woofers, Bluetooth and a roll cage.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/jobsite-radios.html#B09FYP4GQ3
 
 Milwaukee M18 Bluetooth Jobsite Radio, Bare Tool
 
-Price $139.99, 4.6 stars from 277 Amazon reviews, score 87. 1K+/mo.
+Price $138.43, 4.6 stars from 277 Amazon reviews, score 87. 1K+/mo.
 
 Milwaukee's current M18 radio, with dual 3.5-inch woofers, dual tweeters and Bluetooth 5.0 with up to 120 ft of range. It runs on any M18 battery or the included AC adapter.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/jobsite-radios.html#B0F2GPCFDR
 
 Makita XRM06B 18V LXT Lithium-Ion Cordless Bluetooth Job Site Radio
 
-Price $202.93, 4.5 stars from 901 Amazon reviews, score 86. 50+/mo.
+Price $206.32, 4.5 stars from 901 Amazon reviews, score 86. 50+/mo.
 
 A Makita radio that runs on almost any Makita battery from 7.2V to 18V LXT. The listing claims up to 35 hours on an 18V 5.0Ah pack, with dust- and water-resistant construction.
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/jobsite-radios.html#B01J40QHFS
 
 Sangean LB-100 Worksite AM/FM Utility Radio, Tough, Water Resistant
 
-Price $113.95, 4.6 stars from 2360 Amazon reviews, score 85. 100+/mo.
+Price $113.00, 4.6 stars from 2360 Amazon reviews, score 85. 100+/mo.
 
 A plain, rugged AM/FM radio that plugs into the wall. It's rain, dust and shock resistant with a 5-inch speaker and 10 presets, but no Bluetooth and no battery option on this listing.
 

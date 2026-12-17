@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-16",
-  "lead": "Our top pick is the MaxWorks 80771 at $44.12, rated 4.7 stars from 1,223 Amazon reviews (prices checked Dec 16, 2026).",
+  "as_of": "2026-12-17",
+  "lead": "Our top pick is the MaxWorks 80771 at $37.99, rated 4.7 stars from 1,223 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B077VW227N",
     "name": "MaxWorks 80771",
-    "price": 44.12,
+    "price": 37.99,
     "rating": 4.7,
     "reviews_count": 1223,
     "reason": "A pneumatic stool that adjusts from 15 to 20 inches, with five non-marring casters and a built-in tool tray, rated 4.7 stars, for about $36.",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0CSCLMBZQ",
-    "name": "MaxWorks 50875",
-    "price": 26.99,
-    "rating": 4.5,
-    "reviews_count": 214,
-    "reason": "A low roller seat with a padded top, a 3-section tool tray underneath and a 250 lb rating, rated 4.5 stars on 214 reviews.",
-    "amazon_url": "https://www.amazon.com/dp/B0CSCLMBZQ?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0BZTT3M68",
+    "name": "VEVOR creeper seat",
+    "price": 29.55,
+    "rating": 4.4,
+    "reviews_count": 2471,
+    "reason": "A low, fixed-height creeper seat with a three-section tray, for about $27.",
+    "amazon_url": "https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B077VW227N",
-  "best_budget": "B0CSCLMBZQ",
+  "best_budget": "B0BZTT3M68",
   "money_no_object": "B0D1BHQD2T"
  },
  "products": [
@@ -84,7 +84,7 @@
    "name": "MaxWorks 80771 Pneumatic Roller Seat with Tool Tray, 300 lb",
    "brand": "MaxWorks",
    "model": "80771",
-   "price": 44.12,
+   "price": 37.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1223,
@@ -328,7 +328,7 @@
    "name": "BIG RED TR63002 Mechanic Stool with Wheels, Rolling Creeper Seat",
    "brand": "BIG RED",
    "model": "TR63002",
-   "price": 31.11,
+   "price": 37.01,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 172,
@@ -369,12 +369,12 @@
    "name": "VEVOR Rolling Creeper Seat, 250 lb, Padded with Tool Tray",
    "brand": "VEVOR",
    "model": "creeper seat",
-   "price": 31.9,
+   "price": 29.55,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 2471,
    "score": 80,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Wheel and brake work on a budget.",
    "bought_last_month": "2K+/mo",
    "verdict": "A low, fixed-height creeper seat with a three-section tray, for about $27.",
@@ -415,7 +415,7 @@
    "rating": 4.5,
    "reviews_count": 214,
    "score": 80,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Brake and wheel work on a small budget.",
    "bought_last_month": "200+/mo",
    "verdict": "A low roller seat with a padded top, a 3-section tool tray underneath and a 250 lb rating, rated 4.5 stars on 214 reviews.",
@@ -532,6 +532,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BIG RED TR63002 rose from $31.11 to $37.01; the MaxWorks 80771 dropped from $44.12 to $37.99."
+  },
   {
    "date": "2026-12-15",
    "note": "Full audit. Replaced the Pro-LifT PL9300H, which Amazon lists as unavailable, with the MaxWorks 50875 roller seat ($26.99, 4.5 stars on 214 reviews)."

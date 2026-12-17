@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rivet-guns.csv
 
 ## Quick answer
 
-Our top pick is the WETOLS WE-888 at $25.97, rated 4.5 stars from 11,192 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the WETOLS WE-888 at $25.97, rated 4.5 stars from 11,192 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [WETOLS WE-888](https://www.amazon.com/dp/B08FR1PDR9?tag=toolboxtop10-20&linkCode=ll1), $25.97, 4.5 stars (11,192 reviews). Amazon's top-selling riveter: four tool-free nosepieces from 3/32 to 3/16 inch, 200 rivets, matching drill bits and a hard case, with a 24-month warranty.
 - Best Budget: [LIBRATON 900913](https://www.amazon.com/dp/B08NWXBCX5?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.4 stars (8,346 reviews). An all-steel one-hand riveter with four nosepieces stored on the handle, 80 rivets and four drill bits, for about $11 less than the WETOLS kit.
@@ -24,7 +24,7 @@ A hand rivet gun sets blind (pop) rivets from one side of the work, so it joins 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [WETOLS WE-888](https://www.amazon.com/dp/B08FR1PDR9?tag=toolboxtop10-20&linkCode=ll1) | $25.97 | 4.5 | 11192 | 92 | Best Overall |
-| 2 | [NEXTACK NT300](https://www.amazon.com/dp/B09ZTTY4DF?tag=toolboxtop10-20&linkCode=ll1) | $28.85 | 4.6 | 870 | 89 |  |
+| 2 | [NEXTACK NT300](https://www.amazon.com/dp/B09ZTTY4DF?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.6 | 870 | 89 |  |
 | 3 | [GIANTISAN GT900](https://www.amazon.com/dp/B083S9LMLH?tag=toolboxtop10-20&linkCode=ll1) | $26.98 | 4.5 | 2299 | 88 |  |
 | 4 | [KLRStec 4251805299953](https://www.amazon.com/dp/B08DJ9R38W?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 2078 | 88 |  |
 | 5 | [NEU MASTER NHR958](https://www.amazon.com/dp/B08PP4M5ZG?tag=toolboxtop10-20&linkCode=ll1) | $23.19 | 4.3 | 2640 | 86 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/rivet-guns.html#B08FR1PDR9
 
 NEXTACK 1/4 Rivet Gun Kit with 350 Blind Pop Rivets for Thick Metal
 
-Price $28.85, 4.6 stars from 870 Amazon reviews, score 89. 300+/mo.
+Price $31.99, 4.6 stars from 870 Amazon reviews, score 89. 300+/mo.
 
 A two-hand long-handle riveter for rivets up to 1/4 inch, with five nosepieces, 350 rivets in eight sizes including longer ones for thick sheets, a mandrel catcher and a labeled case.
 
@@ -334,6 +334,7 @@ No. A rivet gun sets blind rivets, which are permanent. A rivet nut tool sets th
 
 ## What changed
 
+- 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the NEXTACK NT300 rose from $28.85 to $31.99.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the NEU MASTER NHR958 dropped from $25.99 to $23.19.
 - 2026-12-03: Prices re-checked on 11 of 11 listings. Biggest price moves: the BEETRO TC0246 rose from $11.89 to $13.99.

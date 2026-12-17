@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/bench-grinders.csv
 
 ## Quick answer
 
-Our top pick is the BUCKTOOL TDS-200C4HL at $206.80, rated 4.7 stars from 330 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the BUCKTOOL TDS-200C4HL at $206.80, rated 4.7 stars from 330 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [BUCKTOOL TDS-200C4HL](https://www.amazon.com/dp/B086JYS1Y3?tag=toolboxtop10-20&linkCode=ll1), $206.80, 4.7 stars (330 reviews). A low-speed 8-inch grinder built for woodturners: a 1-1/2-inch-wide wheel that also fits CBN wheels, a 3/4 HP motor, LED light, magnifying eye shield and cast iron base.
-- Best Budget: [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1), $63.99, 4.6 stars (215 reviews). A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.
+- Best Budget: [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1), $67.90, 4.6 stars (215 reviews). A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.
 - Money No Object: [JET JBG-8W](https://www.amazon.com/dp/B07FP5WKK7?tag=toolboxtop10-20&linkCode=ll1), $399.48, 4.6 stars (167 reviews). A 1 HP, 54 lb shop grinder with cast iron wheel guards and dust chutes, sealed ball bearings and a wire wheel in place of a second stone. UL listed, 2-year warranty.
 - Skip: Ecarke MDQW011D. A 3-inch hobby grinder sold for jobs it isn't built for. For about $16 more, the WEN BG4260 has 6-inch wheels, eye guards, tool rests and a 2-year warranty.
 
@@ -25,7 +25,7 @@ A bench grinder spins two abrasive wheels for sharpening mower blades, chisels a
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [BUCKTOOL TDS-200C4HL](https://www.amazon.com/dp/B086JYS1Y3?tag=toolboxtop10-20&linkCode=ll1) | $206.80 | 4.7 | 330 | 97 | Best Overall |
 | 2 | [BUCKTOOL TDS-200DS](https://www.amazon.com/dp/B07T3L1T8S?tag=toolboxtop10-20&linkCode=ll1) | $181.99 | 4.6 | 468 | 90 |  |
-| 3 | [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1) | $63.99 | 4.6 | 215 | 89 | Best Budget |
+| 3 | [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1) | $67.90 | 4.6 | 215 | 89 | Best Budget |
 | 4 | [WEN BG625V](https://www.amazon.com/dp/B09T3XHS56?tag=toolboxtop10-20&linkCode=ll1) | $123.00 | 4.5 | 175 | 88 |  |
 | 5 | [BUCKTOOL TLG-150S](https://www.amazon.com/dp/B091GRDLKQ?tag=toolboxtop10-20&linkCode=ll1) | $94.29 | 4.7 | 272 | 84 |  |
 | 6 | [DEWALT DW758](https://www.amazon.com/dp/B0000224J4?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 2670 | 83 |  |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/bench-grinders.html#B07T3L1T8S
 
 VEVOR 6-inch Single Speed Bench Grinder, 3450RPM, 250W 2.1A 1/3Hp Induction Motor, LED Work Light (MD150)
 
-Price $63.99, 4.6 stars from 215 Amazon reviews, score 89. 100+/mo.
+Price $67.90, 4.6 stars from 215 Amazon reviews, score 89. 100+/mo.
 
 A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.
 

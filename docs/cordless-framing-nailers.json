@@ -28,14 +28,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-16",
-  "lead": "Our top pick is the Metabo HPT NR1890DRA at $355.74, rated 4.2 stars from 103 Amazon reviews (prices checked Dec 16, 2026).",
+  "as_of": "2026-12-17",
+  "lead": "Our top pick is the Metabo HPT NR1890DRA at $350.85, rated 4.2 stars from 103 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0DV6M6Y6F",
     "name": "Metabo HPT NR1890DRA",
-    "price": 355.74,
+    "price": 350.85,
     "rating": 4.2,
     "reviews_count": 103,
     "reason": "A complete kit with a 4.0Ah battery and charger. The listing quotes 120 joules of driving power, about 500 nails per charge and 8.4 lb without the battery, and Metabo HPT covers the tool body for life.",
@@ -63,7 +63,7 @@
    "name": "Metabo HPT 18V MultiVolt Cordless 21° Framing Nailer Kit (NR1890DRA)",
    "brand": "Metabo HPT",
    "model": "NR1890DRA",
-   "price": 355.74,
+   "price": 350.85,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 103,
@@ -264,7 +264,7 @@
    "name": "Makita XNB03M1 18V LXT Brushless Cordless 21° Full Round Head 3-1/2\" Framing Nailer Kit (4.0Ah)",
    "brand": "Makita",
    "model": "XNB03M1",
-   "price": 529.0,
+   "price": 506.02,
    "currency": "USD",
    "rating": 5.0,
    "reviews_count": 14,
@@ -279,7 +279,7 @@
     "Anti-dry-fire lockout"
    ],
    "cons": [
-    "$529, the most expensive nailer here",
+    "$506.02, the most expensive nailer here",
     "Only 14 reviews so far",
     "Tool weight not listed for the kit"
    ],
@@ -305,7 +305,7 @@
    "name": "RYOBI ONE+ HP 18V Brushless Cordless AirStrike 21° Framing Nailer, Tool Only (PBL345B)",
    "brand": "RYOBI",
    "model": "PBL345B",
-   "price": 329.0,
+   "price": 320.1,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 64,
@@ -386,7 +386,7 @@
    "name": "RYOBI ONE+ HP 18V Brushless Cordless AirStrike 30° Framing Nailer, Tool Only (PBL350B)",
    "brand": "RYOBI",
    "model": "PBL350B",
-   "price": 328.0,
+   "price": 311.0,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 44,
@@ -398,7 +398,7 @@
    "pros": [
     "Takes clipped or full head nails up to 3-1/2 in",
     "Sequential and contact modes",
-    "$328, the cheapest bare framer here"
+    "$311, the cheapest bare framer here"
    ],
    "cons": [
     "Sold by a third-party seller, not Amazon",
@@ -427,7 +427,7 @@
    "name": "Makita XNB07Z 18V LXT Brushless Cordless 30º Clipped Head 3-1/2\" Framing Nailer, Tool Only",
    "brand": "Makita",
    "model": "XNB07Z",
-   "price": 399.0,
+   "price": 348.67,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 25,
@@ -509,6 +509,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Makita XNB07Z dropped from $399 to $348.67."
+  },
   {
    "date": "2026-12-16",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."

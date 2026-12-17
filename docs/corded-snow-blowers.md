@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-snow-blowers.csv
 
 ## Quick answer
 
-Our top pick is the Westinghouse WSnow22 at $249, rated 4.3 stars from 239 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Westinghouse WSnow22 at $249, rated 4.3 stars from 239 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [Westinghouse WSnow22](https://www.amazon.com/dp/B0D686D5JS?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.3 stars (239 reviews). The bigger WSnow20: 2 in wider, 3 in deeper and rated for 840 lb of snow a minute. Worth the extra $69 if your storms regularly top 10 in.
 - Best Budget: [WEN 5670](https://www.amazon.com/dp/B0CJDPDZHJ?tag=toolboxtop10-20&linkCode=ll1), $139.71, 4.4 stars (183 reviews). Rated 4.4 stars, a tenth below the WSnow20, and one of the cheapest 20 in models. Same path as the WSnow20 for $40 less.
@@ -26,7 +26,7 @@ Corded snow removal comes in two sizes. Electric snow shovels (10-16 in wide) cl
 | 2 | [Westinghouse WSnow20](https://www.amazon.com/dp/B0D67Z7KZF?tag=toolboxtop10-20&linkCode=ll1) | $179.98 | 4.5 | 712 | 92 |  |
 | 3 | [DEKOPRO DKPGSRA020C1-K1UL-GEAZ](https://www.amazon.com/dp/B0FNM1776Q?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.0 | 266 | 91 |  |
 | 4 | [SENIX ST15-M](https://www.amazon.com/dp/B0FWX1LNNT?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.2 | 166 | 88 |  |
-| 5 | [Snow Joe SJ627E](https://www.amazon.com/dp/B075NMXLSS?tag=toolboxtop10-20&linkCode=ll1) | $224.99 | 3.9 | 5860 | 85 |  |
+| 5 | [Snow Joe SJ627E](https://www.amazon.com/dp/B075NMXLSS?tag=toolboxtop10-20&linkCode=ll1) | $237.49 | 3.9 | 5860 | 85 |  |
 | 6 | [WEN 5670](https://www.amazon.com/dp/B0CJDPDZHJ?tag=toolboxtop10-20&linkCode=ll1) | $139.71 | 4.4 | 183 | 85 | Best Budget |
 | 7 | [Snow Joe 324E](https://www.amazon.com/dp/B008U2LRDY?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.1 | 4882 | 74 |  |
 | 8 | [Earthwise SN70016](https://www.amazon.com/dp/B073V482GY?tag=toolboxtop10-20&linkCode=ll1) | $104.99 | 3.9 | 2738 | 73 |  |
@@ -148,7 +148,7 @@ Review: https://toolboxtop10.com/corded-snow-blowers.html#B0FWX1LNNT
 
 Snow Joe Corded Electric Snow Blower, 22 Clearing Path, Dual LEDs, SJ627E
 
-Price $224.99, 3.9 stars from 5860 Amazon reviews, score 85. 200+/mo.
+Price $237.49, 3.9 stars from 5860 Amazon reviews, score 85. 200+/mo.
 
 The most-reviewed corded blower on Amazon, with 5,860 ratings. It cuts a 22 in by 13 in path, the same as the WSnow22, for about the same price.
 

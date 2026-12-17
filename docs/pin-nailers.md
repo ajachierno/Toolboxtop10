@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/pin-nailers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWFP2350K at $168.02, rated 4.5 stars from 456 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the DEWALT DWFP2350K at $168.99, rated 4.5 stars from 456 Amazon reviews (prices checked Dec 17, 2026).
 
-- Best Overall: [DEWALT DWFP2350K](https://www.amazon.com/dp/B07K4YTZ4K?tag=toolboxtop10-20&linkCode=ll1), $168.02, 4.5 stars (456 reviews). A 2-inch pinner that DEWALT says sinks 2-inch pins into oak, with tool-free jam release and depth adjustment, oil-free operation and a low-nail lockout.
+- Best Overall: [DEWALT DWFP2350K](https://www.amazon.com/dp/B07K4YTZ4K?tag=toolboxtop10-20&linkCode=ll1), $168.99, 4.5 stars (456 reviews). A 2-inch pinner that DEWALT says sinks 2-inch pins into oak, with tool-free jam release and depth adjustment, oil-free operation and a low-nail lockout.
 - Best Budget: [KEENTECH KT-P635A](https://www.amazon.com/dp/B0D95PXDY4?tag=toolboxtop10-20&linkCode=ll1), $52.99, 4.5 stars (242 reviews). A budget pinner that ships with 2,160 pins in three lengths, takes pins up to 1-3/8 inch, and comes with a 3-year replacement policy from the seller.
 - Money No Object: [GREX P635L](https://www.amazon.com/dp/B0CRNKLMPW?tag=toolboxtop10-20&linkCode=ll1), $225.00, 4.4 stars (19 reviews). A pro pinner from Grex with what it calls a proven 20-year design, an auto lock-out when pins run low and an on-board edge guide.
 - Skip: RYOBI PCL310B. A cordless pinner listed under a brand ('ONEAND') that doesn't match the brand Amazon shows (RYOBI), with no product description and only a 30-day warranty.
@@ -23,8 +23,8 @@ A 23-gauge pin nailer drives headless pins that leave nearly invisible holes, id
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DWFP2350K](https://www.amazon.com/dp/B07K4YTZ4K?tag=toolboxtop10-20&linkCode=ll1) | $168.02 | 4.5 | 456 | 96 | Best Overall |
-| 2 | [Metabo HPT NP50A](https://www.amazon.com/dp/B07KXM64Q5?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.5 | 370 | 86 |  |
+| 1 | [DEWALT DWFP2350K](https://www.amazon.com/dp/B07K4YTZ4K?tag=toolboxtop10-20&linkCode=ll1) | $168.99 | 4.5 | 456 | 96 | Best Overall |
+| 2 | [Metabo HPT NP50A](https://www.amazon.com/dp/B07KXM64Q5?tag=toolboxtop10-20&linkCode=ll1) | $159.00 | 4.5 | 370 | 86 |  |
 | 3 | [Metabo HPT NP35A](https://www.amazon.com/dp/B07LCGT4KW?tag=toolboxtop10-20&linkCode=ll1) | $122.33 | 4.6 | 1854 | 82 |  |
 | 4 | [KEENTECH KT-P635A](https://www.amazon.com/dp/B0D95PXDY4?tag=toolboxtop10-20&linkCode=ll1) | $52.99 | 4.5 | 242 | 82 | Best Budget |
 | 5 | [Arrow PT23G](https://www.amazon.com/dp/B00MBVFQFK?tag=toolboxtop10-20&linkCode=ll1) | $52.74 | 4.4 | 1522 | 79 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 23 Gauge 2-Inch Pin Nailer Kit (DWFP2350K)
 
-Price $168.02, 4.5 stars from 456 Amazon reviews, score 96. 50+/mo.
+Price $168.99, 4.5 stars from 456 Amazon reviews, score 96. 50+/mo.
 
 A 2-inch pinner that DEWALT says sinks 2-inch pins into oak, with tool-free jam release and depth adjustment, oil-free operation and a low-nail lockout.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/pin-nailers.html#B07K4YTZ4K
 
 Metabo HPT 23 Gauge Pin Nailer Kit with Aluminum Magazine (NP50A)
 
-Price $149.99, 4.5 stars from 370 Amazon reviews, score 86. 50+/mo.
+Price $159.00, 4.5 stars from 370 Amazon reviews, score 86. 50+/mo.
 
 Metabo HPT's longer pinner kit with depth-of-drive adjustment, a trigger lock, a dry-fire lockout that stops it firing with 6 pins or fewer, and a case.
 

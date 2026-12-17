@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hot-glue-guns.csv
 
 ## Quick answer
 
-Our top pick is the ROMECH 60/100W at $26.99, rated 4.8 stars from 4,971 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the ROMECH 60/100W at $26.99, rated 4.8 stars from 4,971 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [ROMECH 60/100W](https://www.amazon.com/dp/B09MRNT9WY?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.8 stars (4,971 reviews). The highest-rated glue gun here: a full-size 60/100 W dual-temp gun with a no-drip copper nozzle, 21 high-viscosity sticks and a carrying case.
 - Best Budget: [SHJADE LFT-A601](https://www.amazon.com/dp/B0DSK5PHZ7?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (6,558 reviews). A $10 mini gun and 30 sticks that sells over 10,000 a month, with a fold-up stand and a 1-3 minute warm-up.
@@ -336,6 +336,7 @@ Use the stand, keep fingers clear of the nozzle, and try low temperature for del
 
 ## What changed
 
+- 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the Assark HL-E 20W rose from $7.68 to $10.99.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the SHJADE LFT-A601 dropped from $12.99 to $9.99.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. No price changes.

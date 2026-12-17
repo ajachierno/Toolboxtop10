@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-16",
-  "lead": "Our top pick is the VOTREK UK003 at $9.99, rated 4.8 stars from 519 Amazon reviews (prices checked Dec 16, 2026).",
+  "as_of": "2026-12-17",
+  "lead": "Our top pick is the VOTREK UK003 at $11.99, rated 4.8 stars from 519 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0GJFSCQHZ",
     "name": "VOTREK UK003",
-    "price": 9.99,
+    "price": 11.99,
     "rating": 4.8,
     "reviews_count": 519,
     "reason": "A two-pack of metal retractable box cutters that store spare blades in the handle and swap blades without tools. It's #4 in Amazon's utility knife results.",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0DTZT8VNB",
-    "name": "CRAFTSMAN CMHT10352",
-    "price": 7.98,
-    "rating": 4.6,
-    "reviews_count": 109,
-    "reason": "An all-metal folding knife with a high-visibility handle, push-button blade change and one spare blade stored in the handle, for under $8.",
-    "amazon_url": "https://www.amazon.com/dp/B0DTZT8VNB?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B097SXK3FG",
+    "name": "WORKPRO W013053",
+    "price": 9.99,
+    "rating": 4.8,
+    "reviews_count": 11839,
+    "reason": "The best-selling and among the best-rated knives here: an aluminum retractable knife with three blade positions, quick blade changes and 10 spare blades, for under $10.",
+    "amazon_url": "https://www.amazon.com/dp/B097SXK3FG?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B0GJFSCQHZ",
-  "best_budget": "B0DTZT8VNB",
+  "best_budget": "B097SXK3FG",
   "money_no_object": null
  },
  "products": [
@@ -74,7 +74,7 @@
    "name": "VOTREK Retractable Metal Utility Knife, Built-In Blade Storage, Tool-Free Blade Change, Safety Lock, 2 Pack with SK5 Blades (UK003)",
    "brand": "VOTREK",
    "model": "UK003",
-   "price": 9.99,
+   "price": 11.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 519,
@@ -84,7 +84,7 @@
    "bought_last_month": "4K+/mo",
    "verdict": "A two-pack of metal retractable box cutters that store spare blades in the handle and swap blades without tools. It's #4 in Amazon's utility knife results.",
    "pros": [
-    "Two knives for $9.99",
+    "Two knives for $11.99",
     "Blade storage in the handle",
     "Tool-free blade change, 3 blade lengths",
     "2K+ bought last month"
@@ -121,7 +121,7 @@
    "rating": 4.8,
    "reviews_count": 11839,
    "score": 93,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Anyone who needs one solid box cutter for packages, carpet and drywall.",
    "bought_last_month": "10K+/mo",
    "verdict": "The best-selling and among the best-rated knives here: an aluminum retractable knife with three blade positions, quick blade changes and 10 spare blades, for under $10.",
@@ -280,7 +280,7 @@
    "rating": 4.6,
    "reviews_count": 109,
    "score": 89,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Pocket carry on a jobsite where a bright handle is easier to find.",
    "bought_last_month": "900+/mo",
    "verdict": "An all-metal folding knife with a high-visibility handle, push-button blade change and one spare blade stored in the handle, for under $8.",
@@ -358,7 +358,7 @@
    "name": "Milwaukee Fastback Folding Utility Knife with Blade Storage (48-22-1502)",
    "brand": "Milwaukee",
    "model": "48-22-1502",
-   "price": 23.19,
+   "price": 22.79,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2013,
@@ -478,7 +478,7 @@
    "name": "Milwaukee FASTBACK Folding Utility Knife w/Blade Multifunctionality, Red-black",
    "brand": "Milwaukee",
    "model": "48-22-1540",
-   "price": 33.5,
+   "price": 33.08,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1466,
@@ -518,6 +518,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VOTREK UK003 rose from $9.99 to $11.99."
+  },
   {
    "date": "2026-12-16",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

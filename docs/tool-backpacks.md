@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tool-backpacks.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWST560102 at $103.71, rated 4.8 stars from 1,271 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the DEWALT DWST560102 at $103.71, rated 4.8 stars from 1,271 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [DEWALT DWST560102](https://www.amazon.com/dp/B0BWSQN5DL?tag=toolboxtop10-20&linkCode=ll1), $103.71, 4.8 stars (1,271 reviews). The highest-rated backpack here at 4.8 stars. It has 43 pockets, a separate drill-and-battery compartment, a laptop compartment, an IP54 water-resistant compartment and a waterproof base, plus a fold-down main pocket for quick access.
 - Best Budget: [XINHESDEN Tool Backpack](https://www.amazon.com/dp/B0DJCTVC9R?tag=toolboxtop10-20&linkCode=ll1), $37.99, 4.5 stars (262 reviews). A simple 1680D backpack with a thickened molded base, a double-slider zipper and reflective strips on the front. Twelve pockets plus slots and elastic bands make it more of a carry-all than an organizer.

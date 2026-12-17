@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tin-snips.csv
 
 ## Quick answer
 
-Our top pick is the Amazon Basics AMAS01 at $20.99, rated 4.6 stars from 3,654 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Amazon Basics AMAS01 at $20.99, rated 4.6 stars from 3,654 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [Amazon Basics AMAS01](https://www.amazon.com/dp/B07RWV2N8C?tag=toolboxtop10-20&linkCode=ll1), $20.99, 4.6 stars (3,654 reviews). A complete left, right and straight set rated for 18-gauge cold-rolled steel, for about the price of one name-brand snip.
 - Best Budget: [Crescent Wiss M3R](https://www.amazon.com/dp/B00002N5KQ?tag=toolboxtop10-20&linkCode=ll1), $12.97, 4.7 stars (8,257 reviews). The most-reviewed snip here and the classic yellow-handled straight cutter, with serrated molybdenum blades rated for 18-gauge cold-rolled steel and a latch you work with one hand.
@@ -31,7 +31,7 @@ Aviation tin snips use compound leverage to cut sheet metal by hand. We ranked 1
 | 6 | [STANLEY 14-563](https://www.amazon.com/dp/B00009OYFY?tag=toolboxtop10-20&linkCode=ll1) | $11.19 | 4.7 | 1560 | 87 |  |
 | 7 | [Amazon Basics AMAS04](https://www.amazon.com/dp/B07RWV14KP?tag=toolboxtop10-20&linkCode=ll1) | $9.46 | 4.6 | 5192 | 86 |  |
 | 8 | [HURRICANE 02-003](https://www.amazon.com/dp/B07CTJLRT2?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.4 | 2178 | 85 |  |
-| 9 | [Midwest Snips MWT-6510C](https://www.amazon.com/dp/B01J9IC5D8?tag=toolboxtop10-20&linkCode=ll1) | $62.57 | 4.8 | 827 | 84 |  |
+| 9 | [Midwest Snips MWT-6510C](https://www.amazon.com/dp/B01J9IC5D8?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.8 | 827 | 84 |  |
 | 10 | [HURRICANE 02-024](https://www.amazon.com/dp/B07GDDF5JB?tag=toolboxtop10-20&linkCode=ll1) | $11.25 | 4.6 | 4770 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -242,7 +242,7 @@ Review: https://toolboxtop10.com/tin-snips.html#B07CTJLRT2
 
 Midwest Snips MWT-6510C Forged Blade Offset Aviation Snips Set (2 Pack)
 
-Price $62.57, 4.8 stars from 827 Amazon reviews, score 84. 100+/mo.
+Price $69.99, 4.8 stars from 827 Amazon reviews, score 84. 100+/mo.
 
 Midwest's forged offset pair, rated 4.8 stars and a favorite of sheet-metal workers, with blades that cut right to the tip.
 
@@ -330,6 +330,7 @@ Wear cut-resistant gloves. Sheet metal edges are razor sharp, and the waste stri
 
 ## What changed
 
+- 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the Midwest Snips MWT-6510C rose from $62.57 to $69.99.
 - 2026-12-16: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Midwest Snips MWT-6510C dropped from $69.99 to $62.57.
 - 2026-12-16: Full audit. All 10 picks and the tool to avoid kept: every one is still in stock and in Amazon's tin snips results. Prices and ratings re-checked.
 - 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the Midwest Snips MWT-6510C rose from $62.57 to $69.99.

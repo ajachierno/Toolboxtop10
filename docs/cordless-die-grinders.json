@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-16",
-  "lead": "Our top pick is the Milwaukee 2984-20 at $231, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 16, 2026).",
+  "as_of": "2026-12-17",
+  "lead": "Our top pick is the Milwaukee 2984-20 at $240, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0C2JRG2MZ",
     "name": "Milwaukee 2984-20",
-    "price": 231.0,
+    "price": 240.0,
     "rating": 4.5,
     "reviews_count": 195,
     "reason": "An 18V FUEL die grinder with a brake that stops the bit fast, a paddle switch and five speeds, for heavy grinding.",
@@ -74,7 +74,7 @@
    "name": "Milwaukee M18 FUEL Braking Die Grinder, Paddle Switch, ONE-KEY, Tool Only (2984-20)",
    "brand": "Milwaukee",
    "model": "2984-20",
-   "price": 231.0,
+   "price": 240.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 195,
@@ -114,7 +114,7 @@
    "name": "DEWALT 20V MAX Brushless Variable Speed Die Grinder, Tool Only (DCG426B)",
    "brand": "DEWALT",
    "model": "DCG426B",
-   "price": 179.95,
+   "price": 148.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2701,
@@ -511,6 +511,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DCG426B dropped from $179.95 to $148."
+  },
   {
    "date": "2026-12-16",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the VERVEWAVE WT8801-02 rose from $28.49 to $69.99; the DEWALT DCG426B rose from $148 to $179.95."

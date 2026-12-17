@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/drill-bit-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DW1361 at $30.55, rated 4.8 stars from 29,189 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the DEWALT DW1361 at $30.55, rated 4.8 stars from 29,189 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [DEWALT DW1361](https://www.amazon.com/dp/B004GIO0F8?tag=toolboxtop10-20&linkCode=ll1), $30.55, 4.8 stars (29,189 reviews). The most-reviewed drill bit set on Amazon and the safe default: 21 titanium nitride coated bits from 1/16 to 1/2 inch, with doubles of the five smallest sizes that break most often. Pilot Point tips start on contact, and the shanks have flats so they don't spin in the chuck.
 - Best Budget: [CRAFTSMAN CMAM2214](https://www.amazon.com/dp/B07KHG79Z8?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.7 stars (3,061 reviews). The cheapest set here and still a full 1/16 to 1/2 inch run: 13 sizes with a spare 1/8 inch bit, split points and a gold oxide finish, all for $9.98. The bits are high-carbon steel, which is softer than HSS.
@@ -29,7 +29,7 @@ A good drill bit set matters more than most people think: a dull or wandering bi
 | 5 | [Makita B-65399](https://www.amazon.com/dp/B07HSKJGYT?tag=toolboxtop10-20&linkCode=ll1) | $18.69 | 4.5 | 7226 | 90 |  |
 | 6 | [COMOWARE TGHEXSHANK](https://www.amazon.com/dp/B07D9J6JLD?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.3 | 20132 | 89 |  |
 | 7 | [DEWALT DWA1184](https://www.amazon.com/dp/B07DH55YRX?tag=toolboxtop10-20&linkCode=ll1) | $14.96 | 4.8 | 20701 | 88 |  |
-| 8 | [MACXCOIP 115-piece M35](https://www.amazon.com/dp/B0B3HVCC1D?tag=toolboxtop10-20&linkCode=ll1) | $129.98 | 4.1 | 194 | 88 |  |
+| 8 | [MACXCOIP 115-piece M35](https://www.amazon.com/dp/B0B3HVCC1D?tag=toolboxtop10-20&linkCode=ll1) | $116.98 | 4.1 | 194 | 88 |  |
 | 9 | [Amazon Basics DS-DB100](https://www.amazon.com/dp/B07S96B1LJ?tag=toolboxtop10-20&linkCode=ll1) | $25.17 | 4.6 | 4352 | 81 |  |
 | 10 | [COMOWARE 246-piece](https://www.amazon.com/dp/B0964MR7KB?tag=toolboxtop10-20&linkCode=ll1) | $46.99 | 4.4 | 2069 | 80 |  |
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/drill-bit-sets.html#B07DH55YRX
 
 MACXCOIP 115Pcs Cobalt Drill Bit Set M35 HSS Jobber Length (Fractional, Letter and Number Sizes)
 
-Price $129.98, 4.1 stars from 194 Amazon reviews, score 88. 100+/mo.
+Price $116.98, 4.1 stars from 194 Amazon reviews, score 88. 100+/mo.
 
 A machinist's index: 29 fractional sizes from 1/16 to 1/2 inch in 1/64 steps, 26 letter sizes and 60 number sizes, all in M35 cobalt for stainless steel and cast iron. Overkill for home use, the right set for tapping and metal fabrication.
 
@@ -236,7 +236,7 @@ Pros:
 
 Cons:
 
-- $129.98
+- $116.98
 - Spec table says taper point while the bullets say 135-degree
 
 Specs: pieces: 115; sizes: 1/16 to 1/2 in by 64ths, A to Z, #1 to #60; material: M35 cobalt HSS; tip: 135°; shank: Straight

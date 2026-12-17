@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-16",
-  "lead": "Our top pick is the CRAFTSMAN CMMT87220 at $69, rated 4.8 stars from 665 Amazon reviews (prices checked Dec 16, 2026).",
+  "as_of": "2026-12-17",
+  "lead": "Our top pick is the CRAFTSMAN CMMT87220 at $69, rated 4.8 stars from 665 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -46,7 +46,7 @@
     "label": "Best Budget",
     "asin": "B0CN2DBC1M",
     "name": "ELEAD E70031",
-    "price": 49.99,
+    "price": 44.99,
     "rating": 4.7,
     "reviews_count": 565,
     "reason": "A 22-wrench metric and SAE set with four adapters and seven bits in a hard organizer case.",
@@ -56,7 +56,7 @@
     "label": "Money No Object",
     "asin": "B09CHJ5XZQ",
     "name": "GEARWRENCH 86702",
-    "price": 285.59,
+    "price": 314.26,
     "rating": 4.7,
     "reviews_count": 471,
     "reason": "A 30-piece metric and SAE set with off-corner loading to reduce rounded bolts and a limited lifetime warranty.",
@@ -245,7 +245,7 @@
    "name": "ELEAD 33-Piece Combination Ratchet Wrench Set, SAE and Metric, with Organizer Case (E70031)",
    "brand": "ELEAD",
    "model": "E70031",
-   "price": 49.99,
+   "price": 44.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 565,
@@ -449,7 +449,7 @@
    "name": "GEARWRENCH 30-Piece 12-Point SAE/Metric Ratcheting Combination Wrench Set (86702)",
    "brand": "GEARWRENCH",
    "model": "86702",
-   "price": 285.59,
+   "price": 314.26,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 471,
@@ -531,6 +531,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GEARWRENCH 86702 rose from $285.59 to $314.26; the ELEAD E70031 dropped from $49.99 to $44.99."
+  },
   {
    "date": "2026-12-16",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR J0030H dropped from $83.20 to $70.24."

@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/impact-driver-bit-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWA2FTS100 at $66.18, rated 4.7 stars from 9,302 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the DEWALT DWA2FTS100 at $66.66, rated 4.7 stars from 9,302 Amazon reviews (prices checked Dec 17, 2026).
 
-- Best Overall: [DEWALT DWA2FTS100](https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1), $66.18, 4.7 stars (9,302 reviews). Three FlexTorq bit sets plus 14 drill bits in one ToughCase: 35 Phillips, 17 square, 15 Torx and 14 slotted bits, with nut drivers and a magnetic holder. The one-box answer for a contractor's truck.
+- Best Overall: [DEWALT DWA2FTS100](https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1), $66.66, 4.7 stars (9,302 reviews). Three FlexTorq bit sets plus 14 drill bits in one ToughCase: 35 Phillips, 17 square, 15 Torx and 14 slotted bits, with nut drivers and a magnetic holder. The one-box answer for a contractor's truck.
 - Best Budget: [DEWALT DWA2T40IR](https://www.amazon.com/dp/B00GMXFK3G?tag=toolboxtop10-20&linkCode=ll1), $19.98, 4.8 stars (48,335 reviews). The most-reviewed impact bit set on Amazon and the safe default: 25 one-inch bits, 9 longer 2-1/4 inch bits, two nut drivers and a magnetic holder with a screw lock sleeve, all impact rated with DEWALT's FlexTorq zone.
 - Skip: SEDY 84075. The title sells it as an impact driver bit set, but the listing's own spec table lists a round shank, and an impact driver's chuck only takes 1/4 inch hex. It also gives two different model numbers.
 
@@ -22,9 +22,9 @@ An impact driver hits a screw with short bursts of torque that snap ordinary bit
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DWA2FTS100](https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1) | $66.18 | 4.7 | 9302 | 97 | Best Overall |
+| 1 | [DEWALT DWA2FTS100](https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1) | $66.66 | 4.7 | 9302 | 97 | Best Overall |
 | 2 | [DEWALT DWA2T40IR](https://www.amazon.com/dp/B00GMXFK3G?tag=toolboxtop10-20&linkCode=ll1) | $19.98 | 4.8 | 48335 | 95 | Best Budget |
-| 3 | [DEWALT DWA2T35IR](https://www.amazon.com/dp/B00G9CL83Q?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.8 | 4812 | 95 |  |
+| 3 | [DEWALT DWA2T35IR](https://www.amazon.com/dp/B00G9CL83Q?tag=toolboxtop10-20&linkCode=ll1) | $29.49 | 4.8 | 4812 | 95 |  |
 | 4 | [Makita E-01644](https://www.amazon.com/dp/B085DZ9G14?tag=toolboxtop10-20&linkCode=ll1) | $32.79 | 4.8 | 4688 | 95 |  |
 | 5 | [GEINXURN GAIM082-A](https://www.amazon.com/dp/B0FBGBZYXY?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.4 | 1699 | 92 |  |
 | 6 | [CRAFTSMAN CMAF140SET](https://www.amazon.com/dp/B0CQWV8YZK?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.7 | 212 | 89 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT Screwdriver Bit Set, 100 Pc Impact Driver Bit Set with Drill Bits, Magnetic Holder and Nut Drivers, FlexTorq Impact Ready, ToughCase Included
 
-Price $66.18, 4.7 stars from 9302 Amazon reviews, score 97. 1K+/mo.
+Price $66.66, 4.7 stars from 9302 Amazon reviews, score 97. 1K+/mo.
 
 Three FlexTorq bit sets plus 14 drill bits in one ToughCase: 35 Phillips, 17 square, 15 Torx and 14 slotted bits, with nut drivers and a magnetic holder. The one-box answer for a contractor's truck.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $66.18 is more than three of the 40-piece sets
+- $66.66 is more than three of the 40-piece sets
 - 3.17 lb case is bulky for a tool bag
 
 Specs: pieces: 100; includes: 14 drill bits, nut drivers, magnetic holder, ToughCase
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/impact-driver-bit-sets.html#B00GMXFK3G
 
 DEWALT Screwdriver Bit Set, Impact Driver Bit Set, FlexTorq, 35-Piece (DWA2T35IR)
 
-Price $29.97, 4.8 stars from 4812 Amazon reviews, score 95. 800+/mo.
+Price $29.49, 4.8 stars from 4812 Amazon reviews, score 95. 800+/mo.
 
 Fewer screw bits than the 40-piece DEWALT, more hardware: three impact-ready nutsetters, socket adapters from 3/8 to 9/16 inch and a hex shank adapter, so the impact driver can also run sockets.
 

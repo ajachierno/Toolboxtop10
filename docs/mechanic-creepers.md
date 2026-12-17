@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mechanic-creepers.csv
 
 ## Quick answer
 
-Our top pick is the DNA MOTORING TOOLS-00005 at $43.99, rated 4.4 stars from 1,462 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the DNA MOTORING TOOLS-00005 at $43.99, rated 4.4 stars from 1,462 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [DNA MOTORING TOOLS-00005](https://www.amazon.com/dp/B0856T9M1M?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.4 stars (1,462 reviews). A one-piece plastic creeper with a shoulder recess, padded headrest, two tool trays and big 3-inch casters that roll over cracks and cords.
 - Best Budget: [Auto Dynasty ADTOOLS00005](https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1), $35.99, 4.4 stars (329 reviews). A cheaper take on the one-piece plastic creeper with 3-inch casters and a 350 lb capacity.
@@ -27,7 +27,7 @@ A mechanic creeper lets you roll under a car on your back instead of dragging yo
 | 2 | [Pro-LifT PL9400](https://www.amazon.com/dp/B09SRJPWT1?tag=toolboxtop10-20&linkCode=ll1) | $113.21 | 4.7 | 3477 | 87 |  |
 | 3 | [Auto Dynasty ADTOOLS00005](https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.4 | 329 | 85 | Best Budget |
 | 4 | [M-AUTO A03-CP-003-36](https://www.amazon.com/dp/B0BPSPKNMX?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.1 | 2105 | 82 |  |
-| 5 | [MAXWORKS 50874](https://www.amazon.com/dp/B0CNY5D9KJ?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.6 | 307 | 81 |  |
+| 5 | [MAXWORKS 50874](https://www.amazon.com/dp/B0CNY5D9KJ?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.6 | 307 | 81 |  |
 | 6 | [Pro-LifT C-2036DG](https://www.amazon.com/dp/B07YBS1GJ9?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 28515 | 80 |  |
 | 7 | [Lisle 99102](https://www.amazon.com/dp/B01HZ6BRF8?tag=toolboxtop10-20&linkCode=ll1) | $105.55 | 4.8 | 257 | 78 | Money No Object |
 | 8 | [BIG RED TR6452](https://www.amazon.com/dp/B0028JQZ5U?tag=toolboxtop10-20&linkCode=ll1) | $67.26 | 4.6 | 1646 | 76 |  |
@@ -140,7 +140,7 @@ Review: https://toolboxtop10.com/mechanic-creepers.html#B0BPSPKNMX
 
 MAXWORKS 50874 40 Inch Plastic Rolling Garage Creeper with Padded Headrest and Dual Tool Trays
 
-Price $42.99, 4.6 stars from 307 Amazon reviews, score 81. 800+/mo.
+Price $43.99, 4.6 stars from 307 Amazon reviews, score 81. 800+/mo.
 
 A low-profile one-piece creeper that won't rust, resists oil and solvents, and has built-in tool storage.
 

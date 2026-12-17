@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-16",
-  "lead": "Our top pick is the Bosch 1617EVSPK at $239, rated 4.7 stars from 5,013 Amazon reviews (prices checked Dec 16, 2026).",
+  "as_of": "2026-12-17",
+  "lead": "Our top pick is the Bosch 1617EVSPK at $239, rated 4.7 stars from 5,013 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -45,13 +45,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B07CQK4ZL4",
-    "name": "AVID POWER Compact router kit",
-    "price": 69.99,
+    "asin": "B0BK2Z9D69",
+    "name": "WEN RT1460",
+    "price": 49.67,
     "rating": 4.4,
-    "reviews_count": 4271,
-    "reason": "A complete compact-router starter kit for under $70: 1.25 HP, six speeds, rack-and-pinion depth, twin LEDs, five bits, edge and roller guides and a dust hood.",
-    "amazon_url": "https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 358,
+    "reason": "The cheapest router here: a 6-amp trim router with a soft-start motor, speed dial, a clear base with a depth scale, a guide fence and a trim guide, and a 2-year warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B0BK2Z9D69?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -65,7 +65,7 @@
  },
  "picks": {
   "best_overall": "B00005RHPD",
-  "best_budget": "B07CQK4ZL4",
+  "best_budget": "B0BK2Z9D69",
   "money_no_object": null
  },
  "products": [
@@ -161,7 +161,7 @@
    "name": "Bosch 1617EVS 2.25 HP Electronic Fixed-Base Router",
    "brand": "Bosch",
    "model": "1617EVS",
-   "price": 216.4,
+   "price": 206.63,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3574,
@@ -333,12 +333,12 @@
    "name": "AVID POWER 6.5 Amp 1.25 HP Compact Router, Fixed Base, Trim Bits, Edge Guide, Roller Guide, Dust Hood",
    "brand": "AVID POWER",
    "model": "Compact router kit",
-   "price": 69.99,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 4271,
    "score": 87,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "A first router with bits and guides in the box for under $70.",
    "bought_last_month": "400+/mo",
    "verdict": "A complete compact-router starter kit for under $70: 1.25 HP, six speeds, rack-and-pinion depth, twin LEDs, five bits, edge and roller guides and a dust hood.",
@@ -381,7 +381,7 @@
    "rating": 4.4,
    "reviews_count": 358,
    "score": 87,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Laminate trimming and small edge work for about $50.",
    "bought_last_month": "100+/mo",
    "verdict": "The cheapest router here: a 6-amp trim router with a soft-start motor, speed dial, a clear base with a depth scale, a guide fence and a trim guide, and a 2-year warranty.",
@@ -546,6 +546,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the AVID POWER Compact router kit rose from $69.99 to $79.99."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Makita RT0701C rose from $108.96 to $119.99."

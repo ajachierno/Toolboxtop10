@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/laser-levels.csv
 
 ## Quick answer
 
-Our top pick is the Alloyman ALT16-20 at $69.99, rated 4.4 stars from 902 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Alloyman ALT16-20 at $69.99, rated 4.4 stars from 902 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [Alloyman ALT16-20](https://www.amazon.com/dp/B0F626NYWM?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.4 stars (902 reviews). The most complete kit here: 4x360 green lines (including a floor plane), two rechargeable batteries, a tripod, a magnetic swivel stand, a remote and a target plate, for the same price as the IKOVWUK.
 - Best Budget: [Fanttik D2](https://www.amazon.com/dp/B0CFF83CWW?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.6 stars (1,213 reviews). A pocket-size 0.56 lb green laser that charges by USB-C and runs about 10 hours, with a magnetic bracket and a pulse mode that reaches 164 feet with a receiver.
@@ -30,7 +30,7 @@ A self-leveling laser projects a level (and plumb) line across a wall or a whole
 | 5 | [Fanttik D2](https://www.amazon.com/dp/B0CFF83CWW?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.6 | 1213 | 88 | Best Budget |
 | 6 | [Motovera LL-T2](https://www.amazon.com/dp/B0DX1T6D1M?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.3 | 4368 | 85 |  |
 | 7 | [DEWALT DW088K](https://www.amazon.com/dp/B009O94W3E?tag=toolboxtop10-20&linkCode=ll1) | $120.94 | 4.7 | 7975 | 80 |  |
-| 8 | [BOSCH GLL50-20G](https://www.amazon.com/dp/B0CKKK3CK1?tag=toolboxtop10-20&linkCode=ll1) | $101.88 | 4.5 | 428 | 80 |  |
+| 8 | [BOSCH GLL50-20G](https://www.amazon.com/dp/B0CKKK3CK1?tag=toolboxtop10-20&linkCode=ll1) | $101.89 | 4.5 | 428 | 80 |  |
 | 9 | [Lusweimi Green cross line](https://www.amazon.com/dp/B0FL7BCX8Z?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.1 | 392 | 80 |  |
 | 10 | [RockSeed LV1GT](https://www.amazon.com/dp/B0GTNZBMFH?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.4 | 6281 | 78 |  |
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/laser-levels.html#B009O94W3E
 
 BOSCH GLL50-20G 50 Ft Green-Beam Self-Leveling Cross-Line Laser Level
 
-Price $101.88, 4.5 stars from 428 Amazon reviews, score 80. 1K+/mo.
+Price $101.89, 4.5 stars from 428 Amazon reviews, score 80. 1K+/mo.
 
 A brand-name green cross-line laser with IP55 sealing, a magnetic mount and Bosch's pendulum that blinks when out of level and locks for transport. Runs on AAs or an optional Bosch battery.
 

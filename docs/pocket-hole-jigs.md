@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pocket-hole-jigs.csv
 
 ## Quick answer
 
-Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,958 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,958 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [Kreg KPHJ720PRO](https://www.amazon.com/dp/B08BQC8TGZ?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.8 stars (2,958 reviews). Kreg's 720PRO benchtop jig, with a clamp that sets itself to the board and an anti-slip drill guide, plus the bit, driver and screws to start.
 - Best Budget: [TBVHOMM PT-XKGDQM](https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.2 stars (1,478 reviews). A budget copy of the portable-jig idea that includes the clamp: nine positions, an 11-inch C-clamp held by magnets, a step bit and 20 screws.
@@ -23,7 +23,7 @@ A pocket hole jig guides a stepped bit into the board at about 15 degrees, so a 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Kreg KPHJ720PRO](https://www.amazon.com/dp/B08BQC8TGZ?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.8 | 2958 | 94 | Best Overall |
-| 2 | [VEVOR XRS040](https://www.amazon.com/dp/B0C8NKDQKD?tag=toolboxtop10-20&linkCode=ll1) | $46.71 | 4.5 | 1427 | 92 |  |
+| 2 | [VEVOR XRS040](https://www.amazon.com/dp/B0C8NKDQKD?tag=toolboxtop10-20&linkCode=ll1) | $56.90 | 4.5 | 1427 | 92 |  |
 | 3 | [Massca Pro M2](https://www.amazon.com/dp/B0855F6QQ5?tag=toolboxtop10-20&linkCode=ll1) | $95.99 | 4.7 | 805 | 91 |  |
 | 4 | [Kreg KPHJ320-22](https://www.amazon.com/dp/B0B15KFCDW?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.7 | 2634 | 89 |  |
 | 5 | [TBVHOMM PT-XKGDQM](https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.2 | 1478 | 89 | Best Budget |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/pocket-hole-jigs.html#B08BQC8TGZ
 
 VEVOR Pocket Hole Jig Kit, 34 Pcs, Adjustable Depth with C-Clamp, 1/2 to 1-1/2 in (XRS040)
 
-Price $46.71, 4.5 stars from 1427 Amazon reviews, score 92. 2K+/mo.
+Price $56.90, 4.5 stars from 1427 Amazon reviews, score 92. 2K+/mo.
 
 A 34-piece aluminum kit with two fixtures, two step drills, a C-clamp, screws and plugs, adjustable for stock from 1/2 to 1-1/2 in.
 
@@ -336,6 +336,7 @@ A benchtop jig like the Kreg K4 or 720PRO is faster for batches of parts. A port
 
 ## What changed
 
+- 2026-12-17: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR XRS040 rose from $46.71 to $56.90.
 - 2026-12-16: Page published with 10 ranked picks and 1 tool to avoid.
 
 ---
