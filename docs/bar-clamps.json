@@ -7,7 +7,7 @@
  "title": "The 10 Best Bar Clamps",
  "subtitle": "Quick-grip trigger clamps, steel F-clamps and parallel clamps for glue-ups and assembly, ranked from live Amazon data.",
  "intro": "Clamps are the tool you never have enough of. We ranked 10 best-selling bar clamp sets on rating, review volume and features (600 lbs or more of force, 24-inch or longer capacity, parallel jaws and spreader conversion). There are three types: one-handed trigger clamps for quick holds and light glue-ups (about 150 lbs), steel F-clamps for real pressure (400-600 lbs), and parallel clamps that stay square on cabinets and panels (1,100 lbs and up). Sets run from about $24 for two WORKPRO 12-inch clamps to $200 for Bora's four parallel clamps.",
- "data_captured": "2026-12-11",
+ "data_captured": "2026-12-17",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-17",
-  "lead": "Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 491 Amazon reviews (prices checked Dec 17, 2026).",
+  "lead": "Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 490 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Bora 571550",
     "price": 165.98,
     "rating": 4.7,
-    "reviews_count": 491,
+    "reviews_count": 490,
     "reason": "A four-clamp parallel set with 3.5-inch wide padded jaws that spread pressure evenly, a passive lock that holds the jaw while you tighten, and reversible jaws for spreading.",
     "amazon_url": "https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "WORKPRO W001413AR",
     "price": 21.99,
     "rating": 4.7,
-    "reviews_count": 5875,
+    "reviews_count": 5885,
     "reason": "Two 12-inch trigger clamps that convert to spreaders with a red button, with nylon bodies on hardened steel bars and non-marring pads.",
     "amazon_url": "https://www.amazon.com/dp/B0875RW1Y6?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 165.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 491,
+   "reviews_count": 490,
    "score": 97,
    "award": "Best Overall",
    "best_for": "A woodworker's starter set of parallel clamps.",
@@ -117,12 +117,12 @@
    "model": "99036AC",
    "price": 89.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 382,
-   "score": 96,
+   "rating": 4.7,
+   "reviews_count": 391,
+   "score": 97,
    "award": null,
    "best_for": "Cabinet carcasses, panels and anything that has to stay square.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "Two 36-inch parallel clamps with 2,200 lbs of force, jaws that stay square for cabinets and panels, a tool-free spreader conversion, and a Soft Landing System that stops the jaw dropping when carried.",
    "pros": [
     "2,200 lb, the most force here",
@@ -159,7 +159,7 @@
    "price": 33.59,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1159,
+   "reviews_count": 1160,
    "score": 88,
    "award": null,
    "best_for": "Glue-ups up to 24 inches with real pressure.",
@@ -200,7 +200,7 @@
    "price": 61.74,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2726,
+   "reviews_count": 2727,
    "score": 87,
    "award": null,
    "best_for": "Fast one-handed clamping with real pressure.",
@@ -241,7 +241,7 @@
    "price": 65.9,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1318,
+   "reviews_count": 1337,
    "score": 87,
    "award": null,
    "best_for": "Long glue-ups on a budget: tabletops and big frames.",
@@ -282,7 +282,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1148,
+   "reviews_count": 1151,
    "score": 84,
    "award": null,
    "best_for": "A starter set with real clamping pressure.",
@@ -323,7 +323,7 @@
    "price": 21.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5875,
+   "reviews_count": 5885,
    "score": 81,
    "award": "Best Budget",
    "best_for": "A cheap pair for crafts and light holding.",
@@ -331,7 +331,7 @@
    "verdict": "Two 12-inch trigger clamps that convert to spreaders with a red button, with nylon bodies on hardened steel bars and non-marring pads.",
    "pros": [
     "$21.99",
-    "5,875 reviews",
+    "5,885 reviews",
     "Converts to spreaders"
    ],
    "cons": [
@@ -364,7 +364,7 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1260,
+   "reviews_count": 1268,
    "score": 81,
    "award": null,
    "best_for": "Filling a clamp rack cheaply for light work.",
@@ -405,7 +405,7 @@
    "price": 43.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1631,
+   "reviews_count": 1633,
    "score": 80,
    "award": null,
    "best_for": "Stocking up on name-brand trigger clamps.",
@@ -446,14 +446,14 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 18962,
+   "reviews_count": 18967,
    "score": 78,
    "award": null,
    "best_for": "Small assemblies, crafts and holding work while you drill.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "5K+/mo",
    "verdict": "The original Quick-Grip and the most-reviewed clamp here: one-handed trigger clamps with hardened steel bars that resist flexing and non-marring pads, for small glue-ups and holding work in tight spots.",
    "pros": [
-    "18,962 reviews at 4.8 stars",
+    "18,967 reviews at 4.8 stars",
     "One-handed operation",
     "Hardened steel bars"
    ],
@@ -488,7 +488,7 @@
    "price": 9.88,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 546,
+   "reviews_count": 553,
    "flag": "No clamping force listed; specs are placeholders",
    "verdict": "Five tiny clamps with nothing on the listing to tell you what they can hold. The WORKPRO pair costs more but lists 150 lbs and has 5,795 reviews.",
    "reasons": [
@@ -496,7 +496,7 @@
     "The spec table lists the model number as '1' and the weight of five clamps as 0.01 kg (about a third of an ounce). Neither can be right.",
     "It calls them 'heavy-duty' and 'c clamps' as well as bar clamps, so the listing can't settle on what you're buying."
    ],
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "900+/mo",
    "image": "https://m.media-amazon.com/images/I/61CnNyth84L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0CY899V9V?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/bar-clamps.html#avoid-B0CY899V9V"
@@ -525,6 +525,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-14",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Jorgensen 93724A dropped from $37.99 to $33.59."

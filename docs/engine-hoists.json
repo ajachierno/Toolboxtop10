@@ -7,7 +7,7 @@
  "title": "The 10 Best Engine Hoists",
  "subtitle": "Folding 2-ton cherry pickers and shop cranes for engine swaps at home, ranked from live Amazon data.",
  "intro": "An engine hoist (also called a cherry picker or shop crane) lifts an engine or transmission out of the bay and rolls it to a stand. Almost every best-seller is a folding 2-ton hoist with an 8-ton ram and a four-position boom, priced from about $110 to $250, with a name-brand Sunex around $800. We ranked 10 on star rating, review volume, and features (an included load leveler, a published lift height, a dual-piston pump, and low-profile legs).",
- "data_captured": "2026-12-11",
+ "data_captured": "2026-12-17",
  "audited": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,7 +48,7 @@
     "name": "Parts-Diyer SD-G33001972-2307",
     "price": 179.99,
     "rating": 4.0,
-    "reviews_count": 250,
+    "reviews_count": 252,
     "reason": "The most-reviewed hoist here, with a 4.0-star average: a 128 lb folding frame with retractable outriggers and locking casters.",
     "amazon_url": "https://www.amazon.com/dp/B0D25Z84XZ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -127,9 +127,9 @@
    "model": "2-Ton Hoist with Leveler (6 casters)",
    "price": 250.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 34,
-   "score": 74,
+   "rating": 4.0,
+   "reviews_count": 36,
+   "score": 73,
    "award": null,
    "best_for": "A best-selling 2-ton hoist with a leveler in the box.",
    "bought_last_month": "50+/mo",
@@ -168,12 +168,12 @@
    "model": "2-Ton Telescopic Hoist with Leveler",
    "price": 197.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 19,
-   "score": 74,
+   "rating": 4.3,
+   "reviews_count": 23,
+   "score": 73,
    "award": null,
    "best_for": "A hoist and leveler kit under $200 with a published reach.",
-   "bought_last_month": null,
+   "bought_last_month": "100+/mo",
    "verdict": "A 2-ton folding hoist with a leveler included, and one of the few listings that gives a height: up to 102.3 inches with the boom extended. It folds to 58.3 inches tall and rolls on six casters.",
    "pros": [
     "Leveler with dual chains and a hand crank included",
@@ -181,7 +181,7 @@
     "Sold by Amazon.com when we checked"
    ],
    "cons": [
-    "19 ratings so far",
+    "23 ratings so far",
     "Single 8-ton pump"
    ],
    "specs": {
@@ -210,14 +210,14 @@
    "price": 179.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 250,
+   "reviews_count": 252,
    "score": 71,
    "award": "Best Budget",
    "best_for": "A well-reviewed folding hoist with locking casters.",
    "bought_last_month": null,
    "verdict": "The most-reviewed hoist here, with a 4.0-star average: a 128 lb folding frame with retractable outriggers and locking casters.",
    "pros": [
-    "About 250 reviews, more than any other hoist here",
+    "About 252 reviews, more than any other hoist here",
     "Retractable outriggers and locking swivel casters",
     "Four boom settings from 0.5 to 2 tons"
    ],
@@ -369,6 +369,47 @@
   },
   {
    "rank": 8,
+   "asin": "B0HKRYYWDM",
+   "name": "Maxsa Innovations Hydraulic Engine Hoist with Lever, 3000 LBS (1.5 Ton) Cherry Picker, Black",
+   "brand": "Maxsa Innovations",
+   "model": "1.5-Ton Hoist",
+   "price": 199.99,
+   "currency": "USD",
+   "rating": 5.0,
+   "reviews_count": 5,
+   "score": 57,
+   "award": null,
+   "best_for": "Four-cylinder engines, motorcycles and lighter shop lifts.",
+   "bought_last_month": null,
+   "verdict": "A 1.5-ton (3,000 lb) hoist for lighter engines, motorcycles and shop loads, on 360-degree swivel casters.",
+   "pros": [
+    "Sold by Amazon.com when we checked",
+    "$199.99"
+   ],
+   "cons": [
+    "Only 5 ratings",
+    "1.5-ton capacity",
+    "Listing gives no boom positions or lift height"
+   ],
+   "specs": {
+    "capacity": "3,000 lb",
+    "boom": null,
+    "leveler": "Not listed",
+    "max_height": null,
+    "weight": "115.7 lb"
+   },
+   "features": {
+    "leveler": false,
+    "dual_pump": false,
+    "low_profile_legs": false,
+    "published_height": false
+   },
+   "image": "https://m.media-amazon.com/images/I/617jC-J4yzL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HKRYYWDM?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/engine-hoists.html#B0HKRYYWDM"
+  },
+  {
+   "rank": 9,
    "asin": "B0H44XRHF9",
    "name": "Garvee 2-Ton Folding Engine Hoist and 3/4-Ton Support Stand Combo",
    "brand": "Garvee",
@@ -410,16 +451,16 @@
    "page_url": "https://toolboxtop10.com/engine-hoists.html#B0H44XRHF9"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "asin": "B0HKC22LXG",
    "name": "Maxsa Innovations 2 Ton Heavy-Duty Hydraulic Engine Hoist, 4400 Lbs Folding Cherry Picker Crane with Adjustable Boom",
    "brand": "Maxsa Innovations",
    "model": "2-Ton Folding Hoist",
    "price": 209.99,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 14,
-   "score": 52,
+   "rating": 3.9,
+   "reviews_count": 16,
+   "score": 54,
    "award": null,
    "best_for": "Small garages where the hoist has to fold away between jobs.",
    "bought_last_month": "100+/mo",
@@ -430,7 +471,7 @@
     "100+ bought last month"
    ],
    "cons": [
-    "3.8 stars on 14 ratings",
+    "3.9 stars on 16 ratings",
     "No leveler included"
    ],
    "specs": {
@@ -449,47 +490,6 @@
    "image": "https://m.media-amazon.com/images/I/71OyxJ6aqQL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0HKC22LXG?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/engine-hoists.html#B0HKC22LXG"
-  },
-  {
-   "rank": 10,
-   "asin": "B0HKRYYWDM",
-   "name": "Maxsa Innovations Hydraulic Engine Hoist with Lever, 3000 LBS (1.5 Ton) Cherry Picker, Black",
-   "brand": "Maxsa Innovations",
-   "model": "1.5-Ton Hoist",
-   "price": 199.99,
-   "currency": "USD",
-   "rating": 5.0,
-   "reviews_count": 2,
-   "score": 52,
-   "award": null,
-   "best_for": "Four-cylinder engines, motorcycles and lighter shop lifts.",
-   "bought_last_month": null,
-   "verdict": "A 1.5-ton (3,000 lb) hoist for lighter engines, motorcycles and shop loads, on 360-degree swivel casters.",
-   "pros": [
-    "Sold by Amazon.com when we checked",
-    "$199.99"
-   ],
-   "cons": [
-    "Only 2 ratings",
-    "1.5-ton capacity",
-    "Listing gives no boom positions or lift height"
-   ],
-   "specs": {
-    "capacity": "3,000 lb",
-    "boom": null,
-    "leveler": "Not listed",
-    "max_height": null,
-    "weight": "115.7 lb"
-   },
-   "features": {
-    "leveler": false,
-    "dual_pump": false,
-    "low_profile_legs": false,
-    "published_height": false
-   },
-   "image": "https://m.media-amazon.com/images/I/617jC-J4yzL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0HKRYYWDM?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/engine-hoists.html#B0HKRYYWDM"
   }
  ],
  "avoid": [
@@ -500,8 +500,8 @@
    "model": "2-Ton Hoist",
    "price": 245.99,
    "currency": "USD",
-   "rating": 2.0,
-   "reviews_count": 2,
+   "rating": 3.0,
+   "reviews_count": 3,
    "flag": "Unsafe use claims",
    "verdict": "It's priced above most of the ranked hoists without adding anything, and its listing encourages moving a loaded crane over gravel and uneven ground. The MAXSA with leveler costs less and publishes its reach.",
    "reasons": [
@@ -539,6 +539,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-16",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Maxsa Innovations 1.5-Ton Hoist rose from $179.99 to $199.99."

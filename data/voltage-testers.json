@@ -3,9 +3,10 @@
   "title": "The 10 Best Non-Contact Voltage Testers",
   "subtitle": "Non-contact voltage tester pens for outlets, switches and fixtures, ranked from live Amazon data.",
   "intro": "A non-contact voltage tester beeps when it's near a live AC wire, the first safety check before you touch an outlet, switch or fixture. We ranked 10 best-sellers from Fluke, Klein, Santronics and value brands on rating, review volume and features (a CAT IV rating, a low-voltage mode, a self-check and a flashlight). Always confirm a tester on a known live outlet before you trust it.",
-  "data_captured": "2026-12-10",
+  "data_captured": "2026-12-17",
   "audited": "2026-11-30",
   "changelog": [
+    {"date": "2026-12-17", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-11", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the AstroAI VTS1000H dropped from $14.99 to $9.99."},
     {"date": "2026-12-10", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-04", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Fluke 2AC rose from $29.99 to $35.99."},
@@ -85,7 +86,7 @@
       "price_checked": "2026-12-17",
       "price": 37.49,
       "rating": 4.7,
-      "reviews_count": 15680,
+      "reviews_count": 15694,
       "bought": "4K+/mo",
       "specs": {
         "range": "90-1,000 V AC (200-1,000 V version also sold)",
@@ -103,7 +104,7 @@
       "best_for": "Anyone who wants the tester electricians trust most.",
       "skip_if": "You need to detect low-voltage wiring like thermostats; it starts at 90 V.",
       "pros": [
-        "15,680 reviews; 4.7 stars",
+        "15,694 reviews; 4.7 stars",
         "CAT IV",
         "Continuous self-test"
       ],
@@ -121,7 +122,7 @@
       "price_checked": "2026-12-17",
       "price": 15.97,
       "rating": 4.6,
-      "reviews_count": 7663,
+      "reviews_count": 7704,
       "bought": "10K+/mo",
       "specs": {
         "range": "50-1,000 V AC",
@@ -140,7 +141,7 @@
       "skip_if": "You want low-voltage detection; get the NCVT3P.",
       "pros": [
         "CAT IV 1000V",
-        "7,663 reviews",
+        "7,704 reviews",
         "Low price for a name brand"
       ],
       "cons": [
@@ -156,7 +157,7 @@
       "price_checked": "2026-12-17",
       "price": 29.97,
       "rating": 4.7,
-      "reviews_count": 4775,
+      "reviews_count": 4800,
       "bought": "3K+/mo",
       "specs": {
         "range": "12-1,000 V AC (dual range)",
@@ -191,7 +192,7 @@
       "price_checked": "2026-12-17",
       "price": 9.35,
       "rating": 4.5,
-      "reviews_count": 10282,
+      "reviews_count": 10316,
       "bought": "8K+/mo",
       "specs": {
         "range": "12-1,000 V AC",
@@ -205,11 +206,11 @@
         "self_check": false,
         "flashlight": true
       },
-      "verdict": "A cheap tester with 12-1,000 V detection and a flashlight, rated CAT III 600V. It has 10,282 reviews.",
+      "verdict": "A cheap tester with 12-1,000 V detection and a flashlight, rated CAT III 600V. It has 10,316 reviews.",
       "best_for": "A cheap tester for the junk drawer.",
       "skip_if": "You'll test service panels; it's rated CAT III, not CAT IV.",
       "pros": [
-        "10,282 reviews",
+        "10,316 reviews",
         "Very cheap",
         "Flashlight"
       ],
@@ -227,8 +228,8 @@
       "price_checked": "2026-12-17",
       "price": 9.98,
       "rating": 4.6,
-      "reviews_count": 6044,
-      "bought": "5K+/mo",
+      "reviews_count": 6085,
+      "bought": "6K+/mo",
       "specs": {
         "range": "12-1,000 / 70-1,000 V AC",
         "rating": "CAT III 1000V, CAT IV 600V",
@@ -262,7 +263,7 @@
       "price_checked": "2026-12-17",
       "price": 37.49,
       "rating": 4.6,
-      "reviews_count": 3113,
+      "reviews_count": 3125,
       "bought": "3K+/mo",
       "specs": {
         "range": "90-1,000 V AC",
@@ -282,7 +283,7 @@
       "pros": [
         "Continuous self-test",
         "Fluke quality",
-        "3,113 reviews"
+        "3,125 reviews"
       ],
       "cons": [
         "No beeper listed",
@@ -299,7 +300,7 @@
       "price_checked": "2026-12-17",
       "price": 54.97,
       "rating": 4.6,
-      "reviews_count": 2040,
+      "reviews_count": 2042,
       "bought": "300+/mo",
       "specs": {
         "range": "12-1,000 V AC",
@@ -334,8 +335,8 @@
       "price_checked": "2026-12-17",
       "price": 19.99,
       "rating": 4.7,
-      "reviews_count": 530,
-      "bought": "200+/mo",
+      "reviews_count": 532,
+      "bought": "100+/mo",
       "specs": {
         "range": "50-1,000 V AC",
         "rating": "CAT IV",
@@ -357,7 +358,7 @@
         "4.7 stars"
       ],
       "cons": [
-        "Only 530 reviews"
+        "Only 532 reviews"
       ]
     },
     {
@@ -369,8 +370,8 @@
       "price_checked": "2026-12-17",
       "price": 9.99,
       "rating": 4.6,
-      "reviews_count": 1071,
-      "bought": "300+/mo",
+      "reviews_count": 1076,
+      "bought": "200+/mo",
       "specs": {
         "range": "12-1,000 / 70-1,000 V AC",
         "rating": "CAT IV 600V, CAT III 1000V",
@@ -404,7 +405,7 @@
       "price_checked": "2026-12-17",
       "price": 9.99,
       "rating": 4.5,
-      "reviews_count": 2101,
+      "reviews_count": 2113,
       "bought": "2K+/mo",
       "specs": {
         "range": "12-1,000 / 48-1,000 V AC",

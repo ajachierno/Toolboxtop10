@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- Most expensive here
+- Second-priciest here, after the DCF620CM2 kit
 - 4.4 stars
 
 Specs: power: DEWALT 20V MAX, two 2.0Ah batteries and charger included; speed: Cut-out tool 26,000 RPM; extras: Screw gun with 4 modes plus a brushless cut-out tool

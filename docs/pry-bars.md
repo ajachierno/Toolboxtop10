@@ -2,7 +2,7 @@
 
 Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.
 
-Data captured 2026-12-10 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/pry-bars.html  
 Data (JSON): https://toolboxtop10.com/pry-bars.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/pry-bars.csv
 Our top pick is the Mayhew 61366 at $127.05, rated 4.8 stars from 1,425 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1), $127.05, 4.8 stars (1,425 reviews). Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.
-- Best Budget: [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1), $14.65, 4.8 stars (3,230 reviews). A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.
+- Best Budget: [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1), $14.65, 4.8 stars (3,233 reviews). A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.
 - Skip: GIRIAITUS X9. A pocket gadget with a pen, bottle opener and ratchet screwdriver that its listing calls a heavy-duty pry bar. At 5.7 inches it can't do a pry bar's job.
 
 We pulled the best-selling pry bars on Amazon: flat bars for trim and nails, handled bars with strike caps, indexing-head bars for auto work, and long wrecking bars for demolition. Each one is scored on a 100-point scale built from its star rating, review volume and four features: a multi-piece set, a steel strike cap, a lifetime warranty and US manufacture. Pick by the job first; a 7-inch flat bar and a 36-inch wrecking bar don't do the same work.
@@ -23,15 +23,15 @@ We pulled the best-selling pry bars on Amazon: flat bars for trim and nails, han
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1) | $127.05 | 4.8 | 1425 | 93 | Best Overall |
-| 2 | [Titan 17121](https://www.amazon.com/dp/B0GTRV9FTK?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.8 | 6543 | 88 |  |
-| 3 | [CRAFTSMAN CMMT98347](https://www.amazon.com/dp/B09KP2SKSG?tag=toolboxtop10-20&linkCode=ll1) | $21.98 | 4.7 | 1758 | 87 |  |
-| 4 | [TEKTON LSQ42036](https://www.amazon.com/dp/B075M948HV?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.7 | 1207 | 87 |  |
-| 5 | [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1) | $14.65 | 4.8 | 3230 | 83 | Best Budget |
-| 6 | [ESTWING EWB-36PS](https://www.amazon.com/dp/B00DT0OY0A?tag=toolboxtop10-20&linkCode=ll1) | $32.52 | 4.8 | 1896 | 83 |  |
-| 7 | [STEELHEAD SH-PB-B1-15-1](https://www.amazon.com/dp/B07TSG977Y?tag=toolboxtop10-20&linkCode=ll1) | $12.59 | 4.8 | 716 | 83 |  |
-| 8 | [GEARWRENCH 82301D](https://www.amazon.com/dp/B001M0O1MU?tag=toolboxtop10-20&linkCode=ll1) | $72.16 | 4.7 | 1487 | 82 |  |
-| 9 | [STANLEY 55-045](https://www.amazon.com/dp/B00002X1XS?tag=toolboxtop10-20&linkCode=ll1) | $4.08 | 4.4 | 550 | 80 |  |
-| 10 | [GEARWRENCH 82220](https://www.amazon.com/dp/B0015015H6?tag=toolboxtop10-20&linkCode=ll1) | $69.97 | 4.8 | 2451 | 78 |  |
+| 2 | [Titan 17121](https://www.amazon.com/dp/B0GTRV9FTK?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.8 | 6548 | 88 |  |
+| 3 | [CRAFTSMAN CMMT98347](https://www.amazon.com/dp/B09KP2SKSG?tag=toolboxtop10-20&linkCode=ll1) | $21.98 | 4.7 | 1765 | 87 |  |
+| 4 | [TEKTON LSQ42036](https://www.amazon.com/dp/B075M948HV?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.7 | 1208 | 87 |  |
+| 5 | [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1) | $14.65 | 4.8 | 3233 | 83 | Best Budget |
+| 6 | [ESTWING EWB-36PS](https://www.amazon.com/dp/B00DT0OY0A?tag=toolboxtop10-20&linkCode=ll1) | $32.52 | 4.8 | 1897 | 83 |  |
+| 7 | [STEELHEAD SH-PB-B1-15-1](https://www.amazon.com/dp/B07TSG977Y?tag=toolboxtop10-20&linkCode=ll1) | $12.59 | 4.8 | 719 | 83 |  |
+| 8 | [GEARWRENCH 82301D](https://www.amazon.com/dp/B001M0O1MU?tag=toolboxtop10-20&linkCode=ll1) | $72.16 | 4.7 | 1489 | 82 |  |
+| 9 | [STANLEY 55-045](https://www.amazon.com/dp/B00002X1XS?tag=toolboxtop10-20&linkCode=ll1) | $4.08 | 4.4 | 551 | 80 |  |
+| 10 | [GEARWRENCH 82220](https://www.amazon.com/dp/B0015015H6?tag=toolboxtop10-20&linkCode=ll1) | $69.97 | 4.8 | 2450 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/pry-bars.html#B006WZOJFE
 
 Titan 17121 3-Piece Flat Pry Bar Set, 5.5", 7.5" & 9.5" Utility Claw Bars with Nail Puller, Forged Steel
 
-Price $17.99, 4.8 stars from 6543 Amazon reviews, score 88. 900+/mo.
+Price $17.99, 4.8 stars from 6548 Amazon reviews, score 88. 900+/mo.
 
 Three small forged flat bars with beveled nail pullers, sized for trim, molding and getting under things a big bar can't reach.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/pry-bars.html#B0GTRV9FTK
 
 CRAFTSMAN Utility Pry Bar Set, 3 Piece, Includes 12", 18" & 24" (CMMT98347)
 
-Price $21.98, 4.7 stars from 1758 Amazon reviews, score 87. 1K+/mo.
+Price $21.98, 4.7 stars from 1765 Amazon reviews, score 87. 1K+/mo.
 
 Three handled bars in the lengths most people reach for, each with a strike cap so you can drive the tip in with a hammer without wrecking the grip.
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/pry-bars.html#B09KP2SKSG
 
 TEKTON 36 Inch Angled End Handled Pry Bar, Made in USA (LSQ42036)
 
-Price $39.00, 4.7 stars from 1207 Amazon reviews, score 87. 100+/mo.
+Price $39.00, 4.7 stars from 1208 Amazon reviews, score 87. 100+/mo.
 
 A long, stiff handled bar made in the USA from 5/8-inch square stock, with an angled tip for a built-in fulcrum and a steel strike cap.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/pry-bars.html#B075M948HV
 
 Spec Ops Tools 15" Flat Pry Bar, Crowbar for Demolition & Nail Pulling, High-Carbon Steel (SPEC-D15BAR)
 
-Price $14.65, 4.8 stars from 3230 Amazon reviews, score 83. 500+/mo.
+Price $14.65, 4.8 stars from 3233 Amazon reviews, score 83. 500+/mo.
 
 A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/pry-bars.html#B089SQSXVW
 
 ESTWING Gooseneck Wrecking Bar PRO, 36" Crowbar (EWB-36PS)
 
-Price $32.52, 4.8 stars from 1896 Amazon reviews, score 83. 200+/mo.
+Price $32.52, 4.8 stars from 1897 Amazon reviews, score 83. 300+/mo.
 
 A classic 36-inch gooseneck crowbar forged in one piece in Rockford, Illinois, with a slotted hook for spikes and an angled chisel end for prying boards.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/pry-bars.html#B00DT0OY0A
 
 STEELHEAD 15" Heavy-Duty Flat Pry Bar, Integrated Nail Puller, Forged Heat-Treated Carbon Steel (SH-PB-B1-15-1)
 
-Price $12.59, 4.8 stars from 716 Amazon reviews, score 83. 900+/mo.
+Price $12.59, 4.8 stars from 719 Amazon reviews, score 83. 1K+/mo.
 
 A 15-inch flat bar with thin chisel tips, three nail slots at different angles and a bright enamel finish that's easy to spot on a job site.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/pry-bars.html#B07TSG977Y
 
 GEARWRENCH 3 Pc. Indexing Pry Bar Set, 8", 10" & 16" (82301D)
 
-Price $72.16, 4.7 stars from 1487 Amazon reviews, score 82. 500+/mo.
+Price $72.16, 4.7 stars from 1489 Amazon reviews, score 82. 600+/mo.
 
 Three indexing-head bars in shop sizes. The heads pivot and lock, so one bar can pry straight, at an angle or around an obstruction.
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/pry-bars.html#B001M0O1MU
 
 STANLEY Wonder Bar II Pry Bar, 7 in, Nail Puller (55-045)
 
-Price $4.08, 4.4 stars from 550 Amazon reviews, score 80. 300+/mo.
+Price $4.08, 4.4 stars from 551 Amazon reviews, score 80. 300+/mo.
 
 A 7-inch forged bar with a right-angle claw and three nail slots, small enough for a tool belt and cheap enough to keep one in every box.
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/pry-bars.html#B00002X1XS
 
 GEARWRENCH 33" Extendable Indexing Pry Bar (82220)
 
-Price $69.97, 4.8 stars from 2451 Amazon reviews, score 78. 500+/mo.
+Price $69.97, 4.8 stars from 2450 Amazon reviews, score 78. 600+/mo.
 
 An auto-shop bar whose head swings through 180 degrees and locks in 14 positions, and whose shaft extends, so you can pry from angles a straight bar can't reach.
 
@@ -283,7 +283,7 @@ Pros:
 
 - Head locks in 14 positions
 - Extends for more reach and leverage
-- 2,451 reviews at 4.8 stars
+- 2,450 reviews at 4.8 stars
 
 Cons:
 
@@ -335,6 +335,7 @@ You can, but you'll likely bend the shaft or chip the tip, and a slipping screwd
 
 ## What changed
 
+- 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the GIRIAITUS X9 dropped from $38.99 to $35.04.
 - 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the GIRIAITUS X9 rose from $35.04 to $38.99.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the Titan 17121 rose from $16.21 to $17.99.

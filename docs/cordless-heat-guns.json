@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Heat Guns",
  "subtitle": "Battery-powered heat guns ranked from live Amazon data: shrink tubing, vinyl, and quick heat jobs away from an outlet.",
  "intro": "A cordless heat gun runs on the same battery pack as your drill, which makes it the tool for shrink tubing on a truck, a frozen fitting in a crawlspace, or vinyl trim on a ladder. The best-sellers are mostly bare tools for DEWALT, Milwaukee, RYOBI, CRAFTSMAN, and Makita packs, plus cheaper 350-watt guns built to fit those batteries and a few all-in-one kits. We ranked 10 on rating, review volume, and features (adjustable temperature, included nozzles, a work light, and whether a battery comes in the box).",
- "data_captured": "2026-12-11",
+ "data_captured": "2026-12-17",
  "audited": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-17",
-  "lead": "Our top pick is the WORKPRO W125372AE at $34.99, rated 4.2 stars from 338 Amazon reviews (prices checked Dec 17, 2026).",
+  "lead": "Our top pick is the WORKPRO W125372AE at $34.99, rated 4.2 stars from 351 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "WORKPRO W125372AE",
     "price": 34.99,
     "rating": 4.2,
-    "reviews_count": 338,
+    "reviews_count": 351,
     "reason": "A pocket-size craft heat gun with its own USB-C battery, so it needs no tool platform at all. It handles shrink tubing, resin and vinyl, and it's the best-selling gun in this search, but it tops out at 842°F and isn't meant for paint stripping or soldering.",
     "amazon_url": "https://www.amazon.com/dp/B0F59R37B9?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -77,11 +77,11 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 338,
+   "reviews_count": 351,
    "score": 90,
    "award": "Best Overall",
    "best_for": "Crafters and hobbyists doing shrink tubing, resin and vinyl with no battery platform.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "A pocket-size craft heat gun with its own USB-C battery, so it needs no tool platform at all. It handles shrink tubing, resin and vinyl, and it's the best-selling gun in this search, but it tops out at 842°F and isn't meant for paint stripping or soldering.",
    "pros": [
     "Built-in 4,000mAh battery charges over USB-C",
@@ -204,17 +204,17 @@
    "name": "DEWALT 20V MAX Cordless Heat Gun, Up to 990 Degrees, 42 Minutes of Run Time, LED Light, Flat and Hook Nozzles, Tool Only (DCE530B)",
    "brand": "DEWALT",
    "model": "DCE530B",
-   "price": 91.99,
+   "price": 94.59,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 6260,
+   "reviews_count": 6269,
    "score": 82,
    "award": null,
    "best_for": "DEWALT 20V owners who want the proven, most-reviewed cordless heat gun.",
    "bought_last_month": "3K+/mo",
    "verdict": "The best-selling cordless heat gun on Amazon by a wide margin, with over 6,000 reviews and 2,000+ sold a month. If you run DEWALT 20V batteries, this is the default choice.",
    "pros": [
-    "Most-reviewed cordless heat gun on Amazon (6,260 ratings, 4.4 stars)",
+    "Most-reviewed cordless heat gun on Amazon (6,269 ratings, 4.4 stars)",
     "Up to 990°F and 6.7 CFM",
     "Light at 1.17 lb before the battery",
     "Flat and hook nozzles and an LED work light"
@@ -250,11 +250,11 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1096,
+   "reviews_count": 1101,
    "score": 82,
    "award": null,
    "best_for": "DEWALT battery owners who want a low and high setting for under $40.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A 350-watt, two-setting heat gun that runs on DEWALT 20V packs for less than half the price of the DCE530B. Good for shrink tubing and small jobs; the battery drains fast.",
    "pros": [
     "Two settings, 572°F and 1,022°F, at 7 CFM",
@@ -336,9 +336,9 @@
    "model": "CMCE530B",
    "price": 119.0,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 334,
-   "score": 79,
+   "rating": 4.5,
+   "reviews_count": 335,
+   "score": 80,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners who want a matching heat gun.",
    "bought_last_month": "100+/mo",
@@ -379,7 +379,7 @@
    "price": 43.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 35,
+   "reviews_count": 37,
    "score": 79,
    "award": null,
    "best_for": "M18 owners who want adjustable heat and a readout for under $45.",
@@ -394,7 +394,7 @@
    "cons": [
     "Not a Milwaukee product; it fits M18 packs only",
     "No runtime figure on the listing",
-    "Few ratings so far (35)"
+    "Few ratings so far (37)"
    ],
    "specs": {
     "battery": "Fits Milwaukee M18 (not included)",
@@ -422,12 +422,12 @@
    "model": "P3150",
    "price": 69.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 1324,
-   "score": 77,
+   "rating": 4.3,
+   "reviews_count": 1326,
+   "score": 78,
    "award": null,
    "best_for": "RYOBI ONE+ owners who want a cordless heat gun for under $70.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "The cheapest name-brand cordless heat gun on the list, on the biggest homeowner battery platform. For RYOBI owners it's an easy add-on for shrink tubing, thawing, and light paint work.",
    "pros": [
     "Lowest price of the name-brand guns at $69.99",
@@ -466,15 +466,15 @@
    "price": 169.95,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 472,
+   "reviews_count": 474,
    "score": 75,
    "award": null,
    "best_for": "M18 owners who want a Milwaukee-branded gun for their packs.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "Milwaukee's own M18 heat gun, sold here under its international part number (4933459771). It's the pick for M18 owners who want the battery maker's tool rather than a compatible one, but the listing is thin: no temperature, airflow or runtime figures.",
    "pros": [
     "Made by Milwaukee for M18 batteries",
-    "4.4 stars over 472 ratings, 76% of them 5-star",
+    "4.4 stars over 474 ratings, 76% of them 5-star",
     "Light at 1.08 kg"
    ],
    "cons": [
@@ -507,7 +507,7 @@
    "name": "Performance Tool W2082 Compact Rechargeable Cordless Heat Gun, 600 Degree Max Output",
    "brand": "Performance Tool",
    "model": "W2082",
-   "price": 36.12,
+   "price": 28.99,
    "currency": "USD",
    "rating": 3.5,
    "reviews_count": 1073,
@@ -553,6 +553,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Performance Tool W2082 dropped from $36.12 to $28.99."
+  },
   {
    "date": "2026-12-17",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee M18 BHG-0 rose from $150 to $169.95."

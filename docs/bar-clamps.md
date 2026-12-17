@@ -2,7 +2,7 @@
 
 Quick-grip trigger clamps, steel F-clamps and parallel clamps for glue-ups and assembly, ranked from live Amazon data.
 
-Data captured 2026-12-11 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/bar-clamps.html  
 Data (JSON): https://toolboxtop10.com/bar-clamps.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/bar-clamps.csv
 
 ## Quick answer
 
-Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 491 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 490 Amazon reviews (prices checked Dec 17, 2026).
 
-- Best Overall: [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1), $165.98, 4.7 stars (491 reviews). A four-clamp parallel set with 3.5-inch wide padded jaws that spread pressure evenly, a passive lock that holds the jaw while you tighten, and reversible jaws for spreading.
-- Best Budget: [WORKPRO W001413AR](https://www.amazon.com/dp/B0875RW1Y6?tag=toolboxtop10-20&linkCode=ll1), $21.99, 4.7 stars (5,875 reviews). Two 12-inch trigger clamps that convert to spreaders with a red button, with nylon bodies on hardened steel bars and non-marring pads.
+- Best Overall: [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1), $165.98, 4.7 stars (490 reviews). A four-clamp parallel set with 3.5-inch wide padded jaws that spread pressure evenly, a passive lock that holds the jaw while you tighten, and reversible jaws for spreading.
+- Best Budget: [WORKPRO W001413AR](https://www.amazon.com/dp/B0875RW1Y6?tag=toolboxtop10-20&linkCode=ll1), $21.99, 4.7 stars (5,885 reviews). Two 12-inch trigger clamps that convert to spreaders with a red button, with nylon bodies on hardened steel bars and non-marring pads.
 - Skip: Generic 1. Five tiny clamps with nothing on the listing to tell you what they can hold. The WORKPRO pair costs more but lists 150 lbs and has 5,795 reviews.
 
 Clamps are the tool you never have enough of. We ranked 10 best-selling bar clamp sets on rating, review volume and features (600 lbs or more of force, 24-inch or longer capacity, parallel jaws and spreader conversion). There are three types: one-handed trigger clamps for quick holds and light glue-ups (about 150 lbs), steel F-clamps for real pressure (400-600 lbs), and parallel clamps that stay square on cabinets and panels (1,100 lbs and up). Sets run from about $24 for two WORKPRO 12-inch clamps to $200 for Bora's four parallel clamps.
@@ -22,16 +22,16 @@ Clamps are the tool you never have enough of. We ranked 10 best-selling bar clam
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1) | $165.98 | 4.7 | 491 | 97 | Best Overall |
-| 2 | [JORGENSEN 99036AC](https://www.amazon.com/dp/B0DPLXQGDZ?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 382 | 96 |  |
-| 3 | [Jorgensen 93724A](https://www.amazon.com/dp/B07KB1PYH5?tag=toolboxtop10-20&linkCode=ll1) | $33.59 | 4.7 | 1159 | 88 |  |
-| 4 | [Jorgensen 93424A](https://www.amazon.com/dp/B07K9ZV8MZ?tag=toolboxtop10-20&linkCode=ll1) | $61.74 | 4.8 | 2726 | 87 |  |
-| 5 | [VEVOR 36 in F clamp 8-pack](https://www.amazon.com/dp/B0H5DWCXXW?tag=toolboxtop10-20&linkCode=ll1) | $65.90 | 4.6 | 1318 | 87 |  |
-| 6 | [JORGENSEN 370612KITAM](https://www.amazon.com/dp/B07W61GJ87?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.8 | 1148 | 84 |  |
-| 7 | [WORKPRO W001413AR](https://www.amazon.com/dp/B0875RW1Y6?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.7 | 5875 | 81 | Best Budget |
-| 8 | [HORUSDY 88008](https://www.amazon.com/dp/B0B8285C5P?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.7 | 1260 | 81 |  |
-| 9 | [IRWIN 1964749](https://www.amazon.com/dp/B00M9IHYIC?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.6 | 1631 | 80 |  |
-| 10 | [IRWIN 1964758](https://www.amazon.com/dp/B001DSY4QO?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.8 | 18962 | 78 |  |
+| 1 | [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1) | $165.98 | 4.7 | 490 | 97 | Best Overall |
+| 2 | [JORGENSEN 99036AC](https://www.amazon.com/dp/B0DPLXQGDZ?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.7 | 391 | 97 |  |
+| 3 | [Jorgensen 93724A](https://www.amazon.com/dp/B07KB1PYH5?tag=toolboxtop10-20&linkCode=ll1) | $33.59 | 4.7 | 1160 | 88 |  |
+| 4 | [Jorgensen 93424A](https://www.amazon.com/dp/B07K9ZV8MZ?tag=toolboxtop10-20&linkCode=ll1) | $61.74 | 4.8 | 2727 | 87 |  |
+| 5 | [VEVOR 36 in F clamp 8-pack](https://www.amazon.com/dp/B0H5DWCXXW?tag=toolboxtop10-20&linkCode=ll1) | $65.90 | 4.6 | 1337 | 87 |  |
+| 6 | [JORGENSEN 370612KITAM](https://www.amazon.com/dp/B07W61GJ87?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.8 | 1151 | 84 |  |
+| 7 | [WORKPRO W001413AR](https://www.amazon.com/dp/B0875RW1Y6?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.7 | 5885 | 81 | Best Budget |
+| 8 | [HORUSDY 88008](https://www.amazon.com/dp/B0B8285C5P?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.7 | 1268 | 81 |  |
+| 9 | [IRWIN 1964749](https://www.amazon.com/dp/B00M9IHYIC?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.6 | 1633 | 80 |  |
+| 10 | [IRWIN 1964758](https://www.amazon.com/dp/B001DSY4QO?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.8 | 18967 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Bora Parallel Clamps 4 Pack, 2x 24" & 2x 31" Bar Clamps for Woodworking (571550)
 
-Price $165.98, 4.7 stars from 491 Amazon reviews, score 97. 200+/mo.
+Price $165.98, 4.7 stars from 490 Amazon reviews, score 97. 200+/mo.
 
 A four-clamp parallel set with 3.5-inch wide padded jaws that spread pressure evenly, a passive lock that holds the jaw while you tighten, and reversible jaws for spreading.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B07HNRQF2Z
 
 JORGENSEN 36-Inch Parallel Bar Clamps Set, 2200 lbs Load Limit, 2-Pack (99036AC)
 
-Price $89.99, 4.6 stars from 382 Amazon reviews, score 96. 900+/mo.
+Price $89.99, 4.7 stars from 391 Amazon reviews, score 97. 1K+/mo.
 
 Two 36-inch parallel clamps with 2,200 lbs of force, jaws that stay square for cabinets and panels, a tool-free spreader conversion, and a Soft Landing System that stops the jaw dropping when carried.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B0DPLXQGDZ
 
 Jorgensen 24" Medium-Duty Steel Bar Clamp Set, 600 lbs Load Limit, 2-Pack (93724A)
 
-Price $33.59, 4.7 stars from 1159 Amazon reviews, score 88. 400+/mo.
+Price $33.59, 4.7 stars from 1160 Amazon reviews, score 88. 400+/mo.
 
 Two 24-inch steel bar clamps with 600 lbs of capacity, a 2-1/2-inch reach and a zinc-plated high-carbon bar, for about $20 each.
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B07KB1PYH5
 
 Jorgensen 24" E-Z Hold Medium-Duty Bar Clamps, 400 lbs Load Limit, 2-Pack (93424A)
 
-Price $61.74, 4.8 stars from 2726 Amazon reviews, score 87. 600+/mo.
+Price $61.74, 4.8 stars from 2727 Amazon reviews, score 87. 600+/mo.
 
 One-handed clamps with nearly three times the force of a Quick-Grip: 400 lbs, a 3-3/8-inch reach, conversion to spreaders, and two that join into one longer clamp.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B07K9ZV8MZ
 
 VEVOR Bar Clamps for Woodworking, 8-Pack, 36" Opening F Clamps, 600 lbs Load Limit
 
-Price $65.90, 4.6 stars from 1318 Amazon reviews, score 87. 100+/mo.
+Price $65.90, 4.6 stars from 1337 Amazon reviews, score 87. 100+/mo.
 
 Eight 36-inch cast iron F-clamps rated 600 lbs for about $8 each, with a self-locking latch and a raised end stop that keeps the jaw from sliding off.
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B0H5DWCXXW
 
 JORGENSEN 4-Pack Steel 600LBS Bar Clamps Set, 6" (2) & 12" (2) F-Clamps
 
-Price $39.99, 4.8 stars from 1148 Amazon reviews, score 84. 1K+/mo.
+Price $39.99, 4.8 stars from 1151 Amazon reviews, score 84. 1K+/mo.
 
 Four real steel F-clamps with 600 lbs of load capacity for under $40: cast iron heads in orange enamel, a multiple-disc clutch that holds anywhere on the bar, and swivel pads.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B07W61GJ87
 
 WORKPRO 12" Clamps for Woodworking 2-Pack, Light Duty Wood Clamps
 
-Price $21.99, 4.7 stars from 5875 Amazon reviews, score 81. 400+/mo.
+Price $21.99, 4.7 stars from 5885 Amazon reviews, score 81. 400+/mo.
 
 Two 12-inch trigger clamps that convert to spreaders with a red button, with nylon bodies on hardened steel bars and non-marring pads.
 
@@ -204,7 +204,7 @@ Best for: A cheap pair for crafts and light holding.
 Pros:
 
 - $21.99
-- 5,875 reviews
+- 5,885 reviews
 - Converts to spreaders
 
 Cons:
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B0875RW1Y6
 
 HORUSDY 8-Pack Bar Clamps for Woodworking, 12" and 6" Bar Clamps, 150 LBS (88008)
 
-Price $34.99, 4.7 stars from 1260 Amazon reviews, score 81. 2K+/mo.
+Price $34.99, 4.7 stars from 1268 Amazon reviews, score 81. 2K+/mo.
 
 The best-selling set here: six trigger clamps in two sizes plus two spring clamps, all converting to spreaders with a button, for about $4 a clamp.
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B0B8285C5P
 
 IRWIN QUICK-GRIP Clamps for Woodworking, One-Handed Bar Clamps, 6-Pack (1964749)
 
-Price $43.99, 4.6 stars from 1631 Amazon reviews, score 80. 1K+/mo.
+Price $43.99, 4.6 stars from 1633 Amazon reviews, score 80. 1K+/mo.
 
 Six genuine IRWIN Quick-Grips that convert to spreaders, for people who want the brand rather than a clone.
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B00M9IHYIC
 
 IRWIN Quick-Grip 1964758 One-Handed Mini Bar Clamp 4 Pack, 6"
 
-Price $24.99, 4.8 stars from 18962 Amazon reviews, score 78. 4K+/mo.
+Price $24.99, 4.8 stars from 18967 Amazon reviews, score 78. 5K+/mo.
 
 The original Quick-Grip and the most-reviewed clamp here: one-handed trigger clamps with hardened steel bars that resist flexing and non-marring pads, for small glue-ups and holding work in tight spots.
 
@@ -281,7 +281,7 @@ Best for: Small assemblies, crafts and holding work while you drill.
 
 Pros:
 
-- 18,962 reviews at 4.8 stars
+- 18,967 reviews at 4.8 stars
 - One-handed operation
 - Hardened steel bars
 
@@ -335,6 +335,7 @@ Steel jaws can dent softwood and stain wood with glue. Use the built-in pads, or
 
 ## What changed
 
+- 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the Jorgensen 93724A dropped from $37.99 to $33.59.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W001413AR rose from $18.69 to $21.99.

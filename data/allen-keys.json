@@ -3,9 +3,10 @@
   "title": "The 10 Best Allen Key (Hex Key) Sets",
   "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
   "intro": "We pulled the best-selling Allen key (hex key) sets on Amazon — long-arm L-keys, folding jackknife sets, and T-handles — then scored each on a single 100-point scale built from its star rating, review volume, value, and the features that matter: ball ends for angled reach, both SAE and metric sizes, included Torx keys, and a storage case that keeps the set together. Hex drill bits made for a power driver are a different tool and aren't ranked here.",
-  "data_captured": "2026-12-11",
+  "data_captured": "2026-12-17",
   "audited": "2026-10-13",
   "changelog": [
+    {"date": "2026-12-17", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-16", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics 36-Piece dropped from $12.99 to $10.49."},
     {"date": "2026-12-15", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics 26-Piece Ball-End dropped from $14.08 to $10.88."},
     {"date": "2026-12-14", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the MULWARK 17-Piece Folding dropped from $16.99 to $14.99."},
@@ -62,8 +63,8 @@
       "price_checked": "2026-12-17",
       "price": 10.49,
       "rating": 4.7,
-      "reviews_count": 29501,
-      "bought": "6K+/mo",
+      "reviews_count": 29564,
+      "bought": "7K+/mo",
       "specs": {
         "pieces": "36",
         "style": "L-key (long & short arm)",
@@ -76,7 +77,7 @@
         "case": true,
         "torx": false
       },
-      "verdict": "The best all-rounder, and it's ten bucks. Thirty-six keys in both SAE and metric, in long and short arm lengths, in two hinged cases with labeled slots. Chrome vanadium steel, 29,501 ratings — this is the set to keep in a drawer for everything from furniture to bikes.",
+      "verdict": "The best all-rounder, and it's ten bucks. Thirty-six keys in both SAE and metric, in long and short arm lengths, in two hinged cases with labeled slots. Chrome vanadium steel, 29,564 ratings — this is the set to keep in a drawer for everything from furniture to bikes.",
       "best_for": "Most people: SAE and metric keys in labeled cases for about $10.",
       "skip_if": "You need to turn screws at an angle; there are no ball ends.",
       "pros": [
@@ -100,7 +101,7 @@
       "price_checked": "2026-12-17",
       "price": 10.88,
       "rating": 4.7,
-      "reviews_count": 29501,
+      "reviews_count": 29564,
       "bought": "2K+/mo",
       "specs": {
         "pieces": "26",
@@ -139,7 +140,7 @@
       "price_checked": "2026-12-17",
       "price": 29.98,
       "rating": 4.8,
-      "reviews_count": 371,
+      "reviews_count": 375,
       "bought": "1K+/mo",
       "specs": {
         "pieces": "25 keys (3 folders)",
@@ -177,7 +178,7 @@
       "price_checked": "2026-12-17",
       "price": 19.97,
       "rating": 4.8,
-      "reviews_count": 7190,
+      "reviews_count": 7199,
       "bought": "1K+/mo",
       "specs": {
         "pieces": "11 (SAE)",
@@ -215,8 +216,8 @@
       "price_checked": "2026-12-17",
       "price": 16.98,
       "rating": 4.7,
-      "reviews_count": 910,
-      "bought": "600+/mo",
+      "reviews_count": 912,
+      "bought": "700+/mo",
       "specs": {
         "pieces": "20 + T-adapter",
         "style": "L-to-T convertible (ball-end)",
@@ -253,7 +254,7 @@
       "price_checked": "2026-12-17",
       "price": 15.99,
       "rating": 4.5,
-      "reviews_count": 3824,
+      "reviews_count": 3840,
       "bought": "8K+/mo",
       "specs": {
         "pieces": "31",
@@ -291,7 +292,7 @@
       "price_checked": "2026-12-17",
       "price": 12.99,
       "rating": 4.7,
-      "reviews_count": 5800,
+      "reviews_count": 5805,
       "bought": "1K+/mo",
       "specs": {
         "pieces": "30",
@@ -329,7 +330,7 @@
       "price_checked": "2026-12-17",
       "price": 13.99,
       "rating": 4.6,
-      "reviews_count": 5205,
+      "reviews_count": 5214,
       "bought": "3K+/mo",
       "specs": {
         "pieces": "17 (2-pack)",
@@ -367,8 +368,8 @@
       "price_checked": "2026-12-17",
       "price": 9.99,
       "rating": 4.7,
-      "reviews_count": 1023,
-      "bought": "5K+/mo",
+      "reviews_count": 1031,
+      "bought": "6K+/mo",
       "specs": {
         "pieces": "14",
         "style": "Folding (compact EDC)",
@@ -405,8 +406,8 @@
       "price_checked": "2026-12-17",
       "price": 22.98,
       "rating": 4.5,
-      "reviews_count": 841,
-      "bought": "3K+/mo",
+      "reviews_count": 845,
+      "bought": "4K+/mo",
       "specs": {
         "pieces": "41",
         "style": "L-key + torque handle",
@@ -467,7 +468,7 @@
       "price_checked": "2026-12-17",
       "price": 9.99,
       "rating": 4.7,
-      "reviews_count": 8157,
+      "reviews_count": 8176,
       "flag": "Drill bits, not hand wrenches",
       "verdict": "Not what you want if you're shopping for hand Allen keys. This is a set of 2-inch hex bits for a power drill or impact driver — well-made, but useless in your hand.",
       "reasons": [

@@ -7,7 +7,7 @@
  "title": "The 10 Best Pry Bars",
  "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
  "intro": "We pulled the best-selling pry bars on Amazon: flat bars for trim and nails, handled bars with strike caps, indexing-head bars for auto work, and long wrecking bars for demolition. Each one is scored on a 100-point scale built from its star rating, review volume and four features: a multi-piece set, a steel strike cap, a lifetime warranty and US manufacture. Pick by the job first; a 7-inch flat bar and a 36-inch wrecking bar don't do the same work.",
- "data_captured": "2026-12-10",
+ "data_captured": "2026-12-17",
  "audited": "2026-11-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,7 +48,7 @@
     "name": "Spec Ops Tools SPEC-D15BAR",
     "price": 14.65,
     "rating": 4.8,
-    "reviews_count": 3230,
+    "reviews_count": 3233,
     "reason": "A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.",
     "amazon_url": "https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -117,7 +117,7 @@
    "price": 17.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 6543,
+   "reviews_count": 6548,
    "score": 88,
    "award": null,
    "best_for": "Trim, baseboard and small nail-pulling jobs.",
@@ -157,7 +157,7 @@
    "price": 21.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1758,
+   "reviews_count": 1765,
    "score": 87,
    "award": null,
    "best_for": "A first set that covers light prying through moving heavy stuff.",
@@ -197,7 +197,7 @@
    "price": 39.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1207,
+   "reviews_count": 1208,
    "score": 87,
    "award": null,
    "best_for": "Lifting and shifting heavy parts, from engines to fence posts.",
@@ -237,7 +237,7 @@
    "price": 14.65,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 3230,
+   "reviews_count": 3233,
    "score": 83,
    "award": "Best Budget",
    "best_for": "General demo and nail pulling where a thin bar might bend.",
@@ -277,11 +277,11 @@
    "price": 32.52,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1896,
+   "reviews_count": 1897,
    "score": 83,
    "award": null,
    "best_for": "Tearing out decks, framing and anything held with big nails.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A classic 36-inch gooseneck crowbar forged in one piece in Rockford, Illinois, with a slotted hook for spikes and an angled chisel end for prying boards.",
    "pros": [
     "Forged in one piece",
@@ -317,11 +317,11 @@
    "price": 12.59,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 716,
+   "reviews_count": 719,
    "score": 83,
    "award": null,
    "best_for": "Demo, flooring and nail pulling on a budget.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A 15-inch flat bar with thin chisel tips, three nail slots at different angles and a bright enamel finish that's easy to spot on a job site.",
    "pros": [
     "Thin tips for tight gaps",
@@ -357,11 +357,11 @@
    "price": 72.16,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1487,
+   "reviews_count": 1489,
    "score": 82,
    "award": null,
    "best_for": "Auto work in cramped engine bays and wheel wells.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "Three indexing-head bars in shop sizes. The heads pivot and lock, so one bar can pry straight, at an angle or around an obstruction.",
    "pros": [
     "Three sizes with pivoting heads",
@@ -397,7 +397,7 @@
    "price": 4.08,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 550,
+   "reviews_count": 551,
    "score": 80,
    "award": null,
    "best_for": "Pulling small nails and staples, and light trim work.",
@@ -437,16 +437,16 @@
    "price": 69.97,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2451,
+   "reviews_count": 2450,
    "score": 78,
    "award": null,
    "best_for": "Mechanics working around suspension, exhaust and engine parts.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "An auto-shop bar whose head swings through 180 degrees and locks in 14 positions, and whose shaft extends, so you can pry from angles a straight bar can't reach.",
    "pros": [
     "Head locks in 14 positions",
     "Extends for more reach and leverage",
-    "2,451 reviews at 4.8 stars"
+    "2,450 reviews at 4.8 stars"
    ],
    "cons": [
     "$69.97 for one bar",
@@ -478,7 +478,7 @@
    "price": 35.04,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1756,
+   "reviews_count": 1763,
    "flag": "A 5.7 in gift gadget sold as a heavy-duty pry bar",
    "verdict": "A pocket gadget with a pen, bottle opener and ratchet screwdriver that its listing calls a heavy-duty pry bar. At 5.7 inches it can't do a pry bar's job.",
    "reasons": [
@@ -515,6 +515,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GIRIAITUS X9 dropped from $38.99 to $35.04."

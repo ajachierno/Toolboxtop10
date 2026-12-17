@@ -3,9 +3,10 @@
   "title": "The 10 Best Air Die Grinders",
   "subtitle": "Right-angle and straight pneumatic die grinders for weld cleanup, porting and deburring, ranked from live Amazon data.",
   "intro": "An air die grinder runs 18,000 to 27,000 rpm off shop air for as long as your compressor keeps up, in a body that weighs about a pound. We ranked 10 best-sellers from Ingersoll Rand, Chicago Pneumatic, AIRCAT, WORKPRO, TOOLPEAK and NEIKO on rating, review volume and features (a safety throttle, a speed regulator, rear exhaust and a spindle lock). The list mixes right-angle and straight models, from under $20 to $165.",
-  "data_captured": "2026-12-11",
+  "data_captured": "2026-12-17",
   "audited": "2026-12-02",
   "changelog": [
+    {"date": "2026-12-17", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-11", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {
       "date": "2026-12-02",
@@ -119,7 +120,7 @@
       "price_checked": "2026-12-17",
       "price": 43.99,
       "rating": 4.6,
-      "reviews_count": 1765,
+      "reviews_count": 1766,
       "bought": "1K+/mo",
       "specs": {
         "head": "Straight",
@@ -139,7 +140,7 @@
       "best_for": "Deburring, porting and carbide burr work where a straight body reaches deeper than an angle head.",
       "skip_if": "Most of your work is flat-disc sanding, which an angle head does better.",
       "pros": [
-        "4.6 stars on 1,765 reviews",
+        "4.6 stars on 1,766 reviews",
         "900+ sold last month",
         "Fastest straight grinder here at 27,000 rpm, tied with the CP872",
         "1 lb"
@@ -158,7 +159,7 @@
       "price_checked": "2026-12-17",
       "price": 72.95,
       "rating": 4.6,
-      "reviews_count": 2256,
+      "reviews_count": 2259,
       "bought": "500+/mo",
       "specs": {
         "head": "Right angle",
@@ -178,7 +179,7 @@
       "best_for": "Shops that use metric and inch burrs and want one angle grinder for both.",
       "skip_if": "You'd rather have exhaust air leave from the back; this one exhausts out the front.",
       "pros": [
-        "4.6 stars on 2,256 reviews",
+        "4.6 stars on 2,259 reviews",
         "600+ sold last month",
         "1/4 in and 6 mm collets in the box",
         "1.02 lb"
@@ -273,7 +274,7 @@
       "price_checked": "2026-12-17",
       "price": 90.57,
       "rating": 4.7,
-      "reviews_count": 326,
+      "reviews_count": 327,
       "bought": "50+/mo",
       "specs": {
         "head": "Straight",
@@ -390,7 +391,7 @@
       "price_checked": "2026-12-17",
       "price": 35.58,
       "rating": 4.6,
-      "reviews_count": 1058,
+      "reviews_count": 1063,
       "bought": "500+/mo",
       "specs": {
         "head": "Right angle",
@@ -410,7 +411,7 @@
       "best_for": "Rust, paint and weld-blending jobs where you want discs in the box and a speed regulator.",
       "skip_if": "You only run carbide burrs; the discs add nothing for you.",
       "pros": [
-        "4.6 stars on 1,058 reviews",
+        "4.6 stars on 1,063 reviews",
         "500+ sold last month",
         "22 sanding discs included",
         "Speed regulator"
@@ -469,12 +470,12 @@
       "image": "https://m.media-amazon.com/images/I/81WTMSeVFZL._AC_SL1500_.jpg",
       "price_checked": "2026-12-17",
       "price": 35.79,
-      "rating": 3.8,
-      "reviews_count": 84,
+      "rating": 3.9,
+      "reviews_count": 87,
       "flag": "Lowest-rated grinder in the search; power listed as \"800 watts\" horsepower",
-      "verdict": "The same idea as the TOOLPEAK kit (a 20,000 rpm angle grinder with 22 roll-lock discs) at about the same price, but rated 3.8 stars against TOOLPEAK's 4.6, with a power figure that makes no sense.",
+      "verdict": "The same idea as the TOOLPEAK kit (a 20,000 rpm angle grinder with 22 roll-lock discs) at about the same price, but rated 3.9 stars against TOOLPEAK's 4.6, with a power figure that makes no sense.",
       "reasons": [
-        "3.8 stars, the lowest rating of any air die grinder in Amazon's search results for the term when we checked",
+        "3.9 stars, the lowest rating of any air die grinder in Amazon's search results for the term when we checked",
         "The spec table gives both Wattage and Horsepower as \"800 watts\". A 1/4 in angle grinder in this class is rated around 0.3 hp (Chicago Pneumatic lists 220 W for the CP875), so the figure can't be trusted",
         "Sold under a SKU-style model number (CU1-FHL-6RO642) rather than a product model you can look up",
         "The TOOLPEAK kit costs about the same with the same 20,000 rpm and 22 discs, and has 1,049 reviews at 4.6 stars"

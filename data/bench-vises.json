@@ -3,9 +3,10 @@
   "title": "The 10 Best Bench Vises",
   "subtitle": "4-1/2-inch to 8-inch bench vises with swivel bases, pipe jaws and anvils, ranked from live Amazon data.",
   "intro": "A bench vise holds metal, pipe and wood rock-steady while you cut, file, drill or hammer. We ranked 10 best-sellers on rating, review volume and features (ductile iron, a full 360-degree swivel, built-in pipe jaws and a lifetime warranty). Material matters most: ductile iron (around 60,000 psi) takes hammering that can crack gray cast iron. Jaw width sets the size class: 4-1/2 inches for home benches, 5 to 6-1/2 inches for metalwork, 8 inches for heavy shop use. They run from about $32 for Yost's LV-4 to $870 for Wilton's 8-inch Mechanics Pro.",
-  "data_captured": "2026-12-11",
+  "data_captured": "2026-12-17",
   "audited": "2026-11-12",
   "changelog": [
+    {"date": "2026-12-17", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-17", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 6.5 in. rotating bench vise rose from $97.58 to $109.90."},
     {"date": "2026-12-15", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Forward DT08125A rose from $111.99 to $139.99; the VEVOR 6 in bench vise rose from $53.02 to $59.59."},
     {"date": "2026-12-11", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Forward CR60A dropped from $149.99 to $79.99."},
@@ -94,7 +95,7 @@
       "price_checked": "2026-12-17",
       "price": 59.59,
       "rating": 4.7,
-      "reviews_count": 1634,
+      "reviews_count": 1644,
       "bought": "2K+/mo",
       "specs": {
         "jaw": "6 in",
@@ -131,7 +132,7 @@
       "price_checked": "2026-12-17",
       "price": 79.99,
       "rating": 4.8,
-      "reviews_count": 1465,
+      "reviews_count": 1469,
       "bought": "100+/mo",
       "specs": {
         "jaw": "4.5 in",
@@ -205,7 +206,7 @@
       "price_checked": "2026-12-10",
       "price": 79.99,
       "rating": 4.8,
-      "reviews_count": 1465,
+      "reviews_count": 1469,
       "bought": "100+/mo",
       "specs": {
         "jaw": "6.5 in",
@@ -242,8 +243,8 @@
       "price_checked": "2026-12-17",
       "price": 27.16,
       "rating": 4.5,
-      "reviews_count": 10830,
-      "bought": "1K+/mo",
+      "reviews_count": 10836,
+      "bought": "2K+/mo",
       "specs": {
         "jaw": "4.5 in",
         "opening": "3 in",
@@ -261,7 +262,7 @@
       "best_for": "Light household jobs on a budget.",
       "skip_if": "You'll hammer on it; gray iron is less forgiving than ductile.",
       "pros": [
-        "10,830 reviews",
+        "10,836 reviews",
         "$27.16, 9 lbs",
         "Pipe jaws and anvil"
       ],
@@ -276,7 +277,7 @@
       "brand": "VEVOR", "model": "6.5 in. rotating bench vise",
       "image": "https://m.media-amazon.com/images/I/719Hdn2t+RL._AC_SL1500_.jpg",
       "price_checked": "2026-12-17",
-      "price": 109.90, "rating": 4.8, "reviews_count": 498, "bought": "400+/mo",
+      "price": 109.90, "rating": 4.7, "reviews_count": 508, "bought": "500+/mo",
       "specs": { "jaw": "6.5 in", "opening": "5 in", "throat": null, "material": "Ductile cast iron", "weight": "38.9 lb" },
       "features": { "ductile": true, "swivel_360": true, "pipe_jaws": true, "lifetime": false },
       "verdict": "A 6.5-inch ductile iron vise whose head and base both swivel 360 degrees, with pipe jaws for 0.59 to 2.56 in. pipe, V-jaws for odd shapes and a pair of magnetic jaw pads in the box.",
@@ -294,7 +295,7 @@
       "price_checked": "2026-12-17",
       "price": 41.39,
       "rating": 4.5,
-      "reviews_count": 1654,
+      "reviews_count": 1658,
       "bought": "1K+/mo",
       "specs": {
         "jaw": "4.5 in",
@@ -315,7 +316,7 @@
       "pros": [
         "4-1/4-in opening",
         "Multi-jaw for pipe and flat",
-        "1,654 reviews"
+        "1,658 reviews"
       ],
       "cons": [
         "Gray iron",
@@ -331,7 +332,7 @@
       "price_checked": "2026-12-17",
       "price": 101.99,
       "rating": 4.6,
-      "reviews_count": 309,
+      "reviews_count": 311,
       "bought": "100+/mo",
       "specs": {
         "jaw": "5 in",
@@ -445,7 +446,7 @@
       "price_checked": "2026-12-17",
       "price": 53.99,
       "rating": 4.2,
-      "reviews_count": 124,
+      "reviews_count": 126,
       "bought": "100+/mo",
       "flag": "Title says cast iron, bullets say ductile; shallow throat",
       "verdict": "A 6-inch vise that doesn't say clearly what it's made of. For about $20 more, the VEVOR 6-inch is clearly ductile iron with a deeper throat, pipe jaws and better ratings.",

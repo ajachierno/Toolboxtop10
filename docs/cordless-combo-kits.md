@@ -158,7 +158,7 @@ Pros:
 
 Cons:
 
-- Pricier than the DCK240C2
+- About the same price as the DCK240C2
 
 Specs: platform: DEWALT 20V MAX; tools: DCD777 drill/driver + DCF787 impact driver; batteries: 2 x 2.0Ah; torque: 1,500 in-lb (impact); extras: Charger, contractor bag, 3-year warranty
 

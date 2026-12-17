@@ -7,7 +7,7 @@
  "title": "The 10 Best Pneumatic Framing Nailers",
  "subtitle": "Air framing nailers for studs, decks, sheathing and fencing, ranked from live Amazon data.",
  "intro": "A pneumatic framing nailer drives 2- to 3-1/2-inch nails for walls, decks, roof sheathing and fences. Most use 21-degree plastic-collated strips; some take 30-degree paper strips or 15-degree wire coils, and the angle decides which nails you can buy. We ranked 10 best-sellers on rating, review volume and features (selectable trigger, tool-free depth, dry-fire lockout and a rafter hook). They run from about $91 to $270. A framing nailer needs a compressor with around 2 to 4 CFM; see our air compressor list.",
- "data_captured": "2026-12-10",
+ "data_captured": "2026-12-17",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,7 +48,7 @@
     "name": "3PLUS H2190SP",
     "price": 95.8,
     "rating": 4.4,
-    "reviews_count": 423,
+    "reviews_count": 424,
     "reason": "The cheapest framing nailer here, with the full feature list: selectable trigger, tool-free depth, dry-fire lockout and a hardened claw tip for toe-nailing.",
     "amazon_url": "https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -169,7 +169,7 @@
    "price": 95.8,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 423,
+   "reviews_count": 424,
    "score": 90,
    "award": "Best Budget",
    "best_for": "Occasional framing and decks for under $100.",
@@ -210,7 +210,7 @@
    "price": 169.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2538,
+   "reviews_count": 2546,
    "score": 88,
    "award": null,
    "best_for": "Most framing, decking and sheathing, from the pro-preferred nailer brand.",
@@ -251,7 +251,7 @@
    "price": 169.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1373,
+   "reviews_count": 1377,
    "score": 86,
    "award": null,
    "best_for": "Tight corners and paper-collated nails that don't leave plastic shards.",
@@ -453,7 +453,7 @@
    "name": "DEWALT 15 Degree Coil Framing Nailer (DWF83C)",
    "brand": "DEWALT",
    "model": "DWF83C",
-   "price": 228.94,
+   "price": 224.0,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 65,
@@ -534,6 +534,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-10",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

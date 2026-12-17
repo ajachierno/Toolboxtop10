@@ -2,7 +2,7 @@
 
 Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.
 
-Data captured 2026-12-11 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/adjustable-wrenches.html  
 Data (JSON): https://toolboxtop10.com/adjustable-wrenches.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/adjustable-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools D5072 at $29.98, rated 4.8 stars from 211 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Klein Tools D5072 at $29.98, rated 4.8 stars from 212 Amazon reviews (prices checked Dec 17, 2026).
 
-- Best Overall: [Klein Tools D5072](https://www.amazon.com/dp/B0CVMFY8PM?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.8 stars (211 reviews). The two-wrench pro pick. The 6 and 10-inch pairing covers most jobs, with the same extra-capacity jaws, smooth adjusting knurl, and dipped handles as the 3-piece — the highest-rated set on the list. Buy this if you don't need the 8-inch.
-- Best Budget: [Amazon Basics 6-Inch](https://www.amazon.com/dp/B08L6WJ5SM?tag=toolboxtop10-20&linkCode=ll1), $9.40, 4.5 stars (5,214 reviews). The cheap single done right. A drop-forged 6-inch with a wide jaw, soft grip, and SAE/metric scales for under ten dollars — more features than most budget singles, in the compact size that lives in a kitchen drawer or glovebox.
-- Money No Object: [Klein Tools D5073](https://www.amazon.com/dp/B0CYHLQ7FW?tag=toolboxtop10-20&linkCode=ll1), $39.98, 4.7 stars (270 reviews). The pro set. Klein's extra-capacity jaws open wider than a normal wrench of the same length, so a compact 8-inch grips a nut you'd otherwise need a 10 for — a real advantage in tight spaces. Dipped handles, laser SAE/metric marks, forged alloy steel.
+- Best Overall: [Klein Tools D5072](https://www.amazon.com/dp/B0CVMFY8PM?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.8 stars (212 reviews). The two-wrench pro pick. The 6 and 10-inch pairing covers most jobs, with the same extra-capacity jaws, smooth adjusting knurl, and dipped handles as the 3-piece — the highest-rated set on the list. Buy this if you don't need the 8-inch.
+- Best Budget: [Amazon Basics 6-Inch](https://www.amazon.com/dp/B08L6WJ5SM?tag=toolboxtop10-20&linkCode=ll1), $9.40, 4.5 stars (5,242 reviews). The cheap single done right. A drop-forged 6-inch with a wide jaw, soft grip, and SAE/metric scales for under ten dollars — more features than most budget singles, in the compact size that lives in a kitchen drawer or glovebox.
+- Money No Object: [Klein Tools D5073](https://www.amazon.com/dp/B0CYHLQ7FW?tag=toolboxtop10-20&linkCode=ll1), $39.98, 4.7 stars (273 reviews). The pro set. Klein's extra-capacity jaws open wider than a normal wrench of the same length, so a compact 8-inch grips a nut you'd otherwise need a 10 for — a real advantage in tight spaces. Dipped handles, laser SAE/metric marks, forged alloy steel.
 - Skip: WORKPRO 9-in-1 Mini. The one to skip if you want a real wrench. Cramming nine functions into a 4-inch body makes a novelty, not a tool that turns a stuck nut — and it costs more than a proper full-size wrench.
 
 We pulled the best-selling adjustable wrenches on Amazon — the tool everyone calls a crescent wrench — from single 8- and 10-inchers to multi-size sets, then scored each on a single 100-point scale built from its star rating, review volume, value, and the features that matter: a wide jaw that grips bigger nuts, laser SAE and metric scales on the jaw, a comfortable grip, and whether it comes as a set. Impact wrenches and cordless ratchets are different tools and aren't ranked here.
@@ -23,16 +23,16 @@ We pulled the best-selling adjustable wrenches on Amazon — the tool everyone c
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Klein Tools D5072](https://www.amazon.com/dp/B0CVMFY8PM?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.8 | 211 | 98 | Best Overall |
-| 2 | [Klein Tools D5073](https://www.amazon.com/dp/B0CYHLQ7FW?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.7 | 270 | 97 | Money No Object |
-| 3 | [Amazon Basics 4-Piece](https://www.amazon.com/dp/B08L6V3VCW?tag=toolboxtop10-20&linkCode=ll1) | $41.99 | 4.5 | 5214 | 96 |  |
-| 4 | [CRAFTSMAN CMMT12001](https://www.amazon.com/dp/B07QQ8P5K6?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.7 | 4014 | 93 |  |
-| 5 | [WORKPRO 2-Piece 6+10](https://www.amazon.com/dp/B08RJ55NPF?tag=toolboxtop10-20&linkCode=ll1) | $15.99 | 4.5 | 5062 | 92 |  |
-| 6 | [Amazon Basics 6-Inch](https://www.amazon.com/dp/B08L6WJ5SM?tag=toolboxtop10-20&linkCode=ll1) | $9.40 | 4.5 | 5214 | 90 | Best Budget |
-| 7 | [WORKPRO 6-Inch Compact](https://www.amazon.com/dp/B0BFZLHR6W?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 5062 | 86 |  |
-| 8 | [WORKPRO 8-Inch](https://www.amazon.com/dp/B0CXWV2KGW?tag=toolboxtop10-20&linkCode=ll1) | $8.97 | 4.5 | 5462 | 76 |  |
-| 9 | [Crescent AT24VS](https://www.amazon.com/dp/B0091A5G22?tag=toolboxtop10-20&linkCode=ll1) | $9.97 | 4.6 | 4769 | 76 |  |
-| 10 | [Amazon Basics 10-Inch Locking](https://www.amazon.com/dp/B08L6V5WV8?tag=toolboxtop10-20&linkCode=ll1) | $13.69 | 4.4 | 2860 | 75 |  |
+| 1 | [Klein Tools D5072](https://www.amazon.com/dp/B0CVMFY8PM?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.8 | 212 | 98 | Best Overall |
+| 2 | [Klein Tools D5073](https://www.amazon.com/dp/B0CYHLQ7FW?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.7 | 273 | 97 | Money No Object |
+| 3 | [Amazon Basics 4-Piece](https://www.amazon.com/dp/B08L6V3VCW?tag=toolboxtop10-20&linkCode=ll1) | $41.99 | 4.5 | 5242 | 96 |  |
+| 4 | [CRAFTSMAN CMMT12001](https://www.amazon.com/dp/B07QQ8P5K6?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.7 | 4031 | 93 |  |
+| 5 | [WORKPRO 2-Piece 6+10](https://www.amazon.com/dp/B08RJ55NPF?tag=toolboxtop10-20&linkCode=ll1) | $15.99 | 4.5 | 5093 | 92 |  |
+| 6 | [Amazon Basics 6-Inch](https://www.amazon.com/dp/B08L6WJ5SM?tag=toolboxtop10-20&linkCode=ll1) | $9.40 | 4.5 | 5242 | 90 | Best Budget |
+| 7 | [WORKPRO 6-Inch Compact](https://www.amazon.com/dp/B0BFZLHR6W?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 5093 | 86 |  |
+| 8 | [WORKPRO 8-Inch](https://www.amazon.com/dp/B0CXWV2KGW?tag=toolboxtop10-20&linkCode=ll1) | $8.97 | 4.5 | 5472 | 76 |  |
+| 9 | [Crescent AT24VS](https://www.amazon.com/dp/B0091A5G22?tag=toolboxtop10-20&linkCode=ll1) | $9.97 | 4.6 | 4780 | 76 |  |
+| 10 | [Amazon Basics 10-Inch Locking](https://www.amazon.com/dp/B08L6V5WV8?tag=toolboxtop10-20&linkCode=ll1) | $13.69 | 4.4 | 2870 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 KLEIN TOOLS D5072 2-Piece Extra-Capacity Adjustable Wrench Set (6, 10 in)
 
-Price $29.98, 4.8 stars from 211 Amazon reviews, score 98. 200+/mo.
+Price $29.98, 4.8 stars from 212 Amazon reviews, score 98. 300+/mo.
 
 The two-wrench pro pick. The 6 and 10-inch pairing covers most jobs, with the same extra-capacity jaws, smooth adjusting knurl, and dipped handles as the 3-piece — the highest-rated set on the list. Buy this if you don't need the 8-inch.
 
@@ -68,7 +68,7 @@ Review: https://toolboxtop10.com/adjustable-wrenches.html#B0CVMFY8PM
 
 KLEIN TOOLS D5073 3-Piece Extra-Capacity Adjustable Wrench Set (6, 8, 10 in)
 
-Price $39.98, 4.7 stars from 270 Amazon reviews, score 97. 700+/mo.
+Price $39.98, 4.7 stars from 273 Amazon reviews, score 97. 800+/mo.
 
 The pro set. Klein's extra-capacity jaws open wider than a normal wrench of the same length, so a compact 8-inch grips a nut you'd otherwise need a 10 for — a real advantage in tight spaces. Dipped handles, laser SAE/metric marks, forged alloy steel.
 
@@ -96,7 +96,7 @@ Review: https://toolboxtop10.com/adjustable-wrenches.html#B0CYHLQ7FW
 
 Amazon Basics 4-Piece Wide-Jaw Adjustable Wrench Set with Soft Grip (6, 8, 10, 12 in)
 
-Price $41.99, 4.5 stars from 5214 Amazon reviews, score 96. 300+/mo.
+Price $41.99, 4.5 stars from 5242 Amazon reviews, score 96. 300+/mo.
 
 The full-range set. Four wrenches from 6 all the way to a big 12-inch, each with a wide jaw, soft grip, and SAE/metric scales. If you want one purchase that covers everything from small fittings to large plumbing nuts, this is it.
 
@@ -124,7 +124,7 @@ Review: https://toolboxtop10.com/adjustable-wrenches.html#B08L6V3VCW
 
 CRAFTSMAN Adjustable Wrench Set, 3-Piece All Steel, SAE & Metric (CMMT12001)
 
-Price $19.99, 4.7 stars from 4014 Amazon reviews, score 93. 8K+/mo.
+Price $19.99, 4.7 stars from 4031 Amazon reviews, score 93. 9K+/mo.
 
 The set to own. Three sizes — 6, 8, and 10 inch — cover almost every nut and bolt you'll meet, with wide-opening jaws, large SAE and metric markings, and a full-polish chrome finish. All-steel Craftsman build, meets ASME specs, and a brand most people already trust.
 
@@ -152,7 +152,7 @@ Review: https://toolboxtop10.com/adjustable-wrenches.html#B07QQ8P5K6
 
 WORKPRO 2-Piece Adjustable Wrench Set, 6 & 10 in Wide Jaw
 
-Price $15.99, 4.5 stars from 5062 Amazon reviews, score 92. 2K+/mo.
+Price $15.99, 4.5 stars from 5093 Amazon reviews, score 92. 2K+/mo.
 
 The value two-pack. A 6-inch for tight spots and a 10-inch for bigger nuts, both with wide jaws and SAE/metric scales, for twenty dollars. The two sizes most people reach for, at a price that undercuts the pro sets — and a top monthly seller.
 
@@ -180,7 +180,7 @@ Review: https://toolboxtop10.com/adjustable-wrenches.html#B08RJ55NPF
 
 Amazon Basics 6-Inch Drop-Forged Adjustable Wrench with Soft Grip
 
-Price $9.40, 4.5 stars from 5214 Amazon reviews, score 90. 600+/mo.
+Price $9.40, 4.5 stars from 5242 Amazon reviews, score 90. 400+/mo.
 
 The cheap single done right. A drop-forged 6-inch with a wide jaw, soft grip, and SAE/metric scales for under ten dollars — more features than most budget singles, in the compact size that lives in a kitchen drawer or glovebox.
 
@@ -208,7 +208,7 @@ Review: https://toolboxtop10.com/adjustable-wrenches.html#B08L6WJ5SM
 
 WORKPRO 6-Inch Compact Adjustable Wrench, Wide Jaw, Cr-V Steel, Black Oxide, SAE & Metric Scales
 
-Price $9.99, 4.5 stars from 5062 Amazon reviews, score 86. 2K+/mo.
+Price $9.99, 4.5 stars from 5093 Amazon reviews, score 86. 2K+/mo.
 
 The compact best-seller. A drop-forged chrome-vanadium 6-inch with a wide jaw that opens to 15/16 inch, laser SAE and metric scales, and a fine knurl for adjusting. WORKPRO rates it for M6 to M16 bolts, which covers bikes, furniture, and most household plumbing.
 
@@ -236,7 +236,7 @@ Review: https://toolboxtop10.com/adjustable-wrenches.html#B0BFZLHR6W
 
 WORKPRO 8-Inch Adjustable Wrench, Black Oxide, Cr-V Steel
 
-Price $8.97, 4.5 stars from 5462 Amazon reviews, score 76. 600+/mo.
+Price $8.97, 4.5 stars from 5472 Amazon reviews, score 76. 700+/mo.
 
 The everyday 8-incher. The single most useful adjustable-wrench size, in chrome-vanadium steel with a black-oxide finish, for nine dollars. If you only buy one adjustable wrench, an 8-inch like this is the one — and it's a top seller for that reason.
 
@@ -264,7 +264,7 @@ Review: https://toolboxtop10.com/adjustable-wrenches.html#B0CXWV2KGW
 
 Crescent 4-Inch Adjustable Wrench, Black Oxide (AT24VS)
 
-Price $9.97, 4.6 stars from 4769 Amazon reviews, score 76. 1K+/mo.
+Price $9.97, 4.6 stars from 4780 Amazon reviews, score 76. 1K+/mo.
 
 The original, in pocket size. Crescent is the brand that gave the tool its nickname, and this 4-inch black-oxide wrench is the one for small fittings, electronics, and tight spots where a full-size wrench won't fit. Not for big nuts — for those, size up.
 
@@ -292,7 +292,7 @@ Review: https://toolboxtop10.com/adjustable-wrenches.html#B0091A5G22
 
 Amazon Basics 10-Inch Locking Adjustable Wrench
 
-Price $13.69, 4.4 stars from 2860 Amazon reviews, score 75. 1K+/mo.
+Price $13.69, 4.4 stars from 2870 Amazon reviews, score 75. 1K+/mo.
 
 The one that locks. A 10-inch adjustable with a locking jaw that clamps to your set width so it won't creep loose and round off the nut mid-turn — the most common complaint about ordinary adjustable wrenches. A useful twist on the standard tool.
 
@@ -357,6 +357,7 @@ They're a nice convenience, not essential. Laser-etched scales let you dial the 
 
 ## What changed
 
+- 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the Amazon Basics 10-Inch Locking dropped from $20.99 to $13.69.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the Amazon Basics 10-Inch Locking rose from $18.93 to $20.99.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. No price changes.

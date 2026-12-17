@@ -3,9 +3,10 @@
   "title": "The 10 Best Hacksaws",
   "subtitle": "High-tension, compact and mini hacksaws for cutting metal, PVC and bolts, ranked from live Amazon data.",
   "intro": "A hacksaw holds a thin blade under tension for clean, controlled cuts in metal, pipe and bolts. We ranked 10 best-sellers from LENOX, Milwaukee, CRAFTSMAN, Klein Tools and value brands on rating, review volume and features (high-tension frames, flush-cut blade angles, spare blades and blade storage).",
-  "data_captured": "2026-12-11",
+  "data_captured": "2026-12-17",
   "audited": "2026-12-11",
   "changelog": [
+    {"date": "2026-12-17", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-15", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 48-22-0012 rose from $15.44 to $17.97."},
     {"date": "2026-12-14", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 48-22-0012 dropped from $17.97 to $15.44."},
     {"date": "2026-12-11", "note": "Full audit. All 10 picks kept and still best-sellers. Prices, ratings and review counts re-checked."},
@@ -88,7 +89,7 @@
       "price_checked": "2026-12-17",
       "price": 9.99,
       "rating": 4.6,
-      "reviews_count": 4834,
+      "reviews_count": 4838,
       "bought": "1K+/mo",
       "specs": {
         "blade": "12 in",
@@ -106,7 +107,7 @@
       "best_for": "Homeowners who want one good hacksaw.",
       "skip_if": "You want spare blades in the box.",
       "pros": [
-        "4.6 stars; 4,834 reviews",
+        "4.6 stars; 4,838 reviews",
         "About $10",
         "Flush-cut blade angle"
       ],
@@ -124,7 +125,7 @@
       "price_checked": "2026-12-17",
       "price": 34.35,
       "rating": 4.8,
-      "reviews_count": 1484,
+      "reviews_count": 1485,
       "bought": "200+/mo",
       "specs": {
         "blade": "12 in",
@@ -142,7 +143,7 @@
       "best_for": "Plumbers, electricians and fabricators who cut metal often.",
       "skip_if": "You cut once a year; the CRAFTSMAN does fine.",
       "pros": [
-        "4.8 stars; 1,484 reviews",
+        "4.8 stars; 1,485 reviews",
         "50,000 psi tension",
         "Stores 5 blades"
       ],
@@ -158,9 +159,9 @@
       "image": "https://m.media-amazon.com/images/I/31C8VODfMrL._AC_SX522_.jpg",
       "price_checked": "2026-12-17",
       "price": 24.97,
-      "rating": 4.6,
-      "reviews_count": 557,
-      "bought": "300+/mo",
+      "rating": 4.7,
+      "reviews_count": 559,
+      "bought": "400+/mo",
       "specs": {
         "blade": "12 in",
         "tension": "High-leverage tension knob",
@@ -179,7 +180,7 @@
       "pros": [
         "Stores 6 blades",
         "Easy tensioning",
-        "4.6 stars"
+        "4.7 stars"
       ],
       "cons": [
         "Tension rating not listed"
@@ -262,8 +263,8 @@
       "image": "https://m.media-amazon.com/images/I/61TCgapegwL._AC_SL1500_.jpg",
       "price_checked": "2026-12-17",
       "price": 13.99,
-      "rating": 4.5,
-      "reviews_count": 803,
+      "rating": 4.6,
+      "reviews_count": 159,
       "bought": "50+/mo",
       "specs": {
         "blade": "12 in, 24 TPI bi-metal",
@@ -285,7 +286,7 @@
         "About $13"
       ],
       "cons": [
-        "4.5 stars",
+        "4.6 stars",
         "Tension rating not listed"
       ]
     },
@@ -298,8 +299,8 @@
       "price_checked": "2026-12-17",
       "price": 9.99,
       "rating": 4.5,
-      "reviews_count": 138,
-      "bought": "500+/mo",
+      "reviews_count": 140,
+      "bought": "600+/mo",
       "specs": {
         "blade": "12 in, 24 TPI bi-metal HSS",
         "tension": "Top-mounted knob, tool-free",
@@ -332,8 +333,8 @@
       "price_checked": "2026-12-17",
       "price": 17.97,
       "rating": 4.6,
-      "reviews_count": 1692,
-      "bought": "1K+/mo",
+      "reviews_count": 1696,
+      "bought": "900+/mo",
       "specs": {
         "blade": "10 in",
         "tension": null,
@@ -352,7 +353,7 @@
       "pros": [
         "Compact",
         "Tool-free blade change",
-        "1,692 reviews"
+        "1,696 reviews"
       ],
       "cons": [
         "Thin listing",
@@ -368,7 +369,7 @@
       "price_checked": "2026-12-17",
       "price": 9.99,
       "rating": 4.4,
-      "reviews_count": 2053,
+      "reviews_count": 2060,
       "bought": "2K+/mo",
       "specs": {
         "blade": "10 in, 24 TPI bi-metal",
@@ -442,7 +443,7 @@
       "price_checked": "2026-12-17",
       "price": 19.98,
       "rating": 4.4,
-      "reviews_count": 2533,
+      "reviews_count": 2542,
       "flag": "No frame to tension a hacksaw blade",
       "verdict": "A handle that clamps short blades, sold as a hacksaw, though it has no frame to hold a blade in tension.",
       "reasons": [

@@ -2,7 +2,7 @@
 
 Air framing nailers for studs, decks, sheathing and fencing, ranked from live Amazon data.
 
-Data captured 2026-12-10 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/pneumatic-framing-nailers.html  
 Data (JSON): https://toolboxtop10.com/pneumatic-framing-nailers.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/pneumatic-framing-nailers.csv
 Our top pick is the NuMax SFR2190 at $124.73, rated 4.6 stars from 7,392 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [NuMax SFR2190](https://www.amazon.com/dp/B0032JTDPO?tag=toolboxtop10-20&linkCode=ll1), $124.73, 4.6 stars (7,392 reviews). The most-reviewed framing nailer on Amazon: a full-round-head 21° nailer with a dual-mode trigger, tool-free depth, anti-dry-fire mechanism and no-mar tip. Popular for decks, fences and pallets.
-- Best Budget: [3PLUS H2190SP](https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1), $95.80, 4.4 stars (423 reviews). The cheapest framing nailer here, with the full feature list: selectable trigger, tool-free depth, dry-fire lockout and a hardened claw tip for toe-nailing.
+- Best Budget: [3PLUS H2190SP](https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1), $95.80, 4.4 stars (424 reviews). The cheapest framing nailer here, with the full feature list: selectable trigger, tool-free depth, dry-fire lockout and a hardened claw tip for toe-nailing.
 - Money No Object: [Metabo HPT NR83A5](https://www.amazon.com/dp/B07MSW2W1G?tag=toolboxtop10-20&linkCode=ll1), $267.99, 4.5 stars (1,004 reviews). Metabo HPT's long-running pro framer: a cylinder-valve drive for fast, powerful driving, a rafter hook that mounts on either side, a rear-loading magazine and an open nose for jams.
 - Skip: AEROPRO RHF9021. A 21-degree nailer whose listing disagrees with itself on weight, sold under its own label although it appears to be the same tool as a VEVOR model. The 3PLUS costs less and is rated higher.
 
@@ -25,14 +25,14 @@ A pneumatic framing nailer drives 2- to 3-1/2-inch nails for walls, decks, roof 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [NuMax SFR2190](https://www.amazon.com/dp/B0032JTDPO?tag=toolboxtop10-20&linkCode=ll1) | $124.73 | 4.6 | 7392 | 91 | Best Overall |
 | 2 | [Freeman PFR2190](https://www.amazon.com/dp/B002EVPO5E?tag=toolboxtop10-20&linkCode=ll1) | $159.00 | 4.6 | 827 | 91 |  |
-| 3 | [3PLUS H2190SP](https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1) | $95.80 | 4.4 | 423 | 90 | Best Budget |
-| 4 | [Metabo HPT NR90AES1](https://www.amazon.com/dp/B07LCG6TZ4?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.7 | 2538 | 88 |  |
-| 5 | [Metabo HPT NR90ADS1](https://www.amazon.com/dp/B07MMZBWYR?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.5 | 1373 | 86 |  |
+| 3 | [3PLUS H2190SP](https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1) | $95.80 | 4.4 | 424 | 90 | Best Budget |
+| 4 | [Metabo HPT NR90AES1](https://www.amazon.com/dp/B07LCG6TZ4?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.7 | 2546 | 88 |  |
+| 5 | [Metabo HPT NR90ADS1](https://www.amazon.com/dp/B07MMZBWYR?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.5 | 1377 | 86 |  |
 | 6 | [Metabo HPT NR83A5](https://www.amazon.com/dp/B07MSW2W1G?tag=toolboxtop10-20&linkCode=ll1) | $267.99 | 4.5 | 1004 | 86 | Money No Object |
 | 7 | [Metabo HPT NV90AGS](https://www.amazon.com/dp/B07MYX99MM?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.5 | 681 | 86 |  |
 | 8 | [PneuTools SN2283H](https://www.amazon.com/dp/B07H7SNSCK?tag=toolboxtop10-20&linkCode=ll1) | $259.99 | 4.6 | 400 | 81 |  |
 | 9 | [DOTOOL DOTOOL1](https://www.amazon.com/dp/B09TD9WQFM?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.5 | 196 | 80 |  |
-| 10 | [DEWALT DWF83C](https://www.amazon.com/dp/B084371YTT?tag=toolboxtop10-20&linkCode=ll1) | $228.94 | 4.2 | 65 | 65 |  |
+| 10 | [DEWALT DWF83C](https://www.amazon.com/dp/B084371YTT?tag=toolboxtop10-20&linkCode=ll1) | $224.00 | 4.2 | 65 | 65 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/pneumatic-framing-nailers.html#B002EVPO5E
 
 3PLUS H2190SP 21 Degree Full Round Head Framing Nailer
 
-Price $95.80, 4.4 stars from 423 Amazon reviews, score 90. 50+/mo.
+Price $95.80, 4.4 stars from 424 Amazon reviews, score 90. 50+/mo.
 
 The cheapest framing nailer here, with the full feature list: selectable trigger, tool-free depth, dry-fire lockout and a hardened claw tip for toe-nailing.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/pneumatic-framing-nailers.html#B015W4OQUS
 
 Metabo HPT Framing Nailer, 21° Plastic Collated, 2 to 3-1/2 in (NR90AES1)
 
-Price $169.00, 4.7 stars from 2538 Amazon reviews, score 88. 800+/mo.
+Price $169.00, 4.7 stars from 2546 Amazon reviews, score 88. 800+/mo.
 
 The framing nailer most crews carry: a 7.5 lb Metabo HPT with a selectable trigger, tool-free depth and a 5-year warranty, the best-rated and best-selling nailer on the page.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/pneumatic-framing-nailers.html#B07LCG6TZ4
 
 Metabo HPT Framing Nailer, 30° Paper Collated (NR90ADS1)
 
-Price $169.00, 4.5 stars from 1373 Amazon reviews, score 86. 200+/mo.
+Price $169.00, 4.5 stars from 1377 Amazon reviews, score 86. 200+/mo.
 
 The 30-degree version of the NR90: paper-collated strips and a steeper magazine angle that reaches tighter corners between studs. 7 lbs and a 5-year warranty.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/pneumatic-framing-nailers.html#B09TD9WQFM
 
 DEWALT 15 Degree Coil Framing Nailer (DWF83C)
 
-Price $228.94, 4.2 stars from 65 Amazon reviews, score 65.
+Price $224.00, 4.2 stars from 65 Amazon reviews, score 65.
 
 DEWALT's coil framing nailer. The Amazon listing has no feature bullets at all, so check DEWALT's spec sheet for the trigger and depth details before you buy.
 
@@ -335,6 +335,7 @@ Pneumatic nailers are lighter, cheaper and drive nails all day, but you drag a h
 
 ## What changed
 
+- 2026-12-17: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the Freeman PFR2190 rose from $133 to $159.
 - 2026-12-01: Prices, ratings and review counts re-checked on every listing. No price changes.

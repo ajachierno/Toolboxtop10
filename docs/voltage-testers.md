@@ -2,7 +2,7 @@
 
 Non-contact voltage tester pens for outlets, switches and fixtures, ranked from live Amazon data.
 
-Data captured 2026-12-10 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/voltage-testers.html  
 Data (JSON): https://toolboxtop10.com/voltage-testers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/voltage-testers.csv
 
 ## Quick answer
 
-Our top pick is the KAIWEETS HT100s at $9.98, rated 4.6 stars from 6,044 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the KAIWEETS HT100s at $9.98, rated 4.6 stars from 6,085 Amazon reviews (prices checked Dec 17, 2026).
 
-- Best Overall: [KAIWEETS HT100s](https://www.amazon.com/dp/B0C2CNC624?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.6 stars (6,044 reviews). A budget tester with dual ranges, a screen that shows signal strength as a percentage, a flashlight and a CAT IV 600V rating.
-- Best Budget: [Neoteck PM8908C](https://www.amazon.com/dp/B01JYCVU2Q?tag=toolboxtop10-20&linkCode=ll1), $9.35, 4.5 stars (10,282 reviews). A cheap tester with 12-1,000 V detection and a flashlight, rated CAT III 600V. It has 10,282 reviews.
-- Money No Object: [Klein Tools NCVT6](https://www.amazon.com/dp/B07SLFX6B2?tag=toolboxtop10-20&linkCode=ll1), $54.97, 4.6 stars (2,040 reviews). A Klein voltage pen with a 66-foot laser distance meter built in, CAT IV 1000V rated, for electricians who measure runs as they test.
+- Best Overall: [KAIWEETS HT100s](https://www.amazon.com/dp/B0C2CNC624?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.6 stars (6,085 reviews). A budget tester with dual ranges, a screen that shows signal strength as a percentage, a flashlight and a CAT IV 600V rating.
+- Best Budget: [Neoteck PM8908C](https://www.amazon.com/dp/B01JYCVU2Q?tag=toolboxtop10-20&linkCode=ll1), $9.35, 4.5 stars (10,316 reviews). A cheap tester with 12-1,000 V detection and a flashlight, rated CAT III 600V. It has 10,316 reviews.
+- Money No Object: [Klein Tools NCVT6](https://www.amazon.com/dp/B07SLFX6B2?tag=toolboxtop10-20&linkCode=ll1), $54.97, 4.6 stars (2,042 reviews). A Klein voltage pen with a 66-foot laser distance meter built in, CAT IV 1000V rated, for electricians who measure runs as they test.
 - Skip: Mr. Pen NCD01. A safety tool sold with no voltage range and no CAT safety rating, from a listing that gets basic facts about how it works wrong.
 
 A non-contact voltage tester beeps when it's near a live AC wire, the first safety check before you touch an outlet, switch or fixture. We ranked 10 best-sellers from Fluke, Klein, Santronics and value brands on rating, review volume and features (a CAT IV rating, a low-voltage mode, a self-check and a flashlight). Always confirm a tester on a known live outlet before you trust it.
@@ -23,16 +23,16 @@ A non-contact voltage tester beeps when it's near a live AC wire, the first safe
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [KAIWEETS HT100s](https://www.amazon.com/dp/B0C2CNC624?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.6 | 6044 | 91 | Best Overall |
-| 2 | [Klein Tools NCVT3P](https://www.amazon.com/dp/B08DQMX7YF?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.7 | 4775 | 91 |  |
-| 3 | [AstroAI VTS1000H](https://www.amazon.com/dp/B0DCNWJKZX?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 1071 | 91 |  |
-| 4 | [Fluke 1AC II](https://www.amazon.com/dp/B000EJ332O?tag=toolboxtop10-20&linkCode=ll1) | $37.49 | 4.7 | 15680 | 88 |  |
-| 5 | [Santronics 3000](https://www.amazon.com/dp/B008M6YLF4?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.7 | 530 | 88 |  |
-| 6 | [Klein Tools NCVT1P](https://www.amazon.com/dp/B099SJ6469?tag=toolboxtop10-20&linkCode=ll1) | $15.97 | 4.6 | 7663 | 87 |  |
-| 7 | [Klein Tools NCVT6](https://www.amazon.com/dp/B07SLFX6B2?tag=toolboxtop10-20&linkCode=ll1) | $54.97 | 4.6 | 2040 | 87 | Money No Object |
-| 8 | [Neoteck PM8908C](https://www.amazon.com/dp/B01JYCVU2Q?tag=toolboxtop10-20&linkCode=ll1) | $9.35 | 4.5 | 10282 | 84 | Best Budget |
-| 9 | [VENLAB VD-200](https://www.amazon.com/dp/B09ZXY4HVK?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 2101 | 84 |  |
-| 10 | [Fluke 2AC](https://www.amazon.com/dp/B004I9J4DI?tag=toolboxtop10-20&linkCode=ll1) | $37.49 | 4.6 | 3113 | 81 |  |
+| 1 | [KAIWEETS HT100s](https://www.amazon.com/dp/B0C2CNC624?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.6 | 6085 | 91 | Best Overall |
+| 2 | [Klein Tools NCVT3P](https://www.amazon.com/dp/B08DQMX7YF?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.7 | 4800 | 91 |  |
+| 3 | [AstroAI VTS1000H](https://www.amazon.com/dp/B0DCNWJKZX?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 1076 | 91 |  |
+| 4 | [Fluke 1AC II](https://www.amazon.com/dp/B000EJ332O?tag=toolboxtop10-20&linkCode=ll1) | $37.49 | 4.7 | 15694 | 88 |  |
+| 5 | [Santronics 3000](https://www.amazon.com/dp/B008M6YLF4?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.7 | 532 | 88 |  |
+| 6 | [Klein Tools NCVT1P](https://www.amazon.com/dp/B099SJ6469?tag=toolboxtop10-20&linkCode=ll1) | $15.97 | 4.6 | 7704 | 87 |  |
+| 7 | [Klein Tools NCVT6](https://www.amazon.com/dp/B07SLFX6B2?tag=toolboxtop10-20&linkCode=ll1) | $54.97 | 4.6 | 2042 | 87 | Money No Object |
+| 8 | [Neoteck PM8908C](https://www.amazon.com/dp/B01JYCVU2Q?tag=toolboxtop10-20&linkCode=ll1) | $9.35 | 4.5 | 10316 | 84 | Best Budget |
+| 9 | [VENLAB VD-200](https://www.amazon.com/dp/B09ZXY4HVK?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 2113 | 84 |  |
+| 10 | [Fluke 2AC](https://www.amazon.com/dp/B004I9J4DI?tag=toolboxtop10-20&linkCode=ll1) | $37.49 | 4.6 | 3125 | 81 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 KAIWEETS Non-Contact Voltage Tester with Signal Percentage, Dual Range 12V/70V-1000V
 
-Price $9.98, 4.6 stars from 6044 Amazon reviews, score 91. 5K+/mo.
+Price $9.98, 4.6 stars from 6085 Amazon reviews, score 91. 6K+/mo.
 
 A budget tester with dual ranges, a screen that shows signal strength as a percentage, a flashlight and a CAT IV 600V rating.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/voltage-testers.html#B0C2CNC624
 
 Klein Tools NCVT3P Dual Range NCVT Pen, 12-1000V AC, with Flashlight
 
-Price $29.97, 4.7 stars from 4775 Amazon reviews, score 91. 3K+/mo.
+Price $29.97, 4.7 stars from 4800 Amazon reviews, score 91. 3K+/mo.
 
 Klein's dual-range pen also detects low voltage in security, entertainment and thermostat wiring, and adds a flashlight.
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/voltage-testers.html#B08DQMX7YF
 
 AstroAI VTS1000H Voltage Tester with Screwdriver, Dual Range 12V/70V-1000V
 
-Price $9.99, 4.6 stars from 1071 Amazon reviews, score 91. 300+/mo.
+Price $9.99, 4.6 stars from 1076 Amazon reviews, score 91. 200+/mo.
 
 A tester with a steel screwdriver in its tail, dual ranges, a backlit screen, a flashlight and a CAT IV 600V rating.
 
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/voltage-testers.html#B0DCNWJKZX
 
 Fluke 1AC II VoltAlert Non-Contact Voltage Tester, 90-1000V AC, CAT IV
 
-Price $37.49, 4.7 stars from 15680 Amazon reviews, score 88. 4K+/mo.
+Price $37.49, 4.7 stars from 15694 Amazon reviews, score 88. 4K+/mo.
 
 The best-selling and most-reviewed voltage tester here: Fluke's pocket VoltAlert with a CAT IV rating and a continuous self-test so you know it's working before you trust it.
 
@@ -123,7 +123,7 @@ Best for: Anyone who wants the tester electricians trust most.
 
 Pros:
 
-- 15,680 reviews; 4.7 stars
+- 15,694 reviews; 4.7 stars
 - CAT IV
 - Continuous self-test
 
@@ -141,7 +141,7 @@ Review: https://toolboxtop10.com/voltage-testers.html#B000EJ332O
 
 Santronics 3000 Always-On Non-Contact Voltage Tester, 50-1000VAC, CAT IV, Made in USA
 
-Price $19.99, 4.7 stars from 530 Amazon reviews, score 88. 200+/mo.
+Price $19.99, 4.7 stars from 532 Amazon reviews, score 88. 100+/mo.
 
 An always-on tester with no button to forget, made in the USA, CAT IV rated, and calibrated to tell hot from neutral.
 
@@ -155,7 +155,7 @@ Pros:
 
 Cons:
 
-- Only 530 reviews
+- Only 532 reviews
 
 Specs: range: 50-1,000 V AC; rating: CAT IV; alerts: High-intensity LED, loud beep; extras: Always on, no switch; made in USA
 
@@ -166,7 +166,7 @@ Review: https://toolboxtop10.com/voltage-testers.html#B008M6YLF4
 
 Klein Tools NCVT1P Non-Contact Voltage Tester Pen, 50 to 1000V AC
 
-Price $15.97, 4.6 stars from 7663 Amazon reviews, score 87. 10K+/mo.
+Price $15.97, 4.6 stars from 7704 Amazon reviews, score 87. 10K+/mo.
 
 Klein's basic voltage pen: CAT IV 1000V rated, 50-1,000 V AC, and a green light that shows it's on before you test.
 
@@ -175,7 +175,7 @@ Best for: Homeowners checking outlets, switches and fixtures before work.
 Pros:
 
 - CAT IV 1000V
-- 7,663 reviews
+- 7,704 reviews
 - Low price for a name brand
 
 Cons:
@@ -191,7 +191,7 @@ Review: https://toolboxtop10.com/voltage-testers.html#B099SJ6469
 
 Klein Tools NCVT-6 Non-Contact Volt Tester, 12-1000V AC, with Laser Distance Meter
 
-Price $54.97, 4.6 stars from 2040 Amazon reviews, score 87. 300+/mo.
+Price $54.97, 4.6 stars from 2042 Amazon reviews, score 87. 300+/mo.
 
 A Klein voltage pen with a 66-foot laser distance meter built in, CAT IV 1000V rated, for electricians who measure runs as they test.
 
@@ -216,15 +216,15 @@ Review: https://toolboxtop10.com/voltage-testers.html#B07SLFX6B2
 
 Neoteck Non-Contact Voltage Detector 12-1000V AC with Flashlight
 
-Price $9.35, 4.5 stars from 10282 Amazon reviews, score 84. 8K+/mo.
+Price $9.35, 4.5 stars from 10316 Amazon reviews, score 84. 8K+/mo.
 
-A cheap tester with 12-1,000 V detection and a flashlight, rated CAT III 600V. It has 10,282 reviews.
+A cheap tester with 12-1,000 V detection and a flashlight, rated CAT III 600V. It has 10,316 reviews.
 
 Best for: A cheap tester for the junk drawer.
 
 Pros:
 
-- 10,282 reviews
+- 10,316 reviews
 - Very cheap
 - Flashlight
 
@@ -242,7 +242,7 @@ Review: https://toolboxtop10.com/voltage-testers.html#B01JYCVU2Q
 
 VENLAB Non-Contact Voltage Tester, Dual Range 12V-1000V/48V-1000V, with Flashlight
 
-Price $9.99, 4.5 stars from 2101 Amazon reviews, score 84. 2K+/mo.
+Price $9.99, 4.5 stars from 2113 Amazon reviews, score 84. 2K+/mo.
 
 A budget dual-range tester that changes light color and beep pitch for high and low voltage, with a flashlight and LCD.
 
@@ -267,7 +267,7 @@ Review: https://toolboxtop10.com/voltage-testers.html#B09ZXY4HVK
 
 Fluke 2AC Alert Voltage Tester, 90-1000V AC
 
-Price $37.49, 4.6 stars from 3113 Amazon reviews, score 81. 3K+/mo.
+Price $37.49, 4.6 stars from 3125 Amazon reviews, score 81. 3K+/mo.
 
 Fluke's slimmer tester with VoltBeat continuous self-test and a tip that glows when it finds voltage.
 
@@ -277,7 +277,7 @@ Pros:
 
 - Continuous self-test
 - Fluke quality
-- 3,113 reviews
+- 3,125 reviews
 
 Cons:
 
@@ -329,6 +329,7 @@ These testers only detect AC. Car batteries, solar panels and DC circuits won't 
 
 ## What changed
 
+- 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-11: Prices re-checked on 10 of 11 listings. Biggest price moves: the AstroAI VTS1000H dropped from $14.99 to $9.99.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-04: Prices re-checked on 10 of 11 listings. Biggest price moves: the Fluke 2AC rose from $29.99 to $35.99.

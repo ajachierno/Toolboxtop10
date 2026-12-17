@@ -2,7 +2,7 @@
 
 1/4, 3/8 and 1/2-inch pneumatic ratchets for engine bays and fast fastener run-down, ranked from live Amazon data.
 
-Data captured 2026-12-11 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/air-ratchets.html  
 Data (JSON): https://toolboxtop10.com/air-ratchets.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/air-ratchets.csv
 
 ## Quick answer
 
-Our top pick is the Ingersoll Rand 107XPA at $136.50, rated 4.6 stars from 532 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Ingersoll Rand 107XPA at $140.99, rated 4.6 stars from 533 Amazon reviews (prices checked Dec 17, 2026).
 
-- Best Overall: [Ingersoll Rand 107XPA](https://www.amazon.com/dp/B0000AXBNT?tag=toolboxtop10-20&linkCode=ll1), $136.50, 4.6 stars (532 reviews). The shop-standard 3/8-inch with a variable-speed lever throttle, a 360° adjustable exhaust and a reinforced head.
-- Best Budget: [AEROPRO AP17411](https://www.amazon.com/dp/B0BZ3NRD2C?tag=toolboxtop10-20&linkCode=ll1), $42.99, 4.3 stars (192 reviews). A budget set with a 360° adjustable exhaust, orbital trigger and a slim 2.6 lb composite body.
+- Best Overall: [Ingersoll Rand 107XPA](https://www.amazon.com/dp/B0000AXBNT?tag=toolboxtop10-20&linkCode=ll1), $140.99, 4.6 stars (533 reviews). The shop-standard 3/8-inch with a variable-speed lever throttle, a 360° adjustable exhaust and a reinforced head.
+- Best Budget: [AEROPRO AP17411](https://www.amazon.com/dp/B0BZ3NRD2C?tag=toolboxtop10-20&linkCode=ll1), $42.99, 4.4 stars (193 reviews). A budget set with a 360° adjustable exhaust, orbital trigger and a slim 2.6 lb composite body.
 - Money No Object: [Ingersoll Rand 109XPA](https://www.amazon.com/dp/B00004XOSY?tag=toolboxtop10-20&linkCode=ll1), $212.17, 4.7 stars (629 reviews). Ingersoll Rand's high-torque 3/8-inch with the Twin Pawl Plus head for durability, extended reach into deep spots and a wide low-profile reverse control.
 - Skip: QWORK WD3807. A $31 ratchet claiming more torque than the brand-name ones and rating worst. For the same money, the Dynamic Power has 919 reviews at 4.5 stars.
 
@@ -23,16 +23,16 @@ An air ratchet spins nuts and bolts on and off far faster than a hand ratchet on
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Ingersoll Rand 107XPA](https://www.amazon.com/dp/B0000AXBNT?tag=toolboxtop10-20&linkCode=ll1) | $136.50 | 4.6 | 532 | 85 | Best Overall |
-| 2 | [Ingersoll Rand 1077XPA](https://www.amazon.com/dp/B000E60TR4?tag=toolboxtop10-20&linkCode=ll1) | $129.87 | 4.6 | 532 | 85 |  |
+| 1 | [Ingersoll Rand 107XPA](https://www.amazon.com/dp/B0000AXBNT?tag=toolboxtop10-20&linkCode=ll1) | $140.99 | 4.6 | 533 | 85 | Best Overall |
+| 2 | [Ingersoll Rand 1077XPA](https://www.amazon.com/dp/B000E60TR4?tag=toolboxtop10-20&linkCode=ll1) | $129.87 | 4.6 | 533 | 85 |  |
 | 3 | [Ingersoll Rand 109XPA](https://www.amazon.com/dp/B00004XOSY?tag=toolboxtop10-20&linkCode=ll1) | $212.17 | 4.7 | 629 | 83 | Money No Object |
-| 4 | [Ingersoll Rand 105-D2](https://www.amazon.com/dp/B002ZZPY2W?tag=toolboxtop10-20&linkCode=ll1) | $124.64 | 4.7 | 408 | 82 |  |
-| 5 | [AEROPRO AP17411](https://www.amazon.com/dp/B0BZ3NRD2C?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.3 | 192 | 82 | Best Budget |
+| 4 | [AEROPRO AP17411](https://www.amazon.com/dp/B0BZ3NRD2C?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.4 | 193 | 83 | Best Budget |
+| 5 | [Ingersoll Rand 105-D2](https://www.amazon.com/dp/B002ZZPY2W?tag=toolboxtop10-20&linkCode=ll1) | $124.64 | 4.7 | 408 | 82 |  |
 | 6 | [CRAFTSMAN CMXPTSG1007NB](https://www.amazon.com/dp/B082995Z16?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 252 | 81 |  |
-| 7 | [Dynamic Power 43237-2](https://www.amazon.com/dp/B07785XTVH?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.4 | 920 | 80 |  |
+| 7 | [Dynamic Power 43237-2](https://www.amazon.com/dp/B07785XTVH?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.4 | 921 | 80 |  |
 | 8 | [AIRCAT 807](https://www.amazon.com/dp/B01N2TUGYJ?tag=toolboxtop10-20&linkCode=ll1) | $94.00 | 4.5 | 286 | 80 |  |
-| 9 | [Astro Pneumatic 1111A](https://www.amazon.com/dp/B01JBNM9NC?tag=toolboxtop10-20&linkCode=ll1) | $52.51 | 4.5 | 238 | 80 |  |
-| 10 | [Ingersoll Rand 170G](https://www.amazon.com/dp/B000UVR4W6?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.6 | 1022 | 76 |  |
+| 9 | [Astro Pneumatic 1111A](https://www.amazon.com/dp/B01JBNM9NC?tag=toolboxtop10-20&linkCode=ll1) | $52.51 | 4.5 | 239 | 80 |  |
+| 10 | [Ingersoll Rand 170G](https://www.amazon.com/dp/B000UVR4W6?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.6 | 1023 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Ingersoll Rand 107XPA 3/8" Air Ratchet Wrench, 54 ft lbs, Variable Speed Lever Throttle
 
-Price $136.50, 4.6 stars from 532 Amazon reviews, score 85.
+Price $140.99, 4.6 stars from 533 Amazon reviews, score 85.
 
 The shop-standard 3/8-inch with a variable-speed lever throttle, a 360° adjustable exhaust and a reinforced head.
 
@@ -54,7 +54,7 @@ Pros:
 
 Cons:
 
-- $136.50
+- $140.99
 - 54 ft-lb
 
 Specs: drive: 3/8 in; torque: 54 ft-lb; weight: 2.76 lb; extras: 360° exhaust, lever throttle
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/air-ratchets.html#B0000AXBNT
 
 Ingersoll Rand 1077XPA 1/2" Air Ratchet Wrench, 54 ft-lb, 160 RPM
 
-Price $129.87, 4.6 stars from 532 Amazon reviews, score 85.
+Price $129.87, 4.6 stars from 533 Amazon reviews, score 85.
 
 The 107XPA in 1/2-inch drive, with a power regulator, 360° exhaust and lever throttle, for when your sockets are 1/2-inch.
 
@@ -114,7 +114,33 @@ Specs: drive: 3/8 in; torque: 76 ft-lb; weight: 3.1 lb; extras: Twin Pawl Plus h
 Buy on Amazon: https://www.amazon.com/dp/B00004XOSY?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/air-ratchets.html#B00004XOSY
 
-### 4. Ingersoll Rand 105-D2
+### 4. AEROPRO AP17411 (Best Budget)
+
+AEROPRO TOOLS 3/8" Professional Air Ratchet Wrench Set, 50 Ft-Lbs Torque (AP17411)
+
+Price $42.99, 4.4 stars from 193 Amazon reviews, score 83. 200+/mo.
+
+A budget set with a 360° adjustable exhaust, orbital trigger and a slim 2.6 lb composite body.
+
+Best for: A budget ratchet with a 360° exhaust.
+
+Pros:
+
+- 360° exhaust
+- 2.6 lbs
+- 100+ sold last month
+
+Cons:
+
+- 4.4 stars
+- Smaller review base
+
+Specs: drive: 3/8 in; torque: 50 ft-lb; speed: 160 rpm; weight: 2.6 lb; extras: 360° exhaust, composite body
+
+Buy on Amazon: https://www.amazon.com/dp/B0BZ3NRD2C?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/air-ratchets.html#B0BZ3NRD2C
+
+### 5. Ingersoll Rand 105-D2
 
 Ingersoll Rand 105-D2 1/4" Drive Air Ratchet Wrench
 
@@ -139,32 +165,6 @@ Specs: drive: 1/4 in; torque: 25 ft-lb; speed: 250 rpm; weight: 1.4 lb; extras: 
 
 Buy on Amazon: https://www.amazon.com/dp/B002ZZPY2W?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/air-ratchets.html#B002ZZPY2W
-
-### 5. AEROPRO AP17411 (Best Budget)
-
-AEROPRO TOOLS 3/8" Professional Air Ratchet Wrench Set, 50 Ft-Lbs Torque (AP17411)
-
-Price $42.99, 4.3 stars from 192 Amazon reviews, score 82. 100+/mo.
-
-A budget set with a 360° adjustable exhaust, orbital trigger and a slim 2.6 lb composite body.
-
-Best for: A budget ratchet with a 360° exhaust.
-
-Pros:
-
-- 360° exhaust
-- 2.6 lbs
-- 100+ sold last month
-
-Cons:
-
-- 4.3 stars
-- Smaller review base
-
-Specs: drive: 3/8 in; torque: 50 ft-lb; speed: 160 rpm; weight: 2.6 lb; extras: 360° exhaust, composite body
-
-Buy on Amazon: https://www.amazon.com/dp/B0BZ3NRD2C?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/air-ratchets.html#B0BZ3NRD2C
 
 ### 6. CRAFTSMAN CMXPTSG1007NB
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/air-ratchets.html#B082995Z16
 
 DYNAMIC POWER 3/8 inch Professional Air Ratchet
 
-Price $32.99, 4.4 stars from 920 Amazon reviews, score 80. 100+/mo.
+Price $32.99, 4.4 stars from 921 Amazon reviews, score 80. 100+/mo.
 
 The cheapest ratchet here and one of the most reviewed: a basic reversible 3/8-inch for about $31.
 
@@ -205,7 +205,7 @@ Best for: Occasional use on a budget.
 Pros:
 
 - $32.99
-- 920 reviews at 4.4 stars
+- 921 reviews at 4.4 stars
 - 2.6 lbs
 
 Cons:
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/air-ratchets.html#B01N2TUGYJ
 
 Astro Pneumatic Tool 1111A ONYX 1/4" Palm Ratchet Wrench
 
-Price $52.51, 4.5 stars from 238 Amazon reviews, score 80.
+Price $52.51, 4.5 stars from 239 Amazon reviews, score 80.
 
 A 1.1 lb palm ratchet for under-dash and other cramped work, with needle bearings and a silenced rear exhaust.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/air-ratchets.html#B01JBNM9NC
 
 Ingersoll Rand 170G 3/8" Drive Air Ratchet Wrench
 
-Price $99.99, 4.6 stars from 1022 Amazon reviews, score 76. 50+/mo.
+Price $99.99, 4.6 stars from 1023 Amazon reviews, score 76. 50+/mo.
 
 The most-reviewed air ratchet here: Ingersoll Rand's general-purpose 3/8-inch with a heat-treated head, 55 ft-lbs and 170 rpm.
 
@@ -282,7 +282,7 @@ Best for: Engine repair and general garage use.
 
 Pros:
 
-- 1,022 reviews at 4.6 stars
+- 1,023 reviews at 4.6 stars
 - Heat-treated head
 - 55 ft-lb, 170 rpm
 
@@ -336,6 +336,7 @@ Yes. A few drops of air tool oil in the inlet before each use keeps the motor an
 
 ## What changed
 
+- 2026-12-17: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the Ingersoll Rand 107XPA rose from $99.99 to $137.13.
 - 2026-12-13: Prices re-checked on 10 of 11 listings. Biggest price moves: the Ingersoll Rand 107XPA dropped from $136.50 to $99.99.
 - 2026-12-12: Prices re-checked on 10 of 11 listings. Biggest price moves: the Ingersoll Rand 109XPA rose from $189.97 to $207.29.

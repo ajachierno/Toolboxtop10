@@ -2,7 +2,7 @@
 
 Aluminum and cast iron pipe wrenches and sets for plumbing, ranked from live Amazon data.
 
-Data captured 2026-12-10 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/pipe-wrenches.html  
 Data (JSON): https://toolboxtop10.com/pipe-wrenches.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/pipe-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the RIDGID 31100 at $79.99, rated 4.8 stars from 1,218 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the RIDGID 31100 at $79.99, rated 4.8 stars from 1,221 Amazon reviews (prices checked Dec 17, 2026).
 
-- Best Overall: [RIDGID 31100](https://www.amazon.com/dp/B0000224JF?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.8 stars (1,218 reviews). The plumber's standard: an 18-inch aluminum RIDGID that's about 40% lighter than cast iron, handles pipe up to 2-1/2 inches, and takes replacement jaws.
-- Best Budget: [DURATECH DTAHDPW10](https://www.amazon.com/dp/B08G8TKYJ3?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.5 stars (2,558 reviews). A light 10-inch aluminum pipe wrench for under-sink work, for about $17.
+- Best Overall: [RIDGID 31100](https://www.amazon.com/dp/B0000224JF?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.8 stars (1,221 reviews). The plumber's standard: an 18-inch aluminum RIDGID that's about 40% lighter than cast iron, handles pipe up to 2-1/2 inches, and takes replacement jaws.
+- Best Budget: [DURATECH DTAHDPW10](https://www.amazon.com/dp/B08G8TKYJ3?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.5 stars (2,564 reviews). A light 10-inch aluminum pipe wrench for under-sink work, for about $17.
 - Skip: Performance Tool W1133-10B. A cheap 10-inch pipe wrench whose listing describes a different model and names a different manufacturer.
 
 A pipe wrench grips round pipe and fittings with teeth that bite harder as you turn. We ranked 10 best-sellers from RIDGID, Klein Tools, DURATECH, HURRICANE and value brands on rating, review volume and features (an aluminum handle, 2-inch or larger capacity, a multi-wrench set and replaceable jaws).
@@ -22,16 +22,16 @@ A pipe wrench grips round pipe and fittings with teeth that bite harder as you t
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [RIDGID 31100](https://www.amazon.com/dp/B0000224JF?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.8 | 1218 | 93 | Best Overall |
-| 2 | [RIDGID 814](https://www.amazon.com/dp/B0000224JE?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.8 | 847 | 93 |  |
-| 3 | [HURRICANE 02-185](https://www.amazon.com/dp/B0D8NYVZLJ?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.5 | 186 | 91 |  |
-| 4 | [DURATECH 3-piece](https://www.amazon.com/dp/B08G8S3NCF?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.5 | 2558 | 90 |  |
-| 5 | [RIDGID 31025](https://www.amazon.com/dp/B0000224J9?tag=toolboxtop10-20&linkCode=ll1) | $59.97 | 4.8 | 548 | 87 |  |
-| 6 | [DURATECH DTAHDPW10](https://www.amazon.com/dp/B08G8TKYJ3?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.5 | 2558 | 86 | Best Budget |
-| 7 | [HORUSDY 97653](https://www.amazon.com/dp/B093KNGSK9?tag=toolboxtop10-20&linkCode=ll1) | $26.59 | 4.6 | 1013 | 81 |  |
-| 8 | [DURATECH 8-inch](https://www.amazon.com/dp/B08G8SW891?tag=toolboxtop10-20&linkCode=ll1) | $11.99 | 4.4 | 1856 | 79 |  |
-| 9 | [Zmwjyxx SGQ5](https://www.amazon.com/dp/B0DXCWLHX5?tag=toolboxtop10-20&linkCode=ll1) | $33.29 | 4.7 | 73 | 76 |  |
-| 10 | [Klein Tools 68210](https://www.amazon.com/dp/B0GSXKZN9G?tag=toolboxtop10-20&linkCode=ll1) | $19.96 | 4.5 | 9 | 56 |  |
+| 1 | [RIDGID 31100](https://www.amazon.com/dp/B0000224JF?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.8 | 1221 | 93 | Best Overall |
+| 2 | [RIDGID 814](https://www.amazon.com/dp/B0000224JE?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.8 | 849 | 93 |  |
+| 3 | [HURRICANE 02-185](https://www.amazon.com/dp/B0D8NYVZLJ?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.6 | 191 | 92 |  |
+| 4 | [DURATECH 3-piece](https://www.amazon.com/dp/B08G8S3NCF?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.5 | 2564 | 90 |  |
+| 5 | [RIDGID 31025](https://www.amazon.com/dp/B0000224J9?tag=toolboxtop10-20&linkCode=ll1) | $59.97 | 4.8 | 549 | 87 |  |
+| 6 | [DURATECH DTAHDPW10](https://www.amazon.com/dp/B08G8TKYJ3?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.5 | 2564 | 86 | Best Budget |
+| 7 | [HORUSDY 97653](https://www.amazon.com/dp/B093KNGSK9?tag=toolboxtop10-20&linkCode=ll1) | $26.59 | 4.6 | 1017 | 81 |  |
+| 8 | [DURATECH 8-inch](https://www.amazon.com/dp/B08G8SW891?tag=toolboxtop10-20&linkCode=ll1) | $11.99 | 4.4 | 1860 | 79 |  |
+| 9 | [Zmwjyxx SGQ5](https://www.amazon.com/dp/B0DXCWLHX5?tag=toolboxtop10-20&linkCode=ll1) | $33.29 | 4.6 | 76 | 76 |  |
+| 10 | [Klein Tools 68210](https://www.amazon.com/dp/B0GSXKZN9G?tag=toolboxtop10-20&linkCode=ll1) | $19.96 | 4.6 | 10 | 57 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 RIDGID 31100 Model 818 Aluminum Straight Pipe Wrench, 18-Inch
 
-Price $79.99, 4.8 stars from 1218 Amazon reviews, score 93. 400+/mo.
+Price $79.99, 4.8 stars from 1221 Amazon reviews, score 93. 400+/mo.
 
 The plumber's standard: an 18-inch aluminum RIDGID that's about 40% lighter than cast iron, handles pipe up to 2-1/2 inches, and takes replacement jaws.
 
@@ -47,7 +47,7 @@ Best for: Plumbers and homeowners who want one pipe wrench that lasts.
 
 Pros:
 
-- 4.8 stars; 1,218 reviews
+- 4.8 stars; 1,221 reviews
 - 2-1/2 in capacity
 - Lighter than cast iron
 
@@ -64,7 +64,7 @@ Review: https://toolboxtop10.com/pipe-wrenches.html#B0000224JF
 
 RIDGID 31095 Model 814 Aluminum Straight Pipe Wrench, 14-Inch, Made in the USA
 
-Price $64.99, 4.8 stars from 847 Amazon reviews, score 93. 300+/mo.
+Price $64.99, 4.8 stars from 849 Amazon reviews, score 93. 400+/mo.
 
 The 14-inch version of RIDGID's aluminum wrench, made in the USA, with a 2-inch capacity.
 
@@ -89,7 +89,7 @@ Review: https://toolboxtop10.com/pipe-wrenches.html#B0000224JE
 
 HURRICANE 3-Piece Aluminum Pipe Wrench Set, 10, 14 and 18-Inch (02-185)
 
-Price $36.99, 4.5 stars from 186 Amazon reviews, score 91. 500+/mo.
+Price $36.99, 4.6 stars from 191 Amazon reviews, score 92. 500+/mo.
 
 A three-piece aluminum set that lists each wrench's capacity, up to 2-1/2 inches on the 18-inch.
 
@@ -103,7 +103,7 @@ Pros:
 
 Cons:
 
-- Only 186 reviews
+- Only 191 reviews
 
 Specs: size: 10, 14 and 18 in; capacity: 1, 1-1/2 and 2-1/2 in; handle: Aluminum; extras: Drop-forged steel jaws
 
@@ -114,7 +114,7 @@ Review: https://toolboxtop10.com/pipe-wrenches.html#B0D8NYVZLJ
 
 DURATECH 3-Piece Aluminum Straight Pipe Wrench Set, 10, 14 and 18-Inch
 
-Price $49.99, 4.5 stars from 2558 Amazon reviews, score 90. 900+/mo.
+Price $49.99, 4.5 stars from 2564 Amazon reviews, score 90. 1K+/mo.
 
 Three aluminum pipe wrenches in the sizes most people need, built like the RIDGID with replaceable jaws, for about $50.
 
@@ -140,7 +140,7 @@ Review: https://toolboxtop10.com/pipe-wrenches.html#B08G8S3NCF
 
 RIDGID 31025 Model 18 Heavy-Duty Straight Pipe Wrench, 18-inch Plumbing Wrench
 
-Price $59.97, 4.8 stars from 548 Amazon reviews, score 87. 50+/mo.
+Price $59.97, 4.8 stars from 549 Amazon reviews, score 87. 50+/mo.
 
 RIDGID's classic 18-inch cast pipe wrench: ductile-iron I-beam handle, floating forged hook jaw and replaceable jaws, rated for pipe up to 2-1/2 inches.
 
@@ -166,7 +166,7 @@ Review: https://toolboxtop10.com/pipe-wrenches.html#B0000224J9
 
 DURATECH 10-Inch Aluminum Straight Pipe Wrench (DTAHDPW10)
 
-Price $16.99, 4.5 stars from 2558 Amazon reviews, score 86. 800+/mo.
+Price $16.99, 4.5 stars from 2564 Amazon reviews, score 86. 800+/mo.
 
 A light 10-inch aluminum pipe wrench for under-sink work, for about $17.
 
@@ -192,7 +192,7 @@ Review: https://toolboxtop10.com/pipe-wrenches.html#B08G8TKYJ3
 
 HORUSDY 4-Pack Heavy Duty Pipe Wrench Set, 8, 10, 12 and 14-Inch, with Storage Bag (97653)
 
-Price $26.59, 4.6 stars from 1013 Amazon reviews, score 81. 600+/mo.
+Price $26.59, 4.6 stars from 1017 Amazon reviews, score 81. 600+/mo.
 
 Four cast iron pipe wrenches with plastic-wrapped grips and a storage bag, for under $30.
 
@@ -218,7 +218,7 @@ Review: https://toolboxtop10.com/pipe-wrenches.html#B093KNGSK9
 
 DURATECH 8-Inch Heavy Duty Pipe Wrench
 
-Price $11.99, 4.4 stars from 1856 Amazon reviews, score 79. 400+/mo.
+Price $11.99, 4.4 stars from 1860 Amazon reviews, score 79. 400+/mo.
 
 A small cast iron wrench with a slim head for tight spots, for about $12.
 
@@ -228,7 +228,7 @@ Pros:
 
 - About $12
 - Slim head
-- 1,856 reviews
+- 1,860 reviews
 
 Cons:
 
@@ -244,7 +244,7 @@ Review: https://toolboxtop10.com/pipe-wrenches.html#B08G8SW891
 
 Zmwjyxx 5-Piece Heavy Duty Pipe Wrench Set, 8, 10, 12, 14 and 18-Inch (SGQ5)
 
-Price $33.29, 4.7 stars from 73 Amazon reviews, score 76. 100+/mo.
+Price $33.29, 4.6 stars from 76 Amazon reviews, score 76. 100+/mo.
 
 Five steel pipe wrenches from 8 to 18 inches for under $40.
 
@@ -253,11 +253,11 @@ Best for: Covering every size cheaply.
 Pros:
 
 - 5 sizes
-- 4.7 stars
+- 4.6 stars
 
 Cons:
 
-- Only 73 reviews
+- Only 76 reviews
 - 7 lb for the set
 
 Specs: size: 8, 10, 12, 14 and 18 in; handle: Alloy steel
@@ -269,7 +269,7 @@ Review: https://toolboxtop10.com/pipe-wrenches.html#B0DXCWLHX5
 
 Klein Tools 68210 10-Inch Cast Iron Pipe Wrench
 
-Price $19.96, 4.5 stars from 9 Amazon reviews, score 56. 100+/mo.
+Price $19.96, 4.6 stars from 10 Amazon reviews, score 57. 100+/mo.
 
 Klein's 10-inch cast iron wrench with size markings on the jaw for quick setup.
 
@@ -282,7 +282,7 @@ Pros:
 
 Cons:
 
-- Only 9 reviews
+- Only 10 reviews
 
 Specs: size: 10 in; capacity: 1-1/2 in; handle: Cast iron I-beam; extras: Size markings on the jaw
 
@@ -329,6 +329,7 @@ On RIDGID and DURATECH-style wrenches, the hook jaw, heel jaw and spring can be 
 
 ## What changed
 
+- 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the RIDGID 814 rose from $51.99 to $64.99.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the RIDGID 814 dropped from $64.99 to $51.99; the Zmwjyxx SGQ5 dropped from $36.99 to $33.29.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. No price changes.
