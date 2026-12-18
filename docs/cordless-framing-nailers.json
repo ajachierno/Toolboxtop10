@@ -6,9 +6,9 @@
  "slug": "cordless-framing-nailers",
  "title": "The 10 Best Cordless Framing Nailers",
  "subtitle": "Battery-powered framing nailers for decks, sheds and remodels, ranked from live Amazon data.",
- "intro": "Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from DEWALT, Makita, Metabo HPT, CRAFTSMAN and RYOBI on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.",
- "data_captured": "2026-12-16",
- "audited": "2026-12-10",
+ "intro": "Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from Makita, Metabo HPT, CRAFTSMAN, RYOBI and FLEX on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.",
+ "data_captured": "2026-12-18",
+ "audited": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -29,7 +29,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the Metabo HPT NR1890DRA at $353.30, rated 4.2 stars from 103 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the Metabo HPT NR1890DRA at $353.30, rated 4.2 stars from 104 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -37,7 +37,7 @@
     "name": "Metabo HPT NR1890DRA",
     "price": 353.3,
     "rating": 4.2,
-    "reviews_count": 103,
+    "reviews_count": 104,
     "reason": "A complete kit with a 4.0Ah battery and charger. The listing quotes 120 joules of driving power, about 500 nails per charge and 8.4 lb without the battery, and Metabo HPT covers the tool body for life.",
     "amazon_url": "https://www.amazon.com/dp/B0DV6M6Y6F?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -66,7 +66,7 @@
    "price": 353.3,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 103,
+   "reviews_count": 104,
    "score": 89,
    "award": "Best Overall",
    "best_for": "Framers buying into a cordless nailer from scratch who want the lightest tool here.",
@@ -146,7 +146,7 @@
    "price": 329.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 181,
+   "reviews_count": 183,
    "score": 82,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners building decks, sheds and additions.",
@@ -220,43 +220,44 @@
   },
   {
    "rank": 5,
-   "asin": "B0D45VCFCS",
-   "name": "DEWALT 20V MAX 30-Degree Cordless Framing Nailer, Tool Only (DCN930B)",
-   "brand": "DEWALT",
-   "model": "DCN930B",
-   "price": 349.0,
+   "asin": "B0F6PM9ZLN",
+   "name": "Makita XNB03Z 18V LXT Cordless 21° Full Round Head 3-1/2\" Framing Nailer, Tool Only",
+   "brand": "Makita",
+   "model": "XNB03Z",
+   "price": 376.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 175,
-   "score": 74,
+   "rating": 4.7,
+   "reviews_count": 83,
+   "score": 73,
    "award": null,
-   "best_for": "DEWALT 20V MAX owners who frame with 30-degree paper-tape nails.",
-   "bought_last_month": "200+/mo",
-   "verdict": "The best seller here: DEWALT's current 30-degree framing nailer as a bare tool for 20V MAX owners. The listing itself says almost nothing beyond the model and weight.",
+   "best_for": "Makita 18V LXT owners who frame with 21-degree plastic-strip nails.",
+   "bought_last_month": "50+/mo",
+   "verdict": "The bare-tool version of Makita's 21-degree full-round-head framer for 18V LXT owners. The listing claims up to 1,000 nails per charge, sequential or bump fire, tool-less depth adjustment and a 41-nail magazine, and a tool case comes in the box.",
    "pros": [
-    "400+ bought last month, the most here",
-    "Uses 30° paper-tape nails, common at lumber yards",
-    "9.9 lb"
+    "Up to 1,000 nails per charge (claimed)",
+    "Sequential or bump fire, anti-dry-fire lockout",
+    "Tool case included"
    ],
    "cons": [
-    "Bare tool",
-    "Listing gives no nail range or features"
+    "Battery and charger sold separately",
+    "11.9 lb with a battery",
+    "Sold by a third-party store when we checked"
    ],
    "specs": {
-    "angle": "30°",
-    "nails": null,
-    "weight": "9.9 lb",
-    "platform": "DEWALT 20V MAX",
-    "included": "Nailer only"
+    "angle": "21°",
+    "nails": "2 to 3-1/2 in full round head, .113 to .148 in",
+    "weight": "11.9 lb with battery",
+    "platform": "Makita 18V LXT",
+    "included": "Nailer, tool case, rafter hook, belt hook"
    },
    "features": {
     "kit": false,
     "light": false,
     "long_warranty": false
    },
-   "image": "https://m.media-amazon.com/images/I/51t9dnRiUeL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D45VCFCS?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-framing-nailers.html#B0D45VCFCS"
+   "image": "https://m.media-amazon.com/images/I/71hhr1-tnlL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0F6PM9ZLN?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-framing-nailers.html#B0F6PM9ZLN"
   },
   {
    "rank": 6,
@@ -509,6 +510,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-18",
+   "note": "Full audit. Replaced the DEWALT DCN930B, which Amazon lists as currently unavailable, with the Makita XNB03Z bare tool ($376.99, 4.7 stars). The other nine picks are still among Amazon's top framing-nailer results."
+  },
+  {
+   "date": "2026-12-18",
+   "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-18",
    "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the Makita XNB07Z rose from $348.67 to $399; the Makita XNB03M1 dropped from $506.02 to $459.86."

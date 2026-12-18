@@ -7,8 +7,8 @@
  "title": "The 10 Best Cordless Grease Guns",
  "subtitle": "Battery-powered grease guns for tractors, trucks, mowers and equipment, ranked from live Amazon data.",
  "intro": "A cordless grease gun pumps grease with a motor instead of your hand, which saves hours on farm, fleet and equipment maintenance. We ranked 10 best-sellers on rating, review volume and features (a battery in the box, a hose of 40 inches or more, speed control and a work light).",
- "data_captured": "2026-12-13",
- "audited": "2026-12-13",
+ "data_captured": "2026-12-18",
+ "audited": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,669 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,670 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "DEWALT DCGG571M1",
     "price": 249.0,
     "rating": 4.8,
-    "reviews_count": 6669,
+    "reviews_count": 6670,
     "reason": "The same DEWALT grease gun with a 4.0Ah battery and charger in the box, for anyone starting from scratch.",
     "amazon_url": "https://www.amazon.com/dp/B00FL2SOXW?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "TaskStar HNNEW-SL-LD-B001",
     "price": 69.99,
     "rating": 4.5,
-    "reviews_count": 437,
+    "reviews_count": 438,
     "reason": "A complete kit with two 2.0Ah batteries, a charger, a case and a shoulder strap. It matches DEWALT's 10,000 PSI and 5 oz per minute, adds a lock-on trigger, and weighs 5.6 lb.",
     "amazon_url": "https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "Milwaukee 2646-22CT",
     "price": 338.99,
     "rating": 4.4,
-    "reviews_count": 834,
+    "reviews_count": 836,
     "reason": "The Milwaukee 2646 as a kit with two compact M18 batteries. The listing itself is thin, with filler bullets, but it's the same 2-speed gun as the bare 2646-20.",
     "amazon_url": "https://www.amazon.com/dp/B00D5YL9EE?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,7 +87,7 @@
    "price": 249.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 6669,
+   "reviews_count": 6670,
    "score": 98,
    "award": "Best Overall",
    "best_for": "Farms and shops without DEWALT batteries that want a proven grease gun.",
@@ -95,7 +95,7 @@
    "verdict": "The same DEWALT grease gun with a 4.0Ah battery and charger in the box, for anyone starting from scratch.",
    "pros": [
     "Battery and charger included",
-    "6,669 reviews; 4.8 stars",
+    "6,670 reviews; 4.8 stars",
     "LED light"
    ],
    "cons": [
@@ -128,14 +128,14 @@
    "price": 194.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 6429,
+   "reviews_count": 6433,
    "score": 92,
    "award": null,
    "best_for": "DEWALT owners greasing tractors, mowers, trailers and equipment.",
    "bought_last_month": "1K+/mo",
    "verdict": "The best-selling cordless grease gun here: 10,000 PSI to push through clogged fittings, 5 oz per minute, a variable speed trigger and a 42-inch hose, for DEWALT 20V MAX owners.",
    "pros": [
-    "4,000+ sold last month; 6,429 reviews",
+    "4,000+ sold last month; 6,433 reviews",
     "Variable speed trigger",
     "42 in hose"
    ],
@@ -169,7 +169,7 @@
    "price": 338.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 834,
+   "reviews_count": 836,
    "score": 91,
    "award": "Money No Object",
    "best_for": "Starting on Milwaukee M18 with a grease gun.",
@@ -210,7 +210,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 437,
+   "reviews_count": 438,
    "score": 90,
    "award": "Best Budget",
    "best_for": "Occasional greasers without a battery platform who want everything in one box.",
@@ -292,11 +292,11 @@
    "price": 149.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 139,
+   "reviews_count": 140,
    "score": 89,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners who want a fast-flowing grease gun.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "A CRAFTSMAN V20 grease gun with a two-speed transmission, variable speed trigger, LED and a 40-inch hose. It claims up to 9 oz per minute, the highest flow listed here.",
    "pros": [
     "Up to 9 oz/min (claimed)",
@@ -304,7 +304,7 @@
     "4.7 stars"
    ],
    "cons": [
-    "Only 139 reviews",
+    "Only 140 reviews",
     "Bare tool"
    ],
    "specs": {
@@ -330,10 +330,10 @@
    "name": "Milwaukee 2646-20 M18 2-Speed Grease Gun, Bare Tool",
    "brand": "Milwaukee",
    "model": "2646-20",
-   "price": 180.01,
+   "price": 190.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3664,
+   "reviews_count": 3666,
    "score": 86,
    "award": null,
    "best_for": "Milwaukee M18 owners and anyone who greases equipment daily.",
@@ -374,11 +374,11 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 136,
+   "reviews_count": 139,
    "score": 85,
    "award": null,
    "best_for": "Long greasing sessions with no tool batteries to share.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "A kit with two larger 4.0Ah batteries and a handle that switches between pistol and straight grips. The listing claims up to 12 tractors per charge.",
    "pros": [
     "2 x 4.0Ah batteries",
@@ -387,7 +387,7 @@
    ],
    "cons": [
     "Proprietary batteries",
-    "Only 136 reviews"
+    "Only 139 reviews"
    ],
    "specs": {
     "pressure": "12,000 PSI",
@@ -456,7 +456,7 @@
    "price": 88.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 489,
+   "reviews_count": 494,
    "score": 79,
    "award": null,
    "best_for": "DEWALT battery owners who want a powered grease gun for well under the DCGG571B's price.",
@@ -536,6 +536,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-18",
+   "note": "Full audit. All 10 picks kept. Prices and ratings re-checked."
+  },
+  {
+   "date": "2026-12-18",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-18",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Seesii SE-SL-LD-B003 rose from $89.99 to $99.99."

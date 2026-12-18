@@ -2,7 +2,7 @@
 
 Battery-powered framing nailers for decks, sheds and remodels, ranked from live Amazon data.
 
-Data captured 2026-12-16 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-framing-nailers.html  
 Data (JSON): https://toolboxtop10.com/cordless-framing-nailers.json  
@@ -10,22 +10,22 @@ Data (CSV): https://toolboxtop10.com/cordless-framing-nailers.csv
 
 ## Quick answer
 
-Our top pick is the Metabo HPT NR1890DRA at $353.30, rated 4.2 stars from 103 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Metabo HPT NR1890DRA at $353.30, rated 4.2 stars from 104 Amazon reviews (prices checked Dec 18, 2026).
 
-- Best Overall: [Metabo HPT NR1890DRA](https://www.amazon.com/dp/B0DV6M6Y6F?tag=toolboxtop10-20&linkCode=ll1), $353.30, 4.2 stars (103 reviews). A complete kit with a 4.0Ah battery and charger. The listing quotes 120 joules of driving power, about 500 nails per charge and 8.4 lb without the battery, and Metabo HPT covers the tool body for life.
+- Best Overall: [Metabo HPT NR1890DRA](https://www.amazon.com/dp/B0DV6M6Y6F?tag=toolboxtop10-20&linkCode=ll1), $353.30, 4.2 stars (104 reviews). A complete kit with a 4.0Ah battery and charger. The listing quotes 120 joules of driving power, about 500 nails per charge and 8.4 lb without the battery, and Metabo HPT covers the tool body for life.
 - Skip: Freeman PE20V2183. A $311 kit that costs about what a bare CRAFTSMAN or RYOBI framer does, but buyers rate it 3.1 stars and Freeman backs it for one year. Spend the same on a name-brand bare tool, or on the CRAFTSMAN CMCN621PLB if you need a battery platform with more tools.
 
-Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from DEWALT, Makita, Metabo HPT, CRAFTSMAN and RYOBI on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.
+Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from Makita, Metabo HPT, CRAFTSMAN, RYOBI and FLEX on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.
 
 ## Ranking
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Metabo HPT NR1890DRA](https://www.amazon.com/dp/B0DV6M6Y6F?tag=toolboxtop10-20&linkCode=ll1) | $353.30 | 4.2 | 103 | 89 | Best Overall |
+| 1 | [Metabo HPT NR1890DRA](https://www.amazon.com/dp/B0DV6M6Y6F?tag=toolboxtop10-20&linkCode=ll1) | $353.30 | 4.2 | 104 | 89 | Best Overall |
 | 2 | [Metabo HPT NR1890DCA](https://www.amazon.com/dp/B0DV6R1FVF?tag=toolboxtop10-20&linkCode=ll1) | $359.00 | 4.4 | 60 | 87 |  |
-| 3 | [CRAFTSMAN CMCN621PLB](https://www.amazon.com/dp/B0B9T45MH8?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 181 | 82 |  |
+| 3 | [CRAFTSMAN CMCN621PLB](https://www.amazon.com/dp/B0B9T45MH8?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 183 | 82 |  |
 | 4 | [FLEX FX4351A-1C](https://www.amazon.com/dp/B0DN8GWXMV?tag=toolboxtop10-20&linkCode=ll1) | $389.00 | 4.4 | 21 | 80 |  |
-| 5 | [DEWALT DCN930B](https://www.amazon.com/dp/B0D45VCFCS?tag=toolboxtop10-20&linkCode=ll1) | $349.00 | 4.4 | 175 | 74 |  |
+| 5 | [Makita XNB03Z](https://www.amazon.com/dp/B0F6PM9ZLN?tag=toolboxtop10-20&linkCode=ll1) | $376.99 | 4.7 | 83 | 73 |  |
 | 6 | [Makita XNB03M1](https://www.amazon.com/dp/B0GQX9RBLL?tag=toolboxtop10-20&linkCode=ll1) | $459.86 | 5.0 | 14 | 71 |  |
 | 7 | [RYOBI PBL345B](https://www.amazon.com/dp/B0CF3HS7ZP?tag=toolboxtop10-20&linkCode=ll1) | $320.10 | 4.6 | 64 | 69 |  |
 | 8 | [CRAFTSMAN CMCN630PTB](https://www.amazon.com/dp/B0FBXC9L4G?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.4 | 58 | 68 |  |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Metabo HPT 18V MultiVolt Cordless 21° Framing Nailer Kit (NR1890DRA)
 
-Price $353.30, 4.2 stars from 103 Amazon reviews, score 89. 200+/mo.
+Price $353.30, 4.2 stars from 104 Amazon reviews, score 89. 200+/mo.
 
 A complete kit with a 4.0Ah battery and charger. The listing quotes 120 joules of driving power, about 500 nails per charge and 8.4 lb without the battery, and Metabo HPT covers the tool body for life.
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0DV6R1FVF
 
 CRAFTSMAN V20 Cordless Framing Nailer, 21 Degree, up to 3-1/4 inch Nails, Tool Only (CMCN621PLB)
 
-Price $329.00, 4.6 stars from 181 Amazon reviews, score 82. 50+/mo.
+Price $329.00, 4.6 stars from 183 Amazon reviews, score 82. 50+/mo.
 
 A 21-degree framing nailer for CRAFTSMAN V20 owners that the listing says will drive 3-1/4 inch round head nails into LVL. It has tool-free depth adjustment, a rafter hook and a 3-year warranty.
 
@@ -139,31 +139,32 @@ Specs: angle: 21°; platform: FLEX 24V; included: 5.0Ah battery, charger, rafter
 Buy on Amazon: https://www.amazon.com/dp/B0DN8GWXMV?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0DN8GWXMV
 
-### 5. DEWALT DCN930B
+### 5. Makita XNB03Z
 
-DEWALT 20V MAX 30-Degree Cordless Framing Nailer, Tool Only (DCN930B)
+Makita XNB03Z 18V LXT Cordless 21° Full Round Head 3-1/2" Framing Nailer, Tool Only
 
-Price $349.00, 4.4 stars from 175 Amazon reviews, score 74. 200+/mo.
+Price $376.99, 4.7 stars from 83 Amazon reviews, score 73. 50+/mo.
 
-The best seller here: DEWALT's current 30-degree framing nailer as a bare tool for 20V MAX owners. The listing itself says almost nothing beyond the model and weight.
+The bare-tool version of Makita's 21-degree full-round-head framer for 18V LXT owners. The listing claims up to 1,000 nails per charge, sequential or bump fire, tool-less depth adjustment and a 41-nail magazine, and a tool case comes in the box.
 
-Best for: DEWALT 20V MAX owners who frame with 30-degree paper-tape nails.
+Best for: Makita 18V LXT owners who frame with 21-degree plastic-strip nails.
 
 Pros:
 
-- 400+ bought last month, the most here
-- Uses 30° paper-tape nails, common at lumber yards
-- 9.9 lb
+- Up to 1,000 nails per charge (claimed)
+- Sequential or bump fire, anti-dry-fire lockout
+- Tool case included
 
 Cons:
 
-- Bare tool
-- Listing gives no nail range or features
+- Battery and charger sold separately
+- 11.9 lb with a battery
+- Sold by a third-party store when we checked
 
-Specs: angle: 30°; weight: 9.9 lb; platform: DEWALT 20V MAX; included: Nailer only
+Specs: angle: 21°; nails: 2 to 3-1/2 in full round head, .113 to .148 in; weight: 11.9 lb with battery; platform: Makita 18V LXT; included: Nailer, tool case, rafter hook, belt hook
 
-Buy on Amazon: https://www.amazon.com/dp/B0D45VCFCS?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0D45VCFCS
+Buy on Amazon: https://www.amazon.com/dp/B0F6PM9ZLN?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0F6PM9ZLN
 
 ### 6. Makita XNB03M1
 
@@ -339,7 +340,9 @@ The listings here claim about 500 to 1,100 per charge, depending on the battery.
 
 ## What changed
 
+- 2026-12-18: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-18: Prices re-checked on 8 of 11 listings. Biggest price moves: the Makita XNB07Z rose from $348.67 to $399; the Makita XNB03M1 dropped from $506.02 to $459.86.
+- 2026-12-18: Full audit. Replaced the DEWALT DCN930B, which Amazon lists as currently unavailable, with the Makita XNB03Z bare tool ($376.99, 4.7 stars). The other nine picks are still among Amazon's top framing-nailer results.
 - 2026-12-17: Prices re-checked on 9 of 11 listings. Biggest price moves: the Makita XNB07Z dropped from $399 to $348.67.
 - 2026-12-16: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the Makita XNB03M1 rose from $462.87 to $525.83.

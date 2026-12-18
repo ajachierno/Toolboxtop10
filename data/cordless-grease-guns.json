@@ -3,9 +3,11 @@
   "title": "The 10 Best Cordless Grease Guns",
   "subtitle": "Battery-powered grease guns for tractors, trucks, mowers and equipment, ranked from live Amazon data.",
   "intro": "A cordless grease gun pumps grease with a motor instead of your hand, which saves hours on farm, fleet and equipment maintenance. We ranked 10 best-sellers on rating, review volume and features (a battery in the box, a hose of 40 inches or more, speed control and a work light).",
-  "data_captured": "2026-12-13",
-  "audited": "2026-12-13",
+  "data_captured": "2026-12-18",
+  "audited": "2026-12-18",
   "changelog": [
+    {"date": "2026-12-18", "note": "Full audit. All 10 picks kept. Prices and ratings re-checked."},
+    {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-18", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Seesii SE-SL-LD-B003 rose from $89.99 to $99.99."},
     {"date": "2026-12-15", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the TaskStar HNNEW-SL-LD-B001 rose from $66.86 to $75.99; the DEWALT DCGG571B rose from $171.82 to $193."},
     {"date": "2026-12-14", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCGG571B dropped from $194.99 to $171.82."},
@@ -96,7 +98,7 @@
       "price_checked": "2026-12-18",
       "price": 194.99,
       "rating": 4.8,
-      "reviews_count": 6429,
+      "reviews_count": 6433,
       "bought": "1K+/mo",
       "specs": {
         "pressure": "10,000 PSI",
@@ -115,7 +117,7 @@
       "best_for": "DEWALT owners greasing tractors, mowers, trailers and equipment.",
       "skip_if": "You have no DEWALT batteries; buy the DCGG571M1 kit instead.",
       "pros": [
-        "4,000+ sold last month; 6,429 reviews",
+        "4,000+ sold last month; 6,433 reviews",
         "Variable speed trigger",
         "42 in hose"
       ],
@@ -133,7 +135,7 @@
       "price_checked": "2026-12-18",
       "price": 249.00,
       "rating": 4.8,
-      "reviews_count": 6669,
+      "reviews_count": 6670,
       "bought": "1K+/mo",
       "specs": {
         "pressure": "10,000 PSI",
@@ -153,7 +155,7 @@
       "skip_if": "You already own a DEWALT 20V battery; the bare tool costs about half as much.",
       "pros": [
         "Battery and charger included",
-        "6,669 reviews; 4.8 stars",
+        "6,670 reviews; 4.8 stars",
         "LED light"
       ],
       "cons": [
@@ -168,9 +170,9 @@
       "model": "2646-20",
       "image": "https://m.media-amazon.com/images/I/517DahFrU0L._AC_SL1000_.jpg",
       "price_checked": "2026-12-18",
-      "price": 180.01,
+      "price": 190.00,
       "rating": 4.6,
-      "reviews_count": 3664,
+      "reviews_count": 3666,
       "bought": "2K+/mo",
       "specs": {
         "pressure": "10,000 PSI",
@@ -241,7 +243,7 @@
       "brand": "Ecarke", "model": "20V for DeWalt",
       "image": "https://m.media-amazon.com/images/I/81h5wsp1tgL._AC_SL1500_.jpg",
       "price_checked": "2026-12-18",
-      "price": 88.99, "rating": 4.4, "reviews_count": 489, "bought": "400+/mo",
+      "price": 88.99, "rating": 4.4, "reviews_count": 494, "bought": "400+/mo",
       "specs": { "pressure": "12,000 PSI", "flow": "8 oz/min", "hose": "39 in", "platform": "DEWALT 20V MAX (third-party tool)", "included": "Tool only; hard case, 4 couplers, shoulder strap" },
       "features": { "kit": false, "long_hose": false, "speed_control": false, "led": true },
       "verdict": "A bare tool that runs on DEWALT 20V MAX batteries, with a handle that turns between pistol and straight grips and a listed 8 oz/min flow. It loads cartridges or bulk grease and comes in a hard case with four couplers.",
@@ -259,8 +261,8 @@
       "price_checked": "2026-12-18",
       "price": 149.00,
       "rating": 4.7,
-      "reviews_count": 139,
-      "bought": "100+/mo",
+      "reviews_count": 140,
+      "bought": "200+/mo",
       "specs": {
         "pressure": "10,000 PSI",
         "flow": "Up to 9 oz/min",
@@ -283,7 +285,7 @@
         "4.7 stars"
       ],
       "cons": [
-        "Only 139 reviews",
+        "Only 140 reviews",
         "Bare tool"
       ]
     },
@@ -296,7 +298,7 @@
       "price_checked": "2026-12-18",
       "price": 69.99,
       "rating": 4.5,
-      "reviews_count": 437,
+      "reviews_count": 438,
       "bought": "300+/mo",
       "specs": {
         "pressure": "10,000 PSI",
@@ -370,8 +372,8 @@
       "price_checked": "2026-12-18",
       "price": 99.99,
       "rating": 4.4,
-      "reviews_count": 136,
-      "bought": "100+/mo",
+      "reviews_count": 139,
+      "bought": "200+/mo",
       "specs": {
         "pressure": "12,000 PSI",
         "flow": "5.3 oz/min",
@@ -395,7 +397,7 @@
       ],
       "cons": [
         "Proprietary batteries",
-        "Only 136 reviews"
+        "Only 139 reviews"
       ]
     },
     {
@@ -408,7 +410,7 @@
       "price_checked": "2026-12-18",
       "price": 338.99,
       "rating": 4.4,
-      "reviews_count": 834,
+      "reviews_count": 836,
       "bought": "200+/mo",
       "specs": {
         "pressure": "10,000 PSI",

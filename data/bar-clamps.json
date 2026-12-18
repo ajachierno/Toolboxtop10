@@ -2,10 +2,12 @@
   "slug": "bar-clamps",
   "title": "The 10 Best Bar Clamps",
   "subtitle": "Quick-grip trigger clamps, steel F-clamps and parallel clamps for glue-ups and assembly, ranked from live Amazon data.",
-  "intro": "Clamps are the tool you never have enough of. We ranked 10 best-selling bar clamp sets on rating, review volume and features (600 lbs or more of force, 24-inch or longer capacity, parallel jaws and spreader conversion). There are three types: one-handed trigger clamps for quick holds and light glue-ups (about 150 lbs), steel F-clamps for real pressure (400-600 lbs), and parallel clamps that stay square on cabinets and panels (1,100 lbs and up). Sets run from about $24 for two WORKPRO 12-inch clamps to $200 for Bora's four parallel clamps.",
-  "data_captured": "2026-12-17",
-  "audited": "2026-10-10",
+  "intro": "Clamps are the tool you never have enough of. We ranked 10 best-selling bar clamp sets on rating, review volume and features (600 lbs or more of force, 24-inch or longer capacity, parallel jaws and spreader conversion). There are three types: one-handed trigger clamps for quick holds and light glue-ups (about 150 lbs), steel F-clamps for real pressure (400-600 lbs), and parallel clamps that stay square on cabinets and panels (1,100 lbs and up). Sets run from about $25 for four IRWIN 6-inch clamps to $166 for Bora's four parallel clamps.",
+  "data_captured": "2026-12-18",
+  "audited": "2026-12-18",
   "changelog": [
+    {"date": "2026-12-18", "note": "Full audit. Replaced the WORKPRO W001413AR 2-pack, which has dropped out of Amazon's top bar-clamp results, with SEDY's 12-inch 6-pack with connectors ($29.69). The other nine picks stay."},
+    {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-17", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-14", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Jorgensen 93724A dropped from $37.99 to $33.59."},
     {"date": "2026-12-11", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -130,7 +132,7 @@
       "price_checked": "2026-12-18",
       "price": 39.99,
       "rating": 4.8,
-      "reviews_count": 1151,
+      "reviews_count": 1152,
       "bought": "1K+/mo",
       "specs": {
         "type": "Steel F-clamp",
@@ -204,8 +206,8 @@
       "price_checked": "2026-12-18",
       "price": 61.74,
       "rating": 4.8,
-      "reviews_count": 2727,
-      "bought": "600+/mo",
+      "reviews_count": 2730,
+      "bought": "700+/mo",
       "specs": {
         "type": "One-handed, medium duty",
         "sizes": "24 in",
@@ -270,21 +272,20 @@
       ]
     },
     {
-      "asin": "B0875RW1Y6",
-      "name": "WORKPRO 12\" Clamps for Woodworking 2-Pack, Light Duty Wood Clamps",
-      "brand": "WORKPRO",
-      "model": "W001413AR",
-      "image": "https://m.media-amazon.com/images/I/61yEijz5-jL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-18",
-      "price": 21.99,
-      "rating": 4.7,
-      "reviews_count": 5885,
-      "bought": "400+/mo",
+      "asin": "B0FRLWBS25",
+      "name": "SEDY 6-Pack 12 Inch Bar Clamps for Woodworking with 2-Piece Clamp Connector, 150 LBS Quick-Release Trigger Clamps (88087)",
+      "brand": "SEDY",
+      "model": "88087",
+      "image": "https://m.media-amazon.com/images/I/71lGcvKi2-L._AC_SL1500_.jpg",
+      "price": 29.69,
+      "rating": 4.4,
+      "reviews_count": 163,
+      "bought": "1K+/mo",
       "specs": {
         "type": "One-handed trigger",
-        "sizes": "12 in",
+        "sizes": "12 in (joins to 24 in+ with connectors)",
         "force": "150 lb",
-        "count": "2 clamps",
+        "count": "6 clamps + 2 connectors",
         "warranty": null
       },
       "features": {
@@ -293,17 +294,18 @@
         "parallel": false,
         "spreader": true
       },
-      "verdict": "Two 12-inch trigger clamps that convert to spreaders with a red button, with nylon bodies on hardened steel bars and non-marring pads.",
-      "best_for": "A cheap pair for crafts and light holding.",
-      "skip_if": "You want more clamps for the money; HORUSDY's 8-pack is about $8 more.",
+      "verdict": "Six 12-inch trigger clamps plus two connectors that join a pair end to end for spans past 24 inches. Each converts to a spreader with the red quick-change button and has non-marring pads.",
+      "best_for": "Stocking up on light-duty clamps for glue-ups, crafts and holding work, with the option to link two for wider boards.",
+      "skip_if": "You need real pressure; 150 lb per clamp is light duty.",
       "pros": [
-        "$21.99",
-        "5,885 reviews",
+        "Six clamps for $29.69",
+        "Connectors join two clamps for 24 in.+ spans",
         "Converts to spreaders"
       ],
       "cons": [
-        "150 lb force",
-        "Two clamps"
+        "150 lb force per clamp",
+        "One bullet says the set has four clamps; the title, spec table and count say six",
+        "No warranty listed"
       ]
     },
     {
@@ -315,7 +317,7 @@
       "price_checked": "2026-12-18",
       "price": 43.99,
       "rating": 4.6,
-      "reviews_count": 1633,
+      "reviews_count": 1634,
       "bought": "1K+/mo",
       "specs": {
         "type": "One-handed trigger",
@@ -352,7 +354,7 @@
       "price_checked": "2026-12-18",
       "price": 65.90,
       "rating": 4.6,
-      "reviews_count": 1337,
+      "reviews_count": 1341,
       "bought": "100+/mo",
       "specs": {
         "type": "Cast iron F-clamp",
@@ -389,7 +391,7 @@
       "price_checked": "2026-12-18",
       "price": 89.99,
       "rating": 4.7,
-      "reviews_count": 391,
+      "reviews_count": 392,
       "bought": "1K+/mo",
       "specs": {
         "type": "Parallel clamp",
@@ -466,10 +468,10 @@
       "price_checked": "2026-12-18",
       "price": 9.88,
       "rating": 4.4,
-      "reviews_count": 553,
+      "reviews_count": 555,
       "bought": "900+/mo",
       "flag": "No clamping force listed; specs are placeholders",
-      "verdict": "Five tiny clamps with nothing on the listing to tell you what they can hold. The WORKPRO pair costs more but lists 150 lbs and has 5,795 reviews.",
+      "verdict": "Five tiny clamps with nothing on the listing to tell you what they can hold. IRWIN's 4-pack costs more but lists 140 to 150 lbs and has 18,967 reviews.",
       "reasons": [
         "The listing never gives a clamping force, the one number that tells you what a clamp can do. Every other set here states one.",
         "The spec table lists the model number as '1' and the weight of five clamps as 0.01 kg (about a third of an ounce). Neither can be right.",

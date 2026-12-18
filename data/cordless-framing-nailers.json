@@ -2,10 +2,12 @@
   "slug": "cordless-framing-nailers",
   "title": "The 10 Best Cordless Framing Nailers",
   "subtitle": "Battery-powered framing nailers for decks, sheds and remodels, ranked from live Amazon data.",
-  "intro": "Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from DEWALT, Makita, Metabo HPT, CRAFTSMAN and RYOBI on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.",
-  "data_captured": "2026-12-16",
-  "audited": "2026-12-10",
+  "intro": "Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from Makita, Metabo HPT, CRAFTSMAN, RYOBI and FLEX on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.",
+  "data_captured": "2026-12-18",
+  "audited": "2026-12-18",
   "changelog": [
+    {"date": "2026-12-18", "note": "Full audit. Replaced the DEWALT DCN930B, which Amazon lists as currently unavailable, with the Makita XNB03Z bare tool ($376.99, 4.7 stars). The other nine picks are still among Amazon's top framing-nailer results."},
+    {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."},
     {"date": "2026-12-18", "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the Makita XNB07Z rose from $348.67 to $399; the Makita XNB03M1 dropped from $506.02 to $459.86."},
     {"date": "2026-12-17", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Makita XNB07Z dropped from $399 to $348.67."},
     {"date": "2026-12-16", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
@@ -81,39 +83,39 @@
   ],
   "products": [
     {
-      "asin": "B0D45VCFCS",
-      "name": "DEWALT 20V MAX 30-Degree Cordless Framing Nailer, Tool Only (DCN930B)",
-      "brand": "DEWALT",
-      "model": "DCN930B",
-      "image": "https://m.media-amazon.com/images/I/51t9dnRiUeL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-15",
-      "price": 349.00,
-      "rating": 4.4,
-      "reviews_count": 175,
-      "bought": "200+/mo",
+      "asin": "B0F6PM9ZLN",
+      "name": "Makita XNB03Z 18V LXT Cordless 21° Full Round Head 3-1/2\" Framing Nailer, Tool Only",
+      "brand": "Makita",
+      "model": "XNB03Z",
+      "image": "https://m.media-amazon.com/images/I/71hhr1-tnlL._AC_SL1500_.jpg",
+      "price": 376.99,
+      "rating": 4.7,
+      "reviews_count": 83,
+      "bought": "50+/mo",
       "specs": {
-        "angle": "30°",
-        "nails": null,
-        "weight": "9.9 lb",
-        "platform": "DEWALT 20V MAX",
-        "included": "Nailer only"
+        "angle": "21°",
+        "nails": "2 to 3-1/2 in full round head, .113 to .148 in",
+        "weight": "11.9 lb with battery",
+        "platform": "Makita 18V LXT",
+        "included": "Nailer, tool case, rafter hook, belt hook"
       },
       "features": {
         "kit": false,
         "light": false,
         "long_warranty": false
       },
-      "verdict": "The best seller here: DEWALT's current 30-degree framing nailer as a bare tool for 20V MAX owners. The listing itself says almost nothing beyond the model and weight.",
-      "best_for": "DEWALT 20V MAX owners who frame with 30-degree paper-tape nails.",
-      "skip_if": "You need a battery; this is the bare tool.",
+      "verdict": "The bare-tool version of Makita's 21-degree full-round-head framer for 18V LXT owners. The listing claims up to 1,000 nails per charge, sequential or bump fire, tool-less depth adjustment and a 41-nail magazine, and a tool case comes in the box.",
+      "best_for": "Makita 18V LXT owners who frame with 21-degree plastic-strip nails.",
+      "skip_if": "You need a battery and charger; this is the tool only.",
       "pros": [
-        "400+ bought last month, the most here",
-        "Uses 30° paper-tape nails, common at lumber yards",
-        "9.9 lb"
+        "Up to 1,000 nails per charge (claimed)",
+        "Sequential or bump fire, anti-dry-fire lockout",
+        "Tool case included"
       ],
       "cons": [
-        "Bare tool",
-        "Listing gives no nail range or features"
+        "Battery and charger sold separately",
+        "11.9 lb with a battery",
+        "Sold by a third-party store when we checked"
       ]
     },
     {
@@ -162,7 +164,7 @@
       "price_checked": "2026-12-18",
       "price": 329.00,
       "rating": 4.6,
-      "reviews_count": 181,
+      "reviews_count": 183,
       "bought": "50+/mo",
       "specs": {
         "angle": "21°",
@@ -198,7 +200,7 @@
       "price_checked": "2026-12-18",
       "price": 353.30,
       "rating": 4.2,
-      "reviews_count": 103,
+      "reviews_count": 104,
       "bought": "200+/mo",
       "specs": {
         "angle": "21°",

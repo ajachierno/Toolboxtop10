@@ -303,8 +303,8 @@
    "title": "The 10 Best Bar Clamps",
    "url": "https://toolboxtop10.com/bar-clamps.html",
    "json": "https://toolboxtop10.com/bar-clamps.json",
-   "data_captured": "2026-12-17",
-   "audited": "2026-10-10",
+   "data_captured": "2026-12-18",
+   "audited": "2026-12-18",
    "products": 10,
    "best_overall": {
     "asin": "B07HNRQF2Z",
@@ -313,10 +313,10 @@
     "amazon_url": "https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
-    "asin": "B0875RW1Y6",
-    "name": "WORKPRO W001413AR",
-    "price": 21.99,
-    "amazon_url": "https://www.amazon.com/dp/B0875RW1Y6?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B001DSY4QO",
+    "name": "IRWIN 1964758",
+    "price": 24.99,
+    "amazon_url": "https://www.amazon.com/dp/B001DSY4QO?tag=toolboxtop10-20&linkCode=ll1"
    },
    "money_no_object": null
   },
@@ -558,22 +558,27 @@
    "title": "The 10 Best Car Lifts for Home Garages",
    "url": "https://toolboxtop10.com/car-lifts.html",
    "json": "https://toolboxtop10.com/car-lifts.json",
-   "data_captured": "2026-12-12",
-   "audited": "2026-11-01",
+   "data_captured": "2026-12-18",
+   "audited": "2026-12-18",
    "products": 10,
    "best_overall": {
-    "asin": "B07QG7JLT6",
-    "name": "APlusLift 8SXLT",
-    "price": 3299.0,
-    "amazon_url": "https://www.amazon.com/dp/B07QG7JLT6?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0DL62S4ZH",
+    "name": "Albott 7,000 lb Portable Lift",
+    "price": 1399.99,
+    "amazon_url": "https://www.amazon.com/dp/B0DL62S4ZH?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
-    "asin": "B0GD7K2JPW",
-    "name": "Rueekfil RECL1422",
-    "price": 949.99,
-    "amazon_url": "https://www.amazon.com/dp/B0GD7K2JPW?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0GK1BYJS8",
+    "name": "VEVOR MR8054-4",
+    "price": 859.99,
+    "amazon_url": "https://www.amazon.com/dp/B0GK1BYJS8?tag=toolboxtop10-20&linkCode=ll1"
    },
-   "money_no_object": null
+   "money_no_object": {
+    "asin": "B0FX9CL7NH",
+    "name": "KATOOL 4-H95",
+    "price": 3358.0,
+    "amazon_url": "https://www.amazon.com/dp/B0FX9CL7NH?tag=toolboxtop10-20&linkCode=ll1"
+   }
   },
   {
    "slug": "car-ramps",
@@ -1195,13 +1200,13 @@
    "title": "The 10 Best Corded Routers",
    "url": "https://toolboxtop10.com/corded-routers.html",
    "json": "https://toolboxtop10.com/corded-routers.json",
-   "data_captured": "2026-12-15",
-   "audited": "2026-11-30",
+   "data_captured": "2026-12-18",
+   "audited": "2026-12-18",
    "products": 10,
    "best_overall": {
     "asin": "B00005RHPD",
     "name": "Bosch 1617EVSPK",
-    "price": 235.5,
+    "price": 239.0,
     "amazon_url": "https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -1582,8 +1587,8 @@
    "title": "The 10 Best Cordless Framing Nailers",
    "url": "https://toolboxtop10.com/cordless-framing-nailers.html",
    "json": "https://toolboxtop10.com/cordless-framing-nailers.json",
-   "data_captured": "2026-12-16",
-   "audited": "2026-12-10",
+   "data_captured": "2026-12-18",
+   "audited": "2026-12-18",
    "products": 10,
    "best_overall": {
     "asin": "B0DV6M6Y6F",
@@ -1599,8 +1604,8 @@
    "title": "The 10 Best Cordless Grease Guns",
    "url": "https://toolboxtop10.com/cordless-grease-guns.html",
    "json": "https://toolboxtop10.com/cordless-grease-guns.json",
-   "data_captured": "2026-12-13",
-   "audited": "2026-12-13",
+   "data_captured": "2026-12-18",
+   "audited": "2026-12-18",
    "products": 10,
    "best_overall": {
     "asin": "B00FL2SOXW",
