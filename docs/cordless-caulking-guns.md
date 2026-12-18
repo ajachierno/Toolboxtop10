@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-caulking-guns.csv
 
 ## Quick answer
 
-Our top pick is the SEESII CG120 at $65.99, rated 4.4 stars from 740 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the SEESII CG120 at $65.99, rated 4.4 stars from 740 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [SEESII CG120](https://www.amazon.com/dp/B0FR9BCKVQ?tag=toolboxtop10-20&linkCode=ll1), $65.99, 4.4 stars (740 reviews). SEESII's brushless version, with stepless speed instead of four steps, a ring-shaped LED around the nozzle and a drip-proof plunger. It shares its review count with the CG100.
 - Best Budget: [Uaoaii CZ100](https://www.amazon.com/dp/B0C4GH9Y2P?tag=toolboxtop10-20&linkCode=ll1), $63.99, 4.4 stars (565 reviews). A kit with two batteries, four speeds, anti-drip and an LED aimed at the nozzle, at one of the lowest prices for a battery kit here.
@@ -30,9 +30,9 @@ A cordless caulking gun drives the plunger with a motor, so you get a steady bea
 | 5 | [RexLeLXB caulk gun-mwq-01-ca](https://www.amazon.com/dp/B0D3CYBR39?tag=toolboxtop10-20&linkCode=ll1) | $69.29 | 4.2 | 392 | 88 |  |
 | 6 | [CRAFTSMAN CMCE600B](https://www.amazon.com/dp/B0C15RWCCW?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.6 | 572 | 87 |  |
 | 7 | [MARSOSAUR MSR6V03](https://www.amazon.com/dp/B0C3C5B54Y?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.2 | 616 | 82 |  |
-| 8 | [Milwaukee 2441-20](https://www.amazon.com/dp/B00AAGVZVW?tag=toolboxtop10-20&linkCode=ll1) | $170.00 | 4.7 | 775 | 77 |  |
+| 8 | [Milwaukee 2441-20](https://www.amazon.com/dp/B00AAGVZVW?tag=toolboxtop10-20&linkCode=ll1) | $159.23 | 4.7 | 775 | 77 |  |
 | 9 | [Milwaukee 2641-20](https://www.amazon.com/dp/B008XLM7QI?tag=toolboxtop10-20&linkCode=ll1) | $190.00 | 4.6 | 394 | 76 |  |
-| 10 | [RYOBI PCL901B](https://www.amazon.com/dp/B0BWZWSQ6C?tag=toolboxtop10-20&linkCode=ll1) | $76.99 | 4.6 | 319 | 76 |  |
+| 10 | [RYOBI PCL901B](https://www.amazon.com/dp/B0BWZWSQ6C?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.6 | 319 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/cordless-caulking-guns.html#B0C3C5B54Y
 
 Milwaukee 2441-20 M12 10 oz Caulk Gun, Tool Only
 
-Price $170.00, 4.7 stars from 775 Amazon reviews, score 77. 100+/mo.
+Price $159.23, 4.7 stars from 775 Amazon reviews, score 77. 100+/mo.
 
 The smaller M12 version, lighter in the hand for overhead and trim work. Like the M18 listing, it's light on details but well reviewed, with a 5-year tool warranty.
 
@@ -275,7 +275,7 @@ Review: https://toolboxtop10.com/cordless-caulking-guns.html#B008XLM7QI
 
 RYOBI 18V ONE+ 10 Oz. Caulk and Adhesive Gun, Tool Only (PCL901B)
 
-Price $76.99, 4.6 stars from 319 Amazon reviews, score 76. 300+/mo.
+Price $79.00, 4.6 stars from 319 Amazon reviews, score 76. 300+/mo.
 
 RYOBI's ONE+ caulk gun sells well and rates 4.6 stars, but the listing's only bullet is 'TOOL ONLY'.
 

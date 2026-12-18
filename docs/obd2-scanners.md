@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/obd2-scanners.csv
 
 ## Quick answer
 
-Our top pick is the Innova 5610 at $349.99, rated 4.4 stars from 4,413 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Innova 5610 at $349.99, rated 4.4 stars from 4,413 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1), $349.99, 4.4 stars (4,413 reviews). The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.
 - Best Budget: [Autel AL319](https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.6 stars (26,296 reviews). A $30 reader from a pro-tool brand that adds live data, a color screen and a one-click smog readiness check with LED and speaker, plus a 12-month warranty.
@@ -25,12 +25,12 @@ An OBD2 scanner plugs into the port under your dash and tells you why the check 
 | 1 | [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1) | $349.99 | 4.4 | 4413 | 95 | Best Overall |
 | 2 | [BlueDriver Pro (LSB2)](https://www.amazon.com/dp/B00652G4TS?tag=toolboxtop10-20&linkCode=ll1) | $139.95 | 4.5 | 63571 | 92 |  |
 | 3 | [OBDLink MX+](https://www.amazon.com/dp/B07JFRFJG6?tag=toolboxtop10-20&linkCode=ll1) | $139.95 | 4.6 | 15962 | 92 |  |
-| 4 | [FOXWELL NT604 Elite](https://www.amazon.com/dp/B08PFJMTY3?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.4 | 5326 | 88 |  |
+| 4 | [FOXWELL NT604 Elite](https://www.amazon.com/dp/B08PFJMTY3?tag=toolboxtop10-20&linkCode=ll1) | $135.99 | 4.4 | 5326 | 88 |  |
 | 5 | [Veepeak OBDCheck BLE](https://www.amazon.com/dp/B073XKQQQW?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.5 | 24669 | 84 |  |
 | 6 | [FOXWELL NT301](https://www.amazon.com/dp/B00UJV3E12?tag=toolboxtop10-20&linkCode=ll1) | $55.94 | 4.5 | 30455 | 82 |  |
 | 7 | [Autel AL319](https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.6 | 26296 | 82 | Best Budget |
 | 8 | [ANCEL AD410](https://www.amazon.com/dp/B071FSNL73?tag=toolboxtop10-20&linkCode=ll1) | $38.96 | 4.5 | 16091 | 82 |  |
-| 9 | [ANCEL AD310](https://www.amazon.com/dp/B01G5EA74I?tag=toolboxtop10-20&linkCode=ll1) | $25.19 | 4.6 | 68351 | 76 |  |
+| 9 | [ANCEL AD310](https://www.amazon.com/dp/B01G5EA74I?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 68351 | 76 |  |
 | 10 | [MOTOPOWER MP69033](https://www.amazon.com/dp/B07Z3HB7DR?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 53006 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/obd2-scanners.html#B07JFRFJG6
 
 FOXWELL NT604 Elite OBD2 Scanner ABS SRS Transmission
 
-Price $169.99, 4.4 stars from 5326 Amazon reviews, score 88. 2K+/mo.
+Price $135.99, 4.4 stars from 5326 Amazon reviews, score 88. 2K+/mo.
 
 A handheld that reads engine, ABS, airbag and transmission codes with AutoVIN, a hard case and lifetime updates, for people who'd rather not use a phone.
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/obd2-scanners.html#B071FSNL73
 
 ANCEL AD310 Classic Enhanced Universal OBD II Scanner Car Engine Fault Code Reader
 
-Price $25.19, 4.6 stars from 68351 Amazon reviews, score 76. 30K+/mo.
+Price $29.99, 4.6 stars from 68351 Amazon reviews, score 76. 30K+/mo.
 
 The best-selling scanner here by a mile (30,000+ a month): a plug-in reader that reads and clears check engine codes on any 1996-or-newer OBD2 car, with a thick 2.5-foot cable.
 
@@ -335,6 +335,7 @@ A bidirectional tool can send commands to the car, such as turning on the fuel p
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT604 Elite dropped from $169.99 to $135.99; the ANCEL AD310 rose from $25.19 to $29.99.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the Innova 5610 rose from $269 to $349.99.
 - 2026-12-16: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the Innova 5610 dropped from $349.99 to $269.

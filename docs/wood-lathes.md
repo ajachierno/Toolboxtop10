@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wood-lathes.csv
 
 ## Quick answer
 
-Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [JET JWL-1221VS](https://www.amazon.com/dp/B00BGBVJCU?tag=toolboxtop10-20&linkCode=ll1), $989.99, 4.4 stars (666 reviews). The most-reviewed serious lathe here: 1 HP, electronic variable speed down to 60 RPM, smooth forward-to-reverse, a digital speed readout and 24 indexing positions.
 - Best Budget: [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1), $208.12, 4.3 stars (273 reviews). A small variable-speed lathe for pens, small bowls, cups and chess pieces, with a soft-start motor.

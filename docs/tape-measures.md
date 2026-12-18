@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/tape-measures.csv
 
 ## Quick answer
 
-Our top pick is the DURATECH 25 ft Magnetic at $13.99, rated 4.6 stars from 2,387 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the DURATECH 25 ft Magnetic at $13.99, rated 4.6 stars from 2,387 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [DURATECH 25 ft Magnetic](https://www.amazon.com/dp/B09F92S5VB?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.6 stars (2,387 reviews). The most feature-loaded tape for the money. A magnetic hook grabs steel studs and lets you measure solo, and the blade is printed on both edges with easy-read 1/8-inch fractions. A lot of tape for fourteen dollars.
 - Best Budget: [Mr. Pen 25 ft](https://www.amazon.com/dp/B09K4G8NX6?tag=toolboxtop10-20&linkCode=ll1), $7.99, 4.7 stars (3,801 reviews). The cheap everyday tape. A rubberized 25-footer with both imperial and metric markings and printed fractions, for about seven dollars. Nothing fancy, but it's accurate, reads easily, and it's a fraction of the price of a pro tape.
-- Money No Object: [Milwaukee 48-22-0325](https://www.amazon.com/dp/B082L6Q7WV?tag=toolboxtop10-20&linkCode=ll1), $26.50, 4.6 stars (1,154 reviews). Milwaukee's compact wide-blade tape: a 1-inch blade with up to 15 feet of reach, a magnetic hook that grabs EMT and steel studs, and a five-point reinforced frame.
+- Money No Object: [Milwaukee 48-22-0325](https://www.amazon.com/dp/B082L6Q7WV?tag=toolboxtop10-20&linkCode=ll1), $25.74, 4.6 stars (1,154 reviews). Milwaukee's compact wide-blade tape: a 1-inch blade with up to 15 feet of reach, a magnetic hook that grabs EMT and steel studs, and a five-point reinforced frame.
 - Skip: YesBes 25 ft 5-pack. Five tapes for under $20 sounds like a deal, but the listing hedges on the one number a tape measure has to get right. The Komelon SL2825 on this page is a real 25-footer for $9.99, and the Amazon Basics 16-foot tape is $5.84.
 
 We pulled the best-selling retractable steel tape measures on Amazon — jobsite workhorses, value classics, and a few clever niche designs — then scored each one on a single 100-point scale built from its star rating, review volume, value, and the features that actually matter: blade standout, an auto-lock or thumb lock, a magnetic hook, easy-read fractions, and double-sided printing. Soft sewing tapes and laser gadgets are a different tool; this list is the metal tape that lives in your pocket.
@@ -29,7 +29,7 @@ We pulled the best-selling retractable steel tape measures on Amazon — jobsite
 | 4 | [Komelon SL2825](https://www.amazon.com/dp/B000BQKXLE?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 17143 | 83 |  |
 | 5 | [Mr. Pen 25 ft](https://www.amazon.com/dp/B09K4G8NX6?tag=toolboxtop10-20&linkCode=ll1) | $7.99 | 4.7 | 3801 | 82 | Best Budget |
 | 6 | [CRAFTSMAN CMHT37443S](https://www.amazon.com/dp/B0BVXXLP3T?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.6 | 2793 | 81 |  |
-| 7 | [Milwaukee 48-22-0325](https://www.amazon.com/dp/B082L6Q7WV?tag=toolboxtop10-20&linkCode=ll1) | $26.50 | 4.6 | 1154 | 81 | Money No Object |
+| 7 | [Milwaukee 48-22-0325](https://www.amazon.com/dp/B082L6Q7WV?tag=toolboxtop10-20&linkCode=ll1) | $25.74 | 4.6 | 1154 | 81 | Money No Object |
 | 8 | [CRAFTSMAN CMHT38225LW](https://www.amazon.com/dp/B0CP67QWLY?tag=toolboxtop10-20&linkCode=ll1) | $7.98 | 4.6 | 225 | 81 |  |
 | 9 | [Amazon Basics 16 ft](https://www.amazon.com/dp/B08KTV51W9?tag=toolboxtop10-20&linkCode=ll1) | $4.85 | 4.8 | 8714 | 78 |  |
 | 10 | [STANLEY 33-725](https://www.amazon.com/dp/B00002PV66?tag=toolboxtop10-20&linkCode=ll1) | $20.15 | 4.6 | 8722 | 76 |  |
@@ -208,7 +208,7 @@ Review: https://toolboxtop10.com/tape-measures.html#B0BVXXLP3T
 
 Milwaukee 48-22-0325 25 ft Compact Wide Blade Magnetic Tape Measure
 
-Price $26.50, 4.6 stars from 1154 Amazon reviews, score 81. 3K+/mo.
+Price $25.74, 4.6 stars from 1154 Amazon reviews, score 81. 3K+/mo.
 
 Milwaukee's compact wide-blade tape: a 1-inch blade with up to 15 feet of reach, a magnetic hook that grabs EMT and steel studs, and a five-point reinforced frame.
 
@@ -222,7 +222,7 @@ Pros:
 
 Cons:
 
-- $26.50, the priciest tape here
+- $25.74, the priciest tape here
 - Lock type not listed
 
 Specs: length: 25 ft; standout: 15 ft; blade: 1 in, nylon-protected, anti-tear first 6 in

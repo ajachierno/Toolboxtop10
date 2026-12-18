@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/gantry-cranes.csv
 
 ## Quick answer
 
-Our top pick is the JEGS 1-Ton Gantry at $729.99, rated 4.5 stars from 43 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the JEGS 1-Ton Gantry at $729.99, rated 4.5 stars from 43 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [JEGS 1-Ton Gantry](https://www.amazon.com/dp/B073Y9KBMM?tag=toolboxtop10-20&linkCode=ll1), $729.99, 4.5 stars (43 reviews). The most-reviewed gantry crane we found, from JEGS. A 1-ton frame with adjustable height and span that starts under 8 feet, so it rolls into a standard garage.
 - Best Budget: [Dkenicor 3 Ton with Trolley](https://www.amazon.com/dp/B0DSHWQHBQ?tag=toolboxtop10-20&linkCode=ll1), $694.39, 4.7 stars (14 reviews). A 4.7-star 3-ton gantry with a matching 3-ton manual trolley in the box. A 404-pound welded steel frame on 360-degree wheels.
@@ -26,7 +26,7 @@ A gantry crane straddles the work, so you can lift an engine, transmission, or m
 | 1 | [JEGS 1-Ton Gantry](https://www.amazon.com/dp/B073Y9KBMM?tag=toolboxtop10-20&linkCode=ll1) | $729.99 | 4.5 | 43 | 72 | Best Overall |
 | 2 | [Yannivia 2,000 lb Kit](https://www.amazon.com/dp/B0DX21BCY5?tag=toolboxtop10-20&linkCode=ll1) | $1,199.00 | 5.0 | 3 | 71 |  |
 | 3 | [Yannivia 4,000 lb Kit](https://www.amazon.com/dp/B0DX22KV74?tag=toolboxtop10-20&linkCode=ll1) | $1,199.00 | 5.0 | 3 | 71 |  |
-| 4 | [LDHTHOPI KF620036US-01](https://www.amazon.com/dp/B0GQZ8SLR4?tag=toolboxtop10-20&linkCode=ll1) | $989.99 | 4.6 | 16 | 67 |  |
+| 4 | [LDHTHOPI KF620036US-01](https://www.amazon.com/dp/B0GQZ8SLR4?tag=toolboxtop10-20&linkCode=ll1) | $1,099.99 | 4.6 | 16 | 67 |  |
 | 5 | [LYFOO 10.5 ft 4,000 lb](https://www.amazon.com/dp/B0G4LR8713?tag=toolboxtop10-20&linkCode=ll1) | $1,599.00 | 5.0 | 4 | 65 | Money No Object |
 | 6 | [Dkenicor 3 Ton with Trolley](https://www.amazon.com/dp/B0DSHWQHBQ?tag=toolboxtop10-20&linkCode=ll1) | $694.39 | 4.7 | 14 | 64 | Best Budget |
 | 7 | [BSMTEK 3 Ton with Trolley](https://www.amazon.com/dp/B0GPW5Z2FJ?tag=toolboxtop10-20&linkCode=ll1) | $799.99 | 4.6 | 12 | 62 |  |
@@ -112,7 +112,7 @@ Review: https://toolboxtop10.com/gantry-cranes.html#B0DX22KV74
 
 LDHTHOPI 3 Ton Gantry Crane, 6,600 lb, Manual Trolley, Hook and Shackles, 8.53 to 12.47 ft
 
-Price $989.99, 4.6 stars from 16 Amazon reviews, score 67.
+Price $1,099.99, 4.6 stars from 16 Amazon reviews, score 67.
 
 A 3-ton gantry with a manual trolley, hooks, and shackles in the box, plus swivel casters that lock. LDHTHOPI says one person can adjust the height.
 
@@ -317,6 +317,7 @@ If the manual allows moving under load at all, keep it to short moves on smooth,
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 8 of 11 listings. Biggest price moves: the LDHTHOPI KF620036US-01 rose from $989.99 to $1,099.99.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the BSMTEK KF620036US-04 rose from $749.99 to $981.99; the Yannivia 2,000 lb Kit rose from $999 to $1,199; the Dkenicor 3 Ton Frame dropped from $799.99 to $694.39.
 - 2026-12-04: Prices re-checked on 8 of 11 listings. Biggest price moves: the LDHTHOPI KF620036US-01 dropped from $1,099.99 to $989.99.

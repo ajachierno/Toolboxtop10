@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-17",
-  "lead": "Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,677 Amazon reviews (prices checked Dec 17, 2026).",
+  "as_of": "2026-12-18",
+  "lead": "Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,677 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -51,16 +51,6 @@
     "reviews_count": 5920,
     "reason": "A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,920 reviews.",
     "amazon_url": "https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1"
-   },
-   {
-    "label": "Money No Object",
-    "asin": "B0G4LBWPKK",
-    "name": "VEVOR 69300004",
-    "price": 129.9,
-    "rating": 4.7,
-    "reviews_count": 4288,
-    "reason": "The biggest set here at 91 pieces, with deep and shallow sockets, extensions and a universal joint in a carrying case.",
-    "amazon_url": "https://www.amazon.com/dp/B0G4LBWPKK?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -75,7 +65,7 @@
  "picks": {
   "best_overall": "B07MXB85S3",
   "best_budget": "B07RGBXTQ2",
-  "money_no_object": "B0G4LBWPKK"
+  "money_no_object": null
  },
  "products": [
   {
@@ -164,12 +154,12 @@
    "name": "VEVOR 91-Piece 1/2-Inch Drive Impact Socket Set, Deep and Shallow",
    "brand": "VEVOR",
    "model": "69300004",
-   "price": 129.9,
+   "price": 125.9,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 4288,
    "score": 97,
-   "award": "Money No Object",
+   "award": null,
    "best_for": "Shops that want every size and accessory.",
    "bought_last_month": "1K+/mo",
    "verdict": "The biggest set here at 91 pieces, with deep and shallow sockets, extensions and a universal joint in a carrying case.",
@@ -246,7 +236,7 @@
    "name": "OTLOOMTBT 32-Piece 1/2-Inch Drive Impact Socket Set, SAE and Metric Deep Sockets",
    "brand": "OTLOOMTBT",
    "model": "32-piece",
-   "price": 46.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1733,
@@ -326,7 +316,7 @@
    "name": "VEVOR 1/2-Inch Drive Impact Socket Set, 65 Piece, SAE 3/8 to 1-1/4 Inch and Metric 10-24 mm",
    "brand": "VEVOR",
    "model": "65-piece plastic case",
-   "price": 82.9,
+   "price": 79.98,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2529,

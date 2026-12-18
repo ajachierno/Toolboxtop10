@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,233 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,233 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Greenworks 20312](https://www.amazon.com/dp/B00DRBBRU6?tag=toolboxtop10-20&linkCode=ll1), $179.99, 4.4 stars (6,233 reviews). The most-reviewed saw here with its own review count (6,233): a 16-inch brushless Greenworks with a 4.0Ah battery and automatic oiler.
 - Best Budget: [SEESII M12 Studio](https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1), $84.54, 4.5 stars (17,949 reviews). A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 17,949 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.
@@ -32,7 +32,7 @@ A cordless chainsaw starts with a trigger, needs no gas or pull cord, and is qui
 | 7 | [SEESII M12 Studio](https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1) | $84.54 | 4.5 | 17949 | 84 | Best Budget |
 | 8 | [BLACK+DECKER LCS1020B](https://www.amazon.com/dp/B00SSLE0QS?tag=toolboxtop10-20&linkCode=ll1) | $74.79 | 4.5 | 2844 | 82 |  |
 | 9 | [WORX WG322](https://www.amazon.com/dp/B075MYLPQS?tag=toolboxtop10-20&linkCode=ll1) | $111.99 | 4.4 | 3938 | 78 |  |
-| 10 | [DEWALT DCCS621B](https://www.amazon.com/dp/B0DVJ3F6J5?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.5 | 578 | 76 |  |
+| 10 | [DEWALT DCCS621B](https://www.amazon.com/dp/B0DVJ3F6J5?tag=toolboxtop10-20&linkCode=ll1) | $166.99 | 4.5 | 578 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -269,7 +269,7 @@ Review: https://toolboxtop10.com/cordless-chainsaws.html#B075MYLPQS
 
 DEWALT 20V MAX 12 in. Cordless Chainsaw, Tool Only (DCCS621B)
 
-Price $159.99, 4.5 stars from 578 Amazon reviews, score 76. 2K+/mo.
+Price $166.99, 4.5 stars from 578 Amazon reviews, score 76. 2K+/mo.
 
 DEWALT's 12-inch 20V chainsaw, the best seller among the brand-name saws here. The listing is a single line, so check DEWALT's site for specs.
 

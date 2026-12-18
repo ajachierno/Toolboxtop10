@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-miter-saws.csv
 
 ## Quick answer
 
-Our top pick is the Makita XSL06PT at $1,139, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Makita XSL06PT at $1,139, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Makita XSL06PT](https://www.amazon.com/dp/B0764S2BL6?tag=toolboxtop10-20&linkCode=ll1), $1,139.00, 4.4 stars (214 reviews). A 10-inch dual-bevel slider that runs on two 18V LXT packs, sold as a complete kit. It's the most capable saw here and priced like it.
-- Best Budget: [SEESII 8 in sliding kit](https://www.amazon.com/dp/B0F296QZPS?tag=toolboxtop10-20&linkCode=ll1), $229.99, 4.1 stars (41 reviews). A brushless 8-inch slider sold with two 5.0Ah batteries, a 12-inch rail, a laser and an LED work light. It weighs 25 lb without batteries, and the box list names no charger.
+- Best Budget: [RYOBI PBT01B](https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1), $229.99, 4.7 stars (94 reviews). The cheapest name-brand slider here, and it crosscuts a 2x10. If you already own RYOBI ONE+ batteries, it costs about $70 less than DEWALT's non-sliding DCS714B.
 - Skip: VEVOR J0XL-DU04-185. It's a best-seller and the cheapest complete kit in the search, but the battery fits nothing else, the listing never says how big it is, and it markets a 24-tooth wood blade for metal. The RYOBI PBT01B costs about the same and runs on a battery platform with hundreds of tools.
 
 We ranked 10 cordless miter saws from Amazon's miter saw search results on rating, review volume, and five features: sliding rails, dual bevel, a brushless motor, a cut-line guide, and a battery in the box. Most name-brand saws are sold as bare tools for people who already own the batteries. Prices run from $155 for the RYOBI P553 to $1,139 for the Makita XSL06PT kit.
@@ -29,8 +29,8 @@ We ranked 10 cordless miter saws from Amazon's miter saw search results on ratin
 | 5 | [Makita XSL02Z](https://www.amazon.com/dp/B017ZBCMQ6?tag=toolboxtop10-20&linkCode=ll1) | $819.00 | 4.4 | 162 | 83 |  |
 | 6 | [DEWALT DCS714B](https://www.amazon.com/dp/B0FCHG4YJL?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.7 | 77 | 81 |  |
 | 7 | [Bosch GCM18V-07SN](https://www.amazon.com/dp/B0BCXG16GG?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.5 | 75 | 79 |  |
-| 8 | [RYOBI PBT01B](https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.7 | 94 | 78 |  |
-| 9 | [SEESII 8 in sliding kit](https://www.amazon.com/dp/B0F296QZPS?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.1 | 41 | 78 | Best Budget |
+| 8 | [RYOBI PBT01B](https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.7 | 94 | 78 | Best Budget |
+| 9 | [SEESII 8 in sliding kit](https://www.amazon.com/dp/B0F296QZPS?tag=toolboxtop10-20&linkCode=ll1) | $269.99 | 4.1 | 41 | 78 |  |
 | 10 | [RYOBI P553](https://www.amazon.com/dp/B081LNF6VF?tag=toolboxtop10-20&linkCode=ll1) | $150.00 | 4.5 | 419 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -231,7 +231,7 @@ Specs: blade: 7-1/4"; voltage: 18V (CORE18V); type: Sliding compound; bevel: Sin
 Buy on Amazon: https://www.amazon.com/dp/B0BCXG16GG?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-miter-saws.html#B0BCXG16GG
 
-### 8. RYOBI PBT01B
+### 8. RYOBI PBT01B (Best Budget)
 
 RYOBI ONE+ 18V Cordless 7-1/4-Inch Sliding Compound Miter Saw (PBT01B)
 
@@ -259,11 +259,11 @@ Specs: blade: 7-1/4"; voltage: 18V ONE+; type: Sliding compound; bevel: 0-45° L
 Buy on Amazon: https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-miter-saws.html#B09SNK2SBL
 
-### 9. SEESII 8 in sliding kit (Best Budget)
+### 9. SEESII 8 in sliding kit
 
 SEESII 8-Inch Cordless Sliding Compound Miter Saw, 21V Brushless, 2 x 5000mAh Batteries, 24T TCT Blade, Laser Guide
 
-Price $229.99, 4.1 stars from 41 Amazon reviews, score 78.
+Price $269.99, 4.1 stars from 41 Amazon reviews, score 78.
 
 A brushless 8-inch slider sold with two 5.0Ah batteries, a 12-inch rail, a laser and an LED work light. It weighs 25 lb without batteries, and the box list names no charger.
 
@@ -359,6 +359,7 @@ A single-bevel saw tilts one way, so for the opposite bevel you flip the board. 
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the SEESII 8 in sliding kit rose from $229.99 to $269.99.
 - 2026-12-15: Full audit. Replaced the Baikemon BM10A, which Amazon lists as unavailable, with the CRAFTSMAN V20 CMCS714M1 sliding kit ($329, 4.7 stars on 729 reviews). The RYOBI P553 rose from $150 to $155.
 - 2026-12-14: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCS785B dropped from $699 to $559.17; the SEESII 8 in sliding kit dropped from $249.99 to $229.99.

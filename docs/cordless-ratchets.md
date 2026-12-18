@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-ratchets.csv
 
 ## Quick answer
 
-Our top pick is the ALLOY POWER JLBS-12V-DM03 at $84.99, rated 4.5 stars from 726 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the ALLOY POWER JLBS-12V-DM03 at $84.99, rated 4.5 stars from 726 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [ALLOY POWER JLBS-12V-DM03](https://www.amazon.com/dp/B0DLVSJ9KY?tag=toolboxtop10-20&linkCode=ll1), $84.99, 4.5 stars (726 reviews). An extended-reach kit: a 5.5-inch neck and slim head for bolts deep in an engine bay, 60 ft-lb, two batteries and a socket set in a case.
 - Best Budget: [Seesii 21V ratchet](https://www.amazon.com/dp/B0DHVZ3PN8?tag=toolboxtop10-20&linkCode=ll1), $58.99, 4.3 stars (454 reviews). The cheapest kit here, and tied for the most torque among the kits: 60 ft-lb, two batteries, a charger, metric sockets, both drive adapters and a hard case, backed by a 3-year warranty.
@@ -31,7 +31,7 @@ A cordless ratchet does the spinning for you: break a bolt loose by hand, then l
 | 6 | [ACDelco ARW1209P](https://www.amazon.com/dp/B07NBR63QY?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.6 | 5043 | 82 |  |
 | 7 | [Milwaukee 2457-21](https://www.amazon.com/dp/B006GKFWSS?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.5 | 1537 | 82 |  |
 | 8 | [AOBEN 5808](https://www.amazon.com/dp/B07CZWBYBK?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 4.4 | 11199 | 81 |  |
-| 9 | [Milwaukee 2457-20](https://www.amazon.com/dp/B006CSRBTC?tag=toolboxtop10-20&linkCode=ll1) | $94.99 | 4.6 | 12232 | 76 |  |
+| 9 | [Milwaukee 2457-20](https://www.amazon.com/dp/B006CSRBTC?tag=toolboxtop10-20&linkCode=ll1) | $94.98 | 4.6 | 12232 | 76 |  |
 | 10 | [CRAFTSMAN CMCF935B](https://www.amazon.com/dp/B0GX7P68PK?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.6 | 96 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/cordless-ratchets.html#B07CZWBYBK
 
 Milwaukee 2457-20 M12 Cordless 3/8" Sub-Compact Ratchet, 35 ft-lbs, 250 RPM
 
-Price $94.99, 4.6 stars from 12232 Amazon reviews, score 76. 3K+/mo.
+Price $94.98, 4.6 stars from 12232 Amazon reviews, score 76. 3K+/mo.
 
 The best-selling cordless ratchet by a wide margin: a 1-pound M12 ratchet with a low-profile head for engine bays, a recessed direction switch you won't bump, a fuel gauge and LED.
 

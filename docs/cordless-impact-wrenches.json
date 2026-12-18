@@ -28,8 +28,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-17",
-  "lead": "Our top pick is the DEWALT DCF900P1 at $254.06, rated 4.8 stars from 2,852 Amazon reviews (prices checked Dec 17, 2026).",
+  "as_of": "2026-12-18",
+  "lead": "Our top pick is the DEWALT DCF900P1 at $254.06, rated 4.8 stars from 2,852 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -55,7 +55,7 @@
     "label": "Money No Object",
     "asin": "B0CLF1DHHW",
     "name": "Milwaukee 2967-20",
-    "price": 274.99,
+    "price": 265.0,
     "rating": 4.7,
     "reviews_count": 1996,
     "reason": "Milwaukee's full-size high-torque wrench for anyone on the M18 platform. 4-mode drive control, an all-metal drivetrain, and 1,800+ reviews at 4.7 stars.",
@@ -124,7 +124,7 @@
    "name": "Milwaukee M18 FUEL 3/8\" Compact Impact Wrench with Friction Ring, Tool Only (2854-20)",
    "brand": "Milwaukee",
    "model": "2854-20",
-   "price": 138.4,
+   "price": 138.9,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2067,
@@ -206,7 +206,7 @@
    "name": "JESIMAIK 1/2\" Brushless Cordless Impact Wrench, 900 ft-lbs, 4 Impact Modes, 2 x 4.0Ah Batteries, 5 Sockets and Case (Z1320)",
    "brand": "JESIMAIK",
    "model": "Z1320",
-   "price": 109.99,
+   "price": 84.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 307,
@@ -246,7 +246,7 @@
    "name": "DEWALT 20V MAX XR Brushless High Torque 1/2\" Impact Wrench with Hog Ring Anvil, Tool Only (DCF900B)",
    "brand": "DEWALT",
    "model": "DCF900B",
-   "price": 220.0,
+   "price": 239.95,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2766,
@@ -287,7 +287,7 @@
    "name": "Milwaukee M18 FUEL 1/2\" High Torque Impact Wrench with Friction Ring, Tool Only (2967-20)",
    "brand": "Milwaukee",
    "model": "2967-20",
-   "price": 274.99,
+   "price": 265.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1996,
@@ -536,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-18",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the JESIMAIK Z1320 dropped from $109.99 to $84.99; the DEWALT DCF900B rose from $220 to $239.95."
+  },
   {
    "date": "2026-12-14",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the CloudDream Ratchet-7 dropped from $43.69 to $18.04."

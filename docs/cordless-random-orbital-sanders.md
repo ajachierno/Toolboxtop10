@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-random-orbital-sanders.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCW210P1 at $184.99, rated 4.6 stars from 491 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the DEWALT DCW210P1 at $184.99, rated 4.6 stars from 491 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [DEWALT DCW210P1](https://www.amazon.com/dp/B07JY2MWLF?tag=toolboxtop10-20&linkCode=ll1), $184.99, 4.6 stars (491 reviews). The most complete package on this list. It's the same brushless DCW210B tool below, but sold with a 5.0Ah battery and charger so it's ready to sand out of the box. The variable-speed dial runs 8,000 to 12,000 OPM, and the sander attaches directly to a DEWALT dust collector or the included locking dust bag.
 - Best Budget: [AVID POWER 20V ROS](https://www.amazon.com/dp/B0D17S7D1B?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.4 stars (658 reviews). The budget pick, and the cheapest complete kit on this list. It comes with a 20V 2.0Ah battery, a charger, and 30 sandpapers across three grits, so there's nothing else to buy. Six speed settings from 7,000 to 11,000 RPM cover most light sanding jobs around the house.
@@ -23,15 +23,15 @@ A cordless random orbital sander trades a little runtime for the freedom to sand
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCW210P1](https://www.amazon.com/dp/B07JY2MWLF?tag=toolboxtop10-20&linkCode=ll1) | $184.99 | 4.6 | 491 | 96 | Best Overall |
-| 2 | [DEWALT DCW210B](https://www.amazon.com/dp/B07JQM7C28?tag=toolboxtop10-20&linkCode=ll1) | $91.19 | 4.7 | 14120 | 92 |  |
+| 2 | [DEWALT DCW210B](https://www.amazon.com/dp/B07JQM7C28?tag=toolboxtop10-20&linkCode=ll1) | $91.89 | 4.7 | 14120 | 92 |  |
 | 3 | [Metabo HPT SV1813DAQ4](https://www.amazon.com/dp/B0B7KC42YG?tag=toolboxtop10-20&linkCode=ll1) | $113.99 | 4.8 | 154 | 86 |  |
 | 4 | [AVID POWER 20V ROS](https://www.amazon.com/dp/B0D17S7D1B?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 658 | 85 | Best Budget |
 | 5 | [Makita XOB01Z](https://www.amazon.com/dp/B00M9CXMNY?tag=toolboxtop10-20&linkCode=ll1) | $110.26 | 4.8 | 2852 | 83 |  |
 | 6 | [DEWALT DCW211B](https://www.amazon.com/dp/B0H9Z8N9P9?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.7 | 63 | 83 |  |
 | 7 | [BLACK+DECKER BDCRO20C](https://www.amazon.com/dp/B07456PWNL?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.4 | 2612 | 80 |  |
 | 8 | [CRAFTSMAN CMCW220B](https://www.amazon.com/dp/B07KKH44P8?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 1522 | 80 |  |
-| 9 | [RYOBI P411](https://www.amazon.com/dp/B0BSJ97BSR?tag=toolboxtop10-20&linkCode=ll1) | $56.47 | 4.6 | 146 | 78 |  |
-| 10 | [RYOBI PCL406B](https://www.amazon.com/dp/B09ZBK3BJJ?tag=toolboxtop10-20&linkCode=ll1) | $53.00 | 4.6 | 881 | 76 |  |
+| 9 | [RYOBI P411](https://www.amazon.com/dp/B0BSJ97BSR?tag=toolboxtop10-20&linkCode=ll1) | $58.68 | 4.6 | 146 | 78 |  |
+| 10 | [RYOBI PCL406B](https://www.amazon.com/dp/B09ZBK3BJJ?tag=toolboxtop10-20&linkCode=ll1) | $58.47 | 4.6 | 881 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-random-orbital-sanders.html#B07JY2MWLF
 
 DEWALT 20V MAX Orbital Sander, Tool Only (DCW210B)
 
-Price $91.19, 4.7 stars from 14120 Amazon reviews, score 92. 5K+/mo.
+Price $91.89, 4.7 stars from 14120 Amazon reviews, score 92. 5K+/mo.
 
 The best-selling cordless sander on Amazon by a wide margin — nearly 14,000 reviews at 4.7 stars. It's the bare-tool version of the kit above: same brushless motor, same 8,000–12,000 OPM dial, same dust-sealed switch. The obvious buy if you already own a DEWALT 20V battery.
 
@@ -249,7 +249,7 @@ Review: https://toolboxtop10.com/cordless-random-orbital-sanders.html#B07KKH44P8
 
 RYOBI 18V ONE+ 5" Random Orbit Sander Cordless
 
-Price $56.47, 4.6 stars from 146 Amazon reviews, score 78. 200+/mo.
+Price $58.68, 4.6 stars from 146 Amazon reviews, score 78. 200+/mo.
 
 The pick for anyone already invested in RYOBI's ONE+ battery system, which spans hundreds of tools. Multiple grip zones and a rubber-membrane rocker switch keep it comfortable to hold, and the dust port accepts both 1-1/4" and 1-7/8" shop-vac hoses.
 
@@ -275,9 +275,9 @@ Review: https://toolboxtop10.com/cordless-random-orbital-sanders.html#B0BSJ97BSR
 
 RYOBI ONE+ 18V Cordless 5 in. Random Orbit Sander, Tool Only (PCL406B)
 
-Price $53.00, 4.6 stars from 881 Amazon reviews, score 76. 800+/mo.
+Price $58.47, 4.6 stars from 881 Amazon reviews, score 76. 800+/mo.
 
-RYOBI's 18V ONE+ 5-inch random orbit sander, sold as a bare tool for $53. It runs on any RYOBI ONE+ battery.
+RYOBI's 18V ONE+ 5-inch random orbit sander, sold as a bare tool for $58.47. It runs on any RYOBI ONE+ battery.
 
 Best for: RYOBI ONE+ owners who want a low-cost bare sander.
 
@@ -285,7 +285,7 @@ Pros:
 
 - 600+ bought last month, 4.6 stars across 881 reviews
 - Runs on any RYOBI ONE+ 18V battery
-- $53 for the bare tool
+- $58.47 for the bare tool
 
 Cons:
 
@@ -343,6 +343,7 @@ Yes. Every sander on this list uses a 5-inch, 8-hole hook-and-loop pad, the same
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 9 of 11 listings. Biggest price moves: the RYOBI PCL406B rose from $53 to $58.47.
 - 2026-12-14: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-13: Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita XOB01Z rose from $92.73 to $110.26.
 - 2026-12-05: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.

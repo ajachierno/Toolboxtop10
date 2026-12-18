@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/biscuit-joiners.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCW682B at $269, rated 4.8 stars from 445 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the DEWALT DCW682B at $285, rated 4.8 stars from 445 Amazon reviews (prices checked Dec 18, 2026).
 
-- Best Overall: [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1), $269.00, 4.8 stars (445 reviews). The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.
+- Best Overall: [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1), $285.00, 4.8 stars (445 reviews). The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.
 - Best Budget: [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1), $57.99, 4.5 stars (2,550 reviews). WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.
 - Money No Object: [Lamello Zeta P2](https://www.amazon.com/dp/B07QWB3N9Q?tag=toolboxtop10-20&linkCode=ll1), $2,175.00, 5.0 stars (16 reviews). Lamello's P-System joiner. It cuts standard biscuit slots and the profiled slots for Lamello's Clamex and Tenso connectors, which pull joints tight or let cabinets knock down and reassemble.
 - Skip: Ecarke FPCAG 001. A Makita-battery joiner whose listing contradicts itself on the fence, and it has the lowest rating of the joiners we looked at.
@@ -23,12 +23,12 @@ A biscuit joiner cuts slots for glued wooden biscuits that align and strengthen 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1) | $269.00 | 4.8 | 445 | 91 | Best Overall |
+| 1 | [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1) | $285.00 | 4.8 | 445 | 91 | Best Overall |
 | 2 | [Makita XJP03Z](https://www.amazon.com/dp/B00Z04WRXY?tag=toolboxtop10-20&linkCode=ll1) | $319.00 | 4.8 | 382 | 91 |  |
 | 3 | [DEWALT DW682K](https://www.amazon.com/dp/B00002232S?tag=toolboxtop10-20&linkCode=ll1) | $227.82 | 4.7 | 2859 | 87 |  |
 | 4 | [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1) | $57.99 | 4.5 | 2550 | 82 | Best Budget |
 | 5 | [AOBEN 3705](https://www.amazon.com/dp/B0D3D13976?tag=toolboxtop10-20&linkCode=ll1) | $76.99 | 4.5 | 1219 | 82 |  |
-| 6 | [Makita PJ7000](https://www.amazon.com/dp/B00608ZTD4?tag=toolboxtop10-20&linkCode=ll1) | $228.99 | 4.7 | 1013 | 81 |  |
+| 6 | [Makita PJ7000](https://www.amazon.com/dp/B00608ZTD4?tag=toolboxtop10-20&linkCode=ll1) | $259.00 | 4.7 | 1013 | 81 |  |
 | 7 | [WEN 20648](https://www.amazon.com/dp/B0C1Q8TVF8?tag=toolboxtop10-20&linkCode=ll1) | $120.50 | 4.2 | 50 | 78 |  |
 | 8 | [Steel Force BJ760](https://www.amazon.com/dp/B0CBY3NJMQ?tag=toolboxtop10-20&linkCode=ll1) | $99.95 | 4.9 | 31 | 71 |  |
 | 9 | [WOODSTARTER 458618261](https://www.amazon.com/dp/B0DXK8J5CJ?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.5 | 19 | 71 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX XR Brushless Biscuit Joiner, Tool Only (DCW682B)
 
-Price $269.00, 4.8 stars from 445 Amazon reviews, score 91. 300+/mo.
+Price $285.00, 4.8 stars from 445 Amazon reviews, score 91. 300+/mo.
 
 The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.
 
@@ -167,7 +167,7 @@ Review: https://toolboxtop10.com/biscuit-joiners.html#B0D3D13976
 
 Makita PJ7000 Plate Joiner
 
-Price $228.99, 4.7 stars from 1013 Amazon reviews, score 81.
+Price $259.00, 4.7 stars from 1013 Amazon reviews, score 81.
 
 Makita's corded plate joiner with a cast aluminum pivot fence and six one-touch depth stops, rated 4.7 stars on 1,013 reviews.
 
@@ -330,6 +330,7 @@ Biscuits are quickest and forgiving for alignment. Dowels and Festool Domino ten
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita PJ7000 rose from $228.99 to $259.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the Makita PJ7000 dropped from $259 to $228.99.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Makita PJ7000 rose from $228.99 to $259.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the WOODSTARTER 458618261 dropped from $69.99 to $54.99; the Makita PJ7000 dropped from $259 to $228.99.

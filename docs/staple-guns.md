@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/staple-guns.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,945 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,945 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [WORKPRO W023035](https://www.amazon.com/dp/B087BP39S5?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.5 stars (6,945 reviews). A 6-in-1 gun that takes T50 staples and five other fastener types with no adjustment, a high/low power lever and a handle lock for storage.
 - Best Budget: [YEAHOME ST12](https://www.amazon.com/dp/B082R1PJTD?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.2 stars (15,866 reviews). The most-reviewed staple gun here: a steel gun with adjustable power that takes four fastener types, including small brad-style pins, with 4,000 in the box.
@@ -30,7 +30,7 @@ A manual staple gun fastens fabric, screen, insulation, wire and house wrap with
 | 5 | [NEU MASTER NHT0050](https://www.amazon.com/dp/B0895MZFXL?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.4 | 4106 | 85 |  |
 | 6 | [Arrow T50 kit](https://www.amazon.com/dp/B099NLPH1T?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 1723 | 81 |  |
 | 7 | [Spec Ops Heavy duty](https://www.amazon.com/dp/B089SQYPMC?tag=toolboxtop10-20&linkCode=ll1) | $25.88 | 4.4 | 1115 | 80 |  |
-| 8 | [THINKWORK W6150](https://www.amazon.com/dp/B0C93X6XPH?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.2 | 2044 | 78 |  |
+| 8 | [THINKWORK W6150](https://www.amazon.com/dp/B0C93X6XPH?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.2 | 2044 | 78 |  |
 | 9 | [Arrow T50](https://www.amazon.com/dp/B00002ND61?tag=toolboxtop10-20&linkCode=ll1) | $19.63 | 4.5 | 5283 | 76 |  |
 | 10 | [CRAFTSMAN CMHT82643](https://www.amazon.com/dp/B0B5VVNZCW?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.4 | 1362 | 75 |  |
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/staple-guns.html#B089SQYPMC
 
 THINKWORK Light Duty Staple Gun - Upholstery Staple Gun for Wood
 
-Price $9.99, 4.2 stars from 2044 Amazon reviews, score 78. 2K+/mo.
+Price $8.99, 4.2 stars from 2044 Amazon reviews, score 78. 2K+/mo.
 
 A light-duty squeeze stapler for JT21 staples, with 1,600 staples in three sizes, a magnetic staple remover and a handle lock. The gun weighs about 5 oz.
 
@@ -230,7 +230,7 @@ Best for: Crafts, fabric and light decorating.
 
 Pros:
 
-- $9.99 with 1,600 staples
+- $8.99 with 1,600 staples
 - Handle lock
 - 2,000+ sold last month
 
@@ -336,6 +336,7 @@ Use a gun with a wire guide and staples sized for the cable, and never pierce th
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the THINKWORK W6150 dropped from $9.99 to $8.99.
 - 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWHTTR510 rose from $29.99 to $32.45.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the YEAHOME ST12 dropped from $16.99 to $13.99; the PHITRIC PTHT-010 rose from $12.99 to $14.99.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. No price changes.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/speed-squares.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 9357SSQ at $16.98, rated 4.8 stars from 317 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Klein Tools 9357SSQ at $16.98, rated 4.8 stars from 317 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Klein Tools 9357SSQ](https://www.amazon.com/dp/B0DWTDLY69?tag=toolboxtop10-20&linkCode=ll1), $16.98, 4.8 stars (317 reviews). Klein's 7-inch rafter square with 1/4-inch scribe notches and a prop that holds pipe steady for marking and cutting.
 - Best Budget: [Mr. Pen 7 in 2-Pack](https://www.amazon.com/dp/B07RLBJ63S?tag=toolboxtop10-20&linkCode=ll1), $8.95, 4.6 stars (2,700 reviews). Two 7-inch aluminum rafter squares for $8.95, with 1/8-inch graduations and scales for marking 45-degree lines and finding roof pitch.
@@ -29,9 +29,9 @@ A speed square marks square and angled cuts, guides your circular saw and lays o
 | 4 | [Klein Tools 80211](https://www.amazon.com/dp/B0H8QKBWCP?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.8 | 317 | 92 |  |
 | 5 | [Mr. Pen 7 in 2-Pack](https://www.amazon.com/dp/B07RLBJ63S?tag=toolboxtop10-20&linkCode=ll1) | $8.95 | 4.6 | 2700 | 91 | Best Budget |
 | 6 | [Swanson S0101](https://www.amazon.com/dp/B00002255O?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.8 | 17399 | 89 |  |
-| 7 | [THORVALD 51gd5](https://www.amazon.com/dp/B0BQ3Z1MWJ?tag=toolboxtop10-20&linkCode=ll1) | $20.97 | 4.7 | 2128 | 88 |  |
+| 7 | [THORVALD 51gd5](https://www.amazon.com/dp/B0BQ3Z1MWJ?tag=toolboxtop10-20&linkCode=ll1) | $19.97 | 4.7 | 2128 | 88 |  |
 | 8 | [Johnson Level 1904-0700V](https://www.amazon.com/dp/B0F9JT2BN7?tag=toolboxtop10-20&linkCode=ll1) | $34.69 | 4.7 | 313 | 87 | Money No Object |
-| 9 | [Swanson T0118](https://www.amazon.com/dp/B0002YS7JU?tag=toolboxtop10-20&linkCode=ll1) | $4.99 | 4.8 | 4936 | 83 |  |
+| 9 | [Swanson T0118](https://www.amazon.com/dp/B0002YS7JU?tag=toolboxtop10-20&linkCode=ll1) | $4.75 | 4.8 | 4936 | 83 |  |
 | 10 | [Mecurate MDSS](https://www.amazon.com/dp/B09922V3QX?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 1497 | 83 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -192,7 +192,7 @@ Review: https://toolboxtop10.com/speed-squares.html#B00002255O
 
 THORVALD 6-in-1 Carpenter Square, 7-Inch, 1/16-Inch Precision
 
-Price $20.97, 4.7 stars from 2128 Amazon reviews, score 88. 1K+/mo.
+Price $19.97, 4.7 stars from 2128 Amazon reviews, score 88. 1K+/mo.
 
 A 4 mm aluminum square with protractors, marking gauges and a drill gauge built in, rated 4.7 stars on 2,128 reviews.
 
@@ -243,7 +243,7 @@ Review: https://toolboxtop10.com/speed-squares.html#B0F9JT2BN7
 
 Swanson T0118 8-Inch Composite Speedlite Speed Square
 
-Price $4.99, 4.8 stars from 4936 Amazon reviews, score 83. 300+/mo.
+Price $4.75, 4.8 stars from 4936 Amazon reviews, score 83. 300+/mo.
 
 A light 8-inch composite Speed Square with scribe notches and a center-line guide, for about $5.
 

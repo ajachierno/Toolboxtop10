@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-car-polishers.csv
 
 ## Quick answer
 
-Our top pick is the SPTA LD601US-MIX at $80.33, rated 4.4 stars from 670 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the SPTA LD601US-MIX at $80.31, rated 4.4 stars from 670 Amazon reviews (prices checked Dec 18, 2026).
 
-- Best Overall: [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1), $80.33, 4.4 stars (670 reviews). A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.
+- Best Overall: [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1), $80.31, 4.4 stars (670 reviews). A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.
 - Money No Object: [Milwaukee 2684-20](https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1), $245.00, 4.4 stars (389 reviews). A pro-grade 15 mm long-throw random orbital: an 8-speed dial plus variable trigger, electronic feedback that holds speed under load, and a lock-on switch for long sessions.
 - Skip: BLACKCUBE 230 RPM polisher. Sold for scratch removal, but at 230 rpm it's a powered wax applicator. The Avhrit kit costs $4.55 more and runs 2,500-6,000 rpm on two 21V batteries.
 
@@ -22,7 +22,7 @@ A cordless polisher does the same waxing and swirl removal as a corded one witho
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1) | $80.33 | 4.4 | 670 | 91 | Best Overall |
+| 1 | [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1) | $80.31 | 4.4 | 670 | 91 | Best Overall |
 | 2 | [Milwaukee 2684-20](https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1) | $245.00 | 4.4 | 389 | 90 | Money No Object |
 | 3 | [VERVEWAVE WT8633](https://www.amazon.com/dp/B0DC69VJJL?tag=toolboxtop10-20&linkCode=ll1) | $72.98 | 4.6 | 443 | 87 |  |
 | 4 | [BATOCA S3 (B02PO37)](https://www.amazon.com/dp/B08SJXDZBZ?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 2087 | 86 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 SPTA Cordless Car Buffer Polisher, 12V Brushless, 2 Batteries, Variable Speed (LD601US-MIX)
 
-Price $80.33, 4.4 stars from 670 Amazon reviews, score 91. 300+/mo.
+Price $80.31, 4.4 stars from 670 Amazon reviews, score 91. 300+/mo.
 
 A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.
 
@@ -54,7 +54,7 @@ Pros:
 Cons:
 
 - 12V batteries
-- $80.33
+- $80.31
 
 Specs: type: Dual action, 8 mm throw; battery: 2 x 12V 2.0Ah (included); speed: 6 speeds, 2,500-5,000 rpm; pad: 5 and 6-in plates; in box: 2 batteries, foam and microfiber pads, both plates
 

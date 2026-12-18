@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/oscillating-spindle-sanders.csv
 
 ## Quick answer
 
-Our top pick is the WEN 6524 at $188.49, rated 4.4 stars from 1,450 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the WEN 6524 at $188.49, rated 4.4 stars from 1,450 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1), $188.49, 4.4 stars (1,450 reviews). A belt and spindle combo with a 4 x 24 in. belt, five spindle sizes from 1/2 to 2 inches and a beveling table, with onboard storage for the drums and throat plates. It has far more reviews than any other combo here.
 - Best Budget: [WEN HA5932](https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1), $55.72, 4.5 stars (1,268 reviews). The cheapest sander here and the most versatile: use it handheld on work too big to lift, or clamp it upside down to the bench, with variable speed, four spindles, clamps and an edge guide.
-- Money No Object: [JET JBOS-5](https://www.amazon.com/dp/B00005A3GW?tag=toolboxtop10-20&linkCode=ll1), $699.99, 4.3 stars (185 reviews). A shop-grade benchtop: the spindle runs on precision ball bearings with a worm-gear oscillation in a sealed oil bath, on a 14-1/2-inch cast iron table that tilts to 45°.
+- Money No Object: [JET JBOS-5](https://www.amazon.com/dp/B00005A3GW?tag=toolboxtop10-20&linkCode=ll1), $654.50, 4.3 stars (185 reviews). A shop-grade benchtop: the spindle runs on precision ball bearings with a worm-gear oscillation in a sealed oil bath, on a 14-1/2-inch cast iron table that tilts to 45°.
 - Skip: RIKON 50-300. A $700 sander with a lower rating and a muddled motor spec. For more money you get JET's sealed gearbox; for far less, the WEN 6510T is rated 4.7.
 
 An oscillating spindle sander smooths curved edges (band-saw cuts, cabriole legs, templates) by spinning a sanding sleeve that also moves up and down, so it doesn't burn or groove the wood. We ranked 10 best-sellers on rating, review volume and features (variable speed, a cast iron table, a belt attachment for straight and convex edges, and a beveling table). Benchtop sanders are the norm; WEN and Triton also make portable ones that clamp upside down. They run from about $56 for WEN's portable HA5932 to $770 for JET's benchtop JBOS-5.
@@ -24,7 +24,7 @@ An oscillating spindle sander smooths curved edges (band-saw cuts, cabriole legs
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1) | $188.49 | 4.4 | 1450 | 85 | Best Overall |
-| 2 | [JET JBOS-5](https://www.amazon.com/dp/B00005A3GW?tag=toolboxtop10-20&linkCode=ll1) | $699.99 | 4.3 | 185 | 83 | Money No Object |
+| 2 | [JET JBOS-5](https://www.amazon.com/dp/B00005A3GW?tag=toolboxtop10-20&linkCode=ll1) | $654.50 | 4.3 | 185 | 83 | Money No Object |
 | 3 | [WEN HA5932](https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1) | $55.72 | 4.5 | 1268 | 80 | Best Budget |
 | 4 | [VEVOR Belt and spindle](https://www.amazon.com/dp/B0FQ1FK2BP?tag=toolboxtop10-20&linkCode=ll1) | $106.81 | 4.1 | 86 | 79 |  |
 | 5 | [WEN AT6535](https://www.amazon.com/dp/B07M79PN4K?tag=toolboxtop10-20&linkCode=ll1) | $209.66 | 4.3 | 180 | 78 |  |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/oscillating-spindle-sanders.html#B07MJ7X6D6
 
 JET Benchtop Oscillating Spindle Sander, 1/2 HP (JBOS-5)
 
-Price $699.99, 4.3 stars from 185 Amazon reviews, score 83.
+Price $654.50, 4.3 stars from 185 Amazon reviews, score 83.
 
 A shop-grade benchtop: the spindle runs on precision ball bearings with a worm-gear oscillation in a sealed oil bath, on a 14-1/2-inch cast iron table that tilts to 45°.
 
@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- $699.99
+- $654.50
 - Listing showed only 1 left
 
 Specs: type: Benchtop spindle; motor: 1/2 HP, 7.5 A; speed: 1,725 rpm; sleeves: With 4 table inserts; table: 14-1/2 x 14-1/2 in cast iron, tilts 45°

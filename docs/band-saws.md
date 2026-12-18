@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/band-saws.csv
 
 ## Quick answer
 
-Our top pick is the WEN BA3962 at $391.02, rated 4.4 stars from 599 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the WEN BA3962 at $391.02, rated 4.4 stars from 599 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [WEN BA3962](https://www.amazon.com/dp/B09X1ZD8MH?tag=toolboxtop10-20&linkCode=ll1), $391.02, 4.4 stars (599 reviews). WEN's 10-inch on a stand: two speeds, a 6-inch cutting depth, a fence and miter gauge in the box, a work light and a 2-year warranty.
 - Best Budget: [WEN BA3959](https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.4 stars (1,430 reviews). The best-selling and most-reviewed band saw here: a 9-inch with 3-1/2 inches of cut depth, a rip fence, a miter gauge, a 2-1/2-inch dust port and an adjustable blade guard, for about $139.
@@ -30,7 +30,7 @@ A band saw cuts curves, rips small stock and resaws boards into thinner ones, wi
 | 5 | [WEN BA3959](https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.4 | 1430 | 84 | Best Budget |
 | 6 | [JET 14 in 1.75 HP](https://www.amazon.com/dp/B07H1BBC6Z?tag=toolboxtop10-20&linkCode=ll1) | $1,349.00 | 4.4 | 195 | 84 | Money No Object |
 | 7 | [WEN BA1487](https://www.amazon.com/dp/B09XWWPY17?tag=toolboxtop10-20&linkCode=ll1) | $891.88 | 4.2 | 67 | 81 |  |
-| 8 | [WOODSKIL 9 in](https://www.amazon.com/dp/B08SK9W4Q5?tag=toolboxtop10-20&linkCode=ll1) | $222.77 | 4.4 | 529 | 75 |  |
+| 8 | [WOODSKIL 9 in](https://www.amazon.com/dp/B08SK9W4Q5?tag=toolboxtop10-20&linkCode=ll1) | $211.63 | 4.4 | 529 | 75 |  |
 | 9 | [JET JWB-10](https://www.amazon.com/dp/B01C9TW75U?tag=toolboxtop10-20&linkCode=ll1) | $736.99 | 3.9 | 72 | 68 |  |
 | 10 | [SHOPMAX 10 in](https://www.amazon.com/dp/B0CPM9PV3L?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.1 | 47 | 68 |  |
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/band-saws.html#B09XWWPY17
 
 WOODSKIL 9-Inch Band Saw, 3-Amp Benchtop Bandsaw, 2500 FPM
 
-Price $222.77, 4.4 stars from 529 Amazon reviews, score 75. 50+/mo.
+Price $211.63, 4.4 stars from 529 Amazon reviews, score 75. 50+/mo.
 
 A 1/2 HP 9-inch with a cast aluminum table, a 120° miter gauge, a steel base, a 2-1/2-inch dust port and a wheel brush.
 
@@ -236,7 +236,7 @@ Pros:
 
 Cons:
 
-- $222.77
+- $211.63
 - Single speed
 
 Specs: size: 9 in benchtop; motor: 3 A, 1/2 HP; speed: 2,500 ft/min; table: Cast aluminum, 0-45°, 120° miter gauge

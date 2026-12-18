@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-circular-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,236 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,236 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1), $143.99, 4.8 stars (5,236 reviews). The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.
 - Best Budget: [SKIL 5280-01](https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1), $49.00, 4.6 stars (14,270 reviews). The value legend: 14,000 reviews at 4.6 stars, full 15-amp power, and a laser guide for around $49. The most saw per dollar you can buy.
@@ -30,7 +30,7 @@ A corded circular saw plugs in and gives you full, unlimited power for as long a
 | 5 | [SKILSAW SPT67WL-01](https://www.amazon.com/dp/B00OKGAURI?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.7 | 538 | 90 |  |
 | 6 | [SKIL 5080-01](https://www.amazon.com/dp/B01KJJQ1MC?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.6 | 5528 | 89 |  |
 | 7 | [Makita 5007F](https://www.amazon.com/dp/B004YIALZI?tag=toolboxtop10-20&linkCode=ll1) | $159.00 | 4.6 | 1541 | 89 |  |
-| 8 | [SKIL 5180-01](https://www.amazon.com/dp/B01BD81C36?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.6 | 871 | 89 |  |
+| 8 | [SKIL 5180-01](https://www.amazon.com/dp/B01BD81C36?tag=toolboxtop10-20&linkCode=ll1) | $59.26 | 4.6 | 871 | 89 |  |
 | 9 | [GALAX PRO 11A](https://www.amazon.com/dp/B0CW2XVXSB?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 292 | 85 |  |
 | 10 | [DEKOPRO DKPCCS0014](https://www.amazon.com/dp/B0GJ57D2TB?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.2 | 168 | 82 |  |
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/corded-circular-saws.html#B004YIALZI
 
 SKIL 5180-01 14 Amp 7-1/4" Circular Saw
 
-Price $59.98, 4.6 stars from 871 Amazon reviews, score 89. 50+/mo.
+Price $59.26, 4.6 stars from 871 Amazon reviews, score 89. 50+/mo.
 
 SKIL's mid-tier corded saw — a 14-amp motor that splits the difference between the budget 5080 and the 15-amp 5280. A solid, no-drama pick under $60.
 

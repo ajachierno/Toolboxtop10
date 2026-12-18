@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/adjustable-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools D5072 at $29.98, rated 4.8 stars from 212 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Klein Tools D5072 at $29.98, rated 4.8 stars from 212 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Klein Tools D5072](https://www.amazon.com/dp/B0CVMFY8PM?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.8 stars (212 reviews). The two-wrench pro pick. The 6 and 10-inch pairing covers most jobs, with the same extra-capacity jaws, smooth adjusting knurl, and dipped handles as the 3-piece — the highest-rated set on the list. Buy this if you don't need the 8-inch.
 - Best Budget: [Amazon Basics 6-Inch](https://www.amazon.com/dp/B08L6WJ5SM?tag=toolboxtop10-20&linkCode=ll1), $9.40, 4.5 stars (5,242 reviews). The cheap single done right. A drop-forged 6-inch with a wide jaw, soft grip, and SAE/metric scales for under ten dollars — more features than most budget singles, in the compact size that lives in a kitchen drawer or glovebox.
@@ -29,7 +29,7 @@ We pulled the best-selling adjustable wrenches on Amazon — the tool everyone c
 | 4 | [CRAFTSMAN CMMT12001](https://www.amazon.com/dp/B07QQ8P5K6?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.7 | 4031 | 93 |  |
 | 5 | [WORKPRO 2-Piece 6+10](https://www.amazon.com/dp/B08RJ55NPF?tag=toolboxtop10-20&linkCode=ll1) | $15.99 | 4.5 | 5093 | 92 |  |
 | 6 | [Amazon Basics 6-Inch](https://www.amazon.com/dp/B08L6WJ5SM?tag=toolboxtop10-20&linkCode=ll1) | $9.40 | 4.5 | 5242 | 90 | Best Budget |
-| 7 | [WORKPRO 6-Inch Compact](https://www.amazon.com/dp/B0BFZLHR6W?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 5093 | 86 |  |
+| 7 | [WORKPRO 6-Inch Compact](https://www.amazon.com/dp/B0BFZLHR6W?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.5 | 5093 | 86 |  |
 | 8 | [WORKPRO 8-Inch](https://www.amazon.com/dp/B0CXWV2KGW?tag=toolboxtop10-20&linkCode=ll1) | $8.97 | 4.5 | 5472 | 76 |  |
 | 9 | [Crescent AT24VS](https://www.amazon.com/dp/B0091A5G22?tag=toolboxtop10-20&linkCode=ll1) | $9.97 | 4.6 | 4780 | 76 |  |
 | 10 | [Amazon Basics 10-Inch Locking](https://www.amazon.com/dp/B08L6V5WV8?tag=toolboxtop10-20&linkCode=ll1) | $13.69 | 4.4 | 2870 | 75 |  |
@@ -208,7 +208,7 @@ Review: https://toolboxtop10.com/adjustable-wrenches.html#B08L6WJ5SM
 
 WORKPRO 6-Inch Compact Adjustable Wrench, Wide Jaw, Cr-V Steel, Black Oxide, SAE & Metric Scales
 
-Price $9.99, 4.5 stars from 5093 Amazon reviews, score 86. 2K+/mo.
+Price $8.99, 4.5 stars from 5093 Amazon reviews, score 86. 2K+/mo.
 
 The compact best-seller. A drop-forged chrome-vanadium 6-inch with a wide jaw that opens to 15/16 inch, laser SAE and metric scales, and a fine knurl for adjusting. WORKPRO rates it for M6 to M16 bolts, which covers bikes, furniture, and most household plumbing.
 
@@ -357,6 +357,7 @@ They're a nice convenience, not essential. Laser-etched scales let you dial the 
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 6-Inch Compact dropped from $9.99 to $8.99.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the Amazon Basics 10-Inch Locking dropped from $20.99 to $13.69.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the Amazon Basics 10-Inch Locking rose from $18.93 to $20.99.

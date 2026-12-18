@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/outlet-testers.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools RT390 at $159.99, rated 4.7 stars from 322 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Klein Tools RT390 at $159.99, rated 4.7 stars from 322 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Klein Tools RT390](https://www.amazon.com/dp/B0BT87LJRL?tag=toolboxtop10-20&linkCode=ll1), $159.99, 4.7 stars (322 reviews). A full circuit analyzer: it checks wiring faults, trips AFCI and GFCI devices while timing them, and load-tests the circuit at 12, 15 and 20 amps to show voltage drop.
 - Best Budget: [Gardner Bender GFI-3501](https://www.amazon.com/dp/B00170KUPC?tag=toolboxtop10-20&linkCode=ll1), $4.99, 4.7 stars (3,278 reviews). A GFCI tester that states its 6-9 mA trip current and also checks extension cords.

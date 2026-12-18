@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-17",
-  "lead": "Our top pick is the CRAFTSMAN CMMT87220 at $69, rated 4.8 stars from 673 Amazon reviews (prices checked Dec 17, 2026).",
+  "as_of": "2026-12-18",
+  "lead": "Our top pick is the CRAFTSMAN CMMT87220 at $69, rated 4.8 stars from 673 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,19 +44,19 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0CN2DBC1M",
-    "name": "ELEAD E70031",
-    "price": 44.99,
+    "asin": "B06ZY3DG6P",
+    "name": "WORKPRO W003320A",
+    "price": 39.98,
     "rating": 4.7,
-    "reviews_count": 572,
-    "reason": "A 22-wrench metric and SAE set with four adapters and seven bits in a hard organizer case.",
-    "amazon_url": "https://www.amazon.com/dp/B0CN2DBC1M?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 8224,
+    "reason": "The most-reviewed set here, with 8,224 reviews: eight SAE wrenches with pivoting heads and a box end that grips 4-, 6- and 12-point, spline, Torx and rounded fasteners.",
+    "amazon_url": "https://www.amazon.com/dp/B06ZY3DG6P?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
     "asin": "B09CHJ5XZQ",
     "name": "GEARWRENCH 86702",
-    "price": 314.26,
+    "price": 314.28,
     "rating": 4.7,
     "reviews_count": 478,
     "reason": "A 30-piece metric and SAE set with off-corner loading to reduce rounded bolts and a limited lifetime warranty.",
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B0DPGJVJZV",
-  "best_budget": "B0CN2DBC1M",
+  "best_budget": "B06ZY3DG6P",
   "money_no_object": "B09CHJ5XZQ"
  },
  "products": [
@@ -125,7 +125,7 @@
    "name": "SUZUME 24-Piece Flex Head Ratcheting Wrench Set, Metric and SAE (SM2324)",
    "brand": "SUZUME",
    "model": "SM2324",
-   "price": 85.58,
+   "price": 83.58,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 593,
@@ -245,12 +245,12 @@
    "name": "ELEAD 33-Piece Combination Ratchet Wrench Set, SAE and Metric, with Organizer Case (E70031)",
    "brand": "ELEAD",
    "model": "E70031",
-   "price": 44.99,
+   "price": 52.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 572,
    "score": 88,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Starter mechanics who want a case and extras.",
    "bought_last_month": "600+/mo",
    "verdict": "A 22-wrench metric and SAE set with four adapters and seven bits in a hard organizer case.",
@@ -290,7 +290,7 @@
    "rating": 4.7,
    "reviews_count": 8224,
    "score": 87,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Anyone who only needs SAE sizes.",
    "bought_last_month": "1K+/mo",
    "verdict": "The most-reviewed set here, with 8,224 reviews: eight SAE wrenches with pivoting heads and a box end that grips 4-, 6- and 12-point, spline, Torx and rounded fasteners.",
@@ -449,7 +449,7 @@
    "name": "GEARWRENCH 30-Piece 12-Point SAE/Metric Ratcheting Combination Wrench Set (86702)",
    "brand": "GEARWRENCH",
    "model": "86702",
-   "price": 314.26,
+   "price": 314.28,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 478,
@@ -531,6 +531,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-18",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the ELEAD E70031 rose from $44.99 to $52.99."
+  },
   {
    "date": "2026-12-17",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

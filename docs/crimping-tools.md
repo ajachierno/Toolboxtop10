@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/crimping-tools.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,526 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,526 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Klein Tools 80013](https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1), $47.99, 4.8 stars (2,526 reviews). The Klein 3005CR ratcheting crimper paired with Klein's automatic wire stripper and cutter, so one purchase covers stripping, cutting and crimping.
 - Best Budget: [TITAN 11477](https://www.amazon.com/dp/B0069TRKJ0?tag=toolboxtop10-20&linkCode=ll1), $19.99, 4.7 stars (7,104 reviews). A ratcheting double-crimp tool for nylon insulated terminals with adjustable force and a quick-release lever. TITAN says not to use it on heat-shrink connectors.
@@ -24,10 +24,10 @@ A crimper squeezes a terminal or butt connector onto stripped wire so it holds w
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Klein Tools 80013](https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.8 | 2526 | 91 | Best Overall |
 | 2 | [haisstronica HS-1586](https://www.amazon.com/dp/B0BJVH4J6Q?tag=toolboxtop10-20&linkCode=ll1) | $42.41 | 4.6 | 993 | 90 |  |
-| 3 | [haisstronica HS-8327](https://www.amazon.com/dp/B0873Y19T7?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.8 | 4317 | 89 |  |
+| 3 | [haisstronica HS-8327](https://www.amazon.com/dp/B0873Y19T7?tag=toolboxtop10-20&linkCode=ll1) | $21.24 | 4.8 | 4317 | 89 |  |
 | 4 | [TITAN 11477](https://www.amazon.com/dp/B0069TRKJ0?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.7 | 7104 | 87 | Best Budget |
 | 5 | [Klein Tools 3005CR](https://www.amazon.com/dp/B07WMB61J5?tag=toolboxtop10-20&linkCode=ll1) | $34.97 | 4.7 | 6674 | 87 |  |
-| 6 | [Plustool Heat shrink ratcheting crimper](https://www.amazon.com/dp/B0BGXDD5Z8?tag=toolboxtop10-20&linkCode=ll1) | $15.98 | 4.6 | 1935 | 87 |  |
+| 6 | [Plustool Heat shrink ratcheting crimper](https://www.amazon.com/dp/B0BGXDD5Z8?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.6 | 1935 | 87 |  |
 | 7 | [Channellock 909](https://www.amazon.com/dp/B00004SBDI?tag=toolboxtop10-20&linkCode=ll1) | $30.94 | 4.8 | 4860 | 81 |  |
 | 8 | [Klein Tools 1005](https://www.amazon.com/dp/B0006M6Y5M?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.8 | 4535 | 81 |  |
 | 9 | [WORKPRO 9.5 in crimper](https://www.amazon.com/dp/B0CBJK1GVC?tag=toolboxtop10-20&linkCode=ll1) | $16.19 | 4.8 | 630 | 81 |  |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/crimping-tools.html#B0BJVH4J6Q
 
 haisstronica Crimping Tool for Heat Shrink Connectors, AWG 26-10, HS-8327
 
-Price $24.99, 4.8 stars from 4317 Amazon reviews, score 89. 2K+/mo.
+Price $21.24, 4.8 stars from 4317 Amazon reviews, score 89. 2K+/mo.
 
 A ratcheting crimper with jaws shaped for heat-shrink butt connectors, from 26 up to 10 AWG, with a quick-release lever inside the handle.
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/crimping-tools.html#B07WMB61J5
 
 Plustool Crimping Tool for Heat Shrink Connectors AWG26-10, Ratcheting Wire Terminal Crimper
 
-Price $15.98, 4.6 stars from 1935 Amazon reviews, score 87. 2K+/mo.
+Price $16.99, 4.6 stars from 1935 Amazon reviews, score 87. 2K+/mo.
 
 A low-cost ratcheting crimper for heat-shrink connectors, with a star wheel that adjusts crimp height and cushioned handles.
 
@@ -335,6 +335,7 @@ Usually. Plier crimpers often strip small wire badly or not at all. The Klein 80
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the haisstronica HS-8327 dropped from $24.99 to $21.24.
 - 2026-12-15: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2078310 dropped from $11.78 to $9.79.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the haisstronica HS-1586 dropped from $49.99 to $42.49; the smseace 11475 dropped from $7.99 to $6.99.

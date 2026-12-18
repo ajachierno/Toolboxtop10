@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/tire-pressure-gauges.csv
 
 ## Quick answer
 
-Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,306 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,306 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [JACO JSP-045](https://www.amazon.com/dp/B07VV78RZ1?tag=toolboxtop10-20&linkCode=ll1), $29.90, 4.7 stars (7,306 reviews). A pro digital gauge with dual sensors certified to ±0.5% of full scale, a reading that locks until you reset it, a bleed valve, and solid brass and steel parts.
-- Best Budget: [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1), $5.48, 4.7 stars (6,482 reviews). Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.
+- Best Budget: [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1), $5.49, 4.7 stars (6,482 reviews). Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.
 - Skip: Geartronics 150psi. A two-pack of digital gauges whose listing never says how accurate they are, the one spec a gauge exists for.
 
 A good tire gauge takes the guesswork out of tire pressure, which affects grip, mileage and tire wear. We ranked 10 best-sellers from AstroAI, ETENWOLF, JACO and TIRETEK on rating, review volume and features (±1 PSI or ±1% accuracy, ANSI calibration, a bleed valve, a lit display and battery-free operation).
@@ -23,15 +23,15 @@ A good tire gauge takes the guesswork out of tire pressure, which affects grip, 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [JACO JSP-045](https://www.amazon.com/dp/B07VV78RZ1?tag=toolboxtop10-20&linkCode=ll1) | $29.90 | 4.7 | 7306 | 94 | Best Overall |
-| 2 | [ETENWOLF G200](https://www.amazon.com/dp/B0D41ZWR68?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 2985 | 93 |  |
-| 3 | [AstroAI 250PSI-M](https://www.amazon.com/dp/B07D3PVBJ4?tag=toolboxtop10-20&linkCode=ll1) | $23.73 | 4.6 | 34944 | 90 |  |
+| 2 | [ETENWOLF G200](https://www.amazon.com/dp/B0D41ZWR68?tag=toolboxtop10-20&linkCode=ll1) | $11.99 | 4.7 | 2985 | 93 |  |
+| 3 | [AstroAI 250PSI-M](https://www.amazon.com/dp/B07D3PVBJ4?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 34944 | 90 |  |
 | 4 | [JACO JSP-014](https://www.amazon.com/dp/B016R9KKCU?tag=toolboxtop10-20&linkCode=ll1) | $22.90 | 4.5 | 9394 | 90 |  |
-| 5 | [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1) | $5.48 | 4.7 | 6482 | 88 | Best Budget |
+| 5 | [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1) | $5.49 | 4.7 | 6482 | 88 | Best Budget |
 | 6 | [ETENWOLF T300](https://www.amazon.com/dp/B0BY2GD9VC?tag=toolboxtop10-20&linkCode=ll1) | $7.98 | 4.6 | 10234 | 86 |  |
 | 7 | [TIRETEK TT-GS06-QBR2](https://www.amazon.com/dp/B00PT18QAQ?tag=toolboxtop10-20&linkCode=ll1) | $9.77 | 4.5 | 9935 | 86 |  |
 | 8 | [AstroAI GL-0801A](https://www.amazon.com/dp/B01J8DLGU2?tag=toolboxtop10-20&linkCode=ll1) | $7.59 | 4.4 | 73327 | 84 |  |
-| 9 | [AstroAI GL-1203](https://www.amazon.com/dp/B07X8GLGK3?tag=toolboxtop10-20&linkCode=ll1) | $5.45 | 4.6 | 15602 | 83 |  |
-| 10 | [AstroAI ATG180](https://www.amazon.com/dp/B01NCX3H1G?tag=toolboxtop10-20&linkCode=ll1) | $20.98 | 4.6 | 16193 | 79 |  |
+| 9 | [AstroAI GL-1203](https://www.amazon.com/dp/B07X8GLGK3?tag=toolboxtop10-20&linkCode=ll1) | $5.59 | 4.6 | 15602 | 83 |  |
+| 10 | [AstroAI ATG180](https://www.amazon.com/dp/B01NCX3H1G?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 16193 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B07VV78RZ1
 
 ETENWOLF Tire Pressure Gauge, 0-75 PSI, Large Glow Dial (G200)
 
-Price $9.99, 4.7 stars from 2985 Amazon reviews, score 93. 4K+/mo.
+Price $11.99, 4.7 stars from 2985 Amazon reviews, score 93. 4K+/mo.
 
 A dial gauge calibrated to ANSI Grade A (±1%) with a glow-in-the-dark face and a swivel chuck, and no batteries to die.
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B0D41ZWR68
 
 AstroAI Digital Tire Pressure Gauge with Inflator, 3-250 PSI (250PSI-M)
 
-Price $23.73, 4.6 stars from 34944 Amazon reviews, score 90. 9K+/mo.
+Price $23.99, 4.6 stars from 34944 Amazon reviews, score 90. 9K+/mo.
 
 An inflator gauge for your air compressor: squeeze to inflate, press to deflate, and read to ±0.5% on the digital display.
 
@@ -141,7 +141,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B016R9KKCU
 
 ETENWOLF Pencil Tire Pressure Gauge, 2-Pack (10-50 PSI and 20-120 PSI)
 
-Price $5.48, 4.7 stars from 6482 Amazon reviews, score 88. 8K+/mo.
+Price $5.49, 4.7 stars from 6482 Amazon reviews, score 88. 8K+/mo.
 
 Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.
 
@@ -243,7 +243,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B01J8DLGU2
 
 AstroAI Pencil Tire Pressure Gauge, 2-Pack, 10-75 PSI (GL-1203)
 
-Price $5.45, 4.6 stars from 15602 Amazon reviews, score 83. 9K+/mo.
+Price $5.59, 4.6 stars from 15602 Amazon reviews, score 83. 9K+/mo.
 
 Two stainless pencil gauges with pocket clips and deflator valves, with 15,602 reviews.
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B07X8GLGK3
 
 AstroAI Heavy Duty Digital Tire Pressure Gauge, 0-230 PSI (ATG180)
 
-Price $20.98, 4.6 stars from 16193 Amazon reviews, score 79. 4K+/mo.
+Price $23.99, 4.6 stars from 16193 Amazon reviews, score 79. 4K+/mo.
 
 A stainless steel digital gauge reading to 230 PSI with a backlight and a flashlight, built for RVs and trucks.
 
@@ -330,6 +330,7 @@ Check cold tires, before driving or after the car has sat for a few hours. Use t
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the ETENWOLF G200 rose from $9.99 to $11.99; the AstroAI ATG180 rose from $20.98 to $23.99.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-09: Prices re-checked on 11 of 11 listings. Biggest price moves: the AstroAI GL-0801A rose from $6.58 to $7.49.
 - 2026-12-04: Prices re-checked on 11 of 11 listings. Biggest price moves: the ETENWOLF G200 dropped from $11.99 to $9.99; the AstroAI ATG180 dropped from $23.99 to $20.98; the AstroAI GL-0801A dropped from $7.49 to $6.58.

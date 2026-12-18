@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-rotary-hammers.csv
 
 ## Quick answer
 
-Our top pick is the Seesii EH09P-US at $109.98, rated 4.4 stars from 202 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Seesii EH09P-US at $109.98, rated 4.4 stars from 202 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Seesii EH09P-US](https://www.amazon.com/dp/B0GTJ85MYG?tag=toolboxtop10-20&linkCode=ll1), $109.98, 4.4 stars (202 reviews). A complete kit for about $130: 2.5 J brushless hammer, two 4.0Ah batteries, charger, three bits, two chisels, and a case. A good pick for a homeowner who doesn't already own a battery platform.
 - Best Budget: [ACROPOW AC-RH01](https://www.amazon.com/dp/B0F1SGJQJ7?tag=toolboxtop10-20&linkCode=ll1), $76.95, 4.4 stars (151 reviews). A bare tool that runs on DEWALT 20V MAX batteries, for DEWALT owners who drill concrete a few times a year and don't want to pay $259 for the yellow one.
@@ -26,7 +26,7 @@ We ranked 10 cordless SDS-Plus best-sellers on rating, review volume, and featur
 | 1 | [Bosch GBH18V-22N](https://www.amazon.com/dp/B0CKM1DZJJ?tag=toolboxtop10-20&linkCode=ll1) | $162.94 | 4.7 | 139 | 89 |  |
 | 2 | [ACROPOW AC-RH01](https://www.amazon.com/dp/B0F1SGJQJ7?tag=toolboxtop10-20&linkCode=ll1) | $76.95 | 4.4 | 151 | 88 | Best Budget |
 | 3 | [Seesii EH09P-US](https://www.amazon.com/dp/B0GTJ85MYG?tag=toolboxtop10-20&linkCode=ll1) | $109.98 | 4.4 | 202 | 87 | Best Overall |
-| 4 | [DEWALT DCH273B](https://www.amazon.com/dp/B00YDZI9BA?tag=toolboxtop10-20&linkCode=ll1) | $256.92 | 4.7 | 3491 | 85 |  |
+| 4 | [DEWALT DCH273B](https://www.amazon.com/dp/B00YDZI9BA?tag=toolboxtop10-20&linkCode=ll1) | $256.95 | 4.7 | 3491 | 85 |  |
 | 5 | [Makita XRH06ZB](https://www.amazon.com/dp/B074BLH4Q9?tag=toolboxtop10-20&linkCode=ll1) | $280.55 | 4.7 | 247 | 85 |  |
 | 6 | [MtiolHig 1" SDS-Plus 3J](https://www.amazon.com/dp/B0GVRYCPLD?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.2 | 70 | 84 |  |
 | 7 | [Milwaukee 2912-20](https://www.amazon.com/dp/B09PMSKXRV?tag=toolboxtop10-20&linkCode=ll1) | $294.99 | 4.6 | 652 | 82 | Money No Object |
@@ -124,7 +124,7 @@ Review: https://toolboxtop10.com/cordless-rotary-hammers.html#B0GTJ85MYG
 
 DEWALT 20V MAX SDS Rotary Hammer Drill, Cordless, 3 Application Modes, Bare Tool Only (DCH273B)
 
-Price $256.92, 4.7 stars from 3491 Amazon reviews, score 85. 1K+/mo.
+Price $256.95, 4.7 stars from 3491 Amazon reviews, score 85. 1K+/mo.
 
 The best-selling cordless rotary hammer on Amazon by a wide margin: a 1" L-shape hammer with DEWALT's SHOCKS vibration control, three modes including chipping, and a 3-year warranty. Sold and shipped by Amazon.
 

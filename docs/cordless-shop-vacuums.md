@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-shop-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the Seesii K-903 at $104.49, rated 4.6 stars from 469 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Seesii K-903 at $104.49, rated 4.6 stars from 469 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Seesii K-903](https://www.amazon.com/dp/B0F18SDY67?tag=toolboxtop10-20&linkCode=ll1), $104.49, 4.6 stars (469 reviews). A complete kit: 2.6-gallon wet/dry vac, two 4.0Ah batteries, and a charger for $104.49. It's the pick if you don't own a battery platform and don't want to start one.
 - Best Budget: [CRAFTSMAN CMCV002B](https://www.amazon.com/dp/B07MHZJVM4?tag=toolboxtop10-20&linkCode=ll1), $95.00, 4.6 stars (1,374 reviews). A 2-gallon V20 wet/dry vac with the longest hose of the 2-gallon group. At $95 it costs less than the DEWALT and Milwaukee bare vacs on the list.
@@ -24,13 +24,13 @@ A cordless shop vac handles spills, car interiors, and jobsite dust without hunt
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Seesii K-903](https://www.amazon.com/dp/B0F18SDY67?tag=toolboxtop10-20&linkCode=ll1) | $104.49 | 4.6 | 469 | 96 | Best Overall |
-| 2 | [Milwaukee 0880-20](https://www.amazon.com/dp/B001AHMQ90?tag=toolboxtop10-20&linkCode=ll1) | $157.99 | 4.7 | 3221 | 89 |  |
+| 2 | [Milwaukee 0880-20](https://www.amazon.com/dp/B001AHMQ90?tag=toolboxtop10-20&linkCode=ll1) | $144.99 | 4.7 | 3221 | 89 |  |
 | 3 | [Milwaukee M18FPOVCL](https://www.amazon.com/dp/B09RQ6WNZ8?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.7 | 409 | 84 |  |
 | 4 | [CRAFTSMAN CMCV002B](https://www.amazon.com/dp/B07MHZJVM4?tag=toolboxtop10-20&linkCode=ll1) | $95.00 | 4.6 | 1374 | 83 | Best Budget |
 | 5 | [ReliaRoads RCSV-20](https://www.amazon.com/dp/B0CLS6VPYH?tag=toolboxtop10-20&linkCode=ll1) | $71.97 | 4.6 | 665 | 83 |  |
 | 6 | [JESIMAIK Cordless Shop Vac 4.2 gal](https://www.amazon.com/dp/B0HBQK35V3?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.6 | 26 | 83 |  |
 | 7 | [DEWALT DCV581H](https://www.amazon.com/dp/B00DD1UQ3Y?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.4 | 8760 | 82 |  |
-| 8 | [RYOBI PCL734B](https://www.amazon.com/dp/B0D23RX8NH?tag=toolboxtop10-20&linkCode=ll1) | $123.99 | 4.5 | 281 | 82 |  |
+| 8 | [RYOBI PCL734B](https://www.amazon.com/dp/B0D23RX8NH?tag=toolboxtop10-20&linkCode=ll1) | $138.99 | 4.5 | 281 | 82 |  |
 | 9 | [EGO WDV0900](https://www.amazon.com/dp/B0CMT9ML47?tag=toolboxtop10-20&linkCode=ll1) | $329.99 | 4.7 | 321 | 81 | Money No Object |
 | 10 | [Vacmaster DVOM202P](https://www.amazon.com/dp/B0FVFKJWC5?tag=toolboxtop10-20&linkCode=ll1) | $56.98 | 4.2 | 166 | 78 |  |
 
@@ -68,7 +68,7 @@ Review: https://toolboxtop10.com/cordless-shop-vacuums.html#B0F18SDY67
 
 Milwaukee 0880-20 M18 18-Volt Cordless Wet/Dry Vacuum (Tool Only)
 
-Price $157.99, 4.7 stars from 3221 Amazon reviews, score 89. 2K+/mo.
+Price $144.99, 4.7 stars from 3221 Amazon reviews, score 89. 2K+/mo.
 
 Milwaukee's long-running M18 wet/dry vac in a toolbox-style body. It has the highest rating on this list among vacs with 1,000+ reviews and a 5-year warranty.
 
@@ -234,7 +234,7 @@ Review: https://toolboxtop10.com/cordless-shop-vacuums.html#B00DD1UQ3Y
 
 RYOBI ONE+ 18V Link Cordless 3 Gallon Wet/Dry Vacuum, Tool Only (PCL734B)
 
-Price $123.99, 4.5 stars from 281 Amazon reviews, score 82. 700+/mo.
+Price $138.99, 4.5 stars from 281 Amazon reviews, score 82. 700+/mo.
 
 RYOBI's ONE+ 18V wet/dry vac with a 3-gallon tank, two power settings and a HEPA filter, for owners of RYOBI batteries.
 
@@ -357,6 +357,7 @@ None of the vacs here is sold as a dedicated dust extractor. They can connect to
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL734B rose from $123.99 to $138.99; the Milwaukee 0880-20 dropped from $157.99 to $144.99.
 - 2026-12-17: Replaced the DEWALT DCV580H, now offered only used through Amazon Resale, with the RYOBI PCL734B 3-gallon vac ($123.99).
 - 2026-12-17: Prices re-checked on 9 of 11 listings. Biggest price moves: the Milwaukee 0880-20 rose from $139.99 to $157.98.
 - 2026-12-16: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 0880-20 dropped from $157.98 to $139.99.

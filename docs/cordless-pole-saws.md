@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-pole-saws.csv
 
 ## Quick answer
 
-Our top pick is the Supstable S5 Sky at $116.99, rated 4.4 stars from 5,501 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Supstable S5 Sky at $116.99, rated 4.4 stars from 5,501 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1), $116.99, 4.4 stars (5,501 reviews). A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
 - Best Budget: [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.4 stars (5,967 reviews). A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
@@ -26,7 +26,7 @@ A cordless pole saw cuts branches high in a tree from the ground, no ladder need
 | 1 | [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1) | $116.99 | 4.4 | 5501 | 95 | Best Overall |
 | 2 | [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.4 | 5967 | 89 | Best Budget |
 | 3 | [SEESII P6 Ace](https://www.amazon.com/dp/B0HC1KPJPF?tag=toolboxtop10-20&linkCode=ll1) | $99.98 | 4.5 | 18004 | 86 |  |
-| 4 | [DEWALT DCPS620B](https://www.amazon.com/dp/B07VQHQD2H?tag=toolboxtop10-20&linkCode=ll1) | $181.95 | 4.6 | 8069 | 86 |  |
+| 4 | [DEWALT DCPS620B](https://www.amazon.com/dp/B07VQHQD2H?tag=toolboxtop10-20&linkCode=ll1) | $189.00 | 4.6 | 8069 | 86 |  |
 | 5 | [WORX WG323](https://www.amazon.com/dp/B075MZ7Y6K?tag=toolboxtop10-20&linkCode=ll1) | $123.48 | 4.4 | 4529 | 86 |  |
 | 6 | [CRAFTSMAN CMCCSP20M1](https://www.amazon.com/dp/B07KMPXLWR?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.4 | 3088 | 86 |  |
 | 7 | [EGO PS1001](https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1) | $389.00 | 4.5 | 414 | 86 | Money No Object |
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B0HC1KPJPF
 
 DEWALT 20V MAX XR Brushless Cordless Pole Saw, 15 ft (DCPS620B)
 
-Price $181.95, 4.6 stars from 8069 Amazon reviews, score 86. 1K+/mo.
+Price $189.00, 4.6 stars from 8069 Amazon reviews, score 86. 1K+/mo.
 
 DEWALT's 20V MAX brushless pole saw with automatic oiling and a listed 15-foot reach, rated 4.6 stars on 8,069 reviews.
 
@@ -136,7 +136,7 @@ Pros:
 
 Cons:
 
-- Sold by a third-party store at $181.95
+- Sold by a third-party store at $189
 - Listing doesn't say a battery or charger is included
 - Sparse listing: no bar length or runtime given
 

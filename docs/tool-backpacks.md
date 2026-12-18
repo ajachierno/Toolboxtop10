@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/tool-backpacks.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWST560102 at $103.71, rated 4.8 stars from 1,271 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the DEWALT DWST560102 at $103.71, rated 4.8 stars from 1,271 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [DEWALT DWST560102](https://www.amazon.com/dp/B0BWSQN5DL?tag=toolboxtop10-20&linkCode=ll1), $103.71, 4.8 stars (1,271 reviews). The highest-rated backpack here at 4.8 stars. It has 43 pockets, a separate drill-and-battery compartment, a laptop compartment, an IP54 water-resistant compartment and a waterproof base, plus a fold-down main pocket for quick access.
-- Best Budget: [XINHESDEN Tool Backpack](https://www.amazon.com/dp/B0DJCTVC9R?tag=toolboxtop10-20&linkCode=ll1), $37.99, 4.5 stars (262 reviews). A simple 1680D backpack with a thickened molded base, a double-slider zipper and reflective strips on the front. Twelve pockets plus slots and elastic bands make it more of a carry-all than an organizer.
+- Best Budget: [XINHESDEN Tool Backpack](https://www.amazon.com/dp/B0DJCTVC9R?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.5 stars (262 reviews). A simple 1680D backpack with a thickened molded base, a double-slider zipper and reflective strips on the front. Twelve pockets plus slots and elastic bands make it more of a carry-all than an organizer.
 - Money No Object: [Veto Pro Pac TECH PAC](https://www.amazon.com/dp/B00DYQLXHG?tag=toolboxtop10-20&linkCode=ll1), $314.95, 4.8 stars (2,667 reviews). The pro's backpack. Veto's Tech Pac has 46 vertical pockets across two bays and four storage platforms, a manifold gauge and hose pocket for HVAC work, double nylon stitching and a waterproof molded base, with a 5-year limited warranty.
 - Skip: Wigojoy 250612. The listing can't agree with itself on how many pockets the bag has or how big it is, and buyers rate it 3.4 stars, the lowest of any backpack we looked at.
 
@@ -30,8 +30,8 @@ A tool backpack puts the load on both shoulders and leaves your hands free for a
 | 5 | [LOKASS 8505](https://www.amazon.com/dp/B0F43X1XL2?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 717 | 91 |  |
 | 6 | [Klein Tools 62800BP](https://www.amazon.com/dp/B0C7J6PKJ2?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.7 | 370 | 91 |  |
 | 7 | [Crescent CTB1000](https://www.amazon.com/dp/B07W7S6QYT?tag=toolboxtop10-20&linkCode=ll1) | $73.71 | 4.6 | 712 | 90 |  |
-| 8 | [XINHESDEN Tool Backpack](https://www.amazon.com/dp/B0DJCTVC9R?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.5 | 262 | 89 | Best Budget |
-| 9 | [AWP 1L-22419-2](https://www.amazon.com/dp/B097CQ37SW?tag=toolboxtop10-20&linkCode=ll1) | $28.39 | 4.3 | 842 | 87 |  |
+| 8 | [XINHESDEN Tool Backpack](https://www.amazon.com/dp/B0DJCTVC9R?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 262 | 89 | Best Budget |
+| 9 | [AWP 1L-22419-2](https://www.amazon.com/dp/B097CQ37SW?tag=toolboxtop10-20&linkCode=ll1) | $51.80 | 4.3 | 842 | 87 |  |
 | 10 | [CLC 1132](https://www.amazon.com/dp/B0000DYVCY?tag=toolboxtop10-20&linkCode=ll1) | $160.69 | 4.6 | 2493 | 81 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -231,7 +231,7 @@ Review: https://toolboxtop10.com/tool-backpacks.html#B07W7S6QYT
 
 XINHESDEN Heavy Duty Tool Backpack with Waterproof Molded Base, 1680D Oxford, Reflective Strips
 
-Price $37.99, 4.5 stars from 262 Amazon reviews, score 89. 200+/mo.
+Price $39.99, 4.5 stars from 262 Amazon reviews, score 89. 200+/mo.
 
 A simple 1680D backpack with a thickened molded base, a double-slider zipper and reflective strips on the front. Twelve pockets plus slots and elastic bands make it more of a carry-all than an organizer.
 
@@ -239,7 +239,7 @@ Best for: Light-duty carry of a few hand tools and a meter.
 
 Pros:
 
-- 1680D fabric and molded base for $37.99
+- 1680D fabric and molded base for $39.99
 - Reflective front strips
 - 4.5 stars
 - 200+ bought last month
@@ -259,15 +259,14 @@ Review: https://toolboxtop10.com/tool-backpacks.html#B0DJCTVC9R
 
 AWP Extreme Tool Backpack, 23 Pockets, Waterproof Molded Base, Padded Waist Belt (1L-22419-2)
 
-Price $28.39, 4.3 stars from 842 Amazon reviews, score 87. 500+/mo.
+Price $51.80, 4.3 stars from 842 Amazon reviews, score 87. 500+/mo.
 
-Four zippered compartments and 23 pockets, a waterproof base, and air-mesh padded shoulder, back and waist straps for $28.39. The body is 600D polyester with 1680D reinforcement.
+Four zippered compartments and 23 pockets, a waterproof base, and air-mesh padded shoulder, back and waist straps for $51.80. The body is 600D polyester with 1680D reinforcement.
 
-Best for: DIYers and apprentices who want a backpack under $35.
+Best for: DIYers and apprentices who want a padded waist belt on a light-duty bag.
 
 Pros:
 
-- $28.39
 - Padded waist belt
 - Waterproof base
 - 500+ bought last month
@@ -352,6 +351,7 @@ Most of the bags here that list a weight run 4.3 to 9 lb empty. The Klein 55485 
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the AWP 1L-22419-2 rose from $28.39 to $51.80.
 - 2026-12-12: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-03: Prices re-checked on 10 of 11 listings. Biggest price moves: the Crescent CTB1000 dropped from $81.92 to $73.71.
 - 2026-12-02: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

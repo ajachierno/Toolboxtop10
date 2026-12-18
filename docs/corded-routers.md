@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/corded-routers.csv
 
 ## Quick answer
 
-Our top pick is the Bosch 1617EVSPK at $239, rated 4.7 stars from 5,013 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Bosch 1617EVSPK at $235.50, rated 4.7 stars from 5,013 Amazon reviews (prices checked Dec 18, 2026).
 
-- Best Overall: [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1), $239.00, 4.7 stars (5,013 reviews). The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.
+- Best Overall: [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1), $235.50, 4.7 stars (5,013 reviews). The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.
 - Best Budget: [WEN RT1460](https://www.amazon.com/dp/B0BK2Z9D69?tag=toolboxtop10-20&linkCode=ll1), $49.67, 4.4 stars (358 reviews). The cheapest router here: a 6-amp trim router with a soft-start motor, speed dial, a clear base with a depth scale, a guide fence and a trim guide, and a 2-year warranty.
 - Skip: AKYPACH woodblue7817D375AA. A single-speed trim router that only runs flat out. The WEN RT1460 costs about $23 more and adds variable speed, soft start and a 2-year warranty.
 
@@ -22,7 +22,7 @@ A router spins a shaped bit at high speed to round over edges, cut grooves and d
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1) | $239.00 | 4.7 | 5013 | 97 | Best Overall |
+| 1 | [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1) | $235.50 | 4.7 | 5013 | 97 | Best Overall |
 | 2 | [Makita RT0701C](https://www.amazon.com/dp/B00E7D3V4S?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.7 | 3946 | 90 |  |
 | 3 | [Bosch 1617EVS](https://www.amazon.com/dp/B00004TKHV?tag=toolboxtop10-20&linkCode=ll1) | $206.63 | 4.7 | 3574 | 90 |  |
 | 4 | [SKIL RT1322-00](https://www.amazon.com/dp/B082CKWGXK?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.7 | 2013 | 90 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Bosch 1617EVSPK 2.25 HP Combination Plunge- and Fixed-Base Router
 
-Price $239.00, 4.7 stars from 5013 Amazon reviews, score 97. 900+/mo.
+Price $235.50, 4.7 stars from 5013 Amazon reviews, score 97. 900+/mo.
 
 The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $239, among the most expensive here
+- $235.50, among the most expensive here
 - 1-year warranty
 
 Specs: type: Plunge + fixed combo; power: 12 A, 2.25 HP; speed: 8,000-25,000 rpm; collets: 1/4 and 1/2 in; weight: 18.2 lb (kit); in box: Both bases, 2 collets, wrenches, case

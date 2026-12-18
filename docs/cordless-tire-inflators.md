@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-tire-inflators.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCC020IB at $125.51, rated 4.6 stars from 18,894 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the DEWALT DCC020IB at $125.51, rated 4.6 stars from 18,894 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1), $125.51, 4.6 stars (18,894 reviews). Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.
-- Best Budget: [AstroAI L7](https://www.amazon.com/dp/B0CS3B7MD8?tag=toolboxtop10-20&linkCode=ll1), $22.98, 4.3 stars (22,180 reviews). By far the best-selling inflator here (40,000+ a month): a sub-1-lb pump with presets, auto-off and a 4,000 mAh battery that tops up about 8 tires per charge.
+- Best Budget: [AstroAI L7](https://www.amazon.com/dp/B0CS3B7MD8?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.3 stars (22,180 reviews). By far the best-selling inflator here (40,000+ a month): a sub-1-lb pump with presets, auto-off and a 4,000 mAh battery that tops up about 8 tires per charge.
 - Skip: OlarHike TIC3V401. A best-selling $30 pump whose listing contradicts itself on pressure and weight. The AstroAI L7 costs less and lists its battery capacity and weight.
 
 A cordless tire inflator tops off a low tire in a minute or two with no gas station and no cord. Set the pressure, clamp it on, and it stops itself. We ranked 10 best-sellers on rating, review volume and features (dual battery and 12V power, ±1 PSI accuracy, a tool battery platform and high airflow). Small built-in-battery units fit a glovebox; tool-battery inflators from DEWALT, Milwaukee and CRAFTSMAN suit the garage. They run from about $23 for AstroAI's L7 to $126 for DEWALT's 3-way inflator.
@@ -25,12 +25,12 @@ A cordless tire inflator tops off a low tire in a minute or two with no gas stat
 | 1 | [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1) | $125.51 | 4.6 | 18894 | 91 | Best Overall |
 | 2 | [AVID POWER 20V inflator](https://www.amazon.com/dp/B07CTGM2LD?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.4 | 28968 | 86 |  |
 | 3 | [Fanttik X8 APEX](https://www.amazon.com/dp/B09YD2D96V?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 6760 | 86 |  |
-| 4 | [ETENWOLF Vortex S6](https://www.amazon.com/dp/B0CGLTPKBZ?tag=toolboxtop10-20&linkCode=ll1) | $119.95 | 4.6 | 3313 | 86 |  |
+| 4 | [ETENWOLF Vortex S6](https://www.amazon.com/dp/B0CGLTPKBZ?tag=toolboxtop10-20&linkCode=ll1) | $122.99 | 4.6 | 3313 | 86 |  |
 | 5 | [AstroAI Cordless 160 PSI](https://www.amazon.com/dp/B0948WY5YX?tag=toolboxtop10-20&linkCode=ll1) | $54.98 | 4.5 | 17099 | 82 |  |
 | 6 | [AstroAI AIRUN H2 Pro](https://www.amazon.com/dp/B0GGGTLJ9F?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 3741 | 81 |  |
 | 7 | [KeenPower KPYC218](https://www.amazon.com/dp/B0BYSJVD3F?tag=toolboxtop10-20&linkCode=ll1) | $49.98 | 4.3 | 4300 | 80 |  |
 | 8 | [CRAFTSMAN CMCE521B](https://www.amazon.com/dp/B0CMBZ6R3V?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.6 | 1866 | 80 |  |
-| 9 | [AstroAI L7](https://www.amazon.com/dp/B0CS3B7MD8?tag=toolboxtop10-20&linkCode=ll1) | $22.98 | 4.3 | 22180 | 74 | Best Budget |
+| 9 | [AstroAI L7](https://www.amazon.com/dp/B0CS3B7MD8?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.3 | 22180 | 74 | Best Budget |
 | 10 | [Airmoto Airmoto](https://www.amazon.com/dp/B094DMH7ZM?tag=toolboxtop10-20&linkCode=ll1) | $63.99 | 4.2 | 29916 | 73 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/cordless-tire-inflators.html#B09YD2D96V
 
 ETENWOLF VORTEX S6 Tire Inflator Portable Air Compressor, Cordless Air Pump
 
-Price $119.95, 4.6 stars from 3313 Amazon reviews, score 86. 5K+/mo.
+Price $122.99, 4.6 stars from 3313 Amazon reviews, score 86. 5K+/mo.
 
 The truck owner's inflator: dual cylinders and 1.5 CFM fill a 31-inch tire from 30 to 35 PSI in about a minute, a 19,200 mAh battery handles 18 F-150 tires per charge, and it runs continuously without overheating.
 
@@ -131,7 +131,7 @@ Pros:
 
 Cons:
 
-- $119.95
+- $122.99
 - Weight not listed
 
 Specs: power: Built-in 19,200 mAh, USB-C; max psi: 160 psi; airflow: 1.5 CFM (42 L/min); extras: Dual cylinder, 100% duty cycle, ±1 PSI
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/cordless-tire-inflators.html#B0CMBZ6R3V
 
 AstroAI L7 Tire Inflator Portable Air Compressor, 150 PSI Cordless Bike Pump
 
-Price $22.98, 4.3 stars from 22180 Amazon reviews, score 74. 90K+/mo.
+Price $25.99, 4.3 stars from 22180 Amazon reviews, score 74. 90K+/mo.
 
 By far the best-selling inflator here (40,000+ a month): a sub-1-lb pump with presets, auto-off and a 4,000 mAh battery that tops up about 8 tires per charge.
 
@@ -255,7 +255,7 @@ Best for: Glovebox top-offs and bikes for under $30.
 
 Pros:
 
-- $22.98
+- $25.99
 - Under 1 lb
 - 40,000+ sold last month
 
@@ -334,6 +334,7 @@ Yes, but batteries lose capacity in the cold. Keep a dual-power model that also 
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the AstroAI L7 rose from $22.98 to $25.99.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the AstroAI AIRUN H2 Pro dropped from $62.99 to $39.99.
 - 2026-12-12: Replaced the Milwaukee 2475-20, which has dropped out of Amazon's top inflator results, with the KeenPower KPYC218 ($49.98). The Ziweo PL01 we warned against is no longer sold; the OlarHike TIC3V401 takes its place on the avoid list because its listing claims 160 psi but limits it to 51 PSI tires. Other prices and ratings re-checked.
 - 2026-12-11: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2475-20 rose from $110 to $135; the AVID POWER 20V inflator rose from $54.99 to $65.99.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/impact-driver-bit-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWA2FTS100 at $66.66, rated 4.7 stars from 9,302 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the DEWALT DWA2FTS100 at $66.66, rated 4.7 stars from 9,302 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [DEWALT DWA2FTS100](https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1), $66.66, 4.7 stars (9,302 reviews). Three FlexTorq bit sets plus 14 drill bits in one ToughCase: 35 Phillips, 17 square, 15 Torx and 14 slotted bits, with nut drivers and a magnetic holder. The one-box answer for a contractor's truck.
 - Best Budget: [DEWALT DWA2T40IR](https://www.amazon.com/dp/B00GMXFK3G?tag=toolboxtop10-20&linkCode=ll1), $19.98, 4.8 stars (48,335 reviews). The most-reviewed impact bit set on Amazon and the safe default: 25 one-inch bits, 9 longer 2-1/4 inch bits, two nut drivers and a magnetic holder with a screw lock sleeve, all impact rated with DEWALT's FlexTorq zone.

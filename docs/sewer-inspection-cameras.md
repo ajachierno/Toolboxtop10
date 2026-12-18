@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/sewer-inspection-cameras.csv
 
 ## Quick answer
 
-Our top pick is the ChoosePRO HD1080P 100 ft at $299.99, rated 4.3 stars from 134 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the ChoosePRO HD1080P 100 ft at $299.99, rated 4.3 stars from 134 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [ChoosePRO HD1080P 100 ft](https://www.amazon.com/dp/B0FFGFV5J8?tag=toolboxtop10-20&linkCode=ll1), $299.99, 4.3 stars (134 reviews). The most-reviewed dedicated sewer camera we found, with a 4.3-star average. A 1080p head, a 7-inch screen that clamps to the reel, and a twist-lock reel brake that's easier to use than the usual thumb screws.
 - Best Budget: [VEVOR 98 ft Sewer Camera](https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1), $219.90, 4.0 stars (132 reviews). The cheapest real sewer camera with a solid review count. It records to a 16GB card and has distance markings on a 98-foot fiberglass cable.
@@ -30,7 +30,7 @@ A sewer camera shows you what's inside a drain or main line, whether that's root
 | 6 | [VISIOPROBE F2529PDOC23-30M-K](https://www.amazon.com/dp/B0FVLGW7XL?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.2 | 77 | 76 |  |
 | 7 | [KCapyn 100 ft Toolbox Camera](https://www.amazon.com/dp/B0G15X3PZ2?tag=toolboxtop10-20&linkCode=ll1) | $249.99 | 4.3 | 69 | 74 |  |
 | 8 | [ESANHAO F964DBC23-30M-K](https://www.amazon.com/dp/B0FJL8WJG5?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.6 | 36 | 74 |  |
-| 9 | [HLPIPE WP9640-30M](https://www.amazon.com/dp/B0HFM6C885?tag=toolboxtop10-20&linkCode=ll1) | $239.99 | 4.8 | 20 | 70 |  |
+| 9 | [HLPIPE WP9640-30M](https://www.amazon.com/dp/B0HFM6C885?tag=toolboxtop10-20&linkCode=ll1) | $259.99 | 4.8 | 20 | 70 |  |
 | 10 | [Holdwells 30 m with Locator](https://www.amazon.com/dp/B0GK78HJ9C?tag=toolboxtop10-20&linkCode=ll1) | $557.99 | 3.2 | 7 | 58 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -250,7 +250,7 @@ Review: https://toolboxtop10.com/sewer-inspection-cameras.html#B0FJL8WJG5
 
 HLPIPE Sewer Camera 98FT, 7" HD 1080P Drain Inspection Camera with 32GB DVR, 8500mAh Battery (WP9640-30M)
 
-Price $239.99, 4.8 stars from 20 Amazon reviews, score 70. 50+/mo.
+Price $259.99, 4.8 stars from 20 Amazon reviews, score 70. 50+/mo.
 
 A 98-foot camera with a 7-inch 1080p screen, a 32GB DVR and an 8,500 mAh battery for about $240. It's the cheapest camera here with a 7-inch or larger screen.
 
@@ -340,6 +340,7 @@ For a sink trap or a few feet of drain, maybe. For a sewer line, no: borescopes 
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the HLPIPE WP9640-30M rose from $239.99 to $259.99.
 - 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the Anysun 165 ft with Locator dropped from $1,199.99 to $1,099.99.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the Anysun 165 ft with Locator rose from $900 to $1,199.99; the TGJOR 16.4 ft Dual-Lens Borescope rose from $29.99 to $37.99.
 - 2026-12-14: Replaced the Anysun L09D1-5C, whose sales have dropped off, with the HLPIPE WP9640-30M, a 98 ft camera with a 7 in. screen and DVR at $239.99. Prices and ratings re-checked.

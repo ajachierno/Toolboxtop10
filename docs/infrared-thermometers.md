@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/infrared-thermometers.csv
 
 ## Quick answer
 
-Our top pick is the Etekcity Lasergrip 1080 at $24.99, rated 4.6 stars from 32,995 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Etekcity Lasergrip 1080 at $24.99, rated 4.6 stars from 32,995 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Etekcity Lasergrip 1080](https://www.amazon.com/dp/B00DMI632G?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.6 stars (32,995 reviews). Etekcity's step up: adjustable emissivity for accurate readings on different surfaces, a range to 1130°F for pizza ovens, and a max-temperature display.
-- Best Budget: [TempPro TP-30](https://www.amazon.com/dp/B07VTPJXH9?tag=toolboxtop10-20&linkCode=ll1), $19.74, 4.6 stars (11,351 reviews). Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,351 reviews.
+- Best Budget: [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1), $17.97, 4.6 stars (2,537 reviews). A 12:1 thermometer that reads up to 1112°F, high enough for pizza ovens, for under $20.
 - Money No Object: [Fluke 62 Max](https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1), $122.39, 4.7 stars (2,111 reviews). Fluke's industrial thermometer: IP54 dust and water resistance, a stated ±1.5% accuracy, and a 3-year warranty, rated 4.7 stars.
 - Skip: SURPEER IR-1796. A $38 thermometer claiming a 50:1 distance-to-spot ratio, five times Fluke's industrial 62 Max and three times the best ratio on this page.
 
@@ -24,11 +24,11 @@ An infrared thermometer reads surface temperature instantly from a distance, for
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Etekcity Lasergrip 1080](https://www.amazon.com/dp/B00DMI632G?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.6 | 32995 | 96 | Best Overall |
-| 2 | [TempPro TP-30](https://www.amazon.com/dp/B07VTPJXH9?tag=toolboxtop10-20&linkCode=ll1) | $19.74 | 4.6 | 11351 | 96 | Best Budget |
-| 3 | [TempPro TP450](https://www.amazon.com/dp/B099WXX9DL?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 11351 | 96 |  |
+| 2 | [TempPro TP-30](https://www.amazon.com/dp/B07VTPJXH9?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.6 | 11351 | 96 |  |
+| 3 | [TempPro TP450](https://www.amazon.com/dp/B099WXX9DL?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.6 | 11351 | 96 |  |
 | 4 | [TempPro TP420](https://www.amazon.com/dp/B09Q8MPNWG?tag=toolboxtop10-20&linkCode=ll1) | $28.49 | 4.5 | 1520 | 96 |  |
-| 5 | [Klein Tools IR5](https://www.amazon.com/dp/B01DR066WU?tag=toolboxtop10-20&linkCode=ll1) | $61.95 | 4.6 | 1316 | 91 |  |
-| 6 | [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1) | $17.97 | 4.6 | 2537 | 86 |  |
+| 5 | [Klein Tools IR5](https://www.amazon.com/dp/B01DR066WU?tag=toolboxtop10-20&linkCode=ll1) | $61.19 | 4.6 | 1316 | 91 |  |
+| 6 | [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1) | $17.97 | 4.6 | 2537 | 86 | Best Budget |
 | 7 | [Etekcity Lasergrip 774](https://www.amazon.com/dp/B0B71HFH9K?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.7 | 9532 | 82 |  |
 | 8 | [Fluke 62 Max](https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1) | $122.39 | 4.7 | 2111 | 81 | Money No Object |
 | 9 | [Klein Tools IR1](https://www.amazon.com/dp/B0873T6SGR?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.7 | 3756 | 77 |  |
@@ -61,11 +61,11 @@ Specs: range: -58 to 1130°F; ds: 12:1; emissivity: Adjustable 0.1-1.0; extras: 
 Buy on Amazon: https://www.amazon.com/dp/B00DMI632G?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/infrared-thermometers.html#B00DMI632G
 
-### 2. TempPro TP-30 (Best Budget)
+### 2. TempPro TP-30
 
 TempPro TempScan Infrared Thermometer Gun (TP30)
 
-Price $19.74, 4.6 stars from 11351 Amazon reviews, score 96. 10K+/mo.
+Price $21.99, 4.6 stars from 11351 Amazon reviews, score 96. 10K+/mo.
 
 Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,351 reviews.
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B07VTPJXH9
 
 TempPro TempScan PLUS TP450 Infrared Thermometer with 2 Lasers
 
-Price $29.99, 4.6 stars from 11351 Amazon reviews, score 96. 3K+/mo.
+Price $32.99, 4.6 stars from 11351 Amazon reviews, score 96. 3K+/mo.
 
 TempPro's upgraded gun with dual lasers that frame the spot, a tighter 16:1 ratio, adjustable emissivity and MAX/MIN/AVG.
 
@@ -142,7 +142,7 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B09Q8MPNWG
 
 Klein Tools IR5 Infrared Thermometer with Dual Targeting Laser, 12:1
 
-Price $61.95, 4.6 stars from 1316 Amazon reviews, score 91. 700+/mo.
+Price $61.19, 4.6 stars from 1316 Amazon reviews, score 91. 700+/mo.
 
 A pro Klein with dual lasers, adjustable emissivity, max/min/avg/difference readings and high and low alarms.
 
@@ -163,7 +163,7 @@ Specs: range: -22 to 752°F; ds: 12:1; emissivity: Adjustable 0.1-1.0; extras: D
 Buy on Amazon: https://www.amazon.com/dp/B01DR066WU?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/infrared-thermometers.html#B01DR066WU
 
-### 6. KNINE OUTDOORS TG-2024-OG
+### 6. KNINE OUTDOORS TG-2024-OG (Best Budget)
 
 KNINE OUTDOORS Infrared Thermometer Gun, -58 to 1112°F (TG-2024-OG)
 
@@ -332,6 +332,7 @@ These are surface thermometers for objects. They aren't calibrated for body temp
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the TempPro TP-30 rose from $19.74 to $21.99; the TempPro TP450 rose from $29.99 to $32.99.
 - 2026-12-17: Replaced the Klein Tools IR10, which Amazon lists as currently unavailable, with the TempPro TP420, an infrared gun with a built-in meat probe ($28.49).
 - 2026-12-16: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the KNINE OUTDOORS TG-2024-OG rose from $16.17 to $17.97.

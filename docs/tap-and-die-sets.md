@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tap-and-die-sets.csv
 
 ## Quick answer
 
-Our top pick is the GEARWRENCH 3887 at $159.99, rated 4.7 stars from 4,662 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the GEARWRENCH 3887 at $159.99, rated 4.7 stars from 4,662 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [GEARWRENCH 3887](https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1), $159.99, 4.7 stars (4,662 reviews). The best-rated set here at 4.7 stars: ratcheting T-handles that wind taps and dies with a 5-degree swing, and a Twist Lock guide that keeps dies centered so threads start straight.
 - Best Budget: [Hi-Spec 39-piece](https://www.amazon.com/dp/B00NY5K9P4?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.4 stars (1,141 reviews). A compact SAE and metric set with plug and taper taps and a 16-blade pitch gauge, for about $30.

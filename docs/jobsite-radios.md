@@ -25,10 +25,10 @@ A jobsite radio is built to take drops and dust and to run on the same batteries
 | 1 | [Milwaukee 2950-20](https://www.amazon.com/dp/B07YVDLDLR?tag=toolboxtop10-20&linkCode=ll1) | $349.00 | 4.4 | 507 | 95 | Best Overall |
 | 2 | [DEWALT DCR025](https://www.amazon.com/dp/B01H9BLN3K?tag=toolboxtop10-20&linkCode=ll1) | $254.18 | 4.5 | 2523 | 92 |  |
 | 3 | [Milwaukee 2951-20](https://www.amazon.com/dp/B08CL27W51?tag=toolboxtop10-20&linkCode=ll1) | $130.41 | 4.7 | 1387 | 92 |  |
-| 4 | [Bosch GPB18V-2CN](https://www.amazon.com/dp/B091MXJGZ5?tag=toolboxtop10-20&linkCode=ll1) | $160.00 | 4.3 | 300 | 89 |  |
-| 5 | [DEWALT DCR028B](https://www.amazon.com/dp/B088XW3HND?tag=toolboxtop10-20&linkCode=ll1) | $169.90 | 4.7 | 4282 | 88 |  |
+| 4 | [Bosch GPB18V-2CN](https://www.amazon.com/dp/B091MXJGZ5?tag=toolboxtop10-20&linkCode=ll1) | $161.94 | 4.3 | 300 | 89 |  |
+| 5 | [DEWALT DCR028B](https://www.amazon.com/dp/B088XW3HND?tag=toolboxtop10-20&linkCode=ll1) | $169.87 | 4.7 | 4282 | 88 |  |
 | 6 | [Bosch GPB18V-5CN](https://www.amazon.com/dp/B09FYP4GQ3?tag=toolboxtop10-20&linkCode=ll1) | $214.00 | 4.6 | 400 | 87 |  |
-| 7 | [Milwaukee 2952-20](https://www.amazon.com/dp/B0F2GPCFDR?tag=toolboxtop10-20&linkCode=ll1) | $138.43 | 4.6 | 277 | 87 |  |
+| 7 | [Milwaukee 2952-20](https://www.amazon.com/dp/B0F2GPCFDR?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.6 | 277 | 87 |  |
 | 8 | [Makita XRM06B](https://www.amazon.com/dp/B01J40QHFS?tag=toolboxtop10-20&linkCode=ll1) | $206.32 | 4.5 | 901 | 86 |  |
 | 9 | [Sangean LB-100](https://www.amazon.com/dp/B0033WSDY2?tag=toolboxtop10-20&linkCode=ll1) | $113.00 | 4.6 | 2360 | 85 |  |
 | 10 | [RYOBI PCL600B](https://www.amazon.com/dp/B0CMB5DQN2?tag=toolboxtop10-20&linkCode=ll1) | $54.10 | 4.0 | 154 | 75 | Best Budget |
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/jobsite-radios.html#B08CL27W51
 
 BOSCH GPB18V-2CN 18V Cordless Jobsite Radio with Bluetooth 5.0 (Battery Not Included)
 
-Price $160.00, 4.3 stars from 300 Amazon reviews, score 89.
+Price $161.94, 4.3 stars from 300 Amazon reviews, score 89.
 
 Bosch's smaller 18V radio, rated IP54, with Bluetooth 5.0, AM/FM and the option to pair two units for wider stereo sound.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/jobsite-radios.html#B091MXJGZ5
 
 DEWALT 12V/20V MAX Portable Bluetooth Radio, Cordless, 100 ft Range, 3.5" Subwoofers (DCR028B)
 
-Price $169.90, 4.7 stars from 4282 Amazon reviews, score 88. 1K+/mo.
+Price $169.87, 4.7 stars from 4282 Amazon reviews, score 88. 1K+/mo.
 
 The best seller and the most-reviewed radio here. It runs on any DEWALT 12V, 20V MAX or FLEXVOLT battery or the included AC cord, with dual 3.5-inch woofers, Bluetooth and a roll cage.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/jobsite-radios.html#B09FYP4GQ3
 
 Milwaukee M18 Bluetooth Jobsite Radio, Bare Tool
 
-Price $138.43, 4.6 stars from 277 Amazon reviews, score 87. 1K+/mo.
+Price $129.00, 4.6 stars from 277 Amazon reviews, score 87. 1K+/mo.
 
 Milwaukee's current M18 radio, with dual 3.5-inch woofers, dual tweeters and Bluetooth 5.0 with up to 120 ft of range. It runs on any M18 battery or the included AC adapter.
 

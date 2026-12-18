@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/multitools.csv
 
 ## Quick answer
 
-Our top pick is the Leatherman Wingman (831426) at $49.95, rated 4.7 stars from 10,090 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Leatherman Wingman (831426) at $49.95, rated 4.7 stars from 10,090 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Leatherman Wingman (831426)](https://www.amazon.com/dp/B005DI0XM4?tag=toolboxtop10-20&linkCode=ll1), $49.95, 4.7 stars (10,090 reviews). The best-selling Leatherman here and the cheapest way into a 25-year warranty: 14 tools, spring-action pliers and scissors, and every tool opens with one hand.
 - Best Budget: [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1), $23.97, 4.6 stars (13,471 reviews). A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.
@@ -26,8 +26,8 @@ A multi-tool folds pliers, a knife, screwdrivers and more into one pocket-size t
 | 1 | [Leatherman Wingman (831426)](https://www.amazon.com/dp/B005DI0XM4?tag=toolboxtop10-20&linkCode=ll1) | $49.95 | 4.7 | 10090 | 93 | Best Overall |
 | 2 | [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1) | $103.95 | 4.7 | 4706 | 93 | Money No Object |
 | 3 | [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1) | $23.97 | 4.6 | 13471 | 91 | Best Budget |
-| 4 | [PERWIN TR-01](https://www.amazon.com/dp/B09YLPWXTX?tag=toolboxtop10-20&linkCode=ll1) | $21.37 | 4.7 | 1849 | 91 |  |
-| 5 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $71.67 | 4.6 | 8385 | 90 |  |
+| 4 | [PERWIN TR-01](https://www.amazon.com/dp/B09YLPWXTX?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.7 | 1849 | 91 |  |
+| 5 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.6 | 8385 | 90 |  |
 | 6 | [Mossy Oak MO19012](https://www.amazon.com/dp/B084VJFX9M?tag=toolboxtop10-20&linkCode=ll1) | $17.59 | 4.7 | 8295 | 86 |  |
 | 7 | [Leatherman Skeletool CX (70101003)](https://www.amazon.com/dp/B000059GTH?tag=toolboxtop10-20&linkCode=ll1) | $79.95 | 4.6 | 3433 | 82 |  |
 | 8 | [SOG PP1001-CP](https://www.amazon.com/dp/B077LYXB6B?tag=toolboxtop10-20&linkCode=ll1) | $31.94 | 4.6 | 2096 | 82 |  |
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/multitools.html#B082VBWGTZ
 
 PERWIN 17-in-1 Stainless Steel Multitool Pliers with Self-Locking, Pocket Knife, Nylon Sheath
 
-Price $21.37, 4.7 stars from 1849 Amazon reviews, score 91. 8K+/mo.
+Price $24.99, 4.7 stars from 1849 Amazon reviews, score 91. 8K+/mo.
 
 A 17-tool budget multi-tool in 440A stainless with side locks on every tool and a nylon sheath. The listing says it opens with one hand.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/multitools.html#B09YLPWXTX
 
 Gerber Multi-Plier 600 14-in-1 Multitool with Sheath
 
-Price $71.67, 4.6 stars from 8385 Amazon reviews, score 90. 800+/mo.
+Price $79.99, 4.6 stars from 8385 Amazon reviews, score 90. 800+/mo.
 
 A classic Gerber whose pliers slide out with one hand, with Saf.T.Plus locking tools and a sheath, popular with tradespeople and hunters.
 
@@ -334,6 +334,7 @@ Not in carry-on luggage in the US if it has a knife blade. Pack it in checked lu
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 9 of 11 listings. Biggest price moves: the PERWIN TR-01 rose from $21.37 to $24.99; the Gerber 47550N rose from $71.67 to $79.99.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the WETOLS WE-182 rose from $21.97 to $23.97.
 - 2026-12-16: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the Mossy Oak MO19012 dropped from $19.79 to $17.59.

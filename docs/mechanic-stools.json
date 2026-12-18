@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-17",
-  "lead": "Our top pick is the MaxWorks 80771 at $37.99, rated 4.7 stars from 1,223 Amazon reviews (prices checked Dec 17, 2026).",
+  "as_of": "2026-12-18",
+  "lead": "Our top pick is the MaxWorks 80771 at $37.99, rated 4.7 stars from 1,223 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0BZTT3M68",
-    "name": "VEVOR creeper seat",
-    "price": 29.55,
-    "rating": 4.4,
-    "reviews_count": 2471,
-    "reason": "A low, fixed-height creeper seat with a three-section tray, for about $27.",
-    "amazon_url": "https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0FLCR3GDS",
+    "name": "BIG RED TR63002",
+    "price": 26.99,
+    "rating": 4.8,
+    "reviews_count": 172,
+    "reason": "A low creeper seat with a three-zone tray and locknut-secured casters, rated 4.8 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0FLCR3GDS?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B077VW227N",
-  "best_budget": "B0BZTT3M68",
+  "best_budget": "B0FLCR3GDS",
   "money_no_object": "B0D1BHQD2T"
  },
  "products": [
@@ -328,12 +328,12 @@
    "name": "BIG RED TR63002 Mechanic Stool with Wheels, Rolling Creeper Seat",
    "brand": "BIG RED",
    "model": "TR63002",
-   "price": 37.01,
+   "price": 26.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 172,
    "score": 83,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Low work like tires and brakes.",
    "bought_last_month": "700+/mo",
    "verdict": "A low creeper seat with a three-zone tray and locknut-secured casters, rated 4.8 stars.",
@@ -374,7 +374,7 @@
    "rating": 4.4,
    "reviews_count": 2471,
    "score": 80,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Wheel and brake work on a budget.",
    "bought_last_month": "2K+/mo",
    "verdict": "A low, fixed-height creeper seat with a three-section tray, for about $27.",
@@ -532,6 +532,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-18",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BIG RED TR63002 dropped from $37.01 to $26.99."
+  },
   {
    "date": "2026-12-17",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BIG RED TR63002 rose from $31.11 to $37.01; the MaxWorks 80771 dropped from $44.12 to $37.99."

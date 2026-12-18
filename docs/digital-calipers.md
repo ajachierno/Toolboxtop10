@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/digital-calipers.csv
 
 ## Quick answer
 
-Our top pick is the VINCA DCLA-0605 at $21.45, rated 4.6 stars from 8,899 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the VINCA DCLA-0605 at $21.45, rated 4.6 stars from 8,899 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [VINCA DCLA-0605](https://www.amazon.com/dp/B017KUC6XQ?tag=toolboxtop10-20&linkCode=ll1), $21.45, 4.6 stars (8,899 reviews). The best value here: stainless steel with a glass scale, IP54 sealing, fraction readout and an RS232 data port, for about $21.
 - Best Budget: [Adoric 0-6 in](https://www.amazon.com/dp/B07DFFYCXS?tag=toolboxtop10-20&linkCode=ll1), $9.49, 4.5 stars (38,395 reviews). The most-reviewed caliper here, for under $10, and fine for rough household measuring. It's plastic and reads only to ±0.01 inch, ten times coarser than a steel caliper.
@@ -27,7 +27,7 @@ A digital caliper measures outside, inside, depth and step dimensions to a thous
 | 2 | [iGaging IP54 0-6 in](https://www.amazon.com/dp/B001AQEZ2W?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.6 | 3368 | 92 |  |
 | 3 | [iGAGING Absolute Origin](https://www.amazon.com/dp/B00INL0BTS?tag=toolboxtop10-20&linkCode=ll1) | $47.77 | 4.5 | 1911 | 92 |  |
 | 4 | [General Tools 147](https://www.amazon.com/dp/B000UCIGCW?tag=toolboxtop10-20&linkCode=ll1) | $37.39 | 4.7 | 905 | 88 |  |
-| 5 | [Kynup 170](https://www.amazon.com/dp/B07X8JQ8L5?tag=toolboxtop10-20&linkCode=ll1) | $21.58 | 4.6 | 12157 | 87 |  |
+| 5 | [Kynup 170](https://www.amazon.com/dp/B07X8JQ8L5?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.6 | 12157 | 87 |  |
 | 6 | [NEIKO 01407A](https://www.amazon.com/dp/B000GSLKIW?tag=toolboxtop10-20&linkCode=ll1) | $27.99 | 4.4 | 23222 | 86 |  |
 | 7 | [Jiavarry 6 in](https://www.amazon.com/dp/B08Y8M54M9?tag=toolboxtop10-20&linkCode=ll1) | $17.98 | 4.5 | 9987 | 86 |  |
 | 8 | [Fowler 54-101-150-2](https://www.amazon.com/dp/B0015S6GMM?tag=toolboxtop10-20&linkCode=ll1) | $78.05 | 4.6 | 857 | 83 |  |
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/digital-calipers.html#B000UCIGCW
 
 Kynup Digital Caliper, Stainless Steel, 6 Inch (170)
 
-Price $21.58, 4.6 stars from 12157 Amazon reviews, score 87. 3K+/mo.
+Price $24.99, 4.6 stars from 12157 Amazon reviews, score 87. 3K+/mo.
 
 A widely reviewed steel caliper: polished stainless steel, ±0.001-inch accuracy, three units including fractions, and spare batteries and a case in the box, for about $24.
 
@@ -336,6 +336,7 @@ Clean the jaws, close them and zero before measuring, use light consistent press
 
 ## What changed
 
+- 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the Kynup 170 rose from $21.58 to $24.99.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the Viecam VC6.0 rose from $5.99 to $6.49.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the Jiavarry 6 in dropped from $21.98 to $17.98.

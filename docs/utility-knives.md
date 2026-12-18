@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/utility-knives.csv
 
 ## Quick answer
 
-Our top pick is the VOTREK UK003 at $11.99, rated 4.8 stars from 519 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the VOTREK UK003 at $11.99, rated 4.8 stars from 519 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [VOTREK UK003](https://www.amazon.com/dp/B0GJFSCQHZ?tag=toolboxtop10-20&linkCode=ll1), $11.99, 4.8 stars (519 reviews). A two-pack of metal retractable box cutters that store spare blades in the handle and swap blades without tools. It's #4 in Amazon's utility knife results.
 - Best Budget: [WORKPRO W013053](https://www.amazon.com/dp/B097SXK3FG?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.8 stars (11,839 reviews). The best-selling and among the best-rated knives here: an aluminum retractable knife with three blade positions, quick blade changes and 10 spare blades, for under $10.
@@ -29,7 +29,7 @@ A utility knife takes cheap replaceable blades for cutting boxes, carpet, drywal
 | 5 | [REXBETI REX056](https://www.amazon.com/dp/B081GGRYQ3?tag=toolboxtop10-20&linkCode=ll1) | $12.41 | 4.6 | 7778 | 91 |  |
 | 6 | [CRAFTSMAN CMHT10352](https://www.amazon.com/dp/B0DTZT8VNB?tag=toolboxtop10-20&linkCode=ll1) | $7.98 | 4.6 | 109 | 89 |  |
 | 7 | [STANLEY 10-099](https://www.amazon.com/dp/B00002X204?tag=toolboxtop10-20&linkCode=ll1) | $5.99 | 4.3 | 4057 | 88 |  |
-| 8 | [Milwaukee 48-22-1502](https://www.amazon.com/dp/B00D0YR9A2?tag=toolboxtop10-20&linkCode=ll1) | $22.79 | 4.7 | 2013 | 88 |  |
+| 8 | [Milwaukee 48-22-1502](https://www.amazon.com/dp/B00D0YR9A2?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.7 | 2013 | 88 |  |
 | 9 | [DEWALT DWHT10998](https://www.amazon.com/dp/B0F5ZGCR62?tag=toolboxtop10-20&linkCode=ll1) | $9.55 | 4.6 | 241 | 81 |  |
 | 10 | [M MEEPO MM011](https://www.amazon.com/dp/B09JYJLQXF?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 5194 | 80 |  |
 
@@ -225,7 +225,7 @@ Review: https://toolboxtop10.com/utility-knives.html#B00002X204
 
 Milwaukee Fastback Folding Utility Knife with Blade Storage (48-22-1502)
 
-Price $22.79, 4.7 stars from 2013 Amazon reviews, score 88. 2K+/mo.
+Price $21.99, 4.7 stars from 2013 Amazon reviews, score 88. 2K+/mo.
 
 Milwaukee's Fastback flips open with one hand and adds a gut hook for cutting string and a 10-gauge wire stripper, plus storage for spare blades and tool-free blade changes.
 

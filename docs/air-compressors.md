@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-compressors.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR DOF1500-50V-I at $235.90, rated 4.5 stars from 274 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the VEVOR DOF1500-50V-I at $235.90, rated 4.5 stars from 274 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [VEVOR DOF1500-50V-I](https://www.amazon.com/dp/B0FB2T1NNF?tag=toolboxtop10-20&linkCode=ll1), $235.90, 4.5 stars (274 reviews). A quiet 13-gallon compressor rated at 66 dB, with 4.6 SCFM and 7-inch wheels. Quiet enough for an attached garage or basement shop.
 - Best Budget: [Metabo HPT EC914S](https://www.amazon.com/dp/B08DSCLXSC?tag=toolboxtop10-20&linkCode=ll1), $152.25, 4.4 stars (1,538 reviews). The pancake compressor pros use: 200 PSI and 4 CFM from a 6-gallon tank, enough to run two framing nailers or five brad nailers at once per Metabo HPT, at 42 lbs. The most-reviewed compressor on the page.

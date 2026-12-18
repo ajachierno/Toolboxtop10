@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pipe-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the RIDGID 31100 at $79.99, rated 4.8 stars from 1,221 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the RIDGID 31100 at $79.99, rated 4.8 stars from 1,221 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [RIDGID 31100](https://www.amazon.com/dp/B0000224JF?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.8 stars (1,221 reviews). The plumber's standard: an 18-inch aluminum RIDGID that's about 40% lighter than cast iron, handles pipe up to 2-1/2 inches, and takes replacement jaws.
 - Best Budget: [DURATECH DTAHDPW10](https://www.amazon.com/dp/B08G8TKYJ3?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.5 stars (2,564 reviews). A light 10-inch aluminum pipe wrench for under-sink work, for about $17.
@@ -23,7 +23,7 @@ A pipe wrench grips round pipe and fittings with teeth that bite harder as you t
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [RIDGID 31100](https://www.amazon.com/dp/B0000224JF?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.8 | 1221 | 93 | Best Overall |
-| 2 | [RIDGID 814](https://www.amazon.com/dp/B0000224JE?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.8 | 849 | 93 |  |
+| 2 | [RIDGID 814](https://www.amazon.com/dp/B0000224JE?tag=toolboxtop10-20&linkCode=ll1) | $64.34 | 4.8 | 849 | 93 |  |
 | 3 | [HURRICANE 02-185](https://www.amazon.com/dp/B0D8NYVZLJ?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.6 | 191 | 92 |  |
 | 4 | [DURATECH 3-piece](https://www.amazon.com/dp/B08G8S3NCF?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.5 | 2564 | 90 |  |
 | 5 | [RIDGID 31025](https://www.amazon.com/dp/B0000224J9?tag=toolboxtop10-20&linkCode=ll1) | $59.97 | 4.8 | 549 | 87 |  |
@@ -64,7 +64,7 @@ Review: https://toolboxtop10.com/pipe-wrenches.html#B0000224JF
 
 RIDGID 31095 Model 814 Aluminum Straight Pipe Wrench, 14-Inch, Made in the USA
 
-Price $64.99, 4.8 stars from 849 Amazon reviews, score 93. 400+/mo.
+Price $64.34, 4.8 stars from 849 Amazon reviews, score 93. 400+/mo.
 
 The 14-inch version of RIDGID's aluminum wrench, made in the USA, with a 2-inch capacity.
 

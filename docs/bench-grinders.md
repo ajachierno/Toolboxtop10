@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bench-grinders.csv
 
 ## Quick answer
 
-Our top pick is the BUCKTOOL TDS-200C4HL at $206.80, rated 4.7 stars from 331 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the BUCKTOOL TDS-200C4HL at $206.80, rated 4.7 stars from 331 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [BUCKTOOL TDS-200C4HL](https://www.amazon.com/dp/B086JYS1Y3?tag=toolboxtop10-20&linkCode=ll1), $206.80, 4.7 stars (331 reviews). A low-speed 8-inch grinder built for woodturners: a 1-1/2-inch-wide wheel that also fits CBN wheels, a 3/4 HP motor, LED light, magnifying eye shield and cast iron base.
 - Best Budget: [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1), $67.90, 4.6 stars (217 reviews). A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.
@@ -31,7 +31,7 @@ A bench grinder spins two abrasive wheels for sharpening mower blades, chisels a
 | 6 | [DEWALT DW758](https://www.amazon.com/dp/B0000224J4?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 2670 | 83 |  |
 | 7 | [JET JBG-8W](https://www.amazon.com/dp/B07FP5WKK7?tag=toolboxtop10-20&linkCode=ll1) | $399.48 | 4.6 | 167 | 82 | Money No Object |
 | 8 | [JET JBG-6W](https://www.amazon.com/dp/B07FP5WNG1?tag=toolboxtop10-20&linkCode=ll1) | $299.99 | 4.3 | 110 | 77 |  |
-| 9 | [Woodskil TDS-150CL-A](https://www.amazon.com/dp/B09YQZ4WHR?tag=toolboxtop10-20&linkCode=ll1) | $99.49 | 4.6 | 224 | 76 |  |
+| 9 | [Woodskil TDS-150CL-A](https://www.amazon.com/dp/B09YQZ4WHR?tag=toolboxtop10-20&linkCode=ll1) | $94.51 | 4.6 | 224 | 76 |  |
 | 10 | [WEN BG4260](https://www.amazon.com/dp/B08ZVTFSHK?tag=toolboxtop10-20&linkCode=ll1) | $56.06 | 4.4 | 744 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/bench-grinders.html#B07FP5WNG1
 
 Woodskil 6" 1/2HP High Speed Bench Grinder, CSA Listed (TDS-150CL-A)
 
-Price $99.49, 4.6 stars from 224 Amazon reviews, score 76. 50+/mo.
+Price $94.51, 4.6 stars from 224 Amazon reviews, score 76. 50+/mo.
 
 A 6-inch grinder with a bigger 1/2 HP, 2.8A motor than the 2.1A WENs, a pre-drilled steel base and CSA certification.
 

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-drills.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCD777D1 at $89, rated 4.8 stars from 2,619 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the DEWALT DCD777D1 at $89, rated 4.8 stars from 2,619 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [DEWALT DCD777D1](https://www.amazon.com/dp/B0C3TGRLLM?tag=toolboxtop10-20&linkCode=ll1), $89.00, 4.8 stars (2,619 reviews). The upgrade pick. Brushless motor, LED, and a bigger 2.0Ah battery on the same DEWALT platform — worth it if you want longer runtime and tool life.
 - Best Budget: [PULITUO 20V](https://www.amazon.com/dp/B0DFXLWYQ9?tag=toolboxtop10-20&linkCode=ll1), $35.97, 4.5 stars (2,055 reviews). Two batteries in the box for under $40, plus two speeds and an LED. Basic build, but a lot of kit for the money.

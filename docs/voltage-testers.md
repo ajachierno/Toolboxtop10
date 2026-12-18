@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/voltage-testers.csv
 
 ## Quick answer
 
-Our top pick is the KAIWEETS HT100s at $9.98, rated 4.6 stars from 6,085 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the KAIWEETS HT100s at $9.98, rated 4.6 stars from 6,085 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [KAIWEETS HT100s](https://www.amazon.com/dp/B0C2CNC624?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.6 stars (6,085 reviews). A budget tester with dual ranges, a screen that shows signal strength as a percentage, a flashlight and a CAT IV 600V rating.
 - Best Budget: [Neoteck PM8908C](https://www.amazon.com/dp/B01JYCVU2Q?tag=toolboxtop10-20&linkCode=ll1), $9.35, 4.5 stars (10,316 reviews). A cheap tester with 12-1,000 V detection and a flashlight, rated CAT III 600V. It has 10,316 reviews.
@@ -32,7 +32,7 @@ A non-contact voltage tester beeps when it's near a live AC wire, the first safe
 | 7 | [Klein Tools NCVT6](https://www.amazon.com/dp/B07SLFX6B2?tag=toolboxtop10-20&linkCode=ll1) | $54.97 | 4.6 | 2042 | 87 | Money No Object |
 | 8 | [Neoteck PM8908C](https://www.amazon.com/dp/B01JYCVU2Q?tag=toolboxtop10-20&linkCode=ll1) | $9.35 | 4.5 | 10316 | 84 | Best Budget |
 | 9 | [VENLAB VD-200](https://www.amazon.com/dp/B09ZXY4HVK?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 2113 | 84 |  |
-| 10 | [Fluke 2AC](https://www.amazon.com/dp/B004I9J4DI?tag=toolboxtop10-20&linkCode=ll1) | $37.49 | 4.6 | 3125 | 81 |  |
+| 10 | [Fluke 2AC](https://www.amazon.com/dp/B004I9J4DI?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.6 | 3125 | 81 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -267,7 +267,7 @@ Review: https://toolboxtop10.com/voltage-testers.html#B09ZXY4HVK
 
 Fluke 2AC Alert Voltage Tester, 90-1000V AC
 
-Price $37.49, 4.6 stars from 3125 Amazon reviews, score 81. 3K+/mo.
+Price $35.99, 4.6 stars from 3125 Amazon reviews, score 81. 3K+/mo.
 
 Fluke's slimmer tester with VoltBeat continuous self-test and a tip that glows when it finds voltage.
 
