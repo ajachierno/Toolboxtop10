@@ -3,9 +3,10 @@
   "title": "The 10 Best Combination Wrench Sets",
   "subtitle": "SAE and metric combination wrench sets for home, garage and auto work, ranked from live Amazon data.",
   "intro": "A combination wrench has an open end on one side and a closed box end on the other, the basic tool for nuts and bolts a socket can't reach. We ranked 10 best-sellers from CRAFTSMAN, GEARWRENCH, TEKTON, NEIKO and value brands on rating, review volume and features (SAE and metric sizes, storage, a lifetime warranty and long-pattern bodies). Start with a set that has both SAE and metric.",
-  "data_captured": "2026-12-12",
+  "data_captured": "2026-12-18",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-16", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE WR-009 rose from $24.95 to $29.95; the HORUSDY 26-Piece rose from $26.99 to $29.99."},
     {"date": "2026-12-15", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR L0032BGY dropped from $45.90 to $41.31."},
     {"date": "2026-12-12", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -100,8 +101,8 @@
       "price_checked": "2026-12-18",
       "price": 24.95,
       "rating": 4.6,
-      "reviews_count": 7393,
-      "bought": "700+/mo",
+      "reviews_count": 7398,
+      "bought": "800+/mo",
       "specs": {
         "pieces": "24",
         "sizes": "SAE 1/4-1 in, metric 8-24 mm",
@@ -119,7 +120,7 @@
       "best_for": "A first wrench set for home, car and bike work.",
       "skip_if": "You want a name-brand set you can get replaced at a hardware store.",
       "pros": [
-        "7,393 reviews; 1,000+ sold last month",
+        "7,398 reviews; 1,000+ sold last month",
         "SAE and metric",
         "Lifetime guarantee"
       ],
@@ -137,8 +138,8 @@
       "price_checked": "2026-12-18",
       "price": 49.99,
       "rating": 4.7,
-      "reviews_count": 293,
-      "bought": "800+/mo",
+      "reviews_count": 297,
+      "bought": "900+/mo",
       "specs": {
         "pieces": "30",
         "sizes": "SAE 1/4-1 in plus metric",
@@ -161,7 +162,7 @@
         "Laser-etched sizes"
       ],
       "cons": [
-        "293 reviews",
+        "297 reviews",
         "No warranty listed"
       ]
     },
@@ -174,8 +175,8 @@
       "price_checked": "2026-12-18",
       "price": 41.31,
       "rating": 4.6,
-      "reviews_count": 628,
-      "bought": "600+/mo",
+      "reviews_count": 644,
+      "bought": "700+/mo",
       "specs": {
         "pieces": "32",
         "sizes": "SAE 1/4-1 in, metric 7-22 mm",
@@ -211,8 +212,8 @@
       "price_checked": "2026-12-18",
       "price": 16.99,
       "rating": 4.7,
-      "reviews_count": 895,
-      "bought": "700+/mo",
+      "reviews_count": 898,
+      "bought": "800+/mo",
       "specs": {
         "pieces": "7",
         "sizes": "SAE",
@@ -248,7 +249,7 @@
       "price_checked": "2026-12-18",
       "price": 29.99,
       "rating": 4.6,
-      "reviews_count": 1437,
+      "reviews_count": 1439,
       "bought": "800+/mo",
       "specs": {
         "pieces": "26",
@@ -263,11 +264,11 @@
         "lifetime_warranty": false,
         "long_pattern": false
       },
-      "verdict": "A budget SAE and metric set in drop-forged, heat-treated chrome vanadium with a roll-up pouch, and 1,437 reviews behind it.",
+      "verdict": "A budget SAE and metric set in drop-forged, heat-treated chrome vanadium with a roll-up pouch, and 1,439 reviews behind it.",
       "best_for": "Household and garage work on a budget.",
       "skip_if": "You want a lifetime warranty in writing.",
       "pros": [
-        "1,437 reviews",
+        "1,439 reviews",
         "SAE and metric",
         "Chrome vanadium"
       ],
@@ -284,7 +285,7 @@
       "price_checked": "2026-12-18",
       "price": 99.00,
       "rating": 4.6,
-      "reviews_count": 681,
+      "reviews_count": 682,
       "bought": "200+/mo",
       "specs": {
         "pieces": "32",
@@ -358,7 +359,7 @@
       "price_checked": "2026-12-18",
       "price": 263.33,
       "rating": 4.6,
-      "reviews_count": 1276,
+      "reviews_count": 1275,
       "bought": "100+/mo",
       "specs": {
         "pieces": "44",
@@ -433,7 +434,7 @@
       "price": 29.95,
       "rating": 4.7,
       "reviews_count": 4129,
-      "bought": "100+/mo",
+      "bought": "200+/mo",
       "specs": {
         "pieces": "15",
         "sizes": "Metric 8-22 mm",
@@ -470,7 +471,7 @@
       "price_checked": "2026-12-18",
       "price": 92.90,
       "rating": 4.6,
-      "reviews_count": 628,
+      "reviews_count": 644,
       "flag": "Title says 44 pieces; the listing says 25",
       "verdict": "You can't tell from the listing whether you're getting 44 wrenches or 25.",
       "reasons": [

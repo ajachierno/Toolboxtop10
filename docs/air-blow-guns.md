@@ -2,7 +2,7 @@
 
 Air compressor blow guns for blowoff, drying and cleaning, ranked from live Amazon data.
 
-Data captured 2026-12-12 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/air-blow-guns.html  
 Data (JSON): https://toolboxtop10.com/air-blow-guns.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/air-blow-guns.csv
 Our top pick is the Flexzilla AG1502FZ at $18.99, rated 4.6 stars from 810 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Flexzilla AG1502FZ](https://www.amazon.com/dp/B002Z32OLI?tag=toolboxtop10-20&linkCode=ll1), $18.99, 4.6 stars (810 reviews). An aluminum blow gun with a high-flow safety nozzle that meets OSHA standards and modular extensions and tips.
-- Best Budget: [JASTIND JABG-01D](https://www.amazon.com/dp/B07FNP6V7Q?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.5 stars (2,322 reviews). A metal gun with an extended aluminum nozzle and a rubber guard that won't scratch paint, for about $10.
+- Best Budget: [JASTIND JABG-01D](https://www.amazon.com/dp/B07FNP6V7Q?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.5 stars (2,328 reviews). A metal gun with an extended aluminum nozzle and a rubber guard that won't scratch paint, for about $10.
 - Skip: PNTGREEN DG10S-1-NEW. A 4-inch blow gun whose description is lifted from other brands' listings, with no pressure, flow or safety information of its own.
 
 A blow gun turns your compressor into a fast way to clear dust, chips and water from parts and tools. We ranked 10 best-sellers from Milton, Flexzilla, JASTIND, Capri Tools, Astro Pneumatic and NEIKO on rating, review volume and features (an OSHA safety nozzle, stated flow or pressure ratings, a metal body and extra nozzles).
@@ -23,14 +23,14 @@ A blow gun turns your compressor into a fast way to clear dust, chips and water 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Flexzilla AG1502FZ](https://www.amazon.com/dp/B002Z32OLI?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.6 | 810 | 91 | Best Overall |
-| 2 | [JASTIND JTABG103A](https://www.amazon.com/dp/B07GJQJJMQ?tag=toolboxtop10-20&linkCode=ll1) | $11.99 | 4.6 | 12629 | 85 |  |
-| 3 | [JASTIND JABG-01C](https://www.amazon.com/dp/B07DQJDZNR?tag=toolboxtop10-20&linkCode=ll1) | $11.69 | 4.6 | 6261 | 85 |  |
-| 4 | [NEIKO 31121A](https://www.amazon.com/dp/B07KY1TQYG?tag=toolboxtop10-20&linkCode=ll1) | $12.58 | 4.6 | 1039 | 85 |  |
-| 5 | [Milton S-153](https://www.amazon.com/dp/B0002SRL0C?tag=toolboxtop10-20&linkCode=ll1) | $15.26 | 4.7 | 1198 | 82 |  |
-| 6 | [Capri Tools CP21072-SET](https://www.amazon.com/dp/B09VB8MW12?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.7 | 1746 | 81 |  |
-| 7 | [JASTIND JABG-01D](https://www.amazon.com/dp/B07FNP6V7Q?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 2322 | 80 | Best Budget |
-| 8 | [Astro Pneumatic 1717A](https://www.amazon.com/dp/B01JBJZJJC?tag=toolboxtop10-20&linkCode=ll1) | $13.32 | 4.6 | 1696 | 76 |  |
-| 9 | [SARDVISA 49B002](https://www.amazon.com/dp/B0CF22QKFS?tag=toolboxtop10-20&linkCode=ll1) | $9.59 | 4.6 | 533 | 76 |  |
+| 2 | [JASTIND JTABG103A](https://www.amazon.com/dp/B07GJQJJMQ?tag=toolboxtop10-20&linkCode=ll1) | $11.99 | 4.6 | 12638 | 85 |  |
+| 3 | [JASTIND JABG-01C](https://www.amazon.com/dp/B07DQJDZNR?tag=toolboxtop10-20&linkCode=ll1) | $11.69 | 4.6 | 6262 | 85 |  |
+| 4 | [NEIKO 31121A](https://www.amazon.com/dp/B07KY1TQYG?tag=toolboxtop10-20&linkCode=ll1) | $12.58 | 4.6 | 1042 | 85 |  |
+| 5 | [Milton S-153](https://www.amazon.com/dp/B0002SRL0C?tag=toolboxtop10-20&linkCode=ll1) | $15.26 | 4.7 | 1199 | 82 |  |
+| 6 | [Capri Tools CP21072-SET](https://www.amazon.com/dp/B09VB8MW12?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.7 | 1745 | 81 |  |
+| 7 | [JASTIND JABG-01D](https://www.amazon.com/dp/B07FNP6V7Q?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 2328 | 80 | Best Budget |
+| 8 | [Astro Pneumatic 1717A](https://www.amazon.com/dp/B01JBJZJJC?tag=toolboxtop10-20&linkCode=ll1) | $13.32 | 4.6 | 1698 | 76 |  |
+| 9 | [SARDVISA 49B002](https://www.amazon.com/dp/B0CF22QKFS?tag=toolboxtop10-20&linkCode=ll1) | $9.59 | 4.6 | 537 | 76 |  |
 | 10 | [WYNNsky TH1166](https://www.amazon.com/dp/B0DSVZMYZV?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.1 | 72 | 70 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -64,15 +64,15 @@ Review: https://toolboxtop10.com/air-blow-guns.html#B002Z32OLI
 
 JASTIND Industrial Air Blow Gun with Brass Adjustable Air Flow Nozzle Kit (JTABG103A)
 
-Price $11.99, 4.6 stars from 12629 Amazon reviews, score 85. 6K+/mo.
+Price $11.99, 4.6 stars from 12638 Amazon reviews, score 85. 6K+/mo.
 
-The best-selling and most-reviewed blow gun here: an all-metal gun with an adjustable brass nozzle and two extensions, rated 4.6 stars on 12,629 reviews.
+The best-selling and most-reviewed blow gun here: an all-metal gun with an adjustable brass nozzle and two extensions, rated 4.6 stars on 12,638 reviews.
 
 Best for: Shop cleanup, blowing out parts and drying.
 
 Pros:
 
-- 12,629 reviews; 6,000+ sold last month
+- 12,638 reviews; 6,000+ sold last month
 - Adjustable flow
 - All metal
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/air-blow-guns.html#B07GJQJJMQ
 
 JASTIND High Volume Industrial Air Blow Gun, 17-26 Inch Extensible Steel Nozzle (JABG-01C)
 
-Price $11.69, 4.6 stars from 6261 Amazon reviews, score 85. 1K+/mo.
+Price $11.69, 4.6 stars from 6262 Amazon reviews, score 85. 1K+/mo.
 
 An all-metal gun with a telescoping stainless nozzle that reaches 26 inches overall, for blowing out deep slots and under machines.
 
@@ -100,7 +100,7 @@ Pros:
 
 - Reaches 26 in
 - All metal
-- 6,261 reviews
+- 6,262 reviews
 
 Cons:
 
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/air-blow-guns.html#B07DQJDZNR
 
 NEIKO 31121A High Flow Air Blow Gun with 3 Nozzles
 
-Price $12.58, 4.6 stars from 1039 Amazon reviews, score 85. 500+/mo.
+Price $12.58, 4.6 stars from 1042 Amazon reviews, score 85. 500+/mo.
 
 A palm-size gun with a thumb trigger and three nozzles, including a long needle for tight spots.
 
@@ -140,7 +140,7 @@ Review: https://toolboxtop10.com/air-blow-guns.html#B07KY1TQYG
 
 Milton S-153 Lever-Style Industrial Air Blow Gun with Rubber Tip, Made in USA
 
-Price $15.26, 4.7 stars from 1198 Amazon reviews, score 82. 300+/mo.
+Price $15.26, 4.7 stars from 1199 Amazon reviews, score 82. 300+/mo.
 
 Milton's American-made lever blow gun with a rubber tip and a stated 11.4 SCFM flow, rated 4.7 stars.
 
@@ -165,7 +165,7 @@ Review: https://toolboxtop10.com/air-blow-guns.html#B0002SRL0C
 
 Capri Tools 5-Inch and 12-Inch Air Blow Gun Kit with Rubber Tips
 
-Price $19.99, 4.7 stars from 1746 Amazon reviews, score 81. 500+/mo.
+Price $19.99, 4.7 stars from 1745 Amazon reviews, score 81. 500+/mo.
 
 A short and a 12-inch blow gun with rubber tips, so you can reach into engine bays and wheel wells.
 
@@ -190,7 +190,7 @@ Review: https://toolboxtop10.com/air-blow-guns.html#B09VB8MW12
 
 JASTIND High Volume Air Blow Gun with Aluminum Rubber-Guard Nozzle (JABG-01D)
 
-Price $9.99, 4.5 stars from 2322 Amazon reviews, score 80. 800+/mo.
+Price $9.99, 4.5 stars from 2328 Amazon reviews, score 80. 800+/mo.
 
 A metal gun with an extended aluminum nozzle and a rubber guard that won't scratch paint, for about $10.
 
@@ -215,7 +215,7 @@ Review: https://toolboxtop10.com/air-blow-guns.html#B07FNP6V7Q
 
 Astro Pneumatic 1717A Deluxe 4-Inch Air Blow Gun with 1/2-Inch Removable Tip
 
-Price $13.32, 4.6 stars from 1696 Amazon reviews, score 76. 200+/mo.
+Price $13.32, 4.6 stars from 1698 Amazon reviews, score 76. 200+/mo.
 
 A simple 4-inch blow gun with an insulated handle and a hanger slot, rated 4.6 stars.
 
@@ -240,7 +240,7 @@ Review: https://toolboxtop10.com/air-blow-guns.html#B01JBJZJJC
 
 SARDVISA High-Volume Air Blow Gun with Angled Rubber-Tip Nozzle (49B002)
 
-Price $9.59, 4.6 stars from 533 Amazon reviews, score 76. 500+/mo.
+Price $9.59, 4.6 stars from 537 Amazon reviews, score 76. 500+/mo.
 
 A plastic gun with a curved rubber-tipped nozzle for reaching around corners, one of the cheapest here.
 
@@ -254,7 +254,7 @@ Pros:
 Cons:
 
 - Plastic body
-- Only 533 reviews
+- Only 537 reviews
 
 Specs: body: Engineering plastic; nozzle: Curved with rubber guard; extras: Chrome-plated 1/4 in NPT inlet
 
@@ -300,7 +300,7 @@ A 4-inch blow gun whose description is lifted from other brands' listings, with 
 
 - Its bullets repeat the Astro Pneumatic 1717A's 'high-impact plastic body' with a 'built-in hook slot' and 'Female ¼” Npt for All Types of Air Fittings', and Capri Tools' 'Handle is designed with excellent grip for an ergonomic feel'.
 - It gives no maximum pressure, flow rating or safety-tip information.
-- It's rated 4.2 stars on 102 reviews. The Astro 1717A it borrows from costs a few dollars more with 1,474 reviews.
+- It's rated 4.0 stars on 106 reviews. The Astro 1717A it borrows from costs a few dollars more with 1,474 reviews.
 
 Amazon listing: https://www.amazon.com/dp/B0CSJNX1YX?tag=toolboxtop10-20&linkCode=ll1
 
@@ -328,6 +328,7 @@ Wear eye protection, never point a blow gun at anyone, and never use it to clean
 
 ## What changed
 
+- 2026-12-18: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the NEIKO 31121A dropped from $14.29 to $12.58; the JASTIND JABG-01C dropped from $12.99 to $11.69.
 - 2026-12-12: Replaced the Milton S-148, which has dropped out of Amazon's top blow-gun results, with the WYNNsky TH1166 four-gun set ($17.99). The JASTIND JABG-01D now holds Best Budget. Other prices and ratings re-checked.
 - 2026-12-02: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

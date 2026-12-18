@@ -2,7 +2,7 @@
 
 Speed squares, rafter squares and layout squares for framing and woodworking, ranked from live Amazon data.
 
-Data captured 2026-12-11 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/speed-squares.html  
 Data (JSON): https://toolboxtop10.com/speed-squares.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/speed-squares.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 9357SSQ at $16.98, rated 4.8 stars from 317 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Klein Tools 9357SSQ at $16.98, rated 4.8 stars from 319 Amazon reviews (prices checked Dec 18, 2026).
 
-- Best Overall: [Klein Tools 9357SSQ](https://www.amazon.com/dp/B0DWTDLY69?tag=toolboxtop10-20&linkCode=ll1), $16.98, 4.8 stars (317 reviews). Klein's 7-inch rafter square with 1/4-inch scribe notches and a prop that holds pipe steady for marking and cutting.
-- Best Budget: [Mr. Pen 7 in 2-Pack](https://www.amazon.com/dp/B07RLBJ63S?tag=toolboxtop10-20&linkCode=ll1), $8.95, 4.6 stars (2,700 reviews). Two 7-inch aluminum rafter squares for $8.95, with 1/8-inch graduations and scales for marking 45-degree lines and finding roof pitch.
-- Money No Object: [Johnson Level 1904-0700V](https://www.amazon.com/dp/B0F9JT2BN7?tag=toolboxtop10-20&linkCode=ll1), $34.69, 4.7 stars (313 reviews). A layout square with cutouts at stud, joist and LVL widths, angle slots, and a level vial that reads roof pitch on existing framing.
+- Best Overall: [Klein Tools 9357SSQ](https://www.amazon.com/dp/B0DWTDLY69?tag=toolboxtop10-20&linkCode=ll1), $16.98, 4.8 stars (319 reviews). Klein's 7-inch rafter square with 1/4-inch scribe notches and a prop that holds pipe steady for marking and cutting.
+- Best Budget: [Mr. Pen 7 in 2-Pack](https://www.amazon.com/dp/B07RLBJ63S?tag=toolboxtop10-20&linkCode=ll1), $8.95, 4.6 stars (2,701 reviews). Two 7-inch aluminum rafter squares for $8.95, with 1/8-inch graduations and scales for marking 45-degree lines and finding roof pitch.
+- Money No Object: [Johnson Level 1904-0700V](https://www.amazon.com/dp/B0F9JT2BN7?tag=toolboxtop10-20&linkCode=ll1), $34.69, 4.7 stars (322 reviews). A layout square with cutouts at stud, joist and LVL widths, angle slots, and a level vial that reads roof pitch on existing framing.
 - Skip: ALLWIN AL-SJC25. A cheap rafter square that claims it replaces a level and lasts three times longer, with no vial or test behind either claim.
 
 A speed square marks square and angled cuts, guides your circular saw and lays out rafters. We ranked 10 best-sellers from Swanson, Johnson Level, Klein Tools and value brands on rating, review volume and features (aluminum construction, scribe notches, rafter guides and multi-square packs).
@@ -23,16 +23,16 @@ A speed square marks square and angled cuts, guides your circular saw and lays o
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Klein Tools 9357SSQ](https://www.amazon.com/dp/B0DWTDLY69?tag=toolboxtop10-20&linkCode=ll1) | $16.98 | 4.8 | 317 | 94 | Best Overall |
-| 2 | [Swanson SW1201K](https://www.amazon.com/dp/B01CI4UBN6?tag=toolboxtop10-20&linkCode=ll1) | $16.50 | 4.8 | 10380 | 93 |  |
-| 3 | [Swanson S0101CB](https://www.amazon.com/dp/B00SOVRPXW?tag=toolboxtop10-20&linkCode=ll1) | $18.32 | 4.8 | 8768 | 93 |  |
-| 4 | [Klein Tools 80211](https://www.amazon.com/dp/B0H8QKBWCP?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.8 | 317 | 92 |  |
-| 5 | [Mr. Pen 7 in 2-Pack](https://www.amazon.com/dp/B07RLBJ63S?tag=toolboxtop10-20&linkCode=ll1) | $8.95 | 4.6 | 2700 | 91 | Best Budget |
-| 6 | [Swanson S0101](https://www.amazon.com/dp/B00002255O?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.8 | 17399 | 89 |  |
-| 7 | [THORVALD 51gd5](https://www.amazon.com/dp/B0BQ3Z1MWJ?tag=toolboxtop10-20&linkCode=ll1) | $19.97 | 4.7 | 2128 | 88 |  |
-| 8 | [Johnson Level 1904-0700V](https://www.amazon.com/dp/B0F9JT2BN7?tag=toolboxtop10-20&linkCode=ll1) | $34.69 | 4.7 | 313 | 87 | Money No Object |
-| 9 | [Swanson T0118](https://www.amazon.com/dp/B0002YS7JU?tag=toolboxtop10-20&linkCode=ll1) | $4.75 | 4.8 | 4936 | 83 |  |
-| 10 | [Mecurate MDSS](https://www.amazon.com/dp/B09922V3QX?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 1497 | 83 |  |
+| 1 | [Klein Tools 9357SSQ](https://www.amazon.com/dp/B0DWTDLY69?tag=toolboxtop10-20&linkCode=ll1) | $16.98 | 4.8 | 319 | 94 | Best Overall |
+| 2 | [Swanson SW1201K](https://www.amazon.com/dp/B01CI4UBN6?tag=toolboxtop10-20&linkCode=ll1) | $16.50 | 4.8 | 10395 | 93 |  |
+| 3 | [Swanson S0101CB](https://www.amazon.com/dp/B00SOVRPXW?tag=toolboxtop10-20&linkCode=ll1) | $18.32 | 4.8 | 8770 | 93 |  |
+| 4 | [Klein Tools 80211](https://www.amazon.com/dp/B0H8QKBWCP?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.8 | 319 | 92 |  |
+| 5 | [Mr. Pen 7 in 2-Pack](https://www.amazon.com/dp/B07RLBJ63S?tag=toolboxtop10-20&linkCode=ll1) | $8.95 | 4.6 | 2701 | 91 | Best Budget |
+| 6 | [Swanson S0101](https://www.amazon.com/dp/B00002255O?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.8 | 17405 | 89 |  |
+| 7 | [THORVALD 51gd5](https://www.amazon.com/dp/B0BQ3Z1MWJ?tag=toolboxtop10-20&linkCode=ll1) | $19.97 | 4.7 | 2130 | 88 |  |
+| 8 | [Johnson Level 1904-0700V](https://www.amazon.com/dp/B0F9JT2BN7?tag=toolboxtop10-20&linkCode=ll1) | $34.69 | 4.7 | 322 | 87 | Money No Object |
+| 9 | [Swanson T0118](https://www.amazon.com/dp/B0002YS7JU?tag=toolboxtop10-20&linkCode=ll1) | $4.99 | 4.8 | 4936 | 83 |  |
+| 10 | [Mecurate MDSS](https://www.amazon.com/dp/B09922V3QX?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 1500 | 83 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Klein Tools 9357SSQ Rafter Square, 7-Inch, Double Laser Etched Aluminum
 
-Price $16.98, 4.8 stars from 317 Amazon reviews, score 94. 300+/mo.
+Price $16.98, 4.8 stars from 319 Amazon reviews, score 94. 300+/mo.
 
 Klein's 7-inch rafter square with 1/4-inch scribe notches and a prop that holds pipe steady for marking and cutting.
 
@@ -54,7 +54,7 @@ Pros:
 
 Cons:
 
-- Only 317 reviews
+- Only 319 reviews
 
 Specs: size: 7 in; material: Aluminum; markings: Double laser-etched; extras: 1/4 in scribe notches, pipe prop
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/speed-squares.html#B0DWTDLY69
 
 Swanson SW1201K Value Pack: 7-Inch Speed Square and Big 12 Speed Square with Blue Book
 
-Price $16.50, 4.8 stars from 10380 Amazon reviews, score 93. 3K+/mo.
+Price $16.50, 4.8 stars from 10395 Amazon reviews, score 93. 3K+/mo.
 
 Swanson's 7-inch Speed Square plus the 12-inch Big 12 for wider stock and stair stringers, with the Blue Book, and 3,000+ sold last month.
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/speed-squares.html#B01CI4UBN6
 
 Swanson S0101CB Value Pack: 7-Inch Speed Square, 6-Inch Combination Square and Blue Book
 
-Price $18.32, 4.8 stars from 8768 Amazon reviews, score 93. 100+/mo.
+Price $18.32, 4.8 stars from 8770 Amazon reviews, score 93. 100+/mo.
 
 The aluminum Speed Square paired with a 6-inch combination square that has a level vial, for marking depths and trim.
 
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/speed-squares.html#B00SOVRPXW
 
 Klein Tools 80211 Rafter Square Set, 2-Piece, 7 and 12-Inch, Laser Etched Markings, 1/4-Inch Scribe Notches
 
-Price $34.99, 4.8 stars from 317 Amazon reviews, score 92. 200+/mo.
+Price $34.99, 4.8 stars from 319 Amazon reviews, score 92. 200+/mo.
 
 Klein's 7-inch rafter square paired with a 12-inch one for wider stock, both with 1/4-inch scribe notches and double laser-etched markings. Sold by Amazon.
 
@@ -141,7 +141,7 @@ Review: https://toolboxtop10.com/speed-squares.html#B0H8QKBWCP
 
 Mr. Pen 7-Inch Metal Rafter Square, Carpenter Square, 2 Pack
 
-Price $8.95, 4.6 stars from 2700 Amazon reviews, score 91. 400+/mo.
+Price $8.95, 4.6 stars from 2701 Amazon reviews, score 91. 400+/mo.
 
 Two 7-inch aluminum rafter squares for $8.95, with 1/8-inch graduations and scales for marking 45-degree lines and finding roof pitch.
 
@@ -151,7 +151,7 @@ Pros:
 
 - Two squares for $8.95
 - Aluminum alloy
-- 2,700 reviews
+- 2,701 reviews
 
 Cons:
 
@@ -167,15 +167,15 @@ Review: https://toolboxtop10.com/speed-squares.html#B07RLBJ63S
 
 Swanson Speed Square, 7-Inch Aluminum Layout Square with Blue Book (S0101)
 
-Price $9.98, 4.8 stars from 17399 Amazon reviews, score 89. 3K+/mo.
+Price $9.98, 4.8 stars from 17405 Amazon reviews, score 89. 3K+/mo.
 
-The original Speed Square and the most-reviewed square here, at 17,399 reviews and 4.8 stars: die-cast aluminum, machined true at 45 and 90 degrees, made in the USA, with Swanson's Blue Book of rafter tables.
+The original Speed Square and the most-reviewed square here, at 17,405 reviews and 4.8 stars: die-cast aluminum, machined true at 45 and 90 degrees, made in the USA, with Swanson's Blue Book of rafter tables.
 
 Best for: Every carpenter, framer and DIYer.
 
 Pros:
 
-- 17,399 reviews; 4.8 stars
+- 17,405 reviews; 4.8 stars
 - Made in USA
 - Blue Book included
 
@@ -192,9 +192,9 @@ Review: https://toolboxtop10.com/speed-squares.html#B00002255O
 
 THORVALD 6-in-1 Carpenter Square, 7-Inch, 1/16-Inch Precision
 
-Price $19.97, 4.7 stars from 2128 Amazon reviews, score 88. 1K+/mo.
+Price $19.97, 4.7 stars from 2130 Amazon reviews, score 88. 1K+/mo.
 
-A 4 mm aluminum square with protractors, marking gauges and a drill gauge built in, rated 4.7 stars on 2,128 reviews.
+A 4 mm aluminum square with protractors, marking gauges and a drill gauge built in, rated 4.7 stars on 2,130 reviews.
 
 Best for: Woodworkers who want marking gauges in a pocket square.
 
@@ -217,7 +217,7 @@ Review: https://toolboxtop10.com/speed-squares.html#B0BQ3Z1MWJ
 
 Johnson Level 1904-0700V 7-1/4-Inch Johnny Square MACH-1 Smart Mark Rafter Square with Level Vial
 
-Price $34.69, 4.7 stars from 313 Amazon reviews, score 87. 1K+/mo.
+Price $34.69, 4.7 stars from 322 Amazon reviews, score 87. 1K+/mo.
 
 A layout square with cutouts at stud, joist and LVL widths, angle slots, and a level vial that reads roof pitch on existing framing.
 
@@ -232,7 +232,7 @@ Pros:
 Cons:
 
 - Expensive
-- Only 313 reviews
+- Only 322 reviews
 
 Specs: size: 7-1/4 in; markings: Stud, joist and LVL layout cutouts; 22.5°, 30°, 45° and 60° slots; extras: Level vial with 320° visibility, reads roof pitch
 
@@ -243,7 +243,7 @@ Review: https://toolboxtop10.com/speed-squares.html#B0F9JT2BN7
 
 Swanson T0118 8-Inch Composite Speedlite Speed Square
 
-Price $4.75, 4.8 stars from 4936 Amazon reviews, score 83. 300+/mo.
+Price $4.99, 4.8 stars from 4936 Amazon reviews, score 83. 300+/mo.
 
 A light 8-inch composite Speed Square with scribe notches and a center-line guide, for about $5.
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/speed-squares.html#B0002YS7JU
 
 Mecurate 7-Inch Die-Cast Aluminum Triangle Rafter Square (MDSS)
 
-Price $9.99, 4.7 stars from 1497 Amazon reviews, score 83. 500+/mo.
+Price $9.99, 4.7 stars from 1500 Amazon reviews, score 83. 400+/mo.
 
 A die-cast aluminum rafter square for about $10.
 
@@ -300,7 +300,7 @@ A cheap rafter square that claims it replaces a level and lasts three times long
 
 - It says it 'acts as a level', but nothing in the listing describes a level vial. The Johnson square that does work as a level has one.
 - It claims '0.1mm precision' and a '3X longer lifespan than stamped squares' without a standard or test.
-- It's rated 4.6 stars on 469 reviews. The Swanson T0118 costs less, and the Swanson S0101 costs a few dollars more with 17,328 reviews.
+- It's rated 4.6 stars on 477 reviews. The Swanson T0118 costs less, and the Swanson S0101 costs a few dollars more with 17,328 reviews.
 
 Amazon listing: https://www.amazon.com/dp/B0FGCTFG48?tag=toolboxtop10-20&linkCode=ll1
 
@@ -328,6 +328,7 @@ Only for rafters. It explains how to use the degree and pitch scales to mark com
 
 ## What changed
 
+- 2026-12-18: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the Johnson Level 1904-0700V rose from $32 to $34.69.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the Johnson Level 1904-0700V rose from $32.02 to $34.69.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. No price changes.

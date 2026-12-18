@@ -2,7 +2,7 @@
 
 Plastic car ramps for oil changes and under-car maintenance, ranked from live Amazon data.
 
-Data captured 2026-12-12 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/car-ramps.html  
 Data (JSON): https://toolboxtop10.com/car-ramps.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/car-ramps.csv
 
 ## Quick answer
 
-Our top pick is the TOWKING TK-CR992004 at $99.99, rated 4.5 stars from 62 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the TOWKING TK-CR992004 at $99.99, rated 4.5 stars from 63 Amazon reviews (prices checked Dec 18, 2026).
 
-- Best Overall: [TOWKING TK-CR992004](https://www.amazon.com/dp/B0GTTWGPLY?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.5 stars (62 reviews). Stackable ramps with the most lift here at 7.3 inches, a 17-degree incline and 18 rubber feet per ramp.
-- Best Budget: [ROBLOCK RBTS265](https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1), $31.99, 4.3 stars (1,146 reviews). Short 2.6-inch ramps that lift a low car just enough to slide a floor jack under it.
+- Best Overall: [TOWKING TK-CR992004](https://www.amazon.com/dp/B0GTTWGPLY?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.5 stars (63 reviews). Stackable ramps with the most lift here at 7.3 inches, a 17-degree incline and 18 rubber feet per ramp.
+- Best Budget: [ROBLOCK RBTS265](https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1), $31.99, 4.3 stars (1,150 reviews). Short 2.6-inch ramps that lift a low car just enough to slide a floor jack under it.
 - Money No Object: [MaxxHaul 50709](https://www.amazon.com/dp/B0BP5C3749?tag=toolboxtop10-20&linkCode=ll1), $132.99, 4.6 stars (314 reviews). Long, gentle ramps with a 9.5-degree incline for low cars, and a front section that detaches once you're up to free space under the car.
 - Skip: VEVOR TS295DT. A ramp set whose listing gives two different lift heights and a capacity that doesn't add up, on a product you'll lie under.
 
@@ -23,16 +23,16 @@ Car ramps lift the front of your car in seconds so you can change the oil or ins
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [TOWKING TK-CR992004](https://www.amazon.com/dp/B0GTTWGPLY?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 62 | 92 | Best Overall |
-| 2 | [MaxxHaul 50515](https://www.amazon.com/dp/B08KFNP8MS?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 1055 | 89 |  |
+| 1 | [TOWKING TK-CR992004](https://www.amazon.com/dp/B0GTTWGPLY?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 63 | 93 | Best Overall |
+| 2 | [MaxxHaul 50515](https://www.amazon.com/dp/B08KFNP8MS?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 1059 | 89 |  |
 | 3 | [MaxxHaul 50709](https://www.amazon.com/dp/B0BP5C3749?tag=toolboxtop10-20&linkCode=ll1) | $132.99 | 4.6 | 314 | 89 | Money No Object |
-| 4 | [MaxxHaul 50947](https://www.amazon.com/dp/B0D2K59HHT?tag=toolboxtop10-20&linkCode=ll1) | $72.99 | 4.5 | 339 | 88 |  |
+| 4 | [MaxxHaul 50947](https://www.amazon.com/dp/B0D2K59HHT?tag=toolboxtop10-20&linkCode=ll1) | $72.99 | 4.5 | 340 | 88 |  |
 | 5 | [TOWKING CR992003](https://www.amazon.com/dp/B0FW4VX2MW?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 98 | 88 |  |
-| 6 | [Ironton 3469234](https://www.amazon.com/dp/B07N8GNGBT?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.7 | 1072 | 84 |  |
-| 7 | [ROBLOCK RBTS295AU](https://www.amazon.com/dp/B0C5T2XLJK?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.3 | 1146 | 83 |  |
-| 8 | [ROBLOCK RBTS265](https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.3 | 1146 | 81 | Best Budget |
-| 9 | [WINMAX WT04J1290](https://www.amazon.com/dp/B0F8B8GNGQ?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.2 | 52 | 75 |  |
-| 10 | [Florety HONGZIEN12](https://www.amazon.com/dp/B0GYK3Q6LM?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 57 | 71 |  |
+| 6 | [Ironton 3469234](https://www.amazon.com/dp/B07N8GNGBT?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.7 | 1076 | 84 |  |
+| 7 | [ROBLOCK RBTS295AU](https://www.amazon.com/dp/B0C5T2XLJK?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.3 | 1150 | 83 |  |
+| 8 | [ROBLOCK RBTS265](https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.3 | 1150 | 81 | Best Budget |
+| 9 | [WINMAX WT04J1290](https://www.amazon.com/dp/B0F8B8GNGQ?tag=toolboxtop10-20&linkCode=ll1) | $71.99 | 4.2 | 52 | 75 |  |
+| 10 | [Florety HONGZIEN12](https://www.amazon.com/dp/B0GYK3Q6LM?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.3 | 64 | 71 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 TOWKING Stackable Heavy Duty Car Ramps, 7.3-Inch Lift, 16,000 lb (TK-CR992004)
 
-Price $99.99, 4.5 stars from 62 Amazon reviews, score 92. 200+/mo.
+Price $99.99, 4.5 stars from 63 Amazon reviews, score 93. 200+/mo.
 
 Stackable ramps with the most lift here at 7.3 inches, a 17-degree incline and 18 rubber feet per ramp.
 
@@ -54,7 +54,7 @@ Pros:
 
 Cons:
 
-- Only 62 reviews
+- Only 63 reviews
 
 Specs: lift: 7.3 in; capacity: 16,000 lb per pair (stated); incline: 17°; material: High-impact polypropylene; extras: Stackable, 18 rubber feet per ramp
 
@@ -65,9 +65,9 @@ Review: https://toolboxtop10.com/car-ramps.html#B0GTTWGPLY
 
 MaxxHaul 50515 Car Ramps, 6.25-Inch Lift, 2-Pack, 6,500 lb GVW
 
-Price $69.99, 4.6 stars from 1055 Amazon reviews, score 89. 2K+/mo.
+Price $69.99, 4.6 stars from 1059 Amazon reviews, score 89. 2K+/mo.
 
-A 6.25-inch plastic ramp pair with rubber stops on the base and deep grooves for the tires, with 1,055 reviews.
+A 6.25-inch plastic ramp pair with rubber stops on the base and deep grooves for the tires, with 1,059 reviews.
 
 Best for: Oil changes on cars and small SUVs.
 
@@ -116,7 +116,7 @@ Review: https://toolboxtop10.com/car-ramps.html#B0BP5C3749
 
 MaxxHaul 50947 Stackable Car Ramps, 6.7-Inch Lift, 6,500 lb per Pair
 
-Price $72.99, 4.5 stars from 339 Amazon reviews, score 88. 100+/mo.
+Price $72.99, 4.5 stars from 340 Amazon reviews, score 88. 100+/mo.
 
 MaxxHaul's stackable ramps nest together for storage and give 6.7 inches of lift.
 
@@ -165,7 +165,7 @@ Review: https://toolboxtop10.com/car-ramps.html#B0FW4VX2MW
 
 Ironton Poly Car Ramp Set, 2-Piece
 
-Price $59.99, 4.7 stars from 1072 Amazon reviews, score 84. 3K+/mo.
+Price $59.99, 4.7 stars from 1076 Amazon reviews, score 84. 4K+/mo.
 
 The best-selling ramp set here: high-impact poly ramps rated 6,000 lb each with rubber feet and a non-skid tread, rated 4.7 stars, and light at 20.6 lb for the pair.
 
@@ -190,7 +190,7 @@ Review: https://toolboxtop10.com/car-ramps.html#B07N8GNGBT
 
 ROBLOCK Heavy Duty Low Profile Car Ramps, 6.1-Inch Lift, 13,000 lb GVW (RBTS295AU)
 
-Price $99.99, 4.3 stars from 1146 Amazon reviews, score 83. 50+/mo.
+Price $99.99, 4.3 stars from 1150 Amazon reviews, score 83. 50+/mo.
 
 Wide 12-inch ramps with 6.1 inches of lift and a honeycomb structure, rated 13,000 lb GVW.
 
@@ -215,7 +215,7 @@ Review: https://toolboxtop10.com/car-ramps.html#B0C5T2XLJK
 
 ROBLOCK Low Profile Car Ramps, 2.6-Inch Lift, for Low-Chassis Cars (RBTS265)
 
-Price $31.99, 4.3 stars from 1146 Amazon reviews, score 81. 500+/mo.
+Price $31.99, 4.3 stars from 1150 Amazon reviews, score 81. 400+/mo.
 
 Short 2.6-inch ramps that lift a low car just enough to slide a floor jack under it.
 
@@ -240,7 +240,7 @@ Review: https://toolboxtop10.com/car-ramps.html#B0BVBQ2BMM
 
 WINMAX 2-Pack Car Ramps, 6.7-Inch Lift, 8,000 lb per Pair (WT04J1290)
 
-Price $79.99, 4.2 stars from 52 Amazon reviews, score 75. 100+/mo.
+Price $71.99, 4.2 stars from 52 Amazon reviews, score 75. 100+/mo.
 
 12-inch-wide ramps with 6.7 inches of lift and bumper strips at the top, rated 8,000 lb per pair.
 
@@ -266,7 +266,7 @@ Review: https://toolboxtop10.com/car-ramps.html#B0F8B8GNGQ
 
 Florety Heavy Duty Car Ramp, 1-Pack, 5.5-Inch Lift, 20,000 lb
 
-Price $34.99, 4.4 stars from 57 Amazon reviews, score 71. 50+/mo.
+Price $34.99, 4.3 stars from 64 Amazon reviews, score 71. 50+/mo.
 
 A single short ramp with a handle, for leveling a trailer or RV or lifting one wheel.
 
@@ -280,7 +280,7 @@ Pros:
 Cons:
 
 - Sold singly
-- Only 57 reviews
+- Only 64 reviews
 
 Specs: lift: 5.5 in; capacity: 20,000 lb (stated); material: PP; extras: Built-in handle, 24 x 8.5 x 5.5 in
 
@@ -299,7 +299,7 @@ A ramp set whose listing gives two different lift heights and a capacity that do
 
 - The title says 6.3-inch lift, but the bullets say 6.7 inches, and the part number field reads 'Car ramps,6.3 in lift', a description rather than a part number.
 - The title says 13,000 lb GVW, but the bullets say 4,000 lb per ramp and 8,000 lb per pair, which works out to 16,000 lb GVW on other brands' math.
-- It's rated 4.4 stars and costs over $100. The Ironton set is about $59, rated 4.7, and states 6,000 lb per ramp plainly.
+- It's rated 4.5 stars and costs over $100. The Ironton set is about $59, rated 4.7, and states 6,000 lb per ramp plainly.
 
 Amazon listing: https://www.amazon.com/dp/B0FTZWYW5Y?tag=toolboxtop10-20&linkCode=ll1
 
@@ -327,6 +327,7 @@ Ramps are faster for oil changes. Jack stands are needed when the wheels must co
 
 ## What changed
 
+- 2026-12-18: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the WINMAX WT04J1290 dropped from $79.99 to $71.99.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the ROBLOCK RBTS265 rose from $28.25 to $31.99; the ROBLOCK RBTS295AU rose from $89.99 to $99.99.
 - 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the ROBLOCK RBTS265 dropped from $31.99 to $28.25; the ROBLOCK RBTS295AU dropped from $99.99 to $89.99.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. No price changes.

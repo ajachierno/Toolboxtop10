@@ -7,7 +7,7 @@
  "title": "The 10 Best Biscuit Joiners",
  "subtitle": "Corded and cordless biscuit (plate) joiners for tabletops, cabinets and frames, ranked from live Amazon data.",
  "intro": "A biscuit joiner cuts slots for glued wooden biscuits that align and strengthen joints in tabletops, cabinets and frames. We ranked 10 best-sellers from DEWALT, Makita, Lamello, WEN and budget brands on rating, review volume and features (a rack-and-pinion fence, an angle fence, dust collection, cordless power and biscuits in the box).",
- "data_captured": "2026-12-12",
+ "data_captured": "2026-12-18",
  "audited": "2026-11-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the DEWALT DCW682B at $285, rated 4.8 stars from 445 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the DEWALT DCW682B at $285, rated 4.8 stars from 447 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "DEWALT DCW682B",
     "price": 285.0,
     "rating": 4.8,
-    "reviews_count": 445,
+    "reviews_count": 447,
     "reason": "The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.",
     "amazon_url": "https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "WEN JN8504",
     "price": 57.99,
     "rating": 4.5,
-    "reviews_count": 2550,
+    "reviews_count": 2554,
     "reason": "WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.",
     "amazon_url": "https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -88,11 +88,11 @@
    "price": 285.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 445,
+   "reviews_count": 447,
    "score": 91,
    "award": "Best Overall",
    "best_for": "DEWALT owners who want to cut slots anywhere.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.",
    "pros": [
     "Brushless, cordless",
@@ -169,14 +169,14 @@
    "price": 227.82,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2859,
+   "reviews_count": 2860,
    "score": 87,
    "award": null,
    "best_for": "Furniture and cabinet makers who want the proven standard.",
    "bought_last_month": "100+/mo",
-   "verdict": "The classic biscuit joiner and the most-reviewed here, with 2,859 reviews: a dual rack-and-pinion fence that stays parallel to the blade for accurate slots every time.",
+   "verdict": "The classic biscuit joiner and the most-reviewed here, with 2,860 reviews: a dual rack-and-pinion fence that stays parallel to the blade for accurate slots every time.",
    "pros": [
-    "2,859 reviews; 4.7 stars",
+    "2,860 reviews; 4.7 stars",
     "Dual rack-and-pinion fence",
     "Tilting fence 0-90°"
    ],
@@ -209,14 +209,14 @@
    "price": 57.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2550,
+   "reviews_count": 2554,
    "score": 82,
    "award": "Best Budget",
    "best_for": "A first biscuit joiner for under $60.",
    "bought_last_month": null,
    "verdict": "WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.",
    "pros": [
-    "4.5 stars on 2,550 reviews",
+    "4.5 stars on 2,554 reviews",
     "Case and biscuits included",
     "Carbide-tipped 4-inch blade"
    ],
@@ -250,15 +250,15 @@
    "price": 76.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1219,
+   "reviews_count": 1221,
    "score": 82,
    "award": null,
    "best_for": "Beginners who want everything in one box.",
    "bought_last_month": "300+/mo",
-   "verdict": "A budget joiner kit with an 8.5-amp motor, a dust bag and 110 biscuits in three sizes, rated 4.5 stars on 1,219 reviews.",
+   "verdict": "A budget joiner kit with an 8.5-amp motor, a dust bag and 110 biscuits in three sizes, rated 4.5 stars on 1,221 reviews.",
    "pros": [
     "Biscuits included",
-    "1,219 reviews",
+    "1,221 reviews",
     "Low price"
    ],
    "cons": [
@@ -530,6 +530,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-18",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-18",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita PJ7000 rose from $228.99 to $259."

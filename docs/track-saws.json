@@ -7,7 +7,7 @@
  "title": "The 10 Best Track Saws",
  "subtitle": "Corded and cordless plunge track saws for plywood, doors and sheet goods, ranked from live Amazon data.",
  "intro": "A track saw is a plunge circular saw that rides a guide rail for straight, splinter-free cuts, the easiest way to cut plywood without a table saw. We ranked 10 best-sellers from WEN, DEWALT, Makita, Milwaukee, Festool and Evolution on rating, review volume and features (a track in the box, variable speed, cordless power and 2 inches or more of depth).",
- "data_captured": "2026-12-11",
+ "data_captured": "2026-12-18",
  "audited": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the Makita SP6000J1 at $589, rated 4.6 stars from 1,290 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the Makita SP6000J1 at $589, rated 4.6 stars from 1,291 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Makita SP6000J1",
     "price": 589.0,
     "rating": 4.6,
-    "reviews_count": 1290,
+    "reviews_count": 1291,
     "reason": "A complete pro kit: Makita's 12-amp plunge saw with variable speed, a 55-inch guide rail and a stackable case, so you can start cutting out of the box.",
     "amazon_url": "https://www.amazon.com/dp/B00CHN6L74?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "Evolution R185CCSX",
     "price": 135.0,
     "rating": 4.3,
-    "reviews_count": 325,
+    "reviews_count": 327,
     "reason": "A budget kit with a 40-inch track and a multi-material blade that cuts wood, plastic and metal without a blade change.",
     "amazon_url": "https://www.amazon.com/dp/B07T4CZP31?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -87,7 +87,7 @@
    "price": 589.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1290,
+   "reviews_count": 1291,
    "score": 92,
    "award": "Best Overall",
    "best_for": "Woodworkers who want a complete pro track saw kit.",
@@ -127,7 +127,7 @@
    "price": 699.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 723,
+   "reviews_count": 722,
    "score": 87,
    "award": null,
    "best_for": "Pros who want cordless track-saw cuts on site.",
@@ -168,7 +168,7 @@
    "price": 519.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 711,
+   "reviews_count": 713,
    "score": 87,
    "award": null,
    "best_for": "Makita or Festool rail owners.",
@@ -207,7 +207,7 @@
    "price": 135.0,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 325,
+   "reviews_count": 327,
    "score": 85,
    "award": "Best Budget",
    "best_for": "Mixed-material cuts on a budget.",
@@ -247,7 +247,7 @@
    "price": 161.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 309,
+   "reviews_count": 311,
    "score": 85,
    "award": null,
    "best_for": "Cutting thicker stock and using cheap, common blades.",
@@ -327,7 +327,7 @@
    "price": 176.68,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 103,
+   "reviews_count": 105,
    "score": 84,
    "award": null,
    "best_for": "DIYers who want cordless on a budget.",
@@ -340,7 +340,7 @@
    ],
    "cons": [
     "Track sold separately",
-    "Only 103 reviews"
+    "Only 105 reviews"
    ],
    "specs": {
     "blade": "6.5 in",
@@ -368,14 +368,14 @@
    "price": 99.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1610,
+   "reviews_count": 1614,
    "score": 80,
    "award": null,
    "best_for": "DIYers breaking down plywood without a table saw.",
    "bought_last_month": "1K+/mo",
    "verdict": "The best-selling and most-reviewed track saw here, at a fraction of pro prices: a 10-amp plunge saw that rips boards up to 2-1/3 inches thick. Tracks are sold separately.",
    "pros": [
-    "1,610 reviews; 500+ sold last month",
+    "1,614 reviews; 500+ sold last month",
     "About $100",
     "2-1/3 in depth"
    ],
@@ -402,62 +402,21 @@
   },
   {
    "rank": 9,
-   "asin": "B0F3NZ7H52",
-   "name": "Milwaukee M18 FUEL 6-1/2\" Plunge Track Saw, Tool Only (2831-20)",
-   "brand": "Milwaukee",
-   "model": "2831-20",
-   "price": 348.65,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 48,
-   "score": 78,
-   "award": null,
-   "best_for": "Milwaukee M18 crews.",
-   "bought_last_month": "300+/mo",
-   "verdict": "Milwaukee's M18 FUEL track saw with variable speed, a riving knife and a cam to dial in track fit for straight cuts.",
-   "pros": [
-    "Brushless FUEL",
-    "Riving knife",
-    "4.6 stars"
-   ],
-   "cons": [
-    "Only 48 reviews",
-    "Bare tool"
-   ],
-   "specs": {
-    "blade": "6-1/2 in",
-    "depth": null,
-    "power": "Cordless, Milwaukee M18 (not included)",
-    "track": "Sold separately",
-    "extras": "Variable speed, riving knife, adjustable track cam, vac port"
-   },
-   "features": {
-    "track_included": false,
-    "variable_speed": true,
-    "cordless": true,
-    "depth_2": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51j2u-kDHCL._AC_SL1024_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F3NZ7H52?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/track-saws.html#B0F3NZ7H52"
-  },
-  {
-   "rank": 10,
    "asin": "B001J69QAO",
    "name": "DEWALT 6-1/2-Inch TrackSaw Kit (DWS520K)",
    "brand": "DEWALT",
    "model": "DWS520K",
    "price": 506.77,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 190,
-   "score": 77,
+   "rating": 4.3,
+   "reviews_count": 194,
+   "score": 79,
    "award": null,
    "best_for": "Cabinet and furniture makers who want a pro track saw.",
    "bought_last_month": "100+/mo",
    "verdict": "DEWALT's corded track saw with a zero-clearance system for splinter-free cuts and dual-edged tracks that cut in both directions.",
    "pros": [
-    "4.2 stars; 190 reviews",
+    "4.3 stars; 194 reviews",
     "Splinter-free cuts",
     "Cuts both directions on dual-edge track"
    ],
@@ -481,6 +440,47 @@
    "image": "https://m.media-amazon.com/images/I/61b0qgjzpOL._AC_SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B001J69QAO?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/track-saws.html#B001J69QAO"
+  },
+  {
+   "rank": 10,
+   "asin": "B0F3NZ7H52",
+   "name": "Milwaukee M18 FUEL 6-1/2\" Plunge Track Saw, Tool Only (2831-20)",
+   "brand": "Milwaukee",
+   "model": "2831-20",
+   "price": 348.65,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 49,
+   "score": 78,
+   "award": null,
+   "best_for": "Milwaukee M18 crews.",
+   "bought_last_month": "300+/mo",
+   "verdict": "Milwaukee's M18 FUEL track saw with variable speed, a riving knife and a cam to dial in track fit for straight cuts.",
+   "pros": [
+    "Brushless FUEL",
+    "Riving knife",
+    "4.6 stars"
+   ],
+   "cons": [
+    "Only 49 reviews",
+    "Bare tool"
+   ],
+   "specs": {
+    "blade": "6-1/2 in",
+    "depth": null,
+    "power": "Cordless, Milwaukee M18 (not included)",
+    "track": "Sold separately",
+    "extras": "Variable speed, riving knife, adjustable track cam, vac port"
+   },
+   "features": {
+    "track_included": false,
+    "variable_speed": true,
+    "cordless": true,
+    "depth_2": false
+   },
+   "image": "https://m.media-amazon.com/images/I/51j2u-kDHCL._AC_SL1024_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0F3NZ7H52?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/track-saws.html#B0F3NZ7H52"
   }
  ],
  "avoid": [
@@ -492,7 +492,7 @@
    "price": 112.9,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 32,
+   "reviews_count": 35,
    "flag": "Sold as a 'track saw kit' with no track; 3.8 stars",
    "verdict": "It's called a track saw kit, but the listing tells you to buy VEVOR's track separately, and it's rated 3.8 stars.",
    "reasons": [
@@ -529,6 +529,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-18",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-11",
    "note": "Full audit. All 10 picks kept and still best-sellers. Prices, ratings and review counts re-checked."

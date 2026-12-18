@@ -2,7 +2,7 @@
 
 Multi-sensor, single-sensor and magnetic stud finders for TVs, shelves and cabinets, ranked from live Amazon data.
 
-Data captured 2026-12-11 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/stud-finders.html  
 Data (JSON): https://toolboxtop10.com/stud-finders.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/stud-finders.csv
 
 ## Quick answer
 
-Our top pick is the Franklin Sensors ProSensor M210 at $59.97, rated 4.6 stars from 6,882 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Franklin Sensors ProSensor M210 at $59.97, rated 4.6 stars from 6,926 Amazon reviews (prices checked Dec 18, 2026).
 
-- Best Overall: [Franklin Sensors ProSensor M210](https://www.amazon.com/dp/B0917VXLDK?tag=toolboxtop10-20&linkCode=ll1), $59.97, 4.6 stars (6,882 reviews). The best-selling stud finder here: 13 sensors light up the full width of every stud under it at once, including double studs, with no calibration, a 1.7-inch depth, live wire detection, a bubble level and a pencil caddy.
-- Best Budget: [StudBuddy 001](https://www.amazon.com/dp/B00E4690X4?tag=toolboxtop10-20&linkCode=ll1), $9.97, 4.5 stars (16,240 reviews). One of the cheapest stud finders here: neodymium magnets stick to the wall where a drywall screw is, and the screw is in a stud. No batteries, no calibration, no false readings from wall density.
-- Money No Object: [Franklin Sensors ProSensor MAX](https://www.amazon.com/dp/B0D3MDJWVC?tag=toolboxtop10-20&linkCode=ll1), $119.00, 4.4 stars (682 reviews). Franklin's deep scanner: 13 larger sensors read through two layers of drywall, plaster, OSB, plywood, MDF and large tile to 2.5 inches, the deepest here.
+- Best Overall: [Franklin Sensors ProSensor M210](https://www.amazon.com/dp/B0917VXLDK?tag=toolboxtop10-20&linkCode=ll1), $59.97, 4.6 stars (6,926 reviews). The best-selling stud finder here: 13 sensors light up the full width of every stud under it at once, including double studs, with no calibration, a 1.7-inch depth, live wire detection, a bubble level and a pencil caddy.
+- Best Budget: [StudBuddy 001](https://www.amazon.com/dp/B00E4690X4?tag=toolboxtop10-20&linkCode=ll1), $9.97, 4.5 stars (16,260 reviews). One of the cheapest stud finders here: neodymium magnets stick to the wall where a drywall screw is, and the screw is in a stud. No batteries, no calibration, no false readings from wall density.
+- Money No Object: [Franklin Sensors ProSensor MAX](https://www.amazon.com/dp/B0D3MDJWVC?tag=toolboxtop10-20&linkCode=ll1), $119.00, 4.4 stars (692 reviews). Franklin's deep scanner: 13 larger sensors read through two layers of drywall, plaster, OSB, plywood, MDF and large tile to 2.5 inches, the deepest here.
 - Skip: Klein Tools ESF150LL. A stud finder with a stronger laser than it needs and the weakest rating we found. For about $4 less, the Franklin M210 shows the full stud width and adds wire detection and a bubble level.
 
 A stud finder tells you where to drive the screw so a TV or shelf stays on the wall. We ranked 10 best-sellers on rating, review volume and features (multiple sensors that show the full stud width, live wire detection, scanning 1.5 inches deep or more, and no calibration). There are three types: multi-sensor finders show the whole stud at once, single-sensor scanners find edges as you slide, and magnets find the screws in the stud. They run from about $10 for a magnet or a CRAFTSMAN scanner to $119 for Franklin's deep-scanning MAX.
@@ -23,16 +23,16 @@ A stud finder tells you where to drive the screw so a TV or shelf stays on the w
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Franklin Sensors ProSensor M210](https://www.amazon.com/dp/B0917VXLDK?tag=toolboxtop10-20&linkCode=ll1) | $59.97 | 4.6 | 6882 | 96 | Best Overall |
-| 2 | [Franklin Sensors ProSensor M150](https://www.amazon.com/dp/B0917TH83L?tag=toolboxtop10-20&linkCode=ll1) | $39.97 | 4.4 | 4570 | 95 |  |
-| 3 | [Franklin Sensors ProSensor M90](https://www.amazon.com/dp/B07DPT6HSY?tag=toolboxtop10-20&linkCode=ll1) | $29.79 | 4.4 | 2727 | 90 |  |
-| 4 | [Franklin Sensors ProSensor MAX](https://www.amazon.com/dp/B0D3MDJWVC?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.4 | 682 | 90 | Money No Object |
-| 5 | [Zircon A200](https://www.amazon.com/dp/B09CVCZD1W?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 869 | 85 |  |
-| 6 | [Mecurate MSF60A](https://www.amazon.com/dp/B09C5LWZRQ?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.1 | 6743 | 82 |  |
-| 7 | [DEWALT DW0100](https://www.amazon.com/dp/B07GLCS7YY?tag=toolboxtop10-20&linkCode=ll1) | $20.59 | 4.1 | 5709 | 81 |  |
-| 8 | [CH Hanson 03040A](https://www.amazon.com/dp/B08DY3MKXQ?tag=toolboxtop10-20&linkCode=ll1) | $15.09 | 4.7 | 698 | 81 |  |
-| 9 | [StudBuddy 001](https://www.amazon.com/dp/B00E4690X4?tag=toolboxtop10-20&linkCode=ll1) | $9.97 | 4.5 | 16240 | 80 | Best Budget |
-| 10 | [CRAFTSMAN CMHT77633](https://www.amazon.com/dp/B07QJD6VLL?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.2 | 23999 | 73 |  |
+| 1 | [Franklin Sensors ProSensor M210](https://www.amazon.com/dp/B0917VXLDK?tag=toolboxtop10-20&linkCode=ll1) | $59.97 | 4.6 | 6926 | 96 | Best Overall |
+| 2 | [Franklin Sensors ProSensor M150](https://www.amazon.com/dp/B0917TH83L?tag=toolboxtop10-20&linkCode=ll1) | $39.97 | 4.4 | 4595 | 95 |  |
+| 3 | [Franklin Sensors ProSensor M90](https://www.amazon.com/dp/B07DPT6HSY?tag=toolboxtop10-20&linkCode=ll1) | $29.79 | 4.4 | 2737 | 90 |  |
+| 4 | [Franklin Sensors ProSensor MAX](https://www.amazon.com/dp/B0D3MDJWVC?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.4 | 692 | 90 | Money No Object |
+| 5 | [Zircon A200](https://www.amazon.com/dp/B09CVCZD1W?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 873 | 85 |  |
+| 6 | [Mecurate MSF60A](https://www.amazon.com/dp/B09C5LWZRQ?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.2 | 6977 | 83 |  |
+| 7 | [DEWALT DW0100](https://www.amazon.com/dp/B07GLCS7YY?tag=toolboxtop10-20&linkCode=ll1) | $20.59 | 4.1 | 5724 | 81 |  |
+| 8 | [CH Hanson 03040A](https://www.amazon.com/dp/B08DY3MKXQ?tag=toolboxtop10-20&linkCode=ll1) | $15.09 | 4.7 | 711 | 81 |  |
+| 9 | [StudBuddy 001](https://www.amazon.com/dp/B00E4690X4?tag=toolboxtop10-20&linkCode=ll1) | $9.97 | 4.5 | 16260 | 80 | Best Budget |
+| 10 | [CRAFTSMAN CMHT77633](https://www.amazon.com/dp/B07QJD6VLL?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.2 | 24020 | 73 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Franklin Sensors ProSensor M210 13-Sensor Stud Finder, Live Wire Detection
 
-Price $59.97, 4.6 stars from 6882 Amazon reviews, score 96. 10K+/mo.
+Price $59.97, 4.6 stars from 6926 Amazon reviews, score 96. 10K+/mo.
 
 The best-selling stud finder here: 13 sensors light up the full width of every stud under it at once, including double studs, with no calibration, a 1.7-inch depth, live wire detection, a bubble level and a pencil caddy.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/stud-finders.html#B0917VXLDK
 
 Franklin Sensors ProSensor M150/X990 9-Sensor Stud Finder, AC Wire Warning
 
-Price $39.97, 4.4 stars from 4570 Amazon reviews, score 95. 7K+/mo.
+Price $39.97, 4.4 stars from 4595 Amazon reviews, score 95. 7K+/mo.
 
 The same full-width display in a smaller 9-sensor body, with live wire detection and 1.5-inch depth, for $20 less than the M210.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/stud-finders.html#B0917TH83L
 
 Franklin Sensors ProSensor M90 9-Sensor Stud Finder Wall Scanner
 
-Price $29.79, 4.4 stars from 2727 Amazon reviews, score 90. 1K+/mo.
+Price $29.79, 4.4 stars from 2737 Amazon reviews, score 90. 1K+/mo.
 
 Franklin's cheapest multi-sensor finder: the same 9-sensor full-width display and 1.5-inch depth as the M150, without wire detection, for about $10 less.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/stud-finders.html#B07DPT6HSY
 
 Franklin Sensors ProSensor MAX 13-Sensor Stud Finder, 2.5-in Deep Detection (MAX12)
 
-Price $119.00, 4.4 stars from 682 Amazon reviews, score 90. 1K+/mo.
+Price $119.00, 4.4 stars from 692 Amazon reviews, score 90. 1K+/mo.
 
 Franklin's deep scanner: 13 larger sensors read through two layers of drywall, plaster, OSB, plywood, MDF and large tile to 2.5 inches, the deepest here.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/stud-finders.html#B0D3MDJWVC
 
 Zircon MultiScanner A200 Stud Finder with Metal & Live Wire Detection (72298)
 
-Price $49.99, 4.4 stars from 869 Amazon reviews, score 85. 2K+/mo.
+Price $49.99, 4.4 stars from 873 Amazon reviews, score 85. 2K+/mo.
 
 Zircon's three-mode scanner: StudScan for edges and centers, DeepScan to 1-1/2 inches, and Metal Scan for pipes and rebar, plus live wire warnings and an LCD.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/stud-finders.html#B09CVCZD1W
 
 Mecurate 5-in-1 Stud Finder Wall Scanner for Studs, Metal & Live AC Wires (MSF60A)
 
-Price $25.99, 4.1 stars from 6743 Amazon reviews, score 82. 2K+/mo.
+Price $25.99, 4.2 stars from 6977 Amazon reviews, score 83. 2K+/mo.
 
 A budget LCD scanner with standard, deep, metal and AC modes, a battery and a pouch, covering the same jobs as the Zircon A200 for about half the price.
 
@@ -180,11 +180,11 @@ Pros:
 
 - Stud, deep, metal and AC modes
 - Battery and pouch included
-- 6,743 reviews
+- 6,977 reviews
 
 Cons:
 
-- 4.1 stars
+- 4.2 stars
 - Calibrate before each use
 
 Specs: type: Single-sensor scanner; depth: 3/4 in; 1-1/2 in deep; metal 2-3/8 in; wire: Yes, to 2 in; power: 9V (included); extras: LCD, carrying pouch
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/stud-finders.html#B09C5LWZRQ
 
 DEWALT Stud Finder, 3/4", LED Arrows, Wood and Metal, AAA Batteries Included (DW0100)
 
-Price $20.59, 4.1 stars from 5709 Amazon reviews, score 81. 2K+/mo.
+Price $20.59, 4.1 stars from 5724 Amazon reviews, score 81. 3K+/mo.
 
 A $23 center finder with live wire detection, constant auto-calibration, LED arrows that point toward the stud, and a channel for marking the center.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/stud-finders.html#B07GLCS7YY
 
 CH Hanson Magnetic Stud Finder, Battery-Free with Rare Earth Magnets and Built-In Level (03040A)
 
-Price $15.09, 4.7 stars from 698 Amazon reviews, score 81. 3K+/mo.
+Price $15.09, 4.7 stars from 711 Amazon reviews, score 81. 3K+/mo.
 
 The highest-rated stud finder here: a rare-earth magnet locator with a rotating built-in level for marking level and plumb lines, and a limited lifetime warranty.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/stud-finders.html#B08DY3MKXQ
 
 The Original StudBuddy Magnetic Stud Finder, Made in the USA, No Batteries Required
 
-Price $9.97, 4.5 stars from 16240 Amazon reviews, score 80. 5K+/mo.
+Price $9.97, 4.5 stars from 16260 Amazon reviews, score 80. 5K+/mo.
 
 One of the cheapest stud finders here: neodymium magnets stick to the wall where a drywall screw is, and the screw is in a stud. No batteries, no calibration, no false readings from wall density.
 
@@ -256,7 +256,7 @@ Best for: Drywall homes and a drawer you'll forget it in for a year.
 
 Pros:
 
-- 16,240 reviews at 4.5 stars
+- 16,260 reviews at 4.5 stars
 - No batteries, sticks to the wall
 - $9.97, made in the USA
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/stud-finders.html#B00E4690X4
 
 CRAFTSMAN Stud Finder, 3/4-Inch Depth (CMHT77633)
 
-Price $8.99, 4.2 stars from 23999 Amazon reviews, score 73. 7K+/mo.
+Price $8.99, 4.2 stars from 24020 Amazon reviews, score 73. 8K+/mo.
 
 The most-reviewed stud finder here: a basic $10 edge finder for wood and metal studs through 3/4 inch, with a full lifetime warranty.
 
@@ -282,7 +282,7 @@ Best for: A cheap electronic finder for standard 1/2-inch drywall.
 
 Pros:
 
-- 23,999 reviews
+- 24,020 reviews
 - $8.99 with a lifetime warranty
 - Works over wallpaper and fabric
 
@@ -336,6 +336,7 @@ Studs are usually 16 inches apart on center. Find two, check the spacing, and dr
 
 ## What changed
 
+- 2026-12-18: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the Klein Tools ESF150LL dropped from $63.99 to $44.98.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the Zircon A200 rose from $44.99 to $49.99.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the Zircon A200 dropped from $49.99 to $44.99.

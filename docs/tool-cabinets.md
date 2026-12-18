@@ -2,7 +2,7 @@
 
 Locking metal garage cabinets with shelves, drawers and pegboard, ranked from live Amazon data.
 
-Data captured 2026-12-11 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/tool-cabinets.html  
 Data (JSON): https://toolboxtop10.com/tool-cabinets.json  
@@ -10,12 +10,11 @@ Data (CSV): https://toolboxtop10.com/tool-cabinets.csv
 
 ## Quick answer
 
-Our top pick is the Reemoon EJ-N1D-DB-NB at $189.99, rated 4.2 stars from 409 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Reemoon EJ-N1D-DB-NB at $94.99, rated 4.2 stars from 411 Amazon reviews (prices checked Dec 18, 2026).
 
-- Best Overall: [Reemoon EJ-N1D-DB-NB](https://www.amazon.com/dp/B0FLX8DK84?tag=toolboxtop10-20&linkCode=ll1), $189.99, 4.2 stars (409 reviews). A 71-inch cabinet with a full rear pegboard and hooks, a center drawer, two adjustable shelves, a keyed lock and four removable casters with brakes, in a 15-inch-deep frame that fits a narrow garage.
-- Best Budget: [GREATMEET Rolling Cabinet](https://www.amazon.com/dp/B0H8D8K9L3?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.6 stars (135 reviews). One of the two cheapest cabinets here: a compact 32-inch rolling cabinet with a push handle, side hanging holes with 6 hooks, a raised-edge top and an anti-tip kit.
-- Money No Object: [SISESOL DBUSCK25024B](https://www.amazon.com/dp/B0FSDXNMDC?tag=toolboxtop10-20&linkCode=ll1), $289.99, 4.3 stars (994 reviews). The biggest cabinet here: 43.3 inches wide and 20 deep, with four adjustable shelves, two pegboards, a 3-point keyed lock and detachable locking casters.
-- Skip: Yizosh LCS-22232. A 35.5-inch, two-shelf office cabinet that shows the star rating and 7,338 reviews of Yizosh's 71-inch, five-shelf cabinet.
+- Best Overall: [Reemoon EJ-N1D-DB-NB](https://www.amazon.com/dp/B0FLX8DK84?tag=toolboxtop10-20&linkCode=ll1), $94.99, 4.2 stars (411 reviews). A 71-inch cabinet with a full rear pegboard and hooks, a center drawer, two adjustable shelves, a keyed lock and four removable casters with brakes, in a 15-inch-deep frame that fits a narrow garage.
+- Money No Object: [SISESOL DBUSCK25024B](https://www.amazon.com/dp/B0FSDXNMDC?tag=toolboxtop10-20&linkCode=ll1), $289.99, 4.3 stars (1,000 reviews). The biggest cabinet here: 43.3 inches wide and 20 deep, with four adjustable shelves, two pegboards, a 3-point keyed lock and detachable locking casters.
+- Skip: Yizosh LCS-22232. A 35.5-inch, two-shelf office cabinet that shows the star rating and 7,342 reviews of Yizosh's 71-inch, five-shelf cabinet.
 
 A tool cabinet is a tall, lockable cupboard for power tools, cases, paint and supplies, the things that don't fit in a drawer chest. Most of Amazon's best sellers are 71- to 75-inch steel cabinets with two locking doors and adjustable shelves, plus a few shorter and rolling models. We ranked 10 on rating, review volume and features (casters, pegboard and hooks, a drawer and a keyed lock). They run from $99.99 for a waist-high rolling cabinet to $289.99 for an extra-wide rolling cabinet with pegboards. For drawer chests, see our rolling tool chests.
 
@@ -23,16 +22,16 @@ A tool cabinet is a tall, lockable cupboard for power tools, cases, paint and su
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Reemoon EJ-N1D-DB-NB](https://www.amazon.com/dp/B0FLX8DK84?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.2 | 409 | 93 | Best Overall |
-| 2 | [GREATMEET Rolling Cabinet](https://www.amazon.com/dp/B0H8D8K9L3?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.6 | 135 | 91 | Best Budget |
-| 3 | [SISESOL DBUSCK25024B](https://www.amazon.com/dp/B0FSDXNMDC?tag=toolboxtop10-20&linkCode=ll1) | $289.99 | 4.3 | 994 | 89 | Money No Object |
-| 4 | [Aobabo 71 in rolling with pegboards](https://www.amazon.com/dp/B08CZBGF8V?tag=toolboxtop10-20&linkCode=ll1) | $164.99 | 4.2 | 945 | 88 |  |
-| 5 | [Letaya R694](https://www.amazon.com/dp/B0DYTPSGKD?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.3 | 2153 | 84 |  |
-| 6 | [Letaya L1](https://www.amazon.com/dp/B0CH9JD68Q?tag=toolboxtop10-20&linkCode=ll1) | $194.99 | 4.4 | 689 | 84 |  |
-| 7 | [Yizosh XGG-BLACK-1](https://www.amazon.com/dp/B0B3MB5F56?tag=toolboxtop10-20&linkCode=ll1) | $144.99 | 4.4 | 7338 | 79 |  |
-| 8 | [Letaya 72 in 2-door](https://www.amazon.com/dp/B0C39QL3XY?tag=toolboxtop10-20&linkCode=ll1) | $174.99 | 4.4 | 3868 | 79 |  |
-| 9 | [Sterilite 01423V01](https://www.amazon.com/dp/B01H48094C?tag=toolboxtop10-20&linkCode=ll1) | $123.99 | 4.4 | 6995 | 75 |  |
-| 10 | [COFaR COFaR-GJ02](https://www.amazon.com/dp/B0GKFMFBDS?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.1 | 37 | 75 |  |
+| 1 | [Reemoon EJ-N1D-DB-NB](https://www.amazon.com/dp/B0FLX8DK84?tag=toolboxtop10-20&linkCode=ll1) | $94.99 | 4.2 | 411 | 93 | Best Overall |
+| 2 | [SISESOL DBUSCK25024B](https://www.amazon.com/dp/B0FSDXNMDC?tag=toolboxtop10-20&linkCode=ll1) | $289.99 | 4.3 | 1000 | 89 | Money No Object |
+| 3 | [Aobabo 71 in rolling with pegboards](https://www.amazon.com/dp/B08CZBGF8V?tag=toolboxtop10-20&linkCode=ll1) | $164.99 | 4.2 | 950 | 88 |  |
+| 4 | [Letaya R694](https://www.amazon.com/dp/B0DYTPSGKD?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.3 | 2168 | 84 |  |
+| 5 | [Letaya L1](https://www.amazon.com/dp/B0CH9JD68Q?tag=toolboxtop10-20&linkCode=ll1) | $194.99 | 4.4 | 693 | 84 |  |
+| 6 | [Yizosh XGG-BLACK-1](https://www.amazon.com/dp/B0B3MB5F56?tag=toolboxtop10-20&linkCode=ll1) | $144.99 | 4.4 | 7342 | 79 |  |
+| 7 | [Letaya 72 in 2-door](https://www.amazon.com/dp/B0C39QL3XY?tag=toolboxtop10-20&linkCode=ll1) | $174.99 | 4.4 | 3883 | 79 |  |
+| 8 | [COFaR COFaR-GJ02](https://www.amazon.com/dp/B0GKFMFBDS?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.1 | 39 | 76 |  |
+| 9 | [Sterilite 01423V01](https://www.amazon.com/dp/B01H48094C?tag=toolboxtop10-20&linkCode=ll1) | $123.99 | 4.4 | 7004 | 75 |  |
+| 10 | [GREATMEET Rolling Cabinet](https://www.amazon.com/dp/B0H8D8K9L3?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 16 | 73 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Reemoon 71" Metal Garage Cabinet with Wheels, Drawer and Pegboard (EJ-N1D-DB-NB)
 
-Price $189.99, 4.2 stars from 409 Amazon reviews, score 93. 50+/mo.
+Price $94.99, 4.2 stars from 411 Amazon reviews, score 93. 50+/mo.
 
 A 71-inch cabinet with a full rear pegboard and hooks, a center drawer, two adjustable shelves, a keyed lock and four removable casters with brakes, in a 15-inch-deep frame that fits a narrow garage.
 
@@ -62,37 +61,11 @@ Specs: size: 71 x 30 x 15 in; shelves: 2 adjustable + 1 drawer; material: Steel;
 Buy on Amazon: https://www.amazon.com/dp/B0FLX8DK84?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/tool-cabinets.html#B0FLX8DK84
 
-### 2. GREATMEET Rolling Cabinet (Best Budget)
-
-GREATMEET Garage Storage Cabinet with Wheels, Mobile Rolling Tool Cabinet
-
-Price $99.99, 4.6 stars from 135 Amazon reviews, score 91. 50+/mo.
-
-One of the two cheapest cabinets here: a compact 32-inch rolling cabinet with a push handle, side hanging holes with 6 hooks, a raised-edge top and an anti-tip kit.
-
-Best for: A compact locking cabinet you can push to the job, for about $100.
-
-Pros:
-
-- Under $100
-- Push handle and 4 swivel casters
-- Side hanging holes with 6 hooks; raised-edge top
-
-Cons:
-
-- Small 2.36 in casters
-- The spec table lists 2 drawers; the description shows none
-
-Specs: size: 31.9 x 26 x 13.8 in; shelves: 1 adjustable; material: Powder-coated steel; lock: Keyed, 2 keys; weight: 30.2 lbs
-
-Buy on Amazon: https://www.amazon.com/dp/B0H8D8K9L3?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/tool-cabinets.html#B0H8D8K9L3
-
-### 3. SISESOL DBUSCK25024B (Money No Object)
+### 2. SISESOL DBUSCK25024B (Money No Object)
 
 SISESOL Wide & Deep Rolling Metal Storage Cabinet with Lock, Pegboards and Shelves, 43"W x 20"D x 71"H (DBUSCK25024B)
 
-Price $289.99, 4.3 stars from 994 Amazon reviews, score 89. 300+/mo.
+Price $289.99, 4.3 stars from 1000 Amazon reviews, score 89. 300+/mo.
 
 The biggest cabinet here: 43.3 inches wide and 20 deep, with four adjustable shelves, two pegboards, a 3-point keyed lock and detachable locking casters.
 
@@ -114,11 +87,11 @@ Specs: size: 71 x 43.3 x 20 in; shelves: 4 adjustable; material: Cold-rolled ste
 Buy on Amazon: https://www.amazon.com/dp/B0FSDXNMDC?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/tool-cabinets.html#B0FSDXNMDC
 
-### 4. Aobabo 71 in rolling with pegboards
+### 3. Aobabo 71 in rolling with pegboards
 
 Aobabo 71" Metal Storage Cabinet with Wheels, 5 Shelves & Pegboards, Black
 
-Price $164.99, 4.2 stars from 945 Amazon reviews, score 88. 1K+/mo.
+Price $164.99, 4.2 stars from 950 Amazon reviews, score 88. 1K+/mo.
 
 A rolling 71-inch cabinet with pegboard on the inside of both doors and four hooks, five shelves rated 170 lbs each, locking casters and an anti-tip kit.
 
@@ -140,11 +113,11 @@ Specs: size: 71 x 32 x 16 in; shelves: 5 adjustable; shelf capacity: 170 lbs per
 Buy on Amazon: https://www.amazon.com/dp/B08CZBGF8V?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/tool-cabinets.html#B08CZBGF8V
 
-### 5. Letaya R694
+### 4. Letaya R694
 
 Letaya Metal Garage Storage Cabinet with Wheels, Lock Door and Adjustable Shelves (Black, 74.41" H)
 
-Price $169.99, 4.3 stars from 2153 Amazon reviews, score 84. 1K+/mo.
+Price $169.99, 4.3 stars from 2168 Amazon reviews, score 84. 900+/mo.
 
 Letaya's tall cabinet on detachable 360-degree wheels, so it can roll out from the wall for cleaning or move to the work. Four adjustable shelves and a 3-point lock.
 
@@ -166,11 +139,11 @@ Specs: size: 70.9 x 31.5 x 15.8 in (74.4 in with wheels); shelves: 4 adjustable;
 Buy on Amazon: https://www.amazon.com/dp/B0DYTPSGKD?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/tool-cabinets.html#B0DYTPSGKD
 
-### 6. Letaya L1
+### 5. Letaya L1
 
 Letaya Metal Garage Storage Cabinet with Drawer, 4 Door Tool Cabinet with Lock, 2 Adjustable Shelves
 
-Price $194.99, 4.4 stars from 689 Amazon reviews, score 84. 50+/mo.
+Price $194.99, 4.4 stars from 693 Amazon reviews, score 84. 50+/mo.
 
 A four-door cabinet with a lockable drawer on slide rails in the middle, magnetic door catches and adjustable feet for uneven garage floors. Every door locks.
 
@@ -181,7 +154,7 @@ Pros:
 - Lockable drawer on slide rails
 - Four lockable doors with magnetic catches
 - Adjustable feet for uneven floors
-- 689 reviews at 4.4 stars
+- 693 reviews at 4.4 stars
 
 Cons:
 
@@ -193,11 +166,11 @@ Specs: size: 71 x 32 x 16 in; shelves: 2 adjustable + lockable drawer; shelf cap
 Buy on Amazon: https://www.amazon.com/dp/B0CH9JD68Q?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/tool-cabinets.html#B0CH9JD68Q
 
-### 7. Yizosh XGG-BLACK-1
+### 6. Yizosh XGG-BLACK-1
 
 Yizosh Metal Garage Storage Cabinet with 2 Doors and 5 Adjustable Shelves, 71" Steel Lockable
 
-Price $144.99, 4.4 stars from 7338 Amazon reviews, score 79. 900+/mo.
+Price $144.99, 4.4 stars from 7342 Amazon reviews, score 79. 800+/mo.
 
 One of the most-reviewed cabinets on the page: a 71-inch steel locker with five adjustable shelves rated 180 lbs each, two keyed doors that open 180 degrees, a wall anchor kit and a 2-year warranty.
 
@@ -205,7 +178,7 @@ Best for: Most garages: a tall locking cabinet with five heavy-duty shelves.
 
 Pros:
 
-- 7,338 reviews at 4.4 stars
+- 7,342 reviews at 4.4 stars
 - 5 shelves rated 180 lbs each
 - Wall anchor included; 2-year warranty
 
@@ -219,11 +192,11 @@ Specs: size: 71 x 31.5 x 15.7 in; shelves: 5 adjustable; shelf capacity: 180 lbs
 Buy on Amazon: https://www.amazon.com/dp/B0B3MB5F56?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/tool-cabinets.html#B0B3MB5F56
 
-### 8. Letaya 72 in 2-door
+### 7. Letaya 72 in 2-door
 
 Letaya Metal Garage Storage Cabinet with Lock, 72" Tall, 5 Adjustable Shelves (Black)
 
-Price $174.99, 4.4 stars from 3868 Amazon reviews, score 79. 1K+/mo.
+Price $174.99, 4.4 stars from 3883 Amazon reviews, score 79. 1K+/mo.
 
 One of the widest and deepest cabinets here at 36 by 18 inches, with five adjustable shelves, steel-reinforced doors and a 3-point lock. More room than the 32-inch cabinets for bulky cases.
 
@@ -245,37 +218,11 @@ Specs: size: 72 x 36 x 18 in; shelves: 5 adjustable; shelf capacity: 120 lbs per
 Buy on Amazon: https://www.amazon.com/dp/B0C39QL3XY?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/tool-cabinets.html#B0C39QL3XY
 
-### 9. Sterilite 01423V01
-
-Sterilite 4 Shelf Cabinet, Lockable Utility Storage, Gray (01423V01)
-
-Price $123.99, 4.4 stars from 6995 Amazon reviews, score 75. 2K+/mo.
-
-The plastic option and the best seller here: a 69-inch cabinet that won't rust, dent or peel, assembles without tools, and takes a padlock. Made in the USA. Rated for 40 lbs per shelf, so it's for supplies and light tools.
-
-Best for: Damp basements and garages where steel would rust; light tools and supplies.
-
-Pros:
-
-- 6,995 reviews, the most here; 2,000+ sold last month
-- Plastic won't rust, dent, chip or peel
-- Tool-free assembly; made in the USA
-
-Cons:
-
-- 40 lb per shelf limit
-- No built-in lock; bring a padlock
-
-Specs: size: 69.4 x 25.6 x 18.9 in; shelves: 4 adjustable; shelf capacity: 40 lbs per shelf; material: Plastic; lock: Takes a standard padlock; weight: 39.5 lbs
-
-Buy on Amazon: https://www.amazon.com/dp/B01H48094C?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/tool-cabinets.html#B01H48094C
-
-### 10. COFaR COFaR-GJ02
+### 8. COFaR COFaR-GJ02
 
 COFaR Heavy-Duty Rolling Storage Cabinet, 2-Door Metal Garage Cabinet with 2 Adjustable Shelves and Lockable Wheels, 35"H (COFaR-GJ02)
 
-Price $99.99, 4.1 stars from 37 Amazon reviews, score 75. 100+/mo.
+Price $99.99, 4.1 stars from 39 Amazon reviews, score 76. 100+/mo.
 
 A waist-high rolling cabinet for $99.99: two adjustable shelves rated 120 lbs each, keyed doors, a top rated for 200 lbs with a guardrail, and four swivel casters, two with brakes.
 
@@ -289,13 +236,65 @@ Pros:
 
 Cons:
 
-- 37 ratings so far
+- 39 ratings so far
 - No drawer or pegboard
 
 Specs: size: 35.4 x 30.3 x 18.1 in; shelves: 2 adjustable; shelf capacity: 120 lbs per shelf; material: Steel; lock: Keyed; weight: 44.3 lbs
 
 Buy on Amazon: https://www.amazon.com/dp/B0GKFMFBDS?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/tool-cabinets.html#B0GKFMFBDS
+
+### 9. Sterilite 01423V01
+
+Sterilite 4 Shelf Cabinet, Lockable Utility Storage, Gray (01423V01)
+
+Price $123.99, 4.4 stars from 7004 Amazon reviews, score 75. 2K+/mo.
+
+The plastic option and the best seller here: a 69-inch cabinet that won't rust, dent or peel, assembles without tools, and takes a padlock. Made in the USA. Rated for 40 lbs per shelf, so it's for supplies and light tools.
+
+Best for: Damp basements and garages where steel would rust; light tools and supplies.
+
+Pros:
+
+- 7,004 reviews, the most here; 2,000+ sold last month
+- Plastic won't rust, dent, chip or peel
+- Tool-free assembly; made in the USA
+
+Cons:
+
+- 40 lb per shelf limit
+- No built-in lock; bring a padlock
+
+Specs: size: 69.4 x 25.6 x 18.9 in; shelves: 4 adjustable; shelf capacity: 40 lbs per shelf; material: Plastic; lock: Takes a standard padlock; weight: 39.5 lbs
+
+Buy on Amazon: https://www.amazon.com/dp/B01H48094C?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/tool-cabinets.html#B01H48094C
+
+### 10. GREATMEET Rolling Cabinet
+
+GREATMEET Garage Storage Cabinet with Wheels, Mobile Rolling Tool Cabinet
+
+Price $99.99, 4.4 stars from 16 Amazon reviews, score 73. 50+/mo.
+
+One of the two cheapest cabinets here: a compact 32-inch rolling cabinet with a push handle, side hanging holes with 6 hooks, a raised-edge top and an anti-tip kit.
+
+Best for: A compact locking cabinet you can push to the job, for about $100.
+
+Pros:
+
+- Under $100
+- Push handle and 4 swivel casters
+- Side hanging holes with 6 hooks; raised-edge top
+
+Cons:
+
+- Small 2.36 in casters
+- The spec table lists 2 drawers; the description shows none
+
+Specs: size: 31.9 x 26 x 13.8 in; shelves: 1 adjustable; material: Powder-coated steel; lock: Keyed, 2 keys; weight: 30.2 lbs
+
+Buy on Amazon: https://www.amazon.com/dp/B0H8D8K9L3?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/tool-cabinets.html#B0H8D8K9L3
 
 ## Listing to avoid
 
@@ -305,9 +304,9 @@ Yizosh Metal Storage Cabinet with Lock Doors and 2 Adjustable Shelves, 35.5" Ste
 
 Why we flag it: Borrowed reviews: rating belongs to the 71 in cabinet
 
-A 35.5-inch, two-shelf office cabinet that shows the star rating and 7,338 reviews of Yizosh's 71-inch, five-shelf cabinet.
+A 35.5-inch, two-shelf office cabinet that shows the star rating and 7,342 reviews of Yizosh's 71-inch, five-shelf cabinet.
 
-- Its 4.4 stars and 7,338 reviews are the same pool as the Yizosh 71-inch cabinet on this page. Amazon groups the listings, so the rating tells you little about this one.
+- Its 4.4 stars and 7,342 reviews are the same pool as the Yizosh 71-inch cabinet on this page. Amazon groups the listings, so the rating tells you little about this one.
 - Until this month the same ASIN sold a different cabinet: a wider 71-inch model at $294.99. The product behind the listing has changed while the reviews stayed.
 - It's a 35.5 x 31.5 x 15.7 in file cabinet with two shelves rated 120 lbs each. The COFaR cabinet on this page is the same height, adds locking casters and a 200 lb top, and costs $3 less.
 
@@ -337,6 +336,7 @@ A 3-point lock bolts the door at the top, middle and bottom when you turn the ke
 
 ## What changed
 
+- 2026-12-18: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Reemoon EJ-N1D-DB-NB dropped from $189.99 to $94.99.
 - 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the Yizosh LCS-22232 rose from $92.99 to $294.99.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the COFaR COFaR-GJ02 rose from $89.99 to $99.99.
 - 2026-12-11: Full audit. Replaced the SISESOL TSJ, Wanfu B920H-2D and GangMei WH-ZED-B, which no longer show in Amazon's tool cabinet best-sellers, with the Reemoon EJ-N1D-DB-NB, COFaR GJ02 and SISESOL wide-and-deep cabinet. The Yizosh listing we warn against now sells a 35.5-inch cabinet at $92.99 under the same reviews. Prices, ratings and review counts re-checked.

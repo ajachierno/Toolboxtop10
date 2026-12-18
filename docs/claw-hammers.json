@@ -7,7 +7,7 @@
  "title": "The 10 Best Claw Hammers",
  "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
  "intro": "We pulled the best-selling claw hammers on Amazon — fiberglass all-rounders, one-piece forged steel, and classic wood-handled models — then scored each one on a single 100-point scale built from its star rating, review volume, value, and the features that matter when you're driving and pulling nails all day: a shock-absorbing handle, a magnetic nail starter, one-piece construction, and a side nail puller. Here is where each lands.",
- "data_captured": "2026-12-12",
+ "data_captured": "2026-12-18",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the JORGENSEN 20 oz Rip Claw at $23.99, rated 4.7 stars from 515 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the JORGENSEN 20 oz Rip Claw at $23.99, rated 4.7 stars from 517 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "JORGENSEN 20 oz Rip Claw",
     "price": 23.99,
     "rating": 4.7,
-    "reviews_count": 515,
+    "reviews_count": 517,
     "reason": "The most feature-loaded hammer on the list for the money. One-piece forged steel, a magnetic nail starter, a shock-absorbing anti-slip grip, and a side nail puller notch — everything the pricier framing hammers have, at a mid-list price.",
     "amazon_url": "https://www.amazon.com/dp/B0BLYY27BF?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "Mr. Pen 8 oz Magnetic",
     "price": 6.99,
     "rating": 4.8,
-    "reviews_count": 10282,
+    "reviews_count": 10299,
     "reason": "The best small hammer, and the best-seller of the bunch by review count. At 8 oz it's built for hanging pictures, tacking trim, and drawer-kit jobs — not framing. The magnetic head starts small nails and brads so you don't hit your fingers.",
     "amazon_url": "https://www.amazon.com/dp/B08BJC7FZS?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "ESTWING E3-16C",
     "price": 31.79,
     "rating": 4.9,
-    "reviews_count": 1831,
+    "reviews_count": 1834,
     "reason": "The highest-rated hammer here, at 4.9 stars. Same one-piece forged steel and shock-reduction grip as the rip model, but with a curved claw that gives more leverage for pulling bent nails. A buy-it-once tool with a smooth face safe for finish work.",
     "amazon_url": "https://www.amazon.com/dp/B00002N5NA?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,7 +87,7 @@
    "price": 23.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 515,
+   "reviews_count": 517,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Framing features at a mid-list price: magnetic starter and side puller.",
@@ -130,7 +130,7 @@
    "price": 24.48,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 4670,
+   "reviews_count": 4678,
    "score": 95,
    "award": null,
    "best_for": "Framing and demo, with a magnetic starter for one-handed nailing.",
@@ -173,11 +173,11 @@
    "price": 24.29,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1884,
+   "reviews_count": 1888,
    "score": 94,
    "award": null,
    "best_for": "An all-round 16 oz with a magnetic nail starter.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "The magnetic-start all-rounder. A 16 oz steel hammer with the same magnetic nail starter and shock-absorbing grip as the framing model, but at a general-purpose weight and with a smooth face that works for both rough and finish nailing.",
    "pros": [
     "Magnetic nail starter for one-handed setting",
@@ -216,11 +216,11 @@
    "price": 31.79,
    "currency": "USD",
    "rating": 4.9,
-   "reviews_count": 1831,
+   "reviews_count": 1834,
    "score": 90,
    "award": "Money No Object",
    "best_for": "Pulling nails and finish work with a buy-it-once hammer.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "The highest-rated hammer here, at 4.9 stars. Same one-piece forged steel and shock-reduction grip as the rip model, but with a curved claw that gives more leverage for pulling bent nails. A buy-it-once tool with a smooth face safe for finish work.",
    "pros": [
     "Curved claw pulls nails with more leverage than a straight claw",
@@ -259,7 +259,7 @@
    "price": 24.98,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 5017,
+   "reviews_count": 5021,
    "score": 89,
    "award": null,
    "best_for": "The one hammer most people should own for life.",
@@ -302,7 +302,7 @@
    "price": 6.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 10282,
+   "reviews_count": 10299,
    "score": 84,
    "award": "Best Budget",
    "best_for": "Hanging pictures, tacking trim and small nails.",
@@ -345,7 +345,7 @@
    "price": 25.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 275,
+   "reviews_count": 276,
    "score": 83,
    "award": null,
    "best_for": "Work at height, with a tether hole and a shock-absorbing grip.",
@@ -388,7 +388,7 @@
    "price": 11.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 7412,
+   "reviews_count": 7417,
    "score": 78,
    "award": null,
    "best_for": "Most households: a quality 16 oz hammer for about $12.",
@@ -431,7 +431,7 @@
    "price": 8.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 5414,
+   "reviews_count": 5418,
    "score": 78,
    "award": null,
    "best_for": "A budget 16 oz from a name you trust.",
@@ -560,6 +560,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-18",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-12",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

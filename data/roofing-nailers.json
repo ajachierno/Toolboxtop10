@@ -3,9 +3,10 @@
   "title": "The 10 Best Roofing Nailers",
   "subtitle": "Pneumatic and cordless coil roofing nailers for asphalt shingles, ranked from live Amazon data.",
   "intro": "A coil roofing nailer drives shingle nails fast and to a consistent depth, which matters for a roof that keeps water out. We ranked 10 best-sellers from BOSTITCH, Metabo HPT, DEWALT, WEN and value brands on rating, review volume and features (depth adjustment, a selectable trigger, a shingle guide, dry-fire lockout and carbide nose inserts).",
-  "data_captured": "2026-12-11",
+  "data_captured": "2026-12-18",
   "audited": "2026-11-14",
   "changelog": [
+    {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-18", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AeroPro CN45RN rose from $170.06 to $209.95."},
     {"date": "2026-12-13", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BOSTITCH RN46-1 rose from $199 to $215.16."},
     {"date": "2026-12-11", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -88,7 +89,7 @@
       "price_checked": "2026-12-18",
       "price": 201.82,
       "rating": 4.6,
-      "reviews_count": 2471,
+      "reviews_count": 2474,
       "bought": "300+/mo",
       "specs": {
         "nails": "15° coil, 3/4 to 1-3/4 in",
@@ -103,11 +104,11 @@
         "dry_fire_lockout": true,
         "carbide_tip": true
       },
-      "verdict": "The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,471 reviews.",
+      "verdict": "The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,474 reviews.",
       "best_for": "Roofers and DIYers re-roofing a house.",
       "skip_if": "You want a selectable trigger.",
       "pros": [
-        "2,471 reviews; 4.6 stars",
+        "2,474 reviews; 4.6 stars",
         "Dry-fire lockout",
         "Carbide nose"
       ],
@@ -124,7 +125,7 @@
       "price_checked": "2026-12-18",
       "price": 259.00,
       "rating": 4.6,
-      "reviews_count": 2012,
+      "reviews_count": 2016,
       "bought": "200+/mo",
       "specs": {
         "nails": "16° coil",
@@ -139,7 +140,7 @@
         "dry_fire_lockout": false,
         "carbide_tip": false
       },
-      "verdict": "Metabo HPT's 5.7 lb roofing nailer that drives up to 10 nails per second, with tool-less depth adjustment, rated 4.6 stars on 2,012 reviews.",
+      "verdict": "Metabo HPT's 5.7 lb roofing nailer that drives up to 10 nails per second, with tool-less depth adjustment, rated 4.6 stars on 2,016 reviews.",
       "best_for": "Professional roofing crews.",
       "skip_if": "You're on a budget; the 3PLUS costs less than half as much.",
       "pros": [
@@ -160,7 +161,7 @@
       "price_checked": "2026-12-18",
       "price": 98.88,
       "rating": 4.4,
-      "reviews_count": 1267,
+      "reviews_count": 1268,
       "bought": "100+/mo",
       "specs": {
         "nails": "11 ga, 15° coil, 3/4 to 1-3/4 in",
@@ -232,7 +233,7 @@
       "price_checked": "2026-12-18",
       "price": 256.68,
       "rating": 4.3,
-      "reviews_count": 476,
+      "reviews_count": 477,
       "bought": "50+/mo",
       "specs": {
         "nails": "15° coil",
@@ -267,7 +268,7 @@
       "price_checked": "2026-12-18",
       "price": 126.66,
       "rating": 4.4,
-      "reviews_count": 1037,
+      "reviews_count": 1038,
       "specs": {
         "nails": "11 ga, 3/4 to 1-3/4 in",
         "power": "Pneumatic",
@@ -281,11 +282,11 @@
         "dry_fire_lockout": false,
         "carbide_tip": false
       },
-      "verdict": "A budget roofing nailer with a 120-nail magazine, shingle guide and quick jam release, with 1,037 reviews.",
+      "verdict": "A budget roofing nailer with a 120-nail magazine, shingle guide and quick jam release, with 1,038 reviews.",
       "best_for": "Occasional roofing jobs.",
       "skip_if": "You need a selectable trigger.",
       "pros": [
-        "1,037 reviews",
+        "1,038 reviews",
         "Case",
         "Shingle guide"
       ],
@@ -338,8 +339,8 @@
       "price_checked": "2026-12-18",
       "price": 209.95,
       "rating": 4.4,
-      "reviews_count": 603,
-      "bought": "500+/mo",
+      "reviews_count": 604,
+      "bought": "600+/mo",
       "specs": {
         "nails": "15° coil, 3/4 to 1-3/4 in",
         "power": "Pneumatic, 70-120 PSI",
@@ -374,7 +375,7 @@
       "price_checked": "2026-12-18",
       "price": 206.99,
       "rating": 4.5,
-      "reviews_count": 202,
+      "reviews_count": 208,
       "bought": "900+/mo",
       "specs": {
         "nails": "15° coil, 3/4 to 1-3/4 in",
@@ -398,7 +399,7 @@
       ],
       "cons": [
         "Expensive for a value brand",
-        "Only 202 reviews"
+        "Only 208 reviews"
       ]
     },
     {
@@ -409,7 +410,7 @@
       "model": "DCN45RND1",
       "image": "https://m.media-amazon.com/images/I/61Jcgaow-qL._AC_SL1000_.jpg",
       "price_checked": "2026-12-18",
-      "price": 374.94,
+      "price": 373.40,
       "rating": 4.4,
       "reviews_count": 221,
       "bought": "50+/mo",

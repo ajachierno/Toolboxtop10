@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded Die Grinders",
   "subtitle": "Plug-in straight die grinders for porting, deburring and weld cleanup, ranked from live Amazon data.",
   "intro": "A corded die grinder spins 1/4 in burrs and stones at 25,000 to 33,000 rpm for as long as you need. We ranked 10 best-sellers from DEWALT, Makita, Metabo HPT and three value brands on rating, review volume and features (variable speed, a paddle switch that stops when released, and a name brand behind it). The main split is switch type: paddle for safety, slide or rocker for comfort on long jobs.",
-  "data_captured": "2026-12-12",
+  "data_captured": "2026-12-18",
   "audited": "2026-11-25",
   "changelog": [
+    {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Biggest price moves: the Makita GD0603 dropped from $128.50 to $112.25."},
     {"date": "2026-12-12", "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-05", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the AOBEN AT3504C dropped from $79.99 to $64.99."},
     {"date": "2026-12-03", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the AOBEN AT3504C rose from $51.99 to $79.99."},
@@ -196,7 +197,7 @@
       "price_checked": "2026-12-18",
       "price": 154.43,
       "rating": 4.6,
-      "reviews_count": 1151,
+      "reviews_count": 1153,
       "bought": "50+/mo",
       "specs": {
         "power": "3.5 A",
@@ -214,7 +215,7 @@
       "best_for": "Anyone who wants a quiet, slim grinder they can lock on for long porting or deburring jobs.",
       "skip_if": "You prefer a paddle switch; the GD0600 is the paddle version.",
       "pros": [
-        "4.6 stars; 1,151 reviews",
+        "4.6 stars; 1,153 reviews",
         "73 dB(A) noise rating",
         "AC/DC switch"
       ],
@@ -232,7 +233,7 @@
       "price_checked": "2026-12-18",
       "price": 195.00,
       "rating": 4.4,
-      "reviews_count": 1008,
+      "reviews_count": 1009,
       "specs": {
         "power": "3.5 A",
         "speed": "25,000 rpm",
@@ -250,7 +251,7 @@
       "skip_if": "Price matters; it costs about $43 more than the GD0601.",
       "pros": [
         "Paddle switch",
-        "1,008 reviews",
+        "1,009 reviews",
         "AC/DC switch"
       ],
       "cons": [
@@ -265,7 +266,7 @@
       "model": "GD0603",
       "image": "https://m.media-amazon.com/images/I/41IVOUe3iuL._AC_SL1000_.jpg",
       "price_checked": "2026-12-17",
-      "price": 128.50,
+      "price": 112.25,
       "rating": 4.5,
       "reviews_count": 322,
       "bought": "50+/mo",
@@ -337,8 +338,8 @@
       "image": "https://m.media-amazon.com/images/I/61TuxhXmFbL._AC_SL1500_.jpg",
       "price_checked": "2026-12-18",
       "price": 65.89,
-      "rating": 3.8,
-      "reviews_count": 71,
+      "rating": 3.9,
+      "reviews_count": 72,
       "bought": "100+/mo",
       "specs": {
         "power": "5.5 A / 600 W",
@@ -354,16 +355,16 @@
       },
       "verdict": "The standard-length version of SENCAN's budget grinder: a 5.5 A, 600 W motor and a six-position speed dial from 10,000 to 33,000 rpm, at 3.7 lb.",
       "best_for": "Variable-speed deburring and polishing on a budget.",
-      "skip_if": "You want a paddle switch or a better rating; it sits at 3.8 stars.",
+      "skip_if": "You want a paddle switch or a better rating; it sits at 3.9 stars.",
       "pros": [
         "6 speeds, 10,000 to 33,000 rpm",
         "5.5 A / 600 W motor",
         "Spare carbon brushes in the box"
       ],
       "cons": [
-        "3.8 stars, the lowest rating here",
+        "3.9 stars, the lowest rating here",
         "Slide switch only",
-        "71 reviews"
+        "72 reviews"
       ]
     },
     {
@@ -375,7 +376,7 @@
       "price_checked": "2026-12-18",
       "price": 64.99,
       "rating": 4.2,
-      "reviews_count": 32,
+      "reviews_count": 10,
       "specs": {
         "power": null,
         "speed": "Up to 30,000 rpm, 6 speeds",
@@ -393,7 +394,7 @@
       "skip_if": "You need to know amperage; the listing doesn't give it.",
       "pros": [
         "6 speeds",
-        "32 reviews",
+        "10 reviews",
         "Metal gear housing"
       ],
       "cons": [
@@ -410,7 +411,7 @@
       "price_checked": "2026-12-18",
       "price": 54.66,
       "rating": 4.1,
-      "reviews_count": 56,
+      "reviews_count": 57,
       "specs": {
         "power": "6 A",
         "speed": "30,000 rpm",
@@ -446,15 +447,15 @@
       "image": "https://m.media-amazon.com/images/I/61C--NUOUXL._AC_SL1500_.jpg",
       "price_checked": "2026-12-18",
       "price": 56.90,
-      "rating": 4.0,
-      "reviews_count": 156,
+      "rating": 3.9,
+      "reviews_count": 157,
       "flag": "Title, bullets and spec table give different speeds and power",
       "verdict": "A listing that can't agree with itself on speed or power, sold under a SKU instead of a model number. The SENCAN SC-702517, for about $11 more, publishes one consistent set of figures.",
       "reasons": [
         "The title says 10,000 to 28,000 rpm, the first bullet says 7,000 to 30,000 rpm, and the spec table caps it at 28,000 rpm. Burrs and mounted stones carry a maximum rpm rating, so you need to know the real top speed.",
         "The spec table lists 225 watts and 1.1 hp side by side. 1.1 hp is about 820 W, nearly four times 225 W, and no amp rating is given.",
         "The model number is a 19-character SKU (MJMCYSKDKDS70KHZOV1), which gives you nothing to search for a manual or parts.",
-        "It rates 4.0 stars."
+        "It rates 3.9 stars."
       ]
     }
   ],

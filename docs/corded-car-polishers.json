@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Car Polishers",
  "subtitle": "Dual-action and rotary buffers for waxing, swirl removal and paint correction, ranked from live Amazon data.",
  "intro": "A car polisher spreads wax in minutes and, with the right pads and compound, removes swirls and light scratches that hand polishing can't. We ranked 10 best-sellers on rating, review volume and features (dual-action motion, variable speed, a soft start and a 2-year-plus warranty). The type matters most: dual-action (random orbital) polishers are hard to damage paint with and suit beginners; rotary buffers cut faster but can burn paint in inexperienced hands. Simple orbital waxers just apply and buff wax. They run from about $27 for WEN's 6-inch waxer to $215 for Chemical Guys' TORQX kit.",
- "data_captured": "2026-12-12",
+ "data_captured": "2026-12-18",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the SPTA DAPSET-US at $124.45, rated 4.7 stars from 1,929 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the SPTA DAPSET-US at $124.45, rated 4.7 stars from 1,932 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "SPTA DAPSET-US",
     "price": 124.45,
     "rating": 4.7,
-    "reviews_count": 1929,
+    "reviews_count": 1932,
     "reason": "A complete beginner-friendly correction kit: a 6.5A dual-action polisher with electronic speed control and smooth start, eight pads in two sizes, coarse and fine compound, and a bag.",
     "amazon_url": "https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "WEN 10PMC",
     "price": 31.5,
     "rating": 4.5,
-    "reviews_count": 3445,
+    "reviews_count": 3448,
     "reason": "A 10-inch waxer that covers big panels quickly, with three bonnets, a wash mitt and a storage case.",
     "amazon_url": "https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "Chemical Guys BUF503X",
     "price": 214.99,
     "rating": 4.6,
-    "reviews_count": 6430,
+    "reviews_count": 6432,
     "reason": "A complete detailing kit: the TORQX 8 mm dual-action polisher plus the pads, polishes and compounds for compounding, polishing and finishing.",
     "amazon_url": "https://www.amazon.com/dp/B01BKT63XM?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,7 +87,7 @@
    "price": 124.45,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1929,
+   "reviews_count": 1932,
    "score": 93,
    "award": "Best Overall",
    "best_for": "A first paint-correction setup in one box.",
@@ -128,14 +128,14 @@
    "price": 249.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 6940,
+   "reviews_count": 6946,
    "score": 91,
    "award": null,
    "best_for": "Experienced detailers doing heavy paint correction and boats.",
    "bought_last_month": "400+/mo",
    "verdict": "The pro's rotary buffer: a 12A motor on ball bearings and precision-cut steel gears, a speed dial plus variable trigger, soft start, a wool ingestion shield and a 3-year warranty.",
    "pros": [
-    "6,940 reviews at 4.7 stars",
+    "6,946 reviews at 4.7 stars",
     "Ball bearings, steel gears, soft start",
     "3-year warranty"
    ],
@@ -169,16 +169,16 @@
    "price": 214.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 6430,
+   "reviews_count": 6432,
    "score": 88,
    "award": "Money No Object",
    "best_for": "Car enthusiasts who want a full kit from a detailing brand.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "A complete detailing kit: the TORQX 8 mm dual-action polisher plus the pads, polishes and compounds for compounding, polishing and finishing.",
    "pros": [
     "Complete 9-piece kit",
     "8 mm dual action",
-    "6,430 reviews"
+    "6,432 reviews"
    ],
    "cons": [
     "$214.99",
@@ -210,7 +210,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1823,
+   "reviews_count": 1967,
    "score": 88,
    "award": null,
    "best_for": "Swirl removal and waxing on a budget.",
@@ -251,11 +251,11 @@
    "price": 56.84,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 485,
+   "reviews_count": 487,
    "score": 86,
    "award": null,
    "best_for": "A budget DA with lots of pads.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "A 9 mm-throw dual-action polisher with six speeds, D and side handles, and eight pads for 5- and 6-inch backing plates.",
    "pros": [
     "9 mm orbit",
@@ -333,7 +333,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 902,
+   "reviews_count": 908,
    "score": 81,
    "award": null,
    "best_for": "Learning rotary polishing on a budget, and furniture or boats.",
@@ -374,7 +374,7 @@
    "price": 64.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3315,
+   "reviews_count": 3324,
    "score": 79,
    "award": null,
    "best_for": "Boats, furniture and heavy oxidation.",
@@ -415,7 +415,7 @@
    "price": 31.5,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 3445,
+   "reviews_count": 3448,
    "score": 76,
    "award": "Best Budget",
    "best_for": "Waxing SUVs and trucks fast.",
@@ -456,15 +456,15 @@
    "price": 26.5,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 7546,
+   "reviews_count": 7550,
    "score": 75,
    "award": null,
    "best_for": "Applying and buffing off wax.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "The cheapest way to wax a car: a light one- or two-hand waxer with applicator and terry bonnets.",
    "pros": [
     "$26.50",
-    "7,546 reviews",
+    "7,550 reviews",
     "Light, palm-size"
    ],
    "cons": [
@@ -498,7 +498,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 212,
+   "reviews_count": 214,
    "flag": "13.3 A draw; calls itself rotary and dual action",
    "verdict": "A budget buffer that can't decide what kind of polisher it is. For the same $50, the AOBEN is a real dual-action polisher with 1,711 reviews at 4.5 stars.",
    "reasons": [
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-18",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-18",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the BLACK+DECKER WP900 dropped from $71.99 to $65.29."

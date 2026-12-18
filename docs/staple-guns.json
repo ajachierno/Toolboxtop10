@@ -7,7 +7,7 @@
  "title": "The 10 Best Staple Guns",
  "subtitle": "Manual heavy-duty and light-duty staple guns for upholstery, insulation, wire and crafts, ranked from live Amazon data.",
  "intro": "A manual staple gun fastens fabric, screen, insulation, wire and house wrap with no battery or hose. We ranked 10 best-sellers on rating, review volume and features (adjustable driving power, the ability to drive brad nails, staples in the box and a long warranty). Check the staple type: heavy-duty guns take T50 staples (Arrow's standard, also sold by others) up to 9/16 inch, while light-duty guns take smaller JT21 staples for crafts and fabric. They run from about $8 for HAUSHOF's light-duty gun to $42 for DEWALT's carbon fiber tacker.",
- "data_captured": "2026-12-11",
+ "data_captured": "2026-12-18",
  "audited": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,945 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,957 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "WORKPRO W023035",
     "price": 25.99,
     "rating": 4.5,
-    "reviews_count": 6945,
+    "reviews_count": 6957,
     "reason": "A 6-in-1 gun that takes T50 staples and five other fastener types with no adjustment, a high/low power lever and a handle lock for storage.",
     "amazon_url": "https://www.amazon.com/dp/B087BP39S5?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "YEAHOME ST12",
     "price": 13.99,
     "rating": 4.2,
-    "reviews_count": 15866,
+    "reviews_count": 15883,
     "reason": "The most-reviewed staple gun here: a steel gun with adjustable power that takes four fastener types, including small brad-style pins, with 4,000 in the box.",
     "amazon_url": "https://www.amazon.com/dp/B082R1PJTD?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "DEWALT DWHTTR510",
     "price": 32.45,
     "rating": 4.5,
-    "reviews_count": 1455,
+    "reviews_count": 1458,
     "reason": "A die-cast aluminum multi-tacker with easy-squeeze action and an anti-jam magazine that takes T50 and TRA700 staples plus 18-gauge brads, with a 3-year warranty.",
     "amazon_url": "https://www.amazon.com/dp/B017ROH41Y?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,7 +87,7 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 6945,
+   "reviews_count": 6957,
    "score": 90,
    "award": "Best Overall",
    "best_for": "One stapler that takes almost any fastener.",
@@ -96,7 +96,7 @@
    "pros": [
     "6 fastener types including T50",
     "High/low power lever",
-    "6,945 reviews at 4.5 stars"
+    "6,957 reviews at 4.5 stars"
    ],
    "cons": [
     "$25.99",
@@ -128,7 +128,7 @@
    "price": 22.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 192,
+   "reviews_count": 201,
    "score": 90,
    "award": null,
    "best_for": "Upholstery and trim jobs that mix staples and brads.",
@@ -169,14 +169,14 @@
    "price": 13.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 15866,
+   "reviews_count": 15883,
    "score": 88,
    "award": "Best Budget",
    "best_for": "Upholstery and DIY on a budget.",
    "bought_last_month": "6K+/mo",
    "verdict": "The most-reviewed staple gun here: a steel gun with adjustable power that takes four fastener types, including small brad-style pins, with 4,000 in the box.",
    "pros": [
-    "15,866 reviews; 9,000+ sold last month",
+    "15,883 reviews; 9,000+ sold last month",
     "Adjustable power",
     "4 fastener types, 4,000 included"
    ],
@@ -210,7 +210,7 @@
    "price": 32.45,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1455,
+   "reviews_count": 1458,
    "score": 86,
    "award": "Money No Object",
    "best_for": "Brand-name quality that takes staples and brads.",
@@ -251,7 +251,7 @@
    "price": 17.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4106,
+   "reviews_count": 4115,
    "score": 85,
    "award": null,
    "best_for": "Upholstery jobs where you'll pull staples too.",
@@ -292,7 +292,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1723,
+   "reviews_count": 1733,
    "score": 81,
    "award": null,
    "best_for": "Buying a T50 once and not needing staples for years.",
@@ -333,7 +333,7 @@
    "price": 25.88,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1115,
+   "reviews_count": 1117,
    "score": 80,
    "award": null,
    "best_for": "Roofing, insulation and low-voltage wiring.",
@@ -374,7 +374,7 @@
    "price": 8.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2044,
+   "reviews_count": 2059,
    "score": 78,
    "award": null,
    "best_for": "Crafts, fabric and light decorating.",
@@ -415,14 +415,14 @@
    "price": 19.63,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 5283,
+   "reviews_count": 5289,
    "score": 76,
    "award": null,
    "best_for": "Insulation, house wrap, upholstery and general fastening.",
    "bought_last_month": "1K+/mo",
    "verdict": "The staple gun that set the standard: an all-chromed-steel body, a high-leverage handle, a jam-resistant rear-load magazine and a staple-view window. T50 staples are sold everywhere.",
    "pros": [
-    "5,283 reviews; 2,000+ sold last month",
+    "5,289 reviews; 2,000+ sold last month",
     "All-steel, high-leverage handle",
     "Takes T50 staples to 9/16 in"
    ],
@@ -456,7 +456,7 @@
    "price": 31.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1362,
+   "reviews_count": 1368,
    "score": 75,
    "award": null,
    "best_for": "Controlled stapling in tight spots.",
@@ -498,7 +498,7 @@
    "price": 14.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3282,
+   "reviews_count": 3284,
    "flag": "Listing contradicts itself on staple count",
    "verdict": "A 4-in-1 kit that can't say how many staples you get. The YEAHOME 4-in-1 is $2 more with 4,000 staples and nearly five times the reviews.",
    "reasons": [
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-18",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-18",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the THINKWORK W6150 dropped from $9.99 to $8.99."

@@ -146,7 +146,7 @@ DEWALT Random Orbit Sander, Variable Speed, 5-Inch (DWE6423)
 
 Price $99.00, 4.6 stars from 3718 Amazon reviews, score 87. 1K+/mo.
 
-The variable-speed version of the DWE6421 above, and the better buy if you sand a range of materials. The dial runs 8,000 to 12,000 OPM, so you can slow down for veneer, paint, or finishing and open it up for stock removal. Same DEWALT vac port and 3-year warranty. At our latest check it cost about $5 more than the DWE6421K kit, which adds a carrying bag.
+The variable-speed version of the DWE6421 above, and the better buy if you sand a range of materials. The dial runs 8,000 to 12,000 OPM, so you can slow down for veneer, paint, or finishing and open it up for stock removal. Same DEWALT vac port and 3-year warranty.
 
 Best for: Sanding a range of materials, from finish work to stock removal.
 

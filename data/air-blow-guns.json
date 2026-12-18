@@ -3,9 +3,10 @@
   "title": "The 10 Best Air Blow Guns",
   "subtitle": "Air compressor blow guns for blowoff, drying and cleaning, ranked from live Amazon data.",
   "intro": "A blow gun turns your compressor into a fast way to clear dust, chips and water from parts and tools. We ranked 10 best-sellers from Milton, Flexzilla, JASTIND, Capri Tools, Astro Pneumatic and NEIKO on rating, review volume and features (an OSHA safety nozzle, stated flow or pressure ratings, a metal body and extra nozzles).",
-  "data_captured": "2026-12-12",
+  "data_captured": "2026-12-18",
   "audited": "2026-12-12",
   "changelog": [
+    {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-14", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the NEIKO 31121A dropped from $14.29 to $12.58; the JASTIND JABG-01C dropped from $12.99 to $11.69."},
     {"date": "2026-12-12", "note": "Replaced the Milton S-148, which has dropped out of Amazon's top blow-gun results, with the WYNNsky TH1166 four-gun set ($17.99). The JASTIND JABG-01D now holds Best Budget. Other prices and ratings re-checked."},
     {"date": "2026-12-02", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
@@ -83,7 +84,7 @@
       "price_checked": "2026-12-18",
       "price": 11.99,
       "rating": 4.6,
-      "reviews_count": 12629,
+      "reviews_count": 12638,
       "bought": "6K+/mo",
       "specs": {
         "body": "Chromed zinc alloy",
@@ -97,11 +98,11 @@
         "metal_body": true,
         "extra_nozzles": true
       },
-      "verdict": "The best-selling and most-reviewed blow gun here: an all-metal gun with an adjustable brass nozzle and two extensions, rated 4.6 stars on 12,629 reviews.",
+      "verdict": "The best-selling and most-reviewed blow gun here: an all-metal gun with an adjustable brass nozzle and two extensions, rated 4.6 stars on 12,638 reviews.",
       "best_for": "Shop cleanup, blowing out parts and drying.",
       "skip_if": "You need an OSHA-compliant safety nozzle for work use.",
       "pros": [
-        "12,629 reviews; 6,000+ sold last month",
+        "12,638 reviews; 6,000+ sold last month",
         "Adjustable flow",
         "All metal"
       ],
@@ -192,7 +193,7 @@
       "price_checked": "2026-12-18",
       "price": 15.26,
       "rating": 4.7,
-      "reviews_count": 1198,
+      "reviews_count": 1199,
       "bought": "300+/mo",
       "specs": {
         "body": null,
@@ -227,7 +228,7 @@
       "price_checked": "2026-12-18",
       "price": 19.99,
       "rating": 4.7,
-      "reviews_count": 1746,
+      "reviews_count": 1745,
       "bought": "500+/mo",
       "specs": {
         "body": null,
@@ -262,7 +263,7 @@
       "price_checked": "2026-12-18",
       "price": 11.69,
       "rating": 4.6,
-      "reviews_count": 6261,
+      "reviews_count": 6262,
       "bought": "1K+/mo",
       "specs": {
         "body": "Chromed zinc alloy",
@@ -282,7 +283,7 @@
       "pros": [
         "Reaches 26 in",
         "All metal",
-        "6,261 reviews"
+        "6,262 reviews"
       ],
       "cons": [
         "No safety nozzle"
@@ -297,7 +298,7 @@
       "price_checked": "2026-12-18",
       "price": 13.32,
       "rating": 4.6,
-      "reviews_count": 1696,
+      "reviews_count": 1698,
       "bought": "200+/mo",
       "specs": {
         "body": "High-impact plastic",
@@ -332,7 +333,7 @@
       "price_checked": "2026-12-18",
       "price": 12.58,
       "rating": 4.6,
-      "reviews_count": 1039,
+      "reviews_count": 1042,
       "bought": "500+/mo",
       "specs": {
         "body": null,
@@ -367,7 +368,7 @@
       "price_checked": "2026-12-18",
       "price": 9.99,
       "rating": 4.5,
-      "reviews_count": 2322,
+      "reviews_count": 2328,
       "bought": "800+/mo",
       "specs": {
         "body": "Chromed zinc alloy",
@@ -402,7 +403,7 @@
       "price_checked": "2026-12-18",
       "price": 9.59,
       "rating": 4.6,
-      "reviews_count": 533,
+      "reviews_count": 537,
       "bought": "500+/mo",
       "specs": {
         "body": "Engineering plastic",
@@ -425,7 +426,7 @@
       ],
       "cons": [
         "Plastic body",
-        "Only 533 reviews"
+        "Only 537 reviews"
       ]
     }
   ],
@@ -438,14 +439,14 @@
       "image": "https://m.media-amazon.com/images/I/51t4wKRGlfL._AC_SL1500_.jpg",
       "price_checked": "2026-12-18",
       "price": 7.99,
-      "rating": 4.2,
-      "reviews_count": 102,
+      "rating": 4.0,
+      "reviews_count": 106,
       "flag": "Listing text copied from other brands; no ratings",
       "verdict": "A 4-inch blow gun whose description is lifted from other brands' listings, with no pressure, flow or safety information of its own.",
       "reasons": [
         "Its bullets repeat the Astro Pneumatic 1717A's 'high-impact plastic body' with a 'built-in hook slot' and 'Female ¼” Npt for All Types of Air Fittings', and Capri Tools' 'Handle is designed with excellent grip for an ergonomic feel'.",
         "It gives no maximum pressure, flow rating or safety-tip information.",
-        "It's rated 4.2 stars on 102 reviews. The Astro 1717A it borrows from costs a few dollars more with 1,474 reviews."
+        "It's rated 4.0 stars on 106 reviews. The Astro 1717A it borrows from costs a few dollars more with 1,474 reviews."
       ]
     }
   ],

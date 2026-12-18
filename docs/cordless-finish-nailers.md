@@ -229,7 +229,7 @@ Best for: CRAFTSMAN V20 owners trimming a room or two.
 
 Pros:
 
-- About $200 less than the DCN660B
+- About $220 less than the DCN660B
 - 3-year warranty
 - Tool-free jam and stall settings
 

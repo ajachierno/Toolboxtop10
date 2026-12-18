@@ -7,7 +7,7 @@
  "title": "The 10 Best Bolt Cutters",
  "subtitle": "Compact, 14-inch and long-handled bolt cutters for wire, chain and bolts, ranked from live Amazon data.",
  "intro": "Bolt cutters use compound leverage to cut wire, chain, bolts and rod that would defeat snips or a hacksaw. We ranked 10 best-sellers from KNIPEX, RIDGID, Klein Tools, WORKPRO, STEELMAN and value brands on rating, review volume and features (a rating for hard metal, adjustable jaws, cushioned grips and multi-cutter sets).",
- "data_captured": "2026-12-12",
+ "data_captured": "2026-12-18",
  "audited": "2026-11-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the RIDGID 14223 at $155.51, rated 4.7 stars from 162 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the RIDGID 14223 at $155.51, rated 4.7 stars from 163 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "RIDGID 14223",
     "price": 155.51,
     "rating": 4.7,
-    "reviews_count": 162,
+    "reviews_count": 163,
     "reason": "A pro-grade 24-inch RIDGID with hardened alloy jaws, an internal cam that keeps blades aligned, and ratings for soft, medium and hard metal.",
     "amazon_url": "https://www.amazon.com/dp/B00140X8W2?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "WORKPRO W017004A",
     "price": 17.71,
     "rating": 4.4,
-    "reviews_count": 14676,
+    "reviews_count": 14692,
     "reason": "The best-selling bolt cutter here: a 14-inch cutter with forged Cr-Mo jaws and rubber grips that handles wire, chain and small bolts for under $20.",
     "amazon_url": "https://www.amazon.com/dp/B015W3BAW6?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 155.51,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 162,
+   "reviews_count": 163,
    "score": 92,
    "award": "Best Overall",
    "best_for": "Contractors and maintenance crews.",
@@ -90,7 +90,7 @@
    ],
    "cons": [
     "Most expensive here",
-    "Only 162 reviews"
+    "Only 163 reviews"
    ],
    "specs": {
     "length": "24 in",
@@ -117,7 +117,7 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1444,
+   "reviews_count": 1452,
    "score": 90,
    "award": null,
    "best_for": "Homeowners and DIYers who want a full set.",
@@ -126,7 +126,7 @@
    "pros": [
     "3 cutters",
     "Adjustable jaws",
-    "4.6 stars; 1,444 reviews"
+    "4.6 stars; 1,452 reviews"
    ],
    "cons": [
     "Cutting capacity not listed"
@@ -156,7 +156,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 483,
+   "reviews_count": 486,
    "score": 90,
    "award": null,
    "best_for": "Cutting thick chain and rod.",
@@ -236,7 +236,7 @@
    "price": 17.71,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 14676,
+   "reviews_count": 14692,
    "score": 86,
    "award": "Best Budget",
    "best_for": "Homeowners cutting fencing, chain and small bolts.",
@@ -276,11 +276,11 @@
    "price": 20.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 816,
+   "reviews_count": 792,
    "score": 86,
    "award": null,
    "best_for": "Cutting thicker chain and rod on a budget.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The 18-inch version with more leverage and capacity, still for about $21.",
    "pros": [
     "5/16 in soft capacity",
@@ -351,14 +351,14 @@
    "name": "KNIPEX CoBolt Compact Bolt Cutter, 10-Inch (71 01 250)",
    "brand": "KNIPEX",
    "model": "71 01 250",
-   "price": 68.0,
+   "price": 68.01,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 4333,
+   "reviews_count": 4335,
    "score": 84,
    "award": null,
    "best_for": "Pros cutting hard wire and bolts all day.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "The 10-inch CoBolt, which KNIPEX says needs 60% less hand force, cuts hard wire up to 4 mm and has a notch for gripping and pulling nails.",
    "pros": [
     "Cuts hard wire to 4 mm",
@@ -393,7 +393,7 @@
    "price": 18.8,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 511,
+   "reviews_count": 514,
    "score": 80,
    "award": null,
    "best_for": "Anyone who wants three cutters for the price of one.",
@@ -429,17 +429,17 @@
    "name": "KNIPEX CoBolt Compact Bolt Cutter, 8-Inch (71 01 200)",
    "brand": "KNIPEX",
    "model": "71 01 200",
-   "price": 49.49,
+   "price": 50.5,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 4333,
+   "reviews_count": 4335,
    "score": 78,
    "award": null,
    "best_for": "Tradespeople who want bolt cutter power in a tool pouch.",
-   "bought_last_month": "900+/mo",
-   "verdict": "KNIPEX's compact CoBolt: an 8-inch plier-size bolt cutter with induction-hardened blades and 4,333 reviews at 4.8 stars.",
+   "bought_last_month": "1K+/mo",
+   "verdict": "KNIPEX's compact CoBolt: an 8-inch plier-size bolt cutter with induction-hardened blades and 4,335 reviews at 4.8 stars.",
    "pros": [
-    "4.8 stars; 4,333 reviews",
+    "4.8 stars; 4,335 reviews",
     "900+ sold last month",
     "Pocket size"
    ],
@@ -473,7 +473,7 @@
    "price": 18.39,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 925,
+   "reviews_count": 935,
    "flag": "Sells padlock cutting with a 4 mm hard-steel limit",
    "verdict": "A 14-inch cutter marketed as ideal for padlocks, though its own listing limits it to 4 mm on hard steel.",
    "reasons": [
@@ -510,6 +510,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-18",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-12",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

@@ -2,7 +2,7 @@
 
 Plug-in straight die grinders for porting, deburring and weld cleanup, ranked from live Amazon data.
 
-Data captured 2026-12-12 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-die-grinders.html  
 Data (JSON): https://toolboxtop10.com/corded-die-grinders.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/corded-die-grinders.csv
 Our top pick is the DEWALT DWE4887 at $159.32, rated 4.7 stars from 963 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1), $159.32, 4.7 stars (963 reviews). The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.
-- Best Budget: [AOBEN AT3504C](https://www.amazon.com/dp/B0GKZPL1JY?tag=toolboxtop10-20&linkCode=ll1), $64.99, 4.2 stars (32 reviews). A variable-speed straight grinder with a six-position dial up to 30,000 rpm, a metal gear housing and a rubber-covered grip. Bits are not included.
+- Best Budget: [SENCAN SC-702517](https://www.amazon.com/dp/B0F842WS8M?tag=toolboxtop10-20&linkCode=ll1), $65.89, 3.9 stars (72 reviews). The standard-length version of SENCAN's budget grinder: a 5.5 A, 600 W motor and a six-position speed dial from 10,000 to 33,000 rpm, at 3.7 lb.
 - Money No Object: [DEWALT DWE4997VS](https://www.amazon.com/dp/B086XLM6BP?tag=toolboxtop10-20&linkCode=ll1), $339.99, 4.5 stars (24 reviews). DEWALT's top corded die grinder: a brushless motor, a variable-speed paddle from 7,500 to 25,000 rpm, a spindle lock for one-wrench accessory changes, and a 1/8 in reducing sleeve in the box.
 - Skip: VEVOR Die Grinder, 1/4". A listing that can't agree with itself on speed or power, sold under a SKU instead of a model number. The SENCAN SC-702517, for about $11 more, publishes one consistent set of figures.
 
@@ -24,15 +24,15 @@ A corded die grinder spins 1/4 in burrs and stones at 25,000 to 33,000 rpm for a
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1) | $159.32 | 4.7 | 963 | 90 | Best Overall |
-| 2 | [Makita GD0600](https://www.amazon.com/dp/B000I6PIQ2?tag=toolboxtop10-20&linkCode=ll1) | $195.00 | 4.4 | 1008 | 88 |  |
+| 2 | [Makita GD0600](https://www.amazon.com/dp/B000I6PIQ2?tag=toolboxtop10-20&linkCode=ll1) | $195.00 | 4.4 | 1009 | 88 |  |
 | 3 | [DEWALT DWE4887N](https://www.amazon.com/dp/B00SHAW3VY?tag=toolboxtop10-20&linkCode=ll1) | $162.99 | 4.7 | 82 | 84 |  |
-| 4 | [Makita GD0601](https://www.amazon.com/dp/B001ASC73E?tag=toolboxtop10-20&linkCode=ll1) | $154.43 | 4.6 | 1151 | 82 |  |
-| 5 | [Makita GD0603](https://www.amazon.com/dp/B01C3WPX6I?tag=toolboxtop10-20&linkCode=ll1) | $128.50 | 4.5 | 322 | 82 |  |
+| 4 | [Makita GD0601](https://www.amazon.com/dp/B001ASC73E?tag=toolboxtop10-20&linkCode=ll1) | $154.43 | 4.6 | 1153 | 82 |  |
+| 5 | [Makita GD0603](https://www.amazon.com/dp/B01C3WPX6I?tag=toolboxtop10-20&linkCode=ll1) | $112.25 | 4.5 | 322 | 82 |  |
 | 6 | [DEWALT DWE4997VS](https://www.amazon.com/dp/B086XLM6BP?tag=toolboxtop10-20&linkCode=ll1) | $339.99 | 4.5 | 24 | 82 | Money No Object |
-| 7 | [AOBEN AT3504C](https://www.amazon.com/dp/B0GKZPL1JY?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.2 | 32 | 72 | Best Budget |
-| 8 | [SENCAN SC-702517](https://www.amazon.com/dp/B0F842WS8M?tag=toolboxtop10-20&linkCode=ll1) | $65.89 | 3.8 | 71 | 71 |  |
-| 9 | [Hoteche PG801210A](https://www.amazon.com/dp/B0D69N49QN?tag=toolboxtop10-20&linkCode=ll1) | $54.66 | 4.1 | 56 | 64 |  |
-| 10 | [Metabo HPT GP 400](https://www.amazon.com/dp/B0FZM26YXQ?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 5.0 | 1 | 63 |  |
+| 7 | [SENCAN SC-702517](https://www.amazon.com/dp/B0F842WS8M?tag=toolboxtop10-20&linkCode=ll1) | $65.89 | 3.9 | 72 | 72 | Best Budget |
+| 8 | [Hoteche PG801210A](https://www.amazon.com/dp/B0D69N49QN?tag=toolboxtop10-20&linkCode=ll1) | $54.66 | 4.1 | 57 | 64 |  |
+| 9 | [Metabo HPT GP 400](https://www.amazon.com/dp/B0FZM26YXQ?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 5.0 | 1 | 63 |  |
+| 10 | [AOBEN AT3504C](https://www.amazon.com/dp/B0GKZPL1JY?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.2 | 10 | 61 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/corded-die-grinders.html#B00P888CCM
 
 Makita GD0600 1/4" Paddle Switch Die Grinder, with AC/DC Switch
 
-Price $195.00, 4.4 stars from 1008 Amazon reviews, score 88.
+Price $195.00, 4.4 stars from 1009 Amazon reviews, score 88.
 
 The paddle-switch version of the GD0601, with the same 3.5 A motor, 25,000 rpm, 73 dB(A) rating and AC/DC switch.
 
@@ -75,7 +75,7 @@ Best for: Makita fans who want the tool to stop when they let go.
 Pros:
 
 - Paddle switch
-- 1,008 reviews
+- 1,009 reviews
 - AC/DC switch
 
 Cons:
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/corded-die-grinders.html#B00SHAW3VY
 
 Makita GD0601 1/4" Die Grinder, with AC/DC Switch
 
-Price $154.43, 4.6 stars from 1151 Amazon reviews, score 82. 50+/mo.
+Price $154.43, 4.6 stars from 1153 Amazon reviews, score 82. 50+/mo.
 
 Makita's long-running straight die grinder and the most-reviewed tool here. A 3.5 A motor runs 25,000 rpm at a quoted 73 dB(A), the barrel is slim, and vents push exhaust air away from your face.
 
@@ -126,7 +126,7 @@ Best for: Anyone who wants a quiet, slim grinder they can lock on for long porti
 
 Pros:
 
-- 4.6 stars; 1,151 reviews
+- 4.6 stars; 1,153 reviews
 - 73 dB(A) noise rating
 - AC/DC switch
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/corded-die-grinders.html#B001ASC73E
 
 Makita GD0603 1/4" Compact Die Grinder
 
-Price $128.50, 4.5 stars from 322 Amazon reviews, score 82. 50+/mo.
+Price $112.25, 4.5 stars from 322 Amazon reviews, score 82. 50+/mo.
 
 The lightest name-brand grinder here at 2.1 lb, with a 2-1/2 in barrel and a contoured neck grip for a second hand position. The 2.2 A motor suits small burrs and detail work more than heavy stock removal.
 
@@ -193,37 +193,11 @@ Specs: power: 13 A (per description), brushless; speed: 7,500 to 25,000 rpm; swi
 Buy on Amazon: https://www.amazon.com/dp/B086XLM6BP?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-die-grinders.html#B086XLM6BP
 
-### 7. AOBEN AT3504C (Best Budget)
-
-AOBEN Power Die Grinder with 6 Speed Control, Max 30000RPM, 1/4" Collet (AT3504C)
-
-Price $64.99, 4.2 stars from 32 Amazon reviews, score 72.
-
-A variable-speed straight grinder with a six-position dial up to 30,000 rpm, a metal gear housing and a rubber-covered grip. Bits are not included.
-
-Best for: Hobby metalwork where low speeds for polishing matter more than brand.
-
-Pros:
-
-- 6 speeds
-- 32 reviews
-- Metal gear housing
-
-Cons:
-
-- 4.2 stars
-- No amps or watts listed
-
-Specs: speed: Up to 30,000 rpm, 6 speeds; switch: Slide; collet: 1/4 in; extras: Metal gear housing, rubber grip
-
-Buy on Amazon: https://www.amazon.com/dp/B0GKZPL1JY?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/corded-die-grinders.html#B0GKZPL1JY
-
-### 8. SENCAN SC-702517
+### 7. SENCAN SC-702517 (Best Budget)
 
 SENCAN Electric Die Grinder, 1/4 in. Variable Speed, 5.5 A, 10,000-33,000 RPM (SC-702517)
 
-Price $65.89, 3.8 stars from 71 Amazon reviews, score 71. 100+/mo.
+Price $65.89, 3.9 stars from 72 Amazon reviews, score 72. 100+/mo.
 
 The standard-length version of SENCAN's budget grinder: a 5.5 A, 600 W motor and a six-position speed dial from 10,000 to 33,000 rpm, at 3.7 lb.
 
@@ -237,20 +211,20 @@ Pros:
 
 Cons:
 
-- 3.8 stars, the lowest rating here
+- 3.9 stars, the lowest rating here
 - Slide switch only
-- 71 reviews
+- 72 reviews
 
 Specs: power: 5.5 A / 600 W; speed: 10,000 to 33,000 rpm, 6 speeds; switch: Slide; collet: 1/4 in; extras: Spare carbon brushes, 2 wrenches
 
 Buy on Amazon: https://www.amazon.com/dp/B0F842WS8M?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-die-grinders.html#B0F842WS8M
 
-### 9. Hoteche PG801210A
+### 8. Hoteche PG801210A
 
 Hoteche 1/4-Inch Electric Die Grinder 6-Amp Heavy Duty Compact High-Speed (PG801210A)
 
-Price $54.66, 4.1 stars from 56 Amazon reviews, score 64.
+Price $54.66, 4.1 stars from 57 Amazon reviews, score 64.
 
 One of the cheapest grinders here: a single-speed 6 A motor at 30,000 rpm with a 1/4 in collet and a 6.6 ft cord.
 
@@ -272,7 +246,7 @@ Specs: power: 6 A; speed: 30,000 rpm; collet: 1/4 in; extras: 6.6 ft cord with U
 Buy on Amazon: https://www.amazon.com/dp/B0D69N49QN?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-die-grinders.html#B0D69N49QN
 
-### 10. Metabo HPT GP 400
+### 9. Metabo HPT GP 400
 
 Metabo HPT GP 400 Paddle Switch Die Grinder (646053420)
 
@@ -298,6 +272,32 @@ Specs: power: 400 W; speed: 30,000 rpm per description (spec table says 12,400);
 Buy on Amazon: https://www.amazon.com/dp/B0FZM26YXQ?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-die-grinders.html#B0FZM26YXQ
 
+### 10. AOBEN AT3504C
+
+AOBEN Power Die Grinder with 6 Speed Control, Max 30000RPM, 1/4" Collet (AT3504C)
+
+Price $64.99, 4.2 stars from 10 Amazon reviews, score 61.
+
+A variable-speed straight grinder with a six-position dial up to 30,000 rpm, a metal gear housing and a rubber-covered grip. Bits are not included.
+
+Best for: Hobby metalwork where low speeds for polishing matter more than brand.
+
+Pros:
+
+- 6 speeds
+- 10 reviews
+- Metal gear housing
+
+Cons:
+
+- 4.2 stars
+- No amps or watts listed
+
+Specs: speed: Up to 30,000 rpm, 6 speeds; switch: Slide; collet: 1/4 in; extras: Metal gear housing, rubber grip
+
+Buy on Amazon: https://www.amazon.com/dp/B0GKZPL1JY?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/corded-die-grinders.html#B0GKZPL1JY
+
 ## Listing to avoid
 
 ### VEVOR Die Grinder, 1/4"
@@ -311,7 +311,7 @@ A listing that can't agree with itself on speed or power, sold under a SKU inste
 - The title says 10,000 to 28,000 rpm, the first bullet says 7,000 to 30,000 rpm, and the spec table caps it at 28,000 rpm. Burrs and mounted stones carry a maximum rpm rating, so you need to know the real top speed.
 - The spec table lists 225 watts and 1.1 hp side by side. 1.1 hp is about 820 W, nearly four times 225 W, and no amp rating is given.
 - The model number is a 19-character SKU (MJMCYSKDKDS70KHZOV1), which gives you nothing to search for a manual or parts.
-- It rates 4.0 stars.
+- It rates 3.9 stars.
 
 Amazon listing: https://www.amazon.com/dp/B0DYV2P54S?tag=toolboxtop10-20&linkCode=ll1
 
@@ -343,6 +343,7 @@ Every burr, stone and wheel has a maximum safe rpm printed on it or its package.
 
 ## What changed
 
+- 2026-12-18: Prices, ratings and review counts re-checked on 9 of 11 listings. Biggest price moves: the Makita GD0603 dropped from $128.50 to $112.25.
 - 2026-12-12: Prices, ratings and review counts re-checked on 8 of 11 listings. Price changes were all under 8%.
 - 2026-12-05: Prices re-checked on 9 of 11 listings. Biggest price moves: the AOBEN AT3504C dropped from $79.99 to $64.99.
 - 2026-12-03: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the AOBEN AT3504C rose from $51.99 to $79.99.
