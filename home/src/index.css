@@ -182,9 +182,11 @@ select:disabled { opacity: .5; }
 .req-fields textarea { min-height: 110px; padding: 10px 12px; resize: vertical; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
 
-.foot-grid { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: var(--s5); margin-bottom: var(--s5); }
+.foot-grid { display: grid; grid-template-columns: 1fr 1.6fr 1.3fr; gap: var(--s5); margin-bottom: var(--s5); }
 .foot-brand { font-size: 20px; color: var(--gold); }
-.foot nav { display: grid; gap: 8px; align-content: start; }
+/* links fill 3 short columns top to bottom instead of one tall stack */
+.foot nav { display: grid; grid-template-rows: repeat(4, auto); grid-auto-flow: column; justify-content: start; column-gap: var(--s5); row-gap: 0; align-content: start; }
+@media (max-width: 560px) { .foot nav { grid-template-rows: repeat(5, auto); column-gap: var(--s4); } }
 .foot nav a { font-size: 14px; color: var(--ink-2); } .foot nav a:hover { color: var(--gold); }
 .csv b { display: block; } .csv p { font-size: 13px; color: var(--muted); }
 
