@@ -1,0 +1,51 @@
+{
+ "slug": "leaning-tower",
+ "title": "Gus Builds the Leaning Tower of Pisa",
+ "checked": "2026-12-18",
+ "hook": "Gus is a badger and people keep telling him his work is crooked, so he spent $246.42 on four tools and built the Leaning Tower of Pisa next to the barn. He says the lean is on purpose.",
+ "extra": "Not included: one tower's worth of plywood and dowels, scroll saw blades, a bag of glue sticks, a level he ignored.",
+ "total": 246.42,
+ "tools": [
+  {
+   "label": "IRWIN 1964758 Bar Clamps",
+   "model": "QUICK-GRIP 1964758 one-handed mini bar clamp, 6 in., 4-pack",
+   "role": "clamps the board to the bench",
+   "price": 24.99,
+   "asin": "B001DSY4QO",
+   "review": "bar-clamps"
+  },
+  {
+   "label": "WEN 6530 Hand Planer",
+   "model": "6530 6-amp corded electric hand planer, 3-1/4 in.",
+   "role": "planes the board's edge smooth",
+   "price": 42.44,
+   "asin": "B00OW5AJTG",
+   "review": "corded-hand-planers"
+  },
+  {
+   "label": "WEN 3921 Scroll Saw",
+   "model": "3921 16 in. variable-speed corded scroll saw with work light",
+   "role": "cuts a curved arch in a plywood panel",
+   "price": 119.0,
+   "asin": "B07MC1HLNP",
+   "review": "scroll-saws"
+  },
+  {
+   "label": "THINKWORK W6117 Glue Gun",
+   "model": "W6117 20V cordless hot glue gun kit (2Ah battery, charger, 30 full-size sticks)",
+   "role": "glues the columns onto the arch panel",
+   "price": 59.99,
+   "asin": "B0BZS2BY8T",
+   "review": "cordless-hot-glue-guns"
+  }
+ ],
+ "notes": [
+  "The WEN 6530 planer and the WEN 3921 scroll saw are both corded. WEN's manual says to bolt the scroll saw to a workbench before you use it; the mounting hardware isn't in the box.",
+  "The THINKWORK W6117 glue gun kit comes with its own 20V 2Ah battery, a charger and 30 full-size glue sticks. Give it about two minutes to heat up.",
+  "Use two of the IRWIN clamps, one at each end, so the board can't pivot while you plane it, and keep the clamp heads out of the planer's path.",
+  "The arch is cut in from the edge of the panel, so the scroll saw needs no starter hole. Keep your fingers clear of the blade and the hold-down foot down.",
+  "Wear eye protection with every tool here. Gus does.",
+  "Twelve minutes is a lie. A real tower this size takes a lot of weekends, and the real one took about two hundred years."
+ ],
+ "video": ""
+}
