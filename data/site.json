@@ -44,7 +44,7 @@
       "link_template": ""
     }
   },
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "categories": [
     {
       "slug": "cordless-jigsaws",
@@ -1296,6 +1296,13 @@
       "slug": "air-die-grinders",
       "title": "Air Die Grinders",
       "blurb": "10 best pneumatic die grinders, right-angle and straight, for weld cleanup, porting and deburring.",
+      "count": 10,
+      "power": "air"
+    },
+    {
+      "slug": "air-hammers",
+      "title": "Air Hammers",
+      "blurb": "10 best pneumatic air hammers and air chisels for exhaust work, rusted bolts, rivets and panel cutting.",
       "count": 10,
       "power": "air"
     },
