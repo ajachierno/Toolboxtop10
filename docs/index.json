@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "products_json": "https://toolboxtop10.com/products.json",
@@ -710,7 +710,7 @@
    "title": "The 10 Best Corded Angle Grinders",
    "url": "https://toolboxtop10.com/corded-angle-grinders.html",
    "json": "https://toolboxtop10.com/corded-angle-grinders.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-28",
    "products": 10,
    "best_overall": {
@@ -889,7 +889,7 @@
    "title": "The 10 Best Corded Drills",
    "url": "https://toolboxtop10.com/corded-drills.html",
    "json": "https://toolboxtop10.com/corded-drills.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-07",
    "products": 10,
    "best_overall": {
@@ -911,7 +911,7 @@
    "title": "The 10 Best Corded Hammer Drills",
    "url": "https://toolboxtop10.com/corded-hammer-drills.html",
    "json": "https://toolboxtop10.com/corded-hammer-drills.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-08",
    "products": 10,
    "best_overall": {
@@ -955,7 +955,7 @@
    "title": "The 10 Best Corded Hedge Trimmers",
    "url": "https://toolboxtop10.com/corded-hedge-trimmers.html",
    "json": "https://toolboxtop10.com/corded-hedge-trimmers.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-15",
    "products": 10,
    "best_overall": {
@@ -1004,7 +1004,7 @@
    "title": "The 10 Best Corded Jigsaws",
    "url": "https://toolboxtop10.com/corded-jigsaws.html",
    "json": "https://toolboxtop10.com/corded-jigsaws.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -1031,7 +1031,7 @@
    "title": "The 10 Best Corded Leaf Blowers",
    "url": "https://toolboxtop10.com/corded-leaf-blowers.html",
    "json": "https://toolboxtop10.com/corded-leaf-blowers.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-15",
    "products": 10,
    "best_overall": {
@@ -1075,7 +1075,7 @@
    "title": "The 10 Best Corded Miter Saws",
    "url": "https://toolboxtop10.com/corded-miter-saws.html",
    "json": "https://toolboxtop10.com/corded-miter-saws.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-10-27",
    "products": 10,
    "best_overall": {
@@ -1102,7 +1102,7 @@
    "title": "The 10 Best Corded Oscillating Tools",
    "url": "https://toolboxtop10.com/corded-oscillating-tools.html",
    "json": "https://toolboxtop10.com/corded-oscillating-tools.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-28",
    "products": 10,
    "best_overall": {
@@ -1124,7 +1124,7 @@
    "title": "The 10 Best Corded Random Orbital Sanders",
    "url": "https://toolboxtop10.com/corded-random-orbital-sanders.html",
    "json": "https://toolboxtop10.com/corded-random-orbital-sanders.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-12-03",
    "products": 10,
    "best_overall": {
@@ -1142,7 +1142,7 @@
    "money_no_object": {
     "asin": "B0076I69H2",
     "name": "Makita BO5041",
-    "price": 84.99,
+    "price": 95.99,
     "amazon_url": "https://www.amazon.com/dp/B0076I69H2?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -1151,7 +1151,7 @@
    "title": "The 10 Best Corded Reciprocating Saws",
    "url": "https://toolboxtop10.com/corded-reciprocating-saws.html",
    "json": "https://toolboxtop10.com/corded-reciprocating-saws.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-27",
    "products": 10,
    "best_overall": {
@@ -1173,7 +1173,7 @@
    "title": "The 10 Best Corded Rotary Hammers",
    "url": "https://toolboxtop10.com/corded-rotary-hammers.html",
    "json": "https://toolboxtop10.com/corded-rotary-hammers.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-08",
    "products": 10,
    "best_overall": {
@@ -1195,7 +1195,7 @@
    "title": "The 10 Best Corded Rotary Tools",
    "url": "https://toolboxtop10.com/corded-rotary-tools.html",
    "json": "https://toolboxtop10.com/corded-rotary-tools.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-12-04",
    "products": 10,
    "best_overall": {
@@ -1266,7 +1266,7 @@
    "title": "The 10 Best Corded Snow Blowers",
    "url": "https://toolboxtop10.com/corded-snow-blowers.html",
    "json": "https://toolboxtop10.com/corded-snow-blowers.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-15",
    "products": 10,
    "best_overall": {
@@ -2577,7 +2577,7 @@
    "title": "The 10 Best Electric Hand Planers",
    "url": "https://toolboxtop10.com/corded-hand-planers.html",
    "json": "https://toolboxtop10.com/corded-hand-planers.json",
-   "data_captured": "2026-12-13",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-13",
    "products": 10,
    "best_overall": {
@@ -2595,7 +2595,7 @@
    "money_no_object": {
     "asin": "B0033WSK5O",
     "name": "Makita KP0800K",
-    "price": 199.67,
+    "price": 167.91,
     "amazon_url": "https://www.amazon.com/dp/B0033WSK5O?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -3234,7 +3234,7 @@
    "title": "The 10 Best Moisture Meters",
    "url": "https://toolboxtop10.com/moisture-meters.html",
    "json": "https://toolboxtop10.com/moisture-meters.json",
-   "data_captured": "2026-12-12",
+   "data_captured": "2026-12-19",
    "audited": "2026-12-12",
    "products": 10,
    "best_overall": {
@@ -3315,7 +3315,7 @@
    "title": "The 10 Best Narrow Crown Staplers",
    "url": "https://toolboxtop10.com/narrow-crown-staplers.html",
    "json": "https://toolboxtop10.com/narrow-crown-staplers.json",
-   "data_captured": "2026-12-12",
+   "data_captured": "2026-12-19",
    "audited": "2026-12-12",
    "products": 10,
    "best_overall": {
@@ -3462,7 +3462,7 @@
    "title": "The 10 Best Outlet Testers",
    "url": "https://toolboxtop10.com/outlet-testers.html",
    "json": "https://toolboxtop10.com/outlet-testers.json",
-   "data_captured": "2026-12-12",
+   "data_captured": "2026-12-19",
    "audited": "2026-12-02",
    "products": 10,
    "best_overall": {
@@ -3560,7 +3560,7 @@
    "title": "The 10 Best Pneumatic Finish Nailers",
    "url": "https://toolboxtop10.com/pneumatic-finish-nailers.html",
    "json": "https://toolboxtop10.com/pneumatic-finish-nailers.json",
-   "data_captured": "2026-12-12",
+   "data_captured": "2026-12-19",
    "audited": "2026-12-12",
    "products": 10,
    "best_overall": {
@@ -3578,7 +3578,7 @@
    "money_no_object": {
     "asin": "B00JTYO2AW",
     "name": "BOSTITCH BTFP72156",
-    "price": 208.98,
+    "price": 208.99,
     "amazon_url": "https://www.amazon.com/dp/B00JTYO2AW?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -4202,7 +4202,7 @@
    "title": "The 10 Best Tool Backpacks",
    "url": "https://toolboxtop10.com/tool-backpacks.html",
    "json": "https://toolboxtop10.com/tool-backpacks.json",
-   "data_captured": "2026-12-12",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-09",
    "products": 10,
    "best_overall": {
@@ -4278,7 +4278,7 @@
    "title": "The 10 Best Torque Wrenches",
    "url": "https://toolboxtop10.com/torque-wrenches.html",
    "json": "https://toolboxtop10.com/torque-wrenches.json",
-   "data_captured": "2026-12-12",
+   "data_captured": "2026-12-19",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -4327,7 +4327,7 @@
    "title": "The 10 Best Transmission Jacks",
    "url": "https://toolboxtop10.com/transmission-jacks.html",
    "json": "https://toolboxtop10.com/transmission-jacks.json",
-   "data_captured": "2026-12-12",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-08",
    "products": 10,
    "best_overall": {
@@ -4371,7 +4371,7 @@
    "title": "The 10 Best Wet Tile Saws",
    "url": "https://toolboxtop10.com/wet-tile-saws.html",
    "json": "https://toolboxtop10.com/wet-tile-saws.json",
-   "data_captured": "2026-12-12",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -4393,7 +4393,7 @@
    "title": "The 10 Best Wheel Balancers",
    "url": "https://toolboxtop10.com/wheel-balancers.html",
    "json": "https://toolboxtop10.com/wheel-balancers.json",
-   "data_captured": "2026-12-12",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -4437,7 +4437,7 @@
    "title": "The 10 Best Wire Strippers",
    "url": "https://toolboxtop10.com/wire-strippers.html",
    "json": "https://toolboxtop10.com/wire-strippers.json",
-   "data_captured": "2026-12-12",
+   "data_captured": "2026-12-19",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -4455,7 +4455,7 @@
    "money_no_object": {
     "asin": "B08L8D54FB",
     "name": "KNIPEX 13 72 8",
-    "price": 59.51,
+    "price": 60.54,
     "amazon_url": "https://www.amazon.com/dp/B08L8D54FB?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -4464,7 +4464,7 @@
    "title": "The 10 Best Wood Chisel Sets",
    "url": "https://toolboxtop10.com/wood-chisel-sets.html",
    "json": "https://toolboxtop10.com/wood-chisel-sets.json",
-   "data_captured": "2026-12-12",
+   "data_captured": "2026-12-19",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -4491,7 +4491,7 @@
    "title": "The 10 Best Wood Lathes",
    "url": "https://toolboxtop10.com/wood-lathes.html",
    "json": "https://toolboxtop10.com/wood-lathes.json",
-   "data_captured": "2026-12-12",
+   "data_captured": "2026-12-19",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {

@@ -3,9 +3,10 @@
   "title": "The 10 Best Wet Tile Saws",
   "subtitle": "7-inch tabletop, 10-inch sliding and handheld wet saws for ceramic, porcelain and stone, ranked from live Amazon data.",
   "intro": "A wet tile saw cuts ceramic, porcelain and stone cleanly with a water-cooled diamond blade that keeps dust down and the blade from overheating. We ranked 10 best-sellers on rating, review volume and features (a sliding cutting cart, capacity for 18-inch tile or larger, water containment and a stand). 7-inch tabletop saws handle backsplashes and bathroom floors; 10-inch sliding saws cut large-format porcelain and planks dead straight. They run from $109 for SKIL's 3540-02 to $1,379 for DEWALT's D36000S.",
-  "data_captured": "2026-12-12",
+  "data_captured": "2026-12-19",
   "audited": "2026-11-25",
   "changelog": [
+    {"date": "2026-12-19", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-12", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the SKIL 3540-02 rose from $79 to $109; the Makita XCC01Z rose from $236.90 to $272.45."},
     {"date": "2026-12-02", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Makita XCC01Z dropped from $284 to $236.90."},
     {"date": "2026-11-30", "note": "Prices re-checked on 4 of 11 listings. Biggest price moves: the Hoteche 8 in with stand rose from $263.49 to $309.99."},
@@ -85,7 +86,7 @@
       "image": "https://m.media-amazon.com/images/I/51lYs+jVLvL._AC_SL1000_.jpg",
       "price": 109.00,
       "rating": 4.4,
-      "reviews_count": 6508,
+      "reviews_count": 6512,
       "specs": {
         "type": "7 in tabletop",
         "blade": "7 in",
@@ -103,7 +104,7 @@
       "best_for": "Bathrooms, backsplashes and 12-inch floor tile.",
       "skip_if": "You're cutting large-format tile over 12 inches.",
       "pros": [
-        "6,508 reviews at 4.4 stars",
+        "6,512 reviews at 4.4 stars",
         "Stainless steel top",
         "Rip fence, miter gauge, 45° bevel"
       ],
@@ -121,7 +122,7 @@
       "price_checked": "2026-12-19",
       "price": 113.90,
       "rating": 4.1,
-      "reviews_count": 112,
+      "reviews_count": 114,
       "specs": {
         "type": "7 in tabletop",
         "blade": "7 in, 65Mn steel",
@@ -144,7 +145,7 @@
         "Reset safety switch"
       ],
       "cons": [
-        "112 reviews",
+        "114 reviews",
         "4.1 stars"
       ]
     },
@@ -156,7 +157,7 @@
       "image": "https://m.media-amazon.com/images/I/61wGASYvbIL._AC_SL1500_.jpg",
       "price": 148.00,
       "rating": 4.2,
-      "reviews_count": 1862,
+      "reviews_count": 1861,
       "specs": {
         "type": "7 in tabletop",
         "blade": "7 in",
@@ -189,9 +190,9 @@
       "brand": "RYOBI",
       "model": "TC401",
       "image": "https://m.media-amazon.com/images/I/61didizEzsL._AC_SL1000_.jpg",
-      "price": 113.95,
+      "price": 110.95,
       "rating": 4.3,
-      "reviews_count": 439,
+      "reviews_count": 440,
       "bought": "50+/mo",
       "specs": {
         "type": "4 in corded",
@@ -211,7 +212,7 @@
       "skip_if": "You cut large-format tile; a 4-inch blade limits how thick and wide you can go.",
       "pros": [
         "12-amp motor for a 4-inch blade",
-        "4.3 stars from 439 reviews",
+        "4.3 stars from 440 reviews",
         "9.3 lb, easy to carry and store"
       ],
       "cons": [
@@ -299,7 +300,7 @@
       "price_checked": "2026-12-19",
       "price": 257.01,
       "rating": 4.4,
-      "reviews_count": 170,
+      "reviews_count": 171,
       "bought": "50+/mo",
       "specs": {
         "type": "Cordless handheld wet/dry",
@@ -336,7 +337,7 @@
       "price_checked": "2026-12-19",
       "price": 829.90,
       "rating": 4.1,
-      "reviews_count": 112,
+      "reviews_count": 114,
       "specs": {
         "type": "10 in sliding with stand",
         "blade": "10 in",
@@ -410,7 +411,7 @@
       "price_checked": "2026-12-19",
       "price": 1379.00,
       "rating": 4.6,
-      "reviews_count": 442,
+      "reviews_count": 444,
       "bought": "50+/mo",
       "specs": {
         "type": "10 in large-format sliding with stand",

@@ -7,7 +7,7 @@
  "title": "The 10 Best Pneumatic Finish Nailers",
  "subtitle": "15- and 16-gauge air finish nailers for baseboard, casing, crown and cabinets, ranked from live Amazon data.",
  "intro": "A finish nailer drives 15- or 16-gauge nails up to 2-1/2 inches, long enough to hold door casing, baseboard and crown into framing, where an 18-gauge brad nailer is too light. We ranked 10 best-sellers on rating, review volume and features (switchable sequential and bump fire, a 5-year-plus warranty, a weight under 4.5 lbs and a carrying case). 16-gauge nailers use straight strips; 15-gauge angled nailers hold heavier nails and reach into corners. They run from about $48 for 3PLUS's 16-gauge to $204 for BOSTITCH's 15-gauge kit. Each needs an air compressor.",
- "data_captured": "2026-12-12",
+ "data_captured": "2026-12-19",
  "audited": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-19",
-  "lead": "Our top pick is the Metabo HPT NT65MA4 at $129, rated 4.7 stars from 2,296 Amazon reviews (prices checked Dec 19, 2026).",
+  "lead": "Our top pick is the Metabo HPT NT65MA4 at $129, rated 4.7 stars from 2,298 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Metabo HPT NT65MA4",
     "price": 129.0,
     "rating": 4.7,
-    "reviews_count": 2296,
+    "reviews_count": 2298,
     "reason": "The most-reviewed finish nailer here: a 15-gauge angled nailer for crown, door and window casing and chair rail, with an angled magazine that reaches into corners, a 360° exhaust and a 5-year warranty.",
     "amazon_url": "https://www.amazon.com/dp/B07M62L77L?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "HBT HBT64P",
     "price": 57.88,
     "rating": 4.5,
-    "reviews_count": 339,
+    "reviews_count": 340,
     "reason": "A magnesium-housed 16-gauge with a flip switch between bump and sequential fire, tool-free depth and jam release, a spare no-mar tip and a case, for under $60.",
     "amazon_url": "https://www.amazon.com/dp/B07ZWXHN38?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -56,9 +56,9 @@
     "label": "Money No Object",
     "asin": "B00JTYO2AW",
     "name": "BOSTITCH BTFP72156",
-    "price": 208.98,
+    "price": 208.99,
     "rating": 4.6,
-    "reviews_count": 332,
+    "reviews_count": 333,
     "reason": "A pro 15-gauge kit with an integrated air blower to clear dust before you nail, a flip-out 16-inch on-center gauge for wall trim, Smart Point nose, Dial-A-Depth and a 7-year warranty.",
     "amazon_url": "https://www.amazon.com/dp/B00JTYO2AW?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,14 +87,14 @@
    "price": 129.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2296,
+   "reviews_count": 2298,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Crown molding, door jambs and heavier trim.",
    "bought_last_month": "400+/mo",
    "verdict": "The most-reviewed finish nailer here: a 15-gauge angled nailer for crown, door and window casing and chair rail, with an angled magazine that reaches into corners, a 360° exhaust and a 5-year warranty.",
    "pros": [
-    "2,296 reviews at 4.7 stars",
+    "2,298 reviews at 4.7 stars",
     "Angled magazine reaches corners",
     "5-year warranty, case included"
    ],
@@ -128,7 +128,7 @@
    "price": 109.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1963,
+   "reviews_count": 1968,
    "score": 97,
    "award": null,
    "best_for": "Baseboard, casing and most trim work.",
@@ -207,10 +207,10 @@
    "name": "BOSTITCH BTFP72156 Smart Point 15GA FN Style Angle Finish Nailer Kit",
    "brand": "BOSTITCH",
    "model": "BTFP72156",
-   "price": 208.98,
+   "price": 208.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 332,
+   "reviews_count": 333,
    "score": 90,
    "award": "Money No Object",
    "best_for": "Trim carpenters doing doors, jambs and crown all day.",
@@ -222,7 +222,7 @@
     "7-year warranty, 4.3 lbs"
    ],
    "cons": [
-    "$208.98",
+    "$208.99",
     "FN-style nails, not DA"
    ],
    "specs": {
@@ -251,7 +251,7 @@
    "price": 57.88,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 339,
+   "reviews_count": 340,
    "score": 86,
    "award": "Best Budget",
    "best_for": "A budget 16-gauge with a real mode switch.",
@@ -333,7 +333,7 @@
    "price": 66.88,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 663,
+   "reviews_count": 664,
    "score": 82,
    "award": null,
    "best_for": "Crown and casing on a budget.",
@@ -374,7 +374,7 @@
    "price": 47.88,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 330,
+   "reviews_count": 331,
    "score": 81,
    "award": null,
    "best_for": "A one-room trim job on a budget.",
@@ -414,9 +414,9 @@
    "model": "T64C",
    "price": 64.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 151,
-   "score": 70,
+   "rating": 4.2,
+   "reviews_count": 152,
+   "score": 71,
    "award": null,
    "best_for": "Occasional trim if the cheaper picks are out of stock.",
    "bought_last_month": null,
@@ -427,7 +427,7 @@
     "Under $60"
    ],
    "cons": [
-    "4.1 stars",
+    "4.2 stars",
     "Lists framing jobs a finish nailer can't do"
    ],
    "specs": {
@@ -456,7 +456,7 @@
    "price": 72.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 25,
+   "reviews_count": 26,
    "score": 62,
    "award": null,
    "best_for": "A light budget 16-gauge.",
@@ -468,7 +468,7 @@
     "Tool-free depth"
    ],
    "cons": [
-    "25 reviews",
+    "26 reviews",
     "Firing modes and warranty not listed"
    ],
    "specs": {
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-12",
    "note": "Removed the DEWALT DWFP71917, which Amazon now shows only from a used seller, and added DEWALT's 15-gauge DWFP72155 ($199.99). Other prices and ratings re-checked."

@@ -2,7 +2,7 @@
 
 Bubble and computerized wheel balancers for the home garage, ranked from live Amazon data.
 
-Data captured 2026-12-12 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/wheel-balancers.html  
 Data (JSON): https://toolboxtop10.com/wheel-balancers.json  
@@ -345,6 +345,7 @@ Wheel weights (clip-on for steel rims, adhesive for alloys), a weight hammer or 
 
 ## What changed
 
+- 2026-12-19: Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes.
 - 2026-12-19: Prices re-checked on 8 of 11 listings. Biggest price moves: the Goplus Motorcycle Bike Wheel Balancer dropped from $37.70 to $32.99.
 - 2026-12-13: Prices re-checked on 8 of 11 listings. Biggest price moves: the Goplus Motorcycle Bike Wheel Balancer rose from $32.99 to $37.70.
 - 2026-12-12: Prices, ratings and review counts re-checked on 8 of 11 listings. Biggest price moves: the Goplus Motorcycle Bike Wheel Balancer dropped from $37.70 to $32.99.

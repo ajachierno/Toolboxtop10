@@ -2,7 +2,7 @@
 
 15- and 16-gauge air finish nailers for baseboard, casing, crown and cabinets, ranked from live Amazon data.
 
-Data captured 2026-12-12 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/pneumatic-finish-nailers.html  
 Data (JSON): https://toolboxtop10.com/pneumatic-finish-nailers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/pneumatic-finish-nailers.csv
 
 ## Quick answer
 
-Our top pick is the Metabo HPT NT65MA4 at $129, rated 4.7 stars from 2,296 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Metabo HPT NT65MA4 at $129, rated 4.7 stars from 2,298 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [Metabo HPT NT65MA4](https://www.amazon.com/dp/B07M62L77L?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.7 stars (2,296 reviews). The most-reviewed finish nailer here: a 15-gauge angled nailer for crown, door and window casing and chair rail, with an angled magazine that reaches into corners, a 360° exhaust and a 5-year warranty.
-- Best Budget: [HBT HBT64P](https://www.amazon.com/dp/B07ZWXHN38?tag=toolboxtop10-20&linkCode=ll1), $57.88, 4.5 stars (339 reviews). A magnesium-housed 16-gauge with a flip switch between bump and sequential fire, tool-free depth and jam release, a spare no-mar tip and a case, for under $60.
-- Money No Object: [BOSTITCH BTFP72156](https://www.amazon.com/dp/B00JTYO2AW?tag=toolboxtop10-20&linkCode=ll1), $208.98, 4.6 stars (332 reviews). A pro 15-gauge kit with an integrated air blower to clear dust before you nail, a flip-out 16-inch on-center gauge for wall trim, Smart Point nose, Dial-A-Depth and a 7-year warranty.
+- Best Overall: [Metabo HPT NT65MA4](https://www.amazon.com/dp/B07M62L77L?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.7 stars (2,298 reviews). The most-reviewed finish nailer here: a 15-gauge angled nailer for crown, door and window casing and chair rail, with an angled magazine that reaches into corners, a 360° exhaust and a 5-year warranty.
+- Best Budget: [HBT HBT64P](https://www.amazon.com/dp/B07ZWXHN38?tag=toolboxtop10-20&linkCode=ll1), $57.88, 4.5 stars (340 reviews). A magnesium-housed 16-gauge with a flip switch between bump and sequential fire, tool-free depth and jam release, a spare no-mar tip and a case, for under $60.
+- Money No Object: [BOSTITCH BTFP72156](https://www.amazon.com/dp/B00JTYO2AW?tag=toolboxtop10-20&linkCode=ll1), $208.99, 4.6 stars (333 reviews). A pro 15-gauge kit with an integrated air blower to clear dust before you nail, a flip-out 16-inch on-center gauge for wall trim, Smart Point nose, Dial-A-Depth and a 7-year warranty.
 - Skip: NuMax SL31. A do-everything gun that's short on the one thing a finish nailer is for. For about the same money, the 3PLUS HT64SP drives 16-gauge nails to 2-1/2 inches.
 
 A finish nailer drives 15- or 16-gauge nails up to 2-1/2 inches, long enough to hold door casing, baseboard and crown into framing, where an 18-gauge brad nailer is too light. We ranked 10 best-sellers on rating, review volume and features (switchable sequential and bump fire, a 5-year-plus warranty, a weight under 4.5 lbs and a carrying case). 16-gauge nailers use straight strips; 15-gauge angled nailers hold heavier nails and reach into corners. They run from about $48 for 3PLUS's 16-gauge to $204 for BOSTITCH's 15-gauge kit. Each needs an air compressor.
@@ -23,16 +23,16 @@ A finish nailer drives 15- or 16-gauge nails up to 2-1/2 inches, long enough to 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Metabo HPT NT65MA4](https://www.amazon.com/dp/B07M62L77L?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.7 | 2296 | 97 | Best Overall |
-| 2 | [Metabo HPT NT65M2S](https://www.amazon.com/dp/B07MDDT2LV?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.7 | 1963 | 97 |  |
+| 1 | [Metabo HPT NT65MA4](https://www.amazon.com/dp/B07M62L77L?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.7 | 2298 | 97 | Best Overall |
+| 2 | [Metabo HPT NT65M2S](https://www.amazon.com/dp/B07MDDT2LV?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.7 | 1968 | 97 |  |
 | 3 | [BOSTITCH BTFP71917](https://www.amazon.com/dp/B00JTYO2C0?tag=toolboxtop10-20&linkCode=ll1) | $164.70 | 4.6 | 571 | 92 |  |
-| 4 | [BOSTITCH BTFP72156](https://www.amazon.com/dp/B00JTYO2AW?tag=toolboxtop10-20&linkCode=ll1) | $208.98 | 4.6 | 332 | 90 | Money No Object |
-| 5 | [HBT HBT64P](https://www.amazon.com/dp/B07ZWXHN38?tag=toolboxtop10-20&linkCode=ll1) | $57.88 | 4.5 | 339 | 86 | Best Budget |
+| 4 | [BOSTITCH BTFP72156](https://www.amazon.com/dp/B00JTYO2AW?tag=toolboxtop10-20&linkCode=ll1) | $208.99 | 4.6 | 333 | 90 | Money No Object |
+| 5 | [HBT HBT64P](https://www.amazon.com/dp/B07ZWXHN38?tag=toolboxtop10-20&linkCode=ll1) | $57.88 | 4.5 | 340 | 86 | Best Budget |
 | 6 | [DEWALT DWFP72155](https://www.amazon.com/dp/B00YIPB8Y0?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.6 | 272 | 86 |  |
-| 7 | [3PLUS HDA1564SP](https://www.amazon.com/dp/B015O5Q27U?tag=toolboxtop10-20&linkCode=ll1) | $66.88 | 4.6 | 663 | 82 |  |
-| 8 | [3PLUS HT64SP](https://www.amazon.com/dp/B015ODI46E?tag=toolboxtop10-20&linkCode=ll1) | $47.88 | 4.4 | 330 | 81 |  |
-| 9 | [DOTOOL T64C](https://www.amazon.com/dp/B09TDDGH3C?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.1 | 151 | 70 |  |
-| 10 | [meite T64A](https://www.amazon.com/dp/B0F3CLRKG6?tag=toolboxtop10-20&linkCode=ll1) | $72.99 | 4.0 | 25 | 62 |  |
+| 7 | [3PLUS HDA1564SP](https://www.amazon.com/dp/B015O5Q27U?tag=toolboxtop10-20&linkCode=ll1) | $66.88 | 4.6 | 664 | 82 |  |
+| 8 | [3PLUS HT64SP](https://www.amazon.com/dp/B015ODI46E?tag=toolboxtop10-20&linkCode=ll1) | $47.88 | 4.4 | 331 | 81 |  |
+| 9 | [DOTOOL T64C](https://www.amazon.com/dp/B09TDDGH3C?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.2 | 152 | 71 |  |
+| 10 | [meite T64A](https://www.amazon.com/dp/B0F3CLRKG6?tag=toolboxtop10-20&linkCode=ll1) | $72.99 | 4.0 | 26 | 62 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Metabo HPT 15 Gauge Angled Finish Nailer, Selective Actuation, NT65MA4
 
-Price $129.00, 4.7 stars from 2296 Amazon reviews, score 97. 400+/mo.
+Price $129.00, 4.7 stars from 2298 Amazon reviews, score 97. 400+/mo.
 
 The most-reviewed finish nailer here: a 15-gauge angled nailer for crown, door and window casing and chair rail, with an angled magazine that reaches into corners, a 360° exhaust and a 5-year warranty.
 
@@ -48,7 +48,7 @@ Best for: Crown molding, door jambs and heavier trim.
 
 Pros:
 
-- 2,296 reviews at 4.7 stars
+- 2,298 reviews at 4.7 stars
 - Angled magazine reaches corners
 - 5-year warranty, case included
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/pneumatic-finish-nailers.html#B07M62L77L
 
 Metabo HPT 16 Gauge Finish Nailer, Lightweight 1-2.5in, NT65M2S
 
-Price $109.00, 4.7 stars from 1963 Amazon reviews, score 97. 800+/mo.
+Price $109.00, 4.7 stars from 1968 Amazon reviews, score 97. 800+/mo.
 
 The best-selling finish nailer here: a 3.7 lb 16-gauge with a sequential/bump switch, tool-free depth, a no-mar tip and case, and a 5-year warranty. Builder and Developer magazine has named it its Pro Preferred nailer 12 years running.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/pneumatic-finish-nailers.html#B00JTYO2C0
 
 BOSTITCH BTFP72156 Smart Point 15GA FN Style Angle Finish Nailer Kit
 
-Price $208.98, 4.6 stars from 332 Amazon reviews, score 90.
+Price $208.99, 4.6 stars from 333 Amazon reviews, score 90.
 
 A pro 15-gauge kit with an integrated air blower to clear dust before you nail, a flip-out 16-inch on-center gauge for wall trim, Smart Point nose, Dial-A-Depth and a 7-year warranty.
 
@@ -132,7 +132,7 @@ Pros:
 
 Cons:
 
-- $208.98
+- $208.99
 - FN-style nails, not DA
 
 Specs: gauge: 15, angled (FN); nails: 1-1/4 to 2-1/2 in; weight: 4.3 lb; warranty: 7 years
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/pneumatic-finish-nailers.html#B00JTYO2AW
 
 HBT HBT64P 16 Gauge Finish Nailer with Magnesium Housing and Carrying Case
 
-Price $57.88, 4.5 stars from 339 Amazon reviews, score 86. 50+/mo.
+Price $57.88, 4.5 stars from 340 Amazon reviews, score 86. 50+/mo.
 
 A magnesium-housed 16-gauge with a flip switch between bump and sequential fire, tool-free depth and jam release, a spare no-mar tip and a case, for under $60.
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/pneumatic-finish-nailers.html#B00YIPB8Y0
 
 3PLUS HDA1564SP 15 Gauge Angled Finish Nailer
 
-Price $66.88, 4.6 stars from 663 Amazon reviews, score 82. 100+/mo.
+Price $66.88, 4.6 stars from 664 Amazon reviews, score 82. 100+/mo.
 
 A budget 15-gauge angled nailer for about half the Metabo's price, with tool-free depth, a no-mar tip and a 360° exhaust.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/pneumatic-finish-nailers.html#B015O5Q27U
 
 3PLUS HT64SP 16 Gauge Pneumatic Straight Finish Nailer
 
-Price $47.88, 4.4 stars from 330 Amazon reviews, score 81. 50+/mo.
+Price $47.88, 4.4 stars from 331 Amazon reviews, score 81. 50+/mo.
 
 The cheapest finish nailer here, with tool-free depth, a 360° exhaust, quick jam release and interchangeable triggers for single or bump fire.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/pneumatic-finish-nailers.html#B015ODI46E
 
 DOTOOL Finish Nailer 16GA 1-inch to 2-1/2-inch Finish Nails Pneumatic Nail Gun (T64C)
 
-Price $64.99, 4.1 stars from 151 Amazon reviews, score 70.
+Price $64.99, 4.2 stars from 152 Amazon reviews, score 71.
 
 A budget aluminum 16-gauge with tool-free depth and jam release and a 360° exhaust. The listing's claim that it handles subfloors, roof decking and sheathing is wrong for a 16-gauge finish nailer.
 
@@ -262,7 +262,7 @@ Pros:
 
 Cons:
 
-- 4.1 stars
+- 4.2 stars
 - Lists framing jobs a finish nailer can't do
 
 Specs: gauge: 16, straight; nails: 1 to 2-1/2 in; weight: 4.9 lb; modes: Sequential
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/pneumatic-finish-nailers.html#B09TDDGH3C
 
 meite T64A 16 Gauge Pneumatic Finish Nailer for 1-1/4 to 2-1/2 Inch Nails
 
-Price $72.99, 4.0 stars from 25 Amazon reviews, score 62. 100+/mo.
+Price $72.99, 4.0 stars from 26 Amazon reviews, score 62. 100+/mo.
 
 A 3.86 lb aluminum 16-gauge with a quick-release nose for jams, tool-free depth and a 360° exhaust.
 
@@ -288,7 +288,7 @@ Pros:
 
 Cons:
 
-- 25 reviews
+- 26 reviews
 - Firing modes and warranty not listed
 
 Specs: gauge: 16, straight; nails: 1-1/4 to 2-1/2 in; weight: 3.86 lb
@@ -336,6 +336,7 @@ Sequential fires one nail per trigger pull for precise placement. Bump fire shoo
 
 ## What changed
 
+- 2026-12-19: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-12: Removed the DEWALT DWFP71917, which Amazon now shows only from a used seller, and added DEWALT's 15-gauge DWFP72155 ($199.99). Other prices and ratings re-checked.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the BOSTITCH BTFP72156 rose from $171 to $203.98.

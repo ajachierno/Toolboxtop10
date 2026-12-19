@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Oscillating Tools",
  "subtitle": "Wired multi-tools ranked from live Amazon data — full power for flush cuts, plunge cuts, and scraping.",
  "intro": "An oscillating multi-tool vibrates a blade side to side thousands of times a minute to flush-cut trim, plunge-cut drywall, scrape caulk, and sand into corners. Corded models give you full, sustained power for the least money and never run out of charge — ideal for a workbench or long remodeling sessions. Amps are the thing to watch: around 3 amps and up cuts confidently, while sub-2-amp 'mini' tools stall on anything tough. Buy one that takes standard/universal blades so you're not locked into a brand's accessories.",
- "data_captured": "2026-12-13",
+ "data_captured": "2026-12-19",
  "audited": "2026-11-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,7 +48,7 @@
     "name": "WEN 3.5A",
     "price": 44.99,
     "rating": 4.4,
-    "reviews_count": 361,
+    "reviews_count": 363,
     "reason": "A value pick. WEN's usual formula of real power for a low price: a 3.5-amp motor with variable speed and an accessory set for about $50, from a brand that specializes in value tools.",
     "amazon_url": "https://www.amazon.com/dp/B0BVSKCNLC?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -118,12 +118,12 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 973,
+   "reviews_count": 974,
    "score": 97,
    "award": null,
    "best_for": "A safe mid-price kit with 7 speeds and a 4.7-star rating.",
    "bought_last_month": "200+/mo",
-   "verdict": "A well-rounded 3-amp kit with seven variable speeds and a tool-free blade change. 973 reviews at 4.7 stars make it a safe mid-price choice.",
+   "verdict": "A well-rounded 3-amp kit with seven variable speeds and a tool-free blade change. 974 reviews at 4.7 stars make it a safe mid-price choice.",
    "pros": [
     "3-amp motor, 7 variable speeds",
     "Tool-free blade change, 4.7 stars",
@@ -241,7 +241,7 @@
    "price": 53.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4028,
+   "reviews_count": 4031,
    "score": 94,
    "award": null,
    "best_for": "Most DIY cutting: fast 4.5° swing, variable speed and tool-free blades for about $54.",
@@ -282,7 +282,7 @@
    "price": 56.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2031,
+   "reviews_count": 2033,
    "score": 94,
    "award": null,
    "best_for": "The most motor (4.2 amps) of the value kits, with 33 accessories.",
@@ -361,14 +361,14 @@
    "name": "DEWALT DWE315SK 3-Amp Oscillating Multi-Tool Kit",
    "brand": "DEWALT",
    "model": "DWE315SK",
-   "price": 149.99,
+   "price": 134.67,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 87,
    "score": 92,
    "award": null,
    "best_for": "Real DEWALT quality under $100, with a smaller kit.",
-   "bought_last_month": "50+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "The more affordable DEWALT corded kit. Same 3-amp DWE315 tool and tool-free blade change with a smaller accessory set and bag — real DEWALT for under $100.",
    "pros": [
     "DEWALT quality under $100",
@@ -405,7 +405,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 361,
+   "reviews_count": 363,
    "score": 91,
    "award": "Best Budget",
    "best_for": "3.5 amps of power for under $45 from a value brand.",
@@ -489,7 +489,7 @@
    "price": 33.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 175,
+   "reviews_count": 176,
    "flag": "1.8 amps — about half the motor of a real oscillating tool",
    "verdict": "At 1.8 amps this has roughly half the motor of a proper oscillating tool. It'll trim drywall and plastic, but it bogs down and overheats on the hardwood, nails, and grout you actually buy an oscillating tool to cut.",
    "reasons": [
@@ -527,6 +527,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DWE315SK dropped from $149.99 to $134.67."
+  },
   {
    "date": "2026-12-17",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 3.0A dropped from $69.99 to $59.99; the DEWALT DWE315SK rose from $135.86 to $149.99."

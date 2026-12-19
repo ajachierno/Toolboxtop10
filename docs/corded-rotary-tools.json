@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Rotary Tools",
  "subtitle": "Dremel and its rivals for cutting, sanding, engraving, polishing and grinding small parts, ranked from live Amazon data.",
  "intro": "A rotary tool spins small bits at up to 35,000 rpm or more to cut bolts, sand curves, engrave, polish and sharpen. We ranked 10 corded best-sellers on rating, review volume and features (electronic speed control that holds rpm under load, a keyless chuck, a flex shaft and a big accessory kit). Dremel's tools take the widest range of attachments; the budget kits pack in more bits for less. They run from about $22 for WEN's 2305 to $99 for Dremel's 4300.",
- "data_captured": "2026-12-13",
+ "data_captured": "2026-12-19",
  "audited": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-19",
-  "lead": "Our top pick is the PHALANX PDM-160D at $39.98, rated 4.6 stars from 141 Amazon reviews (prices checked Dec 19, 2026).",
+  "lead": "Our top pick is the PHALANX PDM-160D at $39.98, rated 4.6 stars from 148 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "PHALANX PDM-160D",
     "price": 39.98,
     "rating": 4.6,
-    "reviews_count": 141,
+    "reviews_count": 148,
     "reason": "PHALANX's newer kit fixes the older one's wrench chuck with a keyless chuck, bumps the motor to 200 W and tops out at 38,000 rpm, the fastest here.",
     "amazon_url": "https://www.amazon.com/dp/B0GTYM1QHG?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "WEN 2305",
     "price": 22.54,
     "rating": 4.4,
-    "reviews_count": 17522,
+    "reviews_count": 17530,
     "reason": "The most-reviewed rotary tool here and one of the cheapest: variable speed, a spindle lock, a flex shaft and 80 accessories for about $22.",
     "amazon_url": "https://www.amazon.com/dp/B003BYRFH8?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "Dremel 4300-5/40",
     "price": 98.99,
     "rating": 4.7,
-    "reviews_count": 9304,
+    "reviews_count": 9317,
     "reason": "Dremel's top corded tool: its most powerful motor with electronic feedback, a universal 3-jaw chuck that takes every Dremel shank size without changing collets, a pivoting LED light, ball bearings and replaceable brushes.",
     "amazon_url": "https://www.amazon.com/dp/B01M1SJNVU?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,11 +87,11 @@
    "price": 39.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 141,
+   "reviews_count": 148,
    "score": 90,
    "award": "Best Overall",
    "best_for": "A budget kit with a keyless chuck.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "PHALANX's newer kit fixes the older one's wrench chuck with a keyless chuck, bumps the motor to 200 W and tops out at 38,000 rpm, the fastest here.",
    "pros": [
     "Keyless chuck",
@@ -128,7 +128,7 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2291,
+   "reviews_count": 2308,
    "score": 89,
    "award": null,
    "best_for": "The most complete budget kit: chuck, guard, locator and flex shaft.",
@@ -169,16 +169,16 @@
    "price": 98.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 9304,
+   "reviews_count": 9317,
    "score": 87,
    "award": "Money No Object",
    "best_for": "Heavy users who swap bits all day.",
-   "bought_last_month": "6K+/mo",
+   "bought_last_month": "7K+/mo",
    "verdict": "Dremel's top corded tool: its most powerful motor with electronic feedback, a universal 3-jaw chuck that takes every Dremel shank size without changing collets, a pivoting LED light, ball bearings and replaceable brushes.",
    "pros": [
     "3-jaw chuck takes any Dremel shank",
     "Pivot light attachment",
-    "9,304 reviews at 4.7 stars; replaceable brushes"
+    "9,317 reviews at 4.7 stars; replaceable brushes"
    ],
    "cons": [
     "$98.99",
@@ -210,14 +210,14 @@
    "price": 22.54,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 17522,
+   "reviews_count": 17530,
    "score": 85,
    "award": "Best Budget",
    "best_for": "Occasional cutting, sanding and polishing on a budget.",
    "bought_last_month": "1K+/mo",
    "verdict": "The most-reviewed rotary tool here and one of the cheapest: variable speed, a spindle lock, a flex shaft and 80 accessories for about $22.",
    "pros": [
-    "17,522 reviews",
+    "17,530 reviews",
     "Flex shaft and 80 accessories",
     "$22.54"
    ],
@@ -251,7 +251,7 @@
    "price": 37.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4072,
+   "reviews_count": 4089,
    "score": 85,
    "award": null,
    "best_for": "A big kit with a stronger motor than the WENs.",
@@ -285,6 +285,88 @@
   },
   {
    "rank": 6,
+   "asin": "B0G8JRYFBD",
+   "name": "HYCHIKA 8000-35000 RPM Variable Speed Rotary Tool Kit with 179 Pcs Accessories, 180W, Flex Shaft",
+   "brand": "HYCHIKA",
+   "model": "E0224US",
+   "price": 34.05,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 99,
+   "score": 85,
+   "award": null,
+   "best_for": "Sharpening a chainsaw as well as general rotary work.",
+   "bought_last_month": "200+/mo",
+   "verdict": "The biggest kit here at 179 accessories, plus a chainsaw-sharpening bracket with four diamond heads, a flex shaft and replaceable motor brushes.",
+   "pros": [
+    "179 accessories",
+    "Chain-sharpening bracket included",
+    "Replaceable brushes"
+   ],
+   "cons": [
+    "Small review base",
+    "Chuck needs a wrench, per the listing"
+   ],
+   "specs": {
+    "speed": "8,000-35,000 rpm, 6 speeds",
+    "motor": "180 W",
+    "chuck": null,
+    "kit": "39-in flex shaft, 179 accessories, chain-sharpening bracket, guard, tool bag",
+    "weight": null
+   },
+   "features": {
+    "electronic_speed": false,
+    "keyless_chuck": false,
+    "flex_shaft": true,
+    "big_kit": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71qZ0wEJxYL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0G8JRYFBD?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-rotary-tools.html#B0G8JRYFBD"
+  },
+  {
+   "rank": 7,
+   "asin": "B0CWBM23HD",
+   "name": "Dremel 4000-2/32 Rotary Tool Kit, Engraver, Polisher & Sander",
+   "brand": "Dremel",
+   "model": "4000-2/32",
+   "price": 99.0,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 978,
+   "score": 84,
+   "award": null,
+   "best_for": "Regular use on metal, wood and plastic with the full Dremel accessory range.",
+   "bought_last_month": "2K+/mo",
+   "verdict": "The rotary tool to buy if you'll use it for years: a 1.6A motor with electronic speed control that holds rpm under load, a 360-degree grip and access to Dremel's full range of attachments and accessories.",
+   "pros": [
+    "1.6A with electronic speed control",
+    "5,000 rpm low end for plastics and polishing",
+    "2,000+ sold last month; 4.8 stars"
+   ],
+   "cons": [
+    "Only 32 accessories",
+    "Collets, not a keyless chuck"
+   ],
+   "specs": {
+    "speed": "5,000-35,000 rpm, variable",
+    "motor": "1.6 A",
+    "chuck": "Dremel collets",
+    "kit": "2 attachments, 32 accessories",
+    "weight": "3 lb (kit)"
+   },
+   "features": {
+    "electronic_speed": true,
+    "keyless_chuck": false,
+    "flex_shaft": false,
+    "big_kit": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61e1VKlLfML._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CWBM23HD?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-rotary-tools.html#B0CWBM23HD"
+  },
+  {
+   "rank": 8,
    "asin": "B0FH1MPWWC",
    "name": "DEKOPRO 1.4-Amp Rotary Tool Kit with 6 Variable Speed, 127pcs Accessories, 8000~35000RPM, Flex Shaft",
    "brand": "DEKOPRO",
@@ -292,7 +374,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 271,
+   "reviews_count": 276,
    "score": 84,
    "award": null,
    "best_for": "Beginners who want a two-handed grip and a full kit for about $30.",
@@ -325,88 +407,6 @@
    "page_url": "https://toolboxtop10.com/corded-rotary-tools.html#B0FH1MPWWC"
   },
   {
-   "rank": 7,
-   "asin": "B0G8JRYFBD",
-   "name": "HYCHIKA 8000-35000 RPM Variable Speed Rotary Tool Kit with 179 Pcs Accessories, 180W, Flex Shaft",
-   "brand": "HYCHIKA",
-   "model": "E0224US",
-   "price": 34.05,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 96,
-   "score": 84,
-   "award": null,
-   "best_for": "Sharpening a chainsaw as well as general rotary work.",
-   "bought_last_month": "100+/mo",
-   "verdict": "The biggest kit here at 179 accessories, plus a chainsaw-sharpening bracket with four diamond heads, a flex shaft and replaceable motor brushes.",
-   "pros": [
-    "179 accessories",
-    "Chain-sharpening bracket included",
-    "Replaceable brushes"
-   ],
-   "cons": [
-    "Small review base",
-    "Chuck needs a wrench, per the listing"
-   ],
-   "specs": {
-    "speed": "8,000-35,000 rpm, 6 speeds",
-    "motor": "180 W",
-    "chuck": null,
-    "kit": "39-in flex shaft, 179 accessories, chain-sharpening bracket, guard, tool bag",
-    "weight": null
-   },
-   "features": {
-    "electronic_speed": false,
-    "keyless_chuck": false,
-    "flex_shaft": true,
-    "big_kit": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71qZ0wEJxYL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0G8JRYFBD?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-rotary-tools.html#B0G8JRYFBD"
-  },
-  {
-   "rank": 8,
-   "asin": "B0CWBM23HD",
-   "name": "Dremel 4000-2/32 Rotary Tool Kit, Engraver, Polisher & Sander",
-   "brand": "Dremel",
-   "model": "4000-2/32",
-   "price": 99.0,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 969,
-   "score": 83,
-   "award": null,
-   "best_for": "Regular use on metal, wood and plastic with the full Dremel accessory range.",
-   "bought_last_month": "1K+/mo",
-   "verdict": "The rotary tool to buy if you'll use it for years: a 1.6A motor with electronic speed control that holds rpm under load, a 360-degree grip and access to Dremel's full range of attachments and accessories.",
-   "pros": [
-    "1.6A with electronic speed control",
-    "5,000 rpm low end for plastics and polishing",
-    "2,000+ sold last month; 4.7 stars"
-   ],
-   "cons": [
-    "Only 32 accessories",
-    "Collets, not a keyless chuck"
-   ],
-   "specs": {
-    "speed": "5,000-35,000 rpm, variable",
-    "motor": "1.6 A",
-    "chuck": "Dremel collets",
-    "kit": "2 attachments, 32 accessories",
-    "weight": "3 lb (kit)"
-   },
-   "features": {
-    "electronic_speed": true,
-    "keyless_chuck": false,
-    "flex_shaft": false,
-    "big_kit": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61e1VKlLfML._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CWBM23HD?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-rotary-tools.html#B0CWBM23HD"
-  },
-  {
    "rank": 9,
    "asin": "B0C3V71FCH",
    "name": "ValueMax Rotary Tool Kit, Corded Rotary Tool and Accessories, 1.2-Amp Variable Speed, 120 Pcs Accessories, Carrying Bag",
@@ -415,7 +415,7 @@
    "price": 18.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 314,
+   "reviews_count": 319,
    "score": 80,
    "award": null,
    "best_for": "Occasional crafts, sanding and polishing on a small budget.",
@@ -456,11 +456,11 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 907,
+   "reviews_count": 920,
    "score": 76,
    "award": null,
    "best_for": "A real Dremel for crafts and light DIY.",
-   "bought_last_month": "5K+/mo",
+   "bought_last_month": "6K+/mo",
    "verdict": "Dremel's entry corded tool: a 1.2A motor, 5,000-35,000 rpm and a 6-foot cord, with access to the Dremel accessory range for $31 less than the 4000.",
    "pros": [
     "Dremel build and accessory range",
@@ -498,7 +498,7 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 444,
+   "reviews_count": 445,
    "flag": "1200W claim; listing says not to bend the flex shaft",
    "verdict": "A hanging flex-shaft grinder sold on a power figure that doesn't fit the tool. At the same price, the Dremel 4000 is a proven rotary tool with real speed control.",
    "reasons": [
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Dremel 4000-2/32 rose from $74.34 to $99; the PHALANX 180W dropped from $49.97 to $37.99."

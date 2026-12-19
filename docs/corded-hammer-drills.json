@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Hammer Drills",
  "subtitle": "Plug-in 1/2-inch hammer drills for brick, block and the odd concrete anchor, ranked from live Amazon data.",
  "intro": "A hammer drill is a regular drill with a hammer mode that rattles the bit forward while it spins, so it can bore into brick, block and concrete as well as wood and metal. We ranked 10 corded best-sellers on rating, review volume and features (a two-speed gearbox, bits or a case in the box, a depth gauge, a slip clutch and a metal gear housing). They run from about $28 for a DEKOPRO kit to $169 for the Bosch HD18-2. For drilling a lot of concrete, see our rotary hammer list instead.",
- "data_captured": "2026-12-13",
+ "data_captured": "2026-12-19",
  "audited": "2026-11-08",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-19",
-  "lead": "Our top pick is the Bosch HD18-2 at $169, rated 4.5 stars from 451 Amazon reviews (prices checked Dec 19, 2026).",
+  "lead": "Our top pick is the Bosch HD18-2 at $169, rated 4.5 stars from 452 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "Bosch HD18-2",
     "price": 169.0,
     "rating": 4.5,
-    "reviews_count": 451,
+    "reviews_count": 452,
     "reason": "A pro-grade 8.5-amp Bosch with a two-speed gearbox, a metal gear housing and a slip clutch that lets go if the bit binds. The listing's spec table gives only 1,200 rpm, so check the speed before buying for fast wood drilling.",
     "amazon_url": "https://www.amazon.com/dp/B01AX4AEGM?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "GALAX PRO 5A kit",
     "price": 49.99,
     "rating": 4.4,
-    "reviews_count": 999,
+    "reviews_count": 1001,
     "reason": "A 5-amp drill with a speed-setting dial, 105 accessories (bits, anchors and screws) and a case for about $43.",
     "amazon_url": "https://www.amazon.com/dp/B07Z1BTGK8?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -78,7 +78,7 @@
    "price": 169.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 451,
+   "reviews_count": 452,
    "score": 90,
    "award": "Best Overall",
    "best_for": "Big holes and hard use, with a slip clutch that protects your wrist.",
@@ -122,7 +122,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 999,
+   "reviews_count": 1001,
    "score": 83,
    "award": "Best Budget",
    "best_for": "Light home jobs like wall anchors, with everything in the box for about $43.",
@@ -165,7 +165,7 @@
    "price": 89.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 703,
+   "reviews_count": 706,
    "score": 83,
    "award": null,
    "best_for": "Small anchor holes with a light drill that comes in a case.",
@@ -208,7 +208,7 @@
    "price": 59.97,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 261,
+   "reviews_count": 262,
    "score": 83,
    "award": null,
    "best_for": "A complete starter kit with bits, depth gauge and case for under $60.",
@@ -251,7 +251,7 @@
    "price": 32.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 109,
+   "reviews_count": 111,
    "score": 80,
    "award": null,
    "best_for": "Occasional holes in brick or concrete on a small budget.",
@@ -264,7 +264,7 @@
    ],
    "cons": [
     "4.1 stars, lowest of the 10",
-    "Only 109 reviews so far"
+    "Only 111 reviews so far"
    ],
    "specs": {
     "amps": "6 A",
@@ -294,11 +294,11 @@
    "price": 32.52,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2372,
+   "reviews_count": 2377,
    "score": 78,
    "award": null,
    "best_for": "Wall anchors and occasional brick or block holes on a tight budget.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A 7.5-amp hammer drill with a keyless 1/2-inch metal chuck and six bits for about $30, and the best seller on the page this month. The listing says it is not meant for reinforced concrete.",
    "pros": [
     "7.5-amp motor for about $30",
@@ -343,7 +343,7 @@
    "score": 78,
    "award": null,
    "best_for": "Overhead anchor holes, where a light 4.3 lb body saves your arms.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A light 4.3 lb DEWALT with a 7.8-amp motor, overload protection and a 360-degree side handle with a depth rod. A good pick for overhead anchor holes where weight matters.",
    "pros": [
     "4.3 lb, among the lightest here",
@@ -383,7 +383,7 @@
    "price": 64.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 919,
+   "reviews_count": 921,
    "score": 77,
    "award": null,
    "best_for": "Owners of a bit set who want a 7.5-amp hammer drill from a known brand.",
@@ -427,7 +427,7 @@
    "price": 79.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 754,
+   "reviews_count": 757,
    "score": 75,
    "award": null,
    "best_for": "Masonry work where a fast 52,700 blows per minute speeds things up.",
@@ -470,14 +470,14 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2323,
+   "reviews_count": 2325,
    "score": 74,
    "award": null,
    "best_for": "A few masonry holes a year from a name brand, for about $39.99.",
    "bought_last_month": "100+/mo",
    "verdict": "One of the two most-reviewed hammer drills on the page and the cheapest name brand. A 6.5-amp motor at 48,000 blows per minute and a single-sleeve chuck that changes bits by hand.",
    "pros": [
-    "2,323 reviews, second most on the page",
+    "2,325 reviews, second most on the page",
     "Single-sleeve chuck, no key to lose",
     "3-position side handle"
    ],
@@ -553,6 +553,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-19",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER BEHD201 dropped from $54 to $39.99."

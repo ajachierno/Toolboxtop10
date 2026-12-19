@@ -7,7 +7,7 @@
  "title": "The 10 Best Moisture Meters",
  "subtitle": "Pin and pinless moisture meters for firewood, lumber, drywall and leak detection, ranked from live Amazon data.",
  "intro": "A moisture meter tells you how wet wood, drywall or flooring is, to find leaks, check firewood or know when lumber is ready to use. We ranked 10 best-sellers from General Tools, Protimeter, Tramex, LASELION and others on rating, review volume and features (pinless scanning, pins, wood species settings and room temperature or humidity readings).",
- "data_captured": "2026-12-12",
+ "data_captured": "2026-12-19",
  "audited": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-19",
-  "lead": "Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 617 Amazon reviews (prices checked Dec 19, 2026).",
+  "lead": "Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 549 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "LASELION MS03",
     "price": 29.99,
     "rating": 4.6,
-    "reviews_count": 617,
+    "reviews_count": 549,
     "reason": "A cheap meter with both modes: pinless for finished surfaces and pins for exact readings in lumber and drywall, plus an ambient temperature readout.",
     "amazon_url": "https://www.amazon.com/dp/B0DRVF2ZXQ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "TopTes TS-630",
     "price": 26.99,
     "rating": 4.6,
-    "reviews_count": 1917,
+    "reviews_count": 1925,
     "reason": "A pin meter with seven calibration scales for different wood groups and a backlight that turns green, orange or red for dry, moist or wet.",
     "amazon_url": "https://www.amazon.com/dp/B0BF9759C8?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -87,11 +87,11 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 617,
+   "reviews_count": 549,
    "score": 92,
    "award": "Best Overall",
    "best_for": "DIYers who want both meter types for about $30.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A cheap meter with both modes: pinless for finished surfaces and pins for exact readings in lumber and drywall, plus an ambient temperature readout.",
    "pros": [
     "Pin and pinless",
@@ -99,7 +99,7 @@
     "Low price"
    ],
    "cons": [
-    "617 reviews",
+    "549 reviews",
     "4.6 stars"
    ],
    "specs": {
@@ -127,7 +127,7 @@
    "price": 111.86,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 661,
+   "reviews_count": 662,
    "score": 87,
    "award": null,
    "best_for": "Mold and water-damage inspections where room humidity matters.",
@@ -167,7 +167,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1917,
+   "reviews_count": 1925,
    "score": 85,
    "award": "Best Budget",
    "best_for": "Firewood and woodworking where species matters.",
@@ -176,7 +176,7 @@
    "pros": [
     "7 calibration scales",
     "Color-coded backlight",
-    "1,917 reviews"
+    "1,925 reviews"
    ],
    "cons": [
     "Pin only"
@@ -244,9 +244,9 @@
    "model": "MT28",
    "price": 24.65,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 4100,
-   "score": 82,
+   "rating": 4.4,
+   "reviews_count": 4112,
+   "score": 81,
    "award": null,
    "best_for": "Home inspections on a budget.",
    "bought_last_month": "700+/mo",
@@ -254,7 +254,7 @@
    "pros": [
     "Low price",
     "Flashlight",
-    "4.5 stars"
+    "4.4 stars"
    ],
    "cons": [
     "Range and depth not stated in the bullets"
@@ -284,7 +284,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 917,
+   "reviews_count": 919,
    "score": 81,
    "award": null,
    "best_for": "Contractors who want a big, easy-to-read pinless display.",
@@ -323,14 +323,14 @@
    "price": 39.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 15323,
+   "reviews_count": 15327,
    "score": 80,
    "award": null,
    "best_for": "Checking firewood, lumber and drywall after a leak.",
-   "bought_last_month": "7K+/mo",
+   "bought_last_month": "6K+/mo",
    "verdict": "The best-selling and most-reviewed moisture meter here: a pin meter with a backlit display, spare 8 mm pins and a cap that checks calibration.",
    "pros": [
-    "15,323 reviews; 8,000+ sold last month",
+    "15,327 reviews; 8,000+ sold last month",
     "Calibration-check cap",
     "Spare pins"
    ],
@@ -363,7 +363,7 @@
    "price": 19.23,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 5849,
+   "reviews_count": 5860,
    "score": 80,
    "award": null,
    "best_for": "Checking firewood before burning.",
@@ -372,7 +372,7 @@
    "pros": [
     "Lowest price here",
     "Replaceable pins",
-    "5,849 reviews"
+    "5,860 reviews"
    ],
    "cons": [
     "4.4 stars",
@@ -403,7 +403,7 @@
    "price": 48.95,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 4165,
+   "reviews_count": 4168,
    "score": 80,
    "award": null,
    "best_for": "Scanning floors and walls without damage.",
@@ -412,7 +412,7 @@
    "pros": [
     "Pinless, 3/4 in",
     "Audible alert",
-    "4,165 reviews"
+    "4,168 reviews"
    ],
    "cons": [
     "4.3 stars"
@@ -441,9 +441,9 @@
    "model": "BLD5375",
    "price": 759.0,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 35,
-   "score": 74,
+   "rating": 4.5,
+   "reviews_count": 38,
+   "score": 76,
    "award": null,
    "best_for": "Inspectors and restoration crews who need logged readings for reports.",
    "bought_last_month": "100+/mo",
@@ -483,7 +483,7 @@
    "price": 17.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 3293,
+   "reviews_count": 3337,
    "flag": "Names a different brand; claims 'no power supply required'",
    "verdict": "A pin meter whose listing names two different brands and claims an electronic meter needs no power supply.",
    "reasons": [
@@ -520,6 +520,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the coczow PM6811A rose from $15.29 to $17.99."

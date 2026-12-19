@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Rotary Hammers",
  "subtitle": "SDS-Plus rotary hammers for concrete and masonry, ranked from live Amazon data.",
  "intro": "A rotary hammer drills concrete, brick, and block much faster than a regular hammer drill, and most can switch to hammer-only mode for chipping tile or mortar. We ranked 10 corded SDS-Plus best-sellers on rating, review volume, and features (vibration control, a slip clutch, and bits and chisels in the box). They run from a $55 9-amp starter kit to $159 for the Makita HR2641.",
- "data_captured": "2026-12-13",
+ "data_captured": "2026-12-19",
  "audited": "2026-11-08",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -29,7 +29,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-19",
-  "lead": "Our top pick is the ENEACRO ENRH3201 at $109.95, rated 4.6 stars from 3,562 Amazon reviews (prices checked Dec 19, 2026).",
+  "lead": "Our top pick is the ENEACRO ENRH3201 at $109.95, rated 4.6 stars from 3,565 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -37,7 +37,7 @@
     "name": "ENEACRO ENRH3201",
     "price": 109.95,
     "rating": 4.6,
-    "reviews_count": 3562,
+    "reviews_count": 3565,
     "reason": "The most-reviewed hammer on the list at 3,500+ ratings, and the hardest hitting at 5.5 ft-lb. A heavy 13-amp tool for breaking tile and chiseling concrete, with bits, chisels, and a case in the box.",
     "amazon_url": "https://www.amazon.com/dp/B07QW55TPV?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -47,7 +47,7 @@
     "name": "DESHUO DS-LD26",
     "price": 54.79,
     "rating": 4.5,
-    "reviews_count": 591,
+    "reviews_count": 600,
     "reason": "The best-selling rotary hammer in our search, at 1,000+ sold a month. At 7.2 lb it's the lightest tool here, and it has a clutch, reverse, and a lock-on trigger for about $55.",
     "amazon_url": "https://www.amazon.com/dp/B0F6CK5VC5?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "price": 109.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3562,
+   "reviews_count": 3565,
    "score": 96,
    "award": "Best Overall",
    "best_for": "Breaking tile and chiseling concrete with the hardest hitter here.",
@@ -118,11 +118,11 @@
    "price": 99.92,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2812,
+   "reviews_count": 2814,
    "score": 96,
    "award": null,
    "best_for": "Chiseling tile and drilling bigger holes in concrete on a budget.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "ENEACRO's 12.5-amp hammer: 7 J of rated impact, a safety clutch, three modes and a full kit of bits, chisels and a case for about $100. It ships from Amazon.",
    "pros": [
     "2,800+ reviews at 4.6 stars",
@@ -159,11 +159,11 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1837,
+   "reviews_count": 1839,
    "score": 96,
    "award": null,
    "best_for": "Chipping and tile removal with a full accessory kit.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "Another 13-amp, 1-1/4 inch demolition-style hammer with a full accessory kit. Same price as the ENEACRO ENRH3201, with fewer reviews and a thinner spec sheet.",
    "pros": [
     "13-amp motor for chipping and tile removal",
@@ -200,7 +200,7 @@
    "price": 54.79,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 591,
+   "reviews_count": 600,
    "score": 96,
    "award": "Best Budget",
    "best_for": "DIY anchor holes with the lightest hammer here.",
@@ -242,7 +242,7 @@
    "price": 75.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 387,
+   "reviews_count": 388,
    "score": 96,
    "award": null,
    "best_for": "Concrete work with a full bit and chisel kit at a low price.",
@@ -282,11 +282,11 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 202,
+   "reviews_count": 207,
    "score": 95,
    "award": null,
    "best_for": "Demolition and big holes in concrete for under $100.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The hardest hitter at this price: a 13-amp, 1,500 W motor rated at 6 J and 4,000 bpm, with a safety clutch, six speeds, and bits, chisels and a case included.",
    "pros": [
     "6 J rated impact at 4,000 bpm",
@@ -365,7 +365,7 @@
    "price": 79.79,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 927,
+   "reviews_count": 932,
    "score": 88,
    "award": null,
    "best_for": "Light construction with more rated impact than the name brands, under $80.",
@@ -399,6 +399,47 @@
   },
   {
    "rank": 9,
+   "asin": "B0GJZZ84XR",
+   "name": "DEKOPRO 1-1/4 Inch SDS-Plus Rotary Hammer Drill, 12.5 Amp Corded, 4 Functions, with Bits and Chisels",
+   "brand": "DEKOPRO",
+   "model": "DKPHRHG150C1",
+   "price": 79.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 62,
+   "score": 83,
+   "award": null,
+   "best_for": "Chiseling tile and drilling bigger anchor holes on a budget.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A 12.5-amp, 1-1/4 in hammer rated at 5.5 J, with four modes, a safety clutch, and five SDS-Plus bits, two chisels and a depth gauge in the box.",
+   "pros": [
+    "5.5 J rated impact, 0-4,600 bpm",
+    "Safety clutch and 4 modes including drill-only",
+    "5 bits, 2 chisels, adapter chuck and depth gauge included"
+   ],
+   "cons": [
+    "18 lb shipping weight",
+    "No vibration-control claim",
+    "No warranty term stated on the listing"
+   ],
+   "specs": {
+    "amps": "12.5 A",
+    "impact": "4.1 ft-lb (5.5 J)",
+    "capacity": "1-1/4\"",
+    "modes": "4",
+    "warranty": null
+   },
+   "features": {
+    "vibration_control": false,
+    "safety_clutch": true,
+    "kit": true
+   },
+   "image": "https://m.media-amazon.com/images/I/81cxbRbyTHL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GJZZ84XR?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-rotary-hammers.html#B0GJZZ84XR"
+  },
+  {
+   "rank": 10,
    "asin": "B0B5DT14F9",
    "name": "WORKPRO 1-1/4 Inch SDS-Plus Rotary Hammer Drill, 7.5 Amp, Lightweight Corded, 5 SDS-Plus Bits (W125173A)",
    "brand": "WORKPRO",
@@ -406,7 +447,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 308,
+   "reviews_count": 309,
    "score": 82,
    "award": null,
    "best_for": "Overhead anchor holes where a lighter hammer matters.",
@@ -437,47 +478,6 @@
    "image": "https://m.media-amazon.com/images/I/71LMZu-8WoL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0B5DT14F9?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/corded-rotary-hammers.html#B0B5DT14F9"
-  },
-  {
-   "rank": 10,
-   "asin": "B0GJZZ84XR",
-   "name": "DEKOPRO 1-1/4 Inch SDS-Plus Rotary Hammer Drill, 12.5 Amp Corded, 4 Functions, with Bits and Chisels",
-   "brand": "DEKOPRO",
-   "model": "DKPHRHG150C1",
-   "price": 79.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 57,
-   "score": 82,
-   "award": null,
-   "best_for": "Chiseling tile and drilling bigger anchor holes on a budget.",
-   "bought_last_month": "100+/mo",
-   "verdict": "A 12.5-amp, 1-1/4 in hammer rated at 5.5 J, with four modes, a safety clutch, and five SDS-Plus bits, two chisels and a depth gauge in the box.",
-   "pros": [
-    "5.5 J rated impact, 0-4,600 bpm",
-    "Safety clutch and 4 modes including drill-only",
-    "5 bits, 2 chisels, adapter chuck and depth gauge included"
-   ],
-   "cons": [
-    "18 lb shipping weight",
-    "No vibration-control claim",
-    "No warranty term stated on the listing"
-   ],
-   "specs": {
-    "amps": "12.5 A",
-    "impact": "4.1 ft-lb (5.5 J)",
-    "capacity": "1-1/4\"",
-    "modes": "4",
-    "warranty": null
-   },
-   "features": {
-    "vibration_control": false,
-    "safety_clutch": true,
-    "kit": true
-   },
-   "image": "https://m.media-amazon.com/images/I/81cxbRbyTHL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GJZZ84XR?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-rotary-hammers.html#B0GJZZ84XR"
   }
  ],
  "avoid": [
@@ -488,13 +488,13 @@
    "model": "Z1C-DS-50K",
    "price": 209.9,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 100,
+   "rating": 4.2,
+   "reviews_count": 103,
    "flag": "Title says SDS-Plus and 13 A; bullets say SDS-Max, spec table 7 A",
    "verdict": "The listing can't agree on what this tool is. The title sells a 1-1/4 inch SDS-Plus hammer, the bullets describe an SDS-Max demolition hammer, and it costs about twice the ENEACRO 12.5 A, which publishes one consistent set of specs.",
    "reasons": [
     "The title says SDS-Plus; the bullets say it has an SDS-Max chuck. The two take different bits, so you can't tell which bits to buy.",
-    "The title says 13 amps, the spec table says 7 amps, and the bullets claim 1,600 W and 100 J of impact, several times what any SDS-Plus hammer on this page is rated for.",
+    "The title says 13 amps, the spec table says 7 amps, and the bullets claim 1,600 W and 103 J of impact, several times what any SDS-Plus hammer on this page is rated for.",
     "The title says 1-1/4 inch, while the bullets and spec table give a 1-3/4 inch maximum drilling diameter.",
     "At $209.90 it costs about $110 more than the ENEACRO 12.5 A, and the featured offer when we checked came from Amazon Resale rather than a new-stock seller."
    ],
@@ -531,6 +531,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEKOPRO DKPHRHG150C1 dropped from $89.99 to $79.99."

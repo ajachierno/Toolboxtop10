@@ -7,7 +7,7 @@
  "title": "The 10 Best Wood Lathes",
  "subtitle": "Mini, midi and full-size woodturning lathes for pens, bowls and spindles, ranked from live Amazon data.",
  "intro": "A wood lathe spins the wood while you shape it with handheld tools, for bowls, pens, spindles and table legs. We ranked 10 best-sellers from JET, WEN, VEVOR and ArtyMaster on rating, review volume and features (electronic variable speed, cast iron construction and spindle indexing). Match the swing to what you'll turn, and check the slowest speed before buying for bowls.",
- "data_captured": "2026-12-12",
+ "data_captured": "2026-12-19",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -29,7 +29,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-19",
-  "lead": "Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 19, 2026).",
+  "lead": "Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 664 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -37,7 +37,7 @@
     "name": "JET JWL-1221VS",
     "price": 989.99,
     "rating": 4.4,
-    "reviews_count": 666,
+    "reviews_count": 664,
     "reason": "The most-reviewed serious lathe here: 1 HP, electronic variable speed down to 60 RPM, smooth forward-to-reverse, a digital speed readout and 24 indexing positions.",
     "amazon_url": "https://www.amazon.com/dp/B00BGBVJCU?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -86,7 +86,7 @@
    "price": 989.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 666,
+   "reviews_count": 664,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Bowl and spindle turners ready for a lathe they won't outgrow soon.",
@@ -95,7 +95,7 @@
    "pros": [
     "Speeds down to 60 RPM for big blanks",
     "Forward and reverse",
-    "666 reviews"
+    "664 reviews"
    ],
    "cons": [
     "Expensive",
@@ -242,7 +242,7 @@
    "price": 389.9,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 589,
+   "reviews_count": 600,
    "score": 84,
    "award": null,
    "best_for": "Turners who want JET-like specs on a budget.",
@@ -320,7 +320,7 @@
    "price": 779.3,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 111,
+   "reviews_count": 112,
    "score": 79,
    "award": null,
    "best_for": "Bowl turners who want more swing than a midi lathe for less than JET.",
@@ -332,7 +332,7 @@
     "Standard MT2 / 1 in x 8 spindle"
    ],
    "cons": [
-    "111 reviews",
+    "112 reviews",
     "No indexing listed"
    ],
    "specs": {
@@ -437,7 +437,7 @@
    "price": 242.9,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 589,
+   "reviews_count": 600,
    "score": 70,
    "award": null,
    "best_for": "Turning spindles, pens and table legs on a tight budget.",
@@ -475,7 +475,7 @@
    "name": "400W 4-Speed Benchtop Wood Lathe, 14 x 40 Wood Turning Lathe Machine",
    "brand": "Jojoka",
    "model": "akU-eQEh-WKxfwBQf-murQo9rb5bc",
-   "price": 193.99,
+   "price": 142.99,
    "currency": "USD",
    "rating": 5.0,
    "reviews_count": 3,
@@ -515,6 +515,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Jojoka 14 x 40 benchtop lathe dropped from $193.99 to $142.99."
+  },
   {
    "date": "2026-12-17",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the ArtyMaster WM101A Plus rose from $251.80 to $279."

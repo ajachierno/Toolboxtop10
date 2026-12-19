@@ -2,7 +2,7 @@
 
 SDS-Plus rotary hammers for concrete and masonry, ranked from live Amazon data.
 
-Data captured 2026-12-13 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-rotary-hammers.html  
 Data (JSON): https://toolboxtop10.com/corded-rotary-hammers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/corded-rotary-hammers.csv
 
 ## Quick answer
 
-Our top pick is the ENEACRO ENRH3201 at $109.95, rated 4.6 stars from 3,562 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the ENEACRO ENRH3201 at $109.95, rated 4.6 stars from 3,565 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [ENEACRO ENRH3201](https://www.amazon.com/dp/B07QW55TPV?tag=toolboxtop10-20&linkCode=ll1), $109.95, 4.6 stars (3,562 reviews). The most-reviewed hammer on the list at 3,500+ ratings, and the hardest hitting at 5.5 ft-lb. A heavy 13-amp tool for breaking tile and chiseling concrete, with bits, chisels, and a case in the box.
-- Best Budget: [DESHUO DS-LD26](https://www.amazon.com/dp/B0F6CK5VC5?tag=toolboxtop10-20&linkCode=ll1), $54.79, 4.5 stars (591 reviews). The best-selling rotary hammer in our search, at 1,000+ sold a month. At 7.2 lb it's the lightest tool here, and it has a clutch, reverse, and a lock-on trigger for about $55.
+- Best Overall: [ENEACRO ENRH3201](https://www.amazon.com/dp/B07QW55TPV?tag=toolboxtop10-20&linkCode=ll1), $109.95, 4.6 stars (3,565 reviews). The most-reviewed hammer on the list at 3,500+ ratings, and the hardest hitting at 5.5 ft-lb. A heavy 13-amp tool for breaking tile and chiseling concrete, with bits, chisels, and a case in the box.
+- Best Budget: [DESHUO DS-LD26](https://www.amazon.com/dp/B0F6CK5VC5?tag=toolboxtop10-20&linkCode=ll1), $54.79, 4.5 stars (600 reviews). The best-selling rotary hammer in our search, at 1,000+ sold a month. At 7.2 lb it's the lightest tool here, and it has a clutch, reverse, and a lock-on trigger for about $55.
 - Skip: VEVOR Z1C-DS-50K. The listing can't agree on what this tool is. The title sells a 1-1/4 inch SDS-Plus hammer, the bullets describe an SDS-Max demolition hammer, and it costs about twice the ENEACRO 12.5 A, which publishes one consistent set of specs.
 
 A rotary hammer drills concrete, brick, and block much faster than a regular hammer drill, and most can switch to hammer-only mode for chipping tile or mortar. We ranked 10 corded SDS-Plus best-sellers on rating, review volume, and features (vibration control, a slip clutch, and bits and chisels in the box). They run from a $55 9-amp starter kit to $159 for the Makita HR2641.
@@ -22,16 +22,16 @@ A rotary hammer drills concrete, brick, and block much faster than a regular ham
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [ENEACRO ENRH3201](https://www.amazon.com/dp/B07QW55TPV?tag=toolboxtop10-20&linkCode=ll1) | $109.95 | 4.6 | 3562 | 96 | Best Overall |
-| 2 | [ENEACRO 12.5 A 1-1/4 in](https://www.amazon.com/dp/B07ZQY2XVQ?tag=toolboxtop10-20&linkCode=ll1) | $99.92 | 4.6 | 2812 | 96 |  |
-| 3 | [AOBEN AB2132ZA](https://www.amazon.com/dp/B07X1S4SRM?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 1837 | 96 |  |
-| 4 | [DESHUO DS-LD26](https://www.amazon.com/dp/B0F6CK5VC5?tag=toolboxtop10-20&linkCode=ll1) | $54.79 | 4.5 | 591 | 96 | Best Budget |
-| 5 | [Dong Cheng DZC03-28](https://www.amazon.com/dp/B0BG54HMS9?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.6 | 387 | 96 |  |
-| 6 | [Seesii SE-EH09](https://www.amazon.com/dp/B0FFMXBKDQ?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.4 | 202 | 95 |  |
+| 1 | [ENEACRO ENRH3201](https://www.amazon.com/dp/B07QW55TPV?tag=toolboxtop10-20&linkCode=ll1) | $109.95 | 4.6 | 3565 | 96 | Best Overall |
+| 2 | [ENEACRO 12.5 A 1-1/4 in](https://www.amazon.com/dp/B07ZQY2XVQ?tag=toolboxtop10-20&linkCode=ll1) | $99.92 | 4.6 | 2814 | 96 |  |
+| 3 | [AOBEN AB2132ZA](https://www.amazon.com/dp/B07X1S4SRM?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 1839 | 96 |  |
+| 4 | [DESHUO DS-LD26](https://www.amazon.com/dp/B0F6CK5VC5?tag=toolboxtop10-20&linkCode=ll1) | $54.79 | 4.5 | 600 | 96 | Best Budget |
+| 5 | [Dong Cheng DZC03-28](https://www.amazon.com/dp/B0BG54HMS9?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.6 | 388 | 96 |  |
+| 6 | [Seesii SE-EH09](https://www.amazon.com/dp/B0FFMXBKDQ?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.4 | 207 | 95 |  |
 | 7 | [Makita HR2641](https://www.amazon.com/dp/B00Z5LTQYU?tag=toolboxtop10-20&linkCode=ll1) | $255.00 | 4.7 | 231 | 91 |  |
-| 8 | [Berserker 26FA](https://www.amazon.com/dp/B08QRXN5JZ?tag=toolboxtop10-20&linkCode=ll1) | $79.79 | 4.6 | 927 | 88 |  |
-| 9 | [WORKPRO W125173A](https://www.amazon.com/dp/B0B5DT14F9?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 308 | 82 |  |
-| 10 | [DEKOPRO DKPHRHG150C1](https://www.amazon.com/dp/B0GJZZ84XR?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.3 | 57 | 82 |  |
+| 8 | [Berserker 26FA](https://www.amazon.com/dp/B08QRXN5JZ?tag=toolboxtop10-20&linkCode=ll1) | $79.79 | 4.6 | 932 | 88 |  |
+| 9 | [DEKOPRO DKPHRHG150C1](https://www.amazon.com/dp/B0GJZZ84XR?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.3 | 62 | 83 |  |
+| 10 | [WORKPRO W125173A](https://www.amazon.com/dp/B0B5DT14F9?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 309 | 82 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 ENEACRO 1-1/4 Inch SDS-Plus 13 Amp Heavy Duty Rotary Hammer Drill (ENRH3201)
 
-Price $109.95, 4.6 stars from 3562 Amazon reviews, score 96. 200+/mo.
+Price $109.95, 4.6 stars from 3565 Amazon reviews, score 96. 200+/mo.
 
 The most-reviewed hammer on the list at 3,500+ ratings, and the hardest hitting at 5.5 ft-lb. A heavy 13-amp tool for breaking tile and chiseling concrete, with bits, chisels, and a case in the box.
 
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/corded-rotary-hammers.html#B07QW55TPV
 
 ENEACRO 1-1/4 Inch SDS-Plus 12.5 Amp Heavy Duty Rotary Hammer Drill
 
-Price $99.92, 4.6 stars from 2812 Amazon reviews, score 96. 100+/mo.
+Price $99.92, 4.6 stars from 2814 Amazon reviews, score 96. 50+/mo.
 
 ENEACRO's 12.5-amp hammer: 7 J of rated impact, a safety clutch, three modes and a full kit of bits, chisels and a case for about $100. It ships from Amazon.
 
@@ -94,7 +94,7 @@ Review: https://toolboxtop10.com/corded-rotary-hammers.html#B07ZQY2XVQ
 
 AOBEN 13 Amp Heavy Duty 1-1/4 Inch SDS-Plus Rotary Hammer Drill with Vibration Control and Safety Clutch
 
-Price $79.99, 4.5 stars from 1837 Amazon reviews, score 96. 400+/mo.
+Price $79.99, 4.5 stars from 1839 Amazon reviews, score 96. 300+/mo.
 
 Another 13-amp, 1-1/4 inch demolition-style hammer with a full accessory kit. Same price as the ENEACRO ENRH3201, with fewer reviews and a thinner spec sheet.
 
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/corded-rotary-hammers.html#B07X1S4SRM
 
 DESHUO 1" SDS-Plus Lightweight Rotary Hammer Drill, 9 Amp, 7.2 Lbs, 4 Functions (DS-LD26)
 
-Price $54.79, 4.5 stars from 591 Amazon reviews, score 96. 700+/mo.
+Price $54.79, 4.5 stars from 600 Amazon reviews, score 96. 700+/mo.
 
 The best-selling rotary hammer in our search, at 1,000+ sold a month. At 7.2 lb it's the lightest tool here, and it has a clutch, reverse, and a lock-on trigger for about $55.
 
@@ -149,7 +149,7 @@ Review: https://toolboxtop10.com/corded-rotary-hammers.html#B0F6CK5VC5
 
 DongCheng 1-1/8 Inch SDS-Plus Rotary Hammer, 9.2A Motor, 3.6J Impact Energy (DZC03-28)
 
-Price $75.99, 4.6 stars from 387 Amazon reviews, score 96. 200+/mo.
+Price $75.99, 4.6 stars from 388 Amazon reviews, score 96. 200+/mo.
 
 A 9.2-amp, 1-1/8 inch hammer with 3.6 J of impact energy and a full bit-and-chisel kit for about $73.
 
@@ -175,7 +175,7 @@ Review: https://toolboxtop10.com/corded-rotary-hammers.html#B0BG54HMS9
 
 Seesii 13 Amp SDS-Plus Rotary Hammer Drill for Concrete, 6J, 4 Functions (SE-EH09)
 
-Price $89.99, 4.4 stars from 202 Amazon reviews, score 95. 300+/mo.
+Price $89.99, 4.4 stars from 207 Amazon reviews, score 95. 200+/mo.
 
 The hardest hitter at this price: a 13-amp, 1,500 W motor rated at 6 J and 4,000 bpm, with a safety clutch, six speeds, and bits, chisels and a case included.
 
@@ -230,7 +230,7 @@ Review: https://toolboxtop10.com/corded-rotary-hammers.html#B00Z5LTQYU
 
 Berserker 1-1/8" SDS-Plus Rotary Hammer Drill for Concrete 26FA, 9 Amp
 
-Price $79.79, 4.6 stars from 927 Amazon reviews, score 88. 200+/mo.
+Price $79.79, 4.6 stars from 932 Amazon reviews, score 88. 200+/mo.
 
 A 9.5 lb mid-size hammer that out-hits the name brands on paper (3.3 ft-lb) for under $80, with an aluminum housing and a 2-year warranty.
 
@@ -253,38 +253,11 @@ Specs: amps: 9 A; impact: 3.3 ft-lb (4.5 J); capacity: 1-1/8"; modes: 3; warrant
 Buy on Amazon: https://www.amazon.com/dp/B08QRXN5JZ?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-rotary-hammers.html#B08QRXN5JZ
 
-### 9. WORKPRO W125173A
-
-WORKPRO 1-1/4 Inch SDS-Plus Rotary Hammer Drill, 7.5 Amp, Lightweight Corded, 5 SDS-Plus Bits (W125173A)
-
-Price $69.99, 4.5 stars from 308 Amazon reviews, score 82. 50+/mo.
-
-The light one: a 7.5-amp hammer that weighs about 7.7 lb, with four modes, a lock-on trigger and five SDS-Plus bits, for anchor holes and light chipping.
-
-Best for: Overhead anchor holes where a lighter hammer matters.
-
-Pros:
-
-- About 7.7 lb, lighter than most here
-- 4 modes, variable speed with lock-on button
-- 5 SDS-Plus bits and a depth gauge included
-
-Cons:
-
-- Impact energy not listed
-- No safety-clutch claim
-- No warranty term stated on the listing
-
-Specs: amps: 7.5 A; capacity: 1-1/4"; modes: 4
-
-Buy on Amazon: https://www.amazon.com/dp/B0B5DT14F9?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/corded-rotary-hammers.html#B0B5DT14F9
-
-### 10. DEKOPRO DKPHRHG150C1
+### 9. DEKOPRO DKPHRHG150C1
 
 DEKOPRO 1-1/4 Inch SDS-Plus Rotary Hammer Drill, 12.5 Amp Corded, 4 Functions, with Bits and Chisels
 
-Price $79.99, 4.3 stars from 57 Amazon reviews, score 82. 100+/mo.
+Price $79.99, 4.3 stars from 62 Amazon reviews, score 83. 100+/mo.
 
 A 12.5-amp, 1-1/4 in hammer rated at 5.5 J, with four modes, a safety clutch, and five SDS-Plus bits, two chisels and a depth gauge in the box.
 
@@ -307,6 +280,33 @@ Specs: amps: 12.5 A; impact: 4.1 ft-lb (5.5 J); capacity: 1-1/4"; modes: 4
 Buy on Amazon: https://www.amazon.com/dp/B0GJZZ84XR?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-rotary-hammers.html#B0GJZZ84XR
 
+### 10. WORKPRO W125173A
+
+WORKPRO 1-1/4 Inch SDS-Plus Rotary Hammer Drill, 7.5 Amp, Lightweight Corded, 5 SDS-Plus Bits (W125173A)
+
+Price $69.99, 4.5 stars from 309 Amazon reviews, score 82. 50+/mo.
+
+The light one: a 7.5-amp hammer that weighs about 7.7 lb, with four modes, a lock-on trigger and five SDS-Plus bits, for anchor holes and light chipping.
+
+Best for: Overhead anchor holes where a lighter hammer matters.
+
+Pros:
+
+- About 7.7 lb, lighter than most here
+- 4 modes, variable speed with lock-on button
+- 5 SDS-Plus bits and a depth gauge included
+
+Cons:
+
+- Impact energy not listed
+- No safety-clutch claim
+- No warranty term stated on the listing
+
+Specs: amps: 7.5 A; capacity: 1-1/4"; modes: 4
+
+Buy on Amazon: https://www.amazon.com/dp/B0B5DT14F9?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/corded-rotary-hammers.html#B0B5DT14F9
+
 ## Listing to avoid
 
 ### VEVOR Z1C-DS-50K
@@ -318,7 +318,7 @@ Why we flag it: Title says SDS-Plus and 13 A; bullets say SDS-Max, spec table 7 
 The listing can't agree on what this tool is. The title sells a 1-1/4 inch SDS-Plus hammer, the bullets describe an SDS-Max demolition hammer, and it costs about twice the ENEACRO 12.5 A, which publishes one consistent set of specs.
 
 - The title says SDS-Plus; the bullets say it has an SDS-Max chuck. The two take different bits, so you can't tell which bits to buy.
-- The title says 13 amps, the spec table says 7 amps, and the bullets claim 1,600 W and 100 J of impact, several times what any SDS-Plus hammer on this page is rated for.
+- The title says 13 amps, the spec table says 7 amps, and the bullets claim 1,600 W and 103 J of impact, several times what any SDS-Plus hammer on this page is rated for.
 - The title says 1-1/4 inch, while the bullets and spec table give a 1-3/4 inch maximum drilling diameter.
 - At $209.90 it costs about $110 more than the ENEACRO 12.5 A, and the featured offer when we checked came from Amazon Resale rather than a new-stock seller.
 
@@ -352,6 +352,7 @@ If the bit catches on rebar or jams in the hole, the motor's torque can twist th
 
 ## What changed
 
+- 2026-12-19: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEKOPRO DKPHRHG150C1 dropped from $89.99 to $79.99.
 - 2026-12-13: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-10: Prices re-checked on 11 of 11 listings. Biggest price moves: the AOBEN AB2132ZA dropped from $109.99 to $79.99; the Seesii SE-EH09 dropped from $99.99 to $89.99.

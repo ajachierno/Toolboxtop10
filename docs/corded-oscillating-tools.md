@@ -2,7 +2,7 @@
 
 Wired multi-tools ranked from live Amazon data — full power for flush cuts, plunge cuts, and scraping.
 
-Data captured 2026-12-13 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-oscillating-tools.html  
 Data (JSON): https://toolboxtop10.com/corded-oscillating-tools.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/corded-oscillating-tools.csv
 Our top pick is the DEWALT DWE315K at $192.98, rated 4.8 stars from 2,700 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [DEWALT DWE315K](https://www.amazon.com/dp/B00DQH1K2Q?tag=toolboxtop10-20&linkCode=ll1), $192.98, 4.8 stars (2,700 reviews). The pro's corded pick. A refined DEWALT with a dual-grip body, tool-free blade change, and a big accessory kit — 4.8 stars over 2,600 reviews. Expensive, but the one to buy if price is no object.
-- Best Budget: [WEN 3.5A](https://www.amazon.com/dp/B0BVSKCNLC?tag=toolboxtop10-20&linkCode=ll1), $44.99, 4.4 stars (361 reviews). A value pick. WEN's usual formula of real power for a low price: a 3.5-amp motor with variable speed and an accessory set for about $50, from a brand that specializes in value tools.
+- Best Budget: [WEN 3.5A](https://www.amazon.com/dp/B0BVSKCNLC?tag=toolboxtop10-20&linkCode=ll1), $44.99, 4.4 stars (363 reviews). A value pick. WEN's usual formula of real power for a low price: a 3.5-amp motor with variable speed and an accessory set for about $50, from a brand that specializes in value tools.
 - Skip: NEWONE 1.8A. At 1.8 amps this has roughly half the motor of a proper oscillating tool. It'll trim drywall and plastic, but it bogs down and overheats on the hardwood, nails, and grout you actually buy an oscillating tool to cut.
 
 An oscillating multi-tool vibrates a blade side to side thousands of times a minute to flush-cut trim, plunge-cut drywall, scrape caulk, and sand into corners. Corded models give you full, sustained power for the least money and never run out of charge — ideal for a workbench or long remodeling sessions. Amps are the thing to watch: around 3 amps and up cuts confidently, while sub-2-amp 'mini' tools stall on anything tough. Buy one that takes standard/universal blades so you're not locked into a brand's accessories.
@@ -23,14 +23,14 @@ An oscillating multi-tool vibrates a blade side to side thousands of times a min
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DWE315K](https://www.amazon.com/dp/B00DQH1K2Q?tag=toolboxtop10-20&linkCode=ll1) | $192.98 | 4.8 | 2700 | 98 | Best Overall |
-| 2 | [WORKPRO 3.0A](https://www.amazon.com/dp/B09GV4M1NC?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.7 | 973 | 97 |  |
+| 2 | [WORKPRO 3.0A](https://www.amazon.com/dp/B09GV4M1NC?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.7 | 974 | 97 |  |
 | 3 | [CRAFTSMAN CMEW400](https://www.amazon.com/dp/B092RL71YT?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.6 | 315 | 96 |  |
 | 4 | [GALAX PRO 2.4A](https://www.amazon.com/dp/B07QV6ZYVJ?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.5 | 2651 | 95 |  |
-| 5 | [AVID POWER 3.5A](https://www.amazon.com/dp/B07CTDRR4K?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.4 | 4028 | 94 |  |
-| 6 | [ENERTWIST 4.2A](https://www.amazon.com/dp/B082N3411N?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.4 | 2031 | 94 |  |
+| 5 | [AVID POWER 3.5A](https://www.amazon.com/dp/B07CTDRR4K?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.4 | 4031 | 94 |  |
+| 6 | [ENERTWIST 4.2A](https://www.amazon.com/dp/B082N3411N?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.4 | 2033 | 94 |  |
 | 7 | [Dremel MM35](https://www.amazon.com/dp/B0CZV35YGZ?tag=toolboxtop10-20&linkCode=ll1) | $75.97 | 4.6 | 118 | 93 |  |
-| 8 | [DEWALT DWE315SK](https://www.amazon.com/dp/B09DJ9HN82?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.7 | 87 | 92 |  |
-| 9 | [WEN 3.5A](https://www.amazon.com/dp/B0BVSKCNLC?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.4 | 361 | 91 | Best Budget |
+| 8 | [DEWALT DWE315SK](https://www.amazon.com/dp/B09DJ9HN82?tag=toolboxtop10-20&linkCode=ll1) | $134.67 | 4.7 | 87 | 92 |  |
+| 9 | [WEN 3.5A](https://www.amazon.com/dp/B0BVSKCNLC?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.4 | 363 | 91 | Best Budget |
 | 10 | [Hammerhead 2.2A](https://www.amazon.com/dp/B085WFDHHS?tag=toolboxtop10-20&linkCode=ll1) | $34.63 | 4.5 | 2479 | 89 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -65,9 +65,9 @@ Review: https://toolboxtop10.com/corded-oscillating-tools.html#B00DQH1K2Q
 
 WORKPRO 3.0-Amp Corded Oscillating Multi-Tool Kit
 
-Price $59.99, 4.7 stars from 973 Amazon reviews, score 97. 200+/mo.
+Price $59.99, 4.7 stars from 974 Amazon reviews, score 97. 200+/mo.
 
-A well-rounded 3-amp kit with seven variable speeds and a tool-free blade change. 973 reviews at 4.7 stars make it a safe mid-price choice.
+A well-rounded 3-amp kit with seven variable speeds and a tool-free blade change. 974 reviews at 4.7 stars make it a safe mid-price choice.
 
 Best for: A safe mid-price kit with 7 speeds and a 4.7-star rating.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/corded-oscillating-tools.html#B07QV6ZYVJ
 
 AVID POWER 3.5-Amp Oscillating Multi-Tool (4.5° oscillation)
 
-Price $53.99, 4.4 stars from 4028 Amazon reviews, score 94. 100+/mo.
+Price $53.99, 4.4 stars from 4031 Amazon reviews, score 94. 100+/mo.
 
 The best all-around corded multi-tool. A strong 3.5-amp motor, a wide 4.5° oscillation angle that cuts fast, variable speed, and tool-free blade change — all backed by nearly 4,000 reviews for about $54.
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/corded-oscillating-tools.html#B07CTDRR4K
 
 ENERTWIST 4.2-Amp Oscillating Multi-Tool Kit (33 pieces)
 
-Price $56.99, 4.4 stars from 2031 Amazon reviews, score 94. 200+/mo.
+Price $56.99, 4.4 stars from 2033 Amazon reviews, score 94. 200+/mo.
 
 The most powerful motor of the value kits — 4.2 amps with a 33-piece accessory set and 2,000 reviews. If you want corded muscle without paying DEWALT money, this is it.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/corded-oscillating-tools.html#B0CZV35YGZ
 
 DEWALT DWE315SK 3-Amp Oscillating Multi-Tool Kit
 
-Price $149.99, 4.7 stars from 87 Amazon reviews, score 92. 50+/mo.
+Price $134.67, 4.7 stars from 87 Amazon reviews, score 92. 100+/mo.
 
 The more affordable DEWALT corded kit. Same 3-amp DWE315 tool and tool-free blade change with a smaller accessory set and bag — real DEWALT for under $100.
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/corded-oscillating-tools.html#B09DJ9HN82
 
 WEN 3.5-Amp Oscillating Multi-Tool Kit
 
-Price $44.99, 4.4 stars from 361 Amazon reviews, score 91. 50+/mo.
+Price $44.99, 4.4 stars from 363 Amazon reviews, score 91. 50+/mo.
 
 A value pick. WEN's usual formula of real power for a low price: a 3.5-amp motor with variable speed and an accessory set for about $50, from a brand that specializes in value tools.
 
@@ -337,6 +337,7 @@ Yes. High speed cuts wood and metal fast; low speed keeps plastic and paint from
 
 ## What changed
 
+- 2026-12-19: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DWE315SK dropped from $149.99 to $134.67.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 3.0A dropped from $69.99 to $59.99; the DEWALT DWE315SK rose from $135.86 to $149.99.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 3.0A rose from $59.99 to $69.99; the AVID POWER 3.5A dropped from $62.99 to $53.99; the DEWALT DWE315SK dropped from $158 to $135.86.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the AVID POWER 3.5A rose from $53.99 to $62.99.

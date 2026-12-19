@@ -7,7 +7,7 @@
  "title": "The 10 Best Narrow Crown Staplers",
  "subtitle": "18-gauge pneumatic and cordless narrow crown staplers, ranked from live Amazon data.",
  "intro": "A narrow crown stapler drives 1/4-inch crown staples that hold thin panels and trim backing better than brads. We ranked 10 best-sellers from Metabo HPT, BOSTITCH, Makita, Senco, CRAFTSMAN, RYOBI and value brands on rating, review volume and features (depth adjustment, a selectable trigger, a case, dry-fire lockout and a no-mar tip).",
- "data_captured": "2026-12-12",
+ "data_captured": "2026-12-19",
  "audited": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -118,14 +118,14 @@
    "price": 79.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1484,
+   "reviews_count": 1487,
    "score": 87,
    "award": null,
    "best_for": "Trim carpenters and cabinet makers.",
    "bought_last_month": "500+/mo",
-   "verdict": "The best-selling narrow crown stapler here: a 2.3 lb Metabo HPT for trim, furniture and cabinet work, rated 4.7 stars on 1,484 reviews.",
+   "verdict": "The best-selling narrow crown stapler here: a 2.3 lb Metabo HPT for trim, furniture and cabinet work, rated 4.7 stars on 1,487 reviews.",
    "pros": [
-    "1,484 reviews; 4.7 stars",
+    "1,487 reviews; 4.7 stars",
     "2.3 lb",
     "Contact or sequential"
    ],
@@ -279,15 +279,15 @@
    "price": 36.54,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1765,
+   "reviews_count": 1769,
    "score": 80,
    "award": null,
    "best_for": "DIYers who want one tool for brads and staples.",
    "bought_last_month": "300+/mo",
-   "verdict": "A 2-in-1 that fires both 18-gauge brads and narrow crown staples, with fasteners in the box, and 1,765 reviews.",
+   "verdict": "A 2-in-1 that fires both 18-gauge brads and narrow crown staples, with fasteners in the box, and 1,769 reviews.",
    "pros": [
     "Brads and staples",
-    "1,765 reviews",
+    "1,769 reviews",
     "Fasteners included"
    ],
    "cons": [
@@ -355,7 +355,7 @@
    "name": "RYOBI ONE+ 18V Cordless AirStrike 18-Gauge Narrow Crown Stapler (P361)",
    "brand": "RYOBI",
    "model": "P361",
-   "price": 134.99,
+   "price": 129.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 365,
@@ -395,7 +395,7 @@
    "name": "SENCO LS61H1P 18-Gauge 1/4 in Crown Pneumatic Finish Stapler, 1-1/2 in",
    "brand": "Senco",
    "model": "LS61H1P",
-   "price": 108.67,
+   "price": 124.44,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 17,
@@ -410,7 +410,7 @@
     "Tool-free depth, case included"
    ],
    "cons": [
-    "$108.67, in the pricier half of this list",
+    "$124.44, in the pricier half of this list",
     "No dry-fire lockout listed"
    ],
    "specs": {
@@ -436,11 +436,11 @@
    "name": "CRAFTSMAN V20 Cordless 18 Gauge Narrow Crown Stapler, Tool Only (CMCN618NB)",
    "brand": "CRAFTSMAN",
    "model": "CMCN618NB",
-   "price": 123.9,
+   "price": 124.0,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 95,
-   "score": 74,
+   "rating": 4.4,
+   "reviews_count": 97,
+   "score": 75,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners doing punch-list and trim work.",
    "bought_last_month": null,
@@ -481,7 +481,7 @@
    "price": 39.97,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 212,
+   "reviews_count": 220,
    "flag": "Calls an 18-gauge brad nailer a finish nailer",
    "verdict": "A 2-in-1 brad nailer and stapler that markets itself as a finish nailer for crown molding and door casing, jobs an 18-gauge brad isn't meant to hold.",
    "reasons": [
@@ -518,6 +518,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Senco LS61H1P rose from $108.67 to $124.44."
+  },
   {
    "date": "2026-12-17",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the RYOBI P361 rose from $114 to $125."

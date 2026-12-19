@@ -3,9 +3,10 @@
   "title": "The 10 Best Outlet Testers",
   "subtitle": "Plug-in GFCI and receptacle testers for checking outlet wiring, ranked from live Amazon data.",
   "intro": "An outlet tester plugs into a receptacle and shows in seconds whether it's wired correctly and whether a GFCI trips. We ranked 10 best-sellers from Klein Tools, Fluke, Sperry, Gardner Bender and value brands on rating, review volume and features (a GFCI test, a voltage readout, open-fault detection, a safety listing and extra functions).",
-  "data_captured": "2026-12-12",
+  "data_captured": "2026-12-19",
   "audited": "2026-12-02",
   "changelog": [
+    {"date": "2026-12-19", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Sperry VD7504GFI rose from $27.19 to $31.06."},
     {"date": "2026-12-16", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Fluke ST120+ dropped from $24.21 to $21."},
     {"date": "2026-12-15", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Fluke ST120+ rose from $21 to $24.21."},
     {"date": "2026-12-12", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -91,7 +92,7 @@
       "price_checked": "2026-12-19",
       "price": 21.97,
       "rating": 4.8,
-      "reviews_count": 11756,
+      "reviews_count": 11783,
       "bought": "5K+/mo",
       "specs": {
         "display": "Backlit LCD",
@@ -106,11 +107,11 @@
         "certified": false,
         "extra_function": false
       },
-      "verdict": "The best-selling and most-reviewed outlet tester here: a backlit LCD that shows voltage, wiring faults and how long a GFCI takes to trip, rated 4.8 stars on 11,756 reviews.",
+      "verdict": "The best-selling and most-reviewed outlet tester here: a backlit LCD that shows voltage, wiring faults and how long a GFCI takes to trip, rated 4.8 stars on 11,783 reviews.",
       "best_for": "Homeowners and electricians who want a clear readout instead of light codes.",
       "skip_if": "You only need a quick yes/no; the RT110 is cheaper.",
       "pros": [
-        "11,756 reviews; 4.8 stars",
+        "11,783 reviews; 4.8 stars",
         "Shows voltage",
         "GFCI trip time"
       ],
@@ -127,7 +128,7 @@
       "price_checked": "2026-12-19",
       "price": 10.98,
       "rating": 4.8,
-      "reviews_count": 9004,
+      "reviews_count": 9017,
       "bought": "5K+/mo",
       "specs": {
         "display": "Lights",
@@ -142,11 +143,11 @@
         "certified": false,
         "extra_function": false
       },
-      "verdict": "Klein's standard light-code tester with a GFCI test button, rated 4.8 stars on 9,004 reviews.",
+      "verdict": "Klein's standard light-code tester with a GFCI test button, rated 4.8 stars on 9,017 reviews.",
       "best_for": "Checking outlets and GFCIs when you buy or remodel a house.",
       "skip_if": "You want to see the voltage.",
       "pros": [
-        "4.8 stars; 9,004 reviews",
+        "4.8 stars; 9,017 reviews",
         "GFCI test",
         "Survives a 6.6 ft drop"
       ],
@@ -163,7 +164,7 @@
       "price_checked": "2026-12-19",
       "price": 9.97,
       "rating": 4.8,
-      "reviews_count": 3663,
+      "reviews_count": 3670,
       "bought": "600+/mo",
       "specs": {
         "display": "Lights",
@@ -199,7 +200,7 @@
       "price_checked": "2026-12-19",
       "price": 26.99,
       "rating": 4.7,
-      "reviews_count": 1365,
+      "reviews_count": 1374,
       "bought": "2K+/mo",
       "specs": {
         "display": "Lights",
@@ -220,7 +221,7 @@
       "pros": [
         "Outlet tester and voltage pen in one kit",
         "2,000+ sold last month",
-        "4.7 stars on 1,365 reviews"
+        "4.7 stars on 1,374 reviews"
       ],
       "cons": [
         "Light codes only, no voltage readout",
@@ -236,7 +237,7 @@
       "price_checked": "2026-12-19",
       "price": 21.00,
       "rating": 4.8,
-      "reviews_count": 1746,
+      "reviews_count": 1753,
       "bought": "1K+/mo",
       "specs": {
         "display": "LEDs plus beeper",
@@ -272,7 +273,7 @@
       "price_checked": "2026-12-19",
       "price": 16.49,
       "rating": 4.6,
-      "reviews_count": 551,
+      "reviews_count": 560,
       "bought": "1K+/mo",
       "specs": {
         "display": "Color LCD plus indicators",
@@ -296,7 +297,7 @@
         "CAT II 300V"
       ],
       "cons": [
-        "Only 551 reviews"
+        "Only 560 reviews"
       ]
     },
     {
@@ -306,10 +307,10 @@
       "model": "VD7504GFI",
       "image": "https://m.media-amazon.com/images/I/614iTwDA-xL._AC_SL1500_.jpg",
       "price_checked": "2026-12-19",
-      "price": 27.19,
+      "price": 31.06,
       "rating": 4.5,
       "reviews_count": 2746,
-      "bought": "200+/mo",
+      "bought": "100+/mo",
       "specs": {
         "display": "Lights and beeper",
         "tests": "GFCI outlet analysis; non-contact voltage 50-600V AC",
@@ -343,7 +344,7 @@
       "price_checked": "2026-12-19",
       "price": 4.99,
       "rating": 4.7,
-      "reviews_count": 3278,
+      "reviews_count": 3282,
       "bought": "1K+/mo",
       "specs": {
         "display": "Lights",
@@ -364,7 +365,7 @@
       "pros": [
         "Stated trip current",
         "Tests extension cords",
-        "3,278 reviews"
+        "3,282 reviews"
       ],
       "cons": [
         "No voltage readout"
@@ -379,8 +380,8 @@
       "image": "https://m.media-amazon.com/images/I/51n2Tv4OxkL._SL1000_.jpg",
       "price_checked": "2026-12-19",
       "price": 159.99,
-      "rating": 4.7,
-      "reviews_count": 322,
+      "rating": 4.8,
+      "reviews_count": 324,
       "bought": "400+/mo",
       "specs": {
         "display": "Color LCD",
@@ -401,7 +402,7 @@
       "pros": [
         "AFCI and GFCI trip-time readout",
         "Load test with voltage drop",
-        "4.7 stars from 322 reviews"
+        "4.8 stars from 324 reviews"
       ],
       "cons": [
         "Most expensive here by far",
@@ -417,8 +418,8 @@
       "price_checked": "2026-12-19",
       "price": 7.59,
       "rating": 4.6,
-      "reviews_count": 1128,
-      "bought": "300+/mo",
+      "reviews_count": 1130,
+      "bought": "400+/mo",
       "specs": {
         "display": "Lights",
         "tests": "Open ground, open neutral, open hot, hot/ground reverse, hot/neutral reverse",
@@ -456,7 +457,7 @@
       "price_checked": "2026-12-19",
       "price": 9.99,
       "rating": 4.6,
-      "reviews_count": 201,
+      "reviews_count": 204,
       "flag": "No listing for safety standards; model field is a database ID",
       "verdict": "A plug-in tester whose listing never says which wiring faults it detects or what standard it meets, for a tool you trust to tell you a circuit is safe.",
       "reasons": [

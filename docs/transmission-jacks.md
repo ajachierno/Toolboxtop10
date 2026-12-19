@@ -2,7 +2,7 @@
 
 Telescoping and low-profile transmission jacks for home and shop, ranked from live Amazon data.
 
-Data captured 2026-12-12 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/transmission-jacks.html  
 Data (JSON): https://toolboxtop10.com/transmission-jacks.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/transmission-jacks.csv
 
 ## Quick answer
 
-Our top pick is the Sunex Tools 7796 at $1,267.05, rated 4.6 stars from 142 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Sunex Tools 7796 at $1,267.05, rated 4.6 stars from 143 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [Sunex Tools 7796](https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1), $1,267.05, 4.6 stars (142 reviews). A shop-grade jack: an air-powered first stage on the foot pedal, a hydraulic second stage on the hand pump, and four ratcheting saddle arms that grab the oil-pan flange.
-- Best Budget: [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1), $93.99, 4.2 stars (109 reviews). A $109 low-profile jack for cars up on jack stands. It rolls under at 7 inches, lifts to 23, and comes with 2-meter straps to hold the transmission down.
+- Best Overall: [Sunex Tools 7796](https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1), $1,267.05, 4.6 stars (143 reviews). A shop-grade jack: an air-powered first stage on the foot pedal, a hydraulic second stage on the hand pump, and four ratcheting saddle arms that grab the oil-pan flange.
+- Best Budget: [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1), $93.99, 4.2 stars (110 reviews). A $110 low-profile jack for cars up on jack stands. It rolls under at 7 inches, lifts to 23, and comes with 2-meter straps to hold the transmission down.
 - Skip: Lucky Seven Floor jack adapter. It shows up among transmission jacks, but it is a tilting saddle that bolts onto a floor jack you already own. You get the floor jack's lift range and footprint, a listing with placeholder specs, and a 3.3-star rating, for about $24 less than the Garvee 450 lb low-profile jack on this page.
 
 A transmission jack holds a transmission level while you unbolt it and lower it out, a job that is dangerous on a floor jack. There are two kinds: telescoping (high-lift) jacks that reach 67 to 74 inches for cars on a lift, and low-profile floor jacks that roll under cars on jack stands. We ranked 10 on star rating, review volume, and features (foot-pedal lift, a tilting saddle, a dual-piston pump, and locking casters).
@@ -22,15 +22,15 @@ A transmission jack holds a transmission level while you unbolt it and lower it 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Sunex Tools 7796](https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1) | $1,267.05 | 4.6 | 142 | 90 | Best Overall |
+| 1 | [Sunex Tools 7796](https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1) | $1,267.05 | 4.6 | 143 | 90 | Best Overall |
 | 2 | [VEVOR 1,322 lb Telescoping](https://www.amazon.com/dp/B0CLLM96VP?tag=toolboxtop10-20&linkCode=ll1) | $178.42 | 4.2 | 225 | 89 |  |
-| 3 | [JustSmart Dual Plunger 1,322 lb](https://www.amazon.com/dp/B0DB8JJ2LZ?tag=toolboxtop10-20&linkCode=ll1) | $239.99 | 4.5 | 72 | 89 |  |
-| 4 | [Sunex Tools 7793B](https://www.amazon.com/dp/B00AC8KGV8?tag=toolboxtop10-20&linkCode=ll1) | $1,040.14 | 4.6 | 225 | 87 |  |
-| 5 | [KAFLLA 1,660 lb Telescoping](https://www.amazon.com/dp/B0CJY5R8W3?tag=toolboxtop10-20&linkCode=ll1) | $127.99 | 4.6 | 126 | 84 |  |
-| 6 | [LARBANKE 1,322 lb Telescoping](https://www.amazon.com/dp/B0DHRQM4YD?tag=toolboxtop10-20&linkCode=ll1) | $175.99 | 4.3 | 43 | 84 |  |
+| 3 | [JustSmart Dual Plunger 1,322 lb](https://www.amazon.com/dp/B0DB8JJ2LZ?tag=toolboxtop10-20&linkCode=ll1) | $239.99 | 4.5 | 74 | 89 |  |
+| 4 | [Sunex Tools 7793B](https://www.amazon.com/dp/B00AC8KGV8?tag=toolboxtop10-20&linkCode=ll1) | $1,040.14 | 4.5 | 226 | 86 |  |
+| 5 | [KAFLLA 1,660 lb Telescoping](https://www.amazon.com/dp/B0CJY5R8W3?tag=toolboxtop10-20&linkCode=ll1) | $127.99 | 4.6 | 125 | 84 |  |
+| 6 | [LARBANKE 1,322 lb Telescoping](https://www.amazon.com/dp/B0DHRQM4YD?tag=toolboxtop10-20&linkCode=ll1) | $175.99 | 4.3 | 44 | 84 |  |
 | 7 | [VEVOR 1,100 lb Telescoping](https://www.amazon.com/dp/B0D4M4MNH8?tag=toolboxtop10-20&linkCode=ll1) | $202.86 | 4.3 | 159 | 83 |  |
 | 8 | [VEVOR 1,660 lb Telescoping](https://www.amazon.com/dp/B0FRP4N2ZQ?tag=toolboxtop10-20&linkCode=ll1) | $209.90 | 4.4 | 30 | 82 |  |
-| 9 | [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1) | $93.99 | 4.2 | 109 | 78 | Best Budget |
+| 9 | [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1) | $93.99 | 4.2 | 110 | 78 | Best Budget |
 | 10 | [MOTOOS 1,100 lb Low Profile](https://www.amazon.com/dp/B07XRMVRCT?tag=toolboxtop10-20&linkCode=ll1) | $165.99 | 4.2 | 82 | 72 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Sunex Tools 7796 1,000 lb Air/Hydraulic Telescopic Transmission Jack with Adjustable Saddle Arms
 
-Price $1,267.05, 4.6 stars from 142 Amazon reviews, score 90. 100+/mo.
+Price $1,267.05, 4.6 stars from 143 Amazon reviews, score 90. 100+/mo.
 
 A shop-grade jack: an air-powered first stage on the foot pedal, a hydraulic second stage on the hand pump, and four ratcheting saddle arms that grab the oil-pan flange.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/transmission-jacks.html#B0CLLM96VP
 
 JustSmart Dual Plunger Hydraulic Transmission Jack, 1,322 lb, 33.5 to 69 in.
 
-Price $239.99, 4.5 stars from 72 Amazon reviews, score 89.
+Price $239.99, 4.5 stars from 74 Amazon reviews, score 89.
 
 A telescoping jack with a dual-plunger pump that JustSmart says reaches full height in about 20 seconds. It comes with a non-slip pad on the saddle and two safety chains.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/transmission-jacks.html#B0DB8JJ2LZ
 
 Sunex Tools 7793B 1,000 lb Telescopic Transmission Jack, Foot Pump, Tilt Saddle
 
-Price $1,040.14, 4.6 stars from 225 Amazon reviews, score 87. 50+/mo.
+Price $1,040.14, 4.5 stars from 226 Amazon reviews, score 86. 50+/mo.
 
 The most-reviewed transmission jack we found, from a pro tool brand. It reaches 74 inches, has an overload valve, and lowers far enough to slide the transmission onto a workbench.
 
@@ -126,7 +126,7 @@ Best for: A pro-brand jack with an overload valve and bench-height transfer.
 
 Pros:
 
-- 4.6 stars across 220+ reviews
+- 4.5 stars across 220+ reviews
 - Overload valve stops the jack from lifting beyond its rating
 - Rams lower enough to transfer the transmission to a work table
 
@@ -145,7 +145,7 @@ Review: https://toolboxtop10.com/transmission-jacks.html#B00AC8KGV8
 
 KAFLLA High Lift Hydraulic Transmission Jack, 1,660 lb, 35 to 72 in.
 
-Price $127.99, 4.6 stars from 126 Amazon reviews, score 84. 100+/mo.
+Price $127.99, 4.6 stars from 125 Amazon reviews, score 84. 100+/mo.
 
 The best value telescoping jack here: 1,660 lb and a 72-inch reach for about $126, with a 4.6-star average across more than 100 reviews.
 
@@ -154,7 +154,7 @@ Best for: The best value telescoping jack: 1,660 lb and 72 in reach for about $1
 Pros:
 
 - 4.6 stars, tied with the Sunex jacks for the best rating
-- 1,660 lb capacity and 35 to 72 in. range for about $126
+- 1,660 lb capacity and 35 to 72 in. range for about $125
 - Retaining chain and 30° tilting saddle
 
 Cons:
@@ -171,7 +171,7 @@ Review: https://toolboxtop10.com/transmission-jacks.html#B0CJY5R8W3
 
 LARBANKE Hydraulic Transmission Jack, 1,322 lb, Two-Stage Ram, 33.4 to 68.8 in.
 
-Price $175.99, 4.3 stars from 43 Amazon reviews, score 84.
+Price $175.99, 4.3 stars from 44 Amazon reviews, score 84.
 
 A 1,322 lb telescoping jack with dual-piston pumps for faster lifting, two fixed safety chains, and braking casters, for less than the VEVOR or JustSmart.
 
@@ -249,9 +249,9 @@ Review: https://toolboxtop10.com/transmission-jacks.html#B0FRP4N2ZQ
 
 Garvee Transmission Jack, 450 lb Low Profile Lift, 7 to 23 in. with Safety Straps
 
-Price $93.99, 4.2 stars from 109 Amazon reviews, score 78. 50+/mo.
+Price $93.99, 4.2 stars from 110 Amazon reviews, score 78. 50+/mo.
 
-A $109 low-profile jack for cars up on jack stands. It rolls under at 7 inches, lifts to 23, and comes with 2-meter straps to hold the transmission down.
+A $110 low-profile jack for cars up on jack stands. It rolls under at 7 inches, lifts to 23, and comes with 2-meter straps to hold the transmission down.
 
 Best for: Cars on jack stands, with a cheap jack that rolls under at 7 in.
 
@@ -339,6 +339,7 @@ It helps. With the car on a lift you'll have both hands on the transmission, so 
 
 ## What changed
 
+- 2026-12-19: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 1,100 lb Telescoping rose from $174.17 to $202.86.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 1,660 lb Telescoping rose from $189.90 to $209.90.
 - 2026-12-13: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 1,322 lb Telescoping dropped from $209.90 to $172.22.

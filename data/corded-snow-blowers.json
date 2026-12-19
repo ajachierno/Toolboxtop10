@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded Snow Blowers",
   "subtitle": "Plug-in snow blowers and electric snow shovels for driveways, walks and decks, ranked from live Amazon data.",
   "intro": "Corded snow removal comes in two sizes. Electric snow shovels (10-16 in wide) clear steps, decks and walks; walk-behind blowers (20-22 in) handle driveways. We ranked 10 best-sellers from Westinghouse, Snow Joe, WEN, PowerSmart, DEKOPRO, SENIX and Earthwise on rating, review volume and features (a path 20 in or wider, a steel auger, a 12 in or deeper intake, a throw of 25 ft or more and LED lights). None of them comes with the outdoor-rated extension cord you'll need.",
-  "data_captured": "2026-12-13",
+  "data_captured": "2026-12-19",
   "audited": "2026-11-15",
   "changelog": [
+    {"date": "2026-12-19", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-18", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Westinghouse WSnow20 dropped from $179.98 to $149."},
     {"date": "2026-12-16", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the PowerSmart DB7521 rose from $159.99 to $199.99."},
     {"date": "2026-12-13", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the PowerSmart DB7521 dropped from $199 to $159.99."},
@@ -95,7 +96,7 @@
       "price_checked": "2026-12-19",
       "price": 149.00,
       "rating": 4.5,
-      "reviews_count": 712,
+      "reviews_count": 730,
       "bought": "2K+/mo",
       "specs": {
         "type": "Single-stage, 20 in",
@@ -135,8 +136,8 @@
       "image": "https://m.media-amazon.com/images/I/71oIJe3fw0L._AC_SL1500_.jpg",
       "price_checked": "2026-12-19",
       "price": 249.00,
-      "rating": 4.3,
-      "reviews_count": 239,
+      "rating": 4.2,
+      "reviews_count": 241,
       "bought": "400+/mo",
       "specs": {
         "type": "Single-stage, 22 in",
@@ -176,7 +177,7 @@
       "price_checked": "2026-12-19",
       "price": 237.49,
       "rating": 3.9,
-      "reviews_count": 5860,
+      "reviews_count": 5864,
       "bought": "200+/mo",
       "specs": {
         "type": "Single-stage, 22 in",
@@ -193,13 +194,13 @@
         "long_throw": true,
         "led_lights": true
       },
-      "verdict": "The most-reviewed corded blower on Amazon, with 5,860 ratings. It cuts a 22 in by 13 in path, the same as the WSnow22, for about the same price.",
+      "verdict": "The most-reviewed corded blower on Amazon, with 5,864 ratings. It cuts a 22 in by 13 in path, the same as the WSnow22, for about the same price.",
       "best_for": "Buyers who want the longest track record in this class.",
       "skip_if": "You want a confirmed steel auger: the listing says both steel and plastic.",
       "pros": [
         "22 in by 13 in intake",
         "Moves up to 25 tons of snow per hour",
-        "5,860 ratings, the most on this page",
+        "5,864 ratings, the most on this page",
         "2-year limited warranty"
       ],
       "cons": [
@@ -215,8 +216,8 @@
       "image": "https://m.media-amazon.com/images/I/61Iu8U2pN7L._AC_SL1500_.jpg",
       "price_checked": "2026-12-19",
       "price": 199.99,
-      "rating": 5.0,
-      "reviews_count": 1,
+      "rating": 4.3,
+      "reviews_count": 418,
       "bought": "50+/mo",
       "specs": {
         "type": "Single-stage, 21 in",
@@ -296,7 +297,7 @@
       "price_checked": "2026-12-19",
       "price": 159.99,
       "rating": 4.0,
-      "reviews_count": 266,
+      "reviews_count": 265,
       "bought": "200+/mo",
       "specs": {
         "type": "Single-stage, 20-21 in",
@@ -336,8 +337,8 @@
       "image": "https://m.media-amazon.com/images/I/71rVzsTJjeL._AC_SL1500_.jpg",
       "price_checked": "2026-12-19",
       "price": 169.99,
-      "rating": 4.2,
-      "reviews_count": 166,
+      "rating": 4.1,
+      "reviews_count": 172,
       "bought": "100+/mo",
       "specs": {
         "type": "Single-stage, 21 in",
@@ -377,7 +378,7 @@
       "price_checked": "2026-12-19",
       "price": 104.99,
       "rating": 3.9,
-      "reviews_count": 2738,
+      "reviews_count": 2737,
       "bought": "200+/mo",
       "specs": {
         "type": "Snow shovel, 16 in",
