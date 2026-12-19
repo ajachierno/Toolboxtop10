@@ -3,9 +3,10 @@
   "title": "The 10 Best Multi-Tools",
   "subtitle": "Pliers multi-tools from Leatherman, Gerber, SOG and budget brands, ranked from live Amazon data.",
   "intro": "A multi-tool folds pliers, a knife, screwdrivers and more into one pocket-size tool. We ranked 10 best-sellers from Leatherman, Gerber, SOG and value brands on rating, review volume and features (a long warranty, locking tools, one-hand opening and a sheath). Many make good gifts under $50 for anyone who fixes things.",
-  "data_captured": "2026-12-16",
-  "audited": "2026-10-10",
+  "data_captured": "2026-12-19",
+  "audited": "2026-12-19",
   "changelog": [
+    {"date": "2026-12-19", "note": "Replaced the Leatherman Wingman and Skeletool CX, which Amazon lists as currently unavailable, with the Gerber Truss ($62.48) and the Grand Way 24-in-1 ($14.99). Prices, ratings and review counts re-checked on the rest."},
     {"date": "2026-12-18", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the PERWIN TR-01 rose from $21.37 to $24.99; the Gerber 47550N rose from $71.67 to $79.99."},
     {"date": "2026-12-17", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WETOLS WE-182 rose from $21.97 to $23.97."},
     {"date": "2026-12-16", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -92,8 +93,8 @@
       "price_checked": "2026-12-19",
       "price": 103.95,
       "rating": 4.7,
-      "reviews_count": 4706,
-      "bought": "7K+/mo",
+      "reviews_count": 4710,
+      "bought": "8K+/mo",
       "specs": {
         "tools": "18",
         "size": null,
@@ -108,7 +109,7 @@
       },
       "verdict": "Leatherman's best-selling all-rounder: 18 tools with blades you can open one-handed from the outside, replaceable wire cutters, spring scissors, locking tools and a 25-year warranty.",
       "best_for": "Anyone who wants one multi-tool that does everything and lasts decades.",
-      "skip_if": "You want something light for a pocket; the Skeletool or Dime is smaller.",
+      "skip_if": "You want something light for a pocket; the Gerber Dime is smaller.",
       "pros": [
         "25-year warranty",
         "Blades open from outside",
@@ -128,7 +129,7 @@
       "price_checked": "2026-12-19",
       "price": 37.96,
       "rating": 4.6,
-      "reviews_count": 23945,
+      "reviews_count": 23955,
       "bought": "8K+/mo",
       "specs": {
         "tools": "15",
@@ -142,11 +143,11 @@
         "one_hand": false,
         "sheath": false
       },
-      "verdict": "The most-reviewed multi-tool here, with 23,945 reviews: 15 tools including pliers, a wire stripper, scissors and a partially serrated blade, with a tool lock and pocket clip.",
+      "verdict": "The most-reviewed multi-tool here, with 23,955 reviews: 15 tools including pliers, a wire stripper, scissors and a partially serrated blade, with a tool lock and pocket clip.",
       "best_for": "A capable everyday multi-tool for not much money.",
       "skip_if": "You want a long written warranty; this listing doesn't state one.",
       "pros": [
-        "23,945 reviews",
+        "23,955 reviews",
         "Tool lock and pocket clip",
         "6.4 oz"
       ],
@@ -156,74 +157,75 @@
       ]
     },
     {
-      "asin": "B005DI0XM4",
-      "name": "LEATHERMAN Wingman Multi-Tool, Spring-Action Pliers and Scissors, Stainless",
-      "brand": "Leatherman",
-      "model": "Wingman (831426)",
-      "image": "https://m.media-amazon.com/images/I/61GlHan4zVL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-17",
-      "price": 49.95,
+      "asin": "B089WFYM1Z",
+      "name": "Gerber Truss 17-in-1 Multitool Pliers, Pocket Knife, MOLLE Sheath, Black",
+      "brand": "Gerber",
+      "model": "31-003884",
+      "image": "https://m.media-amazon.com/images/I/81Jga9hHPrL._AC_SL1500_.jpg",
+      "price": 62.48,
       "rating": 4.7,
-      "reviews_count": 10090,
-      "bought": "8K+/mo",
+      "reviews_count": 1956,
+      "bought": "5K+/mo",
       "specs": {
-        "tools": "14",
-        "size": null,
-        "warranty": "25 years",
-        "extras": "Spring-action pliers and scissors, one-hand opening"
+        "tools": "17",
+        "size": "8.4 oz",
+        "warranty": null,
+        "extras": "Butterfly opening, tool lock, saw, serrated and plain blades, MOLLE sheath"
       },
       "features": {
-        "long_warranty": true,
+        "long_warranty": false,
         "locking": true,
-        "one_hand": true,
-        "sheath": false
+        "one_hand": false,
+        "sheath": true
       },
-      "verdict": "The best-selling Leatherman here and the cheapest way into a 25-year warranty: 14 tools, spring-action pliers and scissors, and every tool opens with one hand.",
-      "best_for": "A first Leatherman or a gift.",
-      "skip_if": "You need a saw; the Wave+ has one.",
+      "verdict": "A full-size Gerber with 17 tools, including needle-nose and standard pliers, a saw and both a serrated and a plain blade, with a tool lock and a MOLLE-compatible sheath.",
+      "best_for": "Anyone who wants a saw and two blades without paying Leatherman prices.",
+      "skip_if": "You want a long written warranty; this listing doesn't state one.",
       "pros": [
-        "3,000+ sold last month",
-        "25-year warranty",
-        "Spring-action pliers"
+        "17 tools, including a saw",
+        "Tool lock",
+        "MOLLE-compatible sheath",
+        "4.7 stars"
       ],
       "cons": [
-        "Fewer tools than the Wave+"
+        "$62.48, about $25 more than the Suspension NXT",
+        "No warranty listed"
       ]
     },
     {
-      "asin": "B000059GTH",
-      "name": "LEATHERMAN Skeletool CX 7-in-1 Lightweight EDC Multi-Tool, Onyx",
-      "brand": "Leatherman",
-      "model": "Skeletool CX (70101003)",
-      "image": "https://m.media-amazon.com/images/I/61RxGdFswJL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-17",
-      "price": 79.95,
-      "rating": 4.6,
-      "reviews_count": 3433,
+      "asin": "B0881TVT9Y",
+      "name": "Grand Way 24-in-1 Multitool with Knife, Pliers and 11 Screwdriver Bits, Stainless Steel (2238)",
+      "brand": "Grand Way",
+      "model": "2238",
+      "image": "https://m.media-amazon.com/images/I/814Gxlh5kPL._AC_SL1500_.jpg",
+      "price": 14.99,
+      "rating": 4.4,
+      "reviews_count": 1486,
       "bought": "3K+/mo",
       "specs": {
-        "tools": "7",
-        "size": null,
-        "warranty": "25 years",
-        "extras": "Pocketknife-style blade, bit driver, carabiner/bottle opener"
+        "tools": "24 (includes 11 bits)",
+        "size": "6.5 in, 11.8 oz",
+        "warranty": null,
+        "extras": "11 bits with a magnetic holder and extension, wire cutter and stripper, nylon sheath"
       },
       "features": {
-        "long_warranty": true,
+        "long_warranty": false,
         "locking": false,
         "one_hand": false,
-        "sheath": false
+        "sheath": true
       },
-      "verdict": "A stripped-down Leatherman that's really a pocketknife with pliers, a bit driver and a bottle opener, for people who carry it every day.",
-      "best_for": "Everyday carry when a full multi-tool is too bulky.",
-      "skip_if": "You want lots of tools; it has 7.",
+      "verdict": "A budget pliers tool with a knife, wire cutter and stripper, a file and 11 screwdriver bits on a magnetic holder that doubles as an extension, plus a nylon sheath.",
+      "best_for": "Driving screws with real bits on a small budget.",
+      "skip_if": "You want locking tools; the listing doesn't mention a lock.",
       "pros": [
-        "Light and slim",
-        "25-year warranty",
-        "4.6 stars"
+        "$14.99",
+        "11 bits with a magnetic extension",
+        "Sheath included"
       ],
       "cons": [
-        "Only 7 tools",
-        "Expensive for its size"
+        "The 24-in-1 count includes the 11 bits",
+        "11.8 oz",
+        "No warranty listed"
       ]
     },
     {
@@ -235,7 +237,7 @@
       "price_checked": "2026-12-19",
       "price": 34.99,
       "rating": 4.4,
-      "reviews_count": 22393,
+      "reviews_count": 22401,
       "bought": "7K+/mo",
       "specs": {
         "tools": "12",
@@ -249,12 +251,12 @@
         "one_hand": false,
         "sheath": false
       },
-      "verdict": "A keychain-size multi-tool at 2.2 oz with spring-loaded pliers, scissors and tweezers, and 22,393 reviews.",
+      "verdict": "A keychain-size multi-tool at 2.2 oz with spring-loaded pliers, scissors and tweezers, and 22,401 reviews.",
       "best_for": "A keychain or purse tool for small jobs.",
       "skip_if": "You need full-size pliers.",
       "pros": [
         "2.2 oz, keychain size",
-        "22,393 reviews",
+        "22,401 reviews",
         "Limited lifetime warranty"
       ],
       "cons": [
@@ -269,10 +271,10 @@
       "model": "47550N",
       "image": "https://m.media-amazon.com/images/I/71DQ8lSSJjL._AC_SL1500_.jpg",
       "price_checked": "2026-12-19",
-      "price": 79.99,
+      "price": 84.99,
       "rating": 4.6,
       "reviews_count": 8385,
-      "bought": "800+/mo",
+      "bought": "1K+/mo",
       "specs": {
         "tools": "14",
         "size": "8 oz",
@@ -307,8 +309,8 @@
       "price_checked": "2026-12-19",
       "price": 17.59,
       "rating": 4.7,
-      "reviews_count": 8295,
-      "bought": "5K+/mo",
+      "reviews_count": 8308,
+      "bought": "7K+/mo",
       "specs": {
         "tools": "21 (includes 8-in-1 bit set)",
         "size": "4 x 1.8 x 0.8 in folded, 454 g",
@@ -325,7 +327,7 @@
       "best_for": "A cheap, well-equipped gift or glovebox tool.",
       "skip_if": "You want it light; it's about 1 lb.",
       "pros": [
-        "8,295 reviews; 4.7 stars",
+        "8,308 reviews; 4.7 stars",
         "Bit set and saw",
         "Self-locking tools"
       ],
@@ -343,8 +345,8 @@
       "price_checked": "2026-12-19",
       "price": 24.99,
       "rating": 4.7,
-      "reviews_count": 1849,
-      "bought": "8K+/mo",
+      "reviews_count": 2714,
+      "bought": "9K+/mo",
       "specs": {
         "tools": "17",
         "size": "4.3 in, 10.56 oz",
@@ -379,7 +381,7 @@
       "price_checked": "2026-12-19",
       "price": 31.95,
       "rating": 4.6,
-      "reviews_count": 2096,
+      "reviews_count": 2102,
       "bought": "2K+/mo",
       "specs": {
         "tools": "18",
@@ -452,7 +454,7 @@
       "price_checked": "2026-12-19",
       "price": 9.99,
       "rating": 4.5,
-      "reviews_count": 7018,
+      "reviews_count": 7028,
       "flag": "Padded tool count; placeholder part number",
       "verdict": "A basic pliers multi-tool whose '14-in-1' count is padded and whose listing data is placeholder text. For about $20 more, the Gerber Suspension NXT has a known brand and 23,830 reviews behind it.",
       "reasons": [
@@ -465,7 +467,7 @@
   "buyers_guide": [
     {
       "q": "Which multi-tool should I start with?",
-      "a": "For most people, a full-size pliers tool like the Leatherman Wingman or Wave+ or the Gerber Suspension NXT. If you only want something on your keys, the Gerber Dime. If you mostly need a knife, the Skeletool CX."
+      "a": "For most people, a full-size pliers tool like the Leatherman Wave+ or the Gerber Suspension NXT. If you only want something on your keys, the Gerber Dime. If you want a saw and a sheath for less, the Gerber Truss."
     },
     {
       "q": "Do tool counts matter?",

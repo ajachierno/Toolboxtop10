@@ -3,9 +3,10 @@
   "title": "The 10 Best Laser Distance Measures",
   "subtitle": "Laser measures for rooms, flooring, paint estimates and outdoor distances, ranked from live Amazon data.",
   "intro": "A laser distance measure reads distance with a button press, then works out area, volume and height for you. We ranked 10 best-sellers from Bosch, Klein, MILESEEY, RockSeed, DTAPE and Fanttik on rating, review volume and features (±1/16 inch accuracy, 165 ft or more range, a green beam and angle or app functions). Even the cheap ones are accurate enough for most home projects.",
-  "data_captured": "2026-12-16",
-  "audited": "2026-11-08",
+  "data_captured": "2026-12-19",
+  "audited": "2026-12-19",
   "changelog": [
+    {"date": "2026-12-19", "note": "All 10 picks and the avoid pick kept after a best-seller check. Prices, ratings and review counts re-checked."},
     {"date": "2026-12-18", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Bosch GLM165-40 dropped from $99 to $89.75."},
     {"date": "2026-12-17", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Klein Tools 93LDM100C rose from $31.98 to $36.46; the Bosch GLM165-40 rose from $89.75 to $99."},
     {"date": "2026-12-16", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -97,7 +98,7 @@
       "price_checked": "2026-12-19",
       "price": 89.75,
       "rating": 4.7,
-      "reviews_count": 5908,
+      "reviews_count": 5912,
       "bought": "1K+/mo",
       "specs": {
         "range": "165 ft",
@@ -116,7 +117,7 @@
       "best_for": "Contractors and DIYers who want a reliable everyday laser measure.",
       "skip_if": "You measure outdoors in bright sun at long range; a green beam or camera helps there.",
       "pros": [
-        "4.7 stars; 5,908 reviews",
+        "4.7 stars; 5,912 reviews",
         "165 ft, ±1/16 in",
         "IP54"
       ],
@@ -133,7 +134,7 @@
       "price_checked": "2026-12-19",
       "price": 23.99,
       "rating": 4.4,
-      "reviews_count": 22891,
+      "reviews_count": 22910,
       "bought": "10K+/mo",
       "specs": {
         "range": "165 ft",
@@ -152,7 +153,7 @@
       "best_for": "Homeowners measuring rooms for flooring and paint.",
       "skip_if": "You want a name brand's warranty.",
       "pros": [
-        "22,891 reviews; 7,000+ sold last month",
+        "22,910 reviews; 7,000+ sold last month",
         "165 ft, ±1/16 in",
         "Low price"
       ],
@@ -169,7 +170,7 @@
       "price_checked": "2026-12-19",
       "price": 44.92,
       "rating": 4.6,
-      "reviews_count": 2868,
+      "reviews_count": 2876,
       "bought": "9K+/mo",
       "specs": {
         "range": "100 ft",
@@ -205,7 +206,7 @@
       "price_checked": "2026-12-19",
       "price": 29.99,
       "rating": 4.5,
-      "reviews_count": 9898,
+      "reviews_count": 9909,
       "bought": "4K+/mo",
       "specs": {
         "range": "229 ft (70 m)",
@@ -226,7 +227,7 @@
       "pros": [
         "Angle sensor",
         "229 ft, ±1/16 in",
-        "9,898 reviews"
+        "9,909 reviews"
       ],
       "cons": [
         "4.5 stars"
@@ -239,9 +240,9 @@
       "model": "93LDM100C",
       "image": "https://m.media-amazon.com/images/I/41+dwBZVqgL._AC_SL1000_.jpg",
       "price_checked": "2026-12-19",
-      "price": 39.98,
+      "price": 38.79,
       "rating": 4.5,
-      "reviews_count": 1189,
+      "reviews_count": 1193,
       "bought": "1K+/mo",
       "specs": {
         "range": "2 in to 100 ft",
@@ -278,7 +279,7 @@
       "price_checked": "2026-12-19",
       "price": 129.00,
       "rating": 4.5,
-      "reviews_count": 582,
+      "reviews_count": 585,
       "bought": "1K+/mo",
       "specs": {
         "range": "400 ft (120 m)",
@@ -303,7 +304,7 @@
       ],
       "cons": [
         "Accuracy not stated in the bullets",
-        "582 reviews"
+        "585 reviews"
       ]
     },
     {
@@ -315,7 +316,7 @@
       "price_checked": "2026-12-19",
       "price": 139.00,
       "rating": 4.6,
-      "reviews_count": 1581,
+      "reviews_count": 1583,
       "bought": "1K+/mo",
       "specs": {
         "range": "165 ft",
@@ -353,7 +354,7 @@
       "price": 214.00,
       "rating": 4.5,
       "reviews_count": 586,
-      "bought": "50+/mo",
+      "bought": "100+/mo",
       "specs": {
         "range": "400 ft",
         "accuracy": null,
@@ -389,7 +390,7 @@
       "price_checked": "2026-12-19",
       "price": 29.99,
       "rating": 4.5,
-      "reviews_count": 5277,
+      "reviews_count": 5282,
       "bought": "1K+/mo",
       "specs": {
         "range": "330 ft",
@@ -410,7 +411,7 @@
       "pros": [
         "330 ft claimed",
         "IP54",
-        "5,277 reviews"
+        "5,282 reviews"
       ],
       "cons": [
         "4.5 stars"
@@ -425,7 +426,7 @@
       "price_checked": "2026-12-19",
       "price": 59.99,
       "rating": 4.4,
-      "reviews_count": 633,
+      "reviews_count": 636,
       "bought": "10K+/mo",
       "specs": {
         "range": "165 ft laser + digital tape",
@@ -464,7 +465,7 @@
       "price_checked": "2026-12-19",
       "price": 19.99,
       "rating": 4.5,
-      "reviews_count": 1935,
+      "reviews_count": 1939,
       "flag": "Title says 229 ft; listing says 393 ft",
       "verdict": "The listing can't agree on how far the laser reaches, which is the main spec of a laser measure.",
       "reasons": [
