@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/multitools.csv
 
 ## Quick answer
 
-Our top pick is the Leatherman Wingman (831426) at $49.95, rated 4.7 stars from 10,090 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Leatherman Wingman (831426) at $49.95, rated 4.7 stars from 10,090 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Leatherman Wingman (831426)](https://www.amazon.com/dp/B005DI0XM4?tag=toolboxtop10-20&linkCode=ll1), $49.95, 4.7 stars (10,090 reviews). The best-selling Leatherman here and the cheapest way into a 25-year warranty: 14 tools, spring-action pliers and scissors, and every tool opens with one hand.
 - Best Budget: [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1), $23.97, 4.6 stars (13,471 reviews). A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.
@@ -30,7 +30,7 @@ A multi-tool folds pliers, a knife, screwdrivers and more into one pocket-size t
 | 5 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.6 | 8385 | 90 |  |
 | 6 | [Mossy Oak MO19012](https://www.amazon.com/dp/B084VJFX9M?tag=toolboxtop10-20&linkCode=ll1) | $17.59 | 4.7 | 8295 | 86 |  |
 | 7 | [Leatherman Skeletool CX (70101003)](https://www.amazon.com/dp/B000059GTH?tag=toolboxtop10-20&linkCode=ll1) | $79.95 | 4.6 | 3433 | 82 |  |
-| 8 | [SOG PP1001-CP](https://www.amazon.com/dp/B077LYXB6B?tag=toolboxtop10-20&linkCode=ll1) | $31.94 | 4.6 | 2096 | 82 |  |
+| 8 | [SOG PP1001-CP](https://www.amazon.com/dp/B077LYXB6B?tag=toolboxtop10-20&linkCode=ll1) | $31.95 | 4.6 | 2096 | 82 |  |
 | 9 | [Gerber 30-001364N](https://www.amazon.com/dp/B07DD69QN3?tag=toolboxtop10-20&linkCode=ll1) | $37.96 | 4.6 | 23945 | 81 |  |
 | 10 | [Gerber 30-000469N](https://www.amazon.com/dp/B006M9NIDO?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 22393 | 81 |  |
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/multitools.html#B000059GTH
 
 SOG PowerPint Mini Compact Stainless Steel Multi-Tool, 18 Tools, Stone Wash
 
-Price $31.94, 4.6 stars from 2096 Amazon reviews, score 82. 2K+/mo.
+Price $31.95, 4.6 stars from 2096 Amazon reviews, score 82. 2K+/mo.
 
 A compact 4.2 oz tool with 18 functions and SOG's compound-leverage pliers, which the listing says double your grip force.
 

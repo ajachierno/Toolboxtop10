@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/portable-tool-boxes.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWST17806 at $29.98, rated 4.8 stars from 13,070 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the DEWALT DWST17806 at $29.98, rated 4.8 stars from 13,070 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [DEWALT DWST17806](https://www.amazon.com/dp/B00CBY2EIO?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.8 stars (13,070 reviews). The deep TSTAK box. A tall single-latch case with a lift-out tote tray that stacks with the rest of the TSTAK line — great for a full hand-tool loadout.
 - Best Budget: [DEWALT DWST17807](https://www.amazon.com/dp/B00B6K4V80?tag=toolboxtop10-20&linkCode=ll1), $19.97, 4.7 stars (12,102 reviews). The shallow, flat-top TSTAK case: one open compartment, metal side latches, and a top that takes another TSTAK unit. At $19.97 it's the cheapest way into the TSTAK system and one of the best-selling boxes on Amazon.
@@ -31,7 +31,7 @@ We pulled the best-selling hand-carry tool boxes on Amazon — classic cantileve
 | 6 | [CRAFTSMAN CMST13004](https://www.amazon.com/dp/B09BDK19JZ?tag=toolboxtop10-20&linkCode=ll1) | $11.87 | 4.4 | 1133 | 87 |  |
 | 7 | [DEWALT DWST17804](https://www.amazon.com/dp/B00BPI1TWO?tag=toolboxtop10-20&linkCode=ll1) | $34.97 | 4.7 | 4180 | 86 |  |
 | 8 | [STANLEY 028001L](https://www.amazon.com/dp/B000KN470Q?tag=toolboxtop10-20&linkCode=ll1) | $39.97 | 4.7 | 812 | 85 |  |
-| 9 | [Plano 452-006](https://www.amazon.com/dp/B000HD60PE?tag=toolboxtop10-20&linkCode=ll1) | $22.69 | 4.7 | 3547 | 84 |  |
+| 9 | [Plano 452-006](https://www.amazon.com/dp/B000HD60PE?tag=toolboxtop10-20&linkCode=ll1) | $20.39 | 4.7 | 3547 | 84 |  |
 | 10 | [VEVOR 18 in 3-tier cantilever](https://www.amazon.com/dp/B0DSP99P7R?tag=toolboxtop10-20&linkCode=ll1) | $38.90 | 4.4 | 168 | 81 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -251,7 +251,7 @@ Review: https://toolboxtop10.com/portable-tool-boxes.html#B000KN470Q
 
 Plano 452-006 Grab-N-Go 16-Inch Tool Box with Tray
 
-Price $22.69, 4.7 stars from 3547 Amazon reviews, score 84. 600+/mo.
+Price $20.39, 4.7 stars from 3547 Amazon reviews, score 84. 600+/mo.
 
 One of the cheapest boxes here and one of the best rated: a 3 lb, 16-inch plastic box with a lift-out tray and two small removable organizers. Fine for a kitchen-drawer tool kit.
 
@@ -341,6 +341,7 @@ Only if you'll use more than one box. The value of TSTAK, PACKOUT, and ToughSyst
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the Plano 452-006 dropped from $22.69 to $20.39.
 - 2026-12-14: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the STANLEY STST19331 dropped from $32.70 to $14.99.
 - 2026-12-05: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR 18 in 3-tier cantilever rose from $33.07 to $38.90.

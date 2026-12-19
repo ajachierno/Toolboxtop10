@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-blow-guns.csv
 
 ## Quick answer
 
-Our top pick is the Flexzilla AG1502FZ at $18.99, rated 4.6 stars from 810 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Flexzilla AG1502FZ at $18.99, rated 4.6 stars from 810 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Flexzilla AG1502FZ](https://www.amazon.com/dp/B002Z32OLI?tag=toolboxtop10-20&linkCode=ll1), $18.99, 4.6 stars (810 reviews). An aluminum blow gun with a high-flow safety nozzle that meets OSHA standards and modular extensions and tips.
 - Best Budget: [JASTIND JABG-01D](https://www.amazon.com/dp/B07FNP6V7Q?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.5 stars (2,328 reviews). A metal gun with an extended aluminum nozzle and a rubber guard that won't scratch paint, for about $10.
@@ -24,7 +24,7 @@ A blow gun turns your compressor into a fast way to clear dust, chips and water 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Flexzilla AG1502FZ](https://www.amazon.com/dp/B002Z32OLI?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.6 | 810 | 91 | Best Overall |
 | 2 | [JASTIND JTABG103A](https://www.amazon.com/dp/B07GJQJJMQ?tag=toolboxtop10-20&linkCode=ll1) | $11.99 | 4.6 | 12638 | 85 |  |
-| 3 | [JASTIND JABG-01C](https://www.amazon.com/dp/B07DQJDZNR?tag=toolboxtop10-20&linkCode=ll1) | $11.69 | 4.6 | 6262 | 85 |  |
+| 3 | [JASTIND JABG-01C](https://www.amazon.com/dp/B07DQJDZNR?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.6 | 6262 | 85 |  |
 | 4 | [NEIKO 31121A](https://www.amazon.com/dp/B07KY1TQYG?tag=toolboxtop10-20&linkCode=ll1) | $12.58 | 4.6 | 1042 | 85 |  |
 | 5 | [Milton S-153](https://www.amazon.com/dp/B0002SRL0C?tag=toolboxtop10-20&linkCode=ll1) | $15.26 | 4.7 | 1199 | 82 |  |
 | 6 | [Capri Tools CP21072-SET](https://www.amazon.com/dp/B09VB8MW12?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.7 | 1745 | 81 |  |
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/air-blow-guns.html#B07GJQJJMQ
 
 JASTIND High Volume Industrial Air Blow Gun, 17-26 Inch Extensible Steel Nozzle (JABG-01C)
 
-Price $11.69, 4.6 stars from 6262 Amazon reviews, score 85. 1K+/mo.
+Price $12.99, 4.6 stars from 6262 Amazon reviews, score 85. 1K+/mo.
 
 An all-metal gun with a telescoping stainless nozzle that reaches 26 inches overall, for blowing out deep slots and under machines.
 
@@ -328,6 +328,7 @@ Wear eye protection, never point a blow gun at anyone, and never use it to clean
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the JASTIND JABG-01C rose from $11.69 to $12.99.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the NEIKO 31121A dropped from $14.29 to $12.58; the JASTIND JABG-01C dropped from $12.99 to $11.69.
 - 2026-12-12: Replaced the Milton S-148, which has dropped out of Amazon's top blow-gun results, with the WYNNsky TH1166 four-gun set ($17.99). The JASTIND JABG-01D now holds Best Budget. Other prices and ratings re-checked.

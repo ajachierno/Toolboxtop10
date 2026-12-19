@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-18",
-  "lead": "Our top pick is the JET JWDP-12 at $736.99, rated 4.5 stars from 251 Amazon reviews (prices checked Dec 18, 2026).",
+  "as_of": "2026-12-19",
+  "lead": "Our top pick is the JET JWDP-12 at $736.99, rated 4.5 stars from 251 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -41,16 +41,6 @@
     "reviews_count": 251,
     "reason": "JET's 12-inch press: change speed with a lever while it runs, read the actual spindle rpm, and work on a cast iron table that tilts 45 degrees under two crosshair lasers. MT2 spindle taper and a 5-year warranty.",
     "amazon_url": "https://www.amazon.com/dp/B01C9TW7LO?tag=toolboxtop10-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Budget",
-    "asin": "B08ZVWRZR9",
-    "name": "WEN 4206T",
-    "price": 79.76,
-    "rating": 4.6,
-    "reviews_count": 825,
-    "reason": "WEN's 8-inch cast iron press: a 2.3 A induction motor, five belt speeds from 750 to 3,200 rpm, 2 inches of spindle travel and a 6.5-inch table that bevels 45 degrees each way.",
-    "amazon_url": "https://www.amazon.com/dp/B08ZVWRZR9?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +54,7 @@
  },
  "picks": {
   "best_overall": "B01C9TW7LO",
-  "best_budget": "B08ZVWRZR9",
+  "best_budget": null,
   "money_no_object": null
  },
  "products": [
@@ -243,17 +233,17 @@
    "name": "WEN 2.3-Amp 8-Inch 5-Speed Cast Iron Benchtop Drill Press (4206T)",
    "brand": "WEN",
    "model": "4206T",
-   "price": 79.76,
+   "price": 132.3,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 825,
    "score": 76,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Small parts and occasional drilling on a tight budget.",
    "bought_last_month": "900+/mo",
    "verdict": "WEN's 8-inch cast iron press: a 2.3 A induction motor, five belt speeds from 750 to 3,200 rpm, 2 inches of spindle travel and a 6.5-inch table that bevels 45 degrees each way.",
    "pros": [
-    "$79.76",
+    "$132.30",
     "2 in spindle travel",
     "400+ sold last month"
    ],
@@ -539,6 +529,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WEN 4206T rose from $79.76 to $132.30."
+  },
   {
    "date": "2026-12-17",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the JET JWDP-10 rose from $199 to $249."

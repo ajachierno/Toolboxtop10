@@ -6,6 +6,7 @@
   "data_captured": "2026-12-13",
   "audited": "2026-10-26",
   "changelog": [
+    {"date": "2026-12-19", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER ST8600 dropped from $59 to $45.62; the BLACK+DECKER BESTA510 rose from $44.99 to $54.99."},
     {"date": "2026-12-16", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Sun Joe TRJ13STE dropped from $59.97 to $53.97."},
     {"date": "2026-12-13", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-05", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the BLACK+DECKER BESTA510 dropped from $52 to $44.99."},
@@ -86,8 +87,8 @@
       "brand": "BLACK+DECKER",
       "model": "BESTA510",
       "image": "https://m.media-amazon.com/images/I/51M51iZpjRL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-17",
-      "price": 44.99,
+      "price_checked": "2026-12-19",
+      "price": 54.99,
       "rating": 4.4,
       "reviews_count": 16395,
       "bought": "1K+/mo",
@@ -104,7 +105,7 @@
         "strong_motor": true,
         "wide_swath": true
       },
-      "verdict": "The best seller and the most-reviewed corded trimmer on Amazon, with 16,395 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $44.99.",
+      "verdict": "The best seller and the most-reviewed corded trimmer on Amazon, with 16,395 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $54.99.",
       "best_for": "Most yards within reach of an outlet that need trimming and edging.",
       "skip_if": "You need to work far from an outlet; a battery trimmer suits that better.",
       "pros": [
@@ -124,8 +125,8 @@
       "brand": "BLACK+DECKER",
       "model": "ST8600",
       "image": "https://m.media-amazon.com/images/I/41ZaK1N2LNL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-18",
-      "price": 59.00,
+      "price_checked": "2026-12-19",
+      "price": 45.62,
       "rating": 4.4,
       "reviews_count": 5129,
       "bought": "50+/mo",
@@ -142,9 +143,9 @@
         "strong_motor": true,
         "wide_swath": false
       },
-      "verdict": "A 5-amp trimmer-edger with 5,129 reviews at 4.4 stars, the same rating as the BESTA510. It is about a pound lighter but has a smaller motor and a 13-inch swath, and at $59.00 it costs $6 more.",
+      "verdict": "A 5-amp trimmer-edger with 5,129 reviews at 4.4 stars, the same rating as the BESTA510. It is about a pound lighter but has a smaller motor and a 13-inch swath, and at $45.62 it costs about $9 less.",
       "best_for": "Buyers who want a lighter BLACK+DECKER trimmer-edger.",
-      "skip_if": "You want the most power for the money; the BESTA510 is cheaper with a bigger motor.",
+      "skip_if": "You want the most power; the BESTA510 has a bigger motor and a wider swath for about $9 more.",
       "pros": [
         "5,129 reviews at 4.4 stars",
         "Automatic line feed",
@@ -153,7 +154,7 @@
       ],
       "cons": [
         "5 amps vs 6.5 on the BESTA510",
-        "Costs more than the BESTA510"
+        "13-inch swath vs 14 on the BESTA510"
       ]
     },
     {
@@ -163,7 +164,7 @@
       "brand": "BLACK+DECKER",
       "model": "BESTA512CM",
       "image": "https://m.media-amazon.com/images/I/615-2sQCWBL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-18",
+      "price_checked": "2026-12-19",
       "price": 89.00,
       "rating": 4.1,
       "reviews_count": 9765,
@@ -201,7 +202,7 @@
       "brand": "BLACK+DECKER",
       "model": "BESTE620",
       "image": "https://m.media-amazon.com/images/I/41iPsm-gcuL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-18",
+      "price_checked": "2026-12-19",
       "price": 59.00,
       "rating": 4.2,
       "reviews_count": 1186,
@@ -221,7 +222,7 @@
       },
       "verdict": "The push-button version of the BESTA510: the same 6.5-amp motor and 14-inch swath, but you press a button to advance line instead of relying on an automatic spool. It is a pound lighter at 5.3 lb and costs $59.00.",
       "best_for": "People who want to control when line feeds out.",
-      "skip_if": "You'd rather never think about line; the BESTA510 feeds itself for less money.",
+      "skip_if": "You'd rather never think about line; the BESTA510 feeds itself for about $4 less.",
       "pros": [
         "6.5-amp motor, 14-inch swath",
         "5.3 lb",
@@ -229,7 +230,7 @@
         "Converts to a wheeled edger"
       ],
       "cons": [
-        "$14 more than the BESTA510",
+        "About $4 more than the BESTA510",
         "4.2 stars on 1,186 reviews"
       ]
     },
@@ -239,7 +240,7 @@
       "brand": "BLACK+DECKER",
       "model": "BEST935",
       "image": "https://m.media-amazon.com/images/I/51n1tWt7DvL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-18",
+      "price_checked": "2026-12-19",
       "price": 39.00,
       "rating": 4.3,
       "reviews_count": 749,
@@ -278,7 +279,7 @@
       "brand": "WORX",
       "model": "WG119",
       "image": "https://m.media-amazon.com/images/I/51E2jp4G5rL._AC_SL1200_.jpg",
-      "price_checked": "2026-12-18",
+      "price_checked": "2026-12-19",
       "price": 48.99,
       "rating": 4.0,
       "reviews_count": 989,
@@ -316,7 +317,7 @@
       "brand": "CRAFTSMAN",
       "model": "CMEST913",
       "image": "https://m.media-amazon.com/images/I/6139tK6NpPS._AC_SL1500_.jpg",
-      "price_checked": "2026-12-18",
+      "price_checked": "2026-12-19",
       "price": 79.99,
       "rating": 4.0,
       "reviews_count": 526,
@@ -334,9 +335,9 @@
         "strong_motor": true,
         "wide_swath": true
       },
-      "verdict": "CRAFTSMAN's 6.5-amp, 14-inch trimmer with push-button feed, an edging mode and an adjustable-length pole. At $79.99 it costs $35 more than the BESTA510, which has the same motor rating and swath.",
+      "verdict": "CRAFTSMAN's 6.5-amp, 14-inch trimmer with push-button feed, an edging mode and an adjustable-length pole. At $79.99 it costs $25 more than the BESTA510, which has the same motor rating and swath.",
       "best_for": "CRAFTSMAN owners and taller users who want an adjustable pole.",
-      "skip_if": "You want value; the BESTA510 matches its motor and swath for $52.99.",
+      "skip_if": "You want value; the BESTA510 matches its motor and swath for $54.99.",
       "pros": [
         "6.5-amp motor, 14-inch swath",
         "Adjustable-length pole",
@@ -354,7 +355,7 @@
       "brand": "Sun Joe",
       "model": "TRJ13STE",
       "image": "https://m.media-amazon.com/images/I/61EtyHV-PgL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-18",
+      "price_checked": "2026-12-19",
       "price": 53.97,
       "rating": 4.0,
       "reviews_count": 2135,
@@ -392,7 +393,7 @@
       "brand": "BLACK+DECKER",
       "model": "ST4500",
       "image": "https://m.media-amazon.com/images/I/51jsNxliH1L._AC_SL1000_.jpg",
-      "price_checked": "2026-12-17",
+      "price_checked": "2026-12-19",
       "price": 54.48,
       "rating": 4.4,
       "reviews_count": 1282,
@@ -410,9 +411,9 @@
         "strong_motor": false,
         "wide_swath": false
       },
-      "verdict": "A light 4 lb trimmer with a 3.5-amp motor and a 12-inch swath, rated 4.4 stars on 1,282 reviews. It uses bump feed, and at $54.48 it costs more than the bigger BESTA510.",
+      "verdict": "A light 4 lb trimmer with a 3.5-amp motor and a 12-inch swath, rated 4.4 stars on 1,282 reviews. It uses bump feed, and at $54.48 it costs about the same as the bigger BESTA510.",
       "best_for": "Post-mow touch-ups where light weight matters most.",
-      "skip_if": "You want auto feed or more power; the BESTA510 has both for less.",
+      "skip_if": "You want auto feed or more power; the BESTA510 has both for about the same price.",
       "pros": [
         "4 lb",
         "4.4 stars on 1,282 reviews",
@@ -430,7 +431,7 @@
       "brand": "WEN",
       "model": "ET1003",
       "image": "https://m.media-amazon.com/images/I/51FWzF8cKeL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-18",
+      "price_checked": "2026-12-19",
       "price": 28.99,
       "rating": 4.0,
       "reviews_count": 125,
@@ -470,14 +471,14 @@
       "brand": "DEKOPRO",
       "model": "DKPGGTB025C1-K1UL-GGAZ",
       "image": "https://m.media-amazon.com/images/I/6191wBFO+OL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-18",
+      "price_checked": "2026-12-19",
       "price": 69.99,
       "rating": 3.0,
       "reviews_count": 40,
       "flag": "2.2 A and 9 in for $69.99",
       "verdict": "The weakest motor and narrowest swath in the search, sold as \"powerful\" for $69.99, $17 more than a 6.5-amp, 14-inch BLACK+DECKER.",
       "reasons": [
-        "Its 2.2-amp motor is a third of the BESTA510's 6.5 amps, and its 9-inch swath is 5 inches narrower, yet it costs $69.99 vs $52.99.",
+        "Its 2.2-amp motor is a third of the BESTA510's 6.5 amps, and its 9-inch swath is 5 inches narrower, yet it costs $69.99 vs $54.99.",
         "The title calls it \"Powerful\"; 11,000 rpm on a 2.2-amp motor is a no-load speed, not cutting power.",
         "The listing says it pays out about half an inch of line every time you pull the trigger, so stop-start trimming uses up line fast.",
         "The cheapest pick here, the $31.94 WEN, has a wider 10-inch swath."

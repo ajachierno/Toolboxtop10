@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-circular-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,236 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,236 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1), $143.99, 4.8 stars (5,236 reviews). The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.
 - Best Budget: [SKIL 5280-01](https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1), $49.00, 4.6 stars (14,270 reviews). The value legend: 14,000 reviews at 4.6 stars, full 15-amp power, and a laser guide for around $49. The most saw per dollar you can buy.
@@ -26,7 +26,7 @@ A corded circular saw plugs in and gives you full, unlimited power for as long a
 | 1 | [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1) | $143.99 | 4.8 | 5236 | 95 | Best Overall |
 | 2 | [SKIL 5280-01](https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.6 | 14270 | 92 | Best Budget |
 | 3 | [SKILSAW SPT77WML-01](https://www.amazon.com/dp/B00B7EUS46?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.8 | 2543 | 91 | Money No Object |
-| 4 | [DEWALT DWE575](https://www.amazon.com/dp/B007QUZ106?tag=toolboxtop10-20&linkCode=ll1) | $162.82 | 4.7 | 2227 | 90 |  |
+| 4 | [DEWALT DWE575](https://www.amazon.com/dp/B007QUZ106?tag=toolboxtop10-20&linkCode=ll1) | $165.26 | 4.7 | 2227 | 90 |  |
 | 5 | [SKILSAW SPT67WL-01](https://www.amazon.com/dp/B00OKGAURI?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.7 | 538 | 90 |  |
 | 6 | [SKIL 5080-01](https://www.amazon.com/dp/B01KJJQ1MC?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.6 | 5528 | 89 |  |
 | 7 | [Makita 5007F](https://www.amazon.com/dp/B004YIALZI?tag=toolboxtop10-20&linkCode=ll1) | $159.00 | 4.6 | 1541 | 89 |  |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/corded-circular-saws.html#B00B7EUS46
 
 DEWALT DWE575 7-1/4" Lightweight Circular Saw
 
-Price $162.82, 4.7 stars from 2227 Amazon reviews, score 90. 100+/mo.
+Price $165.26, 4.7 stars from 2227 Amazon reviews, score 90. 100+/mo.
 
 The DWE575SB without the electric brake, for a bit less. Same light 8.8 lb chassis, 15-amp motor, and 57° bevel — a great DEWALT corded saw if you don't need the brake.
 

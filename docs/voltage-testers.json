@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-18",
-  "lead": "Our top pick is the KAIWEETS HT100s at $9.98, rated 4.6 stars from 6,085 Amazon reviews (prices checked Dec 18, 2026).",
+  "as_of": "2026-12-19",
+  "lead": "Our top pick is the KAIWEETS HT100s at $9.98, rated 4.6 stars from 6,085 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,20 +43,10 @@
     "amazon_url": "https://www.amazon.com/dp/B0C2CNC624?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
-    "label": "Best Budget",
-    "asin": "B01JYCVU2Q",
-    "name": "Neoteck PM8908C",
-    "price": 9.35,
-    "rating": 4.5,
-    "reviews_count": 10316,
-    "reason": "A cheap tester with 12-1,000 V detection and a flashlight, rated CAT III 600V. It has 10,316 reviews.",
-    "amazon_url": "https://www.amazon.com/dp/B01JYCVU2Q?tag=toolboxtop10-20&linkCode=ll1"
-   },
-   {
     "label": "Money No Object",
     "asin": "B07SLFX6B2",
     "name": "Klein Tools NCVT6",
-    "price": 54.97,
+    "price": 51.99,
     "rating": 4.6,
     "reviews_count": 2042,
     "reason": "A Klein voltage pen with a 66-foot laser distance meter built in, CAT IV 1000V rated, for electricians who measure runs as they test.",
@@ -74,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B0C2CNC624",
-  "best_budget": "B01JYCVU2Q",
+  "best_budget": null,
   "money_no_object": "B07SLFX6B2"
  },
  "products": [
@@ -319,7 +309,7 @@
    "name": "Klein Tools NCVT-6 Non-Contact Volt Tester, 12-1000V AC, with Laser Distance Meter",
    "brand": "Klein Tools",
    "model": "NCVT6",
-   "price": 54.97,
+   "price": 51.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2042,
@@ -358,12 +348,12 @@
    "name": "Neoteck Non-Contact Voltage Detector 12-1000V AC with Flashlight",
    "brand": "Neoteck",
    "model": "PM8908C",
-   "price": 9.35,
+   "price": 9.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 10316,
    "score": 84,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "A cheap tester for the junk drawer.",
    "bought_last_month": "8K+/mo",
    "verdict": "A cheap tester with 12-1,000 V detection and a flashlight, rated CAT III 600V. It has 10,316 reviews.",

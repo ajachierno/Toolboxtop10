@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/diagonal-cutting-pliers.csv
 
 ## Quick answer
 
-Our top pick is the KNIPEX 74 22 200 at $41.99, rated 4.8 stars from 1,761 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the KNIPEX 74 22 200 at $41.99, rated 4.8 stars from 1,761 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [KNIPEX 74 22 200](https://www.amazon.com/dp/B005EXOBKI?tag=toolboxtop10-20&linkCode=ll1), $41.99, 4.8 stars (1,761 reviews). KNIPEX's 8-inch high-leverage cutter with a 12-degree angled head for hand clearance, edges induction hardened to about 64 HRC that cut piano wire, and comfort handles. KNIPEX says it needs 20% less effort than a standard cutter of the same length.
 - Best Budget: [CRAFTSMAN CMHT81647](https://www.amazon.com/dp/B08PFKBW7F?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.8 stars (1,382 reviews). A 7-inch drop-forged side cutter with induction-hardened edges, bi-material grips and a corrosion-resistant finish, for under $10.
@@ -30,7 +30,7 @@ We ranked 10 of Amazon's best-selling diagonal cutting pliers (side cutters, or 
 | 6 | [WORKPRO W031271](https://www.amazon.com/dp/B08F76HDFQ?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.6 | 3519 | 86 |  |
 | 7 | [Klein Tools D248-9ST](https://www.amazon.com/dp/B0009ZAT1G?tag=toolboxtop10-20&linkCode=ll1) | $30.98 | 4.8 | 6239 | 85 |  |
 | 8 | [KNIPEX 70 01 160](https://www.amazon.com/dp/B005EXO716?tag=toolboxtop10-20&linkCode=ll1) | $24.50 | 4.8 | 1200 | 84 |  |
-| 9 | [Channellock 337](https://www.amazon.com/dp/B00004SBDC?tag=toolboxtop10-20&linkCode=ll1) | $25.92 | 4.8 | 2217 | 82 |  |
+| 9 | [Channellock 337](https://www.amazon.com/dp/B00004SBDC?tag=toolboxtop10-20&linkCode=ll1) | $24.95 | 4.8 | 2217 | 82 |  |
 | 10 | [Klein Tools D275-5](https://www.amazon.com/dp/B000GTMZHG?tag=toolboxtop10-20&linkCode=ll1) | $12.97 | 4.6 | 7900 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -257,7 +257,7 @@ Review: https://toolboxtop10.com/diagonal-cutting-pliers.html#B005EXO716
 
 Channellock Diagonal Cutting Plier 337 - Precision Sidecutters, Wirecutters - 7 in
 
-Price $25.92, 4.8 stars from 2217 Amazon reviews, score 82. 100+/mo.
+Price $24.95, 4.8 stars from 2217 Amazon reviews, score 82. 100+/mo.
 
 Channellock's 7-inch high carbon steel side cutter, made in the USA, for electrical, automotive and home work.
 
@@ -271,7 +271,7 @@ Pros:
 
 Cons:
 
-- $25.92 for a standard joint
+- $24.95 for a standard joint
 - The listing doesn't say the edges are induction hardened
 - Sold by a third-party seller when we checked
 

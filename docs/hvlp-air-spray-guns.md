@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/hvlp-air-spray-guns.csv
 
 ## Quick answer
 
-Our top pick is the AEROPRO R500/A610 at $74.99, rated 4.5 stars from 1,227 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the AEROPRO R500/A610 at $73.99, rated 4.5 stars from 1,227 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [AEROPRO R500/A610](https://www.amazon.com/dp/B0BMNWDL3X?tag=toolboxtop10-20&linkCode=ll1), $74.99, 4.5 stars (1,227 reviews). An LVLP gun that runs on 3.0 to 3.9 CFM, so it works on smaller compressors, with three nozzles for basecoat, primer and high-build coatings, rated 4.5 stars.
+- Best Overall: [AEROPRO R500/A610](https://www.amazon.com/dp/B0BMNWDL3X?tag=toolboxtop10-20&linkCode=ll1), $73.99, 4.5 stars (1,227 reviews). An LVLP gun that runs on 3.0 to 3.9 CFM, so it works on smaller compressors, with three nozzles for basecoat, primer and high-build coatings, rated 4.5 stars.
 - Best Budget: [Hotorda H-2000/H-827](https://www.amazon.com/dp/B08JGGDLYN?tag=toolboxtop10-20&linkCode=ll1), $34.30, 4.4 stars (1,261 reviews). A full-size 1.4 mm gun and a small 0.8 mm touch-up gun with a locking regulator, for about $35.
 - Money No Object: [InoKraft D1](https://www.amazon.com/dp/B0CD1RNPWK?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.6 stars (1,292 reviews). The best-selling gun here and tied for the best rating: an LVLP kit with regulators, oil-water separators and spare nozzles, plus marked scales and videos for first-time painters.
 - Skip: SRQLNTT SRQ-001. A gun sold as HVLP whose air specs say 'low air volume' and match another brand's LVLP gun word for word.
@@ -23,7 +23,7 @@ A gravity-feed spray gun atomizes paint finely for a smooth finish on cars, cabi
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [AEROPRO R500/A610](https://www.amazon.com/dp/B0BMNWDL3X?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 4.5 | 1227 | 92 | Best Overall |
+| 1 | [AEROPRO R500/A610](https://www.amazon.com/dp/B0BMNWDL3X?tag=toolboxtop10-20&linkCode=ll1) | $73.99 | 4.5 | 1227 | 92 | Best Overall |
 | 2 | [Hotorda H-2000/H-827](https://www.amazon.com/dp/B08JGGDLYN?tag=toolboxtop10-20&linkCode=ll1) | $34.30 | 4.4 | 1261 | 90 | Best Budget |
 | 3 | [REFINE RF601AG/RF602AG](https://www.amazon.com/dp/B0C77G52JM?tag=toolboxtop10-20&linkCode=ll1) | $65.99 | 4.5 | 248 | 90 |  |
 | 4 | [GATTLELIC GATT-HVLP](https://www.amazon.com/dp/B0D3GXPR2V?tag=toolboxtop10-20&linkCode=ll1) | $49.59 | 4.2 | 320 | 89 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 AEROPRO R500 LVLP Air Spray Gun, Automotive Paint Sprayer (A610)
 
-Price $74.99, 4.5 stars from 1227 Amazon reviews, score 92. 1K+/mo.
+Price $73.99, 4.5 stars from 1227 Amazon reviews, score 92. 1K+/mo.
 
 An LVLP gun that runs on 3.0 to 3.9 CFM, so it works on smaller compressors, with three nozzles for basecoat, primer and high-build coatings, rated 4.5 stars.
 

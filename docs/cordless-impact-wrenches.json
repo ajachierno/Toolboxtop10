@@ -28,8 +28,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-18",
-  "lead": "Our top pick is the DEWALT DCF900P1 at $254.06, rated 4.8 stars from 2,852 Amazon reviews (prices checked Dec 18, 2026).",
+  "as_of": "2026-12-19",
+  "lead": "Our top pick is the DEWALT DCF900P1 at $254.06, rated 4.8 stars from 2,852 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -55,7 +55,7 @@
     "label": "Money No Object",
     "asin": "B0CLF1DHHW",
     "name": "Milwaukee 2967-20",
-    "price": 265.0,
+    "price": 270.0,
     "rating": 4.7,
     "reviews_count": 1996,
     "reason": "Milwaukee's full-size high-torque wrench for anyone on the M18 platform. 4-mode drive control, an all-metal drivetrain, and 1,800+ reviews at 4.7 stars.",
@@ -166,7 +166,7 @@
    "name": "MAGSEN 1/2\" Cordless Impact Wrench, 900 ft-lbs, Brushless, 3 Speeds, 2x 4.0Ah Batteries, 5 Sockets",
    "brand": "MAGSEN",
    "model": "21V 1/2\" kit",
-   "price": 89.99,
+   "price": 89.57,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 836,
@@ -206,7 +206,7 @@
    "name": "JESIMAIK 1/2\" Brushless Cordless Impact Wrench, 900 ft-lbs, 4 Impact Modes, 2 x 4.0Ah Batteries, 5 Sockets and Case (Z1320)",
    "brand": "JESIMAIK",
    "model": "Z1320",
-   "price": 84.99,
+   "price": 109.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 307,
@@ -287,7 +287,7 @@
    "name": "Milwaukee M18 FUEL 1/2\" High Torque Impact Wrench with Friction Ring, Tool Only (2967-20)",
    "brand": "Milwaukee",
    "model": "2967-20",
-   "price": 265.0,
+   "price": 270.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1996,
@@ -536,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the JESIMAIK Z1320 rose from $84.99 to $109.99."
+  },
   {
    "date": "2026-12-18",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the JESIMAIK Z1320 dropped from $109.99 to $84.99; the DEWALT DCF900B rose from $220 to $239.95."

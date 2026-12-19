@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/multimeters.csv
 
 ## Quick answer
 
-Our top pick is the ZMIWNIED FS899L at $39.99, rated 4.3 stars from 287 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the ZMIWNIED FS899L at $39.99, rated 4.3 stars from 287 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [ZMIWNIED FS899L](https://www.amazon.com/dp/B0GRZ9ZJV8?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.3 stars (287 reviews). A 6000-count True RMS auto-ranging meter with non-contact voltage detection, a 4.8 in backlit color screen and a USB-C rechargeable battery, sold with a 20-piece lead and clip kit. It lists CAT III 1000V / CAT IV 600V ratings.
 - Best Budget: [KAIWEETS Basic DMM](https://www.amazon.com/dp/B08CX9W7G3?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.5 stars (25,681 reviews). The cheapest meter here with a CAT III 600V rating: AC/DC voltage, DC current, resistance, continuity and diodes, with double fuses, a backlight and a case.
@@ -24,7 +24,7 @@ A digital multimeter measures voltage, current, resistance and continuity, the b
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [ZMIWNIED FS899L](https://www.amazon.com/dp/B0GRZ9ZJV8?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.3 | 287 | 94 | Best Overall |
-| 2 | [Klein Tools MM420](https://www.amazon.com/dp/B0B57PFFYX?tag=toolboxtop10-20&linkCode=ll1) | $67.51 | 4.7 | 798 | 93 |  |
+| 2 | [Klein Tools MM420](https://www.amazon.com/dp/B0B57PFFYX?tag=toolboxtop10-20&linkCode=ll1) | $64.98 | 4.7 | 798 | 93 |  |
 | 3 | [Crenova MS8233D](https://www.amazon.com/dp/B00KXX2OYY?tag=toolboxtop10-20&linkCode=ll1) | $21.84 | 4.6 | 9156 | 91 |  |
 | 4 | [AstroAI TRMS 6000](https://www.amazon.com/dp/B071JL6LLL?tag=toolboxtop10-20&linkCode=ll1) | $33.99 | 4.6 | 20458 | 85 |  |
 | 5 | [Fluke 17B+](https://www.amazon.com/dp/B0779621KZ?tag=toolboxtop10-20&linkCode=ll1) | $138.39 | 4.8 | 1116 | 85 | Money No Object |
@@ -68,7 +68,7 @@ Review: https://toolboxtop10.com/multimeters.html#B0GRZ9ZJV8
 
 Klein Tools MM420 Auto-Ranging TRMS Digital Multimeter
 
-Price $67.51, 4.7 stars from 798 Amazon reviews, score 93. 100+/mo.
+Price $64.98, 4.7 stars from 798 Amazon reviews, score 93. 100+/mo.
 
 Klein's auto-ranging True RMS step-up from the MM325, with AC and DC current to 10 A, lead-alert LEDs and a backlit display.
 
@@ -82,7 +82,7 @@ Pros:
 
 Cons:
 
-- $67.51
+- $64.98
 - No non-contact voltage
 
 Specs: safety: CAT III 600V; voltage: 600 V; current: 10 A AC/DC; ranging: Auto; extras: Lead-alert LEDs, 50 MΩ resistance, backlight, kickstand

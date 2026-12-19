@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/battery-chargers.csv
 
 ## Quick answer
 
-Our top pick is the NOCO GENIUS5 at $69.95, rated 4.6 stars from 21,628 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the NOCO GENIUS5 at $69.95, rated 4.6 stars from 21,628 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [NOCO GENIUS5](https://www.amazon.com/dp/B07W8KJH44?tag=toolboxtop10-20&linkCode=ll1), $69.95, 4.6 stars (21,628 reviews). The all-rounder: 5 amps is enough to charge a flat car battery overnight and gentle enough to maintain one all winter. It handles lead-acid and lithium, 6V and 12V, and adjusts for temperature.
 - Best Budget: [NOCO GENIUS1](https://www.amazon.com/dp/B07W46BX31?tag=toolboxtop10-20&linkCode=ll1), $29.95, 4.4 stars (64,696 reviews). The best-selling and most-reviewed charger here: a small 1-amp maintainer for keeping a stored car, motorcycle, mower or boat battery topped up, lithium included.
@@ -28,9 +28,9 @@ A smart battery charger refills a flat battery and then holds it at full charge 
 | 3 | [Schumacher SC1280](https://www.amazon.com/dp/B0797KK3N2?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.6 | 9751 | 86 |  |
 | 4 | [Schumacher SC1445](https://www.amazon.com/dp/B08PQ28NPB?tag=toolboxtop10-20&linkCode=ll1) | $161.49 | 4.4 | 1252 | 85 |  |
 | 5 | [NOCO GENIUS1](https://www.amazon.com/dp/B07W46BX31?tag=toolboxtop10-20&linkCode=ll1) | $29.95 | 4.4 | 64696 | 84 | Best Budget |
-| 6 | [Battery Tender 021-0123](https://www.amazon.com/dp/B000CITK8S?tag=toolboxtop10-20&linkCode=ll1) | $37.95 | 4.8 | 50227 | 83 |  |
+| 6 | [Battery Tender 021-0123](https://www.amazon.com/dp/B000CITK8S?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.8 | 50227 | 83 |  |
 | 7 | [CTEK MXS 5.0](https://www.amazon.com/dp/B00CD44RQO?tag=toolboxtop10-20&linkCode=ll1) | $94.99 | 4.7 | 6933 | 83 | Money No Object |
-| 8 | [Battery Tender 021-0128](https://www.amazon.com/dp/B00068XCQU?tag=toolboxtop10-20&linkCode=ll1) | $48.18 | 4.7 | 21810 | 82 |  |
+| 8 | [Battery Tender 021-0128](https://www.amazon.com/dp/B00068XCQU?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.7 | 21810 | 82 |  |
 | 9 | [Schumacher SC1355](https://www.amazon.com/dp/B078962VRM?tag=toolboxtop10-20&linkCode=ll1) | $33.03 | 4.5 | 3184 | 80 |  |
 | 10 | [MOTOPOWER MP00205A](https://www.amazon.com/dp/B06XWDZ2KQ?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.5 | 17137 | 76 |  |
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/battery-chargers.html#B07W46BX31
 
 Battery Tender Junior 12V 750mA Charger and Maintainer
 
-Price $37.95, 4.8 stars from 50227 Amazon reviews, score 83. 10K+/mo.
+Price $39.98, 4.8 stars from 50227 Amazon reviews, score 83. 10K+/mo.
 
 The classic motorcycle and powersports maintainer, rated 4.8 stars on almost 50,000 reviews, with a ring-terminal harness you leave on the bike and a 5-year warranty.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/battery-chargers.html#B00CD44RQO
 
 Battery Tender Plus 12V 1.25 AMP Car and Motorcycle Battery Charger and Maintainer
 
-Price $48.18, 4.7 stars from 21810 Amazon reviews, score 82. 9K+/mo.
+Price $47.99, 4.7 stars from 21810 Amazon reviews, score 82. 9K+/mo.
 
 A slightly stronger Battery Tender for cars and bikes in storage, with a 4-step program and a 10-year warranty, the longest here.
 

@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-18",
-  "lead": "Our top pick is the BLACK+DECKER DR260C at $49.23, rated 4.6 stars from 7,758 Amazon reviews (prices checked Dec 18, 2026).",
+  "as_of": "2026-12-19",
+  "lead": "Our top pick is the BLACK+DECKER DR260C at $39.99, rated 4.6 stars from 7,758 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B00T2VJ93C",
     "name": "BLACK+DECKER DR260C",
-    "price": 49.23,
+    "price": 39.99,
     "rating": 4.6,
     "reviews_count": 7758,
     "reason": "The value legend, and the highest-scoring corded drill here. 7,700 reviews at 4.6 stars, a keyless chuck, and variable-speed reversible control for around $48. The one to buy if you just need a reliable drill.",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B08WCN3KGR",
-    "name": "SKIL DL181901",
-    "price": 44.0,
-    "rating": 4.5,
-    "reviews_count": 478,
-    "reason": "A 7.5-amp, 1/2-inch corded drill that takes bigger bits than the 3/8\" models — good for spade bits and hole saws. Solid SKIL value at just over $50.",
-    "amazon_url": "https://www.amazon.com/dp/B08WCN3KGR?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B08433C5J4",
+    "name": "Hammerhead 7.5A",
+    "price": 32.52,
+    "rating": 4.2,
+    "reviews_count": 2372,
+    "reason": "At $32.52, a 7.5-amp hammer drill with a 6-piece bit set and 2,300 reviews behind it. Not refined, but fine for occasional drilling and light masonry.",
+    "amazon_url": "https://www.amazon.com/dp/B08433C5J4?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B00T2VJ93C",
-  "best_budget": "B08WCN3KGR",
+  "best_budget": "B08433C5J4",
   "money_no_object": null
  },
  "products": [
@@ -74,7 +74,7 @@
    "name": "BLACK+DECKER DR260C 5.5-Amp 3/8\" Corded Drill",
    "brand": "BLACK+DECKER",
    "model": "DR260C",
-   "price": 49.23,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 7758,
@@ -163,7 +163,7 @@
    "rating": 4.5,
    "reviews_count": 478,
    "score": 92,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Spade bits and hole saws on a budget, thanks to the 1/2 in chuck.",
    "bought_last_month": "100+/mo",
    "verdict": "A 7.5-amp, 1/2-inch corded drill that takes bigger bits than the 3/8\" models — good for spade bits and hole saws. Solid SKIL value at just over $50.",
@@ -244,15 +244,15 @@
    "name": "BLACK+DECKER BEHD201 6.5-Amp 1/2\" Corded Hammer Drill",
    "brand": "BLACK+DECKER",
    "model": "BEHD201",
-   "price": 54.0,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 2323,
    "score": 89,
    "award": null,
-   "best_for": "An occasional concrete anchor or brick hole for about $54.",
+   "best_for": "An occasional concrete anchor or brick hole for about $39.99.",
    "bought_last_month": "100+/mo",
-   "verdict": "The affordable way into a corded hammer drill. A 6.5-amp motor with a hammer mode for the occasional concrete anchor or brick, backed by 2,200 reviews for around $54.",
+   "verdict": "The affordable way into a corded hammer drill. A 6.5-amp motor with a hammer mode for the occasional concrete anchor or brick, backed by 2,200 reviews for around $39.99.",
    "pros": [
     "Hammer mode for masonry under $55",
     "2,200 reviews, 1/2\" chuck",
@@ -333,7 +333,7 @@
    "rating": 4.2,
    "reviews_count": 2372,
    "score": 88,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Occasional drilling and light masonry on the smallest budget.",
    "bought_last_month": "700+/mo",
    "verdict": "At $32.52, a 7.5-amp hammer drill with a 6-piece bit set and 2,300 reviews behind it. Not refined, but fine for occasional drilling and light masonry.",
@@ -539,6 +539,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the BLACK+DECKER BEHD201 dropped from $54 to $39.99; the BLACK+DECKER DR260C dropped from $49.23 to $39.99."
+  },
   {
    "date": "2026-12-13",
    "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Hammerhead 7.5A rose from $27.99 to $31.32."

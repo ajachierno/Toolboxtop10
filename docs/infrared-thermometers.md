@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/infrared-thermometers.csv
 
 ## Quick answer
 
-Our top pick is the Etekcity Lasergrip 1080 at $24.99, rated 4.6 stars from 32,995 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Etekcity Lasergrip 1080 at $24.99, rated 4.6 stars from 32,995 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Etekcity Lasergrip 1080](https://www.amazon.com/dp/B00DMI632G?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.6 stars (32,995 reviews). Etekcity's step up: adjustable emissivity for accurate readings on different surfaces, a range to 1130°F for pizza ovens, and a max-temperature display.
 - Best Budget: [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1), $17.97, 4.6 stars (2,537 reviews). A 12:1 thermometer that reads up to 1112°F, high enough for pizza ovens, for under $20.

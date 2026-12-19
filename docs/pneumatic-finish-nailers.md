@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pneumatic-finish-nailers.csv
 
 ## Quick answer
 
-Our top pick is the Metabo HPT NT65MA4 at $129, rated 4.7 stars from 2,296 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Metabo HPT NT65MA4 at $129, rated 4.7 stars from 2,296 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Metabo HPT NT65MA4](https://www.amazon.com/dp/B07M62L77L?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.7 stars (2,296 reviews). The most-reviewed finish nailer here: a 15-gauge angled nailer for crown, door and window casing and chair rail, with an angled magazine that reaches into corners, a 360° exhaust and a 5-year warranty.
 - Best Budget: [HBT HBT64P](https://www.amazon.com/dp/B07ZWXHN38?tag=toolboxtop10-20&linkCode=ll1), $57.88, 4.5 stars (339 reviews). A magnesium-housed 16-gauge with a flip switch between bump and sequential fire, tool-free depth and jam release, a spare no-mar tip and a case, for under $60.

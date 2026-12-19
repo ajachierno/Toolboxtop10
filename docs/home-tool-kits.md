@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/home-tool-kits.csv
 
 ## Quick answer
 
-Our top pick is the STANLEY 94-248 at $55.92, rated 4.7 stars from 3,481 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the STANLEY 94-248 at $55.92, rated 4.7 stars from 3,481 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [STANLEY 94-248](https://www.amazon.com/dp/B000UHMITE?tag=toolboxtop10-20&linkCode=ll1), $55.92, 4.7 stars (3,481 reviews). A smaller kit built around better tools. You get a hammer, tape, snap-off knife, torpedo level, pliers and screwdrivers, plus SAE and metric sockets with drive tools in all three sizes, and STANLEY's full lifetime warranty covers the lot.
 - Best Budget: [Eastvolt EVHT12801](https://www.amazon.com/dp/B082BDDGWC?tag=toolboxtop10-20&linkCode=ll1), $28.99, 4.7 stars (2,772 reviews). A lot of kit for under $30: an 8 oz hammer, 10 ft tape, cutting pliers, 8 in adjustable wrench, eight metric and eight SAE hex keys, nine metric 1/4 in sockets, 30 bits and a mini dual-head ratchet screwdriver for tight spaces.
@@ -23,7 +23,7 @@ We pulled the best-selling household tool kits on Amazon, from $17 starter boxes
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [STANLEY 94-248](https://www.amazon.com/dp/B000UHMITE?tag=toolboxtop10-20&linkCode=ll1) | $55.92 | 4.7 | 3481 | 93 | Best Overall |
-| 2 | [CRAFTSMAN CMMT99447](https://www.amazon.com/dp/B0D2PN4785?tag=toolboxtop10-20&linkCode=ll1) | $62.98 | 4.8 | 935 | 89 |  |
+| 2 | [CRAFTSMAN CMMT99447](https://www.amazon.com/dp/B0D2PN4785?tag=toolboxtop10-20&linkCode=ll1) | $52.99 | 4.8 | 935 | 89 |  |
 | 3 | [Prostormer PPPTHT249D](https://www.amazon.com/dp/B07JYZVPKP?tag=toolboxtop10-20&linkCode=ll1) | $69.97 | 4.7 | 4778 | 87 |  |
 | 4 | [DEKOPRO ET00654](https://www.amazon.com/dp/B0723914V1?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 7792 | 86 |  |
 | 5 | [Eastvolt EVHT12801](https://www.amazon.com/dp/B082BDDGWC?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.7 | 2772 | 86 | Best Budget |
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/home-tool-kits.html#B000UHMITE
 
 CRAFTSMAN 57 Piece Home Tool Set with Sockets, Ratchet, Screwdrivers, Hammer, Pliers, Hex Keys and Specialty Bits (CMMT99447)
 
-Price $62.98, 4.8 stars from 935 Amazon reviews, score 89. 2K+/mo.
+Price $52.99, 4.8 stars from 935 Amazon reviews, score 89. 2K+/mo.
 
 A compact CRAFTSMAN set that mixes a 1/4 in socket kit with the household basics: hammer, pliers, utility knife, three screwdrivers, a tape measure, 16 hex keys and 21 bits. The 72-tooth ratchet has a low-profile head for tight spaces.
 
@@ -352,6 +352,7 @@ For tools you'll keep for years, it helps. STANLEY and CRAFTSMAN back their tool
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMMT99447 dropped from $62.98 to $52.99.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics LTK002 dropped from $30.21 to $25.22.
 - 2026-12-13: Prices re-checked on 10 of 11 listings. Biggest price moves: the KingTool DS-HDT001 rose from $80.99 to $89.99.

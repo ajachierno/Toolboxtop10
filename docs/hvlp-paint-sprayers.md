@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/hvlp-paint-sprayers.csv
 
 ## Quick answer
 
-Our top pick is the Fuji Spray 2203G at $559.29, rated 4.7 stars from 1,881 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Fuji Spray 2203G at $558.54, rated 4.7 stars from 1,881 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [Fuji Spray 2203G](https://www.amazon.com/dp/B00D4NPPQY?tag=toolboxtop10-20&linkCode=ll1), $559.29, 4.7 stars (1,881 reviews). A real two-stage turbine HVLP system with a 25-foot hose and a gravity-feed gun. It's what finishers use for cabinets and furniture, and it rates 4.7 stars.
+- Best Overall: [Fuji Spray 2203G](https://www.amazon.com/dp/B00D4NPPQY?tag=toolboxtop10-20&linkCode=ll1), $558.54, 4.7 stars (1,881 reviews). A real two-stage turbine HVLP system with a 25-foot hose and a gravity-feed gun. It's what finishers use for cabinets and furniture, and it rates 4.7 stars.
 - Best Budget: [HomeRight C800971](https://www.amazon.com/dp/B071X9FZ7R?tag=toolboxtop10-20&linkCode=ll1), $57.00, 4.4 stars (10,735 reviews). The best-selling and most-reviewed sprayer here: a handheld HVLP with three brass tips and two air caps for furniture, cabinets, fences and decks. It needs less thinning than HomeRight's older Finish Max but isn't sold as an unthinned sprayer.
 - Skip: LESONJOY lqhs. A generic four-nozzle sprayer whose listing data is placeholder text, so you can't trace the model, parts or support. The near-identical VONFORN VF803-Y costs about the same.
 
@@ -22,8 +22,8 @@ An HVLP sprayer atomizes paint with a high volume of low-pressure air, giving a 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Fuji Spray 2203G](https://www.amazon.com/dp/B00D4NPPQY?tag=toolboxtop10-20&linkCode=ll1) | $559.29 | 4.7 | 1881 | 87 | Best Overall |
-| 2 | [Fuji Spray 2202](https://www.amazon.com/dp/B00D4NPMJE?tag=toolboxtop10-20&linkCode=ll1) | $559.29 | 4.7 | 1583 | 87 |  |
+| 1 | [Fuji Spray 2203G](https://www.amazon.com/dp/B00D4NPPQY?tag=toolboxtop10-20&linkCode=ll1) | $558.54 | 4.7 | 1881 | 87 | Best Overall |
+| 2 | [Fuji Spray 2202](https://www.amazon.com/dp/B00D4NPMJE?tag=toolboxtop10-20&linkCode=ll1) | $559.05 | 4.7 | 1583 | 87 |  |
 | 3 | [HomeRight C800971](https://www.amazon.com/dp/B071X9FZ7R?tag=toolboxtop10-20&linkCode=ll1) | $57.00 | 4.4 | 10735 | 84 | Best Budget |
 | 4 | [Wagner Control Spray Max (0518080)](https://www.amazon.com/dp/B003PGQI48?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.3 | 4030 | 84 |  |
 | 5 | [Wagner FLEXiO 595 (2419307)](https://www.amazon.com/dp/B0BN6S6ZRW?tag=toolboxtop10-20&linkCode=ll1) | $179.97 | 4.2 | 422 | 84 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Fuji Spray 2203G Semi-PRO 2 Gravity HVLP Spray System
 
-Price $559.29, 4.7 stars from 1881 Amazon reviews, score 87. 50+/mo.
+Price $558.54, 4.7 stars from 1881 Amazon reviews, score 87. 50+/mo.
 
 A real two-stage turbine HVLP system with a 25-foot hose and a gravity-feed gun. It's what finishers use for cabinets and furniture, and it rates 4.7 stars.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/hvlp-paint-sprayers.html#B00D4NPPQY
 
 Fuji Spray 2202 Semi-PRO 2 HVLP Spray System
 
-Price $559.29, 4.7 stars from 1583 Amazon reviews, score 87. 50+/mo.
+Price $559.05, 4.7 stars from 1583 Amazon reviews, score 87. 50+/mo.
 
 The same Fuji turbine as the 2203G with a 1-quart bottom-feed cup instead of a gravity cup, for longer runs between refills.
 

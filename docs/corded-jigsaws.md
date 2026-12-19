@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/corded-jigsaws.csv
 
 ## Quick answer
 
-Our top pick is the SKIL JS314901 at $39, rated 4.7 stars from 2,437 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the SKIL JS314901 at $39, rated 4.7 stars from 2,437 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [SKIL JS314901](https://www.amazon.com/dp/B07FD341YS?tag=toolboxtop10-20&linkCode=ll1), $39.00, 4.7 stars (2,437 reviews). The value pick, and the #5 best-seller in the category. About $39 gets you a 6-amp motor, tool-free blade change, 4-stage orbital, a tool-free bevel, and a bright halo LED that lights the cut line. Comes with a wood blade and a metal blade to start.
-- Best Budget: [BLACK+DECKER BDEJS300C](https://www.amazon.com/dp/B00OJ72L84?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.6 stars (9,186 reviews). BLACK+DECKER's entry-level jigsaw and the #4 best-seller in the category, with 9,186 ratings at 4.6 stars. A 4.5-amp variable-speed motor, a tool-free quick-clamp, a 45-degree bevel base and a built-in dust blower for $29.98. Fine for trim, plywood and occasional cuts.
+- Best Budget: [BLACK+DECKER BDEJS300C](https://www.amazon.com/dp/B00OJ72L84?tag=toolboxtop10-20&linkCode=ll1), $32.99, 4.6 stars (9,186 reviews). BLACK+DECKER's entry-level jigsaw and the #4 best-seller in the category, with 9,186 ratings at 4.6 stars. A 4.5-amp variable-speed motor, a tool-free quick-clamp, a 45-degree bevel base and a built-in dust blower for $32.99. Fine for trim, plywood and occasional cuts.
 - Money No Object: [Bosch JS470E](https://www.amazon.com/dp/B004323NPK?tag=toolboxtop10-20&linkCode=ll1), $173.00, 4.8 stars (1,418 reviews). The one to buy if you want the best cutting jigsaw here. The strongest motor on the list at 7 amps, the highest rating at 4.8 stars, and a precision-machined plunging system that keeps cuts smooth and accurate. Tool-less blade change with an ejection lever so you never touch a hot blade, and it ships with a carrying case.
 - Skip: Extbtfor 78129. It saves about $7 over the DEKOPRO and gives up a lot of motor to do it: 350 watts and 3.5 amps by its own listing, well below every saw above.
 
@@ -29,7 +29,7 @@ A jigsaw is the tool for curves, circles, and cutouts that a straight-cutting sa
 | 4 | [Bosch JS260](https://www.amazon.com/dp/B004323NQY?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 1645 | 91 |  |
 | 5 | [Makita JV0600K](https://www.amazon.com/dp/B00608ZSI0?tag=toolboxtop10-20&linkCode=ll1) | $126.84 | 4.7 | 1210 | 91 |  |
 | 6 | [DEWALT DW317K](https://www.amazon.com/dp/B0006FIOE8?tag=toolboxtop10-20&linkCode=ll1) | $127.74 | 4.7 | 1078 | 85 |  |
-| 7 | [BLACK+DECKER BDEJS300C](https://www.amazon.com/dp/B00OJ72L84?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.6 | 9186 | 84 | Best Budget |
+| 7 | [BLACK+DECKER BDEJS300C](https://www.amazon.com/dp/B00OJ72L84?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.6 | 9186 | 84 | Best Budget |
 | 8 | [DEKOPRO Corded Jigsaw](https://www.amazon.com/dp/B0DRF78461?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.5 | 949 | 84 |  |
 | 9 | [BLACK+DECKER BDEJS600C](https://www.amazon.com/dp/B00OJ72LHK?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.7 | 11152 | 77 |  |
 | 10 | [CRAFTSMAN CMES612](https://www.amazon.com/dp/B07KKB9KS5?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.7 | 441 | 77 |  |
@@ -196,9 +196,9 @@ Review: https://toolboxtop10.com/corded-jigsaws.html#B0006FIOE8
 
 BLACK+DECKER Jig Saw, 4.5-Amp, Corded (BDEJS300C)
 
-Price $29.98, 4.6 stars from 9186 Amazon reviews, score 84. 500+/mo.
+Price $32.99, 4.6 stars from 9186 Amazon reviews, score 84. 500+/mo.
 
-BLACK+DECKER's entry-level jigsaw and the #4 best-seller in the category, with 9,186 ratings at 4.6 stars. A 4.5-amp variable-speed motor, a tool-free quick-clamp, a 45-degree bevel base and a built-in dust blower for $29.98. Fine for trim, plywood and occasional cuts.
+BLACK+DECKER's entry-level jigsaw and the #4 best-seller in the category, with 9,186 ratings at 4.6 stars. A 4.5-amp variable-speed motor, a tool-free quick-clamp, a 45-degree bevel base and a built-in dust blower for $32.99. Fine for trim, plywood and occasional cuts.
 
 Best for: Light household cutting from a known brand for about $38.
 
@@ -226,7 +226,7 @@ DEKOPRO Corded Jig Saw, 6 Variable Speeds, 4 Orbital Settings, ±45° Bevel, Too
 
 Price $32.99, 4.5 stars from 949 Amazon reviews, score 84. 1K+/mo.
 
-The cheapest pick here at $32.99 and one of Amazon's top-selling corded jigsaws, at about 1,000 a month. Six speeds, four orbital settings, a tool-less blade clamp and a metal base that bevels to 45 degrees.
+Tied for the cheapest pick here at $32.99 and one of Amazon's top-selling corded jigsaws, at about 1,000 a month. Six speeds, four orbital settings, a tool-less blade clamp and a metal base that bevels to 45 degrees.
 
 Best for: Occasional DIY cuts in wood on the smallest budget.
 
@@ -345,6 +345,7 @@ A corded jigsaw gives constant power for long or heavy cuts and costs far less, 
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER BDEJS300C rose from $29.98 to $32.99.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER BDEJS300C dropped from $41.07 to $29.98.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita JV0600K rose from $122.70 to $133.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DW317K dropped from $140.60 to $127.74; the Makita JV0600K dropped from $133.69 to $122.70.

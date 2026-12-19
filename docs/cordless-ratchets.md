@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-ratchets.csv
 
 ## Quick answer
 
-Our top pick is the ALLOY POWER JLBS-12V-DM03 at $84.99, rated 4.5 stars from 726 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the ALLOY POWER JLBS-12V-DM03 at $84.99, rated 4.5 stars from 726 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [ALLOY POWER JLBS-12V-DM03](https://www.amazon.com/dp/B0DLVSJ9KY?tag=toolboxtop10-20&linkCode=ll1), $84.99, 4.5 stars (726 reviews). An extended-reach kit: a 5.5-inch neck and slim head for bolts deep in an engine bay, 60 ft-lb, two batteries and a socket set in a case.
 - Best Budget: [Seesii 21V ratchet](https://www.amazon.com/dp/B0DHVZ3PN8?tag=toolboxtop10-20&linkCode=ll1), $58.99, 4.3 stars (454 reviews). The cheapest kit here, and tied for the most torque among the kits: 60 ft-lb, two batteries, a charger, metric sockets, both drive adapters and a hard case, backed by a 3-year warranty.
@@ -28,7 +28,7 @@ A cordless ratchet does the spinning for you: break a bolt loose by hand, then l
 | 3 | [ACROPOW AC-RW01-DW](https://www.amazon.com/dp/B0CWPJ7115?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.4 | 965 | 86 |  |
 | 4 | [Seesii 21V ratchet](https://www.amazon.com/dp/B0DHVZ3PN8?tag=toolboxtop10-20&linkCode=ll1) | $58.99 | 4.3 | 454 | 86 | Best Budget |
 | 5 | [WORKPRO W125221AE](https://www.amazon.com/dp/B0BNTDD4YX?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.5 | 370 | 84 |  |
-| 6 | [ACDelco ARW1209P](https://www.amazon.com/dp/B07NBR63QY?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.6 | 5043 | 82 |  |
+| 6 | [ACDelco ARW1209P](https://www.amazon.com/dp/B07NBR63QY?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.6 | 5043 | 82 |  |
 | 7 | [Milwaukee 2457-21](https://www.amazon.com/dp/B006GKFWSS?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.5 | 1537 | 82 |  |
 | 8 | [AOBEN 5808](https://www.amazon.com/dp/B07CZWBYBK?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 4.4 | 11199 | 81 |  |
 | 9 | [Milwaukee 2457-20](https://www.amazon.com/dp/B006CSRBTC?tag=toolboxtop10-20&linkCode=ll1) | $94.98 | 4.6 | 12232 | 76 |  |
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/cordless-ratchets.html#B0BNTDD4YX
 
 ACDelco ARW1209P G12 Series 12V Li-ion Cordless 3/8 in. 45 ft-lbs. Ratchet Wrench Tool Kit
 
-Price $79.99, 4.6 stars from 5043 Amazon reviews, score 82. 200+/mo.
+Price $67.99, 4.6 stars from 5043 Amazon reviews, score 82. 200+/mo.
 
 A complete 12V kit: the ratchet, a battery, a fast charger and 8 sockets, with 45 ft-lb of torque, a 3/8-inch alloy steel head and a built-in LED.
 
@@ -336,6 +336,7 @@ No. Run the bolt down with the ratchet, then finish with a torque wrench.
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the ACDelco ARW1209P dropped from $79.99 to $67.99.
 - 2026-12-17: Prices re-checked on 10 of 11 listings. Biggest price moves: the ACDelco ARW1209P rose from $67.99 to $79.99.
 - 2026-12-14: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-05: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

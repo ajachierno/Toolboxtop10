@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-work-lights.csv
 
 ## Quick answer
 
-Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.3 stars from 199 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.3 stars from 199 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Szwbee 4-head tripod](https://www.amazon.com/dp/B0FCF85D97?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.3 stars (199 reviews). A 4-head, 280 W IP66 tripod light with a remote that switches it on and off, dims it and changes color temperature from warm 3000K to daylight 6500K. The heads detach.
 - Best Budget: [Wufoty 2-head tripod](https://www.amazon.com/dp/B0D3HZP3B9?tag=toolboxtop10-20&linkCode=ll1), $49.98, 4.7 stars (496 reviews). Tied for the best rating here: a 2-head stand light with heads that rotate 360°.
@@ -30,7 +30,7 @@ A corded LED work light floods a room, garage or job site with daylight-white li
 | 6 | [NS 150W high bay](https://www.amazon.com/dp/B07VL22CZX?tag=toolboxtop10-20&linkCode=ll1) | $107.99 | 4.6 | 78 | 82 |  |
 | 7 | [Wufoty 2-head tripod](https://www.amazon.com/dp/B0D3HZP3B9?tag=toolboxtop10-20&linkCode=ll1) | $49.98 | 4.7 | 496 | 81 | Best Budget |
 | 8 | [SOARFLY 3-head tripod](https://www.amazon.com/dp/B0DHZVRHBV?tag=toolboxtop10-20&linkCode=ll1) | $49.97 | 4.5 | 434 | 80 |  |
-| 9 | [JDZKOMKE 3-head tripod](https://www.amazon.com/dp/B0D3HW56DF?tag=toolboxtop10-20&linkCode=ll1) | $55.39 | 4.6 | 220 | 80 |  |
+| 9 | [JDZKOMKE 3-head tripod](https://www.amazon.com/dp/B0D3HW56DF?tag=toolboxtop10-20&linkCode=ll1) | $55.99 | 4.6 | 220 | 80 |  |
 | 10 | [JC-LGL 100W temporary](https://www.amazon.com/dp/B07FB8ZBGC?tag=toolboxtop10-20&linkCode=ll1) | $87.99 | 4.5 | 112 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/corded-work-lights.html#B0DHZVRHBV
 
 JDZKOMKE 21000 Lumens LED Work Lights with Stand, 3 Adjustable Heads
 
-Price $55.39, 4.6 stars from 220 Amazon reviews, score 80. 800+/mo.
+Price $55.99, 4.6 stars from 220 Amazon reviews, score 80. 800+/mo.
 
 The best seller here and one of the best rated: a 3-head tripod light with twist locks, tempered glass and a grounded three-pin plug.
 

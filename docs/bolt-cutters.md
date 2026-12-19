@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/bolt-cutters.csv
 
 ## Quick answer
 
-Our top pick is the RIDGID 14223 at $155.51, rated 4.7 stars from 163 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the RIDGID 14223 at $155.23, rated 4.7 stars from 163 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [RIDGID 14223](https://www.amazon.com/dp/B00140X8W2?tag=toolboxtop10-20&linkCode=ll1), $155.51, 4.7 stars (163 reviews). A pro-grade 24-inch RIDGID with hardened alloy jaws, an internal cam that keeps blades aligned, and ratings for soft, medium and hard metal.
+- Best Overall: [RIDGID 14223](https://www.amazon.com/dp/B00140X8W2?tag=toolboxtop10-20&linkCode=ll1), $155.23, 4.7 stars (163 reviews). A pro-grade 24-inch RIDGID with hardened alloy jaws, an internal cam that keeps blades aligned, and ratings for soft, medium and hard metal.
 - Best Budget: [WORKPRO W017004A](https://www.amazon.com/dp/B015W3BAW6?tag=toolboxtop10-20&linkCode=ll1), $17.71, 4.4 stars (14,692 reviews). The best-selling bolt cutter here: a 14-inch cutter with forged Cr-Mo jaws and rubber grips that handles wire, chain and small bolts for under $20.
 - Skip: GRENPRO GRENPRO-071366. A 14-inch cutter marketed as ideal for padlocks, though its own listing limits it to 4 mm on hard steel.
 
@@ -22,7 +22,7 @@ Bolt cutters use compound leverage to cut wire, chain, bolts and rod that would 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [RIDGID 14223](https://www.amazon.com/dp/B00140X8W2?tag=toolboxtop10-20&linkCode=ll1) | $155.51 | 4.7 | 163 | 92 | Best Overall |
+| 1 | [RIDGID 14223](https://www.amazon.com/dp/B00140X8W2?tag=toolboxtop10-20&linkCode=ll1) | $155.23 | 4.7 | 163 | 92 | Best Overall |
 | 2 | [SHALL SH206006AE](https://www.amazon.com/dp/B0DFY2DTQH?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.6 | 1452 | 90 |  |
 | 3 | [SPENDINS 30-inch](https://www.amazon.com/dp/B0C693Z9Z2?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.3 | 486 | 90 |  |
 | 4 | [Klein Tools 63314](https://www.amazon.com/dp/B0042T5X20?tag=toolboxtop10-20&linkCode=ll1) | $49.62 | 4.8 | 166 | 88 |  |
@@ -31,7 +31,7 @@ Bolt cutters use compound leverage to cut wire, chain, bolts and rod that would 
 | 7 | [STEELMAN 24-inch folding](https://www.amazon.com/dp/B01HJL3N2O?tag=toolboxtop10-20&linkCode=ll1) | $59.50 | 4.5 | 149 | 85 |  |
 | 8 | [KNIPEX 71 01 250](https://www.amazon.com/dp/B01N74RCAA?tag=toolboxtop10-20&linkCode=ll1) | $68.01 | 4.8 | 4335 | 84 |  |
 | 9 | [ValueMax V001304AE](https://www.amazon.com/dp/B0BQVN99DY?tag=toolboxtop10-20&linkCode=ll1) | $18.80 | 4.5 | 514 | 80 |  |
-| 10 | [KNIPEX 71 01 200](https://www.amazon.com/dp/B000SOSC4Y?tag=toolboxtop10-20&linkCode=ll1) | $50.50 | 4.8 | 4335 | 78 |  |
+| 10 | [KNIPEX 71 01 200](https://www.amazon.com/dp/B000SOSC4Y?tag=toolboxtop10-20&linkCode=ll1) | $49.49 | 4.8 | 4335 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 RIDGID 14223 Model S24 Heavy-Duty Bolt Cutter, 24-Inch
 
-Price $155.51, 4.7 stars from 163 Amazon reviews, score 92.
+Price $155.23, 4.7 stars from 163 Amazon reviews, score 92.
 
 A pro-grade 24-inch RIDGID with hardened alloy jaws, an internal cam that keeps blades aligned, and ratings for soft, medium and hard metal.
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/bolt-cutters.html#B0BQVN99DY
 
 KNIPEX CoBolt Compact Bolt Cutter, 8-Inch (71 01 200)
 
-Price $50.50, 4.8 stars from 4335 Amazon reviews, score 78. 1K+/mo.
+Price $49.49, 4.8 stars from 4335 Amazon reviews, score 78. 1K+/mo.
 
 KNIPEX's compact CoBolt: an 8-inch plier-size bolt cutter with induction-hardened blades and 4,335 reviews at 4.8 stars.
 

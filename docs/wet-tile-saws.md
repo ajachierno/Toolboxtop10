@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wet-tile-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT D24000S at $999, rated 4.7 stars from 826 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the DEWALT D24000S at $999, rated 4.7 stars from 826 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [DEWALT D24000S](https://www.amazon.com/dp/B000J0BG7W?tag=toolboxtop10-20&linkCode=ll1), $999.00, 4.7 stars (826 reviews). The highest-rated tile saw here and the pro standard: a 10-inch sliding saw on a stand that cuts within 1/32 inch over 18 inches, with a porcelain blade and submersible pump included.
 - Money No Object: [DEWALT D36000S](https://www.amazon.com/dp/B08526D2PK?tag=toolboxtop10-20&linkCode=ll1), $1,379.00, 4.6 stars (442 reviews). Built for large-format porcelain: a 37-inch rip that handles 36 x 36-inch tile, an 8-1/2-inch crosscut for 8 x 48-inch planks, accurate to 1/32 inch over 30 inches, and still narrow enough to fit through a 30-inch door.
@@ -26,7 +26,7 @@ A wet tile saw cuts ceramic, porcelain and stone cleanly with a water-cooled dia
 | 2 | [DEWALT D36000S](https://www.amazon.com/dp/B08526D2PK?tag=toolboxtop10-20&linkCode=ll1) | $1,379.00 | 4.6 | 442 | 96 | Money No Object |
 | 3 | [VEVOR 10 in with stand](https://www.amazon.com/dp/B0HGWV7CRN?tag=toolboxtop10-20&linkCode=ll1) | $829.90 | 4.1 | 112 | 88 |  |
 | 4 | [PORTER-CABLE PCE980](https://www.amazon.com/dp/B078J22VN5?tag=toolboxtop10-20&linkCode=ll1) | $269.99 | 4.4 | 1601 | 85 |  |
-| 5 | [Makita XCC01Z](https://www.amazon.com/dp/B09FCW88FH?tag=toolboxtop10-20&linkCode=ll1) | $255.14 | 4.4 | 170 | 84 |  |
+| 5 | [Makita XCC01Z](https://www.amazon.com/dp/B09FCW88FH?tag=toolboxtop10-20&linkCode=ll1) | $257.01 | 4.4 | 170 | 84 |  |
 | 6 | [SKIL 3550-02](https://www.amazon.com/dp/B00J21SL6S?tag=toolboxtop10-20&linkCode=ll1) | $148.00 | 4.2 | 1862 | 83 |  |
 | 7 | [DEWALT DWC860W](https://www.amazon.com/dp/B003BVW5NU?tag=toolboxtop10-20&linkCode=ll1) | $170.99 | 4.3 | 1297 | 80 |  |
 | 8 | [SKIL 3540-02](https://www.amazon.com/dp/B003HIWR08?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.4 | 6508 | 75 |  |
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/wet-tile-saws.html#B078J22VN5
 
 Makita XCC01Z 18V LXT Brushless Cordless 5" Wet/Dry Masonry Saw, Tool Only
 
-Price $255.14, 4.4 stars from 170 Amazon reviews, score 84. 50+/mo.
+Price $257.01, 4.4 stars from 170 Amazon reviews, score 84. 50+/mo.
 
 A cordless brushless masonry saw with a built-in adjustable water feed for OSHA Table 1 dust compliance, automatic speed change and an electric brake.
 
@@ -158,7 +158,7 @@ Pros:
 Cons:
 
 - Tool only
-- $255.14
+- $257.01
 
 Specs: type: Cordless handheld wet/dry; blade: 5 in; capacity: 1-9/16 in depth at 90°; motor: Brushless, 18V LXT; extras: Water feed, electric brake, AWS capable
 

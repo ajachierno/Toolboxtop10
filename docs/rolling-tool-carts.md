@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/rolling-tool-carts.csv
 
 ## Quick answer
 
-Our top pick is the ELAFROS UDT252-2 at $109.99, rated 4.8 stars from 1,077 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the ELAFROS UDT252-2 at $109.99, rated 4.8 stars from 1,077 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [ELAFROS UDT252-2](https://www.amazon.com/dp/B09XB5Z5QT?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.8 stars (1,077 reviews). The best-rated cart here at 4.8 stars: a 550 lb polypropylene cart with four swivel casters (two lock), rubber-wrapped wheels and a storage compartment in the handle.
 - Best Budget: [Pelnuies 3-tier with drawer](https://www.amazon.com/dp/B0CS39GL1D?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.2 stars (188 reviews). The cheapest cart on the page: a cold-rolled steel 3-tier cart with a lockable sliding drawer, side hanging holes and two braking wheels, rated for 400 lbs.
-- Money No Object: [Rubbermaid Commercial FG452089BLA](https://www.amazon.com/dp/B00FZ318KS?tag=toolboxtop10-20&linkCode=ll1), $203.99, 4.7 stars (1,226 reviews). The commercial-grade cart you see in warehouses and schools: structural-foam shelves, molded-in holsters, hooks and a pipe-cutting V-notch, and replacement casters sold as parts. Made in Virginia.
+- Money No Object: [Rubbermaid Commercial FG452089BLA](https://www.amazon.com/dp/B00FZ318KS?tag=toolboxtop10-20&linkCode=ll1), $174.60, 4.7 stars (1,226 reviews). The commercial-grade cart you see in warehouses and schools: structural-foam shelves, molded-in holsters, hooks and a pipe-cutting V-notch, and replacement casters sold as parts. Made in Virginia.
 - Skip: XCX XR-814176C-LAN. A steel 3-tier cart that costs $41 more than the VEVOR 4-tier, which has a real lockable drawer. The title promises drawers the description never mentions.
 
 A tool cart is an open, rolling shelf unit you push to the job: plastic service carts with deep trays, steel mechanic carts with a locking drawer, and a few specialty carts. If you want a stack of drawers instead, see our rolling tool chests. We ranked 10 best-sellers on rating, review volume and features (locking casters, a lockable drawer, a rust-proof body, storage in the handle and places to hang tools). They run from about $50 for a steel 3-tier cart to $194 for a Rubbermaid commercial cart.
@@ -24,7 +24,7 @@ A tool cart is an open, rolling shelf unit you push to the job: plastic service 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [ELAFROS UDT252-2](https://www.amazon.com/dp/B09XB5Z5QT?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.8 | 1077 | 90 | Best Overall |
-| 2 | [Rubbermaid Commercial FG452089BLA](https://www.amazon.com/dp/B00FZ318KS?tag=toolboxtop10-20&linkCode=ll1) | $203.99 | 4.7 | 1226 | 88 | Money No Object |
+| 2 | [Rubbermaid Commercial FG452089BLA](https://www.amazon.com/dp/B00FZ318KS?tag=toolboxtop10-20&linkCode=ll1) | $174.60 | 4.7 | 1226 | 88 | Money No Object |
 | 3 | [WORKPRO 3-tier collapsible](https://www.amazon.com/dp/B0D7ZSSMK7?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.8 | 818 | 87 |  |
 | 4 | [VEVOR T271401](https://www.amazon.com/dp/B0F2MPLZFF?tag=toolboxtop10-20&linkCode=ll1) | $88.90 | 4.2 | 372 | 86 |  |
 | 5 | [Pelnuies 3-tier with drawer](https://www.amazon.com/dp/B0CS39GL1D?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.2 | 188 | 85 | Best Budget |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/rolling-tool-carts.html#B09XB5Z5QT
 
 Rubbermaid Commercial Products Medium 2-Shelf Utility Cart, 500lb, Ergo Handle (FG452089BLA)
 
-Price $203.99, 4.7 stars from 1226 Amazon reviews, score 88. 900+/mo.
+Price $174.60, 4.7 stars from 1226 Amazon reviews, score 88. 900+/mo.
 
 The commercial-grade cart you see in warehouses and schools: structural-foam shelves, molded-in holsters, hooks and a pipe-cutting V-notch, and replacement casters sold as parts. Made in Virginia.
 
@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- $203.99, the most expensive here
+- $174.60, the most expensive here
 - 1-year warranty
 - No caster brakes listed
 
@@ -338,6 +338,7 @@ Five-inch casters roll over cords, cracks and expansion joints much more easily 
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the Rubbermaid Commercial FG452089BLA dropped from $203.99 to $174.60.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 3-tier collapsible dropped from $99.99 to $89.99.
 - 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the JUNNUJ FY-GJC006 rose from $106.99 to $139.99.

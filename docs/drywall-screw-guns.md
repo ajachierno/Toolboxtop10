@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/drywall-screw-guns.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCK265D2 at $343.36, rated 4.4 stars from 421 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the DEWALT DCK265D2 at $344.79, rated 4.4 stars from 421 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1), $343.36, 4.4 stars (421 reviews). A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.
+- Best Overall: [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1), $344.79, 4.4 stars (421 reviews). A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.
 - Best Budget: [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1), $95.00, 4.4 stars (366 reviews). A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.
 - Money No Object: [DEWALT DCF620CM2](https://www.amazon.com/dp/B0858KY2RN?tag=toolboxtop10-20&linkCode=ll1), $444.00, 4.5 stars (242 reviews). A complete cordless kit for hanging a lot of board: the screw gun, a collated attachment that feeds strips of drywall screws, two 4.0Ah batteries, a charger and a bag.
 - Skip: MAXXT 8504+1901. A 2-in-1 screw gun and router whose listing contradicts itself on what's in the box, with the lowest rating of the guns we looked at.
@@ -23,7 +23,7 @@ A drywall screw gun sets every screw at the same depth so you don't tear the pap
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1) | $343.36 | 4.4 | 421 | 95 | Best Overall |
+| 1 | [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1) | $344.79 | 4.4 | 421 | 95 | Best Overall |
 | 2 | [Milwaukee 2866-20](https://www.amazon.com/dp/B01M1UQ7NJ?tag=toolboxtop10-20&linkCode=ll1) | $168.00 | 4.6 | 1457 | 93 |  |
 | 3 | [DEWALT DCF630B](https://www.amazon.com/dp/B0BPY8L57P?tag=toolboxtop10-20&linkCode=ll1) | $123.00 | 4.5 | 2267 | 92 |  |
 | 4 | [DEWALT DCF630E1](https://www.amazon.com/dp/B0BVXQJW1L?tag=toolboxtop10-20&linkCode=ll1) | $246.57 | 4.6 | 68 | 89 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX XR Brushless Drywall Screw Gun and Cut-Out Tool Combo Kit (DCK265D2)
 
-Price $343.36, 4.4 stars from 421 Amazon reviews, score 95. 50+/mo.
+Price $344.79, 4.4 stars from 421 Amazon reviews, score 95. 50+/mo.
 
 A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.
 

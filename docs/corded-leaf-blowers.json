@@ -28,14 +28,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-18",
-  "lead": "Our top pick is the BLACK+DECKER BV6000 at $97.02, rated 4.2 stars from 6,189 Amazon reviews (prices checked Dec 18, 2026).",
+  "as_of": "2026-12-19",
+  "lead": "Our top pick is the BLACK+DECKER BV6000 at $99, rated 4.2 stars from 6,189 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B00FREQC10",
     "name": "BLACK+DECKER BV6000",
-    "price": 97.02,
+    "price": 99.0,
     "rating": 4.2,
     "reviews_count": 6189,
     "reason": "A 12-amp 3-in-1 with a metal fan that resists clogging when mulching, 250 mph air speed and two speeds. It ships with a reusable bag and two disposable bags you can tie off and throw away.",
@@ -45,7 +45,7 @@
     "label": "Best Budget",
     "asin": "B01M3UK0VY",
     "name": "Sun Joe SBJ597E",
-    "price": 32.35,
+    "price": 32.97,
     "rating": 4.6,
     "reviews_count": 32330,
     "reason": "The cheapest blower on this list and the most reviewed, with 32,300+ ratings at 4.6 stars. It moves 260 CFM, more than the BLACK+DECKER LB700, at 3.9 lb.",
@@ -73,7 +73,7 @@
    "name": "BLACK+DECKER 3-in-1 Leaf Blower, Vacuum and Mulcher (BV6000)",
    "brand": "BLACK+DECKER",
    "model": "BV6000",
-   "price": 97.02,
+   "price": 99.0,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 6189,
@@ -363,7 +363,7 @@
    "name": "CRAFTSMAN 3-in-1 Backpack Leaf Blower, Vacuum and Mulcher (CMEBL700)",
    "brand": "CRAFTSMAN",
    "model": "CMEBL700",
-   "price": 84.2,
+   "price": 106.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 1591,
@@ -404,7 +404,7 @@
    "name": "Sun Joe 6-Amp Corded Electric Leaf Blower (SBJ597E)",
    "brand": "Sun Joe",
    "model": "SBJ597E",
-   "price": 32.35,
+   "price": 32.97,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 32330,
@@ -414,7 +414,7 @@
    "bought_last_month": "500+/mo",
    "verdict": "The cheapest blower on this list and the most reviewed, with 32,300+ ratings at 4.6 stars. It moves 260 CFM, more than the BLACK+DECKER LB700, at 3.9 lb.",
    "pros": [
-    "Lowest price here at $32.35",
+    "Lowest price here at $32.97",
     "32,300+ reviews at 4.6 stars",
     "3.9 lb",
     "More airflow than the LB700 for less money"
@@ -528,6 +528,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMEBL700 rose from $84.20 to $106.99."
+  },
   {
    "date": "2026-12-17",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Sun Joe SBJ601E rose from $41.36 to $45.97."

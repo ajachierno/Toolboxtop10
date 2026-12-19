@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-18",
-  "lead": "Our top pick is the Milwaukee 2892-22CT at $259, rated 4.6 stars from 1,014 Amazon reviews (prices checked Dec 18, 2026).",
+  "as_of": "2026-12-19",
+  "lead": "Our top pick is the Milwaukee 2892-22CT at $259.99, rated 4.6 stars from 1,014 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B07JND2WZ9",
     "name": "Milwaukee 2892-22CT",
-    "price": 259.0,
+    "price": 259.99,
     "rating": 4.6,
     "reviews_count": 1014,
     "reason": "Milwaukee's compact brushless M18 pair: a 1/2-inch drill/driver and a 1/4-inch impact driver with two 2Ah batteries, a charger that also takes M12 packs, and a carrying case.",
@@ -84,7 +84,7 @@
    "name": "Milwaukee 2892-22CT M18 Compact Brushless 2-Tool Combo Kit, Drill Driver/Impact Driver",
    "brand": "Milwaukee",
    "model": "2892-22CT",
-   "price": 259.0,
+   "price": 259.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1014,
@@ -99,7 +99,7 @@
     "M18 batteries fit more than 175 Milwaukee tools (listing claim)"
    ],
    "cons": [
-    "$259, sold by a third-party store when we checked",
+    "$259.99, sold by a third-party store when we checked",
     "2Ah compact batteries"
    ],
    "specs": {
@@ -248,7 +248,7 @@
    "name": "DEWALT 20V MAX Drill and Impact Driver Kit with 2 x 2.0Ah Batteries (DCK277D2)",
    "brand": "DEWALT",
    "model": "DCK277D2",
-   "price": 128.4,
+   "price": 149.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 4901,
@@ -537,6 +537,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCK277D2 rose from $128.40 to $149."
+  },
   {
    "date": "2026-12-16",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

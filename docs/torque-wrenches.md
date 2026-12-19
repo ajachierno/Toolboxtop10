@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/torque-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the Hairich 6CVB at $29.99, rated 4.6 stars from 1,673 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Hairich 6CVB at $29.99, rated 4.6 stars from 1,673 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Hairich 6CVB](https://www.amazon.com/dp/B0C9BLJYMH?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.6 stars (1,673 reviews). The cheapest wrench here, and on paper one of the best equipped: ±3%, measures in both directions, a 72-tooth ratchet, a calibration certificate and a storage box.
-- Money No Object: [TEKTON TRQ51402](https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1), $110.00, 4.7 stars (110 reviews). Calibrated across the full range to the ISO standard, ±3% in both directions, with a serialized certificate listing the actual test results and a 90-tooth head that keeps 9 teeth engaged so it won't skip.
+- Money No Object: [TEKTON TRQ51402](https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.7 stars (110 reviews). Calibrated across the full range to the ISO standard, ±3% in both directions, with a serialized certificate listing the actual test results and a 90-tooth head that keeps 9 teeth engaged so it won't skip.
 - Skip: INGJER Mini 1/4 in. A $17 inch-pound wrench whose listing can't keep its own specs straight. If you need inch-pounds, the LEXIVON LX-181 is $21 more and comes with a calibration certificate from a brand with 7,760 reviews on it.
 
 A torque wrench tightens a bolt to a set spec and tells you when to stop, so wheels stay on and threads don't strip. We ranked 10 best-sellers on rating, review volume and features (accuracy of ±3% or better, measuring in both directions, a calibration certificate and a storage case). Pick the drive size by the job: 1/4-inch in inch-pounds for bikes and small fasteners, 3/8-inch for spark plugs and engine work, 1/2-inch for lug nuts and suspension. They run from about $30 for Hairich's 1/2-inch to $99 for TEKTON's micrometer wrench.
@@ -23,7 +23,7 @@ A torque wrench tightens a bolt to a set spec and tells you when to stop, so whe
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Hairich 6CVB](https://www.amazon.com/dp/B0C9BLJYMH?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 1673 | 96 | Best Overall |
-| 2 | [TEKTON TRQ51402](https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1) | $110.00 | 4.7 | 110 | 93 | Money No Object |
+| 2 | [TEKTON TRQ51402](https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 110 | 93 | Money No Object |
 | 3 | [DISEN NLJL-9PCS](https://www.amazon.com/dp/B0F8VRQXRV?tag=toolboxtop10-20&linkCode=ll1) | $56.69 | 4.7 | 732 | 92 |  |
 | 4 | [coobeast 3-135NM](https://www.amazon.com/dp/B0DJSW28XT?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.5 | 199 | 82 |  |
 | 5 | [LEXIVON LX-183](https://www.amazon.com/dp/B07MP1Q3W8?tag=toolboxtop10-20&linkCode=ll1) | $40.47 | 4.7 | 12321 | 81 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/torque-wrenches.html#B0C9BLJYMH
 
 TEKTON 3/8 Inch Drive Micrometer Torque Wrench, 10-100 ft-lb, Dual-Direction (TRQ51402)
 
-Price $110.00, 4.7 stars from 110 Amazon reviews, score 93. 700+/mo.
+Price $99.00, 4.7 stars from 110 Amazon reviews, score 93. 700+/mo.
 
 Calibrated across the full range to the ISO standard, ±3% in both directions, with a serialized certificate listing the actual test results and a 90-tooth head that keeps 9 teeth engaged so it won't skip.
 
@@ -79,7 +79,7 @@ Pros:
 
 Cons:
 
-- $110
+- $99
 - New listing with 110 reviews
 
 Specs: drive: 3/8 in; range: 10-100 ft-lb; accuracy: ±3%, both directions; in box: Wrench, serialized certificate
@@ -335,6 +335,7 @@ Wind it back to the lowest setting after use, never use it to break bolts loose,
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the TEKTON TRQ51402 dropped from $110 to $99.
 - 2026-12-18: Prices re-checked on 9 of 11 listings. Biggest price moves: the coobeast 3-135NM rose from $77.39 to $85.99.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the LEXIVON LX-181 dropped from $37.97 to $34.17; the LEXIVON LX-182 dropped from $39.97 to $35.97; the LEXIVON LX-183 dropped from $44.97 to $40.47.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. No price changes.

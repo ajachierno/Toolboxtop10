@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/jump-starters.csv
 
 ## Quick answer
 
-Our top pick is the WOLFBOX MegaVolt24 at $107.99, rated 4.6 stars from 6,498 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the WOLFBOX MegaVolt24 at $107.99, rated 4.6 stars from 6,498 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [WOLFBOX MegaVolt24](https://www.amazon.com/dp/B0CRRKRJ2S?tag=toolboxtop10-20&linkCode=ll1), $107.99, 4.6 stars (6,498 reviews). A large pack with an LCD status screen, a 65 W USB-C port that recharges it in 1.3 hours with the included charger, a one-touch boost, IP64 sealing and UL testing, rated for 10-liter engines.
 - Best Budget: [S ZEVZO ET03](https://www.amazon.com/dp/B0C42Y5TPD?tag=toolboxtop10-20&linkCode=ll1), $53.99, 4.6 stars (6,943 reviews). A best-selling budget pack rated for engines as big as the GB70's for well under half the price, with a force-start button for 0-volt batteries, a 74 Wh power bank, a 500-lumen light and a 2-year warranty.
@@ -24,7 +24,7 @@ A jump starter is a battery pack with clamps that starts your car on its own, no
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [WOLFBOX MegaVolt24](https://www.amazon.com/dp/B0CRRKRJ2S?tag=toolboxtop10-20&linkCode=ll1) | $107.99 | 4.6 | 6498 | 96 | Best Overall |
-| 2 | [Hulkman Alpha 85](https://www.amazon.com/dp/B08M41FX48?tag=toolboxtop10-20&linkCode=ll1) | $109.98 | 4.7 | 13477 | 92 |  |
+| 2 | [Hulkman Alpha 85](https://www.amazon.com/dp/B08M41FX48?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.7 | 13477 | 92 |  |
 | 3 | [S ZEVZO ET03](https://www.amazon.com/dp/B0C42Y5TPD?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.6 | 6943 | 88 | Best Budget |
 | 4 | [AstroAI S8](https://www.amazon.com/dp/B0BZP6HCVS?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 11557 | 87 |  |
 | 5 | [NOCO GB70](https://www.amazon.com/dp/B016UG6PWE?tag=toolboxtop10-20&linkCode=ll1) | $196.50 | 4.7 | 31478 | 85 |  |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/jump-starters.html#B0CRRKRJ2S
 
 Hulkman Alpha85 Smart Portable Jump Starter, 2000A, LED Display, 74Wh Power Bank
 
-Price $109.98, 4.7 stars from 13477 Amazon reviews, score 92. 2K+/mo.
+Price $119.99, 4.7 stars from 13477 Amazon reviews, score 92. 2K+/mo.
 
 The highest-rated jump starter here: a 3.3-inch screen shows status and errors, 65 W charging reaches 80% in an hour, it holds charge for up to 18 months, and it adds a 15 V 10 A DC output for tire pumps and coolers.
 
@@ -81,7 +81,7 @@ Pros:
 Cons:
 
 - 4.5 lbs
-- $109.98
+- $119.99
 
 Specs: peak: 2000 A; engines: 8.5L gas / 6.0L diesel; battery: Lithium, 20,000 mAh (74 Wh); weight: 4.5 lb; warranty: 2 years
 
@@ -336,6 +336,7 @@ No. A jump starter gives a short burst to crank the engine; the car's alternator
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the Hulkman Alpha 85 rose from $109.98 to $119.99.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the AstroAI S8 rose from $42.19 to $49.99.
 - 2026-12-16: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the NOCO GB70 rose from $176.76 to $196.50.

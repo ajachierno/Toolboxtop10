@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/floor-jacks.csv
 
 ## Quick answer
 
-Our top pick is the AV Steel AV-300102F at $169.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the AV Steel AV-300102F at $169.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [AV Steel AV-300102F](https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1), $169.99, 4.6 stars (262 reviews). The widest lift range here: a 3-1/8-inch entry that slides under low cars and a 19-7/8-inch top that reaches SUVs, with a dual-piston pump, a 3-ton rating and the ANSI/ASME PASE standard.
-- Best Budget: [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1), $54.99, 4.4 stars (2,033 reviews). The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.
+- Best Budget: [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1), $53.67, 4.4 stars (2,033 reviews). The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.
 - Skip: TONDA TD050114. A small jack with an unclear rating and too little lift for most vehicles. For $6 more, the DNA Motoring 2-ton has a clear rating, lifts higher and rates better.
 
 A floor jack lifts one corner or end of a vehicle so you can set jack stands under it. We ranked 10 best-sellers on rating, review volume and features (a dual-piston pump for faster lifting, a low entry height, at least 18 inches of lift, 3-ton capacity and a stated ANSI/ASME safety standard). Match the jack to the vehicle: low-profile jacks slide under sports cars and sedans, high-lift jacks reach SUVs and trucks. They run from about $46 for DNA Motoring's 2-ton to $170 for Jack Boss's aluminum 3-ton. Never work under a car held only by a jack.
@@ -25,13 +25,13 @@ A floor jack lifts one corner or end of a vehicle so you can set jack stands und
 | 1 | [AV Steel AV-300102F](https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.6 | 262 | 96 | Best Overall |
 | 2 | [Jack Boss AS830011L](https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.4 | 899 | 95 |  |
 | 3 | [VEVOR K500](https://www.amazon.com/dp/B0BR55WLJH?tag=toolboxtop10-20&linkCode=ll1) | $159.56 | 4.4 | 493 | 95 |  |
-| 4 | [AV Steel AV-300101F](https://www.amazon.com/dp/B0D2V3L271?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.6 | 361 | 87 |  |
+| 4 | [AV Steel AV-300101F](https://www.amazon.com/dp/B0D2V3L271?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.6 | 361 | 87 |  |
 | 5 | [Maxority MAX1901-20MIX](https://www.amazon.com/dp/B0DP7QCCMX?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.7 | 652 | 85 |  |
-| 6 | [VEVOR S385](https://www.amazon.com/dp/B0BT8XB4MK?tag=toolboxtop10-20&linkCode=ll1) | $67.90 | 4.3 | 1750 | 82 |  |
+| 6 | [VEVOR S385](https://www.amazon.com/dp/B0BT8XB4MK?tag=toolboxtop10-20&linkCode=ll1) | $63.90 | 4.3 | 1750 | 82 |  |
 | 7 | [LARBANKE S460-X](https://www.amazon.com/dp/B0GY3MRZG2?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 337 | 82 |  |
-| 8 | [BIG RED T83006](https://www.amazon.com/dp/B0028JW4PU?tag=toolboxtop10-20&linkCode=ll1) | $89.90 | 4.3 | 3962 | 81 |  |
+| 8 | [BIG RED T83006](https://www.amazon.com/dp/B0028JW4PU?tag=toolboxtop10-20&linkCode=ll1) | $131.50 | 4.3 | 3962 | 81 |  |
 | 9 | [AV Steel AV-250102F](https://www.amazon.com/dp/B0D2J99MFG?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 561 | 80 |  |
-| 10 | [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.4 | 2033 | 75 | Best Budget |
+| 10 | [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1) | $53.67 | 4.4 | 2033 | 75 | Best Budget |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/floor-jacks.html#B0BR55WLJH
 
 AV Steel 3 Ton Floor Jack (6000 lbs), Single Piston, Lift Range 5.5" to 18.5" (AV-300101F)
 
-Price $149.99, 4.6 stars from 361 Amazon reviews, score 87. 300+/mo.
+Price $139.99, 4.6 stars from 361 Amazon reviews, score 87. 300+/mo.
 
 A heavy 63.8 lb steel jack for cars, SUVs, minivans and standard pickups, meeting ANSI/ASME PASE, with a note recommending a jack-point adapter for EVs.
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/floor-jacks.html#B0DP7QCCMX
 
 VEVOR 2.5 Ton Low Profile Heavy-Duty Steel Racing Floor Jack (S385)
 
-Price $67.90, 4.3 stars from 1750 Amazon reviews, score 82. 4K+/mo.
+Price $63.90, 4.3 stars from 1750 Amazon reviews, score 82. 4K+/mo.
 
 A low-profile 2.5-ton jack that slides under lowered cars at 3.35 inches, with a 360-degree saddle, a foam handle bumper and CE and ASME PALD certifications, for about $64.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/floor-jacks.html#B0GY3MRZG2
 
 BIG RED Hydraulic Trolley Service/Floor Jack with Extra Saddle (SUVs and Extended Height Trucks), 3 Ton (T83006)
 
-Price $89.90, 4.3 stars from 3962 Amazon reviews, score 81. 900+/mo.
+Price $131.50, 4.3 stars from 3962 Amazon reviews, score 81. 900+/mo.
 
 The most-reviewed jack here and the highest lift: an extra-long saddle neck reaches 20-7/8 inches for trucks and SUVs, with a 3-ton rating for about $90.
 
@@ -231,7 +231,7 @@ Pros:
 
 - 20-7/8-in max lift, the highest here
 - 3,962 reviews
-- 3 ton for $89.90
+- 3 ton for $131.50
 
 Cons:
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/floor-jacks.html#B0D2J99MFG
 
 DNA Motoring TOOLS-00234 Low Profile Hydraulic Trolley Service/Floor Jack, 2 Ton (4000 lbs), 5.1"-13"
 
-Price $54.99, 4.4 stars from 2033 Amazon reviews, score 75. 3K+/mo.
+Price $53.67, 4.4 stars from 2033 Amazon reviews, score 75. 3K+/mo.
 
 The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.
 
@@ -282,7 +282,7 @@ Best for: Tire swaps and brake jobs on a sedan.
 Pros:
 
 - 2,000+ sold last month
-- $54.99
+- $53.67
 - Overload safety valve
 
 Cons:
@@ -335,6 +335,7 @@ Aluminum jacks weigh less to carry around but cost more. Steel jacks are heavier
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the BIG RED T83006 rose from $89.90 to $131.50.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the LARBANKE S460-X rose from $95.99 to $119.99; the AV Steel AV-300101F rose from $134.99 to $149.99.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR S385 rose from $51.99 to $64.31; the VEVOR K500 rose from $135.91 to $159.90.

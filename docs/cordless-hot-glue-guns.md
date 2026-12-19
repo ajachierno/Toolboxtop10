@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-hot-glue-guns.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO W125330AC at $43.99, rated 4.6 stars from 346 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the WORKPRO W125330AC at $43.99, rated 4.6 stars from 346 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [WORKPRO W125330AC](https://www.amazon.com/dp/B0DL9MPB8R?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.6 stars (346 reviews). The only built-in-battery gun here with a temperature switch: 115°C for delicate materials and 165°C for wood, metal and plastic. WORKPRO rates the 2600mAh battery at up to 45 minutes, quotes a 30-second heat-up, and includes 50 sticks and a storage bag. It carries a 1-year warranty.
-- Best Budget: [MONVICT SD-830](https://www.amazon.com/dp/B0FD3C1JHH?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.4 stars (2,732 reviews). A complete kit for $26.99: a mini gun with a 2.2Ah built-in battery (rated up to 100 minutes), a magnetic base to park it on, 40 sticks, 10 craft sticks and a carry case. It charges over USB-C in about 1.25 hours and turns off after 5 idle minutes.
+- Best Budget: [MONVICT SD-830](https://www.amazon.com/dp/B0FD3C1JHH?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.4 stars (2,732 reviews). A complete kit for $29.99: a mini gun with a 2.2Ah built-in battery (rated up to 100 minutes), a magnetic base to park it on, 40 sticks, 10 craft sticks and a carry case. It charges over USB-C in about 1.25 hours and turns off after 5 idle minutes.
 - Skip: WORKPRO W125259AE. It's sold on being faster than other full-size guns, but two full-size guns on this list are rated for more glue per minute, and it's the lowest-rated battery gun we compared.
 
 A cordless glue gun goes where an extension cord won't: up a ladder, out to the garage, or around a classroom table. They come in two kinds. Mini guns have a built-in battery, charge over USB-C and take 0.27-0.28 inch sticks for crafts. Full-size guns take 0.43 inch sticks, push far more glue, and usually run on a tool battery you already own. We ranked 10 best-sellers on rating, review volume and features (temperature control, full-size sticks, a battery in the box and sticks included). Prices run from about $26 to $60.
@@ -27,7 +27,7 @@ A cordless glue gun goes where an extension cord won't: up a ladder, out to the 
 | 3 | [MONVICT SD-840](https://www.amazon.com/dp/B0D7TDPH6Y?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.5 | 679 | 90 |  |
 | 4 | [THINKWORK W6117](https://www.amazon.com/dp/B0BZS2BY8T?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 328 | 89 |  |
 | 5 | [Mellif Glue Gun-DW](https://www.amazon.com/dp/B09KXGV2JX?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 3748 | 85 |  |
-| 6 | [MONVICT SD-830](https://www.amazon.com/dp/B0FD3C1JHH?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.4 | 2732 | 84 | Best Budget |
+| 6 | [MONVICT SD-830](https://www.amazon.com/dp/B0FD3C1JHH?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 2732 | 84 | Best Budget |
 | 7 | [RYOBI P307](https://www.amazon.com/dp/B09MDLTYFX?tag=toolboxtop10-20&linkCode=ll1) | $62.20 | 4.7 | 258 | 83 |  |
 | 8 | [GoGonova GGU4-Li](https://www.amazon.com/dp/B0CF5HMR69?tag=toolboxtop10-20&linkCode=ll1) | $20.88 | 4.2 | 5725 | 82 |  |
 | 9 | [Surebonder PRO2-60](https://www.amazon.com/dp/B016J05NN8?tag=toolboxtop10-20&linkCode=ll1) | $30.73 | 4.6 | 507 | 81 |  |
@@ -171,9 +171,9 @@ Review: https://toolboxtop10.com/cordless-hot-glue-guns.html#B09KXGV2JX
 
 MONVICT Smart Power-Off Cordless Mini Hot Glue Gun Kit, 2.2Ah Battery, Magnetic Base, 40 Sticks
 
-Price $26.99, 4.4 stars from 2732 Amazon reviews, score 84. 1K+/mo.
+Price $29.99, 4.4 stars from 2732 Amazon reviews, score 84. 1K+/mo.
 
-A complete kit for $26.99: a mini gun with a 2.2Ah built-in battery (rated up to 100 minutes), a magnetic base to park it on, 40 sticks, 10 craft sticks and a carry case. It charges over USB-C in about 1.25 hours and turns off after 5 idle minutes.
+A complete kit for $29.99: a mini gun with a 2.2Ah built-in battery (rated up to 100 minutes), a magnetic base to park it on, 40 sticks, 10 craft sticks and a carry case. It charges over USB-C in about 1.25 hours and turns off after 5 idle minutes.
 
 Best for: Crafters who want the most in the box for the least money.
 
@@ -341,6 +341,7 @@ Most of the tool-battery guns here are made by third parties to fit DeWalt or Ry
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the MONVICT SD-830 rose from $26.99 to $29.99.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P307 rose from $54.90 to $62.20.
 - 2026-12-14: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI P307 dropped from $61.68 to $54.90.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P307 rose from $55 to $61.68.

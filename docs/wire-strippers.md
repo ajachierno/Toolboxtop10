@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wire-strippers.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,276 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,276 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Klein Tools 11063W](https://www.amazon.com/dp/B00BC39YFQ?tag=toolboxtop10-20&linkCode=ll1), $30.97, 4.8 stars (11,276 reviews). A heavy-duty automatic stripper with a cast alloy body that strips 8-20 AWG solid wire in one squeeze and rates 4.8 stars.
 - Best Budget: [haisstronica HX1519](https://www.amazon.com/dp/B0B2NWK1QX?tag=toolboxtop10-20&linkCode=ll1), $12.49, 4.6 stars (4,145 reviews). A self-adjusting stripper with a built-in crimper and cutter for 24-10 AWG, for about $9 less than the Klein 11061.

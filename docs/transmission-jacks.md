@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/transmission-jacks.csv
 
 ## Quick answer
 
-Our top pick is the Sunex Tools 7796 at $1,267.05, rated 4.6 stars from 142 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Sunex Tools 7796 at $1,267.05, rated 4.6 stars from 142 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Sunex Tools 7796](https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1), $1,267.05, 4.6 stars (142 reviews). A shop-grade jack: an air-powered first stage on the foot pedal, a hydraulic second stage on the hand pump, and four ratcheting saddle arms that grab the oil-pan flange.
 - Best Budget: [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1), $93.99, 4.2 stars (109 reviews). A $109 low-profile jack for cars up on jack stands. It rolls under at 7 inches, lifts to 23, and comes with 2-meter straps to hold the transmission down.
@@ -28,7 +28,7 @@ A transmission jack holds a transmission level while you unbolt it and lower it 
 | 4 | [Sunex Tools 7793B](https://www.amazon.com/dp/B00AC8KGV8?tag=toolboxtop10-20&linkCode=ll1) | $1,040.14 | 4.6 | 225 | 87 |  |
 | 5 | [KAFLLA 1,660 lb Telescoping](https://www.amazon.com/dp/B0CJY5R8W3?tag=toolboxtop10-20&linkCode=ll1) | $127.99 | 4.6 | 126 | 84 |  |
 | 6 | [LARBANKE 1,322 lb Telescoping](https://www.amazon.com/dp/B0DHRQM4YD?tag=toolboxtop10-20&linkCode=ll1) | $175.99 | 4.3 | 43 | 84 |  |
-| 7 | [VEVOR 1,100 lb Telescoping](https://www.amazon.com/dp/B0D4M4MNH8?tag=toolboxtop10-20&linkCode=ll1) | $174.17 | 4.3 | 159 | 83 |  |
+| 7 | [VEVOR 1,100 lb Telescoping](https://www.amazon.com/dp/B0D4M4MNH8?tag=toolboxtop10-20&linkCode=ll1) | $202.86 | 4.3 | 159 | 83 |  |
 | 8 | [VEVOR 1,660 lb Telescoping](https://www.amazon.com/dp/B0FRP4N2ZQ?tag=toolboxtop10-20&linkCode=ll1) | $209.90 | 4.4 | 30 | 82 |  |
 | 9 | [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1) | $93.99 | 4.2 | 109 | 78 | Best Budget |
 | 10 | [MOTOOS 1,100 lb Low Profile](https://www.amazon.com/dp/B07XRMVRCT?tag=toolboxtop10-20&linkCode=ll1) | $165.99 | 4.2 | 82 | 72 |  |
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/transmission-jacks.html#B0DHRQM4YD
 
 VEVOR Transmission Jack, 1,100 lb, 33.5 to 67 in. Two-Stage Telescoping
 
-Price $174.17, 4.3 stars from 159 Amazon reviews, score 83.
+Price $202.86, 4.3 stars from 159 Amazon reviews, score 83.
 
 VEVOR's half-ton telescoping jack: foot-pedal lift, a 30-degree tilting tray, and two safety chains. A cheaper alternative to the 1,322 lb model with a similar review count.
 
@@ -339,6 +339,7 @@ It helps. With the car on a lift you'll have both hands on the transmission, so 
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 1,100 lb Telescoping rose from $174.17 to $202.86.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 1,660 lb Telescoping rose from $189.90 to $209.90.
 - 2026-12-13: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 1,322 lb Telescoping dropped from $209.90 to $172.22.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

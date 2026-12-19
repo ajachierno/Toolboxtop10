@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/pry-bars.csv
 
 ## Quick answer
 
-Our top pick is the Mayhew 61366 at $127.05, rated 4.8 stars from 1,425 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Mayhew 61366 at $129.99, rated 4.8 stars from 1,425 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1), $127.05, 4.8 stars (1,425 reviews). Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.
-- Best Budget: [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1), $14.65, 4.8 stars (3,233 reviews). A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.
+- Best Overall: [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.8 stars (1,425 reviews). Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.
+- Best Budget: [STEELHEAD SH-PB-B1-15-1](https://www.amazon.com/dp/B07TSG977Y?tag=toolboxtop10-20&linkCode=ll1), $12.59, 4.8 stars (719 reviews). A 15-inch flat bar with thin chisel tips, three nail slots at different angles and a bright enamel finish that's easy to spot on a job site.
 - Skip: GIRIAITUS X9. A pocket gadget with a pen, bottle opener and ratchet screwdriver that its listing calls a heavy-duty pry bar. At 5.7 inches it can't do a pry bar's job.
 
 We pulled the best-selling pry bars on Amazon: flat bars for trim and nails, handled bars with strike caps, indexing-head bars for auto work, and long wrecking bars for demolition. Each one is scored on a 100-point scale built from its star rating, review volume and four features: a multi-piece set, a steel strike cap, a lifetime warranty and US manufacture. Pick by the job first; a 7-inch flat bar and a 36-inch wrecking bar don't do the same work.
@@ -22,13 +22,13 @@ We pulled the best-selling pry bars on Amazon: flat bars for trim and nails, han
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1) | $127.05 | 4.8 | 1425 | 93 | Best Overall |
+| 1 | [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.8 | 1425 | 93 | Best Overall |
 | 2 | [Titan 17121](https://www.amazon.com/dp/B0GTRV9FTK?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.8 | 6548 | 88 |  |
 | 3 | [CRAFTSMAN CMMT98347](https://www.amazon.com/dp/B09KP2SKSG?tag=toolboxtop10-20&linkCode=ll1) | $21.98 | 4.7 | 1765 | 87 |  |
 | 4 | [TEKTON LSQ42036](https://www.amazon.com/dp/B075M948HV?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.7 | 1208 | 87 |  |
-| 5 | [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1) | $14.65 | 4.8 | 3233 | 83 | Best Budget |
+| 5 | [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1) | $15.99 | 4.8 | 3233 | 83 |  |
 | 6 | [ESTWING EWB-36PS](https://www.amazon.com/dp/B00DT0OY0A?tag=toolboxtop10-20&linkCode=ll1) | $32.52 | 4.8 | 1897 | 83 |  |
-| 7 | [STEELHEAD SH-PB-B1-15-1](https://www.amazon.com/dp/B07TSG977Y?tag=toolboxtop10-20&linkCode=ll1) | $12.59 | 4.8 | 719 | 83 |  |
+| 7 | [STEELHEAD SH-PB-B1-15-1](https://www.amazon.com/dp/B07TSG977Y?tag=toolboxtop10-20&linkCode=ll1) | $12.59 | 4.8 | 719 | 83 | Best Budget |
 | 8 | [GEARWRENCH 82301D](https://www.amazon.com/dp/B001M0O1MU?tag=toolboxtop10-20&linkCode=ll1) | $72.16 | 4.7 | 1489 | 82 |  |
 | 9 | [STANLEY 55-045](https://www.amazon.com/dp/B00002X1XS?tag=toolboxtop10-20&linkCode=ll1) | $4.08 | 4.4 | 551 | 80 |  |
 | 10 | [GEARWRENCH 82220](https://www.amazon.com/dp/B0015015H6?tag=toolboxtop10-20&linkCode=ll1) | $69.97 | 4.8 | 2450 | 78 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Mayhew Tools 61366 Dominator Pry Bar Set, 5-Piece Curved, Black Oxide Finish
 
-Price $127.05, 4.8 stars from 1425 Amazon reviews, score 93. 100+/mo.
+Price $129.99, 4.8 stars from 1425 Amazon reviews, score 93. 100+/mo.
 
 Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $127.05
+- $129.99
 - The listing doesn't give each bar's length
 
 Specs: pieces: 5; type: Curved handled bars, strike caps; material: Tool steel
@@ -139,11 +139,11 @@ Specs: length: 36 in; pieces: 1; type: Handled, angled tip, strike cap; material
 Buy on Amazon: https://www.amazon.com/dp/B075M948HV?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/pry-bars.html#B075M948HV
 
-### 5. Spec Ops Tools SPEC-D15BAR (Best Budget)
+### 5. Spec Ops Tools SPEC-D15BAR
 
 Spec Ops Tools 15" Flat Pry Bar, Crowbar for Demolition & Nail Pulling, High-Carbon Steel (SPEC-D15BAR)
 
-Price $14.65, 4.8 stars from 3233 Amazon reviews, score 83. 500+/mo.
+Price $15.99, 4.8 stars from 3233 Amazon reviews, score 83. 500+/mo.
 
 A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.
 
@@ -191,7 +191,7 @@ Specs: length: 36 in; pieces: 1; type: Gooseneck wrecking bar; material: Forged 
 Buy on Amazon: https://www.amazon.com/dp/B00DT0OY0A?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/pry-bars.html#B00DT0OY0A
 
-### 7. STEELHEAD SH-PB-B1-15-1
+### 7. STEELHEAD SH-PB-B1-15-1 (Best Budget)
 
 STEELHEAD 15" Heavy-Duty Flat Pry Bar, Integrated Nail Puller, Forged Heat-Treated Carbon Steel (SH-PB-B1-15-1)
 
@@ -335,6 +335,7 @@ You can, but you'll likely bend the shaft or chip the tip, and a slipping screwd
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the GIRIAITUS X9 rose from $35.04 to $38.99; the Spec Ops Tools SPEC-D15BAR rose from $14.65 to $15.99.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the GIRIAITUS X9 dropped from $38.99 to $35.04.
 - 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the GIRIAITUS X9 rose from $35.04 to $38.99.

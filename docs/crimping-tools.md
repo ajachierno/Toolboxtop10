@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/crimping-tools.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,526 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,526 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Klein Tools 80013](https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1), $47.99, 4.8 stars (2,526 reviews). The Klein 3005CR ratcheting crimper paired with Klein's automatic wire stripper and cutter, so one purchase covers stripping, cutting and crimping.
 - Best Budget: [TITAN 11477](https://www.amazon.com/dp/B0069TRKJ0?tag=toolboxtop10-20&linkCode=ll1), $19.99, 4.7 stars (7,104 reviews). A ratcheting double-crimp tool for nylon insulated terminals with adjustable force and a quick-release lever. TITAN says not to use it on heat-shrink connectors.
@@ -335,6 +335,7 @@ Usually. Plier crimpers often strip small wire badly or not at all. The Klein 80
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the smseace 11475 rose from $6.99 to $7.99.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the haisstronica HS-8327 dropped from $24.99 to $21.24.
 - 2026-12-15: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2078310 dropped from $11.78 to $9.79.

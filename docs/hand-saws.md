@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/hand-saws.csv
 
 ## Quick answer
 
-Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,037 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,037 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.7 stars (1,037 reviews). A 10-inch double-edge pull saw with induction-hardened SK5 teeth: a coarse 7-12 TPI rip edge and an 18 TPI crosscut edge. The blade swaps out with one screw.
 - Best Budget: [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.6 stars (5,256 reviews). IRWIN's coping saw: a flat-bar frame with a 5-1/2 inch throat and a 6-1/2 inch, 17-point high-speed steel blade for tight curves and coped trim joints.
-- Money No Object: [SUIZAN Ryoba 9.5 in](https://www.amazon.com/dp/B0D2QRLYBN?tag=toolboxtop10-20&linkCode=ll1), $42.80, 4.6 stars (348 reviews). A made-in-Japan 9.5-inch Ryoba with a 9 TPI rip edge and a 15 TPI crosscut edge on a 0.5 mm blade that leaves a 0.8 mm kerf. When the teeth wear, a replacement blade slides in and locks with one screw.
+- Money No Object: [SUIZAN Ryoba 9.5 in](https://www.amazon.com/dp/B0D2QRLYBN?tag=toolboxtop10-20&linkCode=ll1), $34.24, 4.6 stars (348 reviews). A made-in-Japan 9.5-inch Ryoba with a 9 TPI rip edge and a 15 TPI crosscut edge on a 0.5 mm blade that leaves a 0.8 mm kerf. When the teeth wear, a replacement blade slides in and locks with one screw.
 - Skip: TOLCHENO 20 in 7 TPI. A long, thin-bladed saw whose listing sells its coarsest-on-the-page teeth as fine and precise.
 
 A hand saw is still the quickest way to make one cut without dragging out a power tool. We ranked 10 best-sellers from IRWIN, SUIZAN, JORGENSEN and value brands on rating, review volume and features (triple-ground teeth, double-edge blades and replaceable blades). The list mixes push-stroke Western saws for lumber with Japanese pull saws for joinery and flush trimming, plus a coping saw for curves, from about $9 to $43.
@@ -25,7 +25,7 @@ A hand saw is still the quickest way to make one cut without dragging out a powe
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.7 | 1037 | 97 | Best Overall |
 | 2 | [RUITOOL 6 in Ryoba](https://www.amazon.com/dp/B09NW2R5HQ?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.6 | 6644 | 90 |  |
-| 3 | [SUIZAN Ryoba 9.5 in](https://www.amazon.com/dp/B0D2QRLYBN?tag=toolboxtop10-20&linkCode=ll1) | $42.80 | 4.6 | 348 | 89 | Money No Object |
+| 3 | [SUIZAN Ryoba 9.5 in](https://www.amazon.com/dp/B0D2QRLYBN?tag=toolboxtop10-20&linkCode=ll1) | $34.24 | 4.6 | 348 | 89 | Money No Object |
 | 4 | [IRWIN 2011201](https://www.amazon.com/dp/B000B3CSHY?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.8 | 1007 | 85 |  |
 | 5 | [JORGENSEN 15-Inch 8 TPI](https://www.amazon.com/dp/B09XWB5ZPC?tag=toolboxtop10-20&linkCode=ll1) | $22.49 | 4.8 | 413 | 85 |  |
 | 6 | [SUIZAN Flush Cut 5 in](https://www.amazon.com/dp/B07T9K59D1?tag=toolboxtop10-20&linkCode=ll1) | $19.80 | 4.7 | 7236 | 84 |  |
@@ -93,7 +93,7 @@ Review: https://toolboxtop10.com/hand-saws.html#B09NW2R5HQ
 
 SUIZAN Ryoba Double Edge Saw 9.5" Assembly ver - Japanese Pullsaw Hand Saws
 
-Price $42.80, 4.6 stars from 348 Amazon reviews, score 89. 1K+/mo.
+Price $34.24, 4.6 stars from 348 Amazon reviews, score 89. 1K+/mo.
 
 A made-in-Japan 9.5-inch Ryoba with a 9 TPI rip edge and a 15 TPI crosscut edge on a 0.5 mm blade that leaves a 0.8 mm kerf. When the teeth wear, a replacement blade slides in and locks with one screw.
 
@@ -344,6 +344,7 @@ Only if you cut curves or cope trim joints. Its thin, tensioned blade turns corn
 
 ## What changed
 
+- 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the SUIZAN Ryoba 9.5 in dropped from $42.80 to $34.24.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the JORGENSEN 15-Inch 8 TPI dropped from $24.99 to $22.49.
 - 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the TOLCHENO 20 in 7 TPI dropped from $16.69 to $14.99.
