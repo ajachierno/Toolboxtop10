@@ -3,10 +3,11 @@
   "title": "The 10 Best Corded Heat Guns",
   "subtitle": "Plug-in heat guns ranked from live Amazon data: paint stripping, shrink tubing, and PVC bending for the least money.",
   "intro": "A heat gun strips paint, softens adhesive, shrinks tubing and wrap, bends PVC, and thaws frozen pipes. The best-sellers run 1,200 to 2,000 watts and range from $18 two-setting guns to digital kits that set temperature in 50°F steps. We ranked 10 full-size corded guns on rating, review volume, and features (variable temperature, a digital readout, separate fan speeds, and included nozzles), and left the small 300-watt craft guns off the list.",
-  "data_captured": "2026-12-14",
-  "audited": "2026-11-29",
+  "data_captured": "2026-12-20",
+  "audited": "2026-12-20",
   "changelog": [
-    {"date": "2026-12-20", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Makita HG6530VK dropped from $155 to $140."},
+    {"date": "2026-12-20", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
+    {"date": "2026-12-20", "note": "Replaced the DEWALT D26960K, which Amazon lists as unavailable, with the DEWALT D26950. Other prices and ratings re-checked."},
     {"date": "2026-12-14", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-05", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-02", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER HG1300 rose from $26.99 to $29.99."},
@@ -91,7 +92,7 @@
       "price_checked": "2026-12-20",
       "price": 54.00,
       "rating": 4.6,
-      "reviews_count": 1569,
+      "reviews_count": 1570,
       "bought": "500+/mo",
       "specs": {
         "watts": "1,500 W",
@@ -128,8 +129,8 @@
       "price_checked": "2026-12-20",
       "price": 18.05,
       "rating": 4.6,
-      "reviews_count": 17565,
-      "bought": "2K+/mo",
+      "reviews_count": 17569,
+      "bought": "1K+/mo",
       "specs": {
         "watts": "1,500 W",
         "temp": "572°F / 1,000°F",
@@ -157,41 +158,39 @@
       ]
     },
     {
-      "asin": "B007X2ATZE",
-      "premium": true,
-      "name": "DEWALT Classic Heat Gun with LCD Display & Hard Case/Accessory Kit (D26960K)",
+      "asin": "B00307B4P0",
+      "name": "DEWALT Heat Gun (D26950), Yellow",
       "brand": "DEWALT",
-      "model": "D26960K",
-      "image": "https://m.media-amazon.com/images/I/71hpQLjSFwL._AC_SX425_.jpg",
-      "price_checked": "2026-12-05",
-      "price": 113.99,
-      "rating": 4.8,
-      "reviews_count": 2306,
-      "bought": "300+/mo",
+      "model": "D26950",
+      "image": "https://m.media-amazon.com/images/I/61KzzHXoGAL._AC_SL1200_.jpg",
+      "price": 82.67,
+      "rating": 4.5,
+      "reviews_count": 1050,
+      "bought": "100+/mo",
       "specs": {
         "watts": "1,550 W",
         "temp": null,
-        "controls": "LCD, 50°F steps",
-        "weight": "2.3 lb",
-        "warranty": "3 years"
+        "controls": "Variable temperature",
+        "weight": "2.1 lb",
+        "warranty": null
       },
       "features": {
         "variable_temp": true,
-        "digital_display": true,
+        "digital_display": false,
         "two_speed_fan": false,
-        "kit": true
+        "kit": false
       },
-      "verdict": "The one to buy if price doesn't matter. An LCD readout that sets temperature in 50-degree steps, overload protection that shuts the element down before it burns out, a kickstand that resists tipping, and a hard case with an accessory kit.",
-      "best_for": "Precise work where an LCD and 50°F steps matter, with a hard case.",
-      "skip_if": "You use a heat gun a few times a year.",
+      "verdict": "DEWALT's heavy-duty 1,550 W gun with variable temperature, overload protection that shuts the element down before it burns out, a kickstand and a hang ring. It ships bare, and the listing doesn't publish the temperature range.",
+      "best_for": "Steady paint stripping and pipe work from a gun that stands up on its own.",
+      "skip_if": "You want a digital readout or nozzles in the box.",
       "pros": [
-        "LCD temperature readout with 50°F increments",
-        "Hard case with an accessory kit",
-        "Highest rating on the list (4.8) and a 3-year warranty"
+        "Variable temperature with overload protection",
+        "Kickstand and hang ring",
+        "2.1 lb, sold by Amazon"
       ],
       "cons": [
-        "About six times the price of the Genesis",
-        "The listing doesn't publish the temperature range"
+        "No nozzles or case included",
+        "The listing doesn't publish the temperature range or warranty"
       ]
     },
     {
@@ -203,7 +202,7 @@
       "price_checked": "2026-12-20",
       "price": 26.99,
       "rating": 4.6,
-      "reviews_count": 38687,
+      "reviews_count": 38729,
       "bought": "10K+/mo",
       "specs": {
         "watts": "1,800 W",
@@ -240,7 +239,7 @@
       "price_checked": "2026-12-20",
       "price": 29.99,
       "rating": 4.7,
-      "reviews_count": 10969,
+      "reviews_count": 10974,
       "bought": "2K+/mo",
       "specs": {
         "watts": "1,350 W",
@@ -275,15 +274,15 @@
       "image": "https://m.media-amazon.com/images/I/71pR-zhpS+L._AC_SL1500_.jpg",
       "price_checked": "2026-12-20",
       "price": 27.50,
-      "rating": 4.7,
-      "reviews_count": 2888,
+      "rating": 4.6,
+      "reviews_count": 2892,
       "bought": "3K+/mo",
       "specs": {"watts": "1,200 W", "temp": "750°F / 1,000°F", "controls": "2-setting switch", "weight": null, "warranty": "2 years"},
       "features": {"variable_temp": false, "digital_display": false, "two_speed_fan": false, "kit": true},
       "verdict": "Wagner's HT1000 sold with three nozzles: an edge protector, a flare nozzle and a concentrator. It has 750°F and 1,000°F settings, a built-in stand, and is sold by Amazon for $27.50.",
       "best_for": "Paint stripping, heat shrink and thawing pipes on a tight budget.",
       "skip_if": "You need fine temperature control; it has two fixed heats.",
-      "pros": ["Three nozzles in the box", "2,000+ bought last month, 4.7 stars", "ETL listed, 2-year limited warranty"],
+      "pros": ["Three nozzles in the box", "2,000+ bought last month, 4.6 stars", "ETL listed, 2-year limited warranty"],
       "cons": ["1,200 W, lower than most guns here", "Only two heat settings"]
     },
     {
@@ -332,7 +331,7 @@
       "price_checked": "2026-12-20",
       "price": 69.99,
       "rating": 4.6,
-      "reviews_count": 675,
+      "reviews_count": 676,
       "bought": "200+/mo",
       "specs": {
         "watts": "1,500 W",
@@ -360,6 +359,7 @@
       ]
     },
     {
+      "premium": true,
       "asin": "B07QJMH2F4",
       "name": "Makita HG6530VK Variable Temperature Heat Gun Kit with LCD Digital Display",
       "brand": "Makita",
@@ -393,7 +393,7 @@
       ],
       "cons": [
         "Most expensive gun on the list",
-        "Only a 1-year warranty listed, shorter than DEWALT or Wagner"
+        "Only a 1-year warranty listed, shorter than Wagner's"
       ]
     },
     {
@@ -405,8 +405,8 @@
       "price_checked": "2026-12-20",
       "price": 16.99,
       "rating": 4.6,
-      "reviews_count": 4554,
-      "bought": "400+/mo",
+      "reviews_count": 4558,
+      "bought": "300+/mo",
       "specs": {
         "watts": null,
         "temp": "572°F / 932°F",
@@ -444,7 +444,7 @@
       "price_checked": "2026-12-15",
       "price": 39.99,
       "rating": 4.2,
-      "reviews_count": 409,
+      "reviews_count": 412,
       "flag": "350 W battery clone that costs more than a corded gun",
       "verdict": "A tool-only knockoff that runs on DeWALT 20V packs and puts out 350 watts, a fraction of any corded gun above. It costs more than the budget corded picks and you still need a battery. If you need a cordless heat gun, buy one from the company that makes your batteries.",
       "reasons": [
@@ -462,11 +462,11 @@
     },
     {
       "q": "Dual temperature or variable temperature?",
-      "a": "Dual-temperature guns (Genesis, BLACK+DECKER, Wagner HT1000) have a low and a high switch. They're cheap and fine for paint and pipes. Variable guns (SEEKONE, PORTER-CABLE, CRAFTSMAN) add a dial, and digital guns (Wagner FURNO 500, DEWALT, Makita) let you set an exact temperature and repeat it, which matters for vinyl wrap, tinting, and plastics."
+      "a": "Dual-temperature guns (Genesis, BLACK+DECKER, Wagner HT1000) have a low and a high switch. They're cheap and fine for paint and pipes. Variable guns (SEEKONE, PORTER-CABLE, CRAFTSMAN) add a dial, and digital guns (Wagner FURNO 500, Makita) let you set an exact temperature and repeat it, which matters for vinyl wrap, tinting, and plastics."
     },
     {
       "q": "Do I need nozzles?",
-      "a": "They help. A glass protector deflects heat when you strip window frames, a flat nozzle spreads heat along a strip of paint, a reflector wraps heat around a pipe or shrink tube, and a reducer concentrates it on a small spot. Several guns here ship bare; the Genesis, SEEKONE, AcmyslaT, Wagner FURNO 500, and the DEWALT and Makita kits include nozzles."
+      "a": "They help. A glass protector deflects heat when you strip window frames, a flat nozzle spreads heat along a strip of paint, a reflector wraps heat around a pipe or shrink tube, and a reducer concentrates it on a small spot. Several guns here ship bare; the Genesis, SEEKONE, AcmyslaT, Wagner FURNO 500, and the Makita kit include nozzles."
     },
     {
       "q": "What about the small 300 to 400 watt craft heat guns?",

@@ -3,9 +3,10 @@
   "title": "The 10 Best Air Compressors",
   "subtitle": "Pancake, portable and upright shop compressors for nailers, tires and air tools, ranked from live Amazon data.",
   "intro": "A shop air compressor stores air in a tank so it can run nail guns, inflate tires, blow off parts and power air tools. The number that matters most is airflow (CFM at 90 PSI): small pancakes run brad and finish nailers, and bigger tanks with more CFM keep up with framing nailers, impact wrenches and spray guns. We ranked 10 best-sellers on rating, review volume and features (4+ CFM, 150+ PSI, quiet operation, wheels and an accessory kit). They run from about $140 for a 2-gallon hot dog to $400 for a 29-gallon upright. Tire inflators are left out.",
-  "data_captured": "2026-12-17",
-  "audited": "2026-11-26",
+  "data_captured": "2026-12-20",
+  "audited": "2026-12-20",
   "changelog": [
+    {"date": "2026-12-20", "note": "Replaced the Metabo HPT EC914S and CRAFTSMAN CMXECXA0210641C, which Amazon lists as unavailable, and the ECOMAX 0210673A and CRAFTSMAN CMXECXA0200244A, now sold only used, with the Ironton 3-gallon pancake, the CRAFTSMAN CMXECXA0210641B kit and two VEVOR compressors (6.3 and 4.8 gallon). Other prices and ratings re-checked."},
     {"date": "2026-12-17", "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes."},
     {"date": "2026-12-16", "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the ECOMAX 0210673A dropped from $189.99 to $169.99; the DEWALT DWFP55130 rose from $254.70 to $278."},
     {"date": "2026-12-11", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
@@ -50,49 +51,122 @@
   ],
   "products": [
     {
-      "asin": "B08DSCLXSC",
-      "name": "Metabo HPT Portable Pancake Air Compressor, 6 Gallon 200 PSI (EC914S)",
-      "brand": "Metabo HPT", "model": "EC914S",
-      "image": "https://m.media-amazon.com/images/I/61lqb4VBkBL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-02",
-      "price": 152.25, "rating": 4.4, "reviews_count": 1538, "bought": "600+/mo",
-      "specs": { "tank": "6 gal pancake", "cfm": "4 CFM", "psi": "200 PSI", "hp": "1.3 HP", "noise": null, "weight": "42 lb" },
-      "features": { "high_cfm": true, "high_psi": true, "quiet": false, "wheels": false, "accessory_kit": false },
-      "verdict": "The pancake compressor pros use: 200 PSI and 4 CFM from a 6-gallon tank, enough to run two framing nailers or five brad nailers at once per Metabo HPT, at 42 lbs. The most-reviewed compressor on the page.",
-      "best_for": "Running framing and roofing nailers from a pancake you can carry.",
-      "skip_if": "You only inflate tires and run a brad nailer; a $190 pancake does that.",
-      "pros": ["200 PSI and 4 CFM at 90 PSI, the most of any pancake here", "Runs 2 framing or 5 brad nailers at once, per Metabo HPT", "1,538 reviews, the most here"],
-      "cons": ["Loud; Metabo HPT doesn't publish a noise rating", "No hose or accessories included", "1-year warranty"]
+      "asin": "B0DBZ3VX9D",
+      "name": "Ironton Oil-Free Pancake Air Compressor, 0.3 HP, 3 Gallon, 110 PSI",
+      "brand": "Ironton",
+      "model": "5820665",
+      "image": "https://m.media-amazon.com/images/I/61WHkEZck6L._AC_SL1500_.jpg",
+      "price": 69.99,
+      "rating": 4.2,
+      "reviews_count": 285,
+      "bought": "1K+/mo",
+      "specs": {
+        "tank": "3 gal pancake",
+        "cfm": "0.6 CFM",
+        "psi": "110 PSI",
+        "hp": "0.3 HP",
+        "noise": null,
+        "weight": "20.6 lb"
+      },
+      "features": {
+        "high_cfm": false,
+        "high_psi": false,
+        "quiet": false,
+        "wheels": false,
+        "accessory_kit": false
+      },
+      "verdict": "A small 3-gallon pancake from Northern Tool's house brand: 110 PSI max, an oil-free pump, a fold-down handle and a built-in cord wrap, at about 21 lb. The listing gives 0.6 CFM, enough for tires, a brad nailer and a blow gun, not for air tools that run continuously.",
+      "best_for": "Topping up tires and running a brad nailer on a small budget.",
+      "skip_if": "You run framing nailers or air tools; 0.6 CFM can't keep up.",
+      "pros": [
+        "$69.99, the cheapest compressor here",
+        "20.6 lb with a fold-down handle",
+        "Oil-free pump, no oil changes",
+        "1,000+ bought last month"
+      ],
+      "cons": [
+        "0.6 CFM and 110 PSI, the lowest output here",
+        "No hose or accessories in the box",
+        "Noise level not published"
+      ]
     },
     {
-      "asin": "B0FYCLKJQT",
-      "name": "CRAFTSMAN 6-Gal 150 PSI Oil-Free Pancake Air Compressor with 25-ft Hose (CMXECXA0210641C)",
-      "brand": "CRAFTSMAN", "model": "CMXECXA0210641C",
-      "image": "https://m.media-amazon.com/images/I/71BKvCvcqiL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-12",
-      "price": 219.99, "rating": 4.4, "reviews_count": 60, "bought": "100+/mo",
-      "specs": { "tank": "6 gal pancake", "cfm": "2.6 SCFM", "psi": "150 PSI", "hp": "1 HP", "noise": "82 dB", "weight": "30.8 lb" },
-      "features": { "high_cfm": false, "high_psi": true, "quiet": false, "wheels": false, "accessory_kit": false },
-      "verdict": "A 6-gallon pancake from a name brand: 150 PSI, 2.6 SCFM at 90 PSI, two quick couplers and a low-voltage start motor at 30.8 lbs. This listing adds a 25-ft hose.",
-      "best_for": "Brad and finish nailers, tires and blow-off around the home shop.",
+      "asin": "B0GLP2DGX9",
+      "name": "CRAFTSMAN 6-Gal 150 PSI Oil-Free Pancake Air Compressor with 10-Piece Kit (CMXECXA0210641B)",
+      "brand": "CRAFTSMAN",
+      "model": "CMXECXA0210641B",
+      "image": "https://m.media-amazon.com/images/I/71jlCjXe06L._AC_SL1500_.jpg",
+      "price": 229.99,
+      "rating": 4.2,
+      "reviews_count": 42,
+      "bought": "100+/mo",
+      "specs": {
+        "tank": "6 gal pancake",
+        "cfm": "2.6 SCFM",
+        "psi": "150 PSI",
+        "hp": "1 HP",
+        "noise": "82 dB",
+        "weight": "31.5 lb"
+      },
+      "features": {
+        "high_cfm": false,
+        "high_psi": true,
+        "quiet": false,
+        "wheels": false,
+        "accessory_kit": true
+      },
+      "verdict": "CRAFTSMAN's 6-gallon pancake with a 10-piece kit: 150 PSI max, 2.6 SCFM at 90 PSI, two couplers and a 25 ft hose in the box. It's built for brad and finish nailers, staplers and inflation.",
+      "best_for": "Trim and finish nailing with a hose and fittings included.",
       "skip_if": "You want a quiet compressor; CRAFTSMAN lists it at 82 dB.",
-      "pros": ["150 PSI from a 6-gallon pancake", "Two quick couplers", "25-ft hose included"],
-      "cons": ["2.6 SCFM, modest for framing", "82 dB, the loudest listed here"]
+      "pros": [
+        "150 PSI max with two quick couplers",
+        "25 ft hose and fittings included",
+        "31.5 lb pancake with a carry handle"
+      ],
+      "cons": [
+        "82 dB, the loudest published figure here",
+        "Sold by a third-party store, not Amazon",
+        "1-year warranty"
+      ]
     },
     {
-      "asin": "B0D7322DB2",
-      "name": "ECOMAX 6 Gallon 150 PSI Pancake Oil-Free Air Compressor with 10-Piece Accessory Kit",
-      "brand": "ECOMAX", "model": "0210673A",
-      "image": "https://m.media-amazon.com/images/I/61h1n0SuhVL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-17",
-      "price": 169.99, "rating": 4.6, "reviews_count": 346, "bought": "200+/mo",
-      "specs": { "tank": "6 gal pancake", "cfm": "3 CFM (listed as \"cubic inches\")", "psi": "150 PSI", "hp": "1.5 HP", "noise": null, "weight": "34.2 lb" },
-      "features": { "high_cfm": false, "high_psi": true, "quiet": false, "wheels": false, "accessory_kit": true },
-      "verdict": "The best-selling pancake here: 150 PSI, a 6-gallon tank, dual couplers and a 25 ft hose with a blow gun, tire chuck and gauge in the box.",
-      "best_for": "Starting from nothing: a pancake with a 25 ft hose and fittings included.",
-      "skip_if": "You want a long-standing brand behind it.",
-      "pros": ["4.6 stars, the best rating here", "25 ft hose, blow gun, tire chuck and gauge included", "Dual gauges and couplers; cord wrap"],
-      "cons": ["The listing gives airflow as \"3 cubic inches\" per minute, an obvious unit error for 3 CFM", "No warranty term on the listing"]
+      "asin": "B0BV644LGX",
+      "name": "VEVOR 6.3 Gallon 2 HP Air Compressor, Max 116PSI, Oil Free Compressor Tank",
+      "brand": "VEVOR",
+      "model": "6.3 Gallon 2 HP",
+      "image": "https://m.media-amazon.com/images/I/71KMxFlpOWL._AC_SL1500_.jpg",
+      "price": 159.9,
+      "rating": 4.3,
+      "reviews_count": 696,
+      "bought": "50+/mo",
+      "specs": {
+        "tank": "6.3 gal",
+        "cfm": "3.35 CFM",
+        "psi": "116 PSI",
+        "hp": "2 HP",
+        "noise": "70 dB",
+        "weight": "43 lb"
+      },
+      "features": {
+        "high_cfm": false,
+        "high_psi": false,
+        "quiet": true,
+        "wheels": true,
+        "accessory_kit": false
+      },
+      "verdict": "A 6.3-gallon twin-cylinder compressor on two casters: 2 HP, 3.35 CFM at 90 PSI and 70 dB with two silencers, plus overheat protection. Its 116 PSI top pressure is low for framing nailers.",
+      "best_for": "Brad nailing, inflation and light spraying in a home garage.",
+      "skip_if": "Your tools want more than 116 PSI at the tank.",
+      "pros": [
+        "3.35 CFM at 90 PSI from a 2 HP motor",
+        "Rated 70 dB with two silencers",
+        "Casters, and sold by Amazon"
+      ],
+      "cons": [
+        "116 PSI max",
+        "No hose or accessories included",
+        "43 lb"
+      ]
     },
     {
       "asin": "B0D95VWQB7",
@@ -100,7 +174,7 @@
       "brand": "Klutch", "model": "20-gal 2 HP",
       "image": "https://m.media-amazon.com/images/I/61BDfEqoS3L._AC_SL1500_.jpg",
       "price_checked": "2026-12-20",
-      "price": 279.99, "rating": 4.4, "reviews_count": 828, "bought": "1K+/mo",
+      "price": 279.99, "rating": 4.4, "reviews_count": 835, "bought": "1K+/mo",
       "specs": { "tank": "20 gal portable", "cfm": "4.2 SCFM", "psi": "175 PSI", "hp": "2 HP", "noise": null, "weight": "90 lb" },
       "features": { "high_cfm": true, "high_psi": true, "quiet": false, "wheels": true, "accessory_kit": false },
       "verdict": "A 20-gallon garage compressor on big rubber wheels: 175 PSI and 4.2 SCFM for impact wrenches, framing nailers and longer air-tool runs, with a 2-year warranty.",
@@ -115,7 +189,7 @@
       "brand": "Klutch", "model": "29-gal 2.5 HP",
       "image": "https://m.media-amazon.com/images/I/71+MqWE828L._AC_SL1500_.jpg",
       "price_checked": "2026-12-20",
-      "price": 379.99, "rating": 4.4, "reviews_count": 828, "bought": "600+/mo",
+      "price": 379.99, "rating": 4.4, "reviews_count": 835, "bought": "600+/mo",
       "specs": { "tank": "29 gal upright", "cfm": "5.1 SCFM", "psi": "175 PSI", "hp": "2.5 HP", "noise": null, "weight": "127 lb" },
       "features": { "high_cfm": true, "high_psi": true, "quiet": false, "wheels": true, "accessory_kit": false },
       "verdict": "The biggest compressor here that still runs on a normal 120V outlet: 29 gallons, 5.1 SCFM and 175 PSI, on flat-free tires. It keeps up with continuous air-tool use and spray painting.",
@@ -130,7 +204,7 @@
       "brand": "VEVOR", "model": "DOF1500-50V-I",
       "image": "https://m.media-amazon.com/images/I/714J+KhAZoL._AC_SL1500_.jpg",
       "price_checked": "2026-12-20",
-      "price": 242.98, "rating": 4.5, "reviews_count": 274, "bought": "400+/mo",
+      "price": 242.98, "rating": 4.5, "reviews_count": 275, "bought": "400+/mo",
       "specs": { "tank": "13 gal upright", "cfm": "4.6 SCFM", "psi": "125 PSI", "hp": "2 HP", "noise": "66 dB", "weight": "71 lb" },
       "features": { "high_cfm": true, "high_psi": false, "quiet": true, "wheels": true, "accessory_kit": false },
       "verdict": "A quiet 13-gallon compressor rated at 66 dB, with 4.6 SCFM and 7-inch wheels. Quiet enough for an attached garage or basement shop.",
@@ -185,19 +259,43 @@
       "cons": ["Small 2.5 gal tank", "No hose included"]
     },
     {
-      "asin": "B0DLKSR6LD",
-      "name": "CRAFTSMAN 2 Gallon Portable Air Compressor, 1/3HP, Max 125 PSI, Oil-Free, 10-Piece Accessory Kit",
-      "brand": "CRAFTSMAN", "model": "CMXECXA0200244A",
-      "image": "https://m.media-amazon.com/images/I/71uBNzpLCzL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-15",
-      "price": 139.99, "rating": 4.0, "reviews_count": 259, "bought": "700+/mo",
-      "specs": { "tank": "2 gal hot dog", "cfm": null, "psi": "125 PSI", "hp": "1/3 HP", "noise": null, "weight": "19 lb" },
-      "features": { "high_cfm": false, "high_psi": false, "quiet": false, "wheels": false, "accessory_kit": true },
-      "verdict": "A 19 lb, 2-gallon hot-dog compressor with a hose and accessory kit, small enough to carry up a ladder for trim work or keep in the car.",
-      "best_for": "Carrying around: a 19 lb compressor for trim nailers and tires.",
-      "skip_if": "You run framing nailers; it has no published CFM and a 2-gallon tank.",
-      "pros": ["19 lbs, the lightest here", "Hose and 10-piece accessory kit", "Two quick couplers"],
-      "cons": ["1/3 HP and no published CFM", "4.0 stars, the lowest here"]
+      "asin": "B0BV654FT9",
+      "name": "VEVOR 4.8 Gallon Air Compressor, 1.2HP 2.2 CFM@90PSI Oil Free, Max 116PSI, 70 dB",
+      "brand": "VEVOR",
+      "model": "4.8 Gallon 1.2 HP",
+      "image": "https://m.media-amazon.com/images/I/71-bTBjmONL._AC_SL1500_.jpg",
+      "price": 135.9,
+      "rating": 4.5,
+      "reviews_count": 489,
+      "bought": "50+/mo",
+      "specs": {
+        "tank": "4.8 gal",
+        "cfm": "2.2 CFM",
+        "psi": "116 PSI",
+        "hp": "1.2 HP",
+        "noise": "70 dB",
+        "weight": "34 lb"
+      },
+      "features": {
+        "high_cfm": false,
+        "high_psi": false,
+        "quiet": true,
+        "wheels": true,
+        "accessory_kit": false
+      },
+      "verdict": "The smaller VEVOR: a 4.8-gallon oil-free tank on casters with a 1.2 HP motor, 2.2 CFM at 90 PSI and a 70 dB rating. It suits nail guns and inflation more than spraying.",
+      "best_for": "A quieter garage compressor for nailing and tires.",
+      "skip_if": "You spray paint or run impact tools; 2.2 CFM is too little.",
+      "pros": [
+        "Rated 70 dB",
+        "4.5 stars on 489 reviews",
+        "Casters and a 34 lb weight"
+      ],
+      "cons": [
+        "116 PSI max",
+        "2.2 CFM at 90 PSI",
+        "Sold by a third-party store, not Amazon"
+      ]
     }
   ],
   "avoid": [
@@ -209,11 +307,11 @@
       "price_checked": "2026-12-20",
       "price": 219.99, "rating": 4.0, "reviews_count": 53,
       "flag": "Claims 14.83 CFM and 3 HP from a 110V outlet",
-      "verdict": "A 13-gallon compressor sold on an airflow figure no 110V compressor can deliver. The VEVOR 13-gallon costs about $16 more, publishes a believable 4.6 SCFM, and is rated 66 dB.",
+      "verdict": "A 13-gallon compressor sold on an airflow figure no 110V compressor can deliver. The VEVOR 13-gallon costs about $23 more, publishes a believable 4.6 SCFM, and is rated 66 dB.",
       "reasons": [
         "The spec table claims 14.83 CFM and 3 HP. The 2.5 HP, 29-gallon Klutch on this page delivers 5.1 SCFM on the same household power; a standard 120V circuit can't run a motor that makes three times that.",
         "The bullet points promise \"high airflow\" but never give a CFM figure at 90 PSI, the number that tells you which tools it can run.",
-        "It's rated 4.0 stars, the lowest of any compressor we considered, and its 115 PSI maximum is lower than every pick here."
+        "It's rated 4.0 stars, the lowest of any compressor we considered, and its 115 PSI maximum is lower than every pick here except the 3-gallon Ironton."
       ]
     }
   ],

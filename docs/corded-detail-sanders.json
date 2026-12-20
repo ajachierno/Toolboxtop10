@@ -7,8 +7,8 @@
  "title": "The 10 Best Corded Detail Sanders",
  "subtitle": "Mouse and detail sanders with pointed pads for corners, trim, spindles and furniture, ranked from live Amazon data.",
  "intro": "A detail sander (often called a mouse sander) has an iron-shaped pad that reaches into corners, along trim and between spindles where a round orbital pad can't. We ranked 10 corded best-sellers on rating, review volume and features (extra detail attachments, a vacuum port and hook-and-loop paper). Most run 12,000 to 16,000 orbits per minute, so the real differences are attachments, dust collection and the sheets in the box. They run from about $18 for WEN's 6301 to $69 for CRAFTSMAN's CMEW210.",
- "data_captured": "2026-12-18",
- "audited": "2026-11-02",
+ "data_captured": "2026-12-20",
+ "audited": "2026-12-20",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -47,7 +47,7 @@
     "name": "WEN 6301",
     "price": 18.11,
     "rating": 4.6,
-    "reviews_count": 5789,
+    "reviews_count": 5787,
     "reason": "One of the cheapest detail sanders here and one of the best rated: a 2 lb sander with a 3.75 x 5.5-inch hook-and-loop pad, an angled tip and a dust port.",
     "amazon_url": "https://www.amazon.com/dp/B000EUH4TG?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -56,7 +56,7 @@
    {
     "asin": "B0GZWD9BQY",
     "name": "DEKOPRO DKPDDSA018C2",
-    "reason": "A budget mouse sander that sells well but rates worst. For 79 cents less, the GALAX has 4.5 stars and 20 sheets.",
+    "reason": "A budget mouse sander that sells well but rates worst. For 82 cents less, the GALAX has 4.5 stars and 20 sheets.",
     "amazon_url": "https://www.amazon.com/dp/B0GZWD9BQY?tag=toolboxtop10-20&linkCode=ll1"
    }
   ]
@@ -116,7 +116,7 @@
    "price": 18.11,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5789,
+   "reviews_count": 5787,
    "score": 89,
    "award": "Best Budget",
    "best_for": "Light detail work for about $18.11.",
@@ -124,7 +124,7 @@
    "verdict": "One of the cheapest detail sanders here and one of the best rated: a 2 lb sander with a 3.75 x 5.5-inch hook-and-loop pad, an angled tip and a dust port.",
    "pros": [
     "$18.11",
-    "4.6 stars across 5,789 reviews",
+    "4.6 stars across 5,787 reviews",
     "2 lbs"
    ],
    "cons": [
@@ -156,14 +156,14 @@
    "price": 27.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3259,
+   "reviews_count": 3260,
    "score": 89,
    "award": null,
    "best_for": "Corners and edges with good dust control.",
    "bought_last_month": "800+/mo",
    "verdict": "SKIL's plain mouse sander: the same micro-filter box and vacuum port as the 4-in-1, without the extra attachments, for $11 less.",
    "pros": [
-    "4.6 stars across 3,259 reviews",
+    "4.6 stars across 3,260 reviews",
     "Micro-filter box and 1-1/4-inch vac port",
     "Counterweight balance cuts vibration"
    ],
@@ -196,14 +196,14 @@
    "price": 50.01,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 19129,
+   "reviews_count": 19131,
    "score": 82,
    "award": null,
    "best_for": "Furniture refinishing, where the detail finger gets between slats and spindles.",
    "bought_last_month": "2K+/mo",
    "verdict": "The classic Mouse, with the most reviews of any detail sander by a wide margin. The fastest pad here at 16,000 opm, a detail finger for tight spots, a 3-position grip and a 2-year warranty.",
    "pros": [
-    "19,129 reviews at 4.5 stars",
+    "19,131 reviews at 4.5 stars",
     "16,000 opm, the fastest here",
     "Detail finger attachment; 2-year warranty"
    ],
@@ -236,7 +236,7 @@
    "price": 28.78,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2501,
+   "reviews_count": 2449,
    "score": 82,
    "award": null,
    "best_for": "A cheap sander ready to go with three grits.",
@@ -245,7 +245,7 @@
    "pros": [
     "1.6A, 14,000 opm",
     "12 sheets in 3 grits",
-    "2,501 reviews"
+    "2,449 reviews"
    ],
    "cons": [
     "4.4 stars",
@@ -276,7 +276,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 321,
+   "reviews_count": 323,
    "score": 82,
    "award": null,
    "best_for": "A cheap backup sander with paper in the box.",
@@ -316,7 +316,7 @@
    "price": 35.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 300,
+   "reviews_count": 301,
    "score": 82,
    "award": null,
    "best_for": "A full grit range out of the box.",
@@ -396,7 +396,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 132,
+   "reviews_count": 133,
    "score": 81,
    "award": null,
    "best_for": "Light trim and furniture sanding with a wide spread of grits in the box.",
@@ -437,7 +437,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 290,
+   "reviews_count": 291,
    "score": 76,
    "award": null,
    "best_for": "The most paper for the money.",
@@ -477,12 +477,12 @@
    "model": "DKPDDSA018C2",
    "price": 28.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 79,
+   "rating": 4.4,
+   "reviews_count": 82,
    "flag": "Lowest rating; dust claims walked back on the listing",
-   "verdict": "A budget mouse sander that sells well but rates worst. For 79 cents less, the GALAX has 4.5 stars and 20 sheets.",
+   "verdict": "A budget mouse sander that sells well but rates worst. For 82 cents less, the GALAX has 4.5 stars and 20 sheets.",
    "reasons": [
-    "It's rated 4.3 stars, the lowest of the 12 detail sanders we compared, while sanders within a few dollars of it are rated 4.3 to 4.5.",
+    "It's rated 4.4 stars, the lowest of the 12 detail sanders we compared, while sanders within a few dollars of it are rated 4.3 to 4.5.",
     "The listing advertises an '11-hole efficient dust collection system', then says in the same bullet that it 'cannot collect all the dust' and tells you to hook up a vacuum.",
     "It lists no voltage, weight or warranty, and the spec table names sandpaper as the only included component even though the bullets add a dust collector."
    ],
@@ -515,6 +515,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-20",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-18",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
