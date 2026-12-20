@@ -2,7 +2,7 @@
 
 Plug-in wet/dry shop vacs ranked from live Amazon data, from 2.5-gallon car vacs to 16-gallon garage vacs.
 
-Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-shop-vacuums.html  
 Data (JSON): https://toolboxtop10.com/corded-shop-vacuums.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/corded-shop-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the CRAFTSMAN CMXEVBE17595 at $127.49, rated 4.7 stars from 8,663 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the CRAFTSMAN CMXEVBE17595 at $127.49, rated 4.7 stars from 8,665 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [CRAFTSMAN CMXEVBE17595](https://www.amazon.com/dp/B07H84CNG9?tag=toolboxtop10-20&linkCode=ll1), $127.49, 4.7 stars (8,663 reviews). The big garage vac: 16 gallons, 6.5 peak HP, a 2-1/2 in. hose, and an oversized drain for flooded basements. It's 26 lb and needs floor space, but it swallows sawdust and water that would choke a small vac.
-- Best Budget: [STANLEY SL18116P](https://www.amazon.com/dp/B00IS94BWS?tag=toolboxtop10-20&linkCode=ll1), $57.39, 4.6 stars (14,671 reviews). The most-reviewed shop vac on Amazon: a 6-gallon, 4 peak HP vac with a rear blower port for under $60. It suits garage, car, and small-shop cleanup where you don't need a big tank.
+- Best Overall: [CRAFTSMAN CMXEVBE17595](https://www.amazon.com/dp/B07H84CNG9?tag=toolboxtop10-20&linkCode=ll1), $127.49, 4.7 stars (8,665 reviews). The big garage vac: 16 gallons, 6.5 peak HP, a 2-1/2 in. hose, and an oversized drain for flooded basements. It's 26 lb and needs floor space, but it swallows sawdust and water that would choke a small vac.
+- Best Budget: [STANLEY SL18116P](https://www.amazon.com/dp/B00IS94BWS?tag=toolboxtop10-20&linkCode=ll1), $57.39, 4.6 stars (14,691 reviews). The most-reviewed shop vac on Amazon: a 6-gallon, 4 peak HP vac with a rear blower port for under $60. It suits garage, car, and small-shop cleanup where you don't need a big tank.
 - Skip: VEVOR BJC2411-800-10. It shows up in wet/dry shop vac searches at shop vac prices, but it's a dry-only vacuum. It can't handle the spills and flooded floors most people buy a shop vac for, and the CRAFTSMAN 2.5-gallon does wet, dry, and blowing for about $14 more.
 
 A shop vac picks up sawdust, drywall dust, water, and whatever else would wreck a house vacuum. The best-sellers run from 2.5-gallon carry vacs under $50 to 16-gallon garage vacs around $120. We ranked 10 corded wet/dry vacs on rating, review volume, and features (a blower port, a hose 1-7/8 in. or wider, a drain port, and a stainless tank). Every one of them handles both wet and dry pickup.
@@ -22,16 +22,16 @@ A shop vac picks up sawdust, drywall dust, water, and whatever else would wreck 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [CRAFTSMAN CMXEVBE17595](https://www.amazon.com/dp/B07H84CNG9?tag=toolboxtop10-20&linkCode=ll1) | $127.49 | 4.7 | 8663 | 94 | Best Overall |
-| 2 | [DEWALT DXV12P](https://www.amazon.com/dp/B07BYGDFKB?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.7 | 2197 | 94 |  |
-| 3 | [DEWALT DXV06P](https://www.amazon.com/dp/B07BY8BZ3K?tag=toolboxtop10-20&linkCode=ll1) | $108.10 | 4.7 | 5785 | 90 |  |
-| 4 | [Shop-Vac 5989305](https://www.amazon.com/dp/B075MWCF8L?tag=toolboxtop10-20&linkCode=ll1) | $76.48 | 4.4 | 3564 | 85 |  |
-| 5 | [STANLEY SL18116P](https://www.amazon.com/dp/B00IS94BWS?tag=toolboxtop10-20&linkCode=ll1) | $57.39 | 4.6 | 14671 | 83 | Best Budget |
-| 6 | [CRAFTSMAN CMXEVBE17250](https://www.amazon.com/dp/B07QXWG93C?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.4 | 10430 | 82 |  |
-| 7 | [Vacmaster VBVB611PF 1101](https://www.amazon.com/dp/B0989THQLK?tag=toolboxtop10-20&linkCode=ll1) | $78.97 | 4.5 | 2316 | 82 |  |
+| 1 | [CRAFTSMAN CMXEVBE17595](https://www.amazon.com/dp/B07H84CNG9?tag=toolboxtop10-20&linkCode=ll1) | $127.49 | 4.7 | 8665 | 94 | Best Overall |
+| 2 | [DEWALT DXV12P](https://www.amazon.com/dp/B07BYGDFKB?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.7 | 2206 | 94 |  |
+| 3 | [DEWALT DXV06P](https://www.amazon.com/dp/B07BY8BZ3K?tag=toolboxtop10-20&linkCode=ll1) | $108.10 | 4.7 | 5788 | 90 |  |
+| 4 | [Shop-Vac 5989305](https://www.amazon.com/dp/B075MWCF8L?tag=toolboxtop10-20&linkCode=ll1) | $76.48 | 4.4 | 3565 | 85 |  |
+| 5 | [STANLEY SL18116P](https://www.amazon.com/dp/B00IS94BWS?tag=toolboxtop10-20&linkCode=ll1) | $57.39 | 4.6 | 14691 | 83 | Best Budget |
+| 6 | [CRAFTSMAN CMXEVBE17250](https://www.amazon.com/dp/B07QXWG93C?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.4 | 10459 | 82 |  |
+| 7 | [Vacmaster VBVB611PF 1101](https://www.amazon.com/dp/B0989THQLK?tag=toolboxtop10-20&linkCode=ll1) | $78.97 | 4.5 | 2324 | 82 |  |
 | 8 | [Shop-Vac 5922805](https://www.amazon.com/dp/B0DF93DC4H?tag=toolboxtop10-20&linkCode=ll1) | $67.98 | 4.5 | 609 | 82 |  |
-| 9 | [Vacmaster VOC508S 1101](https://www.amazon.com/dp/B08P1M8NX2?tag=toolboxtop10-20&linkCode=ll1) | $67.48 | 4.5 | 3084 | 78 |  |
-| 10 | [Amazon Basics VO407S](https://www.amazon.com/dp/B09T3W8VSY?tag=toolboxtop10-20&linkCode=ll1) | $58.49 | 4.4 | 2845 | 78 |  |
+| 9 | [Vacmaster VOC508S 1101](https://www.amazon.com/dp/B08P1M8NX2?tag=toolboxtop10-20&linkCode=ll1) | $67.48 | 4.5 | 3095 | 78 |  |
+| 10 | [Amazon Basics VO407S](https://www.amazon.com/dp/B09T3W8VSY?tag=toolboxtop10-20&linkCode=ll1) | $58.49 | 4.4 | 2852 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 CRAFTSMAN CMXEVBE17595 16 Gallon 6.5 Peak HP Wet Dry Shop Vacuum
 
-Price $127.49, 4.7 stars from 8663 Amazon reviews, score 94. 2K+/mo.
+Price $127.49, 4.7 stars from 8665 Amazon reviews, score 94. 2K+/mo.
 
 The big garage vac: 16 gallons, 6.5 peak HP, a 2-1/2 in. hose, and an oversized drain for flooded basements. It's 26 lb and needs floor space, but it swallows sawdust and water that would choke a small vac.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B07H84CNG9
 
 DEWALT DXV12P 12 Gallon 5.5 Peak HP Poly Wet/Dry Vacuum
 
-Price $109.00, 4.7 stars from 2197 Amazon reviews, score 94. 1K+/mo.
+Price $109.00, 4.7 stars from 2206 Amazon reviews, score 94. 1K+/mo.
 
 DEWALT's 12-gallon vac with 105 CFM, a 2-1/2 in. hose, a 20 ft cord, and a large drain port. It's the pick for shops and jobsites where you move around a lot and pick up heavy debris.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B07BYGDFKB
 
 DEWALT DXV06P 6 Gallon 4 Peak HP Poly Wet/Dry Vacuum with Blower
 
-Price $108.10, 4.7 stars from 5785 Amazon reviews, score 90. 400+/mo.
+Price $108.10, 4.7 stars from 5788 Amazon reviews, score 90. 400+/mo.
 
 A compact 6-gallon vac with a full-size 1-7/8 in. hose, rubberized casters, and a blower port. It's the one to buy if you want a jobsite-size hose on a vac you can lift into a truck.
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B07BY8BZ3K
 
 Shop-Vac 5989305 5 Gallon 4.5 Peak HP Wet/Dry Vacuum with Blower Function
 
-Price $76.48, 4.4 stars from 3564 Amazon reviews, score 85. 2K+/mo.
+Price $76.48, 4.4 stars from 3565 Amazon reviews, score 85. 2K+/mo.
 
 A 5-gallon stainless vac from the brand that named the category, with a full dolly, rear blower port, and three extension wands.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B075MWCF8L
 
 STANLEY SL18116P Wet/Dry Vacuum, 6 Gallon, 4 Peak HP
 
-Price $57.39, 4.6 stars from 14671 Amazon reviews, score 83. 5K+/mo.
+Price $57.39, 4.6 stars from 14691 Amazon reviews, score 83. 4K+/mo.
 
 The most-reviewed shop vac on Amazon: a 6-gallon, 4 peak HP vac with a rear blower port for under $60. It suits garage, car, and small-shop cleanup where you don't need a big tank.
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B00IS94BWS
 
 CRAFTSMAN CMXEVBE17250 2.5 Gallon 2.5 Peak HP Wet Dry Shop Vacuum
 
-Price $37.99, 4.4 stars from 10430 Amazon reviews, score 82. 10K+/mo.
+Price $37.99, 4.4 stars from 10459 Amazon reviews, score 82. 10K+/mo.
 
 A 6.7 lb carry-around vac for cars, workbenches, and small spills. It sells more per month than any other vac we looked at, and it doubles as a blower.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B07QXWG93C
 
 Vacmaster VBVB611PF 1101 6 Gal 5 Peak HP Wet/Dry Vac with Detachable Blower
 
-Price $78.97, 4.5 stars from 2316 Amazon reviews, score 82. 300+/mo.
+Price $78.97, 4.5 stars from 2324 Amazon reviews, score 82. 400+/mo.
 
 A 6-gallon vac whose motor head lifts off to become a handheld leaf blower (190 mph max). It suits anyone who wants to clear a garage floor or driveway with the same tool.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B0DF93DC4H
 
 Vacmaster VOC508S 1101 5-Gal 4 Peak HP Stainless Steel Wet/Dry Vac
 
-Price $67.48, 4.5 stars from 3084 Amazon reviews, score 78. 1K+/mo.
+Price $67.48, 4.5 stars from 3095 Amazon reviews, score 78. 1K+/mo.
 
 A 5-gallon stainless steel tank and a 135 air watt motor for about $75. It comes with a cartridge filter for dry pickup and a foam filter for wet jobs.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B08P1M8NX2
 
 Amazon Basics Wet Dry Shop Vacuum Cleaner, 4 Gallon, 3 Peak HP, Stainless Steel
 
-Price $58.49, 4.4 stars from 2845 Amazon reviews, score 78. 2K+/mo.
+Price $58.49, 4.4 stars from 2852 Amazon reviews, score 78. 2K+/mo.
 
 A 4-gallon stainless vac with a locking hose, a cloth dry filter, and a foam wet filter. It's a solid home and garage vac and one of the category's biggest sellers.
 
@@ -337,6 +337,7 @@ Stainless tanks resist dents and cost a little more. Poly tanks are lighter, can
 
 ## What changed
 
+- 2026-12-20: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DXV12P dropped from $119 to $109.
 - 2026-12-14: Full audit: all 10 picks and the avoid kept. Prices and ratings re-checked.
 - 2026-12-13: Prices, ratings and review counts re-checked on every listing. No price changes.

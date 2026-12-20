@@ -2,7 +2,7 @@
 
 Battery-powered impact wrenches ranked from live Amazon data — for lug nuts, suspension bolts, and rusted hardware.
 
-Data captured 2026-12-13 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-impact-wrenches.html  
 Data (JSON): https://toolboxtop10.com/cordless-impact-wrenches.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-impact-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCF900P1 at $250.95, rated 4.8 stars from 2,852 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the DEWALT DCF900P1 at $254, rated 4.7 stars from 2,863 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [DEWALT DCF900P1](https://www.amazon.com/dp/B0B9T821KC?tag=toolboxtop10-20&linkCode=ll1), $250.95, 4.8 stars (2,852 reviews). The strongest wrench on this list, sold as a complete kit. 1,400 ft-lbs of breakaway torque breaks loose truck lug nuts and seized hardware that the budget wrenches just hammer on.
-- Best Budget: [Robustrue RT800B](https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1), $69.97, 4.5 stars (1,467 reviews). A light, complete kit at about $70: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.
-- Money No Object: [Milwaukee 2967-20](https://www.amazon.com/dp/B0CLF1DHHW?tag=toolboxtop10-20&linkCode=ll1), $270.00, 4.7 stars (1,996 reviews). Milwaukee's full-size high-torque wrench for anyone on the M18 platform. 4-mode drive control, an all-metal drivetrain, and 1,800+ reviews at 4.7 stars.
+- Best Overall: [DEWALT DCF900P1](https://www.amazon.com/dp/B0B9T821KC?tag=toolboxtop10-20&linkCode=ll1), $254.00, 4.7 stars (2,863 reviews). The strongest wrench on this list, sold as a complete kit. 1,400 ft-lbs of breakaway torque breaks loose truck lug nuts and seized hardware that the budget wrenches just hammer on.
+- Best Budget: [Robustrue RT800B](https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1), $69.97, 4.5 stars (1,473 reviews). A light, complete kit at about $70: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.
+- Money No Object: [Milwaukee 2967-20](https://www.amazon.com/dp/B0CLF1DHHW?tag=toolboxtop10-20&linkCode=ll1), $258.00, 4.7 stars (2,006 reviews). Milwaukee's full-size high-torque wrench for anyone on the M18 platform. 4-mode drive control, an all-metal drivetrain, and 1,800+ reviews at 4.7 stars.
 - Skip: CloudDream Ratchet-7. An unbranded wrench whose listing can't agree with itself on how many speeds it has or even what tool it is, sold to run on batteries from a brand that doesn't make or warranty it.
 
 These are the best-selling cordless impact wrenches on Amazon right now, scored on rating, review volume, and a few features that matter on this tool: a complete kit, a hog ring anvil for quick socket changes, and selectable speed modes. The list splits into two camps: DEWALT and Milwaukee tools with up to 1,400 ft-lbs of breakaway torque, and $60-110 kits that include batteries but lock you into their own battery. Torque figures on the budget listings are the maker's own claims, not independent tests.
@@ -23,16 +23,16 @@ These are the best-selling cordless impact wrenches on Amazon right now, scored 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCF900P1](https://www.amazon.com/dp/B0B9T821KC?tag=toolboxtop10-20&linkCode=ll1) | $250.95 | 4.8 | 2852 | 98 | Best Overall |
-| 2 | [Milwaukee 2854-20](https://www.amazon.com/dp/B08P3SRT5P?tag=toolboxtop10-20&linkCode=ll1) | $138.40 | 4.8 | 2067 | 90 |  |
-| 3 | [MAGSEN 21V 1/2" kit](https://www.amazon.com/dp/B0F8NYXVJP?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 836 | 90 |  |
-| 4 | [JESIMAIK Z1320](https://www.amazon.com/dp/B0G42F9TRM?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 307 | 90 |  |
-| 5 | [DEWALT DCF900B](https://www.amazon.com/dp/B0B9T68W3B?tag=toolboxtop10-20&linkCode=ll1) | $229.95 | 4.7 | 2766 | 89 |  |
-| 6 | [Milwaukee 2967-20](https://www.amazon.com/dp/B0CLF1DHHW?tag=toolboxtop10-20&linkCode=ll1) | $270.00 | 4.7 | 1996 | 89 | Money No Object |
-| 7 | [Robustrue RT800B](https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1) | $69.97 | 4.5 | 1467 | 89 | Best Budget |
-| 8 | [DEWALT DCF921B](https://www.amazon.com/dp/B09M3TL9BB?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.7 | 1100 | 89 |  |
-| 9 | [SOARFLY BS-7](https://www.amazon.com/dp/B0GYZ3K3YP?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.5 | 890 | 89 |  |
-| 10 | [Seesii WH9 Pro](https://www.amazon.com/dp/B09ZTVZG2T?tag=toolboxtop10-20&linkCode=ll1) | $79.98 | 4.5 | 1890 | 83 |  |
+| 1 | [DEWALT DCF900P1](https://www.amazon.com/dp/B0B9T821KC?tag=toolboxtop10-20&linkCode=ll1) | $254.00 | 4.7 | 2863 | 97 | Best Overall |
+| 2 | [Milwaukee 2854-20](https://www.amazon.com/dp/B08P3SRT5P?tag=toolboxtop10-20&linkCode=ll1) | $138.90 | 4.8 | 2074 | 90 |  |
+| 3 | [MAGSEN 21V 1/2" kit](https://www.amazon.com/dp/B0F8NYXVJP?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 1149 | 90 |  |
+| 4 | [DEWALT DCF921B](https://www.amazon.com/dp/B09M3TL9BB?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.8 | 1100 | 90 |  |
+| 5 | [JESIMAIK Z1320](https://www.amazon.com/dp/B0G42F9TRM?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 313 | 90 |  |
+| 6 | [DEWALT DCF900B](https://www.amazon.com/dp/B0B9T68W3B?tag=toolboxtop10-20&linkCode=ll1) | $239.95 | 4.7 | 2771 | 89 |  |
+| 7 | [Milwaukee 2967-20](https://www.amazon.com/dp/B0CLF1DHHW?tag=toolboxtop10-20&linkCode=ll1) | $258.00 | 4.7 | 2006 | 89 | Money No Object |
+| 8 | [Robustrue RT800B](https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1) | $69.97 | 4.5 | 1473 | 89 | Best Budget |
+| 9 | [SOARFLY BS-7](https://www.amazon.com/dp/B0GYZ3K3YP?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.5 | 908 | 89 |  |
+| 10 | [Seesii WH9 Pro](https://www.amazon.com/dp/B09ZTVZG2T?tag=toolboxtop10-20&linkCode=ll1) | $79.98 | 4.5 | 1914 | 83 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX XR Brushless High Torque 1/2" Impact Wrench Kit with Hog Ring Anvil, Battery, Charger and Bag (DCF900P1)
 
-Price $250.95, 4.8 stars from 2852 Amazon reviews, score 98. 5K+/mo.
+Price $254.00, 4.7 stars from 2863 Amazon reviews, score 97. 5K+/mo.
 
 The strongest wrench on this list, sold as a complete kit. 1,400 ft-lbs of breakaway torque breaks loose truck lug nuts and seized hardware that the budget wrenches just hammer on.
 
@@ -51,11 +51,11 @@ Pros:
 - 1,400 ft-lbs breakaway, 1,030 ft-lbs fastening
 - Precision Wrench mode helps prevent overtightening and fastener run-off
 - 4 speed modes, LED light, 3-year limited warranty
-- 2,700+ reviews at 4.8 stars
+- 2,700+ reviews at 4.7 stars
 
 Cons:
 
-- $250.95 is about three times the price of the value kits
+- $254 is about three times the price of the value kits
 - Overkill for rotating tires on a car
 
 Specs: voltage: 20V MAX; drive: 1/2 in, hog ring; torque: 1,030 ft-lbs fastening / 1,400 ft-lbs breakaway; battery: 1 battery + charger + bag; modes: 4 modes
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0B9T821KC
 
 Milwaukee M18 FUEL 3/8" Compact Impact Wrench with Friction Ring, Tool Only (2854-20)
 
-Price $138.40, 4.8 stars from 2067 Amazon reviews, score 90. 3K+/mo.
+Price $138.90, 4.8 stars from 2074 Amazon reviews, score 90. 3K+/mo.
 
 A 4.8-inch-long 3/8-inch wrench built for engine bays and under-dash work. Its auto shut-off mode stops at 20 ft-lbs, which keeps you from stripping small fasteners.
 
@@ -95,7 +95,7 @@ Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B08P3SRT5P
 
 MAGSEN 1/2" Cordless Impact Wrench, 900 ft-lbs, Brushless, 3 Speeds, 2x 4.0Ah Batteries, 5 Sockets
 
-Price $89.99, 4.6 stars from 836 Amazon reviews, score 90. 700+/mo.
+Price $89.99, 4.6 stars from 1149 Amazon reviews, score 90. 800+/mo.
 
 A complete car-tire kit: brushless 1/2-inch wrench, two 4Ah batteries, a fast charger, five metric impact sockets, an extension and a hard case. Over 1,000 sold last month. The 900 ft-lb figure is the seller's claim, not an independent test.
 
@@ -117,117 +117,11 @@ Specs: voltage: 21V; drive: 1/2 in; torque: 900 ft-lbs (1,200 N·m) claimed; bat
 Buy on Amazon: https://www.amazon.com/dp/B0F8NYXVJP?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0F8NYXVJP
 
-### 4. JESIMAIK Z1320
-
-JESIMAIK 1/2" Brushless Cordless Impact Wrench, 900 ft-lbs, 4 Impact Modes, 2 x 4.0Ah Batteries, 5 Sockets and Case (Z1320)
-
-Price $109.99, 4.6 stars from 307 Amazon reviews, score 90. 1K+/mo.
-
-A 2.98 lb, 8.3-inch brushless wrench sold with two 4.0Ah batteries, four impact modes, three auto-stop modes, five sockets and a case for about $86.
-
-Best for: Tire changes and mower blades with a compact two-battery kit.
-
-Pros:
-
-- 700+ bought in the past month
-- Two 4.0Ah batteries, sockets and case
-- 2.98 lbs, 8.3 in long
-
-Cons:
-
-- Proprietary 21V battery
-- Only a breakaway torque figure is listed
-
-Specs: voltage: 21V; drive: 1/2 in; torque: 900 ft-lbs (1,200 N·m) breakaway; battery: 2 x 4.0Ah; modes: 4 impact modes + 3 auto-stop modes
-
-Buy on Amazon: https://www.amazon.com/dp/B0G42F9TRM?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0G42F9TRM
-
-### 5. DEWALT DCF900B
-
-DEWALT 20V MAX XR Brushless High Torque 1/2" Impact Wrench with Hog Ring Anvil, Tool Only (DCF900B)
-
-Price $229.95, 4.7 stars from 2766 Amazon reviews, score 89. 1K+/mo.
-
-The same DCF900 as the kit above, without the battery and charger. The best-selling cordless impact wrench on Amazon this month, and the right buy if you already have DEWALT 20V batteries.
-
-Best for: DEWALT 20V MAX owners who want the strongest wrench here.
-
-Pros:
-
-- Top seller: 3,000+ bought in the past month
-- 1,400 ft-lbs breakaway torque
-- Battery Guard shock-absorbing battery connection
-- Sold and shipped by Amazon
-
-Cons:
-
-- Bare tool: no battery or charger in the box
-- A high-torque wrench needs a large battery pack to reach full output
-
-Specs: voltage: 20V MAX; drive: 1/2 in, hog ring; torque: 1,030 ft-lbs fastening / 1,400 ft-lbs breakaway; battery: Bare tool; modes: 4 modes
-
-Buy on Amazon: https://www.amazon.com/dp/B0B9T68W3B?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0B9T68W3B
-
-### 6. Milwaukee 2967-20 (Money No Object)
-
-Milwaukee M18 FUEL 1/2" High Torque Impact Wrench with Friction Ring, Tool Only (2967-20)
-
-Price $270.00, 4.7 stars from 1996 Amazon reviews, score 89. 2K+/mo.
-
-Milwaukee's full-size high-torque wrench for anyone on the M18 platform. 4-mode drive control, an all-metal drivetrain, and 1,800+ reviews at 4.7 stars.
-
-Best for: Milwaukee M18 owners who need full-size torque.
-
-Pros:
-
-- Runs on every M18 battery
-- 4-mode control, 0-3,000 RPM / 0-1,500 IPM
-- All-metal drivetrain and friction ring anvil
-
-Cons:
-
-- This listing is sold by a third party and its description is poorly translated; check the seller before buying
-- Bare tool: no battery or charger
-- Ships slower than Amazon-fulfilled listings
-
-Specs: voltage: 18V; drive: 1/2 in, friction ring; torque: 1,000 ft-lbs (as listed); battery: Bare tool; modes: 4 modes
-
-Buy on Amazon: https://www.amazon.com/dp/B0CLF1DHHW?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0CLF1DHHW
-
-### 7. Robustrue RT800B (Best Budget)
-
-Robustrue 1/2" Brushless Cordless Impact Wrench, 590 ft-lbs, 2x 4.0Ah Batteries, Charger, 4 Sockets (RT800B)
-
-Price $69.97, 4.5 stars from 1467 Amazon reviews, score 89. 700+/mo.
-
-A light, complete kit at about $70: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.
-
-Best for: A light, complete kit with reverse auto-stop for about $70.
-
-Pros:
-
-- 3.74 lb with battery
-- 3 speeds (up to 2,800 RPM) and reverse auto-stop
-- Two 4Ah batteries and a 1-hour charger
-
-Cons:
-
-- Calls itself the market's highest-torque cordless wrench, which it isn't
-- Proprietary battery
-
-Specs: voltage: 21V; drive: 1/2 in; torque: 590 ft-lbs (800 N·m); battery: 2 x 4.0Ah + charger; modes: 3 speeds
-
-Buy on Amazon: https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0CGJ8H8K7
-
-### 8. DEWALT DCF921B
+### 4. DEWALT DCF921B
 
 DEWALT ATOMIC 20V MAX 1/2" Compact Impact Wrench with Hog Ring Anvil, Tool Only (DCF921B)
 
-Price $149.99, 4.7 stars from 1100 Amazon reviews, score 89. 800+/mo.
+Price $149.99, 4.8 stars from 1100 Amazon reviews, score 90. 1K+/mo.
 
 A compact 1/2-inch wrench for tight engine bays, suspension work, and general assembly. At 300 ft-lbs it is not a lug-nut breaker for trucks, but it fits where the full-size tools don't.
 
@@ -250,11 +144,117 @@ Specs: voltage: 20V MAX; drive: 1/2 in, hog ring; torque: 300 ft-lbs; battery: B
 Buy on Amazon: https://www.amazon.com/dp/B09M3TL9BB?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B09M3TL9BB
 
+### 5. JESIMAIK Z1320
+
+JESIMAIK 1/2" Brushless Cordless Impact Wrench, 900 ft-lbs, 4 Impact Modes, 2 x 4.0Ah Batteries, 5 Sockets and Case (Z1320)
+
+Price $109.99, 4.6 stars from 313 Amazon reviews, score 90. 900+/mo.
+
+A 2.98 lb, 8.3-inch brushless wrench sold with two 4.0Ah batteries, four impact modes, three auto-stop modes, five sockets and a case for about $86.
+
+Best for: Tire changes and mower blades with a compact two-battery kit.
+
+Pros:
+
+- 700+ bought in the past month
+- Two 4.0Ah batteries, sockets and case
+- 2.98 lbs, 8.3 in long
+
+Cons:
+
+- Proprietary 21V battery
+- Only a breakaway torque figure is listed
+
+Specs: voltage: 21V; drive: 1/2 in; torque: 900 ft-lbs (1,200 N·m) breakaway; battery: 2 x 4.0Ah; modes: 4 impact modes + 3 auto-stop modes
+
+Buy on Amazon: https://www.amazon.com/dp/B0G42F9TRM?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0G42F9TRM
+
+### 6. DEWALT DCF900B
+
+DEWALT 20V MAX XR Brushless High Torque 1/2" Impact Wrench with Hog Ring Anvil, Tool Only (DCF900B)
+
+Price $239.95, 4.7 stars from 2771 Amazon reviews, score 89. 1K+/mo.
+
+The same DCF900 as the kit above, without the battery and charger. The best-selling cordless impact wrench on Amazon this month, and the right buy if you already have DEWALT 20V batteries.
+
+Best for: DEWALT 20V MAX owners who want the strongest wrench here.
+
+Pros:
+
+- Top seller: 3,000+ bought in the past month
+- 1,400 ft-lbs breakaway torque
+- Battery Guard shock-absorbing battery connection
+- Sold and shipped by Amazon
+
+Cons:
+
+- Bare tool: no battery or charger in the box
+- A high-torque wrench needs a large battery pack to reach full output
+
+Specs: voltage: 20V MAX; drive: 1/2 in, hog ring; torque: 1,030 ft-lbs fastening / 1,400 ft-lbs breakaway; battery: Bare tool; modes: 4 modes
+
+Buy on Amazon: https://www.amazon.com/dp/B0B9T68W3B?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0B9T68W3B
+
+### 7. Milwaukee 2967-20 (Money No Object)
+
+Milwaukee M18 FUEL 1/2" High Torque Impact Wrench with Friction Ring, Tool Only (2967-20)
+
+Price $258.00, 4.7 stars from 2006 Amazon reviews, score 89. 2K+/mo.
+
+Milwaukee's full-size high-torque wrench for anyone on the M18 platform. 4-mode drive control, an all-metal drivetrain, and 1,800+ reviews at 4.7 stars.
+
+Best for: Milwaukee M18 owners who need full-size torque.
+
+Pros:
+
+- Runs on every M18 battery
+- 4-mode control, 0-3,000 RPM / 0-1,500 IPM
+- All-metal drivetrain and friction ring anvil
+
+Cons:
+
+- This listing is sold by a third party and its description is poorly translated; check the seller before buying
+- Bare tool: no battery or charger
+- Ships slower than Amazon-fulfilled listings
+
+Specs: voltage: 18V; drive: 1/2 in, friction ring; torque: 1,000 ft-lbs (as listed); battery: Bare tool; modes: 4 modes
+
+Buy on Amazon: https://www.amazon.com/dp/B0CLF1DHHW?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0CLF1DHHW
+
+### 8. Robustrue RT800B (Best Budget)
+
+Robustrue 1/2" Brushless Cordless Impact Wrench, 590 ft-lbs, 2x 4.0Ah Batteries, Charger, 4 Sockets (RT800B)
+
+Price $69.97, 4.5 stars from 1473 Amazon reviews, score 89. 900+/mo.
+
+A light, complete kit at about $70: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.
+
+Best for: A light, complete kit with reverse auto-stop for about $70.
+
+Pros:
+
+- 3.74 lb with battery
+- 3 speeds (up to 2,800 RPM) and reverse auto-stop
+- Two 4Ah batteries and a 1-hour charger
+
+Cons:
+
+- Calls itself the market's highest-torque cordless wrench, which it isn't
+- Proprietary battery
+
+Specs: voltage: 21V; drive: 1/2 in; torque: 590 ft-lbs (800 N·m); battery: 2 x 4.0Ah + charger; modes: 3 speeds
+
+Buy on Amazon: https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0CGJ8H8K7
+
 ### 9. SOARFLY BS-7
 
 SOARFLY 1/2" Cordless Impact Wrench, 738 ft-lbs (1000 N·m), Brushless, 3 Speeds, 2 x 4.0Ah Batteries, 6 Sockets (BS-7)
 
-Price $59.99, 4.5 stars from 890 Amazon reviews, score 89. 600+/mo.
+Price $59.99, 4.5 stars from 908 Amazon reviews, score 89. 1K+/mo.
 
 A brushless 1/2-inch kit with two 4.0Ah batteries, a charger, six metric sockets and a case, rated by the seller at 738 ft-lbs. It has three speeds, a variable trigger, an LED and a reverse auto-stop that halts the anvil once a nut is loose.
 
@@ -264,7 +264,7 @@ Pros:
 
 - Two 4.0Ah batteries, charger, 6 sockets and a case for $59.99
 - 3 speeds plus reverse auto-stop
-- 4.5 stars on 890 reviews, 600+ bought last month
+- 4.5 stars on 908 reviews, 600+ bought last month
 
 Cons:
 
@@ -281,7 +281,7 @@ Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0GYZ3K3YP
 
 Seesii 1/2" Cordless Impact Wrench, 665 ft-lbs, 21V, 2x 4.0Ah Batteries, 6 Sockets and Case (WH9 Pro)
 
-Price $79.98, 4.5 stars from 1890 Amazon reviews, score 83. 3K+/mo.
+Price $79.98, 4.5 stars from 1914 Amazon reviews, score 83. 3K+/mo.
 
 The best-selling budget kit: two 4Ah batteries, a charger, six sockets, and a case for $100. Plenty for rotating tires and yard-equipment bolts.
 
@@ -348,6 +348,7 @@ It is a spring ring around the square drive that holds a socket on by friction. 
 
 ## What changed
 
+- 2026-12-20: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the JESIMAIK Z1320 rose from $84.99 to $109.99.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the JESIMAIK Z1320 dropped from $109.99 to $84.99; the DEWALT DCF900B rose from $220 to $239.95.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the CloudDream Ratchet-7 dropped from $43.69 to $18.04.

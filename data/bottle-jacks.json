@@ -3,9 +3,10 @@
   "title": "The 10 Best Bottle Jacks",
   "subtitle": "4-ton to 20-ton hydraulic bottle jacks for cars, trucks and equipment, ranked from live Amazon data.",
   "intro": "A bottle jack lifts heavy loads from a small footprint, and it's the usual jack for trucks, trailers and equipment that a floor jack can't reach. Amazon's best-sellers run from about $24 for a 4-ton jack to $120 for a 20-ton air-hydraulic model. We ranked 10 on rating, review volume and features (a stated ASME or ANSI safety standard, a lift of 17 inches or more, a low starting height, an air pump and a carrying case).",
-  "data_captured": "2026-12-14",
+  "data_captured": "2026-12-20",
   "audited": "2026-12-14",
   "changelog": [
+    {"date": "2026-12-20", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the BIG RED T90413 rose from $26.99 to $32.29."},
     {
       "date": "2026-12-14",
       "note": "Page published with 10 ranked picks and 1 tool to avoid."
@@ -74,9 +75,9 @@
       "brand": "BIG RED",
       "model": "T90413",
       "image": "https://m.media-amazon.com/images/I/71Vpc+pSxDL._AC_SL1500_.jpg",
-      "price": 26.99,
+      "price": 32.29,
       "rating": 4.4,
-      "reviews_count": 4530,
+      "reviews_count": 4536,
       "specs": {
         "capacity": "4 ton (8,000 lb)",
         "range": "7.4 to 14.29 in.",
@@ -151,7 +152,7 @@
       "price_checked": "2026-12-20",
       "price": 29.99,
       "rating": 4.6,
-      "reviews_count": 567,
+      "reviews_count": 569,
       "bought": "300+/mo",
       "specs": {
         "capacity": "6 ton (12,000 lb)",
@@ -189,8 +190,8 @@
       "price_checked": "2026-12-20",
       "price": 36.99,
       "rating": 4.2,
-      "reviews_count": 257,
-      "bought": "500+/mo",
+      "reviews_count": 268,
+      "bought": "600+/mo",
       "specs": {
         "capacity": "20 ton (44,092 lb)",
         "range": "6.69 to 12.6 in.",
@@ -226,8 +227,8 @@
       "image": "https://m.media-amazon.com/images/I/81cwkGliMvL._AC_SL1500_.jpg",
       "price_checked": "2026-12-20",
       "price": 29.99,
-      "rating": 4.4,
-      "reviews_count": 339,
+      "rating": 4.5,
+      "reviews_count": 340,
       "bought": "300+/mo",
       "specs": {
         "capacity": "4 ton (8,000 lb)",
@@ -265,7 +266,7 @@
       "price_checked": "2026-12-20",
       "price": 95.90,
       "rating": 4.5,
-      "reviews_count": 347,
+      "reviews_count": 348,
       "bought": "900+/mo",
       "specs": {
         "capacity": "20 ton",
@@ -304,7 +305,7 @@
       "price_checked": "2026-12-20",
       "price": 78.30,
       "rating": 4.5,
-      "reviews_count": 3233,
+      "reviews_count": 3237,
       "bought": "800+/mo",
       "specs": {
         "capacity": "3 ton (6,000 lb)",
@@ -342,7 +343,7 @@
       "price_checked": "2026-12-20",
       "price": 24.43,
       "rating": 4.4,
-      "reviews_count": 4777,
+      "reviews_count": 4778,
       "bought": "50+/mo",
       "specs": {
         "capacity": "4 ton",
@@ -380,7 +381,7 @@
       "price_checked": "2026-12-20",
       "price": 119.99,
       "rating": 4.5,
-      "reviews_count": 1793,
+      "reviews_count": 1794,
       "bought": "50+/mo",
       "specs": {
         "capacity": "20 ton",
@@ -419,7 +420,7 @@
       "price_checked": "2026-12-15",
       "price": 46.50,
       "rating": 4.2,
-      "reviews_count": 1136,
+      "reviews_count": 1137,
       "bought": "100+/mo",
       "specs": {
         "capacity": "12 ton",
@@ -458,12 +459,12 @@
       "image": "https://m.media-amazon.com/images/I/61jMDcaoKNL._AC_SL1500_.jpg",
       "price_checked": "2026-12-20",
       "price": 19.99,
-      "rating": 4.1,
-      "reviews_count": 139,
+      "rating": 4.2,
+      "reviews_count": 142,
       "flag": "Rating shared with a 12-ton listing",
       "verdict": "The cheapest 10-ton jack in the results, but its rating isn't its own and its spec table leaves out the numbers that matter. The DNA Motoring 6-ton costs $10 more and rates higher.",
       "reasons": [
-        "Its 4.1 stars and 139 reviews also appear on the Jack Boss 12-ton listing, so you can't tell which jack the reviews are about.",
+        "Its 4.2 stars and 142 reviews also appear on the Jack Boss 12-ton listing, so you can't tell which jack the reviews are about.",
         "The spec table gives no capacity, lift height or safety standard; those figures appear only in the bullets.",
         "It claims no ASME or ANSI standard, while the 4-ton BIG RED and Pro-Lift jacks here state one."
       ]

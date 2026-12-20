@@ -2,7 +2,7 @@
 
 Battery-powered push and self-propelled lawn mowers, ranked from live Amazon data.
 
-Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-lawn-mowers.html  
 Data (JSON): https://toolboxtop10.com/cordless-lawn-mowers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-lawn-mowers.csv
 
 ## Quick answer
 
-Our top pick is the Greenworks MO60L424 at $449.99, rated 4.4 stars from 718 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Greenworks MO60L424 at $449.99, rated 4.4 stars from 720 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [Greenworks MO60L424](https://www.amazon.com/dp/B09SY912MK?tag=toolboxtop10-20&linkCode=ll1), $449.99, 4.4 stars (718 reviews). A full-size 21-inch self-propelled mower with a brushless motor, rear-wheel drive and two 4.0Ah batteries, for well under EGO's self-propelled price.
-- Best Budget: [WORX WG733.1](https://www.amazon.com/dp/B0GT4WP24L?tag=toolboxtop10-20&linkCode=ll1), $149.98, 4.2 stars (120 reviews). A compact 14-inch WORX mower with a brushless motor, a 20V 5.0Ah battery and charger, and a deck that cuts close to fences and bed edges. It runs on WORX's PowerShare batteries.
+- Best Overall: [Greenworks MO60L424](https://www.amazon.com/dp/B09SY912MK?tag=toolboxtop10-20&linkCode=ll1), $449.99, 4.4 stars (720 reviews). A full-size 21-inch self-propelled mower with a brushless motor, rear-wheel drive and two 4.0Ah batteries, for well under EGO's self-propelled price.
+- Best Budget: [WORX WG733.1](https://www.amazon.com/dp/B0GT4WP24L?tag=toolboxtop10-20&linkCode=ll1), $149.98, 4.2 stars (121 reviews). A compact 14-inch WORX mower with a brushless motor, a 20V 5.0Ah battery and charger, and a deck that cuts close to fences and bed edges. It runs on WORX's PowerShare batteries.
 - Money No Object: [EGO LM2134SP-2](https://www.amazon.com/dp/B0CVSG63DG?tag=toolboxtop10-20&linkCode=ll1), $879.99, 4.4 stars (430 reviews). EGO's 800 Series self-propelled mower with two 6.0Ah batteries for up to 100 minutes of mowing and Touch Drive speed control.
 - Skip: Litheli EGT010172. The listing itself says it mows about 1,300 sq ft per charge, a tiny fraction of what the mowers we rank cover, and it's rated 3.7 stars.
 
@@ -23,16 +23,16 @@ A cordless lawn mower starts with a button, needs no gas or oil changes and is m
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Greenworks MO60L424](https://www.amazon.com/dp/B09SY912MK?tag=toolboxtop10-20&linkCode=ll1) | $449.99 | 4.4 | 718 | 95 | Best Overall |
-| 2 | [Greenworks MO80L416](https://www.amazon.com/dp/B0CLSC6B2T?tag=toolboxtop10-20&linkCode=ll1) | $519.99 | 4.5 | 892 | 92 |  |
+| 1 | [Greenworks MO60L424](https://www.amazon.com/dp/B09SY912MK?tag=toolboxtop10-20&linkCode=ll1) | $449.99 | 4.4 | 720 | 95 | Best Overall |
+| 2 | [Greenworks MO80L416](https://www.amazon.com/dp/B0CLSC6B2T?tag=toolboxtop10-20&linkCode=ll1) | $519.99 | 4.5 | 896 | 92 |  |
 | 3 | [EGO LM2134SP-2](https://www.amazon.com/dp/B0CVSG63DG?tag=toolboxtop10-20&linkCode=ll1) | $879.99 | 4.4 | 430 | 90 | Money No Object |
-| 4 | [WORX WG745](https://www.amazon.com/dp/B0DT143V9J?tag=toolboxtop10-20&linkCode=ll1) | $259.99 | 4.3 | 206 | 83 |  |
-| 5 | [EGO LM2114](https://www.amazon.com/dp/B0BLT8L937?tag=toolboxtop10-20&linkCode=ll1) | $449.00 | 4.5 | 2243 | 82 |  |
-| 6 | [Greenworks MO60L516](https://www.amazon.com/dp/B0C2ZPBHC7?tag=toolboxtop10-20&linkCode=ll1) | $379.99 | 4.5 | 622 | 82 |  |
-| 7 | [EGO LM2112](https://www.amazon.com/dp/B0CTY6GC5G?tag=toolboxtop10-20&linkCode=ll1) | $479.99 | 4.5 | 2243 | 80 |  |
-| 8 | [WORX WG733.1](https://www.amazon.com/dp/B0GT4WP24L?tag=toolboxtop10-20&linkCode=ll1) | $149.98 | 4.2 | 120 | 78 | Best Budget |
-| 9 | [Greenworks MO48B01](https://www.amazon.com/dp/B086K59Q79?tag=toolboxtop10-20&linkCode=ll1) | $274.91 | 4.1 | 2561 | 76 |  |
-| 10 | [Greenworks 25322](https://www.amazon.com/dp/B00BBQVL5U?tag=toolboxtop10-20&linkCode=ll1) | $228.99 | 4.2 | 12414 | 73 |  |
+| 4 | [WORX WG745](https://www.amazon.com/dp/B0DT143V9J?tag=toolboxtop10-20&linkCode=ll1) | $259.99 | 4.3 | 209 | 83 |  |
+| 5 | [EGO LM2114](https://www.amazon.com/dp/B0BLT8L937?tag=toolboxtop10-20&linkCode=ll1) | $449.00 | 4.5 | 2244 | 82 |  |
+| 6 | [Greenworks MO60L516](https://www.amazon.com/dp/B0C2ZPBHC7?tag=toolboxtop10-20&linkCode=ll1) | $379.99 | 4.5 | 623 | 82 |  |
+| 7 | [EGO LM2112](https://www.amazon.com/dp/B0CTY6GC5G?tag=toolboxtop10-20&linkCode=ll1) | $479.99 | 4.5 | 2244 | 80 |  |
+| 8 | [WORX WG733.1](https://www.amazon.com/dp/B0GT4WP24L?tag=toolboxtop10-20&linkCode=ll1) | $149.98 | 4.2 | 121 | 78 | Best Budget |
+| 9 | [Greenworks MO48B01](https://www.amazon.com/dp/B086K59Q79?tag=toolboxtop10-20&linkCode=ll1) | $274.91 | 4.1 | 2565 | 76 |  |
+| 10 | [Greenworks 25322](https://www.amazon.com/dp/B00BBQVL5U?tag=toolboxtop10-20&linkCode=ll1) | $228.99 | 4.2 | 12417 | 73 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Greenworks 60V 21" Brushless Self-Propelled Lawn Mower, Two 4.0Ah Batteries (MO60L424)
 
-Price $449.99, 4.4 stars from 718 Amazon reviews, score 95. 1K+/mo.
+Price $449.99, 4.4 stars from 720 Amazon reviews, score 95. 1K+/mo.
 
 A full-size 21-inch self-propelled mower with a brushless motor, rear-wheel drive and two 4.0Ah batteries, for well under EGO's self-propelled price.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-lawn-mowers.html#B09SY912MK
 
 Greenworks 80V 21" Brushless Self-Propelled Lawn Mower, 4.0Ah Battery (MO80L416)
 
-Price $519.99, 4.5 stars from 892 Amazon reviews, score 92. 200+/mo.
+Price $519.99, 4.5 stars from 896 Amazon reviews, score 92. 200+/mo.
 
 An 80V self-propelled steel-deck mower that cuts up to 1/2 acre per charge, on Greenworks' pro 80V platform.
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/cordless-lawn-mowers.html#B0CLSC6B2T
 
 EGO POWER+ 21" Self-Propelled Lawn Mower with Two 6.0Ah Batteries (LM2134SP-2)
 
-Price $879.99, 4.4 stars from 430 Amazon reviews, score 90. 900+/mo.
+Price $879.99, 4.4 stars from 430 Amazon reviews, score 90. 800+/mo.
 
 EGO's 800 Series self-propelled mower with two 6.0Ah batteries for up to 100 minutes of mowing and Touch Drive speed control.
 
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/cordless-lawn-mowers.html#B0CVSG63DG
 
 WORX 40V (2 x 20V) 17" Brushless Cordless Lawn Mower for 1/4 Acre (WG745)
 
-Price $259.99, 4.3 stars from 206 Amazon reviews, score 83. 100+/mo.
+Price $259.99, 4.3 stars from 209 Amazon reviews, score 83. 100+/mo.
 
 A WORX brushless mower running on two Power Share batteries, rated for about a quarter acre.
 
@@ -129,7 +129,7 @@ Pros:
 
 Cons:
 
-- Only 206 reviews
+- Only 209 reviews
 
 Specs: deck: 17 in; battery: Two 20V 4.0Ah, included; coverage: About 1/4 acre; extras: Mulch or bag
 
@@ -140,7 +140,7 @@ Review: https://toolboxtop10.com/cordless-lawn-mowers.html#B0DT143V9J
 
 EGO POWER+ 21" Cordless Push Lawn Mower with 6.0Ah Battery (LM2114)
 
-Price $449.00, 4.5 stars from 2243 Amazon reviews, score 82. 50+/mo.
+Price $449.00, 4.5 stars from 2244 Amazon reviews, score 82. 50+/mo.
 
 A 21-inch EGO push mower with a 6.0Ah battery for up to 55 minutes, seven cutting heights and fast charging.
 
@@ -165,7 +165,7 @@ Review: https://toolboxtop10.com/cordless-lawn-mowers.html#B0BLT8L937
 
 Greenworks 60V 21" Push Lawn Mower with Steel Deck, 5.0Ah Battery (MO60L516)
 
-Price $379.99, 4.5 stars from 622 Amazon reviews, score 82. 400+/mo.
+Price $379.99, 4.5 stars from 623 Amazon reviews, score 82. 500+/mo.
 
 A 21-inch steel-deck push mower that Greenworks says matches a 150cc gas mower, with self-sharpening dual blades, an IPX4 rating and a 4-year warranty.
 
@@ -191,7 +191,7 @@ Review: https://toolboxtop10.com/cordless-lawn-mowers.html#B0C2ZPBHC7
 
 EGO POWER+ Cordless Push Lawn Mower with 56V 4.0Ah Battery (LM2112)
 
-Price $479.99, 4.5 stars from 2243 Amazon reviews, score 80. 50+/mo.
+Price $479.99, 4.5 stars from 2244 Amazon reviews, score 80. 50+/mo.
 
 An EGO push mower with a brushless motor that EGO says delivers more cutting torque than gas mowers, and up to 35 minutes on its 4.0Ah battery.
 
@@ -217,7 +217,7 @@ Review: https://toolboxtop10.com/cordless-lawn-mowers.html#B0CTY6GC5G
 
 WORX Cordless Lawn Mower, 20V 14" 2-in-1 Grass Mower for Lawn Care, WG733.1
 
-Price $149.98, 4.2 stars from 120 Amazon reviews, score 78. 300+/mo.
+Price $149.98, 4.2 stars from 121 Amazon reviews, score 78. 400+/mo.
 
 A compact 14-inch WORX mower with a brushless motor, a 20V 5.0Ah battery and charger, and a deck that cuts close to fences and bed edges. It runs on WORX's PowerShare batteries.
 
@@ -244,7 +244,7 @@ Review: https://toolboxtop10.com/cordless-lawn-mowers.html#B0GT4WP24L
 
 Greenworks 48V (24V x 2) 17" Cordless Push Lawn Mower, Two 4.0Ah Batteries (MO48B01)
 
-Price $274.91, 4.1 stars from 2561 Amazon reviews, score 76. 100+/mo.
+Price $274.91, 4.1 stars from 2565 Amazon reviews, score 76. 50+/mo.
 
 A 17-inch mower that runs on two 24V batteries you can also use in Greenworks' 24V hand tools.
 
@@ -269,7 +269,7 @@ Review: https://toolboxtop10.com/cordless-lawn-mowers.html#B086K59Q79
 
 Greenworks 40V 16" Cordless Push Lawn Mower, 4.0Ah Battery and Charger (25322)
 
-Price $228.99, 4.2 stars from 12414 Amazon reviews, score 73. 2K+/mo.
+Price $228.99, 4.2 stars from 12417 Amazon reviews, score 73. 2K+/mo.
 
 The best-selling and most-reviewed cordless mower here: a light 16-inch Greenworks that cuts up to 1/3 acre per charge, mulches or bags, and carries a 3-year warranty.
 
@@ -277,7 +277,7 @@ Best for: Small to medium lawns where light weight and price matter most.
 
 Pros:
 
-- 4,000+ sold last month; 12,414 reviews
+- 4,000+ sold last month; 12,417 reviews
 - Up to 1/3 acre per charge
 - 3-year warranty
 
@@ -303,7 +303,7 @@ The listing itself says it mows about 1,300 sq ft per charge, a tiny fraction of
 
 - It 'can mow up to 1,300 sq. ft.' on a full charge, about 1/33 of an acre. The Greenworks 25322 is rated for up to 1/3 acre (about 14,500 sq ft).
 - Its model number (EGT010172) and part number (U20LM00-0A110) don't match, which makes parts and blades harder to find.
-- It's rated 3.7 stars on 1,007 reviews, the lowest of the mowers we looked at with more than a few dozen reviews.
+- It's rated 3.7 stars on 1,009 reviews, the lowest of the mowers we looked at with more than a few dozen reviews.
 
 Amazon listing: https://www.amazon.com/dp/B0CXJ2XFP5?tag=toolboxtop10-20&linkCode=ll1
 
@@ -331,6 +331,7 @@ Mower batteries are expensive. Pick a platform (EGO, Greenworks, WORX) whose tri
 
 ## What changed
 
+- 2026-12-20: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO LM2114 dropped from $499 to $449.
 - 2026-12-14: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG745 rose from $229.99 to $259.99.

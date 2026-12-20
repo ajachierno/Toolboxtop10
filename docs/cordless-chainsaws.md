@@ -2,7 +2,7 @@
 
 Battery-powered chainsaws for pruning, storm cleanup and firewood, ranked from live Amazon data.
 
-Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-chainsaws.html  
 Data (JSON): https://toolboxtop10.com/cordless-chainsaws.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/cordless-chainsaws.csv
 Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,233 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Greenworks 20312](https://www.amazon.com/dp/B00DRBBRU6?tag=toolboxtop10-20&linkCode=ll1), $179.99, 4.4 stars (6,233 reviews). The most-reviewed saw here with its own review count (6,233): a 16-inch brushless Greenworks with a 4.0Ah battery and automatic oiler.
-- Best Budget: [SEESII M12 Studio](https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1), $84.54, 4.5 stars (17,949 reviews). A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 17,949 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.
+- Best Budget: [SEESII M12 Studio](https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1), $84.54, 4.5 stars (18,033 reviews). A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 18,033 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.
 - Money No Object: [Husqvarna Power Axe 350i](https://www.amazon.com/dp/B0CFBJPPQ5?tag=toolboxtop10-20&linkCode=ll1), $479.00, 4.3 stars (420 reviews). Husqvarna's 18-inch battery saw with an X-Cut chain, tool-less tensioning and a brushless motor, which Husqvarna says out-cuts similar gas saws.
 - Skip: TEEANEES WS12-Y2. A 12-inch saw sold as a full kit for under $50 whose listing can't agree with itself on chain speed and never says what voltage its batteries are.
 
@@ -24,15 +24,15 @@ A cordless chainsaw starts with a trigger, needs no gas or pull cord, and is qui
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Greenworks 20312](https://www.amazon.com/dp/B00DRBBRU6?tag=toolboxtop10-20&linkCode=ll1) | $179.99 | 4.4 | 6233 | 92 | Best Overall |
-| 2 | [EGO CS1611](https://www.amazon.com/dp/B09X26ZHPV?tag=toolboxtop10-20&linkCode=ll1) | $254.00 | 4.6 | 693 | 92 |  |
+| 2 | [EGO CS1611](https://www.amazon.com/dp/B09X26ZHPV?tag=toolboxtop10-20&linkCode=ll1) | $254.00 | 4.6 | 696 | 92 |  |
 | 3 | [Husqvarna Power Axe 350i](https://www.amazon.com/dp/B0CFBJPPQ5?tag=toolboxtop10-20&linkCode=ll1) | $479.00 | 4.3 | 420 | 91 | Money No Object |
-| 4 | [EGO CS1613](https://www.amazon.com/dp/B09SBX1MW6?tag=toolboxtop10-20&linkCode=ll1) | $329.99 | 4.6 | 1020 | 90 |  |
-| 5 | [SEESII M16 Ace](https://www.amazon.com/dp/B0H9S39MHZ?tag=toolboxtop10-20&linkCode=ll1) | $159.87 | 4.4 | 1594 | 89 |  |
-| 6 | [CRAFTSMAN CMCCS620M1](https://www.amazon.com/dp/B07KKC6RHH?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.6 | 1156 | 87 |  |
-| 7 | [SEESII M12 Studio](https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1) | $84.54 | 4.5 | 17949 | 84 | Best Budget |
-| 8 | [BLACK+DECKER LCS1020B](https://www.amazon.com/dp/B00SSLE0QS?tag=toolboxtop10-20&linkCode=ll1) | $74.79 | 4.5 | 2844 | 82 |  |
+| 4 | [EGO CS1613](https://www.amazon.com/dp/B09SBX1MW6?tag=toolboxtop10-20&linkCode=ll1) | $329.99 | 4.6 | 1021 | 90 |  |
+| 5 | [SEESII M16 Ace](https://www.amazon.com/dp/B0H9S39MHZ?tag=toolboxtop10-20&linkCode=ll1) | $159.87 | 4.4 | 1606 | 89 |  |
+| 6 | [CRAFTSMAN CMCCS620M1](https://www.amazon.com/dp/B07KKC6RHH?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.6 | 1157 | 87 |  |
+| 7 | [SEESII M12 Studio](https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1) | $84.54 | 4.5 | 18033 | 84 | Best Budget |
+| 8 | [BLACK+DECKER LCS1020B](https://www.amazon.com/dp/B00SSLE0QS?tag=toolboxtop10-20&linkCode=ll1) | $74.79 | 4.5 | 2846 | 82 |  |
 | 9 | [WORX WG322](https://www.amazon.com/dp/B075MYLPQS?tag=toolboxtop10-20&linkCode=ll1) | $111.99 | 4.4 | 3938 | 78 |  |
-| 10 | [DEWALT DCCS621B](https://www.amazon.com/dp/B0DVJ3F6J5?tag=toolboxtop10-20&linkCode=ll1) | $166.99 | 4.5 | 578 | 76 |  |
+| 10 | [DEWALT DCCS621B](https://www.amazon.com/dp/B0DVJ3F6J5?tag=toolboxtop10-20&linkCode=ll1) | $167.95 | 4.5 | 581 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-chainsaws.html#B00DRBBRU6
 
 EGO POWER+ 16" Cordless Chainsaw with 56V 2.5Ah Battery and Charger (CS1611)
 
-Price $254.00, 4.6 stars from 693 Amazon reviews, score 92. 400+/mo.
+Price $254.00, 4.6 stars from 696 Amazon reviews, score 92. 500+/mo.
 
 A 16-inch EGO that the maker rates as equal to a 40cc gas saw, with tool-free chain tensioning, automatic oiling and up to 130 cuts on a 4x4 per charge.
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/cordless-chainsaws.html#B0CFBJPPQ5
 
 EGO POWER+ 16" Brushless Cordless Chainsaw with 56V 4.0Ah Battery (CS1613)
 
-Price $329.99, 4.6 stars from 1020 Amazon reviews, score 90. 1K+/mo.
+Price $329.99, 4.6 stars from 1021 Amazon reviews, score 90. 1K+/mo.
 
 The same EGO 16-inch saw with a bigger 4.0Ah battery and a brushless motor, for longer sessions.
 
@@ -142,9 +142,9 @@ Review: https://toolboxtop10.com/cordless-chainsaws.html#B09SBX1MW6
 
 SEESII 40V 16-Inch Brushless Cordless Chainsaw with Two 4.0Ah Batteries (M16 Ace)
 
-Price $159.87, 4.4 stars from 1594 Amazon reviews, score 89. 1K+/mo.
+Price $159.87, 4.4 stars from 1606 Amazon reviews, score 89. 1K+/mo.
 
-A 16-inch 40V brushless saw with two 4.0Ah batteries and its own 1,594 reviews, for well under EGO's price.
+A 16-inch 40V brushless saw with two 4.0Ah batteries and its own 1,606 reviews, for well under EGO's price.
 
 Best for: Firewood and storm cleanup on a budget.
 
@@ -167,7 +167,7 @@ Review: https://toolboxtop10.com/cordless-chainsaws.html#B0H9S39MHZ
 
 CRAFTSMAN V20 12-Inch Cordless Chainsaw with 4.0Ah Battery and Charger (CMCCS620M1)
 
-Price $199.99, 4.6 stars from 1156 Amazon reviews, score 87. 100+/mo.
+Price $199.99, 4.6 stars from 1157 Amazon reviews, score 87. 100+/mo.
 
 A CRAFTSMAN kit with a 4.0Ah battery, auto oiling, tool-free tensioning and a bubble level for straight cuts.
 
@@ -192,9 +192,9 @@ Review: https://toolboxtop10.com/cordless-chainsaws.html#B07KKC6RHH
 
 SEESII 12-Inch Brushless Cordless Chainsaw with Two 4.0Ah Batteries (M12 Studio)
 
-Price $84.54, 4.5 stars from 17949 Amazon reviews, score 84. 900+/mo.
+Price $84.54, 4.5 stars from 18033 Amazon reviews, score 84. 1K+/mo.
 
-A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 17,949 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.
+A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 18,033 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.
 
 Best for: Light storm cleanup and limbing on a budget.
 
@@ -218,7 +218,7 @@ Review: https://toolboxtop10.com/cordless-chainsaws.html#B0FJF9NVYB
 
 BLACK+DECKER 20V MAX 10-Inch Cordless Chainsaw, Tool Only (LCS1020B)
 
-Price $74.79, 4.5 stars from 2844 Amazon reviews, score 82. 400+/mo.
+Price $74.79, 4.5 stars from 2846 Amazon reviews, score 82. 400+/mo.
 
 A cheap 10-inch saw for BLACK+DECKER 20V owners, with tool-free tensioning and a scabbard. It cuts up to 8 inches.
 
@@ -227,7 +227,7 @@ Best for: Pruning and small limbs around the yard.
 Pros:
 
 - Tool-free tensioning
-- 2,844 reviews
+- 2,846 reviews
 - 4.5 stars
 
 Cons:
@@ -269,7 +269,7 @@ Review: https://toolboxtop10.com/cordless-chainsaws.html#B075MYLPQS
 
 DEWALT 20V MAX 12 in. Cordless Chainsaw, Tool Only (DCCS621B)
 
-Price $166.99, 4.5 stars from 578 Amazon reviews, score 76. 2K+/mo.
+Price $167.95, 4.5 stars from 581 Amazon reviews, score 76. 2K+/mo.
 
 DEWALT's 12-inch 20V chainsaw, the best seller among the brand-name saws here. The listing is a single line, so check DEWALT's site for specs.
 
@@ -331,6 +331,7 @@ Eye and ear protection, cut-resistant chaps, gloves and boots. Never cut above s
 
 ## What changed
 
+- 2026-12-20: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-20: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO CS1611 dropped from $279 to $254.
 - 2026-12-16: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO CS1611 rose from $254 to $279.
 - 2026-12-14: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

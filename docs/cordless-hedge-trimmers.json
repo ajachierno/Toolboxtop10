@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Hedge Trimmers",
  "subtitle": "Battery-powered hedge trimmers for shrubs and hedges, ranked from live Amazon data.",
  "intro": "A cordless hedge trimmer shapes shrubs and hedges with no cord to cut and no engine to start. We ranked 10 best-sellers from BLACK+DECKER, WORX, EGO, Greenworks, CRAFTSMAN and budget brands on rating, review volume and features (a 22-inch or longer blade, a battery in the box, 3/4-inch or bigger cut capacity and dual-action blades).",
- "data_captured": "2026-12-13",
+ "data_captured": "2026-12-20",
  "audited": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-20",
-  "lead": "Our top pick is the BLACK+DECKER LHT2220 at $99, rated 4.7 stars from 7,438 Amazon reviews (prices checked Dec 20, 2026).",
+  "lead": "Our top pick is the BLACK+DECKER LHT2220 at $99, rated 4.7 stars from 7,439 Amazon reviews (prices checked Dec 20, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,8 +38,8 @@
     "name": "BLACK+DECKER LHT2220",
     "price": 99.0,
     "rating": 4.7,
-    "reviews_count": 7438,
-    "reason": "The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,438 reviews.",
+    "reviews_count": 7439,
+    "reason": "The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,439 reviews.",
     "amazon_url": "https://www.amazon.com/dp/B00602J27E?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
@@ -48,7 +48,7 @@
     "name": "EGO HT2601",
     "price": 254.0,
     "rating": 4.6,
-    "reviews_count": 2043,
+    "reviews_count": 2047,
     "reason": "The most capable trimmer here: 26-inch dual-action blades that cut up to 1.2-inch branches, a carbon fiber rail with a lifetime warranty and up to 60 minutes per charge.",
     "amazon_url": "https://www.amazon.com/dp/B0BRXK7NT2?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,12 +77,12 @@
    "price": 99.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 7438,
+   "reviews_count": 7439,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Most homeowners with hedges and shrubs.",
-   "bought_last_month": "1K+/mo",
-   "verdict": "The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,438 reviews.",
+   "bought_last_month": "2K+/mo",
+   "verdict": "The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,439 reviews.",
    "pros": [
     "4,000+ sold last month; 4.7 stars",
     "22 in blade, 3/4 in cuts",
@@ -117,7 +117,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 581,
+   "reviews_count": 585,
    "score": 97,
    "award": null,
    "best_for": "Budget buyers who want full features.",
@@ -130,7 +130,7 @@
    ],
    "cons": [
     "Small 1.5Ah batteries",
-    "581 reviews"
+    "585 reviews"
    ],
    "specs": {
     "blade": "22 in dual-action",
@@ -158,11 +158,11 @@
    "price": 254.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2043,
+   "reviews_count": 2047,
    "score": 96,
    "award": "Money No Object",
    "best_for": "Large or overgrown hedges.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The most capable trimmer here: 26-inch dual-action blades that cut up to 1.2-inch branches, a carbon fiber rail with a lifetime warranty and up to 60 minutes per charge.",
    "pros": [
     "26 in blade, 1.2 in cuts",
@@ -239,7 +239,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 105,
+   "reviews_count": 112,
    "score": 92,
    "award": null,
    "best_for": "Thick shrubs in a small, light package.",
@@ -251,7 +251,7 @@
     "4.7 stars"
    ],
    "cons": [
-    "Only 105 reviews"
+    "Only 112 reviews"
    ],
    "specs": {
     "blade": "20 in dual-action",
@@ -279,7 +279,7 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 6627,
+   "reviews_count": 6628,
    "score": 91,
    "award": null,
    "best_for": "WORX owners and anyone who wants a light 22-inch trimmer.",
@@ -288,7 +288,7 @@
    "pros": [
     "5.5 lb",
     "22 in blade",
-    "6,627 reviews"
+    "6,628 reviews"
    ],
    "cons": [
     "Cut capacity not listed",
@@ -320,7 +320,7 @@
    "price": 209.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 991,
+   "reviews_count": 994,
    "score": 91,
    "award": null,
    "best_for": "Greenworks 40V owners trimming tall or wide hedges with thicker branches.",
@@ -361,11 +361,11 @@
    "price": 167.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 373,
+   "reviews_count": 376,
    "score": 91,
    "award": null,
    "best_for": "Larger hedges, or anyone already on Greenworks' 80V battery line.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "Greenworks' 80V trimmer with 26-inch dual-action blades, a brushless motor and a 2.0Ah battery and charger in the box. Amazon ranks it #7 in power hedge trimmers.",
    "pros": [
     "26 in dual-action blades",
@@ -402,7 +402,7 @@
    "price": 69.59,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1375,
+   "reviews_count": 1387,
    "score": 86,
    "award": null,
    "best_for": "Budget buyers who want brushless.",
@@ -411,7 +411,7 @@
    "pros": [
     "Brushless",
     "Two batteries",
-    "1,375 reviews"
+    "1,387 reviews"
    ],
    "cons": [
     "Unknown brand",
@@ -443,7 +443,7 @@
    "price": 79.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1117,
+   "reviews_count": 1118,
    "score": 86,
    "award": null,
    "best_for": "Small shrubs and foundation plantings.",
@@ -485,7 +485,7 @@
    "price": 35.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 230,
+   "reviews_count": 236,
    "flag": "No blade length or cut capacity listed; 600 W claim",
    "verdict": "A $20 handheld shear sold as a hedge trimmer, with no blade length or cutting capacity anywhere in the listing.",
    "reasons": [
@@ -522,6 +522,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-20",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-19",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO HT2601 dropped from $279 to $254."

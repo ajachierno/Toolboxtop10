@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Chainsaws",
   "subtitle": "Battery-powered chainsaws for pruning, storm cleanup and firewood, ranked from live Amazon data.",
   "intro": "A cordless chainsaw starts with a trigger, needs no gas or pull cord, and is quiet enough for the neighbors. We ranked 10 best-sellers from EGO, Greenworks, DEWALT, CRAFTSMAN, WORX, BLACK+DECKER, Husqvarna and SEESII on rating, review volume and features (a 14-inch or longer bar, a battery in the box, a brushless motor, tool-free tensioning and auto oiling). For mini pruning saws, see our mini chainsaw page.",
-  "data_captured": "2026-12-14",
+  "data_captured": "2026-12-20",
   "audited": "2026-11-25",
   "changelog": [
+    {"date": "2026-12-20", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-20", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO CS1611 dropped from $279 to $254."},
     {"date": "2026-12-16", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO CS1611 rose from $254 to $279."},
     {"date": "2026-12-14", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -92,8 +93,8 @@
       "price_checked": "2026-12-20",
       "price": 254.00,
       "rating": 4.6,
-      "reviews_count": 693,
-      "bought": "400+/mo",
+      "reviews_count": 696,
+      "bought": "500+/mo",
       "specs": {
         "bar": "16 in",
         "battery": "56V 2.5Ah, included",
@@ -130,7 +131,7 @@
       "price_checked": "2026-12-20",
       "price": 329.99,
       "rating": 4.6,
-      "reviews_count": 1020,
+      "reviews_count": 1021,
       "bought": "1K+/mo",
       "specs": {
         "bar": "16 in",
@@ -167,8 +168,8 @@
       "price_checked": "2026-12-20",
       "price": 84.54,
       "rating": 4.5,
-      "reviews_count": 17949,
-      "bought": "900+/mo",
+      "reviews_count": 18033,
+      "bought": "1K+/mo",
       "specs": {
         "bar": "12 in",
         "battery": "Two 4.0Ah, included",
@@ -183,7 +184,7 @@
         "tool_free_tension": false,
         "auto_oil": false
       },
-      "verdict": "A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 17,949 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.",
+      "verdict": "A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 18,033 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.",
       "best_for": "Light storm cleanup and limbing on a budget.",
       "skip_if": "You want reviews for this exact saw; the count is shared with SEESII's mini chainsaws.",
       "pros": [
@@ -205,7 +206,7 @@
       "price_checked": "2026-12-20",
       "price": 159.87,
       "rating": 4.4,
-      "reviews_count": 1594,
+      "reviews_count": 1606,
       "bought": "1K+/mo",
       "specs": {
         "bar": "16 in",
@@ -221,7 +222,7 @@
         "tool_free_tension": false,
         "auto_oil": false
       },
-      "verdict": "A 16-inch 40V brushless saw with two 4.0Ah batteries and its own 1,594 reviews, for well under EGO's price.",
+      "verdict": "A 16-inch 40V brushless saw with two 4.0Ah batteries and its own 1,606 reviews, for well under EGO's price.",
       "best_for": "Firewood and storm cleanup on a budget.",
       "skip_if": "You want an established brand's dealer support.",
       "pros": [
@@ -276,9 +277,9 @@
       "model": "DCCS621B",
       "image": "https://m.media-amazon.com/images/I/61tXXhwyWyL._AC_SL1500_.jpg",
       "price_checked": "2026-12-20",
-      "price": 166.99,
+      "price": 167.95,
       "rating": 4.5,
-      "reviews_count": 578,
+      "reviews_count": 581,
       "bought": "2K+/mo",
       "specs": {
         "bar": "12 in",
@@ -316,7 +317,7 @@
       "price_checked": "2026-12-20",
       "price": 199.99,
       "rating": 4.6,
-      "reviews_count": 1156,
+      "reviews_count": 1157,
       "bought": "100+/mo",
       "specs": {
         "bar": "12 in",
@@ -390,7 +391,7 @@
       "price_checked": "2026-12-20",
       "price": 74.79,
       "rating": 4.5,
-      "reviews_count": 2844,
+      "reviews_count": 2846,
       "bought": "400+/mo",
       "specs": {
         "bar": "10 in (8 in cut capacity)",
@@ -411,7 +412,7 @@
       "skip_if": "You need to cut logs over 8 inches.",
       "pros": [
         "Tool-free tensioning",
-        "2,844 reviews",
+        "2,846 reviews",
         "4.5 stars"
       ],
       "cons": [

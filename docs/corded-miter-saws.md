@@ -141,7 +141,7 @@ Pros:
 
 Cons:
 
-- $123 more than the DWS715 for the second bevel direction and the light
+- $118 more than the DWS715 for the second bevel direction and the light
 - 49 lb
 - The listing doesn't publish a crosscut capacity
 

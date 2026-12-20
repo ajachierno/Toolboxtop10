@@ -2,7 +2,7 @@
 
 Portable jobsite and benchtop table saws that plug in, ranked from live Amazon data.
 
-Data captured 2026-12-13 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-table-saws.html  
 Data (JSON): https://toolboxtop10.com/corded-table-saws.json  
@@ -10,11 +10,10 @@ Data (CSV): https://toolboxtop10.com/corded-table-saws.csv
 
 ## Quick answer
 
-Our top pick is the EVOLUTION R10TBLX at $475, rated 4.5 stars from 211 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the BOSCH GTS15-10 at $549, rated 4.8 stars from 214 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [EVOLUTION R10TBLX](https://www.amazon.com/dp/B0FKHGHLZZ?tag=toolboxtop10-20&linkCode=ll1), $475.00, 4.5 stars (211 reviews). The only saw here that ships with a zero-clearance throat plate, a dado plate, and a cross-cut sled, and its blade is rated for mild steel and aluminum as well as wood. It's a newer listing that's already selling 200+ a month.
-- Best Budget: [SKIL TS6308-00](https://www.amazon.com/dp/B0DHS4RHR8?tag=toolboxtop10-20&linkCode=ll1), $229.00, 4.6 stars (154 reviews). The cheapest saw here with a rack and pinion fence, from a brand with a real parts and service network. At 40 lb it's the lightest name-brand saw on the list. You'll need a bench or SKIL's folding stand.
-- Money No Object: [BOSCH GTS15-10](https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1), $549.00, 4.7 stars (210 reviews). The most complete feature set here: soft start, electronic speed regulation under load, a blade brake that stops in about three seconds, and Bosch's gravity-rise wheeled stand. It costs the most, and it has far fewer reviews than the DEWALT.
+- Best Overall: [BOSCH GTS15-10](https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1), $549.00, 4.8 stars (214 reviews). The most complete feature set here: soft start, electronic speed regulation under load, a blade brake that stops in about three seconds, and Bosch's gravity-rise wheeled stand. It costs the most, and it has far fewer reviews than the DEWALT.
+- Best Budget: [SKIL TS6308-00](https://www.amazon.com/dp/B0DHS4RHR8?tag=toolboxtop10-20&linkCode=ll1), $229.00, 4.6 stars (157 reviews). The cheapest saw here with a rack and pinion fence, from a brand with a real parts and service network. At 40 lb it's the lightest name-brand saw on the list. You'll need a bench or SKIL's folding stand.
 - Skip: VEVOR Table Saw with Stand. The listing contradicts itself on voltage and on how far the blade tilts, and it has no model number. For less money, the SKIL TS6308 has a rack and pinion fence and a brand behind it.
 
 We ranked 10 corded jobsite and benchtop table saws from Amazon's table saw best-sellers on rating, review volume, and features: an included stand, a rack and pinion fence, dado capability, and soft start. They run from a $170 benchtop saw to $648 for the SKILSAW SPT99-11, with either a 10-inch blade or the more portable 8-1/4-inch size.
@@ -23,24 +22,54 @@ We ranked 10 corded jobsite and benchtop table saws from Amazon's table saw best
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [EVOLUTION R10TBLX](https://www.amazon.com/dp/B0FKHGHLZZ?tag=toolboxtop10-20&linkCode=ll1) | $475.00 | 4.5 | 211 | 95 | Best Overall |
-| 2 | [BOSCH GTS15-10](https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1) | $549.00 | 4.7 | 210 | 94 | Money No Object |
-| 3 | [DEWALT DWE7485WS](https://www.amazon.com/dp/B08ZH2HG6G?tag=toolboxtop10-20&linkCode=ll1) | $424.99 | 4.8 | 1106 | 92 |  |
-| 4 | [DEWALT DWE7491RS](https://www.amazon.com/dp/B00F2CGXGG?tag=toolboxtop10-20&linkCode=ll1) | $699.00 | 4.7 | 5818 | 91 |  |
-| 5 | [SKILSAW SPT99-11](https://www.amazon.com/dp/B07657FP2G?tag=toolboxtop10-20&linkCode=ll1) | $648.00 | 4.6 | 1004 | 90 |  |
-| 6 | [EVOLUTION R10TS](https://www.amazon.com/dp/B0DVCZWB19?tag=toolboxtop10-20&linkCode=ll1) | $400.00 | 4.5 | 211 | 90 |  |
-| 7 | [DEWALT DWE7485](https://www.amazon.com/dp/B0842QDW95?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.8 | 5841 | 88 |  |
-| 8 | [SKIL TS6308-00](https://www.amazon.com/dp/B0DHS4RHR8?tag=toolboxtop10-20&linkCode=ll1) | $229.00 | 4.6 | 154 | 84 | Best Budget |
+| 1 | [BOSCH GTS15-10](https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1) | $549.00 | 4.8 | 214 | 95 | Best Overall |
+| 2 | [EVOLUTION R10TBLX](https://www.amazon.com/dp/B0FKHGHLZZ?tag=toolboxtop10-20&linkCode=ll1) | $475.00 | 4.5 | 214 | 95 |  |
+| 3 | [DEWALT DWE7485WS](https://www.amazon.com/dp/B08ZH2HG6G?tag=toolboxtop10-20&linkCode=ll1) | $424.99 | 4.8 | 1109 | 92 |  |
+| 4 | [DEWALT DWE7491RS](https://www.amazon.com/dp/B00F2CGXGG?tag=toolboxtop10-20&linkCode=ll1) | $699.00 | 4.7 | 5821 | 91 |  |
+| 5 | [SKILSAW SPT99-11](https://www.amazon.com/dp/B07657FP2G?tag=toolboxtop10-20&linkCode=ll1) | $648.00 | 4.6 | 1006 | 90 |  |
+| 6 | [EVOLUTION R10TS](https://www.amazon.com/dp/B0DVCZWB19?tag=toolboxtop10-20&linkCode=ll1) | $400.00 | 4.5 | 214 | 90 |  |
+| 7 | [DEWALT DWE7485](https://www.amazon.com/dp/B0842QDW95?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.8 | 5846 | 88 |  |
+| 8 | [SKIL TS6308-00](https://www.amazon.com/dp/B0DHS4RHR8?tag=toolboxtop10-20&linkCode=ll1) | $229.00 | 4.6 | 157 | 84 | Best Budget |
 | 9 | [Prostormer ARMPSTS02D](https://www.amazon.com/dp/B0D9B6CNQC?tag=toolboxtop10-20&linkCode=ll1) | $199.49 | 4.3 | 70 | 76 |  |
 | 10 | [MarvTool MJT255VC1](https://www.amazon.com/dp/B0DZBH2HJ5?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.4 | 103 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
-### 1. EVOLUTION R10TBLX (Best Overall)
+### 1. BOSCH GTS15-10 (Best Overall)
+
+BOSCH GTS15-10 10 Inch Portable Jobsite Table Saw with Gravity-Rise Wheeled Stand
+
+Price $549.00, 4.8 stars from 214 Amazon reviews, score 95. 100+/mo.
+
+The most complete feature set here: soft start, electronic speed regulation under load, a blade brake that stops in about three seconds, and Bosch's gravity-rise wheeled stand. It costs the most, and it has far fewer reviews than the DEWALT.
+
+Best for: Shared jobsite circuits and quick setup with the gravity-rise stand.
+
+Pros:
+
+- Soft start reduces breaker trips on shared jobsite circuits
+- Brake stops the blade in about 3 seconds
+- Speed is electronically held under load
+- 32-1/8" rip with a rack and pinion fence and color-coded index pins
+- Gravity-rise wheeled stand sets up and folds in one motion
+
+Cons:
+
+- $549, among the pricier saws here
+- Listed 3,800 rpm no-load speed is the lowest here
+- Only 214 reviews so far
+- 1-year limited warranty per the listing
+
+Specs: type: Jobsite; power: 15 A; blade: 10"; rip: 32-1/8"; max rpm: 3800; fence: Rack & pinion; stand: Gravity-rise wheeled, included; weight: 103 lb
+
+Buy on Amazon: https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/corded-table-saws.html#B0CKS6G6TC
+
+### 2. EVOLUTION R10TBLX
 
 Evolution R10TBLX 10" Jobsite Table Saw with Wheeled Stand, Zero-Clearance Throat Plate, Dado Plate Included
 
-Price $475.00, 4.5 stars from 211 Amazon reviews, score 95. 200+/mo.
+Price $475.00, 4.5 stars from 214 Amazon reviews, score 95. 200+/mo.
 
 The only saw here that ships with a zero-clearance throat plate, a dado plate, and a cross-cut sled, and its blade is rated for mild steel and aluminum as well as wood. It's a newer listing that's already selling 200+ a month.
 
@@ -65,41 +94,11 @@ Specs: type: Jobsite; power: 15 A; blade: 10"; rip: 26"; fence: Dual rack & pini
 Buy on Amazon: https://www.amazon.com/dp/B0FKHGHLZZ?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-table-saws.html#B0FKHGHLZZ
 
-### 2. BOSCH GTS15-10 (Money No Object)
-
-BOSCH GTS15-10 10 Inch Portable Jobsite Table Saw with Gravity-Rise Wheeled Stand
-
-Price $549.00, 4.7 stars from 210 Amazon reviews, score 94. 100+/mo.
-
-The most complete feature set here: soft start, electronic speed regulation under load, a blade brake that stops in about three seconds, and Bosch's gravity-rise wheeled stand. It costs the most, and it has far fewer reviews than the DEWALT.
-
-Best for: Shared jobsite circuits and quick setup with the gravity-rise stand.
-
-Pros:
-
-- Soft start reduces breaker trips on shared jobsite circuits
-- Brake stops the blade in about 3 seconds
-- Speed is electronically held under load
-- 32-1/8" rip with a rack and pinion fence and color-coded index pins
-- Gravity-rise wheeled stand sets up and folds in one motion
-
-Cons:
-
-- $549, among the pricier saws here
-- Listed 3,800 rpm no-load speed is the lowest here
-- Only 210 reviews so far
-- 1-year limited warranty per the listing
-
-Specs: type: Jobsite; power: 15 A; blade: 10"; rip: 32-1/8"; max rpm: 3800; fence: Rack & pinion; stand: Gravity-rise wheeled, included; weight: 103 lb
-
-Buy on Amazon: https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/corded-table-saws.html#B0CKS6G6TC
-
 ### 3. DEWALT DWE7485WS
 
 DEWALT Portable Table Saw with Stand, 8-1/4 inch, up to 48-Degree Angle Cuts (DWE7485WS)
 
-Price $424.99, 4.8 stars from 1106 Amazon reviews, score 92. 50+/mo.
+Price $424.99, 4.8 stars from 1109 Amazon reviews, score 92. 100+/mo.
 
 The same DWE7485 saw bundled with DEWALT's jobsite stand for about $55 more than the bare saw. If you don't already have a stand or a bench to bolt it to, this is the better buy of the two.
 
@@ -126,7 +125,7 @@ Review: https://toolboxtop10.com/corded-table-saws.html#B08ZH2HG6G
 
 DEWALT 10-Inch Jobsite Table Saw with Foldable Rolling Stand, 15 Amp, 32-1/2-Inch Rip Capacity (DWE7491RS)
 
-Price $699.00, 4.7 stars from 5818 Amazon reviews, score 91. 400+/mo.
+Price $699.00, 4.7 stars from 5821 Amazon reviews, score 91. 500+/mo.
 
 The most-reviewed 10-inch jobsite saw on Amazon and the widest rip on this list at 32-1/2 inches, enough to split a 4x8 sheet down the middle. It comes on a folding rolling stand and is sold and shipped by Amazon.
 
@@ -155,7 +154,7 @@ Review: https://toolboxtop10.com/corded-table-saws.html#B00F2CGXGG
 
 SKILSAW 10 Inch Heavy Duty Worm Drive Table Saw with Stand (SPT99-11)
 
-Price $648.00, 4.6 stars from 1004 Amazon reviews, score 90. 100+/mo.
+Price $648.00, 4.6 stars from 1006 Amazon reviews, score 90. 200+/mo.
 
 A worm-drive saw built for framing crews: the deepest cut here at 3-5/8 inches, a 30-1/2-inch rip, and a rolling stand with 16-inch wheels for rough ground.
 
@@ -183,7 +182,7 @@ Review: https://toolboxtop10.com/corded-table-saws.html#B07657FP2G
 
 Evolution R10TS 10" Jobsite Table Saw, Zero-Clearance Throat Plate, Dado Plate Included, 15A Motor, 26" Rip
 
-Price $400.00, 4.5 stars from 211 Amazon reviews, score 90. 100+/mo.
+Price $400.00, 4.5 stars from 214 Amazon reviews, score 90. 100+/mo.
 
 Evolution's 10-inch jobsite saw with a rack and pinion fence, a 26-inch rip, a 3-3/8 in cut depth and a soft-start 15 A motor. It ships with a dado plate, a zero-clearance throat plate and a cross-cut sled, and it has an electronic blade brake. The included 40-tooth TCT blade is sold for wood, mild steel, aluminum and composites.
 
@@ -210,9 +209,9 @@ Review: https://toolboxtop10.com/corded-table-saws.html#B0DVCZWB19
 
 DEWALT 15 Amp 8-1/4 in. Compact Portable Jobsite Table Saw (DWE7485)
 
-Price $329.00, 4.8 stars from 5841 Amazon reviews, score 88. 1K+/mo.
+Price $329.00, 4.8 stars from 5846 Amazon reviews, score 88. 1K+/mo.
 
-The highest-rated saw on the list (4.8 stars across 5,841 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.
+The highest-rated saw on the list (4.8 stars across 5,846 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.
 
 Best for: One-person carrying, with the highest rating here.
 
@@ -238,7 +237,7 @@ Review: https://toolboxtop10.com/corded-table-saws.html#B0842QDW95
 
 SKIL 15 Amp 8-1/4-Inch Compact Portable Jobsite Table Saw (TS6308-00, stand sold separately)
 
-Price $229.00, 4.6 stars from 154 Amazon reviews, score 84. 100+/mo.
+Price $229.00, 4.6 stars from 157 Amazon reviews, score 84. 100+/mo.
 
 The cheapest saw here with a rack and pinion fence, from a brand with a real parts and service network. At 40 lb it's the lightest name-brand saw on the list. You'll need a bench or SKIL's folding stand.
 
@@ -364,6 +363,7 @@ Every saw here draws 15 amps, the full rating of a standard household circuit. R
 
 ## What changed
 
+- 2026-12-20: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-13: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-09: Prices re-checked on 9 of 11 listings. Biggest price moves: the SKILSAW SPT99-11 dropped from $749 to $648.
 - 2026-12-05: Prices re-checked on 9 of 11 listings. Biggest price moves: the SKILSAW SPT99-11 rose from $599 to $749.

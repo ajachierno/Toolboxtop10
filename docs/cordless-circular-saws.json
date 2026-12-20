@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Circular Saws",
  "subtitle": "Battery-powered saws ranked from live Amazon data — cut anywhere, no cord.",
  "intro": "A cordless circular saw trades a little sustained power for the freedom to cut anywhere — up a ladder, out in the yard, on a job site with no outlet. The catch is the battery: most of the best cordless saws sell as a bare tool (no battery or charger), which is a bargain if you already own that brand's packs and a trap if you don't. Each pick below says whether it's a bare tool or a ready-to-use kit, and which battery platform it rides. Want the most power for the least money? See the corded list.",
- "data_captured": "2026-12-14",
+ "data_captured": "2026-12-20",
  "audited": "2026-11-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-20",
-  "lead": "Our top pick is the WORKPRO Mini 20V at $99.99, rated 4.6 stars from 683 Amazon reviews (prices checked Dec 20, 2026).",
+  "lead": "Our top pick is the WORKPRO Mini 20V at $99.99, rated 4.6 stars from 685 Amazon reviews (prices checked Dec 20, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "WORKPRO Mini 20V",
     "price": 99.99,
     "rating": 4.6,
-    "reviews_count": 683,
+    "reviews_count": 685,
     "reason": "A one-handed mini saw that ships with a big 4.0Ah battery. Great for plywood, laminate, and paneling in tight spots — just not deep enough for framing lumber.",
     "amazon_url": "https://www.amazon.com/dp/B0C27CF6JC?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "GALAX PRO Mini 20V",
     "price": 62.99,
     "rating": 4.2,
-    "reviews_count": 2526,
+    "reviews_count": 2529,
     "reason": "A cheap mini saw that comes with a battery and two blades. Handy one-handed for plywood, PVC, and flooring — know the limit: a 4-1/2\" blade won't cut through a 2x4 in one pass.",
     "amazon_url": "https://www.amazon.com/dp/B07V2919RV?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -56,9 +56,9 @@
     "label": "Money No Object",
     "asin": "B0DDDW9GWK",
     "name": "DEWALT DCS590B",
-    "price": 192.46,
+    "price": 192.45,
     "rating": 4.4,
-    "reviews_count": 502,
+    "reviews_count": 511,
     "reason": "The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4\" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)",
     "amazon_url": "https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,11 +87,11 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 683,
+   "reviews_count": 685,
    "score": 89,
    "award": "Best Overall",
    "best_for": "One-handed cuts in plywood, laminate and paneling, with a big 4.0Ah battery.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A one-handed mini saw that ships with a big 4.0Ah battery. Great for plywood, laminate, and paneling in tight spots — just not deep enough for framing lumber.",
    "pros": [
     "Includes a large 4.0Ah battery and charger",
@@ -126,14 +126,14 @@
    "name": "DEWALT DCS590B 20V MAX XR Brushless 7-1/4\" Saw (tool only)",
    "brand": "DEWALT",
    "model": "DCS590B",
-   "price": 192.46,
+   "price": 192.45,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 502,
+   "reviews_count": 511,
    "score": 86,
    "award": "Money No Object",
    "best_for": "Near-corded cutting with a full 7-1/4 in blade on DEWALT 20V MAX.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4\" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)",
    "pros": [
     "Full 7-1/4\" blade and 5,500 rpm from a battery",
@@ -171,11 +171,11 @@
    "price": 62.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2526,
+   "reviews_count": 2529,
    "score": 85,
    "award": "Best Budget",
    "best_for": "Cheap one-handed cuts in PVC, plywood and flooring.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A cheap mini saw that comes with a battery and two blades. Handy one-handed for plywood, PVC, and flooring — know the limit: a 4-1/2\" blade won't cut through a 2x4 in one pass.",
    "pros": [
     "Battery, charger, and two blades included",
@@ -213,7 +213,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 327,
+   "reviews_count": 330,
    "score": 85,
    "award": null,
    "best_for": "A full-size saw with battery and charger, no platform required.",
@@ -259,7 +259,7 @@
    "score": 85,
    "award": null,
    "best_for": "Light cuts in plywood, paneling and trim, one-handed.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A 4-pound mini saw kit with a 2.0Ah battery, charger, laser guide, rip guide and three blades. It cuts 1-11/16 in deep at 90°, enough for plywood, paneling and trim.",
    "pros": [
     "Battery, charger and three blades for $60.59",
@@ -298,7 +298,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 121,
+   "reviews_count": 122,
    "score": 85,
    "award": null,
    "best_for": "A full-size 6-1/2 in kit with battery included, on WORX PowerShare.",
@@ -340,14 +340,14 @@
    "price": 129.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 11351,
+   "reviews_count": 11364,
    "score": 84,
    "award": null,
    "best_for": "DEWALT 20V MAX owners: the proven, best-selling cordless saw.",
    "bought_last_month": "5K+/mo",
    "verdict": "The best-selling cordless saw here by a mile — 11,000+ reviews at 4.6 stars. Fast, well-balanced, and it rides the huge DEWALT 20V MAX platform. It's a bare tool, so you'll need a battery.",
    "pros": [
-    "11,351 reviews at 4.6 stars — the proven pick",
+    "11,364 reviews at 4.6 stars — the proven pick",
     "5,150 rpm, 0-50° bevel",
     "Runs on the massive DEWALT 20V MAX lineup"
    ],
@@ -382,7 +382,7 @@
    "price": 41.27,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3575,
+   "reviews_count": 3576,
    "score": 84,
    "award": null,
    "best_for": "RYOBI ONE+ owners cutting plywood, trim and sheet goods.",
@@ -463,10 +463,10 @@
    "name": "CRAFTSMAN V20 RP 7-1/4\" Brushless Circular Saw (tool only)",
    "brand": "CRAFTSMAN",
    "model": "CMCS551B",
-   "price": 154.63,
+   "price": 155.31,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 427,
+   "reviews_count": 428,
    "score": 83,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners who want a full 7-1/4 in brushless saw.",
@@ -508,8 +508,8 @@
    "model": "4\" 2-in-1",
    "price": 56.99,
    "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 33,
+   "rating": 3.6,
+   "reviews_count": 36,
    "flag": "A 4\" angle grinder with a saw guard — cuts 5/8\" deep",
    "verdict": "This isn't a circular saw — it's a 4-inch angle grinder with a saw guard bolted on. It cuts 5/8 of an inch deep and spins at grinder speed. Wrong, and genuinely unsafe, for the work a circular saw does.",
    "reasons": [
@@ -547,6 +547,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-20",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-17",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WX526L dropped from $89.99 to $79.99."

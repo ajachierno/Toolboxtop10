@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Finish Nailers",
   "subtitle": "Battery-powered 15- and 16-gauge finish nailers for trim with no compressor or hose, ranked from live Amazon data.",
   "intro": "A cordless finish nailer drives 15 or 16-gauge trim nails with no compressor, hose or gas cartridge, which makes punch-list and single-room trim jobs far quicker to set up. We ranked 10 best-sellers on rating, review volume and features (a brushless motor, switchable sequential and bump fire, a battery in the box and a 3-year-plus warranty). Expect 6 to 9 lbs, heavier than an air nailer. They run from about $149 for CRAFTSMAN's bare CMCN616B to $412 for the DEWALT DCN660D1 kit.",
-  "data_captured": "2026-12-14",
+  "data_captured": "2026-12-20",
   "audited": "2026-11-13",
   "changelog": [
+    {"date": "2026-12-20", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Ecarke 16GA DeWalt-fit dropped from $199.99 to $109.99."},
     {"date": "2026-12-14", "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-09", "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the DEWALT DCN660D1 rose from $379 to $418.95."},
     {"date": "2026-12-05", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DCN660D1 dropped from $418.95 to $379."},
@@ -88,9 +89,9 @@
       "model": "DCN660B",
       "image": "https://m.media-amazon.com/images/I/712kFmZ8MpL._AC_SL1500_.jpg",
       "price_checked": "2026-12-20",
-      "price": 369.95,
+      "price": 359.99,
       "rating": 4.6,
-      "reviews_count": 1918,
+      "reviews_count": 1919,
       "bought": "300+/mo",
       "specs": {
         "battery": "DEWALT 20V MAX",
@@ -109,7 +110,7 @@
       "best_for": "DEWALT 20V owners doing trim regularly.",
       "skip_if": "You don't own DEWALT batteries; the DCN660D1 kit adds one.",
       "pros": [
-        "1,918 reviews at 4.6 stars",
+        "1,919 reviews at 4.6 stars",
         "Brushless",
         "Tool-free mode, depth and jam release"
       ],
@@ -162,9 +163,9 @@
       "model": "DCN650B",
       "image": "https://m.media-amazon.com/images/I/61BRfywQmlL._AC_SL1000_.jpg",
       "price_checked": "2026-12-20",
-      "price": 311.84,
+      "price": 315.99,
       "rating": 4.5,
-      "reviews_count": 860,
+      "reviews_count": 861,
       "bought": "300+/mo",
       "specs": {
         "battery": "DEWALT 20V MAX",
@@ -238,7 +239,7 @@
       "price_checked": "2026-11-16",
       "price": 299.00,
       "rating": 4.6,
-      "reviews_count": 39,
+      "reviews_count": 40,
       "specs": {
         "battery": "Metabo HPT 18V MultiVolt (2.0Ah included)",
         "gauge": "16, straight",
@@ -330,8 +331,8 @@
       "price_checked": "2026-12-20",
       "price": 149.00,
       "rating": 4.4,
-      "reviews_count": 235,
-      "bought": "300+/mo",
+      "reviews_count": 237,
+      "bought": "400+/mo",
       "specs": {
         "battery": "CRAFTSMAN V20",
         "gauge": "16",
@@ -366,8 +367,8 @@
       "image": "https://m.media-amazon.com/images/I/71GJSQhB+ML._AC_SL1500_.jpg",
       "price_checked": "2026-12-20",
       "price": 329.00,
-      "rating": 4.5,
-      "reviews_count": 483,
+      "rating": 4.6,
+      "reviews_count": 484,
       "specs": {
         "battery": "CRAFTSMAN V20 (included)",
         "gauge": "16",
@@ -386,7 +387,7 @@
       "skip_if": "You own V20 batteries; the bare tool saves about $113.",
       "pros": [
         "Battery and charger included",
-        "4.5 stars",
+        "4.6 stars",
         "Tool-free depth"
       ],
       "cons": [
@@ -403,7 +404,7 @@
       "price_checked": "2026-12-20",
       "price": 264.52,
       "rating": 4.3,
-      "reviews_count": 985,
+      "reviews_count": 987,
       "specs": {"battery": "Makita 18V LXT", "gauge": "16, straight", "nails": "1 to 2-1/2 in", "weight": "8.1 lb", "per_charge": "Up to 1,000 (5.0Ah)"},
       "features": {"brushless": false, "selective": false, "kit": false, "long_warranty": true},
       "verdict": "Makita's LXT 16-gauge straight nailer drives 1 to 2-1/2 inch nails, up to 1,000 per 5.0Ah charge, with dry-fire lockout and a compact nose for tight spots.",
@@ -420,13 +421,13 @@
       "brand": "Ecarke",
       "model": "16GA DeWalt-fit",
       "image": "https://m.media-amazon.com/images/I/71sBA4iwZlL._AC_SL1500_.jpg",
-      "price": 199.99,
-      "rating": 2.2,
-      "reviews_count": 28,
+      "price": 109.99,
+      "rating": 4.1,
+      "reviews_count": 147,
       "flag": "Rated 2.3; heavier than the DEWALT it imitates",
       "verdict": "A DEWALT-battery clone that costs more than CRAFTSMAN's CMCN616B and rates far worse. If you're on DEWALT batteries, save for the DCN662B or DCN660B.",
       "reasons": [
-        "It's rated 2.2 stars, far below every nailer we rank (4.2 and up).",
+        "It's rated 4.1 stars, far below every nailer we rank (4.2 and up).",
         "At 8.95 lbs it's nearly 3 lbs heavier than the DEWALT DCN662B it's built to run alongside, and its title calls it both a finish nailer and a 'brad nailer'.",
         "It's a third-party body on DEWALT batteries, so DEWALT doesn't warrant it, and the listing names no warranty of its own."
       ]

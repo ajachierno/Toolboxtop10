@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Lawn Mowers",
   "subtitle": "Battery-powered push and self-propelled lawn mowers, ranked from live Amazon data.",
   "intro": "A cordless lawn mower starts with a button, needs no gas or oil changes and is much quieter than a gas mower. We ranked 10 best-sellers from Greenworks, EGO and WORX on rating, review volume and features (a 21-inch deck, self-propelled drive, a brushless motor and two batteries). Size the deck and battery to your lawn.",
-  "data_captured": "2026-12-14",
+  "data_captured": "2026-12-20",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-20", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-18", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO LM2114 dropped from $499 to $449."},
     {"date": "2026-12-14", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-14", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG745 rose from $229.99 to $259.99."},
@@ -94,7 +95,7 @@
       "price_checked": "2026-12-20",
       "price": 228.99,
       "rating": 4.2,
-      "reviews_count": 12414,
+      "reviews_count": 12417,
       "bought": "2K+/mo",
       "specs": {
         "deck": "16 in poly",
@@ -113,7 +114,7 @@
       "best_for": "Small to medium lawns where light weight and price matter most.",
       "skip_if": "You have a big lot; a 21-inch deck finishes faster.",
       "pros": [
-        "4,000+ sold last month; 12,414 reviews",
+        "4,000+ sold last month; 12,417 reviews",
         "Up to 1/3 acre per charge",
         "3-year warranty"
       ],
@@ -131,8 +132,8 @@
       "price_checked": "2026-12-20",
       "price": 274.91,
       "rating": 4.1,
-      "reviews_count": 2561,
-      "bought": "100+/mo",
+      "reviews_count": 2565,
+      "bought": "50+/mo",
       "specs": {
         "deck": "17 in poly",
         "battery": "Two 24V 4.0Ah, included",
@@ -167,7 +168,7 @@
       "price_checked": "2026-12-20",
       "price": 449.99,
       "rating": 4.4,
-      "reviews_count": 718,
+      "reviews_count": 720,
       "bought": "1K+/mo",
       "specs": {
         "deck": "21 in",
@@ -203,8 +204,8 @@
       "price_checked": "2026-12-20",
       "price": 149.98,
       "rating": 4.2,
-      "reviews_count": 120,
-      "bought": "300+/mo",
+      "reviews_count": 121,
+      "bought": "400+/mo",
       "specs": {
         "deck": "14 in",
         "battery": "One 20V 5.0Ah, included",
@@ -241,7 +242,7 @@
       "price_checked": "2026-12-20",
       "price": 479.99,
       "rating": 4.5,
-      "reviews_count": 2243,
+      "reviews_count": 2244,
       "bought": "50+/mo",
       "specs": {
         "deck": null,
@@ -278,7 +279,7 @@
       "price_checked": "2026-12-20",
       "price": 449.00,
       "rating": 4.5,
-      "reviews_count": 2243,
+      "reviews_count": 2244,
       "bought": "50+/mo",
       "specs": {
         "deck": "21 in",
@@ -316,7 +317,7 @@
       "price": 879.99,
       "rating": 4.4,
       "reviews_count": 430,
-      "bought": "900+/mo",
+      "bought": "800+/mo",
       "specs": {
         "deck": "21 in",
         "battery": "Two 56V 6.0Ah, included",
@@ -351,8 +352,8 @@
       "price_checked": "2026-12-20",
       "price": 379.99,
       "rating": 4.5,
-      "reviews_count": 622,
-      "bought": "400+/mo",
+      "reviews_count": 623,
+      "bought": "500+/mo",
       "specs": {
         "deck": "21 in steel",
         "battery": "60V 5.0Ah, included",
@@ -388,7 +389,7 @@
       "price_checked": "2026-12-20",
       "price": 259.99,
       "rating": 4.3,
-      "reviews_count": 206,
+      "reviews_count": 209,
       "bought": "100+/mo",
       "specs": {
         "deck": "17 in",
@@ -412,7 +413,7 @@
         "Power Share platform"
       ],
       "cons": [
-        "Only 206 reviews"
+        "Only 209 reviews"
       ]
     },
     {
@@ -424,7 +425,7 @@
       "price_checked": "2026-12-20",
       "price": 519.99,
       "rating": 4.5,
-      "reviews_count": 892,
+      "reviews_count": 896,
       "bought": "200+/mo",
       "specs": {
         "deck": "21 in steel",
@@ -460,15 +461,15 @@
       "model": "EGT010172",
       "image": "https://m.media-amazon.com/images/I/71F4dRK5UoL._AC_SL1500_.jpg",
       "price_checked": "2026-12-15",
-      "price": 101.99,
+      "price": 94.98,
       "rating": 3.7,
-      "reviews_count": 1007,
+      "reviews_count": 1009,
       "flag": "Rated for 1,300 sq ft per charge",
       "verdict": "The listing itself says it mows about 1,300 sq ft per charge, a tiny fraction of what the mowers we rank cover, and it's rated 3.7 stars.",
       "reasons": [
         "It 'can mow up to 1,300 sq. ft.' on a full charge, about 1/33 of an acre. The Greenworks 25322 is rated for up to 1/3 acre (about 14,500 sq ft).",
         "Its model number (EGT010172) and part number (U20LM00-0A110) don't match, which makes parts and blades harder to find.",
-        "It's rated 3.7 stars on 1,007 reviews, the lowest of the mowers we looked at with more than a few dozen reviews."
+        "It's rated 3.7 stars on 1,009 reviews, the lowest of the mowers we looked at with more than a few dozen reviews."
       ]
     }
   ],

@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded Table Saws",
   "subtitle": "Portable jobsite and benchtop table saws that plug in, ranked from live Amazon data.",
   "intro": "We ranked 10 corded jobsite and benchtop table saws from Amazon's table saw best-sellers on rating, review volume, and features: an included stand, a rack and pinion fence, dado capability, and soft start. They run from a $170 benchtop saw to $648 for the SKILSAW SPT99-11, with either a 10-inch blade or the more portable 8-1/4-inch size.",
-  "data_captured": "2026-12-13",
+  "data_captured": "2026-12-20",
   "audited": "2026-12-04",
   "changelog": [
+    {"date": "2026-12-20", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."},
     {"date": "2026-12-13", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."},
     {"date": "2026-12-09", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the SKILSAW SPT99-11 dropped from $749 to $648."},
     {"date": "2026-12-05", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the SKILSAW SPT99-11 rose from $599 to $749."},
@@ -98,8 +99,8 @@
       "price_checked": "2026-12-20",
       "price": 699.00,
       "rating": 4.7,
-      "reviews_count": 5818,
-      "bought": "400+/mo",
+      "reviews_count": 5821,
+      "bought": "500+/mo",
       "specs": {
         "type": "Jobsite",
         "power": "15 A",
@@ -141,7 +142,7 @@
       "price_checked": "2026-12-20",
       "price": 400.00,
       "rating": 4.5,
-      "reviews_count": 211,
+      "reviews_count": 214,
       "bought": "100+/mo",
       "specs": {
         "type": "Jobsite",
@@ -182,7 +183,7 @@
       "price_checked": "2026-12-20",
       "price": 329.00,
       "rating": 4.8,
-      "reviews_count": 5841,
+      "reviews_count": 5846,
       "bought": "1K+/mo",
       "specs": {
         "type": "Compact jobsite",
@@ -200,7 +201,7 @@
         "dado": false,
         "soft_start": false
       },
-      "verdict": "The highest-rated saw on the list (4.8 stars across 5,841 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.",
+      "verdict": "The highest-rated saw on the list (4.8 stars across 5,846 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.",
       "best_for": "One-person carrying, with the highest rating here.",
       "skip_if": "You need full 10-inch cut depth or a stand included.",
       "pros": [
@@ -224,8 +225,8 @@
       "price_checked": "2026-12-20",
       "price": 424.99,
       "rating": 4.8,
-      "reviews_count": 1106,
-      "bought": "50+/mo",
+      "reviews_count": 1109,
+      "bought": "100+/mo",
       "specs": {
         "type": "Compact jobsite",
         "power": "15 A",
@@ -265,8 +266,8 @@
       "price_checked": "2026-12-20",
       "price": 648.00,
       "rating": 4.6,
-      "reviews_count": 1004,
-      "bought": "100+/mo",
+      "reviews_count": 1006,
+      "bought": "200+/mo",
       "specs": {
         "type": "Worm-drive jobsite",
         "power": "15 A",
@@ -306,8 +307,8 @@
       "image": "https://m.media-amazon.com/images/I/51ALSmgupSL._AC_SL1000_.jpg",
       "price_checked": "2026-12-20",
       "price": 549.00,
-      "rating": 4.7,
-      "reviews_count": 210,
+      "rating": 4.8,
+      "reviews_count": 214,
       "bought": "100+/mo",
       "specs": {
         "type": "Jobsite",
@@ -338,7 +339,7 @@
       "cons": [
         "$549, among the pricier saws here",
         "Listed 3,800 rpm no-load speed is the lowest here",
-        "Only 210 reviews so far",
+        "Only 214 reviews so far",
         "1-year limited warranty per the listing"
       ],
       "premium": true
@@ -352,7 +353,7 @@
       "price_checked": "2026-12-20",
       "price": 475.00,
       "rating": 4.5,
-      "reviews_count": 211,
+      "reviews_count": 214,
       "bought": "200+/mo",
       "specs": {
         "type": "Jobsite",
@@ -395,7 +396,7 @@
       "price_checked": "2026-12-20",
       "price": 229.00,
       "rating": 4.6,
-      "reviews_count": 154,
+      "reviews_count": 157,
       "bought": "100+/mo",
       "specs": {
         "type": "Compact jobsite",

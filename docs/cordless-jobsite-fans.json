@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Jobsite Fans",
  "subtitle": "Battery and hybrid fans for garages, attics and jobsites, ranked from live Amazon data.",
  "intro": "A cordless jobsite fan runs on the same batteries as your tools, so you can cool an attic, garage or job without an outlet. We ranked 10 best-sellers from DEWALT, FLEX, Klein Tools, CRAFTSMAN, Milwaukee, RYOBI and value brands on rating, review volume and features (600 CFM or more, speed control, AC power and a weather rating).",
- "data_captured": "2026-12-13",
+ "data_captured": "2026-12-20",
  "audited": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,7 +48,7 @@
     "name": "CRAFTSMAN CMCE010B",
     "price": 24.99,
     "rating": 4.7,
-    "reviews_count": 626,
+    "reviews_count": 628,
     "reason": "A small collapsible personal fan with variable speed up to 200 CFM, for about $25.",
     "amazon_url": "https://www.amazon.com/dp/B0BCHBRPZR?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -56,7 +56,7 @@
     "label": "Money No Object",
     "asin": "B0DR3914W7",
     "name": "Milwaukee 0818-20",
-    "price": 155.18,
+    "price": 154.29,
     "rating": 4.8,
     "reviews_count": 174,
     "reason": "Milwaukee's brushless M18 fan that locks into PACKOUT storage, rated 4.8 stars. The listing gives almost no specs.",
@@ -167,7 +167,7 @@
    "price": 59.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1610,
+   "reviews_count": 1612,
    "score": 86,
    "award": null,
    "best_for": "Garages and workshops with an outlet nearby most of the time.",
@@ -176,7 +176,7 @@
    "pros": [
     "Battery or AC",
     "Up to 8 hr on high",
-    "1,610 reviews"
+    "1,612 reviews"
    ],
    "cons": [
     "Airflow not listed"
@@ -206,7 +206,7 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 626,
+   "reviews_count": 628,
    "score": 82,
    "award": "Best Budget",
    "best_for": "Personal cooling at a workbench or in a vehicle.",
@@ -285,7 +285,7 @@
    "price": 32.29,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 628,
+   "reviews_count": 313,
    "score": 80,
    "award": null,
    "best_for": "Makita owners.",
@@ -361,14 +361,14 @@
    "name": "RYOBI 18V ONE+ Cordless Clamp Fan, Tool Only (RCF18-0)",
    "brand": "RYOBI",
    "model": "RCF18-0",
-   "price": 32.1,
+   "price": 34.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1219,
+   "reviews_count": 1226,
    "score": 77,
    "award": null,
    "best_for": "RYOBI owners who want a fan they can clamp anywhere.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A small RYOBI clamp fan that grips a ladder, shelf or pipe and points wherever you need it.",
    "pros": [
     "Clamps on",
@@ -401,7 +401,7 @@
    "name": "Milwaukee M18 Brushless PACKOUT Fan, Tool Only (0818-20)",
    "brand": "Milwaukee",
    "model": "0818-20",
-   "price": 155.18,
+   "price": 154.29,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 174,
@@ -523,6 +523,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-20",
+   "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. Biggest price moves: the RYOBI RCF18-0 rose from $32.10 to $34.99."
+  },
   {
    "date": "2026-12-20",
    "note": "Prices re-checked on 7 of 11 listings. Biggest price moves: the RYOBI RCF18-0 dropped from $34.99 to $32.10."

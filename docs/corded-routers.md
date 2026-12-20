@@ -171,7 +171,7 @@ DEWALT Router, Fixed Base, 12-Amp, 24,000 RPM Variable Speed, 2-1/4 HP (DW618)
 
 Price $203.12, 4.4 stars from 1390 Amazon reviews, score 88. 100+/mo.
 
-The variable-speed DEWALT: 2.25 HP with full-feedback speed control, soft start, micro-fine depth and a 3-year warranty, for about $68 more than the single-speed DW616.
+The variable-speed DEWALT: 2.25 HP with full-feedback speed control, soft start, micro-fine depth and a 3-year warranty, for about $56 more than the single-speed DW616.
 
 Best for: DEWALT fans who want variable speed and a 3-year warranty.
 

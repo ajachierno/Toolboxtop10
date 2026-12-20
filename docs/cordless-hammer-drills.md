@@ -174,7 +174,7 @@ DCA 20V Brushless Hammer Drill, 1062 in-lb Torque, 1/2" Keyless All-Metal Chuck,
 
 Price $59.99, 4.4 stars from 32 Amazon reviews, score 87. 200+/mo.
 
-A brushless 20V hammer drill kit with a 4.0Ah battery, two speeds (0-500 and 0-2,000 rpm), a 24+1+1 clutch and a claimed 1,062 in-lb of torque, for about $50.
+A brushless 20V hammer drill kit with a 4.0Ah battery, two speeds (0-500 and 0-2,000 rpm), a 24+1+1 clutch and a claimed 1,062 in-lb of torque, for about $60.
 
 Best for: Buyers without a battery platform who want a brushless kit for about $60.
 

@@ -3,9 +3,10 @@
   "title": "The 10 Best Soldering Irons",
   "subtitle": "Soldering irons and stations for electronics and wiring, ranked from live Amazon data.",
   "intro": "We ranked 10 corded best-sellers, from $10 pencil-iron kits to Hakko and Weller stations, on rating, review volume and features (temperature control, a display, auto sleep, spare tips and a ready-to-use kit). Most picks are aimed at electronics; the Weller gun is for heavy wire and stained glass.",
-  "data_captured": "2026-12-13",
+  "data_captured": "2026-12-20",
   "audited": "2026-11-26",
   "changelog": [
+    {"date": "2026-12-20", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-18", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the YIHUA 926 III rose from $38.99 to $43.99."},
     {"date": "2026-12-13", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-11", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Q-MING 80W-BLUE dropped from $11.68 to $9.99; the HANDSKIT F Series rose from $33.99 to $36.99."},
@@ -85,10 +86,10 @@
       "model": "926 III",
       "image": "https://m.media-amazon.com/images/I/71yimJ+NaFL._AC_SL1500_.jpg",
       "price_checked": "2026-12-20",
-      "price": 43.99,
+      "price": 44.99,
       "rating": 4.4,
-      "reviews_count": 7362,
-      "bought": "6K+/mo",
+      "reviews_count": 7376,
+      "bought": "7K+/mo",
       "specs": {
         "type": "Soldering station kit",
         "wattage": "60 W",
@@ -106,7 +107,7 @@
       "best_for": "Hobbyists who solder often and want a proper station without spending $100+.",
       "skip_if": "You need a portable iron; this one lives on the bench.",
       "pros": [
-        "7,362 reviews; 3,000+ sold last month",
+        "7,376 reviews; 3,000+ sold last month",
         "Adjustable sleep mode and calibration",
         "Helping hands and 6 tips included"
       ],
@@ -124,7 +125,7 @@
       "price_checked": "2026-12-20",
       "price": 9.98,
       "rating": 4.5,
-      "reviews_count": 5532,
+      "reviews_count": 5557,
       "bought": "4K+/mo",
       "specs": {
         "type": "Pencil iron kit",
@@ -161,7 +162,7 @@
       "price_checked": "2026-12-20",
       "price": 12.99,
       "rating": 4.5,
-      "reviews_count": 9625,
+      "reviews_count": 9665,
       "bought": "10K+/mo",
       "specs": {
         "type": "Pencil iron kit",
@@ -180,7 +181,7 @@
       "best_for": "Beginners who want a no-frills kit with the basics.",
       "skip_if": "You want a temperature readout; this has a dial only.",
       "pros": [
-        "9,625 reviews; 8,000+ sold last month",
+        "9,665 reviews; 8,000+ sold last month",
         "Fine 0.6 mm solder included",
         "Under $15"
       ],
@@ -234,7 +235,7 @@
       "price_checked": "2026-12-20",
       "price": 50.99,
       "rating": 4.5,
-      "reviews_count": 4232,
+      "reviews_count": 4240,
       "bought": "1K+/mo",
       "specs": {
         "type": "Soldering station",
@@ -253,7 +254,7 @@
       "best_for": "Regular solderers who want a sturdier station than the 926 III.",
       "skip_if": "You want helping hands in the box; the 926 III includes them.",
       "pros": [
-        "4.5 stars; 4,232 reviews",
+        "4.5 stars; 4,240 reviews",
         "Built-in transformer, ESD safe",
         "3 temperature memories"
       ],
@@ -271,8 +272,8 @@
       "price_checked": "2026-12-20",
       "price": 39.99,
       "rating": 4.6,
-      "reviews_count": 2623,
-      "bought": "3K+/mo",
+      "reviews_count": 2629,
+      "bought": "4K+/mo",
       "specs": {
         "type": "Smart USB-C iron",
         "wattage": "Up to 65 W",
@@ -290,7 +291,7 @@
       "best_for": "Makers who want a small, fast iron for the bench or the road.",
       "skip_if": "You don't own a USB-C PD charger; none is included.",
       "pros": [
-        "4.6 stars; 2,623 reviews",
+        "4.6 stars; 2,629 reviews",
         "12-second heat-up",
         "USB-C or DC barrel power"
       ],
@@ -308,7 +309,7 @@
       "price_checked": "2026-12-20",
       "price": 139.00,
       "rating": 4.6,
-      "reviews_count": 4720,
+      "reviews_count": 4726,
       "bought": "1K+/mo",
       "specs": {
         "type": "Soldering station",
@@ -327,7 +328,7 @@
       "best_for": "Shops and classrooms that want a name-brand station with locked settings.",
       "skip_if": "You want spare tips; it ships with one.",
       "pros": [
-        "4.6 stars; 4,720 reviews",
+        "4.6 stars; 4,726 reviews",
         "Temperature lock and password protection",
         "Silicone iron cable"
       ],
@@ -345,8 +346,8 @@
       "price_checked": "2026-12-20",
       "price": 85.99,
       "rating": 4.6,
-      "reviews_count": 1796,
-      "bought": "500+/mo",
+      "reviews_count": 1797,
+      "bought": "600+/mo",
       "specs": {
         "type": "Pencil iron",
         "wattage": "67 W",
@@ -364,7 +365,7 @@
       "best_for": "People who want Hakko-quality temperature control without a base station.",
       "skip_if": "You need a stand; none is included.",
       "pros": [
-        "4.6 stars; 1,796 reviews",
+        "4.6 stars; 1,797 reviews",
         "Closed-loop temperature control",
         "Up to 540°C"
       ],
@@ -382,15 +383,15 @@
       "price_checked": "2026-12-20",
       "price": 9.99,
       "rating": 4.5,
-      "reviews_count": 6507,
-      "bought": "8K+/mo",
+      "reviews_count": 7873,
+      "bought": "9K+/mo",
       "specs": {"type": "Pencil iron kit", "wattage": "80 W", "temp_range": "356-896°F", "included": "Iron, stand, sponge, 5 tips, solder wire, flux paste"},
       "features": {"temp_control": true, "digital_display": true, "auto_sleep": false, "extra_tips": true, "kit": true},
       "verdict": "An 80 W plug-in pencil iron with an LCD temperature readout, a 356-896°F range and a ceramic heater, sold as a starter kit with five tips, solder and flux for about $10.",
       "best_for": "A cheap first kit with a temperature readout.",
       "skip_if": "You want auto sleep; the Liouhoum 936H has it for the same money.",
       "pros": [
-        "4.5 stars on 6,507 reviews; 8,000+ sold last month",
+        "4.5 stars on 7,873 reviews; 8,000+ sold last month",
         "LCD shows the set temperature",
         "Five tips, solder wire and flux in the kit"
       ],
@@ -410,7 +411,7 @@
       "price_checked": "2026-12-20",
       "price": 124.99,
       "rating": 4.8,
-      "reviews_count": 422,
+      "reviews_count": 423,
       "bought": "1K+/mo",
       "specs": {
         "type": "Soldering station",
@@ -449,7 +450,7 @@
       "image": "https://m.media-amazon.com/images/I/51BFk55YSxL._AC_SL1500_.jpg",
       "price": 39.99,
       "rating": 4.4,
-      "reviews_count": 79,
+      "reviews_count": 81,
       "flag": "300 W, no temperature control, 480°F listed",
       "verdict": "A 300 W iron with no temperature control, sold for circuit repair, with a spec table that rates it to only 480°F.",
       "reasons": [

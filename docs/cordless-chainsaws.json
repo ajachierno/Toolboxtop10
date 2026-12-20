@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Chainsaws",
  "subtitle": "Battery-powered chainsaws for pruning, storm cleanup and firewood, ranked from live Amazon data.",
  "intro": "A cordless chainsaw starts with a trigger, needs no gas or pull cord, and is quiet enough for the neighbors. We ranked 10 best-sellers from EGO, Greenworks, DEWALT, CRAFTSMAN, WORX, BLACK+DECKER, Husqvarna and SEESII on rating, review volume and features (a 14-inch or longer bar, a battery in the box, a brushless motor, tool-free tensioning and auto oiling). For mini pruning saws, see our mini chainsaw page.",
- "data_captured": "2026-12-14",
+ "data_captured": "2026-12-20",
  "audited": "2026-11-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -49,8 +49,8 @@
     "name": "SEESII M12 Studio",
     "price": 84.54,
     "rating": 4.5,
-    "reviews_count": 17949,
-    "reason": "A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 17,949 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.",
+    "reviews_count": 18033,
+    "reason": "A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 18,033 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.",
     "amazon_url": "https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
@@ -129,11 +129,11 @@
    "price": 254.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 693,
+   "reviews_count": 696,
    "score": 92,
    "award": null,
    "best_for": "Homeowners replacing a small gas saw for storm cleanup and firewood.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A 16-inch EGO that the maker rates as equal to a 40cc gas saw, with tool-free chain tensioning, automatic oiling and up to 130 cuts on a 4x4 per charge.",
    "pros": [
     "16 in bar",
@@ -213,7 +213,7 @@
    "price": 329.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1020,
+   "reviews_count": 1021,
    "score": 90,
    "award": null,
    "best_for": "Bigger cleanup jobs on one charge.",
@@ -254,12 +254,12 @@
    "price": 159.87,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1594,
+   "reviews_count": 1606,
    "score": 89,
    "award": null,
    "best_for": "Firewood and storm cleanup on a budget.",
    "bought_last_month": "1K+/mo",
-   "verdict": "A 16-inch 40V brushless saw with two 4.0Ah batteries and its own 1,594 reviews, for well under EGO's price.",
+   "verdict": "A 16-inch 40V brushless saw with two 4.0Ah batteries and its own 1,606 reviews, for well under EGO's price.",
    "pros": [
     "16 in bar",
     "Two 40V batteries",
@@ -295,7 +295,7 @@
    "price": 199.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1156,
+   "reviews_count": 1157,
    "score": 87,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners doing light yard work.",
@@ -336,12 +336,12 @@
    "price": 84.54,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 17949,
+   "reviews_count": 18033,
    "score": 84,
    "award": "Best Budget",
    "best_for": "Light storm cleanup and limbing on a budget.",
-   "bought_last_month": "900+/mo",
-   "verdict": "A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 17,949 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.",
+   "bought_last_month": "1K+/mo",
+   "verdict": "A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 18,033 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.",
    "pros": [
     "Two batteries",
     "Brushless",
@@ -378,7 +378,7 @@
    "price": 74.79,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2844,
+   "reviews_count": 2846,
    "score": 82,
    "award": null,
    "best_for": "Pruning and small limbs around the yard.",
@@ -386,7 +386,7 @@
    "verdict": "A cheap 10-inch saw for BLACK+DECKER 20V owners, with tool-free tensioning and a scabbard. It cuts up to 8 inches.",
    "pros": [
     "Tool-free tensioning",
-    "2,844 reviews",
+    "2,846 reviews",
     "4.5 stars"
    ],
    "cons": [
@@ -458,10 +458,10 @@
    "name": "DEWALT 20V MAX 12 in. Cordless Chainsaw, Tool Only (DCCS621B)",
    "brand": "DEWALT",
    "model": "DCCS621B",
-   "price": 166.99,
+   "price": 167.95,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 578,
+   "reviews_count": 581,
    "score": 76,
    "award": null,
    "best_for": "DEWALT 20V owners who want a light saw for limbs and cleanup.",
@@ -541,6 +541,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-20",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-20",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO CS1611 dropped from $279 to $254."

@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Impact Wrenches",
  "subtitle": "Battery-powered impact wrenches ranked from live Amazon data — for lug nuts, suspension bolts, and rusted hardware.",
  "intro": "These are the best-selling cordless impact wrenches on Amazon right now, scored on rating, review volume, and a few features that matter on this tool: a complete kit, a hog ring anvil for quick socket changes, and selectable speed modes. The list splits into two camps: DEWALT and Milwaukee tools with up to 1,400 ft-lbs of breakaway torque, and $60-110 kits that include batteries but lock you into their own battery. Torque figures on the budget listings are the maker's own claims, not independent tests.",
- "data_captured": "2026-12-13",
+ "data_captured": "2026-12-20",
  "audited": "2026-12-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -29,15 +29,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-20",
-  "lead": "Our top pick is the DEWALT DCF900P1 at $250.95, rated 4.8 stars from 2,852 Amazon reviews (prices checked Dec 20, 2026).",
+  "lead": "Our top pick is the DEWALT DCF900P1 at $254, rated 4.7 stars from 2,863 Amazon reviews (prices checked Dec 20, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0B9T821KC",
     "name": "DEWALT DCF900P1",
-    "price": 250.95,
-    "rating": 4.8,
-    "reviews_count": 2852,
+    "price": 254.0,
+    "rating": 4.7,
+    "reviews_count": 2863,
     "reason": "The strongest wrench on this list, sold as a complete kit. 1,400 ft-lbs of breakaway torque breaks loose truck lug nuts and seized hardware that the budget wrenches just hammer on.",
     "amazon_url": "https://www.amazon.com/dp/B0B9T821KC?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -47,7 +47,7 @@
     "name": "Robustrue RT800B",
     "price": 69.97,
     "rating": 4.5,
-    "reviews_count": 1467,
+    "reviews_count": 1473,
     "reason": "A light, complete kit at about $70: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.",
     "amazon_url": "https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -55,9 +55,9 @@
     "label": "Money No Object",
     "asin": "B0CLF1DHHW",
     "name": "Milwaukee 2967-20",
-    "price": 270.0,
+    "price": 258.0,
     "rating": 4.7,
-    "reviews_count": 1996,
+    "reviews_count": 2006,
     "reason": "Milwaukee's full-size high-torque wrench for anyone on the M18 platform. 4-mode drive control, an all-metal drivetrain, and 1,800+ reviews at 4.7 stars.",
     "amazon_url": "https://www.amazon.com/dp/B0CLF1DHHW?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -83,11 +83,11 @@
    "name": "DEWALT 20V MAX XR Brushless High Torque 1/2\" Impact Wrench Kit with Hog Ring Anvil, Battery, Charger and Bag (DCF900P1)",
    "brand": "DEWALT",
    "model": "DCF900P1",
-   "price": 250.95,
+   "price": 254.0,
    "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 2852,
-   "score": 98,
+   "rating": 4.7,
+   "reviews_count": 2863,
+   "score": 97,
    "award": "Best Overall",
    "best_for": "Truck lug nuts and seized hardware, in a complete kit.",
    "bought_last_month": "5K+/mo",
@@ -96,10 +96,10 @@
     "1,400 ft-lbs breakaway, 1,030 ft-lbs fastening",
     "Precision Wrench mode helps prevent overtightening and fastener run-off",
     "4 speed modes, LED light, 3-year limited warranty",
-    "2,700+ reviews at 4.8 stars"
+    "2,700+ reviews at 4.7 stars"
    ],
    "cons": [
-    "$250.95 is about three times the price of the value kits",
+    "$254 is about three times the price of the value kits",
     "Overkill for rotating tires on a car"
    ],
    "specs": {
@@ -124,10 +124,10 @@
    "name": "Milwaukee M18 FUEL 3/8\" Compact Impact Wrench with Friction Ring, Tool Only (2854-20)",
    "brand": "Milwaukee",
    "model": "2854-20",
-   "price": 138.4,
+   "price": 138.9,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2067,
+   "reviews_count": 2074,
    "score": 90,
    "award": null,
    "best_for": "Engine bays and under-dash work, with a mode that stops at 20 ft-lbs.",
@@ -169,11 +169,11 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 836,
+   "reviews_count": 1149,
    "score": 90,
    "award": null,
    "best_for": "A car-tire kit with sockets, case and two batteries.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "A complete car-tire kit: brushless 1/2-inch wrench, two 4Ah batteries, a fast charger, five metric impact sockets, an extension and a hard case. Over 1,000 sold last month. The 900 ft-lb figure is the seller's claim, not an independent test.",
    "pros": [
     "Two 4Ah batteries, charger, 5 sockets and a case in the box",
@@ -202,6 +202,47 @@
   },
   {
    "rank": 4,
+   "asin": "B09M3TL9BB",
+   "name": "DEWALT ATOMIC 20V MAX 1/2\" Compact Impact Wrench with Hog Ring Anvil, Tool Only (DCF921B)",
+   "brand": "DEWALT",
+   "model": "DCF921B",
+   "price": 149.99,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 1100,
+   "score": 90,
+   "award": null,
+   "best_for": "Tight engine bays and suspension work on DEWALT 20V MAX.",
+   "bought_last_month": "1K+/mo",
+   "verdict": "A compact 1/2-inch wrench for tight engine bays, suspension work, and general assembly. At 300 ft-lbs it is not a lug-nut breaker for trucks, but it fits where the full-size tools don't.",
+   "pros": [
+    "Compact and light (2.8 lb listed) for tight spaces",
+    "4 speed settings plus a timber screw mode",
+    "Hog ring anvil, LED with brightness control"
+   ],
+   "cons": [
+    "300 ft-lbs is a fraction of the high-torque models",
+    "Bare tool",
+    "Current offer is from a third-party seller, not Amazon"
+   ],
+   "specs": {
+    "voltage": "20V MAX",
+    "drive": "1/2 in, hog ring",
+    "torque": "300 ft-lbs",
+    "battery": "Bare tool",
+    "modes": "4 speeds"
+   },
+   "features": {
+    "kit": false,
+    "hog_ring": true,
+    "multi_mode": true
+   },
+   "image": "https://m.media-amazon.com/images/I/51pa9bfvqyL._AC_SX425_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B09M3TL9BB?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-impact-wrenches.html#B09M3TL9BB"
+  },
+  {
+   "rank": 5,
    "asin": "B0G42F9TRM",
    "name": "JESIMAIK 1/2\" Brushless Cordless Impact Wrench, 900 ft-lbs, 4 Impact Modes, 2 x 4.0Ah Batteries, 5 Sockets and Case (Z1320)",
    "brand": "JESIMAIK",
@@ -209,11 +250,11 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 307,
+   "reviews_count": 313,
    "score": 90,
    "award": null,
    "best_for": "Tire changes and mower blades with a compact two-battery kit.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "A 2.98 lb, 8.3-inch brushless wrench sold with two 4.0Ah batteries, four impact modes, three auto-stop modes, five sockets and a case for about $86.",
    "pros": [
     "700+ bought in the past month",
@@ -241,15 +282,15 @@
    "page_url": "https://toolboxtop10.com/cordless-impact-wrenches.html#B0G42F9TRM"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "asin": "B0B9T68W3B",
    "name": "DEWALT 20V MAX XR Brushless High Torque 1/2\" Impact Wrench with Hog Ring Anvil, Tool Only (DCF900B)",
    "brand": "DEWALT",
    "model": "DCF900B",
-   "price": 229.95,
+   "price": 239.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2766,
+   "reviews_count": 2771,
    "score": 89,
    "award": null,
    "best_for": "DEWALT 20V MAX owners who want the strongest wrench here.",
@@ -282,15 +323,15 @@
    "page_url": "https://toolboxtop10.com/cordless-impact-wrenches.html#B0B9T68W3B"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "asin": "B0CLF1DHHW",
    "name": "Milwaukee M18 FUEL 1/2\" High Torque Impact Wrench with Friction Ring, Tool Only (2967-20)",
    "brand": "Milwaukee",
    "model": "2967-20",
-   "price": 270.0,
+   "price": 258.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1996,
+   "reviews_count": 2006,
    "score": 89,
    "award": "Money No Object",
    "best_for": "Milwaukee M18 owners who need full-size torque.",
@@ -323,7 +364,7 @@
    "page_url": "https://toolboxtop10.com/cordless-impact-wrenches.html#B0CLF1DHHW"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "asin": "B0CGJ8H8K7",
    "name": "Robustrue 1/2\" Brushless Cordless Impact Wrench, 590 ft-lbs, 2x 4.0Ah Batteries, Charger, 4 Sockets (RT800B)",
    "brand": "Robustrue",
@@ -331,11 +372,11 @@
    "price": 69.97,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1467,
+   "reviews_count": 1473,
    "score": 89,
    "award": "Best Budget",
    "best_for": "A light, complete kit with reverse auto-stop for about $70.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "A light, complete kit at about $70: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.",
    "pros": [
     "3.74 lb with battery",
@@ -363,47 +404,6 @@
    "page_url": "https://toolboxtop10.com/cordless-impact-wrenches.html#B0CGJ8H8K7"
   },
   {
-   "rank": 8,
-   "asin": "B09M3TL9BB",
-   "name": "DEWALT ATOMIC 20V MAX 1/2\" Compact Impact Wrench with Hog Ring Anvil, Tool Only (DCF921B)",
-   "brand": "DEWALT",
-   "model": "DCF921B",
-   "price": 149.99,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 1100,
-   "score": 89,
-   "award": null,
-   "best_for": "Tight engine bays and suspension work on DEWALT 20V MAX.",
-   "bought_last_month": "800+/mo",
-   "verdict": "A compact 1/2-inch wrench for tight engine bays, suspension work, and general assembly. At 300 ft-lbs it is not a lug-nut breaker for trucks, but it fits where the full-size tools don't.",
-   "pros": [
-    "Compact and light (2.8 lb listed) for tight spaces",
-    "4 speed settings plus a timber screw mode",
-    "Hog ring anvil, LED with brightness control"
-   ],
-   "cons": [
-    "300 ft-lbs is a fraction of the high-torque models",
-    "Bare tool",
-    "Current offer is from a third-party seller, not Amazon"
-   ],
-   "specs": {
-    "voltage": "20V MAX",
-    "drive": "1/2 in, hog ring",
-    "torque": "300 ft-lbs",
-    "battery": "Bare tool",
-    "modes": "4 speeds"
-   },
-   "features": {
-    "kit": false,
-    "hog_ring": true,
-    "multi_mode": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51pa9bfvqyL._AC_SX425_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B09M3TL9BB?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-impact-wrenches.html#B09M3TL9BB"
-  },
-  {
    "rank": 9,
    "asin": "B0GYZ3K3YP",
    "name": "SOARFLY 1/2\" Cordless Impact Wrench, 738 ft-lbs (1000 N·m), Brushless, 3 Speeds, 2 x 4.0Ah Batteries, 6 Sockets (BS-7)",
@@ -412,16 +412,16 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 890,
+   "reviews_count": 908,
    "score": 89,
    "award": null,
    "best_for": "Lug nuts and mower or trailer work at home, with batteries and sockets in the box for about $60.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A brushless 1/2-inch kit with two 4.0Ah batteries, a charger, six metric sockets and a case, rated by the seller at 738 ft-lbs. It has three speeds, a variable trigger, an LED and a reverse auto-stop that halts the anvil once a nut is loose.",
    "pros": [
     "Two 4.0Ah batteries, charger, 6 sockets and a case for $59.99",
     "3 speeds plus reverse auto-stop",
-    "4.5 stars on 890 reviews, 600+ bought last month"
+    "4.5 stars on 908 reviews, 600+ bought last month"
    ],
    "cons": [
     "Proprietary 21V battery",
@@ -453,7 +453,7 @@
    "price": 79.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1890,
+   "reviews_count": 1914,
    "score": 83,
    "award": null,
    "best_for": "Rotating tires and yard equipment with a two-battery kit.",
@@ -494,7 +494,7 @@
    "price": 18.04,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 60,
+   "reviews_count": 63,
    "flag": "Listing contradicts itself",
    "verdict": "An unbranded wrench whose listing can't agree with itself on how many speeds it has or even what tool it is, sold to run on batteries from a brand that doesn't make or warranty it.",
    "reasons": [
@@ -536,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-20",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-19",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the JESIMAIK Z1320 rose from $84.99 to $109.99."
