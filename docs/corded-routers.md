@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-routers.csv
 
 ## Quick answer
 
-Our top pick is the Bosch 1617EVSPK at $235.50, rated 4.7 stars from 5,014 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Bosch 1617EVSPK at $235.50, rated 4.7 stars from 5,014 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1), $235.50, 4.7 stars (5,014 reviews). The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.
 - Best Budget: [WEN RT1460](https://www.amazon.com/dp/B0BK2Z9D69?tag=toolboxtop10-20&linkCode=ll1), $49.67, 4.4 stars (359 reviews). The cheapest router here: a 6-amp trim router with a soft-start motor, speed dial, a clear base with a depth scale, a guide fence and a trim guide, and a 2-year warranty.
@@ -27,7 +27,7 @@ A router spins a shaped bit at high speed to round over edges, cut grooves and d
 | 3 | [Bosch 1617EVS](https://www.amazon.com/dp/B00004TKHV?tag=toolboxtop10-20&linkCode=ll1) | $206.63 | 4.7 | 3576 | 90 |  |
 | 4 | [SKIL RT1322-00](https://www.amazon.com/dp/B082CKWGXK?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.7 | 2018 | 90 |  |
 | 5 | [SKIL RT1323-00](https://www.amazon.com/dp/B082CLN8H5?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.8 | 1352 | 90 |  |
-| 6 | [DEWALT DW618](https://www.amazon.com/dp/B00006JKXB?tag=toolboxtop10-20&linkCode=ll1) | $205.56 | 4.4 | 1390 | 88 |  |
+| 6 | [DEWALT DW618](https://www.amazon.com/dp/B00006JKXB?tag=toolboxtop10-20&linkCode=ll1) | $203.12 | 4.4 | 1390 | 88 |  |
 | 7 | [AVID POWER Compact router kit](https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.4 | 4273 | 87 |  |
 | 8 | [WEN RT1460](https://www.amazon.com/dp/B0BK2Z9D69?tag=toolboxtop10-20&linkCode=ll1) | $49.67 | 4.4 | 359 | 87 | Best Budget |
 | 9 | [Bosch PR20EVS](https://www.amazon.com/dp/B01M0J08MF?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.6 | 3534 | 85 |  |
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B082CLN8H5
 
 DEWALT Router, Fixed Base, 12-Amp, 24,000 RPM Variable Speed, 2-1/4 HP (DW618)
 
-Price $205.56, 4.4 stars from 1390 Amazon reviews, score 88. 100+/mo.
+Price $203.12, 4.4 stars from 1390 Amazon reviews, score 88. 100+/mo.
 
 The variable-speed DEWALT: 2.25 HP with full-feedback speed control, soft start, micro-fine depth and a 3-year warranty, for about $68 more than the single-speed DW616.
 

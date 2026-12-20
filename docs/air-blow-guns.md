@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-blow-guns.csv
 
 ## Quick answer
 
-Our top pick is the Flexzilla AG1502FZ at $18.99, rated 4.6 stars from 810 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Flexzilla AG1502FZ at $18.99, rated 4.6 stars from 810 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Flexzilla AG1502FZ](https://www.amazon.com/dp/B002Z32OLI?tag=toolboxtop10-20&linkCode=ll1), $18.99, 4.6 stars (810 reviews). An aluminum blow gun with a high-flow safety nozzle that meets OSHA standards and modular extensions and tips.
 - Best Budget: [JASTIND JABG-01D](https://www.amazon.com/dp/B07FNP6V7Q?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.5 stars (2,328 reviews). A metal gun with an extended aluminum nozzle and a rubber guard that won't scratch paint, for about $10.

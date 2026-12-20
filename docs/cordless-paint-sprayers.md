@@ -29,7 +29,7 @@ We pulled the top cordless paint sprayers from a live Amazon search and ranked 1
 | 5 | [LIVIVISTA PTJ-1](https://www.amazon.com/dp/B0G23TB9HN?tag=toolboxtop10-20&linkCode=ll1) | $56.26 | 4.1 | 128 | 77 |  |
 | 6 | [onefinsh JH-17Z](https://www.amazon.com/dp/B0DPSP66H9?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.1 | 362 | 76 |  |
 | 7 | [TAIRDA YX-SG05](https://www.amazon.com/dp/B0CFQS24ZJ?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.0 | 616 | 75 |  |
-| 8 | [Titan 2441251](https://www.amazon.com/dp/B0D7DF6J1Y?tag=toolboxtop10-20&linkCode=ll1) | $586.54 | 3.8 | 85 | 75 |  |
+| 8 | [Titan 2441251](https://www.amazon.com/dp/B0D7DF6J1Y?tag=toolboxtop10-20&linkCode=ll1) | $566.54 | 3.8 | 85 | 75 |  |
 | 9 | [NANWEI WMD73](https://www.amazon.com/dp/B0FM38R8HD?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 3.9 | 64 | 71 |  |
 | 10 | [PEMMKORE PQQ02](https://www.amazon.com/dp/B0HJQ9CP4C?tag=toolboxtop10-20&linkCode=ll1) | $59.89 | 3.3 | 11 | 52 |  |
 
@@ -232,7 +232,7 @@ Review: https://toolboxtop10.com/cordless-paint-sprayers.html#B0CFQS24ZJ
 
 Titan ControlMax 1650 18V Cordless HEA Paint Sprayer with Low Overspray
 
-Price $586.54, 3.8 stars from 85 Amazon reviews, score 75. 50+/mo.
+Price $566.54, 3.8 stars from 85 Amazon reviews, score 75. 50+/mo.
 
 A cordless airless rig with a 1.25-gallon tank you can wear as a backpack, carry or set on the ground. Titan says each 2Ah battery sprays up to 350 sq ft, and the batteries fit Bosch 18V tools through AmpShare.
 
@@ -247,7 +247,7 @@ Pros:
 
 Cons:
 
-- $586.54
+- $566.54
 - 3.8 stars
 - 16.5 lb
 

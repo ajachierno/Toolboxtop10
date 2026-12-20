@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/corded-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the Oregon CS1500 at $133, rated 4.4 stars from 9,437 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Oregon CS1500 at $133, rated 4.4 stars from 9,437 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Oregon CS1500](https://www.amazon.com/dp/B00OIZ1XHW?tag=toolboxtop10-20&linkCode=ll1), $133.00, 4.4 stars (9,437 reviews). The most-reviewed saw on this page and the only one that sharpens its own chain. Pull the PowerSharp lever for 3 to 5 seconds and the chain is back in shape without a file.
 - Best Budget: [WEN CP1518](https://www.amazon.com/dp/B0FCZRMWYF?tag=toolboxtop10-20&linkCode=ll1), $72.00, 4.1 stars (141 reviews). The WEN CP1216's bigger sibling: an 18-inch bar and a 15 A motor with the same tensioning, oiling and kickback brake, for about $2 more.
-- Money No Object: [Makita UC4051A](https://www.amazon.com/dp/B00YFTA84U?tag=toolboxtop10-20&linkCode=ll1), $338.66, 4.6 stars (862 reviews). The highest-rated saw here at 4.6 stars. Makita adds a soft-start trigger and a current limiter that cuts power before the motor burns out under load.
+- Money No Object: [Makita UC4051A](https://www.amazon.com/dp/B00YFTA84U?tag=toolboxtop10-20&linkCode=ll1), $339.00, 4.6 stars (862 reviews). The highest-rated saw here at 4.6 stars. Makita adds a soft-start trigger and a current limiter that cuts power before the motor burns out under load.
 - Skip: KAKEI KR-405AZ. A 16-inch saw that sells wrench-only chain tensioning as an upgrade and lists power ratings that don't agree, for more money than an 18-inch WEN with tool-free tensioning.
 
 A corded chainsaw starts with a trigger, never needs a charge or a gas mix, and costs less than a battery saw of the same size. We ranked 10 best-sellers from Oregon, CRAFTSMAN, BLACK+DECKER, WEN, SENIX and Makita on rating, review volume and features (an 18-inch bar, a 15 A motor, tool-free chain tensioning and automatic oiling). For battery saws, see our cordless chainsaw page.
@@ -31,7 +31,7 @@ A corded chainsaw starts with a trigger, never needs a charge or a gas mix, and 
 | 6 | [CRAFTSMAN CMECS600](https://www.amazon.com/dp/B07KLG3X6G?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.4 | 2647 | 85 |  |
 | 7 | [BLACK+DECKER CS1216](https://www.amazon.com/dp/B00TJ3FBOY?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.4 | 657 | 85 |  |
 | 8 | [WEN CP1216](https://www.amazon.com/dp/B01ENBNVNE?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 4383 | 84 |  |
-| 9 | [Makita UC4051A](https://www.amazon.com/dp/B00YFTA84U?tag=toolboxtop10-20&linkCode=ll1) | $338.66 | 4.6 | 862 | 81 | Money No Object |
+| 9 | [Makita UC4051A](https://www.amazon.com/dp/B00YFTA84U?tag=toolboxtop10-20&linkCode=ll1) | $339.00 | 4.6 | 862 | 81 | Money No Object |
 | 10 | [SENIX CSE12-M](https://www.amazon.com/dp/B07H9RWHKG?tag=toolboxtop10-20&linkCode=ll1) | $48.00 | 4.0 | 142 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/corded-chainsaws.html#B01ENBNVNE
 
 Makita UC4051A Electric Chain Saw, 16 in. Bar
 
-Price $338.66, 4.6 stars from 862 Amazon reviews, score 81.
+Price $339.00, 4.6 stars from 862 Amazon reviews, score 81.
 
 The highest-rated saw here at 4.6 stars. Makita adds a soft-start trigger and a current limiter that cuts power before the motor burns out under load.
 

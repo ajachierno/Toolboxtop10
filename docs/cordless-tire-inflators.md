@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-tire-inflators.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCC020IB at $125.67, rated 4.6 stars from 18,927 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the DEWALT DCC020IB at $125.51, rated 4.6 stars from 18,927 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1), $125.67, 4.6 stars (18,927 reviews). Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.
+- Best Overall: [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1), $125.51, 4.6 stars (18,927 reviews). Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.
 - Best Budget: [AstroAI L7](https://www.amazon.com/dp/B0CS3B7MD8?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.3 stars (22,512 reviews). By far the best-selling inflator here (40,000+ a month): a sub-1-lb pump with presets, auto-off and a 4,000 mAh battery that tops up about 8 tires per charge.
 - Skip: OlarHike TIC3V401. A best-selling $30 pump whose listing contradicts itself on pressure and weight. The AstroAI L7 costs less and lists its battery capacity and weight.
 
@@ -22,7 +22,7 @@ A cordless tire inflator tops off a low tire in a minute or two with no gas stat
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1) | $125.67 | 4.6 | 18927 | 91 | Best Overall |
+| 1 | [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1) | $125.51 | 4.6 | 18927 | 91 | Best Overall |
 | 2 | [AVID POWER 20V inflator](https://www.amazon.com/dp/B07CTGM2LD?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.4 | 28979 | 86 |  |
 | 3 | [Fanttik X8 APEX](https://www.amazon.com/dp/B09YD2D96V?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 6774 | 86 |  |
 | 4 | [ETENWOLF Vortex S6](https://www.amazon.com/dp/B0CGLTPKBZ?tag=toolboxtop10-20&linkCode=ll1) | $122.99 | 4.6 | 3336 | 86 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX Tire Inflator Portable Air Compressor, Auto Shut Off, LED Light, Tool Only (DCC020IB)
 
-Price $125.67, 4.6 stars from 18927 Amazon reviews, score 91. 10K+/mo.
+Price $125.51, 4.6 stars from 18927 Amazon reviews, score 91. 10K+/mo.
 
 Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.
 
@@ -54,7 +54,7 @@ Pros:
 Cons:
 
 - 6.4 lbs
-- $125.67 bare tool
+- $125.51 bare tool
 
 Specs: power: DEWALT 20V MAX, 12V car plug or 110V wall; weight: 6.4 lb; extras: High-volume mode, LED, 3-year warranty
 

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/scroll-saws.csv
 
 ## Quick answer
 
-Our top pick is the Delta 40-694 at $497, rated 4.6 stars from 590 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Delta 40-694 at $497, rated 4.6 stars from 590 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Delta 40-694](https://www.amazon.com/dp/B00IK8DIU8?tag=toolboxtop10-20&linkCode=ll1), $497.00, 4.6 stars (590 reviews). A 20-inch saw with an upper arm that locks up for blade changes, single-lever tool-free tensioning, a 16 x 24-inch table and the fastest top speed here at 1,750 spm.
 - Best Budget: [WEN 3921](https://www.amazon.com/dp/B07MC1HLNP?tag=toolboxtop10-20&linkCode=ll1), $119.00, 4.5 stars (5,169 reviews). The most-reviewed scroll saw here and the go-to first saw: variable speed, a flex light, an air pump to clear sawdust, a cast iron base, and blades that mount in two directions for unlimited rip length.
@@ -28,7 +28,7 @@ A scroll saw cuts tight curves and interior cutouts in wood, plastic and thin me
 | 4 | [WEN 3923](https://www.amazon.com/dp/B09XWV7FJT?tag=toolboxtop10-20&linkCode=ll1) | $158.46 | 4.4 | 425 | 84 |  |
 | 5 | [SKIL SS9503-00](https://www.amazon.com/dp/B0BFQY114K?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.4 | 200 | 84 |  |
 | 6 | [DEWALT DW788](https://www.amazon.com/dp/B000022313?tag=toolboxtop10-20&linkCode=ll1) | $459.00 | 4.6 | 1650 | 82 |  |
-| 7 | [Dremel MS20-01](https://www.amazon.com/dp/B00AFELU6O?tag=toolboxtop10-20&linkCode=ll1) | $112.00 | 4.4 | 1526 | 80 |  |
+| 7 | [Dremel MS20-01](https://www.amazon.com/dp/B00AFELU6O?tag=toolboxtop10-20&linkCode=ll1) | $128.97 | 4.4 | 1526 | 80 |  |
 | 8 | [WEN 3922](https://www.amazon.com/dp/B084LKTV6Y?tag=toolboxtop10-20&linkCode=ll1) | $95.00 | 4.5 | 1285 | 80 |  |
 | 9 | [JET JWSS-18B](https://www.amazon.com/dp/B07H1BBC6Y?tag=toolboxtop10-20&linkCode=ll1) | $822.80 | 4.4 | 41 | 75 |  |
 | 10 | [JET JWSS-22B](https://www.amazon.com/dp/B01G4VTYAU?tag=toolboxtop10-20&linkCode=ll1) | $990.20 | 4.4 | 41 | 75 |  |
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/scroll-saws.html#B000022313
 
 Dremel MS20-01 Moto-Saw Variable Speed Compact Scroll Saw Kit
 
-Price $112.00, 4.4 stars from 1526 Amazon reviews, score 80. 600+/mo.
+Price $128.97, 4.4 stars from 1526 Amazon reviews, score 80. 600+/mo.
 
 A compact scroll saw that clamps to any table and detaches into a handheld coping saw, with auto-tensioning quick-change blades and a 2-year warranty.
 
@@ -311,7 +311,7 @@ Why we flag it: Listing describes lawn parts; costs far more than equal saws
 A basic 16-inch saw on a listing that describes something else entirely, priced well above saws with the same specs. Buy the WEN 3921.
 
 - The listing's only bullet describes Stens lawn-and-landscape replacement parts, not this scroll saw, so you get no description of what you're buying.
-- At $192 it costs about $75 more than the WEN 3921, a 16-inch variable-speed saw with a light, air pump and cast iron base.
+- At $181.90 it costs about $63 more than the WEN 3921, a 16-inch variable-speed saw with a light, air pump and cast iron base.
 - The listing showed only 3 left and gives no warranty information.
 
 Amazon listing: https://www.amazon.com/dp/B01IU77S2C?tag=toolboxtop10-20&linkCode=ll1
@@ -340,6 +340,7 @@ Slower speeds for thin wood, plastic and metal (to avoid melting and burning); f
 
 ## What changed
 
+- 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the Dremel MS20-01 rose from $112 to $128.97.
 - 2026-12-15: Full audit. Replaced the Towallmark 16-inch saw, which Amazon lists as unavailable, with the WEN 3922 ($95, 4.5 stars on 1,285 reviews), Amazon's #2 power scroll saw.
 - 2026-12-13: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-05: Prices re-checked on 11 of 11 listings. Biggest price moves: the SKIL SS9503-00 rose from $169 to $219.99.

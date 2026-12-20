@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-circular-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,236 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,236 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1), $143.99, 4.8 stars (5,236 reviews). The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.
 - Best Budget: [SKIL 5280-01](https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1), $49.00, 4.6 stars (14,270 reviews). The value legend: 14,000 reviews at 4.6 stars, full 15-amp power, and a laser guide for around $49. The most saw per dollar you can buy.

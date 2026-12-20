@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/engine-stands.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 1,500 lb Folding Stand at $101.07, rated 4.2 stars from 1,218 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the VEVOR 1,500 lb Folding Stand at $101.07, rated 4.2 stars from 1,218 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [VEVOR 1,500 lb Folding Stand](https://www.amazon.com/dp/B0CJ9KLTWM?tag=toolboxtop10-20&linkCode=ll1), $101.07, 4.2 stars (1,218 reviews). VEVOR's heavy stand: twice the capacity, five casters with four brakes, and a frame that folds to under 15 inches wide for storage.
 - Best Budget: [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1), $65.90, 4.2 stars (1,218 reviews). One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/needle-nose-pliers.csv
 
 ## Quick answer
 
-Our top pick is the ZUZUAN 6 in & 8 in 2-Piece at $9.99, rated 4.6 stars from 1,585 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the ZUZUAN 6 in & 8 in 2-Piece at $9.99, rated 4.6 stars from 1,585 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [ZUZUAN 6 in & 8 in 2-Piece](https://www.amazon.com/dp/B0B5CQ6KNS?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (1,585 reviews). The two-pair starter. A 6-inch and an 8-inch long-nose, both with a wire cutter, for the price of one value pair. The 6-inch has a spring that opens the jaws for you; the 8-inch adds reach and leverage.
 - Best Budget: [Dykes 6-Inch](https://www.amazon.com/dp/B0733NWRCS?tag=toolboxtop10-20&linkCode=ll1), $4.99, 4.5 stars (3,818 reviews). The cheap hobby pair. Long tempered jaws with fine tips and a leaf-spring that opens the pliers for you — made for bending wire, jewelry, electronics, and gripping tiny parts in tight spots. Five dollars, and a repeat best-seller with crafters.

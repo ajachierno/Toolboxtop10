@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hand-saws.csv
 
 ## Quick answer
 
-Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,037 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,037 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.7 stars (1,037 reviews). A 10-inch double-edge pull saw with induction-hardened SK5 teeth: a coarse 7-12 TPI rip edge and an 18 TPI crosscut edge. The blade swaps out with one screw.
 - Best Budget: [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.6 stars (5,256 reviews). IRWIN's coping saw: a flat-bar frame with a 5-1/2 inch throat and a 6-1/2 inch, 17-point high-speed steel blade for tight curves and coped trim joints.
@@ -26,7 +26,7 @@ A hand saw is still the quickest way to make one cut without dragging out a powe
 | 1 | [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.7 | 1037 | 97 | Best Overall |
 | 2 | [RUITOOL 6 in Ryoba](https://www.amazon.com/dp/B09NW2R5HQ?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.6 | 6644 | 90 |  |
 | 3 | [SUIZAN Ryoba 9.5 in](https://www.amazon.com/dp/B0D2QRLYBN?tag=toolboxtop10-20&linkCode=ll1) | $34.24 | 4.6 | 348 | 89 | Money No Object |
-| 4 | [IRWIN 2011201](https://www.amazon.com/dp/B000B3CSHY?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.8 | 1007 | 85 |  |
+| 4 | [IRWIN 2011201](https://www.amazon.com/dp/B000B3CSHY?tag=toolboxtop10-20&linkCode=ll1) | $18.74 | 4.8 | 1007 | 85 |  |
 | 5 | [JORGENSEN 15-Inch 8 TPI](https://www.amazon.com/dp/B09XWB5ZPC?tag=toolboxtop10-20&linkCode=ll1) | $22.49 | 4.8 | 413 | 85 |  |
 | 6 | [SUIZAN Flush Cut 5 in](https://www.amazon.com/dp/B07T9K59D1?tag=toolboxtop10-20&linkCode=ll1) | $19.80 | 4.7 | 7236 | 84 |  |
 | 7 | [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.6 | 5256 | 82 | Best Budget |
@@ -119,7 +119,7 @@ Review: https://toolboxtop10.com/hand-saws.html#B0D2QRLYBN
 
 IRWIN Hand Saw, Coarse Cut, ProTouch Handle, 15-Inch (2011201)
 
-Price $20.99, 4.8 stars from 1007 Amazon reviews, score 85. 200+/mo.
+Price $18.74, 4.8 stars from 1007 Amazon reviews, score 85. 200+/mo.
 
 IRWIN's 15-inch coarse-cut carpenter saw with Tri-Ground teeth, deep gullets and a thick, rigid blade. It's a classic Western push-stroke saw for cutting lumber to length.
 
@@ -344,6 +344,7 @@ Only if you cut curves or cope trim joints. Its thin, tensioned blade turns corn
 
 ## What changed
 
+- 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2011201 dropped from $20.99 to $18.74.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the SUIZAN Ryoba 9.5 in dropped from $42.80 to $34.24.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the JORGENSEN 15-Inch 8 TPI dropped from $24.99 to $22.49.

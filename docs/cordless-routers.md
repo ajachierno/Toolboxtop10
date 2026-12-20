@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-routers.csv
 
 ## Quick answer
 
-Our top pick is the SEESII X1 at $99.99, rated 4.4 stars from 66 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the SEESII X1 at $99.99, rated 4.4 stars from 66 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [SEESII X1](https://www.amazon.com/dp/B0GR4HLXV8?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.4 stars (66 reviews). A brushless kit with two 4Ah batteries, eight bits, an aluminum base, an LED speed display and a vacuum hose.
 - Best Budget: [JEXUGK JCWR-G1](https://www.amazon.com/dp/B0F32P9L82?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.5 stars (84 reviews). A complete brushless kit with two 4Ah batteries, a charger and 10 bits on an aluminum base, for about $80.
@@ -23,8 +23,8 @@ A cordless router is usually a compact (trim) router on a tool battery: perfect 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCW600B](https://www.amazon.com/dp/B07KSRTDML?tag=toolboxtop10-20&linkCode=ll1) | $114.75 | 4.8 | 10906 | 93 |  |
-| 2 | [CRAFTSMAN CMCW400B](https://www.amazon.com/dp/B0BZQZ2NS9?tag=toolboxtop10-20&linkCode=ll1) | $80.59 | 4.7 | 442 | 89 |  |
+| 1 | [DEWALT DCW600B](https://www.amazon.com/dp/B07KSRTDML?tag=toolboxtop10-20&linkCode=ll1) | $117.88 | 4.8 | 10906 | 93 |  |
+| 2 | [CRAFTSMAN CMCW400B](https://www.amazon.com/dp/B0BZQZ2NS9?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.7 | 442 | 89 |  |
 | 3 | [SEESII X1](https://www.amazon.com/dp/B0GR4HLXV8?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 66 | 89 | Best Overall |
 | 4 | [Makita XTR01Z](https://www.amazon.com/dp/B074BYS49M?tag=toolboxtop10-20&linkCode=ll1) | $149.12 | 4.7 | 2202 | 86 |  |
 | 5 | [JEXUGK JCWR-G1](https://www.amazon.com/dp/B0F32P9L82?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 84 | 85 | Best Budget |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V Max XR Cordless Router, Brushless, Tool Only (DCW600B)
 
-Price $114.75, 4.8 stars from 10906 Amazon reviews, score 93. 6K+/mo.
+Price $117.88, 4.8 stars from 10906 Amazon reviews, score 93. 6K+/mo.
 
 The best-selling cordless router by a wide margin: brushless, with variable speed, soft start, electronic feedback that holds speed in the cut, an electric brake and dual LEDs. Bare tool for DEWALT 20V owners.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-routers.html#B07KSRTDML
 
 CRAFTSMAN V20 Cordless Router, Variable Speed, Fixed Base, Bare Tool (CMCW400B)
 
-Price $80.59, 4.7 stars from 442 Amazon reviews, score 89. 600+/mo.
+Price $89.00, 4.7 stars from 442 Amazon reviews, score 89. 600+/mo.
 
 A brushless V20 router with variable speed, an LED and an edge guide and dust port in the box, for about $34 less than the DEWALT.
 
@@ -341,6 +341,7 @@ Compact routers can go in small trim-router tables, but battery runtime makes th
 
 ## What changed
 
+- 2026-12-20: Prices re-checked on 8 of 11 listings. Biggest price moves: the CRAFTSMAN CMCW400B rose from $80.59 to $89.
 - 2026-12-19: Prices re-checked on 8 of 11 listings. Biggest price moves: the RYOBI PCL424B dropped from $64.50 to $59.
 - 2026-12-18: Prices re-checked on 8 of 11 listings. Biggest price moves: the Milwaukee 2723-20 rose from $176.85 to $199; the RYOBI PCL424B rose from $59 to $64.50.
 - 2026-12-17: Prices re-checked on 9 of 11 listings. Biggest price moves: the SXGSXG RT01 dropped from $59.99 to $49.99; the CRAFTSMAN CMCW400B dropped from $90.27 to $79.99; the SEESII X1 rose from $89.99 to $99.99.

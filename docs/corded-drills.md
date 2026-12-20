@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-drills.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER DR260C at $39.99, rated 4.6 stars from 7,760 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the BLACK+DECKER DR260C at $39.99, rated 4.6 stars from 7,760 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [BLACK+DECKER DR260C](https://www.amazon.com/dp/B00T2VJ93C?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.6 stars (7,760 reviews). The value legend, and the highest-scoring corded drill here. 7,700 reviews at 4.6 stars, a keyless chuck, and variable-speed reversible control for around $48. The one to buy if you just need a reliable drill.
 - Best Budget: [Hammerhead 7.5A](https://www.amazon.com/dp/B08433C5J4?tag=toolboxtop10-20&linkCode=ll1), $32.52, 4.2 stars (2,377 reviews). At $32.52, a 7.5-amp hammer drill with a 6-piece bit set and 2,300 reviews behind it. Not refined, but fine for occasional drilling and light masonry.

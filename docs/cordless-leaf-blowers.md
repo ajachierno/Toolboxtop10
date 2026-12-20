@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-leaf-blowers.csv
 
 ## Quick answer
 
-Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,741 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,741 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [EGO LB5302](https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (6,741 reviews). EGO's long-running blower, with 6,741 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.
 - Best Budget: [MZK ET1613](https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1), $39.98, 4.3 stars (5,811 reviews). A budget 20V blower that claims 600 CFM and 200 mph with a battery in the box, for about $40.
@@ -24,7 +24,7 @@ A cordless leaf blower clears leaves, clippings and debris without gas, oil or a
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [EGO LB5302](https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 6741 | 96 | Best Overall |
-| 2 | [EGO LB6151](https://www.amazon.com/dp/B08VRZ172R?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.5 | 1582 | 96 |  |
+| 2 | [EGO LB6151](https://www.amazon.com/dp/B08VRZ172R?tag=toolboxtop10-20&linkCode=ll1) | $194.00 | 4.5 | 1582 | 96 |  |
 | 3 | [EGO LB8803-2](https://www.amazon.com/dp/B0DSFB2WBB?tag=toolboxtop10-20&linkCode=ll1) | $414.00 | 4.6 | 691 | 96 | Money No Object |
 | 4 | [EGO LB7654](https://www.amazon.com/dp/B09RNDQCV3?tag=toolboxtop10-20&linkCode=ll1) | $334.00 | 4.4 | 3639 | 95 |  |
 | 5 | [YOOVL LB-8184](https://www.amazon.com/dp/B0FLX45THX?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.3 | 1798 | 90 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B06Y52TZB2
 
 EGO POWER+ 615 CFM Cordless Leaf Blower with 2.5Ah Battery (LB6151)
 
-Price $219.00, 4.5 stars from 1582 Amazon reviews, score 96. 4K+/mo.
+Price $194.00, 4.5 stars from 1582 Amazon reviews, score 96. 4K+/mo.
 
 The best-value EGO: 615 CFM on turbo, a speed dial with cruise lock and up to 75 minutes on the included 2.5Ah battery.
 
@@ -334,6 +334,7 @@ On turbo, minutes, not hours. EGO lists up to 75 to 90 minutes at low speed. Use
 
 ## What changed
 
+- 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO LB6151 dropped from $219 to $194.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO LB6151 rose from $194 to $219.
 - 2026-12-15: Full audit. All 10 picks kept. The FAOGO RL-008 we warned about is gone from Amazon; the warning now covers the YUQUESEN RL-008 ($69.99), the same 980,000 RPM blower under another brand, which gives no airflow figure and lists two different weights.
 - 2026-12-14: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mini-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,328 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,328 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [SEESII M8 Max](https://www.amazon.com/dp/B0G7DY678V?tag=toolboxtop10-20&linkCode=ll1), $49.98, 4.4 stars (4,328 reviews). SEESII's step-up mini saw: brushless, an auto oiler, both bar sizes and two batteries at 3.2 lb.
 - Best Budget: [Tietoc MNCS-118](https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.4 stars (23,636 reviews). The most-reviewed mini saw here, with 23,636 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $34.99.
@@ -32,7 +32,7 @@ A mini chainsaw is a light, one-handed battery saw for pruning and small branche
 | 7 | [Saker SK1806D-G](https://www.amazon.com/dp/B0DGY3NHJV?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.5 | 4809 | 80 |  |
 | 8 | [Greenworks CS24L210](https://www.amazon.com/dp/B0BML4QZQJ?tag=toolboxtop10-20&linkCode=ll1) | $94.99 | 4.4 | 730 | 80 | Money No Object |
 | 9 | [CRAFTSMAN CMCCS320D1](https://www.amazon.com/dp/B0C7HNSJ4R?tag=toolboxtop10-20&linkCode=ll1) | $88.97 | 4.6 | 361 | 76 |  |
-| 10 | [Saker SK1806K-01](https://www.amazon.com/dp/B0D4DVK9GS?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.4 | 1703 | 75 |  |
+| 10 | [Saker SK1806K-01](https://www.amazon.com/dp/B0D4DVK9GS?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 1703 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -269,7 +269,7 @@ Review: https://toolboxtop10.com/mini-chainsaws.html#B0C7HNSJ4R
 
 Saker 6 Inch Mini Chainsaw Cordless, Battery Powered (SK1806K-01)
 
-Price $29.98, 4.4 stars from 1703 Amazon reviews, score 75. 1K+/mo.
+Price $29.99, 4.4 stars from 1703 Amazon reviews, score 75. 1K+/mo.
 
 A cheap single-battery Saker mini saw with a spare chain and oil in the box.
 

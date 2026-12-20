@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mig-welders.csv
 
 ## Quick answer
 
-Our top pick is the ARCCAPTAIN MIG250 at $499.97, rated 4.7 stars from 205 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the ARCCAPTAIN MIG250 at $499.97, rated 4.7 stars from 205 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [ARCCAPTAIN MIG250](https://www.amazon.com/dp/B0DKHCFZXV?tag=toolboxtop10-20&linkCode=ll1), $499.97, 4.7 stars (205 reviews). The most powerful welder here: 250 amps on 220V, six processes including spool-gun aluminum, and pre/post-flow gas control. It's tied for the best rating here at 4.7 stars.
 - Best Budget: [BESTMIG FLUX-135](https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.6 stars (480 reviews). A beginner flux-core welder that ships with a helmet and gloves, so you can start welding with one purchase.
@@ -27,7 +27,7 @@ A MIG welder feeds wire through a gun to join steel quickly, the easiest kind of
 | 3 | [ARCCAPTAIN MIG200](https://www.amazon.com/dp/B0B1TGZ8XN?tag=toolboxtop10-20&linkCode=ll1) | $349.99 | 4.5 | 1001 | 96 |  |
 | 4 | [YESWELDER YWM-160](https://www.amazon.com/dp/B0BX3VRGW3?tag=toolboxtop10-20&linkCode=ll1) | $179.99 | 4.5 | 957 | 90 |  |
 | 5 | [ARCCAPTAIN MIG165](https://www.amazon.com/dp/B0F89XL34N?tag=toolboxtop10-20&linkCode=ll1) | $189.97 | 4.4 | 341 | 90 |  |
-| 6 | [Lincoln Electric K5256-1](https://www.amazon.com/dp/B0BTMVVG35?tag=toolboxtop10-20&linkCode=ll1) | $434.95 | 4.5 | 306 | 82 |  |
+| 6 | [Lincoln Electric K5256-1](https://www.amazon.com/dp/B0BTMVVG35?tag=toolboxtop10-20&linkCode=ll1) | $433.08 | 4.5 | 306 | 82 |  |
 | 7 | [BESTMIG FLUX-135](https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 480 | 80 | Best Budget |
 | 8 | [FEMEROL MIG 130A](https://www.amazon.com/dp/B0D2226R5Q?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.5 | 315 | 80 |  |
 | 9 | [YESWELDER FLUX-135PRO](https://www.amazon.com/dp/B08CBBHFX5?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 3122 | 79 |  |
@@ -168,7 +168,7 @@ Review: https://toolboxtop10.com/mig-welders.html#B0F89XL34N
 
 Lincoln Electric Weld-PAK 90i MIG and Flux Core Wire Feed Welder, 120V (K5256-1)
 
-Price $434.95, 4.5 stars from 306 Amazon reviews, score 82. 100+/mo.
+Price $433.08, 4.5 stars from 306 Amazon reviews, score 82. 100+/mo.
 
 Lincoln's portable 120V welder does gas MIG and flux core, weighs 15 lb, and comes with a gas regulator, both drive rolls and contact tips.
 

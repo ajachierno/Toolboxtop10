@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/stud-finders.csv
 
 ## Quick answer
 
-Our top pick is the Franklin Sensors ProSensor M210 at $59.97, rated 4.6 stars from 6,926 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Franklin Sensors ProSensor M210 at $59.97, rated 4.6 stars from 6,926 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Franklin Sensors ProSensor M210](https://www.amazon.com/dp/B0917VXLDK?tag=toolboxtop10-20&linkCode=ll1), $59.97, 4.6 stars (6,926 reviews). The best-selling stud finder here: 13 sensors light up the full width of every stud under it at once, including double studs, with no calibration, a 1.7-inch depth, live wire detection, a bubble level and a pencil caddy.
 - Best Budget: [StudBuddy 001](https://www.amazon.com/dp/B00E4690X4?tag=toolboxtop10-20&linkCode=ll1), $9.97, 4.5 stars (16,260 reviews). One of the cheapest stud finders here: neodymium magnets stick to the wall where a drywall screw is, and the screw is in a stud. No batteries, no calibration, no false readings from wall density.
@@ -30,7 +30,7 @@ A stud finder tells you where to drive the screw so a TV or shelf stays on the w
 | 5 | [Zircon A200](https://www.amazon.com/dp/B09CVCZD1W?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.4 | 873 | 85 |  |
 | 6 | [Mecurate MSF60A](https://www.amazon.com/dp/B09C5LWZRQ?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.2 | 6977 | 83 |  |
 | 7 | [DEWALT DW0100](https://www.amazon.com/dp/B07GLCS7YY?tag=toolboxtop10-20&linkCode=ll1) | $20.59 | 4.1 | 5724 | 81 |  |
-| 8 | [CH Hanson 03040A](https://www.amazon.com/dp/B08DY3MKXQ?tag=toolboxtop10-20&linkCode=ll1) | $15.09 | 4.7 | 711 | 81 |  |
+| 8 | [CH Hanson 03040A](https://www.amazon.com/dp/B08DY3MKXQ?tag=toolboxtop10-20&linkCode=ll1) | $15.17 | 4.7 | 711 | 81 |  |
 | 9 | [StudBuddy 001](https://www.amazon.com/dp/B00E4690X4?tag=toolboxtop10-20&linkCode=ll1) | $9.97 | 4.5 | 16260 | 80 | Best Budget |
 | 10 | [CRAFTSMAN CMHT77633](https://www.amazon.com/dp/B07QJD6VLL?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.2 | 24020 | 73 |  |
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/stud-finders.html#B07GLCS7YY
 
 CH Hanson Magnetic Stud Finder, Battery-Free with Rare Earth Magnets and Built-In Level (03040A)
 
-Price $15.09, 4.7 stars from 711 Amazon reviews, score 81. 3K+/mo.
+Price $15.17, 4.7 stars from 711 Amazon reviews, score 81. 3K+/mo.
 
 The highest-rated stud finder here: a rare-earth magnet locator with a rotating built-in level for marking level and plumb lines, and a limited lifetime warranty.
 

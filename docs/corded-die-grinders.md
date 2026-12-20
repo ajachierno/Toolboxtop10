@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-die-grinders.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE4887 at $159.32, rated 4.7 stars from 963 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the DEWALT DWE4887 at $159.32, rated 4.7 stars from 963 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1), $159.32, 4.7 stars (963 reviews). The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.
 - Best Budget: [SENCAN SC-702517](https://www.amazon.com/dp/B0F842WS8M?tag=toolboxtop10-20&linkCode=ll1), $65.89, 3.9 stars (72 reviews). The standard-length version of SENCAN's budget grinder: a 5.5 A, 600 W motor and a six-position speed dial from 10,000 to 33,000 rpm, at 3.7 lb.
@@ -26,8 +26,8 @@ A corded die grinder spins 1/4 in burrs and stones at 25,000 to 33,000 rpm for a
 | 1 | [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1) | $159.32 | 4.7 | 963 | 90 | Best Overall |
 | 2 | [Makita GD0600](https://www.amazon.com/dp/B000I6PIQ2?tag=toolboxtop10-20&linkCode=ll1) | $195.00 | 4.4 | 1009 | 88 |  |
 | 3 | [DEWALT DWE4887N](https://www.amazon.com/dp/B00SHAW3VY?tag=toolboxtop10-20&linkCode=ll1) | $162.99 | 4.7 | 82 | 84 |  |
-| 4 | [Makita GD0601](https://www.amazon.com/dp/B001ASC73E?tag=toolboxtop10-20&linkCode=ll1) | $151.59 | 4.6 | 1153 | 82 |  |
-| 5 | [Makita GD0603](https://www.amazon.com/dp/B01C3WPX6I?tag=toolboxtop10-20&linkCode=ll1) | $112.25 | 4.5 | 322 | 82 |  |
+| 4 | [Makita GD0601](https://www.amazon.com/dp/B001ASC73E?tag=toolboxtop10-20&linkCode=ll1) | $150.75 | 4.6 | 1153 | 82 |  |
+| 5 | [Makita GD0603](https://www.amazon.com/dp/B01C3WPX6I?tag=toolboxtop10-20&linkCode=ll1) | $128.20 | 4.5 | 322 | 82 |  |
 | 6 | [DEWALT DWE4997VS](https://www.amazon.com/dp/B086XLM6BP?tag=toolboxtop10-20&linkCode=ll1) | $339.99 | 4.5 | 24 | 82 | Money No Object |
 | 7 | [SENCAN SC-702517](https://www.amazon.com/dp/B0F842WS8M?tag=toolboxtop10-20&linkCode=ll1) | $65.89 | 3.9 | 72 | 72 | Best Budget |
 | 8 | [Hoteche PG801210A](https://www.amazon.com/dp/B0D69N49QN?tag=toolboxtop10-20&linkCode=ll1) | $54.66 | 4.1 | 57 | 64 |  |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/corded-die-grinders.html#B00SHAW3VY
 
 Makita GD0601 1/4" Die Grinder, with AC/DC Switch
 
-Price $151.59, 4.6 stars from 1153 Amazon reviews, score 82. 50+/mo.
+Price $150.75, 4.6 stars from 1153 Amazon reviews, score 82. 50+/mo.
 
 Makita's long-running straight die grinder and the most-reviewed tool here. A 3.5 A motor runs 25,000 rpm at a quoted 73 dB(A), the barrel is slim, and vents push exhaust air away from your face.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/corded-die-grinders.html#B001ASC73E
 
 Makita GD0603 1/4" Compact Die Grinder
 
-Price $112.25, 4.5 stars from 322 Amazon reviews, score 82. 50+/mo.
+Price $128.20, 4.5 stars from 322 Amazon reviews, score 82. 50+/mo.
 
 The lightest name-brand grinder here at 2.1 lb, with a 2-1/2 in barrel and a contoured neck grip for a second hand position. The 2.2 A motor suits small burrs and detail work more than heavy stock removal.
 
@@ -343,6 +343,7 @@ Every burr, stone and wheel has a maximum safe rpm printed on it or its package.
 
 ## What changed
 
+- 2026-12-20: Prices re-checked on 9 of 11 listings. Biggest price moves: the Makita GD0603 rose from $112.25 to $128.20.
 - 2026-12-18: Prices, ratings and review counts re-checked on 9 of 11 listings. Biggest price moves: the Makita GD0603 dropped from $128.50 to $112.25.
 - 2026-12-12: Prices, ratings and review counts re-checked on 8 of 11 listings. Price changes were all under 8%.
 - 2026-12-05: Prices re-checked on 9 of 11 listings. Biggest price moves: the AOBEN AT3504C dropped from $79.99 to $64.99.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-shop-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the CRAFTSMAN CMXEVBE17595 at $127.49, rated 4.7 stars from 8,663 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the CRAFTSMAN CMXEVBE17595 at $127.49, rated 4.7 stars from 8,663 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [CRAFTSMAN CMXEVBE17595](https://www.amazon.com/dp/B07H84CNG9?tag=toolboxtop10-20&linkCode=ll1), $127.49, 4.7 stars (8,663 reviews). The big garage vac: 16 gallons, 6.5 peak HP, a 2-1/2 in. hose, and an oversized drain for flooded basements. It's 26 lb and needs floor space, but it swallows sawdust and water that would choke a small vac.
 - Best Budget: [STANLEY SL18116P](https://www.amazon.com/dp/B00IS94BWS?tag=toolboxtop10-20&linkCode=ll1), $57.39, 4.6 stars (14,671 reviews). The most-reviewed shop vac on Amazon: a 6-gallon, 4 peak HP vac with a rear blower port for under $60. It suits garage, car, and small-shop cleanup where you don't need a big tank.
@@ -24,13 +24,13 @@ A shop vac picks up sawdust, drywall dust, water, and whatever else would wreck 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [CRAFTSMAN CMXEVBE17595](https://www.amazon.com/dp/B07H84CNG9?tag=toolboxtop10-20&linkCode=ll1) | $127.49 | 4.7 | 8663 | 94 | Best Overall |
 | 2 | [DEWALT DXV12P](https://www.amazon.com/dp/B07BYGDFKB?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.7 | 2197 | 94 |  |
-| 3 | [DEWALT DXV06P](https://www.amazon.com/dp/B07BY8BZ3K?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.7 | 5785 | 90 |  |
+| 3 | [DEWALT DXV06P](https://www.amazon.com/dp/B07BY8BZ3K?tag=toolboxtop10-20&linkCode=ll1) | $108.10 | 4.7 | 5785 | 90 |  |
 | 4 | [Shop-Vac 5989305](https://www.amazon.com/dp/B075MWCF8L?tag=toolboxtop10-20&linkCode=ll1) | $76.48 | 4.4 | 3564 | 85 |  |
 | 5 | [STANLEY SL18116P](https://www.amazon.com/dp/B00IS94BWS?tag=toolboxtop10-20&linkCode=ll1) | $57.39 | 4.6 | 14671 | 83 | Best Budget |
 | 6 | [CRAFTSMAN CMXEVBE17250](https://www.amazon.com/dp/B07QXWG93C?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.4 | 10430 | 82 |  |
-| 7 | [Vacmaster VBVB611PF 1101](https://www.amazon.com/dp/B0989THQLK?tag=toolboxtop10-20&linkCode=ll1) | $78.98 | 4.5 | 2316 | 82 |  |
+| 7 | [Vacmaster VBVB611PF 1101](https://www.amazon.com/dp/B0989THQLK?tag=toolboxtop10-20&linkCode=ll1) | $78.97 | 4.5 | 2316 | 82 |  |
 | 8 | [Shop-Vac 5922805](https://www.amazon.com/dp/B0DF93DC4H?tag=toolboxtop10-20&linkCode=ll1) | $67.98 | 4.5 | 609 | 82 |  |
-| 9 | [Vacmaster VOC508S 1101](https://www.amazon.com/dp/B08P1M8NX2?tag=toolboxtop10-20&linkCode=ll1) | $62.98 | 4.5 | 3084 | 78 |  |
+| 9 | [Vacmaster VOC508S 1101](https://www.amazon.com/dp/B08P1M8NX2?tag=toolboxtop10-20&linkCode=ll1) | $67.48 | 4.5 | 3084 | 78 |  |
 | 10 | [Amazon Basics VO407S](https://www.amazon.com/dp/B09T3W8VSY?tag=toolboxtop10-20&linkCode=ll1) | $58.49 | 4.4 | 2845 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B07BYGDFKB
 
 DEWALT DXV06P 6 Gallon 4 Peak HP Poly Wet/Dry Vacuum with Blower
 
-Price $109.99, 4.7 stars from 5785 Amazon reviews, score 90. 400+/mo.
+Price $108.10, 4.7 stars from 5785 Amazon reviews, score 90. 400+/mo.
 
 A compact 6-gallon vac with a full-size 1-7/8 in. hose, rubberized casters, and a blower port. It's the one to buy if you want a jobsite-size hose on a vac you can lift into a truck.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B07QXWG93C
 
 Vacmaster VBVB611PF 1101 6 Gal 5 Peak HP Wet/Dry Vac with Detachable Blower
 
-Price $78.98, 4.5 stars from 2316 Amazon reviews, score 82. 300+/mo.
+Price $78.97, 4.5 stars from 2316 Amazon reviews, score 82. 300+/mo.
 
 A 6-gallon vac whose motor head lifts off to become a handheld leaf blower (190 mph max). It suits anyone who wants to clear a garage floor or driveway with the same tool.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B0DF93DC4H
 
 Vacmaster VOC508S 1101 5-Gal 4 Peak HP Stainless Steel Wet/Dry Vac
 
-Price $62.98, 4.5 stars from 3084 Amazon reviews, score 78. 1K+/mo.
+Price $67.48, 4.5 stars from 3084 Amazon reviews, score 78. 1K+/mo.
 
 A 5-gallon stainless steel tank and a 135 air watt motor for about $75. It comes with a cartridge filter for dry pickup and a foam filter for wet jobs.
 

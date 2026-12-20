@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-random-orbital-sanders.csv
 
 ## Quick answer
 
-Our top pick is the Bosch ROS20VSC at $69, rated 4.6 stars from 5,063 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Bosch ROS20VSC at $69, rated 4.6 stars from 5,063 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Bosch ROS20VSC](https://www.amazon.com/dp/B00BD5G9VA?tag=toolboxtop10-20&linkCode=ll1), $69.00, 4.6 stars (5,063 reviews). The most feature-complete sander here. Variable speed, a pad-dampening system that fights swirl marks on lift-off, and a twist-off dust canister with a microfilter that traps particles down to half a micron. Comes with the canister, a vacuum adapter, and a carrying bag, so it does everything out of the box.
 - Best Budget: [SKIL SR211601](https://www.amazon.com/dp/B07FKBDNNQ?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.5 stars (7,902 reviews). The value pick, and the best-selling random orbital sander on Amazon at 5,000+ a month. Under $40 gets you variable speed and a clear cyclonic dust box that snaps off to empty, plus three sanding sheets to start. A lot of tool for the money, and the reason it's the category's #1 seller.
@@ -26,7 +26,7 @@ A random orbital sander spins and orbits its pad at the same time, so it smooths
 | 1 | [Bosch ROS20VSC](https://www.amazon.com/dp/B00BD5G9VA?tag=toolboxtop10-20&linkCode=ll1) | $69.00 | 4.6 | 5063 | 96 | Best Overall |
 | 2 | [Metabo HPT SV13YST](https://www.amazon.com/dp/B07MYYNXPQ?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.5 | 669 | 92 |  |
 | 3 | [SKIL SR211601](https://www.amazon.com/dp/B07FKBDNNQ?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.5 | 7902 | 90 | Best Budget |
-| 4 | [DEWALT DWE6421K](https://www.amazon.com/dp/B00ZWJDPTC?tag=toolboxtop10-20&linkCode=ll1) | $94.00 | 4.7 | 5644 | 87 |  |
+| 4 | [DEWALT DWE6421K](https://www.amazon.com/dp/B00ZWJDPTC?tag=toolboxtop10-20&linkCode=ll1) | $64.89 | 4.7 | 5644 | 87 |  |
 | 5 | [DEWALT DWE6423](https://www.amazon.com/dp/B0858C7X3M?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.6 | 3726 | 87 |  |
 | 6 | [DEKOPRO DKOS30A125Y](https://www.amazon.com/dp/B0D9VTX51B?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 3597 | 86 |  |
 | 7 | [HYCHIKA OS300W](https://www.amazon.com/dp/B098L66VWW?tag=toolboxtop10-20&linkCode=ll1) | $29.15 | 4.5 | 1962 | 86 |  |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/corded-random-orbital-sanders.html#B07FKBDNNQ
 
 DEWALT Orbital Sander Kit, 5 inch, 3 Amp, Corded, 12,000 OPM (DWE6421K)
 
-Price $94.00, 4.7 stars from 5644 Amazon reviews, score 87. 700+/mo.
+Price $64.89, 4.7 stars from 5644 Amazon reviews, score 87. 700+/mo.
 
 The everyday pick for most people. The 3-amp motor runs a fixed 12,000 OPM, the short body gets you close to the work, and the dust port clicks onto a DEWALT vac or any 1-1/4" shop-vac hose for real dust control. Ships as a kit with a dust bag and a carrying bag, and carries a 3-year warranty.
 
@@ -342,6 +342,7 @@ OPM is orbits per minute — how fast the pad moves. Higher OPM removes material
 
 ## What changed
 
+- 2026-12-20: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DWE6421K dropped from $94 to $64.89.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Makita BO5041 rose from $84.99 to $95.99.
 - 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DWE6421K rose from $64.89 to $94.
 - 2026-12-17: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DWE6421K dropped from $92.50 to $64.89.

@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/corded-string-trimmers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BESTA510 at $54.99, rated 4.4 stars from 16,395 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the BLACK+DECKER BESTA510 at $59, rated 4.4 stars from 16,395 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [BLACK+DECKER BESTA510](https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1), $54.99, 4.4 stars (16,395 reviews). The best seller and the most-reviewed corded trimmer on Amazon, with 16,395 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $54.99.
+- Best Overall: [BLACK+DECKER BESTA510](https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.4 stars (16,395 reviews). The best seller and the most-reviewed corded trimmer on Amazon, with 16,395 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $59.
 - Best Budget: [BLACK+DECKER BEST935](https://www.amazon.com/dp/B08W2BKMX6?tag=toolboxtop10-20&linkCode=ll1), $39.00, 4.3 stars (749 reviews). The cheapest BLACK+DECKER corded trimmer here at $39.00, with a 4-amp motor, a 13-inch swath and automatic line feed. It rates 4.3 stars on 749 reviews.
 - Money No Object: [BLACK+DECKER BESTA512CM](https://www.amazon.com/dp/B078YYPWLY?tag=toolboxtop10-20&linkCode=ll1), $89.00, 4.1 stars (9,765 reviews). A 6.5-amp trimmer that clips into a 12-inch mower deck, so one tool trims, edges and mows a very small lawn. It has 9,765 reviews at 4.1 stars and costs $89.00.
 - Skip: DEKOPRO DKPGGTB025C1-K1UL-GGAZ. The weakest motor and narrowest swath in the search, sold as "powerful" for $69.99, $17 more than a 6.5-amp, 14-inch BLACK+DECKER.
@@ -23,7 +23,7 @@ A corded string trimmer never needs a charge or a gas mix, and it costs less tha
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [BLACK+DECKER BESTA510](https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.4 | 16395 | 95 | Best Overall |
+| 1 | [BLACK+DECKER BESTA510](https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.4 | 16395 | 95 | Best Overall |
 | 2 | [BLACK+DECKER BESTE620](https://www.amazon.com/dp/B08BHMM8V3?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.2 | 1186 | 93 |  |
 | 3 | [WORX WG119](https://www.amazon.com/dp/B00GRL9UTS?tag=toolboxtop10-20&linkCode=ll1) | $48.99 | 4.0 | 989 | 91 |  |
 | 4 | [CRAFTSMAN CMEST913](https://www.amazon.com/dp/B083WPHY59?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.0 | 526 | 91 |  |
@@ -40,9 +40,9 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 BLACK+DECKER 14-Inch 2-in-1 Corded String Trimmer and Edger with Auto Feed, 6.5 Amp (BESTA510)
 
-Price $54.99, 4.4 stars from 16395 Amazon reviews, score 95. 1K+/mo.
+Price $59.00, 4.4 stars from 16395 Amazon reviews, score 95. 1K+/mo.
 
-The best seller and the most-reviewed corded trimmer on Amazon, with 16,395 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $54.99.
+The best seller and the most-reviewed corded trimmer on Amazon, with 16,395 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $59.
 
 Best for: Most yards within reach of an outlet that need trimming and edging.
 
@@ -82,7 +82,7 @@ Pros:
 
 Cons:
 
-- About $4 more than the BESTA510
+- Same price as the BESTA510
 - 4.2 stars on 1,186 reviews
 
 Specs: swath: 14 in; motor: 6.5 A; line: Push-button EASYFEED; weight: 5.3 lb; extras: Rotates to a wheeled edger
@@ -123,7 +123,7 @@ CRAFTSMAN WEEDWACKER 14-Inch Corded String Trimmer/Edger, 6.5 Amp (CMEST913)
 
 Price $79.99, 4.0 stars from 526 Amazon reviews, score 91. 50+/mo.
 
-CRAFTSMAN's 6.5-amp, 14-inch trimmer with push-button feed, an edging mode and an adjustable-length pole. At $79.99 it costs $25 more than the BESTA510, which has the same motor rating and swath.
+CRAFTSMAN's 6.5-amp, 14-inch trimmer with push-button feed, an edging mode and an adjustable-length pole. At $79.99 it costs $21 more than the BESTA510, which has the same motor rating and swath.
 
 Best for: CRAFTSMAN owners and taller users who want an adjustable pole.
 
@@ -320,7 +320,7 @@ The weakest motor and narrowest swath in the search, sold as "powerful" for $69.
 - Its 2.2-amp motor is a third of the BESTA510's 6.5 amps, and its 9-inch swath is 5 inches narrower, yet it costs $69.99 vs $54.99.
 - The title calls it "Powerful"; 11,000 rpm on a 2.2-amp motor is a no-load speed, not cutting power.
 - The listing says it pays out about half an inch of line every time you pull the trigger, so stop-start trimming uses up line fast.
-- The cheapest pick here, the $31.94 WEN, has a wider 10-inch swath.
+- The cheapest pick here, the $28.99 WEN, has a wider 10-inch swath.
 
 Amazon listing: https://www.amazon.com/dp/B0GX9LCTHR?tag=toolboxtop10-20&linkCode=ll1
 

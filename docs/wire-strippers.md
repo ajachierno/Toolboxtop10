@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/wire-strippers.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,292 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,292 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Klein Tools 11063W](https://www.amazon.com/dp/B00BC39YFQ?tag=toolboxtop10-20&linkCode=ll1), $30.97, 4.8 stars (11,292 reviews). A heavy-duty automatic stripper with a cast alloy body that strips 8-20 AWG solid wire in one squeeze and rates 4.8 stars.
 - Best Budget: [haisstronica HX1519](https://www.amazon.com/dp/B0B2NWK1QX?tag=toolboxtop10-20&linkCode=ll1), $12.49, 4.6 stars (4,174 reviews). A self-adjusting stripper with a built-in crimper and cutter for 24-10 AWG, for about $9 less than the Klein 11061.
-- Money No Object: [KNIPEX 13 72 8](https://www.amazon.com/dp/B08L8D54FB?tag=toolboxtop10-20&linkCode=ll1), $60.54, 4.8 stars (3,888 reviews). A premium forged KNIPEX stripper with locating ridges to find the right hole by feel, screw cutting and shear blades KNIPEX says cut 50% more than competitors.
+- Money No Object: [KNIPEX 13 72 8](https://www.amazon.com/dp/B08L8D54FB?tag=toolboxtop10-20&linkCode=ll1), $59.51, 4.8 stars (3,888 reviews). A premium forged KNIPEX stripper with locating ridges to find the right hole by feel, screw cutting and shear blades KNIPEX says cut 50% more than competitors.
 - Skip: Htaexpu Wire Stripper. A $4 stripper whose listing disagrees with itself on the wire sizes it handles and doesn't even spell its own brand consistently.
 
 A wire stripper removes insulation without nicking the copper, which a knife can't do reliably. We ranked 10 best-sellers from Klein, KNIPEX, IRWIN and value brands on rating, review volume and features (self-adjusting jaws, a crimper, screw or bolt cutters and separate solid and stranded markings). Klein makes three of the ten picks.
@@ -25,10 +25,10 @@ A wire stripper removes insulation without nicking the copper, which a knife can
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Klein Tools 11063W](https://www.amazon.com/dp/B00BC39YFQ?tag=toolboxtop10-20&linkCode=ll1) | $30.97 | 4.8 | 11292 | 89 | Best Overall |
 | 2 | [haisstronica HX1519](https://www.amazon.com/dp/B0B2NWK1QX?tag=toolboxtop10-20&linkCode=ll1) | $12.49 | 4.6 | 4174 | 88 | Best Budget |
-| 3 | [Klein Tools 11061](https://www.amazon.com/dp/B00CXKOEQ6?tag=toolboxtop10-20&linkCode=ll1) | $22.97 | 4.6 | 10683 | 87 |  |
+| 3 | [Klein Tools 11061](https://www.amazon.com/dp/B00CXKOEQ6?tag=toolboxtop10-20&linkCode=ll1) | $22.96 | 4.6 | 10683 | 87 |  |
 | 4 | [IRWIN 2078309](https://www.amazon.com/dp/B000JNNWQ2?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.7 | 21356 | 86 |  |
 | 5 | [Klein Tools 11055](https://www.amazon.com/dp/B00080DPNQ?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.8 | 8472 | 86 |  |
-| 6 | [KNIPEX 13 72 8](https://www.amazon.com/dp/B08L8D54FB?tag=toolboxtop10-20&linkCode=ll1) | $60.54 | 4.8 | 3888 | 86 | Money No Object |
+| 6 | [KNIPEX 13 72 8](https://www.amazon.com/dp/B08L8D54FB?tag=toolboxtop10-20&linkCode=ll1) | $59.51 | 4.8 | 3888 | 86 | Money No Object |
 | 7 | [Amazon Basics DS-SWP](https://www.amazon.com/dp/B07TS6KCXD?tag=toolboxtop10-20&linkCode=ll1) | $13.11 | 4.2 | 5197 | 85 |  |
 | 8 | [VCELINK GJ702BL-1P](https://www.amazon.com/dp/B08G48R47N?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 4515 | 82 |  |
 | 9 | [KNIPEX 12 62 180](https://www.amazon.com/dp/B003B8WB5U?tag=toolboxtop10-20&linkCode=ll1) | $52.19 | 4.4 | 1917 | 82 |  |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B0B2NWK1QX
 
 Klein Tools 11061 8-Inch Self-Adjusting Wire Stripper/Cutter
 
-Price $22.97, 4.6 stars from 10683 Amazon reviews, score 87. 2K+/mo.
+Price $22.96, 4.6 stars from 10683 Amazon reviews, score 87. 2K+/mo.
 
 Klein's self-adjusting stripper grabs and strips in one squeeze and handles 12/2 and 14/3 Romex sheathing, not just individual conductors.
 
@@ -167,7 +167,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B00080DPNQ
 
 KNIPEX 13 72 8 Forged Wire Stripper, 8-Inch
 
-Price $60.54, 4.8 stars from 3888 Amazon reviews, score 86. 5K+/mo.
+Price $59.51, 4.8 stars from 3888 Amazon reviews, score 86. 5K+/mo.
 
 A premium forged KNIPEX stripper with locating ridges to find the right hole by feel, screw cutting and shear blades KNIPEX says cut 50% more than competitors.
 

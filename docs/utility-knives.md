@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/utility-knives.csv
 
 ## Quick answer
 
-Our top pick is the VOTREK UK003 at $11.99, rated 4.8 stars from 519 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the VOTREK UK003 at $11.99, rated 4.8 stars from 519 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [VOTREK UK003](https://www.amazon.com/dp/B0GJFSCQHZ?tag=toolboxtop10-20&linkCode=ll1), $11.99, 4.8 stars (519 reviews). A two-pack of metal retractable box cutters that store spare blades in the handle and swap blades without tools. It's #4 in Amazon's utility knife results.
 - Best Budget: [WORKPRO W013053](https://www.amazon.com/dp/B097SXK3FG?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.8 stars (11,839 reviews). The best-selling and among the best-rated knives here: an aluminum retractable knife with three blade positions, quick blade changes and 10 spare blades, for under $10.

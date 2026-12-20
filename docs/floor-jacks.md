@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/floor-jacks.csv
 
 ## Quick answer
 
-Our top pick is the AV Steel AV-300102F at $169.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the AV Steel AV-300102F at $169.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [AV Steel AV-300102F](https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1), $169.99, 4.6 stars (262 reviews). The widest lift range here: a 3-1/8-inch entry that slides under low cars and a 19-7/8-inch top that reaches SUVs, with a dual-piston pump, a 3-ton rating and the ANSI/ASME PASE standard.
 - Best Budget: [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1), $53.67, 4.4 stars (2,033 reviews). The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.
@@ -25,7 +25,7 @@ A floor jack lifts one corner or end of a vehicle so you can set jack stands und
 | 1 | [AV Steel AV-300102F](https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.6 | 262 | 96 | Best Overall |
 | 2 | [Jack Boss AS830011L](https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.4 | 899 | 95 |  |
 | 3 | [VEVOR K500](https://www.amazon.com/dp/B0BR55WLJH?tag=toolboxtop10-20&linkCode=ll1) | $159.56 | 4.4 | 493 | 95 |  |
-| 4 | [AV Steel AV-300101F](https://www.amazon.com/dp/B0D2V3L271?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.6 | 361 | 87 |  |
+| 4 | [AV Steel AV-300101F](https://www.amazon.com/dp/B0D2V3L271?tag=toolboxtop10-20&linkCode=ll1) | $138.99 | 4.6 | 361 | 87 |  |
 | 5 | [Maxority MAX1901-20MIX](https://www.amazon.com/dp/B0DP7QCCMX?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.7 | 652 | 85 |  |
 | 6 | [VEVOR S385](https://www.amazon.com/dp/B0BT8XB4MK?tag=toolboxtop10-20&linkCode=ll1) | $63.90 | 4.3 | 1750 | 82 |  |
 | 7 | [LARBANKE S460-X](https://www.amazon.com/dp/B0GY3MRZG2?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 337 | 82 |  |
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/floor-jacks.html#B0BR55WLJH
 
 AV Steel 3 Ton Floor Jack (6000 lbs), Single Piston, Lift Range 5.5" to 18.5" (AV-300101F)
 
-Price $139.99, 4.6 stars from 361 Amazon reviews, score 87. 300+/mo.
+Price $138.99, 4.6 stars from 361 Amazon reviews, score 87. 300+/mo.
 
 A heavy 63.8 lb steel jack for cars, SUVs, minivans and standard pickups, meeting ANSI/ASME PASE, with a note recommending a jack-point adapter for EVs.
 

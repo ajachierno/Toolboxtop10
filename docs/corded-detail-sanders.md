@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-detail-sanders.csv
 
 ## Quick answer
 
-Our top pick is the SKIL SR232301 at $34, rated 4.5 stars from 7,201 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the SKIL SR232301 at $34, rated 4.5 stars from 7,201 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [SKIL SR232301](https://www.amazon.com/dp/B07FDL1TW5?tag=toolboxtop10-20&linkCode=ll1), $34.00, 4.5 stars (7,201 reviews). By far the best-selling detail sander: a 4-in-1 with three tool-free attachments for corners, edges and contours, a micro-filter dust box, a 1-1/4-inch vacuum port and 12 sheets in the box.
 - Best Budget: [WEN 6301](https://www.amazon.com/dp/B000EUH4TG?tag=toolboxtop10-20&linkCode=ll1), $18.11, 4.6 stars (5,789 reviews). One of the cheapest detail sanders here and one of the best rated: a 2 lb sander with a 3.75 x 5.5-inch hook-and-loop pad, an angled tip and a dust port.
@@ -25,8 +25,8 @@ A detail sander (often called a mouse sander) has an iron-shaped pad that reache
 | 1 | [SKIL SR232301](https://www.amazon.com/dp/B07FDL1TW5?tag=toolboxtop10-20&linkCode=ll1) | $34.00 | 4.5 | 7201 | 96 | Best Overall |
 | 2 | [WEN 6301](https://www.amazon.com/dp/B000EUH4TG?tag=toolboxtop10-20&linkCode=ll1) | $18.11 | 4.6 | 5789 | 89 | Best Budget |
 | 3 | [SKIL SR250801](https://www.amazon.com/dp/B07FCS4HVW?tag=toolboxtop10-20&linkCode=ll1) | $27.99 | 4.6 | 3259 | 89 |  |
-| 4 | [BLACK+DECKER BDEMS600](https://www.amazon.com/dp/B00OJWLNMO?tag=toolboxtop10-20&linkCode=ll1) | $51.39 | 4.5 | 19129 | 82 |  |
-| 5 | [HYCHIKA MS200W](https://www.amazon.com/dp/B08HQ59Q91?tag=toolboxtop10-20&linkCode=ll1) | $29.57 | 4.4 | 2501 | 82 |  |
+| 4 | [BLACK+DECKER BDEMS600](https://www.amazon.com/dp/B00OJWLNMO?tag=toolboxtop10-20&linkCode=ll1) | $50.01 | 4.5 | 19129 | 82 |  |
+| 5 | [HYCHIKA MS200W](https://www.amazon.com/dp/B08HQ59Q91?tag=toolboxtop10-20&linkCode=ll1) | $28.78 | 4.4 | 2501 | 82 |  |
 | 6 | [HYCHIKA TX104](https://www.amazon.com/dp/B0CZ3GP76F?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.4 | 321 | 82 |  |
 | 7 | [WORKPRO W125171AE](https://www.amazon.com/dp/B0B3J2N53F?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.4 | 300 | 82 |  |
 | 8 | [CRAFTSMAN CMEW210](https://www.amazon.com/dp/B0C6V4C641?tag=toolboxtop10-20&linkCode=ll1) | $69.39 | 4.6 | 169 | 82 |  |
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/corded-detail-sanders.html#B07FCS4HVW
 
 BLACK+DECKER Detail Sander, 1.2 Amp, 16,000 OPM, 3-Position Grip, Dust Collector (BDEMS600)
 
-Price $51.39, 4.5 stars from 19129 Amazon reviews, score 82. 2K+/mo.
+Price $50.01, 4.5 stars from 19129 Amazon reviews, score 82. 2K+/mo.
 
 The classic Mouse, with the most reviews of any detail sander by a wide margin. The fastest pad here at 16,000 opm, a detail finger for tight spots, a 3-position grip and a 2-year warranty.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/corded-detail-sanders.html#B00OJWLNMO
 
 HYCHIKA Detail Sander, 14,000 OPM, 12 Pcs Sandpapers, Dust Collection (MS200W)
 
-Price $29.57, 4.4 stars from 2501 Amazon reviews, score 82. 2K+/mo.
+Price $28.78, 4.4 stars from 2501 Amazon reviews, score 82. 2K+/mo.
 
 A 1.6A detail sander that sells over 1,000 a month, with a 6-hole dust system, a dust bag and 12 sheets in three grits.
 

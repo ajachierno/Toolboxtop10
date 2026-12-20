@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/electric-pressure-washers.csv
 
 ## Quick answer
 
-Our top pick is the Westinghouse WPX3000e at $279, rated 4.6 stars from 1,487 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Westinghouse WPX3000e at $279, rated 4.6 stars from 1,487 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Westinghouse WPX3000e](https://www.amazon.com/dp/B0CQMZ4BG5?tag=toolboxtop10-20&linkCode=ll1), $279.00, 4.6 stars (1,487 reviews). A step up to an induction motor (quieter and longer-lived than the usual universal motor), 2,600 rated PSI, a steel frame with 10-inch never-flat wheels and a 35-foot GFCI cord.
 - Best Budget: [Westinghouse ePX3100](https://www.amazon.com/dp/B083B2M9NT?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.5 stars (7,657 reviews). The ePX3500's slightly smaller sibling, with the same 25-foot hose, soap tank and compact body at 1,900 rated PSI.
@@ -32,7 +32,7 @@ An electric pressure washer plugs into the wall: no gas, no oil, and it starts w
 | 7 | [Westinghouse ePX3100s](https://www.amazon.com/dp/B0H5YWS7J9?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.7 | 565 | 77 |  |
 | 8 | [Greenworks GPW2101A](https://www.amazon.com/dp/B0DC11RC2Y?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.5 | 438 | 76 |  |
 | 9 | [CRAFTSMAN CMEPW1700](https://www.amazon.com/dp/B085285X4J?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.3 | 3600 | 74 |  |
-| 10 | [A-iPower E2800-FM](https://www.amazon.com/dp/B0G36GCFBQ?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.3 | 54 | 74 |  |
+| 10 | [A-iPower E2800-FM](https://www.amazon.com/dp/B0G36GCFBQ?tag=toolboxtop10-20&linkCode=ll1) | $159.00 | 4.3 | 54 | 74 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/electric-pressure-washers.html#B085285X4J
 
 A-iPower Electric Pressure Washer 2800 Max PSI 1.7 Max GPM
 
-Price $149.99, 4.3 stars from 54 Amazon reviews, score 74. 50+/mo.
+Price $159.00, 4.3 stars from 54 Amazon reviews, score 74. 50+/mo.
 
 A budget washer that lists both its max and rated numbers honestly: 2,000 rated PSI and 1.2 rated GPM, a 25-foot hose, a 35-foot cord and five nozzles.
 

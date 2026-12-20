@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-oscillating-tools.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE315K at $192.98, rated 4.8 stars from 2,700 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the DEWALT DWE315K at $192.98, rated 4.8 stars from 2,700 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [DEWALT DWE315K](https://www.amazon.com/dp/B00DQH1K2Q?tag=toolboxtop10-20&linkCode=ll1), $192.98, 4.8 stars (2,700 reviews). The pro's corded pick. A refined DEWALT with a dual-grip body, tool-free blade change, and a big accessory kit — 4.8 stars over 2,600 reviews. Expensive, but the one to buy if price is no object.
 - Best Budget: [WEN 3.5A](https://www.amazon.com/dp/B0BVSKCNLC?tag=toolboxtop10-20&linkCode=ll1), $44.99, 4.4 stars (363 reviews). A value pick. WEN's usual formula of real power for a low price: a 3.5-amp motor with variable speed and an accessory set for about $50, from a brand that specializes in value tools.
@@ -29,7 +29,7 @@ An oscillating multi-tool vibrates a blade side to side thousands of times a min
 | 5 | [AVID POWER 3.5A](https://www.amazon.com/dp/B07CTDRR4K?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.4 | 4031 | 94 |  |
 | 6 | [ENERTWIST 4.2A](https://www.amazon.com/dp/B082N3411N?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.4 | 2033 | 94 |  |
 | 7 | [Dremel MM35](https://www.amazon.com/dp/B0CZV35YGZ?tag=toolboxtop10-20&linkCode=ll1) | $75.97 | 4.6 | 118 | 93 |  |
-| 8 | [DEWALT DWE315SK](https://www.amazon.com/dp/B09DJ9HN82?tag=toolboxtop10-20&linkCode=ll1) | $134.67 | 4.7 | 87 | 92 |  |
+| 8 | [DEWALT DWE315SK](https://www.amazon.com/dp/B09DJ9HN82?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.7 | 87 | 92 |  |
 | 9 | [WEN 3.5A](https://www.amazon.com/dp/B0BVSKCNLC?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.4 | 363 | 91 | Best Budget |
 | 10 | [Hammerhead 2.2A](https://www.amazon.com/dp/B085WFDHHS?tag=toolboxtop10-20&linkCode=ll1) | $34.63 | 4.5 | 2479 | 89 |  |
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/corded-oscillating-tools.html#B0CZV35YGZ
 
 DEWALT DWE315SK 3-Amp Oscillating Multi-Tool Kit
 
-Price $134.67, 4.7 stars from 87 Amazon reviews, score 92. 100+/mo.
+Price $149.99, 4.7 stars from 87 Amazon reviews, score 92. 100+/mo.
 
 The more affordable DEWALT corded kit. Same 3-amp DWE315 tool and tool-free blade change with a smaller accessory set and bag — real DEWALT for under $100.
 
@@ -337,6 +337,7 @@ Yes. High speed cuts wood and metal fast; low speed keeps plastic and paint from
 
 ## What changed
 
+- 2026-12-20: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DWE315SK rose from $134.67 to $149.99.
 - 2026-12-19: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DWE315SK dropped from $149.99 to $134.67.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 3.0A dropped from $69.99 to $59.99; the DEWALT DWE315SK rose from $135.86 to $149.99.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 3.0A rose from $59.99 to $69.99; the AVID POWER 3.5A dropped from $62.99 to $53.99; the DEWALT DWE315SK dropped from $158 to $135.86.

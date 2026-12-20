@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-combo-kits.csv
 
 ## Quick answer
 
-Our top pick is the Milwaukee 2892-22CT at $259.99, rated 4.6 stars from 1,014 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Milwaukee 2892-22CT at $259.99, rated 4.6 stars from 1,014 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Milwaukee 2892-22CT](https://www.amazon.com/dp/B07JND2WZ9?tag=toolboxtop10-20&linkCode=ll1), $259.99, 4.6 stars (1,014 reviews). Milwaukee's compact brushless M18 pair: a 1/2-inch drill/driver and a 1/4-inch impact driver with two 2Ah batteries, a charger that also takes M12 packs, and a carrying case.
 - Best Budget: [Greenworks CK321](https://www.amazon.com/dp/B0F91652KM?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.5 stars (263 reviews). A brushless kit with a 400 in-lb drill and a 1,950 in-lb impact driver, plus two batteries that also work as USB-C power banks.
@@ -28,7 +28,7 @@ A combo kit pairs a drill/driver with an impact driver, two batteries and a char
 | 3 | [Greenworks CK321](https://www.amazon.com/dp/B0F91652KM?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.5 | 263 | 92 | Best Budget |
 | 4 | [DEWALT DCK240C2](https://www.amazon.com/dp/B00IJ0ALYS?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.7 | 61790 | 90 |  |
 | 5 | [DEWALT DCK277D2](https://www.amazon.com/dp/B0C3PQHGR7?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.8 | 4901 | 87 |  |
-| 6 | [Makita CT225SYX](https://www.amazon.com/dp/B089VL95CH?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.7 | 1113 | 86 |  |
+| 6 | [Makita CT225SYX](https://www.amazon.com/dp/B089VL95CH?tag=toolboxtop10-20&linkCode=ll1) | $193.76 | 4.7 | 1113 | 86 |  |
 | 7 | [CRAFTSMAN CMCK700D2](https://www.amazon.com/dp/B07KKH3TY5?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 1447 | 85 |  |
 | 8 | [SKIL CB8002B-10](https://www.amazon.com/dp/B0DXR8XPQL?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.9 | 74 | 84 |  |
 | 9 | [CRAFTSMAN CMCK201D1](https://www.amazon.com/dp/B0GZ8CJ96L?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.3 | 126 | 82 |  |
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/cordless-combo-kits.html#B0C3PQHGR7
 
 Makita CT225SYX 18V LXT Compact Cordless 2-Pc Combo Kit (1.5Ah)
 
-Price $199.00, 4.7 stars from 1113 Amazon reviews, score 86. 700+/mo.
+Price $193.76, 4.7 stars from 1113 Amazon reviews, score 86. 700+/mo.
 
 Makita's compact kit: a 3.3 lb, 7-1/4-inch 1/2-inch drill with 480 in-lb, an impact driver, two batteries and a charger, for Makita's huge 18V LXT lineup.
 

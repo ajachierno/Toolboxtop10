@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/speed-squares.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 9357SSQ at $16.98, rated 4.8 stars from 319 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Klein Tools 9357SSQ at $16.98, rated 4.8 stars from 319 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Klein Tools 9357SSQ](https://www.amazon.com/dp/B0DWTDLY69?tag=toolboxtop10-20&linkCode=ll1), $16.98, 4.8 stars (319 reviews). Klein's 7-inch rafter square with 1/4-inch scribe notches and a prop that holds pipe steady for marking and cutting.
 - Best Budget: [Mr. Pen 7 in 2-Pack](https://www.amazon.com/dp/B07RLBJ63S?tag=toolboxtop10-20&linkCode=ll1), $8.95, 4.6 stars (2,701 reviews). Two 7-inch aluminum rafter squares for $8.95, with 1/8-inch graduations and scales for marking 45-degree lines and finding roof pitch.

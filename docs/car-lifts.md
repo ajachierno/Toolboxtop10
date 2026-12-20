@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/car-lifts.csv
 
 ## Quick answer
 
-Our top pick is the Albott 7,000 lb Portable Lift at $1,399.99, rated 4.1 stars from 170 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Albott 7,000 lb Portable Lift at $1,399.99, rated 4.1 stars from 170 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Albott 7,000 lb Portable Lift](https://www.amazon.com/dp/B0DL62S4ZH?tag=toolboxtop10-20&linkCode=ll1), $1,399.99, 4.1 stars (170 reviews). Amazon's #1 seller in Clearfloor Lifts. Two portable frames with height-adjustable posts and extension plates raise most cars and SUVs 28 inches, then fold and roll against a wall.
 - Best Budget: [VEVOR MR8054-4](https://www.amazon.com/dp/B0GK1BYJS8?tag=toolboxtop10-20&linkCode=ll1), $859.99, 3.9 stars (252 reviews). A manual scissor lift for one end or one side of a car: you drive the screw with a power drill or the hand crank, and it lifts 5.9 to 23 inches with three tilt angles. Amazon's #1 seller in Clearfloor Lifts.

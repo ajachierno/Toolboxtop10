@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/drywall-sanders.csv
 
 ## Quick answer
 
-Our top pick is the IMQUALI IM008R at $135.98, rated 4.4 stars from 780 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the IMQUALI IM008R at $135.98, rated 4.4 stars from 780 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1), $135.98, 4.4 stars (780 reviews). An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.
 - Best Budget: [ZENY ZENY-800W](https://www.amazon.com/dp/B078S1X5TW?tag=toolboxtop10-20&linkCode=ll1), $75.99, 4.4 stars (416 reviews). A low-cost pole-style sander with six speeds from 1,000 to 2,000 rpm, an 8.8-inch hook-and-loop pad, a removable base for sanding up to an edge, and a hose. It rates 4.4 stars, tied for best here.
@@ -25,8 +25,8 @@ A drywall sander spins a round 9-inch pad on the end of a long handle so you can
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1) | $135.98 | 4.4 | 780 | 95 | Best Overall |
 | 2 | [Gioventù SZB-225FV-2](https://www.amazon.com/dp/B099ZBD4SP?tag=toolboxtop10-20&linkCode=ll1) | $179.97 | 4.2 | 455 | 93 |  |
-| 3 | [KUPERIA KU1Y](https://www.amazon.com/dp/B0F5HWT6RB?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.2 | 389 | 93 |  |
-| 4 | [POPULO 810](https://www.amazon.com/dp/B0H2VLYNVQ?tag=toolboxtop10-20&linkCode=ll1) | $109.97 | 4.1 | 423 | 92 |  |
+| 3 | [KUPERIA KU1Y](https://www.amazon.com/dp/B0F5HWT6RB?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.2 | 389 | 93 |  |
+| 4 | [POPULO 810](https://www.amazon.com/dp/B0H2VLYNVQ?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.1 | 423 | 92 |  |
 | 5 | [WEN 6369](https://www.amazon.com/dp/B01HRL9XYI?tag=toolboxtop10-20&linkCode=ll1) | $143.19 | 4.4 | 5230 | 91 |  |
 | 6 | [Bosch GTR55-85](https://www.amazon.com/dp/B0C2WVM1PD?tag=toolboxtop10-20&linkCode=ll1) | $549.00 | 4.3 | 127 | 87 |  |
 | 7 | [ZENY ZENY-800W](https://www.amazon.com/dp/B078S1X5TW?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.4 | 416 | 86 | Best Budget |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/drywall-sanders.html#B099ZBD4SP
 
 KUPERIA Drywall Sander Tool, 8.5 Amp Popcorn Ceiling Removal Tool, 7 Variable Speed 800-1800RPM with Extendable Handle and LED Light, Yellow
 
-Price $159.99, 4.2 stars from 389 Amazon reviews, score 93. 200+/mo.
+Price $129.99, 4.2 stars from 389 Amazon reviews, score 93. 200+/mo.
 
 The most powerful motor here at 8.5 A, with a dual-channel vacuum, seven speeds, an LED strip and a detachable corner edge. At 8.5 lb it is lighter than most pole sanders on this list.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/drywall-sanders.html#B0F5HWT6RB
 
 POPULO 9-Inch Drywall Sander with Dust Collection, Variable Speed, LED Light and Foldable Extending Handle for Walls and Ceilings
 
-Price $109.97, 4.1 stars from 423 Amazon reviews, score 92. 200+/mo.
+Price $139.99, 4.1 stars from 423 Amazon reviews, score 92. 200+/mo.
 
 A 7.5 A, 9-inch pole sander that measures 63 inches fully extended, with variable speed, an LED light and a foldable handle. The listing is plain about its limits: inside corners still need a hand sander.
 
@@ -336,6 +336,7 @@ Start low. High speed with coarse paper can tear the drywall paper. Most of thes
 
 ## What changed
 
+- 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the POPULO 810 rose from $109.97 to $139.99; the KUPERIA KU1Y dropped from $159.99 to $129.99.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the KUPERIA KU1Y dropped from $210 to $159.99.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the KUPERIA KU1Y rose from $129.96 to $210; the POPULO 810 dropped from $139.99 to $109.97.
