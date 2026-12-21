@@ -7,8 +7,8 @@
  "title": "The 10 Best Soldering Irons",
  "subtitle": "Soldering irons and stations for electronics and wiring, ranked from live Amazon data.",
  "intro": "We ranked 10 corded best-sellers, from $10 pencil-iron kits to Hakko and Weller stations, on rating, review volume and features (temperature control, a display, auto sleep, spare tips and a ready-to-use kit). Most picks are aimed at electronics; the Weller gun is for heavy wire and stained glass.",
- "data_captured": "2026-12-20",
- "audited": "2026-11-26",
+ "data_captured": "2026-12-21",
+ "audited": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-21",
-  "lead": "Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,557 Amazon reviews (prices checked Dec 21, 2026).",
+  "lead": "Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,566 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "Liouhoum 936H",
     "price": 9.98,
     "rating": 4.5,
-    "reviews_count": 5557,
+    "reviews_count": 5566,
     "reason": "The best-selling iron in the search: an 80 W plug-in pencil iron with an LCD temperature readout, a 5-minute auto sleep on the stand and temperature memory, sold as a kit for about $10.",
     "amazon_url": "https://www.amazon.com/dp/B08PZBPXLZ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -78,7 +78,7 @@
    "price": 9.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 5557,
+   "reviews_count": 5566,
    "score": 96,
    "award": "Best Overall",
    "best_for": "First-time solderers and occasional repairs on a tight budget.",
@@ -153,61 +153,21 @@
   },
   {
    "rank": 3,
-   "asin": "B06XFT1TPJ",
-   "name": "HANDSKIT 90W Soldering Iron Kit for Electronics, Adjustable Temp 180-480°C, 21-in-1",
-   "brand": "HANDSKIT",
-   "model": "F Series",
-   "price": 38.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 3033,
-   "score": 96,
-   "award": null,
-   "best_for": "DIYers who want a full kit with a carrying case.",
-   "bought_last_month": "300+/mo",
-   "verdict": "A 90 W digital pencil iron with temperature calibration, 15-minute auto sleep, temperature memory and six 900M tips, packed in a case with a desoldering pump and magnifier.",
-   "pros": [
-    "4.6 stars; 3,033 reviews",
-    "Calibration and auto sleep",
-    "Carrying case and desoldering pump"
-   ],
-   "cons": [
-    "Only 100+ sold last month"
-   ],
-   "specs": {
-    "type": "Pencil iron kit",
-    "wattage": "90 W",
-    "temp_range": "356-896°F",
-    "included": "Iron, 6 900M tips, stand, desoldering pump, magnifier, solder, tweezers, case"
-   },
-   "features": {
-    "temp_control": true,
-    "digital_display": true,
-    "auto_sleep": true,
-    "extra_tips": true,
-    "kit": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71qmt3v5I5L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B06XFT1TPJ?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/soldering-irons.html#B06XFT1TPJ"
-  },
-  {
-   "rank": 4,
    "asin": "B082F1WKP9",
    "name": "YIHUA 926 III 60W Digital Display Soldering Iron Station Kit with 2 Helping Hands, 6 Extra Tips, Lead-Free Solder",
    "brand": "YIHUA",
    "model": "926 III",
-   "price": 43.99,
+   "price": 44.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 7376,
+   "reviews_count": 7380,
    "score": 95,
    "award": null,
    "best_for": "Hobbyists who solder often and want a proper station without spending $100+.",
    "bought_last_month": "7K+/mo",
    "verdict": "A compact digital station with a built-in iron holder, adjustable sleep mode (5, 10 or 30 minutes), temperature calibration and a full set of accessories including two helping hands.",
    "pros": [
-    "7,376 reviews; 3,000+ sold last month",
+    "7,380 reviews; 3,000+ sold last month",
     "Adjustable sleep mode and calibration",
     "Helping hands and 6 tips included"
    ],
@@ -233,7 +193,7 @@
    "page_url": "https://toolboxtop10.com/soldering-irons.html#B082F1WKP9"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B077JDGY1J",
    "name": "Weller 70 Watt Digital Soldering Station WE1010NA",
    "brand": "Weller",
@@ -274,7 +234,7 @@
    "page_url": "https://toolboxtop10.com/soldering-irons.html#B077JDGY1J"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B08R3515SF",
    "name": "Q-MING 80W Soldering Iron Kit with LCD Digital Display, Ceramic Heater, 5 Tips, Stand, Solder Wire, Sponge and Flux",
    "brand": "Q-MING",
@@ -282,14 +242,14 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 7873,
+   "reviews_count": 7877,
    "score": 92,
    "award": null,
    "best_for": "A cheap first kit with a temperature readout.",
    "bought_last_month": "9K+/mo",
    "verdict": "An 80 W plug-in pencil iron with an LCD temperature readout, a 356-896°F range and a ceramic heater, sold as a starter kit with five tips, solder and flux for about $10.",
    "pros": [
-    "4.5 stars on 7,873 reviews; 8,000+ sold last month",
+    "4.5 stars on 7,877 reviews; 8,000+ sold last month",
     "LCD shows the set temperature",
     "Five tips, solder wire and flux in the kit"
    ],
@@ -316,7 +276,7 @@
    "page_url": "https://toolboxtop10.com/soldering-irons.html#B08R3515SF"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B0D4DJW54S",
    "name": "Hakko FX888DX-010 Digital Soldering Station with Rotary Encoder",
    "brand": "Hakko",
@@ -358,7 +318,7 @@
    "page_url": "https://toolboxtop10.com/soldering-irons.html#B0D4DJW54S"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B096X6SG13",
    "name": "PINECIL Smart Mini Portable Soldering Iron",
    "brand": "PINE64",
@@ -399,7 +359,7 @@
    "page_url": "https://toolboxtop10.com/soldering-irons.html#B096X6SG13"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B087767KNW",
    "name": "Q-MING 60W Soldering Iron Kit with 5 Interchangeable Tips, 10-in-1 Adjustable Temperature",
    "brand": "Q-MING",
@@ -407,14 +367,14 @@
    "price": 12.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 9665,
+   "reviews_count": 9669,
    "score": 88,
    "award": null,
    "best_for": "Beginners who want a no-frills kit with the basics.",
    "bought_last_month": "10K+/mo",
    "verdict": "A simple 60 W pencil iron with a temperature dial and a ceramic heater, packed with five tips, fine 0.6 mm solder and flux.",
    "pros": [
-    "9,665 reviews; 8,000+ sold last month",
+    "9,669 reviews; 8,000+ sold last month",
     "Fine 0.6 mm solder included",
     "Under $15"
    ],
@@ -438,6 +398,47 @@
    "image": "https://m.media-amazon.com/images/I/71t5X8FgRrL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B087767KNW?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/soldering-irons.html#B087767KNW"
+  },
+  {
+   "rank": 9,
+   "asin": "B0B3D96MN6",
+   "name": "MEAKEST Soldering Iron Premium Kit, 60W, Ceramic Heater, 12-in-1, Adjustable Temperature 200 to 450°C",
+   "brand": "MEAKEST",
+   "model": "12-in-1 60W kit",
+   "price": 29.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 3383,
+   "score": 87,
+   "award": null,
+   "best_for": "Beginners who want a complete kit with an on/off switch.",
+   "bought_last_month": "4K+/mo",
+   "verdict": "A 60 W ceramic-heater iron with an on/off switch and a temperature dial from 392 to 842°F, packed with tips, a stand, a desoldering pump, solder wire, paste and tweezers.",
+   "pros": [
+    "3,383 reviews at 4.4 stars",
+    "On/off switch on the handle",
+    "Solder, paste and pump included"
+   ],
+   "cons": [
+    "No display or auto sleep",
+    "Costs about three times the cheapest kits here"
+   ],
+   "specs": {
+    "type": "Pencil iron kit",
+    "wattage": "60 W",
+    "temp_range": "392-842°F",
+    "included": "Iron, tips, stand, desoldering pump, solder wire, paste, tweezers"
+   },
+   "features": {
+    "temp_control": true,
+    "digital_display": false,
+    "auto_sleep": false,
+    "extra_tips": true,
+    "kit": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71CiI-x3WaL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0B3D96MN6?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/soldering-irons.html#B0B3D96MN6"
   },
   {
    "rank": 10,
@@ -490,7 +491,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 81,
+   "reviews_count": 82,
    "flag": "300 W, no temperature control, 480°F listed",
    "verdict": "A 300 W iron with no temperature control, sold for circuit repair, with a spec table that rates it to only 480°F.",
    "reasons": [
@@ -531,6 +532,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "note": "Full audit: re-checked every listing against Amazon. The HANDSKIT F Series kit is currently unavailable on Amazon, so it was replaced by the MEAKEST 60W kit."
+  },
+  {
+   "date": "2026-12-21",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-20",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."

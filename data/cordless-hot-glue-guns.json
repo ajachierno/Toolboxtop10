@@ -2,10 +2,12 @@
  "slug": "cordless-hot-glue-guns",
  "title": "The 10 Best Cordless Hot Glue Guns",
  "subtitle": "Battery-powered glue guns, from USB-C mini guns for crafts to 100 W full-size guns that run on DeWalt and Ryobi packs, ranked from live Amazon data.",
- "intro": "A cordless glue gun goes where an extension cord won't: up a ladder, out to the garage, or around a classroom table. They come in two kinds. Mini guns have a built-in battery, charge over USB-C and take 0.27-0.28 inch sticks for crafts. Full-size guns take 0.43 inch sticks, push far more glue, and usually run on a tool battery you already own. We ranked 10 best-sellers on rating, review volume and features (temperature control, full-size sticks, a battery in the box and sticks included). Prices run from about $26 to $60.",
- "data_captured": "2026-12-20",
- "audited": "2026-10-19",
+ "intro": "A cordless glue gun goes where an extension cord won't: up a ladder, out to the garage, or around a classroom table. They come in two kinds. Mini guns have a built-in battery, charge over USB-C and take 0.27-0.28 inch sticks for crafts. Full-size guns take 0.43 inch sticks, push far more glue, and usually run on a tool battery you already own. We ranked 10 best-sellers on rating, review volume and features (temperature control, full-size sticks, a battery in the box and sticks included). Prices run from about $16 to $65.",
+ "data_captured": "2026-12-21",
+ "audited": "2026-12-21",
  "changelog": [
+    {"date": "2026-12-21", "note": "Full audit: re-checked every listing against Amazon. Replaced the THINKWORK W6117, Liumai SY-01 and WORKPRO W125330AC with the CLEVAST HG01, Surebonder CL-800F and GoGonova 20V gun, and updated the buyer's guide to match."},
+  {"date": "2026-12-21", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
   {"date": "2026-12-20", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
   {"date": "2026-12-19", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the MONVICT SD-830 rose from $26.99 to $29.99."},
   {"date": "2026-12-15", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P307 rose from $54.90 to $62.20."},
@@ -91,42 +93,23 @@
  ],
  "products": [
   {
-   "asin": "B0BZS2BY8T",
-   "name": "THINKWORK 20V Cordless Hot Glue Gun with 2Ah Battery, Charger and 30 Full-Size Sticks",
-   "brand": "THINKWORK",
-   "model": "W6117",
-   "image": "https://m.media-amazon.com/images/I/716SSydvJnL._AC_SL1500_.jpg",
-   "price_checked": "2026-12-21",
-   "price": 59.99,
-   "rating": 4.5,
-   "reviews_count": 332,
-   "bought": "300+/mo",
-   "specs": {
-    "size": "Full size, 0.43 in",
-    "watts": "100 W",
-    "source": "20V 2Ah pack + charger (included)",
-    "temp": null,
-    "in_box": "Gun, 2Ah battery, charger, 30 sticks, 2 sealing wax sticks, drip mat, bag"
-   },
-   "features": {
-    "temp_control": false,
-    "full_size": true,
-    "kit": true,
-    "sticks": true
-   },
-   "verdict": "A full-size 100 W gun that ships with everything: a 2Ah slide-on battery, a charger, 30 full-size sticks, a drip mat and a storage bag. THINKWORK rates it at up to 60 minutes per charge and 0.7 oz of glue a minute, the highest output listed by any gun here.",
-   "best_for": "Repairs and woodworking away from an outlet, with nothing else to buy.",
-   "skip_if": "You only do small crafts; a mini gun is lighter and half the price.",
-   "pros": [
-    "332 reviews at 4.5 stars",
-    "Battery and charger included, so it works out of the box",
-    "Rated 0.7 oz/min glue output"
-   ],
-   "cons": [
-    "Second-priciest gun on the list, after the RYOBI P307",
-    "Battery is THINKWORK's own pack, not a major tool brand's"
-   ]
-  },
+        "asin": "B0HJT93RV3",
+        "name": "CLEVAST Cordless Hot Glue Gun, Mini, Rechargeable 5000mAh, 30 Glue Sticks (HG01)",
+        "brand": "CLEVAST",
+        "model": "HG01",
+        "image": "https://m.media-amazon.com/images/I/613Jne7r4fL._AC_SL1500_.jpg",
+        "price": 29.99,
+        "rating": 4.6,
+        "reviews_count": 162,
+        "bought": "7K+/mo",
+        "specs": {"size": "Mini, 0.27 in", "watts": "15 W", "source": "Built-in 5000mAh battery, USB-C (also runs while plugged in)", "temp": null, "in_box": "Gun, charging base, USB-C cable, 30 mini sticks"},
+        "features": {"temp_control": false, "full_size": false, "kit": true, "sticks": true},
+        "verdict": "A mini gun with a built-in 5000mAh battery that CLEVAST rates at 120+ minutes, a 40-second heat-up and a suction-cup charging base. It keeps working while plugged into USB-C, and 30 sticks come in the box.",
+        "best_for": "Crafters who want the longest rated runtime in a mini gun.",
+        "skip_if": "You glue wood or heavy materials; it's a 15 W mini gun with small sticks.",
+        "pros": ["Rated 120+ minutes per charge", "Works while charging over USB-C", "Charging base and 30 sticks included"],
+        "cons": ["15 W, light-duty", "No temperature setting", "Sold by a third-party store when we checked"]
+      },
   {
    "asin": "B09KXGV2JX",
    "name": "Mellif Cordless Hot Glue Gun for DeWalt 20V MAX Battery, 100W, 20 Full-Size Sticks (Tool Only)",
@@ -136,7 +119,7 @@
    "price_checked": "2026-12-21",
    "price": 29.99,
    "rating": 4.6,
-   "reviews_count": 3752,
+   "reviews_count": 3754,
    "bought": "600+/mo",
    "specs": {
     "size": "Full size, 0.43 in",
@@ -155,7 +138,7 @@
    "best_for": "DeWalt 20V owners who want a full-size gun for repairs.",
    "skip_if": "You don't own DeWalt 20V batteries; the battery and charger aren't included.",
    "pros": [
-    "3,752 reviews at 4.6 stars",
+    "3,754 reviews at 4.6 stars",
     "5-year warranty",
     "Low-voltage cutoff protects your battery"
    ],
@@ -166,42 +149,23 @@
    ]
   },
   {
-   "asin": "B0DS7BRFX5",
-   "name": "Liumai 100W Cordless Glue Gun for DeWalt 20V MAX Battery, Digital Temperature Control, 20 Full-Size Sticks (Tool Only)",
-   "brand": "Liumai",
-   "model": "SY-01",
-   "image": "https://m.media-amazon.com/images/I/71crA9YFlwL._AC_SL1500_.jpg",
-   "price_checked": "2026-12-15",
-   "price": 34.99,
-   "rating": 4.5,
-   "reviews_count": 3712,
-   "bought": "100+/mo",
-   "specs": {
-    "size": "Full size, 0.43 in",
-    "watts": "100 W",
-    "source": "DeWalt 20V MAX battery (not included)",
-    "temp": "Adjustable 212-392°F, digital display",
-    "in_box": "Gun, 20 full-size sticks, nozzle cap, storage bag"
-   },
-   "features": {
-    "temp_control": true,
-    "full_size": true,
-    "kit": false,
-    "sticks": true
-   },
-   "verdict": "A DeWalt-battery gun with a digital display and a temperature dial from 212 to 392°F, so you can run low for foam and fabric or high for wood. It comes with 20 full-size sticks, an anti-drip nozzle cap and a storage bag.",
-   "best_for": "DeWalt 20V owners who glue different materials and want to set the heat.",
-   "skip_if": "You want a battery in the box; this is tool only.",
-   "pros": [
-    "3,712 reviews at 4.5 stars",
-    "Adjustable temperature with a digital readout",
-    "Storage bag and nozzle cap included"
-   ],
-   "cons": [
-    "Battery and charger sold separately",
-    "Its spec table lists the power source as 'corded electric or battery', but it runs on the battery only"
-   ]
-  },
+        "asin": "B001AH5EXK",
+        "name": "Surebonder Cordless Hot Glue Gun, High Temperature, Full Size, 60W (Specialty Series CL-800F)",
+        "brand": "Surebonder",
+        "model": "CL-800F",
+        "image": "https://m.media-amazon.com/images/I/61kqj0HVXWL._AC_SL1254_.jpg",
+        "price": 15.75,
+        "rating": 4.4,
+        "reviews_count": 15146,
+        "bought": "20K+/mo",
+        "specs": {"size": "Full size", "watts": "60 W", "source": "120 V corded, about 3 minutes off its heating base", "temp": "High temp, 380°F", "in_box": "Gun, heating base, 5 ft cord, glue pad"},
+        "features": {"temp_control": false, "full_size": true, "kit": false, "sticks": false},
+        "verdict": "A 60 W full-size high-temperature gun that sits on a heated base. Lift it off and it runs cordless for up to 3 minutes; plug the cord in for continuous work. 15,146 reviews at 4.4 stars, for $15.75.",
+        "best_for": "Bench work where you glue in short bursts and want full-size output for little money.",
+        "skip_if": "You need to work away from an outlet; it runs only about 3 minutes off its base.",
+        "pros": ["15,146 reviews at 4.4 stars", "Full-size 60 W output at 380°F", "The lowest price on this page"],
+        "cons": ["Cordless for up to 3 minutes per lift", "No sticks in the box", "90-day warranty"]
+      },
   {
    "asin": "B0D7TDPH6Y",
    "name": "MONVICT 100W Cordless Glue Gun for DeWalt 20V Battery, Digital Temperature Control, 10 Full-Size Sticks (Tool Only)",
@@ -211,7 +175,7 @@
    "price_checked": "2026-12-21",
    "price": 35.99,
    "rating": 4.5,
-   "reviews_count": 686,
+   "reviews_count": 687,
    "bought": "1K+/mo",
    "specs": {
     "size": "Full size, 0.43 in",
@@ -249,7 +213,7 @@
    "price_checked": "2026-12-21",
    "price": 20.88,
    "rating": 4.2,
-   "reviews_count": 5733,
+   "reviews_count": 5739,
    "bought": "2K+/mo",
    "specs": {
     "size": "Mini, 0.275 in",
@@ -268,7 +232,7 @@
    "best_for": "Crafts and quick fixes with no batteries or cords to manage.",
    "skip_if": "You glue wood or big pieces; it takes mini sticks only.",
    "pros": [
-    "5,733 reviews, the most on this list",
+    "5,739 reviews, the most on this list",
     "15-second heat-up and 5-minute auto shut-off",
     "USB-C charging with a battery gauge"
    ],
@@ -287,7 +251,7 @@
    "price_checked": "2026-12-21",
    "price": 29.99,
    "rating": 4.4,
-   "reviews_count": 2748,
+   "reviews_count": 2749,
    "bought": "2K+/mo",
    "specs": {
     "size": "Mini, 0.28 in",
@@ -306,7 +270,7 @@
    "best_for": "Crafters who want the most in the box for the least money.",
    "skip_if": "You need a fast start; MONVICT quotes a 90-second preheat.",
    "pros": [
-    "2,748 reviews at 4.4 stars",
+    "2,749 reviews at 4.4 stars",
     "40 sticks, craft sticks, magnetic base and a case included",
     "Rated up to 100 minutes per charge"
    ],
@@ -316,42 +280,23 @@
    ]
   },
   {
-   "asin": "B0DL9MPB8R",
-   "name": "WORKPRO 7.2V Cordless Hot Glue Gun, Dual Temperature, 2600mAh Battery, 50 Sticks, Storage Bag",
-   "brand": "WORKPRO",
-   "model": "W125330AC",
-   "image": "https://m.media-amazon.com/images/I/71wkaR2grcL._AC_SL1500_.jpg",
-   "price_checked": "2026-12-21",
-   "price": 43.99,
-   "rating": 4.5,
-   "reviews_count": 352,
-   "bought": "2K+/mo",
-   "specs": {
-    "size": null,
-    "watts": null,
-    "source": "Built-in 2600mAh 7.2V battery, USB-C",
-    "temp": "Dual: 115°C / 165°C",
-    "in_box": "Gun, 50 sticks, USB-C cable, storage bag"
-   },
-   "features": {
-    "temp_control": true,
-    "full_size": false,
-    "kit": true,
-    "sticks": true
-   },
-   "verdict": "The only built-in-battery gun here with a temperature switch: 115°C for delicate materials and 165°C for wood, metal and plastic. WORKPRO rates the 2600mAh battery at up to 45 minutes, quotes a 30-second heat-up, and includes 50 sticks and a storage bag. It carries a 1-year warranty.",
-   "best_for": "Crafters who glue both delicate and hard materials.",
-   "skip_if": "You want long runtime; it's rated at 45 minutes per charge.",
-   "pros": [
-    "Two temperature settings",
-    "30-second heat-up",
-    "1-year warranty and a storage bag"
-   ],
-   "cons": [
-    "Listing doesn't state the stick size",
-    "Rated at 45 minutes per charge, the shortest figure quoted here"
-   ]
-  },
+        "asin": "B0HK2WS8KJ",
+        "name": "2026 GoGonova Full Size Cordless Hot Glue Gun, 20V Battery, Adjust Temp, LCD Display, 60W",
+        "brand": "GoGonova",
+        "model": "GT01006-L20",
+        "image": "https://m.media-amazon.com/images/I/71-aJbYTD2L._AC_SL1500_.jpg",
+        "price": 45.99,
+        "rating": 4.6,
+        "reviews_count": 24,
+        "bought": "300+/mo",
+        "specs": {"size": "Full size", "watts": "60 W", "source": "GoGonova 1.5Ah battery + charger (included)", "temp": "Adjustable 212-392°F, LCD display", "in_box": "Gun, 1.5Ah battery, charger, 12 sticks"},
+        "features": {"temp_control": true, "full_size": true, "kit": true, "sticks": true},
+        "verdict": "A full-size 60 W gun with an LCD readout and a temperature dial from 212 to 392°F, sold with its own 1.5Ah battery, a charger and 12 sticks. GoGonova rates a charge at 30 to 40 minutes.",
+        "best_for": "People without a tool-battery platform who want a full-size gun with adjustable heat.",
+        "skip_if": "You want long runtime; GoGonova quotes 30 to 40 minutes, and the battery fits only GoGonova tools.",
+        "pros": ["Adjustable temperature with a digital readout", "Battery, charger and sticks included", "Replaceable aluminum nozzle"],
+        "cons": ["30 to 40 minutes per charge", "Battery fits only GoGonova tools", "New listing with 24 reviews"]
+      },
   {
    "asin": "B09MR82F8M",
    "name": "HOTO Cordless Mini Hot Glue Gun, USB-C Rechargeable, 10 Sticks",
@@ -361,7 +306,7 @@
    "price_checked": "2026-12-21",
    "price": 29.99,
    "rating": 4.0,
-   "reviews_count": 1924,
+   "reviews_count": 1927,
    "bought": "10K+/mo",
    "specs": {
     "size": "Mini, 0.28 in",
@@ -435,7 +380,7 @@
    "model": "P307",
    "image": "https://m.media-amazon.com/images/I/61c4c6xiIxL._AC_SL1276_.jpg",
    "price_checked": "2026-12-21",
-   "price": 62.20,
+   "price": 64.81,
    "rating": 4.7,
    "reviews_count": 264,
    "bought": "700+/mo",
@@ -477,14 +422,14 @@
    "price_checked": "2026-12-21",
    "price": 34.18,
    "rating": 4.0,
-   "reviews_count": 463,
-   "bought": "900+/mo",
+   "reviews_count": 464,
+   "bought": "1K+/mo",
    "flag": "Glue-output claim the competition beats",
-   "verdict": "It's sold on being faster than other full-size guns, but two full-size guns on this list are rated for more glue per minute, and it's the lowest-rated battery gun we compared.",
+   "verdict": "It's sold on being faster than other full-size guns, but the full-size Mellif on this list is rated for more glue per minute, and it ties for the lowest rating among the battery guns we compared.",
    "reasons": [
-    "The listing says its 0.43 oz/min output is \"much faster than other full size hot glue guns that only dispense 0.07 oz/2g per minute.\" The Mellif (0.63 oz/min) and THINKWORK (0.7 oz/min) are full-size battery guns rated well above it.",
-    "At 4.0 stars it rates below every gun in our top 10.",
-    "The battery is built in and rated at 45 minutes, so a full-size gun meant for bigger jobs stops when the cell runs down. The THINKWORK kit uses a swappable 2Ah pack rated at 60 minutes."
+    "The listing says its 0.43 oz/min output is \"much faster than other full size hot glue guns that only dispense 0.07 oz/2g per minute.\" The Mellif (0.63 oz/min) is a full-size battery gun rated well above it.",
+    "At 4.0 stars it ties the lowest-rated gun in our top 10.",
+    "The battery is built in and rated at 45 minutes, so a full-size gun meant for bigger jobs stops when the cell runs down. Guns that run on tool batteries, like the Mellif and MONVICT here, run longer on a bigger pack."
    ]
   }
  ],
@@ -503,7 +448,7 @@
   },
   {
    "q": "Do I need temperature control?",
-   "a": "Only if you glue a mix of materials. Low heat is gentler on foam, fabric and balloons; high heat bonds wood, metal and plastic better. The WORKPRO, Liumai, MONVICT DeWalt and RYOBI guns on this list let you choose; the rest run at one temperature."
+   "a": "Only if you glue a mix of materials. Low heat is gentler on foam, fabric and balloons; high heat bonds wood, metal and plastic better. The GoGonova 20V, MONVICT DeWalt and RYOBI guns on this list let you choose; the rest run at one temperature."
   },
   {
    "q": "Will a 'compatible with DeWalt' glue gun damage my battery?",

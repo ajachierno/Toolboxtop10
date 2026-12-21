@@ -2,7 +2,7 @@
 
 Battery-powered demo saws ranked from live Amazon data — cut, prune, and tear out anywhere.
 
-Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-reciprocating-saws.html  
 Data (JSON): https://toolboxtop10.com/cordless-reciprocating-saws.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-reciprocating-saws.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BDCR20C at $69.99, rated 4.6 stars from 10,102 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the BLACK+DECKER BDCR20C at $69.99, rated 4.6 stars from 10,104 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [BLACK+DECKER BDCR20C](https://www.amazon.com/dp/B076HPKK19?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.6 stars (10,102 reviews). BLACK+DECKER's 20V MAX saw sold as a kit with a battery and charger, so it cuts out of the box. Tool-free blade changes, a pivoting shoe and a variable-speed trigger.
-- Best Budget: [SEESII Recip Kit](https://www.amazon.com/dp/B0DPW3VYX5?tag=toolboxtop10-20&linkCode=ll1), $53.99, 4.4 stars (843 reviews). A loaded budget kit — two 4.0Ah batteries, charger, and blades for about $70. No brand pedigree, but a lot of runtime and everything you need to start cutting out of the box.
-- Money No Object: [DEWALT DCS367B](https://www.amazon.com/dp/B01M69K91R?tag=toolboxtop10-20&linkCode=ll1), $199.00, 4.8 stars (10,916 reviews). The best cordless recip money can buy — brushless, compact, and brutally capable, with 10,800 reviews at 4.8 stars. A 1-1/8" stroke rips through nail-embedded lumber like a corded saw. Bare tool.
+- Best Overall: [BLACK+DECKER BDCR20C](https://www.amazon.com/dp/B076HPKK19?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.6 stars (10,104 reviews). BLACK+DECKER's 20V MAX saw sold as a kit with a battery and charger, so it cuts out of the box. Tool-free blade changes, a pivoting shoe and a variable-speed trigger.
+- Best Budget: [SEESII Recip Kit](https://www.amazon.com/dp/B0DPW3VYX5?tag=toolboxtop10-20&linkCode=ll1), $53.99, 4.4 stars (850 reviews). A loaded budget kit — two 4.0Ah batteries, charger, and blades for about $70. No brand pedigree, but a lot of runtime and everything you need to start cutting out of the box.
+- Money No Object: [DEWALT DCS367B](https://www.amazon.com/dp/B01M69K91R?tag=toolboxtop10-20&linkCode=ll1), $199.00, 4.8 stars (10,921 reviews). The best cordless recip money can buy — brushless, compact, and brutally capable, with 10,800 reviews at 4.8 stars. A 1-1/8" stroke rips through nail-embedded lumber like a corded saw. Bare tool.
 - Skip: Olmlmo RS03. A cheap kit whose own listing can't agree on what you're buying: the bullets and the spec table give different wattage, weight and blade material. Buy a saw whose specs you can trust.
 
 A reciprocating saw (the tool everyone calls a Sawzall) pushes a long blade back and forth to rip through wood, metal, nail-embedded lumber, PVC, and tree branches. It's the demolition and rough-cut workhorse. Cordless models let you use it up a ladder, in a crawlspace, or out in the yard with no cord. Most of the best sell as a bare tool, so check whether a pick is a bare tool or a ready-to-use kit, and which battery platform it rides. Need maximum sustained power for the least money? See the corded list.
@@ -23,16 +23,16 @@ A reciprocating saw (the tool everyone calls a Sawzall) pushes a long blade back
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCS367B](https://www.amazon.com/dp/B01M69K91R?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.8 | 10916 | 91 | Money No Object |
-| 2 | [DEWALT DCS369B](https://www.amazon.com/dp/B082BTT92H?tag=toolboxtop10-20&linkCode=ll1) | $128.63 | 4.8 | 8559 | 91 |  |
-| 3 | [BLACK+DECKER BDCR20C](https://www.amazon.com/dp/B076HPKK19?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 10102 | 90 | Best Overall |
-| 4 | [DEWALT DCS387B](https://www.amazon.com/dp/B00ODN0S70?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.8 | 4546 | 88 |  |
-| 5 | [SEESII Recip Kit](https://www.amazon.com/dp/B0DPW3VYX5?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.4 | 843 | 88 | Best Budget |
-| 6 | [DEWALT DCS380B](https://www.amazon.com/dp/B007NVSTCK?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.7 | 8638 | 87 |  |
-| 7 | [Milwaukee 2719-20](https://www.amazon.com/dp/B076JHJKR8?tag=toolboxtop10-20&linkCode=ll1) | $138.49 | 4.8 | 6629 | 87 |  |
-| 8 | [CRAFTSMAN CMCS300B](https://www.amazon.com/dp/B07KKHC784?tag=toolboxtop10-20&linkCode=ll1) | $70.32 | 4.7 | 1610 | 87 |  |
-| 9 | [BLACK+DECKER BDCR20B](https://www.amazon.com/dp/B00IP27DFA?tag=toolboxtop10-20&linkCode=ll1) | $76.99 | 4.6 | 4108 | 86 |  |
-| 10 | [RYOBI PCL515B](https://www.amazon.com/dp/B0B88R7HWB?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 1734 | 86 |  |
+| 1 | [DEWALT DCS367B](https://www.amazon.com/dp/B01M69K91R?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.8 | 10921 | 91 | Money No Object |
+| 2 | [DEWALT DCS369B](https://www.amazon.com/dp/B082BTT92H?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.8 | 8562 | 91 |  |
+| 3 | [BLACK+DECKER BDCR20C](https://www.amazon.com/dp/B076HPKK19?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 10104 | 90 | Best Overall |
+| 4 | [SEESII Recip Kit](https://www.amazon.com/dp/B0DPW3VYX5?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.4 | 850 | 88 | Best Budget |
+| 5 | [FULLYEA FSS103-004A](https://www.amazon.com/dp/B0FSS9PWPV?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 162 | 88 |  |
+| 6 | [DEWALT DCS380B](https://www.amazon.com/dp/B007NVSTCK?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.7 | 8648 | 87 |  |
+| 7 | [Milwaukee 2719-20](https://www.amazon.com/dp/B076JHJKR8?tag=toolboxtop10-20&linkCode=ll1) | $134.50 | 4.8 | 6635 | 87 |  |
+| 8 | [CRAFTSMAN CMCS300B](https://www.amazon.com/dp/B07KKHC784?tag=toolboxtop10-20&linkCode=ll1) | $70.32 | 4.7 | 1618 | 87 |  |
+| 9 | [BLACK+DECKER BLRS78E1](https://www.amazon.com/dp/B0GXGB1PYP?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.3 | 57 | 87 |  |
+| 10 | [RYOBI PCL515B](https://www.amazon.com/dp/B0B88R7HWB?tag=toolboxtop10-20&linkCode=ll1) | $60.98 | 4.6 | 1738 | 86 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT DCS367B 20V MAX XR Brushless Reciprocating Saw (tool only)
 
-Price $199.00, 4.8 stars from 10916 Amazon reviews, score 91. 1K+/mo.
+Price $199.00, 4.8 stars from 10921 Amazon reviews, score 91. 1K+/mo.
 
 The best cordless recip money can buy — brushless, compact, and brutally capable, with 10,800 reviews at 4.8 stars. A 1-1/8" stroke rips through nail-embedded lumber like a corded saw. Bare tool.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B01M69K91R
 
 DEWALT ATOMIC 20V MAX Reciprocating Saw, One-Handed, Cordless, Tool Only (DCS369B)
 
-Price $128.63, 4.8 stars from 8559 Amazon reviews, score 91. 2K+/mo.
+Price $129.00, 4.8 stars from 8562 Amazon reviews, score 91. 2K+/mo.
 
 DEWALT's one-handed brushless recip saw: 12.5 in long and 37% lighter than the DCS367, with an LED, a pivoting shoe and tool-free blade changes. Built for pruning, plumbing cuts and overhead work rather than heavy demolition.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B082BTT92H
 
 BLACK+DECKER 20V MAX Cordless Reciprocating Saw Kit with Battery and Charger (BDCR20C)
 
-Price $69.99, 4.6 stars from 10102 Amazon reviews, score 90. 1K+/mo.
+Price $69.99, 4.6 stars from 10104 Amazon reviews, score 90. 1K+/mo.
 
 BLACK+DECKER's 20V MAX saw sold as a kit with a battery and charger, so it cuts out of the box. Tool-free blade changes, a pivoting shoe and a variable-speed trigger.
 
@@ -101,7 +101,7 @@ Best for: Homeowners without a battery platform who need occasional demolition a
 Pros:
 
 - Battery and charger included
-- 10,102 reviews at 4.6 stars
+- 10,104 reviews at 4.6 stars
 - Tool-free blade change, pivoting shoe
 
 Cons:
@@ -114,37 +114,11 @@ Specs: type: Cordless; power: 20V MAX; blade change: Tool-free
 Buy on Amazon: https://www.amazon.com/dp/B076HPKK19?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B076HPKK19
 
-### 4. DEWALT DCS387B
-
-DEWALT DCS387B 20V MAX Compact Reciprocating Saw (tool only)
-
-Price $139.00, 4.8 stars from 4546 Amazon reviews, score 88. 500+/mo.
-
-The compact DEWALT that fits between studs and into tight spots, with a full 1-1/8" stroke and 4,500 reviews at 4.8 stars. Cheaper than the brushless XR if you don't need the last bit of runtime.
-
-Best for: Tight spots between studs on DEWALT 20V MAX, for less than the brushless model.
-
-Pros:
-
-- Compact body, full 1-1/8" stroke
-- 4,500 reviews at 4.8 stars
-- Tool-free blade change
-
-Cons:
-
-- Tool only — no battery or charger
-- Not brushless
-
-Specs: type: Cordless; power: 20V MAX; max rpm: 0-2,900 SPM; stroke: 1-1/8 in; blade change: Tool-free
-
-Buy on Amazon: https://www.amazon.com/dp/B00ODN0S70?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B00ODN0S70
-
-### 5. SEESII Recip Kit (Best Budget)
+### 4. SEESII Recip Kit (Best Budget)
 
 SEESII Cordless Reciprocating Saw Kit (2 x 4.0Ah)
 
-Price $53.99, 4.4 stars from 843 Amazon reviews, score 88. 1K+/mo.
+Price $53.99, 4.4 stars from 850 Amazon reviews, score 88. 1K+/mo.
 
 A loaded budget kit — two 4.0Ah batteries, charger, and blades for about $70. No brand pedigree, but a lot of runtime and everything you need to start cutting out of the box.
 
@@ -166,11 +140,38 @@ Specs: type: Cordless; power: 21V; max rpm: 0-3,000 SPM; blade change: Tool-free
 Buy on Amazon: https://www.amazon.com/dp/B0DPW3VYX5?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B0DPW3VYX5
 
+### 5. FULLYEA FSS103-004A
+
+FULLYEA Cordless Reciprocating Saw Kit, 0-3500 SPM Variable Speed, 2 x 2.0Ah Batteries (FSS103-004A)
+
+Price $39.99, 4.4 stars from 162 Amazon reviews, score 88. 300+/mo.
+
+A $39.99 kit with two 2.0Ah batteries, a charger, four blades and a case. FULLYEA rates it to cut 50 mm in wood and 20 mm in metal, so it suits pruning, PVC and light demolition.
+
+Best for: Occasional cuts around the house with everything in the box for under $40.
+
+Pros:
+
+- Two batteries, charger, blades and case for $39.99
+- Variable speed to 3,500 SPM
+- Batteries fit Makita 18V tools
+
+Cons:
+
+- Not brushless
+- Rated for 20 mm in metal
+- Limited warranty with no term stated
+
+Specs: type: Cordless; power: 21V, Makita-compatible, 2 x 2.0Ah included; max rpm: 0-3,500 SPM; stroke: 1.1 in; blade change: Tool-free
+
+Buy on Amazon: https://www.amazon.com/dp/B0FSS9PWPV?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B0FSS9PWPV
+
 ### 6. DEWALT DCS380B
 
 DEWALT DCS380B 20V MAX Reciprocating Saw (tool only)
 
-Price $129.00, 4.7 stars from 8638 Amazon reviews, score 87. 3K+/mo.
+Price $129.00, 4.7 stars from 8648 Amazon reviews, score 87. 3K+/mo.
 
 Amazon's #1 seller in power reciprocating saws: DEWALT's standard 20V MAX recip with a 1-1/8 in stroke, a 4-position blade clamp, and a 3-year warranty, at $129 sold by Amazon. It's a bare tool, so it makes the most sense if you already own a DEWALT 20V MAX battery.
 
@@ -178,7 +179,7 @@ Best for: DEWALT 20V MAX owners who want a full-size demo and pruning saw.
 
 Pros:
 
-- 8,638 reviews at 4.7 stars
+- 8,648 reviews at 4.7 stars
 - 1-1/8 in stroke, longer than the compact saws here
 - 4-position blade clamp for flush cuts, tool-free blade change
 - 3-year limited warranty, sold by Amazon
@@ -197,9 +198,9 @@ Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B007NVSTCK
 
 Milwaukee 2719-20 M18 FUEL HACKZALL (tool only)
 
-Price $138.49, 4.8 stars from 6629 Amazon reviews, score 87. 2K+/mo.
+Price $134.50, 4.8 stars from 6635 Amazon reviews, score 87. 2K+/mo.
 
-A one-handed brushless recip saw for M18 owners: shorter and lighter than a full SAWZALL, with a 7/8 in stroke and a pivoting shoe. Rated 4.8 stars on 6,629 reviews. Good for cutting overhead, in cabinets, and between studs.
+A one-handed brushless recip saw for M18 owners: shorter and lighter than a full SAWZALL, with a 7/8 in stroke and a pivoting shoe. Rated 4.8 stars on 6,635 reviews. Good for cutting overhead, in cabinets, and between studs.
 
 Best for: Milwaukee M18 owners who want a one-handed saw for tight spots and overhead cuts.
 
@@ -207,7 +208,7 @@ Pros:
 
 - One-handed design, 1.8 kg per the listing
 - POWERSTATE brushless motor
-- 4.8 stars on 6,629 reviews
+- 4.8 stars on 6,635 reviews
 - Pivoting shoe for steadier cuts
 
 Cons:
@@ -225,7 +226,7 @@ Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B076JHJKR8
 
 CRAFTSMAN V20 Cordless Reciprocating Saw (tool only)
 
-Price $70.32, 4.7 stars from 1610 Amazon reviews, score 87. 900+/mo.
+Price $70.32, 4.7 stars from 1618 Amazon reviews, score 87. 1K+/mo.
 
 A full 1-1/8" stroke on the CRAFTSMAN V20 platform, with a variable-speed trigger and tool-free blade change. Solid 4.7-star name-brand pick if you're already in V20.
 
@@ -247,38 +248,37 @@ Specs: type: Cordless; power: 20V; max rpm: 0-3,000 SPM; stroke: 1-1/8 in; blade
 Buy on Amazon: https://www.amazon.com/dp/B07KKHC784?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B07KKHC784
 
-### 9. BLACK+DECKER BDCR20B
+### 9. BLACK+DECKER BLRS78E1
 
-BLACK+DECKER 20V MAX POWERCONNECT 7/8" Reciprocating Saw (tool only)
+BLACK+DECKER 20V MAX Brushless Cordless Reciprocating Saw Kit with 2.5Ah Battery and Charger (BLRS78E1)
 
-Price $76.99, 4.6 stars from 4108 Amazon reviews, score 86. 100+/mo.
+Price $99.99, 4.3 stars from 57 Amazon reviews, score 87. 400+/mo.
 
-A name-brand saw at $76.99: the bare-tool version of the popular BLACK+DECKER recip. Grab it if you already own 20V POWERCONNECT batteries. 4,108 reviews and tool-free blade change.
+A brushless BLACK+DECKER kit with a 2.5Ah battery, a charger and three blades, including a 12-inch wood blade for branches. It has two speed settings, an LED and a battery gauge, and a 2-year warranty that grows to 5 years when you register it.
 
-Best for: BLACK+DECKER 20V MAX owners who want a low-cost name-brand saw.
+Best for: Homeowners who want a brushless name-brand saw with a battery in the box.
 
 Pros:
 
-- Under $80 from a name brand
-- 4,108 reviews at 4.6 stars
-- Tool-free blade change, variable speed
-- Sold and shipped by Amazon
+- Brushless motor, battery and charger included
+- Three blades, including a 12-inch wood blade
+- 2-year warranty, 5 with registration
 
 Cons:
 
-- Tool only — no battery or charger
-- 7/8" stroke, light-duty demo
+- Listing doesn't give a stroke rate
+- New listing with 57 reviews
 
-Specs: type: Cordless; power: 20V MAX; max rpm: 0-3,000 SPM; stroke: 7/8 in; blade change: Tool-free
+Specs: type: Cordless; power: 20V MAX, 2.5Ah battery + charger; stroke: 1 in; blade change: Tool-free
 
-Buy on Amazon: https://www.amazon.com/dp/B00IP27DFA?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B00IP27DFA
+Buy on Amazon: https://www.amazon.com/dp/B0GXGB1PYP?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B0GXGB1PYP
 
 ### 10. RYOBI PCL515B
 
 RYOBI ONE+ 18V Cordless Reciprocating Saw (tool only)
 
-Price $59.99, 4.6 stars from 1734 Amazon reviews, score 86. 1K+/mo.
+Price $60.98, 4.6 stars from 1738 Amazon reviews, score 86. 1K+/mo.
 
 The pick if you're already on RYOBI ONE+. A 3,400-SPM saw with a 1-inch stroke and tool-free blade change, sold as a bare tool. Add a ONE+ battery and go.
 
@@ -315,7 +315,7 @@ A cheap kit whose own listing can't agree on what you're buying: the bullets and
 - Weight: the bullets say it weighs only 3 lbs; the spec table lists 7.59 pounds.
 - Blades: the kit list says 8 carbide saw blades, but the spec table gives the blade material as aluminum oxide, which is an abrasive, not a saw-blade material.
 - Speed is quoted as 3,200 rpm, a rotary-tool unit; reciprocating saws are rated in strokes per minute, so it can't be compared with the saws above.
-- The RYOBI PCL515B and BLACK+DECKER BDCR20B above are bare tools, but their listings agree with themselves, and both run on battery platforms with large tool lineups.
+- The RYOBI PCL515B above is a bare tool, but its listing agrees with itself, and it runs on a battery platform with a large tool lineup.
 
 Amazon listing: https://www.amazon.com/dp/B0D1FQNR84?tag=toolboxtop10-20&linkCode=ll1
 
@@ -335,7 +335,7 @@ Yes. A longer stroke (around 1-1/8 to 1-1/4 inch) uses more of the blade and cut
 
 ### Brushless or brushed?
 
-Brushless motors run cooler, last longer, and hold power under load — worth it for heavy demolition. For occasional pruning and the odd cut, a brushed saw like the BLACK+DECKER BDCR20B is plenty.
+Brushless motors run cooler, last longer, and hold power under load — worth it for heavy demolition. For occasional pruning and the odd cut, a brushed saw like the BLACK+DECKER BDCR20C is plenty.
 
 ### Which battery platform?
 
@@ -343,6 +343,8 @@ Buy on the same platform as tools you already own (DEWALT 20V MAX, Milwaukee M18
 
 ## What changed
 
+- 2026-12-21: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
+- 2026-12-21: Full audit: re-checked every listing against Amazon. The DEWALT DCS387B is no longer available and the BLACK+DECKER BDCR20B has dropped down the rankings, so they were replaced by the FULLYEA FSS103 and BLACK+DECKER BLRS78E1.
 - 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL515B rose from $46 to $58.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL515B dropped from $59.99 to $46.
 - 2026-12-16: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL515B rose from $49.33 to $59.99.
