@@ -3,9 +3,10 @@
   "title": "The 10 Best Portable Tool Boxes",
   "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
   "intro": "We pulled the best-selling hand-carry tool boxes on Amazon — classic cantilever trays, stackable modular cases, small portable drawer boxes, and totes — then scored each one on a single 100-point scale built from its star rating, review volume, value, and the features that matter when a box has to travel. Here is where each lands.",
-  "data_captured": "2026-12-14",
+  "data_captured": "2026-12-21",
   "audited": "2026-12-04",
   "changelog": [
+    {"date": "2026-12-21", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-19", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Plano 452-006 dropped from $22.69 to $20.39."},
     {"date": "2026-12-14", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-11", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the STANLEY STST19331 dropped from $32.70 to $14.99."},
@@ -91,7 +92,7 @@
       "brand": "CRAFTSMAN", "model": "CMST13004",
       "image": "https://m.media-amazon.com/images/I/71zUDsxzCGL._AC_SL1500_.jpg",
       "price_checked": "2026-12-21",
-      "price": 11.87, "rating": 4.4, "reviews_count": 1133, "bought": "3K+/mo",
+      "price": 11.87, "rating": 4.4, "reviews_count": 1158, "bought": "3K+/mo",
       "specs": { "type": "Hand box", "size": "13 in", "material": "Plastic, metal front latch", "capacity": "16 lbs", "organizers": "Removable tray", "weight": null },
       "features": { "stackable": false, "lock": true, "metal_latches": true, "water_resistant": false, "removable_tray": true },
       "verdict": "The smaller sibling of the 16-inch CRAFTSMAN on this page: 12.5 inches long, with the same metal front latch, padlock eye and lift-out tray. Sized for a car trunk or a kitchen-drawer tool kit.",
@@ -106,13 +107,13 @@
       "brand": "CRAFTSMAN", "model": "CMST16901",
       "image": "https://m.media-amazon.com/images/I/61aA3pSDHuL._AC_SL1500_.jpg",
       "price_checked": "2026-12-21",
-      "price": 18.98, "rating": 4.5, "reviews_count": 2995, "bought": "4K+/mo",
+      "price": 18.98, "rating": 4.5, "reviews_count": 3029, "bought": "5K+/mo",
       "specs": { "type": "Hand box", "size": "16 in", "material": "Plastic, metal front latch", "capacity": null, "organizers": "Removable tray", "weight": null },
       "features": { "stackable": false, "lock": true, "metal_latches": true, "water_resistant": false, "removable_tray": true },
       "verdict": "A basic 16-inch box with a metal front latch, a padlock eye and a lift-out tray, from a brand you can find in any hardware store. It's the best-selling box in this search, with more than 4,000 sold last month.",
       "best_for": "A basic lockable hand box with a lift-out tray for under $20.",
       "skip_if": "You want a box that stacks into a system or keeps out water.",
-      "pros": ["Under $20 with a metal latch and padlock eye", "Lift-out tray for small hand tools", "2,995 reviews at 4.5 stars"],
+      "pros": ["Under $20 with a metal latch and padlock eye", "Lift-out tray for small hand tools", "3,029 reviews at 4.5 stars"],
       "cons": ["Listed as not water resistant", "Doesn't stack or lock into a modular system"]
     },
     {
@@ -121,13 +122,13 @@
       "brand": "STANLEY", "model": "028001L",
       "image": "https://m.media-amazon.com/images/I/71KLlGE+XaL._SL1500_.jpg",
       "price_checked": "2026-12-21",
-      "price": 39.97, "rating": 4.7, "reviews_count": 812, "bought": "1K+/mo",
+      "price": 39.97, "rating": 4.7, "reviews_count": 813, "bought": "1K+/mo",
       "specs": { "type": "Hand box", "size": "28 in", "material": "Structural foam", "capacity": "10 lbs (as listed)", "organizers": null, "weight": "10.1 lb" },
       "features": { "stackable": false, "lock": false, "metal_latches": false, "water_resistant": true, "removable_tray": false },
       "verdict": "The long box on this list: 28 inches, so a level, a handsaw or a pry bar fits flat. Structural foam walls and a water-resistant rating. Amazon's listing has no feature bullets, so we can't confirm the latch or tray details.",
       "best_for": "Long tools like levels and handsaws that need 28 inches.",
       "skip_if": "You load it heavy; the listing gives a 10 lb limit.",
-      "pros": ["28-inch length fits long hand tools", "Rated water resistant", "4.7 stars across 812 reviews"],
+      "pros": ["28-inch length fits long hand tools", "Rated water resistant", "4.7 stars across 813 reviews"],
       "cons": ["Listing gives a 10 lb maximum load, low for a box this size", "No feature details published on the listing"]
     },
     {
@@ -139,8 +140,8 @@
       "price_checked": "2026-12-21",
       "price": 19.97,
       "rating": 4.7,
-      "reviews_count": 12102,
-      "bought": "4K+/mo",
+      "reviews_count": 12122,
+      "bought": "5K+/mo",
       "specs": {
         "type": "Stackable case",
         "size": "17.3 in",
@@ -161,7 +162,7 @@
       "skip_if": "You want a tray or dividers; it's one open compartment.",
       "pros": [
         "$19.97, the cheapest TSTAK unit here",
-        "4.7 stars across 12,102 reviews; 2K+ bought last month",
+        "4.7 stars across 12,122 reviews; 2K+ bought last month",
         "Metal side latches, limited lifetime warranty"
       ],
       "cons": [
@@ -175,13 +176,13 @@
       "brand": "DEWALT", "model": "DWST17804",
       "image": "https://m.media-amazon.com/images/I/61vtd9iJ9TL._AC_SL1500_.jpg",
       "price_checked": "2026-12-21",
-      "price": 34.97, "rating": 4.7, "reviews_count": 4180, "bought": "2K+/mo",
+      "price": 34.97, "rating": 4.7, "reviews_count": 4206, "bought": "3K+/mo",
       "specs": { "type": "Stackable drawer unit", "size": "17.3 in", "material": null, "capacity": "16.5 lbs", "organizers": "2 drawers, removable dividers", "weight": "9.2 lb" },
       "features": { "stackable": true, "lock": false, "metal_latches": false, "water_resistant": false, "removable_tray": false },
       "verdict": "Two ball-bearing drawers with removable dividers for bits, screws and small parts, in a unit that latches onto the rest of the TSTAK line. Over 1,000 sold last month.",
       "best_for": "Sorting screws and bits in two drawers that stack with TSTAK.",
       "skip_if": "You need water resistance or more than 16.5 lbs of load.",
-      "pros": ["Ball-bearing drawer slides", "Stacks and latches with other TSTAK boxes", "4,180 reviews at 4.7 stars, limited lifetime warranty"],
+      "pros": ["Ball-bearing drawer slides", "Stacks and latches with other TSTAK boxes", "4,206 reviews at 4.7 stars, limited lifetime warranty"],
       "cons": ["16.5 lb load limit", "Listed as not water resistant"]
     },
     {
@@ -193,7 +194,7 @@
       "price_checked": "2026-12-21",
       "price": 14.99,
       "rating": 4.6,
-      "reviews_count": 1432,
+      "reviews_count": 1439,
       "bought": "600+/mo",
       "specs": {
         "type": "Hand box",
@@ -214,7 +215,7 @@
       "best_for": "A general-purpose box for hand tools at home or in the truck.",
       "skip_if": "You want small-parts organizers; it has a single tray.",
       "pros": [
-        "1,432 reviews at 4.6 stars",
+        "1,439 reviews at 4.6 stars",
         "Removable tray, padlock eyes",
         "Limited lifetime warranty"
       ],
@@ -230,10 +231,10 @@
       "model": "DWST17806",
       "image": "https://m.media-amazon.com/images/I/7165V6S8hIL._AC_SX522_.jpg",
       "price_checked": "2026-12-21",
-      "price": 29.98,
+      "price": 29.99,
       "rating": 4.8,
-      "reviews_count": 13070,
-      "bought": "8K+/mo",
+      "reviews_count": 13102,
+      "bought": "10K+/mo",
       "specs": {
         "type": "Stackable case",
         "size": "17 in",
@@ -270,13 +271,13 @@
       "brand": "Plano", "model": "452-006",
       "image": "https://m.media-amazon.com/images/I/61t3hjGxqjL._AC_SL1200_.jpg",
       "price_checked": "2026-12-21",
-      "price": 20.19, "rating": 4.7, "reviews_count": 3547, "bought": "600+/mo",
+      "price": 20.19, "rating": 4.7, "reviews_count": 3550, "bought": "400+/mo",
       "specs": { "type": "Hand box", "size": "16 in", "material": "Plastic", "capacity": "5 kg (11 lbs)", "organizers": "Lift-out tray, 2 removable organizers", "weight": "3 lb" },
       "features": { "stackable": false, "lock": false, "metal_latches": false, "water_resistant": false, "removable_tray": true },
       "verdict": "One of the cheapest boxes here and one of the best rated: a 3 lb, 16-inch plastic box with a lift-out tray and two small removable organizers. Fine for a kitchen-drawer tool kit.",
       "best_for": "A cheap, light box for a basic household tool kit.",
       "skip_if": "You carry heavy tools; it's rated for 11 lbs.",
-      "pros": ["About $13", "Lift-out tray plus 2 removable organizers", "3,547 reviews at 4.7 stars"],
+      "pros": ["About $13", "Lift-out tray plus 2 removable organizers", "3,550 reviews at 4.7 stars"],
       "cons": ["11 lb load limit", "Plastic latches, no lock point listed"]
     },
     {
@@ -288,8 +289,8 @@
       "price_checked": "2026-12-21",
       "price": 38.90,
       "rating": 4.4,
-      "reviews_count": 168,
-      "bought": "300+/mo",
+      "reviews_count": 171,
+      "bought": "400+/mo",
       "specs": {
         "type": "Cantilever box",
         "size": "18 in",
@@ -329,8 +330,8 @@
       "price_checked": "2026-12-21",
       "price": 42.98,
       "rating": 4.5,
-      "reviews_count": 338,
-      "bought": "200+/mo",
+      "reviews_count": 341,
+      "bought": "300+/mo",
       "specs": {
         "type": "Hand box",
         "size": "23 in",
@@ -389,7 +390,7 @@
       "brand": "VEVOR", "model": "TBD-2003SSBK",
       "image": "https://m.media-amazon.com/images/I/61vDCSSOpFL._AC_SL1500_.jpg",
       "price_checked": "2026-12-21",
-      "price": 61.90, "rating": 4.4, "reviews_count": 146,
+      "price": 61.90, "rating": 4.2, "reviews_count": 662,
       "flag": "Lists two load ratings: 61.6 lbs and 15 lbs",
       "verdict": "A steel drawer box whose listing can't agree with itself on how much it holds, and that weighs almost 18 lbs before you put a tool in it. The DEWALT TSTAK 2-drawer unit on this page costs about half as much.",
       "reasons": [

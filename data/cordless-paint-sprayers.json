@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Paint Sprayers",
   "subtitle": "Battery-powered paint and stain sprayers for furniture, fences, cabinets and trim, ranked from live Amazon data.",
   "intro": "We pulled the top cordless paint sprayers from a live Amazon search and ranked 10 of them on star rating, review volume and features: a battery and charger in the box, a brushless motor, adjustable paint flow and spraying without thinning. Most of this list are handheld HVLP guns that take DEWALT 20V or RYOBI 18V batteries you may already own; the two airless sprayers from Graco and Titan cost ten times more and are built for bigger jobs.",
-  "data_captured": "2026-12-14",
+  "data_captured": "2026-12-21",
   "audited": "2026-10-18",
   "changelog": [
+    {"date": "2026-12-21", "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes."},
     {"date": "2026-12-21", "note": "Prices re-checked on 4 of 11 listings. Biggest price moves: the NANWEI WMD73 rose from $64.99 to $74.99."},
     {"date": "2026-12-14", "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes."},
     {"date": "2026-12-05", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Biggest price moves: the NANWEI WMD73 rose from $59.99 to $64.99."},
@@ -49,7 +50,7 @@
       "price_checked": "2026-12-15",
       "price": 39.99,
       "rating": 4.1,
-      "reviews_count": 1737,
+      "reviews_count": 954,
       "bought": "200+/mo",
       "specs": {
         "battery": "DEWALT 20V MAX (tool only)",
@@ -64,7 +65,7 @@
       "best_for": "DEWALT 20V owners painting furniture, cabinets and small fences.",
       "skip_if": "You don't own DEWALT 20V batteries; a battery and charger cost more than the sprayer.",
       "pros": [
-        "1,737 reviews, the most on this page",
+        "954 reviews, the most on this page",
         "1.3 lb listed weight",
         "Adjustable flow from 0 to 450 ml/min and 3 spray patterns",
         "2-year manufacturer warranty listed"
@@ -119,7 +120,7 @@
       "price_checked": "2026-12-15",
       "price": 39.99,
       "rating": 3.9,
-      "reviews_count": 824,
+      "reviews_count": 1739,
       "bought": "50+/mo",
       "specs": {
         "battery": "DEWALT 20V MAX (tool only)",
@@ -153,7 +154,7 @@
       "price_checked": "2026-12-21",
       "price": 49.99,
       "rating": 4.0,
-      "reviews_count": 616,
+      "reviews_count": 617,
       "bought": null,
       "specs": {
         "battery": "RYOBI 18V ONE+ (tool only)",
@@ -168,7 +169,7 @@
       "best_for": "RYOBI ONE+ owners who want a brushless sprayer for fences, doors and furniture.",
       "skip_if": "You want a flow dial; the listing doesn't mention one.",
       "pros": [
-        "616 reviews at 4.0 stars",
+        "617 reviews at 4.0 stars",
         "Brushless motor",
         "Handles coatings up to 80 DIN/s per the listing",
         "4 nozzle sizes and 3 spray patterns"
@@ -220,7 +221,7 @@
       "price_checked": "2026-12-21",
       "price": 56.26,
       "rating": 4.1,
-      "reviews_count": 128,
+      "reviews_count": 129,
       "bought": "400+/mo",
       "specs": {
         "battery": "DEWALT 20V MAX (tool only)",
@@ -243,7 +244,7 @@
       "cons": [
         "Tool only at nearly $70",
         "Motor isn't listed as brushless",
-        "Only 128 reviews"
+        "Only 129 reviews"
       ]
     },
     {
@@ -323,7 +324,7 @@
       "price_checked": "2026-12-21",
       "price": 566.54,
       "rating": 3.8,
-      "reviews_count": 85,
+      "reviews_count": 86,
       "bought": "50+/mo",
       "specs": {
         "battery": "2 x AmpShare (Bosch 18V) 2Ah + charger (included)",

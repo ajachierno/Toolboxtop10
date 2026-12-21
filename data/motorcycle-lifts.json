@@ -3,9 +3,10 @@
   "title": "The 10 Best Motorcycle Lifts",
   "subtitle": "Scissor jacks, hydraulic lifts, and lift tables for motorcycles and ATVs, ranked from live Amazon data.",
   "intro": "A motorcycle lift gets both wheels off the ground for tire, chain, and suspension work. Amazon sells three kinds: crank scissor jacks around $48 to $72, foot-pedal hydraulic jacks from about $100 to $200, and lift tables from about $880 to $1,600 that raise the bike toward standing height. We ranked 10 on star rating, review volume, and features (hydraulic lift, included tie-downs, casters, and a lift height of 15.5 inches or more).",
-  "data_captured": "2026-12-14",
+  "data_captured": "2026-12-21",
   "audited": "2026-12-14",
   "changelog": [
+    {"date": "2026-12-21", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-21", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VIVOHOME 1,100 lb Scissor Jack rose from $55.98 to $69.99."},
     {"date": "2026-12-20", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Orion Motor Tech 1,100 lb Scissor Jack rose from $69.99 to $79.99."},
     {"date": "2026-12-16", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR 1,100 lb Scissor Jack rose from $48.37 to $59.90."},
@@ -91,7 +92,7 @@
       "price_checked": "2026-12-21",
       "price": 79.99,
       "rating": 4.5,
-      "reviews_count": 4759,
+      "reviews_count": 4764,
       "bought": "100+/mo",
       "specs": {
         "type": "Scissor jack",
@@ -127,8 +128,8 @@
       "price_checked": "2026-12-21",
       "price": 69.99,
       "rating": 4.6,
-      "reviews_count": 2653,
-      "bought": "300+/mo",
+      "reviews_count": 2659,
+      "bought": "600+/mo",
       "specs": {
         "type": "Scissor jack",
         "capacity": "1,100 lb",
@@ -163,7 +164,7 @@
       "price_checked": "2026-12-21",
       "price": 59.90,
       "rating": 4.7,
-      "reviews_count": 1456,
+      "reviews_count": 1463,
       "bought": "1K+/mo",
       "specs": {
         "type": "Scissor jack",
@@ -199,8 +200,8 @@
       "price_checked": "2026-12-21",
       "price": 101.90,
       "rating": 4.3,
-      "reviews_count": 2205,
-      "bought": "800+/mo",
+      "reviews_count": 2219,
+      "bought": "1K+/mo",
       "specs": {
         "type": "Hydraulic jack",
         "capacity": "1,500 lb",
@@ -271,7 +272,7 @@
       "price_checked": "2026-12-21",
       "price": 71.90,
       "rating": 4.6,
-      "reviews_count": 211,
+      "reviews_count": 214,
       "bought": "100+/mo",
       "specs": {
         "type": "Scissor jack",
@@ -308,7 +309,7 @@
       "price_checked": "2026-12-21",
       "price": 199.99,
       "rating": 4.5,
-      "reviews_count": 264,
+      "reviews_count": 265,
       "specs": {
         "type": "Hydraulic jack",
         "capacity": "1,500 lb",
@@ -342,8 +343,8 @@
       "image": "https://m.media-amazon.com/images/I/71gygwr+30L._AC_SL1500_.jpg",
       "price_checked": "2026-12-21",
       "price": 877.90,
-      "rating": 4.5,
-      "reviews_count": 186,
+      "rating": 4.6,
+      "reviews_count": 188,
       "specs": {
         "type": "Lift table",
         "capacity": "1,000 lb",
@@ -452,8 +453,8 @@
       "image": "https://m.media-amazon.com/images/I/71buH4Z7pJL._AC_SL1500_.jpg",
       "price_checked": "2026-12-21",
       "price": 69.99,
-      "rating": 2.1,
-      "reviews_count": 18,
+      "rating": 2.0,
+      "reviews_count": 19,
       "flag": "Capacity contradicts itself",
       "verdict": "A crank scissor jack whose own listing can't agree on how much it lifts. The VEVOR 1,200 lb scissor jack costs about $2 more, states one rating, and rates far better with its buyers.",
       "reasons": [

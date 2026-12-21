@@ -2,7 +2,7 @@
 
 Battery-powered SDS-Plus rotary hammers for concrete and masonry, ranked from live Amazon data.
 
-Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-rotary-hammers.html  
 Data (JSON): https://toolboxtop10.com/cordless-rotary-hammers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-rotary-hammers.csv
 
 ## Quick answer
 
-Our top pick is the Seesii EH09P-US at $129.99, rated 4.4 stars from 202 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Seesii EH09P-US at $129.99, rated 4.4 stars from 208 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [Seesii EH09P-US](https://www.amazon.com/dp/B0GTJ85MYG?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.4 stars (202 reviews). A complete kit for about $130: 2.5 J brushless hammer, two 4.0Ah batteries, charger, three bits, two chisels, and a case. A good pick for a homeowner who doesn't already own a battery platform.
+- Best Overall: [Seesii EH09P-US](https://www.amazon.com/dp/B0GTJ85MYG?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.4 stars (208 reviews). A complete kit for about $130: 2.5 J brushless hammer, two 4.0Ah batteries, charger, three bits, two chisels, and a case. A good pick for a homeowner who doesn't already own a battery platform.
 - Best Budget: [ACROPOW AC-RH01](https://www.amazon.com/dp/B0F1SGJQJ7?tag=toolboxtop10-20&linkCode=ll1), $76.95, 4.4 stars (151 reviews). A bare tool that runs on DEWALT 20V MAX batteries, for DEWALT owners who drill concrete a few times a year and don't want to pay $259 for the yellow one.
 - Money No Object: [Milwaukee 2912-20](https://www.amazon.com/dp/B09PMSKXRV?tag=toolboxtop10-20&linkCode=ll1), $294.99, 4.6 stars (652 reviews). Milwaukee's M18 FUEL 1" hammer with AUTOSTOP, which senses a bind-up and cuts power before the tool can wrench your arm. Buy it if you're on M18 batteries and drill concrete for a living.
 - Skip: ONEAND HP #P223. The listing can't agree on what it's selling. For less money, the Bosch GBH18V-22N comes from a major brand with a published spec sheet.
@@ -23,14 +23,14 @@ We ranked 10 cordless SDS-Plus best-sellers on rating, review volume, and featur
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Bosch GBH18V-22N](https://www.amazon.com/dp/B0CKM1DZJJ?tag=toolboxtop10-20&linkCode=ll1) | $162.94 | 4.7 | 139 | 89 |  |
+| 1 | [Bosch GBH18V-22N](https://www.amazon.com/dp/B0CKM1DZJJ?tag=toolboxtop10-20&linkCode=ll1) | $162.94 | 4.7 | 142 | 89 |  |
 | 2 | [ACROPOW AC-RH01](https://www.amazon.com/dp/B0F1SGJQJ7?tag=toolboxtop10-20&linkCode=ll1) | $76.95 | 4.4 | 151 | 88 | Best Budget |
-| 3 | [Seesii EH09P-US](https://www.amazon.com/dp/B0GTJ85MYG?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.4 | 202 | 87 | Best Overall |
-| 4 | [DEWALT DCH273B](https://www.amazon.com/dp/B00YDZI9BA?tag=toolboxtop10-20&linkCode=ll1) | $279.20 | 4.7 | 3491 | 85 |  |
+| 3 | [Seesii EH09P-US](https://www.amazon.com/dp/B0GTJ85MYG?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.4 | 208 | 87 | Best Overall |
+| 4 | [DEWALT DCH273B](https://www.amazon.com/dp/B00YDZI9BA?tag=toolboxtop10-20&linkCode=ll1) | $279.20 | 4.7 | 3497 | 85 |  |
 | 5 | [Makita XRH06ZB](https://www.amazon.com/dp/B074BLH4Q9?tag=toolboxtop10-20&linkCode=ll1) | $280.55 | 4.7 | 247 | 85 |  |
-| 6 | [MtiolHig 1" SDS-Plus 3J](https://www.amazon.com/dp/B0GVRYCPLD?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.2 | 70 | 84 |  |
+| 6 | [MtiolHig 1" SDS-Plus 3J](https://www.amazon.com/dp/B0GVRYCPLD?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.1 | 71 | 84 |  |
 | 7 | [Milwaukee 2912-20](https://www.amazon.com/dp/B09PMSKXRV?tag=toolboxtop10-20&linkCode=ll1) | $294.99 | 4.6 | 652 | 82 | Money No Object |
-| 8 | [Seesii 1-Inch 2.8J](https://www.amazon.com/dp/B0G4W971BT?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.5 | 135 | 82 |  |
+| 8 | [Seesii 1-Inch 2.8J](https://www.amazon.com/dp/B0G4W971BT?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.5 | 138 | 82 |  |
 | 9 | [PandaTOP SDS Plus 20V](https://www.amazon.com/dp/B0FLPKZGWR?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.4 | 93 | 80 |  |
 | 10 | [Milwaukee 2712-20](https://www.amazon.com/dp/B00NOL9BNE?tag=toolboxtop10-20&linkCode=ll1) | $312.97 | 4.8 | 1027 | 78 |  |
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Bosch GBH18V-22N 18V Brushless SDS-plus Bulldog 3/4 In. Rotary Hammer (Bare Tool)
 
-Price $162.94, 4.7 stars from 139 Amazon reviews, score 89. 50+/mo.
+Price $162.94, 4.7 stars from 142 Amazon reviews, score 89. 50+/mo.
 
 The only name-brand hammer here with both kickback control and an anti-vibration system on the listing. It's a 3/4" tool, so it suits anchor holes more than large bores. Sold by Amazon.
 
@@ -96,7 +96,7 @@ Review: https://toolboxtop10.com/cordless-rotary-hammers.html#B0F1SGJQJ7
 
 Seesii 1 inch Cordless SDS Plus Rotary Hammer Drill, 2.5J Brushless, 4-Mode, with 2x4.0Ah Batteries and Drill Bits
 
-Price $129.99, 4.4 stars from 202 Amazon reviews, score 87. 50+/mo.
+Price $129.99, 4.4 stars from 208 Amazon reviews, score 87. 50+/mo.
 
 A complete kit for about $130: 2.5 J brushless hammer, two 4.0Ah batteries, charger, three bits, two chisels, and a case. A good pick for a homeowner who doesn't already own a battery platform.
 
@@ -124,7 +124,7 @@ Review: https://toolboxtop10.com/cordless-rotary-hammers.html#B0GTJ85MYG
 
 DEWALT 20V MAX SDS Rotary Hammer Drill, Cordless, 3 Application Modes, Bare Tool Only (DCH273B)
 
-Price $279.20, 4.7 stars from 3491 Amazon reviews, score 85. 1K+/mo.
+Price $279.20, 4.7 stars from 3497 Amazon reviews, score 85. 1K+/mo.
 
 The best-selling cordless rotary hammer on Amazon by a wide margin: a 1" L-shape hammer with DEWALT's SHOCKS vibration control, three modes including chipping, and a 3-year warranty. Sold and shipped by Amazon.
 
@@ -179,7 +179,7 @@ Review: https://toolboxtop10.com/cordless-rotary-hammers.html#B074BLH4Q9
 
 MtiolHig 1" SDS-Plus Cordless Rotary Hammer Drill for DeWalt 20V Batteries, 3J Brushless, 4-Mode 7-Speed, with Accessory Kit and Case
 
-Price $85.99, 4.2 stars from 70 Amazon reviews, score 84. 100+/mo.
+Price $85.99, 4.1 stars from 71 Amazon reviews, score 84. 50+/mo.
 
 A brushless 1-inch SDS-Plus hammer for DEWALT 20V batteries with 3 J of impact energy, a 7-speed dial, a safety clutch and an anti-vibration design. It ships with bits and a case, but no battery.
 
@@ -233,7 +233,7 @@ Review: https://toolboxtop10.com/cordless-rotary-hammers.html#B09PMSKXRV
 
 Seesii 1-Inch Cordless SDS-Plus Rotary Hammer Drill, 2.8J, Brushless Motor, 4 Modes, with 2x 4.0Ah Batteries and Charger
 
-Price $119.99, 4.5 stars from 135 Amazon reviews, score 82. 100+/mo.
+Price $119.99, 4.5 stars from 138 Amazon reviews, score 82. 100+/mo.
 
 A 1-inch SDS-Plus kit with a 2.8 J brushless motor, two 4.0Ah batteries, a charger and three bits for about $108. The listing says the batteries also fit Makita tools.
 
@@ -354,6 +354,7 @@ Yes. Every tool here takes SDS-Plus bits and chisels, which lock in without a ke
 
 ## What changed
 
+- 2026-12-21: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-21: Prices re-checked on 10 of 11 listings. Biggest price moves: the Seesii EH09P-US rose from $109.98 to $129.99; the Seesii 1-Inch 2.8J rose from $107.99 to $119.99.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCH273B rose from $256.99 to $279.20.
 - 2026-12-14: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Milwaukee 2912-20 rose from $294.99 to $318.97.

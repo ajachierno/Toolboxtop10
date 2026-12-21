@@ -7,7 +7,7 @@
  "title": "The 10 Best Wire Crimping Tools",
  "subtitle": "Ratcheting and plier-style crimpers for insulated, non-insulated and heat-shrink terminals, ranked from live Amazon data.",
  "intro": "A crimper squeezes a terminal or butt connector onto stripped wire so it holds without solder. We ranked 10 best-sellers from Klein, Channellock, IRWIN, TITAN, haisstronica and value brands on rating, review volume and features (a ratchet that won't release until the crimp is complete, heat-shrink dies, interchangeable dies, a built-in cutter and color-coded cavities). Plier crimpers are cheap and double as cutters; ratcheting crimpers give the same crimp every time. They run from about $12 for IRWIN's 2078310 to $50 for haisstronica's six-die set.",
- "data_captured": "2026-12-15",
+ "data_captured": "2026-12-21",
  "audited": "2026-11-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-21",
-  "lead": "Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,526 Amazon reviews (prices checked Dec 21, 2026).",
+  "lead": "Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,535 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "Klein Tools 80013",
     "price": 47.99,
     "rating": 4.8,
-    "reviews_count": 2526,
+    "reviews_count": 2535,
     "reason": "The Klein 3005CR ratcheting crimper paired with Klein's automatic wire stripper and cutter, so one purchase covers stripping, cutting and crimping.",
     "amazon_url": "https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -78,7 +78,7 @@
    "price": 47.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2526,
+   "reviews_count": 2535,
    "score": 91,
    "award": "Best Overall",
    "best_for": "Setting up a wiring kit from scratch with name-brand tools.",
@@ -119,7 +119,7 @@
    "price": 42.41,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 993,
+   "reviews_count": 1000,
    "score": 90,
    "award": null,
    "best_for": "Hobbyists and mechanics who crimp many connector types.",
@@ -160,7 +160,7 @@
    "price": 21.24,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 4317,
+   "reviews_count": 4327,
    "score": 89,
    "award": null,
    "best_for": "Boat, car and trailer wiring with heat-shrink connectors.",
@@ -168,7 +168,7 @@
    "verdict": "A ratcheting crimper with jaws shaped for heat-shrink butt connectors, from 26 up to 10 AWG, with a quick-release lever inside the handle.",
    "pros": [
     "Heat-shrink dies",
-    "4.8 stars across 4,317 reviews",
+    "4.8 stars across 4,327 reviews",
     "2K+ bought in the past month"
    ],
    "cons": [
@@ -242,7 +242,7 @@
    "price": 34.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 6674,
+   "reviews_count": 6679,
    "score": 87,
    "award": null,
    "best_for": "Electricians and installers crimping lots of standard insulated terminals.",
@@ -251,7 +251,7 @@
    "pros": [
     "Full-cycle ratchet",
     "Color-coded cavities",
-    "6,674 reviews"
+    "6,679 reviews"
    ],
    "cons": [
     "Insulated terminals only",
@@ -283,7 +283,7 @@
    "price": 16.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1935,
+   "reviews_count": 1947,
    "score": 87,
    "award": null,
    "best_for": "Car and appliance repairs with heat-shrink butt connectors on a budget.",
@@ -324,14 +324,14 @@
    "price": 30.43,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 4860,
+   "reviews_count": 4859,
    "score": 81,
    "award": null,
    "best_for": "Anyone who cuts heavy wire as often as they crimp.",
    "bought_last_month": "200+/mo",
    "verdict": "Channellock's 9.5-inch crimper puts the cutter in the middle of the jaw for more leverage, with laser heat-treated cutting edges and forged high carbon steel.",
    "pros": [
-    "4.8 stars across 4,860 reviews",
+    "4.8 stars across 4,859 reviews",
     "Center cutter for leverage",
     "Forged high carbon steel"
    ],
@@ -365,14 +365,14 @@
    "price": 29.97,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 4535,
+   "reviews_count": 4536,
    "score": 81,
    "award": null,
    "best_for": "Electricians who want one slim tool that crimps and cuts.",
    "bought_last_month": "1K+/mo",
    "verdict": "A made-in-USA plier crimper with marked dies for insulated and non-insulated terminals, a hardened wire cutter in the nose and a tapered tip for tight boxes.",
    "pros": [
-    "4.8 stars across 4,535 reviews",
+    "4.8 stars across 4,536 reviews",
     "Built-in cutter",
     "Made in USA"
    ],
@@ -406,7 +406,7 @@
    "price": 16.19,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 630,
+   "reviews_count": 633,
    "score": 81,
    "award": null,
    "best_for": "A cheap all-round crimp-and-cut plier for the toolbox.",
@@ -419,7 +419,7 @@
    ],
    "cons": [
     "No ratchet",
-    "630 reviews"
+    "633 reviews"
    ],
    "specs": {
     "type": "Plier",
@@ -447,7 +447,7 @@
    "price": 9.79,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 736,
+   "reviews_count": 739,
    "score": 80,
    "award": null,
    "best_for": "Occasional crimping on a tight budget.",
@@ -460,7 +460,7 @@
    ],
    "cons": [
     "No ratchet",
-    "736 reviews"
+    "739 reviews"
    ],
    "specs": {
     "type": "Plier",
@@ -489,7 +489,7 @@
    "price": 7.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 790,
+   "reviews_count": 801,
    "flag": "Plier sold as a heat-shrink crimper; specs contradict",
    "verdict": "An $8 plier sold as a heat-shrink crimper, with a listing whose own details disagree with each other.",
    "reasons": [
@@ -526,6 +526,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-19",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the smseace 11475 rose from $6.99 to $7.99."

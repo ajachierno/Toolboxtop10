@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Impact Drivers",
  "subtitle": "Ranked from live Amazon data — the tool that drives long screws and lag bolts a drill can't.",
  "intro": "An impact driver is the tool you reach for when a drill starts to stall: it adds rotational hammer blows to power long screws, deck fasteners, and lag bolts with almost no arm strain, all through a quick-change 1/4-inch hex. DEWALT dominates this category on Amazon, so the list leans that way, but there are strong value picks too. One thing to watch, and the biggest gotcha here: many impact drivers sell as a bare tool (no battery), which is great if you already own a battery platform and a trap if you don't. Each pick below says which it is.",
- "data_captured": "2026-12-15",
+ "data_captured": "2026-12-21",
  "audited": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-21",
-  "lead": "Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,927 Amazon reviews (prices checked Dec 21, 2026).",
+  "lead": "Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,952 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "DEWALT DCF787D1",
     "price": 98.99,
     "rating": 4.8,
-    "reviews_count": 1927,
+    "reviews_count": 1952,
     "reason": "The one to buy if you're starting fresh. Brushless DEWALT power, 4.8 stars, and it comes with a battery and charger so you can work the day it arrives.",
     "amazon_url": "https://www.amazon.com/dp/B0BV17VLYG?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "AVID POWER Impact Kit",
     "price": 39.99,
     "rating": 4.4,
-    "reviews_count": 1890,
+    "reviews_count": 1892,
     "reason": "The value champ. A brushless, two-speed impact driver with the highest torque rating of the budget kits, a battery, charger, and sockets — all for around $40.",
     "amazon_url": "https://www.amazon.com/dp/B0FQNW74FL?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -57,9 +57,9 @@
     "label": "Money No Object",
     "asin": "B0DQYPZLMR",
     "name": "DEWALT DCF870B",
-    "price": 167.0,
+    "price": 167.99,
     "rating": 4.6,
-    "reviews_count": 948,
+    "reviews_count": 957,
     "reason": "The quiet one. A hydraulic impact driver trades the machine-gun rattle for a low hum — worth it if you drive fasteners indoors or near sleeping kids. Premium price, bare tool.",
     "amazon_url": "https://www.amazon.com/dp/B0DQYPZLMR?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -85,10 +85,10 @@
    "name": "Milwaukee 3453-20 M12 FUEL 1/4\" Hex Impact Driver (tool only)",
    "brand": "Milwaukee",
    "model": "3453-20",
-   "price": 94.0,
+   "price": 106.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1894,
+   "reviews_count": 1903,
    "score": 95,
    "award": null,
    "best_for": "M12 owners who want a small, light driver for cabinets and overhead work.",
@@ -102,7 +102,7 @@
    "cons": [
     "Tool only — no battery or charger",
     "M12 batteries don't fit Milwaukee's M18 tools",
-    "$94 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)"
+    "$106.99 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)"
    ],
    "specs": {
     "voltage": "12V",
@@ -131,10 +131,10 @@
    "name": "DEWALT DCF845B 20V MAX XR 3-Speed Impact Driver (tool only)",
    "brand": "DEWALT",
    "model": "DCF845B",
-   "price": 114.0,
+   "price": 113.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3338,
+   "reviews_count": 3357,
    "score": 94,
    "award": null,
    "best_for": "DEWALT 20V MAX owners who want the most torque and 3 speed settings.",
@@ -180,11 +180,11 @@
    "price": 98.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1927,
+   "reviews_count": 1952,
    "score": 94,
    "award": "Best Overall",
    "best_for": "Starting fresh: a brushless DEWALT driver with battery and charger.",
-   "bought_last_month": "10K+/mo",
+   "bought_last_month": "9K+/mo",
    "verdict": "The one to buy if you're starting fresh. Brushless DEWALT power, 4.8 stars, and it comes with a battery and charger so you can work the day it arrives.",
    "pros": [
     "4.8 stars over 1,700+ reviews, tied for the top rating here",
@@ -226,7 +226,7 @@
    "price": 68.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 373,
+   "reviews_count": 380,
    "score": 94,
    "award": null,
    "best_for": "A cheap kit with two big batteries for occasional driving and light bolt work.",
@@ -273,7 +273,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1890,
+   "reviews_count": 1892,
    "score": 92,
    "award": "Best Budget",
    "best_for": "A brushless, two-speed kit for about $40 with sockets included.",
@@ -316,10 +316,10 @@
    "name": "DEWALT DCF870B 20V MAX Hydraulic Impact Driver (tool only)",
    "brand": "DEWALT",
    "model": "DCF870B",
-   "price": 167.0,
+   "price": 167.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 948,
+   "reviews_count": 957,
    "score": 91,
    "award": "Money No Object",
    "best_for": "Indoor or late-night driving where noise matters.",
@@ -365,7 +365,7 @@
    "price": 59.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2420,
+   "reviews_count": 2428,
    "score": 90,
    "award": null,
    "best_for": "Weekend DIY on CRAFTSMAN V20 with the battery included.",
@@ -408,10 +408,10 @@
    "name": "Milwaukee 2953-20 M18 1/4\" Hex Impact Driver (tool only)",
    "brand": "Milwaukee",
    "model": "2953-20",
-   "price": 134.99,
+   "price": 139.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 443,
+   "reviews_count": 452,
    "score": 90,
    "award": null,
    "best_for": "M18 owners who want 2,000 in-lbs and four drive modes.",
@@ -424,7 +424,7 @@
    ],
    "cons": [
     "Tool only — no battery or charger",
-    "$134.99, more than the M12 FUEL 3453-20 ($94)",
+    "$139, more than the M12 FUEL 3453-20 ($106.99)",
     "The listing doesn't say whether the motor is brushless"
    ],
    "specs": {
@@ -457,7 +457,7 @@
    "price": 59.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 268,
+   "reviews_count": 277,
    "score": 90,
    "award": null,
    "best_for": "A first impact driver with a battery and charger in the box for about $60.",
@@ -504,7 +504,7 @@
    "price": 54.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5453,
+   "reviews_count": 5456,
    "score": 88,
    "award": null,
    "best_for": "Driving deck and lag screws around the house without buying into a pro platform.",
@@ -550,7 +550,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 316,
+   "reviews_count": 317,
    "flag": "A screwdriver listed as an impact driver",
    "verdict": "The title says impact driver, but the listing's own item type is \"17V Brushless Screwdriver\" and nothing on the page describes an impact mechanism. If you're shopping for an impact driver, this isn't one.",
    "reasons": [
@@ -588,6 +588,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Milwaukee 3453-20 rose from $94 to $106.99."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

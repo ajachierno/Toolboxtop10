@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Impact Wrenches",
  "subtitle": "Wired impact wrenches ranked from live Amazon data — the corded impact tool for lug nuts and bolts.",
  "intro": "Quick note on names: there is no such thing as a corded impact driver — the impact-driver format (1/4-inch hex, for screws) is inherently cordless. The corded impact tool that actually exists is the impact wrench: a 1/2-inch square drive that spins sockets to break loose and tighten lug nuts, suspension bolts, and rusted hardware. This list covers electric corded impact wrenches — the ones that plug into a wall outlet (120V) or a car's 12V socket. If you want to drive screws, you want an impact driver from the cordless list; if you want to wrench on a car without an air compressor, you're in the right place.",
- "data_captured": "2026-12-15",
+ "data_captured": "2026-12-21",
  "audited": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -47,7 +47,7 @@
     "name": "Eastvolt 800W",
     "price": 42.99,
     "rating": 4.2,
-    "reviews_count": 1229,
+    "reviews_count": 1232,
     "reason": "The value pick: a genuine 7.5-amp corded impact wrench for about $43, rated for 450 ft-lbs, with 1,200 reviews behind it. It plugs into the wall and breaks loose lug nuts for a third of the CRAFTSMAN's price.",
     "amazon_url": "https://www.amazon.com/dp/B08K9MRX8Q?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -156,7 +156,7 @@
    "price": 42.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1229,
+   "reviews_count": 1232,
    "score": 92,
    "award": "Best Budget",
    "best_for": "Breaking lug nuts loose at home for about $43.",
@@ -196,7 +196,7 @@
    "price": 85.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 118,
+   "reviews_count": 120,
    "score": 92,
    "award": null,
    "best_for": "The most motor here (8.5 amps) for less than the CRAFTSMAN.",
@@ -233,7 +233,7 @@
    "name": "Wagan EL2257 12V DC 1/2\" Impact Wrench (automotive)",
    "brand": "Wagan",
    "model": "EL2257",
-   "price": 61.74,
+   "price": 82.79,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 1342,
@@ -313,7 +313,7 @@
    "name": "K Tool 81380A 1/2\" Electric Impact Wrench",
    "brand": "K Tool International",
    "model": "81380A",
-   "price": 45.11,
+   "price": 46.52,
    "currency": "USD",
    "rating": 5.0,
    "reviews_count": 6,
@@ -394,11 +394,11 @@
    "name": "DEKOPRO 4-Amp Corded Impact Wrench (3,600 rpm)",
    "brand": "DEKOPRO",
    "model": "4A",
-   "price": 49.99,
+   "price": 37.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 22,
-   "score": 68,
+   "reviews_count": 23,
+   "score": 69,
    "award": null,
    "best_for": "Light automotive and household bolts with a compact wrench.",
    "bought_last_month": "50+/mo",
@@ -478,8 +478,8 @@
    "model": "231C",
    "price": 129.99,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 3346,
+   "rating": 4.6,
+   "reviews_count": 3349,
    "flag": "Excellent tool — but it's pneumatic and needs an air compressor",
    "verdict": "To be clear, this is a superb impact wrench and a shop standard. The catch: it's pneumatic. It doesn't plug into a wall outlet; it needs a good-sized air compressor to run. Buy it only if you already have one.",
    "reasons": [
@@ -517,6 +517,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Wagan EL2257 rose from $61.74 to $82.79; the DEKOPRO 4A dropped from $49.99 to $37.99."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

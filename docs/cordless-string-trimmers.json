@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless String Trimmers",
  "subtitle": "Battery-powered string trimmers and trimmer-edgers for lawns and weeds, ranked from live Amazon data.",
  "intro": "A cordless string trimmer handles edges, fences and weeds without gas or a pull cord. We ranked 10 best-sellers from WORX, BLACK+DECKER, EGO, Greenworks and CRAFTSMAN on rating, review volume and features (a 13-inch or wider swath, auto or push-button line feed, an edger mode and a battery in the box).",
- "data_captured": "2026-12-14",
+ "data_captured": "2026-12-21",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-21",
-  "lead": "Our top pick is the BLACK+DECKER LST136 at $159, rated 4.4 stars from 8,409 Amazon reviews (prices checked Dec 21, 2026).",
+  "lead": "Our top pick is the BLACK+DECKER LST136 at $159, rated 4.4 stars from 8,410 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "BLACK+DECKER LST136",
     "price": 159.0,
     "rating": 4.4,
-    "reviews_count": 8409,
+    "reviews_count": 8410,
     "reason": "A 40V trimmer with a dial that trades power for runtime, auto feed and a telescoping pole that suits taller users.",
     "amazon_url": "https://www.amazon.com/dp/B00I2F51SG?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -56,9 +56,9 @@
     "label": "Money No Object",
     "asin": "B09RND55QM",
     "name": "EGO ST1623T",
-    "price": 359.0,
+    "price": 349.99,
     "rating": 4.4,
-    "reviews_count": 2348,
+    "reviews_count": 2349,
     "reason": "EGO's top trimmer: a 16-inch swath, LINE IQ that feeds line automatically as it senses wear, POWERLOAD winding and a carbon fiber shaft.",
     "amazon_url": "https://www.amazon.com/dp/B09RND55QM?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,16 +87,16 @@
    "price": 159.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 8409,
+   "reviews_count": 8410,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Medium yards and tall users.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "A 40V trimmer with a dial that trades power for runtime, auto feed and a telescoping pole that suits taller users.",
    "pros": [
     "40V with power/runtime dial",
     "Auto feed",
-    "8,409 reviews"
+    "8,410 reviews"
    ],
    "cons": [
     "Heavier than 20V models"
@@ -123,10 +123,10 @@
    "name": "EGO POWER+ 16\" Cordless String Trimmer with LINE IQ and Carbon Fiber Shaft (ST1623T)",
    "brand": "EGO",
    "model": "ST1623T",
-   "price": 359.0,
+   "price": 349.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2348,
+   "reviews_count": 2349,
    "score": 91,
    "award": "Money No Object",
    "best_for": "Large properties that want gas-trimmer performance without gas.",
@@ -205,11 +205,11 @@
    "price": 139.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 263,
+   "reviews_count": 270,
    "score": 91,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners and anyone wanting long runtime for the money.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A CRAFTSMAN kit with a big 4.0Ah battery for up to 63 minutes, a 13-inch swath and an edger mode, rated 4.6 stars.",
    "pros": [
     "4.0Ah battery included",
@@ -217,7 +217,7 @@
     "4.6 stars"
    ],
    "cons": [
-    "Only 263 reviews"
+    "Only 270 reviews"
    ],
    "specs": {
     "swath": "13 in",
@@ -284,7 +284,7 @@
    "price": 110.81,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 6444,
+   "reviews_count": 6445,
    "score": 89,
    "award": null,
    "best_for": "Tiny yards and strips where a mower is overkill.",
@@ -323,7 +323,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 6116,
+   "reviews_count": 6118,
    "score": 89,
    "award": null,
    "best_for": "Small yards and anyone who wants the lightest trimmer.",
@@ -362,16 +362,16 @@
    "price": 199.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3352,
+   "reviews_count": 3356,
    "score": 89,
    "award": null,
    "best_for": "Bigger yards with thick weeds and long grass.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "EGO's 15-inch trimmer uses thick .095 in pro line and a Rapid Reload head for weeds that stall smaller trimmers.",
    "pros": [
     "15 in swath, .095 in line",
     "56V power",
-    "3,352 reviews"
+    "3,356 reviews"
    ],
    "cons": [
     "4.2 stars",
@@ -402,14 +402,14 @@
    "price": 124.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 28809,
+   "reviews_count": 28811,
    "score": 88,
    "award": null,
    "best_for": "Small and medium yards that need trimming and edging.",
    "bought_last_month": "2K+/mo",
-   "verdict": "The best seller and most-reviewed trimmer here, with 28,809 reviews: a light 20V trimmer that converts to an edger, with a push-button line feed and a head that tilts for slopes.",
+   "verdict": "The best seller and most-reviewed trimmer here, with 28,811 reviews: a light 20V trimmer that converts to an edger, with a push-button line feed and a head that tilts for slopes.",
    "pros": [
-    "28,809 reviews; 6,000+ sold last month",
+    "28,811 reviews; 6,000+ sold last month",
     "Trimmer and edger",
     "Push-button line feed"
    ],
@@ -442,7 +442,7 @@
    "price": 198.0,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1310,
+   "reviews_count": 1315,
    "score": 85,
    "award": null,
    "best_for": "Medium to large yards and Greenworks 60V owners.",
@@ -455,7 +455,7 @@
    ],
    "cons": [
     "No auto feed listed",
-    "1,310 reviews"
+    "1,315 reviews"
    ],
    "specs": {
     "swath": "16 in",
@@ -483,7 +483,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 688,
+   "reviews_count": 689,
    "flag": "Thin .055 in line; sold as 'professional-grade'",
    "verdict": "A DEWALT-battery knockoff sold as a 'professional-grade' 3-in-1 that runs thinner line than anything we rank and feeds line every time you start it.",
    "reasons": [
@@ -520,6 +520,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-21",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER LST300 rose from $69.99 to $87.59."

@@ -7,7 +7,7 @@
  "title": "The 10 Best Drywall Sanders",
  "subtitle": "Electric drywall and ceiling sanders with dust collection, ranked from live Amazon data.",
  "intro": "A drywall sander spins a round 9-inch pad on the end of a long handle so you can smooth joint compound on walls and ceilings without a ladder for every pass. Most pull the dust through the head into a hose and bag. We ranked 10 corded best-sellers on rating, review volume and features (dust collection, variable speed, an extending handle and a work light). They run from about $70 for VEVOR's handheld 800 W model to $599 for DEWALT's DWE7800, which is built to run off a dust extractor.",
- "data_captured": "2026-12-15",
+ "data_captured": "2026-12-21",
  "audited": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-21",
-  "lead": "Our top pick is the IMQUALI IM008R at $129.99, rated 4.4 stars from 780 Amazon reviews (prices checked Dec 21, 2026).",
+  "lead": "Our top pick is the IMQUALI IM008R at $129.99, rated 4.4 stars from 783 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,19 +38,19 @@
     "name": "IMQUALI IM008R",
     "price": 129.99,
     "rating": 4.4,
-    "reviews_count": 780,
+    "reviews_count": 783,
     "reason": "An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.",
     "amazon_url": "https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B078S1X5TW",
-    "name": "ZENY ZENY-800W",
-    "price": 75.99,
-    "rating": 4.4,
-    "reviews_count": 416,
-    "reason": "A low-cost pole-style sander with six speeds from 1,000 to 2,000 rpm, an 8.8-inch hook-and-loop pad, a removable base for sanding up to an edge, and a hose. It rates 4.4 stars, tied for best here.",
-    "amazon_url": "https://www.amazon.com/dp/B078S1X5TW?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0CCV7YSY9",
+    "name": "VEVOR 800W handheld",
+    "price": 69.9,
+    "rating": 4.2,
+    "reviews_count": 165,
+    "reason": "A handheld drywall sander rather than a pole sander: 800 W, 1,200 to 2,300 rpm, a 180 mm pad, a double-layer LED and a side handle you can mount left or right. It weighs 7.4 lb and comes with 12 discs.",
+    "amazon_url": "https://www.amazon.com/dp/B0CCV7YSY9?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B0GJZ1G942",
-  "best_budget": "B078S1X5TW",
+  "best_budget": "B0CCV7YSY9",
   "money_no_object": "B092CFL38K"
  },
  "products": [
@@ -87,11 +87,11 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 780,
+   "reviews_count": 783,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Ceilings and popcorn removal where you want light on the work and a lot of power.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.",
    "pros": [
     "8 A motor",
@@ -169,7 +169,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 389,
+   "reviews_count": 392,
    "score": 93,
    "award": null,
    "best_for": "Heavy ceiling work where you want the most motor for the money.",
@@ -210,11 +210,11 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 423,
+   "reviews_count": 424,
    "score": 92,
    "award": null,
    "best_for": "Wall and ceiling prep on a mid-range budget, with a light for spotting ridges.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "A 7.5 A, 9-inch pole sander that measures 63 inches fully extended, with variable speed, an LED light and a foldable handle. The listing is plain about its limits: inside corners still need a hand sander.",
    "pros": [
     "63 in long fully extended",
@@ -285,6 +285,47 @@
   },
   {
    "rank": 6,
+   "asin": "B0CCV7YSY9",
+   "name": "VEVOR Drywall Sander, 800W Electric Sander with 12 Sanding Discs, Variable Speed 1200-2300 RPM Wall Sander with Automatic Vacuum System",
+   "brand": "VEVOR",
+   "model": "800W handheld",
+   "price": 69.9,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 165,
+   "score": 87,
+   "award": "Best Budget",
+   "best_for": "Patch jobs and walls you can reach from the floor or a step stool.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A handheld drywall sander rather than a pole sander: 800 W, 1,200 to 2,300 rpm, a 180 mm pad, a double-layer LED and a side handle you can mount left or right. It weighs 7.4 lb and comes with 12 discs.",
+   "pros": [
+    "$69.90",
+    "Fastest top speed here, 2,300 rpm",
+    "12 discs and a spare brush"
+   ],
+   "cons": [
+    "No extension handle",
+    "Smaller 180 mm pad"
+   ],
+   "specs": {
+    "motor": "800 W",
+    "speed": "1,200-2,300 rpm",
+    "pad": "180 mm (about 7 in)",
+    "weight": "7.4 lb",
+    "in_box": "12 discs, aux handle, dust bag and hose, spare carbon brush"
+   },
+   "features": {
+    "dust_collection": true,
+    "variable_speed": true,
+    "extension_handle": false,
+    "led": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61ztKmtOC2L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CCV7YSY9?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/drywall-sanders.html#B0CCV7YSY9"
+  },
+  {
+   "rank": 7,
    "asin": "B0C2WVM1PD",
    "name": "BOSCH GTR55-85 9 In. Drywall Sander Kit with Ultra-Flexible Head and Ceiling-Suction Mode",
    "brand": "Bosch",
@@ -325,7 +366,7 @@
    "page_url": "https://toolboxtop10.com/drywall-sanders.html#B0C2WVM1PD"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "asin": "B078S1X5TW",
    "name": "ZENY 800W Electric Drywall Sander Adjustable Variable Speed w/ 6 Sand Pads",
    "brand": "ZENY",
@@ -333,9 +374,9 @@
    "price": 75.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 416,
+   "reviews_count": 417,
    "score": 86,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Occasional wall sanding on a tight budget.",
    "bought_last_month": "100+/mo",
    "verdict": "A low-cost pole-style sander with six speeds from 1,000 to 2,000 rpm, an 8.8-inch hook-and-loop pad, a removable base for sanding up to an edge, and a hose. It rates 4.4 stars, tied for best here.",
@@ -364,47 +405,6 @@
    "image": "https://m.media-amazon.com/images/I/61jwNHjd9GL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B078S1X5TW?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/drywall-sanders.html#B078S1X5TW"
-  },
-  {
-   "rank": 8,
-   "asin": "B0CCV7YSY9",
-   "name": "VEVOR Drywall Sander, 800W Electric Sander with 12 Sanding Discs, Variable Speed 1200-2300 RPM Wall Sander with Automatic Vacuum System",
-   "brand": "VEVOR",
-   "model": "800W handheld",
-   "price": 69.9,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 162,
-   "score": 86,
-   "award": null,
-   "best_for": "Patch jobs and walls you can reach from the floor or a step stool.",
-   "bought_last_month": "100+/mo",
-   "verdict": "A handheld drywall sander rather than a pole sander: 800 W, 1,200 to 2,300 rpm, a 180 mm pad, a double-layer LED and a side handle you can mount left or right. It weighs 7.4 lb and comes with 12 discs.",
-   "pros": [
-    "$69.90",
-    "Fastest top speed here, 2,300 rpm",
-    "12 discs and a spare brush"
-   ],
-   "cons": [
-    "No extension handle",
-    "Smaller 180 mm pad"
-   ],
-   "specs": {
-    "motor": "800 W",
-    "speed": "1,200-2,300 rpm",
-    "pad": "180 mm (about 7 in)",
-    "weight": "7.4 lb",
-    "in_box": "12 discs, aux handle, dust bag and hose, spare carbon brush"
-   },
-   "features": {
-    "dust_collection": true,
-    "variable_speed": true,
-    "extension_handle": false,
-    "led": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61ztKmtOC2L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CCV7YSY9?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/drywall-sanders.html#B0CCV7YSY9"
   },
   {
    "rank": 9,
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-20",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the POPULO 810 rose from $109.97 to $139.99; the KUPERIA KU1Y dropped from $159.99 to $129.99."

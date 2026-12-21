@@ -2,7 +2,7 @@
 
 Battery-powered string trimmers and trimmer-edgers for lawns and weeds, ranked from live Amazon data.
 
-Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-string-trimmers.html  
 Data (JSON): https://toolboxtop10.com/cordless-string-trimmers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-string-trimmers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER LST136 at $159, rated 4.4 stars from 8,409 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the BLACK+DECKER LST136 at $159, rated 4.4 stars from 8,410 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [BLACK+DECKER LST136](https://www.amazon.com/dp/B00I2F51SG?tag=toolboxtop10-20&linkCode=ll1), $159.00, 4.4 stars (8,409 reviews). A 40V trimmer with a dial that trades power for runtime, auto feed and a telescoping pole that suits taller users.
+- Best Overall: [BLACK+DECKER LST136](https://www.amazon.com/dp/B00I2F51SG?tag=toolboxtop10-20&linkCode=ll1), $159.00, 4.4 stars (8,410 reviews). A 40V trimmer with a dial that trades power for runtime, auto feed and a telescoping pole that suits taller users.
 - Best Budget: [BLACK+DECKER LST300](https://www.amazon.com/dp/B00HH4K4HQ?tag=toolboxtop10-20&linkCode=ll1), $87.59, 4.4 stars (9,804 reviews). A cheap, popular trimmer-edger with BLACK+DECKER's automatic feed spool, so you never bump for line, and a 2-year warranty.
-- Money No Object: [EGO ST1623T](https://www.amazon.com/dp/B09RND55QM?tag=toolboxtop10-20&linkCode=ll1), $359.00, 4.4 stars (2,348 reviews). EGO's top trimmer: a 16-inch swath, LINE IQ that feeds line automatically as it senses wear, POWERLOAD winding and a carbon fiber shaft.
+- Money No Object: [EGO ST1623T](https://www.amazon.com/dp/B09RND55QM?tag=toolboxtop10-20&linkCode=ll1), $349.99, 4.4 stars (2,349 reviews). EGO's top trimmer: a 16-inch swath, LINE IQ that feeds line automatically as it senses wear, POWERLOAD winding and a carbon fiber shaft.
 - Skip: Houselife HL-DST30A-0DB. A DEWALT-battery knockoff sold as a 'professional-grade' 3-in-1 that runs thinner line than anything we rank and feeds line every time you start it.
 
 A cordless string trimmer handles edges, fences and weeds without gas or a pull cord. We ranked 10 best-sellers from WORX, BLACK+DECKER, EGO, Greenworks and CRAFTSMAN on rating, review volume and features (a 13-inch or wider swath, auto or push-button line feed, an edger mode and a battery in the box).
@@ -23,16 +23,16 @@ A cordless string trimmer handles edges, fences and weeds without gas or a pull 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [BLACK+DECKER LST136](https://www.amazon.com/dp/B00I2F51SG?tag=toolboxtop10-20&linkCode=ll1) | $159.00 | 4.4 | 8409 | 95 | Best Overall |
-| 2 | [EGO ST1623T](https://www.amazon.com/dp/B09RND55QM?tag=toolboxtop10-20&linkCode=ll1) | $359.00 | 4.4 | 2348 | 91 | Money No Object |
+| 1 | [BLACK+DECKER LST136](https://www.amazon.com/dp/B00I2F51SG?tag=toolboxtop10-20&linkCode=ll1) | $159.00 | 4.4 | 8410 | 95 | Best Overall |
+| 2 | [EGO ST1623T](https://www.amazon.com/dp/B09RND55QM?tag=toolboxtop10-20&linkCode=ll1) | $349.99 | 4.4 | 2349 | 91 | Money No Object |
 | 3 | [EGO ST1511T](https://www.amazon.com/dp/B08VRVVFHJ?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.4 | 2104 | 91 |  |
-| 4 | [CRAFTSMAN CMCST901M1](https://www.amazon.com/dp/B0GFYJ2WYD?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 263 | 91 |  |
+| 4 | [CRAFTSMAN CMCST901M1](https://www.amazon.com/dp/B0GFYJ2WYD?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 270 | 91 |  |
 | 5 | [BLACK+DECKER LST300](https://www.amazon.com/dp/B00HH4K4HQ?tag=toolboxtop10-20&linkCode=ll1) | $87.59 | 4.4 | 9804 | 89 | Best Budget |
-| 6 | [WORX WG170](https://www.amazon.com/dp/B07FKVBXT6?tag=toolboxtop10-20&linkCode=ll1) | $110.81 | 4.4 | 6444 | 89 |  |
-| 7 | [WORX WG154](https://www.amazon.com/dp/B00KXBT51Q?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 6116 | 89 |  |
-| 8 | [EGO ST1502SA](https://www.amazon.com/dp/B07RHVS77W?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.2 | 3352 | 89 |  |
-| 9 | [WORX WG163](https://www.amazon.com/dp/B018S68U40?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.3 | 28809 | 88 |  |
-| 10 | [Greenworks ST60L413](https://www.amazon.com/dp/B0BK7JTDYW?tag=toolboxtop10-20&linkCode=ll1) | $198.00 | 4.3 | 1310 | 85 |  |
+| 6 | [WORX WG170](https://www.amazon.com/dp/B07FKVBXT6?tag=toolboxtop10-20&linkCode=ll1) | $110.81 | 4.4 | 6445 | 89 |  |
+| 7 | [WORX WG154](https://www.amazon.com/dp/B00KXBT51Q?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 6118 | 89 |  |
+| 8 | [EGO ST1502SA](https://www.amazon.com/dp/B07RHVS77W?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.2 | 3356 | 89 |  |
+| 9 | [WORX WG163](https://www.amazon.com/dp/B018S68U40?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.3 | 28811 | 88 |  |
+| 10 | [Greenworks ST60L413](https://www.amazon.com/dp/B0BK7JTDYW?tag=toolboxtop10-20&linkCode=ll1) | $198.00 | 4.3 | 1315 | 85 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 BLACK+DECKER 40V MAX 13" String Trimmer/Edger with Telescoping Pole (LST136)
 
-Price $159.00, 4.4 stars from 8409 Amazon reviews, score 95. 100+/mo.
+Price $159.00, 4.4 stars from 8410 Amazon reviews, score 95. 200+/mo.
 
 A 40V trimmer with a dial that trades power for runtime, auto feed and a telescoping pole that suits taller users.
 
@@ -50,7 +50,7 @@ Pros:
 
 - 40V with power/runtime dial
 - Auto feed
-- 8,409 reviews
+- 8,410 reviews
 
 Cons:
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-string-trimmers.html#B00I2F51SG
 
 EGO POWER+ 16" Cordless String Trimmer with LINE IQ and Carbon Fiber Shaft (ST1623T)
 
-Price $359.00, 4.4 stars from 2348 Amazon reviews, score 91. 2K+/mo.
+Price $349.99, 4.4 stars from 2349 Amazon reviews, score 91. 2K+/mo.
 
 EGO's top trimmer: a 16-inch swath, LINE IQ that feeds line automatically as it senses wear, POWERLOAD winding and a carbon fiber shaft.
 
@@ -116,7 +116,7 @@ Review: https://toolboxtop10.com/cordless-string-trimmers.html#B08VRVVFHJ
 
 CRAFTSMAN V20 13" String Trimmer and Edger Kit with 4Ah Battery (CMCST901)
 
-Price $139.00, 4.6 stars from 263 Amazon reviews, score 91. 400+/mo.
+Price $139.00, 4.6 stars from 270 Amazon reviews, score 91. 300+/mo.
 
 A CRAFTSMAN kit with a big 4.0Ah battery for up to 63 minutes, a 13-inch swath and an edger mode, rated 4.6 stars.
 
@@ -130,7 +130,7 @@ Pros:
 
 Cons:
 
-- Only 263 reviews
+- Only 270 reviews
 
 Specs: swath: 13 in; line: .065 in; battery: V20 4.0Ah, included; extras: Up to 63 min runtime, adjustable height
 
@@ -167,7 +167,7 @@ Review: https://toolboxtop10.com/cordless-string-trimmers.html#B00HH4K4HQ
 
 WORX 20V 12" 3-in-1 Cordless String Trimmer, Edger and Mini Mower (WG170)
 
-Price $110.81, 4.4 stars from 6444 Amazon reviews, score 89. 300+/mo.
+Price $110.81, 4.4 stars from 6445 Amazon reviews, score 89. 300+/mo.
 
 WORX's 3-in-1 that also works as a small wheeled mower for patches too small to drag a mower to, with lots of handle and head adjustments.
 
@@ -192,7 +192,7 @@ Review: https://toolboxtop10.com/cordless-string-trimmers.html#B07FKVBXT6
 
 WORX 20V 10" 2-in-1 Cordless String Trimmer and Edger (WG154)
 
-Price $69.99, 4.4 stars from 6116 Amazon reviews, score 89. 100+/mo.
+Price $69.99, 4.4 stars from 6118 Amazon reviews, score 89. 100+/mo.
 
 WORX's smallest trimmer at 4.2 lb, with auto feed and edging, for townhouse yards and borders.
 
@@ -217,7 +217,7 @@ Review: https://toolboxtop10.com/cordless-string-trimmers.html#B00KXBT51Q
 
 EGO POWER+ 15" Cordless String Trimmer with Battery and Charger (ST1502SA)
 
-Price $199.00, 4.2 stars from 3352 Amazon reviews, score 89. 300+/mo.
+Price $199.00, 4.2 stars from 3356 Amazon reviews, score 89. 400+/mo.
 
 EGO's 15-inch trimmer uses thick .095 in pro line and a Rapid Reload head for weeds that stall smaller trimmers.
 
@@ -227,7 +227,7 @@ Pros:
 
 - 15 in swath, .095 in line
 - 56V power
-- 3,352 reviews
+- 3,356 reviews
 
 Cons:
 
@@ -243,15 +243,15 @@ Review: https://toolboxtop10.com/cordless-string-trimmers.html#B07RHVS77W
 
 WORX 20V 12" 2-in-1 Cordless String Trimmer and Edger (WG163)
 
-Price $124.99, 4.3 stars from 28809 Amazon reviews, score 88. 2K+/mo.
+Price $124.99, 4.3 stars from 28811 Amazon reviews, score 88. 2K+/mo.
 
-The best seller and most-reviewed trimmer here, with 28,809 reviews: a light 20V trimmer that converts to an edger, with a push-button line feed and a head that tilts for slopes.
+The best seller and most-reviewed trimmer here, with 28,811 reviews: a light 20V trimmer that converts to an edger, with a push-button line feed and a head that tilts for slopes.
 
 Best for: Small and medium yards that need trimming and edging.
 
 Pros:
 
-- 28,809 reviews; 6,000+ sold last month
+- 28,811 reviews; 6,000+ sold last month
 - Trimmer and edger
 - Push-button line feed
 
@@ -269,7 +269,7 @@ Review: https://toolboxtop10.com/cordless-string-trimmers.html#B018S68U40
 
 Greenworks 60V 16 in Cordless String Trimmer, 4.0Ah Battery and Charger (ST60L413)
 
-Price $198.00, 4.3 stars from 1310 Amazon reviews, score 85. 100+/mo.
+Price $198.00, 4.3 stars from 1315 Amazon reviews, score 85. 100+/mo.
 
 A 60V brushless trimmer with a 16-inch cutting path, a shaft that takes Greenworks attachments and a Load N' Go head for quick line reloads. The 4.0Ah battery and charger are included, with a 4-year warranty on tool and battery.
 
@@ -284,7 +284,7 @@ Pros:
 Cons:
 
 - No auto feed listed
-- 1,310 reviews
+- 1,315 reviews
 
 Specs: swath: 16 in; line: Load N' Go head; battery: 60V 4.0Ah, included; extras: Brushless, attachment capable, shoulder strap
 
@@ -331,6 +331,7 @@ If you want clean lines along sidewalks and driveways, yes. 2-in-1 trimmers rota
 
 ## What changed
 
+- 2026-12-21: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER LST300 rose from $69.99 to $87.59.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMCST901M1 rose from $99 to $139; the BLACK+DECKER LST300 dropped from $79 to $69.99.
 - 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO ST1623T rose from $299 to $359; the WORX WG154 rose from $59.99 to $69.99.

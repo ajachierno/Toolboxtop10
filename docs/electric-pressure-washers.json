@@ -7,7 +7,7 @@
  "title": "The 10 Best Electric Pressure Washers",
  "subtitle": "Corded electric pressure washers for cars, decks, siding and driveways, ranked from live Amazon data.",
  "intro": "An electric pressure washer plugs into the wall: no gas, no oil, and it starts with a button. We ranked 10 best-sellers from Westinghouse, Greenworks, Sun Joe, CRAFTSMAN and A-iPower on rating, review volume and features (independently rated performance, an onboard soap tank, a 25-foot or longer hose and an induction or brushless motor). Compare rated PSI and GPM, not the bigger max numbers on the box.",
- "data_captured": "2026-12-15",
+ "data_captured": "2026-12-21",
  "audited": "2026-11-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-21",
-  "lead": "Our top pick is the Westinghouse WPX3000e at $279, rated 4.6 stars from 1,487 Amazon reviews (prices checked Dec 21, 2026).",
+  "lead": "Our top pick is the Westinghouse WPX3000e at $279, rated 4.6 stars from 1,490 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Westinghouse WPX3000e",
     "price": 279.0,
     "rating": 4.6,
-    "reviews_count": 1487,
+    "reviews_count": 1490,
     "reason": "A step up to an induction motor (quieter and longer-lived than the usual universal motor), 2,600 rated PSI, a steel frame with 10-inch never-flat wheels and a 35-foot GFCI cord.",
     "amazon_url": "https://www.amazon.com/dp/B0CQMZ4BG5?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "Westinghouse ePX3100",
     "price": 139.0,
     "rating": 4.5,
-    "reviews_count": 7657,
+    "reviews_count": 7659,
     "reason": "The ePX3500's slightly smaller sibling, with the same 25-foot hose, soap tank and compact body at 1,900 rated PSI.",
     "amazon_url": "https://www.amazon.com/dp/B083B2M9NT?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "Westinghouse WPX3400e",
     "price": 365.0,
     "rating": 4.4,
-    "reviews_count": 926,
+    "reviews_count": 932,
     "reason": "Westinghouse's strongest electric here: a brushless motor with 3,000 rated PSI, a steel frame, big never-flat wheels and an onboard soap tank.",
     "amazon_url": "https://www.amazon.com/dp/B0CQMHSPSG?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,7 +87,7 @@
    "price": 279.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1487,
+   "reviews_count": 1490,
    "score": 91,
    "award": "Best Overall",
    "best_for": "Driveways, decks and regular heavy use where motor life matters.",
@@ -128,11 +128,11 @@
    "price": 365.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 926,
+   "reviews_count": 932,
    "score": 90,
    "award": "Money No Object",
    "best_for": "Big driveways, decks and siding where you want the most pressure from an outlet.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "Westinghouse's strongest electric here: a brushless motor with 3,000 rated PSI, a steel frame, big never-flat wheels and an onboard soap tank.",
    "pros": [
     "3,000 rated PSI, highest here",
@@ -169,7 +169,7 @@
    "price": 449.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 529,
+   "reviews_count": 534,
    "score": 90,
    "award": null,
    "best_for": "Heavy cleaning like driveways and concrete where you want honest, tested numbers.",
@@ -210,14 +210,14 @@
    "price": 169.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 8609,
+   "reviews_count": 8621,
    "score": 86,
    "award": null,
    "best_for": "Most homes: cars, patio furniture, siding, fences and small decks.",
    "bought_last_month": "8K+/mo",
    "verdict": "The best-selling pressure washer here by far: 2,000 rated PSI, a 25-foot hose, a 20 oz onboard soap tank and five quick-connect nozzles in a 19 lb body that won't tip over.",
    "pros": [
-    "9,000+ sold last month; 8,609 reviews",
+    "9,000+ sold last month; 8,621 reviews",
     "25 ft hose and onboard soap tank",
     "Compact, 19 lb"
    ],
@@ -251,14 +251,14 @@
    "price": 139.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 7657,
+   "reviews_count": 7659,
    "score": 86,
    "award": "Best Budget",
    "best_for": "Cars, bikes, grills and patio furniture on a tighter budget.",
    "bought_last_month": "1K+/mo",
    "verdict": "The ePX3500's slightly smaller sibling, with the same 25-foot hose, soap tank and compact body at 1,900 rated PSI.",
    "pros": [
-    "7,657 reviews",
+    "7,659 reviews",
     "25 ft hose, soap tank, 5 nozzles",
     "Compact anti-tip design"
    ],
@@ -291,14 +291,14 @@
    "price": 152.1,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 58101,
+   "reviews_count": 58099,
    "score": 80,
    "award": null,
    "best_for": "Homeowners who want the most proven electric washer and two soap tanks.",
    "bought_last_month": "2K+/mo",
-   "verdict": "The most-reviewed pressure washer here by far, with 58,101 reviews. It has two onboard detergent tanks, five tips and a 34-inch stainless lance.",
+   "verdict": "The most-reviewed pressure washer here by far, with 58,099 reviews. It has two onboard detergent tanks, five tips and a 34-inch stainless lance.",
    "pros": [
-    "58,101 reviews",
+    "58,099 reviews",
     "Two detergent tanks",
     "Stainless lance with brass fittings"
    ],
@@ -332,11 +332,11 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 565,
+   "reviews_count": 569,
    "score": 77,
    "award": null,
    "best_for": "Cars, patio furniture and fences, where a small washer is enough.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "Westinghouse's compact washer: 2,100 max PSI and 1.76 max GPM, a foam cannon and turbo nozzle in the box, a 35 ft GFCI cord and onboard holders for the gun, lance and nozzles.",
    "pros": [
     "Foam cannon and turbo nozzle included",
@@ -373,7 +373,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 438,
+   "reviews_count": 446,
    "score": 76,
    "award": null,
    "best_for": "Fences, decks and vehicles on a mid budget.",
@@ -386,7 +386,7 @@
    ],
    "cons": [
     "Hose length listed two ways",
-    "Only 438 reviews"
+    "Only 446 reviews"
    ],
    "specs": {
     "psi": "2,100",
@@ -414,7 +414,7 @@
    "price": 119.0,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3600,
+   "reviews_count": 3599,
    "score": 74,
    "award": null,
    "best_for": "Car washing and light patio cleaning in a small garage.",
@@ -422,7 +422,7 @@
    "verdict": "A compact CRAFTSMAN for cars and patios, with onboard storage for the nozzles, hose, cord and wand and a 20-foot kink-resistant hose.",
    "pros": [
     "Compact with onboard storage",
-    "3,600 reviews"
+    "3,599 reviews"
    ],
    "cons": [
     "1,700 max PSI",
@@ -455,7 +455,7 @@
    "price": 159.0,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 54,
+   "reviews_count": 56,
    "score": 74,
    "award": null,
    "best_for": "A budget all-rounder with a long hose and cord.",
@@ -467,7 +467,7 @@
     "4.3 stars"
    ],
    "cons": [
-    "Only 54 reviews",
+    "Only 56 reviews",
     "No soap tank listed"
    ],
    "specs": {
@@ -534,6 +534,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

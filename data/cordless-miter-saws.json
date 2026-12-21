@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Miter Saws",
   "subtitle": "Battery-powered miter saws from 6-1/2 to 12 inches, sliding and fixed, ranked from live Amazon data.",
   "intro": "We ranked 10 cordless miter saws from Amazon's miter saw search results on rating, review volume, and five features: sliding rails, dual bevel, a brushless motor, a cut-line guide, and a battery in the box. Most name-brand saws are sold as bare tools for people who already own the batteries. Prices run from $155 for the RYOBI P553 to $1,139 for the Makita XSL06PT kit.",
-  "data_captured": "2026-12-15",
+  "data_captured": "2026-12-21",
   "audited": "2026-12-15",
   "changelog": [
+    {"date": "2026-12-21", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI P553 dropped from $161.74 to $146.42."},
     {"date": "2026-12-20", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P553 rose from $137 to $155."},
     {"date": "2026-12-19", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P553 dropped from $150 to $137."},
     {"date": "2026-12-18", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SEESII 8 in sliding kit rose from $229.99 to $269.99."},
@@ -100,7 +101,7 @@
     }
   ],
   "products": [
-    {"asin": "B07LFPYPCQ", "name": "CRAFTSMAN V20 Cordless Sliding Miter Saw, 7-1/4 inch, 4.0Ah Battery and Charger, Single Bevel, LED Cut Line (CMCS714M1)", "brand": "CRAFTSMAN", "model": "CMCS714M1", "image": "https://m.media-amazon.com/images/I/61xCX5XnXWS._AC_SL1000_.jpg", "price_checked": "2026-12-21", "price": 329.00, "rating": 4.7, "reviews_count": 729, "specs": {"blade": "7-1/4\"", "voltage": "CRAFTSMAN V20", "type": "Sliding compound", "bevel": "Single", "crosscut": "8 in at 90°, 5-1/2 in at 45°", "speed": "3,800 rpm", "weight": "21.8 lb", "battery": "4.0Ah battery + charger"}, "features": {"sliding": true, "dual_bevel": false, "brushless": false, "cut_guide": true, "kit": true}, "verdict": "CRAFTSMAN's V20 slider comes with a 4.0Ah battery and charger, crosscuts 8 inches at 90 degrees and has an LED cut line. It is rated 4.7 stars on 729 reviews.", "best_for": "CRAFTSMAN V20 owners, or anyone starting out, who want a slider in one box with the battery included.", "skip_if": "You need to cut wider than 8 inches or bevel both ways.", "pros": ["Battery and charger included", "8 in crosscut at 90°; cuts 3-5/8 in nested crown", "LED cut line and 9 miter detents", "3-year limited warranty"], "cons": ["Single bevel", "7-1/4 in blade limits depth on thick stock", "$329 with the kit"]},
+    {"asin": "B07LFPYPCQ", "name": "CRAFTSMAN V20 Cordless Sliding Miter Saw, 7-1/4 inch, 4.0Ah Battery and Charger, Single Bevel, LED Cut Line (CMCS714M1)", "brand": "CRAFTSMAN", "model": "CMCS714M1", "image": "https://m.media-amazon.com/images/I/61xCX5XnXWS._AC_SL1000_.jpg", "price_checked": "2026-12-21", "price": 329.00, "rating": 4.7, "reviews_count": 730, "specs": {"blade": "7-1/4\"", "voltage": "CRAFTSMAN V20", "type": "Sliding compound", "bevel": "Single", "crosscut": "8 in at 90°, 5-1/2 in at 45°", "speed": "3,800 rpm", "weight": "21.8 lb", "battery": "4.0Ah battery + charger"}, "features": {"sliding": true, "dual_bevel": false, "brushless": false, "cut_guide": true, "kit": true}, "verdict": "CRAFTSMAN's V20 slider comes with a 4.0Ah battery and charger, crosscuts 8 inches at 90 degrees and has an LED cut line. It is rated 4.7 stars on 730 reviews.", "best_for": "CRAFTSMAN V20 owners, or anyone starting out, who want a slider in one box with the battery included.", "skip_if": "You need to cut wider than 8 inches or bevel both ways.", "pros": ["Battery and charger included", "8 in crosscut at 90°; cuts 3-5/8 in nested crown", "LED cut line and 9 miter detents", "3-year limited warranty"], "cons": ["Single bevel", "7-1/4 in blade limits depth on thick stock", "$329 with the kit"]},
     {
       "asin": "B0F296QZPS",
       "name": "SEESII 8-Inch Cordless Sliding Compound Miter Saw, 21V Brushless, 2 x 5000mAh Batteries, 24T TCT Blade, Laser Guide",
@@ -128,7 +129,7 @@
       "price_checked": "2026-12-21",
       "price": 559.17,
       "rating": 4.7,
-      "reviews_count": 89,
+      "reviews_count": 92,
       "bought": "100+/mo",
       "specs": {
         "blade": "12\"",
@@ -159,7 +160,7 @@
       "cons": [
         "$559.17 without a battery",
         "51.7 lb tool only, heavy to carry between rooms",
-        "Only 89 ratings so far"
+        "Only 92 ratings so far"
       ],
       "premium": true
     },
@@ -342,9 +343,9 @@
       "model": "PBT01B",
       "image": "https://m.media-amazon.com/images/I/61rE0aaz+nL._AC_SL1500_.jpg",
       "price_checked": "2026-12-21",
-      "price": 229.99,
+      "price": 238.99,
       "rating": 4.7,
-      "reviews_count": 94,
+      "reviews_count": 95,
       "bought": "50+/mo",
       "specs": {
         "blade": "7-1/4\"",
@@ -385,9 +386,9 @@
       "model": "P553",
       "image": "https://m.media-amazon.com/images/I/71QsrhkyKTL._SL1500_.jpg",
       "price_checked": "2026-12-21",
-      "price": 161.74,
+      "price": 146.42,
       "rating": 4.5,
-      "reviews_count": 419,
+      "reviews_count": 421,
       "bought": "100+/mo",
       "specs": {
         "blade": "7-1/4\"",
@@ -410,10 +411,10 @@
       "best_for": "Occasional trim and 2x4 cuts on RYOBI batteries.",
       "skip_if": "You want published specs or a long warranty.",
       "pros": [
-        "Lowest price here at $161.74",
+        "Lowest price here at $146.42",
         "19 lb, easy to carry",
         "Works with any RYOBI ONE+ 18V battery",
-        "419 ratings at 4.5 stars"
+        "421 ratings at 4.5 stars"
       ],
       "cons": [
         "The listing has no bullets and no published bevel, crosscut, or speed figures",

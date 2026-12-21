@@ -2,7 +2,7 @@
 
 Self-leveling cross-line and 360-degree laser levels for hanging pictures, cabinets, tile and ceilings, ranked from live Amazon data.
 
-Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/laser-levels.html  
 Data (JSON): https://toolboxtop10.com/laser-levels.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/laser-levels.csv
 
 ## Quick answer
 
-Our top pick is the Alloyman ALT16-20 at $69.99, rated 4.4 stars from 902 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Alloyman ALT16-20 at $69.99, rated 4.3 stars from 1,050 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [Alloyman ALT16-20](https://www.amazon.com/dp/B0F626NYWM?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.4 stars (902 reviews). The most complete kit here: 4x360 green lines (including a floor plane), two rechargeable batteries, a tripod, a magnetic swivel stand, a remote and a target plate, for the same price as the IKOVWUK.
-- Best Budget: [Fanttik D2](https://www.amazon.com/dp/B0CFF83CWW?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.6 stars (1,213 reviews). A pocket-size 0.56 lb green laser that charges by USB-C and runs about 10 hours, with a magnetic bracket and a pulse mode that reaches 164 feet with a receiver.
-- Money No Object: [DEWALT DW089LG](https://www.amazon.com/dp/B017LTFSSG?tag=toolboxtop10-20&linkCode=ll1), $499.00, 4.6 stars (3,668 reviews). The pro's 3x360: green planes, ±3 mm at 10 m, IP65 sealing, a locking pendulum, full-time pulse mode for a detector, a magnetic bracket with two thread sizes and a 3-year warranty. Runs on DEWALT 12V batteries.
+- Best Overall: [Alloyman ALT16-20](https://www.amazon.com/dp/B0F626NYWM?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.3 stars (1,050 reviews). The most complete kit here: 4x360 green lines (including a floor plane), two rechargeable batteries, a tripod, a magnetic swivel stand, a remote and a target plate, for the same price as the IKOVWUK.
+- Best Budget: [Fanttik D2](https://www.amazon.com/dp/B0CFF83CWW?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.6 stars (1,220 reviews). A pocket-size 0.56 lb green laser that charges by USB-C and runs about 10 hours, with a magnetic bracket and a pulse mode that reaches 164 feet with a receiver.
+- Money No Object: [DEWALT DW089LG](https://www.amazon.com/dp/B017LTFSSG?tag=toolboxtop10-20&linkCode=ll1), $499.00, 4.6 stars (3,669 reviews). The pro's 3x360: green planes, ±3 mm at 10 m, IP65 sealing, a locking pendulum, full-time pulse mode for a detector, a magnetic bracket with two thread sizes and a 3-year warranty. Runs on DEWALT 12V batteries.
 - Skip: AikTryee Laser line tool. A $10 laser pointer with bubble vials, sold as a laser level. For $25 more, the Lusweimi actually levels itself and lists its accuracy.
 
 A self-leveling laser projects a level (and plumb) line across a wall or a whole room, so you can hang a row of cabinets or tile a backsplash without a 4-foot level and a pencil. We ranked 10 best-sellers on rating, review volume and features (a green beam, full 360-degree lines, a rechargeable battery, a pulse mode for outdoor detectors and a tripod in the box). Cross-line lasers cover one wall at a time; 3x360 lasers wrap the whole room. They run from about $35 to $499 for DEWALT's 3x360 green kit.
@@ -23,16 +23,16 @@ A self-leveling laser projects a level (and plumb) line across a wall or a whole
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Alloyman ALT16-20](https://www.amazon.com/dp/B0F626NYWM?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 902 | 95 | Best Overall |
-| 2 | [DEWALT DW089LG](https://www.amazon.com/dp/B017LTFSSG?tag=toolboxtop10-20&linkCode=ll1) | $499.00 | 4.6 | 3668 | 93 | Money No Object |
-| 3 | [IKOVWUK 3x360](https://www.amazon.com/dp/B09SKJSXRC?tag=toolboxtop10-20&linkCode=ll1) | $66.44 | 4.6 | 2124 | 93 |  |
-| 4 | [Klein Tools 93CPLG](https://www.amazon.com/dp/B0CMDHC899?tag=toolboxtop10-20&linkCode=ll1) | $169.98 | 4.4 | 492 | 89 |  |
-| 5 | [Fanttik D2](https://www.amazon.com/dp/B0CFF83CWW?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.6 | 1213 | 88 | Best Budget |
-| 6 | [Motovera LL-T2](https://www.amazon.com/dp/B0DX1T6D1M?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.3 | 4368 | 85 |  |
-| 7 | [DEWALT DW088K](https://www.amazon.com/dp/B009O94W3E?tag=toolboxtop10-20&linkCode=ll1) | $120.34 | 4.7 | 7975 | 80 |  |
-| 8 | [BOSCH GLL50-20G](https://www.amazon.com/dp/B0CKKK3CK1?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.5 | 428 | 80 |  |
-| 9 | [Lusweimi Green cross line](https://www.amazon.com/dp/B0FL7BCX8Z?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.1 | 392 | 80 |  |
-| 10 | [RockSeed LV1GT](https://www.amazon.com/dp/B0GTNZBMFH?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.4 | 6281 | 78 |  |
+| 1 | [Alloyman ALT16-20](https://www.amazon.com/dp/B0F626NYWM?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 1050 | 94 | Best Overall |
+| 2 | [DEWALT DW089LG](https://www.amazon.com/dp/B017LTFSSG?tag=toolboxtop10-20&linkCode=ll1) | $499.00 | 4.6 | 3669 | 93 | Money No Object |
+| 3 | [IKOVWUK 3x360](https://www.amazon.com/dp/B09SKJSXRC?tag=toolboxtop10-20&linkCode=ll1) | $66.44 | 4.6 | 2130 | 93 |  |
+| 4 | [Klein Tools 93CPLG](https://www.amazon.com/dp/B0CMDHC899?tag=toolboxtop10-20&linkCode=ll1) | $169.98 | 4.5 | 494 | 90 |  |
+| 5 | [Fanttik D2](https://www.amazon.com/dp/B0CFF83CWW?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.6 | 1220 | 88 | Best Budget |
+| 6 | [Motovera LL-T2](https://www.amazon.com/dp/B0DX1T6D1M?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.3 | 4391 | 85 |  |
+| 7 | [DEWALT DW088K](https://www.amazon.com/dp/B009O94W3E?tag=toolboxtop10-20&linkCode=ll1) | $120.34 | 4.7 | 7978 | 80 |  |
+| 8 | [BOSCH GLL50-20G](https://www.amazon.com/dp/B0CKKK3CK1?tag=toolboxtop10-20&linkCode=ll1) | $113.76 | 4.5 | 434 | 80 |  |
+| 9 | [Lusweimi Green cross line](https://www.amazon.com/dp/B0FL7BCX8Z?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.1 | 393 | 80 |  |
+| 10 | [RockSeed LV1GT](https://www.amazon.com/dp/B0GTNZBMFH?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.4 | 6310 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Alloyman Laser Level with Tripod, 4x360° Self Leveling, 16 Green Lines (ALT16-20)
 
-Price $69.99, 4.4 stars from 902 Amazon reviews, score 95. 4K+/mo.
+Price $69.99, 4.3 stars from 1050 Amazon reviews, score 94. 4K+/mo.
 
 The most complete kit here: 4x360 green lines (including a floor plane), two rechargeable batteries, a tripod, a magnetic swivel stand, a remote and a target plate, for the same price as the IKOVWUK.
 
@@ -54,7 +54,7 @@ Pros:
 
 Cons:
 
-- 4.4 stars
+- 4.3 stars
 - 12-month warranty
 
 Specs: lines: 4 x 360° (16 lines); beam: Green; power: 2 x 4V Li-ion, up to 12 hr; in box: Tripod, 2 batteries, charger, remote, magnetic stand, target plate
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/laser-levels.html#B0F626NYWM
 
 DEWALT Laser Level 360 Self Leveling, 3 Way Green, 12V MAX with 2.0Ah Battery, Charger and Case (DW089LG)
 
-Price $499.00, 4.6 stars from 3668 Amazon reviews, score 93. 400+/mo.
+Price $499.00, 4.6 stars from 3669 Amazon reviews, score 93. 400+/mo.
 
 The pro's 3x360: green planes, ±3 mm at 10 m, IP65 sealing, a locking pendulum, full-time pulse mode for a detector, a magnetic bracket with two thread sizes and a 3-year warranty. Runs on DEWALT 12V batteries.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/laser-levels.html#B017LTFSSG
 
 IKOVWUK Laser Level with 12 Green Lines, 3x360°, Built-in 5200 mAh Li-ion Battery
 
-Price $66.44, 4.6 stars from 2124 Amazon reviews, score 93. 100+/mo.
+Price $66.44, 4.6 stars from 2130 Amazon reviews, score 93. 100+/mo.
 
 The best-rated budget 3x360: one horizontal and two vertical 360-degree green planes that wrap the room, a remote, pulse mode, a 5,200 mAh battery and an 18-month warranty.
 
@@ -101,7 +101,7 @@ Best for: Whole-room layout (ceilings, chair rails, wall-to-wall tile) on a budg
 Pros:
 
 - 3x360 green lines
-- 4.6 stars across 2,124 reviews
+- 4.6 stars across 2,130 reviews
 - Remote, pulse mode, 18-month warranty
 
 Cons:
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/laser-levels.html#B09SKJSXRC
 
 Klein Tools 93CPLG Compact Self-Leveling Laser Level, 100-Foot
 
-Price $169.98, 4.4 stars from 492 Amazon reviews, score 89. 1K+/mo.
+Price $169.98, 4.5 stars from 494 Amazon reviews, score 90. 1K+/mo.
 
 A compact brand-name 3x360 green laser from Klein with a 100-foot range, a built-in rechargeable battery and a tilt mode for angled lines.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/laser-levels.html#B0CMDHC899
 
 Fanttik D2 Pocket Green Laser Level for Picture Hanging and Home DIY
 
-Price $34.99, 4.6 stars from 1213 Amazon reviews, score 88. 6K+/mo.
+Price $34.99, 4.6 stars from 1220 Amazon reviews, score 88. 7K+/mo.
 
 A pocket-size 0.56 lb green laser that charges by USB-C and runs about 10 hours, with a magnetic bracket and a pulse mode that reaches 164 feet with a receiver.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/laser-levels.html#B0CFF83CWW
 
 Motovera Self Leveling Laser Level 100ft, Green Cross Line with Tripod, Pulse Function, IP54 (LL-T2)
 
-Price $37.99, 4.3 stars from 4368 Amazon reviews, score 85. 10K+/mo.
+Price $37.99, 4.3 stars from 4391 Amazon reviews, score 85. 10K+/mo.
 
 The best-selling laser here: a green cross-line with four brightness settings, a pulse mode, IP54 sealing, a 30-inch drop rating, a tripod and a 24-month warranty.
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/laser-levels.html#B0DX1T6D1M
 
 DEWALT Line Laser, Self-Leveling, Cross Line, Red Beam (DW088K)
 
-Price $120.34, 4.7 stars from 7975 Amazon reviews, score 80. 1K+/mo.
+Price $120.34, 4.7 stars from 7978 Amazon reviews, score 80. 1K+/mo.
 
 The highest-rated and most-reviewed laser here: a tough cross-line laser with a 1-meter drop rating, IP54 sealing, a built-in magnetic bracket, 1/8-inch accuracy at 30 feet and a 3-year warranty. Works with a detector out to 165 feet.
 
@@ -204,7 +204,7 @@ Best for: Cabinets, tile and trim where a laser has to survive a jobsite.
 
 Pros:
 
-- 7,975 reviews at 4.7 stars
+- 7,978 reviews at 4.7 stars
 - 1-meter drop rating, IP54
 - 3-year warranty; detector range to 165 ft
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/laser-levels.html#B009O94W3E
 
 BOSCH GLL50-20G 50 Ft Green-Beam Self-Leveling Cross-Line Laser Level
 
-Price $85.99, 4.5 stars from 428 Amazon reviews, score 80. 1K+/mo.
+Price $113.76, 4.5 stars from 434 Amazon reviews, score 80. 1K+/mo.
 
 A brand-name green cross-line laser with IP55 sealing, a magnetic mount and Bosch's pendulum that blinks when out of level and locks for transport. Runs on AAs or an optional Bosch battery.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/laser-levels.html#B0CKKK3CK1
 
 Lusweimi Laser Level with 50" Tripod, Self Leveling Green Cross Line Laser, 4 AA Batteries & Pouch
 
-Price $29.99, 4.1 stars from 392 Amazon reviews, score 80. 2K+/mo.
+Price $34.99, 4.1 stars from 393 Amazon reviews, score 80. 2K+/mo.
 
 The cheapest laser here, and it still has a green beam, ±1/9-inch accuracy at 33 feet, a tilt alarm and a 50-inch tripod.
 
@@ -256,7 +256,7 @@ Best for: Hanging pictures and shelves for under $35.
 
 Pros:
 
-- $29.99 with a 50-inch tripod
+- $34.99 with a 50-inch tripod
 - Green beam, ±1/9 in at 33 ft
 - Spare batteries included
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/laser-levels.html#B0FL7BCX8Z
 
 RockSeed Cross Line Laser Level, Self-Leveling, Rotatable 360 Degree, 40 Inch Tripod (LV1GT)
 
-Price $36.99, 4.4 stars from 6281 Amazon reviews, score 78. 3K+/mo.
+Price $36.99, 4.4 stars from 6310 Amazon reviews, score 78. 3K+/mo.
 
 A best-selling budget cross-line laser with a 40-inch tripod, a rotating base, IP54 sealing and a 2-year service promise.
 
@@ -282,7 +282,7 @@ Best for: Indoor DIY for under $40.
 
 Pros:
 
-- 6,281 reviews; 3,000+ sold last month
+- 6,310 reviews; 3,000+ sold last month
 - ±1/8 in at 30 ft
 - IP54, tripod included
 
@@ -336,6 +336,7 @@ About 1/8 inch at 30 feet is the common standard and fine for cabinets and tile.
 
 ## What changed
 
+- 2026-12-21: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the BOSCH GLL50-20G rose from $85.99 to $113.76; the Lusweimi Green cross line rose from $29.99 to $34.99.
 - 2026-12-18: Prices re-checked on 8 of 11 listings. Biggest price moves: the BOSCH GLL50-20G dropped from $101.89 to $85.99.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the RockSeed LV1GT rose from $32.29 to $36.99.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the IKOVWUK 3x360 dropped from $79.99 to $66.44.

@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Miter Saws",
  "subtitle": "Battery-powered miter saws from 6-1/2 to 12 inches, sliding and fixed, ranked from live Amazon data.",
  "intro": "We ranked 10 cordless miter saws from Amazon's miter saw search results on rating, review volume, and five features: sliding rails, dual bevel, a brushless motor, a cut-line guide, and a battery in the box. Most name-brand saws are sold as bare tools for people who already own the batteries. Prices run from $155 for the RYOBI P553 to $1,139 for the Makita XSL06PT kit.",
- "data_captured": "2026-12-15",
+ "data_captured": "2026-12-21",
  "audited": "2026-12-15",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -47,9 +47,9 @@
     "label": "Best Budget",
     "asin": "B09SNK2SBL",
     "name": "RYOBI PBT01B",
-    "price": 229.99,
+    "price": 238.99,
     "rating": 4.7,
-    "reviews_count": 94,
+    "reviews_count": 95,
     "reason": "The cheapest name-brand slider here, and it crosscuts a 2x10. If you already own RYOBI ONE+ batteries, it costs about $70 less than DEWALT's non-sliding DCS714B.",
     "amazon_url": "https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -125,12 +125,12 @@
    "price": 329.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 729,
+   "reviews_count": 730,
    "score": 88,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners, or anyone starting out, who want a slider in one box with the battery included.",
    "bought_last_month": null,
-   "verdict": "CRAFTSMAN's V20 slider comes with a 4.0Ah battery and charger, crosscuts 8 inches at 90 degrees and has an LED cut line. It is rated 4.7 stars on 729 reviews.",
+   "verdict": "CRAFTSMAN's V20 slider comes with a 4.0Ah battery and charger, crosscuts 8 inches at 90 degrees and has an LED cut line. It is rated 4.7 stars on 730 reviews.",
    "pros": [
     "Battery and charger included",
     "8 in crosscut at 90°; cuts 3-5/8 in nested crown",
@@ -219,7 +219,7 @@
    "price": 559.17,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 89,
+   "reviews_count": 92,
    "score": 86,
    "award": null,
    "best_for": "Full-size 12-inch cutting on one DEWALT battery.",
@@ -234,7 +234,7 @@
    "cons": [
     "$559.17 without a battery",
     "51.7 lb tool only, heavy to carry between rooms",
-    "Only 89 ratings so far"
+    "Only 92 ratings so far"
    ],
    "specs": {
     "blade": "12\"",
@@ -404,10 +404,10 @@
    "name": "RYOBI ONE+ 18V Cordless 7-1/4-Inch Sliding Compound Miter Saw (PBT01B)",
    "brand": "RYOBI",
    "model": "PBT01B",
-   "price": 229.99,
+   "price": 238.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 94,
+   "reviews_count": 95,
    "score": 78,
    "award": "Best Budget",
    "best_for": "RYOBI ONE+ owners who want a slider that cuts a 2x10.",
@@ -497,20 +497,20 @@
    "name": "RYOBI 18V ONE+ Cordless 7-1/4-Inch Compound Miter Saw, Tool Only (P553)",
    "brand": "RYOBI",
    "model": "P553",
-   "price": 161.74,
+   "price": 146.42,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 419,
+   "reviews_count": 421,
    "score": 76,
    "award": null,
    "best_for": "Occasional trim and 2x4 cuts on RYOBI batteries.",
    "bought_last_month": "100+/mo",
    "verdict": "RYOBI's basic 7-1/4-inch chop saw, listed under the seller name ONEAND. The lowest price on the list, for occasional trim and 2x4 cuts on ONE+ batteries.",
    "pros": [
-    "Lowest price here at $161.74",
+    "Lowest price here at $146.42",
     "19 lb, easy to carry",
     "Works with any RYOBI ONE+ 18V battery",
-    "419 ratings at 4.5 stars"
+    "421 ratings at 4.5 stars"
    ],
    "cons": [
     "The listing has no bullets and no published bevel, crosscut, or speed figures",
@@ -590,6 +590,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI P553 dropped from $161.74 to $146.42."
+  },
   {
    "date": "2026-12-20",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P553 rose from $137 to $155."

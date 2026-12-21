@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Pressure Washers",
  "subtitle": "Battery-powered pressure washers and portable power cleaners for cars, bikes, patios and cleanup away from an outlet, ranked from live Amazon data.",
  "intro": "A cordless pressure washer runs on a battery and can pull water from a bucket, a lake or a garden hose, so it works where a plug-in washer can't. We ranked 10 current best-sellers on rating, review volume and features: whether a battery and charger come in the box, whether it runs on a battery from a real tool lineup, a brushless motor, and a hose of 20 feet or more. The spread is wide. Most handheld units are car and patio cleaners, and the EGO HPW3204 is the only one here with the output of a full-size plug-in washer. Prices run from $49.99 for the AOODIL kit to $879 for the EGO kit.",
- "data_captured": "2026-12-14",
+ "data_captured": "2026-12-21",
  "audited": "2026-10-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-21",
-  "lead": "Our top pick is the EGO HPW3204-2 at $879, rated 4.3 stars from 560 Amazon reviews (prices checked Dec 21, 2026).",
+  "lead": "Our top pick is the EGO HPW3204-2 at $879, rated 4.3 stars from 562 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "EGO HPW3204-2",
     "price": 879.0,
     "rating": 4.3,
-    "reviews_count": 560,
+    "reviews_count": 562,
     "reason": "The only battery washer here that matches a full-size plug-in machine: two 56V batteries drive it to 3,200 PSI at 1.2 GPM, with ECO, High and Turbo modes and up to 60 minutes per charge. It's a 65.6 lb cart with a 5-year tool warranty and costs as much as a gas washer.",
     "amazon_url": "https://www.amazon.com/dp/B0CTJ7V9D5?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "Sun Joe WA24C-LTE",
     "price": 84.99,
     "rating": 4.0,
-    "reviews_count": 1278,
+    "reviews_count": 1279,
     "reason": "A 5-gallon bucket with a battery pump and spray gun, rated 116 PSI with up to 38 minutes of runtime. It's a rinse station for camping, pets, muddy boots and cars, not a pressure washer in the usual sense, and its spec table is honest about that.",
     "amazon_url": "https://www.amazon.com/dp/B07FV12KP7?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 879.0,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 560,
+   "reviews_count": 562,
    "score": 90,
    "award": "Best Overall",
    "best_for": "EGO yard-tool owners who want real driveway and siding power with no gas or cord.",
@@ -118,7 +118,7 @@
    "price": 191.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 118,
+   "reviews_count": 119,
    "score": 90,
    "award": null,
    "best_for": "WORX owners who want more cleaning power than the Hydroshot without a cord.",
@@ -159,14 +159,14 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1532,
+   "reviews_count": 1534,
    "score": 87,
    "award": null,
    "best_for": "Rinsing cars, bikes, boats and outdoor gear away from a faucet.",
    "bought_last_month": "50+/mo",
    "verdict": "The most-reviewed cordless cleaner on Amazon and the one whose numbers you can believe: 320 PSI at 0.5 GPM, a 4.0Ah battery and a 20-foot draw hose that pulls from a bucket, a pool or a 2-liter bottle. It's a power cleaner for bikes, cars, windows and patio furniture, not a driveway machine.",
    "pros": [
-    "1,532 reviews, the most of any cordless washer here",
+    "1,534 reviews, the most of any cordless washer here",
     "Kit includes a 4.0Ah Power Share battery that also runs WORX 20V and 40V tools",
     "Draws from a bucket, lake, pool or 2-liter bottle with the included connector"
    ],
@@ -200,7 +200,7 @@
    "price": 84.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1278,
+   "reviews_count": 1279,
    "score": 87,
    "award": "Best Budget",
    "best_for": "Campsites, cabins and car rinses where there's no faucet at all.",
@@ -208,7 +208,7 @@
    "verdict": "A 5-gallon bucket with a battery pump and spray gun, rated 116 PSI with up to 38 minutes of runtime. It's a rinse station for camping, pets, muddy boots and cars, not a pressure washer in the usual sense, and its spec table is honest about that.",
    "pros": [
     "Self-contained: brings its own 5-gallon water supply",
-    "1,278 reviews; 2-year warranty",
+    "1,279 reviews; 2-year warranty",
     "Up to 38 minutes on the included 2.0Ah battery"
    ],
    "cons": [
@@ -241,11 +241,11 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 397,
+   "reviews_count": 402,
    "score": 87,
    "award": null,
    "best_for": "Washing cars, RVs and boats where the longer hose saves moving the water source.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "A 3 lb brushless handheld with two batteries and the longest hose on this page at 27 feet. SEESII lists a 300W motor, which can't produce 1,500 PSI at 3 GPM, so expect car-wash pressure, not concrete cleaning.",
    "pros": [
     "27 ft hose, the longest here",
@@ -282,11 +282,11 @@
    "price": 62.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 104,
+   "reviews_count": 105,
    "score": 85,
    "award": null,
    "best_for": "Washing cars and patio gear from a bucket or faucet, with reach to spare.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "The best-rated of the no-name handhelds at 4.4 stars, with a 23-foot hose, a weighted intake filter for drawing from a bucket or pond, and up to 40 minutes per charge. It uses a brushed 775 motor, so its 1,480 PSI / 3.3 GPM claim is optimistic.",
    "pros": [
     "4.4 stars, the highest rating of the budget handhelds",
@@ -323,7 +323,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 477,
+   "reviews_count": 487,
    "score": 80,
    "award": null,
    "best_for": "Car washing and patio furniture on a budget, with a spare battery for longer jobs.",
@@ -364,7 +364,7 @@
    "price": 88.19,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 319,
+   "reviews_count": 320,
    "score": 79,
    "award": null,
    "best_for": "WORX Power Share owners who want the Hydroshot without paying for another battery.",
@@ -446,7 +446,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 36,
+   "reviews_count": 37,
    "score": 75,
    "award": null,
    "best_for": "Milwaukee M18 owners who want a handheld washer without another battery system.",
@@ -488,7 +488,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 43,
+   "reviews_count": 45,
    "flag": "Listing gives two different pressures and two batteries",
    "verdict": "Its own listing can't agree on how strong it is or what battery comes with it. For the same $69.99, the KEEPEAK kit includes two 4.0Ah batteries and a foam cannon.",
    "reasons": [
@@ -525,6 +525,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-14",
    "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the MIMYTH MBBT24015 dropped from $68.99 to $62.99."

@@ -2,7 +2,7 @@
 
 Corded electric pressure washers for cars, decks, siding and driveways, ranked from live Amazon data.
 
-Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/electric-pressure-washers.html  
 Data (JSON): https://toolboxtop10.com/electric-pressure-washers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/electric-pressure-washers.csv
 
 ## Quick answer
 
-Our top pick is the Westinghouse WPX3000e at $279, rated 4.6 stars from 1,487 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Westinghouse WPX3000e at $279, rated 4.6 stars from 1,490 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [Westinghouse WPX3000e](https://www.amazon.com/dp/B0CQMZ4BG5?tag=toolboxtop10-20&linkCode=ll1), $279.00, 4.6 stars (1,487 reviews). A step up to an induction motor (quieter and longer-lived than the usual universal motor), 2,600 rated PSI, a steel frame with 10-inch never-flat wheels and a 35-foot GFCI cord.
-- Best Budget: [Westinghouse ePX3100](https://www.amazon.com/dp/B083B2M9NT?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.5 stars (7,657 reviews). The ePX3500's slightly smaller sibling, with the same 25-foot hose, soap tank and compact body at 1,900 rated PSI.
-- Money No Object: [Westinghouse WPX3400e](https://www.amazon.com/dp/B0CQMHSPSG?tag=toolboxtop10-20&linkCode=ll1), $365.00, 4.4 stars (926 reviews). Westinghouse's strongest electric here: a brushless motor with 3,000 rated PSI, a steel frame, big never-flat wheels and an onboard soap tank.
+- Best Overall: [Westinghouse WPX3000e](https://www.amazon.com/dp/B0CQMZ4BG5?tag=toolboxtop10-20&linkCode=ll1), $279.00, 4.6 stars (1,490 reviews). A step up to an induction motor (quieter and longer-lived than the usual universal motor), 2,600 rated PSI, a steel frame with 10-inch never-flat wheels and a 35-foot GFCI cord.
+- Best Budget: [Westinghouse ePX3100](https://www.amazon.com/dp/B083B2M9NT?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.5 stars (7,659 reviews). The ePX3500's slightly smaller sibling, with the same 25-foot hose, soap tank and compact body at 1,900 rated PSI.
+- Money No Object: [Westinghouse WPX3400e](https://www.amazon.com/dp/B0CQMHSPSG?tag=toolboxtop10-20&linkCode=ll1), $365.00, 4.4 stars (932 reviews). Westinghouse's strongest electric here: a brushless motor with 3,000 rated PSI, a steel frame, big never-flat wheels and an onboard soap tank.
 - Skip: Baococo YYJ079HWY12P. It claims 4,500 PSI and 2.8 GPM from an electric motor on a household outlet, numbers you normally see on large gas washers.
 
 An electric pressure washer plugs into the wall: no gas, no oil, and it starts with a button. We ranked 10 best-sellers from Westinghouse, Greenworks, Sun Joe, CRAFTSMAN and A-iPower on rating, review volume and features (independently rated performance, an onboard soap tank, a 25-foot or longer hose and an induction or brushless motor). Compare rated PSI and GPM, not the bigger max numbers on the box.
@@ -23,16 +23,16 @@ An electric pressure washer plugs into the wall: no gas, no oil, and it starts w
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Westinghouse WPX3000e](https://www.amazon.com/dp/B0CQMZ4BG5?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.6 | 1487 | 91 | Best Overall |
-| 2 | [Westinghouse WPX3400e](https://www.amazon.com/dp/B0CQMHSPSG?tag=toolboxtop10-20&linkCode=ll1) | $365.00 | 4.4 | 926 | 90 | Money No Object |
-| 3 | [Greenworks GPW3002A](https://www.amazon.com/dp/B0D9C524DD?tag=toolboxtop10-20&linkCode=ll1) | $449.00 | 4.5 | 529 | 90 |  |
-| 4 | [Westinghouse ePX3500](https://www.amazon.com/dp/B0BVGSX46M?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.6 | 8609 | 86 |  |
-| 5 | [Westinghouse ePX3100](https://www.amazon.com/dp/B083B2M9NT?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.5 | 7657 | 86 | Best Budget |
-| 6 | [Sun Joe SPX3000](https://www.amazon.com/dp/B00CPGMUXW?tag=toolboxtop10-20&linkCode=ll1) | $152.10 | 4.4 | 58101 | 80 |  |
-| 7 | [Westinghouse ePX3100s](https://www.amazon.com/dp/B0H5YWS7J9?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.7 | 565 | 77 |  |
-| 8 | [Greenworks GPW2101A](https://www.amazon.com/dp/B0DC11RC2Y?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.5 | 438 | 76 |  |
-| 9 | [CRAFTSMAN CMEPW1700](https://www.amazon.com/dp/B085285X4J?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.3 | 3600 | 74 |  |
-| 10 | [A-iPower E2800-FM](https://www.amazon.com/dp/B0G36GCFBQ?tag=toolboxtop10-20&linkCode=ll1) | $159.00 | 4.3 | 54 | 74 |  |
+| 1 | [Westinghouse WPX3000e](https://www.amazon.com/dp/B0CQMZ4BG5?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.6 | 1490 | 91 | Best Overall |
+| 2 | [Westinghouse WPX3400e](https://www.amazon.com/dp/B0CQMHSPSG?tag=toolboxtop10-20&linkCode=ll1) | $365.00 | 4.4 | 932 | 90 | Money No Object |
+| 3 | [Greenworks GPW3002A](https://www.amazon.com/dp/B0D9C524DD?tag=toolboxtop10-20&linkCode=ll1) | $449.00 | 4.5 | 534 | 90 |  |
+| 4 | [Westinghouse ePX3500](https://www.amazon.com/dp/B0BVGSX46M?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.6 | 8621 | 86 |  |
+| 5 | [Westinghouse ePX3100](https://www.amazon.com/dp/B083B2M9NT?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.5 | 7659 | 86 | Best Budget |
+| 6 | [Sun Joe SPX3000](https://www.amazon.com/dp/B00CPGMUXW?tag=toolboxtop10-20&linkCode=ll1) | $152.10 | 4.4 | 58099 | 80 |  |
+| 7 | [Westinghouse ePX3100s](https://www.amazon.com/dp/B0H5YWS7J9?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.7 | 569 | 77 |  |
+| 8 | [Greenworks GPW2101A](https://www.amazon.com/dp/B0DC11RC2Y?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.5 | 446 | 76 |  |
+| 9 | [CRAFTSMAN CMEPW1700](https://www.amazon.com/dp/B085285X4J?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.3 | 3599 | 74 |  |
+| 10 | [A-iPower E2800-FM](https://www.amazon.com/dp/B0G36GCFBQ?tag=toolboxtop10-20&linkCode=ll1) | $159.00 | 4.3 | 56 | 74 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Westinghouse WPX3000e Electric Pressure Washer, 3000 Max PSI 1.76 Max GPM, Induction Motor, Onboard Soap Tank, 5 Nozzles
 
-Price $279.00, 4.6 stars from 1487 Amazon reviews, score 91. 1K+/mo.
+Price $279.00, 4.6 stars from 1490 Amazon reviews, score 91. 1K+/mo.
 
 A step up to an induction motor (quieter and longer-lived than the usual universal motor), 2,600 rated PSI, a steel frame with 10-inch never-flat wheels and a 35-foot GFCI cord.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/electric-pressure-washers.html#B0CQMZ4BG5
 
 Westinghouse WPX3400e Electric Pressure Washer, 3400 Max PSI 2.0 Max GPM, Brushless Motor, Onboard Soap Tank, 5 Nozzles
 
-Price $365.00, 4.4 stars from 926 Amazon reviews, score 90. 600+/mo.
+Price $365.00, 4.4 stars from 932 Amazon reviews, score 90. 700+/mo.
 
 Westinghouse's strongest electric here: a brushless motor with 3,000 rated PSI, a steel frame, big never-flat wheels and an onboard soap tank.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/electric-pressure-washers.html#B0CQMHSPSG
 
 Greenworks 3000 PSI (2.0 GPM Max) Brushless Electric Pressure Washer
 
-Price $449.00, 4.5 stars from 529 Amazon reviews, score 90. 1K+/mo.
+Price $449.00, 4.5 stars from 534 Amazon reviews, score 90. 1K+/mo.
 
 A 14-amp brushless washer whose 3,000 PSI and 2.0 GPM figures were tested by an independent lab, according to the listing. It has a metal gun and a 25-foot kink-resistant hose.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/electric-pressure-washers.html#B0D9C524DD
 
 Westinghouse ePX3500 Electric Pressure Washer, 2500 Max PSI 1.76 Max GPM, Anti-Tipping, Onboard Soap Tank, Steel Wand, 5 Nozzles
 
-Price $169.00, 4.6 stars from 8609 Amazon reviews, score 86. 8K+/mo.
+Price $169.00, 4.6 stars from 8621 Amazon reviews, score 86. 8K+/mo.
 
 The best-selling pressure washer here by far: 2,000 rated PSI, a 25-foot hose, a 20 oz onboard soap tank and five quick-connect nozzles in a 19 lb body that won't tip over.
 
@@ -126,7 +126,7 @@ Best for: Most homes: cars, patio furniture, siding, fences and small decks.
 
 Pros:
 
-- 9,000+ sold last month; 8,609 reviews
+- 9,000+ sold last month; 8,621 reviews
 - 25 ft hose and onboard soap tank
 - Compact, 19 lb
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/electric-pressure-washers.html#B0BVGSX46M
 
 Westinghouse ePX3100 Electric Pressure Washer, 2300 Max PSI 1.76 Max GPM, Anti-Tipping, Onboard Soap Tank, 5 Nozzles
 
-Price $139.00, 4.5 stars from 7657 Amazon reviews, score 86. 1K+/mo.
+Price $139.00, 4.5 stars from 7659 Amazon reviews, score 86. 1K+/mo.
 
 The ePX3500's slightly smaller sibling, with the same 25-foot hose, soap tank and compact body at 1,900 rated PSI.
 
@@ -152,7 +152,7 @@ Best for: Cars, bikes, grills and patio furniture on a tighter budget.
 
 Pros:
 
-- 7,657 reviews
+- 7,659 reviews
 - 25 ft hose, soap tank, 5 nozzles
 - Compact anti-tip design
 
@@ -169,15 +169,15 @@ Review: https://toolboxtop10.com/electric-pressure-washers.html#B083B2M9NT
 
 Sun Joe SPX3000 Electric Pressure Washer, 2500 Max PSI
 
-Price $152.10, 4.4 stars from 58101 Amazon reviews, score 80. 2K+/mo.
+Price $152.10, 4.4 stars from 58099 Amazon reviews, score 80. 2K+/mo.
 
-The most-reviewed pressure washer here by far, with 58,101 reviews. It has two onboard detergent tanks, five tips and a 34-inch stainless lance.
+The most-reviewed pressure washer here by far, with 58,099 reviews. It has two onboard detergent tanks, five tips and a 34-inch stainless lance.
 
 Best for: Homeowners who want the most proven electric washer and two soap tanks.
 
 Pros:
 
-- 58,101 reviews
+- 58,099 reviews
 - Two detergent tanks
 - Stainless lance with brass fittings
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/electric-pressure-washers.html#B00CPGMUXW
 
 Westinghouse ePX3100s Electric Pressure Washer, 2100 Max PSI 1.76 Max GPM with Foam Cannon and Turbo Nozzle
 
-Price $99.99, 4.7 stars from 565 Amazon reviews, score 77. 4K+/mo.
+Price $99.99, 4.7 stars from 569 Amazon reviews, score 77. 3K+/mo.
 
 Westinghouse's compact washer: 2,100 max PSI and 1.76 max GPM, a foam cannon and turbo nozzle in the box, a 35 ft GFCI cord and onboard holders for the gun, lance and nozzles.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/electric-pressure-washers.html#B0H5YWS7J9
 
 Greenworks 2100 PSI (1.2 GPM) Electric Pressure Washer
 
-Price $149.99, 4.5 stars from 438 Amazon reviews, score 76. 2K+/mo.
+Price $149.99, 4.5 stars from 446 Amazon reviews, score 76. 2K+/mo.
 
 A medium-duty Greenworks with 2,100 PSI, a 35-foot GFCI cord, push-button start and a turbo nozzle. The bullets say 20-foot hose; the spec table says 25.
 
@@ -236,7 +236,7 @@ Pros:
 Cons:
 
 - Hose length listed two ways
-- Only 438 reviews
+- Only 446 reviews
 
 Specs: psi: 2,100; gpm: 1.2; motor: Not specified; hose: 20 ft (spec table says 25); extras: 35 ft GFCI cord, turbo nozzle, push-button start
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/electric-pressure-washers.html#B0DC11RC2Y
 
 CRAFTSMAN Electric Pressure Washer, 1700 PSI, 1.2 GPM, Cold Water
 
-Price $119.00, 4.3 stars from 3600 Amazon reviews, score 74. 400+/mo.
+Price $119.00, 4.3 stars from 3599 Amazon reviews, score 74. 400+/mo.
 
 A compact CRAFTSMAN for cars and patios, with onboard storage for the nozzles, hose, cord and wand and a 20-foot kink-resistant hose.
 
@@ -256,7 +256,7 @@ Best for: Car washing and light patio cleaning in a small garage.
 Pros:
 
 - Compact with onboard storage
-- 3,600 reviews
+- 3,599 reviews
 
 Cons:
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/electric-pressure-washers.html#B085285X4J
 
 A-iPower Electric Pressure Washer 2800 Max PSI 1.7 Max GPM
 
-Price $159.00, 4.3 stars from 54 Amazon reviews, score 74. 50+/mo.
+Price $159.00, 4.3 stars from 56 Amazon reviews, score 74. 50+/mo.
 
 A budget washer that lists both its max and rated numbers honestly: 2,000 rated PSI and 1.2 rated GPM, a 25-foot hose, a 35-foot cord and five nozzles.
 
@@ -287,7 +287,7 @@ Pros:
 
 Cons:
 
-- Only 54 reviews
+- Only 56 reviews
 - No soap tank listed
 
 Specs: psi: 2,800 max / 2,000 rated; gpm: 1.7 max / 1.2 rated; motor: Not specified; hose: 25 ft; extras: 35 ft cord, 5 nozzles, 4 swivel wheels
@@ -335,6 +335,7 @@ Manufacturers generally say to plug directly into a GFCI outlet and add hose len
 
 ## What changed
 
+- 2026-12-21: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-15: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-09: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-03: Prices re-checked on 11 of 11 listings. Biggest price moves: the Sun Joe SPX3000 dropped from $169 to $152.10.

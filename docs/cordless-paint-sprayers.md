@@ -2,7 +2,7 @@
 
 Battery-powered paint and stain sprayers for furniture, fences, cabinets and trim, ranked from live Amazon data.
 
-Data captured 2026-12-14 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-paint-sprayers.html  
 Data (JSON): https://toolboxtop10.com/cordless-paint-sprayers.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/cordless-paint-sprayers.csv
 Our top pick is the Graco 17M367 at $1,049.99, rated 4.0 stars from 278 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Graco 17M367](https://www.amazon.com/dp/B072C4HZ9B?tag=toolboxtop10-20&linkCode=ll1), $1,049.99, 4.0 stars (278 reviews). A contractor's handheld airless sprayer that runs on DEWALT 20V batteries and, per Graco, sprays without thinning. It's fully repairable, uses standard RAC X tips, and handles water, solvent and flammable coatings.
-- Best Budget: [DTEZTECH DW SG05-1](https://www.amazon.com/dp/B0G6JRY18D?tag=toolboxtop10-20&linkCode=ll1), $39.99, 3.9 stars (824 reviews). The cheapest brushless sprayer on the list, with four copper nozzles, three patterns and a flow knob. Its 3.9-star rating trails the Tilswall guns, and the listing rates it for coatings only up to 40 DIN/s, so plan on thinning.
+- Best Budget: [DTEZTECH DW SG05-1](https://www.amazon.com/dp/B0G6JRY18D?tag=toolboxtop10-20&linkCode=ll1), $39.99, 3.9 stars (1,739 reviews). The cheapest brushless sprayer on the list, with four copper nozzles, three patterns and a flow knob. Its 3.9-star rating trails the Tilswall guns, and the listing rates it for coatings only up to 40 DIN/s, so plan on thinning.
 - Skip: PUCAITR CX8080. Its headline number doesn't hold up: 1200 W from two small 20V 2.0Ah packs isn't physically workable, and the listing also says it's compatible with Makita while shipping its own batteries. The NANWEI kit costs $5 more and includes twice the battery capacity.
 
 We pulled the top cordless paint sprayers from a live Amazon search and ranked 10 of them on star rating, review volume and features: a battery and charger in the box, a brushless motor, adjustable paint flow and spraying without thinning. Most of this list are handheld HVLP guns that take DEWALT 20V or RYOBI 18V batteries you may already own; the two airless sprayers from Graco and Titan cost ten times more and are built for bigger jobs.
@@ -24,12 +24,12 @@ We pulled the top cordless paint sprayers from a live Amazon search and ranked 1
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Graco 17M367](https://www.amazon.com/dp/B072C4HZ9B?tag=toolboxtop10-20&linkCode=ll1) | $1,049.99 | 4.0 | 278 | 82 | Best Overall |
 | 2 | [TILSWALL Shark 700](https://www.amazon.com/dp/B0HK3M3YTY?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.0 | 130 | 80 |  |
-| 3 | [DTEZTECH DW SG05-1](https://www.amazon.com/dp/B0G6JRY18D?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 3.9 | 824 | 79 | Best Budget |
-| 4 | [TILSWALL Dreamer400 DC](https://www.amazon.com/dp/B0HFJR1FR7?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.1 | 1737 | 77 |  |
-| 5 | [LIVIVISTA PTJ-1](https://www.amazon.com/dp/B0G23TB9HN?tag=toolboxtop10-20&linkCode=ll1) | $56.26 | 4.1 | 128 | 77 |  |
+| 3 | [DTEZTECH DW SG05-1](https://www.amazon.com/dp/B0G6JRY18D?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 3.9 | 1739 | 79 | Best Budget |
+| 4 | [TILSWALL Dreamer400 DC](https://www.amazon.com/dp/B0HFJR1FR7?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.1 | 954 | 77 |  |
+| 5 | [LIVIVISTA PTJ-1](https://www.amazon.com/dp/B0G23TB9HN?tag=toolboxtop10-20&linkCode=ll1) | $56.26 | 4.1 | 129 | 77 |  |
 | 6 | [onefinsh JH-17Z](https://www.amazon.com/dp/B0DPSP66H9?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.1 | 362 | 76 |  |
-| 7 | [TAIRDA YX-SG05](https://www.amazon.com/dp/B0CFQS24ZJ?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.0 | 616 | 75 |  |
-| 8 | [Titan 2441251](https://www.amazon.com/dp/B0D7DF6J1Y?tag=toolboxtop10-20&linkCode=ll1) | $566.54 | 3.8 | 85 | 75 |  |
+| 7 | [TAIRDA YX-SG05](https://www.amazon.com/dp/B0CFQS24ZJ?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.0 | 617 | 75 |  |
+| 8 | [Titan 2441251](https://www.amazon.com/dp/B0D7DF6J1Y?tag=toolboxtop10-20&linkCode=ll1) | $566.54 | 3.8 | 86 | 75 |  |
 | 9 | [NANWEI WMD73](https://www.amazon.com/dp/B0FM38R8HD?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 3.9 | 64 | 71 |  |
 | 10 | [PEMMKORE PQQ02](https://www.amazon.com/dp/B0HJQ9CP4C?tag=toolboxtop10-20&linkCode=ll1) | $59.89 | 3.3 | 11 | 52 |  |
 
@@ -95,7 +95,7 @@ Review: https://toolboxtop10.com/cordless-paint-sprayers.html#B0HK3M3YTY
 
 DTEZTECH Paint Sprayer for DEWALT 20V Battery (Battery Not Included), 200W HVLP Brushless, Copper Nozzles, Adjustable Flow
 
-Price $39.99, 3.9 stars from 824 Amazon reviews, score 79. 50+/mo.
+Price $39.99, 3.9 stars from 1739 Amazon reviews, score 79. 50+/mo.
 
 The cheapest brushless sprayer on the list, with four copper nozzles, three patterns and a flow knob. Its 3.9-star rating trails the Tilswall guns, and the listing rates it for coatings only up to 40 DIN/s, so plan on thinning.
 
@@ -122,7 +122,7 @@ Review: https://toolboxtop10.com/cordless-paint-sprayers.html#B0G6JRY18D
 
 Tilswall Cordless Paint Sprayer Dreamer400, Fits DEWALT 20V (No Battery)
 
-Price $39.99, 4.1 stars from 1737 Amazon reviews, score 77. 200+/mo.
+Price $39.99, 4.1 stars from 954 Amazon reviews, score 77. 200+/mo.
 
 The most-reviewed cordless sprayer in the search: a light handheld HVLP gun that runs on DEWALT 20V packs, with three spray patterns and a 0 to 450 ml/min flow dial. It's sold tool-only, so it's the cheap way in only if you already own the batteries.
 
@@ -130,7 +130,7 @@ Best for: DEWALT 20V owners painting furniture, cabinets and small fences.
 
 Pros:
 
-- 1,737 reviews, the most on this page
+- 954 reviews, the most on this page
 - 1.3 lb listed weight
 - Adjustable flow from 0 to 450 ml/min and 3 spray patterns
 - 2-year manufacturer warranty listed
@@ -150,7 +150,7 @@ Review: https://toolboxtop10.com/cordless-paint-sprayers.html#B0HFJR1FR7
 
 LIVIVISTA Cordless Paint Sprayer Compatible with DEWALT 20V MAX Battery (No Battery)
 
-Price $56.26, 4.1 stars from 128 Amazon reviews, score 77. 400+/mo.
+Price $56.26, 4.1 stars from 129 Amazon reviews, score 77. 400+/mo.
 
 The best seller in this search at 500+ a month. It has the biggest cup of the handhelds, six brass nozzles, an adjustable pickup tube, an LED light, and a blower attachment for dusting the surface first.
 
@@ -167,7 +167,7 @@ Cons:
 
 - Tool only at nearly $70
 - Motor isn't listed as brushless
-- Only 128 reviews
+- Only 129 reviews
 
 Specs: battery: DEWALT 20V MAX (tool only); type: Handheld HVLP; container: 1400 ml; nozzles: 6 brass (0.8 to 2.5 mm); motor: 850 W, 60,000 rpm
 
@@ -205,7 +205,7 @@ Review: https://toolboxtop10.com/cordless-paint-sprayers.html#B0DPSP66H9
 
 TAIRDA Cordless Paint Sprayer Compatible for RYOBI 18V Battery (No Battery)
 
-Price $49.99, 4.0 stars from 616 Amazon reviews, score 75.
+Price $49.99, 4.0 stars from 617 Amazon reviews, score 75.
 
 The most-reviewed sprayer for RYOBI 18V ONE+ batteries. It has a brushless motor, four copper nozzles and a listed 80 DIN/s viscosity limit, twice the DTEZTECH's.
 
@@ -213,7 +213,7 @@ Best for: RYOBI ONE+ owners who want a brushless sprayer for fences, doors and f
 
 Pros:
 
-- 616 reviews at 4.0 stars
+- 617 reviews at 4.0 stars
 - Brushless motor
 - Handles coatings up to 80 DIN/s per the listing
 - 4 nozzle sizes and 3 spray patterns
@@ -232,7 +232,7 @@ Review: https://toolboxtop10.com/cordless-paint-sprayers.html#B0CFQS24ZJ
 
 Titan ControlMax 1650 18V Cordless HEA Paint Sprayer with Low Overspray
 
-Price $566.54, 3.8 stars from 85 Amazon reviews, score 75. 50+/mo.
+Price $566.54, 3.8 stars from 86 Amazon reviews, score 75. 50+/mo.
 
 A cordless airless rig with a 1.25-gallon tank you can wear as a backpack, carry or set on the ground. Titan says each 2Ah battery sprays up to 350 sq ft, and the batteries fit Bosch 18V tools through AmpShare.
 
@@ -356,6 +356,7 @@ Strain the paint, thin it to the right viscosity, and clean the sprayer right af
 
 ## What changed
 
+- 2026-12-21: Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes.
 - 2026-12-21: Prices re-checked on 4 of 11 listings. Biggest price moves: the NANWEI WMD73 rose from $64.99 to $74.99.
 - 2026-12-14: Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes.
 - 2026-12-05: Prices, ratings and review counts re-checked on 9 of 11 listings. Biggest price moves: the NANWEI WMD73 rose from $59.99 to $64.99.

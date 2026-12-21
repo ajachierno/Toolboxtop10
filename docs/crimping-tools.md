@@ -2,7 +2,7 @@
 
 Ratcheting and plier-style crimpers for insulated, non-insulated and heat-shrink terminals, ranked from live Amazon data.
 
-Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/crimping-tools.html  
 Data (JSON): https://toolboxtop10.com/crimping-tools.json  
@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/crimping-tools.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,526 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,535 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [Klein Tools 80013](https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1), $47.99, 4.8 stars (2,526 reviews). The Klein 3005CR ratcheting crimper paired with Klein's automatic wire stripper and cutter, so one purchase covers stripping, cutting and crimping.
+- Best Overall: [Klein Tools 80013](https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1), $47.99, 4.8 stars (2,535 reviews). The Klein 3005CR ratcheting crimper paired with Klein's automatic wire stripper and cutter, so one purchase covers stripping, cutting and crimping.
 - Best Budget: [TITAN 11477](https://www.amazon.com/dp/B0069TRKJ0?tag=toolboxtop10-20&linkCode=ll1), $19.99, 4.7 stars (7,104 reviews). A ratcheting double-crimp tool for nylon insulated terminals with adjustable force and a quick-release lever. TITAN says not to use it on heat-shrink connectors.
 - Skip: smseace 11475. An $8 plier sold as a heat-shrink crimper, with a listing whose own details disagree with each other.
 
@@ -22,16 +22,16 @@ A crimper squeezes a terminal or butt connector onto stripped wire so it holds w
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Klein Tools 80013](https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.8 | 2526 | 91 | Best Overall |
-| 2 | [haisstronica HS-1586](https://www.amazon.com/dp/B0BJVH4J6Q?tag=toolboxtop10-20&linkCode=ll1) | $42.41 | 4.6 | 993 | 90 |  |
-| 3 | [haisstronica HS-8327](https://www.amazon.com/dp/B0873Y19T7?tag=toolboxtop10-20&linkCode=ll1) | $21.24 | 4.8 | 4317 | 89 |  |
+| 1 | [Klein Tools 80013](https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.8 | 2535 | 91 | Best Overall |
+| 2 | [haisstronica HS-1586](https://www.amazon.com/dp/B0BJVH4J6Q?tag=toolboxtop10-20&linkCode=ll1) | $42.41 | 4.6 | 1000 | 90 |  |
+| 3 | [haisstronica HS-8327](https://www.amazon.com/dp/B0873Y19T7?tag=toolboxtop10-20&linkCode=ll1) | $21.24 | 4.8 | 4327 | 89 |  |
 | 4 | [TITAN 11477](https://www.amazon.com/dp/B0069TRKJ0?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.7 | 7104 | 87 | Best Budget |
-| 5 | [Klein Tools 3005CR](https://www.amazon.com/dp/B07WMB61J5?tag=toolboxtop10-20&linkCode=ll1) | $34.97 | 4.7 | 6674 | 87 |  |
-| 6 | [Plustool Heat shrink ratcheting crimper](https://www.amazon.com/dp/B0BGXDD5Z8?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.6 | 1935 | 87 |  |
-| 7 | [Channellock 909](https://www.amazon.com/dp/B00004SBDI?tag=toolboxtop10-20&linkCode=ll1) | $30.43 | 4.8 | 4860 | 81 |  |
-| 8 | [Klein Tools 1005](https://www.amazon.com/dp/B0006M6Y5M?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.8 | 4535 | 81 |  |
-| 9 | [WORKPRO 9.5 in crimper](https://www.amazon.com/dp/B0CBJK1GVC?tag=toolboxtop10-20&linkCode=ll1) | $16.19 | 4.8 | 630 | 81 |  |
-| 10 | [IRWIN 2078310](https://www.amazon.com/dp/B001LOVEGS?tag=toolboxtop10-20&linkCode=ll1) | $9.79 | 4.7 | 736 | 80 |  |
+| 5 | [Klein Tools 3005CR](https://www.amazon.com/dp/B07WMB61J5?tag=toolboxtop10-20&linkCode=ll1) | $34.97 | 4.7 | 6679 | 87 |  |
+| 6 | [Plustool Heat shrink ratcheting crimper](https://www.amazon.com/dp/B0BGXDD5Z8?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.6 | 1947 | 87 |  |
+| 7 | [Channellock 909](https://www.amazon.com/dp/B00004SBDI?tag=toolboxtop10-20&linkCode=ll1) | $30.43 | 4.8 | 4859 | 81 |  |
+| 8 | [Klein Tools 1005](https://www.amazon.com/dp/B0006M6Y5M?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.8 | 4536 | 81 |  |
+| 9 | [WORKPRO 9.5 in crimper](https://www.amazon.com/dp/B0CBJK1GVC?tag=toolboxtop10-20&linkCode=ll1) | $16.19 | 4.8 | 633 | 81 |  |
+| 10 | [IRWIN 2078310](https://www.amazon.com/dp/B001LOVEGS?tag=toolboxtop10-20&linkCode=ll1) | $9.79 | 4.7 | 739 | 80 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Klein Tools 80013 Wire Stripper/Ratcheting Crimper Kit with Automatic Wire Stripper and Insulated Terminal Crimper, 2-Piece
 
-Price $47.99, 4.8 stars from 2526 Amazon reviews, score 91. 600+/mo.
+Price $47.99, 4.8 stars from 2535 Amazon reviews, score 91. 600+/mo.
 
 The Klein 3005CR ratcheting crimper paired with Klein's automatic wire stripper and cutter, so one purchase covers stripping, cutting and crimping.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/crimping-tools.html#B08VVX6PWJ
 
 haisstronica 6PCS Crimping Tool Set, Interchangeable Terminal Dies
 
-Price $42.41, 4.6 stars from 993 Amazon reviews, score 90. 1K+/mo.
+Price $42.41, 4.6 stars from 1000 Amazon reviews, score 90. 1K+/mo.
 
 One ratcheting handle with six AWG-marked dies that swap in for heat-shrink, insulated and other terminal types.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/crimping-tools.html#B0BJVH4J6Q
 
 haisstronica Crimping Tool for Heat Shrink Connectors, AWG 26-10, HS-8327
 
-Price $21.24, 4.8 stars from 4317 Amazon reviews, score 89. 2K+/mo.
+Price $21.24, 4.8 stars from 4327 Amazon reviews, score 89. 2K+/mo.
 
 A ratcheting crimper with jaws shaped for heat-shrink butt connectors, from 26 up to 10 AWG, with a quick-release lever inside the handle.
 
@@ -100,7 +100,7 @@ Best for: Boat, car and trailer wiring with heat-shrink connectors.
 Pros:
 
 - Heat-shrink dies
-- 4.8 stars across 4,317 reviews
+- 4.8 stars across 4,327 reviews
 - 2K+ bought in the past month
 
 Cons:
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/crimping-tools.html#B0069TRKJ0
 
 Klein Tools 3005CR Wire Crimper Tool for Insulated Terminals
 
-Price $34.97, 4.7 stars from 6674 Amazon reviews, score 87. 1K+/mo.
+Price $34.97, 4.7 stars from 6679 Amazon reviews, score 87. 1K+/mo.
 
 Klein's ratcheting crimper for red, blue and yellow insulated terminals. The ratchet holds until the crimp cycle is complete, and the compound action adds force to each squeeze.
 
@@ -153,7 +153,7 @@ Pros:
 
 - Full-cycle ratchet
 - Color-coded cavities
-- 6,674 reviews
+- 6,679 reviews
 
 Cons:
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/crimping-tools.html#B07WMB61J5
 
 Plustool Crimping Tool for Heat Shrink Connectors AWG26-10, Ratcheting Wire Terminal Crimper
 
-Price $16.99, 4.6 stars from 1935 Amazon reviews, score 87. 2K+/mo.
+Price $16.99, 4.6 stars from 1947 Amazon reviews, score 87. 2K+/mo.
 
 A low-cost ratcheting crimper for heat-shrink connectors, with a star wheel that adjusts crimp height and cushioned handles.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/crimping-tools.html#B0BGXDD5Z8
 
 Channellock 909 9.5-Inch Wire Crimping Tool, Terminal Crimp Pliers with Cutter for Insulated and Non-Insulated Connections
 
-Price $30.43, 4.8 stars from 4860 Amazon reviews, score 81. 200+/mo.
+Price $30.43, 4.8 stars from 4859 Amazon reviews, score 81. 200+/mo.
 
 Channellock's 9.5-inch crimper puts the cutter in the middle of the jaw for more leverage, with laser heat-treated cutting edges and forged high carbon steel.
 
@@ -203,7 +203,7 @@ Best for: Anyone who cuts heavy wire as often as they crimp.
 
 Pros:
 
-- 4.8 stars across 4,860 reviews
+- 4.8 stars across 4,859 reviews
 - Center cutter for leverage
 - Forged high carbon steel
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/crimping-tools.html#B00004SBDI
 
 Klein Tools 1005 Cutting/Crimping Tool, Made in USA, Cutter/Crimper for 10-22 AWG Insulated and Non-Insulated Terminals
 
-Price $29.97, 4.8 stars from 4535 Amazon reviews, score 81. 1K+/mo.
+Price $29.97, 4.8 stars from 4536 Amazon reviews, score 81. 1K+/mo.
 
 A made-in-USA plier crimper with marked dies for insulated and non-insulated terminals, a hardened wire cutter in the nose and a tapered tip for tight boxes.
 
@@ -229,7 +229,7 @@ Best for: Electricians who want one slim tool that crimps and cuts.
 
 Pros:
 
-- 4.8 stars across 4,535 reviews
+- 4.8 stars across 4,536 reviews
 - Built-in cutter
 - Made in USA
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/crimping-tools.html#B0006M6Y5M
 
 WORKPRO 9.5" Wire Cutter/Crimper, Cr-V Steel Wire Crimping/Cutting Tool
 
-Price $16.19, 4.8 stars from 630 Amazon reviews, score 81. 1K+/mo.
+Price $16.19, 4.8 stars from 633 Amazon reviews, score 81. 1K+/mo.
 
 A 9.5-inch plier crimper and cutter in 63-65 HRC steel, with gripping jaws for pulling and bending wire and a tapered nose.
 
@@ -262,7 +262,7 @@ Pros:
 Cons:
 
 - No ratchet
-- 630 reviews
+- 633 reviews
 
 Specs: type: Plier; range: 10-22 AWG; terminals: Insulated and non-insulated; extras: Gripping jaws, tapered nose
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/crimping-tools.html#B0CBJK1GVC
 
 IRWIN 2078310 Vise-Grip Forged Wire Crimper with ProTouch Grips, 10-Inch
 
-Price $9.79, 4.7 stars from 736 Amazon reviews, score 80. 300+/mo.
+Price $9.79, 4.7 stars from 739 Amazon reviews, score 80. 300+/mo.
 
 IRWIN's forged 10-inch Vise-Grip crimper for 10-22 AWG terminals, with a wire cutter and cushioned grips. The cheapest name-brand crimper here.
 
@@ -288,7 +288,7 @@ Pros:
 Cons:
 
 - No ratchet
-- 736 reviews
+- 739 reviews
 
 Specs: type: Plier; range: 10-22 AWG; terminals: Insulated and non-insulated; extras: Cuts wire; ProTouch grips
 
@@ -335,6 +335,7 @@ Usually. Plier crimpers often strip small wire badly or not at all. The Klein 80
 
 ## What changed
 
+- 2026-12-21: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the smseace 11475 rose from $6.99 to $7.99.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the haisstronica HS-8327 dropped from $24.99 to $21.24.
 - 2026-12-15: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

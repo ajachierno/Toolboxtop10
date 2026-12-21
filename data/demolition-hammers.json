@@ -3,9 +3,10 @@
   "title": "The 10 Best Electric Demolition Hammers",
   "subtitle": "Electric demolition and jack hammers for tile removal, chipping and breaking concrete, ranked from live Amazon data.",
   "intro": "An electric demolition hammer chisels without drilling: light ones strip tile and mortar, heavy ones break slabs. We ranked 10 best-sellers from Berserker, VEVOR, XtremepowerUS, ENEACRO, Makita and Bosch on rating, review volume and features (a listed impact energy, vibration control, chisels and a case in the box). Wattage claims on this category run high, so compare amps and joules instead.",
-  "data_captured": "2026-12-15",
+  "data_captured": "2026-12-21",
   "audited": "2026-11-13",
   "changelog": [
+    {"date": "2026-12-21", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-15", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-09", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 2200W 1350 BPM rose from $173.69 to $199.90."},
     {"date": "2026-12-05", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -90,7 +91,7 @@
       "price_checked": "2026-12-21",
       "price": 149.95,
       "rating": 4.5,
-      "reviews_count": 4716,
+      "reviews_count": 4718,
       "bought": "100+/mo",
       "specs": {
         "impact": null,
@@ -109,7 +110,7 @@
       "best_for": "Breaking up a patio, sidewalk or footing on a budget.",
       "skip_if": "You'll run it from a standard 15 A garage outlet all day; it lists 20 A.",
       "pros": [
-        "4,716 reviews",
+        "4,718 reviews",
         "Chisels, gloves, goggles and case included",
         "1,900 BPM"
       ],
@@ -128,7 +129,7 @@
       "price": 109.79,
       "rating": 4.6,
       "reviews_count": 524,
-      "bought": "100+/mo",
+      "bought": "50+/mo",
       "specs": {
         "impact": "15 J (11.1 ft-lb)",
         "bpm": "4,100",
@@ -162,8 +163,8 @@
       "model": "1400W 2900 BPM",
       "image": "https://m.media-amazon.com/images/I/71SgooTbulL._AC_SL1500_.jpg",
       "price": 70.46,
-      "rating": 4.3,
-      "reviews_count": 420,
+      "rating": 4.4,
+      "reviews_count": 424,
       "bought": "100+/mo",
       "specs": {
         "impact": "19 J",
@@ -188,7 +189,7 @@
       ],
       "cons": [
         "19 J",
-        "4.3 stars"
+        "4.4 stars"
       ]
     },
     {
@@ -237,7 +238,7 @@
       "price_checked": "2026-12-21",
       "price": 199.90,
       "rating": 4.4,
-      "reviews_count": 384,
+      "reviews_count": 389,
       "bought": "200+/mo",
       "specs": {"impact": "Listed 66 J", "bpm": "1,350", "weight": null, "shank": "1-1/8 in hex", "motor": "Listed 2,200 W max"},
       "features": {"listed_impact": true, "vibration_control": false, "bits_included": true, "case": true},
@@ -254,9 +255,9 @@
       "model": "ENDH45",
       "image": "https://m.media-amazon.com/images/I/71452a7bTML._AC_SL1300_.jpg",
       "price_checked": "2026-12-21",
-      "price": 119.93,
+      "price": 119.95,
       "rating": 4.7,
-      "reviews_count": 376,
+      "reviews_count": 377,
       "bought": "50+/mo",
       "specs": {
         "impact": "15.7 J (11.6 ft-lb)",
@@ -293,7 +294,7 @@
       "price_checked": "2026-12-21",
       "price": 119.79,
       "rating": 4.5,
-      "reviews_count": 69,
+      "reviews_count": 72,
       "bought": "100+/mo",
       "specs": {"impact": "15 J (11.1 ft-lb)", "bpm": "4,100", "weight": "12 lb", "shank": "SDS-Max", "motor": "11 A, 1,300 W"},
       "features": {"listed_impact": true, "vibration_control": true, "bits_included": true, "case": true},
@@ -301,7 +302,7 @@
       "best_for": "Tile, thinset and mortar removal where a light tool matters.",
       "skip_if": "You're breaking thick slabs; 15 J is light for that.",
       "pros": ["12 lb", "Three SDS-Max chisels and a case", "Spare carbon brush included"],
-      "cons": ["69 reviews", "Hammer only, no drill mode"]
+      "cons": ["72 reviews", "Hammer only, no drill mode"]
     },
     {
       "asin": "B003ANBKXA",
@@ -313,7 +314,7 @@
       "price_checked": "2026-12-21",
       "price": 444.30,
       "rating": 4.7,
-      "reviews_count": 164,
+      "reviews_count": 165,
       "specs": {
         "impact": "8.4 ft-lb (about 11 J)",
         "bpm": null,
@@ -349,7 +350,7 @@
       "price_checked": "2026-12-21",
       "price": 89.95,
       "rating": 4.5,
-      "reviews_count": 405,
+      "reviews_count": 406,
       "specs": {
         "impact": null,
         "bpm": "3,900",
@@ -385,13 +386,13 @@
       "price_checked": "2026-12-21",
       "price": 779.00,
       "rating": 4.8,
-      "reviews_count": 262,
+      "reviews_count": 263,
       "specs": {"impact": "12.4 ft-lb", "bpm": "900-1,890, variable", "weight": "23 lb", "shank": "SDS-Max", "motor": "14 A"},
       "features": {"listed_impact": true, "vibration_control": true, "bits_included": false, "case": false},
       "verdict": "A contractor-grade 23 lb SDS-Max hammer with soft start, constant speed under load, a variable speed dial, a padded shock-absorbing rear handle and a service light.",
       "best_for": "Contractors who run a demo hammer for hours at a time.",
       "skip_if": "You have a weekend tile job; the cheaper breakers here will do it.",
-      "pros": ["Soft start and constant-speed electronics", "Variable speed dial", "4.8 stars across 262 reviews"],
+      "pros": ["Soft start and constant-speed electronics", "Variable speed dial", "4.8 stars across 263 reviews"],
       "cons": ["$779, no chisels or case listed", "23 lb"]
     }
   ],
