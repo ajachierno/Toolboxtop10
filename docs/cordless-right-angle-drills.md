@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-right-angle-drills.csv
 
 ## Quick answer
 
-Our top pick is the RYOBI PSBRA02B at $92.44, rated 4.7 stars from 665 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the RYOBI PSBRA02B at $92.44, rated 4.7 stars from 665 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [RYOBI PSBRA02B](https://www.amazon.com/dp/B08XF7BWQ4?tag=toolboxtop10-20&linkCode=ll1), $92.44, 4.7 stars (665 reviews). A brushless RYOBI right-angle drill with 350 in-lb of torque, rated 4.7 stars, for RYOBI ONE+ owners.
 - Best Budget: [ADOTOCAM ZJ-001Z](https://www.amazon.com/dp/B0GF7RLJ23?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.8 stars (89 reviews). A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.8 stars on 89 reviews.
@@ -28,7 +28,7 @@ A right-angle drill puts the chuck at 90 degrees so you can drill and drive betw
 | 3 | [VEVOR DJZO5030-10](https://www.amazon.com/dp/B0FP8XTTDD?tag=toolboxtop10-20&linkCode=ll1) | $67.90 | 4.4 | 84 | 88 |  |
 | 4 | [Milwaukee 2807-20](https://www.amazon.com/dp/B08FF459QJ?tag=toolboxtop10-20&linkCode=ll1) | $240.22 | 4.3 | 599 | 81 |  |
 | 5 | [Bosch PS11-102](https://www.amazon.com/dp/B00BD5G3UC?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.5 | 1035 | 80 |  |
-| 6 | [Milwaukee C18RAD-0](https://www.amazon.com/dp/B005S38V3C?tag=toolboxtop10-20&linkCode=ll1) | $168.99 | 4.5 | 331 | 80 |  |
+| 6 | [Milwaukee C18RAD-0](https://www.amazon.com/dp/B005S38V3C?tag=toolboxtop10-20&linkCode=ll1) | $173.00 | 4.5 | 331 | 80 |  |
 | 7 | [Milwaukee 2808-20](https://www.amazon.com/dp/B08FVH5D13?tag=toolboxtop10-20&linkCode=ll1) | $240.98 | 4.2 | 318 | 80 |  |
 | 8 | [Milwaukee 2415-20](https://www.amazon.com/dp/B002SQK996?tag=toolboxtop10-20&linkCode=ll1) | $95.00 | 4.7 | 1831 | 77 |  |
 | 9 | [DEWALT DCD740B](https://www.amazon.com/dp/B007ML7DHS?tag=toolboxtop10-20&linkCode=ll1) | $128.64 | 4.6 | 2972 | 76 |  |
@@ -168,7 +168,7 @@ Review: https://toolboxtop10.com/cordless-right-angle-drills.html#B00BD5G3UC
 
 Milwaukee M18 Cordless Right Angle Drill Driver, Tool Only (C18RAD-0)
 
-Price $168.99, 4.5 stars from 331 Amazon reviews, score 80. 100+/mo.
+Price $173.00, 4.5 stars from 331 Amazon reviews, score 80. 100+/mo.
 
 An M18 right-angle drill/driver with an electronic clutch, so you can drive screws without stripping them. The model number (C18RAD-0) is Milwaukee's international version.
 

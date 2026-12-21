@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/obd2-scanners.csv
 
 ## Quick answer
 
-Our top pick is the Innova 5610 at $349.99, rated 4.4 stars from 4,413 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Innova 5610 at $349.99, rated 4.4 stars from 4,413 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1), $349.99, 4.4 stars (4,413 reviews). The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.
 - Best Budget: [Autel AL319](https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.6 stars (26,296 reviews). A $30 reader from a pro-tool brand that adds live data, a color screen and a one-click smog readiness check with LED and speaker, plus a 12-month warranty.
@@ -29,7 +29,7 @@ An OBD2 scanner plugs into the port under your dash and tells you why the check 
 | 5 | [Veepeak OBDCheck BLE](https://www.amazon.com/dp/B073XKQQQW?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.5 | 24669 | 84 |  |
 | 6 | [FOXWELL NT301](https://www.amazon.com/dp/B00UJV3E12?tag=toolboxtop10-20&linkCode=ll1) | $55.94 | 4.5 | 30455 | 82 |  |
 | 7 | [Autel AL319](https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.6 | 26296 | 82 | Best Budget |
-| 8 | [ANCEL AD410](https://www.amazon.com/dp/B071FSNL73?tag=toolboxtop10-20&linkCode=ll1) | $38.96 | 4.5 | 16091 | 82 |  |
+| 8 | [ANCEL AD410](https://www.amazon.com/dp/B071FSNL73?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.5 | 16091 | 82 |  |
 | 9 | [ANCEL AD310](https://www.amazon.com/dp/B01G5EA74I?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 68351 | 76 |  |
 | 10 | [MOTOPOWER MP69033](https://www.amazon.com/dp/B07Z3HB7DR?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 53006 | 76 |  |
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/obd2-scanners.html#B007XE8C74
 
 ANCEL AD410 Enhanced OBD2 Scanner, Vehicle Code Reader for Check Engine Light
 
-Price $38.96, 4.5 stars from 16091 Amazon reviews, score 82. 9K+/mo.
+Price $44.99, 4.5 stars from 16091 Amazon reviews, score 82. 9K+/mo.
 
 ANCEL's step up from the AD310: live data such as RPM, coolant temperature, fuel trim and O2 readings, freeze frame and smog readiness, for $9 more.
 
@@ -335,6 +335,7 @@ A bidirectional tool can send commands to the car, such as turning on the fuel p
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the ANCEL AD410 rose from $38.96 to $44.99.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT604 Elite dropped from $169.99 to $135.99; the ANCEL AD310 rose from $25.19 to $29.99.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the Innova 5610 rose from $269 to $349.99.
 - 2026-12-16: Prices, ratings and review counts re-checked on every listing. No price changes.

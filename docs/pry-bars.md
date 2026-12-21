@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pry-bars.csv
 
 ## Quick answer
 
-Our top pick is the Mayhew 61366 at $129.99, rated 4.8 stars from 1,425 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Mayhew 61366 at $129.99, rated 4.8 stars from 1,425 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.8 stars (1,425 reviews). Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.
 - Best Budget: [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1), $14.65, 4.8 stars (3,233 reviews). A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.
@@ -27,7 +27,7 @@ We pulled the best-selling pry bars on Amazon: flat bars for trim and nails, han
 | 3 | [CRAFTSMAN CMMT98347](https://www.amazon.com/dp/B09KP2SKSG?tag=toolboxtop10-20&linkCode=ll1) | $21.98 | 4.7 | 1765 | 87 |  |
 | 4 | [TEKTON LSQ42036](https://www.amazon.com/dp/B075M948HV?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.7 | 1208 | 87 |  |
 | 5 | [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1) | $14.65 | 4.8 | 3233 | 83 | Best Budget |
-| 6 | [ESTWING EWB-36PS](https://www.amazon.com/dp/B00DT0OY0A?tag=toolboxtop10-20&linkCode=ll1) | $32.52 | 4.8 | 1897 | 83 |  |
+| 6 | [ESTWING EWB-36PS](https://www.amazon.com/dp/B00DT0OY0A?tag=toolboxtop10-20&linkCode=ll1) | $36.22 | 4.8 | 1897 | 83 |  |
 | 7 | [STEELHEAD SH-PB-B1-15-1](https://www.amazon.com/dp/B07TSG977Y?tag=toolboxtop10-20&linkCode=ll1) | $12.59 | 4.8 | 719 | 83 |  |
 | 8 | [GEARWRENCH 82301D](https://www.amazon.com/dp/B001M0O1MU?tag=toolboxtop10-20&linkCode=ll1) | $72.16 | 4.7 | 1489 | 82 |  |
 | 9 | [STANLEY 55-045](https://www.amazon.com/dp/B00002X1XS?tag=toolboxtop10-20&linkCode=ll1) | $4.08 | 4.4 | 551 | 80 |  |
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/pry-bars.html#B089SQSXVW
 
 ESTWING Gooseneck Wrecking Bar PRO, 36" Crowbar (EWB-36PS)
 
-Price $32.52, 4.8 stars from 1897 Amazon reviews, score 83. 300+/mo.
+Price $36.22, 4.8 stars from 1897 Amazon reviews, score 83. 300+/mo.
 
 A classic 36-inch gooseneck crowbar forged in one piece in Rockford, Illinois, with a slotted hook for spikes and an angled chisel end for prying boards.
 
@@ -335,6 +335,7 @@ You can, but you'll likely bend the shaft or chip the tip, and a slipping screwd
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the ESTWING EWB-36PS rose from $32.52 to $36.22.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the GIRIAITUS X9 dropped from $38.99 to $35.28; the Spec Ops Tools SPEC-D15BAR dropped from $15.99 to $14.65.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the GIRIAITUS X9 rose from $35.04 to $38.99; the Spec Ops Tools SPEC-D15BAR rose from $14.65 to $15.99.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.

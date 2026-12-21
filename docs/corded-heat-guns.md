@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-heat-guns.csv
 
 ## Quick answer
 
-Our top pick is the Makita HG6530VK at $140, rated 4.7 stars from 485 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Makita HG6530VK at $140, rated 4.7 stars from 485 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Makita HG6530VK](https://www.amazon.com/dp/B07QJMH2F4?tag=toolboxtop10-20&linkCode=ll1), $140.00, 4.7 stars (485 reviews). Makita's pro kit: push-button temperature control from 122 to 1,202°F in 50°F steps with an LCD readout, a three-position airflow switch (cool, low, high), and a case with four nozzles. Built for vehicle wraps, tinting, and daily trade use.
 - Best Budget: [SEEKONE SDL-2816](https://www.amazon.com/dp/B078S5QMFG?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.6 stars (38,729 reviews). Amazon's best-selling heat gun by a wide margin, with more than 38,000 ratings. A temperature dial from 122 to 1,202°F, two airflow modes, and four nozzles for about $26. The most gun for the money if you want a dial.
@@ -28,7 +28,7 @@ A heat gun strips paint, softens adhesive, shrinks tubing and wrap, bends PVC, a
 | 4 | [PORTER-CABLE PC1500HG](https://www.amazon.com/dp/B004Q04X44?tag=toolboxtop10-20&linkCode=ll1) | $35.45 | 4.7 | 5630 | 88 |  |
 | 5 | [CRAFTSMAN CMEE531](https://www.amazon.com/dp/B07Y47MHKB?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 676 | 87 |  |
 | 6 | [DEWALT D26950](https://www.amazon.com/dp/B00307B4P0?tag=toolboxtop10-20&linkCode=ll1) | $82.67 | 4.5 | 1050 | 82 |  |
-| 7 | [Genesis GHG1500A](https://www.amazon.com/dp/B00EU2T8GG?tag=toolboxtop10-20&linkCode=ll1) | $18.05 | 4.6 | 17569 | 81 |  |
+| 7 | [Genesis GHG1500A](https://www.amazon.com/dp/B00EU2T8GG?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.6 | 17569 | 81 |  |
 | 8 | [AcmyslaT R003](https://www.amazon.com/dp/B0BRK5TFNB?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.6 | 4558 | 81 |  |
 | 9 | [Wagner HT1000 Kit (2417344)](https://www.amazon.com/dp/B08RHDWTW1?tag=toolboxtop10-20&linkCode=ll1) | $27.50 | 4.6 | 2892 | 81 |  |
 | 10 | [BLACK+DECKER HG1300](https://www.amazon.com/dp/B004NDX7O6?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.7 | 10974 | 77 |  |
@@ -194,7 +194,7 @@ Review: https://toolboxtop10.com/corded-heat-guns.html#B00307B4P0
 
 Genesis GHG1500A Dual Temperature Heat Gun Kit, 572°F/1000°F, with 4 Nozzles
 
-Price $18.05, 4.6 stars from 17569 Amazon reviews, score 81. 1K+/mo.
+Price $17.99, 4.6 stars from 17569 Amazon reviews, score 81. 1K+/mo.
 
 A 1,500-watt, 12.5-amp gun with low and high settings, four nozzles, a 6.5 ft cord, and a 2-year warranty for about $18. Two fixed heats cover paint stripping, shrink tubing, and thawing pipes.
 

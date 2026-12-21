@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/engine-hoists.csv
 
 ## Quick answer
 
-Our top pick is the GarveeTech 2-Ton Hoist with Leveler at $225.99, rated 4.0 stars from 83 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the GarveeTech 2-Ton Hoist with Leveler at $225.99, rated 4.0 stars from 83 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [GarveeTech 2-Ton Hoist with Leveler](https://www.amazon.com/dp/B0GWPY7JF9?tag=toolboxtop10-20&linkCode=ll1), $225.99, 4.0 stars (83 reviews). A 2-ton hoist with a 1,500 lb leveler included, and the second-largest review count on the page.
 - Best Budget: [Parts-Diyer SD-G33001972-2307](https://www.amazon.com/dp/B0D25Z84XZ?tag=toolboxtop10-20&linkCode=ll1), $179.99, 4.0 stars (252 reviews). The most-reviewed hoist here, with a 4.0-star average: a 128 lb folding frame with retractable outriggers and locking casters.
@@ -25,7 +25,7 @@ An engine hoist (also called a cherry picker or shop crane) lifts an engine or t
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [GarveeTech 2-Ton Hoist with Leveler](https://www.amazon.com/dp/B0GWPY7JF9?tag=toolboxtop10-20&linkCode=ll1) | $225.99 | 4.0 | 83 | 79 | Best Overall |
 | 2 | [Garvee 2-Ton Hoist with Leveler (6 casters)](https://www.amazon.com/dp/B0H699LTM3?tag=toolboxtop10-20&linkCode=ll1) | $252.99 | 4.0 | 36 | 73 |  |
-| 3 | [MAXSA 2-Ton Telescopic Hoist with Leveler](https://www.amazon.com/dp/B0HMHC4TX3?tag=toolboxtop10-20&linkCode=ll1) | $197.99 | 4.3 | 23 | 73 |  |
+| 3 | [MAXSA 2-Ton Telescopic Hoist with Leveler](https://www.amazon.com/dp/B0HMHC4TX3?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.3 | 23 | 73 |  |
 | 4 | [Parts-Diyer SD-G33001972-2307](https://www.amazon.com/dp/B0D25Z84XZ?tag=toolboxtop10-20&linkCode=ll1) | $179.99 | 4.0 | 252 | 71 | Best Budget |
 | 5 | [DEXSO 2-Ton Hoist (yellow)](https://www.amazon.com/dp/B0H265WT26?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.9 | 19 | 64 |  |
 | 6 | [Sunex Tools 5222](https://www.amazon.com/dp/B00YTNC7NC?tag=toolboxtop10-20&linkCode=ll1) | $808.99 | 3.9 | 18 | 62 | Money No Object |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/engine-hoists.html#B0H699LTM3
 
 MAXSA 2 Ton Hydraulic Engine Hoist, 4400 lbs Cherry Picker with Leveler
 
-Price $197.99, 4.3 stars from 23 Amazon reviews, score 73. 100+/mo.
+Price $219.99, 4.3 stars from 23 Amazon reviews, score 73. 100+/mo.
 
 A 2-ton folding hoist with a leveler included, and one of the few listings that gives a height: up to 102.3 inches with the boom extended. It folds to 58.3 inches tall and rolls on six casters.
 
@@ -340,6 +340,7 @@ Only slowly, a short distance, on smooth level concrete, with the engine as low 
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the MAXSA 2-Ton Telescopic Hoist with Leveler rose from $197.99 to $219.99.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the Maxsa Innovations 1.5-Ton Hoist rose from $179.99 to $199.99.
 - 2026-12-11: Full audit. Replaced four hoists whose listings Amazon removed (VEVOR 2-ton with leveler, Goplus folding, TUFFIOM, MOTOOS) and the Garvee folding hoist with leveler (unavailable) with the MAXSA 2-ton with leveler, Maxsa Innovations 2-ton folding, Garvee hoist and support stand combo, Maxsa 1.5-ton and TBVECHI 2-ton hoists. Prices, ratings and review counts re-checked.

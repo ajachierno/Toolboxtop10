@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/benchtop-jointers.csv
 
 ## Quick answer
 
-Our top pick is the Wahuda Tools 50110CC-WHD at $699.99, rated 4.4 stars from 524 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Wahuda Tools 50110CC-WHD at $699.99, rated 4.4 stars from 524 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Wahuda Tools 50110CC-WHD](https://www.amazon.com/dp/B08B1RBSD1?tag=toolboxtop10-20&linkCode=ll1), $699.99, 4.4 stars (524 reviews). A 10-inch jointer with four-sided carbide inserts (four fresh edges per insert) and cast iron tables with pull-out extensions.
 - Best Budget: [WEN JT630H](https://www.amazon.com/dp/B08M6KQ5LX?tag=toolboxtop10-20&linkCode=ll1), $273.83, 4.6 stars (1,081 reviews). The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.
@@ -32,7 +32,7 @@ A jointer flattens a board's face and squares its edge so it can be planed and g
 | 7 | [Cutech 401HCB](https://www.amazon.com/dp/B0BRNG51X3?tag=toolboxtop10-20&linkCode=ll1) | $319.99 | 4.6 | 66 | 80 |  |
 | 8 | [WEN JT3062](https://www.amazon.com/dp/B09T3X81H3?tag=toolboxtop10-20&linkCode=ll1) | $314.99 | 4.7 | 220 | 77 |  |
 | 9 | [CRAFTSMAN CMEW020](https://www.amazon.com/dp/B07Y476PHF?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.4 | 680 | 75 |  |
-| 10 | [VEVOR M1B-LS-1558](https://www.amazon.com/dp/B0G9NDBZPV?tag=toolboxtop10-20&linkCode=ll1) | $199.52 | 4.2 | 32 | 65 |  |
+| 10 | [VEVOR M1B-LS-1558](https://www.amazon.com/dp/B0G9NDBZPV?tag=toolboxtop10-20&linkCode=ll1) | $202.00 | 4.2 | 32 | 65 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/benchtop-jointers.html#B07Y476PHF
 
 VEVOR 6-Inch Benchtop Jointer, 2 HSS Blades, 6 x 23 in Cast Aluminum Table, 2 HP, 12000 RPM
 
-Price $199.52, 4.2 stars from 32 Amazon reviews, score 65. 50+/mo.
+Price $202.00, 4.2 stars from 32 Amazon reviews, score 65. 50+/mo.
 
 The lowest-priced pick here: a 6-inch straight-knife benchtop with two HSS blades, a 23-inch cast aluminum table and a dust port.
 
@@ -276,7 +276,7 @@ Best for: Occasional users who want a jointer for under $200.
 
 Pros:
 
-- $199.52, the lowest-priced pick here
+- $202, the lowest-priced pick here
 - Cuts up to 1/8 in per pass
 - Dust port
 

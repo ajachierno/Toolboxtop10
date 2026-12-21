@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-die-grinders.csv
 
 ## Quick answer
 
-Our top pick is the Milwaukee 2984-20 at $240, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Milwaukee 2984-20 at $240, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Milwaukee 2984-20](https://www.amazon.com/dp/B0C2JRG2MZ?tag=toolboxtop10-20&linkCode=ll1), $240.00, 4.5 stars (195 reviews). An 18V FUEL die grinder with a brake that stops the bit fast, a paddle switch and five speeds, for heavy grinding.
 - Best Budget: [VERVEWAVE WT8801-02](https://www.amazon.com/dp/B0GR4HRXTR?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.6 stars (91 reviews). VERVEWAVE's updated DEWALT-battery die grinder, now brushless with six speeds and ten ceramic bits in the box. The earlier WT8801-01 listing is no longer sold.

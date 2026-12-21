@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-work-lights.csv
 
 ## Quick answer
 
-Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.4 stars from 200 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.4 stars from 200 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Szwbee 4-head tripod](https://www.amazon.com/dp/B0FCF85D97?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.4 stars (200 reviews). A 4-head, 280 W IP66 tripod light with a remote that switches it on and off, dims it and changes color temperature from warm 3000K to daylight 6500K. The heads detach.
 - Best Budget: [Wufoty 2-head tripod](https://www.amazon.com/dp/B0D3HZP3B9?tag=toolboxtop10-20&linkCode=ll1), $49.98, 4.6 stars (507 reviews). Tied for the best rating here: a 2-head stand light with heads that rotate 360°.
@@ -24,7 +24,7 @@ A corded LED work light floods a room, garage or job site with daylight-white li
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Szwbee 4-head tripod](https://www.amazon.com/dp/B0FCF85D97?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 200 | 95 | Best Overall |
 | 2 | [Zetunlo 3-head tripod](https://www.amazon.com/dp/B0CYWSWZ71?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.5 | 1004 | 92 |  |
-| 3 | [LUTEC 15000 lm tripod](https://www.amazon.com/dp/B0881GX5KM?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.6 | 1002 | 92 |  |
+| 3 | [LUTEC 15000 lm tripod](https://www.amazon.com/dp/B0881GX5KM?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 1002 | 92 |  |
 | 4 | [GUWELL 3-head tripod](https://www.amazon.com/dp/B0C6DCVDND?tag=toolboxtop10-20&linkCode=ll1) | $63.49 | 4.6 | 731 | 86 |  |
 | 5 | [Jefedana 3-head tripod](https://www.amazon.com/dp/B0DNQDQ5RK?tag=toolboxtop10-20&linkCode=ll1) | $56.69 | 4.5 | 402 | 86 |  |
 | 6 | [NS 150W high bay](https://www.amazon.com/dp/B07VL22CZX?tag=toolboxtop10-20&linkCode=ll1) | $107.99 | 4.6 | 78 | 82 |  |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/corded-work-lights.html#B0CYWSWZ71
 
 LUTEC 5000K 15000 LM 105 W LED Work Light with Telescoping Tripod
 
-Price $99.99, 4.6 stars from 1002 Amazon reviews, score 92. 500+/mo.
+Price $109.99, 4.6 stars from 1002 Amazon reviews, score 92. 500+/mo.
 
 The most-reviewed light here with believable numbers: 15,000 lumens from 105 W, ETL-listed for wet locations, a die-cast aluminum housing and a telescoping tripod to 5 ft 6 in.
 
@@ -105,7 +105,7 @@ Pros:
 
 Cons:
 
-- $99.99
+- $109.99
 - Not dimmable
 
 Specs: lumens: 15,000; watts: 105 W; style: 2-head tripod, to 5 ft 6 in; rating: ETL wet location; extras: 8-ft cord, heads rotate 330°
@@ -335,6 +335,7 @@ Far less than halogen, which is why they replaced them. Aluminum housings still 
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 7 of 11 listings. Biggest price moves: the LUTEC 15000 lm tripod rose from $99.99 to $109.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the SOARFLY 3-head tripod rose from $49.97 to $56.99; the Zetunlo 3-head tripod rose from $59.52 to $64.99.
 - 2026-12-14: Prices re-checked on 6 of 11 listings. Biggest price moves: the JC-LGL 100W temporary rose from $77.99 to $87.99.
 - 2026-12-13: Prices, ratings and review counts re-checked on every listing. No price changes.

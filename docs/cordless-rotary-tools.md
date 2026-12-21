@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-rotary-tools.csv
 
 ## Quick answer
 
-Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 419 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 419 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Dremel 8150](https://www.amazon.com/dp/B0FHX128X8?tag=toolboxtop10-20&linkCode=ll1), $59.98, 4.7 stars (419 reviews). Dremel's new 8V brushless rotary tool, #2 in Amazon's cordless rotary tool results. It charges over USB-C, has an LED at the nose and takes standard Dremel accessories.
 - Best Budget: [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1), $27.99, 4.3 stars (13,438 reviews). The best-selling rotary tool here: a pen-size 3.7V tool with five speeds, an LED and 69 accessories for resin, 3D prints and crafts.

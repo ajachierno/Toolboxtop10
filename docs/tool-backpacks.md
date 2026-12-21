@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tool-backpacks.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWST560102 at $103.71, rated 4.8 stars from 1,283 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the DEWALT DWST560102 at $103.71, rated 4.8 stars from 1,283 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [DEWALT DWST560102](https://www.amazon.com/dp/B0BWSQN5DL?tag=toolboxtop10-20&linkCode=ll1), $103.71, 4.8 stars (1,283 reviews). The highest-rated backpack here at 4.8 stars. It has 43 pockets, a separate drill-and-battery compartment, a laptop compartment, an IP54 water-resistant compartment and a waterproof base, plus a fold-down main pocket for quick access.
 - Best Budget: [XINHESDEN Tool Backpack](https://www.amazon.com/dp/B0DJCTVC9R?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.5 stars (269 reviews). A simple 1680D backpack with a thickened molded base, a double-slider zipper and reflective strips on the front. Twelve pockets plus slots and elastic bands make it more of a carry-all than an organizer.
@@ -29,7 +29,7 @@ A tool backpack puts the load on both shoulders and leaves your hands free for a
 | 4 | [Klein Tools 55421BP-14](https://www.amazon.com/dp/B00MK9UY0A?tag=toolboxtop10-20&linkCode=ll1) | $99.97 | 4.7 | 5306 | 91 |  |
 | 5 | [LOKASS 8505](https://www.amazon.com/dp/B0F43X1XL2?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 724 | 91 |  |
 | 6 | [Klein Tools 62800BP](https://www.amazon.com/dp/B0C7J6PKJ2?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.7 | 371 | 91 |  |
-| 7 | [Crescent CTB1000](https://www.amazon.com/dp/B07W7S6QYT?tag=toolboxtop10-20&linkCode=ll1) | $73.71 | 4.6 | 712 | 90 |  |
+| 7 | [Crescent CTB1000](https://www.amazon.com/dp/B07W7S6QYT?tag=toolboxtop10-20&linkCode=ll1) | $97.99 | 4.6 | 712 | 90 |  |
 | 8 | [XINHESDEN Tool Backpack](https://www.amazon.com/dp/B0DJCTVC9R?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 269 | 89 | Best Budget |
 | 9 | [AWP 1L-22419-2](https://www.amazon.com/dp/B097CQ37SW?tag=toolboxtop10-20&linkCode=ll1) | $51.80 | 4.3 | 842 | 87 |  |
 | 10 | [CLC 1132](https://www.amazon.com/dp/B0000DYVCY?tag=toolboxtop10-20&linkCode=ll1) | $160.69 | 4.6 | 2495 | 81 |  |
@@ -204,7 +204,7 @@ Review: https://toolboxtop10.com/tool-backpacks.html#B0C7J6PKJ2
 
 Crescent CTB1000 Tool Bag Backpack, 38 Pockets, Hard Polypropylene Base
 
-Price $73.71, 4.6 stars from 712 Amazon reviews, score 90. 500+/mo.
+Price $97.99, 4.6 stars from 712 Amazon reviews, score 90. 500+/mo.
 
 A plain, tough backpack: 1680D polyester, metal hardware, a hard polypropylene base and a bright orange interior that makes tools easier to find. Crescent covers the bag with a limited lifetime warranty and the zipper for 3 years.
 
@@ -215,7 +215,7 @@ Pros:
 - Limited lifetime warranty on the bag, 3 years on the zipper
 - Hard polypropylene base
 - Orange interior
-- $73.71
+- $97.99
 
 Cons:
 
@@ -351,6 +351,7 @@ Most of the bags here that list a weight run 4.3 to 9 lb empty. The Klein 55485 
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 8 of 11 listings. Biggest price moves: the Crescent CTB1000 rose from $73.71 to $97.99.
 - 2026-12-19: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the AWP 1L-22419-2 rose from $28.39 to $51.80.
 - 2026-12-12: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

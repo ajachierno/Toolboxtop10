@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-20",
-  "lead": "Our top pick is the Milwaukee 2892-22CT at $259.99, rated 4.6 stars from 1,014 Amazon reviews (prices checked Dec 20, 2026).",
+  "as_of": "2026-12-21",
+  "lead": "Our top pick is the Milwaukee 2892-22CT at $262, rated 4.6 stars from 1,014 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B07JND2WZ9",
     "name": "Milwaukee 2892-22CT",
-    "price": 259.99,
+    "price": 262.0,
     "rating": 4.6,
     "reviews_count": 1014,
     "reason": "Milwaukee's compact brushless M18 pair: a 1/2-inch drill/driver and a 1/4-inch impact driver with two 2Ah batteries, a charger that also takes M12 packs, and a carrying case.",
@@ -84,7 +84,7 @@
    "name": "Milwaukee 2892-22CT M18 Compact Brushless 2-Tool Combo Kit, Drill Driver/Impact Driver",
    "brand": "Milwaukee",
    "model": "2892-22CT",
-   "price": 259.99,
+   "price": 262.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1014,
@@ -99,7 +99,7 @@
     "M18 batteries fit more than 175 Milwaukee tools (listing claim)"
    ],
    "cons": [
-    "$259.99, sold by a third-party store when we checked",
+    "$262, sold by a third-party store when we checked",
     "2Ah compact batteries"
    ],
    "specs": {
@@ -207,7 +207,7 @@
    "name": "DEWALT 20V MAX Cordless Drill and Impact Driver Combo Kit, 2 Batteries, Charger and Bag (DCK240C2)",
    "brand": "DEWALT",
    "model": "DCK240C2",
-   "price": 129.0,
+   "price": 115.95,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 61790,
@@ -288,7 +288,7 @@
    "name": "Makita CT225SYX 18V LXT Compact Cordless 2-Pc Combo Kit (1.5Ah)",
    "brand": "Makita",
    "model": "CT225SYX",
-   "price": 193.76,
+   "price": 199.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1113,
@@ -537,6 +537,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCK240C2 dropped from $129 to $115.95."
+  },
   {
    "date": "2026-12-19",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCK277D2 rose from $128.40 to $149."

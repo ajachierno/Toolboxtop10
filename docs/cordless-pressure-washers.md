@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-pressure-washers.csv
 
 ## Quick answer
 
-Our top pick is the EGO HPW3204-2 at $879, rated 4.3 stars from 560 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the EGO HPW3204-2 at $879, rated 4.3 stars from 560 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [EGO HPW3204-2](https://www.amazon.com/dp/B0CTJ7V9D5?tag=toolboxtop10-20&linkCode=ll1), $879.00, 4.3 stars (560 reviews). The only battery washer here that matches a full-size plug-in machine: two 56V batteries drive it to 3,200 PSI at 1.2 GPM, with ECO, High and Turbo modes and up to 60 minutes per charge. It's a 65.6 lb cart with a 5-year tool warranty and costs as much as a gas washer.
 - Best Budget: [Sun Joe WA24C-LTE](https://www.amazon.com/dp/B07FV12KP7?tag=toolboxtop10-20&linkCode=ll1), $84.99, 4.0 stars (1,278 reviews). A 5-gallon bucket with a battery pump and spray gun, rated 116 PSI with up to 38 minutes of runtime. It's a rinse station for camping, pets, muddy boots and cars, not a pressure washer in the usual sense, and its spec table is honest about that.

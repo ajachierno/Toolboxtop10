@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/torque-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the Hairich 6CVB at $29.99, rated 4.6 stars from 1,697 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Hairich 6CVB at $29.99, rated 4.6 stars from 1,697 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Hairich 6CVB](https://www.amazon.com/dp/B0C9BLJYMH?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.6 stars (1,697 reviews). The cheapest wrench here, and on paper one of the best equipped: ±3%, measures in both directions, a 72-tooth ratchet, a calibration certificate and a storage box.
 - Money No Object: [TEKTON TRQ51402](https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.7 stars (119 reviews). Calibrated across the full range to the ISO standard, ±3% in both directions, with a serialized certificate listing the actual test results and a 90-tooth head that keeps 9 teeth engaged so it won't skip.
@@ -26,11 +26,11 @@ A torque wrench tightens a bolt to a set spec and tells you when to stop, so whe
 | 2 | [TEKTON TRQ51402](https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 119 | 93 | Money No Object |
 | 3 | [DISEN NLJL-9PCS](https://www.amazon.com/dp/B0F8VRQXRV?tag=toolboxtop10-20&linkCode=ll1) | $56.69 | 4.7 | 741 | 92 |  |
 | 4 | [coobeast 3-135NM](https://www.amazon.com/dp/B0DJSW28XT?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.5 | 201 | 82 |  |
-| 5 | [LEXIVON LX-183](https://www.amazon.com/dp/B07MP1Q3W8?tag=toolboxtop10-20&linkCode=ll1) | $40.47 | 4.7 | 12333 | 81 |  |
+| 5 | [LEXIVON LX-183](https://www.amazon.com/dp/B07MP1Q3W8?tag=toolboxtop10-20&linkCode=ll1) | $44.97 | 4.7 | 12333 | 81 |  |
 | 6 | [LEXIVON LX-184](https://www.amazon.com/dp/B07MKSJ4SG?tag=toolboxtop10-20&linkCode=ll1) | $69.97 | 4.7 | 9010 | 81 |  |
 | 7 | [EPAuto ST-010-1](https://www.amazon.com/dp/B01M1D17AW?tag=toolboxtop10-20&linkCode=ll1) | $36.87 | 4.6 | 23869 | 80 |  |
-| 8 | [LEXIVON LX-182](https://www.amazon.com/dp/B07M68G49R?tag=toolboxtop10-20&linkCode=ll1) | $35.97 | 4.5 | 7946 | 80 |  |
-| 9 | [LEXIVON LX-181](https://www.amazon.com/dp/B07M68FY3X?tag=toolboxtop10-20&linkCode=ll1) | $34.17 | 4.5 | 7827 | 80 |  |
+| 8 | [LEXIVON LX-182](https://www.amazon.com/dp/B07M68G49R?tag=toolboxtop10-20&linkCode=ll1) | $39.97 | 4.5 | 7946 | 80 |  |
+| 9 | [LEXIVON LX-181](https://www.amazon.com/dp/B07M68FY3X?tag=toolboxtop10-20&linkCode=ll1) | $37.97 | 4.5 | 7827 | 80 |  |
 | 10 | [CRAFTSMAN CMMT99433](https://www.amazon.com/dp/B07VZZDFL9?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.6 | 1782 | 80 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/torque-wrenches.html#B0DJSW28XT
 
 LEXIVON Torque Wrench 1/2-Inch Drive Click 10~150 Ft-Lb/13.6~203.5 Nm (LX-183)
 
-Price $40.47, 4.7 stars from 12333 Amazon reviews, score 81. 4K+/mo.
+Price $44.97, 4.7 stars from 12333 Amazon reviews, score 81. 4K+/mo.
 
 The best-selling torque wrench here: a Taiwan-made 1/2-inch click wrench with a calibration certificate, a high-contrast dual scale that reads in low light, and a corrosion-resistant black finish.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/torque-wrenches.html#B01M1D17AW
 
 LEXIVON 3/8-Inch Drive Click Torque Wrench 10~80 Ft-Lb/13.6~108.5 Nm (LX-182)
 
-Price $35.97, 4.5 stars from 7946 Amazon reviews, score 80. 3K+/mo.
+Price $39.97, 4.5 stars from 7946 Amazon reviews, score 80. 3K+/mo.
 
 LEXIVON's 3/8-inch wrench for the mid-range jobs a 1/2-inch can't read accurately: spark plugs, valve covers, intake bolts and small suspension parts.
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/torque-wrenches.html#B07M68G49R
 
 LEXIVON Inch Pound Torque Wrench 1/4-Inch Drive, 20~200 in-lb/2.26~22.6 Nm (LX-181)
 
-Price $34.17, 4.5 stars from 7827 Amazon reviews, score 80. 1K+/mo.
+Price $37.97, 4.5 stars from 7827 Amazon reviews, score 80. 1K+/mo.
 
 An inch-pound wrench for small fasteners: bike stems and seatposts, carburetor and small engine bolts, and anything specced under 17 ft-lb.
 
@@ -335,6 +335,7 @@ Wind it back to the lowest setting after use, never use it to break bolts loose,
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 9 of 11 listings. Biggest price moves: the LEXIVON LX-181 rose from $34.17 to $37.97; the LEXIVON LX-182 rose from $35.97 to $39.97; the LEXIVON LX-183 rose from $40.47 to $44.97.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the TEKTON TRQ51402 dropped from $110 to $99.
 - 2026-12-18: Prices re-checked on 9 of 11 listings. Biggest price moves: the coobeast 3-135NM rose from $77.39 to $85.99.

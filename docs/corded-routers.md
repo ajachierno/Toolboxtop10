@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/corded-routers.csv
 
 ## Quick answer
 
-Our top pick is the Bosch 1617EVSPK at $235.50, rated 4.7 stars from 5,014 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Bosch 1617EVSPK at $235.50, rated 4.7 stars from 5,014 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1), $235.50, 4.7 stars (5,014 reviews). The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.
-- Best Budget: [WEN RT1460](https://www.amazon.com/dp/B0BK2Z9D69?tag=toolboxtop10-20&linkCode=ll1), $49.67, 4.4 stars (359 reviews). The cheapest router here: a 6-amp trim router with a soft-start motor, speed dial, a clear base with a depth scale, a guide fence and a trim guide, and a 2-year warranty.
+- Best Budget: [AVID POWER Compact router kit](https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.4 stars (4,273 reviews). A complete compact-router starter kit for under $70: 1.25 HP, six speeds, rack-and-pinion depth, twin LEDs, five bits, edge and roller guides and a dust hood.
 - Skip: TwoWin 3701. A compact trim router whose listing can't agree on its own power, and it runs at a single 35,000 rpm. The WEN RT1460 costs about the same and has variable speed, soft start and a 2-year warranty.
 
 A router spins a shaped bit at high speed to round over edges, cut grooves and dados, trim laminate and copy templates. Compact (palm) routers with 1/4-inch collets handle edge work; full-size 2+ HP routers with 1/2-inch collets drive big bits and live in router tables. We ranked 10 best-sellers on rating, review volume and features (variable speed, soft start, a plunge base, fine depth adjustment and bits or guides in the box). They run from about $50 for a WEN trim router to $230 for Bosch's plunge-and-fixed kit.
@@ -24,12 +24,12 @@ A router spins a shaped bit at high speed to round over edges, cut grooves and d
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1) | $235.50 | 4.7 | 5014 | 97 | Best Overall |
 | 2 | [Makita RT0701C](https://www.amazon.com/dp/B00E7D3V4S?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.7 | 3947 | 90 |  |
-| 3 | [Bosch 1617EVS](https://www.amazon.com/dp/B00004TKHV?tag=toolboxtop10-20&linkCode=ll1) | $206.63 | 4.7 | 3576 | 90 |  |
+| 3 | [Bosch 1617EVS](https://www.amazon.com/dp/B00004TKHV?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.7 | 3576 | 90 |  |
 | 4 | [SKIL RT1322-00](https://www.amazon.com/dp/B082CKWGXK?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.7 | 2018 | 90 |  |
 | 5 | [SKIL RT1323-00](https://www.amazon.com/dp/B082CLN8H5?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.8 | 1352 | 90 |  |
 | 6 | [DEWALT DW618](https://www.amazon.com/dp/B00006JKXB?tag=toolboxtop10-20&linkCode=ll1) | $203.12 | 4.4 | 1390 | 88 |  |
-| 7 | [AVID POWER Compact router kit](https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.4 | 4273 | 87 |  |
-| 8 | [WEN RT1460](https://www.amazon.com/dp/B0BK2Z9D69?tag=toolboxtop10-20&linkCode=ll1) | $49.67 | 4.4 | 359 | 87 | Best Budget |
+| 7 | [AVID POWER Compact router kit](https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 4273 | 87 | Best Budget |
+| 8 | [WEN RT1460](https://www.amazon.com/dp/B0BK2Z9D69?tag=toolboxtop10-20&linkCode=ll1) | $49.67 | 4.4 | 359 | 87 |  |
 | 9 | [Bosch PR20EVS](https://www.amazon.com/dp/B01M0J08MF?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.6 | 3534 | 85 |  |
 | 10 | [DEWALT DW616](https://www.amazon.com/dp/B00006JKX9?tag=toolboxtop10-20&linkCode=ll1) | $146.99 | 4.5 | 2749 | 80 |  |
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B00E7D3V4S
 
 Bosch 1617EVS 2.25 HP Electronic Fixed-Base Router
 
-Price $206.63, 4.7 stars from 3576 Amazon reviews, score 90. 300+/mo.
+Price $219.00, 4.7 stars from 3576 Amazon reviews, score 90. 300+/mo.
 
 The full-size router woodworkers have bought for decades: 2.25 HP with constant-response speed control, microfine depth adjustment, hardwood handles and a three-hole base pattern for router tables. One of the best-rated routers here, with 900+ sold last month.
 
@@ -191,11 +191,11 @@ Specs: type: Full-size fixed base; power: 12 A, 2.25 HP; speed: 8,000-24,000 rpm
 Buy on Amazon: https://www.amazon.com/dp/B00006JKXB?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-routers.html#B00006JKXB
 
-### 7. AVID POWER Compact router kit
+### 7. AVID POWER Compact router kit (Best Budget)
 
 AVID POWER 6.5 Amp 1.25 HP Compact Router, Fixed Base, Trim Bits, Edge Guide, Roller Guide, Dust Hood
 
-Price $79.99, 4.4 stars from 4273 Amazon reviews, score 87. 400+/mo.
+Price $69.99, 4.4 stars from 4273 Amazon reviews, score 87. 400+/mo.
 
 A complete compact-router starter kit for under $70: 1.25 HP, six speeds, rack-and-pinion depth, twin LEDs, five bits, edge and roller guides and a dust hood.
 
@@ -217,7 +217,7 @@ Specs: type: Compact fixed base; power: 6.5 A, 1.25 HP; speed: 10,000-32,000 rpm
 Buy on Amazon: https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-routers.html#B07CQK4ZL4
 
-### 8. WEN RT1460 (Best Budget)
+### 8. WEN RT1460
 
 WEN RT1460 6-Amp Handheld 1/4-Inch Variable Speed Laminate Trim Router
 
@@ -335,6 +335,7 @@ A big router twists in your hands when it starts. Soft start ramps the motor up 
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 9 of 11 listings. Biggest price moves: the AVID POWER Compact router kit dropped from $79.99 to $69.99.
 - 2026-12-18: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-18: Full audit. All 10 picks kept. The AKYPACH trim router we warned against is now unavailable on Amazon, so the TwoWin 3701 takes its place as the router to avoid: its listing's power figures contradict each other and it has one fixed speed.
 - 2026-12-17: Prices re-checked on 9 of 11 listings. Biggest price moves: the AVID POWER Compact router kit rose from $69.99 to $79.99.

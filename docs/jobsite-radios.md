@@ -23,10 +23,10 @@ A jobsite radio is built to take drops and dust and to run on the same batteries
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Milwaukee 2950-20](https://www.amazon.com/dp/B07YVDLDLR?tag=toolboxtop10-20&linkCode=ll1) | $349.00 | 4.4 | 507 | 95 | Best Overall |
-| 2 | [DEWALT DCR025](https://www.amazon.com/dp/B01H9BLN3K?tag=toolboxtop10-20&linkCode=ll1) | $252.74 | 4.5 | 2523 | 92 |  |
-| 3 | [Milwaukee 2951-20](https://www.amazon.com/dp/B08CL27W51?tag=toolboxtop10-20&linkCode=ll1) | $130.41 | 4.7 | 1387 | 92 |  |
+| 2 | [DEWALT DCR025](https://www.amazon.com/dp/B01H9BLN3K?tag=toolboxtop10-20&linkCode=ll1) | $251.23 | 4.5 | 2523 | 92 |  |
+| 3 | [Milwaukee 2951-20](https://www.amazon.com/dp/B08CL27W51?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.7 | 1387 | 92 |  |
 | 4 | [Bosch GPB18V-2CN](https://www.amazon.com/dp/B091MXJGZ5?tag=toolboxtop10-20&linkCode=ll1) | $143.52 | 4.3 | 300 | 89 |  |
-| 5 | [DEWALT DCR028B](https://www.amazon.com/dp/B088XW3HND?tag=toolboxtop10-20&linkCode=ll1) | $157.00 | 4.7 | 4282 | 88 |  |
+| 5 | [DEWALT DCR028B](https://www.amazon.com/dp/B088XW3HND?tag=toolboxtop10-20&linkCode=ll1) | $169.90 | 4.7 | 4282 | 88 |  |
 | 6 | [Bosch GPB18V-5CN](https://www.amazon.com/dp/B09FYP4GQ3?tag=toolboxtop10-20&linkCode=ll1) | $214.00 | 4.6 | 400 | 87 |  |
 | 7 | [Milwaukee 2952-20](https://www.amazon.com/dp/B0F2GPCFDR?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.6 | 277 | 87 |  |
 | 8 | [Makita XRM06B](https://www.amazon.com/dp/B01J40QHFS?tag=toolboxtop10-20&linkCode=ll1) | $209.00 | 4.5 | 901 | 86 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/jobsite-radios.html#B07YVDLDLR
 
 DEWALT 20V MAX Bluetooth Radio, 100 ft Range, Portable for Jobsites (DCR025)
 
-Price $252.74, 4.5 stars from 2523 Amazon reviews, score 92. 400+/mo.
+Price $251.23, 4.5 stars from 2523 Amazon reviews, score 92. 400+/mo.
 
 A bigger DEWALT radio that doubles as a charger and power strip: plugged in, it charges 20V MAX and FLEXVOLT batteries at 3 amps and gives you two extra AC outlets.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/jobsite-radios.html#B01H9BLN3K
 
 Milwaukee 2951-20 M12 Lithium-Ion Cordless Radio + Charger (Tool Only)
 
-Price $130.41, 4.7 stars from 1387 Amazon reviews, score 92. 400+/mo.
+Price $129.00, 4.7 stars from 1387 Amazon reviews, score 92. 400+/mo.
 
 A small M12 radio and charger that's rated IP54 against water and dust. The listing claims up to 10 hours on an M12 2.0Ah battery, and it hangs from a keyhole or its hollow handle.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/jobsite-radios.html#B091MXJGZ5
 
 DEWALT 12V/20V MAX Portable Bluetooth Radio, Cordless, 100 ft Range, 3.5" Subwoofers (DCR028B)
 
-Price $157.00, 4.7 stars from 4282 Amazon reviews, score 88. 1K+/mo.
+Price $169.90, 4.7 stars from 4282 Amazon reviews, score 88. 1K+/mo.
 
 The best seller and the most-reviewed radio here. It runs on any DEWALT 12V, 20V MAX or FLEXVOLT battery or the included AC cord, with dual 3.5-inch woofers, Bluetooth and a roll cage.
 
@@ -336,6 +336,7 @@ Small radios run 10 hours or more on a 2.0Ah pack. Makita claims up to 35 hours 
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DCR028B rose from $157 to $169.90.
 - 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the Bosch GPB18V-2CN dropped from $161.94 to $143.52; the Milwaukee 2952-20 rose from $129 to $139.99.
 - 2026-12-16: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-16: Prices re-checked on 9 of 11 listings. Biggest price moves: the Sangean LB-100 rose from $96 to $113.95; the Milwaukee 2952-20 rose from $129 to $139.99.

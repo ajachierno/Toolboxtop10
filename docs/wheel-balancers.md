@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wheel-balancers.csv
 
 ## Quick answer
 
-Our top pick is the XK 580/690 combo at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the XK 580/690 combo at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [XK 580/690 combo](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.5 stars (171 reviews). Two machines in one order: XK's 690 spin balancer (±1 g, dynamic, static, Alu 1-3 and motorcycle modes, 6 to 9 second cycle) and its 580 tire changer.
 - Best Budget: [ATPEAM AP-04-2690](https://www.amazon.com/dp/B093H7NHPF?tag=toolboxtop10-20&linkCode=ll1), $75.99, 4.2 stars (264 reviews). A 24-inch bubble balancer with the longest review record of the ones still in stock. Assembly is three parts: bolt the shaft to the base and drop the cone set on top.

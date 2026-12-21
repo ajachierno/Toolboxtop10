@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/pneumatic-brad-nailers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH BTFP12233 at $99, rated 4.8 stars from 2,639 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the BOSTITCH BTFP12233 at $96.05, rated 4.8 stars from 2,639 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.8 stars (2,639 reviews). Tied for the best rating here at 4.8 stars, with every feature we score: a small Smart Point nose that fires without compressing a contact trip, oil-free operation, dial depth, tool-free jam release and a 7-year warranty.
+- Best Overall: [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1), $96.05, 4.8 stars (2,639 reviews). Tied for the best rating here at 4.8 stars, with every feature we score: a small Smart Point nose that fires without compressing a contact trip, oil-free operation, dial depth, tool-free jam release and a 7-year warranty.
 - Best Budget: [WEN 61723K](https://www.amazon.com/dp/B09JV7977X?tag=toolboxtop10-20&linkCode=ll1), $39.16, 4.7 stars (775 reviews). A brad-only WEN that takes nails as short as 3/8 inch, sold with 2,000 brads in four lengths and a case.
 - Money No Object: [Makita AF506](https://www.amazon.com/dp/B07TGKYN2G?tag=toolboxtop10-20&linkCode=ll1), $134.00, 4.7 stars (3,742 reviews). An aluminum-body Makita (body, magazine and cylinder) with a narrow nose for tight spots and a built-in air duster to blow sawdust off the line before you nail.
 - Skip: NuMax SL31. A 3-in-1 gun that tries to drive two nail gauges and staples through one nose. Buy a dedicated 18-gauge nailer here, or a separate 16-gauge finish nailer if you need one.
@@ -23,7 +23,7 @@ A pneumatic brad nailer drives thin 18-gauge brads, 5/8 to 2 inches long, for tr
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 2639 | 98 | Best Overall |
+| 1 | [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1) | $96.05 | 4.8 | 2639 | 98 | Best Overall |
 | 2 | [DEWALT DWFP12231](https://www.amazon.com/dp/B00AK4CY7S?tag=toolboxtop10-20&linkCode=ll1) | $93.00 | 4.7 | 5042 | 93 |  |
 | 3 | [Metabo HPT NT50AE2](https://www.amazon.com/dp/B07MK88Q33?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 3716 | 92 |  |
 | 4 | [WEN 61723K](https://www.amazon.com/dp/B09JV7977X?tag=toolboxtop10-20&linkCode=ll1) | $39.16 | 4.7 | 775 | 89 | Best Budget |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 BOSTITCH Brad Nailer Kit, 18GA, Smart Point, Pneumatic (BTFP12233)
 
-Price $99.00, 4.8 stars from 2639 Amazon reviews, score 98. 600+/mo.
+Price $96.05, 4.8 stars from 2639 Amazon reviews, score 98. 600+/mo.
 
 Tied for the best rating here at 4.8 stars, with every feature we score: a small Smart Point nose that fires without compressing a contact trip, oil-free operation, dial depth, tool-free jam release and a 7-year warranty.
 

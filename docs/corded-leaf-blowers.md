@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-leaf-blowers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BV6000 at $99, rated 4.2 stars from 6,191 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the BLACK+DECKER BV6000 at $99, rated 4.2 stars from 6,191 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [BLACK+DECKER BV6000](https://www.amazon.com/dp/B00FREQC10?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.2 stars (6,191 reviews). A 12-amp 3-in-1 with a metal fan that resists clogging when mulching, 250 mph air speed and two speeds. It ships with a reusable bag and two disposable bags you can tie off and throw away.
 - Best Budget: [Sun Joe SBJ597E](https://www.amazon.com/dp/B01M3UK0VY?tag=toolboxtop10-20&linkCode=ll1), $32.35, 4.6 stars (32,331 reviews). The cheapest blower on this list and the most reviewed, with 32,300+ ratings at 4.6 stars. It moves 260 CFM, more than the BLACK+DECKER LB700, at 3.9 lb.

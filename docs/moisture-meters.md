@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/moisture-meters.csv
 
 ## Quick answer
 
-Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 549 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 549 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [LASELION MS03](https://www.amazon.com/dp/B0DRVF2ZXQ?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.6 stars (549 reviews). A cheap meter with both modes: pinless for finished surfaces and pins for exact readings in lumber and drywall, plus an ambient temperature readout.
-- Best Budget: [TopTes TS-630](https://www.amazon.com/dp/B0BF9759C8?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.6 stars (1,925 reviews). A pin meter with seven calibration scales for different wood groups and a backlight that turns green, orange or red for dry, moist or wet.
+- Best Budget: [RDINSCOS MT28](https://www.amazon.com/dp/B09BJJX1B8?tag=toolboxtop10-20&linkCode=ll1), $24.65, 4.4 stars (4,112 reviews). A budget pinless meter with a built-in flashlight for crawl spaces, attics and under-sink cabinets.
 - Money No Object: [Tramex ME5](https://www.amazon.com/dp/B07YDYTYPT?tag=toolboxtop10-20&linkCode=ll1), $630.00, 4.5 stars (132 reviews). A professional pinless meter that reads at two depths so you can compare surface and core moisture, with tables to adjust for wood density.
 - Skip: coczow PM6811A. A pin meter whose listing names two different brands and claims an electronic meter needs no power supply.
 
@@ -25,9 +25,9 @@ A moisture meter tells you how wet wood, drywall or flooring is, to find leaks, 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [LASELION MS03](https://www.amazon.com/dp/B0DRVF2ZXQ?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 549 | 92 | Best Overall |
 | 2 | [General Tools MMH800](https://www.amazon.com/dp/B00563TQFG?tag=toolboxtop10-20&linkCode=ll1) | $111.86 | 4.0 | 662 | 87 |  |
-| 3 | [TopTes TS-630](https://www.amazon.com/dp/B0BF9759C8?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.6 | 1925 | 85 | Best Budget |
+| 3 | [TopTes TS-630](https://www.amazon.com/dp/B0BF9759C8?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 1925 | 85 |  |
 | 4 | [Tramex ME5](https://www.amazon.com/dp/B07YDYTYPT?tag=toolboxtop10-20&linkCode=ll1) | $630.00 | 4.5 | 132 | 83 | Money No Object |
-| 5 | [RDINSCOS MT28](https://www.amazon.com/dp/B09BJJX1B8?tag=toolboxtop10-20&linkCode=ll1) | $24.65 | 4.4 | 4112 | 81 |  |
+| 5 | [RDINSCOS MT28](https://www.amazon.com/dp/B09BJJX1B8?tag=toolboxtop10-20&linkCode=ll1) | $24.65 | 4.4 | 4112 | 81 | Best Budget |
 | 6 | [General Tools MM8](https://www.amazon.com/dp/B01BLXVDFA?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.4 | 919 | 81 |  |
 | 7 | [General Tools MMD4E](https://www.amazon.com/dp/B00275F5O2?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.5 | 15327 | 80 |  |
 | 8 | [RDINSCOS MT19B](https://www.amazon.com/dp/B0967ZP5B1?tag=toolboxtop10-20&linkCode=ll1) | $19.23 | 4.4 | 5860 | 80 |  |
@@ -88,11 +88,11 @@ Specs: type: Pin + pinless; extras: Separate displays for moisture, temperature 
 Buy on Amazon: https://www.amazon.com/dp/B00563TQFG?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/moisture-meters.html#B00563TQFG
 
-### 3. TopTes TS-630 (Best Budget)
+### 3. TopTes TS-630
 
 TopTes TS-630 Pin Wood Moisture Meter, 2.25-inch LCD, Tricolor Backlight
 
-Price $26.99, 4.6 stars from 1925 Amazon reviews, score 85. 1K+/mo.
+Price $29.99, 4.6 stars from 1925 Amazon reviews, score 85. 1K+/mo.
 
 A pin meter with seven calibration scales for different wood groups and a backlight that turns green, orange or red for dry, moist or wet.
 
@@ -138,7 +138,7 @@ Specs: type: Pinless, dual depth; depth: 0.4 in and 1.25 in; range: 5-30% wood; 
 Buy on Amazon: https://www.amazon.com/dp/B07YDYTYPT?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/moisture-meters.html#B07YDYTYPT
 
-### 5. RDINSCOS MT28
+### 5. RDINSCOS MT28 (Best Budget)
 
 RDINSCOS Pinless Moisture Meter for Wood, Digital Wall Moisture Detector
 
@@ -331,6 +331,7 @@ For inspections, yes. High room humidity explains damp readings and helps you ju
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the TopTes TS-630 rose from $26.99 to $29.99.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the coczow PM6811A rose from $15.29 to $17.99.
 - 2026-12-12: Removed the Klein Tools ET140, which Amazon now shows only as a used listing, and added the Protimeter Survey Master BLD5375 ($759), a pin and non-invasive meter with Bluetooth logging. Other prices and ratings re-checked.

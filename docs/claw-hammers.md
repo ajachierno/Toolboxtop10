@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/claw-hammers.csv
 
 ## Quick answer
 
-Our top pick is the JORGENSEN 20 oz Rip Claw at $23.99, rated 4.7 stars from 517 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the JORGENSEN 20 oz Rip Claw at $23.99, rated 4.7 stars from 517 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [JORGENSEN 20 oz Rip Claw](https://www.amazon.com/dp/B0BLYY27BF?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.7 stars (517 reviews). The most feature-loaded hammer on the list for the money. One-piece forged steel, a magnetic nail starter, a shock-absorbing anti-slip grip, and a side nail puller notch — everything the pricier framing hammers have, at a mid-list price.
 - Best Budget: [Mr. Pen 8 oz Magnetic](https://www.amazon.com/dp/B08BJC7FZS?tag=toolboxtop10-20&linkCode=ll1), $6.99, 4.8 stars (10,299 reviews). The best small hammer, and the best-seller of the bunch by review count. At 8 oz it's built for hanging pictures, tacking trim, and drawer-kit jobs — not framing. The magnetic head starts small nails and brads so you don't hit your fingers.
@@ -24,7 +24,7 @@ We pulled the best-selling claw hammers on Amazon — fiberglass all-rounders, o
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [JORGENSEN 20 oz Rip Claw](https://www.amazon.com/dp/B0BLYY27BF?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.7 | 517 | 97 | Best Overall |
-| 2 | [Spec Ops SPEC-M22CF](https://www.amazon.com/dp/B089S9B49G?tag=toolboxtop10-20&linkCode=ll1) | $24.48 | 4.8 | 4678 | 95 |  |
+| 2 | [Spec Ops SPEC-M22CF](https://www.amazon.com/dp/B089S9B49G?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.8 | 4678 | 95 |  |
 | 3 | [Spec Ops SPEC-M16CN](https://www.amazon.com/dp/B0CRXZ86L5?tag=toolboxtop10-20&linkCode=ll1) | $24.29 | 4.7 | 1888 | 94 |  |
 | 4 | [ESTWING E3-16C](https://www.amazon.com/dp/B00002N5NA?tag=toolboxtop10-20&linkCode=ll1) | $31.79 | 4.9 | 1834 | 90 | Money No Object |
 | 5 | [ESTWING E3-16S](https://www.amazon.com/dp/B0000224VG?tag=toolboxtop10-20&linkCode=ll1) | $24.98 | 4.8 | 5021 | 89 |  |
@@ -68,7 +68,7 @@ Review: https://toolboxtop10.com/claw-hammers.html#B0BLYY27BF
 
 Spec Ops Tools 22 oz Framing Hammer, Magnetic Nail Holder, Rip Claw, Milled Face
 
-Price $24.48, 4.8 stars from 4678 Amazon reviews, score 95. 1K+/mo.
+Price $31.99, 4.8 stars from 4678 Amazon reviews, score 95. 1K+/mo.
 
 The framer's choice. A 22 oz steel-handled framing hammer with a magnetic nail starter and a milled (waffle) face that bites the nail head so it won't skate off. Built for driving framing nails fast, not for finish work.
 
@@ -361,6 +361,7 @@ On a two-piece hammer, the head is fixed to a separate handle, and years of hard
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the Spec Ops SPEC-M22CF rose from $24.48 to $31.99.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-12: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-03: Prices, ratings and review counts re-checked on every listing. No price changes.

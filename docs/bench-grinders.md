@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/bench-grinders.csv
 
 ## Quick answer
 
-Our top pick is the BUCKTOOL TDS-200C4HL at $206.80, rated 4.7 stars from 331 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the BUCKTOOL TDS-200C4HL at $206.80, rated 4.7 stars from 331 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [BUCKTOOL TDS-200C4HL](https://www.amazon.com/dp/B086JYS1Y3?tag=toolboxtop10-20&linkCode=ll1), $206.80, 4.7 stars (331 reviews). A low-speed 8-inch grinder built for woodturners: a 1-1/2-inch-wide wheel that also fits CBN wheels, a 3/4 HP motor, LED light, magnifying eye shield and cast iron base.
-- Best Budget: [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1), $67.90, 4.6 stars (217 reviews). A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.
-- Money No Object: [JET JBG-8W](https://www.amazon.com/dp/B07FP5WKK7?tag=toolboxtop10-20&linkCode=ll1), $399.48, 4.6 stars (167 reviews). A 1 HP, 54 lb shop grinder with cast iron wheel guards and dust chutes, sealed ball bearings and a wire wheel in place of a second stone. UL listed, 2-year warranty.
+- Best Budget: [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1), $63.99, 4.6 stars (217 reviews). A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.
+- Money No Object: [JET JBG-8W](https://www.amazon.com/dp/B07FP5WKK7?tag=toolboxtop10-20&linkCode=ll1), $469.99, 4.6 stars (167 reviews). A 1 HP, 54 lb shop grinder with cast iron wheel guards and dust chutes, sealed ball bearings and a wire wheel in place of a second stone. UL listed, 2-year warranty.
 - Skip: Ecarke MDQW011D. A 3-inch hobby grinder sold for jobs it isn't built for. For about $16 more, the WEN BG4260 has 6-inch wheels, eye guards, tool rests and a 2-year warranty.
 
 A bench grinder spins two abrasive wheels for sharpening mower blades, chisels and drill bits, shaping metal and cleaning rust with a wire wheel. We ranked 10 best-sellers on rating, review volume and features (a cast iron base or body, a work light, and a slow speed for sharpening without burning the edge). Standard grinders run about 3,450 rpm; low-speed 1,750 rpm models are made for woodworking tools. They run from about $49 for WEN's 6-inch to $470 for JET's 8-inch with a wire wheel.
@@ -25,11 +25,11 @@ A bench grinder spins two abrasive wheels for sharpening mower blades, chisels a
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [BUCKTOOL TDS-200C4HL](https://www.amazon.com/dp/B086JYS1Y3?tag=toolboxtop10-20&linkCode=ll1) | $206.80 | 4.7 | 331 | 97 | Best Overall |
 | 2 | [BUCKTOOL TDS-200DS](https://www.amazon.com/dp/B07T3L1T8S?tag=toolboxtop10-20&linkCode=ll1) | $181.99 | 4.6 | 469 | 90 |  |
-| 3 | [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1) | $67.90 | 4.6 | 217 | 89 | Best Budget |
+| 3 | [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1) | $63.99 | 4.6 | 217 | 89 | Best Budget |
 | 4 | [WEN BG625V](https://www.amazon.com/dp/B09T3XHS56?tag=toolboxtop10-20&linkCode=ll1) | $123.00 | 4.5 | 176 | 88 |  |
 | 5 | [BUCKTOOL TLG-150S](https://www.amazon.com/dp/B091GRDLKQ?tag=toolboxtop10-20&linkCode=ll1) | $94.29 | 4.7 | 272 | 84 |  |
 | 6 | [DEWALT DW758](https://www.amazon.com/dp/B0000224J4?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 2670 | 83 |  |
-| 7 | [JET JBG-8W](https://www.amazon.com/dp/B07FP5WKK7?tag=toolboxtop10-20&linkCode=ll1) | $399.48 | 4.6 | 167 | 82 | Money No Object |
+| 7 | [JET JBG-8W](https://www.amazon.com/dp/B07FP5WKK7?tag=toolboxtop10-20&linkCode=ll1) | $469.99 | 4.6 | 167 | 82 | Money No Object |
 | 8 | [JET JBG-6W](https://www.amazon.com/dp/B07FP5WNG1?tag=toolboxtop10-20&linkCode=ll1) | $299.99 | 4.3 | 110 | 77 |  |
 | 9 | [Woodskil TDS-150CL-A](https://www.amazon.com/dp/B09YQZ4WHR?tag=toolboxtop10-20&linkCode=ll1) | $94.51 | 4.6 | 224 | 76 |  |
 | 10 | [WEN BG4260](https://www.amazon.com/dp/B08ZVTFSHK?tag=toolboxtop10-20&linkCode=ll1) | $56.06 | 4.4 | 744 | 75 |  |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/bench-grinders.html#B07T3L1T8S
 
 VEVOR 6-inch Single Speed Bench Grinder, 3450RPM, 250W 2.1A 1/3Hp Induction Motor, LED Work Light (MD150)
 
-Price $67.90, 4.6 stars from 217 Amazon reviews, score 89. 100+/mo.
+Price $63.99, 4.6 stars from 217 Amazon reviews, score 89. 100+/mo.
 
 A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/bench-grinders.html#B0000224J4
 
 JET 8-Inch Bench Grinder with Wire Wheel, 3450 RPM, 1 HP, 115V 1Ph (JBG-8W)
 
-Price $399.48, 4.6 stars from 167 Amazon reviews, score 82. 100+/mo.
+Price $469.99, 4.6 stars from 167 Amazon reviews, score 82. 100+/mo.
 
 A 1 HP, 54 lb shop grinder with cast iron wheel guards and dust chutes, sealed ball bearings and a wire wheel in place of a second stone. UL listed, 2-year warranty.
 
@@ -210,7 +210,7 @@ Pros:
 
 Cons:
 
-- $399.48
+- $469.99
 - Only one grinding wheel; no light
 
 Specs: wheels: 8 in, 36 grit plus crimped wire wheel; speed: 3,450 rpm; motor: 1 HP; weight: 54 lb; in box: 36-grit wheel, wire wheel, spark guards, tool rests, eye shields
@@ -336,6 +336,7 @@ Yes, on most models, as long as the wheel's arbor size and maximum rpm match the
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the JET JBG-8W rose from $399.48 to $469.99.
 - 2026-12-17: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-11: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the JET JBG-6W dropped from $339 to $299.99.

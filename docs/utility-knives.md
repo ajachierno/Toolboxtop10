@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/utility-knives.csv
 
 ## Quick answer
 
-Our top pick is the VOTREK UK003 at $11.99, rated 4.8 stars from 519 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the VOTREK UK003 at $11.99, rated 4.8 stars from 519 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [VOTREK UK003](https://www.amazon.com/dp/B0GJFSCQHZ?tag=toolboxtop10-20&linkCode=ll1), $11.99, 4.8 stars (519 reviews). A two-pack of metal retractable box cutters that store spare blades in the handle and swap blades without tools. It's #4 in Amazon's utility knife results.
 - Best Budget: [WORKPRO W013053](https://www.amazon.com/dp/B097SXK3FG?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.8 stars (11,839 reviews). The best-selling and among the best-rated knives here: an aluminum retractable knife with three blade positions, quick blade changes and 10 spare blades, for under $10.
@@ -26,7 +26,7 @@ A utility knife takes cheap replaceable blades for cutting boxes, carpet, drywal
 | 2 | [WORKPRO W013053](https://www.amazon.com/dp/B097SXK3FG?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.8 | 11839 | 93 | Best Budget |
 | 3 | [WORKPRO Premium 3-pack](https://www.amazon.com/dp/B0DLFFJ3XY?tag=toolboxtop10-20&linkCode=ll1) | $22.61 | 4.8 | 11839 | 93 |  |
 | 4 | [Klein Tools 44306](https://www.amazon.com/dp/B0F1C1LFD9?tag=toolboxtop10-20&linkCode=ll1) | $20.98 | 4.8 | 920 | 92 |  |
-| 5 | [REXBETI REX056](https://www.amazon.com/dp/B081GGRYQ3?tag=toolboxtop10-20&linkCode=ll1) | $12.41 | 4.6 | 7778 | 91 |  |
+| 5 | [REXBETI REX056](https://www.amazon.com/dp/B081GGRYQ3?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.6 | 7778 | 91 |  |
 | 6 | [CRAFTSMAN CMHT10352](https://www.amazon.com/dp/B0DTZT8VNB?tag=toolboxtop10-20&linkCode=ll1) | $7.98 | 4.6 | 109 | 89 |  |
 | 7 | [STANLEY 10-099](https://www.amazon.com/dp/B00002X204?tag=toolboxtop10-20&linkCode=ll1) | $5.99 | 4.3 | 4057 | 88 |  |
 | 8 | [Milwaukee 48-22-1502](https://www.amazon.com/dp/B00D0YR9A2?tag=toolboxtop10-20&linkCode=ll1) | $21.50 | 4.7 | 2013 | 88 |  |
@@ -145,7 +145,7 @@ Review: https://toolboxtop10.com/utility-knives.html#B0F1C1LFD9
 
 REXBETI Box Cutter 2-Pack, Utility Knife with Blade Storage, 18 Blades
 
-Price $12.41, 4.6 stars from 7778 Amazon reviews, score 91. 2K+/mo.
+Price $13.99, 4.6 stars from 7778 Amazon reviews, score 91. 2K+/mo.
 
 A two-knife set (one retractable, one folding) with built-in blade storage, quick blade changes and 18 blackened SK5 blades.
 
@@ -338,6 +338,7 @@ No. A utility knife takes cheap replaceable blades you swap when dull. A pocket 
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 10 of 11 listings. Biggest price moves: the REXBETI REX056 rose from $12.41 to $13.99.
 - 2026-12-17: Prices re-checked on 10 of 11 listings. Biggest price moves: the VOTREK UK003 rose from $9.99 to $11.99.
 - 2026-12-16: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-10: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 48-22-1502 dropped from $24 to $21.50.

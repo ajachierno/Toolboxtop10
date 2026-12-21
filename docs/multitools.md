@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/multitools.csv
 
 ## Quick answer
 
-Our top pick is the Leatherman Wave+ (832533) at $103.95, rated 4.7 stars from 4,710 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Leatherman Wave+ (832533) at $103.95, rated 4.7 stars from 4,710 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1), $103.95, 4.7 stars (4,710 reviews). Leatherman's best-selling all-rounder: 18 tools with blades you can open one-handed from the outside, replaceable wire cutters, spring scissors, locking tools and a 25-year warranty.
 - Best Budget: [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1), $23.97, 4.6 stars (13,471 reviews). A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.
@@ -25,13 +25,13 @@ A multi-tool folds pliers, a knife, screwdrivers and more into one pocket-size t
 | 1 | [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1) | $103.95 | 4.7 | 4710 | 93 | Best Overall |
 | 2 | [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1) | $23.97 | 4.6 | 13471 | 91 | Best Budget |
 | 3 | [PERWIN TR-01](https://www.amazon.com/dp/B09YLPWXTX?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.7 | 2714 | 91 |  |
-| 4 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $72.33 | 4.6 | 8385 | 90 |  |
+| 4 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.6 | 8385 | 90 |  |
 | 5 | [Mossy Oak MO19012](https://www.amazon.com/dp/B084VJFX9M?tag=toolboxtop10-20&linkCode=ll1) | $17.59 | 4.7 | 8308 | 86 |  |
 | 6 | [Gerber 31-003884](https://www.amazon.com/dp/B089WFYM1Z?tag=toolboxtop10-20&linkCode=ll1) | $62.00 | 4.7 | 1956 | 86 |  |
-| 7 | [SOG PP1001-CP](https://www.amazon.com/dp/B077LYXB6B?tag=toolboxtop10-20&linkCode=ll1) | $42.94 | 4.6 | 2102 | 82 |  |
+| 7 | [SOG PP1001-CP](https://www.amazon.com/dp/B077LYXB6B?tag=toolboxtop10-20&linkCode=ll1) | $43.21 | 4.6 | 2102 | 82 |  |
 | 8 | [Gerber 30-001364N](https://www.amazon.com/dp/B07DD69QN3?tag=toolboxtop10-20&linkCode=ll1) | $37.96 | 4.6 | 23955 | 81 |  |
 | 9 | [Gerber 30-000469N](https://www.amazon.com/dp/B006M9NIDO?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 22401 | 81 |  |
-| 10 | [Grand Way 2238](https://www.amazon.com/dp/B0881TVT9Y?tag=toolboxtop10-20&linkCode=ll1) | $15.99 | 4.4 | 1486 | 79 |  |
+| 10 | [Grand Way 2238](https://www.amazon.com/dp/B0881TVT9Y?tag=toolboxtop10-20&linkCode=ll1) | $14.99 | 4.4 | 1486 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/multitools.html#B09YLPWXTX
 
 Gerber Multi-Plier 600 14-in-1 Multitool with Sheath
 
-Price $72.33, 4.6 stars from 8385 Amazon reviews, score 90. 1K+/mo.
+Price $79.99, 4.6 stars from 8385 Amazon reviews, score 90. 1K+/mo.
 
 A classic Gerber whose pliers slide out with one hand, with Saf.T.Plus locking tools and a sheath, popular with tradespeople and hunters.
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/multitools.html#B089WFYM1Z
 
 SOG PowerPint Mini Compact Stainless Steel Multi-Tool, 18 Tools, Stone Wash
 
-Price $42.94, 4.6 stars from 2102 Amazon reviews, score 82. 2K+/mo.
+Price $43.21, 4.6 stars from 2102 Amazon reviews, score 82. 2K+/mo.
 
 A compact 4.2 oz tool with 18 functions and SOG's compound-leverage pliers, which the listing says double your grip force.
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/multitools.html#B006M9NIDO
 
 Grand Way 24-in-1 Multitool with Knife, Pliers and 11 Screwdriver Bits, Stainless Steel (2238)
 
-Price $15.99, 4.4 stars from 1486 Amazon reviews, score 79. 3K+/mo.
+Price $14.99, 4.4 stars from 1486 Amazon reviews, score 79. 3K+/mo.
 
 A budget pliers tool with a knife, wire cutter and stripper, a file and 11 screwdriver bits on a magnetic holder that doubles as an extension, plus a nylon sheath.
 
@@ -281,7 +281,7 @@ Best for: Driving screws with real bits on a small budget.
 
 Pros:
 
-- $15.99
+- $14.99
 - 11 bits with a magnetic extension
 - Sheath included
 
@@ -336,6 +336,7 @@ Not in carry-on luggage in the US if it has a knife blade. Pack it in checked lu
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the Gerber 47550N rose from $72.33 to $79.99.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the SOG PP1001-CP rose from $31.95 to $42.94; the Gerber 47550N dropped from $84.99 to $72.33.
 - 2026-12-19: Replaced the Leatherman Wingman and Skeletool CX, which Amazon lists as currently unavailable, with the Gerber Truss ($62.48) and the Grand Way 24-in-1 ($14.99). Prices, ratings and review counts re-checked on the rest.
 - 2026-12-18: Prices re-checked on 9 of 11 listings. Biggest price moves: the PERWIN TR-01 rose from $21.37 to $24.99; the Gerber 47550N rose from $71.67 to $79.99.

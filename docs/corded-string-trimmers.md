@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-string-trimmers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BESTA510 at $59, rated 4.4 stars from 16,403 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the BLACK+DECKER BESTA510 at $59, rated 4.4 stars from 16,403 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [BLACK+DECKER BESTA510](https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.4 stars (16,403 reviews). The best seller and the most-reviewed corded trimmer on Amazon, with 16,403 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $59.
 - Best Budget: [BLACK+DECKER BEST935](https://www.amazon.com/dp/B08W2BKMX6?tag=toolboxtop10-20&linkCode=ll1), $39.00, 4.3 stars (753 reviews). The cheapest BLACK+DECKER corded trimmer here at $39.00, with a 4-amp motor, a 13-inch swath and automatic line feed. It rates 4.3 stars on 753 reviews.

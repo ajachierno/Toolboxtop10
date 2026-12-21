@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-table-saws.csv
 
 ## Quick answer
 
-Our top pick is the BOSCH GTS15-10 at $549, rated 4.8 stars from 214 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the BOSCH GTS15-10 at $549, rated 4.8 stars from 214 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [BOSCH GTS15-10](https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1), $549.00, 4.8 stars (214 reviews). The most complete feature set here: soft start, electronic speed regulation under load, a blade brake that stops in about three seconds, and Bosch's gravity-rise wheeled stand. It costs the most, and it has far fewer reviews than the DEWALT.
 - Best Budget: [SKIL TS6308-00](https://www.amazon.com/dp/B0DHS4RHR8?tag=toolboxtop10-20&linkCode=ll1), $229.00, 4.6 stars (157 reviews). The cheapest saw here with a rack and pinion fence, from a brand with a real parts and service network. At 40 lb it's the lightest name-brand saw on the list. You'll need a bench or SKIL's folding stand.
@@ -30,8 +30,8 @@ We ranked 10 corded jobsite and benchtop table saws from Amazon's table saw best
 | 6 | [EVOLUTION R10TS](https://www.amazon.com/dp/B0DVCZWB19?tag=toolboxtop10-20&linkCode=ll1) | $400.00 | 4.5 | 214 | 90 |  |
 | 7 | [DEWALT DWE7485](https://www.amazon.com/dp/B0842QDW95?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.8 | 5846 | 88 |  |
 | 8 | [SKIL TS6308-00](https://www.amazon.com/dp/B0DHS4RHR8?tag=toolboxtop10-20&linkCode=ll1) | $229.00 | 4.6 | 157 | 84 | Best Budget |
-| 9 | [Prostormer ARMPSTS02D](https://www.amazon.com/dp/B0D9B6CNQC?tag=toolboxtop10-20&linkCode=ll1) | $199.49 | 4.3 | 70 | 76 |  |
-| 10 | [MarvTool MJT255VC1](https://www.amazon.com/dp/B0DZBH2HJ5?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.4 | 103 | 75 |  |
+| 9 | [Prostormer ARMPSTS02D](https://www.amazon.com/dp/B0D9B6CNQC?tag=toolboxtop10-20&linkCode=ll1) | $209.99 | 4.3 | 70 | 76 |  |
+| 10 | [MarvTool MJT255VC1](https://www.amazon.com/dp/B0DZBH2HJ5?tag=toolboxtop10-20&linkCode=ll1) | $179.99 | 4.4 | 103 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -266,7 +266,7 @@ Review: https://toolboxtop10.com/corded-table-saws.html#B0DHS4RHR8
 
 Prostormer 10 Inch Table Saw with Stand, 15A 5000RPM Portable Benchtop Saw
 
-Price $199.49, 4.3 stars from 70 Amazon reviews, score 76. 100+/mo.
+Price $209.99, 4.3 stars from 70 Amazon reviews, score 76. 100+/mo.
 
 A 10-inch saw on a four-leg metal stand for about $210. Its fence is a metal lever-lock design, not rack and pinion, and the listing doesn't state a rip capacity.
 
@@ -274,7 +274,7 @@ Best for: A 10-inch saw on a stand for about $210.
 
 Pros:
 
-- 10" blade and a stand for $199.49
+- 10" blade and a stand for $209.99
 - Metal rip fence with a locking lever
 - Dust port and side storage
 - 4.3 stars from 70 reviews
@@ -294,7 +294,7 @@ Review: https://toolboxtop10.com/corded-table-saws.html#B0D9B6CNQC
 
 MarvTool 15Amp Portable Table Saw 10 inch, 4600RPM Compact Tablesaw with 36T Blade
 
-Price $219.99, 4.4 stars from 103 Amazon reviews, score 75. 100+/mo.
+Price $179.99, 4.4 stars from 103 Amazon reviews, score 75. 100+/mo.
 
 The cheapest 10-inch saw on Amazon's table saw best-seller list, and one of its top sellers. It's a light benchtop saw for occasional crosscuts and small rips, and the listing doesn't describe the fence or give a rip capacity.
 
@@ -363,6 +363,7 @@ Every saw here draws 15 amps, the full rating of a standard household circuit. R
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 10 of 11 listings. Biggest price moves: the MarvTool MJT255VC1 dropped from $219.99 to $179.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-13: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-09: Prices re-checked on 9 of 11 listings. Biggest price moves: the SKILSAW SPT99-11 dropped from $749 to $648.

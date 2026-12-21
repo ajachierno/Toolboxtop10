@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bottle-jacks.csv
 
 ## Quick answer
 
-Our top pick is the Powerbuilt 620471 at $78.30, rated 4.5 stars from 3,237 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Powerbuilt 620471 at $78.30, rated 4.5 stars from 3,237 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Powerbuilt 620471](https://www.amazon.com/dp/B00GJJZ5NI?tag=toolboxtop10-20&linkCode=ll1), $78.30, 4.5 stars (3,237 reviews). A bottle jack with a built-in jack stand: a ratcheting safety bar locks it in the raised position. It lifts from 11 to 21 inches on a wide base and meets ANSI standards.
 - Best Budget: [Pro-Lift B-004D](https://www.amazon.com/dp/B00DGXVVHE?tag=toolboxtop10-20&linkCode=ll1), $24.43, 4.4 stars (4,778 reviews). The cheapest jack here and the most reviewed, with a two-year warranty and an extension screw. The listing doesn't give a usable lift range.

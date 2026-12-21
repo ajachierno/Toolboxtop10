@@ -30,7 +30,7 @@ We pulled the top cordless paint sprayers from a live Amazon search and ranked 1
 | 6 | [onefinsh JH-17Z](https://www.amazon.com/dp/B0DPSP66H9?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.1 | 362 | 76 |  |
 | 7 | [TAIRDA YX-SG05](https://www.amazon.com/dp/B0CFQS24ZJ?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.0 | 616 | 75 |  |
 | 8 | [Titan 2441251](https://www.amazon.com/dp/B0D7DF6J1Y?tag=toolboxtop10-20&linkCode=ll1) | $566.54 | 3.8 | 85 | 75 |  |
-| 9 | [NANWEI WMD73](https://www.amazon.com/dp/B0FM38R8HD?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 3.9 | 64 | 71 |  |
+| 9 | [NANWEI WMD73](https://www.amazon.com/dp/B0FM38R8HD?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 3.9 | 64 | 71 |  |
 | 10 | [PEMMKORE PQQ02](https://www.amazon.com/dp/B0HJQ9CP4C?tag=toolboxtop10-20&linkCode=ll1) | $59.89 | 3.3 | 11 | 52 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -260,9 +260,9 @@ Review: https://toolboxtop10.com/cordless-paint-sprayers.html#B0D7DF6J1Y
 
 NANWEI Cordless Paint Sprayer with 2 Batteries, HVLP Spray Gun with 1200ML Container, 4 Nozzles and 3 Patterns
 
-Price $64.99, 3.9 stars from 64 Amazon reviews, score 71.
+Price $74.99, 3.9 stars from 64 Amazon reviews, score 71.
 
-A complete kit: the sprayer, two 4.0Ah batteries and a charger for $64.99. You can start spraying out of the box without owning a battery platform, for less than most tool-only guns plus a pack.
+A complete kit: the sprayer, two 4.0Ah batteries and a charger for $74.99. You can start spraying out of the box without owning a battery platform, for less than most tool-only guns plus a pack.
 
 Best for: First-time sprayer buyers who don't own DEWALT or RYOBI batteries.
 
@@ -356,6 +356,7 @@ Strain the paint, thin it to the right viscosity, and clean the sprayer right af
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 4 of 11 listings. Biggest price moves: the NANWEI WMD73 rose from $64.99 to $74.99.
 - 2026-12-14: Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes.
 - 2026-12-05: Prices, ratings and review counts re-checked on 9 of 11 listings. Biggest price moves: the NANWEI WMD73 rose from $59.99 to $64.99.
 - 2026-12-02: Prices re-checked on 7 of 11 listings. Biggest price moves: the TILSWALL Dreamer400 DC dropped from $44.99 to $39.99.

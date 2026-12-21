@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tire-changers.csv
 
 ## Quick answer
 
-Our top pick is the XK 580-690 at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the XK 580-690 at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [XK 580-690](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.5 stars (171 reviews). A shop tire changer and a computer wheel balancer sold together for $1,599, with a 5,600 lb bead breaker, rims up to 20 inches and tires up to 37 inches.
 - Best Budget: [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1), $60.13, 4.4 stars (524 reviews). The best-rated manual tire changer with a big review count. It breaks the bead, holds the wheel with a locking collar, and handles car, trailer, and mower tires up to 16 inches.
@@ -28,7 +28,7 @@ A tire changer pays for itself fast if you swap your own tires, run a trailer, o
 | 4 | [KATOOL ME-T500](https://www.amazon.com/dp/B0D7PHNVHX?tag=toolboxtop10-20&linkCode=ll1) | $1,048.00 | 4.7 | 44 | 84 |  |
 | 5 | [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1) | $60.13 | 4.4 | 524 | 80 | Best Budget |
 | 6 | [BILT HARD Changer and balancer combo](https://www.amazon.com/dp/B0GC353LJ5?tag=toolboxtop10-20&linkCode=ll1) | $2,199.99 | 4.5 | 14 | 78 |  |
-| 7 | [EASYBERG FY0781](https://www.amazon.com/dp/B08BC2JKLW?tag=toolboxtop10-20&linkCode=ll1) | $88.99 | 4.1 | 229 | 77 |  |
+| 7 | [EASYBERG FY0781](https://www.amazon.com/dp/B08BC2JKLW?tag=toolboxtop10-20&linkCode=ll1) | $90.99 | 4.1 | 229 | 77 |  |
 | 8 | [VEVOR Manual Tire Changer](https://www.amazon.com/dp/B0CNRMWHRG?tag=toolboxtop10-20&linkCode=ll1) | $69.90 | 4.0 | 843 | 76 |  |
 | 9 | [KATOOL KT-T810](https://www.amazon.com/dp/B0FYFGBHC4?tag=toolboxtop10-20&linkCode=ll1) | $1,199.00 | 4.7 | 9 | 70 |  |
 | 10 | [LCTX JYM009](https://www.amazon.com/dp/B0FQC1882K?tag=toolboxtop10-20&linkCode=ll1) | $439.99 | 4.2 | 14 | 68 |  |
@@ -200,7 +200,7 @@ Review: https://toolboxtop10.com/tire-changers.html#B0GC353LJ5
 
 EASYBERG Manual Tire Changer, Bead Breaker and Tire Mounting Tool, 4 to 16.5 in. Rims
 
-Price $88.99, 4.1 stars from 229 Amazon reviews, score 77. 50+/mo.
+Price $90.99, 4.1 stars from 229 Amazon reviews, score 77. 50+/mo.
 
 A heavier manual changer with a reinforced rectangular base and a wider size range, down to 4-inch ATV, trailer, and mower rims.
 

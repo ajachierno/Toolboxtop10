@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/floor-jacks.csv
 
 ## Quick answer
 
-Our top pick is the AV Steel AV-300102F at $169.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the AV Steel AV-300102F at $169.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [AV Steel AV-300102F](https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1), $169.99, 4.6 stars (262 reviews). The widest lift range here: a 3-1/8-inch entry that slides under low cars and a 19-7/8-inch top that reaches SUVs, with a dual-piston pump, a 3-ton rating and the ANSI/ASME PASE standard.
 - Best Budget: [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1), $53.67, 4.4 stars (2,033 reviews). The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.
@@ -27,7 +27,7 @@ A floor jack lifts one corner or end of a vehicle so you can set jack stands und
 | 3 | [VEVOR K500](https://www.amazon.com/dp/B0BR55WLJH?tag=toolboxtop10-20&linkCode=ll1) | $159.56 | 4.4 | 493 | 95 |  |
 | 4 | [AV Steel AV-300101F](https://www.amazon.com/dp/B0D2V3L271?tag=toolboxtop10-20&linkCode=ll1) | $138.99 | 4.6 | 361 | 87 |  |
 | 5 | [Maxority MAX1901-20MIX](https://www.amazon.com/dp/B0DP7QCCMX?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.7 | 652 | 85 |  |
-| 6 | [VEVOR S385](https://www.amazon.com/dp/B0BT8XB4MK?tag=toolboxtop10-20&linkCode=ll1) | $63.90 | 4.3 | 1750 | 82 |  |
+| 6 | [VEVOR S385](https://www.amazon.com/dp/B0BT8XB4MK?tag=toolboxtop10-20&linkCode=ll1) | $67.90 | 4.3 | 1750 | 82 |  |
 | 7 | [LARBANKE S460-X](https://www.amazon.com/dp/B0GY3MRZG2?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 337 | 82 |  |
 | 8 | [BIG RED T83006](https://www.amazon.com/dp/B0028JW4PU?tag=toolboxtop10-20&linkCode=ll1) | $131.50 | 4.3 | 3962 | 81 |  |
 | 9 | [AV Steel AV-250102F](https://www.amazon.com/dp/B0D2J99MFG?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 561 | 80 |  |
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/floor-jacks.html#B0DP7QCCMX
 
 VEVOR 2.5 Ton Low Profile Heavy-Duty Steel Racing Floor Jack (S385)
 
-Price $63.90, 4.3 stars from 1750 Amazon reviews, score 82. 4K+/mo.
+Price $67.90, 4.3 stars from 1750 Amazon reviews, score 82. 4K+/mo.
 
 A low-profile 2.5-ton jack that slides under lowered cars at 3.35 inches, with a 360-degree saddle, a foam handle bumper and CE and ASME PALD certifications, for about $64.
 

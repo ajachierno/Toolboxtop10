@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/mechanic-stools.csv
 
 ## Quick answer
 
-Our top pick is the MaxWorks 80771 at $37.99, rated 4.7 stars from 1,223 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the MaxWorks 80771 at $37.99, rated 4.7 stars from 1,223 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [MaxWorks 80771](https://www.amazon.com/dp/B077VW227N?tag=toolboxtop10-20&linkCode=ll1), $37.99, 4.7 stars (1,223 reviews). A pneumatic stool that adjusts from 15 to 20 inches, with five non-marring casters and a built-in tool tray, rated 4.7 stars, for about $36.
-- Best Budget: [BIG RED TR63002](https://www.amazon.com/dp/B0FLCR3GDS?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.8 stars (172 reviews). A low creeper seat with a three-zone tray and locknut-secured casters, rated 4.8 stars.
+- Best Budget: [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1), $29.55, 4.4 stars (2,471 reviews). A low, fixed-height creeper seat with a three-section tray, for about $27.
 - Money No Object: [FreekyFit D05-B](https://www.amazon.com/dp/B0D1BHQD2T?tag=toolboxtop10-20&linkCode=ll1), $85.99, 4.6 stars (710 reviews). A taller workbench stool with a backrest and a thick memory foam seat that adjusts from 24.5 to 30 inches.
 - Skip: JOSTZHXIN H05. A small salon-style stool sold as a mechanic stool, with a weight rating higher than any purpose-built garage stool here.
 
@@ -29,8 +29,8 @@ A rolling mechanic stool saves your knees and back on brake jobs, detailing and 
 | 4 | [BIG RED TR6350](https://www.amazon.com/dp/B000COC67O?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.7 | 1716 | 88 |  |
 | 5 | [FreekyFit D05-B](https://www.amazon.com/dp/B0D1BHQD2T?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.6 | 710 | 87 | Money No Object |
 | 6 | [VEVOR 3-tray stool](https://www.amazon.com/dp/B097DGQTLP?tag=toolboxtop10-20&linkCode=ll1) | $59.90 | 4.3 | 1555 | 84 |  |
-| 7 | [BIG RED TR63002](https://www.amazon.com/dp/B0FLCR3GDS?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.8 | 172 | 83 | Best Budget |
-| 8 | [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1) | $29.55 | 4.4 | 2471 | 80 |  |
+| 7 | [BIG RED TR63002](https://www.amazon.com/dp/B0FLCR3GDS?tag=toolboxtop10-20&linkCode=ll1) | $37.01 | 4.8 | 172 | 83 |  |
+| 8 | [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1) | $29.55 | 4.4 | 2471 | 80 | Best Budget |
 | 9 | [MaxWorks 50875](https://www.amazon.com/dp/B0CSCLMBZQ?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.5 | 214 | 80 |  |
 | 10 | [YELLOW JACKET ASLCG-New](https://www.amazon.com/dp/B0FTZY993T?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.2 | 183 | 78 |  |
 
@@ -190,11 +190,11 @@ Specs: capacity: 300 lb; casters: 4-inch rubber, 2 with brakes; storage: Three s
 Buy on Amazon: https://www.amazon.com/dp/B097DGQTLP?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/mechanic-stools.html#B097DGQTLP
 
-### 7. BIG RED TR63002 (Best Budget)
+### 7. BIG RED TR63002
 
 BIG RED TR63002 Mechanic Stool with Wheels, Rolling Creeper Seat
 
-Price $26.99, 4.8 stars from 172 Amazon reviews, score 83. 700+/mo.
+Price $37.01, 4.8 stars from 172 Amazon reviews, score 83. 700+/mo.
 
 A low creeper seat with a three-zone tray and locknut-secured casters, rated 4.8 stars.
 
@@ -216,7 +216,7 @@ Specs: height: 15 in; capacity: 250 lb; casters: 2.5 in ball-bearing; storage: 3
 Buy on Amazon: https://www.amazon.com/dp/B0FLCR3GDS?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/mechanic-stools.html#B0FLCR3GDS
 
-### 8. VEVOR creeper seat
+### 8. VEVOR creeper seat (Best Budget)
 
 VEVOR Rolling Creeper Seat, 250 lb, Padded with Tool Tray
 
@@ -333,6 +333,7 @@ Low stools for wheel work rarely have backs. For long sessions at a workbench, a
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the BIG RED TR63002 rose from $26.99 to $37.01.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the BIG RED TR63002 dropped from $37.01 to $26.99.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the BIG RED TR63002 rose from $31.11 to $37.01; the MaxWorks 80771 dropped from $44.12 to $37.99.
 - 2026-12-15: Full audit. Replaced the Pro-LifT PL9300H, which Amazon lists as unavailable, with the MaxWorks 50875 roller seat ($26.99, 4.5 stars on 214 reviews).

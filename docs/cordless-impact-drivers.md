@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-impact-drivers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,927 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,927 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [DEWALT DCF787D1](https://www.amazon.com/dp/B0BV17VLYG?tag=toolboxtop10-20&linkCode=ll1), $98.99, 4.8 stars (1,927 reviews). The one to buy if you're starting fresh. Brushless DEWALT power, 4.8 stars, and it comes with a battery and charger so you can work the day it arrives.
 - Best Budget: [AVID POWER Impact Kit](https://www.amazon.com/dp/B0FQNW74FL?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.4 stars (1,890 reviews). The value champ. A brushless, two-speed impact driver with the highest torque rating of the budget kits, a battery, charger, and sockets — all for around $40.
@@ -23,14 +23,14 @@ An impact driver is the tool you reach for when a drill starts to stall: it adds
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Milwaukee 3453-20](https://www.amazon.com/dp/B0BPD1C7S2?tag=toolboxtop10-20&linkCode=ll1) | $87.96 | 4.8 | 1894 | 95 |  |
-| 2 | [DEWALT DCF845B](https://www.amazon.com/dp/B0BQCWH5KF?tag=toolboxtop10-20&linkCode=ll1) | $113.99 | 4.7 | 3338 | 94 |  |
+| 1 | [Milwaukee 3453-20](https://www.amazon.com/dp/B0BPD1C7S2?tag=toolboxtop10-20&linkCode=ll1) | $94.00 | 4.8 | 1894 | 95 |  |
+| 2 | [DEWALT DCF845B](https://www.amazon.com/dp/B0BQCWH5KF?tag=toolboxtop10-20&linkCode=ll1) | $114.00 | 4.7 | 3338 | 94 |  |
 | 3 | [DEWALT DCF787D1](https://www.amazon.com/dp/B0BV17VLYG?tag=toolboxtop10-20&linkCode=ll1) | $98.99 | 4.8 | 1927 | 94 | Best Overall |
 | 4 | [GoYwato CID-300-Y](https://www.amazon.com/dp/B0FT2SDD5F?tag=toolboxtop10-20&linkCode=ll1) | $68.99 | 4.5 | 373 | 94 |  |
 | 5 | [AVID POWER Impact Kit](https://www.amazon.com/dp/B0FQNW74FL?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 1890 | 92 | Best Budget |
 | 6 | [DEWALT DCF870B](https://www.amazon.com/dp/B0DQYPZLMR?tag=toolboxtop10-20&linkCode=ll1) | $167.00 | 4.6 | 948 | 91 | Money No Object |
 | 7 | [CRAFTSMAN CMCF800C1](https://www.amazon.com/dp/B07ZK6PM4N?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.7 | 2420 | 90 |  |
-| 8 | [Milwaukee 2953-20](https://www.amazon.com/dp/B0BZSWTVCV?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.7 | 443 | 90 |  |
+| 8 | [Milwaukee 2953-20](https://www.amazon.com/dp/B0BZSWTVCV?tag=toolboxtop10-20&linkCode=ll1) | $134.99 | 4.7 | 443 | 90 |  |
 | 9 | [CRAFTSMAN CMCF801D1](https://www.amazon.com/dp/B0GNBFKYBD?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.7 | 268 | 90 |  |
 | 10 | [BLACK+DECKER BDCI20C](https://www.amazon.com/dp/B00JJ3QY9A?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.7 | 5453 | 88 |  |
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Milwaukee 3453-20 M12 FUEL 1/4" Hex Impact Driver (tool only)
 
-Price $87.96, 4.8 stars from 1894 Amazon reviews, score 95. 2K+/mo.
+Price $94.00, 4.8 stars from 1894 Amazon reviews, score 95. 2K+/mo.
 
 The compact pick for Milwaukee M12 owners. A brushless 12V driver that still makes 1,500 in-lbs, with four drive modes including a dedicated self-tapping screw mode. Bare tool.
 
@@ -56,7 +56,7 @@ Cons:
 
 - Tool only — no battery or charger
 - M12 batteries don't fit Milwaukee's M18 tools
-- $87.96 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)
+- $94 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)
 
 Specs: voltage: 12V; chuck: 1/4 in hex; max rpm: 3600; speeds: 4-mode; torque: 1,500 in-lbs; battery: Tool only — battery sold separately
 
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/cordless-impact-drivers.html#B0BPD1C7S2
 
 DEWALT DCF845B 20V MAX XR 3-Speed Impact Driver (tool only)
 
-Price $113.99, 4.7 stars from 3338 Amazon reviews, score 94. 3K+/mo.
+Price $114.00, 4.7 stars from 3338 Amazon reviews, score 94. 3K+/mo.
 
 The one pros pick: XR brushless, 1,825 in-lbs, and a 3-speed selector. Just remember it's bare — you'll need a 20V battery.
 
@@ -230,7 +230,7 @@ Review: https://toolboxtop10.com/cordless-impact-drivers.html#B07ZK6PM4N
 
 Milwaukee 2953-20 M18 1/4" Hex Impact Driver (tool only)
 
-Price $129.00, 4.7 stars from 443 Amazon reviews, score 90. 1K+/mo.
+Price $134.99, 4.7 stars from 443 Amazon reviews, score 90. 1K+/mo.
 
 Milwaukee's newer M18 driver: 2,000 in-lbs, 3,900 rpm, and four drive modes in a 4.47-inch body, for M18 owners who drive a lot of fasteners.
 
@@ -245,7 +245,7 @@ Pros:
 Cons:
 
 - Tool only — no battery or charger
-- $129, more than the M12 FUEL 3453-20 ($87.96)
+- $134.99, more than the M12 FUEL 3453-20 ($94)
 - The listing doesn't say whether the motor is brushless
 
 Specs: voltage: 18V; chuck: 1/4 in hex; max rpm: 3900; speeds: 4-mode; torque: 2,000 in-lbs; battery: Tool only — battery sold separately

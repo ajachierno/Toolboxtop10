@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/soldering-irons.csv
 
 ## Quick answer
 
-Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,557 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,557 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Liouhoum 936H](https://www.amazon.com/dp/B08PZBPXLZ?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.5 stars (5,557 reviews). The best-selling iron in the search: an 80 W plug-in pencil iron with an LCD temperature readout, a 5-minute auto sleep on the stand and temperature memory, sold as a kit for about $10.
 - Money No Object: [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1), $124.99, 4.8 stars (423 reviews). Hakko's updated FX-888D with a rotary encoder for setting the temperature and a 50-480°C range. It's the best-rated station on this list at 4.8 stars.
@@ -25,7 +25,7 @@ We ranked 10 corded best-sellers, from $10 pencil-iron kits to Hakko and Weller 
 | 1 | [Liouhoum 936H](https://www.amazon.com/dp/B08PZBPXLZ?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.5 | 5557 | 96 | Best Overall |
 | 2 | [YIHUA 939D+](https://www.amazon.com/dp/B07RVMZNYR?tag=toolboxtop10-20&linkCode=ll1) | $50.99 | 4.5 | 4240 | 96 |  |
 | 3 | [HANDSKIT F Series](https://www.amazon.com/dp/B06XFT1TPJ?tag=toolboxtop10-20&linkCode=ll1) | $38.99 | 4.6 | 3033 | 96 |  |
-| 4 | [YIHUA 926 III](https://www.amazon.com/dp/B082F1WKP9?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.4 | 7376 | 95 |  |
+| 4 | [YIHUA 926 III](https://www.amazon.com/dp/B082F1WKP9?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.4 | 7376 | 95 |  |
 | 5 | [Weller WE1010NA](https://www.amazon.com/dp/B077JDGY1J?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 4726 | 93 |  |
 | 6 | [Q-MING 80W-BLUE](https://www.amazon.com/dp/B08R3515SF?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 7873 | 92 |  |
 | 7 | [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.8 | 423 | 91 | Money No Object |
@@ -116,7 +116,7 @@ Review: https://toolboxtop10.com/soldering-irons.html#B06XFT1TPJ
 
 YIHUA 926 III 60W Digital Display Soldering Iron Station Kit with 2 Helping Hands, 6 Extra Tips, Lead-Free Solder
 
-Price $44.99, 4.4 stars from 7376 Amazon reviews, score 95. 7K+/mo.
+Price $43.99, 4.4 stars from 7376 Amazon reviews, score 95. 7K+/mo.
 
 A compact digital station with a built-in iron holder, adjustable sleep mode (5, 10 or 30 minutes), temperature calibration and a full set of accessories including two helping hands.
 

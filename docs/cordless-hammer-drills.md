@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-hammer-drills.csv
 
 ## Quick answer
 
-Our top pick is the DCK KDJZ05-13 at $80.99, rated 4.6 stars from 840 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the DCK KDJZ05-13 at $80.99, rated 4.6 stars from 840 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [DCK KDJZ05-13](https://www.amazon.com/dp/B09ZYHHTMK?tag=toolboxtop10-20&linkCode=ll1), $80.99, 4.6 stars (840 reviews). A complete brushless kit with a 4.0Ah battery, a charger, bits and a bag for under $80, and the highest blow rate on the page at 36,000 bpm.
 - Best Budget: [DCA ADJZ2055i](https://www.amazon.com/dp/B0F1F6WD1P?tag=toolboxtop10-20&linkCode=ll1), $50.69, 4.6 stars (286 reviews). One of the cheapest kits on the page: a brushless hammer drill with a 2.0Ah battery, a charger, 28 bits, a flexible shaft and a bag, and a 2-year warranty.
@@ -27,11 +27,11 @@ A cordless hammer drill is a drill/driver with a hammer mode for brick, block an
 | 2 | [DCA ADJZ2055i](https://www.amazon.com/dp/B0F1F6WD1P?tag=toolboxtop10-20&linkCode=ll1) | $50.69 | 4.6 | 286 | 96 | Best Budget |
 | 3 | [Dong Cheng DCJZ2050i](https://www.amazon.com/dp/B0CWQPPJKX?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 475 | 92 |  |
 | 4 | [DEWALT DCD996B](https://www.amazon.com/dp/B01DR90MM6?tag=toolboxtop10-20&linkCode=ll1) | $207.08 | 4.7 | 7262 | 91 | Money No Object |
-| 5 | [DEWALT DCD806B](https://www.amazon.com/dp/B0F8P55L5D?tag=toolboxtop10-20&linkCode=ll1) | $101.99 | 4.6 | 498 | 90 |  |
+| 5 | [DEWALT DCD806B](https://www.amazon.com/dp/B0F8P55L5D?tag=toolboxtop10-20&linkCode=ll1) | $108.99 | 4.6 | 498 | 90 |  |
 | 6 | [DCA ADJZ20V-120i](https://www.amazon.com/dp/B0GG9X2DG6?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 32 | 87 |  |
 | 7 | [CRAFTSMAN CMCD711C2](https://www.amazon.com/dp/B07KK7RBBZ?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.6 | 1215 | 86 |  |
-| 8 | [DEWALT DCD799B](https://www.amazon.com/dp/B0BY184ZY2?tag=toolboxtop10-20&linkCode=ll1) | $84.00 | 4.6 | 780 | 86 |  |
-| 9 | [DEWALT DCD798B](https://www.amazon.com/dp/B0BY19V6S3?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.7 | 332 | 83 |  |
+| 8 | [DEWALT DCD799B](https://www.amazon.com/dp/B0BY184ZY2?tag=toolboxtop10-20&linkCode=ll1) | $79.50 | 4.6 | 780 | 86 |  |
+| 9 | [DEWALT DCD798B](https://www.amazon.com/dp/B0BY19V6S3?tag=toolboxtop10-20&linkCode=ll1) | $99.95 | 4.7 | 332 | 83 |  |
 | 10 | [Milwaukee 2904-20](https://www.amazon.com/dp/B0BB854SJ8?tag=toolboxtop10-20&linkCode=ll1) | $165.00 | 4.5 | 1423 | 80 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -145,7 +145,7 @@ Review: https://toolboxtop10.com/cordless-hammer-drills.html#B01DR90MM6
 
 DEWALT 20V MAX XR Brushless Cordless 1/2 in. Hammer Drill, Tool Only (DCD806B)
 
-Price $101.99, 4.6 stars from 498 Amazon reviews, score 90. 3K+/mo.
+Price $108.99, 4.6 stars from 498 Amazon reviews, score 90. 3K+/mo.
 
 DEWALT's newest XR hammer drill, which DEWALT calls its most powerful 20V MAX two-speed hammer drill: brushless, up to 2,000 rpm, a metal ratcheting chuck and an anti-rotation system that shuts the tool off if it kicks.
 
@@ -225,7 +225,7 @@ Review: https://toolboxtop10.com/cordless-hammer-drills.html#B07KK7RBBZ
 
 DEWALT DCD799B 20V MAX ATOMIC COMPACT SERIES Brushless 1/2 in. Cordless Hammer Drill (Tool Only)
 
-Price $84.00, 4.6 stars from 780 Amazon reviews, score 86. 1K+/mo.
+Price $79.50, 4.6 stars from 780 Amazon reviews, score 86. 1K+/mo.
 
 DEWALT's shortest 20V hammer drill, 6.49 inches head length, for tight spots between studs and joists. Brushless, with an LED and 28,050 bpm.
 
@@ -252,7 +252,7 @@ Review: https://toolboxtop10.com/cordless-hammer-drills.html#B0BY184ZY2
 
 DEWALT DCD798B 20V MAX Brushless 1/2 in. Cordless Hammer Drill Driver (Tool Only)
 
-Price $89.99, 4.7 stars from 332 Amazon reviews, score 83. 700+/mo.
+Price $99.95, 4.7 stars from 332 Amazon reviews, score 83. 700+/mo.
 
 A brushless DEWALT hammer drill/driver at about half the DCD996's price, and the second-best seller here last month. The listing is thin: one bullet and a spec table with errors.
 
@@ -343,6 +343,7 @@ It can drill anchor holes up to about 1/2 inch in concrete, slowly. If you're dr
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCD798B rose from $89.99 to $99.95.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the DCA ADJZ20V-120i rose from $49.99 to $59.99.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2904-20 dropped from $175 to $160.

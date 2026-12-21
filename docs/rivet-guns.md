@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/rivet-guns.csv
 
 ## Quick answer
 
-Our top pick is the WETOLS WE-888 at $25.97, rated 4.5 stars from 11,201 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the WETOLS WE-888 at $27.97, rated 4.5 stars from 11,201 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [WETOLS WE-888](https://www.amazon.com/dp/B08FR1PDR9?tag=toolboxtop10-20&linkCode=ll1), $25.97, 4.5 stars (11,201 reviews). Amazon's top-selling riveter: four tool-free nosepieces from 3/32 to 3/16 inch, 200 rivets, matching drill bits and a hard case, with a 24-month warranty.
+- Best Overall: [WETOLS WE-888](https://www.amazon.com/dp/B08FR1PDR9?tag=toolboxtop10-20&linkCode=ll1), $27.97, 4.5 stars (11,201 reviews). Amazon's top-selling riveter: four tool-free nosepieces from 3/32 to 3/16 inch, 200 rivets, matching drill bits and a hard case, with a 24-month warranty.
 - Best Budget: [LIBRATON 900913](https://www.amazon.com/dp/B08NWXBCX5?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.4 stars (8,358 reviews). An all-steel one-hand riveter with four nosepieces stored on the handle, 80 rivets and four drill bits, for about $11 less than the WETOLS kit.
 - Money No Object: [Marson 39000 HP-2](https://www.amazon.com/dp/B00063Y1F6?tag=toolboxtop10-20&linkCode=ll1), $68.80, 4.6 stars (1,334 reviews). A professional hand riveter with a drop-forged steel handle and a square-shoulder fulcrum pin that keeps the pivot holes from wearing oval, the failure point on cheaper riveters.
 - Skip: Arrow RHT300. A swivel-head riveter whose listing can't agree on what it's made of, with the lowest rating of the riveters we looked at. Arrow's own RH200 kit costs about $4 more and includes 120 rivets.
@@ -23,11 +23,11 @@ A hand rivet gun sets blind (pop) rivets from one side of the work, so it joins 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [WETOLS WE-888](https://www.amazon.com/dp/B08FR1PDR9?tag=toolboxtop10-20&linkCode=ll1) | $25.97 | 4.5 | 11201 | 92 | Best Overall |
+| 1 | [WETOLS WE-888](https://www.amazon.com/dp/B08FR1PDR9?tag=toolboxtop10-20&linkCode=ll1) | $27.97 | 4.5 | 11201 | 92 | Best Overall |
 | 2 | [NEXTACK NT300](https://www.amazon.com/dp/B09ZTTY4DF?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.6 | 871 | 89 |  |
 | 3 | [GIANTISAN GT900](https://www.amazon.com/dp/B083S9LMLH?tag=toolboxtop10-20&linkCode=ll1) | $26.98 | 4.5 | 2302 | 88 |  |
 | 4 | [KLRStec 4251805299953](https://www.amazon.com/dp/B08DJ9R38W?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 2086 | 88 |  |
-| 5 | [NEU MASTER NHR958](https://www.amazon.com/dp/B08PP4M5ZG?tag=toolboxtop10-20&linkCode=ll1) | $23.19 | 4.3 | 2640 | 86 |  |
+| 5 | [NEU MASTER NHR958](https://www.amazon.com/dp/B08PP4M5ZG?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.3 | 2640 | 86 |  |
 | 6 | [LIBRATON 900913](https://www.amazon.com/dp/B08NWXBCX5?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.4 | 8358 | 84 | Best Budget |
 | 7 | [Astro Pneumatic 1423](https://www.amazon.com/dp/B0039697ME?tag=toolboxtop10-20&linkCode=ll1) | $34.85 | 4.6 | 2901 | 80 |  |
 | 8 | [Arrow RH200SKITAM](https://www.amazon.com/dp/B07GDK8K71?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.5 | 2135 | 80 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 WETOLS Pop Rivet Gun Kit with 200 Blind Rivets
 
-Price $25.97, 4.5 stars from 11201 Amazon reviews, score 92. 1K+/mo.
+Price $27.97, 4.5 stars from 11201 Amazon reviews, score 92. 1K+/mo.
 
 Amazon's top-selling riveter: four tool-free nosepieces from 3/32 to 3/16 inch, 200 rivets, matching drill bits and a hard case, with a 24-month warranty.
 
@@ -142,7 +142,7 @@ Review: https://toolboxtop10.com/rivet-guns.html#B08DJ9R38W
 
 NEU MASTER Rivet Gun, Pop Rivet Tool Kit with 200 Rivets & Carrying Case
 
-Price $23.19, 4.3 stars from 2640 Amazon reviews, score 86. 200+/mo.
+Price $25.99, 4.3 stars from 2640 Amazon reviews, score 86. 200+/mo.
 
 A one-hand kit with color-coded nosepieces stored on the handle, a three-piece jaw, 200 rivets and a hard case, backed by a 2-year warranty.
 
@@ -334,6 +334,7 @@ No. A rivet gun sets blind rivets, which are permanent. A rivet nut tool sets th
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the NEU MASTER NHR958 rose from $23.19 to $25.99.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the NEXTACK NT300 rose from $28.85 to $31.99.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. No price changes.

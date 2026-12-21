@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-snow-blowers.csv
 
 ## Quick answer
 
-Our top pick is the Westinghouse WSnow22 at $249, rated 4.2 stars from 241 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Westinghouse WSnow22 at $249, rated 4.2 stars from 241 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Westinghouse WSnow22](https://www.amazon.com/dp/B0D686D5JS?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.2 stars (241 reviews). The bigger WSnow20: 2 in wider, 3 in deeper and rated for 840 lb of snow a minute. Worth the extra $69 if your storms regularly top 10 in.
 - Best Budget: [WEN 5670](https://www.amazon.com/dp/B0CJDPDZHJ?tag=toolboxtop10-20&linkCode=ll1), $139.71, 4.4 stars (183 reviews). Rated 4.4 stars, a tenth below the WSnow20, and one of the cheapest 20 in models. Same path as the WSnow20 for $40 less.
@@ -25,7 +25,7 @@ Corded snow removal comes in two sizes. Electric snow shovels (10-16 in wide) cl
 | 1 | [Westinghouse WSnow22](https://www.amazon.com/dp/B0D686D5JS?tag=toolboxtop10-20&linkCode=ll1) | $249.00 | 4.2 | 241 | 93 | Best Overall |
 | 2 | [Westinghouse WSnow20](https://www.amazon.com/dp/B0D67Z7KZF?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.5 | 730 | 92 |  |
 | 3 | [DEKOPRO DKPGSRA020C1-K1UL-GEAZ](https://www.amazon.com/dp/B0FNM1776Q?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.0 | 265 | 91 |  |
-| 4 | [SENIX ST15-M](https://www.amazon.com/dp/B0FWX1LNNT?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.1 | 172 | 87 |  |
+| 4 | [SENIX ST15-M](https://www.amazon.com/dp/B0FWX1LNNT?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.1 | 172 | 87 |  |
 | 5 | [Snow Joe SJ627E](https://www.amazon.com/dp/B075NMXLSS?tag=toolboxtop10-20&linkCode=ll1) | $237.49 | 3.9 | 5864 | 85 |  |
 | 6 | [PowerSmart DB7521](https://www.amazon.com/dp/B0FXM4FXWD?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.3 | 418 | 85 |  |
 | 7 | [WEN 5670](https://www.amazon.com/dp/B0CJDPDZHJ?tag=toolboxtop10-20&linkCode=ll1) | $139.71 | 4.4 | 183 | 85 | Best Budget |
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/corded-snow-blowers.html#B0FNM1776Q
 
 SENIX Corded Snow Blower, 21in, 15Amp, 880lbs/min, 33ft Throw
 
-Price $169.99, 4.1 stars from 172 Amazon reviews, score 87. 100+/mo.
+Price $149.99, 4.1 stars from 172 Amazon reviews, score 87. 100+/mo.
 
 The longest listed throw on this page at 33 ft, with a 21 in by 12 in path and an LED light bar.
 
@@ -347,6 +347,7 @@ The listed intake depth is the limit for one pass: 6-8 in for the snow shovels, 
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 10 of 11 listings. Biggest price moves: the SENIX ST15-M dropped from $169.99 to $149.99.
 - 2026-12-19: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the Westinghouse WSnow20 dropped from $179.98 to $149.
 - 2026-12-16: Prices re-checked on 10 of 11 listings. Biggest price moves: the PowerSmart DB7521 rose from $159.99 to $199.99.

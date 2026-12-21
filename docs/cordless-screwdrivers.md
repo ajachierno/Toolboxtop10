@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-screwdrivers.csv
 
 ## Quick answer
 
-Our top pick is the SKIL SD5619-02 at $34.99, rated 4.7 stars from 2,005 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the SKIL SD5619-02 at $34.99, rated 4.7 stars from 2,005 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [SKIL SD5619-02](https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.7 stars (2,005 reviews). The screwdriver here with every feature we score: a head that pivots and locks at 0, 22.5 and 45 degrees, three torque settings, an LED, USB-C charging and 28 bits in a case.
-- Best Budget: [Amazon Basics ASD2401-01](https://www.amazon.com/dp/B09PFCX8Q1?tag=toolboxtop10-20&linkCode=ll1), $24.97, 4.4 stars (4,937 reviews). A slim stick screwdriver made by SKIL under the Amazon Basics name, with three torque settings, an LED and nine bits for about $25. Slim enough to reach into cabinets.
-- Money No Object: [Milwaukee 2101-22](https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1), $150.27, 4.7 stars (705 reviews). Milwaukee's M4 screwdriver kit with two batteries, rated 4.7 stars and selling 1,000+ a month. The Amazon listing gives almost no specs, so check Milwaukee's site for torque and clutch details before buying.
+- Best Budget: [HOTO QWLSD011](https://www.amazon.com/dp/B0BLMQ8BXB?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.7 stars (2,991 reviews). The best seller on the page by far, with 40,000+ sold last month: a pen-style driver with three torque settings, a shadowless ring light and 25 hardened bits in a magnetic case. A popular gift.
+- Money No Object: [Milwaukee 2101-22](https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1), $149.45, 4.7 stars (705 reviews). Milwaukee's M4 screwdriver kit with two batteries, rated 4.7 stars and selling 1,000+ a month. The Amazon listing gives almost no specs, so check Milwaukee's site for torque and clutch details before buying.
 - Skip: MQFORU TY002. A budget kit whose listing can't keep its own name or numbers straight. The Amazon Basics by SKIL driver costs about $10 more, comes from a known maker and has three torque settings.
 
 A cordless screwdriver is a small, light power driver for the jobs where a drill is overkill: flat-pack furniture, switch plates, cabinet hinges, battery covers. Most run on a built-in 4V battery that charges over USB. We ranked 10 best-sellers on rating, review volume and features (adjustable torque, an LED, a pivoting or two-position grip and a bit set in the box). They run from about $23 to $156 for Milwaukee's M4 kit. For heavier driving, see our impact driver list.
@@ -25,14 +25,14 @@ A cordless screwdriver is a small, light power driver for the jobs where a drill
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SKIL SD5619-02](https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.7 | 2005 | 97 | Best Overall |
 | 2 | [ENERTWIST ET-CS-8](https://www.amazon.com/dp/B0812ZHY5N?tag=toolboxtop10-20&linkCode=ll1) | $41.99 | 4.3 | 5767 | 94 |  |
-| 3 | [HOTO QWLSD011](https://www.amazon.com/dp/B0BLMQ8BXB?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.7 | 2991 | 93 |  |
+| 3 | [HOTO QWLSD011](https://www.amazon.com/dp/B0BLMQ8BXB?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.7 | 2991 | 93 | Best Budget |
 | 4 | [Fanttik S1 Pro](https://www.amazon.com/dp/B0C141QZVL?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.7 | 2646 | 93 |  |
 | 5 | [WORX WX242L](https://www.amazon.com/dp/B0DV3XNC3C?tag=toolboxtop10-20&linkCode=ll1) | $31.26 | 4.5 | 3004 | 92 |  |
-| 6 | [Amazon Basics ASD2401-01](https://www.amazon.com/dp/B09PFCX8Q1?tag=toolboxtop10-20&linkCode=ll1) | $24.97 | 4.4 | 4937 | 91 | Best Budget |
+| 6 | [Amazon Basics ASD2401-01](https://www.amazon.com/dp/B09PFCX8Q1?tag=toolboxtop10-20&linkCode=ll1) | $24.97 | 4.4 | 4937 | 91 |  |
 | 7 | [DEWALT DWHT66719](https://www.amazon.com/dp/B0DJBQ9ZBF?tag=toolboxtop10-20&linkCode=ll1) | $81.75 | 4.4 | 2527 | 91 |  |
 | 8 | [SKIL SD561201](https://www.amazon.com/dp/B07C4916LS?tag=toolboxtop10-20&linkCode=ll1) | $22.79 | 4.5 | 9103 | 86 |  |
 | 9 | [BLACK+DECKER BDCSFL20C](https://www.amazon.com/dp/B0753F9HK9?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 15169 | 84 |  |
-| 10 | [Milwaukee 2101-22](https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1) | $150.27 | 4.7 | 705 | 77 | Money No Object |
+| 10 | [Milwaukee 2101-22](https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1) | $149.45 | 4.7 | 705 | 77 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -89,11 +89,11 @@ Specs: voltage: 8V; torque: 88 in-lb; speed: 230 rpm; torque settings: 21 + dril
 Buy on Amazon: https://www.amazon.com/dp/B0812ZHY5N?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-screwdrivers.html#B0812ZHY5N
 
-### 3. HOTO QWLSD011
+### 3. HOTO QWLSD011 (Best Budget)
 
 HOTO 25-Piece Upgraded Electric Screwdriver Kit, Cordless Screwdriver (QWLSD011)
 
-Price $39.99, 4.7 stars from 2991 Amazon reviews, score 93. 40K+/mo.
+Price $29.98, 4.7 stars from 2991 Amazon reviews, score 93. 40K+/mo.
 
 The best seller on the page by far, with 40,000+ sold last month: a pen-style driver with three torque settings, a shadowless ring light and 25 hardened bits in a magnetic case. A popular gift.
 
@@ -167,7 +167,7 @@ Specs: voltage: 4V; torque settings: 7; charging: USB-C; in box: 30 accessories,
 Buy on Amazon: https://www.amazon.com/dp/B0DV3XNC3C?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-screwdrivers.html#B0DV3XNC3C
 
-### 6. Amazon Basics ASD2401-01 (Best Budget)
+### 6. Amazon Basics ASD2401-01
 
 Amazon Basics by SKIL 4V Cordless Stick Screwdriver with 10-Piece Bit Set, USB Cable, LED, 3 Torque Settings
 
@@ -278,7 +278,7 @@ Review: https://toolboxtop10.com/cordless-screwdrivers.html#B0753F9HK9
 
 Milwaukee 2101-22 M4 1/4" Hex Screwdriver Kit with 2 Batteries
 
-Price $150.27, 4.7 stars from 705 Amazon reviews, score 77. 1K+/mo.
+Price $149.45, 4.7 stars from 705 Amazon reviews, score 77. 1K+/mo.
 
 Milwaukee's M4 screwdriver kit with two batteries, rated 4.7 stars and selling 1,000+ a month. The Amazon listing gives almost no specs, so check Milwaukee's site for torque and clutch details before buying.
 
@@ -292,7 +292,7 @@ Pros:
 
 Cons:
 
-- $150.27, the most expensive here
+- $149.45, the most expensive here
 - The listing has three generic bullets and no torque, speed or clutch figures
 
 Specs: voltage: M4 (4V); charging: Kit with 2 batteries; in box: 2 batteries
@@ -341,6 +341,7 @@ A pivoting or two-position handle lets you switch between a straight stick grip 
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 10 of 11 listings. Biggest price moves: the HOTO QWLSD011 dropped from $39.99 to $29.98.
 - 2026-12-19: All 10 picks and the avoid pick kept after a best-seller check. Prices, ratings and review counts re-checked.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the Fanttik S1 Pro dropped from $44.99 to $38.99.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

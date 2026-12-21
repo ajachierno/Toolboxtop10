@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/allen-keys.csv
 
 ## Quick answer
 
-Our top pick is the Amazon Basics 26-Piece Ball-End at $10.88, rated 4.7 stars from 29,564 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Amazon Basics 26-Piece Ball-End at $10.88, rated 4.7 stars from 29,564 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Amazon Basics 26-Piece Ball-End](https://www.amazon.com/dp/B0776C2D6H?tag=toolboxtop10-20&linkCode=ll1), $10.88, 4.7 stars (29,564 reviews). The ball-end pick. Same value and huge review base as the 36-piece, but with long ball-end arms that let you turn a screw from up to 25 degrees off-axis — a real help when you can't get square to the fastener. The set to buy if you work on bikes or machinery.
 - Best Budget: [Amazon Basics 36-Piece](https://www.amazon.com/dp/B07V844YR8?tag=toolboxtop10-20&linkCode=ll1), $10.49, 4.7 stars (29,564 reviews). The best all-rounder, and it's ten bucks. Thirty-six keys in both SAE and metric, in long and short arm lengths, in two hinged cases with labeled slots. Chrome vanadium steel, 29,564 ratings — this is the set to keep in a drawer for everything from furniture to bikes.
@@ -26,7 +26,7 @@ We pulled the best-selling Allen key (hex key) sets on Amazon — long-arm L-key
 | 1 | [Amazon Basics 26-Piece Ball-End](https://www.amazon.com/dp/B0776C2D6H?tag=toolboxtop10-20&linkCode=ll1) | $10.88 | 4.7 | 29564 | 93 | Best Overall |
 | 2 | [CRAFTSMAN CMHT26028](https://www.amazon.com/dp/B0CDYT8LVV?tag=toolboxtop10-20&linkCode=ll1) | $16.98 | 4.7 | 912 | 93 |  |
 | 3 | [Klein Tools 70543](https://www.amazon.com/dp/B0CYQY5QLS?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.8 | 375 | 92 | Money No Object |
-| 4 | [ELEAD 41-Piece Hex & Torx](https://www.amazon.com/dp/B0DJNF75BX?tag=toolboxtop10-20&linkCode=ll1) | $22.98 | 4.5 | 845 | 90 |  |
+| 4 | [ELEAD 41-Piece Hex & Torx](https://www.amazon.com/dp/B0DJNF75BX?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.5 | 845 | 90 |  |
 | 5 | [Amazon Basics 36-Piece](https://www.amazon.com/dp/B07V844YR8?tag=toolboxtop10-20&linkCode=ll1) | $10.49 | 4.7 | 29564 | 87 | Best Budget |
 | 6 | [EFFICERE 30-Piece](https://www.amazon.com/dp/B08GKHLJWR?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.7 | 5805 | 87 |  |
 | 7 | [toolant 14-Piece Folding](https://www.amazon.com/dp/B0DLNNJ6MC?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 1031 | 87 |  |
@@ -124,7 +124,7 @@ Review: https://toolboxtop10.com/allen-keys.html#B0CYQY5QLS
 
 ELEAD 41-Piece Hex and Torx Key Set with Torque Handle, SAE, Metric & Torx
 
-Price $22.98, 4.5 stars from 845 Amazon reviews, score 90. 4K+/mo.
+Price $25.99, 4.5 stars from 845 Amazon reviews, score 90. 4K+/mo.
 
 The most complete L-key set on the list. SAE keys from 0.028 to 3/8 inch, metric from 0.7 to 10 mm, and Torx from T9 to T50, all in one labeled case with a torque handle for stuck fasteners. Buy it if you keep running into star-head screws your hex set can't turn.
 
@@ -357,6 +357,7 @@ No. Hex or 'impact' bits are short 1/4-inch-shank bits made to go in a power dri
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the ELEAD 41-Piece Hex & Torx rose from $22.98 to $25.99.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics 36-Piece dropped from $12.99 to $10.49.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics 26-Piece Ball-End dropped from $14.08 to $10.88.

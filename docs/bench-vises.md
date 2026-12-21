@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bench-vises.csv
 
 ## Quick answer
 
-Our top pick is the Wilton 674U at $149.99, rated 4.7 stars from 204 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Wilton 674U at $149.99, rated 4.7 stars from 204 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Wilton 674U](https://www.amazon.com/dp/B07V7YFRJK?tag=toolboxtop10-20&linkCode=ll1), $149.99, 4.7 stars (204 reviews). Wilton's utility vise: dual lockdowns on a 360° swivel, built-in pipe jaws, replaceable hardened serrated jaws and Wilton's lifetime warranty.
 - Best Budget: [Yost LV-4](https://www.amazon.com/dp/B00YS401X0?tag=toolboxtop10-20&linkCode=ll1), $27.16, 4.5 stars (10,836 reviews). The most-reviewed vise here: a light homeowner's vise in 30,000 psi gray iron with a 240° swivel, a 3.5 x 2.7-inch anvil and pipe capacity up to 1.85 inches.
@@ -32,7 +32,7 @@ A bench vise holds metal, pipe and wood rock-steady while you cut, file, drill o
 | 7 | [Forward CR40A](https://www.amazon.com/dp/B085RH87VZ?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.8 | 1469 | 88 |  |
 | 8 | [Forward CR60A](https://www.amazon.com/dp/B07G595JQ7?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.8 | 1469 | 88 |  |
 | 9 | [Yost LV-4](https://www.amazon.com/dp/B00YS401X0?tag=toolboxtop10-20&linkCode=ll1) | $27.16 | 4.5 | 10836 | 78 | Best Budget |
-| 10 | [WORKPRO W033010AC](https://www.amazon.com/dp/B08G89S7QL?tag=toolboxtop10-20&linkCode=ll1) | $41.39 | 4.5 | 1658 | 78 |  |
+| 10 | [WORKPRO W033010AC](https://www.amazon.com/dp/B08G89S7QL?tag=toolboxtop10-20&linkCode=ll1) | $45.99 | 4.5 | 1658 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/bench-vises.html#B00YS401X0
 
 WORKPRO Bench Vise, 4-1/2" Multi-Jaw Vice for Workbench (W033010AC)
 
-Price $41.39, 4.5 stars from 1658 Amazon reviews, score 78. 1K+/mo.
+Price $45.99, 4.5 stars from 1658 Amazon reviews, score 78. 1K+/mo.
 
 A 4-1/2-inch gray iron vise with multi-jaws that hold flat stock and pipe, a 240° swivel and a 4-1/4-inch opening.
 
@@ -336,6 +336,7 @@ Light hammering, bending and riveting, yes. A vise anvil isn't a blacksmith's an
 
 ## What changed
 
+- 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W033010AC rose from $41.39 to $45.99.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the Forward CR60A rose from $79.99 to $149.99.
 - 2026-12-18: Prices re-checked on 9 of 11 listings. Biggest price moves: the VEVOR 6 in bench vise rose from $59.59 to $71.90.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
