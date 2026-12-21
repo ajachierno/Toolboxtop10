@@ -14,7 +14,7 @@
  "openapi": "https://toolboxtop10.com/openapi.json",
  "page_markdown": "Every ranking page also has a markdown twin with .md in place of .html.",
  "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.",
- "page_count": 181,
+ "page_count": 182,
  "pages": [
   {
    "slug": "pin-nailers",
@@ -3124,6 +3124,33 @@
     "name": "IRWIN 2077704",
     "price": 65.99,
     "amazon_url": "https://www.amazon.com/dp/B00004SBCG?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  },
+  {
+   "slug": "loppers",
+   "title": "The 10 Best Loppers",
+   "url": "https://toolboxtop10.com/loppers.html",
+   "json": "https://toolboxtop10.com/loppers.json",
+   "data_captured": "2026-12-21",
+   "audited": "2026-12-21",
+   "products": 10,
+   "best_overall": {
+    "asin": "B004N9BSQE",
+    "name": "Spear & Jackson 8290RS",
+    "price": 60.2,
+    "amazon_url": "https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   "best_budget": {
+    "asin": "B0GDXFB8BG",
+    "name": "GARTOL HA949",
+    "price": 29.99,
+    "amazon_url": "https://www.amazon.com/dp/B0GDXFB8BG?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   "money_no_object": {
+    "asin": "B078771XHF",
+    "name": "FELCO F211-60",
+    "price": 83.98,
+    "amazon_url": "https://www.amazon.com/dp/B078771XHF?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
   {

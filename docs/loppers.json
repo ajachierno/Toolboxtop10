@@ -1,0 +1,546 @@
+{
+ "site": "ToolboxTop10",
+ "page_url": "https://toolboxtop10.com/loppers.html",
+ "json_url": "https://toolboxtop10.com/loppers.json",
+ "csv_url": "https://toolboxtop10.com/loppers.csv",
+ "slug": "loppers",
+ "title": "The 10 Best Loppers",
+ "subtitle": "Bypass, anvil, geared and extendable loppers for branches up to 2 inches, ranked from live Amazon data.",
+ "intro": "Loppers handle the branches that are too thick for hand pruners and too thin to bother with a saw. We ranked 10 best-sellers from Fiskars, TABOR TOOLS, Corona, Spear & Jackson, FELCO and GARTOL on rating, review volume and features (a 2-inch cut, a gear, compound or ratchet mechanism, extendable handles, and a warranty of 10 years or more). They run from $17.46 for the Fiskars 28 in bypass lopper to $83.98 for the FELCO F211-60.",
+ "data_captured": "2026-12-21",
+ "audited": "2026-12-21",
+ "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
+ "scoring": {
+  "scale": "0-100",
+  "weights": {
+   "rating": 0.45,
+   "reviews": 0.35,
+   "features": 0.2
+  },
+  "feature_weights": {
+   "cut_2in": 0.35,
+   "leverage": 0.3,
+   "extendable": 0.15,
+   "long_warranty": 0.2
+  },
+  "reviews_ceiling": 200,
+  "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
+  "budget_cap_usd": 30,
+  "method_url": "https://toolboxtop10.com/about.html"
+ },
+ "quick_answer": {
+  "as_of": "2026-12-21",
+  "lead": "Our top pick is the Spear & Jackson 8290RS at $60.20, rated 4.6 stars from 5,289 Amazon reviews (prices checked Dec 21, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B004N9BSQE",
+    "name": "Spear & Jackson 8290RS",
+    "price": 60.2,
+    "rating": 4.6,
+    "reviews_count": 5289,
+    "reason": "A ratchet anvil lopper with aluminum handles that extend from 28 to 40-1/2 inches. The ratchet takes a thick cut in short steps, and Spear & Jackson backs it for 10 years.",
+    "amazon_url": "https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GDXFB8BG",
+    "name": "GARTOL HA949",
+    "price": 29.99,
+    "rating": 4.5,
+    "reviews_count": 1747,
+    "reason": "An extendable bypass lopper with gear-driven cutting, rated for live branches up to 2 inches. The aluminum handles lock in five positions from 26 to 36 inches.",
+    "amazon_url": "https://www.amazon.com/dp/B0GDXFB8BG?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B078771XHF",
+    "name": "FELCO F211-60",
+    "price": 83.98,
+    "rating": 4.6,
+    "reviews_count": 410,
+    "reason": "A Swiss-made 24-inch bypass lopper with aluminum handles, carbon steel blades and a micrometric adjustment. Every part can be replaced.",
+    "amazon_url": "https://www.amazon.com/dp/B078771XHF?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0G8XP9F4M",
+    "name": "AIRAJ PRO 616c91f",
+    "reason": "The listing can't say which kind of lopper it is: the title calls it an anvil lopper, the spec table says bypass, and buyers rate it 3.7 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0G8XP9F4M?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  ]
+ },
+ "picks": {
+  "best_overall": "B004N9BSQE",
+  "best_budget": "B0GDXFB8BG",
+  "money_no_object": "B078771XHF"
+ },
+ "products": [
+  {
+   "rank": 1,
+   "asin": "B004N9BSQE",
+   "name": "Spear & Jackson 8290RS Razorsharp Heavy Duty Telescopic Ratchet Anvil Loppers, Extendable 40 1/2\" Handles",
+   "brand": "Spear & Jackson",
+   "model": "8290RS",
+   "price": 60.2,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 5289,
+   "score": 96,
+   "award": "Best Overall",
+   "best_for": "Thick, high, dead branches, where reach and a ratchet both help.",
+   "bought_last_month": "50+/mo",
+   "verdict": "A ratchet anvil lopper with aluminum handles that extend from 28 to 40-1/2 inches. The ratchet takes a thick cut in short steps, and Spear & Jackson backs it for 10 years.",
+   "pros": [
+    "Ratchet cuts thick wood in steps",
+    "Handles extend to 40-1/2 in",
+    "10-year guarantee"
+   ],
+   "cons": [
+    "4.17 lb",
+    "Anvil head is for dead wood"
+   ],
+   "specs": {
+    "blade": "Anvil",
+    "capacity": "2 in",
+    "length": "28-40.5 in",
+    "weight": "4.17 lb",
+    "action": "Ratchet"
+   },
+   "features": {
+    "cut_2in": true,
+    "leverage": true,
+    "extendable": true,
+    "long_warranty": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61g2kPZnInL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/loppers.html#B004N9BSQE"
+  },
+  {
+   "rank": 2,
+   "asin": "B00QMWETPM",
+   "name": "Fiskars 32” PowerGear2 Garden Bypass Loppers, 2\" Cut Capacity Tree Trimmer",
+   "brand": "Fiskars",
+   "model": "394801-1003",
+   "price": 42.43,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 7519,
+   "score": 93,
+   "award": null,
+   "best_for": "Thicker live branches, up to 2 inches, without a saw.",
+   "bought_last_month": "1K+/mo",
+   "verdict": "A 32-inch bypass lopper with Fiskars' PowerGear2 gearing, which adds leverage through the middle of the cut. It handles live branches up to 2 inches.",
+   "pros": [
+    "2 in cut capacity",
+    "Gear mechanism adds leverage mid-cut",
+    "Lifetime warranty"
+   ],
+   "cons": [
+    "3.9 lb",
+    "Fixed 32 in handles; no extension"
+   ],
+   "specs": {
+    "blade": "Bypass",
+    "capacity": "2 in",
+    "length": "32 in",
+    "weight": "3.9 lb",
+    "action": "PowerGear2 gears"
+   },
+   "features": {
+    "cut_2in": true,
+    "leverage": true,
+    "extendable": false,
+    "long_warranty": true
+   },
+   "image": "https://m.media-amazon.com/images/I/616oEy5ilHL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00QMWETPM?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/loppers.html#B00QMWETPM"
+  },
+  {
+   "rank": 3,
+   "asin": "B0GDXFB8BG",
+   "name": "GARTOL 26-36 Inch Extendable Bypass Loppers, 2-Inch Cut",
+   "brand": "GARTOL",
+   "model": "HA949",
+   "price": 29.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 1747,
+   "score": 92,
+   "award": "Best Budget",
+   "best_for": "A geared, extendable bypass lopper for 2-inch live branches at $29.99.",
+   "bought_last_month": null,
+   "verdict": "An extendable bypass lopper with gear-driven cutting, rated for live branches up to 2 inches. The aluminum handles lock in five positions from 26 to 36 inches.",
+   "pros": [
+    "2 in capacity with gear action",
+    "Handles lock at 5 lengths up to 36 in",
+    "Nonstick carbon steel blade"
+   ],
+   "cons": [
+    "1-year warranty",
+    "Sold by a third-party store when we checked"
+   ],
+   "specs": {
+    "blade": "Bypass",
+    "capacity": "2 in",
+    "length": "26-36 in",
+    "weight": "3.58 lb",
+    "action": "Gear-driven"
+   },
+   "features": {
+    "cut_2in": true,
+    "leverage": true,
+    "extendable": true,
+    "long_warranty": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61BUJnFngLL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GDXFB8BG?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/loppers.html#B0GDXFB8BG"
+  },
+  {
+   "rank": 4,
+   "asin": "B01E5NQ2U4",
+   "name": "TABOR TOOLS GG12A Anvil Lopper with Compound Action, 30 Inch Tree Trimmer & Branch Cutter, 2 Inch Cut Capacity",
+   "brand": "TABOR TOOLS",
+   "model": "GG12A",
+   "price": 52.9,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 5502,
+   "score": 91,
+   "award": null,
+   "best_for": "Clearing dead and dry wood, where an anvil blade cuts best.",
+   "bought_last_month": "300+/mo",
+   "verdict": "A 30-inch anvil lopper with compound action, built for dry, dead branches up to 2 inches. Rated 4.8 stars on 5,502 reviews.",
+   "pros": [
+    "4.8 stars on 5,502 reviews",
+    "Compound action multiplies cutting force",
+    "Replacement blades available"
+   ],
+   "cons": [
+    "Anvil head is for dead wood, not live branches",
+    "Sold by Tabor Tools, not Amazon, when we checked"
+   ],
+   "specs": {
+    "blade": "Anvil",
+    "capacity": "2 in",
+    "length": "30 in",
+    "weight": "3.43 lb",
+    "action": "Compound action"
+   },
+   "features": {
+    "cut_2in": true,
+    "leverage": true,
+    "extendable": false,
+    "long_warranty": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61gPg3TfbpL._AC_SL1376_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B01E5NQ2U4?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/loppers.html#B01E5NQ2U4"
+  },
+  {
+   "rank": 5,
+   "asin": "B00004R9Y2",
+   "name": "Corona Tools Compound Action Anvil Lopper – 32-Inch Heavy-Duty Branch Cutter for Tree Trimming & Pruning",
+   "brand": "Corona",
+   "model": "FL 3420",
+   "price": 53.06,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 1388,
+   "score": 90,
+   "award": null,
+   "best_for": "Dead-wood cleanup with long handles and less weight.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A 32-inch compound-action anvil lopper for dry and dead branches up to 2 inches. At 2.7 lb it is lighter than the other 2-inch picks.",
+   "pros": [
+    "2 in capacity at 2.7 lb",
+    "Compound leverage",
+    "32 in handles for reach"
+   ],
+   "cons": [
+    "Anvil head only suits dead wood",
+    "Listing showed only 9 left in stock"
+   ],
+   "specs": {
+    "blade": "Anvil",
+    "capacity": "2 in",
+    "length": "32 in",
+    "weight": "2.7 lb",
+    "action": "Compound action"
+   },
+   "features": {
+    "cut_2in": true,
+    "leverage": true,
+    "extendable": false,
+    "long_warranty": false
+   },
+   "image": "https://m.media-amazon.com/images/I/513V-dCzcwL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00004R9Y2?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/loppers.html#B00004R9Y2"
+  },
+  {
+   "rank": 6,
+   "asin": "B007E22C2G",
+   "name": "Fiskars 25-37\" Extendable Garden Bypass Loppers, 1.5\" Cut Capacity",
+   "brand": "Fiskars",
+   "model": "391661-1002",
+   "price": 19.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 3094,
+   "score": 83,
+   "award": null,
+   "best_for": "Reaching higher branches without a ladder or a pole saw, for under $20.",
+   "bought_last_month": "400+/mo",
+   "verdict": "A bypass lopper whose steel handles extend from 24.5 to 37 inches, so one tool covers close work and higher branches. Cuts live wood up to 1-1/2 inches.",
+   "pros": [
+    "Handles extend 24.5 to 37 in",
+    "Coated blade resists sap and rust",
+    "Lifetime warranty"
+   ],
+   "cons": [
+    "1-1/2 in capacity",
+    "No gear or compound mechanism"
+   ],
+   "specs": {
+    "blade": "Bypass",
+    "capacity": "1-1/2 in",
+    "length": "24.5-37 in",
+    "weight": "2.84 lb",
+    "action": "Standard"
+   },
+   "features": {
+    "cut_2in": false,
+    "leverage": false,
+    "extendable": true,
+    "long_warranty": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61qg0WTmJ0L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B007E22C2G?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/loppers.html#B007E22C2G"
+  },
+  {
+   "rank": 7,
+   "asin": "B000BX1IB6",
+   "name": "Fiskars 28” Garden Bypass Loppers, Tree Trimmer with 1.5\" Cut Capacity",
+   "brand": "Fiskars",
+   "model": "391461-1003",
+   "price": 17.46,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 13729,
+   "score": 82,
+   "award": null,
+   "best_for": "Routine pruning of shrubs and small live branches on a tight budget.",
+   "bought_last_month": "5K+/mo",
+   "verdict": "The best-selling hand lopper on Amazon: a plain 28-inch bypass lopper that cuts live branches up to 1-1/2 inches, rated 4.8 stars on 13,729 reviews, for $17.46.",
+   "pros": [
+    "4.8 stars on 13,729 reviews",
+    "Low-friction coated steel blade",
+    "Fiskars lifetime warranty"
+   ],
+   "cons": [
+    "1-1/2 in capacity, the low end for a 28-inch lopper",
+    "No gearing; thick cuts take more arm"
+   ],
+   "specs": {
+    "blade": "Bypass",
+    "capacity": "1-1/2 in",
+    "length": "28 in",
+    "weight": "2.9 lb",
+    "action": "Standard"
+   },
+   "features": {
+    "cut_2in": false,
+    "leverage": false,
+    "extendable": false,
+    "long_warranty": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61pFXu5ytLL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B000BX1IB6?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/loppers.html#B000BX1IB6"
+  },
+  {
+   "rank": 8,
+   "asin": "B01E5LAHHA",
+   "name": "TABOR TOOLS GL16A Bypass Lopper, Classic 28 Inch Tree Trimmer & Branch Cutter, 1 1/4 Inch Clean Cut Capacity",
+   "brand": "TABOR TOOLS",
+   "model": "GL16A",
+   "price": 29.99,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 1351,
+   "score": 77,
+   "award": null,
+   "best_for": "Light shaping of shrubs and young trees with a tool that weighs 2.64 lb.",
+   "bought_last_month": "50+/mo",
+   "verdict": "A light 28-inch bypass lopper for live branches up to 1-1/4 inches, with a shock-absorbing bumper and a blade that can be resharpened.",
+   "pros": [
+    "2.64 lb",
+    "Shock-absorbing bumper",
+    "Resharpenable carbon steel blade"
+   ],
+   "cons": [
+    "1-1/4 in capacity",
+    "Costs $12.53 more than the Fiskars 28 in, which cuts thicker"
+   ],
+   "specs": {
+    "blade": "Bypass",
+    "capacity": "1-1/4 in",
+    "length": "28 in",
+    "weight": "2.64 lb",
+    "action": "Standard"
+   },
+   "features": {
+    "cut_2in": false,
+    "leverage": false,
+    "extendable": false,
+    "long_warranty": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61dMh4l9YxL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B01E5LAHHA?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/loppers.html#B01E5LAHHA"
+  },
+  {
+   "rank": 9,
+   "asin": "B078771XHF",
+   "name": "FELCO F211-60 Swiss Made Loppers for Gardening – 24\" Lightweight Precision Loppers for Tree Trimming",
+   "brand": "FELCO",
+   "model": "F211-60",
+   "price": 83.98,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 410,
+   "score": 76,
+   "award": "Money No Object",
+   "best_for": "Gardeners who want a precise, serviceable tool and will pay for it.",
+   "bought_last_month": "200+/mo",
+   "verdict": "A Swiss-made 24-inch bypass lopper with aluminum handles, carbon steel blades and a micrometric adjustment. Every part can be replaced.",
+   "pros": [
+    "Every part replaceable",
+    "Micrometric blade adjustment",
+    "2.37 lb"
+   ],
+   "cons": [
+    "$83.98, the most expensive lopper here",
+    "1-year warranty",
+    "1.2 in capacity"
+   ],
+   "specs": {
+    "blade": "Bypass (curved)",
+    "capacity": "1.2 in",
+    "length": "24 in",
+    "weight": "2.37 lb",
+    "action": "Standard"
+   },
+   "features": {
+    "cut_2in": false,
+    "leverage": false,
+    "extendable": false,
+    "long_warranty": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71kK4XS2GyL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B078771XHF?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/loppers.html#B078771XHF"
+  },
+  {
+   "rank": 10,
+   "asin": "B00004R9Y4",
+   "name": "Corona Tools WL 3351 26″ Bypass Loppers – Heavy-Duty Branch Cutter for Trees, Shrubs & Landscaping",
+   "brand": "Corona",
+   "model": "WL 3351",
+   "price": 36.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 304,
+   "score": 76,
+   "award": null,
+   "best_for": "People who want a forged blade they can sharpen for years.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A 26-inch bypass lopper with a drop-forged, resharpenable blade and a sap groove on the hook. It cuts live wood up to 1-1/2 inches.",
+   "pros": [
+    "Drop-forged Coronium steel blade",
+    "Sap groove keeps the cut clean",
+    "Resharpenable"
+   ],
+   "cons": [
+    "26 in long",
+    "The listing's weight and cut-width fields contradict its 1-1/2 in rating"
+   ],
+   "specs": {
+    "blade": "Bypass",
+    "capacity": "1-1/2 in",
+    "length": "26 in",
+    "weight": null,
+    "action": "Standard"
+   },
+   "features": {
+    "cut_2in": false,
+    "leverage": false,
+    "extendable": false,
+    "long_warranty": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61r9wVo5TIL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00004R9Y4?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/loppers.html#B00004R9Y4"
+  }
+ ],
+ "avoid": [
+  {
+   "asin": "B0G8XP9F4M",
+   "name": "21\" Anvil Loppers for Tree Trimming Heavy Duty, 1.6\" Cut Tree Branch Cutter",
+   "brand": "AIRAJ PRO",
+   "model": "616c91f",
+   "price": 18.99,
+   "currency": "USD",
+   "rating": 3.7,
+   "reviews_count": 25,
+   "flag": "Sold as anvil, spec table says bypass",
+   "verdict": "The listing can't say which kind of lopper it is: the title calls it an anvil lopper, the spec table says bypass, and buyers rate it 3.7 stars.",
+   "reasons": [
+    "The title and size field say anvil; the spec table lists the blade type as bypass. Anvil heads are for dead wood and bypass heads for live wood, so the difference decides what you can cut.",
+    "Buyers rate it 3.7 out of 5, the lowest of the loppers we checked.",
+    "At 21 inches it is shorter than every pick on this page, which means less leverage for the 1.6-inch branches it claims. The Fiskars 28 in bypass lopper costs $1.53 less."
+   ],
+   "bought_last_month": null,
+   "image": "https://m.media-amazon.com/images/I/51iF6dS655L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0G8XP9F4M?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/loppers.html#avoid-B0G8XP9F4M"
+  }
+ ],
+ "buyers_guide": [
+  {
+   "q": "Bypass or anvil: which lopper do I need?",
+   "a": "Bypass loppers cut like scissors and leave a clean cut on live branches, which heals better. Anvil loppers press one blade onto a flat anvil and work best on dry, dead wood. Many gardeners own one of each; for one tool, pick bypass."
+  },
+  {
+   "q": "Do gear, compound or ratchet loppers really cut easier?",
+   "a": "Yes. Each mechanism trades handle travel for force, so thick branches take less arm. Gears (Fiskars PowerGear2, GARTOL) and compound action (TABOR GG12A, Corona FL 3420) work in one stroke; a ratchet (Spear & Jackson 8290RS) cuts in several short squeezes."
+  },
+  {
+   "q": "How thick a branch can a lopper cut?",
+   "a": "The picks here are rated from 1-1/4 to 2 inches. Stay under the rating: forcing a bigger branch bends blades. For anything thicker, use a pruning saw, a pole saw or a mini chainsaw."
+  },
+  {
+   "q": "Are extendable handles worth it?",
+   "a": "If you trim above head height, yes. The Fiskars extendable, GARTOL and Spear & Jackson reach 36 to 40-1/2 inches. Fixed handles are lighter and a little stiffer."
+  },
+  {
+   "q": "How long should loppers be?",
+   "a": "About 24 to 28 inches suits shrubs and work around beds. 30 to 32 inches adds leverage and reach for small trees. Longer handles also mean more weight to hold up."
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2026-12-21",
+   "note": "Page published with 10 ranked picks and 1 tool to avoid."
+  }
+ ],
+ "affiliate_disclosure": "Amazon links carry ToolboxTop10's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
+}
