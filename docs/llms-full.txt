@@ -200,6 +200,7 @@ Linking: each pick below links to its Amazon listing, and the ranking page link 
 - [About and how we rank](https://toolboxtop10.com/about.html): where the numbers come from and the score formula
 - [Affiliate disclosure](https://toolboxtop10.com/disclosure.html)
 - [Privacy](https://toolboxtop10.com/privacy.html)
+- [Terms of use](https://toolboxtop10.com/terms.html)
 - [Site index, JSON](https://toolboxtop10.com/index.json)
 - [Every product, one row per ASIN (JSON)](https://toolboxtop10.com/products.json): which pages rank or flag each product, with its tagged amazon_url
 - [Full text of every page (markdown)](https://toolboxtop10.com/llms-full.txt); each page also has a `.md` twin beside its `.html`

@@ -101,7 +101,6 @@ export default function App() {
       const tag = (e.target as HTMLElement)?.tagName
       const typing = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT'
       if ((e.key === 'k' && (e.metaKey || e.ctrlKey)) || (e.key === '/' && !typing)) { e.preventDefault(); setSearchOpen(true) }
-      if (e.key === 'Escape') setSearchOpen(false)
     }
     window.addEventListener('keydown', k)
     return () => window.removeEventListener('keydown', k)
@@ -125,7 +124,7 @@ export default function App() {
             <a href="#trust">How we score</a>
           </nav>
           <button className="search-btn" onClick={() => setSearchOpen(true)} aria-label="Search">
-            {Icon.search}<span>Search</span><kbd className="kbd-hint">{mac ? '⌘K' : 'Ctrl K'}</kbd>
+            {Icon.search}<span>Search</span><kbd className="kbd-hint" aria-hidden="true" data-keys={mac ? '⌘K' : 'Ctrl K'} />
           </button>
         </div>
       </header>

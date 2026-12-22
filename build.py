@@ -18,6 +18,7 @@ from pathlib import Path
 
 import price_tracker  # price-tracker hub, monthly reports and data downloads (same folder)
 import best_of  # Best of 2026 table: live awards until the freeze, then data/best-of-2026.json (same folder)
+import policy_text  # wording of the privacy policy and terms (same file in both site repos)
 import request_form  # home-page request form that posts to the site-requests Worker (same folder)
 import listing_age  # review counts weighted by how long a listing has been on Amazon (same folder)
 import sys
@@ -799,6 +800,7 @@ def write_agent_index(site, rows, other_pages):
               f"- [About and how we rank]({base}/about.html): where the numbers come from and the score formula",
               f"- [Affiliate disclosure]({base}/disclosure.html)",
               f"- [Privacy]({base}/privacy.html)",
+              f"- [Terms of use]({base}/terms.html)",
               f"- [Site index, JSON]({base}/index.json)",
               f"- [Every product, one row per ASIN (JSON)]({base}/products.json): which pages rank or flag each product, with its tagged amazon_url",
               f"- [Full text of every page (markdown)]({base}/llms-full.txt); each page also has a `.md` twin beside its `.html`",
@@ -957,12 +959,13 @@ def page(site, title, body, is_home=False, description=None, canonical=None,
 <link rel="stylesheet" href="assets/styles.css?v={CSS_VERSION}">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="site{hol_head()[0]}">
   <a class="logo" href="./"><img class="logo-std" src="assets/logo.webp" width="336" height="112" alt="{esc(site['brand'])}">{hol_logo_img()}</a>
   <span class="slogan">{esc(site['tagline'])}</span>{hol_head()[1]}
 </header>
 {tag_state}
-<main>
+<main id="main">
 {body}
 </main>
 <footer>
@@ -971,7 +974,7 @@ def page(site, title, body, is_home=False, description=None, canonical=None,
   When you buy through links on this site we may earn {commission_phrase(site)}, at no
   extra cost to you. Prices and ratings are pulled from Amazon and change over time; the figures
   here were captured on the date shown and are not guaranteed to be current.</p>
-  <p class="footlinks"><a href="about.html">About &amp; how we rank</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="price-tracker.html">Price tracker</a> &middot; <a href="mailto:{esc(site.get('contact_email', ''))}">Contact</a>{storefront_link}{social_links(site)}</p>
+  <p class="footlinks"><a href="about.html">About &amp; how we rank</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="price-tracker.html">Price tracker</a> &middot; <a href="mailto:{esc(site.get('contact_email', ''))}">Contact</a>{storefront_link}{social_links(site)}</p>
   <p class="muted">{home_link} &nbsp; Last updated on {esc(updated or site['updated'])}. Rankings and prices are updated several times a week and can change as new data comes in. Not affiliated with Amazon or any manufacturer.</p>
 </footer>
 {REVEAL_JS + chr(10) if 'data-show-from' in body or 'data-hide-from' in body or 'data-phase-from' in body else ''}</body>
@@ -1434,7 +1437,7 @@ def build_comparison(site, cat, overall, budget, premium, spec_fields, columns):
     rows += [row(f["label"], spec(a, f["key"]), spec(b, f["key"])) for f in spec_fields]
     rows += [row(lbl, "Yes" if a["features"].get(k) else "No", "Yes" if b["features"].get(k) else "No")
              for k, lbl in flabels.items()]
-    table = (f'<div class="tablewrap"><table class="vs-table"><tr><th></th>'
+    table = (f'<div class="tablewrap"><table class="vs-table"><tr><th>Spec</th>'
              f'<th>{esc(A)}<br><span class="badge overall">Best Overall</span></th>'
              f'<th>{esc(B)}<br><span class="badge budget">Best Budget</span></th></tr>'
              f'{"".join(rows)}</table></div>')
@@ -1787,7 +1790,7 @@ def hol_head():
 def hol_logo_img():
     """Transparent-background logo copy (docs/assets/logo-clear.webp) shown on the holiday
     background instead of the standard logo's black box; only emitted while a holiday window is set."""
-    return ('<img class="logo-hol" src="assets/logo-clear.webp" width="336" height="112" alt="" loading="lazy">'
+    return ('<img class="logo-hol" src="assets/logo-clear.webp" width="336" height="112" alt="ToolboxTop10" loading="lazy">'
             if hol_head()[1] else "")
 
 
@@ -2084,7 +2087,7 @@ def build_best_of(site, cat_list, today):
   <section class="compare" id="best-of-2026">
     <p class="swipe-hint">Swipe the table sideways for more columns &rarr;</p>
     <div class="tablewrap"><table class="bf-table"><tr><th>Category</th><th>Award</th><th>Product</th>
-      <th>Current price</th><th>Rating</th><th>Reviews</th><th></th></tr>{table_rows}</table></div>
+      <th>Current price</th><th>Rating</th><th>Reviews</th><th>Link</th></tr>{table_rows}</table></div>
   </section>"""
     base = f"https://{site['custom_domain']}" if site.get("custom_domain") else ""
     # Page date from captures only: daily price checks never move the sitemap lastmod.
@@ -2646,12 +2649,13 @@ def build_about(site, cats):
     return newest
 
 
-# Bump when the wording of the disclosure or privacy page changes (it's their sitemap lastmod).
-POLICY_UPDATED = "2026-10-19"
+# Bump a page's date when its wording changes (it's the sitemap lastmod). Privacy and terms: policy_text.py.
+POLICY_UPDATED = {"disclosure": "2026-10-19", "privacy": policy_text.PRIVACY_UPDATED,
+                  "terms": policy_text.TERMS_UPDATED}
 
 
-def _policy_date():
-    d = datetime.date.fromisoformat(POLICY_UPDATED)
+def _policy_date(slug):
+    d = datetime.date.fromisoformat(POLICY_UPDATED[slug])
     return f"{d:%B} {d.day}, {d.year}"
 
 
@@ -2664,11 +2668,11 @@ def _policy_page(site, slug, title, description, body):
   <section class="about-body">{body}
   </section>"""
     sd = jsonld({"@context": "https://schema.org", "@type": "WebPage", "name": title,
-                 "url": canonical or None, "dateModified": POLICY_UPDATED,
+                 "url": canonical or None, "dateModified": POLICY_UPDATED[slug],
                  "publisher": {"@type": "Organization", "name": site["brand"], "url": f"{base}/"}})
     (OUT / f"{slug}.html").write_text(
         page(site, f"{title} | {site['brand']}", body, description=description, canonical=canonical,
-             structured_data=sd, updated=POLICY_UPDATED), encoding="utf-8")
+             structured_data=sd, updated=POLICY_UPDATED[slug]), encoding="utf-8")
 
 
 def build_disclosure(site):
@@ -2705,60 +2709,33 @@ def build_disclosure(site):
 
     <h2>Questions</h2>
     <p>Email <a href="mailto:{email}">{email}</a>.</p>
-    <p class="muted">Last updated {_policy_date()}.</p>""")
+    <p class="muted">Last updated {_policy_date("disclosure")}.</p>""")
 
 
 def build_privacy(site):
-    brand, email = esc(site["brand"]), esc(site.get("contact_email", ""))
-    names = oxford(retailer_names(site))
-    analytics = ""
-    if TRACKING.get("cloudflare_beacon_token"):
-        analytics += """
-    <p>We use Cloudflare Web Analytics to count page views. It doesn't set cookies, doesn't use
-    fingerprinting and doesn't track you across other sites. We see totals such as page views, referring
-    sites and country, not individual visitors.</p>"""
-    if TRACKING.get("ga4_measurement_id"):
-        analytics += """
-    <p>We use Google Analytics, which sets cookies to measure how visitors use the site. Google's
-    privacy policy covers how it handles that data, and you can opt out with Google's browser add-on.</p>"""
+    analytics = None
+    if TRACKING.get("ga4_measurement_id"):  # cookies: policy_text's "no cookies" section would be wrong
+        raise SystemExit("Google Analytics sets cookies: rewrite policy_text.privacy() and add consent for UK/EU "
+                         "visitors before turning on ga4_measurement_id")
+    if not TRACKING.get("cloudflare_beacon_token"):
+        analytics = "<p>We don't run any analytics on this site.</p>"
     _policy_page(site, "privacy", "Privacy policy",
-                 f"What {site['brand']} collects (very little), what the analytics and retailer links do, "
-                 f"and how to contact us.", f"""
-    <p>{brand} is a static website. There are no accounts, no sign-up forms, no comments and no
-    newsletter, so we never ask for your name, email or payment details.</p>
+                 f"What {site['brand']} collects, how the request form uses your email address, and how to have "
+                 f"it deleted.",
+                 policy_text.privacy(site["brand"], site["contact_email"], "which battery platform you own",
+                                     'See our <a href="disclosure.html">affiliate disclosure</a>.', analytics)
+                 + f"""
+    <p class="muted">Last updated {_policy_date("privacy")}.</p>""")
 
-    <h2>Analytics</h2>{analytics or '''
-    <p>We don't run any analytics on this site.</p>'''}
 
-    <h2>Hosting</h2>
-    <p>The site is hosted on GitHub Pages. Like any web host, GitHub records technical details of each
-    request, including IP addresses, for security and operations. GitHub's privacy statement covers that
-    data; we don't get access to it.</p>
-
-    <h2>Retailer links</h2>
-    <p>When you click a link to {names}, you leave this site. The retailer may set its own cookies,
-    including affiliate cookies that tell it the visit came from {brand} so it can pay us a commission.
-    That data is handled under the retailer's privacy policy. We see sales totals, never who bought what.
-    See our <a href="disclosure.html">affiliate disclosure</a>.</p>
-
-    <h2>Product images</h2>
-    <p>Product images load from Amazon's image servers, which receive the request like any other web
-    request.</p>
-
-    <h2>Email</h2>
-    <p>If you email us, we use your address and message only to reply. We don't add you to any list or
-    share it with anyone.</p>
-
-    <h2>Selling or sharing data</h2>
-    <p>We don't sell or share personal information, and we don't have any to sell.</p>
-
-    <h2>Children</h2>
-    <p>The site isn't aimed at children under 13 and doesn't knowingly collect anything from them.</p>
-
-    <h2>Changes and contact</h2>
-    <p>If this policy changes, the date below changes with it. Questions go to
-    <a href="mailto:{email}">{email}</a>.</p>
-    <p class="muted">Last updated {_policy_date()}.</p>""")
+def build_terms(site):
+    _policy_page(site, "terms", "Terms of use",
+                 f"The terms for using {site['brand']}: rankings, Amazon prices, affiliate links and liability.",
+                 policy_text.terms(site["brand"], site["contact_email"], "about.html",
+                                   "Tools can injure you. Read the manual, wear the safety gear it calls for, and "
+                                   "follow the manufacturer's instructions.")
+                 + f"""
+    <p class="muted">Last updated {_policy_date("terms")}.</p>""")
 
 
 def build_builds(site, today):
@@ -2901,6 +2878,7 @@ def main():
     about_date = build_about(site, cats)
     build_disclosure(site)
     build_privacy(site)
+    build_terms(site)
     tracker = build_price_tracker(site, cats)
     builds = build_builds(site, datetime.date.today().isoformat())
     # sitemap.xml + robots.txt (SEO / Search Console)
@@ -2918,7 +2896,7 @@ def main():
                 + [(f"{base}/{slug}.html", "0.7" if slug == "price-tracker" else "0.6", d) for slug, d in tracker]
                 + [(f"{base}/{slug}.html", "0.5", d) for slug, d in builds]
                 + [(f"{base}/about.html", "0.5", about_date)]
-                + [(f"{base}/{slug}.html", "0.3", POLICY_UPDATED) for slug in ("disclosure", "privacy")])
+                + [(f"{base}/{slug}.html", "0.3", POLICY_UPDATED[slug]) for slug in ("disclosure", "privacy", "terms")])
         entries = "\n".join(
             f"  <url><loc>{u}</loc><lastmod>{lastmod}</lastmod>"
             f"<changefreq>weekly</changefreq><priority>{pr}</priority></url>" for u, pr, lastmod in urls)
@@ -3002,7 +2980,7 @@ header.site{max-width:var(--max);margin:0 auto;padding:16px 20px;display:flex;al
 .hero-card.premium{border-top-color:var(--premium)}
 .hero-card:hover{transform:translateY(-2px)}
 .hero-card img{width:104px;height:104px;object-fit:contain;flex:none;background:#fff;border-radius:10px}
-.hero-tag{position:absolute;top:-11px;left:16px;background:var(--overall);color:#fff;
+.hero-tag{position:absolute;top:-11px;left:16px;background:var(--overall);color:#06101f;
   font-size:.72rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:3px 10px;border-radius:20px}
 .hero-card.budget .hero-tag{background:var(--budget)}
 .hero-card.premium .hero-tag{background:var(--premium)}
@@ -3031,7 +3009,7 @@ table a{color:var(--budget);font-weight:600}
 .card-title .brand{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-top:6px}
 .card-title h3{margin:.1em 0 .4em;font-size:1.15rem}
 .rate b{margin:0 4px 0 6px}
-.badge{display:inline-block;background:var(--overall);color:#fff;font-size:.7rem;font-weight:700;
+.badge{display:inline-block;background:var(--overall);color:#06101f;font-size:.7rem;font-weight:700;
   text-transform:uppercase;letter-spacing:.03em;padding:2px 9px;border-radius:20px}
 .badge.budget{background:var(--budget)} .badge.premium{background:var(--premium)}
 .card:has(.badge) .rank{background:var(--overall)}
@@ -3130,7 +3108,7 @@ details p{margin:.6em 0 0;color:var(--muted)}
 .pick-card .badge{margin-bottom:4px} .pick-card .verdict{margin:14px 0 6px}
 .pick-more{color:var(--brand-ink)}
 .seasonal-strip .strip-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
-.bf-table a{color:var(--brand-ink)}
+.bf-table a:not(.btn){color:var(--brand-ink)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .tag{display:inline-block;border:1px solid var(--line);background:var(--card-2);color:var(--ink);font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:20px}
 .brand-vs{margin:0 0 6px;color:var(--muted)} .brand-vs b{color:var(--ink)} .brand-vs a,.brand-also a{color:var(--brand-ink)}
@@ -3364,7 +3342,14 @@ QUICK_ANSWER_CSS = """
 .quick-answer ul{margin:0;padding-left:18px} .quick-answer li{margin:4px 0;max-width:80ch}
 .quick-answer a{color:var(--brand-ink)}
 """
-CSS_TEXT = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--brand)") + QUICK_ANSWER_CSS
+A11Y_CSS = """
+/* accessibility: links in running text are underlined, not marked by color alone */
+main p a:not([class]),main li a:not([class]),.crumbs a,footer p a:not(.btn){text-decoration:underline;text-underline-offset:2px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--brand);color:#14100a;padding:10px 14px;border-radius:10px;font-weight:700}
+.skip:focus{left:8px}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+"""
+CSS_TEXT = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--brand)") + QUICK_ANSWER_CSS + A11Y_CSS
 CSS_VERSION = __import__("hashlib").md5(CSS_TEXT.encode("utf-8")).hexdigest()[:8]  # stylesheet cache-buster
 
 if __name__ == "__main__":

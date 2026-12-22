@@ -32,7 +32,8 @@ def render(endpoint, heading, sub, placeholder):
       <textarea id="req-text" name="request" maxlength="{MAX_LEN}" rows="5" required placeholder="{e(placeholder)}"></textarea>
       <div class="req-count"><span id="req-n">0</span>/{MAX_LEN}</div>
       <label for="req-email">Your email, so we can tell you when it&rsquo;s added</label>
-      <input id="req-email" name="email" type="email" required autocomplete="email" maxlength="254" placeholder="you@example.com">
+      <input id="req-email" name="email" type="email" required autocomplete="email" aria-describedby="req-use req-msg" maxlength="254" placeholder="you@example.com">
+      <p class="req-use" id="req-use">We only use it to email you about this request. No newsletter. See our <a href="privacy.html#request-form">privacy policy</a>.</p>
       <div class="req-hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
       <p class="req-msg" id="req-msg" role="status" aria-live="polite"></p>
       <div class="req-actions">
@@ -48,16 +49,16 @@ JS = r"""(function(){var C=__CFG__,$=function(i){return document.getElementById(
 var d=$('req-dlg'),f=$('req-form'),t=$('req-text'),m=$('req-email'),n=$('req-n'),msg=$('req-msg'),send=$('req-send'),open=$('req-open'),t0=0;
 if(!d||typeof d.showModal!=='function'){return;}
 open.hidden=false;
-function say(s,ok){msg.textContent=s;msg.className='req-msg'+(ok?' ok':s?' err':'');}
+function say(s,ok,bad){t.setAttribute('aria-invalid',bad===t);m.setAttribute('aria-invalid',bad===m);msg.textContent=s;msg.className='req-msg'+(ok?' ok':s?' err':'');}
 open.addEventListener('click',function(){f.hidden=false;say('');send.disabled=false;send.textContent='Send request';t0=Date.now();d.showModal();t.focus();});
 $('req-cancel').addEventListener('click',function(){d.close();});
 d.addEventListener('click',function(e){if(e.target===d)d.close();});
 t.addEventListener('input',function(){n.textContent=t.value.length;});
 f.addEventListener('submit',function(e){e.preventDefault();
 var r=t.value.trim(),em=m.value.trim();
-if(!r){say('Tell us what you’d like added.');t.focus();return;}
-if(r.length>C.max){say('Keep it under '+C.max+' characters.');t.focus();return;}
-if(!m.checkValidity()||!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(em)){say('Enter a valid email address.');m.focus();return;}
+if(!r){say('Tell us what you’d like added.',false,t);t.focus();return;}
+if(r.length>C.max){say('Keep it under '+C.max+' characters.',false,t);t.focus();return;}
+if(!m.checkValidity()||!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(em)){say('Enter a valid email address.',false,m);m.focus();return;}
 send.disabled=true;send.textContent='Sending…';say('');
 fetch(C.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
 body:JSON.stringify({request:r,email:em,website:f.website.value,elapsed:Date.now()-t0,page:location.pathname})})
@@ -84,6 +85,7 @@ def css(accent):
 .req-dlg textarea{resize:vertical;min-height:110px}
 .req-dlg textarea:focus,.req-dlg input[type=email]:focus{outline:2px solid ACCENT;outline-offset:1px;border-color:transparent}
 .req-count{align-self:flex-end;font-size:.78rem;color:var(--muted)}
+.req-use{font-size:.8rem;color:var(--muted);margin:2px 0 0} .req-use a{text-decoration:underline}
 .req-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .req-msg{min-height:1.2em;margin:6px 0 0;font-size:.9rem}
 .req-msg.ok{color:#5fc98f}.req-msg.err{color:#ff8a7a}

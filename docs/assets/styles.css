@@ -41,7 +41,7 @@ header.site{max-width:var(--max);margin:0 auto;padding:16px 20px;display:flex;al
 .hero-card.premium{border-top-color:var(--premium)}
 .hero-card:hover{transform:translateY(-2px)}
 .hero-card img{width:104px;height:104px;object-fit:contain;flex:none;background:#fff;border-radius:10px}
-.hero-tag{position:absolute;top:-11px;left:16px;background:var(--overall);color:#fff;
+.hero-tag{position:absolute;top:-11px;left:16px;background:var(--overall);color:#06101f;
   font-size:.72rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:3px 10px;border-radius:20px}
 .hero-card.budget .hero-tag{background:var(--budget)}
 .hero-card.premium .hero-tag{background:var(--premium)}
@@ -70,7 +70,7 @@ table a{color:var(--budget);font-weight:600}
 .card-title .brand{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-top:6px}
 .card-title h3{margin:.1em 0 .4em;font-size:1.15rem}
 .rate b{margin:0 4px 0 6px}
-.badge{display:inline-block;background:var(--overall);color:#fff;font-size:.7rem;font-weight:700;
+.badge{display:inline-block;background:var(--overall);color:#06101f;font-size:.7rem;font-weight:700;
   text-transform:uppercase;letter-spacing:.03em;padding:2px 9px;border-radius:20px}
 .badge.budget{background:var(--budget)} .badge.premium{background:var(--premium)}
 .card:has(.badge) .rank{background:var(--overall)}
@@ -169,7 +169,7 @@ details p{margin:.6em 0 0;color:var(--muted)}
 .pick-card .badge{margin-bottom:4px} .pick-card .verdict{margin:14px 0 6px}
 .pick-more{color:var(--brand-ink)}
 .seasonal-strip .strip-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
-.bf-table a{color:var(--brand-ink)}
+.bf-table a:not(.btn){color:var(--brand-ink)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .tag{display:inline-block;border:1px solid var(--line);background:var(--card-2);color:var(--ink);font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:20px}
 .brand-vs{margin:0 0 6px;color:var(--muted)} .brand-vs b{color:var(--ink)} .brand-vs a,.brand-also a{color:var(--brand-ink)}
@@ -404,8 +404,8 @@ header.hol-head .logo .logo-hol{display:block}
 .pt td.n,.pt th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pt .sub{color:var(--muted);font-size:.78rem;white-space:normal}
 .pt td.name{white-space:normal;min-width:180px}
-.pt td.name a{display:inline-block;padding:3px 0;line-height:1.25}
-.pt td.name .sub a{padding:4px 0}
+.pt td.name a{display:inline-block;padding:4px 0;line-height:1.25}
+.pt td.name .sub a{padding:5px 0}
 .pt-change{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;flex-wrap:wrap;max-width:150px}
 .pt-bar{display:inline-block;height:8px;border-radius:4px;min-width:2px}
 .pt-down{color:#31a56a}.pt-down .pt-bar{background:#31a56a}
@@ -447,6 +447,7 @@ header.hol-festive{--hol-bg:linear-gradient(135deg,#7b1e3a,#c0392b);--hol-bd:#f1
 .req-dlg textarea{resize:vertical;min-height:110px}
 .req-dlg textarea:focus,.req-dlg input[type=email]:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent}
 .req-count{align-self:flex-end;font-size:.78rem;color:var(--muted)}
+.req-use{font-size:.8rem;color:var(--muted);margin:2px 0 0} .req-use a{text-decoration:underline}
 .req-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .req-msg{min-height:1.2em;margin:6px 0 0;font-size:.9rem}
 .req-msg.ok{color:#5fc98f}.req-msg.err{color:#ff8a7a}
@@ -462,3 +463,9 @@ header.hol-festive{--hol-bg:linear-gradient(135deg,#7b1e3a,#c0392b);--hol-bd:#f1
 .quick-answer p{margin:0 0 8px;max-width:75ch}
 .quick-answer ul{margin:0;padding-left:18px} .quick-answer li{margin:4px 0;max-width:80ch}
 .quick-answer a{color:var(--brand-ink)}
+
+/* accessibility: links in running text are underlined, not marked by color alone */
+main p a:not([class]),main li a:not([class]),.crumbs a,footer p a:not(.btn){text-decoration:underline;text-underline-offset:2px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--brand);color:#14100a;padding:10px 14px;border-radius:10px;font-weight:700}
+.skip:focus{left:8px}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--brand);outline-offset:2px}

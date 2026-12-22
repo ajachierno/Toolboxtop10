@@ -108,7 +108,7 @@ section { margin-top: var(--s7); }
 .score-card { padding: var(--s5); border-radius: var(--r); border: 1px solid rgba(255,149,38,.32); background: rgba(255,149,38,.06); }
 .bar { display: flex; margin: var(--s4) 0 var(--s2); border-radius: 12px; overflow: hidden; font-size: 12px; font-weight: 800; }
 .bar span { padding: 10px 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.w1 { background: var(--gold); color: var(--on-gold); } .w2 { background: var(--violet); color: #fff; } .w3 { background: var(--green); color: var(--on-green); }
+.w1 { background: var(--gold); color: var(--on-gold); } .w2 { background: var(--violet); color: #080612; } .w3 { background: var(--green); color: var(--on-green); }
 .score-card .link { display: inline-block; margin-top: var(--s3); }
 
 .foot { margin-top: var(--s7); padding: var(--s5) 0 120px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--muted); display: grid; gap: 8px; }
@@ -177,6 +177,11 @@ select:disabled { opacity: .5; }
 
 .req-card { display: flex; gap: var(--s4); align-items: center; justify-content: space-between; padding: var(--s5); border-radius: var(--r); border: 1px dashed var(--line); }
 .req-card h2 { font-size: 20px; margin: 0 0 4px; } .req-card p { margin: 0; color: var(--muted); }
+/* drawn with CSS so the button's visible text and its accessible name are both "Search" */
+.kbd-hint::before { content: attr(data-keys); }
+.req-form { display: contents; }
+.inline-link { text-decoration: underline; text-underline-offset: 2px; color: var(--violet-ink); }
+.req-fields [aria-invalid=true] { border-color: #ffb4b4; }
 .req-fields { display: grid; gap: 8px; }
 .req-fields label { display: grid; gap: 6px; font-size: 14px; font-weight: 700; }
 .req-fields textarea { min-height: 110px; padding: 10px 12px; resize: vertical; }
@@ -444,7 +449,7 @@ select, input, textarea { font-size: 16px; }
 .tier-award.budget { background: var(--violet); color: #04121f; }
 .hub-grid { display: grid; gap: var(--s3); grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); margin-top: var(--s4); }
 .hub { position: relative; display: grid; gap: 4px; padding: var(--s4) var(--s5); border-radius: var(--r); background: var(--hub, var(--surface)); color: var(--hub-ink, var(--ink)); border: 2px solid transparent; min-height: 84px; }
-.hub b { font-size: 17px; } .hub small { opacity: .85; font-size: 13px; }
+.hub b { font-size: 17px; } .hub small { font-size: 13px; }
 .hub.mine { border-color: #fff; box-shadow: 0 0 0 3px var(--gold); }
 .hub i { position: absolute; top: 10px; right: 12px; font-style: normal; font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
 .plat-table { margin-top: var(--s4); }

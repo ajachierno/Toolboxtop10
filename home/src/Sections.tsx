@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { useModal } from './useModal'
 import {
   data, GROUPS, PLATFORMS, SITE, siteLive, stripNow, salesCalendar, localDate, money, fmtDate, rankUrl, fits, filtered, platBrand,
   updates, ASSOCIATE, REPORT, pageBySlug, priceRange, type Filters, type Page, type Product,
@@ -273,17 +274,25 @@ export function RequestBox() {
   const [sent, setSent] = useState(false)
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState('')
+  const [bad, setBad] = useState<'' | 'request' | 'email'>('')
   const [hp, setHp] = useState('')
   const t0 = useRef(0)
   const ta = useRef<HTMLTextAreaElement>(null)
-  const start = (prefill?: string) => { if (prefill !== undefined) setText(prefill); setSent(false); setMsg(''); t0.current = Date.now(); setOpen(true); setTimeout(() => ta.current?.focus(), 20) }
+  const em$ = useRef<HTMLInputElement>(null)
+  const box = useRef<HTMLDivElement>(null)
+  const done = useRef<HTMLButtonElement>(null)
+  useModal(open, () => setOpen(false), box, '.req-card button')
+  useEffect(() => { if (sent) done.current?.focus() }, [sent])
+  // Say what's wrong, mark the field and move focus to it.
+  const fail = (field: 'request' | 'email', text: string) => { setMsg(text); setBad(field); (field === 'email' ? em$ : ta).current?.focus() }
+  const start = (prefill?: string) => { if (prefill !== undefined) setText(prefill); setSent(false); setMsg(''); setBad(''); t0.current = Date.now(); setOpen(true); setTimeout(() => ta.current?.focus(), 20) }
   // Same endpoint, payload and checks as the live home page's request form.
   const submit = async () => {
     const r = text.trim(), em = email.trim()
-    if (!r) return setMsg('Tell us what you’d like added.')
-    if (r.length > 500) return setMsg('Keep it under 500 characters.')
-    if (!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(em)) return setMsg('Enter a valid email address.')
-    setBusy(true); setMsg('')
+    if (!r) return fail('request', 'Tell us what you’d like added.')
+    if (r.length > 500) return fail('request', 'Keep it under 500 characters.')
+    if (!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(em)) return fail('email', 'Enter a valid email address, like you@example.com.')
+    setBusy(true); setMsg(''); setBad('')
     try {
       const res = await fetch(REQUEST_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ request: r, email: em, website: hp, elapsed: Date.now() - t0.current, page: location.pathname }) })
@@ -309,26 +318,27 @@ export function RequestBox() {
       </div>
       {open && (
         <div className="palette-bg" onClick={() => setOpen(false)}>
-          <form className="quiz-modal req-modal" role="dialog" aria-modal="true" aria-labelledby="req-dh" onClick={(e) => e.stopPropagation()}
-            noValidate onSubmit={(e) => { e.preventDefault(); if (!busy) submit() }}>
+          <div ref={box} className="quiz-modal req-modal" role="dialog" aria-modal="true" aria-labelledby="req-dh" onClick={(e) => e.stopPropagation()}>
+          <form className="req-form" noValidate onSubmit={(e) => { e.preventDefault(); if (!busy) submit() }}>
             <div className="qm-head"><h2 id="req-dh">What should we rank?</h2><button type="button" className="icon-btn" aria-label="Close" onClick={() => setOpen(false)}>✕</button></div>
             {sent ? (
               <p className="qm-body" role="status">Thanks, got it. We'll email you when it's added.</p>
             ) : (
               <div className="qm-body req-fields">
-                <label>Your request<textarea ref={ta} required maxLength={500} value={text} onChange={(e) => setText(e.target.value)} placeholder="A tool, brand or battery platform you couldn't find here" /></label>
+                <label>Your request<textarea ref={ta} required aria-invalid={bad === 'request'} aria-describedby={bad === 'request' ? 'req-msg' : undefined} maxLength={500} value={text} onChange={(e) => setText(e.target.value)} placeholder="A tool, brand or battery platform you couldn't find here" /></label>
                 <small className="muted">{text.length}/500</small>
-                <label>Your email, so we can tell you when it's added<input type="email" required autoComplete="email" maxLength={254} value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" /></label>
-                <small className="muted">We use it for that one message. No newsletter.</small>
+                <label>Your email, so we can tell you when it's added<input ref={em$} type="email" required aria-invalid={bad === 'email'} aria-describedby={bad === 'email' ? 'req-use req-msg' : 'req-use'} autoComplete="email" maxLength={254} value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" /></label>
+                <small className="muted" id="req-use">We only use it to email you about this request. No newsletter. See our <a className="inline-link" href={`${SITE}privacy.html#request-form`}>privacy policy</a>.</small>
                 <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hp" aria-hidden="true" value={hp} onChange={(e) => setHp(e.target.value)} />
-                <p className="req-msg" role="status" aria-live="polite">{msg}</p>
+                <p className="req-msg" id="req-msg" role="status" aria-live="polite">{msg}</p>
               </div>
             )}
             <div className="qm-foot">
-              <button type="button" className="btn ghost" onClick={() => setOpen(false)}>{sent ? 'Close' : 'Cancel'}</button>
+              <button ref={done} type="button" className="btn ghost" onClick={() => setOpen(false)}>{sent ? 'Close' : 'Cancel'}</button>
               {!sent && <button className="btn" disabled={busy}>{busy ? 'Sending…' : 'Send request'}</button>}
             </div>
           </form>
+          </div>
         </div>
       )}
     </section>
@@ -338,7 +348,7 @@ export function RequestBox() {
 /* ------------------------------------------------------------------ footer */
 export function Footer() {
   const links: [string, string][] = [
-    ['about.html', 'About & how we rank'], ['disclosure.html', 'Affiliate disclosure'], ['privacy.html', 'Privacy'],
+    ['about.html', 'About & how we rank'], ['disclosure.html', 'Affiliate disclosure'], ['privacy.html', 'Privacy'], ['terms.html', 'Terms'],
     ['price-tracker.html', 'Price tracker'], [`mailto:${siteLive.email}`, 'Contact'],
   ]
   return (

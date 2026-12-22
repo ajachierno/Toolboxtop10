@@ -24,16 +24,17 @@
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1483bf31a4f44247bcef3fa61b0010d1"}'></script>
 
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "name": "ToolboxTop10", "url": "https://toolboxtop10.com/", "logo": "https://toolboxtop10.com/assets/logo.png", "sameAs": ["https://www.instagram.com/toolboxtop10/", "https://www.youtube.com/@toolboxtop10", "https://www.facebook.com/toolboxtop10", "https://www.pinterest.com/toolboxtop10/", "https://github.com/ajachierno/Toolboxtop10", "https://www.amazon.com/shop/toolboxtop10"], "email": "admin@toolboxtop10.com"}, {"@context": "https://schema.org", "@type": "WebSite", "name": "ToolboxTop10", "url": "https://toolboxtop10.com/", "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust."}]</script>
-<link rel="stylesheet" href="assets/styles.css?v=10802c01">
+<link rel="stylesheet" href="assets/styles.css?v=e1f4347f">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="site hol-head hol-christmas">
-  <a class="logo" href="./"><img class="logo-std" src="assets/logo.webp" width="336" height="112" alt="ToolboxTop10"><img class="logo-hol" src="assets/logo-clear.webp" width="336" height="112" alt="" loading="lazy"></a>
+  <a class="logo" href="./"><img class="logo-std" src="assets/logo.webp" width="336" height="112" alt="ToolboxTop10"><img class="logo-hol" src="assets/logo-clear.webp" width="336" height="112" alt="ToolboxTop10" loading="lazy"></a>
   <span class="slogan">Real data, ranked. No fluff, no filler.</span>
   <p class="hol-note" data-hol-from="2026-12-18">Merry Christmas and happy holidays from ToolboxTop10.</p><p class="hol-note" data-hol-from="2026-12-25" hidden>Happy New Year! Here is to new projects in 2027.</p><p class="hol-note" data-hol-from="2027-02-08" hidden>Happy Presidents&#x27; Day. A long weekend is a good excuse for a garage project.</p><script>(function(){var L=[["2026-12-18","2026-12-28","christmas"],["2026-12-25","2027-01-04","new-year"],["2027-02-08","2027-02-22","patriotic"]],n=new Date(),a=null;function d(s){var p=s.split(/[-T:]/);return new Date(+p[0],p[1]-1,+p[2],+(p[3]||0),+(p[4]||0));}L.forEach(function(x){if(n>=d(x[0])&&n<d(x[1]))a=x;});var h=document.currentScript.parentNode;h.className=h.className.replace(/\s*hol-\S+/g,'');if(a)h.className+=' hol-head hol-'+a[2];h.querySelectorAll('.hol-note').forEach(function(e){e.hidden=!(a&&e.getAttribute('data-hol-from')==a[0]);});})();</script>
 </header>
 
-<main>
+<main id="main">
 
   <section class="lead home">
     <h1>ToolboxTop10</h1>
@@ -50,7 +51,7 @@
   <section class="deals seasonal-strip brand-strip">
     <h2>Shop by brand</h2>
     <p>Staying on one battery platform? The top-ranked tool from each brand, in every category.</p>
-    <div class="strip-links"><a class="btn ghost-btn brand-btn" href="best-dewalt-tools.html" style="--brand-btn:#FEBD17;--brand-btn-ink:#000000">Best DEWALT tools &rarr;</a><a class="btn ghost-btn brand-btn" href="best-milwaukee-tools.html" style="--brand-btn:#DB011C;--brand-btn-ink:#FFFFFF">Best Milwaukee tools &rarr;</a><a class="btn ghost-btn brand-btn" href="best-craftsman-tools.html" style="--brand-btn:#D6001C;--brand-btn-ink:#FFFFFF">Best CRAFTSMAN tools &rarr;</a><a class="btn ghost-btn brand-btn" href="best-makita-tools.html" style="--brand-btn:#008C95;--brand-btn-ink:#FFFFFF">Best Makita tools &rarr;</a></div>
+    <div class="strip-links"><a class="btn ghost-btn brand-btn" href="best-dewalt-tools.html" style="--brand-btn:#FEBD17;--brand-btn-ink:#000000">Best DEWALT tools &rarr;</a><a class="btn ghost-btn brand-btn" href="best-milwaukee-tools.html" style="--brand-btn:#DB011C;--brand-btn-ink:#FFFFFF">Best Milwaukee tools &rarr;</a><a class="btn ghost-btn brand-btn" href="best-craftsman-tools.html" style="--brand-btn:#D6001C;--brand-btn-ink:#FFFFFF">Best CRAFTSMAN tools &rarr;</a><a class="btn ghost-btn brand-btn" href="best-makita-tools.html" style="--brand-btn:#007B83;--brand-btn-ink:#FFFFFF">Best Makita tools &rarr;</a></div>
   </section>
   
   <section class="quicknav" aria-labelledby="qn-h">
@@ -1805,7 +1806,8 @@
       <textarea id="req-text" name="request" maxlength="500" rows="5" required placeholder="A tool type, brand or comparison you couldn&#x27;t find here"></textarea>
       <div class="req-count"><span id="req-n">0</span>/500</div>
       <label for="req-email">Your email, so we can tell you when it&rsquo;s added</label>
-      <input id="req-email" name="email" type="email" required autocomplete="email" maxlength="254" placeholder="you@example.com">
+      <input id="req-email" name="email" type="email" required autocomplete="email" aria-describedby="req-use req-msg" maxlength="254" placeholder="you@example.com">
+      <p class="req-use" id="req-use">We only use it to email you about this request. No newsletter. See our <a href="privacy.html#request-form">privacy policy</a>.</p>
       <div class="req-hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
       <p class="req-msg" id="req-msg" role="status" aria-live="polite"></p>
       <div class="req-actions">
@@ -1818,16 +1820,16 @@
 var d=$('req-dlg'),f=$('req-form'),t=$('req-text'),m=$('req-email'),n=$('req-n'),msg=$('req-msg'),send=$('req-send'),open=$('req-open'),t0=0;
 if(!d||typeof d.showModal!=='function'){return;}
 open.hidden=false;
-function say(s,ok){msg.textContent=s;msg.className='req-msg'+(ok?' ok':s?' err':'');}
+function say(s,ok,bad){t.setAttribute('aria-invalid',bad===t);m.setAttribute('aria-invalid',bad===m);msg.textContent=s;msg.className='req-msg'+(ok?' ok':s?' err':'');}
 open.addEventListener('click',function(){f.hidden=false;say('');send.disabled=false;send.textContent='Send request';t0=Date.now();d.showModal();t.focus();});
 $('req-cancel').addEventListener('click',function(){d.close();});
 d.addEventListener('click',function(e){if(e.target===d)d.close();});
 t.addEventListener('input',function(){n.textContent=t.value.length;});
 f.addEventListener('submit',function(e){e.preventDefault();
 var r=t.value.trim(),em=m.value.trim();
-if(!r){say('Tell us what you’d like added.');t.focus();return;}
-if(r.length>C.max){say('Keep it under '+C.max+' characters.');t.focus();return;}
-if(!m.checkValidity()||!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(em)){say('Enter a valid email address.');m.focus();return;}
+if(!r){say('Tell us what you’d like added.',false,t);t.focus();return;}
+if(r.length>C.max){say('Keep it under '+C.max+' characters.',false,t);t.focus();return;}
+if(!m.checkValidity()||!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(em)){say('Enter a valid email address.',false,m);m.focus();return;}
 send.disabled=true;send.textContent='Sending…';say('');
 fetch(C.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
 body:JSON.stringify({request:r,email:em,website:f.website.value,elapsed:Date.now()-t0,page:location.pathname})})
@@ -1844,7 +1846,7 @@ else{say((x.j&&x.j.error)||'Couldn’t send that. Try again in a few minutes.');
   When you buy through links on this site we may earn an Amazon Associates commission, at no
   extra cost to you. Prices and ratings are pulled from Amazon and change over time; the figures
   here were captured on the date shown and are not guaranteed to be current.</p>
-  <p class="footlinks"><a href="about.html">About &amp; how we rank</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="price-tracker.html">Price tracker</a> &middot; <a href="mailto:admin@toolboxtop10.com">Contact</a> &middot; <a href="https://www.amazon.com/shop/toolboxtop10?tag=toolboxtop10-20" target="_blank" rel="sponsored nofollow noopener">Shop our picks on Amazon</a> &middot; <a href="https://www.instagram.com/toolboxtop10/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.youtube.com/@toolboxtop10" target="_blank" rel="noopener">YouTube</a> &middot; <a href="https://www.facebook.com/toolboxtop10" target="_blank" rel="noopener">Facebook</a> &middot; <a href="https://www.pinterest.com/toolboxtop10/" target="_blank" rel="noopener">Pinterest</a></p>
+  <p class="footlinks"><a href="about.html">About &amp; how we rank</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="price-tracker.html">Price tracker</a> &middot; <a href="mailto:admin@toolboxtop10.com">Contact</a> &middot; <a href="https://www.amazon.com/shop/toolboxtop10?tag=toolboxtop10-20" target="_blank" rel="sponsored nofollow noopener">Shop our picks on Amazon</a> &middot; <a href="https://www.instagram.com/toolboxtop10/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.youtube.com/@toolboxtop10" target="_blank" rel="noopener">YouTube</a> &middot; <a href="https://www.facebook.com/toolboxtop10" target="_blank" rel="noopener">Facebook</a> &middot; <a href="https://www.pinterest.com/toolboxtop10/" target="_blank" rel="noopener">Pinterest</a></p>
   <p class="muted"> &nbsp; Last updated on 2026-12-21. Rankings and prices are updated several times a week and can change as new data comes in. Not affiliated with Amazon or any manufacturer.</p>
 </footer>
 <script>function d(s){var p=s.split(/[-T:]/);return new Date(+p[0],p[1]-1,+p[2],+(p[3]||0),+(p[4]||0));}var n=new Date();document.querySelectorAll('[data-show-from]').forEach(function(e){if(n>=d(e.getAttribute('data-show-from')))e.hidden=false;});document.querySelectorAll('[data-hide-from]').forEach(function(e){if(n>=d(e.getAttribute('data-hide-from')))e.hidden=true;});document.querySelectorAll('[data-phase-from]').forEach(function(e){if(n<d(e.getAttribute('data-phase-from')))return;var c=e.getAttribute('data-phase-cls');if(c!==null)e.className=e.className.replace(/(^|\s)hol(-\S+)?(?=\s|$)/g,'')+c;var t=e.getAttribute('data-phase-text');if(t!==null){var f=e.firstChild;if(f&&f.nodeType==3&&e.children.length)f.nodeValue=t+' ';else e.textContent=t;}var x=e.getAttribute('data-phase-doc');if(x)document.title=x;});</script>
