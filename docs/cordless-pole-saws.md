@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-pole-saws.csv
 
 ## Quick answer
 
-Our top pick is the Supstable S5 Sky at $116.99, rated 4.4 stars from 5,501 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Supstable S5 Sky at $116.99, rated 4.4 stars from 5,501 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1), $116.99, 4.4 stars (5,501 reviews). A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
 - Best Budget: [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.4 stars (5,967 reviews). A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
@@ -25,7 +25,7 @@ A cordless pole saw cuts branches high in a tree from the ground, no ladder need
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1) | $116.99 | 4.4 | 5501 | 95 | Best Overall |
 | 2 | [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.4 | 5967 | 89 | Best Budget |
-| 3 | [SEESII P6 Ace](https://www.amazon.com/dp/B0HC1KPJPF?tag=toolboxtop10-20&linkCode=ll1) | $99.98 | 4.5 | 18004 | 86 |  |
+| 3 | [SEESII P6 Ace](https://www.amazon.com/dp/B0HC1KPJPF?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 18004 | 86 |  |
 | 4 | [DEWALT DCPS620B](https://www.amazon.com/dp/B07VQHQD2H?tag=toolboxtop10-20&linkCode=ll1) | $189.00 | 4.6 | 8069 | 86 |  |
 | 5 | [WORX WG323](https://www.amazon.com/dp/B075MZ7Y6K?tag=toolboxtop10-20&linkCode=ll1) | $123.48 | 4.4 | 4529 | 86 |  |
 | 6 | [CRAFTSMAN CMCCSP20M1](https://www.amazon.com/dp/B07KMPXLWR?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.4 | 3088 | 86 |  |
@@ -93,7 +93,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B0D91VSS5P
 
 SEESII 2-in-1 Cordless Pole Saw and 6-Inch Mini Chainsaw, Brushless, 2 x 4000mAh Batteries (P6 Ace)
 
-Price $99.98, 4.5 stars from 18004 Amazon reviews, score 86. 2K+/mo.
+Price $99.99, 4.5 stars from 18004 Amazon reviews, score 86. 2K+/mo.
 
 SEESII's brushless 2-in-1: a 6-inch mini chainsaw on a pole that extends from 4.6 to 9 feet, with two 4000mAh batteries and a charger in the box.
 

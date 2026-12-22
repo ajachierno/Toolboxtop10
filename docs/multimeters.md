@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/multimeters.csv
 
 ## Quick answer
 
-Our top pick is the ZMIWNIED FS899L at $39.99, rated 4.3 stars from 287 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the ZMIWNIED FS899L at $39.99, rated 4.3 stars from 287 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [ZMIWNIED FS899L](https://www.amazon.com/dp/B0GRZ9ZJV8?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.3 stars (287 reviews). A 6000-count True RMS auto-ranging meter with non-contact voltage detection, a 4.8 in backlit color screen and a USB-C rechargeable battery, sold with a 20-piece lead and clip kit. It lists CAT III 1000V / CAT IV 600V ratings.
 - Best Budget: [KAIWEETS Basic DMM](https://www.amazon.com/dp/B08CX9W7G3?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.5 stars (25,681 reviews). The cheapest meter here with a CAT III 600V rating: AC/DC voltage, DC current, resistance, continuity and diodes, with double fuses, a backlight and a case.

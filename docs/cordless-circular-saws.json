@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the WORKPRO Mini 20V at $99.99, rated 4.6 stars from 685 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the WORKPRO Mini 20V at $99.99, rated 4.6 stars from 685 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -46,7 +46,7 @@
     "label": "Best Budget",
     "asin": "B07V2919RV",
     "name": "GALAX PRO Mini 20V",
-    "price": 62.99,
+    "price": 69.99,
     "rating": 4.2,
     "reviews_count": 2529,
     "reason": "A cheap mini saw that comes with a battery and two blades. Handy one-handed for plywood, PVC, and flooring — know the limit: a 4-1/2\" blade won't cut through a 2x4 in one pass.",
@@ -56,7 +56,7 @@
     "label": "Money No Object",
     "asin": "B0DDDW9GWK",
     "name": "DEWALT DCS590B",
-    "price": 209.68,
+    "price": 198.98,
     "rating": 4.4,
     "reviews_count": 511,
     "reason": "The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4\" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)",
@@ -126,7 +126,7 @@
    "name": "DEWALT DCS590B 20V MAX XR Brushless 7-1/4\" Saw (tool only)",
    "brand": "DEWALT",
    "model": "DCS590B",
-   "price": 209.68,
+   "price": 198.98,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 511,
@@ -168,7 +168,7 @@
    "name": "GALAX PRO 20V 4-1/2\" Cordless Mini Circular Saw Kit",
    "brand": "GALAX PRO",
    "model": "Mini 20V",
-   "price": 62.99,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 2529,
@@ -252,7 +252,7 @@
    "name": "Extbtfor 20V Cordless Mini Circular Saw with 2.0Ah Battery, Charger, Laser Guide, 3 Blades, 45° Bevel (97630L)",
    "brand": "Extbtfor",
    "model": "97630L",
-   "price": 60.59,
+   "price": 59.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 239,
@@ -262,7 +262,7 @@
    "bought_last_month": "500+/mo",
    "verdict": "A 4-pound mini saw kit with a 2.0Ah battery, charger, laser guide, rip guide and three blades. It cuts 1-11/16 in deep at 90°, enough for plywood, paneling and trim.",
    "pros": [
-    "Battery, charger and three blades for $60.59",
+    "Battery, charger and three blades for $59.99",
     "Laser guide and rip guide included",
     "500+ bought last month"
    ],
@@ -337,7 +337,7 @@
    "name": "DEWALT DCS391B 20V MAX 6-1/2\" Circular Saw (tool only)",
    "brand": "DEWALT",
    "model": "DCS391B",
-   "price": 129.0,
+   "price": 113.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 11364,
@@ -379,7 +379,7 @@
    "name": "RYOBI ONE+ P505 18V 5-1/2\" Circular Saw (tool only)",
    "brand": "RYOBI",
    "model": "P505",
-   "price": 41.27,
+   "price": 42.96,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3576,
@@ -463,7 +463,7 @@
    "name": "CRAFTSMAN V20 RP 7-1/4\" Brushless Circular Saw (tool only)",
    "brand": "CRAFTSMAN",
    "model": "CMCS551B",
-   "price": 148.64,
+   "price": 148.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 428,
@@ -547,6 +547,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCS391B dropped from $129 to $113; the GALAX PRO Mini 20V rose from $62.99 to $69.99."
+  },
   {
    "date": "2026-12-21",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCS590B rose from $192.45 to $209.68."

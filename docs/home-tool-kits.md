@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/home-tool-kits.csv
 
 ## Quick answer
 
-Our top pick is the STANLEY 94-248 at $55.92, rated 4.7 stars from 3,481 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the STANLEY 94-248 at $69.99, rated 4.7 stars from 3,481 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [STANLEY 94-248](https://www.amazon.com/dp/B000UHMITE?tag=toolboxtop10-20&linkCode=ll1), $55.92, 4.7 stars (3,481 reviews). A smaller kit built around better tools. You get a hammer, tape, snap-off knife, torpedo level, pliers and screwdrivers, plus SAE and metric sockets with drive tools in all three sizes, and STANLEY's full lifetime warranty covers the lot.
+- Best Overall: [STANLEY 94-248](https://www.amazon.com/dp/B000UHMITE?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.7 stars (3,481 reviews). A smaller kit built around better tools. You get a hammer, tape, snap-off knife, torpedo level, pliers and screwdrivers, plus SAE and metric sockets with drive tools in all three sizes, and STANLEY's full lifetime warranty covers the lot.
 - Best Budget: [Eastvolt EVHT12801](https://www.amazon.com/dp/B082BDDGWC?tag=toolboxtop10-20&linkCode=ll1), $28.99, 4.7 stars (2,772 reviews). A lot of kit for under $30: an 8 oz hammer, 10 ft tape, cutting pliers, 8 in adjustable wrench, eight metric and eight SAE hex keys, nine metric 1/4 in sockets, 30 bits and a mini dual-head ratchet screwdriver for tight spaces.
 - Skip: DEKOPRO DKMHTK094BMC-Orange. The 94-piece count is mostly a bag of screws. Take out the 70 fasteners and 10 bits and what's left is a 4 oz hammer, a 6.5 ft tape and a few small tools, for about the price of a far better starter kit.
 
@@ -22,7 +22,7 @@ We pulled the best-selling household tool kits on Amazon, from $17 starter boxes
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [STANLEY 94-248](https://www.amazon.com/dp/B000UHMITE?tag=toolboxtop10-20&linkCode=ll1) | $55.92 | 4.7 | 3481 | 93 | Best Overall |
+| 1 | [STANLEY 94-248](https://www.amazon.com/dp/B000UHMITE?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.7 | 3481 | 93 | Best Overall |
 | 2 | [CRAFTSMAN CMMT99447](https://www.amazon.com/dp/B0D2PN4785?tag=toolboxtop10-20&linkCode=ll1) | $52.99 | 4.8 | 935 | 89 |  |
 | 3 | [Prostormer PPPTHT249D](https://www.amazon.com/dp/B07JYZVPKP?tag=toolboxtop10-20&linkCode=ll1) | $69.97 | 4.7 | 4778 | 87 |  |
 | 4 | [DEKOPRO ET00654](https://www.amazon.com/dp/B0723914V1?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 7792 | 86 |  |
@@ -31,7 +31,7 @@ We pulled the best-selling household tool kits on Amazon, from $17 starter boxes
 | 7 | [FASTPRO F00716](https://www.amazon.com/dp/B09N997YWY?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.8 | 5140 | 82 |  |
 | 8 | [KingTool DS-HDT001](https://www.amazon.com/dp/B08VWCZ9H8?tag=toolboxtop10-20&linkCode=ll1) | $80.99 | 4.6 | 2392 | 82 |  |
 | 9 | [Amazon Basics LTK002](https://www.amazon.com/dp/B08KTV3VB8?tag=toolboxtop10-20&linkCode=ll1) | $25.22 | 4.8 | 4710 | 78 |  |
-| 10 | [CARTMAN CM-TK148-16](https://www.amazon.com/dp/B01NCJTSW7?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.7 | 23815 | 77 |  |
+| 10 | [CARTMAN CM-TK148-16](https://www.amazon.com/dp/B01NCJTSW7?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.7 | 23815 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 STANLEY Home Tool Kit with Case, 65 Piece (94-248)
 
-Price $55.92, 4.7 stars from 3481 Amazon reviews, score 93. 1K+/mo.
+Price $69.99, 4.7 stars from 3481 Amazon reviews, score 93. 1K+/mo.
 
 A smaller kit built around better tools. You get a hammer, tape, snap-off knife, torpedo level, pliers and screwdrivers, plus SAE and metric sockets with drive tools in all three sizes, and STANLEY's full lifetime warranty covers the lot.
 
@@ -283,7 +283,7 @@ Review: https://toolboxtop10.com/home-tool-kits.html#B08KTV3VB8
 
 CARTMAN 148-Piece Household Tool Set, Red Tool Kit with Plastic Toolbox
 
-Price $29.99, 4.7 stars from 23815 Amazon reviews, score 77. 1K+/mo.
+Price $29.98, 4.7 stars from 23815 Amazon reviews, score 77. 1K+/mo.
 
 A step up from the smallest starter kits for about $30: an 8 oz hammer, 10 ft tape, long nose pliers, five SAE combination wrenches from 5/16 to 5/8 in, nine 1/4 in sockets that run on the bit driver, 12 hex keys and 30 bits.
 
@@ -352,6 +352,7 @@ For tools you'll keep for years, it helps. STANLEY and CRAFTSMAN back their tool
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the STANLEY 94-248 rose from $55.92 to $69.99.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the KingTool DS-HDT001 dropped from $89.99 to $80.99.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMMT99447 dropped from $62.98 to $52.99.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.

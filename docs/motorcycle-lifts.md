@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/motorcycle-lifts.csv
 
 ## Quick answer
 
-Our top pick is the Black Widow Hydraulic Lift Jack at $199.99, rated 4.5 stars from 265 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Black Widow Hydraulic Lift Jack at $199.99, rated 4.5 stars from 265 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Black Widow Hydraulic Lift Jack](https://www.amazon.com/dp/B00NJ3GFPE?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (265 reviews). A hydraulic jack that lifts a little higher than the imports (16 inches), with lock stops at 9.25, 12.5, and 15 inches and a 1-year warranty.
 - Best Budget: [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1), $59.90, 4.7 stars (1,463 reviews). The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.
@@ -26,7 +26,7 @@ A motorcycle lift gets both wheels off the ground for tire, chain, and suspensio
 | 1 | [Black Widow Hydraulic Lift Jack](https://www.amazon.com/dp/B00NJ3GFPE?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 265 | 92 | Best Overall |
 | 2 | [VEVOR JL-M03108](https://www.amazon.com/dp/B0F78SB4W3?tag=toolboxtop10-20&linkCode=ll1) | $877.90 | 4.6 | 188 | 92 |  |
 | 3 | [VEVOR 1,500 lb Hydraulic Jack](https://www.amazon.com/dp/B0C4KQH4SC?tag=toolboxtop10-20&linkCode=ll1) | $101.90 | 4.3 | 2219 | 89 |  |
-| 4 | [VIVOHOME 1,500 lb Hydraulic Jack](https://www.amazon.com/dp/B0732WP8D9?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.3 | 1924 | 89 |  |
+| 4 | [VIVOHOME 1,500 lb Hydraulic Jack](https://www.amazon.com/dp/B0732WP8D9?tag=toolboxtop10-20&linkCode=ll1) | $151.99 | 4.3 | 1924 | 89 |  |
 | 5 | [APlusLift MT1500X](https://www.amazon.com/dp/B075HTDCJQ?tag=toolboxtop10-20&linkCode=ll1) | $1,589.00 | 4.6 | 417 | 88 | Money No Object |
 | 6 | [VEVOR 350 lb Dirt Bike Lift](https://www.amazon.com/dp/B0CQ2DMK86?tag=toolboxtop10-20&linkCode=ll1) | $152.90 | 4.0 | 409 | 87 |  |
 | 7 | [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1) | $59.90 | 4.7 | 1463 | 77 | Best Budget |
@@ -119,7 +119,7 @@ Review: https://toolboxtop10.com/motorcycle-lifts.html#B0C4KQH4SC
 
 VIVOHOME 1,500 lb Hydraulic Motorcycle Lift Jack
 
-Price $159.99, 4.3 stars from 1924 Amazon reviews, score 89. 200+/mo.
+Price $151.99, 4.3 stars from 1924 Amazon reviews, score 89. 200+/mo.
 
 VIVOHOME's hydraulic jack, with a published fitment note that's worth reading: it needs 4.5 inches of ground clearance and won't fit bikes with full lower fairings.
 

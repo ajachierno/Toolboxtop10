@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-lawn-mowers.csv
 
 ## Quick answer
 
-Our top pick is the Greenworks MO60L424 at $449.99, rated 4.4 stars from 720 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Greenworks MO60L424 at $699.99, rated 4.4 stars from 720 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [Greenworks MO60L424](https://www.amazon.com/dp/B09SY912MK?tag=toolboxtop10-20&linkCode=ll1), $449.99, 4.4 stars (720 reviews). A full-size 21-inch self-propelled mower with a brushless motor, rear-wheel drive and two 4.0Ah batteries, for well under EGO's self-propelled price.
+- Best Overall: [Greenworks MO60L424](https://www.amazon.com/dp/B09SY912MK?tag=toolboxtop10-20&linkCode=ll1), $699.99, 4.4 stars (720 reviews). A full-size 21-inch self-propelled mower with a brushless motor, rear-wheel drive and two 4.0Ah batteries, for well under EGO's self-propelled price.
 - Best Budget: [WORX WG733.1](https://www.amazon.com/dp/B0GT4WP24L?tag=toolboxtop10-20&linkCode=ll1), $149.98, 4.2 stars (121 reviews). A compact 14-inch WORX mower with a brushless motor, a 20V 5.0Ah battery and charger, and a deck that cuts close to fences and bed edges. It runs on WORX's PowerShare batteries.
 - Money No Object: [EGO LM2134SP-2](https://www.amazon.com/dp/B0CVSG63DG?tag=toolboxtop10-20&linkCode=ll1), $879.99, 4.4 stars (430 reviews). EGO's 800 Series self-propelled mower with two 6.0Ah batteries for up to 100 minutes of mowing and Touch Drive speed control.
 - Skip: Litheli EGT010172. The listing itself says it mows about 1,300 sq ft per charge, a tiny fraction of what the mowers we rank cover, and it's rated 3.7 stars.
@@ -23,7 +23,7 @@ A cordless lawn mower starts with a button, needs no gas or oil changes and is m
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Greenworks MO60L424](https://www.amazon.com/dp/B09SY912MK?tag=toolboxtop10-20&linkCode=ll1) | $449.99 | 4.4 | 720 | 95 | Best Overall |
+| 1 | [Greenworks MO60L424](https://www.amazon.com/dp/B09SY912MK?tag=toolboxtop10-20&linkCode=ll1) | $699.99 | 4.4 | 720 | 95 | Best Overall |
 | 2 | [Greenworks MO80L416](https://www.amazon.com/dp/B0CLSC6B2T?tag=toolboxtop10-20&linkCode=ll1) | $519.99 | 4.5 | 896 | 92 |  |
 | 3 | [EGO LM2134SP-2](https://www.amazon.com/dp/B0CVSG63DG?tag=toolboxtop10-20&linkCode=ll1) | $879.99 | 4.4 | 430 | 90 | Money No Object |
 | 4 | [WORX WG745](https://www.amazon.com/dp/B0DT143V9J?tag=toolboxtop10-20&linkCode=ll1) | $259.99 | 4.3 | 209 | 83 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Greenworks 60V 21" Brushless Self-Propelled Lawn Mower, Two 4.0Ah Batteries (MO60L424)
 
-Price $449.99, 4.4 stars from 720 Amazon reviews, score 95. 1K+/mo.
+Price $699.99, 4.4 stars from 720 Amazon reviews, score 95. 1K+/mo.
 
 A full-size 21-inch self-propelled mower with a brushless motor, rear-wheel drive and two 4.0Ah batteries, for well under EGO's self-propelled price.
 
@@ -331,6 +331,7 @@ Mower batteries are expensive. Pick a platform (EGO, Greenworks, WORX) whose tri
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 10 of 11 listings. Biggest price moves: the Greenworks MO60L424 rose from $449.99 to $699.99.
 - 2026-12-21: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO LM2114 rose from $449 to $499.
 - 2026-12-20: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO LM2114 dropped from $499 to $449.

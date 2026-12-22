@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tool-bags.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWST560104 at $82.96, rated 4.8 stars from 714 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the DEWALT DWST560104 at $82.96, rated 4.8 stars from 714 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [DEWALT DWST560104](https://www.amazon.com/dp/B0BWSPLN9S?tag=toolboxtop10-20&linkCode=ll1), $82.96, 4.8 stars (714 reviews). DEWALT's large jobsite bag: 33 pockets including one sized for a drill and battery, an IP54 water-resistant zippered compartment, a waterproof hard base and a hi-vis yellow lining so tools are easy to spot.
 - Best Budget: [WORKPRO W136007A](https://www.amazon.com/dp/B017SODKZ2?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.7 stars (17,057 reviews). A wide-mouth zippered bag on a molded waterproof base, with a metal frame that holds the opening wide. 16,000+ reviews at 4.7 stars and a 2-year warranty for about $26.
@@ -26,7 +26,7 @@ We pulled the best-selling tool bags on Amazon — open-top totes, zippered tech
 | 1 | [DEWALT DWST560104](https://www.amazon.com/dp/B0BWSPLN9S?tag=toolboxtop10-20&linkCode=ll1) | $82.96 | 4.8 | 714 | 96 | Best Overall |
 | 2 | [WORKPRO W136007A](https://www.amazon.com/dp/B017SODKZ2?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.7 | 17057 | 95 | Best Budget |
 | 3 | [Klein Tools 5541610-14](https://www.amazon.com/dp/B00MS16CU6?tag=toolboxtop10-20&linkCode=ll1) | $108.73 | 4.8 | 2014 | 93 | Money No Object |
-| 4 | [WORKPRO 18 in Open Top](https://www.amazon.com/dp/B09P4Y2VK5?tag=toolboxtop10-20&linkCode=ll1) | $25.98 | 4.7 | 4768 | 92 |  |
+| 4 | [WORKPRO 18 in Open Top](https://www.amazon.com/dp/B09P4Y2VK5?tag=toolboxtop10-20&linkCode=ll1) | $20.69 | 4.7 | 4768 | 92 |  |
 | 5 | [UUP TB01-BLGN-01](https://www.amazon.com/dp/B0D2RH3NHK?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.7 | 1720 | 91 |  |
 | 6 | [Veitorld STB-03](https://www.amazon.com/dp/B0HD779YBS?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 560 | 89 |  |
 | 7 | [Amazon Basics 12 in, 16-pocket](https://www.amazon.com/dp/B0788C34VB?tag=toolboxtop10-20&linkCode=ll1) | $15.74 | 4.7 | 11330 | 88 |  |
@@ -120,7 +120,7 @@ Review: https://toolboxtop10.com/tool-bags.html#B00MS16CU6
 
 WORKPRO 18 in. Open-Top Tool Bag with Waterproof Molded Base
 
-Price $25.98, 4.7 stars from 4768 Amazon reviews, score 92. 900+/mo.
+Price $20.69, 4.7 stars from 4768 Amazon reviews, score 92. 900+/mo.
 
 The budget hard-base tote. A wide-mouth 18 in bag with a waterproof molded bottom and 20 pockets — one of the cheapest bags here that stand up and shrug off a wet floor.
 
@@ -344,6 +344,7 @@ Denier (D) measures fabric thickness. 600D is fine for a light-duty tote; 1200D�
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 18 in Open Top dropped from $25.98 to $20.69.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWST560104 dropped from $94.98 to $82.96.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the UUP TB01-BLGN-01 dropped from $31.99 to $28.99.

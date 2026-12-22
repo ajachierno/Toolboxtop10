@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-shop-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the Seesii K-903 at $104.49, rated 4.6 stars from 469 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Seesii K-903 at $104.49, rated 4.6 stars from 469 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Seesii K-903](https://www.amazon.com/dp/B0F18SDY67?tag=toolboxtop10-20&linkCode=ll1), $104.49, 4.6 stars (469 reviews). A complete kit: 2.6-gallon wet/dry vac, two 4.0Ah batteries, and a charger for $104.49. It's the pick if you don't own a battery platform and don't want to start one.
 - Best Budget: [CRAFTSMAN CMCV002B](https://www.amazon.com/dp/B07MHZJVM4?tag=toolboxtop10-20&linkCode=ll1), $95.00, 4.6 stars (1,374 reviews). A 2-gallon V20 wet/dry vac with the longest hose of the 2-gallon group. At $95 it costs less than the DEWALT and Milwaukee bare vacs on the list.
@@ -30,7 +30,7 @@ A cordless shop vac handles spills, car interiors, and jobsite dust without hunt
 | 5 | [ReliaRoads RCSV-20](https://www.amazon.com/dp/B0CLS6VPYH?tag=toolboxtop10-20&linkCode=ll1) | $71.97 | 4.6 | 665 | 83 |  |
 | 6 | [JESIMAIK Cordless Shop Vac 4.2 gal](https://www.amazon.com/dp/B0HBQK35V3?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 26 | 83 |  |
 | 7 | [DEWALT DCV581H](https://www.amazon.com/dp/B00DD1UQ3Y?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.4 | 8760 | 82 |  |
-| 8 | [RYOBI PCL734B](https://www.amazon.com/dp/B0D23RX8NH?tag=toolboxtop10-20&linkCode=ll1) | $125.69 | 4.5 | 281 | 82 |  |
+| 8 | [RYOBI PCL734B](https://www.amazon.com/dp/B0D23RX8NH?tag=toolboxtop10-20&linkCode=ll1) | $129.90 | 4.5 | 281 | 82 |  |
 | 9 | [EGO WDV0900](https://www.amazon.com/dp/B0CMT9ML47?tag=toolboxtop10-20&linkCode=ll1) | $329.99 | 4.7 | 321 | 81 | Money No Object |
 | 10 | [Vacmaster DVOM202P](https://www.amazon.com/dp/B0FVFKJWC5?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.2 | 166 | 78 |  |
 
@@ -234,7 +234,7 @@ Review: https://toolboxtop10.com/cordless-shop-vacuums.html#B00DD1UQ3Y
 
 RYOBI ONE+ 18V Link Cordless 3 Gallon Wet/Dry Vacuum, Tool Only (PCL734B)
 
-Price $125.69, 4.5 stars from 281 Amazon reviews, score 82. 700+/mo.
+Price $129.90, 4.5 stars from 281 Amazon reviews, score 82. 700+/mo.
 
 RYOBI's ONE+ 18V wet/dry vac with a 3-gallon tank, two power settings and a HEPA filter, for owners of RYOBI batteries.
 

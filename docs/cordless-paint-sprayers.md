@@ -124,7 +124,7 @@ Tilswall Cordless Paint Sprayer Dreamer400, Fits DEWALT 20V (No Battery)
 
 Price $39.99, 4.1 stars from 954 Amazon reviews, score 77. 200+/mo.
 
-The most-reviewed cordless sprayer in the search: a light handheld HVLP gun that runs on DEWALT 20V packs, with three spray patterns and a 0 to 450 ml/min flow dial. It's sold tool-only, so it's the cheap way in only if you already own the batteries.
+The second most-reviewed cordless sprayer in the search: a light handheld HVLP gun that runs on DEWALT 20V packs, with three spray patterns and a 0 to 450 ml/min flow dial. It's sold tool-only, so it's the cheap way in only if you already own the batteries.
 
 Best for: DEWALT 20V owners painting furniture, cabinets and small fences.
 
@@ -289,7 +289,7 @@ PEMMKORE Cordless Paint Sprayer, 32000RPM Spray Paint Gun with 2x4000mAh Battery
 
 Price $59.89, 3.3 stars from 11 Amazon reviews, score 52. 400+/mo.
 
-A complete kit with two batteries, a charger, a 1400 ml cup, six brass nozzles and an LED light. It sells 400+ a month and costs about $4 less than the NANWEI kit for a similar package.
+A complete kit with two batteries, a charger, a 1400 ml cup, six brass nozzles and an LED light. It sells 400+ a month and costs about $15 less than the NANWEI kit for a similar package.
 
 Best for: Buyers who want a kit with the widest nozzle range, down to 0.5 mm for fine detail.
 

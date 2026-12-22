@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the VEVOR 9926 at $56.90, rated 4.5 stars from 214 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the VEVOR 9926 at $56.90, rated 4.5 stars from 214 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -57,7 +57,7 @@
     "label": "Money No Object",
     "asin": "B000056NOA",
     "name": "Makita 9404",
-    "price": 390.0,
+    "price": 390.04,
     "rating": 4.6,
     "reviews_count": 904,
     "reason": "Makita's variable-speed 4x24: auto-tracking, 84 dB, flush sanding on the nose and side, and a 16.4-foot cord.",
@@ -127,7 +127,7 @@
    "name": "Jellas 7Amp Handheld Belt Sander, 3 x 21 Inch with Dust Bag",
    "brand": "Jellas",
    "model": "S1T-SW02A-76",
-   "price": 69.99,
+   "price": 62.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1061,
@@ -253,7 +253,7 @@
    "name": "Makita 9404 4\" x 24\" Belt Sander, with Variable Speed",
    "brand": "Makita",
    "model": "9404",
-   "price": 390.0,
+   "price": 390.04,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 904,
@@ -268,7 +268,7 @@
     "16.4-foot cord"
    ],
    "cons": [
-    "$390",
+    "$390.04",
     "Listing showed only 2 left in stock"
    ],
    "specs": {
@@ -548,6 +548,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Jellas S1T-SW02A-76 dropped from $69.99 to $62.99."
+  },
   {
    "date": "2026-12-19",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the WEN HB321V dropped from $54.99 to $46.55."

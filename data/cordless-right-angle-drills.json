@@ -6,6 +6,7 @@
   "data_captured": "2026-12-16",
   "audited": "2026-12-16",
   "changelog": [
+    {"date": "2026-12-22", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the ADOTOCAM ZJ-001Z dropped from $79.99 to $69.99."},
     {"date": "2026-12-20", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCD740B dropped from $164.25 to $128.64."},
     {"date": "2026-12-16", "note": "Full audit. Replaced the Alloyman AM-HS-ZJ-DQ, which Amazon lists as currently unavailable, with the DEWALT DCD740B ($167, 4.6 stars on 2,972 reviews). The ALLOY POWER drill we warned about is also unavailable, so the tool to avoid is now the XIIW KBD03, a 12V drill rated at about 160 in-lb on a battery that fits nothing else."},
     {"date": "2026-12-16", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%."},
@@ -91,7 +92,7 @@
       "brand": "Milwaukee",
       "model": "2415-20",
       "image": "https://m.media-amazon.com/images/I/51FSsTrLKVL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-22",
       "price": 95.00,
       "rating": 4.7,
       "reviews_count": 1831,
@@ -128,8 +129,8 @@
       "brand": "RYOBI",
       "model": "PSBRA02B",
       "image": "https://m.media-amazon.com/images/I/61mZNQ+Xw0L._AC_SL1500_.jpg",
-      "price_checked": "2026-12-21",
-      "price": 92.44,
+      "price_checked": "2026-12-22",
+      "price": 94.99,
       "rating": 4.7,
       "reviews_count": 665,
       "bought": "200+/mo",
@@ -164,7 +165,7 @@
       "brand": "Bosch",
       "model": "PS11-102",
       "image": "https://m.media-amazon.com/images/I/51hYLPLQGtL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-22",
       "price": 139.00,
       "rating": 4.5,
       "reviews_count": 1035,
@@ -200,8 +201,8 @@
       "brand": "Milwaukee",
       "model": "2807-20",
       "image": "https://m.media-amazon.com/images/I/51DVvsBDUvL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-21",
-      "price": 240.22,
+      "price_checked": "2026-12-22",
+      "price": 239.49,
       "rating": 4.3,
       "reviews_count": 599,
       "bought": "300+/mo",
@@ -237,7 +238,7 @@
       "brand": "Milwaukee",
       "model": "2808-20",
       "image": "https://m.media-amazon.com/images/I/61kPo56hX4L._AC_SL1500_.jpg",
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-22",
       "price": 240.98,
       "rating": 4.2,
       "reviews_count": 318,
@@ -275,7 +276,7 @@
       "brand": "Makita",
       "model": "XAD01Z",
       "image": "https://m.media-amazon.com/images/I/61arExv9g3L._AC_SL1500_.jpg",
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-22",
       "price": 244.00,
       "rating": 4.4,
       "reviews_count": 146,
@@ -310,7 +311,7 @@
       "brand": "Milwaukee",
       "model": "C18RAD-0",
       "image": "https://m.media-amazon.com/images/I/51eEqLqk0wL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-22",
       "price": 173.00,
       "rating": 4.5,
       "reviews_count": 331,
@@ -346,7 +347,7 @@
       "brand": "VEVOR",
       "model": "DJZO5030-10",
       "image": "https://m.media-amazon.com/images/I/61i8kB623RL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-22",
       "price": 67.90,
       "rating": 4.4,
       "reviews_count": 84,
@@ -382,8 +383,8 @@
       "brand": "ADOTOCAM",
       "model": "ZJ-001Z",
       "image": "https://m.media-amazon.com/images/I/71f9LtNM3NL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-21",
-      "price": 79.99,
+      "price_checked": "2026-12-22",
+      "price": 69.99,
       "rating": 4.8,
       "reviews_count": 89,
       "bought": "400+/mo",
@@ -413,10 +414,10 @@
         "Only 89 reviews"
       ]
     },
-    {"asin": "B007ML7DHS", "name": "DEWALT DCD740B 20-Volt MAX Li-Ion Right Angle Drill (Tool Only)", "brand": "DEWALT", "model": "DCD740B", "image": "https://m.media-amazon.com/images/I/51r4CoQs0PL._AC_SL1000_.jpg", "price_checked": "2026-12-21", "price": 128.64, "rating": 4.6, "reviews_count": 2972, "bought": "200+/mo", "specs": {"chuck": "3/8 in ratcheting", "torque": null, "speed": "Two speeds, 0-650 / 0-2,000 RPM", "platform": "DEWALT 20V MAX, not included", "extras": "4 in head length, multi-grip trigger, deep hex pocket for 2 in bits"}, "features": {"brushless": false, "battery_included": false, "torque_300": false, "clutch": false}, "verdict": "DEWALT's 20V right-angle drill: a 4-inch head that fits between studs and joists, two speed ranges and a trigger you can reach from several grips.", "best_for": "DEWALT 20V owners who need a compact angle drill for cabinets and framing bays.", "skip_if": "You want a brushless motor or a published torque figure; the listing gives neither.", "pros": ["4.6 stars on 2,972 reviews", "4 in front-to-back head", "Two speed ranges up to 2,000 RPM"], "cons": ["Bare tool, battery and charger sold separately", "Brushed motor", "Sold by a third-party store when we checked"]}
+    {"asin": "B007ML7DHS", "name": "DEWALT DCD740B 20-Volt MAX Li-Ion Right Angle Drill (Tool Only)", "brand": "DEWALT", "model": "DCD740B", "image": "https://m.media-amazon.com/images/I/51r4CoQs0PL._AC_SL1000_.jpg", "price_checked": "2026-12-22", "price": 128.64, "rating": 4.6, "reviews_count": 2972, "bought": "200+/mo", "specs": {"chuck": "3/8 in ratcheting", "torque": null, "speed": "Two speeds, 0-650 / 0-2,000 RPM", "platform": "DEWALT 20V MAX, not included", "extras": "4 in head length, multi-grip trigger, deep hex pocket for 2 in bits"}, "features": {"brushless": false, "battery_included": false, "torque_300": false, "clutch": false}, "verdict": "DEWALT's 20V right-angle drill: a 4-inch head that fits between studs and joists, two speed ranges and a trigger you can reach from several grips.", "best_for": "DEWALT 20V owners who need a compact angle drill for cabinets and framing bays.", "skip_if": "You want a brushless motor or a published torque figure; the listing gives neither.", "pros": ["4.6 stars on 2,972 reviews", "4 in front-to-back head", "Two speed ranges up to 2,000 RPM"], "cons": ["Bare tool, battery and charger sold separately", "Brushed motor", "Sold by a third-party store when we checked"]}
   ],
   "avoid": [
-    {"asin": "B0H5WLXKRP", "name": "XIIW Cordless Right Angle Drill 12V, Compact 90 Degree Drill with 2.0Ah Battery (KBD03)", "brand": "XIIW", "model": "KBD03", "image": "https://m.media-amazon.com/images/I/71TPs1hD3UL._AC_SL1500_.jpg", "price_checked": "2026-12-21", "price": 55.99, "rating": 3.8, "reviews_count": 47, "flag": "880 RPM top speed; battery fits nothing else; 3.8 stars", "verdict": "A 12V angle drill with 18 N-m (about 160 in-lb) of torque and an 880 RPM top speed, on a battery that doesn't fit any major tool line.", "reasons": ["The listing rates it at 18 N-m, about 160 in-lb, less than half the 350 in-lb of the RYOBI PSBRA02B and the 400 in-lb claimed for the VEVOR and ADOTOCAM drills.", "Its top speed is 880 RPM, so drilling holes in studs is slow next to the 2,000 RPM DEWALT DCD740B.", "The 12V battery is a no-name pack, so it won't swap with any DEWALT, Milwaukee or RYOBI tool and a replacement depends on one seller.", "It's rated 3.8 stars, the lowest of the right-angle drills we looked at."]}
+    {"asin": "B0H5WLXKRP", "name": "XIIW Cordless Right Angle Drill 12V, Compact 90 Degree Drill with 2.0Ah Battery (KBD03)", "brand": "XIIW", "model": "KBD03", "image": "https://m.media-amazon.com/images/I/71TPs1hD3UL._AC_SL1500_.jpg", "price_checked": "2026-12-22", "price": 55.99, "rating": 3.8, "reviews_count": 47, "flag": "880 RPM top speed; battery fits nothing else; 3.8 stars", "verdict": "A 12V angle drill with 18 N-m (about 160 in-lb) of torque and an 880 RPM top speed, on a battery that doesn't fit any major tool line.", "reasons": ["The listing rates it at 18 N-m, about 160 in-lb, less than half the 350 in-lb of the RYOBI PSBRA02B and the 400 in-lb claimed for the VEVOR and ADOTOCAM drills.", "Its top speed is 880 RPM, so drilling holes in studs is slow next to the 2,000 RPM DEWALT DCD740B.", "The 12V battery is a no-name pack, so it won't swap with any DEWALT, Milwaukee or RYOBI tool and a replacement depends on one seller.", "It's rated 3.8 stars, the lowest of the right-angle drills we looked at."]}
   ],
   "buyers_guide": [
     {

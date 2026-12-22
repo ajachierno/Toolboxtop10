@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/laser-distance-measures.csv
 
 ## Quick answer
 
-Our top pick is the MILESEEY D5 at $29.99, rated 4.5 stars from 9,909 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the MILESEEY D5 at $29.99, rated 4.5 stars from 9,909 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [MILESEEY D5](https://www.amazon.com/dp/B085NX87K3?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.5 stars (9,909 reviews). A budget laser measure with an electronic angle sensor, 229 ft range and ±1/16 inch accuracy, rated IP54 with a 2-year assurance.
 - Best Budget: [RockSeed S2](https://www.amazon.com/dp/B0FPLD3LL7?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.4 stars (22,910 reviews). Tied for the best seller and the most-reviewed laser measure here: 165 ft range, ±1/16 inch, two bubble levels, area and volume modes, IP54, for about $24.
@@ -30,7 +30,7 @@ A laser distance measure reads distance with a button press, then works out area
 | 5 | [RockSeed S2](https://www.amazon.com/dp/B0FPLD3LL7?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.4 | 22910 | 86 | Best Budget |
 | 6 | [DTAPE S5V](https://www.amazon.com/dp/B0D48DY5YJ?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.5 | 5282 | 86 |  |
 | 7 | [Bosch GLM400C](https://www.amazon.com/dp/B07L8LWXZB?tag=toolboxtop10-20&linkCode=ll1) | $214.00 | 4.5 | 586 | 86 | Money No Object |
-| 8 | [Fanttik A10 Pro](https://www.amazon.com/dp/B0F8VQVS28?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 636 | 85 |  |
+| 8 | [Fanttik A10 Pro](https://www.amazon.com/dp/B0F8VQVS28?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 636 | 85 |  |
 | 9 | [Bosch GLM100-23](https://www.amazon.com/dp/B0C76CPGC7?tag=toolboxtop10-20&linkCode=ll1) | $44.92 | 4.6 | 2876 | 82 |  |
 | 10 | [Klein Tools 93LDM100C](https://www.amazon.com/dp/B09VJS94G3?tag=toolboxtop10-20&linkCode=ll1) | $38.79 | 4.5 | 1193 | 82 |  |
 
@@ -217,7 +217,7 @@ Review: https://toolboxtop10.com/laser-distance-measures.html#B07L8LWXZB
 
 Fanttik A10 Pro 2-in-1 Digital Laser Tape Measure, 165 ft
 
-Price $59.99, 4.4 stars from 636 Amazon reviews, score 85. 10K+/mo.
+Price $69.99, 4.4 stars from 636 Amazon reviews, score 85. 10K+/mo.
 
 A laser measure and digital tape in one, with a color screen, a ±1° angle readout and USB-C charging. The laser side is ±1/8 inch, less precise than most here.
 
@@ -330,6 +330,7 @@ Some dual-laser models advertise the two directions added together, so a '656 ft
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 10 of 11 listings. Biggest price moves: the Fanttik A10 Pro rose from $59.99 to $69.99.
 - 2026-12-19: All 10 picks and the avoid pick kept after a best-seller check. Prices, ratings and review counts re-checked.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the Bosch GLM165-40 dropped from $99 to $89.75.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the Klein Tools 93LDM100C rose from $31.98 to $36.46; the Bosch GLM165-40 rose from $89.75 to $99.

@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/mini-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,328 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,328 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [SEESII M8 Max](https://www.amazon.com/dp/B0G7DY678V?tag=toolboxtop10-20&linkCode=ll1), $49.98, 4.4 stars (4,328 reviews). SEESII's step-up mini saw: brushless, an auto oiler, both bar sizes and two batteries at 3.2 lb.
-- Best Budget: [Tietoc MNCS-118](https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1), $32.99, 4.4 stars (23,636 reviews). The most-reviewed mini saw here, with 23,636 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $32.99.
+- Best Budget: [Tietoc MNCS-118](https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.4 stars (23,636 reviews). The most-reviewed mini saw here, with 23,636 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $29.99.
 - Money No Object: [Greenworks CS24L210](https://www.amazon.com/dp/B0BML4QZQJ?tag=toolboxtop10-20&linkCode=ll1), $94.99, 4.4 stars (730 reviews). A name-brand mini saw with a brushless motor, tool-free tensioning and a battery that fits Greenworks' 24V tools.
 - Skip: VOTLEMI VT2602. Its power and runtime claims can't both be true on the battery it ships with.
 
@@ -26,8 +26,8 @@ A mini chainsaw is a light, one-handed battery saw for pruning and small branche
 | 1 | [SEESII M8 Max](https://www.amazon.com/dp/B0G7DY678V?tag=toolboxtop10-20&linkCode=ll1) | $49.98 | 4.4 | 4328 | 95 | Best Overall |
 | 2 | [SEESII M8 Boost](https://www.amazon.com/dp/B0FJS7GG29?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.5 | 17975 | 90 |  |
 | 3 | [DEJUNPIOOL JY-CH0701](https://www.amazon.com/dp/B0DSJ7KL9L?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 1015 | 90 |  |
-| 4 | [Supstable BL-168](https://www.amazon.com/dp/B0FLDGFDB6?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.3 | 5479 | 89 |  |
-| 5 | [Tietoc MNCS-118](https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.4 | 23636 | 80 | Best Budget |
+| 4 | [Supstable BL-168](https://www.amazon.com/dp/B0FLDGFDB6?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.3 | 5479 | 89 |  |
+| 5 | [Tietoc MNCS-118](https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 23636 | 80 | Best Budget |
 | 6 | [SEESII M6 Lite](https://www.amazon.com/dp/B0B3LVT3CD?tag=toolboxtop10-20&linkCode=ll1) | $33.29 | 4.5 | 17975 | 80 |  |
 | 7 | [Saker SK1806D-G](https://www.amazon.com/dp/B0DGY3NHJV?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.5 | 4809 | 80 |  |
 | 8 | [Greenworks CS24L210](https://www.amazon.com/dp/B0BML4QZQJ?tag=toolboxtop10-20&linkCode=ll1) | $94.99 | 4.4 | 730 | 80 | Money No Object |
@@ -116,7 +116,7 @@ Review: https://toolboxtop10.com/mini-chainsaws.html#B0DSJ7KL9L
 
 Supstable Mini Chainsaw with 8 Inch and 6 Inch Bars, 1000W Brushless, 2 Batteries (BL-168)
 
-Price $53.99, 4.3 stars from 5479 Amazon reviews, score 89. 5K+/mo.
+Price $56.99, 4.3 stars from 5479 Amazon reviews, score 89. 5K+/mo.
 
 A brushless mini saw with both 6 and 8-inch bars and two batteries, for thicker limbs than a 6-inch saw can handle.
 
@@ -141,9 +141,9 @@ Review: https://toolboxtop10.com/mini-chainsaws.html#B0FLDGFDB6
 
 Tietoc 6 Inch Mini Electric Chainsaw Cordless with Auto Oiler (MNCS-118)
 
-Price $32.99, 4.4 stars from 23636 Amazon reviews, score 80. 20K+/mo.
+Price $29.99, 4.4 stars from 23636 Amazon reviews, score 80. 20K+/mo.
 
-The most-reviewed mini saw here, with 23,636 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $32.99.
+The most-reviewed mini saw here, with 23,636 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $29.99.
 
 Best for: Light pruning on a budget.
 
@@ -331,6 +331,7 @@ They're easier to control than a full saw, but they still cut flesh. Use both ha
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the Tietoc MNCS-118 dropped from $32.99 to $29.99.
 - 2026-12-16: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-13: Prices re-checked on 11 of 11 listings. Biggest price moves: the VOTLEMI VT2602 dropped from $39.99 to $29.99.
 - 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the VOTLEMI VT2602 rose from $28.49 to $39.99.

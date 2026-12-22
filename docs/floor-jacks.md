@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/floor-jacks.csv
 
 ## Quick answer
 
-Our top pick is the AV Steel AV-300102F at $169.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the AV Steel AV-300102F at $169.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [AV Steel AV-300102F](https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1), $169.99, 4.6 stars (262 reviews). The widest lift range here: a 3-1/8-inch entry that slides under low cars and a 19-7/8-inch top that reaches SUVs, with a dual-piston pump, a 3-ton rating and the ANSI/ASME PASE standard.
 - Best Budget: [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1), $53.67, 4.4 stars (2,033 reviews). The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.
@@ -29,7 +29,7 @@ A floor jack lifts one corner or end of a vehicle so you can set jack stands und
 | 5 | [Maxority MAX1901-20MIX](https://www.amazon.com/dp/B0DP7QCCMX?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.7 | 652 | 85 |  |
 | 6 | [VEVOR S385](https://www.amazon.com/dp/B0BT8XB4MK?tag=toolboxtop10-20&linkCode=ll1) | $67.90 | 4.3 | 1750 | 82 |  |
 | 7 | [LARBANKE S460-X](https://www.amazon.com/dp/B0GY3MRZG2?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 337 | 82 |  |
-| 8 | [BIG RED T83006](https://www.amazon.com/dp/B0028JW4PU?tag=toolboxtop10-20&linkCode=ll1) | $131.50 | 4.3 | 3962 | 81 |  |
+| 8 | [BIG RED T83006](https://www.amazon.com/dp/B0028JW4PU?tag=toolboxtop10-20&linkCode=ll1) | $122.70 | 4.3 | 3962 | 81 |  |
 | 9 | [AV Steel AV-250102F](https://www.amazon.com/dp/B0D2J99MFG?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 561 | 80 |  |
 | 10 | [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1) | $53.67 | 4.4 | 2033 | 75 | Best Budget |
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/floor-jacks.html#B0GY3MRZG2
 
 BIG RED Hydraulic Trolley Service/Floor Jack with Extra Saddle (SUVs and Extended Height Trucks), 3 Ton (T83006)
 
-Price $131.50, 4.3 stars from 3962 Amazon reviews, score 81. 900+/mo.
+Price $122.70, 4.3 stars from 3962 Amazon reviews, score 81. 900+/mo.
 
 The most-reviewed jack here and the highest lift: an extra-long saddle neck reaches 20-7/8 inches for trucks and SUVs, with a 3-ton rating for about $90.
 
@@ -231,7 +231,7 @@ Pros:
 
 - 20-7/8-in max lift, the highest here
 - 3,962 reviews
-- 3 ton for $131.50
+- 3 ton for $122.70
 
 Cons:
 

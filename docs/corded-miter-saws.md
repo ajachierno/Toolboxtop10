@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-miter-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,564 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,564 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [DEWALT DWS780](https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1), $449.00, 4.7 stars (2,564 reviews). The contractor's standard: a 12-inch double-bevel slider that crosscuts a 2x14 and marks the cut with a shadow line that never needs calibrating.
 - Best Budget: [Metabo HPT C10FCG2](https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.6 stars (805 reviews). Amazon's #1 power miter saw right now and the cheapest name-brand saw here: a light 10-inch chop saw with a 5-year warranty for $139.
@@ -29,7 +29,7 @@ We ranked 10 corded miter saws from Amazon's power miter saw best-sellers on rat
 | 4 | [DEWALT DWS716XPS](https://www.amazon.com/dp/B07SHJTPMY?tag=toolboxtop10-20&linkCode=ll1) | $422.74 | 4.8 | 1112 | 93 |  |
 | 5 | [DOVAMAN DMS01A](https://www.amazon.com/dp/B0D98B1P3T?tag=toolboxtop10-20&linkCode=ll1) | $189.96 | 4.4 | 822 | 89 |  |
 | 6 | [VEVOR J1G-ZP32-255](https://www.amazon.com/dp/B0F558MYPM?tag=toolboxtop10-20&linkCode=ll1) | $170.90 | 4.4 | 181 | 84 |  |
-| 7 | [DEWALT DWS715](https://www.amazon.com/dp/B07P8QTFRC?tag=toolboxtop10-20&linkCode=ll1) | $304.27 | 4.8 | 6954 | 83 |  |
+| 7 | [DEWALT DWS715](https://www.amazon.com/dp/B07P8QTFRC?tag=toolboxtop10-20&linkCode=ll1) | $299.99 | 4.8 | 6954 | 83 |  |
 | 8 | [DEWALT DWS713](https://www.amazon.com/dp/B07P7LX9DF?tag=toolboxtop10-20&linkCode=ll1) | $289.00 | 4.8 | 1391 | 83 |  |
 | 9 | [Makita LS1040](https://www.amazon.com/dp/B0000223I4?tag=toolboxtop10-20&linkCode=ll1) | $369.00 | 4.7 | 663 | 82 |  |
 | 10 | [Metabo HPT C10FCG2](https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 805 | 81 | Best Budget |
@@ -210,7 +210,7 @@ Review: https://toolboxtop10.com/corded-miter-saws.html#B0F558MYPM
 
 DEWALT 12-Inch Miter Saw, 15-Amp, Single Bevel, Compound (DWS715)
 
-Price $304.27, 4.8 stars from 6954 Amazon reviews, score 83. 500+/mo.
+Price $299.99, 4.8 stars from 6954 Amazon reviews, score 83. 500+/mo.
 
 The most-reviewed miter saw on Amazon, with 6,954 ratings at 4.8 stars. A 12-inch blade on a fixed arm, so it cuts a 2x8 square without the cost or bulk of a slider.
 

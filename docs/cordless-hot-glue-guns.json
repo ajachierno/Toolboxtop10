@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the CLEVAST HG01 at $29.99, rated 4.6 stars from 162 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the CLEVAST HG01 at $29.99, rated 4.6 stars from 162 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0CF5HMR69",
-    "name": "GoGonova GGU4-Li",
-    "price": 20.88,
-    "rating": 4.2,
-    "reviews_count": 5739,
-    "reason": "The most-reviewed cordless gun we found and a 1,000+ a month seller. It's a mini gun with a built-in 2Ah battery that charges over USB-C in about 1.5 hours, heats in 15 seconds by GoGonova's figure, and shuts itself off after 5 idle minutes. LEDs on top show the charge left.",
-    "amazon_url": "https://www.amazon.com/dp/B0CF5HMR69?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B001AH5EXK",
+    "name": "Surebonder CL-800F",
+    "price": 15.75,
+    "rating": 4.4,
+    "reviews_count": 15146,
+    "reason": "A 60 W full-size high-temperature gun that sits on a heated base. Lift it off and it runs cordless for up to 3 minutes; plug the cord in for continuous work. 15,146 reviews at 4.4 stars, for $15.75.",
+    "amazon_url": "https://www.amazon.com/dp/B001AH5EXK?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B0HJT93RV3",
-  "best_budget": "B0CF5HMR69",
+  "best_budget": "B001AH5EXK",
   "money_no_object": null
  },
  "products": [
@@ -241,7 +241,7 @@
    "name": "RYOBI ONE+ 18V Cordless Dual Temperature Glue Gun (Tool Only) with Tips",
    "brand": "RYOBI",
    "model": "P307",
-   "price": 64.81,
+   "price": 62.2,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 264,
@@ -325,15 +325,15 @@
    "name": "GoGonova Cordless Hot Glue Gun Kit, 2Ah Built-in Battery, USB-C, 25 Mini Sticks",
    "brand": "GoGonova",
    "model": "GGU4-Li",
-   "price": 20.88,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 5739,
    "score": 82,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Crafts and quick fixes with no batteries or cords to manage.",
    "bought_last_month": "2K+/mo",
-   "verdict": "The most-reviewed cordless gun we found and a 1,000+ a month seller. It's a mini gun with a built-in 2Ah battery that charges over USB-C in about 1.5 hours, heats in 15 seconds by GoGonova's figure, and shuts itself off after 5 idle minutes. LEDs on top show the charge left.",
+   "verdict": "The second most-reviewed cordless gun we found and a 1,000+ a month seller. It's a mini gun with a built-in 2Ah battery that charges over USB-C in about 1.5 hours, heats in 15 seconds by GoGonova's figure, and shuts itself off after 5 idle minutes. LEDs on top show the charge left.",
    "pros": [
     "5,739 reviews, the most on this list",
     "15-second heat-up and 5-minute auto shut-off",
@@ -414,7 +414,7 @@
    "rating": 4.4,
    "reviews_count": 15146,
    "score": 80,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Bench work where you glue in short bursts and want full-size output for little money.",
    "bought_last_month": "20K+/mo",
    "verdict": "A 60 W full-size high-temperature gun that sits on a heated base. Lift it off and it runs cordless for up to 3 minutes; plug the cord in for continuous work. 15,146 reviews at 4.4 stars, for $15.75.",
@@ -534,6 +534,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GoGonova GGU4-Li rose from $20.88 to $29.99."
+  },
   {
    "date": "2026-12-21",
    "note": "Full audit: re-checked every listing against Amazon. Replaced the THINKWORK W6117, Liumai SY-01 and WORKPRO W125330AC with the CLEVAST HG01, Surebonder CL-800F and GoGonova 20V gun, and updated the buyer's guide to match."

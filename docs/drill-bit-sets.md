@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/drill-bit-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DW1361 at $30.55, rated 4.8 stars from 29,208 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the DEWALT DW1361 at $30.55, rated 4.8 stars from 29,208 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [DEWALT DW1361](https://www.amazon.com/dp/B004GIO0F8?tag=toolboxtop10-20&linkCode=ll1), $30.55, 4.8 stars (29,208 reviews). The most-reviewed drill bit set on Amazon and the safe default: 21 titanium nitride coated bits from 1/16 to 1/2 inch, with doubles of the five smallest sizes that break most often. Pilot Point tips start on contact, and the shanks have flats so they don't spin in the chuck.
 - Best Budget: [CRAFTSMAN CMAM2214](https://www.amazon.com/dp/B07KHG79Z8?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.7 stars (3,071 reviews). The cheapest set here and still a full 1/16 to 1/2 inch run: 13 sizes with a spare 1/8 inch bit, split points and a gold oxide finish, all for $9.98. The bits are high-carbon steel, which is softer than HSS.

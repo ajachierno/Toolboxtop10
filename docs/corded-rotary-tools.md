@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-rotary-tools.csv
 
 ## Quick answer
 
-Our top pick is the PHALANX PDM-160D at $39.98, rated 4.6 stars from 148 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the PHALANX PDM-160D at $39.98, rated 4.6 stars from 148 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [PHALANX PDM-160D](https://www.amazon.com/dp/B0GTYM1QHG?tag=toolboxtop10-20&linkCode=ll1), $39.98, 4.6 stars (148 reviews). PHALANX's newer kit fixes the older one's wrench chuck with a keyless chuck, bumps the motor to 200 W and tops out at 38,000 rpm, the fastest here.
 - Best Budget: [WEN 2305](https://www.amazon.com/dp/B003BYRFH8?tag=toolboxtop10-20&linkCode=ll1), $22.54, 4.4 stars (17,530 reviews). The most-reviewed rotary tool here and one of the cheapest: variable speed, a spindle lock, a flex shaft and 80 accessories for about $22.
@@ -336,6 +336,7 @@ Eye protection always: cut-off wheels shatter. Use a dust mask for sanding and g
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the HARDELL DM12502SILHD-1 dropped from $89.99 to $79.99.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-15: Prices re-checked on 11 of 11 listings. Biggest price moves: the Dremel 4000-2/32 rose from $74.34 to $99; the PHALANX 180W dropped from $49.97 to $37.99.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the PHALANX 180W rose from $37.99 to $49.97.

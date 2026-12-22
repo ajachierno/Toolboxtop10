@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the BLACK+DECKER BEHT350FF at $59, rated 4.6 stars from 4,154 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the BLACK+DECKER BEHT350FF at $59, rated 4.6 stars from 4,154 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -126,7 +126,7 @@
    "name": "GARCARE Electric Hedge Trimmer Corded 4.5Amp 24-Inch, Rotary Handle (GHT25)",
    "brand": "GARCARE",
    "model": "GHT25",
-   "price": 79.99,
+   "price": 71.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 243,
@@ -208,7 +208,7 @@
    "name": "GARCARE Corded Electric Hedge Trimmer 4.8A, 24\" (610mm) Laser-Cut Blade (GHT08)",
    "brand": "GARCARE",
    "model": "GHT08",
-   "price": 89.99,
+   "price": 80.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 458,
@@ -223,7 +223,7 @@
     "Rotating rear handle for vertical cuts"
    ],
    "cons": [
-    "$89.99, about $31 more than the 22 in BLACK+DECKER",
+    "$80.99, about $22 more than the 22 in BLACK+DECKER",
     "3.2 kg (about 7 lb), tied for heaviest handheld here",
     "0.7 in capacity, just under 3/4 in"
    ],
@@ -291,7 +291,7 @@
    "name": "BLACK+DECKER Electric Hedge Trimmer, 16-Inch 3.0 Amp Compact Corded (BEHT100)",
    "brand": "BLACK+DECKER",
    "model": "BEHT100",
-   "price": 43.78,
+   "price": 39.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 9847,
@@ -299,7 +299,7 @@
    "award": null,
    "best_for": "Touch-ups on small shrubs and boxwoods.",
    "bought_last_month": "100+/mo",
-   "verdict": "The second-cheapest pick here at $43.78: a 16-inch blade, 3.0 A motor and 5/8-inch capacity for light shaping work, rated 4.6 stars on 9,847 reviews.",
+   "verdict": "The cheapest pick here at $39: a 16-inch blade, 3.0 A motor and 5/8-inch capacity for light shaping work, rated 4.6 stars on 9,847 reviews.",
    "pros": [
     "Lowest price here",
     "4.6 stars on 9,847 reviews",
@@ -537,6 +537,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER BEHT100 dropped from $43.78 to $39; the GARCARE GHT25 dropped from $79.99 to $71.99; the GARCARE GHT08 dropped from $89.99 to $80.99."
+  },
   {
    "date": "2026-12-21",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER BEHT100 rose from $39 to $43.78."

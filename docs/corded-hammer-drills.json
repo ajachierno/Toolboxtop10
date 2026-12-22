@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the Bosch HD18-2 at $169, rated 4.5 stars from 452 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the Bosch HD18-2 at $169, rated 4.5 stars from 452 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -248,7 +248,7 @@
    "name": "DEKOPRO 6-Amp 1/2-Inch Corded Hammer Drill, Variable Speed, Keyed Metal Chuck, 360° Side Handle, 12 Bits (DKPDIDE071C1)",
    "brand": "DEKOPRO",
    "model": "DKPDIDE071C1",
-   "price": 32.99,
+   "price": 28.3,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 111,
@@ -291,7 +291,7 @@
    "name": "Hammerhead 7.5-Amp 1/2 Inch Variable Speed Hammer Drill with 6pcs Bit (HAHD075)",
    "brand": "Hammerhead",
    "model": "HAHD075",
-   "price": 32.52,
+   "price": 32.93,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 2377,
@@ -336,7 +336,7 @@
    "name": "DEWALT Hammer Drill, 1/2-Inch, 7.8-Amp (DW511)",
    "brand": "DEWALT",
    "model": "DW511",
-   "price": 117.34,
+   "price": 108.65,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 725,
@@ -553,6 +553,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEKOPRO DKPDIDE071C1 dropped from $32.99 to $28.30."
+  },
   {
    "date": "2026-12-21",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DW511 rose from $107.58 to $117.34."

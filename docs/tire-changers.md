@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tire-changers.csv
 
 ## Quick answer
 
-Our top pick is the XK 580-690 at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the XK 580-690 at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [XK 580-690](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.5 stars (171 reviews). A shop tire changer and a computer wheel balancer sold together for $1,599, with a 5,600 lb bead breaker, rims up to 20 inches and tires up to 37 inches.
 - Best Budget: [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1), $60.13, 4.4 stars (524 reviews). The best-rated manual tire changer with a big review count. It breaks the bead, holds the wheel with a locking collar, and handles car, trailer, and mower tires up to 16 inches.
@@ -23,7 +23,7 @@ A tire changer pays for itself fast if you swap your own tires, run a trailer, o
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [XK 580-690](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1) | $1,599.00 | 4.5 | 171 | 92 | Best Overall |
-| 2 | [KATOOL KT-T830 + KT-B700](https://www.amazon.com/dp/B0CFF3QVH8?tag=toolboxtop10-20&linkCode=ll1) | $2,169.00 | 4.6 | 55 | 88 |  |
+| 2 | [KATOOL KT-T830 + KT-B700](https://www.amazon.com/dp/B0CFF3QVH8?tag=toolboxtop10-20&linkCode=ll1) | $2,198.00 | 4.6 | 55 | 88 |  |
 | 3 | [Rabaconda Street Bike Tire Changer](https://www.amazon.com/dp/B0BMQQBX5T?tag=toolboxtop10-20&linkCode=ll1) | $759.00 | 4.5 | 171 | 85 |  |
 | 4 | [KATOOL ME-T500](https://www.amazon.com/dp/B0D7PHNVHX?tag=toolboxtop10-20&linkCode=ll1) | $1,048.00 | 4.7 | 44 | 84 |  |
 | 5 | [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1) | $60.13 | 4.4 | 524 | 80 | Best Budget |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/tire-changers.html#B076XLNVQB
 
 KATOOL KT-T830 + KT-B700 Tire Changer and Wheel Balancer Combo with Bead Blaster, 12 to 26 in. Rims
 
-Price $2,169.00, 4.6 stars from 55 Amazon reviews, score 88. 50+/mo.
+Price $2,198.00, 4.6 stars from 55 Amazon reviews, score 88. 50+/mo.
 
 A shop-grade tire machine with a bead blaster, sold together with a wheel balancer. It's the #2 organic result for tire changers on Amazon, and the only pick here that covers mounting and balancing in one purchase.
 
@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- $2,169, the second most expensive pick here
+- $2,198, the second most expensive pick here
 - The spec table lists model 530Z+600 while the title says KT-T830 + KT-B700
 - 583 lb shipped; needs floor space and shop air
 

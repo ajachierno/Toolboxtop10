@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/utility-knives.csv
 
 ## Quick answer
 
-Our top pick is the VOTREK UK003 at $11.99, rated 4.8 stars from 519 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the VOTREK UK003 at $9.99, rated 4.8 stars from 519 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [VOTREK UK003](https://www.amazon.com/dp/B0GJFSCQHZ?tag=toolboxtop10-20&linkCode=ll1), $11.99, 4.8 stars (519 reviews). A two-pack of metal retractable box cutters that store spare blades in the handle and swap blades without tools. It's #4 in Amazon's utility knife results.
-- Best Budget: [WORKPRO W013053](https://www.amazon.com/dp/B097SXK3FG?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.8 stars (11,839 reviews). The best-selling and among the best-rated knives here: an aluminum retractable knife with three blade positions, quick blade changes and 10 spare blades, for under $10.
+- Best Overall: [VOTREK UK003](https://www.amazon.com/dp/B0GJFSCQHZ?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.8 stars (519 reviews). A two-pack of metal retractable box cutters that store spare blades in the handle and swap blades without tools. It's #4 in Amazon's utility knife results.
+- Best Budget: [CRAFTSMAN CMHT10352](https://www.amazon.com/dp/B0DTZT8VNB?tag=toolboxtop10-20&linkCode=ll1), $7.98, 4.6 stars (109 reviews). An all-metal folding knife with a high-visibility handle, push-button blade change and one spare blade stored in the handle, for under $8.
 - Skip: Milwaukee 48-22-1540. The title says utility knife, but the listing describes a folding pocket knife with a fixed tanto blade and screwdriver bits, not one that takes replaceable utility blades.
 
 A utility knife takes cheap replaceable blades for cutting boxes, carpet, drywall and rope. We ranked 10 best-sellers from WORKPRO, Klein, Milwaukee, STANLEY, REXBETI and others on rating, review volume and features (quick blade changes, blade storage, spare blades and a metal body). They're inexpensive enough that many people keep one in every drawer and toolbox.
@@ -22,14 +22,14 @@ A utility knife takes cheap replaceable blades for cutting boxes, carpet, drywal
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [VOTREK UK003](https://www.amazon.com/dp/B0GJFSCQHZ?tag=toolboxtop10-20&linkCode=ll1) | $11.99 | 4.8 | 519 | 98 | Best Overall |
-| 2 | [WORKPRO W013053](https://www.amazon.com/dp/B097SXK3FG?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.8 | 11839 | 93 | Best Budget |
+| 1 | [VOTREK UK003](https://www.amazon.com/dp/B0GJFSCQHZ?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.8 | 519 | 98 | Best Overall |
+| 2 | [WORKPRO W013053](https://www.amazon.com/dp/B097SXK3FG?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.8 | 11839 | 93 |  |
 | 3 | [WORKPRO Premium 3-pack](https://www.amazon.com/dp/B0DLFFJ3XY?tag=toolboxtop10-20&linkCode=ll1) | $22.61 | 4.8 | 11839 | 93 |  |
 | 4 | [Klein Tools 44306](https://www.amazon.com/dp/B0F1C1LFD9?tag=toolboxtop10-20&linkCode=ll1) | $20.98 | 4.8 | 920 | 92 |  |
 | 5 | [REXBETI REX056](https://www.amazon.com/dp/B081GGRYQ3?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.6 | 7778 | 91 |  |
-| 6 | [CRAFTSMAN CMHT10352](https://www.amazon.com/dp/B0DTZT8VNB?tag=toolboxtop10-20&linkCode=ll1) | $7.98 | 4.6 | 109 | 89 |  |
+| 6 | [CRAFTSMAN CMHT10352](https://www.amazon.com/dp/B0DTZT8VNB?tag=toolboxtop10-20&linkCode=ll1) | $7.98 | 4.6 | 109 | 89 | Best Budget |
 | 7 | [STANLEY 10-099](https://www.amazon.com/dp/B00002X204?tag=toolboxtop10-20&linkCode=ll1) | $5.99 | 4.3 | 4057 | 88 |  |
-| 8 | [Milwaukee 48-22-1502](https://www.amazon.com/dp/B00D0YR9A2?tag=toolboxtop10-20&linkCode=ll1) | $21.50 | 4.7 | 2013 | 88 |  |
+| 8 | [Milwaukee 48-22-1502](https://www.amazon.com/dp/B00D0YR9A2?tag=toolboxtop10-20&linkCode=ll1) | $22.64 | 4.7 | 2013 | 88 |  |
 | 9 | [DEWALT DWHT10998](https://www.amazon.com/dp/B0F5ZGCR62?tag=toolboxtop10-20&linkCode=ll1) | $9.55 | 4.6 | 241 | 81 |  |
 | 10 | [M MEEPO MM011](https://www.amazon.com/dp/B09JYJLQXF?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 5194 | 80 |  |
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 VOTREK Retractable Metal Utility Knife, Built-In Blade Storage, Tool-Free Blade Change, Safety Lock, 2 Pack with SK5 Blades (UK003)
 
-Price $11.99, 4.8 stars from 519 Amazon reviews, score 98. 4K+/mo.
+Price $9.99, 4.8 stars from 519 Amazon reviews, score 98. 4K+/mo.
 
 A two-pack of metal retractable box cutters that store spare blades in the handle and swap blades without tools. It's #4 in Amazon's utility knife results.
 
@@ -47,7 +47,7 @@ Best for: Two metal knives with on-board blade storage for under $10.
 
 Pros:
 
-- Two knives for $11.99
+- Two knives for $9.99
 - Blade storage in the handle
 - Tool-free blade change, 3 blade lengths
 - 2K+ bought last month
@@ -63,7 +63,7 @@ Specs: style: Retractable, 3 positions; count: 2; blades: SK5 spares; extras: Me
 Buy on Amazon: https://www.amazon.com/dp/B0GJFSCQHZ?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/utility-knives.html#B0GJFSCQHZ
 
-### 2. WORKPRO W013053 (Best Budget)
+### 2. WORKPRO W013053
 
 WORKPRO Premium Utility Knife, Retractable All-Metal Heavy Duty Box Cutter, Quick Change, with 10 Extra Blades
 
@@ -166,7 +166,7 @@ Specs: style: 1 retractable + 1 folding; count: 2; blades: 18 SK5; extras: Blade
 Buy on Amazon: https://www.amazon.com/dp/B081GGRYQ3?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/utility-knives.html#B081GGRYQ3
 
-### 6. CRAFTSMAN CMHT10352
+### 6. CRAFTSMAN CMHT10352 (Best Budget)
 
 CRAFTSMAN High-Visibility Folding Utility Knife with 1 Blade (CMHT10352)
 
@@ -225,7 +225,7 @@ Review: https://toolboxtop10.com/utility-knives.html#B00002X204
 
 Milwaukee Fastback Folding Utility Knife with Blade Storage (48-22-1502)
 
-Price $21.50, 4.7 stars from 2013 Amazon reviews, score 88. 2K+/mo.
+Price $22.64, 4.7 stars from 2013 Amazon reviews, score 88. 2K+/mo.
 
 Milwaukee's Fastback flips open with one hand and adds a gut hook for cutting string and a 10-gauge wire stripper, plus storage for spare blades and tool-free blade changes.
 
@@ -338,6 +338,7 @@ No. A utility knife takes cheap replaceable blades you swap when dull. A pocket 
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 10 of 11 listings. Biggest price moves: the VOTREK UK003 dropped from $11.99 to $9.99.
 - 2026-12-21: Prices re-checked on 10 of 11 listings. Biggest price moves: the REXBETI REX056 rose from $12.41 to $13.99.
 - 2026-12-17: Prices re-checked on 10 of 11 listings. Biggest price moves: the VOTREK UK003 rose from $9.99 to $11.99.
 - 2026-12-16: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pocket-hole-jigs.csv
 
 ## Quick answer
 
-Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,958 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,958 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Kreg KPHJ720PRO](https://www.amazon.com/dp/B08BQC8TGZ?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.8 stars (2,958 reviews). Kreg's 720PRO benchtop jig, with a clamp that sets itself to the board and an anti-slip drill guide, plus the bit, driver and screws to start.
 - Best Budget: [TBVHOMM PT-XKGDQM](https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.2 stars (1,478 reviews). A budget copy of the portable-jig idea that includes the clamp: nine positions, an 11-inch C-clamp held by magnets, a step bit and 20 screws.
@@ -24,7 +24,7 @@ A pocket hole jig guides a stepped bit into the board at about 15 degrees, so a 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Kreg KPHJ720PRO](https://www.amazon.com/dp/B08BQC8TGZ?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.8 | 2958 | 94 | Best Overall |
 | 2 | [VEVOR XRS040](https://www.amazon.com/dp/B0C8NKDQKD?tag=toolboxtop10-20&linkCode=ll1) | $56.90 | 4.5 | 1427 | 92 |  |
-| 3 | [Massca Pro M2](https://www.amazon.com/dp/B0855F6QQ5?tag=toolboxtop10-20&linkCode=ll1) | $95.99 | 4.7 | 805 | 91 |  |
+| 3 | [Massca Pro M2](https://www.amazon.com/dp/B0855F6QQ5?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.7 | 805 | 91 |  |
 | 4 | [Kreg KPHJ320-22](https://www.amazon.com/dp/B0B15KFCDW?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.7 | 2634 | 89 |  |
 | 5 | [TBVHOMM PT-XKGDQM](https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.2 | 1478 | 89 | Best Budget |
 | 6 | [Milescraft 7336](https://www.amazon.com/dp/B084SW48T6?tag=toolboxtop10-20&linkCode=ll1) | $38.12 | 4.6 | 1850 | 88 |  |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/pocket-hole-jigs.html#B0C8NKDQKD
 
 Massca Pro M2 Pocket Hole Jig, Aluminum, with Dust Spout, Adjustable Depth Knob and Support Bars
 
-Price $95.99, 4.7 stars from 805 Amazon reviews, score 91. 100+/mo.
+Price $89.99, 4.7 stars from 805 Amazon reviews, score 91. 100+/mo.
 
 An aluminum benchtop jig with a depth knob, a dust spout for a shop vac and support bars for long boards.
 
@@ -105,7 +105,7 @@ Pros:
 
 Cons:
 
-- $95.99 without a clamp
+- $89.99 without a clamp
 - Sold by Massca's own store, not Amazon
 
 Specs: thickness: Adjustable depth knob, 1/2 in plywood and up; clamp: T-track slot; clamp not included; body: Aluminum; extras: Dust spout, support bars for long boards, stepped bit, screws

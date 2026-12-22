@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wheel-balancers.csv
 
 ## Quick answer
 
-Our top pick is the XK 580/690 combo at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the XK 580/690 combo at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [XK 580/690 combo](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.5 stars (171 reviews). Two machines in one order: XK's 690 spin balancer (±1 g, dynamic, static, Alu 1-3 and motorcycle modes, 6 to 9 second cycle) and its 580 tire changer.
 - Best Budget: [ATPEAM AP-04-2690](https://www.amazon.com/dp/B093H7NHPF?tag=toolboxtop10-20&linkCode=ll1), $75.99, 4.2 stars (264 reviews). A 24-inch bubble balancer with the longest review record of the ones still in stock. Assembly is three parts: bolt the shaft to the base and drop the cone set on top.
@@ -24,7 +24,7 @@ A wheel balancer lets you balance car and light-truck tires at home instead of p
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [XK 580/690 combo](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1) | $1,599.00 | 4.5 | 171 | 88 | Best Overall |
 | 2 | [Ibextronic I40 PRO](https://www.amazon.com/dp/B0FKBCVMLB?tag=toolboxtop10-20&linkCode=ll1) | $648.00 | 4.8 | 9 | 78 |  |
-| 3 | [KATOOL KT-T830 + KT-B700](https://www.amazon.com/dp/B0CFF3QVH8?tag=toolboxtop10-20&linkCode=ll1) | $2,169.00 | 4.6 | 55 | 77 |  |
+| 3 | [KATOOL KT-T830 + KT-B700](https://www.amazon.com/dp/B0CFF3QVH8?tag=toolboxtop10-20&linkCode=ll1) | $2,198.00 | 4.6 | 55 | 77 |  |
 | 4 | [ATPEAM AP-04-2690](https://www.amazon.com/dp/B093H7NHPF?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.2 | 264 | 73 | Best Budget |
 | 5 | [KATOOL KT-T800 + KT-B700](https://www.amazon.com/dp/B0D1Y5QZBR?tag=toolboxtop10-20&linkCode=ll1) | $1,748.00 | 4.3 | 15 | 73 |  |
 | 6 | [KATOOL KT-B760](https://www.amazon.com/dp/B0GD6ZDN54?tag=toolboxtop10-20&linkCode=ll1) | $1,199.00 | 4.3 | 11 | 68 |  |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/wheel-balancers.html#B0FKBCVMLB
 
 KATOOL 2.0HP Tire Changer and Wheel Balancer Combo KT-T830 + KT-B700 with Bead Blaster
 
-Price $2,169.00, 4.6 stars from 55 Amazon reviews, score 77.
+Price $2,198.00, 4.6 stars from 55 Amazon reviews, score 77.
 
 KATOOL's KT-B700 balancer bundled with its KT-T830 tire changer and bead blaster, for a shop that mounts and balances its own tires.
 
@@ -106,7 +106,7 @@ Pros:
 
 Cons:
 
-- $2,169, the most expensive pick here
+- $2,198, the most expensive pick here
 - 583 lb across both machines
 - Ships in 6 to 7 days
 

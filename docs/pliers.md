@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/pliers.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,243 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,243 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [WORKPRO 5-Piece Cr-V](https://www.amazon.com/dp/B087CN1ZDJ?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.6 stars (2,243 reviews). The value set that comes rolled up. Five Cr-V pliers covering long-nose, diagonal, groove-joint, slip-joint, and linesman, in a storage pouch that keeps them together in a bag or drawer. A step up in steel from the base WORKPRO set.
 - Best Budget: [CRAFTSMAN CMHT82547](https://www.amazon.com/dp/B07QN1PYYM?tag=toolboxtop10-20&linkCode=ll1), $14.98, 4.7 stars (11,927 reviews). The two you'll grab most. A pair of Craftsman groove-joint (tongue-and-groove) pliers in 8 and 10 inch — the go-to for plumbing, nuts, bolts, and anything round. If you don't need a whole mixed set, these two cover most gripping jobs.
-- Money No Object: [KNIPEX 00 20 06 US1](https://www.amazon.com/dp/B000X4KNTG?tag=toolboxtop10-20&linkCode=ll1), $115.49, 4.9 stars (3,998 reviews). The gold standard. Knipex Cobras adjust with a push button through dozens of positions, self-lock onto the work so they can't slip, and never mar what they grip. At 4.9 stars they're the pliers pros save up for — expensive, and worth it.
+- Money No Object: [KNIPEX 00 20 06 US1](https://www.amazon.com/dp/B000X4KNTG?tag=toolboxtop10-20&linkCode=ll1), $115.48, 4.9 stars (3,998 reviews). The gold standard. Knipex Cobras adjust with a push button through dozens of positions, self-lock onto the work so they can't slip, and never mar what they grip. At 4.9 stars they're the pliers pros save up for — expensive, and worth it.
 - Skip: DISEN 21-Piece. The one to skip. Ninety dollars for a 21-piece no-name assortment puts you in Gearwrench and Knipex territory, for pliers with no track record and a rating tied for the lowest in this comparison.
 
 We pulled the best-selling pliers sets on Amazon — mixed sets that cover the everyday types (slip-joint, groove-joint, linesman, diagonal, long-nose) plus dedicated groove-joint kits — then scored each on a single 100-point scale built from its star rating, review volume, value, and the features that matter: dual-material grips, groove-joint (water-pump) pliers, cutting pliers, and a storage pouch. Dedicated needle-nose pliers have their own page.
@@ -28,7 +28,7 @@ We pulled the best-selling pliers sets on Amazon — mixed sets that cover the e
 | 3 | [GEARWRENCH 82204C](https://www.amazon.com/dp/B08JMCWMN7?tag=toolboxtop10-20&linkCode=ll1) | $85.97 | 4.7 | 1008 | 93 |  |
 | 4 | [WORKPRO 7-Piece (Blue)](https://www.amazon.com/dp/B0105SSMRO?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.5 | 18737 | 92 |  |
 | 5 | [WORKPRO W001329A](https://www.amazon.com/dp/B07G9LKCML?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.6 | 3001 | 92 |  |
-| 6 | [KNIPEX 00 20 06 US1](https://www.amazon.com/dp/B000X4KNTG?tag=toolboxtop10-20&linkCode=ll1) | $115.49 | 4.9 | 3998 | 90 | Money No Object |
+| 6 | [KNIPEX 00 20 06 US1](https://www.amazon.com/dp/B000X4KNTG?tag=toolboxtop10-20&linkCode=ll1) | $115.48 | 4.9 | 3998 | 90 | Money No Object |
 | 7 | [CRAFTSMAN CMHT84103R](https://www.amazon.com/dp/B0BDSV2SJQ?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.8 | 1127 | 89 |  |
 | 8 | [CRAFTSMAN CMHT82547](https://www.amazon.com/dp/B07QN1PYYM?tag=toolboxtop10-20&linkCode=ll1) | $14.98 | 4.7 | 11927 | 88 | Best Budget |
 | 9 | [Amazon Basics 4-Piece](https://www.amazon.com/dp/B015X2NHOK?tag=toolboxtop10-20&linkCode=ll1) | $13.48 | 4.6 | 3322 | 87 |  |
@@ -180,7 +180,7 @@ Review: https://toolboxtop10.com/pliers.html#B07G9LKCML
 
 KNIPEX Cobra Water-Pump Pliers Set, 7, 10 & 12 in, 3-Piece (00 20 06 US1)
 
-Price $115.49, 4.9 stars from 3998 Amazon reviews, score 90. 2K+/mo.
+Price $115.48, 4.9 stars from 3998 Amazon reviews, score 90. 2K+/mo.
 
 The gold standard. Knipex Cobras adjust with a push button through dozens of positions, self-lock onto the work so they can't slip, and never mar what they grip. At 4.9 stars they're the pliers pros save up for — expensive, and worth it.
 

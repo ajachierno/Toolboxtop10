@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-angle-grinders.csv
 
 ## Quick answer
 
-Our top pick is the SEESII AG0200S at $68.39, rated 4.4 stars from 752 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the SEESII AG0200S at $68.39, rated 4.4 stars from 752 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [SEESII AG0200S](https://www.amazon.com/dp/B0DQ8T1JPN?tag=toolboxtop10-20&linkCode=ll1), $68.39, 4.4 stars (752 reviews). A second complete kit option — two 4.0Ah batteries, a charger, cutting and flap wheels, and a carrying bag, with three speeds up to 10,000 RPM. Priced a little below the AOBEN kit, with a faster top speed.
 - Best Budget: [CRAFTSMAN CMCG400B](https://www.amazon.com/dp/B07MFD6N3L?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.7 stars (3,036 reviews). A straightforward, well-reviewed bare tool on the CRAFTSMAN V20 platform — 8,500 RPM, a tool-free guard, and a cast metal gear housing to dissipate heat, backed by nearly 3,036 reviews at 4.7 stars.
@@ -25,7 +25,7 @@ An angle grinder is the tool that cuts, grinds, deburrs, and polishes metal, til
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCG413B](https://www.amazon.com/dp/B07457BXJW?tag=toolboxtop10-20&linkCode=ll1) | $149.95 | 4.8 | 9702 | 89 |  |
 | 2 | [Makita XAG04Z](https://www.amazon.com/dp/B071KD1CHB?tag=toolboxtop10-20&linkCode=ll1) | $100.99 | 4.7 | 3170 | 89 |  |
-| 3 | [Milwaukee 2880-20](https://www.amazon.com/dp/B09RX4R3TR?tag=toolboxtop10-20&linkCode=ll1) | $135.00 | 4.8 | 2623 | 89 |  |
+| 3 | [Milwaukee 2880-20](https://www.amazon.com/dp/B09RX4R3TR?tag=toolboxtop10-20&linkCode=ll1) | $125.00 | 4.8 | 2623 | 89 |  |
 | 4 | [Milwaukee 2888-20](https://www.amazon.com/dp/B0CDQQMY6Q?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.8 | 305 | 89 |  |
 | 5 | [SEESII AG0200S](https://www.amazon.com/dp/B0DQ8T1JPN?tag=toolboxtop10-20&linkCode=ll1) | $68.39 | 4.4 | 752 | 88 | Best Overall |
 | 6 | [DEWALT DCG408B](https://www.amazon.com/dp/B0DQYLSHKF?tag=toolboxtop10-20&linkCode=ll1) | $117.00 | 4.7 | 467 | 88 |  |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/cordless-angle-grinders.html#B071KD1CHB
 
 Milwaukee 2880-20 M18 FUEL Brushless Lithium-Ion 4-1/2 in. / 5 in. Cordless Small Angle Grinder with No-Lock Paddle Switch (Tool Only)
 
-Price $135.00, 4.8 stars from 2623 Amazon reviews, score 89. 2K+/mo.
+Price $125.00, 4.8 stars from 2623 Amazon reviews, score 89. 2K+/mo.
 
 The M18 FUEL pick — a brushless grinder with an Electronic Clutch for kickback protection and a no-lock paddle switch, backed by 2,623 reviews at 4.8 stars. The pick if you're already on Milwaukee M18 batteries.
 

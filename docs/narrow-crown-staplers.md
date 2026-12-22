@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/narrow-crown-staplers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH SX1838K at $129.95, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the BOSTITCH SX1838K at $129.95, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1), $129.95, 4.7 stars (838 reviews). An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.
 - Best Budget: [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1), $41.79, 4.7 stars (326 reviews). WEN's 2-in-1 brad nailer and stapler with a depth wheel and a fastener gauge, in a case.
@@ -30,7 +30,7 @@ A narrow crown stapler drives 1/4-inch crown staples that hold thin panels and t
 | 6 | [WORKPRO W181004A](https://www.amazon.com/dp/B08TBM7RCS?tag=toolboxtop10-20&linkCode=ll1) | $36.54 | 4.5 | 1769 | 80 |  |
 | 7 | [Freeman PST9040Q](https://www.amazon.com/dp/B00VVFD99W?tag=toolboxtop10-20&linkCode=ll1) | $71.59 | 4.7 | 134 | 80 |  |
 | 8 | [RYOBI P361](https://www.amazon.com/dp/B0BHX4WVGX?tag=toolboxtop10-20&linkCode=ll1) | $134.99 | 4.5 | 365 | 76 |  |
-| 9 | [Senco LS61H1P](https://www.amazon.com/dp/B0CZVCLB1T?tag=toolboxtop10-20&linkCode=ll1) | $108.67 | 4.8 | 17 | 76 |  |
+| 9 | [Senco LS61H1P](https://www.amazon.com/dp/B0CZVCLB1T?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.8 | 17 | 76 |  |
 | 10 | [CRAFTSMAN CMCN618NB](https://www.amazon.com/dp/B09NC1KX2R?tag=toolboxtop10-20&linkCode=ll1) | $128.70 | 4.4 | 97 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -239,7 +239,7 @@ Review: https://toolboxtop10.com/narrow-crown-staplers.html#B0BHX4WVGX
 
 SENCO LS61H1P 18-Gauge 1/4 in Crown Pneumatic Finish Stapler, 1-1/2 in
 
-Price $108.67, 4.8 stars from 17 Amazon reviews, score 76. 50+/mo.
+Price $109.00, 4.8 stars from 17 Amazon reviews, score 76. 50+/mo.
 
 Senco's current 18-gauge finish stapler: oil-free, with a selectable trigger, tool-free depth adjustment and a 360-degree exhaust, sold by Amazon with a case.
 
@@ -253,7 +253,7 @@ Pros:
 
 Cons:
 
-- $108.67, in the pricier half of this list
+- $109, in the pricier half of this list
 - No dry-fire lockout listed
 
 Specs: fasteners: 18 ga, 1/4 in crown, up to 1-1/2 in; power: Pneumatic; trigger: Selectable (contact or sequential); extras: Oil-free, tool-free depth, 360° exhaust, case

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-car-polishers.csv
 
 ## Quick answer
 
-Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 679 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 679 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1), $63.15, 4.4 stars (679 reviews). A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.
 - Best Budget: [Protmex 21V polisher](https://www.amazon.com/dp/B0F8Z1CMXY?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.3 stars (3,264 reviews). A budget orbital kit with temperature protection, six speeds, two batteries and sponge, wave and wool pads, with a 2-year warranty.
@@ -25,7 +25,7 @@ A cordless polisher does the same waxing and swirl removal as a corded one witho
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1) | $63.15 | 4.4 | 679 | 91 | Best Overall |
 | 2 | [Milwaukee 2684-20](https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1) | $245.00 | 4.4 | 392 | 90 | Money No Object |
-| 3 | [VERVEWAVE WT8633](https://www.amazon.com/dp/B0DC69VJJL?tag=toolboxtop10-20&linkCode=ll1) | $72.98 | 4.6 | 447 | 87 |  |
+| 3 | [VERVEWAVE WT8633](https://www.amazon.com/dp/B0DC69VJJL?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 447 | 87 |  |
 | 4 | [BATOCA S3 (B02PO37)](https://www.amazon.com/dp/B08SJXDZBZ?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 2088 | 86 |  |
 | 5 | [BATOCA S5 (B02PO62)](https://www.amazon.com/dp/B0DB5K1PXG?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.4 | 678 | 86 |  |
 | 6 | [cotaros 8-speed 21V polisher](https://www.amazon.com/dp/B0GC63N21P?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.4 | 257 | 86 |  |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/cordless-car-polishers.html#B0B59RPC6T
 
 VERVEWAVE Cordless Buffer Polisher for Dewalt 20V Battery, 6-Inch Orbital, 1800-5500 RPM (WT8633)
 
-Price $72.98, 4.6 stars from 447 Amazon reviews, score 87. 500+/mo.
+Price $89.99, 4.6 stars from 447 Amazon reviews, score 87. 500+/mo.
 
 A third-party brushless orbital polisher that runs on DEWALT 20V batteries, with a 17-piece pad kit and a lock switch. DEWALT doesn't make or warrant it.
 
@@ -336,6 +336,7 @@ Use cutting pads with compound for swirls, polishing pads with polish to refine,
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 9 of 11 listings. Biggest price moves: the VERVEWAVE WT8633 rose from $72.98 to $89.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Protmex 21V polisher dropped from $45.99 to $39.99.
 - 2026-12-20: Prices re-checked on 9 of 11 listings. Biggest price moves: the SPTA LD601US-MIX dropped from $80.30 to $63.15.
 - 2026-12-16: Prices re-checked on 10 of 11 listings. Biggest price moves: the SPTA LD601US-MIX rose from $63.15 to $80.33.

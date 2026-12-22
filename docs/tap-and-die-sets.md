@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tap-and-die-sets.csv
 
 ## Quick answer
 
-Our top pick is the GEARWRENCH 3887 at $159.99, rated 4.7 stars from 4,664 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the GEARWRENCH 3887 at $159.99, rated 4.7 stars from 4,664 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [GEARWRENCH 3887](https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1), $159.99, 4.7 stars (4,664 reviews). The best-rated set here at 4.7 stars: ratcheting T-handles that wind taps and dies with a 5-degree swing, and a Twist Lock guide that keeps dies centered so threads start straight.
 - Best Budget: [Hi-Spec 39-piece](https://www.amazon.com/dp/B00NY5K9P4?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.4 stars (1,142 reviews). A compact SAE and metric set with plug and taper taps and a 16-blade pitch gauge, for about $30.
@@ -24,9 +24,9 @@ A tap and die set cuts new threads and cleans up damaged ones on bolts and holes
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [GEARWRENCH 3887](https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.7 | 4664 | 88 | Best Overall |
-| 2 | [OMT 80-piece](https://www.amazon.com/dp/B07SQQZFDC?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 2237 | 86 |  |
+| 2 | [OMT 80-piece](https://www.amazon.com/dp/B07SQQZFDC?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.4 | 2237 | 86 |  |
 | 3 | [Hi-Spec 39-piece](https://www.amazon.com/dp/B00NY5K9P4?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 1142 | 86 | Best Budget |
-| 4 | [Anfrere 80-piece](https://www.amazon.com/dp/B098KFYB47?tag=toolboxtop10-20&linkCode=ll1) | $63.99 | 4.4 | 1087 | 86 |  |
+| 4 | [Anfrere 80-piece](https://www.amazon.com/dp/B098KFYB47?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.4 | 1087 | 86 |  |
 | 5 | [toolant 127-piece](https://www.amazon.com/dp/B0C338LLFC?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 844 | 86 | Money No Object |
 | 6 | [Wakuka 110-piece](https://www.amazon.com/dp/B0BDM6N7VZ?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.6 | 315 | 86 |  |
 | 7 | [OMT 66-piece](https://www.amazon.com/dp/B082S89P7S?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.3 | 507 | 85 |  |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/tap-and-die-sets.html#B000HBDW48
 
 OMT 80-Piece SAE and Metric Tap and Die Set with Thread Pitch Gauges
 
-Price $59.99, 4.4 stars from 2237 Amazon reviews, score 86. 1K+/mo.
+Price $53.99, 4.4 stars from 2237 Amazon reviews, score 86. 1K+/mo.
 
 The best-selling set here: 68 taps and dies in 34 common SAE and metric sizes with long and T-handle wrenches and thread pitch gauges.
 
@@ -116,7 +116,7 @@ Review: https://toolboxtop10.com/tap-and-die-sets.html#B00NY5K9P4
 
 Anfrere 80-Piece Tap and Die Set, SAE and Metric M3-M12
 
-Price $63.99, 4.4 stars from 1087 Amazon reviews, score 86. 600+/mo.
+Price $62.99, 4.4 stars from 1087 Amazon reviews, score 86. 600+/mo.
 
 An 80-piece SAE and metric set with separate SAE and metric pitch gauges and two of each wrench.
 
@@ -328,6 +328,7 @@ Drill the correct tap-drill size, use cutting oil, and back the tap off a half t
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the OMT 80-piece dropped from $59.99 to $53.99.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE 60-piece rose from $39.85 to $44.99.
 - 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the OMT 66-piece rose from $39.99 to $44.99.
 - 2026-12-18: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.

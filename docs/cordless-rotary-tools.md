@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-rotary-tools.csv
 
 ## Quick answer
 
-Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 419 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 419 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Dremel 8150](https://www.amazon.com/dp/B0FHX128X8?tag=toolboxtop10-20&linkCode=ll1), $59.98, 4.7 stars (419 reviews). Dremel's new 8V brushless rotary tool, #2 in Amazon's cordless rotary tool results. It charges over USB-C, has an LED at the nose and takes standard Dremel accessories.
 - Best Budget: [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1), $27.99, 4.3 stars (13,438 reviews). The best-selling rotary tool here: a pen-size 3.7V tool with five speeds, an LED and 69 accessories for resin, 3D prints and crafts.
@@ -27,8 +27,8 @@ A cordless rotary tool does the same cutting, sanding, engraving and polishing a
 | 2 | [WORKPRO W123015](https://www.amazon.com/dp/B0911ZJQSK?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 2920 | 86 |  |
 | 3 | [Dremel 8240-5](https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.5 | 2473 | 86 | Money No Object |
 | 4 | [HARDELL 12V](https://www.amazon.com/dp/B0CP1RLY7F?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.3 | 1263 | 85 |  |
-| 5 | [Fanttik F2 Master](https://www.amazon.com/dp/B0DN1GBTDG?tag=toolboxtop10-20&linkCode=ll1) | $52.99 | 4.4 | 3546 | 84 |  |
-| 6 | [Fanttik F2 Pro](https://www.amazon.com/dp/B0DRXRH9DQ?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.5 | 1263 | 80 |  |
+| 5 | [Fanttik F2 Master](https://www.amazon.com/dp/B0DN1GBTDG?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 3546 | 84 |  |
+| 6 | [Fanttik F2 Pro](https://www.amazon.com/dp/B0DRXRH9DQ?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 1263 | 80 |  |
 | 7 | [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1) | $27.99 | 4.3 | 13438 | 79 | Best Budget |
 | 8 | [GINELSON YJ007](https://www.amazon.com/dp/B0BBWKKQWV?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.3 | 1113 | 79 |  |
 | 9 | [Dremel 7760-N/10](https://www.amazon.com/dp/B07R9PNRBD?tag=toolboxtop10-20&linkCode=ll1) | $64.97 | 4.6 | 10935 | 76 |  |
@@ -146,7 +146,7 @@ Review: https://toolboxtop10.com/cordless-rotary-tools.html#B0CP1RLY7F
 
 Fanttik F2 Master Mini Cordless Rotary Tool Kit for 3D Printer Sanding
 
-Price $52.99, 4.4 stars from 3546 Amazon reviews, score 84. 10K+/mo.
+Price $69.99, 4.4 stars from 3546 Amazon reviews, score 84. 10K+/mo.
 
 A 3.6V pen-size rotary tool with a brushless motor, five speeds from 12,000 to 25,000 rpm and 35 accessories on a rotating magnetic stand. The battery is sealed in and charges over USB-C in about an hour.
 
@@ -173,7 +173,7 @@ Review: https://toolboxtop10.com/cordless-rotary-tools.html#B0DN1GBTDG
 
 Fanttik F2 PRO Cordless Rotary Tool Kit with Strong Magnetic Motor, 5 Speed
 
-Price $62.99, 4.5 stars from 1263 Amazon reviews, score 80. 10K+/mo.
+Price $79.99, 4.5 stars from 1263 Amazon reviews, score 80. 10K+/mo.
 
 Fanttik's stronger pen tool: a magnetic motor, a 3,000 mAh battery, a 5,000 rpm floor, 55 accessories and LED speed and battery indicators.
 
@@ -187,7 +187,7 @@ Pros:
 
 Cons:
 
-- $62.99 for a 4V tool
+- $79.99 for a 4V tool
 - 25,000 rpm top speed
 
 Specs: battery: 4V 3,000 mAh, 20-120 min; speed: 5,000-25,000 rpm, 5 speeds; kit: 55 accessories, magnetic hub, aluminum case; weight: 220 g
@@ -341,6 +341,7 @@ Eye protection every time; cut-off wheels can shatter. Wear a dust mask when san
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the Fanttik F2 Master rose from $52.99 to $69.99; the Fanttik F2 Pro rose from $62.99 to $79.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W123015 dropped from $49.99 to $39.99.
 - 2026-12-13: Prices, ratings and review counts re-checked on every listing. No price changes.

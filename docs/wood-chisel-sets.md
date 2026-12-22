@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/wood-chisel-sets.csv
 
 ## Quick answer
 
-Our top pick is the ENERTWIST ET-WCS-13 at $42.99, rated 4.7 stars from 455 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the ENERTWIST ET-WCS-13 at $40.84, rated 4.7 stars from 455 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [ENERTWIST ET-WCS-13](https://www.amazon.com/dp/B08LGFVNSC?tag=toolboxtop10-20&linkCode=ll1), $42.99, 4.7 stars (455 reviews). Eight chisels from 1/4 to 1-1/2 inches, the most sizes here, with strike caps, a sharpening stone, a honing guide and a hard case.
-- Best Budget: [HURRICANE HK-BBPR-ZWV0](https://www.amazon.com/dp/B07GGYNHSQ?tag=toolboxtop10-20&linkCode=ll1), $11.54, 4.7 stars (7,091 reviews). The best-selling chisel set here: four CR-V bevel-edge chisels in the four sizes most people use, with blade guards, for about $13.
+- Best Overall: [ENERTWIST ET-WCS-13](https://www.amazon.com/dp/B08LGFVNSC?tag=toolboxtop10-20&linkCode=ll1), $40.84, 4.7 stars (455 reviews). Eight chisels from 1/4 to 1-1/2 inches, the most sizes here, with strike caps, a sharpening stone, a honing guide and a hard case.
+- Best Budget: [HURRICANE HK-BBPR-ZWV0](https://www.amazon.com/dp/B07GGYNHSQ?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.7 stars (7,091 reviews). The best-selling chisel set here: four CR-V bevel-edge chisels in the four sizes most people use, with blade guards, for about $13.
 - Money No Object: [Narex 853053](https://www.amazon.com/dp/B0165WKKY2?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.6 stars (698 reviews). Czech-made Narex chisels in chrome-manganese steel hardened to Rc 59, a woodworker favorite for fine joinery, in a wooden box.
 - Skip: MECHEER WC-4P-2. A cheap set of plain carbon steel chisels with no heat treatment or hardness listed, sold as fine for heavy pounding with a metal hammer.
 
@@ -23,15 +23,15 @@ A good set of chisels fits hinges, cleans out joints and pares wood to a line. W
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [ENERTWIST ET-WCS-13](https://www.amazon.com/dp/B08LGFVNSC?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.7 | 455 | 97 | Best Overall |
-| 2 | [WORKPRO W043013AR](https://www.amazon.com/dp/B0DPY6TRFZ?tag=toolboxtop10-20&linkCode=ll1) | $27.58 | 4.6 | 269 | 96 |  |
+| 1 | [ENERTWIST ET-WCS-13](https://www.amazon.com/dp/B08LGFVNSC?tag=toolboxtop10-20&linkCode=ll1) | $40.84 | 4.7 | 455 | 97 | Best Overall |
+| 2 | [WORKPRO W043013AR](https://www.amazon.com/dp/B0DPY6TRFZ?tag=toolboxtop10-20&linkCode=ll1) | $28.59 | 4.6 | 269 | 96 |  |
 | 3 | [Amazon Basics DS-CHAMZ004](https://www.amazon.com/dp/B07V8X5W5R?tag=toolboxtop10-20&linkCode=ll1) | $25.56 | 4.7 | 8237 | 92 |  |
-| 4 | [DEWALT DWHT16862](https://www.amazon.com/dp/B085G4WXP1?tag=toolboxtop10-20&linkCode=ll1) | $16.47 | 4.8 | 1140 | 87 |  |
+| 4 | [DEWALT DWHT16862](https://www.amazon.com/dp/B085G4WXP1?tag=toolboxtop10-20&linkCode=ll1) | $16.49 | 4.8 | 1140 | 87 |  |
 | 5 | [EZARC 812295](https://www.amazon.com/dp/B07M87G655?tag=toolboxtop10-20&linkCode=ll1) | $43.97 | 4.6 | 926 | 86 |  |
 | 6 | [Narex 853053](https://www.amazon.com/dp/B0165WKKY2?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 698 | 86 | Money No Object |
 | 7 | [IRWIN 1768781](https://www.amazon.com/dp/B003M68TY8?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.7 | 670 | 86 |  |
 | 8 | [Narex 863010](https://www.amazon.com/dp/B00GPC74ZQ?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.8 | 982 | 78 |  |
-| 9 | [HURRICANE HK-BBPR-ZWV0](https://www.amazon.com/dp/B07GGYNHSQ?tag=toolboxtop10-20&linkCode=ll1) | $11.54 | 4.7 | 7091 | 77 | Best Budget |
+| 9 | [HURRICANE HK-BBPR-ZWV0](https://www.amazon.com/dp/B07GGYNHSQ?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.7 | 7091 | 77 | Best Budget |
 | 10 | [GREBSTK 4-piece](https://www.amazon.com/dp/B07WPHDX7L?tag=toolboxtop10-20&linkCode=ll1) | $13.77 | 4.6 | 7985 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 ENERTWIST 13-Piece Wood Chisel Set: 8 CR-V Chisels, Sharpening Stone, Honing Guide, Hard Case (ET-WCS-13)
 
-Price $42.99, 4.7 stars from 455 Amazon reviews, score 97. 100+/mo.
+Price $40.84, 4.7 stars from 455 Amazon reviews, score 97. 100+/mo.
 
 Eight chisels from 1/4 to 1-1/2 inches, the most sizes here, with strike caps, a sharpening stone, a honing guide and a hard case.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/wood-chisel-sets.html#B08LGFVNSC
 
 WORKPRO 10-Piece Wood Chisel Set with Sharpening Stone, Honing Guide and Case (W043013AR)
 
-Price $27.58, 4.6 stars from 269 Amazon reviews, score 96. 800+/mo.
+Price $28.59, 4.6 stars from 269 Amazon reviews, score 96. 800+/mo.
 
 Six chisels with strike caps, a two-sided stone, a honing guide and a case, the most complete kit here for under $30.
 
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/wood-chisel-sets.html#B07V8X5W5R
 
 DEWALT Pro Wood Chisel Set, 3-Piece (DWHT16862)
 
-Price $16.47, 4.8 stars from 1140 Amazon reviews, score 87. 2K+/mo.
+Price $16.49, 4.8 stars from 1140 Amazon reviews, score 87. 2K+/mo.
 
 Three DEWALT chisels with a thick metal strike cap for hammer work and a folding wallet, rated 4.8 stars.
 
@@ -242,7 +242,7 @@ Review: https://toolboxtop10.com/wood-chisel-sets.html#B00GPC74ZQ
 
 HURRICANE 4-Piece Wood Chisel Set, CR-V Steel Beveled Edge Blades with Safety Caps
 
-Price $11.54, 4.7 stars from 7091 Amazon reviews, score 77. 5K+/mo.
+Price $13.99, 4.7 stars from 7091 Amazon reviews, score 77. 5K+/mo.
 
 The best-selling chisel set here: four CR-V bevel-edge chisels in the four sizes most people use, with blade guards, for about $13.
 
@@ -330,6 +330,7 @@ Use a wooden or rubber mallet on wood handles. Chisels with a steel strike cap c
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 10 of 11 listings. Biggest price moves: the HURRICANE HK-BBPR-ZWV0 rose from $11.54 to $13.99.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-17: Prices re-checked on 10 of 11 listings. Biggest price moves: the EZARC 812295 rose from $39.57 to $43.97.
 - 2026-12-16: Prices re-checked on 10 of 11 listings. Biggest price moves: the Narex 853053 rose from $95 to $109.99.

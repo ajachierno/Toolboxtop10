@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/obd2-scanners.csv
 
 ## Quick answer
 
-Our top pick is the Innova 5610 at $349.99, rated 4.4 stars from 4,413 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Innova 5610 at $268.97, rated 4.4 stars from 4,413 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1), $349.99, 4.4 stars (4,413 reviews). The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.
-- Best Budget: [Autel AL319](https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.6 stars (26,296 reviews). A $30 reader from a pro-tool brand that adds live data, a color screen and a one-click smog readiness check with LED and speaker, plus a 12-month warranty.
+- Best Overall: [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1), $268.97, 4.4 stars (4,413 reviews). The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.
+- Best Budget: [Veepeak OBDCheck BLE](https://www.amazon.com/dp/B073XKQQQW?tag=toolboxtop10-20&linkCode=ll1), $27.19, 4.5 stars (24,669 reviews). A small Bluetooth LE adapter that turns your phone into a scanner through third-party apps, including vehicle-specific apps like BimmerCode.
 - Skip: OnRetul V100 / V310. A $9 reader whose listing can't agree on which model it is. For about $15 more, the MOTOPOWER is a known reader with 52,419 reviews.
 
 An OBD2 scanner plugs into the port under your dash and tells you why the check engine light is on, before you pay a shop to tell you. We ranked 10 best-sellers on rating, review volume and features (live data, ABS and airbag codes, Bluetooth to a phone app, and bidirectional tests). Basic code readers cover the engine and emissions; full scan tools also read brakes, airbags and the transmission. They run from about $24 for MOTOPOWER's code reader to $350 for Innova's bidirectional 5610.
@@ -22,13 +22,13 @@ An OBD2 scanner plugs into the port under your dash and tells you why the check 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1) | $349.99 | 4.4 | 4413 | 95 | Best Overall |
+| 1 | [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1) | $268.97 | 4.4 | 4413 | 95 | Best Overall |
 | 2 | [BlueDriver Pro (LSB2)](https://www.amazon.com/dp/B00652G4TS?tag=toolboxtop10-20&linkCode=ll1) | $139.95 | 4.5 | 63571 | 92 |  |
 | 3 | [OBDLink MX+](https://www.amazon.com/dp/B07JFRFJG6?tag=toolboxtop10-20&linkCode=ll1) | $139.95 | 4.6 | 15962 | 92 |  |
 | 4 | [FOXWELL NT604 Elite](https://www.amazon.com/dp/B08PFJMTY3?tag=toolboxtop10-20&linkCode=ll1) | $135.99 | 4.4 | 5326 | 88 |  |
-| 5 | [Veepeak OBDCheck BLE](https://www.amazon.com/dp/B073XKQQQW?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.5 | 24669 | 84 |  |
+| 5 | [Veepeak OBDCheck BLE](https://www.amazon.com/dp/B073XKQQQW?tag=toolboxtop10-20&linkCode=ll1) | $27.19 | 4.5 | 24669 | 84 | Best Budget |
 | 6 | [FOXWELL NT301](https://www.amazon.com/dp/B00UJV3E12?tag=toolboxtop10-20&linkCode=ll1) | $55.94 | 4.5 | 30455 | 82 |  |
-| 7 | [Autel AL319](https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.6 | 26296 | 82 | Best Budget |
+| 7 | [Autel AL319](https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 26296 | 82 |  |
 | 8 | [ANCEL AD410](https://www.amazon.com/dp/B071FSNL73?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.5 | 16091 | 82 |  |
 | 9 | [ANCEL AD310](https://www.amazon.com/dp/B01G5EA74I?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 68351 | 76 |  |
 | 10 | [MOTOPOWER MP69033](https://www.amazon.com/dp/B07Z3HB7DR?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 53006 | 76 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Innova 5610 OBD2 Bidirectional Scan Tool
 
-Price $349.99, 4.4 stars from 4413 Amazon reviews, score 95. 3K+/mo.
+Price $268.97, 4.4 stars from 4413 Amazon reviews, score 95. 3K+/mo.
 
 The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $349.99
+- $268.97
 - Listing says coverage to 2023 models, 2024 coming
 
 Specs: type: Handheld bidirectional scan tool; systems: Engine, ABS, SRS, transmission; display: Color screen; extras: Bidirectional tests, special resets, RepairSolutions2 app; warranty: Free updates; ASE-certified support
@@ -139,11 +139,11 @@ Specs: type: Handheld scan tool; systems: Engine, ABS, SRS, transmission; displa
 Buy on Amazon: https://www.amazon.com/dp/B08PFJMTY3?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/obd2-scanners.html#B08PFJMTY3
 
-### 5. Veepeak OBDCheck BLE
+### 5. Veepeak OBDCheck BLE (Best Budget)
 
 Veepeak OBDCheck BLE Bluetooth OBD II Scanner for iOS & Android
 
-Price $31.99, 4.5 stars from 24669 Amazon reviews, score 84. 5K+/mo.
+Price $27.19, 4.5 stars from 24669 Amazon reviews, score 84. 5K+/mo.
 
 A small Bluetooth LE adapter that turns your phone into a scanner through third-party apps, including vehicle-specific apps like BimmerCode.
 
@@ -191,11 +191,11 @@ Specs: type: Handheld scanner; systems: Engine / emissions; display: Color scree
 Buy on Amazon: https://www.amazon.com/dp/B00UJV3E12?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/obd2-scanners.html#B00UJV3E12
 
-### 7. Autel AL319 (Best Budget)
+### 7. Autel AL319
 
 Autel AL319 Professional OBD2 Scanner, Enhanced Check Engine Code Reader
 
-Price $29.98, 4.6 stars from 26296 Amazon reviews, score 82. 2K+/mo.
+Price $29.99, 4.6 stars from 26296 Amazon reviews, score 82. 2K+/mo.
 
 A $30 reader from a pro-tool brand that adds live data, a color screen and a one-click smog readiness check with LED and speaker, plus a 12-month warranty.
 
@@ -236,7 +236,7 @@ Pros:
 Cons:
 
 - Engine and emissions only
-- $9 more than the AL319
+- $15 more than the AL319
 
 Specs: type: Handheld code reader; systems: Engine / emissions; display: LCD; extras: Code definitions, I/M readiness
 
@@ -335,6 +335,7 @@ A bidirectional tool can send commands to the car, such as turning on the fuel p
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the Innova 5610 dropped from $349.99 to $268.97; the Veepeak OBDCheck BLE dropped from $31.99 to $27.19.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the ANCEL AD410 rose from $38.96 to $44.99.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT604 Elite dropped from $169.99 to $135.99; the ANCEL AD310 rose from $25.19 to $29.99.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the Innova 5610 rose from $269 to $349.99.

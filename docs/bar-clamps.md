@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bar-clamps.csv
 
 ## Quick answer
 
-Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 490 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 490 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1), $165.98, 4.7 stars (490 reviews). A four-clamp parallel set with 3.5-inch wide padded jaws that spread pressure evenly, a passive lock that holds the jaw while you tighten, and reversible jaws for spreading.
 - Best Budget: [IRWIN 1964758](https://www.amazon.com/dp/B001DSY4QO?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.8 stars (18,967 reviews). The original Quick-Grip and the most-reviewed clamp here: one-handed trigger clamps with hardened steel bars that resist flexing and non-marring pads, for small glue-ups and holding work in tight spots.
@@ -30,7 +30,7 @@ Clamps are the tool you never have enough of. We ranked 10 best-selling bar clam
 | 6 | [JORGENSEN 370612KITAM](https://www.amazon.com/dp/B07W61GJ87?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.8 | 1152 | 84 |  |
 | 7 | [HORUSDY 88008](https://www.amazon.com/dp/B0B8285C5P?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.7 | 1268 | 81 |  |
 | 8 | [IRWIN 1964749](https://www.amazon.com/dp/B00M9IHYIC?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.6 | 1634 | 80 |  |
-| 9 | [SEDY 88087](https://www.amazon.com/dp/B0FRLWBS25?tag=toolboxtop10-20&linkCode=ll1) | $29.69 | 4.4 | 163 | 79 |  |
+| 9 | [SEDY 88087](https://www.amazon.com/dp/B0FRLWBS25?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.4 | 163 | 79 |  |
 | 10 | [IRWIN 1964758](https://www.amazon.com/dp/B001DSY4QO?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.8 | 18967 | 78 | Best Budget |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B00M9IHYIC
 
 SEDY 6-Pack 12 Inch Bar Clamps for Woodworking with 2-Piece Clamp Connector, 150 LBS Quick-Release Trigger Clamps (88087)
 
-Price $29.69, 4.4 stars from 163 Amazon reviews, score 79. 1K+/mo.
+Price $32.99, 4.4 stars from 163 Amazon reviews, score 79. 1K+/mo.
 
 Six 12-inch trigger clamps plus two connectors that join a pair end to end for spans past 24 inches. Each converts to a spreader with the red quick-change button and has non-marring pads.
 
@@ -255,7 +255,7 @@ Best for: Stocking up on light-duty clamps for glue-ups, crafts and holding work
 
 Pros:
 
-- Six clamps for $29.69
+- Six clamps for $32.99
 - Connectors join two clamps for 24 in.+ spans
 - Converts to spreaders
 
@@ -336,6 +336,7 @@ Steel jaws can dent softwood and stain wood with glue. Use the built-in pads, or
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 10 of 11 listings. Biggest price moves: the SEDY 88087 rose from $29.69 to $32.99.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-18: Full audit. Replaced the WORKPRO W001413AR 2-pack, which has dropped out of Amazon's top bar-clamp results, with SEDY's 12-inch 6-pack with connectors ($29.69). The other nine picks stay.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.

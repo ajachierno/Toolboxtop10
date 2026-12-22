@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-heat-guns.csv
 
 ## Quick answer
 
-Our top pick is the Makita HG6530VK at $140, rated 4.7 stars from 485 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Makita HG6530VK at $140, rated 4.7 stars from 485 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Makita HG6530VK](https://www.amazon.com/dp/B07QJMH2F4?tag=toolboxtop10-20&linkCode=ll1), $140.00, 4.7 stars (485 reviews). Makita's pro kit: push-button temperature control from 122 to 1,202°F in 50°F steps with an LCD readout, a three-position airflow switch (cool, low, high), and a case with four nozzles. Built for vehicle wraps, tinting, and daily trade use.
 - Best Budget: [SEEKONE SDL-2816](https://www.amazon.com/dp/B078S5QMFG?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.6 stars (38,729 reviews). Amazon's best-selling heat gun by a wide margin, with more than 38,000 ratings. A temperature dial from 122 to 1,202°F, two airflow modes, and four nozzles for about $26. The most gun for the money if you want a dial.

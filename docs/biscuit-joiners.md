@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/biscuit-joiners.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCW682B at $285, rated 4.8 stars from 447 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the DEWALT DCW682B at $285, rated 4.8 stars from 447 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1), $285.00, 4.8 stars (447 reviews). The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.
 - Best Budget: [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1), $57.99, 4.5 stars (2,554 reviews). WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.
@@ -25,13 +25,13 @@ A biscuit joiner cuts slots for glued wooden biscuits that align and strengthen 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1) | $285.00 | 4.8 | 447 | 91 | Best Overall |
 | 2 | [Makita XJP03Z](https://www.amazon.com/dp/B00Z04WRXY?tag=toolboxtop10-20&linkCode=ll1) | $319.00 | 4.8 | 382 | 91 |  |
-| 3 | [DEWALT DW682K](https://www.amazon.com/dp/B00002232S?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.7 | 2860 | 87 |  |
+| 3 | [DEWALT DW682K](https://www.amazon.com/dp/B00002232S?tag=toolboxtop10-20&linkCode=ll1) | $224.99 | 4.7 | 2860 | 87 |  |
 | 4 | [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1) | $57.99 | 4.5 | 2554 | 82 | Best Budget |
 | 5 | [AOBEN 3705](https://www.amazon.com/dp/B0D3D13976?tag=toolboxtop10-20&linkCode=ll1) | $76.99 | 4.5 | 1221 | 82 |  |
 | 6 | [Makita PJ7000](https://www.amazon.com/dp/B00608ZTD4?tag=toolboxtop10-20&linkCode=ll1) | $259.00 | 4.7 | 1013 | 81 |  |
 | 7 | [WEN 20648](https://www.amazon.com/dp/B0C1Q8TVF8?tag=toolboxtop10-20&linkCode=ll1) | $120.50 | 4.2 | 50 | 78 |  |
 | 8 | [Steel Force BJ760](https://www.amazon.com/dp/B0CBY3NJMQ?tag=toolboxtop10-20&linkCode=ll1) | $99.95 | 4.9 | 31 | 71 |  |
-| 9 | [WOODSTARTER 458618261](https://www.amazon.com/dp/B0DXK8J5CJ?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.5 | 19 | 71 |  |
+| 9 | [WOODSTARTER 458618261](https://www.amazon.com/dp/B0DXK8J5CJ?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 19 | 71 |  |
 | 10 | [Lamello Zeta P2](https://www.amazon.com/dp/B07QWB3N9Q?tag=toolboxtop10-20&linkCode=ll1) | $2,175.00 | 5.0 | 16 | 68 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/biscuit-joiners.html#B00Z04WRXY
 
 DEWALT 6.5 Amp Biscuit Joiner Kit with Retractable 45° Notch (DW682K)
 
-Price $229.99, 4.7 stars from 2860 Amazon reviews, score 87. 100+/mo.
+Price $224.99, 4.7 stars from 2860 Amazon reviews, score 87. 100+/mo.
 
 The classic biscuit joiner and the most-reviewed here, with 2,860 reviews: a dual rack-and-pinion fence that stays parallel to the blade for accurate slots every time.
 
@@ -242,7 +242,7 @@ Review: https://toolboxtop10.com/biscuit-joiners.html#B0CBY3NJMQ
 
 WOODSTARTER 8.5 Amp Biscuit Joiner with Dust Bag and 100 Biscuits
 
-Price $54.99, 4.5 stars from 19 Amazon reviews, score 71.
+Price $69.99, 4.5 stars from 19 Amazon reviews, score 71.
 
 A budget kit with an 8.5-amp motor, a 0-90 degree fence, a dust bag and 100 biscuits.
 
@@ -330,6 +330,7 @@ Biscuits are quickest and forgiving for alignment. Dowels and Festool Domino ten
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the WOODSTARTER 458618261 rose from $54.99 to $69.99.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita PJ7000 rose from $228.99 to $259.
 - 2026-12-14: Prices re-checked on 10 of 11 listings. Biggest price moves: the Makita PJ7000 dropped from $259 to $228.99.

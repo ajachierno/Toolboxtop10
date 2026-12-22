@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-hot-glue-guns.csv
 
 ## Quick answer
 
-Our top pick is the CLEVAST HG01 at $29.99, rated 4.6 stars from 162 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the CLEVAST HG01 at $29.99, rated 4.6 stars from 162 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [CLEVAST HG01](https://www.amazon.com/dp/B0HJT93RV3?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.6 stars (162 reviews). A mini gun with a built-in 5000mAh battery that CLEVAST rates at 120+ minutes, a 40-second heat-up and a suction-cup charging base. It keeps working while plugged into USB-C, and 30 sticks come in the box.
-- Best Budget: [GoGonova GGU4-Li](https://www.amazon.com/dp/B0CF5HMR69?tag=toolboxtop10-20&linkCode=ll1), $20.88, 4.2 stars (5,739 reviews). The most-reviewed cordless gun we found and a 1,000+ a month seller. It's a mini gun with a built-in 2Ah battery that charges over USB-C in about 1.5 hours, heats in 15 seconds by GoGonova's figure, and shuts itself off after 5 idle minutes. LEDs on top show the charge left.
+- Best Budget: [Surebonder CL-800F](https://www.amazon.com/dp/B001AH5EXK?tag=toolboxtop10-20&linkCode=ll1), $15.75, 4.4 stars (15,146 reviews). A 60 W full-size high-temperature gun that sits on a heated base. Lift it off and it runs cordless for up to 3 minutes; plug the cord in for continuous work. 15,146 reviews at 4.4 stars, for $15.75.
 - Skip: WORKPRO W125259AE. It's sold on being faster than other full-size guns, but the full-size Mellif on this list is rated for more glue per minute, and it ties for the lowest rating among the battery guns we compared.
 
 A cordless glue gun goes where an extension cord won't: up a ladder, out to the garage, or around a classroom table. They come in two kinds. Mini guns have a built-in battery, charge over USB-C and take 0.27-0.28 inch sticks for crafts. Full-size guns take 0.43 inch sticks, push far more glue, and usually run on a tool battery you already own. We ranked 10 best-sellers on rating, review volume and features (temperature control, full-size sticks, a battery in the box and sticks included). Prices run from about $16 to $65.
@@ -26,11 +26,11 @@ A cordless glue gun goes where an extension cord won't: up a ladder, out to the 
 | 2 | [Mellif Glue Gun-DW](https://www.amazon.com/dp/B09KXGV2JX?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 3754 | 85 |  |
 | 3 | [CLEVAST HG01](https://www.amazon.com/dp/B0HJT93RV3?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 162 | 85 | Best Overall |
 | 4 | [MONVICT SD-830](https://www.amazon.com/dp/B0FD3C1JHH?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 2749 | 84 |  |
-| 5 | [RYOBI P307](https://www.amazon.com/dp/B09MDLTYFX?tag=toolboxtop10-20&linkCode=ll1) | $64.81 | 4.7 | 264 | 83 |  |
+| 5 | [RYOBI P307](https://www.amazon.com/dp/B09MDLTYFX?tag=toolboxtop10-20&linkCode=ll1) | $62.20 | 4.7 | 264 | 83 |  |
 | 6 | [GoGonova GT01006-L20](https://www.amazon.com/dp/B0HK2WS8KJ?tag=toolboxtop10-20&linkCode=ll1) | $45.99 | 4.6 | 24 | 83 |  |
-| 7 | [GoGonova GGU4-Li](https://www.amazon.com/dp/B0CF5HMR69?tag=toolboxtop10-20&linkCode=ll1) | $20.88 | 4.2 | 5739 | 82 | Best Budget |
+| 7 | [GoGonova GGU4-Li](https://www.amazon.com/dp/B0CF5HMR69?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.2 | 5739 | 82 |  |
 | 8 | [Surebonder PRO2-60](https://www.amazon.com/dp/B016J05NN8?tag=toolboxtop10-20&linkCode=ll1) | $30.73 | 4.6 | 507 | 81 |  |
-| 9 | [Surebonder CL-800F](https://www.amazon.com/dp/B001AH5EXK?tag=toolboxtop10-20&linkCode=ll1) | $15.75 | 4.4 | 15146 | 80 |  |
+| 9 | [Surebonder CL-800F](https://www.amazon.com/dp/B001AH5EXK?tag=toolboxtop10-20&linkCode=ll1) | $15.75 | 4.4 | 15146 | 80 | Best Budget |
 | 10 | [HOTO QWRJQ001](https://www.amazon.com/dp/B09MR82F8M?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.0 | 1927 | 80 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -146,7 +146,7 @@ Review: https://toolboxtop10.com/cordless-hot-glue-guns.html#B0FD3C1JHH
 
 RYOBI ONE+ 18V Cordless Dual Temperature Glue Gun (Tool Only) with Tips
 
-Price $64.81, 4.7 stars from 264 Amazon reviews, score 83. 700+/mo.
+Price $62.20, 4.7 stars from 264 Amazon reviews, score 83. 700+/mo.
 
 RYOBI's own glue gun for its ONE+ 18V platform, with high and low temperature settings and interchangeable tips. It ties for the top rating here at 4.7 stars. The Amazon listing is thin on specs, and this offer costs about twice what the Surebonder does.
 
@@ -196,13 +196,13 @@ Specs: size: Full size; watts: 60 W; source: GoGonova 1.5Ah battery + charger (i
 Buy on Amazon: https://www.amazon.com/dp/B0HK2WS8KJ?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-hot-glue-guns.html#B0HK2WS8KJ
 
-### 7. GoGonova GGU4-Li (Best Budget)
+### 7. GoGonova GGU4-Li
 
 GoGonova Cordless Hot Glue Gun Kit, 2Ah Built-in Battery, USB-C, 25 Mini Sticks
 
-Price $20.88, 4.2 stars from 5739 Amazon reviews, score 82. 2K+/mo.
+Price $29.99, 4.2 stars from 5739 Amazon reviews, score 82. 2K+/mo.
 
-The most-reviewed cordless gun we found and a 1,000+ a month seller. It's a mini gun with a built-in 2Ah battery that charges over USB-C in about 1.5 hours, heats in 15 seconds by GoGonova's figure, and shuts itself off after 5 idle minutes. LEDs on top show the charge left.
+The second most-reviewed cordless gun we found and a 1,000+ a month seller. It's a mini gun with a built-in 2Ah battery that charges over USB-C in about 1.5 hours, heats in 15 seconds by GoGonova's figure, and shuts itself off after 5 idle minutes. LEDs on top show the charge left.
 
 Best for: Crafts and quick fixes with no batteries or cords to manage.
 
@@ -250,7 +250,7 @@ Specs: size: Full size, 0.43 in; watts: 60 W; source: Ryobi 18V ONE+ battery (no
 Buy on Amazon: https://www.amazon.com/dp/B016J05NN8?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-hot-glue-guns.html#B016J05NN8
 
-### 9. Surebonder CL-800F
+### 9. Surebonder CL-800F (Best Budget)
 
 Surebonder Cordless Hot Glue Gun, High Temperature, Full Size, 60W (Specialty Series CL-800F)
 
@@ -344,6 +344,7 @@ Most of the tool-battery guns here are made by third parties to fit DeWalt or Ry
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the GoGonova GGU4-Li rose from $20.88 to $29.99.
 - 2026-12-21: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-21: Full audit: re-checked every listing against Amazon. Replaced the THINKWORK W6117, Liumai SY-01 and WORKPRO W125330AC with the CLEVAST HG01, Surebonder CL-800F and GoGonova 20V gun, and updated the buyer's guide to match.
 - 2026-12-20: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

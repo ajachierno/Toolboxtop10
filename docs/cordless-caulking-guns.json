@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the Uaoaii CZ100 at $63.99, rated 4.4 stars from 568 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the Uaoaii CZ100 at $63.99, rated 4.4 stars from 568 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0FJRJKFDK",
-    "name": "SEESII CG100",
-    "price": 59.98,
-    "rating": 4.3,
-    "reviews_count": 291,
-    "reason": "The best seller here: a complete kit with two batteries, four speeds, a no-drip plunger and a claimed 300 kg of push force, for well under the brand-name bare tools.",
-    "amazon_url": "https://www.amazon.com/dp/B0FJRJKFDK?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0C15RWCCW",
+    "name": "CRAFTSMAN CMCE600B",
+    "price": 49.0,
+    "rating": 4.6,
+    "reviews_count": 576,
+    "reason": "A CRAFTSMAN V20 caulk gun with a speed dial, anti-drip and a cartridge holder that rotates 360 degrees so the nozzle points where you need it.",
+    "amazon_url": "https://www.amazon.com/dp/B0C15RWCCW?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B0C4GH9Y2P",
-  "best_budget": "B0FJRJKFDK",
+  "best_budget": "B0C15RWCCW",
   "money_no_object": "B01J6KTBI6"
  },
  "products": [
@@ -204,12 +204,12 @@
    "name": "SEESII Cordless Caulking Gun with 2 x 2.0Ah Batteries",
    "brand": "SEESII",
    "model": "CG100",
-   "price": 59.98,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 291,
    "score": 90,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Homeowners who don't own tool batteries and want a powered caulk gun ready to go.",
    "bought_last_month": "500+/mo",
    "verdict": "The best seller here: a complete kit with two batteries, four speeds, a no-drip plunger and a claimed 300 kg of push force, for well under the brand-name bare tools.",
@@ -289,7 +289,7 @@
    "rating": 4.6,
    "reviews_count": 576,
    "score": 87,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "CRAFTSMAN V20 owners caulking windows, trim and baths.",
    "bought_last_month": "600+/mo",
    "verdict": "A CRAFTSMAN V20 caulk gun with a speed dial, anti-drip and a cartridge holder that rotates 360 degrees so the nozzle points where you need it.",
@@ -445,7 +445,7 @@
    "name": "RYOBI 18V ONE+ 10 Oz. Caulk and Adhesive Gun, Tool Only (PCL901B)",
    "brand": "RYOBI",
    "model": "PCL901B",
-   "price": 80.52,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 319,
@@ -526,6 +526,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the SEESII CG100 rose from $59.98 to $69.99."
+  },
   {
    "date": "2026-12-21",
    "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the RYOBI PCL901B rose from $74.50 to $80.52."

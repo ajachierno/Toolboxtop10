@@ -28,8 +28,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the DEWALT DCF900P1 at $250.93, rated 4.7 stars from 2,863 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the DEWALT DCF900P1 at $250.93, rated 4.7 stars from 2,863 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,13 +43,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0CGJ8H8K7",
-    "name": "Robustrue RT800B",
-    "price": 69.97,
+    "asin": "B0GYZ3K3YP",
+    "name": "SOARFLY BS-7",
+    "price": 69.99,
     "rating": 4.5,
-    "reviews_count": 1473,
-    "reason": "A light, complete kit at about $70: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.",
-    "amazon_url": "https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 908,
+    "reason": "A brushless 1/2-inch kit with two 4.0Ah batteries, a charger, six metric sockets and a case, rated by the seller at 738 ft-lbs. It has three speeds, a variable trigger, an LED and a reverse auto-stop that halts the anvil once a nut is loose.",
+    "amazon_url": "https://www.amazon.com/dp/B0GYZ3K3YP?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -73,7 +73,7 @@
  },
  "picks": {
   "best_overall": "B0B9T821KC",
-  "best_budget": "B0CGJ8H8K7",
+  "best_budget": "B0GYZ3K3YP",
   "money_no_object": "B0CLF1DHHW"
  },
  "products": [
@@ -124,7 +124,7 @@
    "name": "Milwaukee M18 FUEL 3/8\" Compact Impact Wrench with Friction Ring, Tool Only (2854-20)",
    "brand": "Milwaukee",
    "model": "2854-20",
-   "price": 138.44,
+   "price": 138.4,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2074,
@@ -247,7 +247,7 @@
    "name": "JESIMAIK 1/2\" Brushless Cordless Impact Wrench, 900 ft-lbs, 4 Impact Modes, 2 x 4.0Ah Batteries, 5 Sockets and Case (Z1320)",
    "brand": "JESIMAIK",
    "model": "Z1320",
-   "price": 84.99,
+   "price": 84.98,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 313,
@@ -287,7 +287,7 @@
    "name": "DEWALT 20V MAX XR Brushless High Torque 1/2\" Impact Wrench with Hog Ring Anvil, Tool Only (DCF900B)",
    "brand": "DEWALT",
    "model": "DCF900B",
-   "price": 231.95,
+   "price": 212.19,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2771,
@@ -369,12 +369,12 @@
    "name": "Robustrue 1/2\" Brushless Cordless Impact Wrench, 590 ft-lbs, 2x 4.0Ah Batteries, Charger, 4 Sockets (RT800B)",
    "brand": "Robustrue",
    "model": "RT800B",
-   "price": 69.97,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1473,
    "score": 89,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "A light, complete kit with reverse auto-stop for about $70.",
    "bought_last_month": "900+/mo",
    "verdict": "A light, complete kit at about $70: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.",
@@ -409,17 +409,17 @@
    "name": "SOARFLY 1/2\" Cordless Impact Wrench, 738 ft-lbs (1000 N·m), Brushless, 3 Speeds, 2 x 4.0Ah Batteries, 6 Sockets (BS-7)",
    "brand": "SOARFLY",
    "model": "BS-7",
-   "price": 75.99,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 908,
    "score": 89,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Lug nuts and mower or trailer work at home, with batteries and sockets in the box for about $60.",
    "bought_last_month": "1K+/mo",
    "verdict": "A brushless 1/2-inch kit with two 4.0Ah batteries, a charger, six metric sockets and a case, rated by the seller at 738 ft-lbs. It has three speeds, a variable trigger, an LED and a reverse auto-stop that halts the anvil once a nut is loose.",
    "pros": [
-    "Two 4.0Ah batteries, charger, 6 sockets and a case for $75.99",
+    "Two 4.0Ah batteries, charger, 6 sockets and a case for $69.99",
     "3 speeds plus reverse auto-stop",
     "4.5 stars on 908 reviews, 600+ bought last month"
    ],
@@ -536,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Robustrue RT800B rose from $69.97 to $89.99; the DEWALT DCF900B dropped from $231.95 to $212.19."
+  },
   {
    "date": "2026-12-21",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SOARFLY BS-7 rose from $59.99 to $75.99; the Seesii WH9 Pro rose from $79.98 to $99.99; the JESIMAIK Z1320 dropped from $109.99 to $84.99."

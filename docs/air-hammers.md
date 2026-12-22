@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/air-hammers.csv
 
 ## Quick answer
 
-Our top pick is the Ingersoll Rand 114GCQ at $54.99, rated 4.6 stars from 9,060 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Ingersoll Rand 114GCQ at $54.99, rated 4.6 stars from 9,060 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Ingersoll Rand 114GCQ](https://www.amazon.com/dp/B000VZAENC?tag=toolboxtop10-20&linkCode=ll1), $54.99, 4.6 stars (9,060 reviews). The best-selling air hammer in the search: a 2-5/8 in stroke at up to 3,500 blows per minute, with a quick-change retainer and three chisels for exhaust, bolt cutting and pin driving.
 - Best Budget: [Performance Tool M550DB](https://www.amazon.com/dp/B000BN77E8?tag=toolboxtop10-20&linkCode=ll1), $22.47, 4.2 stars (439 reviews). The cheapest hammer on the list, and it still has a built-in regulator, a quick-change spring retainer and four chisels: flat, spot weld breaker, tapered punch and rivet cutter.
-- Money No Object: [Astro Pneumatic 4980](https://www.amazon.com/dp/B01C2RTJZK?tag=toolboxtop10-20&linkCode=ll1), $248.88, 4.6 stars (326 reviews). The heavy hitter: a .498 in shank super-duty hammer and riveter for I-beam suspension rivets, truck bushings, springs and king pins.
+- Money No Object: [Astro Pneumatic 4980](https://www.amazon.com/dp/B01C2RTJZK?tag=toolboxtop10-20&linkCode=ll1), $246.18, 4.6 stars (326 reviews). The heavy hitter: a .498 in shank super-duty hammer and riveter for I-beam suspension rivets, truck bushings, springs and king pins.
 - Skip: FICHFOYE FLQ020. Its headline numbers don't add up, and it never says which chisels fit. For about $7.50 more, the Ingersoll Rand 114GCQ has published specs and 9,060 reviews.
 
 An air hammer drives a chisel 1,800 to 5,000 times a minute off shop air: short-stroke models hit faster, long-stroke models hit harder. We ranked 10 best-sellers from Ingersoll Rand, Chicago Pneumatic, Astro, Performance Tool, DYNAMIC POWER and PROSHI on rating, review volume and features (chisels in the box, a built-in regulator, a quick-change retainer, vibration damping). Prices run from about $22 to $246.
@@ -26,13 +26,13 @@ An air hammer drives a chisel 1,800 to 5,000 times a minute off shop air: short-
 | 1 | [Ingersoll Rand 114GCQ](https://www.amazon.com/dp/B000VZAENC?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.6 | 9060 | 91 | Best Overall |
 | 2 | [Ingersoll Rand 119MAXK](https://www.amazon.com/dp/B0872JZ9PF?tag=toolboxtop10-20&linkCode=ll1) | $145.99 | 4.4 | 2170 | 90 |  |
 | 3 | [Performance Tool M550DB](https://www.amazon.com/dp/B000BN77E8?tag=toolboxtop10-20&linkCode=ll1) | $22.47 | 4.2 | 439 | 89 | Best Budget |
-| 4 | [Ingersoll Rand 121-K6](https://www.amazon.com/dp/B00004XOT7?tag=toolboxtop10-20&linkCode=ll1) | $162.12 | 4.3 | 258 | 85 |  |
-| 5 | [Chicago Pneumatic CP7150K](https://www.amazon.com/dp/B004EVK9NY?tag=toolboxtop10-20&linkCode=ll1) | $115.71 | 4.3 | 202 | 85 |  |
+| 4 | [Ingersoll Rand 121-K6](https://www.amazon.com/dp/B00004XOT7?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.3 | 258 | 85 |  |
+| 5 | [Chicago Pneumatic CP7150K](https://www.amazon.com/dp/B004EVK9NY?tag=toolboxtop10-20&linkCode=ll1) | $128.99 | 4.3 | 202 | 85 |  |
 | 6 | [Ingersoll Rand 115K](https://www.amazon.com/dp/B0040C6XWI?tag=toolboxtop10-20&linkCode=ll1) | $94.99 | 4.7 | 116 | 85 |  |
 | 7 | [DYNAMIC POWER D319115](https://www.amazon.com/dp/B0777P4QJG?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.2 | 1007 | 84 |  |
 | 8 | [Astro Tools 401K](https://www.amazon.com/dp/B01JBNJCAA?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.3 | 220 | 83 |  |
 | 9 | [PROSHI AF-150](https://www.amazon.com/dp/B08YDLJFR8?tag=toolboxtop10-20&linkCode=ll1) | $25.91 | 4.3 | 265 | 80 |  |
-| 10 | [Astro Pneumatic 4980](https://www.amazon.com/dp/B01C2RTJZK?tag=toolboxtop10-20&linkCode=ll1) | $248.88 | 4.6 | 326 | 76 | Money No Object |
+| 10 | [Astro Pneumatic 4980](https://www.amazon.com/dp/B01C2RTJZK?tag=toolboxtop10-20&linkCode=ll1) | $246.18 | 4.6 | 326 | 76 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -122,7 +122,7 @@ Review: https://toolboxtop10.com/air-hammers.html#B000BN77E8
 
 Ingersoll Rand 121-K6 2 7/25" Stroke Long-Barrel Air Hammer Kit
 
-Price $162.12, 4.3 stars from 258 Amazon reviews, score 85.
+Price $169.99, 4.3 stars from 258 Amazon reviews, score 85.
 
 Ingersoll Rand's long-barrel 121 with the biggest chisel set on this list (six, including a kwik cutter and a spot weld breaker) in a blow-molded storage case.
 
@@ -149,7 +149,7 @@ Review: https://toolboxtop10.com/air-hammers.html#B00004XOT7
 
 Chicago Pneumatic CP7150K Air Hammer Kit, 0.401 Inch Round Shank, 3.5 in Stroke, 2300 Blows Per Minute
 
-Price $115.71, 4.3 stars from 202 Amazon reviews, score 85.
+Price $128.99, 4.3 stars from 202 Amazon reviews, score 85.
 
 A long-stroke Chicago Pneumatic pistol-grip hammer with an integral muffler to cut exhaust noise, a spring retainer and, per the description, four chisels in a carry case.
 
@@ -284,7 +284,7 @@ Review: https://toolboxtop10.com/air-hammers.html#B08YDLJFR8
 
 Astro Pneumatic Tool 4980 0.498" Shank Super Duty Air Hammer/Riveter
 
-Price $248.88, 4.6 stars from 326 Amazon reviews, score 76.
+Price $246.18, 4.6 stars from 326 Amazon reviews, score 76.
 
 The heavy hitter: a .498 in shank super-duty hammer and riveter for I-beam suspension rivets, truck bushings, springs and king pins.
 
@@ -298,7 +298,7 @@ Pros:
 
 Cons:
 
-- About $248.88, the most expensive here
+- About $246.18, the most expensive here
 - Bare tool; .498 in chisels sold separately
 - Sold by a third-party seller
 - Spec table wrongly lists it as corded electric
@@ -352,6 +352,7 @@ Kits include a set of chisels (and sometimes a case), which is the better buy if
 
 ## What changed
 
+- 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the Chicago Pneumatic CP7150K rose from $115.71 to $128.99.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the FICHFOYE FLQ020 dropped from $53.09 to $47.49; the Ingersoll Rand 121-K6 rose from $147.46 to $162.12.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the FICHFOYE FLQ020 rose from $47.49 to $53.09.
 - 2026-12-18: Page published with 10 ranked picks and 1 tool to avoid.
