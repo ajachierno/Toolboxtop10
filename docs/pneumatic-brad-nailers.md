@@ -2,7 +2,7 @@
 
 18-gauge air brad nailers for trim, molding and furniture, ranked from live Amazon data.
 
-Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/pneumatic-brad-nailers.html  
 Data (JSON): https://toolboxtop10.com/pneumatic-brad-nailers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/pneumatic-brad-nailers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH BTFP12233 at $99, rated 4.8 stars from 2,639 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the BOSTITCH BTFP12233 at $99, rated 4.8 stars from 2,640 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.8 stars (2,639 reviews). Tied for the best rating here at 4.8 stars, with every feature we score: a small Smart Point nose that fires without compressing a contact trip, oil-free operation, dial depth, tool-free jam release and a 7-year warranty.
-- Best Budget: [WEN 61723K](https://www.amazon.com/dp/B09JV7977X?tag=toolboxtop10-20&linkCode=ll1), $39.16, 4.7 stars (775 reviews). A brad-only WEN that takes nails as short as 3/8 inch, sold with 2,000 brads in four lengths and a case.
-- Money No Object: [Makita AF506](https://www.amazon.com/dp/B07TGKYN2G?tag=toolboxtop10-20&linkCode=ll1), $134.00, 4.7 stars (3,742 reviews). An aluminum-body Makita (body, magazine and cylinder) with a narrow nose for tight spots and a built-in air duster to blow sawdust off the line before you nail.
+- Best Overall: [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.8 stars (2,640 reviews). Tied for the best rating here at 4.8 stars, with every feature we score: a small Smart Point nose that fires without compressing a contact trip, oil-free operation, dial depth, tool-free jam release and a 7-year warranty.
+- Best Budget: [WEN 61723K](https://www.amazon.com/dp/B09JV7977X?tag=toolboxtop10-20&linkCode=ll1), $39.16, 4.7 stars (776 reviews). A brad-only WEN that takes nails as short as 3/8 inch, sold with 2,000 brads in four lengths and a case.
+- Money No Object: [Makita AF506](https://www.amazon.com/dp/B07TGKYN2G?tag=toolboxtop10-20&linkCode=ll1), $134.00, 4.7 stars (3,744 reviews). An aluminum-body Makita (body, magazine and cylinder) with a narrow nose for tight spots and a built-in air duster to blow sawdust off the line before you nail.
 - Skip: NuMax SL31. A 3-in-1 gun that tries to drive two nail gauges and staples through one nose. Buy a dedicated 18-gauge nailer here, or a separate 16-gauge finish nailer if you need one.
 
 A pneumatic brad nailer drives thin 18-gauge brads, 5/8 to 2 inches long, for trim, baseboard, casing and furniture. It needs an air compressor, but even a small pancake runs one, and it's lighter and much cheaper than a cordless model. We ranked 10 best-sellers on rating, review volume and features (tool-free depth adjustment, tool-free jam release, oil-free motor, selectable trigger and a case). They run from about $29 for a bare NuMax to $134 for Makita's aluminum AF506. See our air compressor list if you need one.
@@ -23,16 +23,16 @@ A pneumatic brad nailer drives thin 18-gauge brads, 5/8 to 2 inches long, for tr
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 2639 | 98 | Best Overall |
-| 2 | [DEWALT DWFP12231](https://www.amazon.com/dp/B00AK4CY7S?tag=toolboxtop10-20&linkCode=ll1) | $93.00 | 4.7 | 5042 | 93 |  |
-| 3 | [Metabo HPT NT50AE2](https://www.amazon.com/dp/B07MK88Q33?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 3716 | 92 |  |
-| 4 | [WEN 61723K](https://www.amazon.com/dp/B09JV7977X?tag=toolboxtop10-20&linkCode=ll1) | $39.16 | 4.7 | 775 | 89 | Best Budget |
-| 5 | [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1) | $41.79 | 4.7 | 326 | 89 |  |
-| 6 | [Makita AF506](https://www.amazon.com/dp/B07TGKYN2G?tag=toolboxtop10-20&linkCode=ll1) | $134.00 | 4.7 | 3742 | 85 | Money No Object |
-| 7 | [NEU MASTER NPT5040](https://www.amazon.com/dp/B08CRQVXQ3?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 3944 | 84 |  |
-| 8 | [WORKPRO W181004A](https://www.amazon.com/dp/B08TBM7RCS?tag=toolboxtop10-20&linkCode=ll1) | $36.54 | 4.5 | 1769 | 84 |  |
-| 9 | [meite F50C](https://www.amazon.com/dp/B0DM5FMKKX?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.6 | 76 | 78 |  |
-| 10 | [NuMax SBR50](https://www.amazon.com/dp/B0032JTDPY?tag=toolboxtop10-20&linkCode=ll1) | $29.49 | 4.4 | 869 | 75 |  |
+| 1 | [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 2640 | 98 | Best Overall |
+| 2 | [DEWALT DWFP12231](https://www.amazon.com/dp/B00AK4CY7S?tag=toolboxtop10-20&linkCode=ll1) | $93.00 | 4.7 | 5046 | 93 |  |
+| 3 | [Metabo HPT NT50AE2](https://www.amazon.com/dp/B07MK88Q33?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 3722 | 92 |  |
+| 4 | [WEN 61723K](https://www.amazon.com/dp/B09JV7977X?tag=toolboxtop10-20&linkCode=ll1) | $39.16 | 4.7 | 776 | 89 | Best Budget |
+| 5 | [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1) | $41.79 | 4.7 | 327 | 89 |  |
+| 6 | [Makita AF506](https://www.amazon.com/dp/B07TGKYN2G?tag=toolboxtop10-20&linkCode=ll1) | $134.00 | 4.7 | 3744 | 85 | Money No Object |
+| 7 | [NEU MASTER NPT5040](https://www.amazon.com/dp/B08CRQVXQ3?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 3948 | 84 |  |
+| 8 | [WORKPRO W181004A](https://www.amazon.com/dp/B08TBM7RCS?tag=toolboxtop10-20&linkCode=ll1) | $36.54 | 4.5 | 1772 | 84 |  |
+| 9 | [meite F50C](https://www.amazon.com/dp/B0DM5FMKKX?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.6 | 81 | 79 |  |
+| 10 | [NuMax SBR50](https://www.amazon.com/dp/B0032JTDPY?tag=toolboxtop10-20&linkCode=ll1) | $29.49 | 4.4 | 870 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 BOSTITCH Brad Nailer Kit, 18GA, Smart Point, Pneumatic (BTFP12233)
 
-Price $99.00, 4.8 stars from 2639 Amazon reviews, score 98. 600+/mo.
+Price $99.00, 4.8 stars from 2640 Amazon reviews, score 98. 600+/mo.
 
 Tied for the best rating here at 4.8 stars, with every feature we score: a small Smart Point nose that fires without compressing a contact trip, oil-free operation, dial depth, tool-free jam release and a 7-year warranty.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B00JTYO248
 
 DEWALT Brad Nailer Kit, 18GA, 5/8-Inch to 2-Inch, Pneumatic (DWFP12231)
 
-Price $93.00, 4.7 stars from 5042 Amazon reviews, score 93. 800+/mo.
+Price $93.00, 4.7 stars from 5046 Amazon reviews, score 93. 900+/mo.
 
 The most-reviewed brad nailer here: a maintenance-free (oil-free) DEWALT with tool-free depth and jam release, rear exhaust, a belt hook and a non-marring tip that stores on the tool.
 
@@ -74,7 +74,7 @@ Best for: Finish work where oil spots on the wood aren't an option.
 
 Pros:
 
-- 5,042 reviews, the most here
+- 5,046 reviews, the most here
 - Oil-free motor won't stain trim
 - Tool-free depth and jam release; belt hook
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B00AK4CY7S
 
 Metabo HPT Brad Nailer, Pneumatic, 18 Gauge, Adjustable Depth (NT50AE2)
 
-Price $59.00, 4.6 stars from 3716 Amazon reviews, score 92. 2K+/mo.
+Price $59.00, 4.6 stars from 3722 Amazon reviews, score 92. 2K+/mo.
 
 The best seller on the page: a 2.2 lb brad nailer with a selectable trigger, depth dial, low-nail indicator, 360-degree exhaust and a 5-year warranty, for about $59.
 
@@ -119,7 +119,7 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B07MK88Q33
 
 WEN 18-Gauge 3/8-Inch to 2-Inch Pneumatic Brad Nailer Kit with Case and 2,000 Nails (61723K)
 
-Price $39.16, 4.7 stars from 775 Amazon reviews, score 89. 100+/mo.
+Price $39.16, 4.7 stars from 776 Amazon reviews, score 89. 100+/mo.
 
 A brad-only WEN that takes nails as short as 3/8 inch, sold with 2,000 brads in four lengths and a case.
 
@@ -145,7 +145,7 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B09JV7977X
 
 WEN 61722K 18-Gauge 2-in-1 Pneumatic Brad Nailer and 1/4-Inch Crown Stapler
 
-Price $41.79, 4.7 stars from 326 Amazon reviews, score 89. 100+/mo.
+Price $41.79, 4.7 stars from 327 Amazon reviews, score 89. 100+/mo.
 
 WEN's brad nailer and stapler in one, with a depth wheel, fastener gauge, rotating exhaust and a nose latch for clearing jams.
 
@@ -171,7 +171,7 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B0BFC2KGDR
 
 Makita AF506 2" Brad Nailer, 18 Gauge
 
-Price $134.00, 4.7 stars from 3742 Amazon reviews, score 85. 50+/mo.
+Price $134.00, 4.7 stars from 3744 Amazon reviews, score 85. 50+/mo.
 
 An aluminum-body Makita (body, magazine and cylinder) with a narrow nose for tight spots and a built-in air duster to blow sawdust off the line before you nail.
 
@@ -181,7 +181,7 @@ Pros:
 
 - Aluminum body, magazine and cylinder
 - Narrow nose and built-in air duster
-- 3,742 reviews at 4.7 stars
+- 3,744 reviews at 4.7 stars
 
 Cons:
 
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B07TGKYN2G
 
 NEU MASTER 2-in-1 Pneumatic Brad Nailer / Staple Gun, 18GA, 1000-Piece Kit (NPT5040)
 
-Price $39.99, 4.5 stars from 3944 Amazon reviews, score 84. 600+/mo.
+Price $39.99, 4.5 stars from 3948 Amazon reviews, score 84. 700+/mo.
 
 A best-selling budget nailer that also fires 1/4-inch crown staples, sold with 1,000 fasteners and a case for about $40.
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B08CRQVXQ3
 
 WORKPRO 2-in-1 Pneumatic Brad Nailer / Staple Gun, 18 GA (W181004A)
 
-Price $36.54, 4.5 stars from 1769 Amazon reviews, score 84. 300+/mo.
+Price $36.54, 4.5 stars from 1772 Amazon reviews, score 84. 300+/mo.
 
 A 2-in-1 brad nailer and stapler with a depth wheel, tool-free jam clearing and 700 fasteners. Popular for upholstery as well as trim.
 
@@ -249,9 +249,9 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B08TBM7RCS
 
 meite 18 Gauge Pneumatic Brad Nailer, 5/8 to 2 Inch Brads, Tool-Free Depth Adjustment (F50C)
 
-Price $39.98, 4.6 stars from 76 Amazon reviews, score 78. 100+/mo.
+Price $39.98, 4.6 stars from 81 Amazon reviews, score 79. 100+/mo.
 
-A low-cost 18-gauge nailer with tool-free depth, a quick-release nose for jams, a 360-degree exhaust and a safety lock, rated 4.6 stars on 76 reviews.
+A low-cost 18-gauge nailer with tool-free depth, a quick-release nose for jams, a 360-degree exhaust and a safety lock, rated 4.6 stars on 81 reviews.
 
 Best for: DIY trim and furniture work on a tight budget.
 
@@ -275,7 +275,7 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B0DM5FMKKX
 
 NuMax SBR50 Pneumatic 18-Gauge 2" Brad Nailer
 
-Price $29.49, 4.4 stars from 869 Amazon reviews, score 75.
+Price $29.49, 4.4 stars from 870 Amazon reviews, score 75.
 
 The cheapest brad nailer here: a die-cast aluminum NuMax with a hardened one-piece drive blade and a reload indicator, for under $30. Bare tool.
 
@@ -337,6 +337,8 @@ If you'll staple upholstery, drawer bottoms or screen as well as nail trim, yes.
 
 ## What changed
 
+- 2026-12-22: Prices, ratings and review counts re-checked on every listing. No price changes.
+- 2026-12-22: Full audit. All 10 picks are still current best-sellers, so all were kept. The DEWALT DWFP12231 is sold by Amazon again.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWFP12231 rose from $66 to $87.78.
 - 2026-12-12: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWFP12231 dropped from $96.41 to $66.

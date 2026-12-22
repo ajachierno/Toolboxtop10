@@ -2,7 +2,7 @@
 
 Two-tool drill and impact driver kits with batteries and charger, ranked from live Amazon data.
 
-Data captured 2026-12-16 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-combo-kits.html  
 Data (JSON): https://toolboxtop10.com/cordless-combo-kits.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-combo-kits.csv
 
 ## Quick answer
 
-Our top pick is the Milwaukee 2892-22CT at $262, rated 4.6 stars from 1,014 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Milwaukee 2892-22CT at $249, rated 4.6 stars from 1,018 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [Milwaukee 2892-22CT](https://www.amazon.com/dp/B07JND2WZ9?tag=toolboxtop10-20&linkCode=ll1), $262.00, 4.6 stars (1,014 reviews). Milwaukee's compact brushless M18 pair: a 1/2-inch drill/driver and a 1/4-inch impact driver with two 2Ah batteries, a charger that also takes M12 packs, and a carrying case.
-- Best Budget: [Greenworks CK321](https://www.amazon.com/dp/B0F91652KM?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.5 stars (263 reviews). A brushless kit with a 400 in-lb drill and a 1,950 in-lb impact driver, plus two batteries that also work as USB-C power banks.
-- Money No Object: [DEWALT DCK250QQ2](https://www.amazon.com/dp/B0FKKKVN7M?tag=toolboxtop10-20&linkCode=ll1), $293.55, 4.8 stars (232 reviews). DEWALT's strongest 20V pair here: the brushless DCD806 hammer drill, which DEWALT calls its most powerful 20V MAX hammer drill, and the 1,825 in-lb DCF845 impact driver, with two 4Ah POWERPACK batteries.
+- Best Overall: [Milwaukee 2892-22CT](https://www.amazon.com/dp/B07JND2WZ9?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.6 stars (1,018 reviews). Milwaukee's compact brushless M18 pair: a 1/2-inch drill/driver and a 1/4-inch impact driver with two 2Ah batteries, a charger that also takes M12 packs, and a carrying case.
+- Best Budget: [Greenworks CK321](https://www.amazon.com/dp/B0F91652KM?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.6 stars (277 reviews). A brushless kit with a 400 in-lb drill and a 1,950 in-lb impact driver, plus two batteries that also work as USB-C power banks.
+- Money No Object: [DEWALT DCK250QQ2](https://www.amazon.com/dp/B0FKKKVN7M?tag=toolboxtop10-20&linkCode=ll1), $293.55, 4.8 stars (239 reviews). DEWALT's strongest 20V pair here: the brushless DCD806 hammer drill, which DEWALT calls its most powerful 20V MAX hammer drill, and the 1,825 in-lb DCF845 impact driver, with two 4Ah POWERPACK batteries.
 - Skip: MICWELL MW-XHDW-ZH. It's sold as a combo kit but includes no battery or charger, and claims more impact torque than DEWALT's own impact driver.
 
 A combo kit pairs a drill/driver with an impact driver, two batteries and a charger, the starter set for most cordless tool owners. We ranked 10 best-sellers from DEWALT, Makita, CRAFTSMAN and Greenworks on rating, review volume and features (brushless motors, two batteries, a 1/2-inch drill chuck and a bag or case). Choose the battery platform first; it decides which tools you can add later.
@@ -23,16 +23,16 @@ A combo kit pairs a drill/driver with an impact driver, two batteries and a char
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Milwaukee 2892-22CT](https://www.amazon.com/dp/B07JND2WZ9?tag=toolboxtop10-20&linkCode=ll1) | $262.00 | 4.6 | 1014 | 96 | Best Overall |
-| 2 | [DEWALT DCK250QQ2](https://www.amazon.com/dp/B0FKKKVN7M?tag=toolboxtop10-20&linkCode=ll1) | $293.55 | 4.8 | 232 | 94 | Money No Object |
-| 3 | [Greenworks CK321](https://www.amazon.com/dp/B0F91652KM?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.5 | 263 | 92 | Best Budget |
-| 4 | [DEWALT DCK240C2](https://www.amazon.com/dp/B00IJ0ALYS?tag=toolboxtop10-20&linkCode=ll1) | $115.95 | 4.7 | 61790 | 90 |  |
-| 5 | [DEWALT DCK277D2](https://www.amazon.com/dp/B0C3PQHGR7?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.8 | 4901 | 87 |  |
-| 6 | [Makita CT225SYX](https://www.amazon.com/dp/B089VL95CH?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.7 | 1113 | 86 |  |
-| 7 | [CRAFTSMAN CMCK700D2](https://www.amazon.com/dp/B07KKH3TY5?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 1447 | 85 |  |
-| 8 | [SKIL CB8002B-10](https://www.amazon.com/dp/B0DXR8XPQL?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.9 | 74 | 84 |  |
-| 9 | [CRAFTSMAN CMCK201D1](https://www.amazon.com/dp/B0GZ8CJ96L?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.3 | 126 | 82 |  |
-| 10 | [BLACK+DECKER BD2KITCDDI](https://www.amazon.com/dp/B01IR1SUEG?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 3898 | 76 |  |
+| 1 | [Milwaukee 2892-22CT](https://www.amazon.com/dp/B07JND2WZ9?tag=toolboxtop10-20&linkCode=ll1) | $249.00 | 4.6 | 1018 | 96 | Best Overall |
+| 2 | [DEWALT DCK250QQ2](https://www.amazon.com/dp/B0FKKKVN7M?tag=toolboxtop10-20&linkCode=ll1) | $293.55 | 4.8 | 239 | 94 | Money No Object |
+| 3 | [Greenworks CK321](https://www.amazon.com/dp/B0F91652KM?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.6 | 277 | 92 | Best Budget |
+| 4 | [Seesii DR16 Nova](https://www.amazon.com/dp/B0FCS94N6K?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 226 | 92 |  |
+| 5 | [DEWALT DCK240C2](https://www.amazon.com/dp/B00IJ0ALYS?tag=toolboxtop10-20&linkCode=ll1) | $115.95 | 4.7 | 61900 | 90 |  |
+| 6 | [CRAFTSMAN CMCK200C2](https://www.amazon.com/dp/B07K2KN7D7?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 9452 | 90 |  |
+| 7 | [DEWALT DCK277D2](https://www.amazon.com/dp/B0C3PQHGR7?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.8 | 4951 | 87 |  |
+| 8 | [Makita CT225SYX](https://www.amazon.com/dp/B089VL95CH?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.7 | 1120 | 86 |  |
+| 9 | [CRAFTSMAN CMCK201D1](https://www.amazon.com/dp/B0GZ8CJ96L?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.4 | 137 | 83 |  |
+| 10 | [BLACK+DECKER BD2KITCDDI](https://www.amazon.com/dp/B01IR1SUEG?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.7 | 3900 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Milwaukee 2892-22CT M18 Compact Brushless 2-Tool Combo Kit, Drill Driver/Impact Driver
 
-Price $262.00, 4.6 stars from 1014 Amazon reviews, score 96. 1K+/mo.
+Price $249.00, 4.6 stars from 1018 Amazon reviews, score 96. 1K+/mo.
 
 Milwaukee's compact brushless M18 pair: a 1/2-inch drill/driver and a 1/4-inch impact driver with two 2Ah batteries, a charger that also takes M12 packs, and a carrying case.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-combo-kits.html#B07JND2WZ9
 
 DEWALT 20V MAX XR Brushless Hammer Drill and Impact Driver Combo Kit, 2 x 4Ah POWERPACK Batteries and Charger (DCK250QQ2)
 
-Price $293.55, 4.8 stars from 232 Amazon reviews, score 94. 400+/mo.
+Price $293.55, 4.8 stars from 239 Amazon reviews, score 94. 500+/mo.
 
 DEWALT's strongest 20V pair here: the brushless DCD806 hammer drill, which DEWALT calls its most powerful 20V MAX hammer drill, and the 1,825 in-lb DCF845 impact driver, with two 4Ah POWERPACK batteries.
 
@@ -93,7 +93,7 @@ Review: https://toolboxtop10.com/cordless-combo-kits.html#B0FKKKVN7M
 
 Greenworks 24V Brushless Drill/Driver and Impact Driver Combo, 2 x 2.0Ah USB-C Batteries
 
-Price $119.99, 4.5 stars from 263 Amazon reviews, score 92. 400+/mo.
+Price $119.99, 4.6 stars from 277 Amazon reviews, score 92. 400+/mo.
 
 A brushless kit with a 400 in-lb drill and a 1,950 in-lb impact driver, plus two batteries that also work as USB-C power banks.
 
@@ -114,19 +114,46 @@ Specs: platform: Greenworks 24V; tools: 1/2 in drill/driver + 1/4 in impact driv
 Buy on Amazon: https://www.amazon.com/dp/B0F91652KM?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-combo-kits.html#B0F91652KM
 
-### 4. DEWALT DCK240C2
+### 4. Seesii DR16 Nova
+
+Seesii 16.8V Brushless Cordless Drill and Impact Driver Combo Kit, 2 Batteries, Charger, Bits, Bag (DR16 Nova)
+
+Price $89.99, 4.6 stars from 226 Amazon reviews, score 92. 300+/mo.
+
+A brushless pair for home use: a two-speed 3/8-inch drill rated at 400 in-lb with a 20+1 clutch, and a three-speed impact driver rated at 1,330 in-lb, with two 2Ah batteries, a one-hour charger, bits and a bag. Seesii puts each tool at 2.1 lb.
+
+Best for: Home repairs and furniture assembly where light weight matters more than a big-brand battery platform.
+
+Pros:
+
+- Brushless drill and impact driver
+- Two batteries, one-hour charger, bits and bag
+- Three-speed impact driver
+
+Cons:
+
+- 3/8-inch chuck, not 1/2-inch
+- The listing calls the bit set 25 pieces in one place and 16 in another
+- Runs only on Seesii's own 16.8V batteries
+
+Specs: platform: Seesii 16.8V; tools: 3/8 in drill/driver, 1/4 in impact driver; batteries: 2 x 2Ah; torque: Drill 400 in-lb; impact 1,330 in-lb; extras: Charger, bag, bit set
+
+Buy on Amazon: https://www.amazon.com/dp/B0FCS94N6K?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-combo-kits.html#B0FCS94N6K
+
+### 5. DEWALT DCK240C2
 
 DEWALT 20V MAX Cordless Drill and Impact Driver Combo Kit, 2 Batteries, Charger and Bag (DCK240C2)
 
-Price $115.95, 4.7 stars from 61790 Amazon reviews, score 90. 30K+/mo.
+Price $115.95, 4.7 stars from 61900 Amazon reviews, score 90. 40K+/mo.
 
-The best-selling and most-reviewed kit here by a mile, with 61,790 reviews: DEWALT's compact drill and impact driver with two batteries, a charger and a bag.
+The best-selling and most-reviewed kit here by a mile, with 61,900 reviews: DEWALT's compact drill and impact driver with two batteries, a charger and a bag.
 
 Best for: First-time buyers who want the most proven kit on the biggest battery platform.
 
 Pros:
 
-- 61,790 reviews; 10,000+ sold last month
+- 61,900 reviews; 10,000+ sold last month
 - Two batteries, charger, bag
 - Compact and light
 
@@ -140,11 +167,38 @@ Specs: platform: DEWALT 20V MAX; tools: 1/2 in drill/driver + 1/4 in impact driv
 Buy on Amazon: https://www.amazon.com/dp/B00IJ0ALYS?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-combo-kits.html#B00IJ0ALYS
 
-### 5. DEWALT DCK277D2
+### 6. CRAFTSMAN CMCK200C2
+
+CRAFTSMAN V20 MAX Cordless Drill and Impact Driver Kit, 2 Batteries, Charger, Bag (CMCK200C2)
+
+Price $99.00, 4.7 stars from 9452 Amazon reviews, score 90. 900+/mo.
+
+CRAFTSMAN's brushed V20 pair: a two-speed 1/2-inch drill (0-350 and 0-1,500 rpm) and a 1,460 in-lb impact driver, with two 2Ah batteries, a charger and a bag. Both tools have LEDs and a 3-year limited warranty.
+
+Best for: A complete first drill and impact driver set with two batteries and a bag.
+
+Pros:
+
+- 9,452 reviews at 4.7 stars
+- Two batteries, charger and bag included
+- 1/2-inch two-speed drill
+- 3-year limited warranty
+
+Cons:
+
+- Brushed motors
+- 2Ah batteries are small for long jobs
+
+Specs: platform: CRAFTSMAN V20; tools: 1/2 in drill/driver (CMCD700), 1/4 in impact driver (CMCF800); batteries: 2 x 2Ah; torque: Impact 1,460 in-lb; extras: Charger, bag, 2 bits
+
+Buy on Amazon: https://www.amazon.com/dp/B07K2KN7D7?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-combo-kits.html#B07K2KN7D7
+
+### 7. DEWALT DCK277D2
 
 DEWALT 20V MAX Drill and Impact Driver Kit with 2 x 2.0Ah Batteries (DCK277D2)
 
-Price $149.00, 4.8 stars from 4901 Amazon reviews, score 87. 7K+/mo.
+Price $149.00, 4.8 stars from 4951 Amazon reviews, score 87. 10K+/mo.
 
 A step up from the DCK240C2 with larger 2.0Ah batteries, the 1,500 in-lb DCF787 impact driver, a contractor bag and a 3-year warranty.
 
@@ -152,7 +206,7 @@ Best for: DEWALT buyers who want more runtime than the entry kit.
 
 Pros:
 
-- 4.8 stars; 4,901 reviews
+- 4.8 stars; 4,951 reviews
 - 2.0Ah batteries
 - 3-year warranty
 
@@ -165,11 +219,11 @@ Specs: platform: DEWALT 20V MAX; tools: DCD777 drill/driver + DCF787 impact driv
 Buy on Amazon: https://www.amazon.com/dp/B0C3PQHGR7?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-combo-kits.html#B0C3PQHGR7
 
-### 6. Makita CT225SYX
+### 8. Makita CT225SYX
 
 Makita CT225SYX 18V LXT Compact Cordless 2-Pc Combo Kit (1.5Ah)
 
-Price $199.00, 4.7 stars from 1113 Amazon reviews, score 86. 700+/mo.
+Price $199.00, 4.7 stars from 1120 Amazon reviews, score 86. 800+/mo.
 
 Makita's compact kit: a 3.3 lb, 7-1/4-inch 1/2-inch drill with 480 in-lb, an impact driver, two batteries and a charger, for Makita's huge 18V LXT lineup.
 
@@ -179,7 +233,7 @@ Pros:
 
 - Light, compact drill
 - Huge LXT tool range
-- 1,113 reviews
+- 1,120 reviews
 
 Cons:
 
@@ -191,64 +245,11 @@ Specs: platform: Makita 18V LXT; tools: 1/2 in drill (XFD10Z) + impact driver (X
 Buy on Amazon: https://www.amazon.com/dp/B089VL95CH?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-combo-kits.html#B089VL95CH
 
-### 7. CRAFTSMAN CMCK700D2
-
-CRAFTSMAN V20 Power Tool Combo Kit, 7-Tool Cordless Power Tool Set with 2 Batteries and Charger (CMCK700D2)
-
-Price $329.00, 4.6 stars from 1447 Amazon reviews, score 85. 900+/mo.
-
-A seven-tool V20 starter shop: a 1/2-inch two-speed drill, an impact driver, a reciprocating saw, a 6-1/2-inch circular saw and an oscillating tool among them, with two batteries and a charger.
-
-Best for: Setting up a whole garage on one battery platform at once.
-
-Pros:
-
-- Seven tools on one platform
-- Two batteries and a charger
-- 4.6 stars over 1,400 reviews
-
-Cons:
-
-- Brushed motors
-- No bag or case listed
-
-Specs: platform: CRAFTSMAN V20; tools: 7 tools incl. 1/2 in drill, impact driver, reciprocating saw, 6-1/2 in circular saw, oscillating tool; batteries: 2; torque: Impact 1,460 in-lb; extras: Charger
-
-Buy on Amazon: https://www.amazon.com/dp/B07KKH3TY5?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-combo-kits.html#B07KKH3TY5
-
-### 8. SKIL CB8002B-10
-
-SKIL PWRCORE 20V Brushless 2-Tool Drill Driver and Impact Driver Combo Kit Including 2.0Ah Battery and Charger, CB8002B-10
-
-Price $79.00, 4.9 stars from 74 Amazon reviews, score 84. 400+/mo.
-
-Two brushless tools, a 1/2 in drill/driver and an impact driver, on SKIL's PWRCORE 20V battery, with one 2.0Ah pack and a charger. At $79 it is one of the cheapest brushless kits on the page.
-
-Best for: A first cordless kit for home projects at a low price.
-
-Pros:
-
-- Both tools brushless
-- 4.9 stars
-- 1/2 in keyless chuck, 17 clutch settings
-
-Cons:
-
-- One battery
-- No bag or case listed
-- 74 reviews so far
-
-Specs: platform: SKIL PWRCORE 20V; tools: 1/2 in drill/driver + 1/4 in impact driver; batteries: 1 x 2.0Ah; torque: 1,700 in-lb (impact); extras: Charger, 2 bits; 17-stage clutch, LED lights
-
-Buy on Amazon: https://www.amazon.com/dp/B0DXR8XPQL?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-combo-kits.html#B0DXR8XPQL
-
 ### 9. CRAFTSMAN CMCK201D1
 
 CRAFTSMAN V20 Cordless Drill and Impact Driver Set, 2Ah Battery and Charger (CMCK201D1)
 
-Price $79.00, 4.3 stars from 126 Amazon reviews, score 82. 2K+/mo.
+Price $79.00, 4.4 stars from 137 Amazon reviews, score 83. 2K+/mo.
 
 CRAFTSMAN's newest V20 starter pair: a 1/2-inch drill/driver up to 1,700 rpm and a 1,800 in-lb impact driver, both with LEDs, sharing one 2Ah battery, plus a charger and a bag.
 
@@ -275,15 +276,15 @@ Review: https://toolboxtop10.com/cordless-combo-kits.html#B0GZ8CJ96L
 
 BLACK+DECKER 20V MAX Cordless Drill and Impact Driver, Power Tool Combo Kit with Battery and Charger (BD2KITCDDI)
 
-Price $89.99, 4.6 stars from 3898 Amazon reviews, score 76. 100+/mo.
+Price $89.99, 4.7 stars from 3900 Amazon reviews, score 77. 100+/mo.
 
-A basic homeowner kit: a 3/8 in drill/driver with an 11-position clutch and an impact driver rated at 1,375 in-lb, sharing one 20V MAX battery. It has nearly 3,900 reviews at 4.6 stars.
+A basic homeowner kit: a 3/8 in drill/driver with an 11-position clutch and an impact driver rated at 1,375 in-lb, sharing one 20V MAX battery. It has nearly 3,900 reviews at 4.7 stars.
 
 Best for: Light household jobs: furniture, shelves, curtain rods.
 
 Pros:
 
-- 3,898 reviews at 4.6 stars
+- 3,900 reviews at 4.7 stars
 - Compact, light tools
 - 2-year warranty
 
@@ -338,6 +339,8 @@ A hammer mode pounds as it spins, for drilling small holes in brick and concrete
 
 ## What changed
 
+- 2026-12-22: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
+- 2026-12-22: Full audit. Replaced the SKIL CB8002B-10, which Amazon lists as unavailable, with the CRAFTSMAN CMCK200C2 ($99), and the seven-tool CRAFTSMAN CMCK700D2, which no longer shows among the top drill and impact driver kits, with the brushless Seesii DR16 Nova ($89.99).
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCK240C2 dropped from $129 to $115.95.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCK277D2 rose from $128.40 to $149.
 - 2026-12-16: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

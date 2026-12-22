@@ -3,9 +3,11 @@
   "title": "The 10 Best Cordless Drill and Impact Driver Combo Kits",
   "subtitle": "Two-tool drill and impact driver kits with batteries and charger, ranked from live Amazon data.",
   "intro": "A combo kit pairs a drill/driver with an impact driver, two batteries and a charger, the starter set for most cordless tool owners. We ranked 10 best-sellers from DEWALT, Makita, CRAFTSMAN and Greenworks on rating, review volume and features (brushless motors, two batteries, a 1/2-inch drill chuck and a bag or case). Choose the battery platform first; it decides which tools you can add later.",
-  "data_captured": "2026-12-16",
-  "audited": "2026-12-10",
+  "data_captured": "2026-12-22",
+  "audited": "2026-12-22",
   "changelog": [
+    {"date": "2026-12-22", "note": "Full audit. Replaced the SKIL CB8002B-10, which Amazon lists as unavailable, with the CRAFTSMAN CMCK200C2 ($99), and the seven-tool CRAFTSMAN CMCK700D2, which no longer shows among the top drill and impact driver kits, with the brushless Seesii DR16 Nova ($89.99)."},
+    {"date": "2026-12-22", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-21", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCK240C2 dropped from $129 to $115.95."},
     {"date": "2026-12-19", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCK277D2 rose from $128.40 to $149."},
     {"date": "2026-12-16", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -98,8 +100,8 @@
       "price_checked": "2026-12-22",
       "price": 115.95,
       "rating": 4.7,
-      "reviews_count": 61790,
-      "bought": "30K+/mo",
+      "reviews_count": 61900,
+      "bought": "40K+/mo",
       "specs": {
         "platform": "DEWALT 20V MAX",
         "tools": "1/2 in drill/driver + 1/4 in impact driver",
@@ -113,11 +115,11 @@
         "half_inch_chuck": true,
         "bag_or_case": true
       },
-      "verdict": "The best-selling and most-reviewed kit here by a mile, with 61,790 reviews: DEWALT's compact drill and impact driver with two batteries, a charger and a bag.",
+      "verdict": "The best-selling and most-reviewed kit here by a mile, with 61,900 reviews: DEWALT's compact drill and impact driver with two batteries, a charger and a bag.",
       "best_for": "First-time buyers who want the most proven kit on the biggest battery platform.",
       "skip_if": "You want brushless motors; the DCK277D2 or a FUEL kit has them.",
       "pros": [
-        "61,790 reviews; 10,000+ sold last month",
+        "61,900 reviews; 10,000+ sold last month",
         "Two batteries, charger, bag",
         "Compact and light"
       ],
@@ -127,19 +129,22 @@
       ]
     },
     {
-      "asin": "B07KKH3TY5",
-      "name": "CRAFTSMAN V20 Power Tool Combo Kit, 7-Tool Cordless Power Tool Set with 2 Batteries and Charger (CMCK700D2)",
-      "brand": "CRAFTSMAN", "model": "CMCK700D2",
-      "image": "https://m.media-amazon.com/images/I/618TuELD6TL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-22",
-      "price": 329.00, "rating": 4.6, "reviews_count": 1447, "bought": "900+/mo",
-      "specs": { "platform": "CRAFTSMAN V20", "tools": "7 tools incl. 1/2 in drill, impact driver, reciprocating saw, 6-1/2 in circular saw, oscillating tool", "batteries": "2", "torque": "Impact 1,460 in-lb", "extras": "Charger" },
-      "features": { "brushless": false, "two_batteries": true, "half_inch_chuck": true, "bag_or_case": false },
-      "verdict": "A seven-tool V20 starter shop: a 1/2-inch two-speed drill, an impact driver, a reciprocating saw, a 6-1/2-inch circular saw and an oscillating tool among them, with two batteries and a charger.",
-      "best_for": "Setting up a whole garage on one battery platform at once.",
-      "skip_if": "You only need to drill and drive; a two-tool kit costs a third as much.",
-      "pros": ["Seven tools on one platform", "Two batteries and a charger", "4.6 stars over 1,400 reviews"],
-      "cons": ["Brushed motors", "No bag or case listed"]
+      "asin": "B0FCS94N6K",
+      "name": "Seesii 16.8V Brushless Cordless Drill and Impact Driver Combo Kit, 2 Batteries, Charger, Bits, Bag (DR16 Nova)",
+      "brand": "Seesii",
+      "model": "DR16 Nova",
+      "image": "https://m.media-amazon.com/images/I/81tgrqwWoHL._AC_SL1500_.jpg",
+      "price": 89.99,
+      "rating": 4.6,
+      "reviews_count": 226,
+      "bought": "300+/mo",
+      "specs": {"platform": "Seesii 16.8V", "tools": "3/8 in drill/driver, 1/4 in impact driver", "batteries": "2 x 2Ah", "torque": "Drill 400 in-lb; impact 1,330 in-lb", "extras": "Charger, bag, bit set"},
+      "features": {"brushless": true, "two_batteries": true, "half_inch_chuck": false, "bag_or_case": true},
+      "verdict": "A brushless pair for home use: a two-speed 3/8-inch drill rated at 400 in-lb with a 20+1 clutch, and a three-speed impact driver rated at 1,330 in-lb, with two 2Ah batteries, a one-hour charger, bits and a bag. Seesii puts each tool at 2.1 lb.",
+      "best_for": "Home repairs and furniture assembly where light weight matters more than a big-brand battery platform.",
+      "skip_if": "You plan to add more tools; Seesii's 16.8V packs don't run the big brands' tools.",
+      "pros": ["Brushless drill and impact driver", "Two batteries, one-hour charger, bits and bag", "Three-speed impact driver"],
+      "cons": ["3/8-inch chuck, not 1/2-inch", "The listing calls the bit set 25 pieces in one place and 16 in another", "Runs only on Seesii's own 16.8V batteries"]
     },
     {
       "asin": "B0F91652KM",
@@ -149,8 +154,8 @@
       "image": "https://m.media-amazon.com/images/I/81TNIf2gUHL._AC_SL1500_.jpg",
       "price_checked": "2026-12-22",
       "price": 119.99,
-      "rating": 4.5,
-      "reviews_count": 263,
+      "rating": 4.6,
+      "reviews_count": 277,
       "bought": "400+/mo",
       "specs": {
         "platform": "Greenworks 24V",
@@ -178,42 +183,22 @@
       ]
     },
     {
-      "asin": "B0DXR8XPQL",
-      "name": "SKIL PWRCORE 20V Brushless 2-Tool Drill Driver and Impact Driver Combo Kit Including 2.0Ah Battery and Charger, CB8002B-10",
-      "brand": "SKIL",
-      "model": "CB8002B-10",
-      "image": "https://m.media-amazon.com/images/I/71DQWPqSj9L._AC_SL1500_.jpg",
-      "price_checked": "2026-12-21",
-      "price": 79.00,
-      "rating": 4.9,
-      "reviews_count": 74,
-      "bought": "400+/mo",
-      "specs": {
-        "platform": "SKIL PWRCORE 20V",
-        "tools": "1/2 in drill/driver + 1/4 in impact driver",
-        "batteries": "1 x 2.0Ah",
-        "torque": "1,700 in-lb (impact)",
-        "extras": "Charger, 2 bits; 17-stage clutch, LED lights"
-      },
-      "features": {
-        "brushless": true,
-        "two_batteries": false,
-        "half_inch_chuck": true,
-        "bag_or_case": false
-      },
-      "verdict": "Two brushless tools, a 1/2 in drill/driver and an impact driver, on SKIL's PWRCORE 20V battery, with one 2.0Ah pack and a charger. At $79 it is one of the cheapest brushless kits on the page.",
-      "best_for": "A first cordless kit for home projects at a low price.",
-      "skip_if": "You want two batteries so one can charge while you work.",
-      "pros": [
-        "Both tools brushless",
-        "4.9 stars",
-        "1/2 in keyless chuck, 17 clutch settings"
-      ],
-      "cons": [
-        "One battery",
-        "No bag or case listed",
-        "74 reviews so far"
-      ]
+      "asin": "B07K2KN7D7",
+      "name": "CRAFTSMAN V20 MAX Cordless Drill and Impact Driver Kit, 2 Batteries, Charger, Bag (CMCK200C2)",
+      "brand": "CRAFTSMAN",
+      "model": "CMCK200C2",
+      "image": "https://m.media-amazon.com/images/I/71gDCiTeFGL._AC_SL1500_.jpg",
+      "price": 99.0,
+      "rating": 4.7,
+      "reviews_count": 9452,
+      "bought": "900+/mo",
+      "specs": {"platform": "CRAFTSMAN V20", "tools": "1/2 in drill/driver (CMCD700), 1/4 in impact driver (CMCF800)", "batteries": "2 x 2Ah", "torque": "Impact 1,460 in-lb", "extras": "Charger, bag, 2 bits"},
+      "features": {"brushless": false, "two_batteries": true, "half_inch_chuck": true, "bag_or_case": true},
+      "verdict": "CRAFTSMAN's brushed V20 pair: a two-speed 1/2-inch drill (0-350 and 0-1,500 rpm) and a 1,460 in-lb impact driver, with two 2Ah batteries, a charger and a bag. Both tools have LEDs and a 3-year limited warranty.",
+      "best_for": "A complete first drill and impact driver set with two batteries and a bag.",
+      "skip_if": "You want brushless motors; both tools here are brushed.",
+      "pros": ["9,452 reviews at 4.7 stars", "Two batteries, charger and bag included", "1/2-inch two-speed drill", "3-year limited warranty"],
+      "cons": ["Brushed motors", "2Ah batteries are small for long jobs"]
     },
     {
       "asin": "B01IR1SUEG",
@@ -223,8 +208,8 @@
       "image": "https://m.media-amazon.com/images/I/716zYbW3CwL._AC_SL1500_.jpg",
       "price_checked": "2026-12-22",
       "price": 89.99,
-      "rating": 4.6,
-      "reviews_count": 3898,
+      "rating": 4.7,
+      "reviews_count": 3900,
       "bought": "100+/mo",
       "specs": {
         "platform": "BLACK+DECKER 20V MAX",
@@ -239,11 +224,11 @@
         "half_inch_chuck": false,
         "bag_or_case": false
       },
-      "verdict": "A basic homeowner kit: a 3/8 in drill/driver with an 11-position clutch and an impact driver rated at 1,375 in-lb, sharing one 20V MAX battery. It has nearly 3,900 reviews at 4.6 stars.",
+      "verdict": "A basic homeowner kit: a 3/8 in drill/driver with an 11-position clutch and an impact driver rated at 1,375 in-lb, sharing one 20V MAX battery. It has nearly 3,900 reviews at 4.7 stars.",
       "best_for": "Light household jobs: furniture, shelves, curtain rods.",
       "skip_if": "You drill masonry or large holes; the 3/8 in chuck and brushed motors limit it.",
       "pros": [
-        "3,898 reviews at 4.6 stars",
+        "3,900 reviews at 4.7 stars",
         "Compact, light tools",
         "2-year warranty"
       ],
@@ -262,8 +247,8 @@
       "price_checked": "2026-12-22",
       "price": 199.00,
       "rating": 4.7,
-      "reviews_count": 1113,
-      "bought": "700+/mo",
+      "reviews_count": 1120,
+      "bought": "800+/mo",
       "specs": {
         "platform": "Makita 18V LXT",
         "tools": "1/2 in drill (XFD10Z) + impact driver (XDT11Z)",
@@ -283,7 +268,7 @@
       "pros": [
         "Light, compact drill",
         "Huge LXT tool range",
-        "1,113 reviews"
+        "1,120 reviews"
       ],
       "cons": [
         "Brushed motors",
@@ -299,8 +284,8 @@
       "price_checked": "2026-12-22",
       "price": 149.00,
       "rating": 4.8,
-      "reviews_count": 4901,
-      "bought": "7K+/mo",
+      "reviews_count": 4951,
+      "bought": "10K+/mo",
       "specs": {
         "platform": "DEWALT 20V MAX",
         "tools": "DCD777 drill/driver + DCF787 impact driver",
@@ -318,7 +303,7 @@
       "best_for": "DEWALT buyers who want more runtime than the entry kit.",
       "skip_if": "You only need light-duty tools.",
       "pros": [
-        "4.8 stars; 4,901 reviews",
+        "4.8 stars; 4,951 reviews",
         "2.0Ah batteries",
         "3-year warranty"
       ],
@@ -334,8 +319,8 @@
       "image": "https://m.media-amazon.com/images/I/71mhqQrZQqL._AC_SL1500_.jpg",
       "price_checked": "2026-12-22",
       "price": 79.00,
-      "rating": 4.3,
-      "reviews_count": 126,
+      "rating": 4.4,
+      "reviews_count": 137,
       "bought": "2K+/mo",
       "specs": {
         "platform": "CRAFTSMAN V20",
@@ -371,9 +356,9 @@
       "model": "2892-22CT",
       "image": "https://m.media-amazon.com/images/I/61+8j8mW7wL._AC_SL1000_.jpg",
       "price_checked": "2026-12-22",
-      "price": 262.00,
+      "price": 249.00,
       "rating": 4.6,
-      "reviews_count": 1014,
+      "reviews_count": 1018,
       "bought": "1K+/mo",
       "specs": {
         "platform": "Milwaukee M18",
@@ -410,8 +395,8 @@
       "price_checked": "2026-12-22",
       "price": 293.55,
       "rating": 4.8,
-      "reviews_count": 232,
-      "bought": "400+/mo",
+      "reviews_count": 239,
+      "bought": "500+/mo",
       "specs": {
         "platform": "DEWALT 20V MAX XR",
         "tools": "Hammer drill (1/2 in, 2,000 rpm) + impact driver",
@@ -450,7 +435,7 @@
       "price_checked": "2026-12-22",
       "price": 69.99,
       "rating": 4.5,
-      "reviews_count": 318,
+      "reviews_count": 324,
       "flag": "'Combo kit' with no battery or charger; torque claim beats DEWALT's own",
       "verdict": "It's sold as a combo kit but includes no battery or charger, and claims more impact torque than DEWALT's own impact driver.",
       "reasons": [

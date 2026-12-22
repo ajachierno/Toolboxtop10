@@ -7,8 +7,8 @@
  "title": "The 10 Best Cordless Routers",
  "subtitle": "Battery-powered compact and plunge routers for edges, hinges and laminate, ranked from live Amazon data.",
  "intro": "A cordless router is usually a compact (trim) router on a tool battery: perfect for edge profiles, hinge mortises, laminate and quick jobs away from an outlet. Most of the best sellers are bare tools for people already on a platform. We ranked 10 on rating, review volume and features (brushless motor, variable speed, soft start, LED and a battery in the box). They run from about $68 for RYOBI's ONE+ compact to $274 for DEWALT's 2-1/4 HP plunge router.",
- "data_captured": "2026-12-21",
- "audited": "2026-11-10",
+ "data_captured": "2026-12-22",
+ "audited": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -66,10 +66,10 @@
   ],
   "avoid": [
    {
-    "asin": "B0F18B77V3",
-    "name": "HLiePiHa OU-10",
-    "reason": "A $37 DEWALT-battery body with almost nothing on the listing to back it up. If you're on DEWALT batteries, the SXGSXG RT01 costs more but lists its speed range and comes with 15 bits; the DCW600B is the real thing.",
-    "amazon_url": "https://www.amazon.com/dp/B0F18B77V3?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0GG2963V7",
+    "name": "NANWEI NW-E8212",
+    "reason": "A $70 kit sold on its 6.0Ah battery and 15 bits, with a listing that leaves out the specs a router buyer needs. If you want a cheap compact router, the RYOBI PCL424B runs on a battery platform you can build on.",
+    "amazon_url": "https://www.amazon.com/dp/B0GG2963V7?tag=toolboxtop10-20&linkCode=ll1"
    }
   ]
  },
@@ -85,17 +85,17 @@
    "name": "DEWALT 20V Max XR Cordless Router, Brushless, Tool Only (DCW600B)",
    "brand": "DEWALT",
    "model": "DCW600B",
-   "price": 114.98,
+   "price": 119.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 10918,
+   "reviews_count": 10921,
    "score": 93,
    "award": null,
    "best_for": "DEWALT 20V MAX owners: the cordless compact router to own.",
    "bought_last_month": "7K+/mo",
    "verdict": "The best-selling cordless router by a wide margin: brushless, with variable speed, soft start, electronic feedback that holds speed in the cut, an electric brake and dual LEDs. Bare tool for DEWALT 20V owners.",
    "pros": [
-    "10,918 reviews at 4.8 stars; 3,000+ sold last month",
+    "10,921 reviews at 4.8 stars; 3,000+ sold last month",
     "Brushless with soft start and constant-speed feedback",
     "Electric brake and dual LEDs"
    ],
@@ -211,7 +211,7 @@
    "name": "Makita XTR01Z 18V LXT Brushless Cordless Compact Router, Tool Only",
    "brand": "Makita",
    "model": "XTR01Z",
-   "price": 150.38,
+   "price": 149.12,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2205,
@@ -295,7 +295,7 @@
    "name": "RYOBI ONE+ 18V Cordless Compact Fixed Base Router, Tool Only (PCL424B)",
    "brand": "RYOBI",
    "model": "PCL424B",
-   "price": 54.99,
+   "price": 58.95,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 650,
@@ -376,21 +376,65 @@
   },
   {
    "rank": 8,
+   "asin": "B0FQJCCGWR",
+   "name": "DIYtoolifz Cordless Router for Milwaukee 18V Batteries, 800W Brushless, 6-Speed, LED, Edge and Roller Guide, Tool Only",
+   "brand": "DIYtoolifz",
+   "model": "Brushless-A",
+   "price": 69.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 64,
+   "score": 82,
+   "award": null,
+   "best_for": "Milwaukee M18 owners who want a trim router for occasional edge work for far less than the 2723-20.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A third-party router body that runs on Milwaukee M18 batteries: an 800 W brushless motor, six speeds from 12,000 to 30,000 rpm with a speed lock, two LEDs at the base and a 0-4 cm depth scale. Edge and roller guides and six bits come in the box.",
+   "pros": [
+    "Six speeds with a speed lock",
+    "Two LEDs at the base",
+    "Edge guide, roller guide and six bits included",
+    "5-year warranty from DIYtoolifz"
+   ],
+   "cons": [
+    "Not made or warranted by Milwaukee",
+    "Collet size isn't listed",
+    "Battery and charger sold separately"
+   ],
+   "specs": {
+    "battery": "Milwaukee M18 (third-party body)",
+    "speed": "12,000-30,000 rpm, 6 settings",
+    "collets": null,
+    "weight": "2.2 lb",
+    "in_box": "Tool only; edge guide, roller guide, dust port, 6 bits"
+   },
+   "features": {
+    "brushless": true,
+    "variable_speed": true,
+    "soft_start": false,
+    "led": true,
+    "kit": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71b7yPiGXeL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FQJCCGWR?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-routers.html#B0FQJCCGWR"
+  },
+  {
+   "rank": 9,
    "asin": "B07XM9876N",
    "name": "Milwaukee M18 FUEL Cordless Compact Router, Tool Only (2723-20)",
    "brand": "Milwaukee",
    "model": "2723-20",
-   "price": 192.66,
+   "price": 195.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 4326,
+   "reviews_count": 4325,
    "score": 78,
    "award": null,
    "best_for": "Milwaukee M18 owners who want a top-rated compact router.",
    "bought_last_month": "900+/mo",
    "verdict": "Milwaukee's M18 compact router, tied for the best rating among the established routers here and tied for second on sales. The Amazon listing is nearly empty: it gives 1.25 HP and nothing about speed control, so check Milwaukee's site for features.",
    "pros": [
-    "4.8 stars across 4,326 reviews",
+    "4.8 stars across 4,325 reviews",
     "1.25 HP listed",
     "Runs on any M18 battery"
    ],
@@ -417,50 +461,6 @@
    "page_url": "https://toolboxtop10.com/cordless-routers.html#B07XM9876N"
   },
   {
-   "rank": 9,
-   "asin": "B0FWCD6RS4",
-   "name": "MtiolHig Cordless Compact Router for Milwaukee M18 Battery, 800W Brushless, 6 Speeds, Aluminum Base, 6 Bits (Tool Only)",
-   "brand": "MtiolHig",
-   "model": "Milwaukee-fit router",
-   "price": 77.99,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 49,
-   "score": 75,
-   "award": null,
-   "best_for": "M18 battery owners who rout edges now and then and don't want to pay for the Milwaukee router.",
-   "bought_last_month": "100+/mo",
-   "verdict": "A bare-tool trim router made to run on Milwaukee M18 batteries, with an 800 W brushless motor, an aluminum base and six bits. It costs $77.99, well under the Milwaukee 2723-20.",
-   "pros": [
-    "Runs on Milwaukee M18 batteries",
-    "Aluminum base, brushless motor",
-    "Edge guide, roller guide and 6 bits included",
-    "100+ bought last month"
-   ],
-   "cons": [
-    "No battery or charger",
-    "Collet size not listed",
-    "Not made or backed by Milwaukee"
-   ],
-   "specs": {
-    "battery": "Takes Milwaukee M18 packs",
-    "speed": "6 speeds, to 30,000 rpm",
-    "collets": null,
-    "weight": "4.3 lb",
-    "in_box": "Edge guide, roller guide, guard, dust port, 6 bits"
-   },
-   "features": {
-    "brushless": true,
-    "variable_speed": true,
-    "soft_start": false,
-    "led": false,
-    "kit": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71rKAFIFpjL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FWCD6RS4?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-routers.html#B0FWCD6RS4"
-  },
-  {
    "rank": 10,
    "asin": "B0HCBHNYH6",
    "name": "SXGSXG Cordless Compact Router for DEWALT 20V Battery, 800W Brushless, 5 Speeds, 15 Bits (RT01, Tool Only)",
@@ -468,12 +468,12 @@
    "model": "RT01",
    "price": 49.99,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 19,
-   "score": 67,
+   "rating": 3.5,
+   "reviews_count": 10,
+   "score": 59,
    "award": null,
    "best_for": "DEWALT battery owners who want a router plus a starter bit set for about half the DCW600B's price.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A bare-tool trim router built to run on DEWALT 20V batteries, with an 800 W brushless motor and 15 quarter-inch bits in the box. It's new on Amazon, ranked #6 in cordless router results.",
    "pros": [
     "$49.99 with 15 bits, edge guide and roller guide",
@@ -484,7 +484,7 @@
    "cons": [
     "No battery or charger",
     "Listing gives both 28,000 and 30,000 rpm as the top speed",
-    "Only 19 reviews so far; weight not listed"
+    "Only 10 reviews so far; weight not listed"
    ],
    "specs": {
     "battery": "Takes DEWALT 20V packs",
@@ -507,25 +507,25 @@
  ],
  "avoid": [
   {
-   "asin": "B0F18B77V3",
-   "name": "HLiePiHa Cordless Compact Router for Dewalt 20V Battery, 800W Brushless, 5 Speeds (OU-10)",
-   "brand": "HLiePiHa",
-   "model": "OU-10",
-   "price": 36.99,
+   "asin": "B0GG2963V7",
+   "name": "NANWEI Cordless Router with 6.0Ah Battery, 20V Brushless, 15 Carbide Bits (NW-E8212)",
+   "brand": "NANWEI",
+   "model": "NW-E8212",
+   "price": 69.99,
    "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 20,
-   "flag": "No maker, warranty or weight listed; odd speed claim",
-   "verdict": "A $37 DEWALT-battery body with almost nothing on the listing to back it up. If you're on DEWALT batteries, the SXGSXG RT01 costs more but lists its speed range and comes with 15 bits; the DCW600B is the real thing.",
+   "rating": 3.9,
+   "reviews_count": 35,
+   "flag": "Key router specs missing; weight doesn't fit the claims",
+   "verdict": "A $70 kit sold on its 6.0Ah battery and 15 bits, with a listing that leaves out the specs a router buyer needs. If you want a cheap compact router, the RYOBI PCL424B runs on a battery platform you can build on.",
    "reasons": [
-    "The listing names no manufacturer, warranty or weight. You'd be buying a model number (OU-10) from a storefront.",
-    "It claims 5 speeds from 3,000 to 30,000 rpm. Router bits cut cleanly at 10,000 rpm and up, so the low end of that range is no use for routing, and it's an odd claim no other router here makes.",
-    "It's a third-party body on DEWALT batteries, so DEWALT doesn't warrant it, and at 3.6 stars it's the lowest-rated router we considered."
+    "The spec table gives a 9.11 lb item weight for a tool the bullets call compact and lightweight, and there's no bare-tool weight to check against.",
+    "No wattage, collet size, plunge depth or depth range is listed, and the model number field reads 'Cordless, with bits'.",
+    "The listing doesn't say which tool platform the battery fits, so plan on it running this router and nothing else."
    ],
    "bought_last_month": null,
-   "image": "https://m.media-amazon.com/images/I/61Z70o7UKBL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F18B77V3?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-routers.html#avoid-B0F18B77V3"
+   "image": "https://m.media-amazon.com/images/I/71rAOxYAXUL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GG2963V7?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-routers.html#avoid-B0GG2963V7"
   }
  ],
  "buyers_guide": [
@@ -551,6 +551,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "note": "Full audit. Replaced the MtiolHig Milwaukee-fit router, which has dropped out of Amazon's top cordless router results, with the DIYtoolifz 800 W brushless router for Milwaukee M18 batteries ($69.99). The HLiePiHa OU-10, our router to avoid, is no longer sold, so the NANWEI NW-E8212 kit takes its place."
+  },
+  {
+   "date": "2026-12-22",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-21",
    "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%."

@@ -2,7 +2,7 @@
 
 Portable adjustable gantry cranes for engines and heavy parts, ranked from live Amazon data.
 
-Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/gantry-cranes.html  
 Data (JSON): https://toolboxtop10.com/gantry-cranes.json  
@@ -24,9 +24,9 @@ A gantry crane straddles the work, so you can lift an engine, transmission, or m
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [JEGS 1-Ton Gantry](https://www.amazon.com/dp/B073Y9KBMM?tag=toolboxtop10-20&linkCode=ll1) | $729.99 | 4.5 | 43 | 72 | Best Overall |
-| 2 | [Yannivia 2,000 lb Kit](https://www.amazon.com/dp/B0DX21BCY5?tag=toolboxtop10-20&linkCode=ll1) | $1,199.00 | 5.0 | 3 | 71 |  |
+| 2 | [Yannivia 2,000 lb Kit](https://www.amazon.com/dp/B0DX21BCY5?tag=toolboxtop10-20&linkCode=ll1) | $1,099.00 | 5.0 | 3 | 71 |  |
 | 3 | [Yannivia 4,000 lb Kit](https://www.amazon.com/dp/B0DX22KV74?tag=toolboxtop10-20&linkCode=ll1) | $1,099.00 | 5.0 | 3 | 71 |  |
-| 4 | [LDHTHOPI KF620036US-01](https://www.amazon.com/dp/B0GQZ8SLR4?tag=toolboxtop10-20&linkCode=ll1) | $1,099.99 | 4.6 | 16 | 67 |  |
+| 4 | [LDHTHOPI KF620036US-01](https://www.amazon.com/dp/B0GQZ8SLR4?tag=toolboxtop10-20&linkCode=ll1) | $1,099.99 | 4.6 | 17 | 67 |  |
 | 5 | [LYFOO 10.5 ft 4,000 lb](https://www.amazon.com/dp/B0G4LR8713?tag=toolboxtop10-20&linkCode=ll1) | $1,599.00 | 5.0 | 4 | 65 | Money No Object |
 | 6 | [Dkenicor 3 Ton with Trolley](https://www.amazon.com/dp/B0DSHWQHBQ?tag=toolboxtop10-20&linkCode=ll1) | $694.39 | 4.7 | 14 | 64 | Best Budget |
 | 7 | [BSMTEK 3 Ton with Trolley](https://www.amazon.com/dp/B0GPW5Z2FJ?tag=toolboxtop10-20&linkCode=ll1) | $799.99 | 4.6 | 12 | 62 |  |
@@ -64,7 +64,7 @@ Review: https://toolboxtop10.com/gantry-cranes.html#B073Y9KBMM
 
 Yannivia Adjustable Gantry Crane with Trolley and Hoist, 2,000 lb, 7.65 to 10.91 ft
 
-Price $1,199.00, 5.0 stars from 3 Amazon reviews, score 71.
+Price $1,099.00, 5.0 stars from 3 Amazon reviews, score 71.
 
 A complete 1-ton lifting kit: frame, trolley, manual chain hoist, four slings, two ratchet straps, shackles, and hooks. It's statically tested at 1.5 times its rating and starts low enough for an 8-foot garage.
 
@@ -112,7 +112,7 @@ Review: https://toolboxtop10.com/gantry-cranes.html#B0DX22KV74
 
 LDHTHOPI 3 Ton Gantry Crane, 6,600 lb, Manual Trolley, Hook and Shackles, 8.53 to 12.47 ft
 
-Price $1,099.99, 4.6 stars from 16 Amazon reviews, score 67.
+Price $1,099.99, 4.6 stars from 17 Amazon reviews, score 67.
 
 A 3-ton gantry with a manual trolley, hooks, and shackles in the box, plus swivel casters that lock. LDHTHOPI says one person can adjust the height.
 
@@ -124,7 +124,7 @@ Pros:
 
 Cons:
 
-- The spec table lists the product as 16 x 4 x 16 inches, which is clearly the trolley, not the crane
+- The spec table lists the product as 17 x 4 x 17 inches, which is clearly the trolley, not the crane
 - 8.53 ft minimum height
 
 Specs: capacity: 6,600 lb; height: 8.53 to 12.47 ft; included: Frame + trolley, hooks, shackles
@@ -317,6 +317,8 @@ If the manual allows moving under load at all, keep it to short moves on smooth,
 
 ## What changed
 
+- 2026-12-22: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Yannivia 2,000 lb Kit dropped from $1,199 to $1,099.
+- 2026-12-22: Full audit. All 10 picks were kept. Amazon's gantry crane results are mostly new listings with few or no reviews and twin listings of cranes already ranked here, so none qualified as a replacement.
 - 2026-12-20: Prices re-checked on 8 of 11 listings. Biggest price moves: the Yannivia 4,000 lb Kit dropped from $1,199 to $1,099.
 - 2026-12-18: Prices re-checked on 8 of 11 listings. Biggest price moves: the LDHTHOPI KF620036US-01 rose from $989.99 to $1,099.99.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. No price changes.
