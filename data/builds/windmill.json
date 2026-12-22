@@ -1,0 +1,52 @@
+{
+ "slug": "windmill",
+ "title": "Walt Builds a Windmill",
+ "checked": "2026-12-22",
+ "hook": "Walt is a woodchuck and he wants to grind his own flour, so he spent $471.18 on four tools and built a Dutch windmill on the hill. There is still no flour.",
+ "extra": "Not included: one log, a windmill's worth of lumber and sailcloth, a spade or Forstner bit, a millstone, any grain at all.",
+ "total": 471.18,
+ "tools": [
+  {
+   "label": "WEN 73002 Utility Cart",
+   "model": "73002 service utility cart, 500 lb capacity, 40 x 17 in.",
+   "role": "rolls the tools out to the hill",
+   "price": 79.19,
+   "asin": "B00H1V4EB2",
+   "review": "rolling-tool-carts"
+  },
+  {
+   "label": "Oregon CS1500 Chainsaw",
+   "model": "CS1500 15 A corded electric chainsaw, 18 in. bar, self-sharpening",
+   "role": "cuts a round off the log",
+   "price": 133.0,
+   "asin": "B00OIZ1XHW",
+   "review": "corded-chainsaws"
+  },
+  {
+   "label": "JET JWDP-10 Drill Press",
+   "model": "JWDP-10 10 in. 5-speed benchtop drill press, 120 V",
+   "role": "bores the axle hole through the round",
+   "price": 249.0,
+   "asin": "B0HHKYBDXR",
+   "review": "drill-presses"
+  },
+  {
+   "label": "WORKPRO Utility Knife",
+   "model": "W013053 retractable all-metal utility knife with 10 spare blades",
+   "role": "cuts the canvas sails",
+   "price": 9.99,
+   "asin": "B097SXK3FG",
+   "review": "utility-knives"
+  }
+ ],
+ "notes": [
+  "The Oregon CS1500 chainsaw and the JET JWDP-10 drill press are both corded, and nothing in this build needs a battery. Use an outdoor-rated extension cord of the gauge the chainsaw manual lists.",
+  "Oregon's manual says to hold the chainsaw with both hands and wear eye protection, hearing protection and gloves. It's rated for light-duty cutting, which a log round is.",
+  "The JWDP-10 has 2 in. of spindle travel and a chuck that takes bits up to 1/2 in. shank. A round thicker than about 2 in. needs drilling from both sides. Clamp the round to the table.",
+  "The WEN 73002 cart has two swivel casters and two fixed ones, and holds 500 lb spread evenly.",
+  "Cut away from your body with the WORKPRO knife and retract the blade when you set it down.",
+  "Wear eye protection with every tool here. Walt does.",
+  "Eleven minutes is a lie. A real windmill takes months, and a millwright."
+ ],
+ "video": ""
+}
