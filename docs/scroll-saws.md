@@ -2,7 +2,7 @@
 
 16- to 22-inch variable-speed scroll saws for fretwork, puzzles, inlay and intricate curves, ranked from live Amazon data.
 
-Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/scroll-saws.html  
 Data (JSON): https://toolboxtop10.com/scroll-saws.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/scroll-saws.csv
 Our top pick is the Delta 40-694 at $497, rated 4.6 stars from 590 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Delta 40-694](https://www.amazon.com/dp/B00IK8DIU8?tag=toolboxtop10-20&linkCode=ll1), $497.00, 4.6 stars (590 reviews). A 20-inch saw with an upper arm that locks up for blade changes, single-lever tool-free tensioning, a 16 x 24-inch table and the fastest top speed here at 1,750 spm.
-- Best Budget: [WEN 3921](https://www.amazon.com/dp/B07MC1HLNP?tag=toolboxtop10-20&linkCode=ll1), $119.00, 4.5 stars (5,169 reviews). The most-reviewed scroll saw here and the go-to first saw: variable speed, a flex light, an air pump to clear sawdust, a cast iron base, and blades that mount in two directions for unlimited rip length.
+- Best Budget: [WEN 3921](https://www.amazon.com/dp/B07MC1HLNP?tag=toolboxtop10-20&linkCode=ll1), $119.00, 4.5 stars (5,174 reviews). The most-reviewed scroll saw here and the go-to first saw: variable speed, a flex light, an air pump to clear sawdust, a cast iron base, and blades that mount in two directions for unlimited rip length.
 - Skip: RYOBI SC165VS. A basic 16-inch saw on a listing that describes something else entirely, priced well above saws with the same specs. Buy the WEN 3921.
 
 A scroll saw cuts tight curves and interior cutouts in wood, plastic and thin metal that no other saw can reach. We ranked 10 best-sellers on rating, review volume and features (tool-free blade changes, a work light, an upper arm that lifts for inside cuts and a throat of 20 inches or more). The throat size sets the largest piece you can turn: 16-inch saws suit hobby work, 20-22-inch saws handle big panels. They run from about $110 for Dremel's compact Moto-Saw to $900 for JET's 22-inch.
@@ -24,12 +24,12 @@ A scroll saw cuts tight curves and interior cutouts in wood, plastic and thin me
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Delta 40-694](https://www.amazon.com/dp/B00IK8DIU8?tag=toolboxtop10-20&linkCode=ll1) | $497.00 | 4.6 | 590 | 92 | Best Overall |
 | 2 | [WEN LL2156](https://www.amazon.com/dp/B096G8SFC8?tag=toolboxtop10-20&linkCode=ll1) | $371.93 | 4.4 | 146 | 89 |  |
-| 3 | [WEN 3921](https://www.amazon.com/dp/B07MC1HLNP?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.5 | 5169 | 84 | Best Budget |
-| 4 | [WEN 3923](https://www.amazon.com/dp/B09XWV7FJT?tag=toolboxtop10-20&linkCode=ll1) | $158.46 | 4.4 | 425 | 84 |  |
+| 3 | [WEN 3921](https://www.amazon.com/dp/B07MC1HLNP?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.5 | 5174 | 84 | Best Budget |
+| 4 | [WEN 3923](https://www.amazon.com/dp/B09XWV7FJT?tag=toolboxtop10-20&linkCode=ll1) | $158.46 | 4.4 | 428 | 84 |  |
 | 5 | [SKIL SS9503-00](https://www.amazon.com/dp/B0BFQY114K?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.4 | 200 | 84 |  |
 | 6 | [DEWALT DW788](https://www.amazon.com/dp/B000022313?tag=toolboxtop10-20&linkCode=ll1) | $459.00 | 4.6 | 1650 | 82 |  |
 | 7 | [Dremel MS20-01](https://www.amazon.com/dp/B00AFELU6O?tag=toolboxtop10-20&linkCode=ll1) | $128.97 | 4.4 | 1526 | 80 |  |
-| 8 | [WEN 3922](https://www.amazon.com/dp/B084LKTV6Y?tag=toolboxtop10-20&linkCode=ll1) | $95.00 | 4.5 | 1285 | 80 |  |
+| 8 | [WEN 3922](https://www.amazon.com/dp/B084LKTV6Y?tag=toolboxtop10-20&linkCode=ll1) | $95.00 | 4.5 | 1288 | 80 |  |
 | 9 | [JET JWSS-18B](https://www.amazon.com/dp/B07H1BBC6Y?tag=toolboxtop10-20&linkCode=ll1) | $822.80 | 4.4 | 41 | 75 |  |
 | 10 | [JET JWSS-22B](https://www.amazon.com/dp/B01G4VTYAU?tag=toolboxtop10-20&linkCode=ll1) | $990.20 | 4.4 | 41 | 75 |  |
 
@@ -93,7 +93,7 @@ Review: https://toolboxtop10.com/scroll-saws.html#B096G8SFC8
 
 WEN 3921 Variable Speed Scroll Saw, 16-Inch with Work Light
 
-Price $119.00, 4.5 stars from 5169 Amazon reviews, score 84. 1K+/mo.
+Price $119.00, 4.5 stars from 5174 Amazon reviews, score 84. 1K+/mo.
 
 The most-reviewed scroll saw here and the go-to first saw: variable speed, a flex light, an air pump to clear sawdust, a cast iron base, and blades that mount in two directions for unlimited rip length.
 
@@ -101,7 +101,7 @@ Best for: Beginners and hobby fretwork.
 
 Pros:
 
-- 5,169 reviews at 4.5 stars
+- 5,174 reviews at 4.5 stars
 - Blades mount two ways for long rips
 - Light, air pump, cast iron base
 
@@ -119,7 +119,7 @@ Review: https://toolboxtop10.com/scroll-saws.html#B07MC1HLNP
 
 WEN 3923 Variable Speed Scroll Saw, 16-Inch with Work Light and Easy Access Blade Changes
 
-Price $158.46, 4.4 stars from 425 Amazon reviews, score 84. 100+/mo.
+Price $158.46, 4.4 stars from 428 Amazon reviews, score 84. 100+/mo.
 
 A 16-inch WEN with a work light and a flip-open side panel for blade access, plus tool-free blade adapters, a cast iron base, an air pump and a dust port.
 
@@ -223,9 +223,9 @@ Review: https://toolboxtop10.com/scroll-saws.html#B00AFELU6O
 
 WEN 3922 16-inch Variable Speed Scroll Saw with Easy-Access Blade Changes
 
-Price $95.00, 4.5 stars from 1285 Amazon reviews, score 80. 200+/mo.
+Price $95.00, 4.5 stars from 1288 Amazon reviews, score 80. 500+/mo.
 
-WEN's 16-inch variable-speed saw with a side panel that flips open for blade changes and a thumb-screw blade adapter. It cuts wood up to 2 inches thick and is rated 4.5 stars on 1,285 reviews.
+WEN's 16-inch variable-speed saw with a side panel that flips open for blade changes and a thumb-screw blade adapter. It cuts wood up to 2 inches thick and is rated 4.5 stars on 1,288 reviews.
 
 Best for: Beginners who want easy blade changes for under $100.
 
@@ -340,6 +340,7 @@ Slower speeds for thin wood, plastic and metal (to avoid melting and burning); f
 
 ## What changed
 
+- 2026-12-22: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the Dremel MS20-01 rose from $112 to $128.97.
 - 2026-12-15: Full audit. Replaced the Towallmark 16-inch saw, which Amazon lists as unavailable, with the WEN 3922 ($95, 4.5 stars on 1,285 reviews), Amazon's #2 power scroll saw.
 - 2026-12-13: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.

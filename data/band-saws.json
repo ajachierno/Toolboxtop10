@@ -3,9 +3,10 @@
   "title": "The 10 Best Band Saws",
   "subtitle": "9-inch benchtop to 14-inch floor band saws for curves, resawing and small-shop woodworking, ranked from live Amazon data.",
   "intro": "A band saw cuts curves, rips small stock and resaws boards into thinner ones, with a narrow kerf that wastes little wood. We ranked 10 best-sellers on rating, review volume and features (two speeds, a resaw height of 4.5 inches or more, ball-bearing blade guides and a fence in the box). Wheel size sets the class: 9- and 10-inch benchtop saws handle curves and small parts; 14-inch floor saws resaw boards 8 to 13 inches tall. They run from about $139 for WEN's 9-inch to $1,349 for JET's 14-inch.",
-  "data_captured": "2026-12-16",
+  "data_captured": "2026-12-22",
   "audited": "2026-12-09",
   "changelog": [
+    {"date": "2026-12-22", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-16", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-14", "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the JET JWB-10 rose from $626.40 to $736.99."},
     {"date": "2026-12-09", "note": "Full audit. Replaced the avoid pick, the DEWALT 9 in, which Amazon lists as currently unavailable, with the VEVOR 9-inch ($188.90, 3.8 stars on 32 reviews), which costs about $50 more than the WEN BA3959 for the same cut height. All 10 picks kept; prices, ratings and review counts re-checked."},
@@ -94,8 +95,8 @@
       "price_checked": "2026-12-22",
       "price": 219.00,
       "rating": 4.4,
-      "reviews_count": 319,
-      "bought": "500+/mo",
+      "reviews_count": 323,
+      "bought": "400+/mo",
       "specs": {
         "size": "9 in benchtop",
         "depth": null,
@@ -131,7 +132,7 @@
       "price_checked": "2026-12-22",
       "price": 139.00,
       "rating": 4.4,
-      "reviews_count": 1430,
+      "reviews_count": 1433,
       "bought": "1K+/mo",
       "specs": {
         "size": "9 in benchtop",
@@ -150,7 +151,7 @@
       "best_for": "A first band saw for curves and crafts.",
       "skip_if": "You want two speeds for plastics and metal.",
       "pros": [
-        "700+ sold last month; 1,430 reviews",
+        "700+ sold last month; 1,433 reviews",
         "Rip fence and miter gauge included",
         "$139"
       ],
@@ -168,7 +169,7 @@
       "price_checked": "2026-12-22",
       "price": 211.63,
       "rating": 4.4,
-      "reviews_count": 529,
+      "reviews_count": 531,
       "bought": "50+/mo",
       "specs": {
         "size": "9 in benchtop",
@@ -278,7 +279,7 @@
       "price_checked": "2026-12-22",
       "price": 339.00,
       "rating": 4.4,
-      "reviews_count": 529,
+      "reviews_count": 531,
       "specs": {
         "size": "10 in, with stand",
         "depth": null,
@@ -314,7 +315,7 @@
       "price_checked": "2026-12-22",
       "price": 469.00,
       "rating": 4.6,
-      "reviews_count": 113,
+      "reviews_count": 105,
       "specs": {
         "size": "10 in",
         "depth": "4-3/4 in",
@@ -423,7 +424,7 @@
       "price_checked": "2026-12-22",
       "price": 1349.00,
       "rating": 4.4,
-      "reviews_count": 195,
+      "reviews_count": 196,
       "specs": {
         "size": "14 in, with stand",
         "depth": "13 in",

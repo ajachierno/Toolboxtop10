@@ -3,9 +3,10 @@
   "title": "The 10 Best MIG Welders",
   "subtitle": "Flux-core and gas MIG welders for home garages, farms and fabrication, ranked from live Amazon data.",
   "intro": "A MIG welder feeds wire through a gun to join steel quickly, the easiest kind of welding to learn. We ranked 10 best-sellers from YESWELDER, ARCCAPTAIN, Lincoln Electric, BESTMIG and FEMEROL on rating, review volume and features (gas MIG capability, 110V/220V input, spool-gun aluminum and synergic setup). Flux-core-only machines are the cheapest way to start.",
-  "data_captured": "2026-12-16",
+  "data_captured": "2026-12-22",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-22", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-19", "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the YESWELDER MIG-205DS PRO dropped from $479.99 to $369.99; the YESWELDER FLUX-135PRO dropped from $149.99 to $119.99."},
     {"date": "2026-12-18", "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the YESWELDER MIG-205DS PRO rose from $369.99 to $479.99; the YESWELDER FLUX-135PRO rose from $119.99 to $149.99."},
     {"date": "2026-12-16", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -92,8 +93,8 @@
       "price_checked": "2026-12-22",
       "price": 179.99,
       "rating": 4.5,
-      "reviews_count": 957,
-      "bought": "700+/mo",
+      "reviews_count": 962,
+      "bought": "600+/mo",
       "specs": {
         "amps": "160 A",
         "input": "110V/220V",
@@ -129,8 +130,8 @@
       "price_checked": "2026-12-22",
       "price": 119.99,
       "rating": 4.4,
-      "reviews_count": 3122,
-      "bought": "3K+/mo",
+      "reviews_count": 3129,
+      "bought": "4K+/mo",
       "specs": {
         "amps": "135 A",
         "input": "110V",
@@ -148,7 +149,7 @@
       "best_for": "Beginners who want to start welding steel cheaply, indoors or out.",
       "skip_if": "You want clean gas-MIG welds; it's flux core only.",
       "pros": [
-        "3,122 reviews; 1,000+ sold last month",
+        "3,129 reviews; 1,000+ sold last month",
         "Low price",
         "No gas bottle needed"
       ],
@@ -166,8 +167,8 @@
       "price_checked": "2026-12-22",
       "price": 349.99,
       "rating": 4.5,
-      "reviews_count": 1001,
-      "bought": "600+/mo",
+      "reviews_count": 1004,
+      "bought": "700+/mo",
       "specs": {
         "amps": "200 A",
         "input": "110V/220V",
@@ -187,7 +188,7 @@
       "pros": [
         "6 processes incl. spool gun",
         "110V and 220V",
-        "4.5 stars, 1,001 reviews"
+        "4.5 stars, 1,004 reviews"
       ],
       "cons": [
         "Spool gun and TIG torch extra"
@@ -202,8 +203,8 @@
       "price_checked": "2026-12-22",
       "price": 189.97,
       "rating": 4.4,
-      "reviews_count": 341,
-      "bought": "700+/mo",
+      "reviews_count": 346,
+      "bought": "900+/mo",
       "specs": {
         "amps": "165 A",
         "input": "110V/220V",
@@ -227,7 +228,7 @@
       ],
       "cons": [
         "TIG torch extra",
-        "341 reviews"
+        "346 reviews"
       ]
     },
     {
@@ -239,8 +240,8 @@
       "price_checked": "2026-12-22",
       "price": 369.99,
       "rating": 4.5,
-      "reviews_count": 1484,
-      "bought": "700+/mo",
+      "reviews_count": 1487,
+      "bought": "800+/mo",
       "specs": {
         "amps": "200 A",
         "input": "110V/220V",
@@ -254,7 +255,7 @@
         "aluminum_ready": true,
         "synergic": true
       },
-      "verdict": "A 200-amp YESWELDER that adds spool-gun aluminum welding to gas MIG, flux core, stick and lift TIG, with 1,484 reviews.",
+      "verdict": "A 200-amp YESWELDER that adds spool-gun aluminum welding to gas MIG, flux core, stick and lift TIG, with 1,487 reviews.",
       "best_for": "Fabricators who want aluminum capability without a pro price.",
       "skip_if": "You need it portable; it's 37.5 lb.",
       "pros": [
@@ -276,7 +277,7 @@
       "price_checked": "2026-12-22",
       "price": 433.08,
       "rating": 4.5,
-      "reviews_count": 306,
+      "reviews_count": 307,
       "bought": "100+/mo",
       "specs": {
         "amps": null,
@@ -313,8 +314,8 @@
       "price_checked": "2026-12-22",
       "price": 328.00,
       "rating": 4.6,
-      "reviews_count": 596,
-      "bought": "200+/mo",
+      "reviews_count": 599,
+      "bought": "300+/mo",
       "specs": {
         "amps": null,
         "input": "120V",
@@ -350,8 +351,8 @@
       "image": "https://m.media-amazon.com/images/I/71avQGQ3o-L._AC_SL1500_.jpg",
       "price_checked": "2026-12-22",
       "price": 499.97,
-      "rating": 4.7,
-      "reviews_count": 205,
+      "rating": 4.6,
+      "reviews_count": 207,
       "bought": "200+/mo",
       "specs": {
         "amps": "250 A",
@@ -366,13 +367,13 @@
         "aluminum_ready": true,
         "synergic": true
       },
-      "verdict": "The most powerful welder here: 250 amps on 220V, six processes including spool-gun aluminum, and pre/post-flow gas control. It's tied for the best rating here at 4.7 stars.",
+      "verdict": "The most powerful welder here: 250 amps on 220V, six processes including spool-gun aluminum, and pre/post-flow gas control. It's tied for the best rating here at 4.6 stars.",
       "best_for": "Serious hobby fabricators welding thicker steel and aluminum.",
       "skip_if": "You'll only weld on 110V; you won't use most of the power.",
       "pros": [
         "250 A",
         "Spool gun aluminum",
-        "4.7 stars"
+        "4.6 stars"
       ],
       "cons": [
         "Most expensive here",
@@ -387,7 +388,7 @@
       "image": "https://m.media-amazon.com/images/I/71tYQ1HMwOL._AC_SL1500_.jpg",
       "price": 109.99,
       "rating": 4.6,
-      "reviews_count": 480,
+      "reviews_count": 483,
       "bought": "300+/mo",
       "specs": {
         "amps": "135 A",
@@ -463,7 +464,7 @@
       "price_checked": "2026-12-15",
       "price": 79.98,
       "rating": 4.4,
-      "reviews_count": 245,
+      "reviews_count": 249,
       "flag": "Says 'no extra purchases required'; TIG torch sold separately",
       "verdict": "A flux-core welder sold as a 3-in-1 'MIG' welder whose listing contradicts itself on what's in the box and offers only a 30-day money-back guarantee.",
       "reasons": [

@@ -2,7 +2,7 @@
 
 Cordless and corded drywall screw guns for hanging sheetrock, ranked from live Amazon data.
 
-Data captured 2026-12-16 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/drywall-screw-guns.html  
 Data (JSON): https://toolboxtop10.com/drywall-screw-guns.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/drywall-screw-guns.csv
 Our top pick is the DEWALT DCK265D2 at $337.99, rated 4.4 stars from 421 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1), $337.99, 4.4 stars (421 reviews). A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.
-- Best Budget: [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1), $98.00, 4.4 stars (366 reviews). A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.
+- Best Budget: [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1), $89.97, 4.4 stars (369 reviews). A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.
 - Money No Object: [DEWALT DCF620CM2](https://www.amazon.com/dp/B0858KY2RN?tag=toolboxtop10-20&linkCode=ll1), $444.00, 4.5 stars (242 reviews). A complete cordless kit for hanging a lot of board: the screw gun, a collated attachment that feeds strips of drywall screws, two 4.0Ah batteries, a charger and a bag.
 - Skip: MAXXT 8504+1901. A 2-in-1 screw gun and router whose listing contradicts itself on what's in the box, with the lowest rating of the guns we looked at.
 
@@ -24,15 +24,15 @@ A drywall screw gun sets every screw at the same depth so you don't tear the pap
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1) | $337.99 | 4.4 | 421 | 95 | Best Overall |
-| 2 | [Milwaukee 2866-20](https://www.amazon.com/dp/B01M1UQ7NJ?tag=toolboxtop10-20&linkCode=ll1) | $168.00 | 4.6 | 1457 | 93 |  |
-| 3 | [DEWALT DCF630B](https://www.amazon.com/dp/B0BPY8L57P?tag=toolboxtop10-20&linkCode=ll1) | $123.00 | 4.5 | 2267 | 92 |  |
-| 4 | [DEWALT DCF630E1](https://www.amazon.com/dp/B0BVXQJW1L?tag=toolboxtop10-20&linkCode=ll1) | $238.00 | 4.6 | 68 | 89 |  |
-| 5 | [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1) | $98.00 | 4.4 | 366 | 87 | Best Budget |
+| 2 | [Milwaukee 2866-20](https://www.amazon.com/dp/B01M1UQ7NJ?tag=toolboxtop10-20&linkCode=ll1) | $162.99 | 4.6 | 1457 | 93 |  |
+| 3 | [DEWALT DCF630B](https://www.amazon.com/dp/B0BPY8L57P?tag=toolboxtop10-20&linkCode=ll1) | $124.40 | 4.5 | 2277 | 92 |  |
+| 4 | [DEWALT DCF630E1](https://www.amazon.com/dp/B0BVXQJW1L?tag=toolboxtop10-20&linkCode=ll1) | $238.00 | 4.6 | 69 | 89 |  |
+| 5 | [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1) | $89.97 | 4.4 | 369 | 87 | Best Budget |
 | 6 | [DEWALT DCF620CM2](https://www.amazon.com/dp/B0858KY2RN?tag=toolboxtop10-20&linkCode=ll1) | $444.00 | 4.5 | 242 | 84 | Money No Object |
 | 7 | [DEWALT DW268](https://www.amazon.com/dp/B0000224J5?tag=toolboxtop10-20&linkCode=ll1) | $197.85 | 4.6 | 180 | 76 |  |
-| 8 | [DEWALT DW276](https://www.amazon.com/dp/B00004RH3X?tag=toolboxtop10-20&linkCode=ll1) | $180.98 | 4.5 | 162 | 74 |  |
+| 8 | [DEWALT DW276](https://www.amazon.com/dp/B00004RH3X?tag=toolboxtop10-20&linkCode=ll1) | $180.98 | 4.5 | 163 | 74 |  |
 | 9 | [DEWALT DW257](https://www.amazon.com/dp/B00002233W?tag=toolboxtop10-20&linkCode=ll1) | $115.82 | 4.2 | 94 | 68 |  |
-| 10 | [Hoteche P800206A](https://www.amazon.com/dp/B0D69LP496?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 3.8 | 43 | 59 |  |
+| 10 | [Hoteche P800206A](https://www.amazon.com/dp/B0D69LP496?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 3.8 | 44 | 59 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B0BZ3VDDBL
 
 Milwaukee M18 FUEL Drywall Screw Gun, Tool Only (2866-20)
 
-Price $168.00, 4.6 stars from 1457 Amazon reviews, score 93. 100+/mo.
+Price $162.99, 4.6 stars from 1457 Amazon reviews, score 93. 100+/mo.
 
 Milwaukee's M18 FUEL screw gun with an Auto Start mode that keeps the motor off until the screw touches the board, which Milwaukee says triples runtime.
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B01M1UQ7NJ
 
 DEWALT 20V MAX XR Brushless Drywall Screwgun, Tool Only (DCF630B)
 
-Price $123.00, 4.5 stars from 2267 Amazon reviews, score 92. 1K+/mo.
+Price $124.40, 4.5 stars from 2277 Amazon reviews, score 92. 1K+/mo.
 
 The best-selling and most-reviewed drywall screw gun here: brushless, 2.6 lb, with four modes including PushStart, where the motor only spins when the screw meets the board.
 
@@ -98,7 +98,7 @@ Best for: DEWALT owners hanging drywall, from one room to a whole house.
 
 Pros:
 
-- 2,267 reviews; 1,000+ sold last month
+- 2,277 reviews; 1,000+ sold last month
 - PushStart and lock-on modes
 - 2.6 lb
 
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B0BPY8L57P
 
 DEWALT 20V MAX Drywall Screw Gun Kit with Battery and Charger (DCF630E1)
 
-Price $238.00, 4.6 stars from 68 Amazon reviews, score 89.
+Price $238.00, 4.6 stars from 69 Amazon reviews, score 89.
 
 The DCF630 screw gun sold as a kit with a battery and charger, for people new to DEWALT.
 
@@ -129,7 +129,7 @@ Pros:
 
 Cons:
 
-- Only 68 reviews
+- Only 69 reviews
 - Costs more than the bare tool
 
 Specs: power: DEWALT 20V MAX, battery and charger included; extras: 4 modes incl. PushStart, adjustable nosecone
@@ -141,7 +141,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B0BVXQJW1L
 
 RYOBI ONE+ 18V Cordless Brushless Drywall Screw Gun, Tool Only (P225)
 
-Price $98.00, 4.4 stars from 366 Amazon reviews, score 87. 100+/mo.
+Price $89.97, 4.4 stars from 369 Amazon reviews, score 87. 100+/mo.
 
 A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.
 
@@ -220,7 +220,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B0000224J5
 
 DEWALT Drywall Screw Gun, Variable Speed Reversible, 6.5-Amp (DW276)
 
-Price $180.98, 4.5 stars from 162 Amazon reviews, score 74.
+Price $180.98, 4.5 stars from 163 Amazon reviews, score 74.
 
 A slower, higher-torque corded screw gun for decks and heavy-gauge steel studs as well as drywall, with a metal gear housing.
 
@@ -271,7 +271,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B00002233W
 
 Hoteche 4.5-Amp Drywall Screw Gun, Variable Speed 0-4500 RPM, 1/4" Chuck
 
-Price $39.99, 3.8 stars from 43 Amazon reviews, score 59.
+Price $39.99, 3.8 stars from 44 Amazon reviews, score 59.
 
 The cheapest screw gun here, a corded 4.5-amp gun for about $40 with spare brushes in the box.
 
@@ -285,7 +285,7 @@ Pros:
 Cons:
 
 - 3.8 stars
-- Only 43 reviews
+- Only 44 reviews
 
 Specs: power: Corded, 4.5 A; speed: 0-4,500 RPM; weight: 3.5 lb; extras: Spare carbon brushes, bit holder
 
@@ -332,6 +332,7 @@ For whole houses, a collated (strip-fed) attachment speeds up hanging a lot. For
 
 ## What changed
 
+- 2026-12-22: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI P225 dropped from $98 to $89.97.
 - 2026-12-16: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-16: Full audit. Replaced the DEWALT DW255, which Amazon lists as currently unavailable, with the DEWALT DCF620CM2 kit ($444, 4.5 stars on 242 reviews), which adds a collated screw attachment and two batteries. The other 9 picks and the tool to avoid stay.
 - 2026-12-15: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.

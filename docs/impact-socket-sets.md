@@ -2,7 +2,7 @@
 
 1/2-inch and 3/8-inch drive impact socket sets, SAE and metric, ranked from live Amazon data.
 
-Data captured 2026-12-16 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/impact-socket-sets.html  
 Data (JSON): https://toolboxtop10.com/impact-socket-sets.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/impact-socket-sets.csv
 
 ## Quick answer
 
-Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,677 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,683 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [NEIKO 02448A](https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1), $126.94, 4.8 stars (5,677 reviews). The third most-reviewed set here: 65 pieces of deep and shallow 1/2-inch impact sockets from 3/8 to 1-1/4 inches and 10 to 24 mm, in a labeled case with lever locks, rated 4.8 stars on 5,677 reviews.
-- Best Budget: [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1), $35.97, 4.7 stars (5,920 reviews). A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,920 reviews.
+- Best Overall: [NEIKO 02448A](https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1), $126.94, 4.8 stars (5,683 reviews). The third most-reviewed set here: 65 pieces of deep and shallow 1/2-inch impact sockets from 3/8 to 1-1/4 inches and 10 to 24 mm, in a labeled case with lever locks, rated 4.8 stars on 5,683 reviews.
+- Best Budget: [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1), $35.97, 4.7 stars (5,942 reviews). A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,942 reviews.
 - Skip: VEVOR SS213878655. A 65-piece VEVOR set that covers the same sizes as VEVOR's other 65-piece listing, with a muddled description.
 
 Impact sockets are built to survive the hammering of an impact wrench without cracking. We ranked 10 best-sellers from NEIKO, DEWALT, VEVOR, CASOMAN and value brands on rating, review volume and features (1/2-inch drive, deep and shallow sockets, a case and extensions or adapters).
@@ -22,16 +22,16 @@ Impact sockets are built to survive the hammering of an impact wrench without cr
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [NEIKO 02448A](https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1) | $126.94 | 4.8 | 5677 | 98 | Best Overall |
-| 2 | [SEDY 84018](https://www.amazon.com/dp/B0CC1Z35Y7?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.8 | 1453 | 98 |  |
-| 3 | [VEVOR 69300004](https://www.amazon.com/dp/B0G4LBWPKK?tag=toolboxtop10-20&linkCode=ll1) | $125.90 | 4.7 | 4288 | 97 |  |
+| 1 | [NEIKO 02448A](https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1) | $126.94 | 4.8 | 5683 | 98 | Best Overall |
+| 2 | [SEDY 84018](https://www.amazon.com/dp/B0CC1Z35Y7?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.8 | 1458 | 98 |  |
+| 3 | [VEVOR 69300004](https://www.amazon.com/dp/B0G4LBWPKK?tag=toolboxtop10-20&linkCode=ll1) | $125.90 | 4.7 | 4311 | 97 |  |
 | 4 | [DEWALT DWMT74739](https://www.amazon.com/dp/B01IFSX9M4?tag=toolboxtop10-20&linkCode=ll1) | $65.99 | 4.8 | 9390 | 93 |  |
-| 5 | [OTLOOMTBT 32-piece](https://www.amazon.com/dp/B0F8BKVY1S?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.8 | 1733 | 93 |  |
-| 6 | [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1) | $35.97 | 4.7 | 5920 | 92 | Best Budget |
-| 7 | [VEVOR 65-piece plastic case](https://www.amazon.com/dp/B0CQYKL24F?tag=toolboxtop10-20&linkCode=ll1) | $79.98 | 4.7 | 2529 | 92 |  |
-| 8 | [HORUSDY 84153](https://www.amazon.com/dp/B0GZ2CHJL2?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.6 | 5194 | 91 |  |
-| 9 | [EGOFIX 3/8-50PCS](https://www.amazon.com/dp/B0D2X5D8K6?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.6 | 1238 | 91 |  |
-| 10 | [EACELIY EC031](https://www.amazon.com/dp/B0CJTWZS55?tag=toolboxtop10-20&linkCode=ll1) | $58.99 | 4.6 | 994 | 91 |  |
+| 5 | [OTLOOMTBT 32-piece](https://www.amazon.com/dp/B0F8BKVY1S?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.8 | 1741 | 93 |  |
+| 6 | [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1) | $35.97 | 4.7 | 5942 | 92 | Best Budget |
+| 7 | [VEVOR 65-piece plastic case](https://www.amazon.com/dp/B0CQYKL24F?tag=toolboxtop10-20&linkCode=ll1) | $79.98 | 4.7 | 2540 | 92 |  |
+| 8 | [EACELIY EC031](https://www.amazon.com/dp/B0CJTWZS55?tag=toolboxtop10-20&linkCode=ll1) | $58.99 | 4.7 | 998 | 92 |  |
+| 9 | [HORUSDY 84153](https://www.amazon.com/dp/B0GZ2CHJL2?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.6 | 5198 | 91 |  |
+| 10 | [EGOFIX 3/8-50PCS](https://www.amazon.com/dp/B0D2X5D8K6?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.6 | 1253 | 91 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,15 +39,15 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 NEIKO 02448A 1/2-Inch Drive Master Impact Socket Set, 65 Piece, SAE and Metric, Deep and Shallow
 
-Price $126.94, 4.8 stars from 5677 Amazon reviews, score 98. 1K+/mo.
+Price $126.94, 4.8 stars from 5683 Amazon reviews, score 98. 1K+/mo.
 
-The third most-reviewed set here: 65 pieces of deep and shallow 1/2-inch impact sockets from 3/8 to 1-1/4 inches and 10 to 24 mm, in a labeled case with lever locks, rated 4.8 stars on 5,677 reviews.
+The third most-reviewed set here: 65 pieces of deep and shallow 1/2-inch impact sockets from 3/8 to 1-1/4 inches and 10 to 24 mm, in a labeled case with lever locks, rated 4.8 stars on 5,683 reviews.
 
 Best for: Home mechanics and pros who want every common size in one case.
 
 Pros:
 
-- 5,677 reviews; 4.8 stars
+- 5,683 reviews; 4.8 stars
 - Deep and shallow, SAE and metric
 - Labeled case
 
@@ -64,7 +64,7 @@ Review: https://toolboxtop10.com/impact-socket-sets.html#B07MXB85S3
 
 SEDY 29-Piece 1/2-Inch Drive Impact Socket Set, SAE 3/8 to 1 Inch and Metric 10-24 mm (84018)
 
-Price $49.99, 4.8 stars from 1453 Amazon reviews, score 98. 2K+/mo.
+Price $49.99, 4.8 stars from 1458 Amazon reviews, score 98. 2K+/mo.
 
 A 29-piece 1/2-inch set with deep and shallow sockets to 1 inch and 24 mm and three extensions, rated 4.8 stars, for about $40.
 
@@ -89,7 +89,7 @@ Review: https://toolboxtop10.com/impact-socket-sets.html#B0CC1Z35Y7
 
 VEVOR 91-Piece 1/2-Inch Drive Impact Socket Set, Deep and Shallow
 
-Price $125.90, 4.7 stars from 4288 Amazon reviews, score 97. 1K+/mo.
+Price $125.90, 4.7 stars from 4311 Amazon reviews, score 97. 1K+/mo.
 
 The biggest set here at 91 pieces, with deep and shallow sockets, extensions and a universal joint in a carrying case.
 
@@ -141,7 +141,7 @@ Review: https://toolboxtop10.com/impact-socket-sets.html#B01IFSX9M4
 
 OTLOOMTBT 32-Piece 1/2-Inch Drive Impact Socket Set, SAE and Metric Deep Sockets
 
-Price $47.99, 4.8 stars from 1733 Amazon reviews, score 93. 2K+/mo.
+Price $47.99, 4.8 stars from 1741 Amazon reviews, score 93. 2K+/mo.
 
 A 32-piece set of 78 mm deep sockets in every metric size from 10 to 24 mm plus 11 SAE, with extensions and a universal joint.
 
@@ -166,15 +166,15 @@ Review: https://toolboxtop10.com/impact-socket-sets.html#B0F8BKVY1S
 
 CASOMAN 3/8-Inch Drive Impact Socket Set, 49 Piece, SAE and Metric (CS041)
 
-Price $35.97, 4.7 stars from 5920 Amazon reviews, score 92. 1K+/mo.
+Price $35.97, 4.7 stars from 5942 Amazon reviews, score 92. 1K+/mo.
 
-A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,920 reviews.
+A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,942 reviews.
 
 Best for: 3/8-inch impact drivers and wrenches on smaller bolts.
 
 Pros:
 
-- 5,920 reviews
+- 5,942 reviews
 - Deep and shallow
 - About $40
 
@@ -191,7 +191,7 @@ Review: https://toolboxtop10.com/impact-socket-sets.html#B07RGBXTQ2
 
 VEVOR 1/2-Inch Drive Impact Socket Set, 65 Piece, SAE 3/8 to 1-1/4 Inch and Metric 10-24 mm
 
-Price $79.98, 4.7 stars from 2529 Amazon reviews, score 92. 400+/mo.
+Price $79.98, 4.7 stars from 2540 Amazon reviews, score 92. 300+/mo.
 
 A 65-piece 1/2-inch set covering 3/8 to 1-1/4 inches and 10 to 24 mm in a plastic toolbox, for about half the NEIKO's price.
 
@@ -212,11 +212,36 @@ Specs: drive: 1/2 in; pieces: 65; sizes: 3/8 to 1-1/4 in, 10-24 mm; steel: Cr-V,
 Buy on Amazon: https://www.amazon.com/dp/B0CQYKL24F?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/impact-socket-sets.html#B0CQYKL24F
 
-### 8. HORUSDY 84153
+### 8. EACELIY EC031
+
+EACELIY 64-Piece 3/8-Inch Drive Impact Socket Set, SAE and Metric, Deep and Shallow, 72T Ratchet (EC031)
+
+Price $58.99, 4.7 stars from 998 Amazon reviews, score 92. 800+/mo.
+
+A 64-piece 3/8-inch set with 38 metric deep and shallow sockets, a 72-tooth ratchet and adapters.
+
+Best for: Small engines, motorcycles and interior car work.
+
+Pros:
+
+- 64 pieces
+- 72-tooth ratchet
+- 4.7 stars
+
+Cons:
+
+- Metric stops at 19 mm
+
+Specs: drive: 3/8 in; pieces: 64; sizes: 6-19 mm plus SAE; steel: Cr-V, black coating; extras: 72-tooth ratchet, extensions, adapters, bit adapter
+
+Buy on Amazon: https://www.amazon.com/dp/B0CJTWZS55?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/impact-socket-sets.html#B0CJTWZS55
+
+### 9. HORUSDY 84153
 
 HORUSDY 32-Piece 1/2-Inch Drive Impact Socket Set, Metric 10-24 mm and SAE 3/8-1 Inch (84153)
 
-Price $44.99, 4.6 stars from 5194 Amazon reviews, score 91. 300+/mo.
+Price $44.99, 4.6 stars from 5198 Amazon reviews, score 91. 400+/mo.
 
 A 32-piece deep socket set with a manganese phosphate coating and anti-rust oil, plus extensions and a swivel joint.
 
@@ -224,7 +249,7 @@ Best for: Budget buyers who want deep sockets with rust protection.
 
 Pros:
 
-- 5,194 reviews
+- 5,198 reviews
 - Anti-rust coating
 - About $40
 
@@ -238,11 +263,11 @@ Specs: drive: 1/2 in; pieces: 32; sizes: 3/8 to 1 in, 10-24 mm; steel: Cr-V, man
 Buy on Amazon: https://www.amazon.com/dp/B0GZ2CHJL2?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/impact-socket-sets.html#B0GZ2CHJL2
 
-### 9. EGOFIX 3/8-50PCS
+### 10. EGOFIX 3/8-50PCS
 
 EGOFIX 3/8-Inch Drive Impact Socket Set, 50 Piece, SAE 5/16 to 3/4 Inch and Metric 8-22 mm, with Ratchet
 
-Price $44.99, 4.6 stars from 1238 Amazon reviews, score 91. 4K+/mo.
+Price $44.99, 4.6 stars from 1253 Amazon reviews, score 91. 3K+/mo.
 
 A 3/8-inch deep and shallow set with a ratchet handle and extensions, and 2,000+ sold last month.
 
@@ -263,31 +288,6 @@ Specs: drive: 3/8 in; pieces: 50; sizes: 5/16 to 3/4 in, 8-22 mm; steel: Cr-V, b
 
 Buy on Amazon: https://www.amazon.com/dp/B0D2X5D8K6?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/impact-socket-sets.html#B0D2X5D8K6
-
-### 10. EACELIY EC031
-
-EACELIY 64-Piece 3/8-Inch Drive Impact Socket Set, SAE and Metric, Deep and Shallow, 72T Ratchet (EC031)
-
-Price $58.99, 4.6 stars from 994 Amazon reviews, score 91. 700+/mo.
-
-A 64-piece 3/8-inch set with 38 metric deep and shallow sockets, a 72-tooth ratchet and adapters.
-
-Best for: Small engines, motorcycles and interior car work.
-
-Pros:
-
-- 64 pieces
-- 72-tooth ratchet
-- 4.6 stars
-
-Cons:
-
-- Metric stops at 19 mm
-
-Specs: drive: 3/8 in; pieces: 64; sizes: 6-19 mm plus SAE; steel: Cr-V, black coating; extras: 72-tooth ratchet, extensions, adapters, bit adapter
-
-Buy on Amazon: https://www.amazon.com/dp/B0CJTWZS55?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/impact-socket-sets.html#B0CJTWZS55
 
 ## Listing to avoid
 
@@ -329,6 +329,7 @@ Yes, impact sockets work with hand ratchets. The reverse isn't true: don't use c
 
 ## What changed
 
+- 2026-12-22: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-22: Prices re-checked on 10 of 11 listings. Biggest price moves: the CASOMAN CS041 dropped from $39.97 to $35.97.
 - 2026-12-16: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-15: Prices re-checked on 10 of 11 listings. Biggest price moves: the SEDY 84018 rose from $39.98 to $46.99.

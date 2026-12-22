@@ -2,7 +2,7 @@
 
 Manual, air-assisted, and shop tire changers for the home garage, ranked from live Amazon data.
 
-Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/tire-changers.html  
 Data (JSON): https://toolboxtop10.com/tire-changers.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/tire-changers.csv
 Our top pick is the XK 580-690 at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [XK 580-690](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.5 stars (171 reviews). A shop tire changer and a computer wheel balancer sold together for $1,599, with a 5,600 lb bead breaker, rims up to 20 inches and tires up to 37 inches.
-- Best Budget: [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1), $60.13, 4.4 stars (524 reviews). The best-rated manual tire changer with a big review count. It breaks the bead, holds the wheel with a locking collar, and handles car, trailer, and mower tires up to 16 inches.
+- Best Budget: [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1), $60.13, 4.4 stars (525 reviews). The best-rated manual tire changer with a big review count. It breaks the bead, holds the wheel with a locking collar, and handles car, trailer, and mower tires up to 16 inches.
 - Skip: CGENWDCH Manual Tire Changer tool. A manual changer titled as a "machine" whose own listing claims it handles farm tractor tires, on a tool rated for 16 to 21 inch rims.
 
 A tire changer pays for itself fast if you swap your own tires, run a trailer, or keep a second set of wheels. Amazon's range runs from $60 manual stands for wheels up to 16 inches, to air-assisted portable changers around $400, to 500-pound shop machines from about $1,050 that handle 24-inch rims. We ranked 10 on star rating, review volume, and features (bead breaker, powered operation, rim protection, and a bead blaster).
@@ -25,11 +25,11 @@ A tire changer pays for itself fast if you swap your own tires, run a trailer, o
 | 1 | [XK 580-690](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1) | $1,599.00 | 4.5 | 171 | 92 | Best Overall |
 | 2 | [KATOOL KT-T830 + KT-B700](https://www.amazon.com/dp/B0CFF3QVH8?tag=toolboxtop10-20&linkCode=ll1) | $2,198.00 | 4.6 | 55 | 88 |  |
 | 3 | [Rabaconda Street Bike Tire Changer](https://www.amazon.com/dp/B0BMQQBX5T?tag=toolboxtop10-20&linkCode=ll1) | $759.00 | 4.5 | 171 | 85 |  |
-| 4 | [KATOOL ME-T500](https://www.amazon.com/dp/B0D7PHNVHX?tag=toolboxtop10-20&linkCode=ll1) | $1,048.00 | 4.7 | 44 | 84 |  |
-| 5 | [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1) | $60.13 | 4.4 | 524 | 80 | Best Budget |
+| 4 | [KATOOL ME-T500](https://www.amazon.com/dp/B0D7PHNVHX?tag=toolboxtop10-20&linkCode=ll1) | $1,048.00 | 4.7 | 46 | 85 |  |
+| 5 | [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1) | $60.13 | 4.4 | 525 | 80 | Best Budget |
 | 6 | [BILT HARD Changer and balancer combo](https://www.amazon.com/dp/B0GC353LJ5?tag=toolboxtop10-20&linkCode=ll1) | $2,199.99 | 4.5 | 14 | 78 |  |
-| 7 | [EASYBERG FY0781](https://www.amazon.com/dp/B08BC2JKLW?tag=toolboxtop10-20&linkCode=ll1) | $90.99 | 4.1 | 229 | 77 |  |
-| 8 | [VEVOR Manual Tire Changer](https://www.amazon.com/dp/B0CNRMWHRG?tag=toolboxtop10-20&linkCode=ll1) | $69.90 | 4.0 | 843 | 76 |  |
+| 7 | [EASYBERG FY0781](https://www.amazon.com/dp/B08BC2JKLW?tag=toolboxtop10-20&linkCode=ll1) | $90.99 | 4.1 | 231 | 77 |  |
+| 8 | [VEVOR Manual Tire Changer](https://www.amazon.com/dp/B0CNRMWHRG?tag=toolboxtop10-20&linkCode=ll1) | $69.90 | 4.0 | 850 | 76 |  |
 | 9 | [KATOOL KT-T810](https://www.amazon.com/dp/B0FYFGBHC4?tag=toolboxtop10-20&linkCode=ll1) | $1,199.00 | 4.7 | 9 | 70 |  |
 | 10 | [LCTX JYM009](https://www.amazon.com/dp/B0FQC1882K?tag=toolboxtop10-20&linkCode=ll1) | $439.99 | 4.2 | 14 | 68 |  |
 
@@ -119,7 +119,7 @@ Review: https://toolboxtop10.com/tire-changers.html#B0BMQQBX5T
 
 KATOOL ME-T500 24 in. Tire Changer Machine
 
-Price $1,048.00, 4.7 stars from 44 Amazon reviews, score 84.
+Price $1,048.00, 4.7 stars from 46 Amazon reviews, score 85.
 
 A full rim-clamp tire machine for a home garage, with a motorized turntable and a non-marring mount head. Buyers report it handling 20-inch truck wheels and 40-inch crawler tires.
 
@@ -146,7 +146,7 @@ Review: https://toolboxtop10.com/tire-changers.html#B0D7PHNVHX
 
 TUFFIOM Manual Tire Changer, Portable Hand Bead Breaker Mounting Tool for 8 to 16 in. Tires
 
-Price $60.13, 4.4 stars from 524 Amazon reviews, score 80. 100+/mo.
+Price $60.13, 4.4 stars from 525 Amazon reviews, score 80. 100+/mo.
 
 The best-rated manual tire changer with a big review count. It breaks the bead, holds the wheel with a locking collar, and handles car, trailer, and mower tires up to 16 inches.
 
@@ -200,7 +200,7 @@ Review: https://toolboxtop10.com/tire-changers.html#B0GC353LJ5
 
 EASYBERG Manual Tire Changer, Bead Breaker and Tire Mounting Tool, 4 to 16.5 in. Rims
 
-Price $90.99, 4.1 stars from 229 Amazon reviews, score 77. 50+/mo.
+Price $90.99, 4.1 stars from 231 Amazon reviews, score 77. 50+/mo.
 
 A heavier manual changer with a reinforced rectangular base and a wider size range, down to 4-inch ATV, trailer, and mower rims.
 
@@ -226,7 +226,7 @@ Review: https://toolboxtop10.com/tire-changers.html#B08BC2JKLW
 
 VEVOR Manual Tire Changer, Portable Hand Bead Breaker Mounting Tool for 8 to 16 in. Tires
 
-Price $69.90, 4.0 stars from 843 Amazon reviews, score 76. 1K+/mo.
+Price $69.90, 4.0 stars from 850 Amazon reviews, score 76. 900+/mo.
 
 The best-selling tire changer on Amazon by volume. It's the same classic stand-and-bar design as the TUFFIOM, with rounded contact points and an X-shaped base you can bolt to the floor.
 
@@ -342,6 +342,7 @@ No. A changer only mounts and dismounts tires. You'll still need to balance the 
 
 ## What changed
 
+- 2026-12-22: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-15: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-12: Prices re-checked on 10 of 11 listings. Biggest price moves: the Rabaconda Street Bike Tire Changer rose from $673 to $759.
 - 2026-12-09: Prices re-checked on 9 of 11 listings. Biggest price moves: the VEVOR Manual Tire Changer rose from $59.42 to $69.90.

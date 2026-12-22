@@ -2,7 +2,7 @@
 
 Battery-powered straight and right-angle die grinders for grinding, porting and weld cleanup, ranked from live Amazon data.
 
-Data captured 2026-12-16 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-die-grinders.html  
 Data (JSON): https://toolboxtop10.com/cordless-die-grinders.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-die-grinders.csv
 
 ## Quick answer
 
-Our top pick is the Milwaukee 2984-20 at $231, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Milwaukee 2984-20 at $246.99, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [Milwaukee 2984-20](https://www.amazon.com/dp/B0C2JRG2MZ?tag=toolboxtop10-20&linkCode=ll1), $231.00, 4.5 stars (195 reviews). An 18V FUEL die grinder with a brake that stops the bit fast, a paddle switch and five speeds, for heavy grinding.
-- Best Budget: [VERVEWAVE WT8801-02](https://www.amazon.com/dp/B0GR4HRXTR?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.6 stars (91 reviews). VERVEWAVE's updated DEWALT-battery die grinder, now brushless with six speeds and ten ceramic bits in the box. The earlier WT8801-01 listing is no longer sold.
+- Best Overall: [Milwaukee 2984-20](https://www.amazon.com/dp/B0C2JRG2MZ?tag=toolboxtop10-20&linkCode=ll1), $246.99, 4.5 stars (195 reviews). An 18V FUEL die grinder with a brake that stops the bit fast, a paddle switch and five speeds, for heavy grinding.
+- Best Budget: [VERVEWAVE WT8801-02](https://www.amazon.com/dp/B0GR4HRXTR?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.6 stars (92 reviews). VERVEWAVE's updated DEWALT-battery die grinder, now brushless with six speeds and ten ceramic bits in the box. The earlier WT8801-01 listing is no longer sold.
 - Skip: VAXCANZE VAX-DAG-MI. A Milwaukee-battery clone whose 1,100 W claim would need more current than an 18V pack is built to deliver.
 
 A cordless die grinder spins small bits and wheels fast for grinding, porting and deburring, without the air hose. We ranked 10 best-sellers from DEWALT, Milwaukee, Makita and value brands on rating, review volume and features (a brushless motor, speed control, batteries in the box and a brake).
@@ -22,15 +22,15 @@ A cordless die grinder spins small bits and wheels fast for grinding, porting an
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Milwaukee 2984-20](https://www.amazon.com/dp/B0C2JRG2MZ?tag=toolboxtop10-20&linkCode=ll1) | $231.00 | 4.5 | 195 | 91 | Best Overall |
-| 2 | [DEWALT DCG426B](https://www.amazon.com/dp/B076S9YBMH?tag=toolboxtop10-20&linkCode=ll1) | $153.01 | 4.7 | 2701 | 89 |  |
+| 1 | [Milwaukee 2984-20](https://www.amazon.com/dp/B0C2JRG2MZ?tag=toolboxtop10-20&linkCode=ll1) | $246.99 | 4.5 | 195 | 91 | Best Overall |
+| 2 | [DEWALT DCG426B](https://www.amazon.com/dp/B076S9YBMH?tag=toolboxtop10-20&linkCode=ll1) | $176.00 | 4.7 | 2704 | 89 |  |
 | 3 | [Milwaukee 2486-20](https://www.amazon.com/dp/B085S346P6?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.5 | 209 | 88 |  |
-| 4 | [VERVEWAVE WT8801-02](https://www.amazon.com/dp/B0GR4HRXTR?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 91 | 88 | Best Budget |
+| 4 | [VERVEWAVE WT8801-02](https://www.amazon.com/dp/B0GR4HRXTR?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 92 | 88 | Best Budget |
 | 5 | [Milwaukee 3485-22](https://www.amazon.com/dp/B0F6VYKMZS?tag=toolboxtop10-20&linkCode=ll1) | $299.98 | 4.3 | 90 | 86 |  |
 | 6 | [SEESII DG21 Pro](https://www.amazon.com/dp/B0HBX5B3QF?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 74 | 83 |  |
-| 7 | [Milwaukee 3485-20](https://www.amazon.com/dp/B0FHH943FJ?tag=toolboxtop10-20&linkCode=ll1) | $170.00 | 4.6 | 265 | 82 |  |
-| 8 | [PropeLannt DG460ES](https://www.amazon.com/dp/B0FJ1TFP4Z?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.0 | 99 | 81 |  |
-| 9 | [Makita XDG01Z](https://www.amazon.com/dp/B00LIV0R6W?tag=toolboxtop10-20&linkCode=ll1) | $215.00 | 4.5 | 265 | 76 |  |
+| 7 | [Milwaukee 3485-20](https://www.amazon.com/dp/B0FHH943FJ?tag=toolboxtop10-20&linkCode=ll1) | $170.00 | 4.6 | 270 | 82 |  |
+| 8 | [PropeLannt DG460ES](https://www.amazon.com/dp/B0FJ1TFP4Z?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.0 | 103 | 81 |  |
+| 9 | [Makita XDG01Z](https://www.amazon.com/dp/B00LIV0R6W?tag=toolboxtop10-20&linkCode=ll1) | $214.99 | 4.5 | 266 | 76 |  |
 | 10 | [VEVOR DGD802](https://www.amazon.com/dp/B0HQMZFNDK?tag=toolboxtop10-20&linkCode=ll1) | $55.90 | 4.0 | 1 | 53 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Milwaukee M18 FUEL Braking Die Grinder, Paddle Switch, ONE-KEY, Tool Only (2984-20)
 
-Price $231.00, 4.5 stars from 195 Amazon reviews, score 91. 200+/mo.
+Price $246.99, 4.5 stars from 195 Amazon reviews, score 91. 200+/mo.
 
 An 18V FUEL die grinder with a brake that stops the bit fast, a paddle switch and five speeds, for heavy grinding.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-die-grinders.html#B0C2JRG2MZ
 
 DEWALT 20V MAX Brushless Variable Speed Die Grinder, Tool Only (DCG426B)
 
-Price $153.01, 4.7 stars from 2701 Amazon reviews, score 89. 700+/mo.
+Price $176.00, 4.7 stars from 2704 Amazon reviews, score 89. 700+/mo.
 
 The most-reviewed and best-rated cordless die grinder here: brushless, up to 25,000 RPM with a variable trigger, and LEDs at the nose.
 
@@ -73,7 +73,7 @@ Best for: DEWALT owners porting, deburring and cleaning welds.
 
 Pros:
 
-- 4.7 stars; 2,701 reviews
+- 4.7 stars; 2,704 reviews
 - Brushless, variable speed
 - LED lights
 
@@ -116,7 +116,7 @@ Review: https://toolboxtop10.com/cordless-die-grinders.html#B085S346P6
 
 VERVEWAVE Cordless Die Grinder for DEWALT 20V MAX Battery, 6 Speeds, 10,000-26,000 RPM, 10 Ceramic Bits, Tool Only (WT8801-02)
 
-Price $69.99, 4.6 stars from 91 Amazon reviews, score 88.
+Price $69.99, 4.6 stars from 92 Amazon reviews, score 88.
 
 VERVEWAVE's updated DEWALT-battery die grinder, now brushless with six speeds and ten ceramic bits in the box. The earlier WT8801-01 listing is no longer sold.
 
@@ -130,7 +130,7 @@ Pros:
 
 Cons:
 
-- 91 reviews
+- 92 reviews
 - Collet size isn't stated on the listing
 
 Specs: style: Straight; speed: 6 speeds, 10,000-26,000 RPM; platform: DEWALT 20V MAX, not included; extras: Brushless, 10 ceramic grinding bits
@@ -193,7 +193,7 @@ Review: https://toolboxtop10.com/cordless-die-grinders.html#B0HBX5B3QF
 
 Milwaukee M12 FUEL 1/4" Right Angle Die Grinder, Tool Only (3485-20)
 
-Price $170.00, 4.6 stars from 265 Amazon reviews, score 82. 1K+/mo.
+Price $170.00, 4.6 stars from 270 Amazon reviews, score 82. 1K+/mo.
 
 The best seller here: Milwaukee's M12 FUEL right-angle die grinder for getting into engine bays and fabrication corners.
 
@@ -218,7 +218,7 @@ Review: https://toolboxtop10.com/cordless-die-grinders.html#B0FHH943FJ
 
 PropeLannt Cordless Die Grinder for DEWALT 20V MAX Battery, 1/4 in Collet, 25,000 RPM, Brushless, 4 Speeds (DG460ES)
 
-Price $69.99, 4.0 stars from 99 Amazon reviews, score 81. 100+/mo.
+Price $69.99, 4.0 stars from 103 Amazon reviews, score 81. 100+/mo.
 
 A brushless 1/4-inch straight grinder that runs on DEWALT 20V MAX and FLEXVOLT packs, with four speeds and a carbide bit included.
 
@@ -244,7 +244,7 @@ Review: https://toolboxtop10.com/cordless-die-grinders.html#B0FJ1TFP4Z
 
 Makita XDG01Z 18V LXT 1/4" Die Grinder, Tool Only
 
-Price $215.00, 4.5 stars from 265 Amazon reviews, score 76.
+Price $214.99, 4.5 stars from 266 Amazon reviews, score 76.
 
 Makita's 18V LXT die grinder with a slim barrel grip and slide switch, for Makita owners.
 
@@ -297,12 +297,12 @@ Review: https://toolboxtop10.com/cordless-die-grinders.html#B0HQMZFNDK
 
 1100W Brushless Braking Die Grinder Compatible with Milwaukee Battery, 3 Level Variable Speed Up to 26000RPM
 
-Why we flag it: 1,100 W from an 18V pack; 3.7 stars
+Why we flag it: 1,100 W from an 18V pack; 3.8 stars
 
 A Milwaukee-battery clone whose 1,100 W claim would need more current than an 18V pack is built to deliver.
 
 - 1,100 W at 18V is about 61 amps, far beyond what a compact power tool battery delivers continuously. Milwaukee rates its own M12 FUEL grinders at 0.3 to 0.4 HP (about 220 to 300 W).
-- It's rated 3.7 stars, the lowest of the die grinders we looked at except Milwaukee's slide-switch model.
+- It's rated 3.8 stars, the lowest of the die grinders we looked at except Milwaukee's slide-switch model.
 - Milwaukee's own M18 FUEL 2984-20 adds a real brake, five speeds and Milwaukee's warranty.
 
 Amazon listing: https://www.amazon.com/dp/B0F4RCXQCF?tag=toolboxtop10-20&linkCode=ll1
@@ -331,6 +331,7 @@ Up to 25,000 RPM is typical. Lower speeds suit larger wheels and softer metals; 
 
 ## What changed
 
+- 2026-12-22: Prices, ratings and review counts re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DCG426B rose from $153.01 to $176.
 - 2026-12-17: Prices re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DCG426B dropped from $179.95 to $148.
 - 2026-12-16: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the VERVEWAVE WT8801-02 rose from $28.49 to $69.99; the DEWALT DCG426B rose from $148 to $179.95.
 - 2026-12-14: Prices re-checked on 9 of 11 listings. Biggest price moves: the SEESII DG21 Pro dropped from $109.99 to $99.99.

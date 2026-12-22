@@ -2,7 +2,7 @@
 
 Under-car creepers, Z creeper seats and topside creepers for home garages, ranked from live Amazon data.
 
-Data captured 2026-12-16 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/mechanic-creepers.html  
 Data (JSON): https://toolboxtop10.com/mechanic-creepers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/mechanic-creepers.csv
 
 ## Quick answer
 
-Our top pick is the DNA MOTORING TOOLS-00005 at $43.99, rated 4.4 stars from 1,462 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the DNA MOTORING TOOLS-00005 at $43.99, rated 4.4 stars from 1,463 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [DNA MOTORING TOOLS-00005](https://www.amazon.com/dp/B0856T9M1M?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.4 stars (1,462 reviews). A one-piece plastic creeper with a shoulder recess, padded headrest, two tool trays and big 3-inch casters that roll over cracks and cords.
-- Best Budget: [Auto Dynasty ADTOOLS00005](https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1), $42.88, 4.4 stars (329 reviews). A cheaper take on the one-piece plastic creeper with 3-inch casters and a 350 lb capacity.
+- Best Overall: [DNA MOTORING TOOLS-00005](https://www.amazon.com/dp/B0856T9M1M?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.4 stars (1,463 reviews). A one-piece plastic creeper with a shoulder recess, padded headrest, two tool trays and big 3-inch casters that roll over cracks and cords.
+- Best Budget: [Auto Dynasty ADTOOLS00005](https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1), $42.88, 4.5 stars (333 reviews). A cheaper take on the one-piece plastic creeper with 3-inch casters and a 350 lb capacity.
 - Money No Object: [Lisle 99102](https://www.amazon.com/dp/B01HZ6BRF8?tag=toolboxtop10-20&linkCode=ll1), $105.55, 4.8 stars (257 reviews). A pro creeper that sits just 7/8 inch off the floor, with a body shaped on many body types and pop-in replaceable rollers. It's the best-rated creeper here.
 - Skip: YQCQWL Rolling Creeper Mechanic Mat 2026. It's titled a 'Rolling Creeper', but the listing itself says it has no wheels: you push yourself along on a mat.
 
@@ -23,12 +23,12 @@ A mechanic creeper lets you roll under a car on your back instead of dragging yo
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DNA MOTORING TOOLS-00005](https://www.amazon.com/dp/B0856T9M1M?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.4 | 1462 | 90 | Best Overall |
+| 1 | [DNA MOTORING TOOLS-00005](https://www.amazon.com/dp/B0856T9M1M?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.4 | 1463 | 90 | Best Overall |
 | 2 | [Pro-LifT PL9400](https://www.amazon.com/dp/B09SRJPWT1?tag=toolboxtop10-20&linkCode=ll1) | $113.21 | 4.7 | 3477 | 87 |  |
-| 3 | [Auto Dynasty ADTOOLS00005](https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1) | $42.88 | 4.4 | 329 | 85 | Best Budget |
-| 4 | [M-AUTO A03-CP-003-36](https://www.amazon.com/dp/B0BPSPKNMX?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.1 | 2105 | 82 |  |
-| 5 | [MAXWORKS 50874](https://www.amazon.com/dp/B0CNY5D9KJ?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.6 | 307 | 81 |  |
-| 6 | [Pro-LifT C-2036DG](https://www.amazon.com/dp/B07YBS1GJ9?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 28515 | 80 |  |
+| 3 | [Auto Dynasty ADTOOLS00005](https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1) | $42.88 | 4.5 | 333 | 86 | Best Budget |
+| 4 | [M-AUTO A03-CP-003-36](https://www.amazon.com/dp/B0BPSPKNMX?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.1 | 2114 | 82 |  |
+| 5 | [MAXWORKS 50874](https://www.amazon.com/dp/B0CNY5D9KJ?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.6 | 309 | 81 |  |
+| 6 | [Pro-LifT C-2036DG](https://www.amazon.com/dp/B07YBS1GJ9?tag=toolboxtop10-20&linkCode=ll1) | $62.31 | 4.4 | 28519 | 80 |  |
 | 7 | [Lisle 99102](https://www.amazon.com/dp/B01HZ6BRF8?tag=toolboxtop10-20&linkCode=ll1) | $105.55 | 4.8 | 257 | 78 | Money No Object |
 | 8 | [BIG RED TR6452](https://www.amazon.com/dp/B0028JQZ5U?tag=toolboxtop10-20&linkCode=ll1) | $67.26 | 4.6 | 1646 | 76 |  |
 | 9 | [Traxion 3-100](https://www.amazon.com/dp/B002Y090BY?tag=toolboxtop10-20&linkCode=ll1) | $260.99 | 4.6 | 1517 | 76 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DNA MOTORING 40 Inch Blow Molded Low Profile Mechanic Creeper with Dual Tool Trays, 350 lb
 
-Price $43.99, 4.4 stars from 1462 Amazon reviews, score 90. 200+/mo.
+Price $43.99, 4.4 stars from 1463 Amazon reviews, score 90. 200+/mo.
 
 A one-piece plastic creeper with a shoulder recess, padded headrest, two tool trays and big 3-inch casters that roll over cracks and cords.
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/mechanic-creepers.html#B09SRJPWT1
 
 Auto Dynasty 40 in Low-Profile Under-Car Rolling Mechanic Creeper, Red
 
-Price $42.88, 4.4 stars from 329 Amazon reviews, score 85. 400+/mo.
+Price $42.88, 4.5 stars from 333 Amazon reviews, score 86. 500+/mo.
 
 A cheaper take on the one-piece plastic creeper with 3-inch casters and a 350 lb capacity.
 
@@ -103,7 +103,7 @@ Pros:
 
 Cons:
 
-- 329 reviews
+- 333 reviews
 
 Specs: type: One-piece plastic, low profile; capacity: 350 lb; casters: 6 x 3 in multi-terrain; size: 40 in; extras: HDPE body
 
@@ -114,7 +114,7 @@ Review: https://toolboxtop10.com/mechanic-creepers.html#B0D886C5LJ
 
 M-AUTO Foldable Z Creeper 2-in-1 Rolling Creeper and Seat, 36", 330 lb
 
-Price $47.99, 4.1 stars from 2105 Amazon reviews, score 82. 2K+/mo.
+Price $47.99, 4.1 stars from 2114 Amazon reviews, score 82. 3K+/mo.
 
 The best seller here: a Z-folding creeper that turns into a seat, with a 330 lb capacity and non-marring polyurethane casters.
 
@@ -140,7 +140,7 @@ Review: https://toolboxtop10.com/mechanic-creepers.html#B0BPSPKNMX
 
 MAXWORKS 50874 40 Inch Plastic Rolling Garage Creeper with Padded Headrest and Dual Tool Trays
 
-Price $43.99, 4.6 stars from 307 Amazon reviews, score 81. 800+/mo.
+Price $43.99, 4.6 stars from 309 Amazon reviews, score 81. 700+/mo.
 
 A low-profile one-piece creeper that won't rust, resists oil and solvents, and has built-in tool storage.
 
@@ -166,15 +166,15 @@ Review: https://toolboxtop10.com/mechanic-creepers.html#B0CNY5D9KJ
 
 Pro-LifT Convertible Mechanic Creeper and Seat
 
-Price $49.99, 4.4 stars from 28515 Amazon reviews, score 80. 3K+/mo.
+Price $62.31, 4.4 stars from 28519 Amazon reviews, score 80. 4K+/mo.
 
-The most-reviewed creeper here by far, with 28,515 reviews: a padded steel creeper that folds into a rolling seat for brake and wheel work.
+The most-reviewed creeper here by far, with 28,519 reviews: a padded steel creeper that folds into a rolling seat for brake and wheel work.
 
 Best for: Home mechanics who want a creeper and a low stool in one.
 
 Pros:
 
-- 28,515 reviews
+- 28,519 reviews
 - Converts to a seat
 - Padded
 
@@ -331,6 +331,7 @@ Never work under a car held only by a jack. Use jack stands on solid ground and 
 
 ## What changed
 
+- 2026-12-22: Prices, ratings and review counts re-checked on 9 of 11 listings. Biggest price moves: the YQCQWL Rolling Creeper Mechanic Mat 2026 rose from $29.99 to $39.99; the Pro-LifT C-2036DG rose from $49.99 to $62.31.
 - 2026-12-21: Prices re-checked on 8 of 11 listings. Biggest price moves: the Auto Dynasty ADTOOLS00005 rose from $35.99 to $42.88.
 - 2026-12-16: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-14: Prices re-checked on 9 of 11 listings. Biggest price moves: the Auto Dynasty ADTOOLS00005 dropped from $42.88 to $35.99.

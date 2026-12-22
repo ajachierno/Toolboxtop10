@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "products_json": "https://toolboxtop10.com/products.json",
@@ -303,7 +303,7 @@
    "title": "The 10 Best Band Saws",
    "url": "https://toolboxtop10.com/band-saws.html",
    "json": "https://toolboxtop10.com/band-saws.json",
-   "data_captured": "2026-12-16",
+   "data_captured": "2026-12-22",
    "audited": "2026-12-09",
    "products": 10,
    "best_overall": {
@@ -406,7 +406,7 @@
    "title": "The 10 Best Benchtop Drill Presses",
    "url": "https://toolboxtop10.com/drill-presses.html",
    "json": "https://toolboxtop10.com/drill-presses.json",
-   "data_captured": "2026-12-16",
+   "data_captured": "2026-12-22",
    "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
@@ -1516,13 +1516,13 @@
    "title": "The 10 Best Cordless Die Grinders",
    "url": "https://toolboxtop10.com/cordless-die-grinders.html",
    "json": "https://toolboxtop10.com/cordless-die-grinders.json",
-   "data_captured": "2026-12-16",
+   "data_captured": "2026-12-22",
    "audited": "2026-12-10",
    "products": 10,
    "best_overall": {
     "asin": "B0C2JRG2MZ",
     "name": "Milwaukee 2984-20",
-    "price": 231.0,
+    "price": 246.99,
     "amazon_url": "https://www.amazon.com/dp/B0C2JRG2MZ?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -2165,7 +2165,7 @@
    "title": "The 10 Best Cordless Right Angle Drills",
    "url": "https://toolboxtop10.com/cordless-right-angle-drills.html",
    "json": "https://toolboxtop10.com/cordless-right-angle-drills.json",
-   "data_captured": "2026-12-16",
+   "data_captured": "2026-12-22",
    "audited": "2026-12-16",
    "products": 10,
    "best_overall": {
@@ -2528,7 +2528,7 @@
    "title": "The 10 Best Drywall Screw Guns",
    "url": "https://toolboxtop10.com/drywall-screw-guns.html",
    "json": "https://toolboxtop10.com/drywall-screw-guns.json",
-   "data_captured": "2026-12-16",
+   "data_captured": "2026-12-22",
    "audited": "2026-12-16",
    "products": 10,
    "best_overall": {
@@ -2540,7 +2540,7 @@
    "best_budget": {
     "asin": "B07MHML6K9",
     "name": "RYOBI P225",
-    "price": 98.0,
+    "price": 89.97,
     "amazon_url": "https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1"
    },
    "money_no_object": {
@@ -2685,7 +2685,7 @@
    "title": "The 10 Best Floor Jacks",
    "url": "https://toolboxtop10.com/floor-jacks.html",
    "json": "https://toolboxtop10.com/floor-jacks.json",
-   "data_captured": "2026-12-15",
+   "data_captured": "2026-12-22",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2756,7 +2756,7 @@
    "title": "The 10 Best Hand Saws",
    "url": "https://toolboxtop10.com/hand-saws.html",
    "json": "https://toolboxtop10.com/hand-saws.json",
-   "data_captured": "2026-12-15",
+   "data_captured": "2026-12-22",
    "audited": "2026-11-11",
    "products": 10,
    "best_overall": {
@@ -2783,7 +2783,7 @@
    "title": "The 10 Best Hole Saw Kits",
    "url": "https://toolboxtop10.com/hole-saw-kits.html",
    "json": "https://toolboxtop10.com/hole-saw-kits.json",
-   "data_captured": "2026-12-15",
+   "data_captured": "2026-12-22",
    "audited": "2026-11-04",
    "products": 10,
    "best_overall": {
@@ -2805,7 +2805,7 @@
    "title": "The 10 Best Home Tool Kits",
    "url": "https://toolboxtop10.com/home-tool-kits.html",
    "json": "https://toolboxtop10.com/home-tool-kits.json",
-   "data_captured": "2026-12-15",
+   "data_captured": "2026-12-22",
    "audited": "2026-12-09",
    "products": 10,
    "best_overall": {
@@ -2827,7 +2827,7 @@
    "title": "The 10 Best Hot Glue Guns",
    "url": "https://toolboxtop10.com/hot-glue-guns.html",
    "json": "https://toolboxtop10.com/hot-glue-guns.json",
-   "data_captured": "2026-12-15",
+   "data_captured": "2026-12-22",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2854,7 +2854,7 @@
    "title": "The 10 Best HVLP and LVLP Spray Guns",
    "url": "https://toolboxtop10.com/hvlp-air-spray-guns.html",
    "json": "https://toolboxtop10.com/hvlp-air-spray-guns.json",
-   "data_captured": "2026-12-15",
+   "data_captured": "2026-12-22",
    "audited": "2026-12-15",
    "products": 10,
    "best_overall": {
@@ -2881,13 +2881,13 @@
    "title": "The 10 Best HVLP Paint Sprayers",
    "url": "https://toolboxtop10.com/hvlp-paint-sprayers.html",
    "json": "https://toolboxtop10.com/hvlp-paint-sprayers.json",
-   "data_captured": "2026-12-16",
+   "data_captured": "2026-12-22",
    "audited": "2026-11-13",
    "products": 10,
    "best_overall": {
     "asin": "B00D4NPPQY",
     "name": "Fuji Spray 2203G",
-    "price": 558.54,
+    "price": 557.5,
     "amazon_url": "https://www.amazon.com/dp/B00D4NPPQY?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -2903,13 +2903,13 @@
    "title": "The 10 Best Impact Driver Bit Sets",
    "url": "https://toolboxtop10.com/impact-driver-bit-sets.html",
    "json": "https://toolboxtop10.com/impact-driver-bit-sets.json",
-   "data_captured": "2026-12-16",
+   "data_captured": "2026-12-22",
    "audited": "2026-11-06",
    "products": 10,
    "best_overall": {
     "asin": "B00VQCBTXS",
     "name": "DEWALT DWA2FTS100",
-    "price": 64.0,
+    "price": 66.66,
     "amazon_url": "https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -2925,7 +2925,7 @@
    "title": "The 10 Best Impact Socket Sets",
    "url": "https://toolboxtop10.com/impact-socket-sets.html",
    "json": "https://toolboxtop10.com/impact-socket-sets.json",
-   "data_captured": "2026-12-16",
+   "data_captured": "2026-12-22",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2974,7 +2974,7 @@
    "title": "The 10 Best Jack Stands",
    "url": "https://toolboxtop10.com/jack-stands.html",
    "json": "https://toolboxtop10.com/jack-stands.json",
-   "data_captured": "2026-12-16",
+   "data_captured": "2026-12-22",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -3001,7 +3001,7 @@
    "title": "The 10 Best Jobsite Radios",
    "url": "https://toolboxtop10.com/jobsite-radios.html",
    "json": "https://toolboxtop10.com/jobsite-radios.json",
-   "data_captured": "2026-12-16",
+   "data_captured": "2026-12-22",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3013,7 +3013,7 @@
    "best_budget": {
     "asin": "B0CMB5DQN2",
     "name": "RYOBI PCL600B",
-    "price": 54.1,
+    "price": 52.99,
     "amazon_url": "https://www.amazon.com/dp/B0CMB5DQN2?tag=toolboxtop10-20&linkCode=ll1"
    },
    "money_no_object": null
@@ -3023,7 +3023,7 @@
    "title": "The 10 Best Jump Starters",
    "url": "https://toolboxtop10.com/jump-starters.html",
    "json": "https://toolboxtop10.com/jump-starters.json",
-   "data_captured": "2026-12-16",
+   "data_captured": "2026-12-22",
    "audited": "2026-11-14",
    "products": 10,
    "best_overall": {
@@ -3158,7 +3158,7 @@
    "title": "The 10 Best Mechanic Creepers",
    "url": "https://toolboxtop10.com/mechanic-creepers.html",
    "json": "https://toolboxtop10.com/mechanic-creepers.json",
-   "data_captured": "2026-12-16",
+   "data_captured": "2026-12-22",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3185,7 +3185,7 @@
    "title": "The 10 Best Mechanic Stools",
    "url": "https://toolboxtop10.com/mechanic-stools.html",
    "json": "https://toolboxtop10.com/mechanic-stools.json",
-   "data_captured": "2026-12-15",
+   "data_captured": "2026-12-22",
    "audited": "2026-12-15",
    "products": 10,
    "best_overall": {
@@ -3212,14 +3212,14 @@
    "title": "The 10 Best MIG Welders",
    "url": "https://toolboxtop10.com/mig-welders.html",
    "json": "https://toolboxtop10.com/mig-welders.json",
-   "data_captured": "2026-12-16",
+   "data_captured": "2026-12-22",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
-    "asin": "B0DKHCFZXV",
-    "name": "ARCCAPTAIN MIG250",
-    "price": 499.97,
-    "amazon_url": "https://www.amazon.com/dp/B0DKHCFZXV?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B07TVCWDGW",
+    "name": "YESWELDER MIG-205DS PRO",
+    "price": 369.99,
+    "amazon_url": "https://www.amazon.com/dp/B07TVCWDGW?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
     "asin": "B0DQ4D33GD",
@@ -3227,7 +3227,12 @@
     "price": 109.99,
     "amazon_url": "https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1"
    },
-   "money_no_object": null
+   "money_no_object": {
+    "asin": "B0DKHCFZXV",
+    "name": "ARCCAPTAIN MIG250",
+    "price": 499.97,
+    "amazon_url": "https://www.amazon.com/dp/B0DKHCFZXV?tag=toolboxtop10-20&linkCode=ll1"
+   }
   },
   {
    "slug": "mini-chainsaws",
@@ -3457,7 +3462,7 @@
    "title": "The 10 Best Oscillating Spindle Sanders",
    "url": "https://toolboxtop10.com/oscillating-spindle-sanders.html",
    "json": "https://toolboxtop10.com/oscillating-spindle-sanders.json",
-   "data_captured": "2026-12-15",
+   "data_captured": "2026-12-22",
    "audited": "2026-11-28",
    "products": 10,
    "best_overall": {
@@ -3783,7 +3788,7 @@
    "title": "The 10 Best Rolling Tool Carts",
    "url": "https://toolboxtop10.com/rolling-tool-carts.html",
    "json": "https://toolboxtop10.com/rolling-tool-carts.json",
-   "data_captured": "2026-12-15",
+   "data_captured": "2026-12-22",
    "audited": "2026-12-05",
    "products": 10,
    "best_overall": {
@@ -3881,7 +3886,7 @@
    "title": "The 10 Best Scroll Saws",
    "url": "https://toolboxtop10.com/scroll-saws.html",
    "json": "https://toolboxtop10.com/scroll-saws.json",
-   "data_captured": "2026-12-15",
+   "data_captured": "2026-12-22",
    "audited": "2026-12-15",
    "products": 10,
    "best_overall": {
@@ -4180,7 +4185,7 @@
    "title": "The 10 Best Tire Changers",
    "url": "https://toolboxtop10.com/tire-changers.html",
    "json": "https://toolboxtop10.com/tire-changers.json",
-   "data_captured": "2026-12-15",
+   "data_captured": "2026-12-22",
    "audited": "2026-11-28",
    "products": 10,
    "best_overall": {

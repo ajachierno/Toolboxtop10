@@ -2,7 +2,7 @@
 
 9-inch benchtop to 14-inch floor band saws for curves, resawing and small-shop woodworking, ranked from live Amazon data.
 
-Data captured 2026-12-16 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/band-saws.html  
 Data (JSON): https://toolboxtop10.com/band-saws.json  
@@ -13,8 +13,8 @@ Data (CSV): https://toolboxtop10.com/band-saws.csv
 Our top pick is the WEN BA3962 at $391.02, rated 4.4 stars from 599 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [WEN BA3962](https://www.amazon.com/dp/B09X1ZD8MH?tag=toolboxtop10-20&linkCode=ll1), $391.02, 4.4 stars (599 reviews). WEN's 10-inch on a stand: two speeds, a 6-inch cutting depth, a fence and miter gauge in the box, a work light and a 2-year warranty.
-- Best Budget: [WEN BA3959](https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.4 stars (1,430 reviews). The best-selling and most-reviewed band saw here: a 9-inch with 3-1/2 inches of cut depth, a rip fence, a miter gauge, a 2-1/2-inch dust port and an adjustable blade guard, for about $139.
-- Money No Object: [JET 14 in 1.75 HP](https://www.amazon.com/dp/B07H1BBC6Z?tag=toolboxtop10-20&linkCode=ll1), $1,349.00, 4.4 stars (195 reviews). A serious resaw saw: 13 inches of resaw height from a 1.75 HP motor, a ground cast iron table, blades from 1/8 to 3/4 inch, a machined resaw fence, and a 5-year warranty.
+- Best Budget: [WEN BA3959](https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.4 stars (1,433 reviews). The best-selling and most-reviewed band saw here: a 9-inch with 3-1/2 inches of cut depth, a rip fence, a miter gauge, a 2-1/2-inch dust port and an adjustable blade guard, for about $139.
+- Money No Object: [JET 14 in 1.75 HP](https://www.amazon.com/dp/B07H1BBC6Z?tag=toolboxtop10-20&linkCode=ll1), $1,349.00, 4.4 stars (196 reviews). A serious resaw saw: 13 inches of resaw height from a 1.75 HP motor, a ground cast iron table, blades from 1/8 to 3/4 inch, a machined resaw fence, and a 5-year warranty.
 - Skip: VEVOR 9 in. A 9-inch benchtop saw with the same 3-1/2 inch cut height, fence and miter gauge as the WEN BA3959, for about $50 more and with a much weaker review record.
 
 A band saw cuts curves, rips small stock and resaws boards into thinner ones, with a narrow kerf that wastes little wood. We ranked 10 best-sellers on rating, review volume and features (two speeds, a resaw height of 4.5 inches or more, ball-bearing blade guides and a fence in the box). Wheel size sets the class: 9- and 10-inch benchtop saws handle curves and small parts; 14-inch floor saws resaw boards 8 to 13 inches tall. They run from about $139 for WEN's 9-inch to $1,349 for JET's 14-inch.
@@ -24,13 +24,13 @@ A band saw cuts curves, rips small stock and resaws boards into thinner ones, wi
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [WEN BA3962](https://www.amazon.com/dp/B09X1ZD8MH?tag=toolboxtop10-20&linkCode=ll1) | $391.02 | 4.4 | 599 | 90 | Best Overall |
-| 2 | [QD-KYOHO 10 in](https://www.amazon.com/dp/B0DG5DMWWX?tag=toolboxtop10-20&linkCode=ll1) | $469.00 | 4.6 | 113 | 88 |  |
-| 3 | [WOODSKIL 10 in with stand](https://www.amazon.com/dp/B0FMJJJDRC?tag=toolboxtop10-20&linkCode=ll1) | $339.00 | 4.4 | 529 | 85 |  |
-| 4 | [SKIL BW9501-00](https://www.amazon.com/dp/B0BFR2BJQP?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.4 | 319 | 85 |  |
-| 5 | [WEN BA3959](https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.4 | 1430 | 84 | Best Budget |
-| 6 | [JET 14 in 1.75 HP](https://www.amazon.com/dp/B07H1BBC6Z?tag=toolboxtop10-20&linkCode=ll1) | $1,349.00 | 4.4 | 195 | 84 | Money No Object |
+| 2 | [QD-KYOHO 10 in](https://www.amazon.com/dp/B0DG5DMWWX?tag=toolboxtop10-20&linkCode=ll1) | $469.00 | 4.6 | 105 | 87 |  |
+| 3 | [WOODSKIL 10 in with stand](https://www.amazon.com/dp/B0FMJJJDRC?tag=toolboxtop10-20&linkCode=ll1) | $339.00 | 4.4 | 531 | 85 |  |
+| 4 | [SKIL BW9501-00](https://www.amazon.com/dp/B0BFR2BJQP?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.4 | 323 | 85 |  |
+| 5 | [JET 14 in 1.75 HP](https://www.amazon.com/dp/B07H1BBC6Z?tag=toolboxtop10-20&linkCode=ll1) | $1,349.00 | 4.4 | 196 | 85 | Money No Object |
+| 6 | [WEN BA3959](https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.4 | 1433 | 84 | Best Budget |
 | 7 | [WEN BA1487](https://www.amazon.com/dp/B09XWWPY17?tag=toolboxtop10-20&linkCode=ll1) | $891.88 | 4.2 | 67 | 81 |  |
-| 8 | [WOODSKIL 9 in](https://www.amazon.com/dp/B08SK9W4Q5?tag=toolboxtop10-20&linkCode=ll1) | $211.63 | 4.4 | 529 | 75 |  |
+| 8 | [WOODSKIL 9 in](https://www.amazon.com/dp/B08SK9W4Q5?tag=toolboxtop10-20&linkCode=ll1) | $211.63 | 4.4 | 531 | 75 |  |
 | 9 | [JET JWB-10](https://www.amazon.com/dp/B01C9TW75U?tag=toolboxtop10-20&linkCode=ll1) | $736.99 | 3.9 | 72 | 68 |  |
 | 10 | [SHOPMAX 10 in](https://www.amazon.com/dp/B0CPM9PV3L?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.1 | 47 | 68 |  |
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/band-saws.html#B09X1ZD8MH
 
 QD-KYOHO 10-Inch Bandsaw, 1515 & 3280 FPM Dual-Speed, 1/2 HP, 5.3-Amp, Double-Sided Fence
 
-Price $469.00, 4.6 stars from 113 Amazon reviews, score 88.
+Price $469.00, 4.6 stars from 105 Amazon reviews, score 87.
 
 A 10-inch with a big 20.5 x 17.5-inch table, a low speed for metal and a high speed for wood, 4-3/4 inches of depth and a fence usable from either side.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/band-saws.html#B0DG5DMWWX
 
 WOODSKIL 10-Inch Benchtop Bandsaw with Stand, 3.4A Dual-Speed
 
-Price $339.00, 4.4 stars from 529 Amazon reviews, score 85.
+Price $339.00, 4.4 stars from 531 Amazon reviews, score 85.
 
 A 10-inch on a stand with two speeds, six ball-bearing guides that stop drift, a quick tension lever and tool-free doors, with a 2-year warranty.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/band-saws.html#B0FMJJJDRC
 
 SKIL 2.8 Amp 9 In. 2-Speed Benchtop Band Saw for Woodworking (BW9501-00)
 
-Price $219.00, 4.4 stars from 319 Amazon reviews, score 85. 500+/mo.
+Price $219.00, 4.4 stars from 323 Amazon reviews, score 85. 400+/mo.
 
 A well-equipped 9-inch: an induction motor, two speeds with tool-free belt tensioning, quick blade tension, ball-bearing guides top and bottom, and rack-and-pinion table tilt.
 
@@ -140,37 +140,11 @@ Specs: size: 9 in benchtop; motor: 2.8 A induction; speed: 2 speeds; table: Rack
 Buy on Amazon: https://www.amazon.com/dp/B0BFR2BJQP?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/band-saws.html#B0BFR2BJQP
 
-### 5. WEN BA3959 (Best Budget)
-
-WEN 9-Inch Band Saw, 2.8-Amp Benchtop (BA3959)
-
-Price $139.00, 4.4 stars from 1430 Amazon reviews, score 84. 1K+/mo.
-
-The best-selling and most-reviewed band saw here: a 9-inch with 3-1/2 inches of cut depth, a rip fence, a miter gauge, a 2-1/2-inch dust port and an adjustable blade guard, for about $139.
-
-Best for: A first band saw for curves and crafts.
-
-Pros:
-
-- 700+ sold last month; 1,430 reviews
-- Rip fence and miter gauge included
-- $139
-
-Cons:
-
-- Single speed
-- 3-1/2-in depth
-
-Specs: size: 9 in benchtop; depth: 3-1/2 in; motor: 2.8 A; speed: 2,500 ft/min; table: 12-1/4 x 11-7/8 in, bevels 45°
-
-Buy on Amazon: https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/band-saws.html#B0BK2V91VW
-
-### 6. JET 14 in 1.75 HP (Money No Object)
+### 5. JET 14 in 1.75 HP (Money No Object)
 
 JET 14" Woodworking Band Saw, 1.75 HP, 13" Deep-Cut Resaw Capacity
 
-Price $1,349.00, 4.4 stars from 195 Amazon reviews, score 84.
+Price $1,349.00, 4.4 stars from 196 Amazon reviews, score 85.
 
 A serious resaw saw: 13 inches of resaw height from a 1.75 HP motor, a ground cast iron table, blades from 1/8 to 3/4 inch, a machined resaw fence, and a 5-year warranty.
 
@@ -191,6 +165,32 @@ Specs: size: 14 in, with stand; depth: 13 in; motor: 1.75 HP; table: Ground cast
 
 Buy on Amazon: https://www.amazon.com/dp/B07H1BBC6Z?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/band-saws.html#B07H1BBC6Z
+
+### 6. WEN BA3959 (Best Budget)
+
+WEN 9-Inch Band Saw, 2.8-Amp Benchtop (BA3959)
+
+Price $139.00, 4.4 stars from 1433 Amazon reviews, score 84. 1K+/mo.
+
+The best-selling and most-reviewed band saw here: a 9-inch with 3-1/2 inches of cut depth, a rip fence, a miter gauge, a 2-1/2-inch dust port and an adjustable blade guard, for about $139.
+
+Best for: A first band saw for curves and crafts.
+
+Pros:
+
+- 700+ sold last month; 1,433 reviews
+- Rip fence and miter gauge included
+- $139
+
+Cons:
+
+- Single speed
+- 3-1/2-in depth
+
+Specs: size: 9 in benchtop; depth: 3-1/2 in; motor: 2.8 A; speed: 2,500 ft/min; table: 12-1/4 x 11-7/8 in, bevels 45°
+
+Buy on Amazon: https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/band-saws.html#B0BK2V91VW
 
 ### 7. WEN BA1487
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/band-saws.html#B09XWWPY17
 
 WOODSKIL 9-Inch Band Saw, 3-Amp Benchtop Bandsaw, 2500 FPM
 
-Price $211.63, 4.4 stars from 529 Amazon reviews, score 75. 50+/mo.
+Price $211.63, 4.4 stars from 531 Amazon reviews, score 75. 50+/mo.
 
 A 1/2 HP 9-inch with a cast aluminum table, a 120° miter gauge, a steel base, a 2-1/2-inch dust port and a wheel brush.
 
@@ -336,6 +336,7 @@ Yes. Bearing guides above and below the table keep the blade from drifting and t
 
 ## What changed
 
+- 2026-12-22: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-16: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-14: Prices re-checked on 8 of 11 listings. Biggest price moves: the JET JWB-10 rose from $626.40 to $736.99.
 - 2026-12-09: Prices re-checked on 9 of 11 listings. Biggest price moves: the SKIL BW9501-00 rose from $169 to $219.

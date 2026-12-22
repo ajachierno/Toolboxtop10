@@ -3,9 +3,10 @@
   "title": "The 10 Best Jump Starters",
   "subtitle": "Portable lithium and lead-acid jump starters that start a dead battery without a second car, ranked from live Amazon data.",
   "intro": "A jump starter is a battery pack with clamps that starts your car on its own, no second vehicle needed. We ranked 10 best-sellers on rating, review volume and features (weather sealing, a boost or override mode for fully dead batteries, a 2-year warranty, a USB power bank and a status display). One warning: 'peak amps' isn't a standardized rating, so a cheap pack claiming 4000A isn't necessarily stronger than a NOCO rated 1000A. The engine size each maker lists is a better guide. They run from about $58 for AstroAI's S8 to $300 for NOCO's GB150.",
-  "data_captured": "2026-12-16",
+  "data_captured": "2026-12-22",
   "audited": "2026-11-14",
   "changelog": [
+    {"date": "2026-12-22", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-22", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the S ZEVZO ET03 rose from $53.99 to $59.99."},
     {"date": "2026-12-21", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AstroAI S8 dropped from $59.99 to $49.99."},
     {"date": "2026-12-20", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AstroAI S8 rose from $49.99 to $59.99."},
@@ -102,7 +103,7 @@
       "price_checked": "2026-12-22",
       "price": 99.95,
       "rating": 4.6,
-      "reviews_count": 131697,
+      "reviews_count": 131864,
       "bought": "100K+/mo",
       "specs": {
         "peak": "1000 A",
@@ -122,7 +123,7 @@
       "best_for": "Most cars and small SUVs: the glovebox standard.",
       "skip_if": "You have a V8 or a diesel over 3.0L; step up to the GB70.",
       "pros": [
-        "131,697 reviews; 9,000+ sold last month",
+        "131,864 reviews; 9,000+ sold last month",
         "Spark-proof, reverse-polarity protected; IP65",
         "2.4 lbs with power bank and light"
       ],
@@ -138,10 +139,10 @@
       "model": "GB70",
       "image": "https://m.media-amazon.com/images/I/71HLDMPtodL._AC_SL1500_.jpg",
       "price_checked": "2026-12-22",
-      "price": 189.99,
+      "price": 196.50,
       "rating": 4.7,
-      "reviews_count": 31478,
-      "bought": "30K+/mo",
+      "reviews_count": 31541,
+      "bought": "40K+/mo",
       "specs": {
         "peak": "2000 A",
         "engines": "8.0L gas / 6.0L diesel",
@@ -165,7 +166,7 @@
         "IP65, 400-lumen light"
       ],
       "cons": [
-        "$189.99",
+        "$196.50",
         "1-year warranty"
       ]
     },
@@ -178,7 +179,7 @@
       "price_checked": "2026-12-22",
       "price": 59.99,
       "rating": 4.6,
-      "reviews_count": 6943,
+      "reviews_count": 6956,
       "bought": "10K+/mo",
       "specs": {
         "peak": "4000 A (claimed)",
@@ -216,7 +217,7 @@
       "price_checked": "2026-12-22",
       "price": 49.99,
       "rating": 4.4,
-      "reviews_count": 11557,
+      "reviews_count": 11577,
       "bought": "10K+/mo",
       "specs": {
         "peak": "1500 A",
@@ -254,7 +255,7 @@
       "price_checked": "2026-12-22",
       "price": 69.96,
       "rating": 4.4,
-      "reviews_count": 5789,
+      "reviews_count": 5810,
       "bought": "40K+/mo",
       "specs": {
         "peak": "3000 A (claimed)",
@@ -292,7 +293,7 @@
       "price_checked": "2026-12-22",
       "price": 107.99,
       "rating": 4.6,
-      "reviews_count": 6498,
+      "reviews_count": 6515,
       "bought": "9K+/mo",
       "specs": {
         "peak": "4000 A (claimed)",
@@ -330,7 +331,7 @@
       "price_checked": "2026-12-22",
       "price": 119.99,
       "rating": 4.7,
-      "reviews_count": 13477,
+      "reviews_count": 13488,
       "bought": "2K+/mo",
       "specs": {
         "peak": "2000 A",
@@ -350,7 +351,7 @@
       "best_for": "Owners who want clear status and a pack that holds its charge.",
       "skip_if": "Weight matters; it's 4.5 lbs.",
       "pros": [
-        "4.7 stars across 13,477 reviews",
+        "4.7 stars across 13,488 reviews",
         "Smart 3.3-in display, IP65",
         "Holds charge up to 18 months; 2-year warranty"
       ],
@@ -368,8 +369,8 @@
       "price_checked": "2026-12-22",
       "price": 149.95,
       "rating": 4.6,
-      "reviews_count": 17199,
-      "bought": "5K+/mo",
+      "reviews_count": 17220,
+      "bought": "6K+/mo",
       "specs": {
         "peak": "1500 A",
         "engines": "7.0L gas / 4.5L diesel",
@@ -406,8 +407,8 @@
       "price_checked": "2026-12-22",
       "price": 122.66,
       "rating": 4.6,
-      "reviews_count": 20075,
-      "bought": "5K+/mo",
+      "reviews_count": 20080,
+      "bought": "6K+/mo",
       "specs": {
         "peak": "1700 A",
         "engines": null,
@@ -428,7 +429,7 @@
       "pros": [
         "22 Ah AGM battery",
         "46-in #2 AWG cables",
-        "20,075 reviews at 4.6 stars"
+        "20,080 reviews at 4.6 stars"
       ],
       "cons": [
         "18 lbs",
@@ -445,8 +446,8 @@
       "price_checked": "2026-12-22",
       "price": 299.95,
       "rating": 4.6,
-      "reviews_count": 13215,
-      "bought": "7K+/mo",
+      "reviews_count": 13226,
+      "bought": "8K+/mo",
       "specs": {
         "peak": "3000 A",
         "engines": "9.0L gas / 7.0L diesel",
@@ -485,7 +486,7 @@
       "price_checked": "2026-12-22",
       "price": 49.99,
       "rating": 4.6,
-      "reviews_count": 901,
+      "reviews_count": 857,
       "bought": "1K+/mo",
       "flag": "8000A claim from a 0.9 lb, 7,200 mAh pack",
       "verdict": "A small pack sold on a giant number. For about $13 more, the AstroAI S8 is a similar size and lists modest, believable ratings with a 2-year warranty.",

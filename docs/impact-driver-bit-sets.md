@@ -2,7 +2,7 @@
 
 Impact-rated screwdriver bit sets for cordless impact drivers, ranked from live Amazon data.
 
-Data captured 2026-12-16 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/impact-driver-bit-sets.html  
 Data (JSON): https://toolboxtop10.com/impact-driver-bit-sets.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/impact-driver-bit-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWA2FTS100 at $64, rated 4.7 stars from 9,302 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the DEWALT DWA2FTS100 at $66.66, rated 4.7 stars from 9,310 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [DEWALT DWA2FTS100](https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1), $64.00, 4.7 stars (9,302 reviews). Three FlexTorq bit sets plus 14 drill bits in one ToughCase: 35 Phillips, 17 square, 15 Torx and 14 slotted bits, with nut drivers and a magnetic holder. The one-box answer for a contractor's truck.
-- Best Budget: [DEWALT DWA2T40IR](https://www.amazon.com/dp/B00GMXFK3G?tag=toolboxtop10-20&linkCode=ll1), $19.98, 4.8 stars (48,335 reviews). The most-reviewed impact bit set on Amazon and the safe default: 25 one-inch bits, 9 longer 2-1/4 inch bits, two nut drivers and a magnetic holder with a screw lock sleeve, all impact rated with DEWALT's FlexTorq zone.
+- Best Overall: [DEWALT DWA2FTS100](https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1), $66.66, 4.7 stars (9,310 reviews). Three FlexTorq bit sets plus 14 drill bits in one ToughCase: 35 Phillips, 17 square, 15 Torx and 14 slotted bits, with nut drivers and a magnetic holder. The one-box answer for a contractor's truck.
+- Best Budget: [DEWALT DWA2T40IR](https://www.amazon.com/dp/B00GMXFK3G?tag=toolboxtop10-20&linkCode=ll1), $19.98, 4.8 stars (48,393 reviews). The most-reviewed impact bit set on Amazon and the safe default: 25 one-inch bits, 9 longer 2-1/4 inch bits, two nut drivers and a magnetic holder with a screw lock sleeve, all impact rated with DEWALT's FlexTorq zone.
 - Skip: SEDY 84075. The title sells it as an impact driver bit set, but the listing's own spec table lists a round shank, and an impact driver's chuck only takes 1/4 inch hex. It also gives two different model numbers.
 
 An impact driver hits a screw with short bursts of torque that snap ordinary bits at the tip. Impact-rated bits are made to flex instead of break. We ranked 10 best-selling sets from DEWALT, Makita, Milwaukee, Wiha, CRAFTSMAN and value brands on rating, review volume and features: a named torsion zone, a magnetic bit holder, nut drivers, and drill bits in the same case.
@@ -22,16 +22,16 @@ An impact driver hits a screw with short bursts of torque that snap ordinary bit
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DWA2FTS100](https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1) | $64.00 | 4.7 | 9302 | 97 | Best Overall |
-| 2 | [DEWALT DWA2T40IR](https://www.amazon.com/dp/B00GMXFK3G?tag=toolboxtop10-20&linkCode=ll1) | $19.98 | 4.8 | 48335 | 95 | Best Budget |
-| 3 | [DEWALT DWA2T35IR](https://www.amazon.com/dp/B00G9CL83Q?tag=toolboxtop10-20&linkCode=ll1) | $29.49 | 4.8 | 4812 | 95 |  |
+| 1 | [DEWALT DWA2FTS100](https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1) | $66.66 | 4.7 | 9310 | 97 | Best Overall |
+| 2 | [DEWALT DWA2T40IR](https://www.amazon.com/dp/B00GMXFK3G?tag=toolboxtop10-20&linkCode=ll1) | $19.98 | 4.8 | 48393 | 95 | Best Budget |
+| 3 | [DEWALT DWA2T35IR](https://www.amazon.com/dp/B00G9CL83Q?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.8 | 4815 | 95 |  |
 | 4 | [Makita E-01644](https://www.amazon.com/dp/B085DZ9G14?tag=toolboxtop10-20&linkCode=ll1) | $32.79 | 4.8 | 4688 | 95 |  |
-| 5 | [GEINXURN GAIM082-A](https://www.amazon.com/dp/B0FBGBZYXY?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.4 | 1699 | 92 |  |
-| 6 | [CRAFTSMAN CMAF140SET](https://www.amazon.com/dp/B0CQWV8YZK?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.7 | 212 | 89 |  |
+| 5 | [GEINXURN GAIM082-A](https://www.amazon.com/dp/B0FBGBZYXY?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.4 | 1711 | 92 |  |
+| 6 | [CRAFTSMAN CMAF140SET](https://www.amazon.com/dp/B0CQWV8YZK?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.7 | 217 | 89 |  |
 | 7 | [Wiha 76885](https://www.amazon.com/dp/B0BZTFC29H?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.6 | 367 | 84 |  |
-| 8 | [Milwaukee 48-32-4083](https://www.amazon.com/dp/B08BJD6FR9?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.8 | 463 | 82 |  |
-| 9 | [RLVKEAZ 88-PCS Impact Screwdriver Bits Set](https://www.amazon.com/dp/B0DN8ZX733?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.6 | 115 | 82 |  |
-| 10 | [Amazon Basics DS-AMZ023](https://www.amazon.com/dp/B07V91S5XC?tag=toolboxtop10-20&linkCode=ll1) | $14.99 | 4.6 | 6390 | 81 |  |
+| 8 | [Milwaukee 48-32-4083](https://www.amazon.com/dp/B08BJD6FR9?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.8 | 475 | 82 |  |
+| 9 | [Amazon Basics DS-AMZ023](https://www.amazon.com/dp/B07V91S5XC?tag=toolboxtop10-20&linkCode=ll1) | $14.99 | 4.6 | 6409 | 81 |  |
+| 10 | [RLVKEAZ 88-PCS Impact Screwdriver Bits Set](https://www.amazon.com/dp/B0DN8ZX733?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.5 | 121 | 81 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT Screwdriver Bit Set, 100 Pc Impact Driver Bit Set with Drill Bits, Magnetic Holder and Nut Drivers, FlexTorq Impact Ready, ToughCase Included
 
-Price $64.00, 4.7 stars from 9302 Amazon reviews, score 97. 1K+/mo.
+Price $66.66, 4.7 stars from 9310 Amazon reviews, score 97. 2K+/mo.
 
 Three FlexTorq bit sets plus 14 drill bits in one ToughCase: 35 Phillips, 17 square, 15 Torx and 14 slotted bits, with nut drivers and a magnetic holder. The one-box answer for a contractor's truck.
 
@@ -47,13 +47,13 @@ Best for: Tradespeople who want drill and drive bits in a single case.
 
 Pros:
 
-- 4.7 stars on 9,302 reviews
+- 4.7 stars on 9,310 reviews
 - Covers Phillips, square, Torx and slotted plus drill bits
 - Connects to the DEWALT ToughSystem cases
 
 Cons:
 
-- $64 is more than three of the 40-piece sets
+- $66.66 is more than three of the 40-piece sets
 - 3.17 lb case is bulky for a tool bag
 
 Specs: pieces: 100; includes: 14 drill bits, nut drivers, magnetic holder, ToughCase
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/impact-driver-bit-sets.html#B00VQCBTXS
 
 DEWALT Screwdriver Bit Set, 40 Pcs. Impact Ready, FlexTorq Impact Driver Bit Set with Storage Case (DWA2T40IR)
 
-Price $19.98, 4.8 stars from 48335 Amazon reviews, score 95. 10K+/mo.
+Price $19.98, 4.8 stars from 48393 Amazon reviews, score 95. 20K+/mo.
 
 The most-reviewed impact bit set on Amazon and the safe default: 25 one-inch bits, 9 longer 2-1/4 inch bits, two nut drivers and a magnetic holder with a screw lock sleeve, all impact rated with DEWALT's FlexTorq zone.
 
@@ -73,7 +73,7 @@ Best for: Anyone with a new impact driver who wants one set that covers everyday
 
 Pros:
 
-- 4.8 stars on 48,335 reviews
+- 4.8 stars on 48,393 reviews
 - FlexTorq zone on every bit
 - Screw lock sleeve holds the screw on the bit
 - 3-year limited warranty
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/impact-driver-bit-sets.html#B00GMXFK3G
 
 DEWALT Screwdriver Bit Set, Impact Driver Bit Set, FlexTorq, 35-Piece (DWA2T35IR)
 
-Price $29.49, 4.8 stars from 4812 Amazon reviews, score 95. 800+/mo.
+Price $29.99, 4.8 stars from 4815 Amazon reviews, score 95. 800+/mo.
 
 Fewer screw bits than the 40-piece DEWALT, more hardware: three impact-ready nutsetters, socket adapters from 3/8 to 9/16 inch and a hex shank adapter, so the impact driver can also run sockets.
 
@@ -100,7 +100,7 @@ Best for: Driving lag bolts and hex-head screws as often as wood screws.
 
 Pros:
 
-- 4.8 stars on 4,812 reviews
+- 4.8 stars on 4,815 reviews
 - Socket adapters turn the driver into a light nut runner
 - FlexTorq zone and screw lock sleeve
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/impact-driver-bit-sets.html#B085DZ9G14
 
 Geinxurn 82 Pieces Impact Screwdriver Bits Set, Magnetic S2 Steel Phillips/Square/Torx/Hex Bits with Impact Bit Holder and Nut Driver
 
-Price $28.99, 4.4 stars from 1699 Amazon reviews, score 92. 800+/mo.
+Price $28.99, 4.4 stars from 1711 Amazon reviews, score 92. 900+/mo.
 
 A value set with the widest length spread here: bits from 1 to 6 inches in Phillips, square, Torx, security Torx and hex, with an impact shock-absorbing zone, a bit holder and impact socket drivers.
 
@@ -154,7 +154,7 @@ Pros:
 
 - Bits up to 6 inches long
 - Includes security Torx
-- 4.4 stars on 1,699 reviews
+- 4.4 stars on 1,711 reviews
 
 Cons:
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/impact-driver-bit-sets.html#B0FBGBZYXY
 
 CRAFTSMAN 140 Pc Impact Driver Bit Set, Steel, Black Oxide Coated Impact Drill Bit Set, Precision Machined Tips (CMAF140SET)
 
-Price $29.98, 4.7 stars from 212 Amazon reviews, score 89. 3K+/mo.
+Price $29.98, 4.7 stars from 217 Amazon reviews, score 89. 4K+/mo.
 
 The most pieces for the money from a tool brand: 97 one-inch tips, 15 two-inch power bits, 21 black oxide drill bits, 5 nut drivers, a magnetic holder and a socket adapter for $29.98.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/impact-driver-bit-sets.html#B0BZTFC29H
 
 Milwaukee Shockwave Impact Driver Bit Set (100 Piece) 48-32-4083
 
-Price $75.99, 4.8 stars from 463 Amazon reviews, score 82. 1K+/mo.
+Price $75.99, 4.8 stars from 475 Amazon reviews, score 82. 1K+/mo.
 
 Milwaukee's 100-piece Shockwave set for Phillips, slotted and Torx screws plus nutsetters. The Amazon listing gives almost no detail beyond the piece count and weight, so check Milwaukee's own sheet for the bit mix before you buy.
 
@@ -230,7 +230,7 @@ Best for: Milwaukee users who want the brand's impact line in one big case.
 
 Pros:
 
-- 4.8 stars on 463 reviews
+- 4.8 stars on 475 reviews
 - 100 pieces including nutsetters
 - 800+ bought in the past month
 
@@ -244,11 +244,37 @@ Specs: pieces: 100; material: Alloy steel; includes: Nutsetters
 Buy on Amazon: https://www.amazon.com/dp/B08BJD6FR9?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/impact-driver-bit-sets.html#B08BJD6FR9
 
-### 9. RLVKEAZ 88-PCS Impact Screwdriver Bits Set
+### 9. Amazon Basics DS-AMZ023
+
+Amazon Basics 42-Piece Impact Screwdriver Bit Set with Phillips, Slotted and Torx Bits, Portable Storage Case
+
+Price $14.99, 4.6 stars from 6409 Amazon reviews, score 81. 1K+/mo.
+
+A cheap, well-reviewed S2 steel set: 32 short and 8 long bits in Phillips, square, slotted and Torx, a magnetic holder and a 3/8 inch socket adapter. The listing says impact resistant but names no torsion zone.
+
+Best for: A first impact bit set on a tight budget.
+
+Pros:
+
+- 4.6 stars on 6,409 reviews
+- The cheapest set on this list at $14.99
+- Ten PH2 bits, the size that wears out first
+
+Cons:
+
+- No named torsion zone
+- No nut drivers
+
+Specs: pieces: 42; material: S2 steel; lengths: 25 mm, 50 mm; includes: Magnetic bit holder, 3/8 in socket adapter
+
+Buy on Amazon: https://www.amazon.com/dp/B07V91S5XC?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/impact-driver-bit-sets.html#B07V91S5XC
+
+### 10. RLVKEAZ 88-PCS Impact Screwdriver Bits Set
 
 88-Piece Impact Driver Bit Set, S2 Magnetic Screwdriver Bit Set
 
-Price $29.98, 4.6 stars from 115 Amazon reviews, score 82. 1K+/mo.
+Price $29.98, 4.5 stars from 121 Amazon reviews, score 81. 1K+/mo.
 
 Nine bit types, SAE and metric hex bits, two magnetic holders, three nut drivers and a mini ratchet for $29.98. A broad repair kit more than a production set; it names no torsion zone.
 
@@ -263,38 +289,12 @@ Pros:
 Cons:
 
 - No torsion zone named
-- Newer listing with 115 reviews
+- Newer listing with 121 reviews
 
 Specs: pieces: 88; material: S2 steel; lengths: 1 to 6 in; includes: 2 magnetic holders, 3 socket adapters, 3 nut drivers, mini ratchet
 
 Buy on Amazon: https://www.amazon.com/dp/B0DN8ZX733?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/impact-driver-bit-sets.html#B0DN8ZX733
-
-### 10. Amazon Basics DS-AMZ023
-
-Amazon Basics 42-Piece Impact Screwdriver Bit Set with Phillips, Slotted and Torx Bits, Portable Storage Case
-
-Price $14.99, 4.6 stars from 6390 Amazon reviews, score 81. 1K+/mo.
-
-A cheap, well-reviewed S2 steel set: 32 short and 8 long bits in Phillips, square, slotted and Torx, a magnetic holder and a 3/8 inch socket adapter. The listing says impact resistant but names no torsion zone.
-
-Best for: A first impact bit set on a tight budget.
-
-Pros:
-
-- 4.6 stars on 6,390 reviews
-- The cheapest set on this list at $14.99
-- Ten PH2 bits, the size that wears out first
-
-Cons:
-
-- No named torsion zone
-- No nut drivers
-
-Specs: pieces: 42; material: S2 steel; lengths: 25 mm, 50 mm; includes: Magnetic bit holder, 3/8 in socket adapter
-
-Buy on Amazon: https://www.amazon.com/dp/B07V91S5XC?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/impact-driver-bit-sets.html#B07V91S5XC
 
 ## Listing to avoid
 

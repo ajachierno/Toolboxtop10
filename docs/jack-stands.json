@@ -7,7 +7,7 @@
  "title": "The 10 Best Jack Stands",
  "subtitle": "2-ton to 10-ton jack stands with ratchet and double-pin locks for cars, SUVs and trucks, ranked from live Amazon data.",
  "intro": "Jack stands are what actually hold the car while you're under it; the floor jack only lifts it. We ranked 10 best-selling pairs on rating, review volume and features (a second locking pin, a stated ASME or ANSI safety standard, 3-ton or higher capacity, and a tall reach for trucks). Most stands use a ratchet bar that locks as you raise it; double-locking stands add a pin through the bar as a backup. They run from about $25 a pair to $215 for Sunex's 10-ton pin stands.",
- "data_captured": "2026-12-16",
+ "data_captured": "2026-12-22",
  "audited": "2026-11-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-22",
-  "lead": "Our top pick is the Pro-LifT PL3300 at $47.99, rated 4.7 stars from 7,700 Amazon reviews (prices checked Dec 22, 2026).",
+  "lead": "Our top pick is the Pro-LifT PL3300 at $47.99, rated 4.7 stars from 7,704 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Pro-LifT PL3300",
     "price": 47.99,
     "rating": 4.7,
-    "reviews_count": 7700,
+    "reviews_count": 7704,
     "reason": "Double locking and a stated safety standard for about $40: a handle lock and a mobility pin, a cast ductile iron ratchet bar and testing to meet or exceed ANSI/PALD.",
     "amazon_url": "https://www.amazon.com/dp/B09TPXRHF8?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "VEVOR HM3141C",
     "price": 33.9,
     "rating": 4.7,
-    "reviews_count": 1899,
+    "reviews_count": 1913,
     "reason": "The 3-ton version of VEVOR's double-locking stands, sold by Amazon for about $25 a pair. A ratchet bar plus a metal pin hold the load, on a wide pyramid base with a notched saddle.",
     "amazon_url": "https://www.amazon.com/dp/B0C8B2NWKK?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "Sunex 1310",
     "price": 215.19,
     "rating": 4.7,
-    "reviews_count": 326,
+    "reviews_count": 327,
     "reason": "Shop-grade 10-ton pin stands: a four-leg steel base, a schedule-pipe support tube, six pin heights with an attached pin, and a saddle with locating lugs for frames.",
     "amazon_url": "https://www.amazon.com/dp/B0093NBQNA?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,7 +87,7 @@
    "price": 47.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 7700,
+   "reviews_count": 7704,
    "score": 94,
    "award": "Best Overall",
    "best_for": "The most safety features per dollar.",
@@ -96,7 +96,7 @@
    "pros": [
     "Pin lock plus handle lock",
     "Meets ANSI/PALD",
-    "7,700 reviews at 4.7 stars"
+    "7,704 reviews at 4.7 stars"
    ],
    "cons": [
     "16-3/4-in maximum, not for tall trucks",
@@ -128,16 +128,16 @@
    "price": 49.48,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1298,
+   "reviews_count": 1300,
    "score": 94,
    "award": null,
    "best_for": "Cars and small SUVs, with a second lock and a stated safety standard.",
-   "bought_last_month": "50+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "A pair of 3-ton ratchet stands with a removable locking pin as a backup, a wide pyramid base and a stated ASME standard, backed by a 2-year warranty.",
    "pros": [
     "Locking pin backs up the ratchet bar",
     "Meets ASME; 2-year warranty",
-    "4.7 stars across 1,298 reviews"
+    "4.7 stars across 1,300 reviews"
    ],
    "cons": [
     "Tops out at 16-3/4 in",
@@ -169,11 +169,11 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3094,
+   "reviews_count": 3095,
    "score": 88,
    "award": null,
    "best_for": "A backup pin lock at a budget price.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "BIG RED's stand with a removable locking pin through the ratchet bar as a backup, a 7.5 x 6.7-inch base and a 3.35-inch saddle, for less than the T43202.",
    "pros": [
     "Ratchet plus locking pin",
@@ -210,7 +210,7 @@
    "price": 33.9,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1899,
+   "reviews_count": 1913,
    "score": 88,
    "award": "Best Budget",
    "best_for": "Cars and small SUVs when you want a backup pin for the least money.",
@@ -252,7 +252,7 @@
    "price": 42.76,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1899,
+   "reviews_count": 1913,
    "score": 88,
    "award": null,
    "best_for": "Pickups and heavier SUVs on a budget.",
@@ -293,7 +293,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 655,
+   "reviews_count": 658,
    "score": 88,
    "award": null,
    "best_for": "SUVs and cars with a pin-locked backup.",
@@ -334,14 +334,14 @@
    "price": 46.36,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 12596,
+   "reviews_count": 12599,
    "score": 87,
    "award": null,
    "best_for": "Cars and small trucks; a proven name with 12,570 reviews.",
    "bought_last_month": "3K+/mo",
    "verdict": "A classic forged-steel 3-ton pair with a wide pyramid base, a large saddle and a double-locking pawl and tooth design, tested to ASME standards.",
    "pros": [
-    "12,596 reviews at 4.7 stars",
+    "12,599 reviews at 4.7 stars",
     "Meets ASME standards",
     "11-1/4 to 16-3/4-in range"
    ],
@@ -375,7 +375,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 563,
+   "reviews_count": 564,
    "score": 83,
    "award": null,
    "best_for": "Pickups and SUVs that need taller stands.",
@@ -416,7 +416,7 @@
    "price": 215.19,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 326,
+   "reviews_count": 327,
    "score": 81,
    "award": "Money No Object",
    "best_for": "Heavy trucks, tractors and shop use.",
@@ -457,7 +457,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2003,
+   "reviews_count": 2004,
    "score": 77,
    "award": null,
    "best_for": "Small and lowered cars.",
@@ -499,7 +499,7 @@
    "price": 78.3,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 3235,
+   "reviews_count": 3237,
    "flag": "Capacity stated as both 6,000 and 3,000 lb",
    "verdict": "A jack-and-stand combo whose listing can't agree on how much it holds, sold as one unit for the price of two or three pairs of real stands. Buy a floor jack and a pair of Amazon Basics stands instead.",
    "reasons": [
@@ -507,7 +507,7 @@
     "The title says 'Jack Stands', but you get one unit. Supporting a car properly takes at least two stands, so you'd need two of these at about $200.",
     "It holds the vehicle on a hydraulic bottle jack with a ratchet bar backup. A dedicated mechanical stand doesn't depend on a hydraulic seal at all."
    ],
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "900+/mo",
    "image": "https://m.media-amazon.com/images/I/71TIOc1FQKL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B00GJJZ5NI?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/jack-stands.html#avoid-B00GJJZ5NI"
@@ -536,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-20",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BIG RED T43002A dropped from $55.92 to $49.99."

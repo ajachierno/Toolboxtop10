@@ -2,7 +2,7 @@
 
 Hole saw sets for wood, drywall and metal, ranked from live Amazon data.
 
-Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/hole-saw-kits.html  
 Data (JSON): https://toolboxtop10.com/hole-saw-kits.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/hole-saw-kits.csv
 
 ## Quick answer
 
-Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 744 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 751 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [Bosch HSBIM9](https://www.amazon.com/dp/B08NTW1613?tag=toolboxtop10-20&linkCode=ll1), $47.49, 4.4 stars (744 reviews). A compact name-brand starter kit: six 8% cobalt bi-metal hole saws, two SpinLOCK universal arbors that fit any brand's saws, a pilot bit and a case.
-- Best Budget: [KATA 25-piece](https://www.amazon.com/dp/B08JCHY2DM?tag=toolboxtop10-20&linkCode=ll1), $21.99, 4.3 stars (3,817 reviews). The best-selling hole saw kit on Amazon: saws from 3/4 to 6 in for recessed lights, speakers and drywall, in a case. It's carbon steel, so it's for wood, drywall and plastic, not metal.
+- Best Overall: [Bosch HSBIM9](https://www.amazon.com/dp/B08NTW1613?tag=toolboxtop10-20&linkCode=ll1), $47.49, 4.4 stars (751 reviews). A compact name-brand starter kit: six 8% cobalt bi-metal hole saws, two SpinLOCK universal arbors that fit any brand's saws, a pilot bit and a case.
+- Best Budget: [KATA 25-piece](https://www.amazon.com/dp/B08JCHY2DM?tag=toolboxtop10-20&linkCode=ll1), $21.99, 4.3 stars (3,625 reviews). The best-selling hole saw kit on Amazon: saws from 3/4 to 6 in for recessed lights, speakers and drywall, in a case. It's carbon steel, so it's for wood, drywall and plastic, not metal.
 - Skip: PETUOL 22-piece. The title calls it a "Metal Hole Saw Kit", but the listing's own bullets say the saws are carbon steel, not suitable for hard metal, and meant for softwood, plastic, drywall and thin PVC.
 
 A hole saw kit cuts clean round holes for door locks, recessed lights, pipes and wiring. We ranked 10 best-selling kits from Diablo, Milwaukee, Lenox, Bosch, Amazon Basics and value brands on rating, review volume and features: bi-metal or carbide teeth that can cut metal, sizes up to 4 in or more, a quick-change arbor, and a case. Carbon steel kits are cheap and cover big sizes but only cut wood, drywall and plastic. Prices run from $21.99 for KATA's 25-piece kit to $159.97 for Milwaukee's 28-piece contractor kit.
@@ -22,16 +22,16 @@ A hole saw kit cuts clean round holes for door locks, recessed lights, pipes and
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Bosch HSBIM9](https://www.amazon.com/dp/B08NTW1613?tag=toolboxtop10-20&linkCode=ll1) | $47.49 | 4.4 | 744 | 91 | Best Overall |
-| 2 | [Diablo DHS14SGP](https://www.amazon.com/dp/B01NCMMTQY?tag=toolboxtop10-20&linkCode=ll1) | $101.99 | 4.8 | 1040 | 89 |  |
+| 1 | [Bosch HSBIM9](https://www.amazon.com/dp/B08NTW1613?tag=toolboxtop10-20&linkCode=ll1) | $47.49 | 4.4 | 751 | 91 | Best Overall |
+| 2 | [Diablo DHS14SGP](https://www.amazon.com/dp/B01NCMMTQY?tag=toolboxtop10-20&linkCode=ll1) | $101.99 | 4.8 | 1042 | 89 |  |
 | 3 | [HYCHIKA 17-piece](https://www.amazon.com/dp/B086SQWZK5?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.5 | 1575 | 88 |  |
-| 4 | [Amazon Basics 9-piece](https://www.amazon.com/dp/B08YGFGRBX?tag=toolboxtop10-20&linkCode=ll1) | $35.69 | 4.4 | 590 | 87 |  |
+| 4 | [Amazon Basics 9-piece](https://www.amazon.com/dp/B08YGFGRBX?tag=toolboxtop10-20&linkCode=ll1) | $35.69 | 4.4 | 595 | 87 |  |
 | 5 | [Milwaukee 49-22-4025](https://www.amazon.com/dp/B0045CSOIY?tag=toolboxtop10-20&linkCode=ll1) | $94.90 | 4.6 | 533 | 87 |  |
-| 6 | [Milwaukee 49-22-4185](https://www.amazon.com/dp/B0017WOBLE?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.5 | 892 | 86 |  |
-| 7 | [KATA 25-piece](https://www.amazon.com/dp/B08JCHY2DM?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.3 | 3817 | 83 | Best Budget |
+| 6 | [Milwaukee 49-22-4185](https://www.amazon.com/dp/B0017WOBLE?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.5 | 893 | 86 |  |
+| 7 | [KATA 25-piece](https://www.amazon.com/dp/B08JCHY2DM?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.3 | 3625 | 83 | Best Budget |
 | 8 | [Lenox 1786647](https://www.amazon.com/dp/B004YKD68K?tag=toolboxtop10-20&linkCode=ll1) | $89.98 | 4.6 | 258 | 83 |  |
-| 9 | [GSTK 14-piece carbide](https://www.amazon.com/dp/B0B7RQ48JX?tag=toolboxtop10-20&linkCode=ll1) | $51.99 | 4.4 | 598 | 82 |  |
-| 10 | [ANGELSWORD 24-piece](https://www.amazon.com/dp/B0FQ598X65?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.3 | 190 | 78 |  |
+| 9 | [GSTK 14-piece carbide](https://www.amazon.com/dp/B0B7RQ48JX?tag=toolboxtop10-20&linkCode=ll1) | $51.99 | 4.4 | 601 | 82 |  |
+| 10 | [ANGELSWORD 24-piece](https://www.amazon.com/dp/B0FQ598X65?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.3 | 192 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 BOSCH HSBIM9 9-Piece Bi-Metal Hole Saw Kit with SpinLOCK Universal Arbor and Carrying Case
 
-Price $47.49, 4.4 stars from 744 Amazon reviews, score 91. 700+/mo.
+Price $47.49, 4.4 stars from 751 Amazon reviews, score 91. 500+/mo.
 
 A compact name-brand starter kit: six 8% cobalt bi-metal hole saws, two SpinLOCK universal arbors that fit any brand's saws, a pilot bit and a case.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/hole-saw-kits.html#B08NTW1613
 
 Diablo General Purpose Bi-Metal Hole Saw Set, 14 Piece, 7/8 in to 2-9/16 in Dia., 2-3/8 in Cutting Depth (DHS14SGP)
 
-Price $101.99, 4.8 stars from 1040 Amazon reviews, score 89. 200+/mo.
+Price $101.99, 4.8 stars from 1042 Amazon reviews, score 89. 200+/mo.
 
 The highest-rated set we found: 14 pieces with a 2-3/8 in cutting depth, about 40% deeper than a standard hole saw, so it gets through a 2x stud in one pass. Saws swap on Diablo's Snap-Lock Plus mandrel without tools.
 
@@ -73,7 +73,7 @@ Best for: Plumbers and electricians boring through studs and joists.
 
 Pros:
 
-- 4.8 stars on 1,040 reviews
+- 4.8 stars on 1,042 reviews
 - 2-3/8 in cutting depth
 - Snap-Lock Plus quick-change mandrel and tool-free plug ejection
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/hole-saw-kits.html#B01NCMMTQY
 
 HYCHIKA Bi-Metal Hole Saw Kit, 17 Pcs, 3/4 in to 2-1/2 in, High Speed Steel, in Case with Mandrels
 
-Price $34.99, 4.5 stars from 1575 Amazon reviews, score 88. 300+/mo.
+Price $34.99, 4.5 stars from 1575 Amazon reviews, score 88. 400+/mo.
 
 The best-rated budget bi-metal set: 11 hole saws from 19 to 68 mm with a 40 mm cutting depth, mandrels and a case, rated for soft metal, wood and PVC.
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/hole-saw-kits.html#B086SQWZK5
 
 Amazon Basics 9-Piece Bi-Metal High Speed Steel Hole Saw Kit with Carrying Case, 25/32 in to 2-11/16 in
 
-Price $35.69, 4.4 stars from 590 Amazon reviews, score 87. 100+/mo.
+Price $35.69, 4.4 stars from 595 Amazon reviews, score 87. 100+/mo.
 
 One of the cheapest bi-metal sets here: six HSS-M3 hole saws from 25/32 to 2-11/16 in on a 1/4 in hex arbor, rated for mild steel, aluminum, plastic and drywall, in a case.
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/hole-saw-kits.html#B0045CSOIY
 
 Milwaukee 49-22-4185 All Purpose Professional Ice Hardened Hole Saw Kit, 28 Piece
 
-Price $169.99, 4.5 stars from 892 Amazon reviews, score 86. 100+/mo.
+Price $169.99, 4.5 stars from 893 Amazon reviews, score 86. 100+/mo.
 
 The big contractor kit: 22 bi-metal hole saws from 3/4 to 4-3/4 in plus three arbors, with Milwaukee's Ice Hardened teeth. It covers almost every hole a plumber or electrician cuts.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/hole-saw-kits.html#B0017WOBLE
 
 KATA 25 Piece Hole Saw Kit with 3/4 in to 6 in for Wood, Drywall, PVC and Plastic
 
-Price $21.99, 4.3 stars from 3817 Amazon reviews, score 83. 1K+/mo.
+Price $21.99, 4.3 stars from 3625 Amazon reviews, score 83. 1K+/mo.
 
 The best-selling hole saw kit on Amazon: saws from 3/4 to 6 in for recessed lights, speakers and drywall, in a case. It's carbon steel, so it's for wood, drywall and plastic, not metal.
 
@@ -203,7 +203,7 @@ Best for: Recessed lights, speaker holes and drywall cutouts.
 
 Pros:
 
-- Most reviewed set here: 3,817 reviews
+- Most reviewed set here: 3,625 reviews
 - Sizes up to 6 in
 - Case with a slot for every piece
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/hole-saw-kits.html#B004YKD68K
 
 GSTK Heavy Duty Carbide Hole Saw Kit, 14 Pcs, TCT Hole Cutter for Metal and Stainless Steel, with 2 Extra Pilot Drills
 
-Price $51.99, 4.4 stars from 598 Amazon reviews, score 82. 400+/mo.
+Price $51.99, 4.4 stars from 601 Amazon reviews, score 82. 400+/mo.
 
 The set for hard metal: 12 carbide-tipped cutters from 9/16 to 2-1/8 in, made for stainless steel, iron and aluminum, plus two spare pilot drills.
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/hole-saw-kits.html#B0B7RQ48JX
 
 ANGELSWORD Hole Saw Kit, 24 pc, 3/4 in to 6 in, for Drywall, Softwood, Plywood and PVC
 
-Price $23.99, 4.3 stars from 190 Amazon reviews, score 78. 500+/mo.
+Price $23.99, 4.3 stars from 192 Amazon reviews, score 78. 300+/mo.
 
 Fourteen high-carbon steel saws from 3/4 to 6 in with double-ground teeth, two mandrels and five drill bits, for drywall, softwood, plywood and PVC.
 
@@ -335,6 +335,7 @@ Saws with wide slots let you push the plug out with a screwdriver. Some arbors, 
 
 ## What changed
 
+- 2026-12-22: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-15: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-02: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 49-22-4025 dropped from $94.90 to $75.99; the HYCHIKA 17-piece dropped from $38.49 to $34.99.

@@ -3,9 +3,10 @@
   "title": "The 10 Best Hand Saws",
   "subtitle": "Carpenter saws, Japanese pull saws, flush-cut and coping saws for wood, ranked from live Amazon data.",
   "intro": "A hand saw is still the quickest way to make one cut without dragging out a power tool. We ranked 10 best-sellers from IRWIN, SUIZAN, JORGENSEN and value brands on rating, review volume and features (triple-ground teeth, double-edge blades and replaceable blades). The list mixes push-stroke Western saws for lumber with Japanese pull saws for joinery and flush trimming, plus a coping saw for curves, from about $9 to $43.",
-  "data_captured": "2026-12-15",
+  "data_captured": "2026-12-22",
   "audited": "2026-11-11",
   "changelog": [
+    {"date": "2026-12-22", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-22", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2011201 rose from $18.74 to $20.99."},
     {"date": "2026-12-21", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SUIZAN Ryoba 9.5 in rose from $34.24 to $42.80."},
     {"date": "2026-12-20", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2011201 dropped from $20.99 to $18.74."},
@@ -130,7 +131,7 @@
       "price_checked": "2026-12-22",
       "price": 9.99,
       "rating": 4.5,
-      "reviews_count": 1522,
+      "reviews_count": 1527,
       "bought": "1K+/mo",
       "specs": {
         "blade": "14 in",
@@ -167,7 +168,7 @@
       "price_checked": "2026-12-22",
       "price": 22.49,
       "rating": 4.8,
-      "reviews_count": 413,
+      "reviews_count": 419,
       "bought": "1K+/mo",
       "specs": {
         "blade": "15 in",
@@ -204,7 +205,7 @@
       "price_checked": "2026-12-22",
       "price": 19.99,
       "rating": 4.6,
-      "reviews_count": 6644,
+      "reviews_count": 6672,
       "bought": "10K+/mo",
       "specs": {
         "blade": "6 in",
@@ -224,7 +225,7 @@
       "pros": [
         "Two tooth patterns on one blade",
         "Flexible enough for flush cuts",
-        "6,644 reviews and about 3,000 bought in the past month"
+        "6,672 reviews and about 3,000 bought in the past month"
       ],
       "cons": [
         "6-inch blade is slow in thick stock",
@@ -241,7 +242,7 @@
       "price_checked": "2026-12-22",
       "price": 19.80,
       "rating": 4.7,
-      "reviews_count": 7236,
+      "reviews_count": 7241,
       "bought": "1K+/mo",
       "specs": {
         "blade": "5 in (120 mm)",
@@ -261,7 +262,7 @@
       "pros": [
         "No-set teeth won't mar the surface around the cut",
         "Thin 0.3 mm blade leaves a narrow kerf",
-        "7,236 reviews, the most on this page"
+        "7,241 reviews, the most on this page"
       ],
       "cons": [
         "Blade is fixed to the handle and not replaceable, per the listing",
@@ -277,7 +278,7 @@
       "price_checked": "2026-12-22",
       "price": 24.99,
       "rating": 4.7,
-      "reviews_count": 1037,
+      "reviews_count": 1048,
       "bought": "500+/mo",
       "specs": {
         "blade": "10 in",
@@ -300,7 +301,7 @@
         "Long enough to cut through dimensional lumber"
       ],
       "cons": [
-        "Its 1,037 reviews are shared with JORGENSEN's 5- and 7-inch pull saws",
+        "Its 1,048 reviews are shared with JORGENSEN's 5- and 7-inch pull saws",
         "Plastic handle"
       ]
     },
@@ -313,7 +314,7 @@
       "price_checked": "2026-12-22",
       "price": 42.80,
       "rating": 4.6,
-      "reviews_count": 348,
+      "reviews_count": 354,
       "bought": "1K+/mo",
       "specs": {
         "blade": "9.5 in",
@@ -337,7 +338,7 @@
       ],
       "cons": [
         "Most expensive saw here",
-        "348 reviews, far fewer than the smaller SUIZAN"
+        "354 reviews, far fewer than the smaller SUIZAN"
       ],
       "premium": true
     },
@@ -350,7 +351,7 @@
       "price_checked": "2026-12-22",
       "price": 8.99,
       "rating": 4.4,
-      "reviews_count": 1414,
+      "reviews_count": 1417,
       "bought": "200+/mo",
       "specs": {
         "blade": "14 in",
@@ -386,7 +387,7 @@
       "price_checked": "2026-12-22",
       "price": 12.29,
       "rating": 4.4,
-      "reviews_count": 1482,
+      "reviews_count": 1489,
       "bought": "300+/mo",
       "specs": {
         "blade": "6 in (both saws)",
@@ -422,7 +423,7 @@
       "price_checked": "2026-12-22",
       "price": 8.99,
       "rating": 4.6,
-      "reviews_count": 5256,
+      "reviews_count": 5262,
       "bought": "1K+/mo",
       "specs": {
         "blade": "6-1/2 in",
@@ -442,7 +443,7 @@
       "pros": [
         "Cuts tight curves no straight saw can follow",
         "Standard pinned blades are easy to replace",
-        "5,256 reviews and about 900 bought in the past month"
+        "5,262 reviews and about 900 bought in the past month"
       ],
       "cons": [
         "5-1/2 in frame depth limits how far from an edge it can cut",
@@ -459,14 +460,14 @@
       "image": "https://m.media-amazon.com/images/I/61DDXurR7TL._AC_SL1500_.jpg",
       "price_checked": "2026-12-22",
       "price": 14.99,
-      "rating": 4.2,
-      "reviews_count": 10,
+      "rating": 4.0,
+      "reviews_count": 13,
       "flag": "Coarse 7 TPI sold as a fine-cut saw",
       "verdict": "A long, thin-bladed saw whose listing sells its coarsest-on-the-page teeth as fine and precise.",
       "reasons": [
         "The listing promises fine, precise cuts from 7 teeth per inch. 7 TPI is a rough-cut tooth, coarser than every saw on this page that publishes a count, and it leaves a ragged edge.",
         "Its 20-inch push-stroke blade is listed at 0.9 mm thick, thinner than the 14-inch HAUTMEC's 1.0 mm. A long, thin blade on a push saw is the one most likely to bend in the cut.",
-        "If you want a fast rough-cut saw, the JORGENSEN 15-inch is 10 TPI with an SK5 blade and an edge protector; for fine cuts, the HAUTMEC or QYQRQF 11 TPI saws cost less."
+        "If you want a fast rough-cut saw, the JORGENSEN 15-inch is 13 TPI with an SK5 blade and an edge protector; for fine cuts, the HAUTMEC or QYQRQF 11 TPI saws cost less."
       ]
     }
   ],

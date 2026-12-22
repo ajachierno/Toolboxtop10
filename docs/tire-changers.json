@@ -7,7 +7,7 @@
  "title": "The 10 Best Tire Changers",
  "subtitle": "Manual, air-assisted, and shop tire changers for the home garage, ranked from live Amazon data.",
  "intro": "A tire changer pays for itself fast if you swap your own tires, run a trailer, or keep a second set of wheels. Amazon's range runs from $60 manual stands for wheels up to 16 inches, to air-assisted portable changers around $400, to 500-pound shop machines from about $1,050 that handle 24-inch rims. We ranked 10 on star rating, review volume, and features (bead breaker, powered operation, rim protection, and a bead blaster).",
- "data_captured": "2026-12-15",
+ "data_captured": "2026-12-22",
  "audited": "2026-11-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,7 +48,7 @@
     "name": "TUFFIOM TFmtc0304",
     "price": 60.13,
     "rating": 4.4,
-    "reviews_count": 524,
+    "reviews_count": 525,
     "reason": "The best-rated manual tire changer with a big review count. It breaks the bead, holds the wheel with a locking collar, and handles car, trailer, and mower tires up to 16 inches.",
     "amazon_url": "https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -199,8 +199,8 @@
    "price": 1048.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 44,
-   "score": 84,
+   "reviews_count": 46,
+   "score": 85,
    "award": null,
    "best_for": "A home tire shop that needs rim clamping and non-marring heads.",
    "bought_last_month": null,
@@ -240,7 +240,7 @@
    "price": 60.13,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 524,
+   "reviews_count": 525,
    "score": 80,
    "award": "Best Budget",
    "best_for": "Car, trailer and mower tires up to 16 in, with the best-rated manual stand.",
@@ -322,7 +322,7 @@
    "price": 90.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 229,
+   "reviews_count": 231,
    "score": 77,
    "award": null,
    "best_for": "ATV, trailer and mower rims down to 4 in.",
@@ -362,11 +362,11 @@
    "price": 69.9,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 843,
+   "reviews_count": 850,
    "score": 76,
    "award": null,
    "best_for": "The best-selling manual stand, bolted to the floor.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "The best-selling tire changer on Amazon by volume. It's the same classic stand-and-bar design as the TUFFIOM, with rounded contact points and an X-shaped base you can bolt to the floor.",
    "pros": [
     "Most-reviewed and best-selling tire changer we found (400+ bought a month)",
@@ -522,6 +522,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-15",
    "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."

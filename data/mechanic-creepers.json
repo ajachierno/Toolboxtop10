@@ -3,9 +3,10 @@
   "title": "The 10 Best Mechanic Creepers",
   "subtitle": "Under-car creepers, Z creeper seats and topside creepers for home garages, ranked from live Amazon data.",
   "intro": "A mechanic creeper lets you roll under a car on your back instead of dragging yourself across the floor. We ranked 10 best-sellers from Pro-LifT, M-AUTO, DNA MOTORING, Lisle, Traxion and others on rating, review volume and features (converting to a seat, a 330 lb or higher capacity, 3-inch casters and tool trays).",
-  "data_captured": "2026-12-16",
+  "data_captured": "2026-12-22",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-22", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Biggest price moves: the YQCQWL Rolling Creeper Mechanic Mat 2026 rose from $29.99 to $39.99; the Pro-LifT C-2036DG rose from $49.99 to $62.31."},
     {"date": "2026-12-21", "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the Auto Dynasty ADTOOLS00005 rose from $35.99 to $42.88."},
     {"date": "2026-12-16", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."},
     {"date": "2026-12-14", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Auto Dynasty ADTOOLS00005 dropped from $42.88 to $35.99."},
@@ -95,10 +96,10 @@
       "model": "C-2036DG",
       "image": "https://m.media-amazon.com/images/I/71-kjpVHxuL._AC_SL1500_.jpg",
       "price_checked": "2026-12-22",
-      "price": 49.99,
+      "price": 62.31,
       "rating": 4.4,
-      "reviews_count": 28515,
-      "bought": "3K+/mo",
+      "reviews_count": 28519,
+      "bought": "4K+/mo",
       "specs": {
         "type": "Padded, converts to seat",
         "capacity": "300 lb",
@@ -112,11 +113,11 @@
         "big_casters": false,
         "tool_trays": false
       },
-      "verdict": "The most-reviewed creeper here by far, with 28,515 reviews: a padded steel creeper that folds into a rolling seat for brake and wheel work.",
+      "verdict": "The most-reviewed creeper here by far, with 28,519 reviews: a padded steel creeper that folds into a rolling seat for brake and wheel work.",
       "best_for": "Home mechanics who want a creeper and a low stool in one.",
       "skip_if": "You need the lowest possible profile; a one-piece plastic creeper sits lower.",
       "pros": [
-        "28,515 reviews",
+        "28,519 reviews",
         "Converts to a seat",
         "Padded"
       ],
@@ -134,8 +135,8 @@
       "price_checked": "2026-12-22",
       "price": 47.99,
       "rating": 4.1,
-      "reviews_count": 2105,
-      "bought": "2K+/mo",
+      "reviews_count": 2114,
+      "bought": "3K+/mo",
       "specs": {
         "type": "Z-fold, converts to seat",
         "capacity": "330 lb",
@@ -171,7 +172,7 @@
       "price_checked": "2026-12-22",
       "price": 43.99,
       "rating": 4.4,
-      "reviews_count": 1462,
+      "reviews_count": 1463,
       "bought": "200+/mo",
       "specs": {
         "type": "One-piece plastic, low profile",
@@ -242,9 +243,9 @@
       "image": "https://m.media-amazon.com/images/I/71Ub5kXn6yL._AC_SL1500_.jpg",
       "price_checked": "2026-12-22",
       "price": 42.88,
-      "rating": 4.4,
-      "reviews_count": 329,
-      "bought": "400+/mo",
+      "rating": 4.5,
+      "reviews_count": 333,
+      "bought": "500+/mo",
       "specs": {
         "type": "One-piece plastic, low profile",
         "capacity": "350 lb",
@@ -266,7 +267,7 @@
         "500+ sold last month"
       ],
       "cons": [
-        "329 reviews"
+        "333 reviews"
       ]
     },
     {
@@ -315,8 +316,8 @@
       "price_checked": "2026-12-22",
       "price": 43.99,
       "rating": 4.6,
-      "reviews_count": 307,
-      "bought": "800+/mo",
+      "reviews_count": 309,
+      "bought": "700+/mo",
       "specs": {
         "type": "One-piece PVC, low profile",
         "capacity": "300 lb",
@@ -462,9 +463,9 @@
       "model": "Rolling Creeper Mechanic Mat 2026",
       "image": "https://m.media-amazon.com/images/I/81ukoDJimsL._AC_SL1500_.jpg",
       "price_checked": "2026-12-20",
-      "price": 29.99,
+      "price": 39.99,
       "rating": 4.4,
-      "reviews_count": 216,
+      "reviews_count": 227,
       "flag": "Called a rolling creeper; it has no wheels",
       "verdict": "It's titled a 'Rolling Creeper', but the listing itself says it has no wheels: you push yourself along on a mat.",
       "reasons": [

@@ -7,7 +7,7 @@
  "title": "The 10 Best Impact Socket Sets",
  "subtitle": "1/2-inch and 3/8-inch drive impact socket sets, SAE and metric, ranked from live Amazon data.",
  "intro": "Impact sockets are built to survive the hammering of an impact wrench without cracking. We ranked 10 best-sellers from NEIKO, DEWALT, VEVOR, CASOMAN and value brands on rating, review volume and features (1/2-inch drive, deep and shallow sockets, a case and extensions or adapters).",
- "data_captured": "2026-12-16",
+ "data_captured": "2026-12-22",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-22",
-  "lead": "Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,677 Amazon reviews (prices checked Dec 22, 2026).",
+  "lead": "Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,683 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,8 +38,8 @@
     "name": "NEIKO 02448A",
     "price": 126.94,
     "rating": 4.8,
-    "reviews_count": 5677,
-    "reason": "The third most-reviewed set here: 65 pieces of deep and shallow 1/2-inch impact sockets from 3/8 to 1-1/4 inches and 10 to 24 mm, in a labeled case with lever locks, rated 4.8 stars on 5,677 reviews.",
+    "reviews_count": 5683,
+    "reason": "The third most-reviewed set here: 65 pieces of deep and shallow 1/2-inch impact sockets from 3/8 to 1-1/4 inches and 10 to 24 mm, in a labeled case with lever locks, rated 4.8 stars on 5,683 reviews.",
     "amazon_url": "https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
@@ -48,8 +48,8 @@
     "name": "CASOMAN CS041",
     "price": 35.97,
     "rating": 4.7,
-    "reviews_count": 5920,
-    "reason": "A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,920 reviews.",
+    "reviews_count": 5942,
+    "reason": "A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,942 reviews.",
     "amazon_url": "https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
@@ -77,14 +77,14 @@
    "price": 126.94,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 5677,
+   "reviews_count": 5683,
    "score": 98,
    "award": "Best Overall",
    "best_for": "Home mechanics and pros who want every common size in one case.",
    "bought_last_month": "1K+/mo",
-   "verdict": "The third most-reviewed set here: 65 pieces of deep and shallow 1/2-inch impact sockets from 3/8 to 1-1/4 inches and 10 to 24 mm, in a labeled case with lever locks, rated 4.8 stars on 5,677 reviews.",
+   "verdict": "The third most-reviewed set here: 65 pieces of deep and shallow 1/2-inch impact sockets from 3/8 to 1-1/4 inches and 10 to 24 mm, in a labeled case with lever locks, rated 4.8 stars on 5,683 reviews.",
    "pros": [
-    "5,677 reviews; 4.8 stars",
+    "5,683 reviews; 4.8 stars",
     "Deep and shallow, SAE and metric",
     "Labeled case"
    ],
@@ -117,7 +117,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1453,
+   "reviews_count": 1458,
    "score": 98,
    "award": null,
    "best_for": "DIYers who want a solid 1/2-inch set on a budget.",
@@ -157,7 +157,7 @@
    "price": 125.9,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 4288,
+   "reviews_count": 4311,
    "score": 97,
    "award": null,
    "best_for": "Shops that want every size and accessory.",
@@ -239,7 +239,7 @@
    "price": 47.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1733,
+   "reviews_count": 1741,
    "score": 93,
    "award": null,
    "best_for": "Lug nuts and long studs where deep sockets help.",
@@ -279,14 +279,14 @@
    "price": 35.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5920,
+   "reviews_count": 5942,
    "score": 92,
    "award": "Best Budget",
    "best_for": "3/8-inch impact drivers and wrenches on smaller bolts.",
    "bought_last_month": "1K+/mo",
-   "verdict": "A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,920 reviews.",
+   "verdict": "A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,942 reviews.",
    "pros": [
-    "5,920 reviews",
+    "5,942 reviews",
     "Deep and shallow",
     "About $40"
    ],
@@ -319,11 +319,11 @@
    "price": 79.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2529,
+   "reviews_count": 2540,
    "score": 92,
    "award": null,
    "best_for": "Wide size coverage on a budget.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A 65-piece 1/2-inch set covering 3/8 to 1-1/4 inches and 10 to 24 mm in a plastic toolbox, for about half the NEIKO's price.",
    "pros": [
     "65 pieces",
@@ -352,6 +352,46 @@
   },
   {
    "rank": 8,
+   "asin": "B0CJTWZS55",
+   "name": "EACELIY 64-Piece 3/8-Inch Drive Impact Socket Set, SAE and Metric, Deep and Shallow, 72T Ratchet (EC031)",
+   "brand": "EACELIY",
+   "model": "EC031",
+   "price": 58.99,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 998,
+   "score": 92,
+   "award": null,
+   "best_for": "Small engines, motorcycles and interior car work.",
+   "bought_last_month": "800+/mo",
+   "verdict": "A 64-piece 3/8-inch set with 38 metric deep and shallow sockets, a 72-tooth ratchet and adapters.",
+   "pros": [
+    "64 pieces",
+    "72-tooth ratchet",
+    "4.7 stars"
+   ],
+   "cons": [
+    "Metric stops at 19 mm"
+   ],
+   "specs": {
+    "drive": "3/8 in",
+    "pieces": "64",
+    "sizes": "6-19 mm plus SAE",
+    "steel": "Cr-V, black coating",
+    "extras": "72-tooth ratchet, extensions, adapters, bit adapter"
+   },
+   "features": {
+    "half_inch": false,
+    "deep_shallow": true,
+    "case": true,
+    "accessories": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71uI1wtZq9L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CJTWZS55?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/impact-socket-sets.html#B0CJTWZS55"
+  },
+  {
+   "rank": 9,
    "asin": "B0GZ2CHJL2",
    "name": "HORUSDY 32-Piece 1/2-Inch Drive Impact Socket Set, Metric 10-24 mm and SAE 3/8-1 Inch (84153)",
    "brand": "HORUSDY",
@@ -359,14 +399,14 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5194,
+   "reviews_count": 5198,
    "score": 91,
    "award": null,
    "best_for": "Budget buyers who want deep sockets with rust protection.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A 32-piece deep socket set with a manganese phosphate coating and anti-rust oil, plus extensions and a swivel joint.",
    "pros": [
-    "5,194 reviews",
+    "5,198 reviews",
     "Anti-rust coating",
     "About $40"
    ],
@@ -392,7 +432,7 @@
    "page_url": "https://toolboxtop10.com/impact-socket-sets.html#B0GZ2CHJL2"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "asin": "B0D2X5D8K6",
    "name": "EGOFIX 3/8-Inch Drive Impact Socket Set, 50 Piece, SAE 5/16 to 3/4 Inch and Metric 8-22 mm, with Ratchet",
    "brand": "EGOFIX",
@@ -400,11 +440,11 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1238,
+   "reviews_count": 1253,
    "score": 91,
    "award": null,
    "best_for": "3/8-inch impact owners who also want a ratchet in the box.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "A 3/8-inch deep and shallow set with a ratchet handle and extensions, and 2,000+ sold last month.",
    "pros": [
     "Ratchet included",
@@ -431,46 +471,6 @@
    "image": "https://m.media-amazon.com/images/I/71BEehEzciL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0D2X5D8K6?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/impact-socket-sets.html#B0D2X5D8K6"
-  },
-  {
-   "rank": 10,
-   "asin": "B0CJTWZS55",
-   "name": "EACELIY 64-Piece 3/8-Inch Drive Impact Socket Set, SAE and Metric, Deep and Shallow, 72T Ratchet (EC031)",
-   "brand": "EACELIY",
-   "model": "EC031",
-   "price": 58.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 994,
-   "score": 91,
-   "award": null,
-   "best_for": "Small engines, motorcycles and interior car work.",
-   "bought_last_month": "700+/mo",
-   "verdict": "A 64-piece 3/8-inch set with 38 metric deep and shallow sockets, a 72-tooth ratchet and adapters.",
-   "pros": [
-    "64 pieces",
-    "72-tooth ratchet",
-    "4.6 stars"
-   ],
-   "cons": [
-    "Metric stops at 19 mm"
-   ],
-   "specs": {
-    "drive": "3/8 in",
-    "pieces": "64",
-    "sizes": "6-19 mm plus SAE",
-    "steel": "Cr-V, black coating",
-    "extras": "72-tooth ratchet, extensions, adapters, bit adapter"
-   },
-   "features": {
-    "half_inch": false,
-    "deep_shallow": true,
-    "case": true,
-    "accessories": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71uI1wtZq9L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CJTWZS55?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/impact-socket-sets.html#B0CJTWZS55"
   }
  ],
  "avoid": [
@@ -482,7 +482,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 4288,
+   "reviews_count": 4311,
    "flag": "Near-duplicate of another VEVOR listing",
    "verdict": "A 65-piece VEVOR set that covers the same sizes as VEVOR's other 65-piece listing, with a muddled description.",
    "reasons": [
@@ -519,6 +519,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-22",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the CASOMAN CS041 dropped from $39.97 to $35.97."

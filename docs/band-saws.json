@@ -7,7 +7,7 @@
  "title": "The 10 Best Band Saws",
  "subtitle": "9-inch benchtop to 14-inch floor band saws for curves, resawing and small-shop woodworking, ranked from live Amazon data.",
  "intro": "A band saw cuts curves, rips small stock and resaws boards into thinner ones, with a narrow kerf that wastes little wood. We ranked 10 best-sellers on rating, review volume and features (two speeds, a resaw height of 4.5 inches or more, ball-bearing blade guides and a fence in the box). Wheel size sets the class: 9- and 10-inch benchtop saws handle curves and small parts; 14-inch floor saws resaw boards 8 to 13 inches tall. They run from about $139 for WEN's 9-inch to $1,349 for JET's 14-inch.",
- "data_captured": "2026-12-16",
+ "data_captured": "2026-12-22",
  "audited": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,7 +48,7 @@
     "name": "WEN BA3959",
     "price": 139.0,
     "rating": 4.4,
-    "reviews_count": 1430,
+    "reviews_count": 1433,
     "reason": "The best-selling and most-reviewed band saw here: a 9-inch with 3-1/2 inches of cut depth, a rip fence, a miter gauge, a 2-1/2-inch dust port and an adjustable blade guard, for about $139.",
     "amazon_url": "https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "JET 14 in 1.75 HP",
     "price": 1349.0,
     "rating": 4.4,
-    "reviews_count": 195,
+    "reviews_count": 196,
     "reason": "A serious resaw saw: 13 inches of resaw height from a 1.75 HP motor, a ground cast iron table, blades from 1/8 to 3/4 inch, a machined resaw fence, and a 5-year warranty.",
     "amazon_url": "https://www.amazon.com/dp/B07H1BBC6Z?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -128,8 +128,8 @@
    "price": 469.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 113,
-   "score": 88,
+   "reviews_count": 105,
+   "score": 87,
    "award": null,
    "best_for": "Wood and light metal in a mid-size saw.",
    "bought_last_month": null,
@@ -169,7 +169,7 @@
    "price": 339.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 529,
+   "reviews_count": 531,
    "score": 85,
    "award": null,
    "best_for": "A stand-mounted 10-inch with good blade guidance.",
@@ -210,11 +210,11 @@
    "price": 219.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 319,
+   "reviews_count": 323,
    "score": 85,
    "award": null,
    "best_for": "A benchtop saw that's easy to set up and keep in tune.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A well-equipped 9-inch: an induction motor, two speeds with tool-free belt tensioning, quick blade tension, ball-bearing guides top and bottom, and rack-and-pinion table tilt.",
    "pros": [
     "Two speeds, induction motor",
@@ -244,47 +244,6 @@
   },
   {
    "rank": 5,
-   "asin": "B0BK2V91VW",
-   "name": "WEN 9-Inch Band Saw, 2.8-Amp Benchtop (BA3959)",
-   "brand": "WEN",
-   "model": "BA3959",
-   "price": 139.0,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 1430,
-   "score": 84,
-   "award": "Best Budget",
-   "best_for": "A first band saw for curves and crafts.",
-   "bought_last_month": "1K+/mo",
-   "verdict": "The best-selling and most-reviewed band saw here: a 9-inch with 3-1/2 inches of cut depth, a rip fence, a miter gauge, a 2-1/2-inch dust port and an adjustable blade guard, for about $139.",
-   "pros": [
-    "700+ sold last month; 1,430 reviews",
-    "Rip fence and miter gauge included",
-    "$139"
-   ],
-   "cons": [
-    "Single speed",
-    "3-1/2-in depth"
-   ],
-   "specs": {
-    "size": "9 in benchtop",
-    "depth": "3-1/2 in",
-    "motor": "2.8 A",
-    "speed": "2,500 ft/min",
-    "table": "12-1/4 x 11-7/8 in, bevels 45°"
-   },
-   "features": {
-    "two_speed": false,
-    "resaw": false,
-    "bearings": true,
-    "fence": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71rRaYb61fL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/band-saws.html#B0BK2V91VW"
-  },
-  {
-   "rank": 6,
    "asin": "B07H1BBC6Z",
    "name": "JET 14\" Woodworking Band Saw, 1.75 HP, 13\" Deep-Cut Resaw Capacity",
    "brand": "JET",
@@ -292,8 +251,8 @@
    "price": 1349.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 195,
-   "score": 84,
+   "reviews_count": 196,
+   "score": 85,
    "award": "Money No Object",
    "best_for": "Resawing veneer and wide boards in a home or small production shop.",
    "bought_last_month": null,
@@ -323,6 +282,47 @@
    "image": "https://m.media-amazon.com/images/I/614HGe4LvES._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B07H1BBC6Z?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/band-saws.html#B07H1BBC6Z"
+  },
+  {
+   "rank": 6,
+   "asin": "B0BK2V91VW",
+   "name": "WEN 9-Inch Band Saw, 2.8-Amp Benchtop (BA3959)",
+   "brand": "WEN",
+   "model": "BA3959",
+   "price": 139.0,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 1433,
+   "score": 84,
+   "award": "Best Budget",
+   "best_for": "A first band saw for curves and crafts.",
+   "bought_last_month": "1K+/mo",
+   "verdict": "The best-selling and most-reviewed band saw here: a 9-inch with 3-1/2 inches of cut depth, a rip fence, a miter gauge, a 2-1/2-inch dust port and an adjustable blade guard, for about $139.",
+   "pros": [
+    "700+ sold last month; 1,433 reviews",
+    "Rip fence and miter gauge included",
+    "$139"
+   ],
+   "cons": [
+    "Single speed",
+    "3-1/2-in depth"
+   ],
+   "specs": {
+    "size": "9 in benchtop",
+    "depth": "3-1/2 in",
+    "motor": "2.8 A",
+    "speed": "2,500 ft/min",
+    "table": "12-1/4 x 11-7/8 in, bevels 45°"
+   },
+   "features": {
+    "two_speed": false,
+    "resaw": false,
+    "bearings": true,
+    "fence": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71rRaYb61fL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/band-saws.html#B0BK2V91VW"
   },
   {
    "rank": 7,
@@ -374,7 +374,7 @@
    "price": 211.63,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 529,
+   "reviews_count": 531,
    "score": 75,
    "award": null,
    "best_for": "A sturdy 9-inch with a miter gauge.",
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-16",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

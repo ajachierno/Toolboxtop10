@@ -2,7 +2,7 @@
 
 Carpenter saws, Japanese pull saws, flush-cut and coping saws for wood, ranked from live Amazon data.
 
-Data captured 2026-12-15 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/hand-saws.html  
 Data (JSON): https://toolboxtop10.com/hand-saws.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/hand-saws.csv
 
 ## Quick answer
 
-Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,037 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,048 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.7 stars (1,037 reviews). A 10-inch double-edge pull saw with induction-hardened SK5 teeth: a coarse 7-12 TPI rip edge and an 18 TPI crosscut edge. The blade swaps out with one screw.
-- Best Budget: [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.6 stars (5,256 reviews). IRWIN's coping saw: a flat-bar frame with a 5-1/2 inch throat and a 6-1/2 inch, 17-point high-speed steel blade for tight curves and coped trim joints.
-- Money No Object: [SUIZAN Ryoba 9.5 in](https://www.amazon.com/dp/B0D2QRLYBN?tag=toolboxtop10-20&linkCode=ll1), $42.80, 4.6 stars (348 reviews). A made-in-Japan 9.5-inch Ryoba with a 9 TPI rip edge and a 15 TPI crosscut edge on a 0.5 mm blade that leaves a 0.8 mm kerf. When the teeth wear, a replacement blade slides in and locks with one screw.
+- Best Overall: [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.7 stars (1,048 reviews). A 10-inch double-edge pull saw with induction-hardened SK5 teeth: a coarse 7-12 TPI rip edge and an 18 TPI crosscut edge. The blade swaps out with one screw.
+- Best Budget: [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.6 stars (5,262 reviews). IRWIN's coping saw: a flat-bar frame with a 5-1/2 inch throat and a 6-1/2 inch, 17-point high-speed steel blade for tight curves and coped trim joints.
+- Money No Object: [SUIZAN Ryoba 9.5 in](https://www.amazon.com/dp/B0D2QRLYBN?tag=toolboxtop10-20&linkCode=ll1), $42.80, 4.6 stars (354 reviews). A made-in-Japan 9.5-inch Ryoba with a 9 TPI rip edge and a 15 TPI crosscut edge on a 0.5 mm blade that leaves a 0.8 mm kerf. When the teeth wear, a replacement blade slides in and locks with one screw.
 - Skip: TOLCHENO 20 in 7 TPI. A long, thin-bladed saw whose listing sells its coarsest-on-the-page teeth as fine and precise.
 
 A hand saw is still the quickest way to make one cut without dragging out a power tool. We ranked 10 best-sellers from IRWIN, SUIZAN, JORGENSEN and value brands on rating, review volume and features (triple-ground teeth, double-edge blades and replaceable blades). The list mixes push-stroke Western saws for lumber with Japanese pull saws for joinery and flush trimming, plus a coping saw for curves, from about $9 to $43.
@@ -23,16 +23,16 @@ A hand saw is still the quickest way to make one cut without dragging out a powe
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.7 | 1037 | 97 | Best Overall |
-| 2 | [RUITOOL 6 in Ryoba](https://www.amazon.com/dp/B09NW2R5HQ?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.6 | 6644 | 90 |  |
-| 3 | [SUIZAN Ryoba 9.5 in](https://www.amazon.com/dp/B0D2QRLYBN?tag=toolboxtop10-20&linkCode=ll1) | $42.80 | 4.6 | 348 | 89 | Money No Object |
+| 1 | [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.7 | 1048 | 97 | Best Overall |
+| 2 | [RUITOOL 6 in Ryoba](https://www.amazon.com/dp/B09NW2R5HQ?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.6 | 6672 | 90 |  |
+| 3 | [SUIZAN Ryoba 9.5 in](https://www.amazon.com/dp/B0D2QRLYBN?tag=toolboxtop10-20&linkCode=ll1) | $42.80 | 4.6 | 354 | 89 | Money No Object |
 | 4 | [IRWIN 2011201](https://www.amazon.com/dp/B000B3CSHY?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.8 | 1007 | 85 |  |
-| 5 | [JORGENSEN 15-Inch 8 TPI](https://www.amazon.com/dp/B09XWB5ZPC?tag=toolboxtop10-20&linkCode=ll1) | $22.49 | 4.8 | 413 | 85 |  |
-| 6 | [SUIZAN Flush Cut 5 in](https://www.amazon.com/dp/B07T9K59D1?tag=toolboxtop10-20&linkCode=ll1) | $19.80 | 4.7 | 7236 | 84 |  |
-| 7 | [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.6 | 5256 | 82 | Best Budget |
-| 8 | [QYQRQF 14 in. Pro Hand Saw](https://www.amazon.com/dp/B093FFK927?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 1522 | 82 |  |
-| 9 | [GARTOL 2-Piece Set](https://www.amazon.com/dp/B0DCVHXT8H?tag=toolboxtop10-20&linkCode=ll1) | $12.29 | 4.4 | 1482 | 82 |  |
-| 10 | [HAUTMEC 14 in 11 TPI](https://www.amazon.com/dp/B07Q2WYFCQ?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.4 | 1414 | 82 |  |
+| 5 | [JORGENSEN 15-Inch 8 TPI](https://www.amazon.com/dp/B09XWB5ZPC?tag=toolboxtop10-20&linkCode=ll1) | $22.49 | 4.8 | 419 | 85 |  |
+| 6 | [SUIZAN Flush Cut 5 in](https://www.amazon.com/dp/B07T9K59D1?tag=toolboxtop10-20&linkCode=ll1) | $19.80 | 4.7 | 7241 | 84 |  |
+| 7 | [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.6 | 5262 | 82 | Best Budget |
+| 8 | [QYQRQF 14 in. Pro Hand Saw](https://www.amazon.com/dp/B093FFK927?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 1527 | 82 |  |
+| 9 | [GARTOL 2-Piece Set](https://www.amazon.com/dp/B0DCVHXT8H?tag=toolboxtop10-20&linkCode=ll1) | $12.29 | 4.4 | 1489 | 82 |  |
+| 10 | [HAUTMEC 14 in 11 TPI](https://www.amazon.com/dp/B07Q2WYFCQ?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.4 | 1417 | 82 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 JORGENSEN 10 Inch Double Edge Japanese Pull Saw with SK5 Blade
 
-Price $24.99, 4.7 stars from 1037 Amazon reviews, score 97. 500+/mo.
+Price $24.99, 4.7 stars from 1048 Amazon reviews, score 97. 500+/mo.
 
 A 10-inch double-edge pull saw with induction-hardened SK5 teeth: a coarse 7-12 TPI rip edge and an 18 TPI crosscut edge. The blade swaps out with one screw.
 
@@ -54,7 +54,7 @@ Pros:
 
 Cons:
 
-- Its 1,037 reviews are shared with JORGENSEN's 5- and 7-inch pull saws
+- Its 1,048 reviews are shared with JORGENSEN's 5- and 7-inch pull saws
 - Plastic handle
 
 Specs: blade: 10 in; tpi: 7-12 / 18; stroke: Pull; steel: SK5, induction hardened; handle: Soft grip
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/hand-saws.html#B0CQSZGF35
 
 RUITOOL Japanese Hand Saw 6 Inch Double Edge Ryoba Pull Saw for Flush Cuts
 
-Price $19.99, 4.6 stars from 6644 Amazon reviews, score 90. 10K+/mo.
+Price $19.99, 4.6 stars from 6672 Amazon reviews, score 90. 10K+/mo.
 
 A 6-inch double-edge Ryoba pull saw: 14 TPI on one edge for softwood and rip cuts, 17 TPI on the other for hardwood and crosscuts. The flexible SK5 blade bends for flush cuts.
 
@@ -76,7 +76,7 @@ Pros:
 
 - Two tooth patterns on one blade
 - Flexible enough for flush cuts
-- 6,644 reviews and about 3,000 bought in the past month
+- 6,672 reviews and about 3,000 bought in the past month
 
 Cons:
 
@@ -93,7 +93,7 @@ Review: https://toolboxtop10.com/hand-saws.html#B09NW2R5HQ
 
 SUIZAN Ryoba Double Edge Saw 9.5" Assembly ver - Japanese Pullsaw Hand Saws
 
-Price $42.80, 4.6 stars from 348 Amazon reviews, score 89. 1K+/mo.
+Price $42.80, 4.6 stars from 354 Amazon reviews, score 89. 1K+/mo.
 
 A made-in-Japan 9.5-inch Ryoba with a 9 TPI rip edge and a 15 TPI crosscut edge on a 0.5 mm blade that leaves a 0.8 mm kerf. When the teeth wear, a replacement blade slides in and locks with one screw.
 
@@ -108,7 +108,7 @@ Pros:
 Cons:
 
 - Most expensive saw here
-- 348 reviews, far fewer than the smaller SUIZAN
+- 354 reviews, far fewer than the smaller SUIZAN
 
 Specs: blade: 9.5 in; tpi: 9 / 15; stroke: Pull; steel: Japanese steel, made in Japan; handle: Wrapped wood
 
@@ -146,7 +146,7 @@ Review: https://toolboxtop10.com/hand-saws.html#B000B3CSHY
 
 JORGENSEN 15-Inch Hand Saw, 8 TPI Coarse Blade for Wood Cutting
 
-Price $22.49, 4.8 stars from 413 Amazon reviews, score 85. 1K+/mo.
+Price $22.49, 4.8 stars from 419 Amazon reviews, score 85. 1K+/mo.
 
 A 15-inch, 8 TPI rough-cut saw with triple-ground SK5 teeth and a Teflon-coated blade that cuts friction and buildup. A plastic edge protector comes in the box.
 
@@ -173,7 +173,7 @@ Review: https://toolboxtop10.com/hand-saws.html#B09XWB5ZPC
 
 SUIZAN Flush Cut Saw 5" - Japanese Pullsaw Hand Saws Wood Cutting
 
-Price $19.80, 4.7 stars from 7236 Amazon reviews, score 84. 1K+/mo.
+Price $19.80, 4.7 stars from 7241 Amazon reviews, score 84. 1K+/mo.
 
 A made-in-Japan 5-inch flush-cut saw with no-set teeth, so it trims dowels, plugs and tenons flush without scratching the surface. Two edges: 17 TPI and 25 TPI.
 
@@ -183,7 +183,7 @@ Pros:
 
 - No-set teeth won't mar the surface around the cut
 - Thin 0.3 mm blade leaves a narrow kerf
-- 7,236 reviews, the most on this page
+- 7,241 reviews, the most on this page
 
 Cons:
 
@@ -199,7 +199,7 @@ Review: https://toolboxtop10.com/hand-saws.html#B07T9K59D1
 
 IRWIN Tools ProTouch Coping Saw (2014400)
 
-Price $8.99, 4.6 stars from 5256 Amazon reviews, score 82. 1K+/mo.
+Price $8.99, 4.6 stars from 5262 Amazon reviews, score 82. 1K+/mo.
 
 IRWIN's coping saw: a flat-bar frame with a 5-1/2 inch throat and a 6-1/2 inch, 17-point high-speed steel blade for tight curves and coped trim joints.
 
@@ -209,7 +209,7 @@ Pros:
 
 - Cuts tight curves no straight saw can follow
 - Standard pinned blades are easy to replace
-- 5,256 reviews and about 900 bought in the past month
+- 5,262 reviews and about 900 bought in the past month
 
 Cons:
 
@@ -225,7 +225,7 @@ Review: https://toolboxtop10.com/hand-saws.html#B000B3AR04
 
 QYQRQF 14 in. Pro Hand Saw, 11 TPI Fine-Cut Soft-Grip Hardpoint Handsaw
 
-Price $9.99, 4.5 stars from 1522 Amazon reviews, score 82. 1K+/mo.
+Price $9.99, 4.5 stars from 1527 Amazon reviews, score 82. 1K+/mo.
 
 A 14-inch, 11 TPI hardpoint saw that cuts on both strokes. At about $10 it's a cheap general-purpose saw for wood, plastic pipe and wallboard.
 
@@ -252,7 +252,7 @@ Review: https://toolboxtop10.com/hand-saws.html#B093FFK927
 
 GARTOL Hand Saw for Wood Cutting, 2-Piece Japanese Pull Saw Set with 6-Inch Flush Cut Saw and Double-Edged SK5 Blade
 
-Price $12.29, 4.4 stars from 1482 Amazon reviews, score 82. 300+/mo.
+Price $12.29, 4.4 stars from 1489 Amazon reviews, score 82. 300+/mo.
 
 Two small Japanese pull saws for about $13: a 6-inch flush-cut saw and a double-edge Ryoba, both with flexible SK5 blades and wooden handles.
 
@@ -278,7 +278,7 @@ Review: https://toolboxtop10.com/hand-saws.html#B0DCVHXT8H
 
 HAUTMEC 14 Inch Hand Saw for Wood Cutting, 11 TPI Small Crosscut Wood Saw with Triple-Ground Teeth
 
-Price $8.99, 4.4 stars from 1414 Amazon reviews, score 82. 200+/mo.
+Price $8.99, 4.4 stars from 1417 Amazon reviews, score 82. 200+/mo.
 
 A 14-inch, 11 TPI crosscut saw with triple-ground teeth and a 1.0 mm blade that resists bending. It's the cheapest full-length saw on this page.
 
@@ -312,7 +312,7 @@ A long, thin-bladed saw whose listing sells its coarsest-on-the-page teeth as fi
 
 - The listing promises fine, precise cuts from 7 teeth per inch. 7 TPI is a rough-cut tooth, coarser than every saw on this page that publishes a count, and it leaves a ragged edge.
 - Its 20-inch push-stroke blade is listed at 0.9 mm thick, thinner than the 14-inch HAUTMEC's 1.0 mm. A long, thin blade on a push saw is the one most likely to bend in the cut.
-- If you want a fast rough-cut saw, the JORGENSEN 15-inch is 10 TPI with an SK5 blade and an edge protector; for fine cuts, the HAUTMEC or QYQRQF 11 TPI saws cost less.
+- If you want a fast rough-cut saw, the JORGENSEN 15-inch is 13 TPI with an SK5 blade and an edge protector; for fine cuts, the HAUTMEC or QYQRQF 11 TPI saws cost less.
 
 Amazon listing: https://www.amazon.com/dp/B0H1VN25BZ?tag=toolboxtop10-20&linkCode=ll1
 
@@ -344,6 +344,7 @@ Only if you cut curves or cope trim joints. Its thin, tensioned blade turns corn
 
 ## What changed
 
+- 2026-12-22: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2011201 rose from $18.74 to $20.99.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the SUIZAN Ryoba 9.5 in rose from $34.24 to $42.80.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2011201 dropped from $20.99 to $18.74.
