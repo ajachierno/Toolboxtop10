@@ -14,7 +14,7 @@
  "openapi": "https://toolboxtop10.com/openapi.json",
  "page_markdown": "Every ranking page also has a markdown twin with .md in place of .html.",
  "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.",
- "page_count": 182,
+ "page_count": 183,
  "pages": [
   {
    "slug": "pin-nailers",
@@ -4276,6 +4276,33 @@
     "name": "Klein Tools 5541610-14",
     "price": 108.73,
     "amazon_url": "https://www.amazon.com/dp/B00MS16CU6?tag=toolboxtop10-20&linkCode=ll1"
+   }
+  },
+  {
+   "slug": "tool-belts",
+   "title": "The 10 Best Tool Belts",
+   "url": "https://toolboxtop10.com/tool-belts.html",
+   "json": "https://toolboxtop10.com/tool-belts.json",
+   "data_captured": "2026-12-23",
+   "audited": "2026-12-23",
+   "products": 10,
+   "best_overall": {
+    "asin": "B0DX1LXPYL",
+    "name": "LEFOR·Z 27-Pocket Rig",
+    "price": 28.99,
+    "amazon_url": "https://www.amazon.com/dp/B0DX1LXPYL?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   "best_budget": {
+    "asin": "B0FGCMZTH7",
+    "name": "LEFOR·Z 14-Pocket Belt",
+    "price": 19.99,
+    "amazon_url": "https://www.amazon.com/dp/B0FGCMZTH7?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   "money_no_object": {
+    "asin": "B0BX8GNSMH",
+    "name": "DEWALT DWST540602",
+    "price": 118.26,
+    "amazon_url": "https://www.amazon.com/dp/B0BX8GNSMH?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
   {
