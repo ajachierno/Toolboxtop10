@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Pole Saws",
   "subtitle": "Battery-powered pole saws and 2-in-1 pole chainsaws for trimming high branches, ranked from live Amazon data.",
   "intro": "A cordless pole saw cuts branches high in a tree from the ground, no ladder needed. We ranked 10 best-sellers from Greenworks, EGO, DEWALT, CRAFTSMAN, WORX and budget brands on rating, review volume and features (12 ft or more reach, a battery in the box, auto oiling and detaching for handheld use).",
-  "data_captured": "2026-12-17",
+  "data_captured": "2026-12-23",
   "audited": "2026-12-17",
   "changelog": [
+    {"date": "2026-12-23", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-17", "note": "Replaced the Greenworks PS24B210 and TIETOC MNCS-168, which dropped out of Amazon's current pole saw best-sellers, with the DEWALT DCPS620B and the SEESII P6 Ace. The AVADA pole saw to avoid now shows as a pre-order, so the corded WORX WG311 takes that spot. The Supstable S5 Sky dropped from $129.99 to $116.99."},
     {"date": "2026-12-14", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-05", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Supstable S5 Sky rose from $108.29 to $122.99."},
@@ -86,7 +87,7 @@
       "price_checked": "2026-12-23",
       "price": 139.99,
       "rating": 4.5,
-      "reviews_count": 2571,
+      "reviews_count": 2568,
       "bought": "900+/mo",
       "specs": {
         "bar": "8 in",
@@ -104,7 +105,7 @@
       "best_for": "Pruning branches just out of reach.",
       "skip_if": "You need to reach high limbs; the shaft stops at 9 ft.",
       "pros": [
-        "4.5 stars, 2,571 reviews",
+        "4.5 stars, 2,568 reviews",
         "Automatic oiler",
         "Battery included"
       ],
@@ -218,14 +219,14 @@
         "10 lb on the pole"
       ]
     },
-    {"asin": "B0HC1KPJPF", "name": "SEESII 2-in-1 Cordless Pole Saw and 6-Inch Mini Chainsaw, Brushless, 2 x 4000mAh Batteries (P6 Ace)", "brand": "SEESII", "model": "P6 Ace", "image": "https://m.media-amazon.com/images/I/710zXZ-RctL._AC_SL1500_.jpg", "price_checked": "2026-12-23", "price": 99.99, "rating": 4.5, "reviews_count": 18004, "bought": "2K+/mo", "specs": {"bar": "6 in", "reach": "Pole extends 4.6 to 9 ft", "battery": "Two 4000mAh, included", "extras": "Brushless motor, adjustable head angle, tool-free chain and oil refill; detaches as a mini chainsaw"}, "features": {"reach_12": false, "battery_included": true, "auto_oil": false, "detaches": true}, "verdict": "SEESII's brushless 2-in-1: a 6-inch mini chainsaw on a pole that extends from 4.6 to 9 feet, with two 4000mAh batteries and a charger in the box.", "best_for": "Homeowners who want a pole saw and a handheld mini chainsaw in one kit for about $100.", "skip_if": "Your branches are high; the pole stops at 9 ft, and SEESII's 16 ft figure counts your own height.", "pros": ["Brushless motor", "Two 4000mAh batteries and a charger", "Tool-free chain and oil refill", "6.9 lb as a pole saw (listed)"], "cons": ["6 in bar", "Pole reaches only 9 ft", "Automatic oiling isn't listed"]},
+    {"asin": "B0HC1KPJPF", "name": "SEESII 2-in-1 Cordless Pole Saw and 6-Inch Mini Chainsaw, Brushless, 2 x 4000mAh Batteries (P6 Ace)", "brand": "SEESII", "model": "P6 Ace", "image": "https://m.media-amazon.com/images/I/710zXZ-RctL._AC_SL1500_.jpg", "price_checked": "2026-12-23", "price": 99.99, "rating": 4.5, "reviews_count": 18089, "bought": "2K+/mo", "specs": {"bar": "6 in", "reach": "Pole extends 4.6 to 9 ft", "battery": "Two 4000mAh, included", "extras": "Brushless motor, adjustable head angle, tool-free chain and oil refill; detaches as a mini chainsaw"}, "features": {"reach_12": false, "battery_included": true, "auto_oil": false, "detaches": true}, "verdict": "SEESII's brushless 2-in-1: a 6-inch mini chainsaw on a pole that extends from 4.6 to 9 feet, with two 4000mAh batteries and a charger in the box.", "best_for": "Homeowners who want a pole saw and a handheld mini chainsaw in one kit for about $100.", "skip_if": "Your branches are high; the pole stops at 9 ft, and SEESII's 16 ft figure counts your own height.", "pros": ["Brushless motor", "Two 4000mAh batteries and a charger", "Tool-free chain and oil refill", "6.9 lb as a pole saw (listed)"], "cons": ["6 in bar", "Pole reaches only 9 ft", "Automatic oiling isn't listed"]},
     {
       "asin": "B0D91VSS5P",
       "name": "SEESII 2-in-1 Cordless Pole Saw and 6-Inch Mini Chainsaw, 10 ft Reach, 2 Batteries (P6 Plus)",
       "brand": "SEESII", "model": "P6 Plus",
       "image": "https://m.media-amazon.com/images/I/71bCcYIgA9L._AC_SL1500_.jpg",
       "price_checked": "2026-12-23",
-      "price": 89.99, "rating": 4.4, "reviews_count": 5967, "bought": "2K+/mo",
+      "price": 89.99, "rating": 4.4, "reviews_count": 6004, "bought": "2K+/mo",
       "specs": { "bar": "6 in", "reach": "Reaches up to 10 ft", "battery": "Two 21V 2.0Ah, included", "extras": "Auto oiling, adjustable head angle; detaches as a mini chainsaw" },
       "features": { "reach_12": false, "battery_included": true, "auto_oil": true, "detaches": true },
       "verdict": "A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.",
@@ -234,7 +235,7 @@
       "pros": ["Automatic oiling", "Two batteries", "Doubles as a mini chainsaw"],
       "cons": ["6 in bar", "10 ft reach, shorter than most here", "Brushed motor"]
     },
-    {"asin": "B07VQHQD2H", "name": "DEWALT 20V MAX XR Brushless Cordless Pole Saw, 15 ft (DCPS620B)", "brand": "DEWALT", "model": "DCPS620B", "image": "https://m.media-amazon.com/images/I/41zWxRBJuWL._AC_SL1000_.jpg", "price_checked": "2026-12-23", "price": 189.00, "rating": 4.6, "reviews_count": 8069, "bought": "1K+/mo", "specs": {"bar": null, "reach": "15 ft (listed)", "battery": "DEWALT 20V MAX; the listing doesn't say one is included", "extras": "Brushless motor, auto oiling"}, "features": {"reach_12": true, "battery_included": false, "auto_oil": true, "detaches": false}, "verdict": "DEWALT's 20V MAX brushless pole saw with automatic oiling and a listed 15-foot reach, rated 4.6 stars on 8,069 reviews.", "best_for": "DEWALT 20V MAX owners who need to reach branches past 12 ft.", "skip_if": "You don't own DEWALT batteries; the listing doesn't include one.", "pros": ["15 ft reach (listed)", "Brushless motor", "Auto oiling", "8,069 reviews"], "cons": ["Sold by a third-party store at $189", "Listing doesn't say a battery or charger is included", "Sparse listing: no bar length or runtime given"]},
+    {"asin": "B07VQHQD2H", "name": "DEWALT 20V MAX XR Brushless Cordless Pole Saw, 15 ft (DCPS620B)", "brand": "DEWALT", "model": "DCPS620B", "image": "https://m.media-amazon.com/images/I/41zWxRBJuWL._AC_SL1000_.jpg", "price_checked": "2026-12-23", "price": 179.55, "rating": 4.6, "reviews_count": 8076, "bought": "1K+/mo", "specs": {"bar": null, "reach": "15 ft (listed)", "battery": "DEWALT 20V MAX; the listing doesn't say one is included", "extras": "Brushless motor, auto oiling"}, "features": {"reach_12": true, "battery_included": false, "auto_oil": true, "detaches": false}, "verdict": "DEWALT's 20V MAX brushless pole saw with automatic oiling and a listed 15-foot reach, rated 4.6 stars on 8,076 reviews.", "best_for": "DEWALT 20V MAX owners who need to reach branches past 12 ft.", "skip_if": "You don't own DEWALT batteries; the listing doesn't include one.", "pros": ["15 ft reach (listed)", "Brushless motor", "Auto oiling", "8,076 reviews"], "cons": ["Sold by a third-party store when we checked", "Listing doesn't say a battery or charger is included", "Sparse listing: no bar length or runtime given"]},
     {
       "asin": "B0C5L18PKM",
       "name": "SEESII 2-in-1 Cordless 8 Inch Pole Saw and Mini Chainsaw, 2 x 4.0Ah Batteries (P8 Ace)",
@@ -244,7 +245,7 @@
       "price_checked": "2026-12-23",
       "price": 119.98,
       "rating": 4.4,
-      "reviews_count": 4333,
+      "reviews_count": 4350,
       "bought": "1K+/mo",
       "specs": {
         "bar": "8 in",
@@ -264,7 +265,7 @@
       "pros": [
         "8 in bar",
         "Two batteries",
-        "4,333 reviews"
+        "4,350 reviews"
       ],
       "cons": [
         "10 ft pole"
@@ -276,9 +277,9 @@
       "brand": "Supstable",
       "model": "S5 Sky",
       "image": "https://m.media-amazon.com/images/I/71o4Iu9bAgL._AC_SL1500_.jpg",
-      "price": 116.99,
+      "price": 119.99,
       "rating": 4.4,
-      "reviews_count": 5501,
+      "reviews_count": 5550,
       "bought": "3K+/mo",
       "specs": {
         "bar": "8 in and 6 in bars",
@@ -298,7 +299,7 @@
       "pros": [
         "Up to 16 ft reach",
         "Two bars, two batteries",
-        "5,501 reviews"
+        "5,550 reviews"
       ],
       "cons": [
         "Unknown brand",
@@ -315,7 +316,7 @@
       "price": 159.99,
       "rating": 4.3,
       "reviews_count": 3436,
-      "bought": "400+/mo",
+      "bought": "500+/mo",
       "specs": {
         "bar": "8 in saw + 20 in hedge head",
         "reach": null,
@@ -342,7 +343,7 @@
     }
   ],
   "avoid": [
-    {"asin": "B0FS77BTKX", "name": "WORX 8 Amp 10-Inch 2-in-1 Electric Pole Saw and Chainsaw, Up to 10 ft Reach (WG311)", "brand": "WORX", "model": "WG311", "image": "https://m.media-amazon.com/images/I/51lWuU-YxwL._AC_SL1500_.jpg", "price_checked": "2026-12-23", "price": 83.98, "rating": 4.1, "reviews_count": 186, "flag": "Corded: needs an extension cord", "verdict": "A corded 8-amp pole saw that shows up in pole saw searches, but it has to stay plugged into an outdoor extension cord, unlike every battery saw on this page.", "reasons": ["The listing's power source is Corded Electric. An 8 A motor on a cord limits how far into the yard you can work and adds a cord to manage overhead.", "Its pole reaches up to 10 ft, well short of the 15 ft DEWALT DCPS620B and the 14 ft CRAFTSMAN CMCCSP20M1 here.", "It weighs 9.9 lb, against 6.9 lb listed for the SEESII P6 Ace as a pole saw."]}
+    {"asin": "B0FS77BTKX", "name": "WORX 8 Amp 10-Inch 2-in-1 Electric Pole Saw and Chainsaw, Up to 10 ft Reach (WG311)", "brand": "WORX", "model": "WG311", "image": "https://m.media-amazon.com/images/I/51lWuU-YxwL._AC_SL1500_.jpg", "price_checked": "2026-12-23", "price": 83.98, "rating": 4.1, "reviews_count": 188, "flag": "Corded: needs an extension cord", "verdict": "A corded 8-amp pole saw that shows up in pole saw searches, but it has to stay plugged into an outdoor extension cord, unlike every battery saw on this page.", "reasons": ["The listing's power source is Corded Electric. An 8 A motor on a cord limits how far into the yard you can work and adds a cord to manage overhead.", "Its pole reaches up to 10 ft, well short of the 15 ft DEWALT DCPS620B and the 14 ft CRAFTSMAN CMCCSP20M1 here.", "It weighs 9.9 lb, against 6.9 lb listed for the SEESII P6 Ace as a pole saw."]}
   ],
   "buyers_guide": [
     {

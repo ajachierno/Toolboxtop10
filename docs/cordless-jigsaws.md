@@ -152,7 +152,7 @@ Best for: Makita 18V LXT owners who want clean starts on finish cuts.
 
 Pros:
 
-- 289 reviews at 4.7 stars, tied for the top rating among the bare tools here
+- 289 reviews at 4.7 stars
 - Brushless motor at 0-3,000 SPM with soft no-load start for accurate starting cuts
 - 3 orbital settings plus straight cutting for a wide range of materials
 

@@ -2,7 +2,7 @@
 
 4-1/2-inch to 8-inch bench vises with swivel bases, pipe jaws and anvils, ranked from live Amazon data.
 
-Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/bench-vises.html  
 Data (JSON): https://toolboxtop10.com/bench-vises.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/bench-vises.csv
 Our top pick is the Wilton 674U at $149.99, rated 4.7 stars from 204 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Wilton 674U](https://www.amazon.com/dp/B07V7YFRJK?tag=toolboxtop10-20&linkCode=ll1), $149.99, 4.7 stars (204 reviews). Wilton's utility vise: dual lockdowns on a 360° swivel, built-in pipe jaws, replaceable hardened serrated jaws and Wilton's lifetime warranty.
-- Best Budget: [Yost LV-4](https://www.amazon.com/dp/B00YS401X0?tag=toolboxtop10-20&linkCode=ll1), $27.16, 4.5 stars (10,836 reviews). The most-reviewed vise here: a light homeowner's vise in 30,000 psi gray iron with a 240° swivel, a 3.5 x 2.7-inch anvil and pipe capacity up to 1.85 inches.
+- Best Budget: [Yost LV-4](https://www.amazon.com/dp/B00YS401X0?tag=toolboxtop10-20&linkCode=ll1), $27.16, 4.5 stars (10,845 reviews). The most-reviewed vise here: a light homeowner's vise in 30,000 psi gray iron with a 240° swivel, a 3.5 x 2.7-inch anvil and pipe capacity up to 1.85 inches.
 - Money No Object: [Wilton 880M](https://www.amazon.com/dp/B07FPCCHVC?tag=toolboxtop10-20&linkCode=ll1), $628.54, 4.7 stars (308 reviews). A shop vise built for life: a precision-machined slide bar that keeps the jaw from wobbling at any opening, an enclosed spindle, a needle roller thrust bearing for more force with less effort, and an 8-1/2-inch opening.
 - Skip: Nakkaa NA-250746. A 6-inch vise that doesn't say clearly what it's made of. For about $20 more, the VEVOR 6-inch is clearly ductile iron with a deeper throat, pipe jaws and better ratings.
 
@@ -25,14 +25,14 @@ A bench vise holds metal, pipe and wood rock-steady while you cut, file, drill o
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Wilton 674U](https://www.amazon.com/dp/B07V7YFRJK?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.7 | 204 | 97 | Best Overall |
 | 2 | [Wilton 880M](https://www.amazon.com/dp/B07FPCCHVC?tag=toolboxtop10-20&linkCode=ll1) | $628.54 | 4.7 | 308 | 94 | Money No Object |
-| 3 | [Forward DT08125A](https://www.amazon.com/dp/B07G58RDHV?tag=toolboxtop10-20&linkCode=ll1) | $118.99 | 4.7 | 2286 | 91 |  |
-| 4 | [VEVOR 6 in bench vise](https://www.amazon.com/dp/B0BVRBP127?tag=toolboxtop10-20&linkCode=ll1) | $71.90 | 4.7 | 1644 | 91 |  |
-| 5 | [VEVOR 6.5 in. rotating bench vise](https://www.amazon.com/dp/B0DRFHX9KD?tag=toolboxtop10-20&linkCode=ll1) | $101.69 | 4.7 | 508 | 91 |  |
-| 6 | [PONY 29055A](https://www.amazon.com/dp/B09XM36H9L?tag=toolboxtop10-20&linkCode=ll1) | $101.99 | 4.6 | 311 | 90 |  |
+| 3 | [VEVOR 6 in bench vise](https://www.amazon.com/dp/B0BVRBP127?tag=toolboxtop10-20&linkCode=ll1) | $71.90 | 4.7 | 3704 | 91 |  |
+| 4 | [Forward DT08125A](https://www.amazon.com/dp/B07G58RDHV?tag=toolboxtop10-20&linkCode=ll1) | $118.99 | 4.7 | 2287 | 91 |  |
+| 5 | [VEVOR 6.5 in. rotating bench vise](https://www.amazon.com/dp/B0DRFHX9KD?tag=toolboxtop10-20&linkCode=ll1) | $101.69 | 4.7 | 514 | 91 |  |
+| 6 | [PONY 29055A](https://www.amazon.com/dp/B09XM36H9L?tag=toolboxtop10-20&linkCode=ll1) | $101.99 | 4.6 | 312 | 90 |  |
 | 7 | [Forward CR40A](https://www.amazon.com/dp/B085RH87VZ?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.8 | 1469 | 88 |  |
-| 8 | [Forward CR60A](https://www.amazon.com/dp/B07G595JQ7?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.8 | 1469 | 88 |  |
-| 9 | [Yost LV-4](https://www.amazon.com/dp/B00YS401X0?tag=toolboxtop10-20&linkCode=ll1) | $27.16 | 4.5 | 10836 | 78 | Best Budget |
-| 10 | [WORKPRO W033010AC](https://www.amazon.com/dp/B08G89S7QL?tag=toolboxtop10-20&linkCode=ll1) | $45.99 | 4.5 | 1658 | 78 |  |
+| 8 | [Forward CR60A](https://www.amazon.com/dp/B07G595JQ7?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.8 | 1469 | 88 |  |
+| 9 | [Yost LV-4](https://www.amazon.com/dp/B00YS401X0?tag=toolboxtop10-20&linkCode=ll1) | $27.16 | 4.5 | 10845 | 78 | Best Budget |
+| 10 | [WORKPRO W033010AC](https://www.amazon.com/dp/B08G89S7QL?tag=toolboxtop10-20&linkCode=ll1) | $45.99 | 4.5 | 1661 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/bench-vises.html#B07V7YFRJK
 
 Wilton Mechanics Pro Bench Vise, 8" Jaw Width, 8-1/2" Jaw Opening, 4-1/2" Throat (Model 880M)
 
-Price $628.54, 4.7 stars from 308 Amazon reviews, score 94. 50+/mo.
+Price $628.54, 4.7 stars from 308 Amazon reviews, score 94. 100+/mo.
 
 A shop vise built for life: a precision-machined slide bar that keeps the jaw from wobbling at any opening, an enclosed spindle, a needle roller thrust bearing for more force with less effort, and an 8-1/2-inch opening.
 
@@ -88,37 +88,11 @@ Specs: jaw: 8 in; opening: 8-1/2 in; throat: 4-1/2 in; material: 60,000 psi duct
 Buy on Amazon: https://www.amazon.com/dp/B07FPCCHVC?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/bench-vises.html#B07FPCCHVC
 
-### 3. Forward DT08125A
-
-Forward DT08125A 5 Inch Heavy Duty Bench Vise with 360° Swivel Base and Head
-
-Price $118.99, 4.7 stars from 2286 Amazon reviews, score 91. 100+/mo.
-
-A ductile iron vise whose head rotates 360 degrees as well as the base, so you can clamp work at any angle, with three jaw sets (microgroove, pipe and V-jaws) and at least 5,500 lbs of clamping force.
-
-Best for: Angled work: the rotating head clamps parts at any angle.
-
-Pros:
-
-- Rotating head and base
-- 3 jaw sets including V-jaws
-- 4.7 stars across 2,286 reviews
-
-Cons:
-
-- $118.99
-- 33 lbs
-
-Specs: jaw: 5 in; opening: 5 in; throat: 2.6 in; material: Ductile iron (60,000 psi); weight: 33 lb
-
-Buy on Amazon: https://www.amazon.com/dp/B07G58RDHV?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/bench-vises.html#B07G58RDHV
-
-### 4. VEVOR 6 in bench vise
+### 3. VEVOR 6 in bench vise
 
 VEVOR Bench Vise, 6-inch Jaw Width, 5.9-inch Jaw Opening, 360-Degree Swivel Locking Base, Ductile Iron
 
-Price $71.90, 4.7 stars from 1644 Amazon reviews, score 91. 2K+/mo.
+Price $71.90, 4.7 stars from 3704 Amazon reviews, score 91. 2K+/mo.
 
 The best-selling vise here: a 6-inch ductile iron vise with a 360-degree swivel base, pipe jaws for 0.6 to 2.9-inch tube, a 2.9 x 3-inch anvil, and magnetic jaw pads and mounting bolts in the box.
 
@@ -140,11 +114,37 @@ Specs: jaw: 6 in; opening: 5.9 in; throat: 3.5 in; material: Ductile iron (60,00
 Buy on Amazon: https://www.amazon.com/dp/B0BVRBP127?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/bench-vises.html#B0BVRBP127
 
+### 4. Forward DT08125A
+
+Forward DT08125A 5 Inch Heavy Duty Bench Vise with 360° Swivel Base and Head
+
+Price $118.99, 4.7 stars from 2287 Amazon reviews, score 91. 100+/mo.
+
+A ductile iron vise whose head rotates 360 degrees as well as the base, so you can clamp work at any angle, with three jaw sets (microgroove, pipe and V-jaws) and at least 5,500 lbs of clamping force.
+
+Best for: Angled work: the rotating head clamps parts at any angle.
+
+Pros:
+
+- Rotating head and base
+- 3 jaw sets including V-jaws
+- 4.7 stars across 2,287 reviews
+
+Cons:
+
+- $118.99
+- 33 lbs
+
+Specs: jaw: 5 in; opening: 5 in; throat: 2.6 in; material: Ductile iron (60,000 psi); weight: 33 lb
+
+Buy on Amazon: https://www.amazon.com/dp/B07G58RDHV?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/bench-vises.html#B07G58RDHV
+
 ### 5. VEVOR 6.5 in. rotating bench vise
 
 VEVOR Bench Vise, 6.5 in. Jaw Width, 360-Degree Swivel Base, Rotating Head, Pipe Jaws, Ductile Cast Iron
 
-Price $101.69, 4.7 stars from 508 Amazon reviews, score 91. 500+/mo.
+Price $101.69, 4.7 stars from 514 Amazon reviews, score 91. 500+/mo.
 
 A 6.5-inch ductile iron vise whose head and base both swivel 360 degrees, with pipe jaws for 0.59 to 2.56 in. pipe, V-jaws for odd shapes and a pair of magnetic jaw pads in the box.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/bench-vises.html#B0DRFHX9KD
 
 PONY 5 Inch Heavy Duty Bench Vise with 360-Degree Swivel Base and Head (29055A)
 
-Price $101.99, 4.6 stars from 311 Amazon reviews, score 90. 100+/mo.
+Price $101.99, 4.6 stars from 312 Amazon reviews, score 90. 200+/mo.
 
 A rotating-head vise with steel channel beams over the screw, permanent pipe jaws, dual lock nuts and up to 5,512 lbs of clamping force.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/bench-vises.html#B085RH87VZ
 
 Forward CR60A 6.5 Inch Bench Vise Heavy Duty with Anvil and 210° Swivel Base
 
-Price $149.99, 4.8 stars from 1469 Amazon reviews, score 88. 100+/mo.
+Price $79.99, 4.8 stars from 1469 Amazon reviews, score 88. 100+/mo.
 
 The big brother of the CR40A: 6.5-inch ductile iron jaws, a 6-inch opening and a 3.8-inch throat, with a 3.1 x 2.9-inch anvil.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/bench-vises.html#B07G595JQ7
 
 Yost Vises LV-4 Homeowner's Vise, 4.5 Inch Jaw Width, 3 Inch Jaw Opening, Swivel Base
 
-Price $27.16, 4.5 stars from 10836 Amazon reviews, score 78. 2K+/mo.
+Price $27.16, 4.5 stars from 10845 Amazon reviews, score 78. 2K+/mo.
 
 The most-reviewed vise here: a light homeowner's vise in 30,000 psi gray iron with a 240° swivel, a 3.5 x 2.7-inch anvil and pipe capacity up to 1.85 inches.
 
@@ -256,7 +256,7 @@ Best for: Light household jobs on a budget.
 
 Pros:
 
-- 10,836 reviews
+- 10,845 reviews
 - $27.16, 9 lbs
 - Pipe jaws and anvil
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/bench-vises.html#B00YS401X0
 
 WORKPRO Bench Vise, 4-1/2" Multi-Jaw Vice for Workbench (W033010AC)
 
-Price $45.99, 4.5 stars from 1658 Amazon reviews, score 78. 1K+/mo.
+Price $45.99, 4.5 stars from 1661 Amazon reviews, score 78. 1K+/mo.
 
 A 4-1/2-inch gray iron vise with multi-jaws that hold flat stock and pipe, a 240° swivel and a 4-1/4-inch opening.
 
@@ -284,7 +284,7 @@ Pros:
 
 - 4-1/4-in opening
 - Multi-jaw for pipe and flat
-- 1,658 reviews
+- 1,661 reviews
 
 Cons:
 
@@ -336,6 +336,7 @@ Light hammering, bending and riveting, yes. A vise anvil isn't a blacksmith's an
 
 ## What changed
 
+- 2026-12-23: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Forward CR60A dropped from $149.99 to $79.99.
 - 2026-12-23: Prices re-checked on 10 of 11 listings. Biggest price moves: the Forward DT08125A dropped from $139.99 to $118.99.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W033010AC rose from $41.39 to $45.99.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the Forward CR60A rose from $79.99 to $149.99.

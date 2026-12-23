@@ -7,7 +7,7 @@
  "title": "The 10 Best Benchtop Jointers",
  "subtitle": "Benchtop and compact jointers for flattening and squaring boards, ranked from live Amazon data.",
  "intro": "A jointer flattens a board's face and squares its edge so it can be planed and glued up straight. We ranked 10 best-sellers from WEN, Cutech, Wahuda, CRAFTSMAN and VEVOR on rating, review volume and features (a spiral cutterhead, cast iron tables, 8-inch or wider capacity and carbide inserts).",
- "data_captured": "2026-12-17",
+ "data_captured": "2026-12-23",
  "audited": "2026-12-17",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,7 +48,7 @@
     "name": "WEN JT630H",
     "price": 273.83,
     "rating": 4.6,
-    "reviews_count": 1081,
+    "reviews_count": 1083,
     "reason": "The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.",
     "amazon_url": "https://www.amazon.com/dp/B08M6KQ5LX?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "Cutech 401120HI-IF",
     "price": 849.99,
     "rating": 4.7,
-    "reviews_count": 59,
+    "reviews_count": 60,
     "reason": "A 12-inch benchtop jointer with carbide inserts, cast iron tables and a cast iron fence, wide enough to flatten most furniture boards in one pass.",
     "amazon_url": "https://www.amazon.com/dp/B0DTM4DYTX?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -168,8 +168,8 @@
    "price": 849.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 59,
-   "score": 89,
+   "reviews_count": 60,
+   "score": 90,
    "award": "Money No Object",
    "best_for": "Woodworkers who mill wide boards in a small shop.",
    "bought_last_month": "50+/mo",
@@ -181,7 +181,7 @@
    ],
    "cons": [
     "Expensive",
-    "Only 59 reviews"
+    "Only 60 reviews"
    ],
    "specs": {
     "width": "12 in",
@@ -249,7 +249,7 @@
    "price": 463.79,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 445,
+   "reviews_count": 446,
    "score": 86,
    "award": null,
    "best_for": "Budget buyers who want 8-inch capacity.",
@@ -258,7 +258,7 @@
    "pros": [
     "8 in width",
     "Extends to 51 in",
-    "445 reviews"
+    "446 reviews"
    ],
    "cons": [
     "4.4 stars",
@@ -290,14 +290,14 @@
    "price": 273.83,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1081,
+   "reviews_count": 1083,
    "score": 83,
    "award": "Best Budget",
    "best_for": "Hobby shops flattening and edging boards on a budget.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.",
    "pros": [
-    "1,081 reviews; 4.6 stars",
+    "1,083 reviews; 4.6 stars",
     "Spiral cutterhead",
     "Low price for spiral"
    ],
@@ -330,20 +330,20 @@
    "model": "401HCB",
    "price": 319.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 66,
-   "score": 80,
+   "rating": 4.7,
+   "reviews_count": 68,
+   "score": 81,
    "award": null,
    "best_for": "Small shops that want carbide on a budget.",
    "bought_last_month": null,
-   "verdict": "Cutech's 6-inch jointer with carbide inserts, rated 4.6 stars.",
+   "verdict": "Cutech's 6-inch jointer with carbide inserts, rated 4.7 stars.",
    "pros": [
     "Carbide inserts",
-    "4.6 stars"
+    "4.7 stars"
    ],
    "cons": [
     "Aluminum tables",
-    "Only 66 reviews"
+    "Only 68 reviews"
    ],
    "specs": {
     "width": "6 in",
@@ -410,7 +410,7 @@
    "price": 329.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 680,
+   "reviews_count": 681,
    "score": 75,
    "award": null,
    "best_for": "Occasional jointing with a brand you can find parts for.",
@@ -418,7 +418,7 @@
    "verdict": "A brand-name benchtop jointer with variable speed and a center-mounted fence, using straight knives.",
    "pros": [
     "Variable speed",
-    "680 reviews"
+    "681 reviews"
    ],
    "cons": [
     "Straight knives",
@@ -449,9 +449,9 @@
    "model": "M1B-LS-1558",
    "price": 202.0,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 32,
-   "score": 65,
+   "rating": 4.3,
+   "reviews_count": 34,
+   "score": 67,
    "award": null,
    "best_for": "Occasional users who want a jointer for under $200.",
    "bought_last_month": "50+/mo",
@@ -464,7 +464,7 @@
    "cons": [
     "Straight knives, not a spiral head",
     "23 in table is short for long boards",
-    "4.2 stars"
+    "4.3 stars"
    ],
    "specs": {
     "width": "6 in",
@@ -530,6 +530,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-23",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-17",
    "note": "Replaced the JET JJ-6CSDX, which Amazon lists as currently unavailable, with the VEVOR 6-inch benchtop jointer ($199.52)."

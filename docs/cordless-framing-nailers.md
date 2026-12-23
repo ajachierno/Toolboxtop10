@@ -260,7 +260,7 @@ Pros:
 
 - Takes clipped or full head nails up to 3-1/2 in
 - Sequential and contact modes
-- $328, $8 more than the PBL345B, the cheapest bare framer here
+- $328, the cheapest bare framer here, a dollar under the PBL345B
 
 Cons:
 

@@ -2,7 +2,7 @@
 
 Pocket hole jigs and kits for cabinets, face frames and furniture, ranked from live Amazon data.
 
-Data captured 2026-12-16 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/pocket-hole-jigs.html  
 Data (JSON): https://toolboxtop10.com/pocket-hole-jigs.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/pocket-hole-jigs.csv
 
 ## Quick answer
 
-Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,958 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,965 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [Kreg KPHJ720PRO](https://www.amazon.com/dp/B08BQC8TGZ?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.8 stars (2,958 reviews). Kreg's 720PRO benchtop jig, with a clamp that sets itself to the board and an anti-slip drill guide, plus the bit, driver and screws to start.
-- Best Budget: [TBVHOMM PT-XKGDQM](https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.2 stars (1,478 reviews). A budget copy of the portable-jig idea that includes the clamp: nine positions, an 11-inch C-clamp held by magnets, a step bit and 20 screws.
+- Best Overall: [Kreg KPHJ720PRO](https://www.amazon.com/dp/B08BQC8TGZ?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.8 stars (2,965 reviews). Kreg's 720PRO benchtop jig, with a clamp that sets itself to the board and an anti-slip drill guide, plus the bit, driver and screws to start.
+- Best Budget: [TBVHOMM PT-XKGDQM](https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.2 stars (1,479 reviews). A budget copy of the portable-jig idea that includes the clamp: nine positions, an 11-inch C-clamp held by magnets, a step bit and 20 screws.
 - Skip: LIBERHAUS 14 Pcs Pocket Hole Jig Kit. A 2.6-inch aluminum block with threaded guides and plain drill bits. There is no clamp, no fence and no thickness setting, so lining up each hole is up to you.
 
 A pocket hole jig guides a stepped bit into the board at about 15 degrees, so a screw can pull two pieces tight with no dowels or biscuits. We ranked 10 best-sellers from Kreg, Trend, VEVOR, Milescraft, Massca and a budget brand on rating, review volume and features (a clamp in the box, thickness settings, screws included and a dust port).
@@ -22,15 +22,15 @@ A pocket hole jig guides a stepped bit into the board at about 15 degrees, so a 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Kreg KPHJ720PRO](https://www.amazon.com/dp/B08BQC8TGZ?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.8 | 2958 | 94 | Best Overall |
-| 2 | [VEVOR XRS040](https://www.amazon.com/dp/B0C8NKDQKD?tag=toolboxtop10-20&linkCode=ll1) | $56.90 | 4.5 | 1427 | 92 |  |
-| 3 | [Massca Pro M2](https://www.amazon.com/dp/B0855F6QQ5?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.7 | 805 | 91 |  |
-| 4 | [Kreg KPHJ320-22](https://www.amazon.com/dp/B0B15KFCDW?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.7 | 2634 | 89 |  |
-| 5 | [TBVHOMM PT-XKGDQM](https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.2 | 1478 | 89 | Best Budget |
-| 6 | [Milescraft 7336](https://www.amazon.com/dp/B084SW48T6?tag=toolboxtop10-20&linkCode=ll1) | $38.12 | 4.6 | 1850 | 88 |  |
-| 7 | [Kreg R3](https://www.amazon.com/dp/B000J43A7W?tag=toolboxtop10-20&linkCode=ll1) | $34.00 | 4.7 | 9309 | 87 |  |
-| 8 | [Trend PH/JIG](https://www.amazon.com/dp/B003G2Z626?tag=toolboxtop10-20&linkCode=ll1) | $83.94 | 4.7 | 1606 | 87 |  |
-| 9 | [Kreg K4](https://www.amazon.com/dp/B001DYFISG?tag=toolboxtop10-20&linkCode=ll1) | $69.98 | 4.8 | 7510 | 84 |  |
+| 1 | [Kreg KPHJ720PRO](https://www.amazon.com/dp/B08BQC8TGZ?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.8 | 2965 | 94 | Best Overall |
+| 2 | [VEVOR XRS040](https://www.amazon.com/dp/B0C8NKDQKD?tag=toolboxtop10-20&linkCode=ll1) | $56.90 | 4.5 | 1445 | 92 |  |
+| 3 | [Massca Pro M2](https://www.amazon.com/dp/B0855F6QQ5?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.7 | 807 | 91 |  |
+| 4 | [Kreg KPHJ320-22](https://www.amazon.com/dp/B0B15KFCDW?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.7 | 2638 | 89 |  |
+| 5 | [TBVHOMM PT-XKGDQM](https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.2 | 1479 | 89 | Best Budget |
+| 6 | [Milescraft 7336](https://www.amazon.com/dp/B084SW48T6?tag=toolboxtop10-20&linkCode=ll1) | $38.12 | 4.6 | 1853 | 88 |  |
+| 7 | [Kreg R3](https://www.amazon.com/dp/B000J43A7W?tag=toolboxtop10-20&linkCode=ll1) | $34.00 | 4.7 | 9311 | 87 |  |
+| 8 | [Trend PH/JIG](https://www.amazon.com/dp/B003G2Z626?tag=toolboxtop10-20&linkCode=ll1) | $83.94 | 4.7 | 1607 | 87 |  |
+| 9 | [Kreg K4](https://www.amazon.com/dp/B001DYFISG?tag=toolboxtop10-20&linkCode=ll1) | $69.98 | 4.8 | 7524 | 84 |  |
 | 10 | [Kreg MKJKIT](https://www.amazon.com/dp/B00065WPP2?tag=toolboxtop10-20&linkCode=ll1) | $18.00 | 4.7 | 5516 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Kreg Pocket-Hole Jig 720PRO with Self-Adjusting Clamp, for 1/2 to 1-1/2 in Material (KPHJ720PRO)
 
-Price $129.00, 4.8 stars from 2958 Amazon reviews, score 94. 2K+/mo.
+Price $129.00, 4.8 stars from 2965 Amazon reviews, score 94. 2K+/mo.
 
 Kreg's 720PRO benchtop jig, with a clamp that sets itself to the board and an anti-slip drill guide, plus the bit, driver and screws to start.
 
@@ -47,7 +47,7 @@ Best for: Woodworkers who drill hundreds of pocket holes and want fast clamping.
 
 Pros:
 
-- 4.8 stars on 2,958 reviews
+- 4.8 stars on 2,965 reviews
 - Clamp adjusts to the workpiece
 - Bit, driver and screws included
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/pocket-hole-jigs.html#B08BQC8TGZ
 
 VEVOR Pocket Hole Jig Kit, 34 Pcs, Adjustable Depth with C-Clamp, 1/2 to 1-1/2 in (XRS040)
 
-Price $56.90, 4.5 stars from 1427 Amazon reviews, score 92. 2K+/mo.
+Price $56.90, 4.5 stars from 1445 Amazon reviews, score 92. 2K+/mo.
 
 A 34-piece aluminum kit with two fixtures, two step drills, a C-clamp, screws and plugs, adjustable for stock from 1/2 to 1-1/2 in.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/pocket-hole-jigs.html#B0C8NKDQKD
 
 Massca Pro M2 Pocket Hole Jig, Aluminum, with Dust Spout, Adjustable Depth Knob and Support Bars
 
-Price $89.99, 4.7 stars from 805 Amazon reviews, score 91. 100+/mo.
+Price $89.99, 4.7 stars from 807 Amazon reviews, score 91. 100+/mo.
 
 An aluminum benchtop jig with a depth knob, a dust spout for a shop vac and support bars for long boards.
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/pocket-hole-jigs.html#B0855F6QQ5
 
 Kreg Pocket-Hole Jig 320 with Classic 2 Inch Face Clamp, for 1/2 to 1-1/2 in Material (KPHJ320-22)
 
-Price $49.00, 4.7 stars from 2634 Amazon reviews, score 89. 2K+/mo.
+Price $49.00, 4.7 stars from 2638 Amazon reviews, score 89. 2K+/mo.
 
 Kreg's small portable jig bundled with its 2-inch face clamp, for drilling pocket holes in tight spots and on assembled work.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/pocket-hole-jigs.html#B0B15KFCDW
 
 TBVHOMM Pocket Hole Jig System Kit with 11 Inch C-Clamp, Step Drill Bit, Depth Stop Collar and Screws (PT-XKGDQM)
 
-Price $26.99, 4.2 stars from 1478 Amazon reviews, score 89. 400+/mo.
+Price $26.99, 4.2 stars from 1479 Amazon reviews, score 89. 400+/mo.
 
 A budget copy of the portable-jig idea that includes the clamp: nine positions, an 11-inch C-clamp held by magnets, a step bit and 20 screws.
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/pocket-hole-jigs.html#B09HK73PMZ
 
 Milescraft Pocket Jig 200XCJ Bundle with Double Barrel and Single Barrel Jigs, 2 in Face Clamp and Accessories (7336)
 
-Price $38.12, 4.6 stars from 1850 Amazon reviews, score 88. 100+/mo.
+Price $38.12, 4.6 stars from 1853 Amazon reviews, score 88. 100+/mo.
 
 Two jigs, a double barrel and a single barrel, plus a 2-inch face clamp, with four marked thickness settings and a magnet that keeps the clamp in place.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/pocket-hole-jigs.html#B084SW48T6
 
 Kreg R3 Pocket-Hole Jig System with Stepped Bit, Clamp Pad Adapter and Case (R3)
 
-Price $34.00, 4.7 stars from 9309 Amazon reviews, score 87. 700+/mo.
+Price $34.00, 4.7 stars from 9311 Amazon reviews, score 87. 800+/mo.
 
 The most-reviewed jig here: a pocket-sized guide with nine depth settings, a stepped bit, starter screws and an adapter that lets most clamps hold it.
 
@@ -203,7 +203,7 @@ Best for: DIYers who already own clamps and want a cheap, proven jig.
 
 Pros:
 
-- 4.7 stars on 9,309 reviews
+- 4.7 stars on 9,311 reviews
 - Nine depth settings
 - Starter screws and plugs included
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/pocket-hole-jigs.html#B000J43A7W
 
 Trend Pocket Hole Jig Kit with Dual Column Jig, Face Clamp, HSS Drill Bit, 2 Square Drive Bits and 100 Screws (PH/JIG)
 
-Price $83.94, 4.7 stars from 1606 Amazon reviews, score 87.
+Price $83.94, 4.7 stars from 1607 Amazon reviews, score 87.
 
 An all-metal two-guide jig from the British router-bit maker, with a face clamp, a drill bit with depth collar and 100 screws in the box.
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/pocket-hole-jigs.html#B003G2Z626
 
 Kreg Pocket Hole Jig K4, 3-Hole Drill Guide for 1/2 to 1-1/2 in Stock
 
-Price $69.98, 4.8 stars from 7510 Amazon reviews, score 84. 6K+/mo.
+Price $69.98, 4.8 stars from 7524 Amazon reviews, score 84. 5K+/mo.
 
 Kreg's best-selling benchtop jig: a 3-hole drill guide for stock from 1/2 to 1-1/2 in thick that also lifts out of the base for work you can't bring to the bench.
 
@@ -255,7 +255,7 @@ Best for: Building cabinets, face frames and furniture at a workbench.
 
 Pros:
 
-- 4.8 stars on 7,510 reviews
+- 4.8 stars on 7,524 reviews
 - 6K+ bought in the past month
 - 3 hole spacings to choose from
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/pocket-hole-jigs.html#B001DYFISG
 
 Kreg MKJKIT Mini Jig Kit, Compact Pocket-Hole Jig with Stepped Bit and Stop Collar
 
-Price $18.00, 4.7 stars from 5516 Amazon reviews, score 77. 400+/mo.
+Price $18.00, 4.7 stars from 5516 Amazon reviews, score 77. 500+/mo.
 
 A single steel-lined guide with a stepped bit and stop collar, for the odd pocket hole in a cramped spot.
 
@@ -336,6 +336,7 @@ A benchtop jig like the Kreg K4 or 720PRO is faster for batches of parts. A port
 
 ## What changed
 
+- 2026-12-23: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-17: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR XRS040 rose from $46.71 to $56.90.
 - 2026-12-16: Page published with 10 ranked picks and 1 tool to avoid.
 

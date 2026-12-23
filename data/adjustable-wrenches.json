@@ -3,9 +3,10 @@
   "title": "The 10 Best Adjustable (Crescent) Wrenches",
   "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
   "intro": "We pulled the best-selling adjustable wrenches on Amazon — the tool everyone calls a crescent wrench — from single 8- and 10-inchers to multi-size sets, then scored each on a single 100-point scale built from its star rating, review volume, value, and the features that matter: a wide jaw that grips bigger nuts, laser SAE and metric scales on the jaw, a comfortable grip, and whether it comes as a set. Impact wrenches and cordless ratchets are different tools and aren't ranked here.",
-  "data_captured": "2026-12-17",
+  "data_captured": "2026-12-23",
   "audited": "2026-10-16",
   "changelog": [
+    {"date": "2026-12-23", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-18", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 6-Inch Compact dropped from $9.99 to $8.99."},
     {"date": "2026-12-17", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-15", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Amazon Basics 10-Inch Locking dropped from $20.99 to $13.69."},
@@ -60,8 +61,8 @@
       "image": "https://m.media-amazon.com/images/I/7190LUkgldL._AC_SX522_.jpg",
       "price_checked": "2026-12-23",
       "price": 19.99,
-      "rating": 4.7,
-      "reviews_count": 4031,
+      "rating": 4.8,
+      "reviews_count": 4044,
       "bought": "9K+/mo",
       "specs": {
         "size": "6, 8, 10 in",
@@ -100,8 +101,8 @@
       "price_checked": "2026-12-23",
       "price": 39.98,
       "rating": 4.7,
-      "reviews_count": 273,
-      "bought": "800+/mo",
+      "reviews_count": 275,
+      "bought": "900+/mo",
       "specs": {
         "size": "6, 8, 10 in",
         "jaw": "Extra capacity",
@@ -138,7 +139,7 @@
       "price_checked": "2026-12-23",
       "price": 29.98,
       "rating": 4.8,
-      "reviews_count": 212,
+      "reviews_count": 214,
       "bought": "300+/mo",
       "specs": {
         "size": "6, 10 in",
@@ -176,7 +177,7 @@
       "price_checked": "2026-12-23",
       "price": 15.99,
       "rating": 4.5,
-      "reviews_count": 5093,
+      "reviews_count": 5124,
       "bought": "2K+/mo",
       "specs": {
         "size": "6, 10 in",
@@ -214,7 +215,7 @@
       "price_checked": "2026-12-23",
       "price": 41.99,
       "rating": 4.5,
-      "reviews_count": 5242,
+      "reviews_count": 5283,
       "bought": "300+/mo",
       "specs": {
         "size": "6, 8, 10, 12 in",
@@ -252,8 +253,8 @@
       "price_checked": "2026-12-23",
       "price": 9.40,
       "rating": 4.5,
-      "reviews_count": 5242,
-      "bought": "400+/mo",
+      "reviews_count": 5283,
+      "bought": "300+/mo",
       "specs": {
         "size": "6 in",
         "jaw": "Wide",
@@ -290,8 +291,8 @@
       "price_checked": "2026-12-23",
       "price": 8.97,
       "rating": 4.5,
-      "reviews_count": 5472,
-      "bought": "700+/mo",
+      "reviews_count": 5485,
+      "bought": "800+/mo",
       "specs": {
         "size": "8 in",
         "jaw": "Standard",
@@ -328,7 +329,7 @@
       "price_checked": "2026-12-23",
       "price": 8.99,
       "rating": 4.5,
-      "reviews_count": 5093,
+      "reviews_count": 5124,
       "bought": "2K+/mo",
       "specs": {
         "size": "6 in",
@@ -366,7 +367,7 @@
       "price_checked": "2026-12-23",
       "price": 9.97,
       "rating": 4.6,
-      "reviews_count": 4780,
+      "reviews_count": 4790,
       "bought": "1K+/mo",
       "specs": {
         "size": "4 in",
@@ -404,7 +405,7 @@
       "price_checked": "2026-12-23",
       "price": 13.69,
       "rating": 4.4,
-      "reviews_count": 2870,
+      "reviews_count": 2887,
       "bought": "1K+/mo",
       "specs": {
         "size": "10 in",
@@ -466,7 +467,7 @@
       "price_checked": "2026-12-23",
       "price": 16.99,
       "rating": 4.8,
-      "reviews_count": 108,
+      "reviews_count": 114,
       "flag": "Gimmick 9-in-1, tiny and low-leverage",
       "verdict": "The one to skip if you want a real wrench. Cramming nine functions into a 4-inch body makes a novelty, not a tool that turns a stuck nut — and it costs more than a proper full-size wrench.",
       "reasons": [

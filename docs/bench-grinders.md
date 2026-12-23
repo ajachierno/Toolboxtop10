@@ -263,7 +263,7 @@ Pros:
 Cons:
 
 - No work light
-- About $43 more than the WEN BG4260
+- About $33 more than the WEN BG4260
 
 Specs: wheels: 6 in, 36 and 60 grit; speed: 3,450 rpm; motor: 1/2 HP, 2.8 A; weight: 17 lb; in box: 2 wheels, eye shield, spark arrestor
 

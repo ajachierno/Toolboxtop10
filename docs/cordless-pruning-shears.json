@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Pruning Shears",
  "subtitle": "Battery-powered pruners for branches, shrubs and fruit trees, ranked from live Amazon data.",
  "intro": "A cordless pruning shear does the squeezing for you, so a day of trimming roses, vines or fruit trees doesn't wear out your hand. We ranked 10 best-sellers from DEWALT, CRAFTSMAN, WORX, BLACK+DECKER, RYOBI and budget brands on rating, review volume and features (a brushless motor, a battery in the box, a cut capacity of 1-1/4 inches or more, and a spare blade). They run from $44.98 for the SEESII CS300 with two batteries to $129.99 for Kebtek's 16.8V pruner.",
- "data_captured": "2026-12-17",
+ "data_captured": "2026-12-23",
  "audited": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-23",
-  "lead": "Our top pick is the SEESII CS300 at $47.99, rated 4.7 stars from 865 Amazon reviews (prices checked Dec 23, 2026).",
+  "lead": "Our top pick is the SEESII CS300 at $47.99, rated 4.7 stars from 877 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "SEESII CS300",
     "price": 47.99,
     "rating": 4.7,
-    "reviews_count": 865,
+    "reviews_count": 877,
     "reason": "A 2 lb brushless pruner with two 2,000 mAh batteries, a fast charger, a spare SK5 blade and a glove in the box, and a 1.4-inch jaw opening.",
     "amazon_url": "https://www.amazon.com/dp/B0FJ5VPHFW?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,8 +48,8 @@
     "name": "DEWALT DCPR320B",
     "price": 99.0,
     "rating": 4.8,
-    "reviews_count": 4179,
-    "reason": "The most-reviewed pruner here, with 4.8 stars on 4,179 ratings: a bare DEWALT 20V MAX tool that cuts branches up to 1-1/2 inches, with an LED light and a tool for swapping blades.",
+    "reviews_count": 4188,
+    "reason": "The most-reviewed pruner here, with 4.8 stars on 4,188 ratings: a bare DEWALT 20V MAX tool that cuts branches up to 1-1/2 inches, with an LED light and a tool for swapping blades.",
     "amazon_url": "https://www.amazon.com/dp/B09YTM4F26?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
@@ -77,11 +77,11 @@
    "price": 47.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 865,
+   "reviews_count": 877,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Gardeners who want the most in the box for under $50.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "A 2 lb brushless pruner with two 2,000 mAh batteries, a fast charger, a spare SK5 blade and a glove in the box, and a 1.4-inch jaw opening.",
    "pros": [
     "Spare blade and glove included",
@@ -90,7 +90,7 @@
    ],
    "cons": [
     "Proprietary batteries",
-    "The 865 ratings are shared with other SEESII pruner versions"
+    "The 877 ratings are shared with other SEESII pruner versions"
    ],
    "specs": {
     "capacity": "1.4 in jaw opening (0.8 to 1.4 in range)",
@@ -117,12 +117,12 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1158,
+   "reviews_count": 1170,
    "score": 94,
    "award": null,
    "best_for": "Occasional pruning on a budget, with two batteries to swap.",
-   "bought_last_month": "2K+/mo",
-   "verdict": "A $49.99 brushless kit with two 2.0Ah batteries, a 1.4-inch cut, a second 0.98-inch setting and an LCD that counts cuts. 4.7 stars on 1,158 ratings.",
+   "bought_last_month": "1K+/mo",
+   "verdict": "A $49.99 brushless kit with two 2.0Ah batteries, a 1.4-inch cut, a second 0.98-inch setting and an LCD that counts cuts. 4.7 stars on 1,170 ratings.",
    "pros": [
     "Two batteries included",
     "1.4 in cut capacity",
@@ -157,11 +157,11 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 905,
+   "reviews_count": 906,
    "score": 90,
    "award": null,
    "best_for": "WORX Power Share owners, or anyone who wants a brushless kit from a known brand.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "A brushless WORX kit with a 2.0Ah Power Share battery and a 1-hour charger, a titanium-plated blade and a 1-inch cut capacity.",
    "pros": [
     "Brushless motor",
@@ -196,12 +196,12 @@
    "model": "Y10 Pro",
    "price": 79.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 134,
+   "rating": 4.5,
+   "reviews_count": 139,
    "score": 90,
    "award": null,
    "best_for": "Seniors and anyone with sore hands who want light, low-effort cuts and a safety stop.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A brushless pruner with a built-in 4,000 mAh battery, a front LED, a spare blade and a touch alarm that stops the blade when it senses a bare hand.",
    "pros": [
     "Spare blade and storage bag included",
@@ -237,12 +237,12 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1440,
+   "reviews_count": 1443,
    "score": 89,
    "award": null,
    "best_for": "Long pruning sessions where runtime matters more than price.",
    "bought_last_month": "50+/mo",
-   "verdict": "A 16.8V brushless pruner on Amazon since 2020, with 4.7 stars on 1,440 ratings, two 2Ah batteries rated for 6 to 8 hours, and a storage case.",
+   "verdict": "A 16.8V brushless pruner on Amazon since 2020, with 4.7 stars on 1,443 ratings, two 2Ah batteries rated for 6 to 8 hours, and a storage case.",
    "pros": [
     "Two batteries rated for 6 to 8 working hours",
     "Storage case included",
@@ -278,7 +278,7 @@
    "price": 102.44,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 923,
+   "reviews_count": 925,
    "score": 88,
    "award": null,
    "best_for": "Gardeners who want a name-brand kit with battery and charger in one box.",
@@ -318,14 +318,14 @@
    "price": 99.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 4179,
+   "reviews_count": 4188,
    "score": 83,
    "award": "Money No Object",
    "best_for": "DEWALT 20V owners who want the biggest cut capacity from a name brand.",
    "bought_last_month": "2K+/mo",
-   "verdict": "The most-reviewed pruner here, with 4.8 stars on 4,179 ratings: a bare DEWALT 20V MAX tool that cuts branches up to 1-1/2 inches, with an LED light and a tool for swapping blades.",
+   "verdict": "The most-reviewed pruner here, with 4.8 stars on 4,188 ratings: a bare DEWALT 20V MAX tool that cuts branches up to 1-1/2 inches, with an LED light and a tool for swapping blades.",
    "pros": [
-    "4.8 stars on 4,179 ratings",
+    "4.8 stars on 4,188 ratings",
     "1-1/2 in cut capacity",
     "On-board LED for dim spots"
    ],
@@ -358,7 +358,7 @@
    "price": 85.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 474,
+   "reviews_count": 475,
    "score": 82,
    "award": null,
    "best_for": "BLACK+DECKER 20V owners who want a simple kit for shrubs and small limbs.",
@@ -398,12 +398,12 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1762,
+   "reviews_count": 1129,
    "score": 81,
    "award": null,
    "best_for": "DEWALT 20V owners who want a cheap pruner on batteries they already have.",
    "bought_last_month": "600+/mo",
-   "verdict": "A brushless bare pruner built to take DEWALT 20V MAX batteries, at $49.99. It cuts up to 1.2 inches and has 4.4 stars on 1,762 ratings.",
+   "verdict": "A brushless bare pruner built to take DEWALT 20V MAX batteries, at $49.99. It cuts up to 1.2 inches and has 4.4 stars on 1,129 ratings.",
    "pros": [
     "Runs on DEWALT 20V MAX batteries",
     "Brushless",
@@ -435,14 +435,14 @@
    "name": "RYOBI ONE+ HP 18V Brushless Cordless Pruner (Tool Only) P2505BTL",
    "brand": "RYOBI",
    "model": "P2505BTL",
-   "price": 125.99,
+   "price": 129.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 151,
    "score": 81,
    "award": null,
    "best_for": "RYOBI ONE+ owners who already have batteries on the shelf.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "A brushless ONE+ HP pruner for RYOBI 18V owners, rated for branches up to 1 inch. Sold as a bare tool.",
    "pros": [
     "Brushless ONE+ HP motor",
@@ -450,7 +450,7 @@
     "600+ bought last month"
    ],
    "cons": [
-    "Bare tool at $125.99",
+    "Bare tool at $129.99",
     "Sold by a third-party store when we checked",
     "1 in cut capacity"
    ],
@@ -480,11 +480,11 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 18004,
+   "reviews_count": 18089,
    "flag": "Rating belongs to the chainsaw; motor specs contradict",
    "verdict": "A mini chainsaw bundle sold as a pruner, with a rating earned by the chainsaw and two different motor wattages in one listing.",
    "reasons": [
-    "The listing ranks #2 in Power Chain Saws, and its 18,004 ratings carry over from SEESII's mini chainsaw, so they say little about the pruner in the box.",
+    "The listing ranks #2 in Power Chain Saws, and its 18,089 ratings carry over from SEESII's mini chainsaw, so they say little about the pruner in the box.",
     "The same listing calls both tools 600W brushless, then says the pruner has an 800W brushless motor.",
     "The pruner cuts up to 1.2 inches (3 modes, 15/20/30 mm). The standalone SEESII CS300 on this page cuts up to 1.4 inches for $44.98."
    ],
@@ -517,6 +517,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-23",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-22",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Fanttik Y10 Pro rose from $62.99 to $79.99; the CRAFTSMAN CMCPR320C1 dropped from $119 to $101.22."

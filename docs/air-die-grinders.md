@@ -2,7 +2,7 @@
 
 Right-angle and straight pneumatic die grinders for weld cleanup, porting and deburring, ranked from live Amazon data.
 
-Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/air-die-grinders.html  
 Data (JSON): https://toolboxtop10.com/air-die-grinders.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/air-die-grinders.csv
 
 ## Quick answer
 
-Our top pick is the Chicago Pneumatic CP875 at $67.98, rated 4.7 stars from 1,025 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Chicago Pneumatic CP875 at $67.98, rated 4.7 stars from 1,026 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [Chicago Pneumatic CP875](https://www.amazon.com/dp/B0002SRORM?tag=toolboxtop10-20&linkCode=ll1), $67.98, 4.7 stars (1,025 reviews). A short right-angle grinder: 4.88 in long, 0.99 lb, 22,500 rpm from a 0.3 hp motor, with a safety throttle and a built-in air regulator.
-- Best Budget: [Ingersoll Rand 3107G](https://www.amazon.com/dp/B000VZC9PI?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.6 stars (1,766 reviews). The straight version of Ingersoll Rand's best-seller: 27,000 rpm from a 0.33 hp motor in a 1 lb body, with a self-locking throttle.
-- Skip: YoShin CU1-FHL-6RO642. The same idea as the TOOLPEAK kit (a 20,000 rpm angle grinder with 22 roll-lock discs) at about the same price, but rated 3.9 stars against TOOLPEAK's 4.6, with a power figure that makes no sense.
+- Best Overall: [Chicago Pneumatic CP875](https://www.amazon.com/dp/B0002SRORM?tag=toolboxtop10-20&linkCode=ll1), $67.98, 4.7 stars (1,026 reviews). A short right-angle grinder: 4.88 in long, 0.99 lb, 22,500 rpm from a 0.3 hp motor, with a safety throttle and a built-in air regulator.
+- Best Budget: [Ingersoll Rand 3107G](https://www.amazon.com/dp/B000VZC9PI?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.6 stars (1,770 reviews). The straight version of Ingersoll Rand's best-seller: 27,000 rpm from a 0.33 hp motor in a 1 lb body, with a self-locking throttle.
+- Skip: YoShin CU1-FHL-6RO642. The same idea as the TOOLPEAK kit (a 20,000 rpm angle grinder with 22 roll-lock discs) at about the same price, but rated 4.0 stars against TOOLPEAK's 4.6, with a power figure that makes no sense.
 
 An air die grinder runs 18,000 to 27,000 rpm off shop air for as long as your compressor keeps up, in a body that weighs about a pound. We ranked 10 best-sellers from Ingersoll Rand, Chicago Pneumatic, AIRCAT, WORKPRO, TOOLPEAK and NEIKO on rating, review volume and features (a safety throttle, a speed regulator, rear exhaust and a spindle lock). The list mixes right-angle and straight models, from under $20 to $165.
 
@@ -22,16 +22,16 @@ An air die grinder runs 18,000 to 27,000 rpm off shop air for as long as your co
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Chicago Pneumatic CP875](https://www.amazon.com/dp/B0002SRORM?tag=toolboxtop10-20&linkCode=ll1) | $67.98 | 4.7 | 1025 | 92 | Best Overall |
-| 2 | [Chicago Pneumatic CP872](https://www.amazon.com/dp/B000HT6L20?tag=toolboxtop10-20&linkCode=ll1) | $90.57 | 4.7 | 327 | 92 |  |
-| 3 | [AIRCAT 6280](https://www.amazon.com/dp/B01N1N64V2?tag=toolboxtop10-20&linkCode=ll1) | $111.18 | 4.8 | 417 | 88 |  |
-| 4 | [Ingersoll Rand 3101G](https://www.amazon.com/dp/B000VYZ1HW?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 2617 | 86 |  |
-| 5 | [Ingersoll Rand 3107G](https://www.amazon.com/dp/B000VZC9PI?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.6 | 1766 | 86 | Best Budget |
-| 6 | [WORKPRO W182004A](https://www.amazon.com/dp/B08ZH9YBY5?tag=toolboxtop10-20&linkCode=ll1) | $26.59 | 4.5 | 848 | 86 |  |
+| 1 | [Chicago Pneumatic CP875](https://www.amazon.com/dp/B0002SRORM?tag=toolboxtop10-20&linkCode=ll1) | $67.98 | 4.7 | 1026 | 92 | Best Overall |
+| 2 | [Chicago Pneumatic CP872](https://www.amazon.com/dp/B000HT6L20?tag=toolboxtop10-20&linkCode=ll1) | $90.57 | 4.7 | 328 | 92 |  |
+| 3 | [AIRCAT 6280](https://www.amazon.com/dp/B01N1N64V2?tag=toolboxtop10-20&linkCode=ll1) | $111.49 | 4.8 | 417 | 88 |  |
+| 4 | [Ingersoll Rand 3101G](https://www.amazon.com/dp/B000VYZ1HW?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 2620 | 86 |  |
+| 5 | [Ingersoll Rand 3107G](https://www.amazon.com/dp/B000VZC9PI?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.6 | 1770 | 86 | Best Budget |
+| 6 | [WORKPRO W182004A](https://www.amazon.com/dp/B08ZH9YBY5?tag=toolboxtop10-20&linkCode=ll1) | $26.59 | 4.5 | 849 | 86 |  |
 | 7 | [Ingersoll Rand 5108MAX](https://www.amazon.com/dp/B00866KMX0?tag=toolboxtop10-20&linkCode=ll1) | $164.99 | 4.7 | 210 | 86 |  |
-| 8 | [TOOLPEAK 315-22](https://www.amazon.com/dp/B0918CSK8N?tag=toolboxtop10-20&linkCode=ll1) | $35.58 | 4.6 | 1063 | 85 |  |
+| 8 | [TOOLPEAK 315-22](https://www.amazon.com/dp/B0918CSK8N?tag=toolboxtop10-20&linkCode=ll1) | $35.58 | 4.6 | 1066 | 85 |  |
 | 9 | [Ingersoll Rand 301B](https://www.amazon.com/dp/B008JYRDEU?tag=toolboxtop10-20&linkCode=ll1) | $72.95 | 4.6 | 2259 | 82 |  |
-| 10 | [NEIKO 30062A](https://www.amazon.com/dp/B001423NWA?tag=toolboxtop10-20&linkCode=ll1) | $21.31 | 4.4 | 467 | 75 |  |
+| 10 | [NEIKO 30062A](https://www.amazon.com/dp/B001423NWA?tag=toolboxtop10-20&linkCode=ll1) | $21.31 | 4.4 | 468 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Chicago Pneumatic CP875, Right Angle Air Die Grinder, 1/4 in Collet
 
-Price $67.98, 4.7 stars from 1025 Amazon reviews, score 92. 100+/mo.
+Price $67.98, 4.7 stars from 1026 Amazon reviews, score 92. 100+/mo.
 
 A short right-angle grinder: 4.88 in long, 0.99 lb, 22,500 rpm from a 0.3 hp motor, with a safety throttle and a built-in air regulator.
 
@@ -47,7 +47,7 @@ Best for: Work in tight engine bays and frames where a shorter head fits.
 
 Pros:
 
-- 4.7 stars on 1,025 reviews
+- 4.7 stars on 1,026 reviews
 - Built-in regulator to turn the speed down
 - Safety throttle lever
 - Under 1 lb
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/air-die-grinders.html#B0002SRORM
 
 Chicago Pneumatic CP872 Air Die Grinder, Straight, 1/4 in (6.4 mm) Collet, Heavy Duty
 
-Price $90.57, 4.7 stars from 327 Amazon reviews, score 92. 50+/mo.
+Price $90.57, 4.7 stars from 328 Amazon reviews, score 92. 50+/mo.
 
 The most powerful straight grinder here: 0.63 hp and 27,000 rpm in a 6.6 in body, with a contoured safety lever and a built-in air regulator.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/air-die-grinders.html#B000HT6L20
 
 AIRCAT 6280 .75 HP Angle Die Grinder with Spindle Lock, 18,000 RPM
 
-Price $111.18, 4.8 stars from 417 Amazon reviews, score 88. 100+/mo.
+Price $111.49, 4.8 stars from 417 Amazon reviews, score 88. 100+/mo.
 
 A 0.75 hp non-stall angle grinder with a spindle lock, a top-mounted speed control and a muffled exhaust rated at 79 dBA. It is the highest-rated grinder here at 4.8 stars.
 
@@ -119,7 +119,7 @@ Review: https://toolboxtop10.com/air-die-grinders.html#B01N1N64V2
 
 Ingersoll Rand 3101G 1/4" Collet Air Die Grinder
 
-Price $59.99, 4.6 stars from 2617 Amazon reviews, score 86. 1K+/mo.
+Price $59.99, 4.6 stars from 2620 Amazon reviews, score 86. 1K+/mo.
 
 One of Amazon's top sellers in power die grinders: a right-angle Ingersoll Rand with a 0.33 hp motor, 20,000 rpm and a self-locking throttle, at 1.3 lb.
 
@@ -127,7 +127,7 @@ Best for: Mechanics and fabricators who need a right-angle head for weld cleanup
 
 Pros:
 
-- 4.6 stars on 2,617 reviews
+- 4.6 stars on 2,620 reviews
 - 900+ sold last month
 - Self-locking throttle
 - Rear exhaust blows away from the work
@@ -146,7 +146,7 @@ Review: https://toolboxtop10.com/air-die-grinders.html#B000VYZ1HW
 
 Ingersoll Rand 3107G 1/4" Collet Air Die Grinder, Black
 
-Price $43.99, 4.6 stars from 1766 Amazon reviews, score 86. 1K+/mo.
+Price $43.99, 4.6 stars from 1770 Amazon reviews, score 86. 900+/mo.
 
 The straight version of Ingersoll Rand's best-seller: 27,000 rpm from a 0.33 hp motor in a 1 lb body, with a self-locking throttle.
 
@@ -154,7 +154,7 @@ Best for: Deburring, porting and carbide burr work where a straight body reaches
 
 Pros:
 
-- 4.6 stars on 1,766 reviews
+- 4.6 stars on 1,770 reviews
 - 900+ sold last month
 - Fastest straight grinder here at 27,000 rpm, tied with the CP872
 - 1 lb
@@ -173,7 +173,7 @@ Review: https://toolboxtop10.com/air-die-grinders.html#B000VZC9PI
 
 WORKPRO Pneumatic Straight Die Grinder, 25000 RPM, 1/4" & 1/8" Collets
 
-Price $26.59, 4.5 stars from 848 Amazon reviews, score 86. 300+/mo.
+Price $26.59, 4.5 stars from 849 Amazon reviews, score 86. 300+/mo.
 
 A light straight grinder for under $30: 25,000 rpm, both 1/4 in and 1/8 in collets, a trigger latch that keeps it from starting by accident, and a published 3 CFM air draw.
 
@@ -226,7 +226,7 @@ Review: https://toolboxtop10.com/air-die-grinders.html#B00866KMX0
 
 TOOLPEAK 1/4 inch Angle Air Die Grinder Kit with 22 pcs 2-inch Quick Change Sanding Discs
 
-Price $35.58, 4.6 stars from 1063 Amazon reviews, score 85. 500+/mo.
+Price $35.58, 4.6 stars from 1066 Amazon reviews, score 85. 600+/mo.
 
 A ready-to-sand kit: a 20,000 rpm right-angle grinder with a built-in speed regulator and 22 2 in quick-change discs, for about $36.
 
@@ -234,7 +234,7 @@ Best for: Rust, paint and weld-blending jobs where you want discs in the box and
 
 Pros:
 
-- 4.6 stars on 1,063 reviews
+- 4.6 stars on 1,066 reviews
 - 500+ sold last month
 - 22 sanding discs included
 - Speed regulator
@@ -253,7 +253,7 @@ Review: https://toolboxtop10.com/air-die-grinders.html#B0918CSK8N
 
 Ingersoll Rand 301B 1/4" Collet Air Die Grinder
 
-Price $72.95, 4.6 stars from 2259 Amazon reviews, score 82. 500+/mo.
+Price $72.95, 4.6 stars from 2259 Amazon reviews, score 82. 400+/mo.
 
 A compact right-angle grinder with an aluminum housing, 21,000 rpm and a self-locking throttle. It comes with both 1/4 in and 6 mm collets.
 
@@ -280,7 +280,7 @@ Review: https://toolboxtop10.com/air-die-grinders.html#B008JYRDEU
 
 NEIKO 30062A 1/4" Mini Die Grinder | Air Straight Grinder 24,000 RPM Free Speed | Mini and Compact Size
 
-Price $21.31, 4.4 stars from 467 Amazon reviews, score 75.
+Price $21.31, 4.4 stars from 468 Amazon reviews, score 75.
 
 The cheapest grinder here: a 5 in mini straight grinder at 24,000 rpm with a 1/4 in collet, for under $20.
 
@@ -311,9 +311,9 @@ YoShin Right Angle Air Die Grinder with 22 pcs 2-inch Roll Lock Sanding Discs, 1
 
 Why we flag it: Lowest-rated grinder in the search; power listed as "800 watts" horsepower
 
-The same idea as the TOOLPEAK kit (a 20,000 rpm angle grinder with 22 roll-lock discs) at about the same price, but rated 3.9 stars against TOOLPEAK's 4.6, with a power figure that makes no sense.
+The same idea as the TOOLPEAK kit (a 20,000 rpm angle grinder with 22 roll-lock discs) at about the same price, but rated 4.0 stars against TOOLPEAK's 4.6, with a power figure that makes no sense.
 
-- 3.9 stars, the lowest rating of any air die grinder in Amazon's search results for the term when we checked
+- 4.0 stars, the lowest rating of any air die grinder in Amazon's search results for the term when we checked
 - The spec table gives both Wattage and Horsepower as "800 watts". A 1/4 in angle grinder in this class is rated around 0.3 hp (Chicago Pneumatic lists 220 W for the CP875), so the figure can't be trusted
 - Sold under a SKU-style model number (CU1-FHL-6RO642) rather than a product model you can look up
 - The TOOLPEAK kit costs about the same with the same 20,000 rpm and 22 discs, and has 1,049 reviews at 4.6 stars
@@ -344,6 +344,7 @@ Most do. Several listings here, including WORKPRO and YoShin, say to put a few d
 
 ## What changed
 
+- 2026-12-23: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-11: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-02: Page published with 10 ranked picks and 1 tool to avoid.

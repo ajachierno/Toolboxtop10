@@ -2,7 +2,7 @@
 
 Battery-powered pole saws and 2-in-1 pole chainsaws for trimming high branches, ranked from live Amazon data.
 
-Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-pole-saws.html  
 Data (JSON): https://toolboxtop10.com/cordless-pole-saws.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-pole-saws.csv
 
 ## Quick answer
 
-Our top pick is the Supstable S5 Sky at $116.99, rated 4.4 stars from 5,501 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 5,550 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1), $116.99, 4.4 stars (5,501 reviews). A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
-- Best Budget: [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.4 stars (5,967 reviews). A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
+- Best Overall: [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.4 stars (5,550 reviews). A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
+- Best Budget: [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.4 stars (6,004 reviews). A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
 - Money No Object: [EGO PS1001](https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1), $389.00, 4.5 stars (414 reviews). The premium pick: a telescoping carbon fiber shaft for up to 13 feet of reach, an LED that shows the cut line, and up to 100 cuts per charge.
 - Skip: WORX WG311. A corded 8-amp pole saw that shows up in pole saw searches, but it has to stay plugged into an outdoor extension cord, unlike every battery saw on this page.
 
@@ -23,15 +23,15 @@ A cordless pole saw cuts branches high in a tree from the ground, no ladder need
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1) | $116.99 | 4.4 | 5501 | 95 | Best Overall |
-| 2 | [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.4 | 5967 | 89 | Best Budget |
-| 3 | [SEESII P6 Ace](https://www.amazon.com/dp/B0HC1KPJPF?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 18004 | 86 |  |
-| 4 | [DEWALT DCPS620B](https://www.amazon.com/dp/B07VQHQD2H?tag=toolboxtop10-20&linkCode=ll1) | $189.00 | 4.6 | 8069 | 86 |  |
+| 1 | [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 5550 | 95 | Best Overall |
+| 2 | [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.4 | 6004 | 89 | Best Budget |
+| 3 | [SEESII P6 Ace](https://www.amazon.com/dp/B0HC1KPJPF?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 18089 | 86 |  |
+| 4 | [DEWALT DCPS620B](https://www.amazon.com/dp/B07VQHQD2H?tag=toolboxtop10-20&linkCode=ll1) | $179.55 | 4.6 | 8076 | 86 |  |
 | 5 | [WORX WG323](https://www.amazon.com/dp/B075MZ7Y6K?tag=toolboxtop10-20&linkCode=ll1) | $123.48 | 4.4 | 4529 | 86 |  |
 | 6 | [CRAFTSMAN CMCCSP20M1](https://www.amazon.com/dp/B07KMPXLWR?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.4 | 3088 | 86 |  |
 | 7 | [EGO PS1001](https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1) | $389.00 | 4.5 | 414 | 86 | Money No Object |
-| 8 | [SEESII P8 Ace](https://www.amazon.com/dp/B0C5L18PKM?tag=toolboxtop10-20&linkCode=ll1) | $119.98 | 4.4 | 4333 | 85 |  |
-| 9 | [Greenworks PS40B210](https://www.amazon.com/dp/B07M9YC1CZ?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.5 | 2571 | 84 |  |
+| 8 | [SEESII P8 Ace](https://www.amazon.com/dp/B0C5L18PKM?tag=toolboxtop10-20&linkCode=ll1) | $119.98 | 4.4 | 4350 | 85 |  |
+| 9 | [Greenworks PS40B210](https://www.amazon.com/dp/B07M9YC1CZ?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.5 | 2568 | 84 |  |
 | 10 | [Greenworks PSPH40B210](https://www.amazon.com/dp/B01ID88KUW?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.3 | 3436 | 83 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Supstable 2-in-1 Pole Saw and Mini Chainsaw, 8/6" Bars, 16 ft Reach, 2 x 4.0Ah (S5 Sky)
 
-Price $116.99, 4.4 stars from 5501 Amazon reviews, score 95. 3K+/mo.
+Price $119.99, 4.4 stars from 5550 Amazon reviews, score 95. 3K+/mo.
 
 A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
 
@@ -50,7 +50,7 @@ Pros:
 
 - Up to 16 ft reach
 - Two bars, two batteries
-- 5,501 reviews
+- 5,550 reviews
 
 Cons:
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B0FH4MDXK1
 
 SEESII 2-in-1 Cordless Pole Saw and 6-Inch Mini Chainsaw, 10 ft Reach, 2 Batteries (P6 Plus)
 
-Price $89.99, 4.4 stars from 5967 Amazon reviews, score 89. 2K+/mo.
+Price $89.99, 4.4 stars from 6004 Amazon reviews, score 89. 2K+/mo.
 
 A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
 
@@ -93,7 +93,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B0D91VSS5P
 
 SEESII 2-in-1 Cordless Pole Saw and 6-Inch Mini Chainsaw, Brushless, 2 x 4000mAh Batteries (P6 Ace)
 
-Price $99.99, 4.5 stars from 18004 Amazon reviews, score 86. 2K+/mo.
+Price $99.99, 4.5 stars from 18089 Amazon reviews, score 86. 2K+/mo.
 
 SEESII's brushless 2-in-1: a 6-inch mini chainsaw on a pole that extends from 4.6 to 9 feet, with two 4000mAh batteries and a charger in the box.
 
@@ -121,9 +121,9 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B0HC1KPJPF
 
 DEWALT 20V MAX XR Brushless Cordless Pole Saw, 15 ft (DCPS620B)
 
-Price $189.00, 4.6 stars from 8069 Amazon reviews, score 86. 1K+/mo.
+Price $179.55, 4.6 stars from 8076 Amazon reviews, score 86. 1K+/mo.
 
-DEWALT's 20V MAX brushless pole saw with automatic oiling and a listed 15-foot reach, rated 4.6 stars on 8,069 reviews.
+DEWALT's 20V MAX brushless pole saw with automatic oiling and a listed 15-foot reach, rated 4.6 stars on 8,076 reviews.
 
 Best for: DEWALT 20V MAX owners who need to reach branches past 12 ft.
 
@@ -132,11 +132,11 @@ Pros:
 - 15 ft reach (listed)
 - Brushless motor
 - Auto oiling
-- 8,069 reviews
+- 8,076 reviews
 
 Cons:
 
-- Sold by a third-party store at $189
+- Sold by a third-party store when we checked
 - Listing doesn't say a battery or charger is included
 - Sparse listing: no bar length or runtime given
 
@@ -224,7 +224,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B0BRXJKRLP
 
 SEESII 2-in-1 Cordless 8 Inch Pole Saw and Mini Chainsaw, 2 x 4.0Ah Batteries (P8 Ace)
 
-Price $119.98, 4.4 stars from 4333 Amazon reviews, score 85. 1K+/mo.
+Price $119.98, 4.4 stars from 4350 Amazon reviews, score 85. 1K+/mo.
 
 An 8-inch SEESII 2-in-1 with a pole that telescopes from 6 to 10 feet and two batteries.
 
@@ -234,7 +234,7 @@ Pros:
 
 - 8 in bar
 - Two batteries
-- 4,333 reviews
+- 4,350 reviews
 
 Cons:
 
@@ -249,7 +249,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B0C5L18PKM
 
 Greenworks 40V 8-Inch Cordless Pole Saw, 2.0Ah Battery and Charger (PS40B210)
 
-Price $139.99, 4.5 stars from 2571 Amazon reviews, score 84. 900+/mo.
+Price $139.99, 4.5 stars from 2568 Amazon reviews, score 84. 900+/mo.
 
 A popular 40V pole saw with an automatic oiler and a 3-piece aluminum shaft that extends to 9 feet, rated 4.5 stars.
 
@@ -257,7 +257,7 @@ Best for: Pruning branches just out of reach.
 
 Pros:
 
-- 4.5 stars, 2,571 reviews
+- 4.5 stars, 2,568 reviews
 - Automatic oiler
 - Battery included
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B07M9YC1CZ
 
 Greenworks 40V 8" Pole Saw and 20" Pole Hedge Trimmer Kit, 2.0Ah Battery (PSPH40B210)
 
-Price $159.99, 4.3 stars from 3436 Amazon reviews, score 83. 400+/mo.
+Price $159.99, 4.3 stars from 3436 Amazon reviews, score 83. 500+/mo.
 
 Two tools on one pole: an 8-inch pole saw and a 20-inch hedge trimmer head that pivots to 7 positions, for tall hedges and branches.
 
@@ -335,6 +335,7 @@ Wear eye protection and a hard hat, stand to the side of the branch, and stay at
 
 ## What changed
 
+- 2026-12-23: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-17: Replaced the Greenworks PS24B210 and TIETOC MNCS-168, which dropped out of Amazon's current pole saw best-sellers, with the DEWALT DCPS620B and the SEESII P6 Ace. The AVADA pole saw to avoid now shows as a pre-order, so the corded WORX WG311 takes that spot. The Supstable S5 Sky dropped from $129.99 to $116.99.
 - 2026-12-14: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-05: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Supstable S5 Sky rose from $108.29 to $122.99.

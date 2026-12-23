@@ -3,9 +3,10 @@
   "title": "The 10 Best Air Impact Wrenches",
   "subtitle": "1/2-inch pneumatic impact guns for lug nuts, suspension and seized bolts, ranked from live Amazon data.",
   "intro": "An air impact wrench hammers lug nuts and rusted bolts loose in seconds, and in a shop with a compressor it's lighter and cheaper than a cordless equivalent. We ranked 10 best-selling 1/2-inch guns on rating, review volume and features (a twin-hammer mechanism, a weight of 4.6 lbs or less, and 1,000+ ft-lbs of breakaway torque). Ingersoll Rand dominates the list; budget brands quote bigger torque numbers with less to back them up. They run from about $40 for BESWELL's composite gun to $255 for Ingersoll Rand's titanium 2235TiMAX.",
-  "data_captured": "2026-12-17",
+  "data_captured": "2026-12-23",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-23", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Astro Pneumatic 1822 dropped from $129.90 to $114.17."},
     {"date": "2026-12-17", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-12", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Ingersoll Rand 2235TiMAX dropped from $254.99 to $231.66."},
     {"date": "2026-12-11", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Ingersoll Rand 231HA-2 dropped from $179.57 to $159.95."},
@@ -97,8 +98,8 @@
       "image": "https://m.media-amazon.com/images/I/61Fw0IhPrIL._AC_SL1500_.jpg",
       "price_checked": "2026-12-23",
       "price": 129.99,
-      "rating": 4.7,
-      "reviews_count": 3346,
+      "rating": 4.6,
+      "reviews_count": 3350,
       "bought": "400+/mo",
       "specs": {
         "torque": "600 ft-lb reverse",
@@ -116,7 +117,7 @@
       "best_for": "Tire work and general garage use that has to last decades.",
       "skip_if": "Weight matters; at 5.8 lbs it's heavier than composite guns.",
       "pros": [
-        "3,346 reviews at 4.7 stars; 300+ sold last month",
+        "3,350 reviews at 4.6 stars; 300+ sold last month",
         "Twin hammer, pressure-fed lube",
         "Proven design"
       ],
@@ -132,9 +133,9 @@
       "model": "231HA-2",
       "image": "https://m.media-amazon.com/images/I/610hBjttVAL._AC_SL1500_.jpg",
       "price_checked": "2026-12-23",
-      "price": 167.23,
-      "rating": 4.7,
-      "reviews_count": 3346,
+      "price": 159.95,
+      "rating": 4.6,
+      "reviews_count": 3350,
       "bought": "100+/mo",
       "specs": {
         "torque": "600 ft-lb reverse",
@@ -154,10 +155,10 @@
       "pros": [
         "2-in extended anvil",
         "Twin hammer",
-        "4.7 stars"
+        "4.6 stars"
       ],
       "cons": [
-        "$167.23",
+        "$159.95",
         "Weight not listed accurately"
       ]
     },
@@ -168,7 +169,7 @@
       "model": "1822",
       "image": "https://m.media-amazon.com/images/I/610EY+jrUxL._AC_SL1500_.jpg",
       "price_checked": "2026-12-23",
-      "price": 129.90,
+      "price": 114.17,
       "rating": 4.6,
       "reviews_count": 2125,
       "bought": "100+/mo",
@@ -205,7 +206,7 @@
       "image": "https://m.media-amazon.com/images/I/51kTjpjCZcL._AC_SL1000_.jpg",
       "price_checked": "2026-12-23",
       "price": 192.49,
-      "rating": 4.3,
+      "rating": 4.4,
       "reviews_count": 1235,
       "bought": "50+/mo",
       "specs": {
@@ -229,7 +230,7 @@
         "One-handed forward/reverse"
       ],
       "cons": [
-        "4.3 stars",
+        "4.4 stars",
         "$192.49"
       ]
     },
@@ -240,7 +241,7 @@
       "model": "36QMAX",
       "image": "https://m.media-amazon.com/images/I/618kVAaWIIL._AC_SL1500_.jpg",
       "price_checked": "2026-12-23",
-      "price": 154.93,
+      "price": 154.91,
       "rating": 4.3,
       "reviews_count": 442,
       "bought": "100+/mo",
@@ -313,7 +314,7 @@
       "price_checked": "2026-12-23",
       "price": 59.49,
       "rating": 4.5,
-      "reviews_count": 1982,
+      "reviews_count": 1985,
       "bought": "50+/mo",
       "specs": {
         "torque": "500 ft-lb",
@@ -333,7 +334,7 @@
       "pros": [
         "$59.49",
         "Twin hammer, 5 speeds",
-        "1,982 reviews"
+        "1,985 reviews"
       ],
       "cons": [
         "5.7 lbs",
@@ -349,7 +350,7 @@
       "price_checked": "2026-12-23",
       "price": 59.99,
       "rating": 4.6,
-      "reviews_count": 598,
+      "reviews_count": 600,
       "bought": "100+/mo",
       "specs": {
         "torque": "810 ft-lb working (1,380 listed max)",
@@ -385,7 +386,7 @@
       "price_checked": "2026-12-23",
       "price": 33.99,
       "rating": 4.6,
-      "reviews_count": 945,
+      "reviews_count": 955,
       "bought": "100+/mo",
       "specs": {
         "torque": "1,180 ft-lb (claimed)",
@@ -422,7 +423,7 @@
       "price_checked": "2026-12-23",
       "price": 231.66,
       "rating": 4.7,
-      "reviews_count": 2801,
+      "reviews_count": 2802,
       "bought": "400+/mo",
       "specs": {
         "torque": "1,350 ft-lb",
@@ -442,7 +443,7 @@
       "pros": [
         "1,350 ft-lb at 4.6 lbs",
         "Titanium hammer case",
-        "2,801 reviews at 4.7 stars"
+        "2,802 reviews at 4.7 stars"
       ],
       "cons": [
         "$231.66",
@@ -460,7 +461,7 @@
       "price_checked": "2026-12-23",
       "price": 59.99,
       "rating": 4.5,
-      "reviews_count": 362,
+      "reviews_count": 365,
       "bought": "300+/mo",
       "flag": "1,500 ft-lb claim; no model number or warranty",
       "verdict": "A $60 gun claiming to out-torque Ingersoll Rand's $255 flagship. For the same price, the AEROPRO A398 lists a believable 810 ft-lb working torque and a twin hammer.",

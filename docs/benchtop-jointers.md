@@ -2,7 +2,7 @@
 
 Benchtop and compact jointers for flattening and squaring boards, ranked from live Amazon data.
 
-Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/benchtop-jointers.html  
 Data (JSON): https://toolboxtop10.com/benchtop-jointers.json  
@@ -13,8 +13,8 @@ Data (CSV): https://toolboxtop10.com/benchtop-jointers.csv
 Our top pick is the Wahuda Tools 50110CC-WHD at $699.99, rated 4.4 stars from 524 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Wahuda Tools 50110CC-WHD](https://www.amazon.com/dp/B08B1RBSD1?tag=toolboxtop10-20&linkCode=ll1), $699.99, 4.4 stars (524 reviews). A 10-inch jointer with four-sided carbide inserts (four fresh edges per insert) and cast iron tables with pull-out extensions.
-- Best Budget: [WEN JT630H](https://www.amazon.com/dp/B08M6KQ5LX?tag=toolboxtop10-20&linkCode=ll1), $273.83, 4.6 stars (1,081 reviews). The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.
-- Money No Object: [Cutech 401120HI-IF](https://www.amazon.com/dp/B0DTM4DYTX?tag=toolboxtop10-20&linkCode=ll1), $849.99, 4.7 stars (59 reviews). A 12-inch benchtop jointer with carbide inserts, cast iron tables and a cast iron fence, wide enough to flatten most furniture boards in one pass.
+- Best Budget: [WEN JT630H](https://www.amazon.com/dp/B08M6KQ5LX?tag=toolboxtop10-20&linkCode=ll1), $273.83, 4.6 stars (1,083 reviews). The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.
+- Money No Object: [Cutech 401120HI-IF](https://www.amazon.com/dp/B0DTM4DYTX?tag=toolboxtop10-20&linkCode=ll1), $849.99, 4.7 stars (60 reviews). A 12-inch benchtop jointer with carbide inserts, cast iron tables and a cast iron fence, wide enough to flatten most furniture boards in one pass.
 - Skip: WOODERS WDS-BJ-6. A 7-inch benchtop jointer claiming a 15-amp motor, more than any benchtop here, with a short aluminum table and a 2.4-star rating.
 
 A jointer flattens a board's face and squares its edge so it can be planed and glued up straight. We ranked 10 best-sellers from WEN, Cutech, Wahuda, CRAFTSMAN and VEVOR on rating, review volume and features (a spiral cutterhead, cast iron tables, 8-inch or wider capacity and carbide inserts).
@@ -25,14 +25,14 @@ A jointer flattens a board's face and squares its edge so it can be planed and g
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Wahuda Tools 50110CC-WHD](https://www.amazon.com/dp/B08B1RBSD1?tag=toolboxtop10-20&linkCode=ll1) | $699.99 | 4.4 | 524 | 95 | Best Overall |
 | 2 | [Cutech 40180HI](https://www.amazon.com/dp/B0BTMVCQ4Z?tag=toolboxtop10-20&linkCode=ll1) | $549.99 | 4.5 | 82 | 90 |  |
-| 3 | [Cutech 401120HI-IF](https://www.amazon.com/dp/B0DTM4DYTX?tag=toolboxtop10-20&linkCode=ll1) | $849.99 | 4.7 | 59 | 89 | Money No Object |
+| 3 | [Cutech 401120HI-IF](https://www.amazon.com/dp/B0DTM4DYTX?tag=toolboxtop10-20&linkCode=ll1) | $849.99 | 4.7 | 60 | 90 | Money No Object |
 | 4 | [Cutech 401100HI](https://www.amazon.com/dp/B0C9NT3BXN?tag=toolboxtop10-20&linkCode=ll1) | $649.99 | 4.8 | 52 | 89 |  |
-| 5 | [WEN JT833H](https://www.amazon.com/dp/B08KSFKVB6?tag=toolboxtop10-20&linkCode=ll1) | $463.79 | 4.4 | 445 | 86 |  |
-| 6 | [WEN JT630H](https://www.amazon.com/dp/B08M6KQ5LX?tag=toolboxtop10-20&linkCode=ll1) | $273.83 | 4.6 | 1081 | 83 | Best Budget |
-| 7 | [Cutech 401HCB](https://www.amazon.com/dp/B0BRNG51X3?tag=toolboxtop10-20&linkCode=ll1) | $319.99 | 4.6 | 66 | 80 |  |
+| 5 | [WEN JT833H](https://www.amazon.com/dp/B08KSFKVB6?tag=toolboxtop10-20&linkCode=ll1) | $463.79 | 4.4 | 446 | 86 |  |
+| 6 | [WEN JT630H](https://www.amazon.com/dp/B08M6KQ5LX?tag=toolboxtop10-20&linkCode=ll1) | $273.83 | 4.6 | 1083 | 83 | Best Budget |
+| 7 | [Cutech 401HCB](https://www.amazon.com/dp/B0BRNG51X3?tag=toolboxtop10-20&linkCode=ll1) | $319.99 | 4.7 | 68 | 81 |  |
 | 8 | [WEN JT3062](https://www.amazon.com/dp/B09T3X81H3?tag=toolboxtop10-20&linkCode=ll1) | $314.99 | 4.7 | 220 | 77 |  |
-| 9 | [CRAFTSMAN CMEW020](https://www.amazon.com/dp/B07Y476PHF?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.4 | 680 | 75 |  |
-| 10 | [VEVOR M1B-LS-1558](https://www.amazon.com/dp/B0G9NDBZPV?tag=toolboxtop10-20&linkCode=ll1) | $202.00 | 4.2 | 32 | 65 |  |
+| 9 | [CRAFTSMAN CMEW020](https://www.amazon.com/dp/B07Y476PHF?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.4 | 681 | 75 |  |
+| 10 | [VEVOR M1B-LS-1558](https://www.amazon.com/dp/B0G9NDBZPV?tag=toolboxtop10-20&linkCode=ll1) | $202.00 | 4.3 | 34 | 67 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/benchtop-jointers.html#B0BTMVCQ4Z
 
 Cutech 401120HI-IF 12-Inch Spiral Benchtop Jointer with Cast Iron Tables and Fence
 
-Price $849.99, 4.7 stars from 59 Amazon reviews, score 89. 50+/mo.
+Price $849.99, 4.7 stars from 60 Amazon reviews, score 90. 50+/mo.
 
 A 12-inch benchtop jointer with carbide inserts, cast iron tables and a cast iron fence, wide enough to flatten most furniture boards in one pass.
 
@@ -106,7 +106,7 @@ Pros:
 Cons:
 
 - Expensive
-- Only 59 reviews
+- Only 60 reviews
 
 Specs: width: 12 in; cutterhead: Spiral, 24 carbide inserts; table: Cast iron; motor: 12 A; extras: 24 x 6 in cast iron fence
 
@@ -142,7 +142,7 @@ Review: https://toolboxtop10.com/benchtop-jointers.html#B0C9NT3BXN
 
 WEN JT833H 10-Amp 8-Inch Spiral Benchtop Jointer with Extendable Table
 
-Price $463.79, 4.4 stars from 445 Amazon reviews, score 86.
+Price $463.79, 4.4 stars from 446 Amazon reviews, score 86.
 
 WEN's 8-inch spiral jointer with support arms that extend the table to 51 inches for longer boards.
 
@@ -152,7 +152,7 @@ Pros:
 
 - 8 in width
 - Extends to 51 in
-- 445 reviews
+- 446 reviews
 
 Cons:
 
@@ -168,7 +168,7 @@ Review: https://toolboxtop10.com/benchtop-jointers.html#B08KSFKVB6
 
 WEN JT630H 10-Amp 6-Inch Spiral Benchtop Jointer
 
-Price $273.83, 4.6 stars from 1081 Amazon reviews, score 83. 200+/mo.
+Price $273.83, 4.6 stars from 1083 Amazon reviews, score 83. 300+/mo.
 
 The best-selling and most-reviewed jointer here: a 6-inch benchtop with a spiral head for a fine finish, for under $300.
 
@@ -176,7 +176,7 @@ Best for: Hobby shops flattening and edging boards on a budget.
 
 Pros:
 
-- 1,081 reviews; 4.6 stars
+- 1,083 reviews; 4.6 stars
 - Spiral cutterhead
 - Low price for spiral
 
@@ -194,21 +194,21 @@ Review: https://toolboxtop10.com/benchtop-jointers.html#B08M6KQ5LX
 
 Cutech 40160HB 6-Inch Spiral Benchtop Jointer with Carbide Inserts (401HCB)
 
-Price $319.99, 4.6 stars from 66 Amazon reviews, score 80.
+Price $319.99, 4.7 stars from 68 Amazon reviews, score 81.
 
-Cutech's 6-inch jointer with carbide inserts, rated 4.6 stars.
+Cutech's 6-inch jointer with carbide inserts, rated 4.7 stars.
 
 Best for: Small shops that want carbide on a budget.
 
 Pros:
 
 - Carbide inserts
-- 4.6 stars
+- 4.7 stars
 
 Cons:
 
 - Aluminum tables
-- Only 66 reviews
+- Only 68 reviews
 
 Specs: width: 6 in; cutterhead: Spiral, 12 carbide inserts; table: Teflon-coated aluminum; motor: 10 A; extras: 19-5/8 in fence, depth pointer
 
@@ -243,7 +243,7 @@ Review: https://toolboxtop10.com/benchtop-jointers.html#B09T3X81H3
 
 CRAFTSMAN 10 Amp Benchtop Jointer, Variable Speed (CMEW020)
 
-Price $329.00, 4.4 stars from 680 Amazon reviews, score 75.
+Price $329.00, 4.4 stars from 681 Amazon reviews, score 75.
 
 A brand-name benchtop jointer with variable speed and a center-mounted fence, using straight knives.
 
@@ -252,7 +252,7 @@ Best for: Occasional jointing with a brand you can find parts for.
 Pros:
 
 - Variable speed
-- 680 reviews
+- 681 reviews
 
 Cons:
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/benchtop-jointers.html#B07Y476PHF
 
 VEVOR 6-Inch Benchtop Jointer, 2 HSS Blades, 6 x 23 in Cast Aluminum Table, 2 HP, 12000 RPM
 
-Price $202.00, 4.2 stars from 32 Amazon reviews, score 65. 50+/mo.
+Price $202.00, 4.3 stars from 34 Amazon reviews, score 67. 50+/mo.
 
 The lowest-priced pick here: a 6-inch straight-knife benchtop with two HSS blades, a 23-inch cast aluminum table and a dust port.
 
@@ -284,7 +284,7 @@ Cons:
 
 - Straight knives, not a spiral head
 - 23 in table is short for long boards
-- 4.2 stars
+- 4.3 stars
 
 Specs: width: 6 in; cutterhead: Straight, 2 HSS blades; table: 23 x 6 in cast aluminum; motor: 2 HP (listed), 12,000 RPM; extras: Up to 1/8 in per pass, dust port
 
@@ -331,6 +331,7 @@ Always use push blocks, never joint pieces shorter than about 12 inches, and kee
 
 ## What changed
 
+- 2026-12-23: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-17: Replaced the JET JJ-6CSDX, which Amazon lists as currently unavailable, with the VEVOR 6-inch benchtop jointer ($199.52).
 - 2026-12-12: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-02: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

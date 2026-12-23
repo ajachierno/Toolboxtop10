@@ -7,7 +7,7 @@
  "title": "The 10 Best Air Impact Wrenches",
  "subtitle": "1/2-inch pneumatic impact guns for lug nuts, suspension and seized bolts, ranked from live Amazon data.",
  "intro": "An air impact wrench hammers lug nuts and rusted bolts loose in seconds, and in a shop with a compressor it's lighter and cheaper than a cordless equivalent. We ranked 10 best-selling 1/2-inch guns on rating, review volume and features (a twin-hammer mechanism, a weight of 4.6 lbs or less, and 1,000+ ft-lbs of breakaway torque). Ingersoll Rand dominates the list; budget brands quote bigger torque numbers with less to back them up. They run from about $40 for BESWELL's composite gun to $255 for Ingersoll Rand's titanium 2235TiMAX.",
- "data_captured": "2026-12-17",
+ "data_captured": "2026-12-23",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -29,7 +29,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-23",
-  "lead": "Our top pick is the Ingersoll Rand 2235TiMAX at $231.66, rated 4.7 stars from 2,801 Amazon reviews (prices checked Dec 23, 2026).",
+  "lead": "Our top pick is the Ingersoll Rand 2235TiMAX at $231.66, rated 4.7 stars from 2,802 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -37,7 +37,7 @@
     "name": "Ingersoll Rand 2235TiMAX",
     "price": 231.66,
     "rating": 4.7,
-    "reviews_count": 2801,
+    "reviews_count": 2802,
     "reason": "The pro's 1/2-inch: 1,350 ft-lbs from a 4.6 lb gun with a titanium hammer case, steel wear plate, 4-position regulator and one-handed forward/reverse.",
     "amazon_url": "https://www.amazon.com/dp/B00LV9Y1FE?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -47,7 +47,7 @@
     "name": "BESWELL BW-112BN",
     "price": 33.99,
     "rating": 4.6,
-    "reviews_count": 945,
+    "reviews_count": 955,
     "reason": "The cheapest gun here: a 4.6 lb composite gun with a 3-speed regulator for under $40. Treat the 1,180 ft-lb figure as optimistic.",
     "amazon_url": "https://www.amazon.com/dp/B0BTP57RHQ?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "price": 231.66,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2801,
+   "reviews_count": 2802,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Professional shops and seized suspension bolts.",
@@ -85,7 +85,7 @@
    "pros": [
     "1,350 ft-lb at 4.6 lbs",
     "Titanium hammer case",
-    "2,801 reviews at 4.7 stars"
+    "2,802 reviews at 4.7 stars"
    ],
    "cons": [
     "$231.66",
@@ -115,9 +115,9 @@
    "model": "2135QXPA",
    "price": 192.49,
    "currency": "USD",
-   "rating": 4.3,
+   "rating": 4.4,
    "reviews_count": 1235,
-   "score": 94,
+   "score": 95,
    "award": null,
    "best_for": "Heavy breakaway work in a light, compact gun.",
    "bought_last_month": "50+/mo",
@@ -128,7 +128,7 @@
     "One-handed forward/reverse"
    ],
    "cons": [
-    "4.3 stars",
+    "4.4 stars",
     "$192.49"
    ],
    "specs": {
@@ -153,7 +153,7 @@
    "name": "Astro Pneumatic Tool 1822 ONYX 1/2\" Nano Impact Wrench v2, 500 ft/lb",
    "brand": "Astro Pneumatic",
    "model": "1822",
-   "price": 129.9,
+   "price": 114.17,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2125,
@@ -196,7 +196,7 @@
    "price": 33.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 945,
+   "reviews_count": 955,
    "score": 89,
    "award": "Best Budget",
    "best_for": "Occasional tire changes on a tight budget.",
@@ -233,7 +233,7 @@
    "name": "Ingersoll Rand 36QMAX 1/2\"-Drive Air Impact Wrench",
    "brand": "Ingersoll Rand",
    "model": "36QMAX",
-   "price": 154.93,
+   "price": 154.91,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 442,
@@ -269,86 +269,6 @@
   },
   {
    "rank": 6,
-   "asin": "B0002SRM3I",
-   "name": "Ingersoll Rand 231C 1/2\" Drive Air Impact Wrench",
-   "brand": "Ingersoll Rand",
-   "model": "231C",
-   "price": 129.99,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 3346,
-   "score": 84,
-   "award": null,
-   "best_for": "Tire work and general garage use that has to last decades.",
-   "bought_last_month": "400+/mo",
-   "verdict": "The classic shop gun and the best seller here: a twin-hammer 1/2-inch with pressure-fed lubrication and an adjustable power regulator, built for daily lug nuts and bolts.",
-   "pros": [
-    "3,346 reviews at 4.7 stars; 300+ sold last month",
-    "Twin hammer, pressure-fed lube",
-    "Proven design"
-   ],
-   "cons": [
-    "5.8 lbs",
-    "600 ft-lb, modest by today's numbers"
-   ],
-   "specs": {
-    "torque": "600 ft-lb reverse",
-    "weight": "5.8 lb",
-    "settings": "Adjustable regulator",
-    "body": "Metal",
-    "in_box": "Wrench"
-   },
-   "features": {
-    "twin_hammer": true,
-    "light": false,
-    "high_torque": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61Fw0IhPrIL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0002SRM3I?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/air-impact-wrenches.html#B0002SRM3I"
-  },
-  {
-   "rank": 7,
-   "asin": "B000E25LSK",
-   "name": "Ingersoll Rand 231HA-2 1/2\"-Drive Air Impact Wrench, 2\" Extended Anvil",
-   "brand": "Ingersoll Rand",
-   "model": "231HA-2",
-   "price": 167.23,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 3346,
-   "score": 84,
-   "award": null,
-   "best_for": "Deep-dish wheels and recessed bolts.",
-   "bought_last_month": "100+/mo",
-   "verdict": "The 231 with a 2-inch extended anvil that reaches recessed lug nuts and bolts without an extension, for about $40 more than the 231C.",
-   "pros": [
-    "2-in extended anvil",
-    "Twin hammer",
-    "4.7 stars"
-   ],
-   "cons": [
-    "$167.23",
-    "Weight not listed accurately"
-   ],
-   "specs": {
-    "torque": "600 ft-lb reverse",
-    "weight": null,
-    "settings": "Adjustable regulator",
-    "body": "Metal",
-    "in_box": "Wrench"
-   },
-   "features": {
-    "twin_hammer": true,
-    "light": false,
-    "high_torque": false
-   },
-   "image": "https://m.media-amazon.com/images/I/610hBjttVAL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B000E25LSK?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/air-impact-wrenches.html#B000E25LSK"
-  },
-  {
-   "rank": 8,
    "asin": "B08299VVN2",
    "name": "CRAFTSMAN 1/2-in 750 ft-lbs Air Impact Wrench, Composite Body (CMXPTSG1003NB)",
    "brand": "CRAFTSMAN",
@@ -388,6 +308,86 @@
    "page_url": "https://toolboxtop10.com/air-impact-wrenches.html#B08299VVN2"
   },
   {
+   "rank": 7,
+   "asin": "B0002SRM3I",
+   "name": "Ingersoll Rand 231C 1/2\" Drive Air Impact Wrench",
+   "brand": "Ingersoll Rand",
+   "model": "231C",
+   "price": 129.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 3350,
+   "score": 83,
+   "award": null,
+   "best_for": "Tire work and general garage use that has to last decades.",
+   "bought_last_month": "400+/mo",
+   "verdict": "The classic shop gun and the best seller here: a twin-hammer 1/2-inch with pressure-fed lubrication and an adjustable power regulator, built for daily lug nuts and bolts.",
+   "pros": [
+    "3,350 reviews at 4.6 stars; 300+ sold last month",
+    "Twin hammer, pressure-fed lube",
+    "Proven design"
+   ],
+   "cons": [
+    "5.8 lbs",
+    "600 ft-lb, modest by today's numbers"
+   ],
+   "specs": {
+    "torque": "600 ft-lb reverse",
+    "weight": "5.8 lb",
+    "settings": "Adjustable regulator",
+    "body": "Metal",
+    "in_box": "Wrench"
+   },
+   "features": {
+    "twin_hammer": true,
+    "light": false,
+    "high_torque": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61Fw0IhPrIL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0002SRM3I?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-impact-wrenches.html#B0002SRM3I"
+  },
+  {
+   "rank": 8,
+   "asin": "B000E25LSK",
+   "name": "Ingersoll Rand 231HA-2 1/2\"-Drive Air Impact Wrench, 2\" Extended Anvil",
+   "brand": "Ingersoll Rand",
+   "model": "231HA-2",
+   "price": 159.95,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 3350,
+   "score": 83,
+   "award": null,
+   "best_for": "Deep-dish wheels and recessed bolts.",
+   "bought_last_month": "100+/mo",
+   "verdict": "The 231 with a 2-inch extended anvil that reaches recessed lug nuts and bolts without an extension, for about $40 more than the 231C.",
+   "pros": [
+    "2-in extended anvil",
+    "Twin hammer",
+    "4.6 stars"
+   ],
+   "cons": [
+    "$159.95",
+    "Weight not listed accurately"
+   ],
+   "specs": {
+    "torque": "600 ft-lb reverse",
+    "weight": null,
+    "settings": "Adjustable regulator",
+    "body": "Metal",
+    "in_box": "Wrench"
+   },
+   "features": {
+    "twin_hammer": true,
+    "light": false,
+    "high_torque": false
+   },
+   "image": "https://m.media-amazon.com/images/I/610hBjttVAL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B000E25LSK?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-impact-wrenches.html#B000E25LSK"
+  },
+  {
    "rank": 9,
    "asin": "B09VNJYRY5",
    "name": "AEROPRO TOOLS 1/2-Inch Aluminum Air Impact Wrench (A398)",
@@ -396,7 +396,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 598,
+   "reviews_count": 600,
    "score": 83,
    "award": null,
    "best_for": "A budget twin-hammer gun with real working torque listed.",
@@ -436,7 +436,7 @@
    "price": 59.49,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1982,
+   "reviews_count": 1985,
    "score": 82,
    "award": null,
    "best_for": "Tire rotations and occasional use on a budget.",
@@ -445,7 +445,7 @@
    "pros": [
     "$59.49",
     "Twin hammer, 5 speeds",
-    "1,982 reviews"
+    "1,985 reviews"
    ],
    "cons": [
     "5.7 lbs",
@@ -477,7 +477,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 362,
+   "reviews_count": 365,
    "flag": "1,500 ft-lb claim; no model number or warranty",
    "verdict": "A $60 gun claiming to out-torque Ingersoll Rand's $255 flagship. For the same price, the AEROPRO A398 lists a believable 810 ft-lb working torque and a twin hammer.",
    "reasons": [
@@ -514,6 +514,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-23",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Astro Pneumatic 1822 dropped from $129.90 to $114.17."
+  },
   {
    "date": "2026-12-17",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
