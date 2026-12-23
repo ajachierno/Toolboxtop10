@@ -6,6 +6,7 @@
   "data_captured": "2026-12-21",
   "audited": "2026-11-16",
   "changelog": [
+    {"date": "2026-12-23", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Channellock 337 dropped from $24.95 to $21.95."},
     {"date": "2026-12-21", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-18", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Channellock 337 rose from $21.95 to $25.92."},
     {"date": "2026-12-17", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Channellock 337 dropped from $24.95 to $21.95."},
@@ -88,7 +89,7 @@
       "brand": "CRAFTSMAN",
       "model": "CMHT81647",
       "image": "https://m.media-amazon.com/images/I/61FCt+cyuJL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "price": 9.98,
       "rating": 4.8,
       "reviews_count": 1387,
@@ -126,7 +127,7 @@
       "brand": "Klein Tools",
       "model": "D248-9ST",
       "image": "https://m.media-amazon.com/images/I/31A--+l-v9L._AC_SL1000_.jpg",
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "price": 30.98,
       "rating": 4.8,
       "reviews_count": 6240,
@@ -165,7 +166,7 @@
       "brand": "WORKPRO",
       "model": "W031271",
       "image": "https://m.media-amazon.com/images/I/61JhUG4vEFL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "price": 12.99,
       "rating": 4.6,
       "reviews_count": 3530,
@@ -203,8 +204,8 @@
       "brand": "KNIPEX",
       "model": "70 01 160",
       "image": "https://m.media-amazon.com/images/I/71uqrt3tTJL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-22",
-      "price": 24.50,
+      "price_checked": "2026-12-23",
+      "price": 24.00,
       "rating": 4.8,
       "reviews_count": 1201,
       "bought": "1K+/mo",
@@ -231,7 +232,7 @@
         "Sold by Amazon.com when we checked"
       ],
       "cons": [
-        "$24.50 for a standard (not high-leverage) cutter",
+        "$24 for a standard (not high-leverage) cutter",
         "Plain plastic handle sleeves"
       ]
     },
@@ -241,7 +242,7 @@
       "brand": "IRWIN",
       "model": "2078306",
       "image": "https://m.media-amazon.com/images/I/51SLUcFEgNL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "price": 11.99,
       "rating": 4.7,
       "reviews_count": 11245,
@@ -279,7 +280,7 @@
       "brand": "Klein Tools",
       "model": "D228-8",
       "image": "https://m.media-amazon.com/images/I/3178wTKG6GL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "price": 29.97,
       "rating": 4.8,
       "reviews_count": 1367,
@@ -319,8 +320,8 @@
       "brand": "KNIPEX",
       "model": "74 22 200",
       "image": "https://m.media-amazon.com/images/I/51p2YmNvz7L._AC_SL1500_.jpg",
-      "price_checked": "2026-12-22",
-      "price": 42.93,
+      "price_checked": "2026-12-23",
+      "price": 41.99,
       "rating": 4.8,
       "reviews_count": 1765,
       "bought": "1K+/mo",
@@ -347,7 +348,7 @@
         "12-degree angled head keeps knuckles clear"
       ],
       "cons": [
-        "$42.93, the most expensive pick here",
+        "$41.99, the most expensive pick here",
         "Sold by a third-party seller when we checked"
       ]
     },
@@ -357,7 +358,7 @@
       "brand": "Crescent",
       "model": "PS5429C",
       "image": "https://m.media-amazon.com/images/I/71EK92bD1PL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "price": 14.97,
       "rating": 4.6,
       "reviews_count": 3012,
@@ -395,7 +396,7 @@
       "brand": "Klein Tools",
       "model": "D275-5",
       "image": "https://m.media-amazon.com/images/I/41THaVNOLmL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "price": 12.97,
       "rating": 4.6,
       "reviews_count": 7904,
@@ -433,8 +434,8 @@
       "brand": "Channellock",
       "model": "337",
       "image": "https://m.media-amazon.com/images/I/61AFSlBFzqL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-22",
-      "price": 24.95,
+      "price_checked": "2026-12-23",
+      "price": 21.95,
       "rating": 4.8,
       "reviews_count": 2220,
       "bought": "100+/mo",
@@ -460,7 +461,7 @@
         "Comfortable grip with balanced weight"
       ],
       "cons": [
-        "$24.95 for a standard joint",
+        "$21.95 for a standard joint",
         "The listing doesn't say the edges are induction hardened",
         "Sold by a third-party seller when we checked"
       ]
@@ -473,7 +474,7 @@
       "brand": "BOENFU",
       "model": "BF-22",
       "image": "https://m.media-amazon.com/images/I/51M1SAgOEdL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "price": 7.49,
       "rating": 4.4,
       "reviews_count": 11637,

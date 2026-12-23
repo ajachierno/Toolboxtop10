@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/locking-pliers.csv
 
 ## Quick answer
 
-Our top pick is the Crescent CLP5SETN-08 at $26.97, rated 4.6 stars from 880 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Crescent CLP5SETN-08 at $26.97, rated 4.6 stars from 880 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Crescent CLP5SETN-08](https://www.amazon.com/dp/B095THVMZV?tag=toolboxtop10-20&linkCode=ll1), $26.97, 4.6 stars (880 reviews). A brand-name five-piece set with curved and long-nose jaws, a wire cutter, padded handles and a limited lifetime warranty, for under $30.
 - Best Budget: [WORKPRO W001316A](https://www.amazon.com/dp/B019MDK0GE?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.7 stars (3,358 reviews). Five drop-forged chrome vanadium locking pliers: three curved jaws (5, 7 and 10 in) and two long noses (6-1/2 and 9 in), with a wire cutter in the curved jaws. It has as many pieces as IRWIN's 5-piece set for well under half the price.

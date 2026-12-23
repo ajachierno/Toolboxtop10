@@ -30,14 +30,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-22",
-  "lead": "Our top pick is the AV Steel AV-300102F at $169.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 22, 2026).",
+  "as_of": "2026-12-23",
+  "lead": "Our top pick is the AV Steel AV-300102F at $159.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0DJMM1Q7S",
     "name": "AV Steel AV-300102F",
-    "price": 169.99,
+    "price": 159.99,
     "rating": 4.6,
     "reviews_count": 262,
     "reason": "The widest lift range here: a 3-1/8-inch entry that slides under low cars and a 19-7/8-inch top that reaches SUVs, with a dual-piston pump, a 3-ton rating and the ANSI/ASME PASE standard.",
@@ -52,6 +52,16 @@
     "reviews_count": 2041,
     "reason": "The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.",
     "amazon_url": "https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B099JPWCPC",
+    "name": "Jack Boss AS830011L",
+    "price": 169.99,
+    "rating": 4.4,
+    "reviews_count": 902,
+    "reason": "An aluminum-and-steel racing jack, each one factory tested to 1.5 times its 3-ton rating, with a dual-piston pump, an 18-inch lift and the ANSI/ASME PASE standard.",
+    "amazon_url": "https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -66,7 +76,7 @@
  "picks": {
   "best_overall": "B0DJMM1Q7S",
   "best_budget": "B0BCD9JVK4",
-  "money_no_object": null
+  "money_no_object": "B099JPWCPC"
  },
  "products": [
   {
@@ -75,7 +85,7 @@
    "name": "AV Steel Low Profile Floor Jack 3 Ton (6600 lbs), Dual Pistons Quick Lift Pump, 3-1/8\" to 19-7/8\" (AV-300102F)",
    "brand": "AV Steel",
    "model": "AV-300102F",
-   "price": 169.99,
+   "price": 159.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 262,
@@ -90,7 +100,7 @@
     "Meets ANSI/ASME PASE; 1-year warranty"
    ],
    "cons": [
-    "$169.99",
+    "$159.99",
     "Weight not listed"
    ],
    "specs": {
@@ -122,7 +132,7 @@
    "rating": 4.4,
    "reviews_count": 902,
    "score": 95,
-   "award": null,
+   "award": "Money No Object",
    "best_for": "Track days and anyone who moves the jack around a lot.",
    "bought_last_month": "1K+/mo",
    "verdict": "An aluminum-and-steel racing jack, each one factory tested to 1.5 times its 3-ton rating, with a dual-piston pump, an 18-inch lift and the ANSI/ASME PASE standard.",
@@ -369,7 +379,7 @@
    "name": "BIG RED Hydraulic Trolley Service/Floor Jack with Extra Saddle (SUVs and Extended Height Trucks), 3 Ton (T83006)",
    "brand": "BIG RED",
    "model": "T83006",
-   "price": 122.7,
+   "price": 122.62,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 3963,
@@ -381,7 +391,7 @@
    "pros": [
     "20-7/8-in max lift, the highest here",
     "3,963 reviews",
-    "3 ton for $122.70"
+    "3 ton for $122.62"
    ],
    "cons": [
     "Single-piston pump",

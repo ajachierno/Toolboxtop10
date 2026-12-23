@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-miter-saws.csv
 
 ## Quick answer
 
-Our top pick is the Makita XSL06PT at $1,139, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Makita XSL06PT at $1,139, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Makita XSL06PT](https://www.amazon.com/dp/B0764S2BL6?tag=toolboxtop10-20&linkCode=ll1), $1,139.00, 4.4 stars (214 reviews). A 10-inch dual-bevel slider that runs on two 18V LXT packs, sold as a complete kit. It's the most capable saw here and priced like it.
 - Best Budget: [RYOBI PBT01B](https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1), $238.99, 4.7 stars (95 reviews). The cheapest name-brand slider here, and it crosscuts a 2x10. If you already own RYOBI ONE+ batteries, it costs about $60 less than DEWALT's non-sliding DCS714B.

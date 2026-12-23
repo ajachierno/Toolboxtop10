@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/hvlp-paint-sprayers.csv
 
 ## Quick answer
 
-Our top pick is the Fuji Spray 2203G at $557.50, rated 4.7 stars from 1,883 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Fuji Spray 2203G at $558.54, rated 4.7 stars from 1,883 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [Fuji Spray 2203G](https://www.amazon.com/dp/B00D4NPPQY?tag=toolboxtop10-20&linkCode=ll1), $557.50, 4.7 stars (1,883 reviews). A real two-stage turbine HVLP system with a 25-foot hose and a gravity-feed gun. It's what finishers use for cabinets and furniture, and it rates 4.7 stars.
+- Best Overall: [Fuji Spray 2203G](https://www.amazon.com/dp/B00D4NPPQY?tag=toolboxtop10-20&linkCode=ll1), $558.54, 4.7 stars (1,883 reviews). A real two-stage turbine HVLP system with a 25-foot hose and a gravity-feed gun. It's what finishers use for cabinets and furniture, and it rates 4.7 stars.
 - Best Budget: [HomeRight C800971](https://www.amazon.com/dp/B071X9FZ7R?tag=toolboxtop10-20&linkCode=ll1), $57.00, 4.4 stars (10,737 reviews). The best-selling and most-reviewed sprayer here: a handheld HVLP with three brass tips and two air caps for furniture, cabinets, fences and decks. It needs less thinning than HomeRight's older Finish Max but isn't sold as an unthinned sprayer.
 - Skip: LESONJOY lqhs. A generic four-nozzle sprayer whose listing data is placeholder text, so you can't trace the model, parts or support. The near-identical VONFORN VF803-Y costs about the same.
 
@@ -22,14 +22,14 @@ An HVLP sprayer atomizes paint with a high volume of low-pressure air, giving a 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Fuji Spray 2203G](https://www.amazon.com/dp/B00D4NPPQY?tag=toolboxtop10-20&linkCode=ll1) | $557.50 | 4.7 | 1883 | 87 | Best Overall |
+| 1 | [Fuji Spray 2203G](https://www.amazon.com/dp/B00D4NPPQY?tag=toolboxtop10-20&linkCode=ll1) | $558.54 | 4.7 | 1883 | 87 | Best Overall |
 | 2 | [Fuji Spray 2202](https://www.amazon.com/dp/B00D4NPMJE?tag=toolboxtop10-20&linkCode=ll1) | $559.05 | 4.7 | 1583 | 87 |  |
 | 3 | [HomeRight C800971](https://www.amazon.com/dp/B071X9FZ7R?tag=toolboxtop10-20&linkCode=ll1) | $57.00 | 4.4 | 10737 | 84 | Best Budget |
 | 4 | [Wagner Control Spray Max (0518080)](https://www.amazon.com/dp/B003PGQI48?tag=toolboxtop10-20&linkCode=ll1) | $150.99 | 4.3 | 4032 | 84 |  |
-| 5 | [Wagner FLEXiO 595 (2419307)](https://www.amazon.com/dp/B0BN6S6ZRW?tag=toolboxtop10-20&linkCode=ll1) | $173.17 | 4.2 | 425 | 84 |  |
+| 5 | [Wagner FLEXiO 595 (2419307)](https://www.amazon.com/dp/B0BN6S6ZRW?tag=toolboxtop10-20&linkCode=ll1) | $180.36 | 4.2 | 425 | 84 |  |
 | 6 | [Graco EVO Plus](https://www.amazon.com/dp/B0DPNK8KCP?tag=toolboxtop10-20&linkCode=ll1) | $67.05 | 4.1 | 78 | 81 |  |
 | 7 | [VONFORN VF803-Y](https://www.amazon.com/dp/B0BJ2JYPGG?tag=toolboxtop10-20&linkCode=ll1) | $39.95 | 4.3 | 8409 | 79 |  |
-| 8 | [WORKPRO W125366AE](https://www.amazon.com/dp/B0F1ZZ7JPP?tag=toolboxtop10-20&linkCode=ll1) | $33.99 | 4.2 | 112 | 75 |  |
+| 8 | [WORKPRO W125366AE](https://www.amazon.com/dp/B0F1ZZ7JPP?tag=toolboxtop10-20&linkCode=ll1) | $34.59 | 4.2 | 112 | 75 |  |
 | 9 | [Wagner FLEXiO 4000 (0529090)](https://www.amazon.com/dp/B07JNDC5WC?tag=toolboxtop10-20&linkCode=ll1) | $206.44 | 4.3 | 20 | 75 |  |
 | 10 | [Tilswall Dreamer400](https://www.amazon.com/dp/B0GZVDB7M7?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 3.8 | 19 | 59 |  |
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Fuji Spray 2203G Semi-PRO 2 Gravity HVLP Spray System
 
-Price $557.50, 4.7 stars from 1883 Amazon reviews, score 87. 50+/mo.
+Price $558.54, 4.7 stars from 1883 Amazon reviews, score 87. 50+/mo.
 
 A real two-stage turbine HVLP system with a 25-foot hose and a gravity-feed gun. It's what finishers use for cabinets and furniture, and it rates 4.7 stars.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/hvlp-paint-sprayers.html#B003PGQI48
 
 Wagner Spraytech FLEXiO 595 Handheld HVLP Paint and Stain Sprayer
 
-Price $173.17, 4.2 stars from 425 Amazon reviews, score 84. 300+/mo.
+Price $180.36, 4.2 stars from 425 Amazon reviews, score 84. 300+/mo.
 
 Wagner's handheld that sprays unthinned interior and exterior paints and stains through its iSpray nozzle, with nine power settings and a second nozzle for detail work. Wagner says it covers an 8x10 wall in 5 minutes.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/hvlp-paint-sprayers.html#B0BJ2JYPGG
 
 WORKPRO 600W HVLP Paint Sprayer with 4 Nozzles & 44 fl.oz Container
 
-Price $33.99, 4.2 stars from 112 Amazon reviews, score 75. 50+/mo.
+Price $34.59, 4.2 stars from 112 Amazon reviews, score 75. 50+/mo.
 
 A 600 W handheld with four nozzle sizes, three patterns and a large 1,300 mL cup, so fences and doors take fewer refills.
 

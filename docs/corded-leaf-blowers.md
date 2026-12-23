@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-leaf-blowers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BV6000 at $99, rated 4.2 stars from 6,191 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the BLACK+DECKER BV6000 at $99, rated 4.2 stars from 6,191 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [BLACK+DECKER BV6000](https://www.amazon.com/dp/B00FREQC10?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.2 stars (6,191 reviews). A 12-amp 3-in-1 with a metal fan that resists clogging when mulching, 250 mph air speed and two speeds. It ships with a reusable bag and two disposable bags you can tie off and throw away.
 - Best Budget: [Sun Joe SBJ597E](https://www.amazon.com/dp/B01M3UK0VY?tag=toolboxtop10-20&linkCode=ll1), $32.97, 4.6 stars (32,331 reviews). The cheapest blower on this list and the most reviewed, with 32,300+ ratings at 4.6 stars. It moves 260 CFM, more than the BLACK+DECKER LB700, at 3.9 lb.
@@ -25,7 +25,7 @@ A corded leaf blower runs as long as the outlet does, weighs less than a battery
 | 1 | [BLACK+DECKER BV6000](https://www.amazon.com/dp/B00FREQC10?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.2 | 6191 | 93 | Best Overall |
 | 2 | [WORX WG512](https://www.amazon.com/dp/B07PGX4SXW?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.1 | 7442 | 92 |  |
 | 3 | [BLACK+DECKER BEBL7000](https://www.amazon.com/dp/B07253C39S?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.1 | 6562 | 92 |  |
-| 4 | [WORX WG520](https://www.amazon.com/dp/B01B79BD6C?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.7 | 12731 | 91 |  |
+| 4 | [WORX WG520](https://www.amazon.com/dp/B01B79BD6C?tag=toolboxtop10-20&linkCode=ll1) | $75.27 | 4.7 | 12731 | 91 |  |
 | 5 | [BLACK+DECKER BEBL750](https://www.amazon.com/dp/B07JL9PZH2?tag=toolboxtop10-20&linkCode=ll1) | $69.00 | 4.7 | 2446 | 91 |  |
 | 6 | [WORX WG509](https://www.amazon.com/dp/B00MN4YCKK?tag=toolboxtop10-20&linkCode=ll1) | $76.99 | 4.1 | 12171 | 85 |  |
 | 7 | [Sun Joe SBJ601E](https://www.amazon.com/dp/B01BJ2YRPQ?tag=toolboxtop10-20&linkCode=ll1) | $45.97 | 4.4 | 3250 | 82 |  |
@@ -122,7 +122,7 @@ Review: https://toolboxtop10.com/corded-leaf-blowers.html#B07253C39S
 
 WORX 12 Amp Turbine Electric Leaf Blower (WG520)
 
-Price $89.99, 4.7 stars from 12731 Amazon reviews, score 91. 2K+/mo.
+Price $75.27, 4.7 stars from 12731 Amazon reviews, score 91. 2K+/mo.
 
 A 12-amp turbine blower that moves 600 CFM, tied for the most air on this list, at 6.4 lb. It is rated 4.7 stars across 12,600+ reviews, the best combination of airflow and track record on the page.
 
@@ -349,6 +349,7 @@ Only on 3-in-1 models you use to vacuum a lot. A backpack bag moves the weight o
 
 ## What changed
 
+- 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG520 dropped from $89.99 to $75.27.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMEBL700 rose from $84.20 to $106.99.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the Sun Joe SBJ601E rose from $41.36 to $45.97.

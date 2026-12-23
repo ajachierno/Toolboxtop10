@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-22",
-  "lead": "Our top pick is the CLEVAST HG01 at $29.99, rated 4.6 stars from 162 Amazon reviews (prices checked Dec 22, 2026).",
+  "as_of": "2026-12-23",
+  "lead": "Our top pick is the CLEVAST HG01 at $29.99, rated 4.6 stars from 162 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B001AH5EXK",
-    "name": "Surebonder CL-800F",
-    "price": 15.75,
-    "rating": 4.4,
-    "reviews_count": 15146,
-    "reason": "A 60 W full-size high-temperature gun that sits on a heated base. Lift it off and it runs cordless for up to 3 minutes; plug the cord in for continuous work. 15,146 reviews at 4.4 stars, for $15.75.",
-    "amazon_url": "https://www.amazon.com/dp/B001AH5EXK?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B09MR82F8M",
+    "name": "HOTO QWRJQ001",
+    "price": 26.99,
+    "rating": 4.0,
+    "reviews_count": 1927,
+    "reason": "The best-seller of the group at 2,000+ a month, and it weighs 0.37 lb. It's a low-temperature mini gun built for paper, felt, balloons and fabric, with a silicone-sleeved brass nozzle, a 30-second heat-up and a 5-minute auto shut-off.",
+    "amazon_url": "https://www.amazon.com/dp/B09MR82F8M?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B0HJT93RV3",
-  "best_budget": "B001AH5EXK",
+  "best_budget": "B09MR82F8M",
   "money_no_object": null
  },
  "products": [
@@ -241,7 +241,7 @@
    "name": "RYOBI ONE+ 18V Cordless Dual Temperature Glue Gun (Tool Only) with Tips",
    "brand": "RYOBI",
    "model": "P307",
-   "price": 62.2,
+   "price": 64.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 264,
@@ -367,7 +367,7 @@
    "name": "Surebonder PRO2-60 Fully Cordless Hot Glue Gun for Ryobi 18V Batteries, 60W, Full Size (Tool Only)",
    "brand": "Surebonder",
    "model": "PRO2-60",
-   "price": 30.73,
+   "price": 28.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 507,
@@ -414,7 +414,7 @@
    "rating": 4.4,
    "reviews_count": 15146,
    "score": 80,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Bench work where you glue in short bursts and want full-size output for little money.",
    "bought_last_month": "20K+/mo",
    "verdict": "A 60 W full-size high-temperature gun that sits on a heated base. Lift it off and it runs cordless for up to 3 minutes; plug the cord in for continuous work. 15,146 reviews at 4.4 stars, for $15.75.",
@@ -451,12 +451,12 @@
    "name": "HOTO Cordless Mini Hot Glue Gun, USB-C Rechargeable, 10 Sticks",
    "brand": "HOTO",
    "model": "QWRJQ001",
-   "price": 29.99,
+   "price": 26.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 1927,
    "score": 80,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Kids' projects, classrooms and delicate craft materials.",
    "bought_last_month": "10K+/mo",
    "verdict": "The best-seller of the group at 2,000+ a month, and it weighs 0.37 lb. It's a low-temperature mini gun built for paper, felt, balloons and fabric, with a silicone-sleeved brass nozzle, a 30-second heat-up and a 5-minute auto shut-off.",
@@ -534,6 +534,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-23",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the HOTO QWRJQ001 dropped from $29.99 to $26.99."
+  },
   {
    "date": "2026-12-22",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GoGonova GGU4-Li rose from $20.88 to $29.99."

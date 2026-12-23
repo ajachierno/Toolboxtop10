@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/diagonal-cutting-pliers.csv
 
 ## Quick answer
 
-Our top pick is the KNIPEX 74 22 200 at $42.93, rated 4.8 stars from 1,765 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the KNIPEX 74 22 200 at $41.99, rated 4.8 stars from 1,765 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [KNIPEX 74 22 200](https://www.amazon.com/dp/B005EXOBKI?tag=toolboxtop10-20&linkCode=ll1), $42.93, 4.8 stars (1,765 reviews). KNIPEX's 8-inch high-leverage cutter with a 12-degree angled head for hand clearance, edges induction hardened to about 64 HRC that cut piano wire, and comfort handles. KNIPEX says it needs 20% less effort than a standard cutter of the same length.
+- Best Overall: [KNIPEX 74 22 200](https://www.amazon.com/dp/B005EXOBKI?tag=toolboxtop10-20&linkCode=ll1), $41.99, 4.8 stars (1,765 reviews). KNIPEX's 8-inch high-leverage cutter with a 12-degree angled head for hand clearance, edges induction hardened to about 64 HRC that cut piano wire, and comfort handles. KNIPEX says it needs 20% less effort than a standard cutter of the same length.
 - Best Budget: [CRAFTSMAN CMHT81647](https://www.amazon.com/dp/B08PFKBW7F?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.8 stars (1,387 reviews). A 7-inch drop-forged side cutter with induction-hardened edges, bi-material grips and a corrosion-resistant finish, for under $10.
 - Skip: BOENFU BF-22. The title calls it heavy duty, but this is a light spring-loaded flush cutter aimed at crafts, floral wire and zip ties. For electrical work, the Klein D275-5 is the honest version of the same tool, and any of the standard cutters above handles thicker wire.
 
@@ -22,15 +22,15 @@ We ranked 10 of Amazon's best-selling diagonal cutting pliers (side cutters, or 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [KNIPEX 74 22 200](https://www.amazon.com/dp/B005EXOBKI?tag=toolboxtop10-20&linkCode=ll1) | $42.93 | 4.8 | 1765 | 95 | Best Overall |
+| 1 | [KNIPEX 74 22 200](https://www.amazon.com/dp/B005EXOBKI?tag=toolboxtop10-20&linkCode=ll1) | $41.99 | 4.8 | 1765 | 95 | Best Overall |
 | 2 | [Crescent PS5429C](https://www.amazon.com/dp/B000TDDP6E?tag=toolboxtop10-20&linkCode=ll1) | $14.97 | 4.6 | 3012 | 93 |  |
 | 3 | [Klein Tools D228-8](https://www.amazon.com/dp/B0000302VW?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.8 | 1367 | 91 |  |
 | 4 | [CRAFTSMAN CMHT81647](https://www.amazon.com/dp/B08PFKBW7F?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.8 | 1387 | 88 | Best Budget |
 | 5 | [IRWIN 2078306](https://www.amazon.com/dp/B000A0S4YO?tag=toolboxtop10-20&linkCode=ll1) | $11.99 | 4.7 | 11245 | 87 |  |
 | 6 | [WORKPRO W031271](https://www.amazon.com/dp/B08F76HDFQ?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.6 | 3530 | 86 |  |
 | 7 | [Klein Tools D248-9ST](https://www.amazon.com/dp/B0009ZAT1G?tag=toolboxtop10-20&linkCode=ll1) | $30.98 | 4.8 | 6240 | 85 |  |
-| 8 | [KNIPEX 70 01 160](https://www.amazon.com/dp/B005EXO716?tag=toolboxtop10-20&linkCode=ll1) | $24.50 | 4.8 | 1201 | 84 |  |
-| 9 | [Channellock 337](https://www.amazon.com/dp/B00004SBDC?tag=toolboxtop10-20&linkCode=ll1) | $24.95 | 4.8 | 2220 | 82 |  |
+| 8 | [KNIPEX 70 01 160](https://www.amazon.com/dp/B005EXO716?tag=toolboxtop10-20&linkCode=ll1) | $24.00 | 4.8 | 1201 | 84 |  |
+| 9 | [Channellock 337](https://www.amazon.com/dp/B00004SBDC?tag=toolboxtop10-20&linkCode=ll1) | $21.95 | 4.8 | 2220 | 82 |  |
 | 10 | [Klein Tools D275-5](https://www.amazon.com/dp/B000GTMZHG?tag=toolboxtop10-20&linkCode=ll1) | $12.97 | 4.6 | 7904 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 KNIPEX 74 22 200 Comfort Grip High Leverage Angled Diagonal Cutter, 8-Inch
 
-Price $42.93, 4.8 stars from 1765 Amazon reviews, score 95. 1K+/mo.
+Price $41.99, 4.8 stars from 1765 Amazon reviews, score 95. 1K+/mo.
 
 KNIPEX's 8-inch high-leverage cutter with a 12-degree angled head for hand clearance, edges induction hardened to about 64 HRC that cut piano wire, and comfort handles. KNIPEX says it needs 20% less effort than a standard cutter of the same length.
 
@@ -54,7 +54,7 @@ Pros:
 
 Cons:
 
-- $42.93, the most expensive pick here
+- $41.99, the most expensive pick here
 - Sold by a third-party seller when we checked
 
 Specs: size: 8"; type: High leverage, 12° angled head; edge: Induction hardened, approx. 64 HRC; handle: Comfort grip
@@ -230,7 +230,7 @@ Review: https://toolboxtop10.com/diagonal-cutting-pliers.html#B0009ZAT1G
 
 KNIPEX 70 01 160 Diagonal Cutters, 6.25-Inch
 
-Price $24.50, 4.8 stars from 1201 Amazon reviews, score 84. 1K+/mo.
+Price $24.00, 4.8 stars from 1201 Amazon reviews, score 84. 1K+/mo.
 
 KNIPEX's basic 6-1/4-inch diagonal cutter, with precision edges hardened to about 62 HRC that cut soft and hard wire and still snip thin copper cleanly at the tips. The narrow head fits confined areas.
 
@@ -245,7 +245,7 @@ Pros:
 
 Cons:
 
-- $24.50 for a standard (not high-leverage) cutter
+- $24 for a standard (not high-leverage) cutter
 - Plain plastic handle sleeves
 
 Specs: size: 6.25"; type: Standard, narrow head; edge: Approx. 62 HRC; handle: Plastic
@@ -257,7 +257,7 @@ Review: https://toolboxtop10.com/diagonal-cutting-pliers.html#B005EXO716
 
 Channellock Diagonal Cutting Plier 337 - Precision Sidecutters, Wirecutters - 7 in
 
-Price $24.95, 4.8 stars from 2220 Amazon reviews, score 82. 100+/mo.
+Price $21.95, 4.8 stars from 2220 Amazon reviews, score 82. 100+/mo.
 
 Channellock's 7-inch high carbon steel side cutter, made in the USA, for electrical, automotive and home work.
 
@@ -271,7 +271,7 @@ Pros:
 
 Cons:
 
-- $24.95 for a standard joint
+- $21.95 for a standard joint
 - The listing doesn't say the edges are induction hardened
 - Sold by a third-party seller when we checked
 
@@ -347,6 +347,7 @@ No. None of the pliers on this page are listed as 1000V insulated, so shut off t
 
 ## What changed
 
+- 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the Channellock 337 dropped from $24.95 to $21.95.
 - 2026-12-21: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the Channellock 337 rose from $21.95 to $25.92.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the Channellock 337 dropped from $24.95 to $21.95.

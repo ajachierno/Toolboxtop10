@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-drills.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCD777D1 at $89, rated 4.8 stars from 2,619 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the DEWALT DCD777D1 at $89, rated 4.8 stars from 2,619 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [DEWALT DCD777D1](https://www.amazon.com/dp/B0C3TGRLLM?tag=toolboxtop10-20&linkCode=ll1), $89.00, 4.8 stars (2,619 reviews). The upgrade pick. Brushless motor, LED, and a bigger 2.0Ah battery on the same DEWALT platform — worth it if you want longer runtime and tool life.
 - Best Budget: [PULITUO 20V](https://www.amazon.com/dp/B0DFXLWYQ9?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.5 stars (2,055 reviews). Two batteries in the box for under $40, plus two speeds and an LED. Basic build, but a lot of kit for the money.
@@ -27,9 +27,9 @@ We pulled the best-selling cordless drills on Amazon, then scored each one on a 
 | 3 | [PULITUO 20V](https://www.amazon.com/dp/B0DFXLWYQ9?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 2055 | 88 | Best Budget |
 | 4 | [CRAFTSMAN CMCD702D1](https://www.amazon.com/dp/B0GNB4XT2G?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.8 | 196 | 88 |  |
 | 5 | [CRAFTSMAN CMCD700C1](https://www.amazon.com/dp/B07KKGXFF5?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.7 | 6106 | 87 |  |
-| 6 | [COMOWARE 20V](https://www.amazon.com/dp/B08YJTYDD4?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.4 | 9294 | 85 |  |
+| 6 | [COMOWARE 20V](https://www.amazon.com/dp/B08YJTYDD4?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 9294 | 85 |  |
 | 7 | [AVID POWER ACD305](https://www.amazon.com/dp/B07CR1GPBQ?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 23795 | 82 |  |
-| 8 | [FADAKWALT 12V](https://www.amazon.com/dp/B0C4L88ZFW?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.5 | 1944 | 82 |  |
+| 8 | [FADAKWALT 12V](https://www.amazon.com/dp/B0C4L88ZFW?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.5 | 1944 | 82 |  |
 | 9 | [BLACK+DECKER BDC120VA100](https://www.amazon.com/dp/B0079IRIG0?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 4.6 | 5694 | 79 |  |
 | 10 | [DEKOPRO 20V](https://www.amazon.com/dp/B0CC1RHJY1?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.4 | 8170 | 78 |  |
 
@@ -176,7 +176,7 @@ Review: https://toolboxtop10.com/cordless-drills.html#B07KKGXFF5
 
 COMOWARE 20V Cordless Drill (34-pc bit set)
 
-Price $28.99, 4.4 stars from 9294 Amazon reviews, score 85. 4K+/mo.
+Price $29.99, 4.4 stars from 9294 Amazon reviews, score 85. 4K+/mo.
 
 A lot of drill for about $32 — two speeds, a 25+1 clutch, and a 34-piece bit set. Fine for occasional DIY.
 
@@ -233,7 +233,7 @@ Review: https://toolboxtop10.com/cordless-drills.html#B07CR1GPBQ
 
 FADAKWALT 12V Cordless Drill Set
 
-Price $24.99, 4.5 stars from 1944 Amazon reviews, score 82. 2K+/mo.
+Price $20.99, 4.5 stars from 1944 Amazon reviews, score 82. 2K+/mo.
 
 The budget floor. Lowest price on the list, with an LED and a bit set — fine for hanging shelves and flat-pack furniture.
 
@@ -351,6 +351,7 @@ The chuck holds the bit. A 3/8 in chuck fits most home bits; a 1/2 in chuck acce
 
 ## What changed
 
+- 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the FADAKWALT 12V dropped from $24.99 to $20.99.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the AVID POWER ACD305 dropped from $46.99 to $39.99.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the PULITUO 20V rose from $35.97 to $39.99.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the AVID POWER ACD305 rose from $39.99 to $46.99.

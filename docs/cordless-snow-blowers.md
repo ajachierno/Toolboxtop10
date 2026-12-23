@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-snow-blowers.csv
 
 ## Quick answer
 
-Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,153 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,153 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [VOLTASK CSS004-160ARO](https://www.amazon.com/dp/B0HJ1C59F9?tag=toolboxtop10-20&linkCode=ll1), $206.99, 4.3 stars (1,153 reviews). A powered shovel that rolls on small wheels and runs two 24V packs as 48V. It's wider than the usual 12-13 in shovel, and it's Amazon's Choice for cordless snow blowers.
 - Best Budget: [Vibekio CSS012-120](https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1), $99.98, 4.4 stars (396 reviews). The cheapest kit on the list: an 11.5 lb brushless shovel with a 4.0Ah battery that charges in about 1.5 hours.

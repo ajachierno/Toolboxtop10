@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-shop-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the Seesii K-903 at $104.49, rated 4.6 stars from 469 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Seesii K-903 at $104.49, rated 4.6 stars from 469 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Seesii K-903](https://www.amazon.com/dp/B0F18SDY67?tag=toolboxtop10-20&linkCode=ll1), $104.49, 4.6 stars (469 reviews). A complete kit: 2.6-gallon wet/dry vac, two 4.0Ah batteries, and a charger for $104.49. It's the pick if you don't own a battery platform and don't want to start one.
 - Best Budget: [CRAFTSMAN CMCV002B](https://www.amazon.com/dp/B07MHZJVM4?tag=toolboxtop10-20&linkCode=ll1), $95.00, 4.6 stars (1,374 reviews). A 2-gallon V20 wet/dry vac with the longest hose of the 2-gallon group. At $95 it costs less than the DEWALT and Milwaukee bare vacs on the list.
@@ -27,12 +27,12 @@ A cordless shop vac handles spills, car interiors, and jobsite dust without hunt
 | 2 | [Milwaukee 0880-20](https://www.amazon.com/dp/B001AHMQ90?tag=toolboxtop10-20&linkCode=ll1) | $157.98 | 4.7 | 3221 | 89 |  |
 | 3 | [Milwaukee M18FPOVCL](https://www.amazon.com/dp/B09RQ6WNZ8?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.7 | 409 | 84 |  |
 | 4 | [CRAFTSMAN CMCV002B](https://www.amazon.com/dp/B07MHZJVM4?tag=toolboxtop10-20&linkCode=ll1) | $95.00 | 4.6 | 1374 | 83 | Best Budget |
-| 5 | [ReliaRoads RCSV-20](https://www.amazon.com/dp/B0CLS6VPYH?tag=toolboxtop10-20&linkCode=ll1) | $71.97 | 4.6 | 665 | 83 |  |
+| 5 | [ReliaRoads RCSV-20](https://www.amazon.com/dp/B0CLS6VPYH?tag=toolboxtop10-20&linkCode=ll1) | $71.96 | 4.6 | 665 | 83 |  |
 | 6 | [JESIMAIK Cordless Shop Vac 4.2 gal](https://www.amazon.com/dp/B0HBQK35V3?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 26 | 83 |  |
 | 7 | [DEWALT DCV581H](https://www.amazon.com/dp/B00DD1UQ3Y?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.4 | 8760 | 82 |  |
 | 8 | [RYOBI PCL734B](https://www.amazon.com/dp/B0D23RX8NH?tag=toolboxtop10-20&linkCode=ll1) | $129.90 | 4.5 | 281 | 82 |  |
 | 9 | [EGO WDV0900](https://www.amazon.com/dp/B0CMT9ML47?tag=toolboxtop10-20&linkCode=ll1) | $329.99 | 4.7 | 321 | 81 | Money No Object |
-| 10 | [Vacmaster DVOM202P](https://www.amazon.com/dp/B0FVFKJWC5?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.2 | 166 | 78 |  |
+| 10 | [Vacmaster DVOM202P](https://www.amazon.com/dp/B0FVFKJWC5?tag=toolboxtop10-20&linkCode=ll1) | $56.96 | 4.2 | 166 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -152,7 +152,7 @@ Review: https://toolboxtop10.com/cordless-shop-vacuums.html#B07MHZJVM4
 
 ReliaRoads 20V Cordless Wet/Dry Shop Vac, 2.6 Gallon, Compatible with DEWALT Batteries (Bare Tool, RCSV-20)
 
-Price $71.97, 4.6 stars from 665 Amazon reviews, score 83. 700+/mo.
+Price $71.96, 4.6 stars from 665 Amazon reviews, score 83. 700+/mo.
 
 A third-party wet/dry vac built to run on DEWALT 20V MAX batteries. It's the cheapest way onto this list if you already own those batteries.
 
@@ -160,7 +160,7 @@ Best for: DEWALT battery owners who want a wet/dry vac for under $90.
 
 Pros:
 
-- $71.97, one of the lowest prices on the list
+- $71.96, one of the lowest prices on the list
 - Runs on DEWALT 20V MAX batteries up to 5Ah
 - 2.6-gallon tank, larger than the DEWALT, Milwaukee, and CRAFTSMAN 2-gallon vacs
 - 45 CFM airflow and a HEPA filter
@@ -289,7 +289,7 @@ Review: https://toolboxtop10.com/cordless-shop-vacuums.html#B0CMT9ML47
 
 Vacmaster DVOM202P 1101 2.5-Gal 20V Cordless Portable Wet/Dry Vac
 
-Price $69.99, 4.2 stars from 166 Amazon reviews, score 78. 300+/mo.
+Price $56.96, 4.2 stars from 166 Amazon reviews, score 78. 300+/mo.
 
 A compact 2.5-gallon 20V wet/dry vac with a cloth filter, a 4 ft hose, blower function and on-board storage for the hose and six accessories. Vacmaster rates it for about 13 to 15 minutes per charge.
 
@@ -298,7 +298,7 @@ Best for: Quick wet or dry cleanups in a car or small shop.
 Pros:
 
 - 300+ bought last month
-- $69.99
+- $56.96
 - Blower function and six accessories, including a crevice tool
 - On-board hose and accessory storage
 
@@ -357,6 +357,7 @@ None of the vacs here is sold as a dedicated dust extractor. They can connect to
 
 ## What changed
 
+- 2026-12-23: Prices re-checked on 9 of 11 listings. Biggest price moves: the Vacmaster DVOM202P dropped from $69.99 to $56.96.
 - 2026-12-21: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL734B dropped from $138.99 to $125.69.
 - 2026-12-20: Prices re-checked on 10 of 11 listings. Biggest price moves: the Vacmaster DVOM202P rose from $56.98 to $69.99.
 - 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 0880-20 rose from $144.99 to $157.98; the JESIMAIK Cordless Shop Vac 4.2 gal dropped from $119.99 to $109.99.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-reciprocating-saws.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BDCR20C at $69.99, rated 4.6 stars from 10,104 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the BLACK+DECKER BDCR20C at $69.99, rated 4.6 stars from 10,104 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [BLACK+DECKER BDCR20C](https://www.amazon.com/dp/B076HPKK19?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.6 stars (10,104 reviews). BLACK+DECKER's 20V MAX saw sold as a kit with a battery and charger, so it cuts out of the box. Tool-free blade changes, a pivoting shoe and a variable-speed trigger.
 - Best Budget: [SEESII Recip Kit](https://www.amazon.com/dp/B0DPW3VYX5?tag=toolboxtop10-20&linkCode=ll1), $53.99, 4.4 stars (850 reviews). A loaded budget kit — two 4.0Ah batteries, charger, and blades for about $70. No brand pedigree, but a lot of runtime and everything you need to start cutting out of the box.
@@ -32,7 +32,7 @@ A reciprocating saw (the tool everyone calls a Sawzall) pushes a long blade back
 | 7 | [Milwaukee 2719-20](https://www.amazon.com/dp/B076JHJKR8?tag=toolboxtop10-20&linkCode=ll1) | $138.75 | 4.8 | 6635 | 87 |  |
 | 8 | [CRAFTSMAN CMCS300B](https://www.amazon.com/dp/B07KKHC784?tag=toolboxtop10-20&linkCode=ll1) | $70.32 | 4.7 | 1618 | 87 |  |
 | 9 | [BLACK+DECKER BLRS78E1](https://www.amazon.com/dp/B0GXGB1PYP?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.3 | 57 | 87 |  |
-| 10 | [RYOBI PCL515B](https://www.amazon.com/dp/B0B88R7HWB?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.6 | 1738 | 86 |  |
+| 10 | [RYOBI PCL515B](https://www.amazon.com/dp/B0B88R7HWB?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.6 | 1738 | 86 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -278,7 +278,7 @@ Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B0GXGB1PYP
 
 RYOBI ONE+ 18V Cordless Reciprocating Saw (tool only)
 
-Price $59.98, 4.6 stars from 1738 Amazon reviews, score 86. 1K+/mo.
+Price $54.99, 4.6 stars from 1738 Amazon reviews, score 86. 1K+/mo.
 
 The pick if you're already on RYOBI ONE+. A 3,400-SPM saw with a 1-inch stroke and tool-free blade change, sold as a bare tool. Add a ONE+ battery and go.
 
@@ -343,6 +343,7 @@ Buy on the same platform as tools you already own (DEWALT 20V MAX, Milwaukee M18
 
 ## What changed
 
+- 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI PCL515B dropped from $59.98 to $54.99.
 - 2026-12-21: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-21: Full audit: re-checked every listing against Amazon. The DEWALT DCS387B is no longer available and the BLACK+DECKER BDCR20B has dropped down the rankings, so they were replaced by the FULLYEA FSS103 and BLACK+DECKER BLRS78E1.
 - 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL515B rose from $46 to $58.

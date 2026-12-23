@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hand-saws.csv
 
 ## Quick answer
 
-Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,048 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,048 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.7 stars (1,048 reviews). A 10-inch double-edge pull saw with induction-hardened SK5 teeth: a coarse 7-12 TPI rip edge and an 18 TPI crosscut edge. The blade swaps out with one screw.
 - Best Budget: [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.6 stars (5,262 reviews). IRWIN's coping saw: a flat-bar frame with a 5-1/2 inch throat and a 6-1/2 inch, 17-point high-speed steel blade for tight curves and coped trim joints.

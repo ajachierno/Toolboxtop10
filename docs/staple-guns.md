@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/staple-guns.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,957 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,957 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [WORKPRO W023035](https://www.amazon.com/dp/B087BP39S5?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.5 stars (6,957 reviews). A 6-in-1 gun that takes T50 staples and five other fastener types with no adjustment, a high/low power lever and a handle lock for storage.
 - Best Budget: [THINKWORK W6150](https://www.amazon.com/dp/B0C93X6XPH?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.2 stars (2,059 reviews). A light-duty squeeze stapler for JT21 staples, with 1,600 staples in three sizes, a magnetic staple remover and a handle lock. The gun weighs about 5 oz.

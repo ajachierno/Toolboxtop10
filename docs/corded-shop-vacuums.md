@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-shop-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the CRAFTSMAN CMXEVBE17595 at $124.99, rated 4.7 stars from 8,665 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the CRAFTSMAN CMXEVBE17595 at $124.99, rated 4.7 stars from 8,665 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [CRAFTSMAN CMXEVBE17595](https://www.amazon.com/dp/B07H84CNG9?tag=toolboxtop10-20&linkCode=ll1), $124.99, 4.7 stars (8,665 reviews). The big garage vac: 16 gallons, 6.5 peak HP, a 2-1/2 in. hose, and an oversized drain for flooded basements. It's 26 lb and needs floor space, but it swallows sawdust and water that would choke a small vac.
 - Best Budget: [STANLEY SL18116P](https://www.amazon.com/dp/B00IS94BWS?tag=toolboxtop10-20&linkCode=ll1), $57.39, 4.6 stars (14,691 reviews). The most-reviewed shop vac on Amazon: a 6-gallon, 4 peak HP vac with a rear blower port for under $60. It suits garage, car, and small-shop cleanup where you don't need a big tank.
@@ -24,12 +24,12 @@ A shop vac picks up sawdust, drywall dust, water, and whatever else would wreck 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [CRAFTSMAN CMXEVBE17595](https://www.amazon.com/dp/B07H84CNG9?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.7 | 8665 | 94 | Best Overall |
 | 2 | [DEWALT DXV12P](https://www.amazon.com/dp/B07BYGDFKB?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.7 | 2206 | 94 |  |
-| 3 | [DEWALT DXV06P](https://www.amazon.com/dp/B07BY8BZ3K?tag=toolboxtop10-20&linkCode=ll1) | $108.10 | 4.7 | 5788 | 90 |  |
-| 4 | [Shop-Vac 5989305](https://www.amazon.com/dp/B075MWCF8L?tag=toolboxtop10-20&linkCode=ll1) | $76.48 | 4.4 | 3565 | 85 |  |
+| 3 | [DEWALT DXV06P](https://www.amazon.com/dp/B07BY8BZ3K?tag=toolboxtop10-20&linkCode=ll1) | $108.09 | 4.7 | 5788 | 90 |  |
+| 4 | [Shop-Vac 5989305](https://www.amazon.com/dp/B075MWCF8L?tag=toolboxtop10-20&linkCode=ll1) | $76.49 | 4.4 | 3565 | 85 |  |
 | 5 | [STANLEY SL18116P](https://www.amazon.com/dp/B00IS94BWS?tag=toolboxtop10-20&linkCode=ll1) | $57.39 | 4.6 | 14691 | 83 | Best Budget |
 | 6 | [CRAFTSMAN CMXEVBE17250](https://www.amazon.com/dp/B07QXWG93C?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.4 | 10459 | 82 |  |
 | 7 | [Vacmaster VBVB611PF 1101](https://www.amazon.com/dp/B0989THQLK?tag=toolboxtop10-20&linkCode=ll1) | $78.97 | 4.5 | 2324 | 82 |  |
-| 8 | [Shop-Vac 5922805](https://www.amazon.com/dp/B0DF93DC4H?tag=toolboxtop10-20&linkCode=ll1) | $67.98 | 4.5 | 609 | 82 |  |
+| 8 | [Shop-Vac 5922805](https://www.amazon.com/dp/B0DF93DC4H?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.5 | 609 | 82 |  |
 | 9 | [Vacmaster VOC508S 1101](https://www.amazon.com/dp/B08P1M8NX2?tag=toolboxtop10-20&linkCode=ll1) | $67.48 | 4.5 | 3095 | 78 |  |
 | 10 | [Amazon Basics VO407S](https://www.amazon.com/dp/B09T3W8VSY?tag=toolboxtop10-20&linkCode=ll1) | $58.49 | 4.4 | 2852 | 78 |  |
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B07BYGDFKB
 
 DEWALT DXV06P 6 Gallon 4 Peak HP Poly Wet/Dry Vacuum with Blower
 
-Price $108.10, 4.7 stars from 5788 Amazon reviews, score 90. 400+/mo.
+Price $108.09, 4.7 stars from 5788 Amazon reviews, score 90. 400+/mo.
 
 A compact 6-gallon vac with a full-size 1-7/8 in. hose, rubberized casters, and a blower port. It's the one to buy if you want a jobsite-size hose on a vac you can lift into a truck.
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B07BY8BZ3K
 
 Shop-Vac 5989305 5 Gallon 4.5 Peak HP Wet/Dry Vacuum with Blower Function
 
-Price $76.48, 4.4 stars from 3565 Amazon reviews, score 85. 2K+/mo.
+Price $76.49, 4.4 stars from 3565 Amazon reviews, score 85. 2K+/mo.
 
 A 5-gallon stainless vac from the brand that named the category, with a full dolly, rear blower port, and three extension wands.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B0989THQLK
 
 Shop-Vac 5922805 8 Gallon 4.5 Peak HP Wet/Dry Vacuum with Blower Function
 
-Price $67.98, 4.5 stars from 609 Amazon reviews, score 82. 2K+/mo.
+Price $67.99, 4.5 stars from 609 Amazon reviews, score 82. 2K+/mo.
 
 An 8-gallon, 4.5 peak HP wet/dry vac on casters with a 95 CFM blower port, and the first non-sponsored result in Amazon's shop vac search. It comes with three extension wands, floor, gulper and crevice nozzles, a cartridge filter, a filter bag and a foam sleeve.
 

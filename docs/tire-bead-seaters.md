@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tire-bead-seaters.csv
 
 ## Quick answer
 
-Our top pick is the TOOLUXE 30007L at $91.13, rated 4.6 stars from 889 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the TOOLUXE 30007L at $91.13, rated 4.6 stars from 889 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [TOOLUXE 30007L](https://www.amazon.com/dp/B007SWZ7EC?tag=toolboxtop10-20&linkCode=ll1), $91.13, 4.6 stars (889 reviews). A CE-approved steel tank with an automatic safety valve and a lipped metal barrel, rated 4.6 stars across nearly 900 reviews.
 - Best Budget: [VEVOR XJC-019](https://www.amazon.com/dp/B0CB8M75GC?tag=toolboxtop10-20&linkCode=ll1), $65.90, 4.5 stars (843 reviews). The best-selling bead seater we found. A 5-gallon aluminum tank with a liquid-damped gauge, a safety valve that vents above 135 to 145 psi, and a long duck-bill barrel.

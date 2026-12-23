@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/ratcheting-wrench-sets.csv
 
 ## Quick answer
 
-Our top pick is the CRAFTSMAN CMMT87220 at $69, rated 4.8 stars from 673 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the CRAFTSMAN CMMT87220 at $69, rated 4.8 stars from 673 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [CRAFTSMAN CMMT87220](https://www.amazon.com/dp/B0DPGJVJZV?tag=toolboxtop10-20&linkCode=ll1), $69.00, 4.8 stars (673 reviews). A 90-tooth CRAFTSMAN set that needs only a 4-degree swing, with large size markings and a case, rated 4.8 stars.
 - Best Budget: [DISEN 22-piece](https://www.amazon.com/dp/B08T6KW58N?tag=toolboxtop10-20&linkCode=ll1), $44.24, 4.7 stars (2,182 reviews). A 22-piece metric and SAE set of fixed-head ratcheting wrenches with an organizer bag, rated 4.7 stars, for about $42.
-- Money No Object: [GEARWRENCH 86702](https://www.amazon.com/dp/B09CHJ5XZQ?tag=toolboxtop10-20&linkCode=ll1), $312.72, 4.7 stars (478 reviews). A 30-piece metric and SAE set with off-corner loading to reduce rounded bolts and a limited lifetime warranty.
+- Money No Object: [GEARWRENCH 86702](https://www.amazon.com/dp/B09CHJ5XZQ?tag=toolboxtop10-20&linkCode=ll1), $313.25, 4.7 stars (478 reviews). A 30-piece metric and SAE set with off-corner loading to reduce rounded bolts and a limited lifetime warranty.
 - Skip: HORUSDY 22-Piece. A popular set whose listing contradicts itself on how many wrenches you get and which sizes they are.
 
 A ratcheting wrench turns a bolt without lifting off, which saves time anywhere a socket won't fit. We ranked 10 best-sellers from GEARWRENCH, CRAFTSMAN, Klein Tools, WORKPRO and value brands on rating, review volume and features (metric and SAE sizes, flex heads, storage and a 90-tooth ratchet).
@@ -26,13 +26,13 @@ A ratcheting wrench turns a bolt without lifting off, which saves time anywhere 
 | 1 | [CRAFTSMAN CMMT87220](https://www.amazon.com/dp/B0DPGJVJZV?tag=toolboxtop10-20&linkCode=ll1) | $69.00 | 4.8 | 673 | 93 | Best Overall |
 | 2 | [SUZUME SM2324](https://www.amazon.com/dp/B0CZ99CNY1?tag=toolboxtop10-20&linkCode=ll1) | $83.58 | 4.7 | 593 | 93 |  |
 | 3 | [DISEN 22-piece](https://www.amazon.com/dp/B08T6KW58N?tag=toolboxtop10-20&linkCode=ll1) | $44.24 | 4.7 | 2182 | 88 | Best Budget |
-| 4 | [GRENPRO 071063](https://www.amazon.com/dp/B0CL1WBXG6?tag=toolboxtop10-20&linkCode=ll1) | $63.99 | 4.7 | 1152 | 88 |  |
+| 4 | [GRENPRO 071063](https://www.amazon.com/dp/B0CL1WBXG6?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.7 | 1152 | 88 |  |
 | 5 | [ELEAD E70031](https://www.amazon.com/dp/B0CN2DBC1M?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.7 | 572 | 88 |  |
 | 6 | [WORKPRO W003320A](https://www.amazon.com/dp/B06ZY3DG6P?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.7 | 8224 | 87 |  |
-| 7 | [WORKPRO W003377AE](https://www.amazon.com/dp/B0CQKVK1KR?tag=toolboxtop10-20&linkCode=ll1) | $84.99 | 4.6 | 520 | 87 |  |
-| 8 | [VEVOR J0030H](https://www.amazon.com/dp/B0DQCTYZ53?tag=toolboxtop10-20&linkCode=ll1) | $83.20 | 4.6 | 440 | 87 |  |
+| 7 | [WORKPRO W003377AE](https://www.amazon.com/dp/B0CQKVK1KR?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.6 | 520 | 87 |  |
+| 8 | [VEVOR J0030H](https://www.amazon.com/dp/B0DQCTYZ53?tag=toolboxtop10-20&linkCode=ll1) | $70.24 | 4.6 | 440 | 87 |  |
 | 9 | [Klein Tools 69408G](https://www.amazon.com/dp/B0D721FTJ3?tag=toolboxtop10-20&linkCode=ll1) | $79.98 | 4.8 | 416 | 87 |  |
-| 10 | [GEARWRENCH 86702](https://www.amazon.com/dp/B09CHJ5XZQ?tag=toolboxtop10-20&linkCode=ll1) | $312.72 | 4.7 | 478 | 83 | Money No Object |
+| 10 | [GEARWRENCH 86702](https://www.amazon.com/dp/B09CHJ5XZQ?tag=toolboxtop10-20&linkCode=ll1) | $313.25 | 4.7 | 478 | 83 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/ratcheting-wrench-sets.html#B08T6KW58N
 
 GRENPRO 22-Piece Ratcheting Wrench Set, SAE and Metric
 
-Price $63.99, 4.7 stars from 1152 Amazon reviews, score 88. 900+/mo.
+Price $62.99, 4.7 stars from 1152 Amazon reviews, score 88. 900+/mo.
 
 A 22-piece metric and SAE set in a roll-up pouch with each size printed on it.
 
@@ -192,7 +192,7 @@ Review: https://toolboxtop10.com/ratcheting-wrench-sets.html#B06ZY3DG6P
 
 WORKPRO 22-Piece Ratcheting Wrench Set with 180° Flex Head
 
-Price $84.99, 4.6 stars from 520 Amazon reviews, score 87. 1K+/mo.
+Price $99.99, 4.6 stars from 520 Amazon reviews, score 87. 1K+/mo.
 
 A 22-piece metric and SAE set with 180-degree flex heads for reaching bolts at awkward angles, and 1,000+ sold last month.
 
@@ -218,7 +218,7 @@ Review: https://toolboxtop10.com/ratcheting-wrench-sets.html#B0CQKVK1KR
 
 VEVOR 30-Piece Ratcheting Combination Wrench Set, 72 Teeth (J0030H)
 
-Price $83.20, 4.6 stars from 440 Amazon reviews, score 87. 2K+/mo.
+Price $70.24, 4.6 stars from 440 Amazon reviews, score 87. 2K+/mo.
 
 A 30-piece set that runs up to 24 mm, larger than most sets here, with a storage rack.
 
@@ -270,7 +270,7 @@ Review: https://toolboxtop10.com/ratcheting-wrench-sets.html#B0D721FTJ3
 
 GEARWRENCH 30-Piece 12-Point SAE/Metric Ratcheting Combination Wrench Set (86702)
 
-Price $312.72, 4.7 stars from 478 Amazon reviews, score 83. 300+/mo.
+Price $313.25, 4.7 stars from 478 Amazon reviews, score 83. 300+/mo.
 
 A 30-piece metric and SAE set with off-corner loading to reduce rounded bolts and a limited lifetime warranty.
 
@@ -332,6 +332,7 @@ Ratcheting mechanisms aren't meant for breaking loose seized bolts. Break them f
 
 ## What changed
 
+- 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W003377AE rose from $84.99 to $99.99; the VEVOR J0030H dropped from $83.20 to $70.24.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the DISEN 22-piece dropped from $58.99 to $44.24.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR J0030H rose from $70.24 to $83.20.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the ELEAD E70031 rose from $44.99 to $52.99.

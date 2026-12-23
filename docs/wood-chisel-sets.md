@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wood-chisel-sets.csv
 
 ## Quick answer
 
-Our top pick is the ENERTWIST ET-WCS-13 at $40.84, rated 4.7 stars from 455 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the ENERTWIST ET-WCS-13 at $40.84, rated 4.7 stars from 455 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [ENERTWIST ET-WCS-13](https://www.amazon.com/dp/B08LGFVNSC?tag=toolboxtop10-20&linkCode=ll1), $40.84, 4.7 stars (455 reviews). Eight chisels from 1/4 to 1-1/2 inches, the most sizes here, with strike caps, a sharpening stone, a honing guide and a hard case.
 - Best Budget: [HURRICANE HK-BBPR-ZWV0](https://www.amazon.com/dp/B07GGYNHSQ?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.7 stars (7,091 reviews). The best-selling chisel set here: four CR-V bevel-edge chisels in the four sizes most people use, with blade guards, for about $13.
@@ -24,7 +24,7 @@ A good set of chisels fits hinges, cleans out joints and pares wood to a line. W
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [ENERTWIST ET-WCS-13](https://www.amazon.com/dp/B08LGFVNSC?tag=toolboxtop10-20&linkCode=ll1) | $40.84 | 4.7 | 455 | 97 | Best Overall |
-| 2 | [WORKPRO W043013AR](https://www.amazon.com/dp/B0DPY6TRFZ?tag=toolboxtop10-20&linkCode=ll1) | $28.59 | 4.6 | 269 | 96 |  |
+| 2 | [WORKPRO W043013AR](https://www.amazon.com/dp/B0DPY6TRFZ?tag=toolboxtop10-20&linkCode=ll1) | $28.66 | 4.6 | 269 | 96 |  |
 | 3 | [Amazon Basics DS-CHAMZ004](https://www.amazon.com/dp/B07V8X5W5R?tag=toolboxtop10-20&linkCode=ll1) | $25.56 | 4.7 | 8237 | 92 |  |
 | 4 | [DEWALT DWHT16862](https://www.amazon.com/dp/B085G4WXP1?tag=toolboxtop10-20&linkCode=ll1) | $16.49 | 4.8 | 1140 | 87 |  |
 | 5 | [EZARC 812295](https://www.amazon.com/dp/B07M87G655?tag=toolboxtop10-20&linkCode=ll1) | $43.97 | 4.6 | 926 | 86 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/wood-chisel-sets.html#B08LGFVNSC
 
 WORKPRO 10-Piece Wood Chisel Set with Sharpening Stone, Honing Guide and Case (W043013AR)
 
-Price $28.59, 4.6 stars from 269 Amazon reviews, score 96. 800+/mo.
+Price $28.66, 4.6 stars from 269 Amazon reviews, score 96. 800+/mo.
 
 Six chisels with strike caps, a two-sided stone, a honing guide and a case, the most complete kit here for under $30.
 

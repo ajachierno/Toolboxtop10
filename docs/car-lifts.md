@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/car-lifts.csv
 
 ## Quick answer
 
-Our top pick is the Albott 7,000 lb Portable Lift at $1,399.99, rated 4.1 stars from 170 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Albott 7,000 lb Portable Lift at $1,329.99, rated 4.1 stars from 170 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [Albott 7,000 lb Portable Lift](https://www.amazon.com/dp/B0DL62S4ZH?tag=toolboxtop10-20&linkCode=ll1), $1,399.99, 4.1 stars (170 reviews). Amazon's #1 seller in Clearfloor Lifts. Two portable frames with height-adjustable posts and extension plates raise most cars and SUVs 28 inches, then fold and roll against a wall.
+- Best Overall: [Albott 7,000 lb Portable Lift](https://www.amazon.com/dp/B0DL62S4ZH?tag=toolboxtop10-20&linkCode=ll1), $1,329.99, 4.1 stars (170 reviews). Amazon's #1 seller in Clearfloor Lifts. Two portable frames with height-adjustable posts and extension plates raise most cars and SUVs 28 inches, then fold and roll against a wall.
 - Best Budget: [VEVOR MR8054-4](https://www.amazon.com/dp/B0GK1BYJS8?tag=toolboxtop10-20&linkCode=ll1), $859.99, 3.9 stars (252 reviews). A manual scissor lift for one end or one side of a car: you drive the screw with a power drill or the hand crank, and it lifts 5.9 to 23 inches with three tilt angles. Amazon's #1 seller in Clearfloor Lifts.
 - Money No Object: [KATOOL 4-H95](https://www.amazon.com/dp/B0FX9CL7NH?tag=toolboxtop10-20&linkCode=ll1), $3,358.00, 4.3 stars (8 reviews). A 9,500 lb drive-on four-post that plugs into 110V and reaches 79 inches in about 50 seconds. Casters, aluminum ramps, a jack tray and drip trays come in the box, so it doubles as parking storage.
 - Skip: EliteEdge 7,000 lb Portable Lift. It's one of the cheapest two-frame portable lifts here, but the listing contradicts itself on the one number that keeps a car off your chest. The Albott costs about $350 more and gives one consistent rating.
@@ -23,7 +23,7 @@ A car lift replaces jack stands and lets you work under the car in comfort. Amaz
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Albott 7,000 lb Portable Lift](https://www.amazon.com/dp/B0DL62S4ZH?tag=toolboxtop10-20&linkCode=ll1) | $1,399.99 | 4.1 | 170 | 75 | Best Overall |
+| 1 | [Albott 7,000 lb Portable Lift](https://www.amazon.com/dp/B0DL62S4ZH?tag=toolboxtop10-20&linkCode=ll1) | $1,329.99 | 4.1 | 170 | 75 | Best Overall |
 | 2 | [VEVOR JT-7000](https://www.amazon.com/dp/B0D78XW11Z?tag=toolboxtop10-20&linkCode=ll1) | $1,599.90 | 3.9 | 252 | 74 |  |
 | 3 | [VEVOR MR8054-4](https://www.amazon.com/dp/B0GK1BYJS8?tag=toolboxtop10-20&linkCode=ll1) | $859.99 | 3.9 | 252 | 74 | Best Budget |
 | 4 | [KATOOL M110](https://www.amazon.com/dp/B0B17MLZM3?tag=toolboxtop10-20&linkCode=ll1) | $2,099.00 | 4.2 | 41 | 71 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Albott 7,000 lb Portable Car Lift with Extension Plates
 
-Price $1,399.99, 4.1 stars from 170 Amazon reviews, score 75.
+Price $1,329.99, 4.1 stars from 170 Amazon reviews, score 75.
 
 Amazon's #1 seller in Clearfloor Lifts. Two portable frames with height-adjustable posts and extension plates raise most cars and SUVs 28 inches, then fold and roll against a wall.
 

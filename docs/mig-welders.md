@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mig-welders.csv
 
 ## Quick answer
 
-Our top pick is the YESWELDER MIG-205DS PRO at $369.99, rated 4.5 stars from 1,487 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the YESWELDER MIG-205DS PRO at $369.99, rated 4.5 stars from 1,487 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [YESWELDER MIG-205DS PRO](https://www.amazon.com/dp/B07TVCWDGW?tag=toolboxtop10-20&linkCode=ll1), $369.99, 4.5 stars (1,487 reviews). A 200-amp YESWELDER that adds spool-gun aluminum welding to gas MIG, flux core, stick and lift TIG, with 1,487 reviews.
 - Best Budget: [BESTMIG FLUX-135](https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.6 stars (483 reviews). A beginner flux-core welder that ships with a helmet and gloves, so you can start welding with one purchase.

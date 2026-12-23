@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-rotary-tools.csv
 
 ## Quick answer
 
-Our top pick is the PHALANX PDM-160D at $39.98, rated 4.6 stars from 148 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the PHALANX PDM-160D at $39.98, rated 4.6 stars from 148 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [PHALANX PDM-160D](https://www.amazon.com/dp/B0GTYM1QHG?tag=toolboxtop10-20&linkCode=ll1), $39.98, 4.6 stars (148 reviews). PHALANX's newer kit fixes the older one's wrench chuck with a keyless chuck, bumps the motor to 200 W and tops out at 38,000 rpm, the fastest here.
 - Best Budget: [WEN 2305](https://www.amazon.com/dp/B003BYRFH8?tag=toolboxtop10-20&linkCode=ll1), $22.54, 4.4 stars (17,530 reviews). The most-reviewed rotary tool here and one of the cheapest: variable speed, a spindle lock, a flex shaft and 80 accessories for about $22.

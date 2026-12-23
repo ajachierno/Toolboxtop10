@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bench-grinders.csv
 
 ## Quick answer
 
-Our top pick is the BUCKTOOL TDS-200C4HL at $196.46, rated 4.7 stars from 331 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the BUCKTOOL TDS-200C4HL at $196.46, rated 4.7 stars from 331 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [BUCKTOOL TDS-200C4HL](https://www.amazon.com/dp/B086JYS1Y3?tag=toolboxtop10-20&linkCode=ll1), $196.46, 4.7 stars (331 reviews). A low-speed 8-inch grinder built for woodturners: a 1-1/2-inch-wide wheel that also fits CBN wheels, a 3/4 HP motor, LED light, magnifying eye shield and cast iron base.
 - Best Budget: [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1), $63.99, 4.6 stars (217 reviews). A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.

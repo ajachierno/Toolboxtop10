@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-hedge-trimmers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER LHT2220 at $99, rated 4.7 stars from 7,439 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the BLACK+DECKER LHT2220 at $99, rated 4.7 stars from 7,439 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [BLACK+DECKER LHT2220](https://www.amazon.com/dp/B00602J27E?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.7 stars (7,439 reviews). The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,439 reviews.
 - Money No Object: [EGO HT2601](https://www.amazon.com/dp/B0BRXK7NT2?tag=toolboxtop10-20&linkCode=ll1), $254.00, 4.6 stars (2,047 reviews). The most capable trimmer here: 26-inch dual-action blades that cut up to 1.2-inch branches, a carbon fiber rail with a lifetime warranty and up to 60 minutes per charge.

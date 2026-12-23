@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/mechanic-stools.csv
 
 ## Quick answer
 
-Our top pick is the MaxWorks 80771 at $37.99, rated 4.7 stars from 1,225 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the MaxWorks 80771 at $37.99, rated 4.7 stars from 1,225 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [MaxWorks 80771](https://www.amazon.com/dp/B077VW227N?tag=toolboxtop10-20&linkCode=ll1), $37.99, 4.7 stars (1,225 reviews). A pneumatic stool that adjusts from 15 to 20 inches, with five non-marring casters and a built-in tool tray, rated 4.7 stars, for about $36.
-- Best Budget: [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1), $29.55, 4.4 stars (2,479 reviews). A low, fixed-height creeper seat with a three-section tray, for about $27.
+- Best Budget: [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1), $27.90, 4.4 stars (2,479 reviews). A low, fixed-height creeper seat with a three-section tray, for about $27.
 - Money No Object: [FreekyFit D05-B](https://www.amazon.com/dp/B0D1BHQD2T?tag=toolboxtop10-20&linkCode=ll1), $85.99, 4.6 stars (716 reviews). A taller workbench stool with a backrest and a thick memory foam seat that adjusts from 24.5 to 30 inches.
 - Skip: JOSTZHXIN H05. A small salon-style stool sold as a mechanic stool, with a weight rating higher than any purpose-built garage stool here.
 
@@ -29,8 +29,8 @@ A rolling mechanic stool saves your knees and back on brake jobs, detailing and 
 | 4 | [BIG RED TR6350](https://www.amazon.com/dp/B000COC67O?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.7 | 1716 | 88 |  |
 | 5 | [FreekyFit D05-B](https://www.amazon.com/dp/B0D1BHQD2T?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.6 | 716 | 87 | Money No Object |
 | 6 | [VEVOR 3-tray stool](https://www.amazon.com/dp/B097DGQTLP?tag=toolboxtop10-20&linkCode=ll1) | $59.90 | 4.3 | 1558 | 84 |  |
-| 7 | [BIG RED TR63002](https://www.amazon.com/dp/B0FLCR3GDS?tag=toolboxtop10-20&linkCode=ll1) | $37.01 | 4.8 | 175 | 83 |  |
-| 8 | [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1) | $29.55 | 4.4 | 2479 | 80 | Best Budget |
+| 7 | [BIG RED TR63002](https://www.amazon.com/dp/B0FLCR3GDS?tag=toolboxtop10-20&linkCode=ll1) | $30.99 | 4.8 | 175 | 83 |  |
+| 8 | [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1) | $27.90 | 4.4 | 2479 | 80 | Best Budget |
 | 9 | [MaxWorks 50875](https://www.amazon.com/dp/B0CSCLMBZQ?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.5 | 216 | 80 |  |
 | 10 | [YELLOW JACKET ASLCG-New](https://www.amazon.com/dp/B0FTZY993T?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.3 | 202 | 79 |  |
 
@@ -194,7 +194,7 @@ Review: https://toolboxtop10.com/mechanic-stools.html#B097DGQTLP
 
 BIG RED TR63002 Mechanic Stool with Wheels, Rolling Creeper Seat
 
-Price $37.01, 4.8 stars from 175 Amazon reviews, score 83. 800+/mo.
+Price $30.99, 4.8 stars from 175 Amazon reviews, score 83. 800+/mo.
 
 A low creeper seat with a three-zone tray and locknut-secured casters, rated 4.8 stars.
 
@@ -220,7 +220,7 @@ Review: https://toolboxtop10.com/mechanic-stools.html#B0FLCR3GDS
 
 VEVOR Rolling Creeper Seat, 250 lb, Padded with Tool Tray
 
-Price $29.55, 4.4 stars from 2479 Amazon reviews, score 80. 3K+/mo.
+Price $27.90, 4.4 stars from 2479 Amazon reviews, score 80. 3K+/mo.
 
 A low, fixed-height creeper seat with a three-section tray, for about $27.
 
@@ -333,6 +333,7 @@ Low stools for wheel work rarely have backs. For long sessions at a workbench, a
 
 ## What changed
 
+- 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the BIG RED TR63002 dropped from $37.01 to $30.99.
 - 2026-12-22: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the BIG RED TR63002 rose from $26.99 to $37.01.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the BIG RED TR63002 dropped from $37.01 to $26.99.

@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-22",
-  "lead": "Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 679 Amazon reviews (prices checked Dec 22, 2026).",
+  "as_of": "2026-12-23",
+  "lead": "Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 679 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -56,7 +56,7 @@
     "label": "Money No Object",
     "asin": "B0B59RPC6T",
     "name": "Milwaukee 2684-20",
-    "price": 245.0,
+    "price": 244.98,
     "rating": 4.4,
     "reviews_count": 392,
     "reason": "A pro-grade 15 mm long-throw random orbital: an 8-speed dial plus variable trigger, electronic feedback that holds speed under load, and a lock-on switch for long sessions.",
@@ -125,7 +125,7 @@
    "name": "Milwaukee M18 FUEL 15mm Random Orbital Polisher, Bare Tool (2684-20)",
    "brand": "Milwaukee",
    "model": "2684-20",
-   "price": 245.0,
+   "price": 244.98,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 392,
@@ -140,7 +140,7 @@
     "8 speeds plus variable trigger"
    ],
    "cons": [
-    "$245 bare tool",
+    "$244.98 bare tool",
     "Listing showed only 4 left"
    ],
    "specs": {
@@ -166,7 +166,7 @@
    "name": "VERVEWAVE Cordless Buffer Polisher for Dewalt 20V Battery, 6-Inch Orbital, 1800-5500 RPM (WT8633)",
    "brand": "VERVEWAVE",
    "model": "WT8633",
-   "price": 89.99,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 447,
@@ -412,7 +412,7 @@
    "name": "Milwaukee 2738-20 M18 FUEL Brushless Cordless 7 inch Variable Speed Polisher, Tool Only",
    "brand": "Milwaukee",
    "model": "2738-20",
-   "price": 214.99,
+   "price": 214.93,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1781,
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-23",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the VERVEWAVE WT8633 dropped from $89.99 to $79.99."
+  },
   {
    "date": "2026-12-22",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the VERVEWAVE WT8633 rose from $72.98 to $89.99."

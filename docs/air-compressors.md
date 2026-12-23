@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/air-compressors.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR DOF1500-50V-I at $235.90, rated 4.5 stars from 275 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the VEVOR DOF1500-50V-I at $212.31, rated 4.5 stars from 275 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [VEVOR DOF1500-50V-I](https://www.amazon.com/dp/B0FB2T1NNF?tag=toolboxtop10-20&linkCode=ll1), $235.90, 4.5 stars (275 reviews). A quiet 13-gallon compressor rated at 66 dB, with 4.6 SCFM and 7-inch wheels. Quiet enough for an attached garage or basement shop.
+- Best Overall: [VEVOR DOF1500-50V-I](https://www.amazon.com/dp/B0FB2T1NNF?tag=toolboxtop10-20&linkCode=ll1), $212.31, 4.5 stars (275 reviews). A quiet 13-gallon compressor rated at 66 dB, with 4.6 SCFM and 7-inch wheels. Quiet enough for an attached garage or basement shop.
 - Best Budget: [VEVOR 4.8 Gallon 1.2 HP](https://www.amazon.com/dp/B0BV654FT9?tag=toolboxtop10-20&linkCode=ll1), $135.90, 4.5 stars (489 reviews). The smaller VEVOR: a 4.8-gallon oil-free tank on casters with a 1.2 HP motor, 2.2 CFM at 90 PSI and a 70 dB rating. It suits nail guns and inflation more than spraying.
 - Money No Object: [Klutch 29-gal 2.5 HP](https://www.amazon.com/dp/B0DD36XCXB?tag=toolboxtop10-20&linkCode=ll1), $379.99, 4.4 stars (835 reviews). The biggest compressor here that still runs on a normal 120V outlet: 29 gallons, 5.1 SCFM and 175 PSI, on flat-free tires. It keeps up with continuous air-tool use and spray painting.
 - Skip: MZB MZB-1100H-50-A. A 13-gallon compressor sold on an airflow figure no 110V compressor can deliver. The VEVOR 13-gallon costs about $23 more, publishes a believable 4.6 SCFM, and is rated 66 dB.
@@ -23,7 +23,7 @@ A shop air compressor stores air in a tank so it can run nail guns, inflate tire
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [VEVOR DOF1500-50V-I](https://www.amazon.com/dp/B0FB2T1NNF?tag=toolboxtop10-20&linkCode=ll1) | $235.90 | 4.5 | 275 | 88 | Best Overall |
+| 1 | [VEVOR DOF1500-50V-I](https://www.amazon.com/dp/B0FB2T1NNF?tag=toolboxtop10-20&linkCode=ll1) | $212.31 | 4.5 | 275 | 88 | Best Overall |
 | 2 | [Klutch 20-gal 2 HP](https://www.amazon.com/dp/B0D95VWQB7?tag=toolboxtop10-20&linkCode=ll1) | $279.99 | 4.4 | 835 | 87 |  |
 | 3 | [Klutch 29-gal 2.5 HP](https://www.amazon.com/dp/B0DD36XCXB?tag=toolboxtop10-20&linkCode=ll1) | $379.99 | 4.4 | 835 | 87 | Money No Object |
 | 4 | [Limodot LJ8120K](https://www.amazon.com/dp/B0FM3JBX6Z?tag=toolboxtop10-20&linkCode=ll1) | $170.99 | 4.5 | 967 | 86 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 VEVOR 13-Gallon Air Compressor, 2HP, 4.6 SCFM@90PSI, Oil-Free, 66dB Quiet
 
-Price $235.90, 4.5 stars from 275 Amazon reviews, score 88. 400+/mo.
+Price $212.31, 4.5 stars from 275 Amazon reviews, score 88. 400+/mo.
 
 A quiet 13-gallon compressor rated at 66 dB, with 4.6 SCFM and 7-inch wheels. Quiet enough for an attached garage or basement shop.
 
@@ -343,6 +343,7 @@ Standard pancake compressors are loud, often 80 dB or more. Quiet models with in
 
 ## What changed
 
+- 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR DOF1500-50V-I dropped from $235.90 to $212.31.
 - 2026-12-20: Replaced the Metabo HPT EC914S and CRAFTSMAN CMXECXA0210641C, which Amazon lists as unavailable, and the ECOMAX 0210673A and CRAFTSMAN CMXECXA0200244A, now sold only used, with the Ironton 3-gallon pancake, the CRAFTSMAN CMXECXA0210641B kit and two VEVOR compressors (6.3 and 4.8 gallon). Other prices and ratings re-checked.
 - 2026-12-17: Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes.
 - 2026-12-16: Prices re-checked on 8 of 11 listings. Biggest price moves: the ECOMAX 0210673A dropped from $189.99 to $169.99; the DEWALT DWFP55130 rose from $254.70 to $278.

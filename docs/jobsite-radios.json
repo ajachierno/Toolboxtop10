@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-19",
-  "lead": "Our top pick is the Milwaukee 2950-20 at $349, rated 4.4 stars from 507 Amazon reviews (prices checked Dec 19, 2026).",
+  "as_of": "2026-12-23",
+  "lead": "Our top pick is the Milwaukee 2950-20 at $349, rated 4.4 stars from 507 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0CMB5DQN2",
-    "name": "RYOBI PCL600B",
-    "price": 52.99,
-    "rating": 4.0,
-    "reviews_count": 154,
-    "reason": "The cheapest radio here by far: a compact RYOBI ONE+ unit with a 15-watt speaker, FM radio, USB charging and the longest Bluetooth range listed here.",
-    "amazon_url": "https://www.amazon.com/dp/B0CMB5DQN2?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0033WSDY2",
+    "name": "Sangean LB-100",
+    "price": 96.19,
+    "rating": 4.6,
+    "reviews_count": 2360,
+    "reason": "A plain, rugged AM/FM radio that plugs into the wall. It's rain, dust and shock resistant with a 5-inch speaker and 10 presets, but no Bluetooth and no battery option on this listing.",
+    "amazon_url": "https://www.amazon.com/dp/B0033WSDY2?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B07YVDLDLR",
-  "best_budget": "B0CMB5DQN2",
+  "best_budget": "B0033WSDY2",
   "money_no_object": null
  },
  "products": [
@@ -114,7 +114,7 @@
    "name": "DEWALT 20V MAX Bluetooth Radio, 100 ft Range, Portable for Jobsites (DCR025)",
    "brand": "DEWALT",
    "model": "DCR025",
-   "price": 250.53,
+   "price": 248.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2525,
@@ -154,7 +154,7 @@
    "name": "Milwaukee 2951-20 M12 Lithium-Ion Cordless Radio + Charger (Tool Only)",
    "brand": "Milwaukee",
    "model": "2951-20",
-   "price": 147.73,
+   "price": 147.94,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1388,
@@ -194,7 +194,7 @@
    "name": "BOSCH GPB18V-2CN 18V Cordless Jobsite Radio with Bluetooth 5.0 (Battery Not Included)",
    "brand": "Bosch",
    "model": "GPB18V-2CN",
-   "price": 165.3,
+   "price": 170.63,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 300,
@@ -314,7 +314,7 @@
    "name": "Milwaukee M18 Bluetooth Jobsite Radio, Bare Tool",
    "brand": "Milwaukee",
    "model": "2952-20",
-   "price": 143.99,
+   "price": 129.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 288,
@@ -394,12 +394,12 @@
    "name": "Sangean LB-100 Worksite AM/FM Utility Radio, Tough, Water Resistant",
    "brand": "Sangean",
    "model": "LB-100",
-   "price": 113.0,
+   "price": 96.19,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2360,
    "score": 85,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Anyone who just wants reliable AM/FM in a garage or shop, on any tool brand.",
    "bought_last_month": "200+/mo",
    "verdict": "A plain, rugged AM/FM radio that plugs into the wall. It's rain, dust and shock resistant with a 5-inch speaker and 10 presets, but no Bluetooth and no battery option on this listing.",
@@ -439,7 +439,7 @@
    "rating": 4.0,
    "reviews_count": 154,
    "score": 75,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "RYOBI owners who want music in the garage for little money.",
    "bought_last_month": "200+/mo",
    "verdict": "The cheapest radio here by far: a compact RYOBI ONE+ unit with a 15-watt speaker, FM radio, USB charging and the longest Bluetooth range listed here.",
@@ -476,7 +476,7 @@
    "name": "RIDGID 18V Hybrid JOBSITE Radio with Bluetooth Technology Tool ONLY R84089B",
    "brand": "RIDGID",
    "model": "R84089B",
-   "price": 112.94,
+   "price": 122.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 53,
@@ -516,6 +516,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-23",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Sangean LB-100 dropped from $113 to $96.19; the Milwaukee 2952-20 dropped from $143.99 to $129; the RIDGID R84089B rose from $112.94 to $122.99."
+  },
   {
    "date": "2026-12-22",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2952-20 rose from $129 to $143.99; the RIDGID R84089B dropped from $122.99 to $112.94."

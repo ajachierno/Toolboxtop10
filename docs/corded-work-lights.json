@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-22",
-  "lead": "Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.4 stars from 200 Amazon reviews (prices checked Dec 22, 2026).",
+  "as_of": "2026-12-20",
+  "lead": "Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.4 stars from 200 Amazon reviews (prices checked Dec 20, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -41,16 +41,6 @@
     "reviews_count": 200,
     "reason": "A 4-head, 280 W IP66 tripod light with a remote that switches it on and off, dims it and changes color temperature from warm 3000K to daylight 6500K. The heads detach.",
     "amazon_url": "https://www.amazon.com/dp/B0FCF85D97?tag=toolboxtop10-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Budget",
-    "asin": "B0D3HZP3B9",
-    "name": "Wufoty 2-head tripod",
-    "price": 49.98,
-    "rating": 4.6,
-    "reviews_count": 507,
-    "reason": "Tied for the best rating here: a 2-head stand light with heads that rotate 360°.",
-    "amazon_url": "https://www.amazon.com/dp/B0D3HZP3B9?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +54,7 @@
  },
  "picks": {
   "best_overall": "B0FCF85D97",
-  "best_budget": "B0D3HZP3B9",
+  "best_budget": null,
   "money_no_object": null
  },
  "products": [
@@ -238,7 +228,7 @@
    "name": "Jefedana 21000-Lumen LED Work Light with Stand for Job Site Garage",
    "brand": "Jefedana",
    "model": "3-head tripod",
-   "price": 56.69,
+   "price": 62.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 402,
@@ -320,17 +310,17 @@
    "name": "Wufoty LED Work Lights with Stand, 14000 Lumen, 2-Head Adjustable",
    "brand": "Wufoty",
    "model": "2-head tripod",
-   "price": 49.98,
+   "price": 58.88,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 507,
    "score": 80,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Garage and shop lighting on a budget.",
    "bought_last_month": null,
    "verdict": "Tied for the best rating here: a 2-head stand light with heads that rotate 360°.",
    "pros": [
-    "$49.98",
+    "$58.88",
     "4.6 stars",
     "360° heads"
    ],
@@ -525,6 +515,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-23",
+   "note": "Prices re-checked on 7 of 11 listings. Biggest price moves: the Wufoty 2-head tripod rose from $49.98 to $58.88; the Jefedana 3-head tripod rose from $56.69 to $62.99."
+  },
   {
    "date": "2026-12-21",
    "note": "Prices re-checked on 7 of 11 listings. Biggest price moves: the LUTEC 15000 lm tripod rose from $99.99 to $109.99."

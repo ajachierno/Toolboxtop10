@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tire-pressure-gauges.csv
 
 ## Quick answer
 
-Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,322 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,322 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [JACO JSP-045](https://www.amazon.com/dp/B07VV78RZ1?tag=toolboxtop10-20&linkCode=ll1), $29.90, 4.7 stars (7,322 reviews). A pro digital gauge with dual sensors certified to ±0.5% of full scale, a reading that locks until you reset it, a bleed valve, and solid brass and steel parts.
 - Best Budget: [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1), $5.49, 4.7 stars (6,499 reviews). Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.

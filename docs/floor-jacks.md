@@ -10,10 +10,11 @@ Data (CSV): https://toolboxtop10.com/floor-jacks.csv
 
 ## Quick answer
 
-Our top pick is the AV Steel AV-300102F at $169.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the AV Steel AV-300102F at $159.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [AV Steel AV-300102F](https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1), $169.99, 4.6 stars (262 reviews). The widest lift range here: a 3-1/8-inch entry that slides under low cars and a 19-7/8-inch top that reaches SUVs, with a dual-piston pump, a 3-ton rating and the ANSI/ASME PASE standard.
+- Best Overall: [AV Steel AV-300102F](https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1), $159.99, 4.6 stars (262 reviews). The widest lift range here: a 3-1/8-inch entry that slides under low cars and a 19-7/8-inch top that reaches SUVs, with a dual-piston pump, a 3-ton rating and the ANSI/ASME PASE standard.
 - Best Budget: [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1), $53.67, 4.4 stars (2,041 reviews). The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.
+- Money No Object: [Jack Boss AS830011L](https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1), $169.99, 4.4 stars (902 reviews). An aluminum-and-steel racing jack, each one factory tested to 1.5 times its 3-ton rating, with a dual-piston pump, an 18-inch lift and the ANSI/ASME PASE standard.
 - Skip: TONDA TD050114. A small jack with an unclear rating and too little lift for most vehicles. For $6 more, the DNA Motoring 2-ton has a clear rating, lifts higher and rates better.
 
 A floor jack lifts one corner or end of a vehicle so you can set jack stands under it. We ranked 10 best-sellers on rating, review volume and features (a dual-piston pump for faster lifting, a low entry height, at least 18 inches of lift, 3-ton capacity and a stated ANSI/ASME safety standard). Match the jack to the vehicle: low-profile jacks slide under sports cars and sedans, high-lift jacks reach SUVs and trucks. They run from about $46 for DNA Motoring's 2-ton to $170 for Jack Boss's aluminum 3-ton. Never work under a car held only by a jack.
@@ -22,14 +23,14 @@ A floor jack lifts one corner or end of a vehicle so you can set jack stands und
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [AV Steel AV-300102F](https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.6 | 262 | 96 | Best Overall |
-| 2 | [Jack Boss AS830011L](https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.4 | 902 | 95 |  |
+| 1 | [AV Steel AV-300102F](https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.6 | 262 | 96 | Best Overall |
+| 2 | [Jack Boss AS830011L](https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.4 | 902 | 95 | Money No Object |
 | 3 | [VEVOR K500](https://www.amazon.com/dp/B0BR55WLJH?tag=toolboxtop10-20&linkCode=ll1) | $159.56 | 4.4 | 495 | 95 |  |
 | 4 | [AV Steel AV-300101F](https://www.amazon.com/dp/B0D2V3L271?tag=toolboxtop10-20&linkCode=ll1) | $138.99 | 4.6 | 361 | 87 |  |
 | 5 | [Maxority MAX1901-20MIX](https://www.amazon.com/dp/B0DP7QCCMX?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.7 | 652 | 85 |  |
 | 6 | [VEVOR S385](https://www.amazon.com/dp/B0BT8XB4MK?tag=toolboxtop10-20&linkCode=ll1) | $67.90 | 4.3 | 1772 | 82 |  |
 | 7 | [LARBANKE S460-X](https://www.amazon.com/dp/B0GY3MRZG2?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 337 | 82 |  |
-| 8 | [BIG RED T83006](https://www.amazon.com/dp/B0028JW4PU?tag=toolboxtop10-20&linkCode=ll1) | $122.70 | 4.3 | 3963 | 81 |  |
+| 8 | [BIG RED T83006](https://www.amazon.com/dp/B0028JW4PU?tag=toolboxtop10-20&linkCode=ll1) | $122.62 | 4.3 | 3963 | 81 |  |
 | 9 | [AV Steel AV-250102F](https://www.amazon.com/dp/B0D2J99MFG?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 561 | 80 |  |
 | 10 | [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1) | $53.67 | 4.4 | 2041 | 75 | Best Budget |
 
@@ -39,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 AV Steel Low Profile Floor Jack 3 Ton (6600 lbs), Dual Pistons Quick Lift Pump, 3-1/8" to 19-7/8" (AV-300102F)
 
-Price $169.99, 4.6 stars from 262 Amazon reviews, score 96. 100+/mo.
+Price $159.99, 4.6 stars from 262 Amazon reviews, score 96. 100+/mo.
 
 The widest lift range here: a 3-1/8-inch entry that slides under low cars and a 19-7/8-inch top that reaches SUVs, with a dual-piston pump, a 3-ton rating and the ANSI/ASME PASE standard.
 
@@ -53,7 +54,7 @@ Pros:
 
 Cons:
 
-- $169.99
+- $159.99
 - Weight not listed
 
 Specs: capacity: 3 ton (6,600 lb); range: 3-1/8 to 19-7/8 in; pump: Dual piston; warranty: 1 year
@@ -61,7 +62,7 @@ Specs: capacity: 3 ton (6,600 lb); range: 3-1/8 to 19-7/8 in; pump: Dual piston;
 Buy on Amazon: https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/floor-jacks.html#B0DJMM1Q7S
 
-### 2. Jack Boss AS830011L
+### 2. Jack Boss AS830011L (Money No Object)
 
 Jack Boss 3 Ton Low Profile Aluminum and Steel Racing Floor Jack with Dual Pistons, 3-15/16" to 18-5/16" (AS830011L)
 
@@ -221,7 +222,7 @@ Review: https://toolboxtop10.com/floor-jacks.html#B0GY3MRZG2
 
 BIG RED Hydraulic Trolley Service/Floor Jack with Extra Saddle (SUVs and Extended Height Trucks), 3 Ton (T83006)
 
-Price $122.70, 4.3 stars from 3963 Amazon reviews, score 81. 1K+/mo.
+Price $122.62, 4.3 stars from 3963 Amazon reviews, score 81. 1K+/mo.
 
 The most-reviewed jack here and the highest lift: an extra-long saddle neck reaches 20-7/8 inches for trucks and SUVs, with a 3-ton rating for about $90.
 
@@ -231,7 +232,7 @@ Pros:
 
 - 20-7/8-in max lift, the highest here
 - 3,963 reviews
-- 3 ton for $122.70
+- 3 ton for $122.62
 
 Cons:
 

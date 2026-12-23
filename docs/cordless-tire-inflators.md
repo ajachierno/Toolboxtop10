@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-tire-inflators.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCC020IB at $120.41, rated 4.6 stars from 18,927 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the DEWALT DCC020IB at $122.85, rated 4.6 stars from 18,927 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1), $120.41, 4.6 stars (18,927 reviews). Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.
+- Best Overall: [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1), $122.85, 4.6 stars (18,927 reviews). Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.
 - Best Budget: [AstroAI L7](https://www.amazon.com/dp/B0CS3B7MD8?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.3 stars (22,512 reviews). By far the best-selling inflator here (40,000+ a month): a sub-1-lb pump with presets, auto-off and a 4,000 mAh battery that tops up about 8 tires per charge.
 - Skip: OlarHike TIC3V401. A best-selling $30 pump whose listing contradicts itself on pressure and weight. The AstroAI L7 costs less and lists its battery capacity and weight.
 
@@ -22,16 +22,16 @@ A cordless tire inflator tops off a low tire in a minute or two with no gas stat
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1) | $120.41 | 4.6 | 18927 | 91 | Best Overall |
+| 1 | [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1) | $122.85 | 4.6 | 18927 | 91 | Best Overall |
 | 2 | [AVID POWER 20V inflator](https://www.amazon.com/dp/B07CTGM2LD?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.4 | 28979 | 86 |  |
 | 3 | [Fanttik X8 APEX](https://www.amazon.com/dp/B09YD2D96V?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 6774 | 86 |  |
-| 4 | [ETENWOLF Vortex S6](https://www.amazon.com/dp/B0CGLTPKBZ?tag=toolboxtop10-20&linkCode=ll1) | $122.99 | 4.6 | 3336 | 86 |  |
+| 4 | [ETENWOLF Vortex S6](https://www.amazon.com/dp/B0CGLTPKBZ?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.6 | 3336 | 86 |  |
 | 5 | [AstroAI Cordless 160 PSI](https://www.amazon.com/dp/B0948WY5YX?tag=toolboxtop10-20&linkCode=ll1) | $54.98 | 4.5 | 17137 | 82 |  |
 | 6 | [AstroAI AIRUN H2 Pro](https://www.amazon.com/dp/B0GGGTLJ9F?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 3769 | 81 |  |
 | 7 | [KeenPower KPYC218](https://www.amazon.com/dp/B0BYSJVD3F?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.3 | 4316 | 80 |  |
 | 8 | [CRAFTSMAN CMCE521B](https://www.amazon.com/dp/B0CMBZ6R3V?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.6 | 1878 | 80 |  |
 | 9 | [AstroAI L7](https://www.amazon.com/dp/B0CS3B7MD8?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.3 | 22512 | 74 | Best Budget |
-| 10 | [Airmoto Airmoto](https://www.amazon.com/dp/B094DMH7ZM?tag=toolboxtop10-20&linkCode=ll1) | $63.99 | 4.2 | 29980 | 73 |  |
+| 10 | [Airmoto Airmoto](https://www.amazon.com/dp/B094DMH7ZM?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.2 | 29980 | 73 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX Tire Inflator Portable Air Compressor, Auto Shut Off, LED Light, Tool Only (DCC020IB)
 
-Price $120.41, 4.6 stars from 18927 Amazon reviews, score 91. 10K+/mo.
+Price $122.85, 4.6 stars from 18927 Amazon reviews, score 91. 10K+/mo.
 
 Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.
 
@@ -54,7 +54,7 @@ Pros:
 Cons:
 
 - 6.4 lbs
-- $120.41 bare tool
+- $122.85 bare tool
 
 Specs: power: DEWALT 20V MAX, 12V car plug or 110V wall; weight: 6.4 lb; extras: High-volume mode, LED, 3-year warranty
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/cordless-tire-inflators.html#B09YD2D96V
 
 ETENWOLF VORTEX S6 Tire Inflator Portable Air Compressor, Cordless Air Pump
 
-Price $122.99, 4.6 stars from 3336 Amazon reviews, score 86. 6K+/mo.
+Price $119.99, 4.6 stars from 3336 Amazon reviews, score 86. 6K+/mo.
 
 The truck owner's inflator: dual cylinders and 1.5 CFM fill a 31-inch tire from 30 to 35 PSI in about a minute, a 19,200 mAh battery handles 18 F-150 tires per charge, and it runs continuously without overheating.
 
@@ -131,7 +131,7 @@ Pros:
 
 Cons:
 
-- $122.99
+- $119.99
 - Weight not listed
 
 Specs: power: Built-in 19,200 mAh, USB-C; max psi: 160 psi; airflow: 1.5 CFM (42 L/min); extras: Dual cylinder, 100% duty cycle, ±1 PSI
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/cordless-tire-inflators.html#B0CS3B7MD8
 
 Airmoto Tire Inflator Portable Air Compressor for Cars, Bikes and Bicycles
 
-Price $63.99, 4.2 stars from 29980 Amazon reviews, score 73. 50K+/mo.
+Price $69.99, 4.2 stars from 29980 Amazon reviews, score 73. 50K+/mo.
 
 The most-reviewed inflator here and a gift favorite: a compact pump with an LCD, auto shut-off, Schrader and Presta attachments and an LED light.
 
@@ -288,7 +288,7 @@ Pros:
 Cons:
 
 - 20 L/min
-- $63.99 for a small pump
+- $69.99 for a small pump
 
 Specs: power: Built-in 7.4V battery; airflow: 20 L/min; extras: Presta adapter, LED light
 
@@ -334,6 +334,7 @@ Yes, but batteries lose capacity in the cold. Keep a dual-power model that also 
 
 ## What changed
 
+- 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the Airmoto Airmoto rose from $63.99 to $69.99.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the KeenPower KPYC218 dropped from $62.99 to $49.99; the Fanttik X8 APEX rose from $59.99 to $69.99.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the KeenPower KPYC218 rose from $49.98 to $62.99.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. No price changes.

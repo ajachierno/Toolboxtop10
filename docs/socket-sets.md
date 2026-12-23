@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/socket-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWMT75049 at $159.98, rated 4.8 stars from 8,085 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the DEWALT DWMT75049 at $159.98, rated 4.8 stars from 8,085 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [DEWALT DWMT75049](https://www.amazon.com/dp/B01BHJE0J4?tag=toolboxtop10-20&linkCode=ll1), $159.98, 4.8 stars (8,085 reviews). The set to buy once. Three drive sizes, SAE and metric, 6-point DirectTorque sockets, combination wrenches and hex keys in one hard case, backed by DEWALT's limited lifetime warranty and 8,000 reviews at 4.8 stars.
 - Best Budget: [EPAuto ST-03A-1](https://www.amazon.com/dp/B01LZEMYOD?tag=toolboxtop10-20&linkCode=ll1), $29.97, 4.6 stars (13,045 reviews). The best cheap socket set. Chrome-vanadium sockets in SAE and metric, a 72-tooth reversible 3/8 in ratchet, and a plastic organizer case, made in Taiwan, for about $30.
@@ -26,7 +26,7 @@ We pulled the best-selling socket sets on Amazon, from $25 starter kits to 262-p
 | 2 | [CRAFTSMAN CMMT45309](https://www.amazon.com/dp/B0CNKXHGZT?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.6 | 1599 | 93 |  |
 | 3 | [Amazon Basics AMZ1702](https://www.amazon.com/dp/B074MFYGSF?tag=toolboxtop10-20&linkCode=ll1) | $69.97 | 4.7 | 13383 | 90 |  |
 | 4 | [EPAuto ST-03A-1](https://www.amazon.com/dp/B01LZEMYOD?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.6 | 13045 | 89 | Best Budget |
-| 5 | [WORKPRO W003067](https://www.amazon.com/dp/B07RBV3LZT?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.6 | 5444 | 89 |  |
+| 5 | [WORKPRO W003067](https://www.amazon.com/dp/B07RBV3LZT?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.6 | 5444 | 89 |  |
 | 6 | [NEIKO 02448A](https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1) | $126.94 | 4.8 | 5677 | 88 |  |
 | 7 | [CRAFTSMAN CMMT12125](https://www.amazon.com/dp/B0D8SDFVJY?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 849 | 88 |  |
 | 8 | [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1) | $35.97 | 4.7 | 5920 | 87 |  |
@@ -150,7 +150,7 @@ Review: https://toolboxtop10.com/socket-sets.html#B01LZEMYOD
 
 WORKPRO 39-Piece CR-V Socket Set, 1/4 & 3/8 in Drive, Metric & SAE, Quick-Release Ratchet (W003067)
 
-Price $26.99, 4.6 stars from 5444 Amazon reviews, score 89. 4K+/mo.
+Price $25.99, 4.6 stars from 5444 Amazon reviews, score 89. 4K+/mo.
 
 The cheapest set here that's still worth owning. Mostly 1/4 in drive sockets from 5/32 in and 4 mm up, a quick-release 3/8 in ratchet, a spinner handle and an extension bar.
 

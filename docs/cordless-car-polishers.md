@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-car-polishers.csv
 
 ## Quick answer
 
-Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 679 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 679 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1), $63.15, 4.4 stars (679 reviews). A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.
 - Best Budget: [Protmex 21V polisher](https://www.amazon.com/dp/B0F8Z1CMXY?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.3 stars (3,264 reviews). A budget orbital kit with temperature protection, six speeds, two batteries and sponge, wave and wool pads, with a 2-year warranty.
-- Money No Object: [Milwaukee 2684-20](https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1), $245.00, 4.4 stars (392 reviews). A pro-grade 15 mm long-throw random orbital: an 8-speed dial plus variable trigger, electronic feedback that holds speed under load, and a lock-on switch for long sessions.
+- Money No Object: [Milwaukee 2684-20](https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1), $244.98, 4.4 stars (392 reviews). A pro-grade 15 mm long-throw random orbital: an 8-speed dial plus variable trigger, electronic feedback that holds speed under load, and a lock-on switch for long sessions.
 - Skip: BLACKCUBE 230 RPM polisher. Sold for scratch removal, but at 230 rpm it's a powered wax applicator. The Avhrit kit costs $4.55 more and runs 2,500-6,000 rpm on two 21V batteries.
 
 A cordless polisher does the same waxing and swirl removal as a corded one without a cord dragging across the paint. We ranked 10 best-sellers on rating, review volume and features (dual-action motion, batteries in the box, a brushless motor and a tool battery platform). Budget kits come with two batteries, a charger and pads; DEWALT and Milwaukee sell pro tools bare for their platforms. They run from about $37 for Avhrit's 6-inch kit to $245 for Milwaukee's M18 FUEL random orbital.
@@ -24,14 +24,14 @@ A cordless polisher does the same waxing and swirl removal as a corded one witho
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1) | $63.15 | 4.4 | 679 | 91 | Best Overall |
-| 2 | [Milwaukee 2684-20](https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1) | $245.00 | 4.4 | 392 | 90 | Money No Object |
-| 3 | [VERVEWAVE WT8633](https://www.amazon.com/dp/B0DC69VJJL?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 447 | 87 |  |
+| 2 | [Milwaukee 2684-20](https://www.amazon.com/dp/B0B59RPC6T?tag=toolboxtop10-20&linkCode=ll1) | $244.98 | 4.4 | 392 | 90 | Money No Object |
+| 3 | [VERVEWAVE WT8633](https://www.amazon.com/dp/B0DC69VJJL?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.6 | 447 | 87 |  |
 | 4 | [BATOCA S3 (B02PO37)](https://www.amazon.com/dp/B08SJXDZBZ?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 2088 | 86 |  |
 | 5 | [BATOCA S5 (B02PO62)](https://www.amazon.com/dp/B0DB5K1PXG?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.4 | 678 | 86 |  |
 | 6 | [cotaros 8-speed 21V polisher](https://www.amazon.com/dp/B0GC63N21P?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.4 | 257 | 86 |  |
 | 7 | [Protmex 21V polisher](https://www.amazon.com/dp/B0F8Z1CMXY?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.3 | 3264 | 85 | Best Budget |
 | 8 | [DEWALT DCM849B](https://www.amazon.com/dp/B07YQJLYNR?tag=toolboxtop10-20&linkCode=ll1) | $223.30 | 4.4 | 2076 | 84 |  |
-| 9 | [Milwaukee 2738-20](https://www.amazon.com/dp/B01N909O6H?tag=toolboxtop10-20&linkCode=ll1) | $214.99 | 4.4 | 1781 | 84 |  |
+| 9 | [Milwaukee 2738-20](https://www.amazon.com/dp/B01N909O6H?tag=toolboxtop10-20&linkCode=ll1) | $214.93 | 4.4 | 1781 | 84 |  |
 | 10 | [Avhrit ZHP0052MG](https://www.amazon.com/dp/B0BBQXFRP1?tag=toolboxtop10-20&linkCode=ll1) | $45.99 | 4.3 | 1251 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-car-polishers.html#B09QPQN84R
 
 Milwaukee M18 FUEL 15mm Random Orbital Polisher, Bare Tool (2684-20)
 
-Price $245.00, 4.4 stars from 392 Amazon reviews, score 90. 300+/mo.
+Price $244.98, 4.4 stars from 392 Amazon reviews, score 90. 300+/mo.
 
 A pro-grade 15 mm long-throw random orbital: an 8-speed dial plus variable trigger, electronic feedback that holds speed under load, and a lock-on switch for long sessions.
 
@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- $245 bare tool
+- $244.98 bare tool
 - Listing showed only 4 left
 
 Specs: type: Random orbital, 15 mm throw; battery: Milwaukee M18; speed: 8 speeds, 2,650-5,100 rpm; in box: Bare tool
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/cordless-car-polishers.html#B0B59RPC6T
 
 VERVEWAVE Cordless Buffer Polisher for Dewalt 20V Battery, 6-Inch Orbital, 1800-5500 RPM (WT8633)
 
-Price $89.99, 4.6 stars from 447 Amazon reviews, score 87. 500+/mo.
+Price $79.99, 4.6 stars from 447 Amazon reviews, score 87. 500+/mo.
 
 A third-party brushless orbital polisher that runs on DEWALT 20V batteries, with a 17-piece pad kit and a lock switch. DEWALT doesn't make or warrant it.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/cordless-car-polishers.html#B07YQJLYNR
 
 Milwaukee 2738-20 M18 FUEL Brushless Cordless 7 inch Variable Speed Polisher, Tool Only
 
-Price $214.99, 4.4 stars from 1781 Amazon reviews, score 84. 600+/mo.
+Price $214.93, 4.4 stars from 1781 Amazon reviews, score 84. 600+/mo.
 
 Milwaukee's M18 FUEL 7-inch rotary polisher, promising corded performance on a battery. The listing is thin; check Milwaukee's specs before buying.
 
@@ -336,6 +336,7 @@ Use cutting pads with compound for swirls, polishing pads with polish to refine,
 
 ## What changed
 
+- 2026-12-23: Prices re-checked on 9 of 11 listings. Biggest price moves: the VERVEWAVE WT8633 dropped from $89.99 to $79.99.
 - 2026-12-22: Prices re-checked on 9 of 11 listings. Biggest price moves: the VERVEWAVE WT8633 rose from $72.98 to $89.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Protmex 21V polisher dropped from $45.99 to $39.99.
 - 2026-12-20: Prices re-checked on 9 of 11 listings. Biggest price moves: the SPTA LD601US-MIX dropped from $80.30 to $63.15.

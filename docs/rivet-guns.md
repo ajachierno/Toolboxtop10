@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rivet-guns.csv
 
 ## Quick answer
 
-Our top pick is the WETOLS WE-888 at $27.97, rated 4.5 stars from 11,201 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the WETOLS WE-888 at $27.97, rated 4.5 stars from 11,201 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [WETOLS WE-888](https://www.amazon.com/dp/B08FR1PDR9?tag=toolboxtop10-20&linkCode=ll1), $27.97, 4.5 stars (11,201 reviews). Amazon's top-selling riveter: four tool-free nosepieces from 3/32 to 3/16 inch, 200 rivets, matching drill bits and a hard case, with a 24-month warranty.
 - Best Budget: [LIBRATON 900913](https://www.amazon.com/dp/B08NWXBCX5?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.4 stars (8,358 reviews). An all-steel one-hand riveter with four nosepieces stored on the handle, 80 rivets and four drill bits, for about $11 less than the WETOLS kit.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-hand-planers.csv
 
 ## Quick answer
 
-Our top pick is the WEN 6530 at $42.44, rated 4.5 stars from 8,021 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the WEN 6530 at $42.44, rated 4.5 stars from 8,021 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [WEN 6530](https://www.amazon.com/dp/B00OW5AJTG?tag=toolboxtop10-20&linkCode=ll1), $42.44, 4.5 stars (8,021 reviews). The best-selling and most-reviewed planer here: a 6A, 3-1/4-inch planer with 16 depth stops to 1/8 inch, a rabbeting guide for rabbets up to 1 inch, a kickstand, a dust bag and a 2-year warranty, for about $43.
 - Best Budget: [WEN 6528](https://www.amazon.com/dp/B079FBDPF4?tag=toolboxtop10-20&linkCode=ll1), $31.35, 4.5 stars (2,303 reviews). The cheapest and lightest planer here: a 4.3 lb, 2-3/8-inch planer for edges, doors and small trim, with a kickstand and onboard wrench storage.
@@ -26,7 +26,7 @@ An electric hand planer shaves wood down fast: trim a sticking door, flatten a c
 | 1 | [WEN 6530](https://www.amazon.com/dp/B00OW5AJTG?tag=toolboxtop10-20&linkCode=ll1) | $42.44 | 4.5 | 8021 | 90 | Best Overall |
 | 2 | [WEN 6534](https://www.amazon.com/dp/B079FH788Z?tag=toolboxtop10-20&linkCode=ll1) | $56.44 | 4.5 | 2715 | 90 |  |
 | 3 | [SKIL PL2012-00](https://www.amazon.com/dp/B086ZDQGXM?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.5 | 674 | 90 |  |
-| 4 | [Makita KP0810](https://www.amazon.com/dp/B001ASDU7G?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.7 | 388 | 87 |  |
+| 4 | [Makita KP0810](https://www.amazon.com/dp/B001ASDU7G?tag=toolboxtop10-20&linkCode=ll1) | $290.74 | 4.7 | 388 | 87 |  |
 | 5 | [Makita KP0800K](https://www.amazon.com/dp/B0033WSK5O?tag=toolboxtop10-20&linkCode=ll1) | $199.67 | 4.7 | 827 | 82 | Money No Object |
 | 6 | [WEN 6528](https://www.amazon.com/dp/B079FBDPF4?tag=toolboxtop10-20&linkCode=ll1) | $31.35 | 4.5 | 2303 | 80 | Best Budget |
 | 7 | [CRAFTSMAN CMEW300](https://www.amazon.com/dp/B07Y4867BB?tag=toolboxtop10-20&linkCode=ll1) | $104.00 | 4.5 | 792 | 80 |  |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/corded-hand-planers.html#B086ZDQGXM
 
 Makita KP0810 3-1/4" Planer
 
-Price $299.00, 4.7 stars from 388 Amazon reviews, score 87.
+Price $290.74, 4.7 stars from 388 Amazon reviews, score 87.
 
 Makita's heavier-duty planer takes up to 5/32 inch per pass, adjusts depth in 0.1 mm click stops and throws chips to either side. Comes with a guide rail and depth gauge.
 

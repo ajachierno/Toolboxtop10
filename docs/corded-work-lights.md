@@ -10,10 +10,9 @@ Data (CSV): https://toolboxtop10.com/corded-work-lights.csv
 
 ## Quick answer
 
-Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.4 stars from 200 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.4 stars from 200 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Szwbee 4-head tripod](https://www.amazon.com/dp/B0FCF85D97?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.4 stars (200 reviews). A 4-head, 280 W IP66 tripod light with a remote that switches it on and off, dims it and changes color temperature from warm 3000K to daylight 6500K. The heads detach.
-- Best Budget: [Wufoty 2-head tripod](https://www.amazon.com/dp/B0D3HZP3B9?tag=toolboxtop10-20&linkCode=ll1), $49.98, 4.6 stars (507 reviews). Tied for the best rating here: a 2-head stand light with heads that rotate 360°.
 - Skip: YKXJM 2-head tripod. A tripod light whose listing gives two different brightness figures. The Wufoty is $5 more, with the same 2-head design and one consistent 14,000-lumen claim.
 
 A corded LED work light floods a room, garage or job site with daylight-white light all day without a battery. We ranked 10 best-sellers on rating, review volume and features (a wet-location or IP66 rating, a stated wattage, dimming or color control and a telescoping tripod). Be careful with brightness claims: most budget lights quote 21,000-32,000 lumens without a test standard. A listed wattage is a better reality check, since today's LEDs make roughly 100-150 lumens per watt. They run from about $49 for Wufoty's 2-head tripod light to $120 for LUTEC's tripod light or NS's 150 W hanging light.
@@ -26,9 +25,9 @@ A corded LED work light floods a room, garage or job site with daylight-white li
 | 2 | [Zetunlo 3-head tripod](https://www.amazon.com/dp/B0CYWSWZ71?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.5 | 1004 | 92 |  |
 | 3 | [LUTEC 15000 lm tripod](https://www.amazon.com/dp/B0881GX5KM?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 1002 | 92 |  |
 | 4 | [GUWELL 3-head tripod](https://www.amazon.com/dp/B0C6DCVDND?tag=toolboxtop10-20&linkCode=ll1) | $63.49 | 4.6 | 731 | 86 |  |
-| 5 | [Jefedana 3-head tripod](https://www.amazon.com/dp/B0DNQDQ5RK?tag=toolboxtop10-20&linkCode=ll1) | $56.69 | 4.5 | 402 | 86 |  |
+| 5 | [Jefedana 3-head tripod](https://www.amazon.com/dp/B0DNQDQ5RK?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.5 | 402 | 86 |  |
 | 6 | [NS 150W high bay](https://www.amazon.com/dp/B07VL22CZX?tag=toolboxtop10-20&linkCode=ll1) | $107.99 | 4.6 | 78 | 82 |  |
-| 7 | [Wufoty 2-head tripod](https://www.amazon.com/dp/B0D3HZP3B9?tag=toolboxtop10-20&linkCode=ll1) | $49.98 | 4.6 | 507 | 80 | Best Budget |
+| 7 | [Wufoty 2-head tripod](https://www.amazon.com/dp/B0D3HZP3B9?tag=toolboxtop10-20&linkCode=ll1) | $58.88 | 4.6 | 507 | 80 |  |
 | 8 | [SOARFLY 3-head tripod](https://www.amazon.com/dp/B0DHZVRHBV?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.5 | 435 | 80 |  |
 | 9 | [JDZKOMKE 3-head tripod](https://www.amazon.com/dp/B0D3HW56DF?tag=toolboxtop10-20&linkCode=ll1) | $55.99 | 4.6 | 222 | 80 |  |
 | 10 | [JC-LGL 100W temporary](https://www.amazon.com/dp/B07FB8ZBGC?tag=toolboxtop10-20&linkCode=ll1) | $87.99 | 4.5 | 112 | 78 |  |
@@ -143,7 +142,7 @@ Review: https://toolboxtop10.com/corded-work-lights.html#B0C6DCVDND
 
 Jefedana 21000-Lumen LED Work Light with Stand for Job Site Garage
 
-Price $56.69, 4.5 stars from 402 Amazon reviews, score 86. 700+/mo.
+Price $62.99, 4.5 stars from 402 Amazon reviews, score 86. 700+/mo.
 
 A 210 W, 6500K tripod light with cast aluminum housings, tempered glass and tool-free twist locks.
 
@@ -191,11 +190,11 @@ Specs: lumens: 23,550; watts: 150 W; style: Hanging high bay; rating: IP64; extr
 Buy on Amazon: https://www.amazon.com/dp/B07VL22CZX?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-work-lights.html#B07VL22CZX
 
-### 7. Wufoty 2-head tripod (Best Budget)
+### 7. Wufoty 2-head tripod
 
 Wufoty LED Work Lights with Stand, 14000 Lumen, 2-Head Adjustable
 
-Price $49.98, 4.6 stars from 507 Amazon reviews, score 80.
+Price $58.88, 4.6 stars from 507 Amazon reviews, score 80.
 
 Tied for the best rating here: a 2-head stand light with heads that rotate 360°.
 
@@ -203,7 +202,7 @@ Best for: Garage and shop lighting on a budget.
 
 Pros:
 
-- $49.98
+- $58.88
 - 4.6 stars
 - 360° heads
 
@@ -335,6 +334,7 @@ Far less than halogen, which is why they replaced them. Aluminum housings still 
 
 ## What changed
 
+- 2026-12-23: Prices re-checked on 7 of 11 listings. Biggest price moves: the Wufoty 2-head tripod rose from $49.98 to $58.88; the Jefedana 3-head tripod rose from $56.69 to $62.99.
 - 2026-12-21: Prices re-checked on 7 of 11 listings. Biggest price moves: the LUTEC 15000 lm tripod rose from $99.99 to $109.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the SOARFLY 3-head tripod rose from $49.97 to $56.99; the Zetunlo 3-head tripod rose from $59.52 to $64.99.
 - 2026-12-14: Prices re-checked on 6 of 11 listings. Biggest price moves: the JC-LGL 100W temporary rose from $77.99 to $87.99.

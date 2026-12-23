@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rolling-tool-chests.csv
 
 ## Quick answer
 
-Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,605 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,605 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1), $118.99, 4.6 stars (1,605 reviews). The budget answer to PACKOUT. A rolling cart, toolbox, and clear-lid parts organizer that latch together, for under $90.
 - Money No Object: [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1), $799.99, 4.2 stars (60 reviews). The whole garage in one unit. A 62 in workbench with a wood top, seven drawers, two locking doors, and a built-in power strip — the money-no-object shop centerpiece.
@@ -328,7 +328,7 @@ The rolling chest we'd skip. Its own listing can't agree on how many drawers it 
 - The title, the spec table and the first bullet say 5 drawers; another bullet says it has six. On a drawer chest, the drawer count is the one spec that should be right.
 - The model number field is a random string of letters (aY1-vIKwcQE-nwJPf4n-3g), so there's no model to look up for parts, a manual or warranty service.
 - No load rating or drawer slide type is published anywhere on the listing.
-- At $163.99 it sits between the VEVOR ($136.90) and Goplus ($194.27) five-drawer chests in our ranking, which add a lift-off top box and carry higher ratings.
+- At $183.99 it sits between the VEVOR ($131.99) and Goplus ($189.99) five-drawer chests in our ranking, which add a lift-off top box and carry higher ratings.
 
 Amazon listing: https://www.amazon.com/dp/B0H1HDZ998?tag=toolboxtop10-20&linkCode=ll1
 
@@ -356,6 +356,7 @@ Bigger casters roll better over cracks, cords, and gravel. Look for 5 in casters
 
 ## What changed
 
+- 2026-12-23: Prices re-checked on 8 of 11 listings. Biggest price moves: the Garvee 5-Drawer rose from $163.99 to $183.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-13: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the LARBANKE 020507C dropped from $629.99 to $215.99.
 - 2026-12-03: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Garvee 5-Drawer dropped from $183.99 to $163.99.

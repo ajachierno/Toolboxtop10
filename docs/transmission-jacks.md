@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/transmission-jacks.csv
 
 ## Quick answer
 
-Our top pick is the Sunex Tools 7796 at $1,266.42, rated 4.6 stars from 143 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Sunex Tools 7796 at $1,266.42, rated 4.6 stars from 143 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Sunex Tools 7796](https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1), $1,266.42, 4.6 stars (143 reviews). A shop-grade jack: an air-powered first stage on the foot pedal, a hydraulic second stage on the hand pump, and four ratcheting saddle arms that grab the oil-pan flange.
-- Best Budget: [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1), $93.99, 4.2 stars (110 reviews). A $110 low-profile jack for cars up on jack stands. It rolls under at 7 inches, lifts to 23, and comes with 2-meter straps to hold the transmission down.
+- Best Budget: [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1), $98.99, 4.2 stars (110 reviews). A $110 low-profile jack for cars up on jack stands. It rolls under at 7 inches, lifts to 23, and comes with 2-meter straps to hold the transmission down.
 - Skip: Lucky Seven Floor jack adapter. It shows up among transmission jacks, but it is a tilting saddle that bolts onto a floor jack you already own. You get the floor jack's lift range and footprint, a listing with placeholder specs, and a 3.3-star rating, for about $24 less than the Garvee 450 lb low-profile jack on this page.
 
 A transmission jack holds a transmission level while you unbolt it and lower it out, a job that is dangerous on a floor jack. There are two kinds: telescoping (high-lift) jacks that reach 67 to 74 inches for cars on a lift, and low-profile floor jacks that roll under cars on jack stands. We ranked 10 on star rating, review volume, and features (foot-pedal lift, a tilting saddle, a dual-piston pump, and locking casters).
@@ -30,7 +30,7 @@ A transmission jack holds a transmission level while you unbolt it and lower it 
 | 6 | [LARBANKE 1,322 lb Telescoping](https://www.amazon.com/dp/B0DHRQM4YD?tag=toolboxtop10-20&linkCode=ll1) | $175.99 | 4.3 | 44 | 84 |  |
 | 7 | [VEVOR 1,100 lb Telescoping](https://www.amazon.com/dp/B0D4M4MNH8?tag=toolboxtop10-20&linkCode=ll1) | $179.54 | 4.3 | 159 | 83 |  |
 | 8 | [VEVOR 1,660 lb Telescoping](https://www.amazon.com/dp/B0FRP4N2ZQ?tag=toolboxtop10-20&linkCode=ll1) | $209.90 | 4.4 | 30 | 82 |  |
-| 9 | [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1) | $93.99 | 4.2 | 110 | 78 | Best Budget |
+| 9 | [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1) | $98.99 | 4.2 | 110 | 78 | Best Budget |
 | 10 | [MOTOOS 1,100 lb Low Profile](https://www.amazon.com/dp/B07XRMVRCT?tag=toolboxtop10-20&linkCode=ll1) | $168.99 | 4.2 | 82 | 72 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -249,7 +249,7 @@ Review: https://toolboxtop10.com/transmission-jacks.html#B0FRP4N2ZQ
 
 Garvee Transmission Jack, 450 lb Low Profile Lift, 7 to 23 in. with Safety Straps
 
-Price $93.99, 4.2 stars from 110 Amazon reviews, score 78. 50+/mo.
+Price $98.99, 4.2 stars from 110 Amazon reviews, score 78. 50+/mo.
 
 A $110 low-profile jack for cars up on jack stands. It rolls under at 7 inches, lifts to 23, and comes with 2-meter straps to hold the transmission down.
 

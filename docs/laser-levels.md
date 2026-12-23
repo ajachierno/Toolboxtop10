@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/laser-levels.csv
 
 ## Quick answer
 
-Our top pick is the Alloyman ALT16-20 at $69.99, rated 4.3 stars from 1,050 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Alloyman ALT16-20 at $69.99, rated 4.3 stars from 1,050 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Alloyman ALT16-20](https://www.amazon.com/dp/B0F626NYWM?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.3 stars (1,050 reviews). The most complete kit here: 4x360 green lines (including a floor plane), two rechargeable batteries, a tripod, a magnetic swivel stand, a remote and a target plate, for the same price as the IKOVWUK.
 - Best Budget: [Fanttik D2](https://www.amazon.com/dp/B0CFF83CWW?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.6 stars (1,220 reviews). A pocket-size 0.56 lb green laser that charges by USB-C and runs about 10 hours, with a magnetic bracket and a pulse mode that reaches 164 feet with a receiver.
@@ -29,7 +29,7 @@ A self-leveling laser projects a level (and plumb) line across a wall or a whole
 | 4 | [Klein Tools 93CPLG](https://www.amazon.com/dp/B0CMDHC899?tag=toolboxtop10-20&linkCode=ll1) | $169.98 | 4.5 | 494 | 90 |  |
 | 5 | [Fanttik D2](https://www.amazon.com/dp/B0CFF83CWW?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 1220 | 88 | Best Budget |
 | 6 | [Motovera LL-T2](https://www.amazon.com/dp/B0DX1T6D1M?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.3 | 4391 | 85 |  |
-| 7 | [DEWALT DW088K](https://www.amazon.com/dp/B009O94W3E?tag=toolboxtop10-20&linkCode=ll1) | $120.44 | 4.7 | 7978 | 80 |  |
+| 7 | [DEWALT DW088K](https://www.amazon.com/dp/B009O94W3E?tag=toolboxtop10-20&linkCode=ll1) | $120.94 | 4.7 | 7978 | 80 |  |
 | 8 | [BOSCH GLL50-20G](https://www.amazon.com/dp/B0CKKK3CK1?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.5 | 434 | 80 |  |
 | 9 | [Lusweimi Green cross line](https://www.amazon.com/dp/B0FL7BCX8Z?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.1 | 393 | 80 |  |
 | 10 | [RockSeed LV1GT](https://www.amazon.com/dp/B0GTNZBMFH?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.4 | 6310 | 78 |  |
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/laser-levels.html#B0DX1T6D1M
 
 DEWALT Line Laser, Self-Leveling, Cross Line, Red Beam (DW088K)
 
-Price $120.44, 4.7 stars from 7978 Amazon reviews, score 80. 1K+/mo.
+Price $120.94, 4.7 stars from 7978 Amazon reviews, score 80. 1K+/mo.
 
 The highest-rated and most-reviewed laser here: a tough cross-line laser with a 1-meter drop rating, IP54 sealing, a built-in magnetic bracket, 1/8-inch accuracy at 30 feet and a 3-year warranty. Works with a detector out to 165 feet.
 

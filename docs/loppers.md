@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/loppers.csv
 
 ## Quick answer
 
-Our top pick is the Spear & Jackson 8290RS at $60.14, rated 4.6 stars from 5,289 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Spear & Jackson 8290RS at $60.14, rated 4.6 stars from 5,289 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Spear & Jackson 8290RS](https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1), $60.14, 4.6 stars (5,289 reviews). A ratchet anvil lopper with aluminum handles that extend from 28 to 40-1/2 inches. The ratchet takes a thick cut in short steps, and Spear & Jackson backs it for 10 years.
 - Best Budget: [GARTOL HA949](https://www.amazon.com/dp/B0GDXFB8BG?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.5 stars (1,747 reviews). An extendable bypass lopper with gear-driven cutting, rated for live branches up to 2 inches. The aluminum handles lock in five positions from 26 to 36 inches.

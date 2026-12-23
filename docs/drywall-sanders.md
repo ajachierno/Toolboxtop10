@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/drywall-sanders.csv
 
 ## Quick answer
 
-Our top pick is the IMQUALI IM008R at $129.99, rated 4.4 stars from 783 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the IMQUALI IM008R at $129.99, rated 4.4 stars from 783 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.4 stars (783 reviews). An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.
 - Best Budget: [VEVOR 800W handheld](https://www.amazon.com/dp/B0CCV7YSY9?tag=toolboxtop10-20&linkCode=ll1), $69.90, 4.2 stars (165 reviews). A handheld drywall sander rather than a pole sander: 800 W, 1,200 to 2,300 rpm, a 180 mm pad, a double-layer LED and a side handle you can mount left or right. It weighs 7.4 lb and comes with 12 discs.
@@ -29,7 +29,7 @@ A drywall sander spins a round 9-inch pad on the end of a long handle so you can
 | 4 | [POPULO 810](https://www.amazon.com/dp/B0H2VLYNVQ?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.1 | 424 | 92 |  |
 | 5 | [WEN 6369](https://www.amazon.com/dp/B01HRL9XYI?tag=toolboxtop10-20&linkCode=ll1) | $143.19 | 4.4 | 5230 | 91 |  |
 | 6 | [VEVOR 800W handheld](https://www.amazon.com/dp/B0CCV7YSY9?tag=toolboxtop10-20&linkCode=ll1) | $69.90 | 4.2 | 165 | 87 | Best Budget |
-| 7 | [Bosch GTR55-85](https://www.amazon.com/dp/B0C2WVM1PD?tag=toolboxtop10-20&linkCode=ll1) | $549.00 | 4.3 | 127 | 87 |  |
+| 7 | [Bosch GTR55-85](https://www.amazon.com/dp/B0C2WVM1PD?tag=toolboxtop10-20&linkCode=ll1) | $575.00 | 4.3 | 127 | 87 |  |
 | 8 | [ZENY ZENY-800W](https://www.amazon.com/dp/B078S1X5TW?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.4 | 417 | 86 |  |
 | 9 | [WEN DW5084](https://www.amazon.com/dp/B0B4F598S7?tag=toolboxtop10-20&linkCode=ll1) | $154.19 | 3.7 | 302 | 79 |  |
 | 10 | [DEWALT DWE7800](https://www.amazon.com/dp/B092CFL38K?tag=toolboxtop10-20&linkCode=ll1) | $599.00 | 4.2 | 80 | 78 | Money No Object |
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/drywall-sanders.html#B0CCV7YSY9
 
 BOSCH GTR55-85 9 In. Drywall Sander Kit with Ultra-Flexible Head and Ceiling-Suction Mode
 
-Price $549.00, 4.3 stars from 127 Amazon reviews, score 87.
+Price $575.00, 4.3 stars from 127 Amazon reviews, score 87.
 
 Bosch's pro drywall sander: an ultra-flexible head, a ceiling-suction mode that takes weight off your arms overhead, a T-handle and a quick-release extension pole. Speed and airflow controls sit at the grip.
 
@@ -210,7 +210,7 @@ Pros:
 
 Cons:
 
-- $549
+- $575
 - Only one sanding sheet in the box
 
 Specs: motor: 4.5 A; speed: Adjustable rpm; pad: 9 in; weight: 9 lb; in box: Sander, sanding sheet, quick-release extension

@@ -10,10 +10,11 @@ Data (CSV): https://toolboxtop10.com/crimping-tools.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,535 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,535 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Klein Tools 80013](https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1), $47.99, 4.8 stars (2,535 reviews). The Klein 3005CR ratcheting crimper paired with Klein's automatic wire stripper and cutter, so one purchase covers stripping, cutting and crimping.
 - Best Budget: [TITAN 11477](https://www.amazon.com/dp/B0069TRKJ0?tag=toolboxtop10-20&linkCode=ll1), $19.99, 4.7 stars (7,104 reviews). A ratcheting double-crimp tool for nylon insulated terminals with adjustable force and a quick-release lever. TITAN says not to use it on heat-shrink connectors.
+- Money No Object: [haisstronica HS-1586](https://www.amazon.com/dp/B0BJVH4J6Q?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.6 stars (1,000 reviews). One ratcheting handle with six AWG-marked dies that swap in for heat-shrink, insulated and other terminal types.
 - Skip: smseace 11475. An $8 plier sold as a heat-shrink crimper, with a listing whose own details disagree with each other.
 
 A crimper squeezes a terminal or butt connector onto stripped wire so it holds without solder. We ranked 10 best-sellers from Klein, Channellock, IRWIN, TITAN, haisstronica and value brands on rating, review volume and features (a ratchet that won't release until the crimp is complete, heat-shrink dies, interchangeable dies, a built-in cutter and color-coded cavities). Plier crimpers are cheap and double as cutters; ratcheting crimpers give the same crimp every time. They run from about $12 for IRWIN's 2078310 to $50 for haisstronica's six-die set.
@@ -23,12 +24,12 @@ A crimper squeezes a terminal or butt connector onto stripped wire so it holds w
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Klein Tools 80013](https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.8 | 2535 | 91 | Best Overall |
-| 2 | [haisstronica HS-1586](https://www.amazon.com/dp/B0BJVH4J6Q?tag=toolboxtop10-20&linkCode=ll1) | $42.41 | 4.6 | 1000 | 90 |  |
+| 2 | [haisstronica HS-1586](https://www.amazon.com/dp/B0BJVH4J6Q?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.6 | 1000 | 90 | Money No Object |
 | 3 | [haisstronica HS-8327](https://www.amazon.com/dp/B0873Y19T7?tag=toolboxtop10-20&linkCode=ll1) | $21.24 | 4.8 | 4327 | 89 |  |
 | 4 | [TITAN 11477](https://www.amazon.com/dp/B0069TRKJ0?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.7 | 7104 | 87 | Best Budget |
 | 5 | [Klein Tools 3005CR](https://www.amazon.com/dp/B07WMB61J5?tag=toolboxtop10-20&linkCode=ll1) | $34.97 | 4.7 | 6679 | 87 |  |
 | 6 | [Plustool Heat shrink ratcheting crimper](https://www.amazon.com/dp/B0BGXDD5Z8?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.6 | 1947 | 87 |  |
-| 7 | [Channellock 909](https://www.amazon.com/dp/B00004SBDI?tag=toolboxtop10-20&linkCode=ll1) | $30.87 | 4.8 | 4859 | 81 |  |
+| 7 | [Channellock 909](https://www.amazon.com/dp/B00004SBDI?tag=toolboxtop10-20&linkCode=ll1) | $30.88 | 4.8 | 4859 | 81 |  |
 | 8 | [Klein Tools 1005](https://www.amazon.com/dp/B0006M6Y5M?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.8 | 4536 | 81 |  |
 | 9 | [WORKPRO 9.5 in crimper](https://www.amazon.com/dp/B0CBJK1GVC?tag=toolboxtop10-20&linkCode=ll1) | $16.19 | 4.8 | 633 | 81 |  |
 | 10 | [IRWIN 2078310](https://www.amazon.com/dp/B001LOVEGS?tag=toolboxtop10-20&linkCode=ll1) | $9.79 | 4.7 | 739 | 80 |  |
@@ -61,11 +62,11 @@ Specs: type: Ratcheting kit; range: 10-22 AWG; terminals: Insulated (red, blue, 
 Buy on Amazon: https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/crimping-tools.html#B08VVX6PWJ
 
-### 2. haisstronica HS-1586
+### 2. haisstronica HS-1586 (Money No Object)
 
 haisstronica 6PCS Crimping Tool Set, Interchangeable Terminal Dies
 
-Price $42.41, 4.6 stars from 1000 Amazon reviews, score 90. 1K+/mo.
+Price $49.99, 4.6 stars from 1000 Amazon reviews, score 90. 1K+/mo.
 
 One ratcheting handle with six AWG-marked dies that swap in for heat-shrink, insulated and other terminal types.
 
@@ -195,7 +196,7 @@ Review: https://toolboxtop10.com/crimping-tools.html#B0BGXDD5Z8
 
 Channellock 909 9.5-Inch Wire Crimping Tool, Terminal Crimp Pliers with Cutter for Insulated and Non-Insulated Connections
 
-Price $30.87, 4.8 stars from 4859 Amazon reviews, score 81. 200+/mo.
+Price $30.88, 4.8 stars from 4859 Amazon reviews, score 81. 200+/mo.
 
 Channellock's 9.5-inch crimper puts the cutter in the middle of the jaw for more leverage, with laser heat-treated cutting edges and forged high carbon steel.
 
@@ -335,6 +336,7 @@ Usually. Plier crimpers often strip small wire badly or not at all. The Klein 80
 
 ## What changed
 
+- 2026-12-23: Prices re-checked on 10 of 11 listings. Biggest price moves: the haisstronica HS-1586 rose from $42.41 to $49.99.
 - 2026-12-21: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the smseace 11475 rose from $6.99 to $7.99.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the haisstronica HS-8327 dropped from $24.99 to $21.24.
