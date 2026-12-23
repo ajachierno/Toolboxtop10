@@ -2,10 +2,11 @@
   "slug": "wheel-balancers",
   "title": "The 10 Best Wheel Balancers",
   "subtitle": "Bubble and computerized wheel balancers for the home garage, ranked from live Amazon data.",
-  "intro": "A wheel balancer lets you balance car and light-truck tires at home instead of paying a shop every time you swap wheels. Amazon sells two kinds: bubble balancers around $67 to $76 that find static imbalance with a level, and computerized spin balancers from about $650 to $1,200 (more when bundled with a tire changer) that also catch dynamic (side-to-side) imbalance. We ranked 10 on star rating, review volume, and features (electronic readout, automatic rim measurement, alloy-wheel modes, and a stated warranty).",
-  "data_captured": "2026-12-19",
-  "audited": "2026-11-25",
+  "intro": "A wheel balancer lets you balance car and light-truck tires at home instead of paying a shop every time you swap wheels. Amazon sells two kinds: bubble balancers around $70 to $80 that find static imbalance with a level, and computerized spin balancers from about $650 to $1,200 (more when bundled with a tire changer) that also catch dynamic (side-to-side) imbalance. We ranked 10 on star rating, review volume, and features (electronic readout, automatic rim measurement, alloy-wheel modes, and a stated warranty).",
+  "data_captured": "2026-12-23",
+  "audited": "2026-12-23",
   "changelog": [
+    {"date": "2026-12-23", "note": "Replaced four balancers Amazon lists as currently unavailable: the ATPEAM AP-04-2690 and MOTOOS bubble balancers, the Ibextronic I40 PRO and the Motool KT-710G. In their place: the Hkysnoa ($79.90) and wonofa ($69.50) bubble balancers and the KATOOL KT-715S ($649) and KT-710G ($668) digital balancers. Other prices and ratings re-checked."},
     {"date": "2026-12-19", "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes."},
     {"date": "2026-12-19", "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the Goplus Motorcycle Bike Wheel Balancer dropped from $37.70 to $32.99."},
     {"date": "2026-12-13", "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the Goplus Motorcycle Bike Wheel Balancer rose from $32.99 to $37.70."},
@@ -84,21 +85,21 @@
   ],
   "products": [
     {
-      "asin": "B093H7NHPF",
-      "name": "ATPEAM Portable Bubble Wheel Balancer Heavy Duty Tire Balancing Machine",
-      "brand": "ATPEAM",
-      "model": "AP-04-2690",
-      "image": "https://m.media-amazon.com/images/I/61xUzK5WxrS._AC_SX425_.jpg",
-      "price_checked": "2026-12-02",
-      "price": 75.99,
-      "rating": 4.2,
-      "reviews_count": 264,
+      "asin": "B07NCKHTYX",
+      "name": "Hkysnoa Portable Bubble Wheel Balancer with Bubble Level, Static Balancing for Cars and Light Trucks",
+      "brand": "Hkysnoa",
+      "model": "1-002",
+      "image": "https://m.media-amazon.com/images/I/51M5jgKcUaL._AC_SL1001_.jpg",
+      "price": 79.9,
+      "rating": 4.4,
+      "reviews_count": 828,
+      "bought": "100+/mo",
       "specs": {
         "type": "Bubble (static)",
         "range": "1-1/2 to 4 in. hubs",
         "accuracy": null,
         "power": "None needed",
-        "weight": "11.7 lb"
+        "weight": "11.3 lb"
       },
       "features": {
         "electronic": false,
@@ -106,109 +107,69 @@
         "alu_modes": false,
         "warranty": false
       },
-      "verdict": "A 24-inch bubble balancer with the longest review record of the ones still in stock. Assembly is three parts: bolt the shaft to the base and drop the cone set on top.",
-      "best_for": "A bubble balancer with a long review record and simple assembly.",
-      "skip_if": "You want the best-rated one; it's the lowest here.",
+      "verdict": "The top organic result for wheel balancer on Amazon and the most-reviewed bubble balancer here, with 828 ratings. An enamel-coated base, a machined aluminum head and a bull's-eye level for car and light-truck hubs from 1-1/2 to 4 in.",
+      "best_for": "Balancing car and light-truck wheels at home without spending hundreds.",
+      "skip_if": "You run wide tires; a bubble balancer only finds static imbalance.",
       "pros": [
-        "The most-reviewed bubble balancer still in stock (264 reviews)",
-        "Aluminum base with rust-resistant enamel",
-        "Simple three-part assembly"
+        "828 reviews at 4.4 stars",
+        "Fits hubs from 1-1/2 to 4 in.",
+        "11.3 lb and needs no power"
       ],
       "cons": [
-        "Static balance only: it can't find the side-to-side (dynamic) imbalance a spin balancer catches, which matters more on wide tires",
-        "No published accuracy figure; results depend on how level your floor is and how patient you are",
-        "Lowest star rating of the bubble balancers we ranked (4.2)"
-      ],
-      "bought": "100+/mo"
-    },
-    {
-      "asin": "B07XDT6MMY",
-      "name": "MOTOOS Portable Bubble Wheel Balancer for Cars and Light Trucks, Red",
-      "brand": "MOTOOS",
-      "model": "Balancer-G2010",
-      "image": "https://m.media-amazon.com/images/I/61JAYYiatBL._AC_SL1500_.jpg",
-      "price_checked": "2026-11-26",
-      "price": 66.99,
-      "rating": 4.7,
-      "reviews_count": 15,
-      "specs": {
-        "type": "Bubble (static)",
-        "range": "1-1/2 to 4 in. center bores",
-        "accuracy": null,
-        "power": "None needed",
-        "weight": null
-      },
-      "features": {
-        "electronic": false,
-        "auto_measure": false,
-        "alu_modes": false,
-        "warranty": false
-      },
-      "verdict": "A 24-inch bubble balancer with an aluminum build, a spring-loaded centering cone and a bull's-eye level. It has the best star rating of the bubble balancers here, from a small number of reviews.",
-      "best_for": "Static balancing of car and light-truck wheels with no power or air.",
-      "skip_if": "You need dynamic balancing; the listing says it doesn't do two-plane balancing.",
-      "pros": [
-        "Fits wheel center bores from 1-1/2 to 4 in.",
-        "Spring-loaded centering cone helps seat the wheel the same way each time",
-        "Base, shaft and head come apart for storage; 11.5 in. base"
-      ],
-      "cons": [
-        "Static balance only, as the listing itself states",
-        "Only 15 reviews so far",
-        "No published accuracy figure or weight"
-      ]
-    },
-    {
-      "asin": "B0FKBCVMLB",
-      "name": "I40 PRO Portable Mini Wheel Balancer Machine, USB-C Powered",
-      "brand": "Ibextronic",
-      "model": "I40 PRO",
-      "image": "https://m.media-amazon.com/images/I/61Ugy8ivoDL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-11",
-      "price": 648.00,
-      "rating": 4.8,
-      "reviews_count": 9,
-      "specs": {
-        "type": "Computer, hand-spun",
-        "range": "Wheels up to 22 in. dia.",
-        "accuracy": "±1 g",
-        "power": "USB-C, 5V/1A",
-        "weight": "44 lb (main unit)"
-      },
-      "features": {
-        "electronic": true,
-        "auto_measure": true,
-        "alu_modes": true,
-        "warranty": true
-      },
-      "verdict": "A computerized balancer small enough for a workbench: you spin the wheel by hand two or three turns and it reads the imbalance. It runs off USB-C power, so it works in a van or a garage with no spare outlet.",
-      "best_for": "A bench-top computer balancer that runs on USB-C power.",
-      "skip_if": "You balance big truck tires; it fits wheels up to 22 in. across.",
-      "pros": [
-        "Bench or vehicle mount, 44 lb main unit, powered by USB-C",
-        "2D auto-arm and ALU2/ALU3 modes for alloy rims with stick-on weights",
-        "12-month full parts warranty; calibration weight and two cones included"
-      ],
-      "cons": [
-        "Max wheel diameter is 22 in. (the whole tire, not the rim), so big truck tires won't fit",
-        "Hand-spun, so it's slower per wheel than a motorized balancer",
+        "Static balance only, no dynamic (side-to-side) reading",
+        "No published accuracy figure",
         "Sold under a generic brand name"
       ]
     },
     {
-      "asin": "B0HBBK3CWP",
-      "name": "Motool Professional Auto Wheel Balancer Portable Car Tire Balancer for Tire Workshops (KT-710G)",
-      "brand": "Motool",
-      "model": "KT-710G",
-      "image": "https://m.media-amazon.com/images/I/61cM767VmvL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-20",
-      "price": 679.00,
-      "rating": 4.6,
-      "reviews_count": 3,
+      "asin": "B095HGW598",
+      "name": "wonofa Portable Bubble Wheel Tire Balancer for Car and Truck Hubs, Heavy Duty Rim, Black",
+      "brand": "wonofa",
+      "model": "wf0504",
+      "image": "https://m.media-amazon.com/images/I/71VKgkO8MGL._AC_SL1500_.jpg",
+      "price": 69.5,
+      "rating": 4.4,
+      "reviews_count": 50,
+      "specs": {
+        "type": "Bubble (static)",
+        "range": "1-1/2 to 4 in. hubs",
+        "accuracy": null,
+        "power": "None needed",
+        "weight": "11.8 lb"
+      },
+      "features": {
+        "electronic": false,
+        "auto_measure": false,
+        "alu_modes": false,
+        "warranty": false
+      },
+      "verdict": "A steel-bodied bubble balancer with an aluminum head that takes hubs from 1-1/2 to 4 in. It costs about $10 less than the Hkysnoa and carries the same 4.4-star rating on fewer reviews.",
+      "best_for": "The cheapest way to balance car wheels at home on this list.",
+      "skip_if": "You want a long review record; it has 50 reviews.",
+      "pros": [
+        "$69.50, the cheapest car balancer here",
+        "Fits hubs from 1-1/2 to 4 in.",
+        "11-7/8 in. base and 0.813 in. center rod listed"
+      ],
+      "cons": [
+        "Static balance only",
+        "No published accuracy figure",
+        "50 reviews"
+      ]
+    },
+    {
+      "asin": "B0GQXDLKB2",
+      "name": "KATOOL KT-715S Manual Portable Wheel Balancer, Microprocessor Digital Balancing Machine",
+      "brand": "KATOOL",
+      "model": "KT-715S",
+      "image": "https://m.media-amazon.com/images/I/514FcIGIFLL._AC_SX425_.jpg",
+      "price": 649.0,
+      "rating": 5.0,
+      "reviews_count": 1,
       "specs": {
         "type": "Computer (manual input)",
-        "range": "10 to 24 in. rims",
-        "accuracy": "1 g",
+        "range": "Tires up to 65 kg (143 lb)",
+        "accuracy": null,
         "power": null,
         "weight": null
       },
@@ -218,18 +179,54 @@
         "alu_modes": false,
         "warranty": false
       },
-      "verdict": "One of the two cheapest computer balancers here: 1 g accuracy on 10 to 24 in. rims, with a self-calibration system and gram/ounce readout.",
-      "best_for": "A small shop that wants a computer balancer for car rims up to 24 in.",
-      "skip_if": "You want automatic rim measurement or a published warranty; the listing has neither.",
+      "verdict": "The cheapest computer balancer here at $649: a microprocessor digital balancer with self-calibration for standard and specialty tires up to 65 kg. Rim size is entered by hand.",
+      "best_for": "A home garage that wants dynamic balancing for the least money.",
+      "skip_if": "You want a proven listing; it has one review and few published specs.",
       "pros": [
-        "1 g balancing accuracy",
-        "10 to 24 in. rim range",
-        "Self-calibration and grams/ounces toggle"
+        "$649, the lowest price for a computer balancer on this list",
+        "Self-calibration",
+        "Handles tires up to 65 kg"
       ],
       "cons": [
         "Rim data entered by hand",
-        "Thin listing: no power, weight or warranty specs",
-        "Ships by freight (FedEx or UPS)"
+        "One review so far",
+        "No power, weight, accuracy or warranty specs listed"
+      ]
+    },
+    {
+      "asin": "B0GHQQF49Q",
+      "name": "KATOOL KT-710G Manual Wheel Balancer, Microprocessor Digital Tire Balancing Machine",
+      "brand": "KATOOL",
+      "model": "KT-710G",
+      "image": "https://m.media-amazon.com/images/I/61xgo6icYiL._AC_SX425_.jpg",
+      "price": 668.0,
+      "rating": 5.0,
+      "reviews_count": 1,
+      "specs": {
+        "type": "Computer (manual input)",
+        "range": "Tires up to 60 kg (132 lb)",
+        "accuracy": null,
+        "power": null,
+        "weight": "93 lb"
+      },
+      "features": {
+        "electronic": true,
+        "auto_measure": false,
+        "alu_modes": false,
+        "warranty": false
+      },
+      "verdict": "The KT-710G digital balancer under a new listing: a microprocessor unit with self-calibration for standard and specialty tires up to 60 kg, at $668 and 93 lb.",
+      "best_for": "A small shop or garage that wants a compact computer balancer.",
+      "skip_if": "You want automatic rim measurement; rim data is entered by hand.",
+      "pros": [
+        "Self-calibration for standard and specialty tires",
+        "Handles tires up to 60 kg",
+        "93 lb, light for a spin balancer"
+      ],
+      "cons": [
+        "Rim data entered by hand",
+        "One review on this listing",
+        "Ships in 6 to 7 days"
       ]
     },
     {
@@ -353,7 +350,7 @@
       "price_checked": "2026-12-23",
       "price": 2198.00,
       "rating": 4.6,
-      "reviews_count": 55,
+      "reviews_count": 54,
       "specs": {
         "type": "Computer (dynamic), with tire changer",
         "range": "Changer clamps 12-24 in. outside, 14-26 in. inside",
@@ -373,7 +370,7 @@
       "pros": [
         "Tire changer, bead blaster and balancer together",
         "Changer takes 12 to 26 in. rims depending on the clamp",
-        "4.6 stars from 55 reviews"
+        "4.6 stars from 54 reviews"
       ],
       "cons": [
         "$2,198, the most expensive pick here",
@@ -427,7 +424,7 @@
       "price_checked": "2026-12-23",
       "price": 1599.00,
       "rating": 4.0,
-      "reviews_count": 29,
+      "reviews_count": 30,
       "specs": {
         "type": "Computer (dynamic), with tire changer",
         "range": "10 to 24 in. rims, 1.5 to 20 in. wide",
@@ -473,14 +470,14 @@
         "The listing says it applies to motorcycle wheels: road, sport, MX and dirt bike. A car wheel has no axle hole to run a shaft through.",
         "It balances on a horizontal shaft between two arms, which only works with spoked or narrow wheels that take an axle.",
         "The spec table is copied from a bicycle: 5 speeds, caliper brakes and a 20 in. wheel size, none of which describe a balancer.",
-        "For a car, a $67 bubble balancer such as the MOTOOS does the job this stand can't."
+        "For a car, a $69.50 bubble balancer such as the wonofa does the job this stand can't."
       ]
     }
   ],
   "buyers_guide": [
     {
       "q": "Bubble balancer or computerized balancer?",
-      "a": "A bubble balancer (about $67 to $76) shows static imbalance: the heavy spot that makes a wheel hop. It works well for narrow car tires and occasional use. A computerized spin balancer ($650 and up) also measures dynamic imbalance, the side-to-side wobble that shows up on wide tires and at highway speed, and tells you exactly how much weight to add on each side of the rim."
+      "a": "A bubble balancer (about $70 to $80) shows static imbalance: the heavy spot that makes a wheel hop. It works well for narrow car tires and occasional use. A computerized spin balancer ($650 and up) also measures dynamic imbalance, the side-to-side wobble that shows up on wide tires and at highway speed, and tells you exactly how much weight to add on each side of the rim."
     },
     {
       "q": "What does ±1 g accuracy mean?",
@@ -492,7 +489,7 @@
     },
     {
       "q": "What is ALU mode?",
-      "a": "ALU modes tell the balancer you're using stick-on weights on the inside of an alloy rim instead of clip-on weights on the rim edge, so it calculates weight positions for those spots. The I40 PRO, the KATOOL KT-B700 and the XK 690 list ALU modes."
+      "a": "ALU modes tell the balancer you're using stick-on weights on the inside of an alloy rim instead of clip-on weights on the rim edge, so it calculates weight positions for those spots. The KATOOL KT-B700, the XK 690 and the KATOOL KT-T800 combo list ALU modes."
     },
     {
       "q": "What else do I need?",

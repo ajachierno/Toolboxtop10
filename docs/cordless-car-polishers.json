@@ -6,9 +6,9 @@
  "slug": "cordless-car-polishers",
  "title": "The 10 Best Cordless Car Polishers",
  "subtitle": "Battery-powered dual-action and rotary polishers for waxing and swirl removal without a cord on the paint, ranked from live Amazon data.",
- "intro": "A cordless polisher does the same waxing and swirl removal as a corded one without a cord dragging across the paint. We ranked 10 best-sellers on rating, review volume and features (dual-action motion, batteries in the box, a brushless motor and a tool battery platform). Budget kits come with two batteries, a charger and pads; DEWALT and Milwaukee sell pro tools bare for their platforms. They run from about $37 for Avhrit's 6-inch kit to $245 for Milwaukee's M18 FUEL random orbital.",
- "data_captured": "2026-12-20",
- "audited": "2026-11-26",
+ "intro": "A cordless polisher does the same waxing and swirl removal as a corded one without a cord dragging across the paint. We ranked 10 best-sellers on rating, review volume and features (dual-action motion, batteries in the box, a brushless motor and a tool battery platform). Budget kits come with two batteries, a charger and pads; DEWALT and Milwaukee sell pro tools bare for their platforms. They run from about $46 for Avhrit's 6-inch kit to $245 for Milwaukee's M18 FUEL random orbital.",
+ "data_captured": "2026-12-23",
+ "audited": "2026-12-23",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -25,12 +25,12 @@
   },
   "reviews_ceiling": 200,
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
-  "budget_cap_usd": 45,
+  "budget_cap_usd": 50,
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
   "as_of": "2026-12-23",
-  "lead": "Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 679 Amazon reviews (prices checked Dec 23, 2026).",
+  "lead": "Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 680 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,19 +38,19 @@
     "name": "SPTA LD601US-MIX",
     "price": 63.15,
     "rating": 4.4,
-    "reviews_count": 679,
+    "reviews_count": 680,
     "reason": "A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.",
     "amazon_url": "https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B0F8Z1CMXY",
-    "name": "Protmex 21V polisher",
-    "price": 39.99,
+    "asin": "B0HT3GWVW9",
+    "name": "Protmex 21V polisher (Deep Blue)",
+    "price": 49.99,
     "rating": 4.3,
-    "reviews_count": 3264,
-    "reason": "A budget orbital kit with temperature protection, six speeds, two batteries and sponge, wave and wool pads, with a 2-year warranty.",
-    "amazon_url": "https://www.amazon.com/dp/B0F8Z1CMXY?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 3268,
+    "reason": "Protmex's 21V orbital kit in its 2026 version, now the top organic result for cordless car polisher on Amazon. It carries the same 3,268 reviews as the earlier listing, with a copper motor and temperature protection.",
+    "amazon_url": "https://www.amazon.com/dp/B0HT3GWVW9?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -65,16 +65,16 @@
   ],
   "avoid": [
    {
-    "asin": "B0GG9BJQJ6",
-    "name": "BLACKCUBE 230 RPM polisher",
-    "reason": "Sold for scratch removal, but at 230 rpm it's a powered wax applicator. The Avhrit kit costs $4.55 more and runs 2,500-6,000 rpm on two 21V batteries.",
-    "amazon_url": "https://www.amazon.com/dp/B0GG9BJQJ6?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0DJW6H3M8",
+    "name": "Shkalacar SUL8800022773569OR",
+    "reason": "Sold as a scratch remover, but its headline 12,000 rpm is more than five times the top speed of the DEWALT rotary on this page, on a 14.4 oz tool whose listing never says what pad it takes.",
+    "amazon_url": "https://www.amazon.com/dp/B0DJW6H3M8?tag=toolboxtop10-20&linkCode=ll1"
    }
   ]
  },
  "picks": {
   "best_overall": "B09QPQN84R",
-  "best_budget": "B0F8Z1CMXY",
+  "best_budget": "B0HT3GWVW9",
   "money_no_object": "B0B59RPC6T"
  },
  "products": [
@@ -87,7 +87,7 @@
    "price": 63.15,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 679,
+   "reviews_count": 680,
    "score": 91,
    "award": "Best Overall",
    "best_for": "Swirl removal with a cordless kit.",
@@ -203,34 +203,35 @@
   },
   {
    "rank": 4,
-   "asin": "B08SJXDZBZ",
-   "name": "BATOCA S3 Cordless Car Polisher, DA Orbital Polishing Machine",
-   "brand": "BATOCA",
-   "model": "S3 (B02PO37)",
-   "price": 69.99,
+   "asin": "B0B7WMFW4L",
+   "name": "SPTA LD104US 12V Cordless Mini Polisher Kit, Rotary & Dual Action, 54 Pads",
+   "brand": "SPTA",
+   "model": "LD104US",
+   "price": 107.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2088,
+   "reviews_count": 716,
    "score": 86,
    "award": null,
-   "best_for": "Waxing and light swirl removal without a cord.",
-   "bought_last_month": "100+/mo",
-   "verdict": "One of the most-reviewed cordless polishers here: a 3 lb dual-action kit with two batteries, a fast charger, a battery-level indicator and a tool bag.",
+   "best_for": "Detailing tight spots a 5 or 6-inch polisher can't reach.",
+   "bought_last_month": "900+/mo",
+   "verdict": "A detail polisher for emblems, mirror housings and door handles: it switches between rotary and dual action and comes with 1 to 3 in plates, 54 pads, extension shafts and two 12V batteries.",
    "pros": [
-    "2,088 reviews",
-    "3 lbs",
-    "Two batteries and charger"
+    "Rotary and dual-action modes",
+    "54 pads and extension shafts in the box",
+    "900+ bought in the past month"
    ],
    "cons": [
-    "5 mm throw",
-    "Batteries only fit BATOCA"
+    "$107.99",
+    "Small plates only",
+    "Batteries only fit SPTA's 12V tools"
    ],
    "specs": {
-    "type": "Dual action, 5 mm throw",
-    "battery": "2 x 2.0Ah (included)",
-    "speed": "6 speeds",
-    "pad": "6 in",
-    "in_box": "2 batteries, fast charger, pads, tool bag"
+    "type": "Mini rotary and dual action (switchable)",
+    "battery": "2 x 12V 2.0Ah (included)",
+    "speed": "Variable, up to 4,500 rpm",
+    "pad": "1 to 3 in plates",
+    "in_box": "2 batteries, charger, 54 pads, extension shafts, brushes, bag"
    },
    "features": {
     "dual_action": true,
@@ -238,50 +239,51 @@
     "brushless": false,
     "platform": false
    },
-   "image": "https://m.media-amazon.com/images/I/81FYZOigIaL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B08SJXDZBZ?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-car-polishers.html#B08SJXDZBZ"
+   "image": "https://m.media-amazon.com/images/I/611w0m1gxgL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0B7WMFW4L?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-car-polishers.html#B0B7WMFW4L"
   },
   {
    "rank": 5,
-   "asin": "B0DB5K1PXG",
-   "name": "BATOCA S5 Cordless Mini Car Polisher Buffer, Rotary & Dual Action",
-   "brand": "BATOCA",
-   "model": "S5 (B02PO62)",
-   "price": 79.99,
+   "asin": "B0B9HRHM3C",
+   "name": "CRAFTSMAN V20 Cordless Buffer Polisher, 10-inch, Bare Tool (CMCE100B)",
+   "brand": "CRAFTSMAN",
+   "model": "CMCE100B",
+   "price": 49.0,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 678,
+   "rating": 4.6,
+   "reviews_count": 405,
    "score": 86,
    "award": null,
-   "best_for": "Detail areas a 6-inch pad can't reach.",
-   "bought_last_month": "100+/mo",
-   "verdict": "A mini detail polisher with a 5-second quick-change head that switches between rotary and dual action, for bumpers, mirrors, pillars and other tight areas.",
+   "best_for": "CRAFTSMAN V20 owners who mostly wax and want to cover panels fast.",
+   "bought_last_month": "300+/mo",
+   "verdict": "A 10-inch orbital waxer for CRAFTSMAN V20 battery owners, sold by Amazon at $49 for the bare tool. The big pad covers a hood or roof fast for wax and sealant, with a variable speed dial.",
    "pros": [
-    "Rotary and DA in one",
-    "Quick-change head",
-    "38-piece kit"
+    "4.6 stars on 405 reviews",
+    "10-in orbital pad",
+    "Variable speed dial"
    ],
    "cons": [
-    "20-30 minutes per battery",
-    "Small pads only"
+    "Battery and charger sold separately",
+    "2,800 rpm top speed",
+    "6.2 lb"
    ],
    "specs": {
-    "type": "Mini rotary and dual action (swappable)",
-    "battery": "2 x 12V 2.0Ah (included)",
-    "speed": "6 speeds, 2,000-5,500 rpm",
-    "pad": "Small detail pads",
-    "in_box": "2 batteries, 38 pieces"
+    "type": "Orbital (10-in pad)",
+    "battery": "CRAFTSMAN V20",
+    "speed": "Variable, up to 2,800 rpm",
+    "pad": "10 in",
+    "in_box": "Bare tool"
    },
    "features": {
     "dual_action": true,
-    "kit": true,
+    "kit": false,
     "brushless": false,
-    "platform": false
+    "platform": true
    },
-   "image": "https://m.media-amazon.com/images/I/81D5iN9IXsL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DB5K1PXG?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-car-polishers.html#B0DB5K1PXG"
+   "image": "https://m.media-amazon.com/images/I/71lDPxUZkQL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0B9HRHM3C?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-car-polishers.html#B0B9HRHM3C"
   },
   {
    "rank": 6,
@@ -291,12 +293,12 @@
    "model": "8-speed 21V polisher",
    "price": 56.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 257,
+   "rating": 4.5,
+   "reviews_count": 263,
    "score": 86,
    "award": null,
    "best_for": "A first polisher with everything in the box.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "A 3 lb random orbital kit with eight speeds, an LED speed and battery display, two batteries, a fast charger and 18 pads, bonnets and sanding discs.",
    "pros": [
     "Eight speeds up to 6,300 rpm",
@@ -326,34 +328,35 @@
   },
   {
    "rank": 7,
-   "asin": "B0F8Z1CMXY",
-   "name": "Protmex Cordless Car Buffer Polisher with 2 x 2000mAh 21V Batteries",
+   "asin": "B0HT3GWVW9",
+   "name": "Protmex Cordless Car Buffer Polisher with 2 x 2000mAh 21V Batteries, Deep Blue",
    "brand": "Protmex",
-   "model": "21V polisher",
-   "price": 39.99,
+   "model": "21V polisher (Deep Blue)",
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3264,
+   "reviews_count": 3268,
    "score": 85,
    "award": "Best Budget",
-   "best_for": "Waxing on a budget.",
-   "bought_last_month": "100+/mo",
-   "verdict": "A budget orbital kit with temperature protection, six speeds, two batteries and sponge, wave and wool pads, with a 2-year warranty.",
+   "best_for": "Waxing on a budget with a kit that has a long review record.",
+   "bought_last_month": null,
+   "verdict": "Protmex's 21V orbital kit in its 2026 version, now the top organic result for cordless car polisher on Amazon. It carries the same 3,268 reviews as the earlier listing, with a copper motor and temperature protection.",
    "pros": [
-    "$39.99",
-    "3,264 reviews",
-    "2-year warranty"
+    "$49.99 with two batteries",
+    "3,268 reviews, the most on this page",
+    "Temperature protection"
    ],
    "cons": [
     "4.3 stars",
-    "Brushed motor"
+    "Brushed motor",
+    "Listing gives few specs: no pad size or speed range"
    ],
    "specs": {
     "type": "Eccentric (orbital)",
     "battery": "2 x 21V 2.0Ah (included)",
-    "speed": "6 speeds, 2,800-5,500 rpm",
-    "pad": "6 in",
-    "in_box": "2 batteries, 8+ pads"
+    "speed": "Up to 6,000 rpm",
+    "pad": null,
+    "in_box": "2 batteries, bag"
    },
    "features": {
     "dual_action": true,
@@ -361,9 +364,9 @@
     "brushless": false,
     "platform": false
    },
-   "image": "https://m.media-amazon.com/images/I/71BotjzrHSL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F8Z1CMXY?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-car-polishers.html#B0F8Z1CMXY"
+   "image": "https://m.media-amazon.com/images/I/71ODcXURNHL._AC_SL1280_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HT3GWVW9?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-car-polishers.html#B0HT3GWVW9"
   },
   {
    "rank": 8,
@@ -374,7 +377,7 @@
    "price": 223.3,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2076,
+   "reviews_count": 2078,
    "score": 84,
    "award": null,
    "best_for": "Detailers on DEWALT 20V doing correction work.",
@@ -383,7 +386,7 @@
    "pros": [
     "Brushless",
     "Trigger and dial speed control",
-    "2,076 reviews"
+    "2,078 reviews"
    ],
    "cons": [
     "$223.30 bare tool",
@@ -412,10 +415,10 @@
    "name": "Milwaukee 2738-20 M18 FUEL Brushless Cordless 7 inch Variable Speed Polisher, Tool Only",
    "brand": "Milwaukee",
    "model": "2738-20",
-   "price": 214.93,
+   "price": 214.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1781,
+   "reviews_count": 1785,
    "score": 84,
    "award": null,
    "best_for": "M18 owners doing heavy correction and boats.",
@@ -456,7 +459,7 @@
    "price": 45.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1251,
+   "reviews_count": 1254,
    "score": 79,
    "award": null,
    "best_for": "Waxing on the tightest budget.",
@@ -491,25 +494,26 @@
  ],
  "avoid": [
   {
-   "asin": "B0GG9BJQJ6",
-   "name": "BLACKCUBE Cordless Car Polisher 230 RPM, USB Rechargeable Auto Buffer with 2000mAh Battery, 5-Pad Detailing Kit",
-   "brand": "BLACKCUBE",
-   "model": "230 RPM polisher",
-   "price": 39.99,
+   "asin": "B0DJW6H3M8",
+   "name": "Shkalacar Cordless Car Buffer Polisher, 12000 RPM Copper Motor, 3-Speed Car Scratch Remover",
+   "brand": "Shkalacar",
+   "model": "SUL8800022773569OR",
+   "price": 28.57,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 37,
-   "flag": "Fixed 230 rpm on a 4V motor: too slow to correct scratches",
-   "verdict": "Sold for scratch removal, but at 230 rpm it's a powered wax applicator. The Avhrit kit costs $4.55 more and runs 2,500-6,000 rpm on two 21V batteries.",
+   "rating": 3.8,
+   "reviews_count": 11,
+   "flag": "Claims 12,000 rpm on a 14.4 oz tool with no pad size",
+   "verdict": "Sold as a scratch remover, but its headline 12,000 rpm is more than five times the top speed of the DEWALT rotary on this page, on a 14.4 oz tool whose listing never says what pad it takes.",
    "reasons": [
-    "It turns at one fixed 230 rpm. The slowest top speed on this page is the DEWALT rotary's 2,200 rpm, and the dual-action kits with a published range reach 5,000 rpm or more. Removing swirls needs that speed to work the compound.",
-    "It runs on a 4V system charged by USB, while its own title promises scratch removal.",
-    "There's no speed control, so you can't drop down for wax or go up for correction."
+    "The listing claims 12,000 rpm. The DEWALT DCM849B rotary here tops out at 2,200 rpm and the dual-action kits at about 5,000 to 6,000. A rotary pad held still at high speed can burn through clear coat, which is why real polishers run slower.",
+    "There's no pad or backing plate size anywhere on the listing, so you can't tell what pads to buy for it.",
+    "The whole unit weighs 14.4 oz and ships in an 8.8 x 2.9 x 2.1 in box, the size of a handheld rotary tool, yet it promises scratch, swirl and oxidation removal on car paint.",
+    "It's rated 3.8 stars, the lowest of any polisher on this page."
    ],
    "bought_last_month": null,
-   "image": "https://m.media-amazon.com/images/I/71aiaRAazoL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GG9BJQJ6?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-car-polishers.html#avoid-B0GG9BJQJ6"
+   "image": "https://m.media-amazon.com/images/I/51Fmxkj0wKL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DJW6H3M8?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-car-polishers.html#avoid-B0DJW6H3M8"
   }
  ],
  "buyers_guide": [
@@ -535,6 +539,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-23",
+   "note": "Replaced the BATOCA S3 and S5, which dropped out of Amazon's top cordless polisher results, with the CRAFTSMAN CMCE100B 10-in waxer ($49) and the SPTA LD104US mini detail kit ($107.99). Protmex's 21V kit moved to its new listing ($49.99, was $39.99 on the old one). New tool to avoid: the Shkalacar 12,000 rpm buffer, since the BLACKCUBE is no longer sold. Budget cap raised to $50."
+  },
   {
    "date": "2026-12-23",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the VERVEWAVE WT8633 dropped from $89.99 to $79.99."

@@ -7,8 +7,8 @@
  "title": "The 10 Best Speed Squares",
  "subtitle": "Speed squares, rafter squares and layout squares for framing and woodworking, ranked from live Amazon data.",
  "intro": "A speed square marks square and angled cuts, guides your circular saw and lays out rafters. We ranked 10 best-sellers from Swanson, Johnson Level, Klein Tools and value brands on rating, review volume and features (aluminum construction, scribe notches, rafter guides and multi-square packs).",
- "data_captured": "2026-12-18",
- "audited": "2026-11-03",
+ "data_captured": "2026-12-23",
+ "audited": "2026-12-23",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-23",
-  "lead": "Our top pick is the Klein Tools 9357SSQ at $16.98, rated 4.8 stars from 319 Amazon reviews (prices checked Dec 23, 2026).",
+  "lead": "Our top pick is the Klein Tools 9357SSQ at $16.98, rated 4.8 stars from 320 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Klein Tools 9357SSQ",
     "price": 16.98,
     "rating": 4.8,
-    "reviews_count": 319,
+    "reviews_count": 320,
     "reason": "Klein's 7-inch rafter square with 1/4-inch scribe notches and a prop that holds pipe steady for marking and cutting.",
     "amazon_url": "https://www.amazon.com/dp/B0DWTDLY69?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "Johnson Level 1904-0700V",
     "price": 34.44,
     "rating": 4.7,
-    "reviews_count": 322,
+    "reviews_count": 324,
     "reason": "A layout square with cutouts at stud, joist and LVL widths, angle slots, and a level vial that reads roof pitch on existing framing.",
     "amazon_url": "https://www.amazon.com/dp/B0F9JT2BN7?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,7 +87,7 @@
    "price": 16.98,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 319,
+   "reviews_count": 320,
    "score": 94,
    "award": "Best Overall",
    "best_for": "Electricians and plumbers who mark conduit and pipe.",
@@ -99,7 +99,7 @@
     "4.8 stars"
    ],
    "cons": [
-    "Only 319 reviews"
+    "Only 320 reviews"
    ],
    "specs": {
     "size": "7 in",
@@ -126,7 +126,7 @@
    "price": 16.5,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 10395,
+   "reviews_count": 10406,
    "score": 93,
    "award": null,
    "best_for": "Framers and roofers who cut rafters and stair stringers.",
@@ -165,7 +165,7 @@
    "price": 18.32,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 8770,
+   "reviews_count": 8771,
    "score": 93,
    "award": null,
    "best_for": "Woodworkers who need both a layout square and a combination square.",
@@ -204,7 +204,7 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 319,
+   "reviews_count": 320,
    "score": 92,
    "award": null,
    "best_for": "Tradespeople who want a 7 and a 12 inch with scribe notches.",
@@ -248,7 +248,7 @@
    "score": 91,
    "award": "Best Budget",
    "best_for": "A square for the shop and one for the truck, on a small budget.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "Two 7-inch aluminum rafter squares for $8.95, with 1/8-inch graduations and scales for marking 45-degree lines and finding roof pitch.",
    "pros": [
     "Two squares for $8.95",
@@ -284,14 +284,14 @@
    "price": 9.98,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 17405,
+   "reviews_count": 17415,
    "score": 89,
    "award": null,
    "best_for": "Every carpenter, framer and DIYer.",
-   "bought_last_month": "3K+/mo",
-   "verdict": "The original Speed Square and the most-reviewed square here, at 17,405 reviews and 4.8 stars: die-cast aluminum, machined true at 45 and 90 degrees, made in the USA, with Swanson's Blue Book of rafter tables.",
+   "bought_last_month": "4K+/mo",
+   "verdict": "The original Speed Square and the most-reviewed square here, at 17,415 reviews and 4.8 stars: die-cast aluminum, machined true at 45 and 90 degrees, made in the USA, with Swanson's Blue Book of rafter tables.",
    "pros": [
-    "17,405 reviews; 4.8 stars",
+    "17,415 reviews; 4.8 stars",
     "Made in USA",
     "Blue Book included"
    ],
@@ -323,12 +323,12 @@
    "price": 19.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2130,
+   "reviews_count": 2137,
    "score": 88,
    "award": null,
    "best_for": "Woodworkers who want marking gauges in a pocket square.",
    "bought_last_month": "1K+/mo",
-   "verdict": "A 4 mm aluminum square with protractors, marking gauges and a drill gauge built in, rated 4.7 stars on 2,130 reviews.",
+   "verdict": "A 4 mm aluminum square with protractors, marking gauges and a drill gauge built in, rated 4.7 stars on 2,137 reviews.",
    "pros": [
     "Marking gauge built in",
     "4.7 stars",
@@ -362,7 +362,7 @@
    "price": 34.44,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 322,
+   "reviews_count": 324,
    "score": 87,
    "award": "Money No Object",
    "best_for": "Framers who want layout and a level in one tool.",
@@ -375,7 +375,7 @@
    ],
    "cons": [
     "Expensive",
-    "Only 322 reviews"
+    "Only 324 reviews"
    ],
    "specs": {
     "size": "7-1/4 in",
@@ -441,7 +441,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1500,
+   "reviews_count": 1504,
    "score": 83,
    "award": null,
    "best_for": "A cheap spare square.",
@@ -479,14 +479,14 @@
    "model": "AL-SJC25",
    "price": 5.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 477,
+   "rating": 4.7,
+   "reviews_count": 485,
    "flag": "Claims it works as a level, with no vial",
    "verdict": "A cheap rafter square that claims it replaces a level and lasts three times longer, with no vial or test behind either claim.",
    "reasons": [
     "It says it 'acts as a level', but nothing in the listing describes a level vial. The Johnson square that does work as a level has one.",
     "It claims '0.1mm precision' and a '3X longer lifespan than stamped squares' without a standard or test.",
-    "It's rated 4.6 stars on 477 reviews. The Swanson T0118 costs less, and the Swanson S0101 costs a few dollars more with 17,328 reviews."
+    "It's rated 4.7 stars on 485 reviews. The Swanson T0118 costs less, and the Swanson S0101 costs a few dollars more with 17,328 reviews."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/61dExpaTJWL._SL1500_.jpg",
@@ -517,6 +517,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-23",
+   "note": "All 10 picks kept: each is still among Amazon's best-selling speed squares. The Swanson T0118 is sold by Amazon again; the Johnson 1904-0700V now comes from a third-party seller at the same $34.44. Prices, ratings and review counts re-checked."
+  },
   {
    "date": "2026-12-18",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
