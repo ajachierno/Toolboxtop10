@@ -192,7 +192,7 @@ Pros:
 
 - 1,500 lb capacity and folds flat
 - Telescoping frame; head rotates and pivots
-- About $40 less than the Tolpassa 2,000 lb
+- About $32 less than the Tolpassa 2,000 lb
 
 Cons:
 

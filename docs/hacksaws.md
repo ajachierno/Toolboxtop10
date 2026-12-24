@@ -2,7 +2,7 @@
 
 High-tension, compact and mini hacksaws for cutting metal, PVC and bolts, ranked from live Amazon data.
 
-Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/hacksaws.html  
 Data (JSON): https://toolboxtop10.com/hacksaws.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/hacksaws.csv
 
 ## Quick answer
 
-Our top pick is the LENOX HT50 at $34.35, rated 4.8 stars from 1,485 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the LENOX HT50 at $34.35, rated 4.8 stars from 1,489 Amazon reviews (prices checked Dec 24, 2026).
 
-- Best Overall: [LENOX HT50](https://www.amazon.com/dp/B000LGBZDE?tag=toolboxtop10-20&linkCode=ll1), $34.35, 4.8 stars (1,485 reviews). The best-rated hacksaw here at 4.8 stars: an I-beam frame that tensions blades to 50,000 psi, stores five spares and doubles as a jab saw with reciprocating saw blades.
-- Best Budget: [CRAFTSMAN CMHT20138](https://www.amazon.com/dp/B07R92S9YZ?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (4,838 reviews). The most-reviewed hacksaw here: a solid metal frame that tensions the blade to 225 lb, with 90- and 180-degree blade positions for flush cuts, for about $10.
+- Best Overall: [LENOX HT50](https://www.amazon.com/dp/B000LGBZDE?tag=toolboxtop10-20&linkCode=ll1), $34.35, 4.8 stars (1,489 reviews). The best-rated hacksaw here at 4.8 stars: an I-beam frame that tensions blades to 50,000 psi, stores five spares and doubles as a jab saw with reciprocating saw blades.
+- Best Budget: [CRAFTSMAN CMHT20138](https://www.amazon.com/dp/B07R92S9YZ?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (4,843 reviews). The most-reviewed hacksaw here: a solid metal frame that tensions the blade to 225 lb, with 90- and 180-degree blade positions for flush cuts, for about $10.
 - Skip: TOOLAN 8-in-1. A handle that clamps short blades, sold as a hacksaw, though it has no frame to hold a blade in tension.
 
 A hacksaw holds a thin blade under tension for clean, controlled cuts in metal, pipe and bolts. We ranked 10 best-sellers from LENOX, Milwaukee, CRAFTSMAN, Klein Tools and value brands on rating, review volume and features (high-tension frames, flush-cut blade angles, spare blades and blade storage).
@@ -22,16 +22,16 @@ A hacksaw holds a thin blade under tension for clean, controlled cuts in metal, 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [LENOX HT50](https://www.amazon.com/dp/B000LGBZDE?tag=toolboxtop10-20&linkCode=ll1) | $34.35 | 4.8 | 1485 | 88 | Best Overall |
-| 2 | [CRAFTSMAN CMHT20138](https://www.amazon.com/dp/B07R92S9YZ?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 4838 | 87 | Best Budget |
-| 3 | [Milwaukee 48-22-0050](https://www.amazon.com/dp/B01BMVZVUY?tag=toolboxtop10-20&linkCode=ll1) | $24.97 | 4.7 | 559 | 87 |  |
-| 4 | [DOWELL 3-piece](https://www.amazon.com/dp/B09B3BY5XF?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.5 | 539 | 86 |  |
+| 1 | [LENOX HT50](https://www.amazon.com/dp/B000LGBZDE?tag=toolboxtop10-20&linkCode=ll1) | $34.35 | 4.8 | 1489 | 88 | Best Overall |
+| 2 | [CRAFTSMAN CMHT20138](https://www.amazon.com/dp/B07R92S9YZ?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 4843 | 87 | Best Budget |
+| 3 | [Milwaukee 48-22-0050](https://www.amazon.com/dp/B01BMVZVUY?tag=toolboxtop10-20&linkCode=ll1) | $24.97 | 4.7 | 562 | 87 |  |
+| 4 | [DOWELL 3-piece](https://www.amazon.com/dp/B09B3BY5XF?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.5 | 541 | 86 |  |
 | 5 | [AIRAJ 12-inch](https://www.amazon.com/dp/B0DK2TJ44N?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.6 | 159 | 86 |  |
-| 6 | [LENOX 1213188300](https://www.amazon.com/dp/B0024OW0F8?tag=toolboxtop10-20&linkCode=ll1) | $21.49 | 4.5 | 152 | 85 |  |
-| 7 | [Klein Tools 31430](https://www.amazon.com/dp/B0F1Z2RS83?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.7 | 73 | 83 |  |
-| 8 | [KATA 10-inch](https://www.amazon.com/dp/B09PYHS642?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.4 | 2060 | 80 |  |
+| 6 | [LENOX 1213188300](https://www.amazon.com/dp/B0024OW0F8?tag=toolboxtop10-20&linkCode=ll1) | $21.49 | 4.5 | 153 | 85 |  |
+| 7 | [Klein Tools 31430](https://www.amazon.com/dp/B0F1Z2RS83?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.7 | 74 | 83 |  |
+| 8 | [KATA 10-inch](https://www.amazon.com/dp/B09PYHS642?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.4 | 2069 | 80 |  |
 | 9 | [HAUTMEC HT0398](https://www.amazon.com/dp/B0D8VFQZ77?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 140 | 79 |  |
-| 10 | [Milwaukee 48-22-0012](https://www.amazon.com/dp/B003VY8WA2?tag=toolboxtop10-20&linkCode=ll1) | $16.18 | 4.6 | 1696 | 76 |  |
+| 10 | [Milwaukee 48-22-0012](https://www.amazon.com/dp/B003VY8WA2?tag=toolboxtop10-20&linkCode=ll1) | $16.18 | 4.6 | 1698 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 LENOX HT50 High-Tension Hacksaw
 
-Price $34.35, 4.8 stars from 1485 Amazon reviews, score 88. 200+/mo.
+Price $34.35, 4.8 stars from 1489 Amazon reviews, score 88. 200+/mo.
 
 The best-rated hacksaw here at 4.8 stars: an I-beam frame that tensions blades to 50,000 psi, stores five spares and doubles as a jab saw with reciprocating saw blades.
 
@@ -47,7 +47,7 @@ Best for: Plumbers, electricians and fabricators who cut metal often.
 
 Pros:
 
-- 4.8 stars; 1,485 reviews
+- 4.8 stars; 1,489 reviews
 - 50,000 psi tension
 - Stores 5 blades
 
@@ -64,7 +64,7 @@ Review: https://toolboxtop10.com/hacksaws.html#B000LGBZDE
 
 CRAFTSMAN 12-Inch Hacksaw (CMHT20138)
 
-Price $9.99, 4.6 stars from 4838 Amazon reviews, score 87. 1K+/mo.
+Price $9.99, 4.6 stars from 4843 Amazon reviews, score 87. 1K+/mo.
 
 The most-reviewed hacksaw here: a solid metal frame that tensions the blade to 225 lb, with 90- and 180-degree blade positions for flush cuts, for about $10.
 
@@ -72,7 +72,7 @@ Best for: Homeowners who want one good hacksaw.
 
 Pros:
 
-- 4.6 stars; 4,838 reviews
+- 4.6 stars; 4,843 reviews
 - About $10
 - Flush-cut blade angle
 
@@ -89,7 +89,7 @@ Review: https://toolboxtop10.com/hacksaws.html#B07R92S9YZ
 
 Milwaukee 48-22-0050 12-Inch High Tension Hacksaw
 
-Price $24.97, 4.7 stars from 559 Amazon reviews, score 87. 400+/mo.
+Price $24.97, 4.7 stars from 562 Amazon reviews, score 87. 400+/mo.
 
 Milwaukee's high-tension hacksaw with a reinforced frame, an easy high-leverage tension knob and storage for six spare blades.
 
@@ -114,7 +114,7 @@ Review: https://toolboxtop10.com/hacksaws.html#B01BMVZVUY
 
 DOWELL 3-Piece Hacksaw Set, 12, 10 and 6-Inch, with 8 Extra Blades
 
-Price $24.99, 4.5 stars from 539 Amazon reviews, score 86. 200+/mo.
+Price $24.99, 4.5 stars from 541 Amazon reviews, score 86. 200+/mo.
 
 Three hacksaws, full-size, compact and mini, plus eight spare blades including a double-sided wood/metal blade.
 
@@ -165,7 +165,7 @@ Review: https://toolboxtop10.com/hacksaws.html#B0DK2TJ44N
 
 LENOX Lightweight Hacksaw (1213188300)
 
-Price $21.49, 4.5 stars from 152 Amazon reviews, score 85.
+Price $21.49, 4.5 stars from 153 Amazon reviews, score 85.
 
 A lighter LENOX frame that still tensions to 30,000 psi, with a front grip for two-handed cutting and a 45-degree position for flush cuts.
 
@@ -179,7 +179,7 @@ Pros:
 
 Cons:
 
-- Only 152 reviews
+- Only 153 reviews
 
 Specs: blade: 12 in; tension: Up to 30,000 psi; extras: Front-handle grip, 45° blade mounting
 
@@ -190,7 +190,7 @@ Review: https://toolboxtop10.com/hacksaws.html#B0024OW0F8
 
 Klein Tools 31430 High Tension Hacksaw with Heavy-Duty Frame and Jab Saw
 
-Price $29.98, 4.7 stars from 73 Amazon reviews, score 83. 100+/mo.
+Price $29.98, 4.7 stars from 74 Amazon reviews, score 83. 100+/mo.
 
 A Klein hacksaw that tensions to 30,000 psi, mounts the blade at 45 or 90 degrees, and converts to a jab saw without tools.
 
@@ -204,7 +204,7 @@ Pros:
 
 Cons:
 
-- Only 73 reviews
+- Only 74 reviews
 
 Specs: blade: 12 in, bi-metal; tension: Up to 30,000 psi; blades incl: 1; extras: Converts to jab saw tool-free, 45° and 90° mounting
 
@@ -215,7 +215,7 @@ Review: https://toolboxtop10.com/hacksaws.html#B0F1Z2RS83
 
 KATA 10-Inch Mini Hacksaw with 3 Bi-Metal Blades
 
-Price $8.99, 4.4 stars from 2060 Amazon reviews, score 80. 2K+/mo.
+Price $8.99, 4.4 stars from 2069 Amazon reviews, score 80. 1K+/mo.
 
 A compact aluminum mini hacksaw with two spare blades for light cuts in PVC, rod and bolts.
 
@@ -241,7 +241,7 @@ Review: https://toolboxtop10.com/hacksaws.html#B09PYHS642
 
 HAUTMEC 12-Inch High Tension Hacksaw with 24 TPI Bi-Metal HSS Blade (HT0398)
 
-Price $9.99, 4.5 stars from 140 Amazon reviews, score 79. 600+/mo.
+Price $9.99, 4.5 stars from 140 Amazon reviews, score 79. 500+/mo.
 
 A basic high-tension steel frame with a top-mounted knob, the cheapest full-size saw here.
 
@@ -265,7 +265,7 @@ Review: https://toolboxtop10.com/hacksaws.html#B0D8VFQZ77
 
 Milwaukee 48-22-0012 Compact Hacksaw with Tool-Less Blade Change, 10-Inch Blade
 
-Price $16.18, 4.6 stars from 1696 Amazon reviews, score 76. 900+/mo.
+Price $16.18, 4.6 stars from 1698 Amazon reviews, score 76. 900+/mo.
 
 A compact Milwaukee saw for tight spots, with tool-free blade changes Milwaukee says are up to 10 times faster.
 
@@ -275,7 +275,7 @@ Pros:
 
 - Compact
 - Tool-free blade change
-- 1,696 reviews
+- 1,698 reviews
 
 Cons:
 
@@ -327,6 +327,7 @@ Bi-metal blades combine hard teeth with a flexible back, so they last longer and
 
 ## What changed
 
+- 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 48-22-0012 dropped from $17.97 to $16.18.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the TOOLAN 8-in-1 dropped from $19.98 to $16.98.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the KATA 10-inch dropped from $9.99 to $8.99.

@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "products_json": "https://toolboxtop10.com/products.json",
@@ -75,7 +75,7 @@
    "title": "The 10 Best Air Blow Guns",
    "url": "https://toolboxtop10.com/air-blow-guns.html",
    "json": "https://toolboxtop10.com/air-blow-guns.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-12-12",
    "products": 10,
    "best_overall": {
@@ -173,7 +173,7 @@
    "title": "The 10 Best Air Hammers",
    "url": "https://toolboxtop10.com/air-hammers.html",
    "json": "https://toolboxtop10.com/air-hammers.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-12-18",
    "products": 10,
    "best_overall": {
@@ -191,7 +191,7 @@
    "money_no_object": {
     "asin": "B01C2RTJZK",
     "name": "Astro Pneumatic 4980",
-    "price": 245.0,
+    "price": 253.0,
     "amazon_url": "https://www.amazon.com/dp/B01C2RTJZK?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -330,7 +330,7 @@
    "title": "The 10 Best Bar Clamps",
    "url": "https://toolboxtop10.com/bar-clamps.html",
    "json": "https://toolboxtop10.com/bar-clamps.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-12-18",
    "products": 10,
    "best_overall": {
@@ -472,13 +472,13 @@
    "title": "The 10 Best Biscuit Joiners",
    "url": "https://toolboxtop10.com/biscuit-joiners.html",
    "json": "https://toolboxtop10.com/biscuit-joiners.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-11-13",
    "products": 10,
    "best_overall": {
     "asin": "B0B39NZFRX",
     "name": "DEWALT DCW682B",
-    "price": 285.0,
+    "price": 292.97,
     "amazon_url": "https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -499,13 +499,13 @@
    "title": "The 10 Best Bolt Cutters",
    "url": "https://toolboxtop10.com/bolt-cutters.html",
    "json": "https://toolboxtop10.com/bolt-cutters.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-11-09",
    "products": 10,
    "best_overall": {
     "asin": "B00140X8W2",
     "name": "RIDGID 14223",
-    "price": 154.91,
+    "price": 156.99,
     "amazon_url": "https://www.amazon.com/dp/B00140X8W2?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -575,7 +575,7 @@
    "title": "The 10 Best Car Lifts for Home Garages",
    "url": "https://toolboxtop10.com/car-lifts.html",
    "json": "https://toolboxtop10.com/car-lifts.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-12-18",
    "products": 10,
    "best_overall": {
@@ -602,7 +602,7 @@
    "title": "The 10 Best Car Ramps",
    "url": "https://toolboxtop10.com/car-ramps.html",
    "json": "https://toolboxtop10.com/car-ramps.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -629,7 +629,7 @@
    "title": "The 10 Best Chalk Lines",
    "url": "https://toolboxtop10.com/chalk-lines.html",
    "json": "https://toolboxtop10.com/chalk-lines.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-11-27",
    "products": 10,
    "best_overall": {
@@ -651,7 +651,7 @@
    "title": "The 10 Best Claw Hammers",
    "url": "https://toolboxtop10.com/claw-hammers.html",
    "json": "https://toolboxtop10.com/claw-hammers.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -678,7 +678,7 @@
    "title": "The 10 Best Combination Wrench Sets",
    "url": "https://toolboxtop10.com/combination-wrench-sets.html",
    "json": "https://toolboxtop10.com/combination-wrench-sets.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -727,7 +727,7 @@
    "title": "The 10 Best Corded Belt Sanders",
    "url": "https://toolboxtop10.com/corded-belt-sanders.html",
    "json": "https://toolboxtop10.com/corded-belt-sanders.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-11-16",
    "products": 10,
    "best_overall": {
@@ -754,7 +754,7 @@
    "title": "The 10 Best Corded Car Polishers",
    "url": "https://toolboxtop10.com/corded-car-polishers.html",
    "json": "https://toolboxtop10.com/corded-car-polishers.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -781,7 +781,7 @@
    "title": "The 10 Best Corded Chainsaws",
    "url": "https://toolboxtop10.com/corded-chainsaws.html",
    "json": "https://toolboxtop10.com/corded-chainsaws.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-10-25",
    "products": 10,
    "best_overall": {
@@ -857,7 +857,7 @@
    "title": "The 10 Best Corded Die Grinders",
    "url": "https://toolboxtop10.com/corded-die-grinders.html",
    "json": "https://toolboxtop10.com/corded-die-grinders.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -1217,7 +1217,7 @@
    "title": "The 10 Best Corded Routers",
    "url": "https://toolboxtop10.com/corded-routers.html",
    "json": "https://toolboxtop10.com/corded-routers.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-12-18",
    "products": 10,
    "best_overall": {
@@ -1604,7 +1604,7 @@
    "title": "The 10 Best Cordless Framing Nailers",
    "url": "https://toolboxtop10.com/cordless-framing-nailers.html",
    "json": "https://toolboxtop10.com/cordless-framing-nailers.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-24",
    "audited": "2026-12-18",
    "products": 10,
    "best_overall": {
@@ -2734,7 +2734,7 @@
    "title": "The 10 Best Hacksaws",
    "url": "https://toolboxtop10.com/hacksaws.html",
    "json": "https://toolboxtop10.com/hacksaws.json",
-   "data_captured": "2026-12-17",
+   "data_captured": "2026-12-24",
    "audited": "2026-12-11",
    "products": 10,
    "best_overall": {
@@ -2947,7 +2947,7 @@
    "title": "The 10 Best Infrared Thermometers",
    "url": "https://toolboxtop10.com/infrared-thermometers.html",
    "json": "https://toolboxtop10.com/infrared-thermometers.json",
-   "data_captured": "2026-12-17",
+   "data_captured": "2026-12-24",
    "audited": "2026-12-17",
    "products": 10,
    "best_overall": {
@@ -3391,16 +3391,21 @@
    "title": "The 10 Best Non-Contact Voltage Testers",
    "url": "https://toolboxtop10.com/voltage-testers.html",
    "json": "https://toolboxtop10.com/voltage-testers.json",
-   "data_captured": "2026-12-17",
+   "data_captured": "2026-12-24",
    "audited": "2026-11-30",
    "products": 10,
    "best_overall": {
+    "asin": "B0DCNWJKZX",
+    "name": "AstroAI VTS1000H",
+    "price": 9.99,
+    "amazon_url": "https://www.amazon.com/dp/B0DCNWJKZX?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   "best_budget": {
     "asin": "B0C2CNC624",
     "name": "KAIWEETS HT100s",
     "price": 9.98,
     "amazon_url": "https://www.amazon.com/dp/B0C2CNC624?tag=toolboxtop10-20&linkCode=ll1"
    },
-   "best_budget": null,
    "money_no_object": {
     "asin": "B07SLFX6B2",
     "name": "Klein Tools NCVT6",
@@ -3511,7 +3516,7 @@
    "title": "The 10 Best Pipe Wrenches",
    "url": "https://toolboxtop10.com/pipe-wrenches.html",
    "json": "https://toolboxtop10.com/pipe-wrenches.json",
-   "data_captured": "2026-12-17",
+   "data_captured": "2026-12-24",
    "audited": "2026-11-14",
    "products": 10,
    "best_overall": {
@@ -3533,7 +3538,7 @@
    "title": "The 10 Best Pliers Sets",
    "url": "https://toolboxtop10.com/pliers.html",
    "json": "https://toolboxtop10.com/pliers.json",
-   "data_captured": "2026-12-17",
+   "data_captured": "2026-12-24",
    "audited": "2026-10-14",
    "products": 10,
    "best_overall": {
@@ -3614,7 +3619,7 @@
    "title": "The 10 Best Pneumatic Framing Nailers",
    "url": "https://toolboxtop10.com/pneumatic-framing-nailers.html",
    "json": "https://toolboxtop10.com/pneumatic-framing-nailers.json",
-   "data_captured": "2026-12-17",
+   "data_captured": "2026-12-24",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3632,7 +3637,7 @@
    "money_no_object": {
     "asin": "B07MSW2W1G",
     "name": "Metabo HPT NR83A5",
-    "price": 279.94,
+    "price": 267.99,
     "amazon_url": "https://www.amazon.com/dp/B07MSW2W1G?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -3690,7 +3695,7 @@
    "title": "The 10 Best Pry Bars",
    "url": "https://toolboxtop10.com/pry-bars.html",
    "json": "https://toolboxtop10.com/pry-bars.json",
-   "data_captured": "2026-12-17",
+   "data_captured": "2026-12-24",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -3712,7 +3717,7 @@
    "title": "The 10 Best Ratcheting Wrench Sets",
    "url": "https://toolboxtop10.com/ratcheting-wrench-sets.html",
    "json": "https://toolboxtop10.com/ratcheting-wrench-sets.json",
-   "data_captured": "2026-12-17",
+   "data_captured": "2026-12-24",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3739,7 +3744,7 @@
    "title": "The 10 Best Rechargeable Work Lights",
    "url": "https://toolboxtop10.com/rechargeable-work-lights.html",
    "json": "https://toolboxtop10.com/rechargeable-work-lights.json",
-   "data_captured": "2026-12-17",
+   "data_captured": "2026-12-24",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3761,7 +3766,7 @@
    "title": "The 10 Best Rivet Guns",
    "url": "https://toolboxtop10.com/rivet-guns.html",
    "json": "https://toolboxtop10.com/rivet-guns.json",
-   "data_captured": "2026-12-17",
+   "data_captured": "2026-12-24",
    "audited": "2026-10-30",
    "products": 10,
    "best_overall": {
@@ -4261,7 +4266,7 @@
    "title": "The 10 Best Tool Bags",
    "url": "https://toolboxtop10.com/tool-bags.html",
    "json": "https://toolboxtop10.com/tool-bags.json",
-   "data_captured": "2026-12-17",
+   "data_captured": "2026-12-24",
    "audited": "2026-12-10",
    "products": 10,
    "best_overall": {

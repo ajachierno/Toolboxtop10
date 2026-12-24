@@ -2,7 +2,7 @@
 
 Portable, mid-rise, 2-post, and 4-post car lifts, ranked from live Amazon data.
 
-Data captured 2026-12-18 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/car-lifts.html  
 Data (JSON): https://toolboxtop10.com/car-lifts.json  
@@ -24,15 +24,15 @@ A car lift replaces jack stands and lets you work under the car in comfort. Amaz
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Albott 7,000 lb Portable Lift](https://www.amazon.com/dp/B0DL62S4ZH?tag=toolboxtop10-20&linkCode=ll1) | $1,329.99 | 4.1 | 170 | 75 | Best Overall |
-| 2 | [VEVOR JT-7000](https://www.amazon.com/dp/B0D78XW11Z?tag=toolboxtop10-20&linkCode=ll1) | $1,599.90 | 3.9 | 252 | 74 |  |
-| 3 | [VEVOR MR8054-4](https://www.amazon.com/dp/B0GK1BYJS8?tag=toolboxtop10-20&linkCode=ll1) | $859.99 | 3.9 | 252 | 74 | Best Budget |
+| 2 | [VEVOR MR8054-4](https://www.amazon.com/dp/B0GK1BYJS8?tag=toolboxtop10-20&linkCode=ll1) | $859.99 | 3.9 | 252 | 74 | Best Budget |
+| 3 | [VEVOR JT-7000](https://www.amazon.com/dp/B0D78XW11Z?tag=toolboxtop10-20&linkCode=ll1) | $1,599.90 | 3.9 | 132 | 71 |  |
 | 4 | [KATOOL M110](https://www.amazon.com/dp/B0B17MLZM3?tag=toolboxtop10-20&linkCode=ll1) | $2,099.00 | 4.2 | 41 | 71 |  |
 | 5 | [KATOOL Mid-Rise 7,000 lb](https://www.amazon.com/dp/B0GYS1XXQ7?tag=toolboxtop10-20&linkCode=ll1) | $1,898.00 | 4.5 | 11 | 65 |  |
 | 6 | [KATOOL 12000 lb 2-Post](https://www.amazon.com/dp/B0F9WTMVL4?tag=toolboxtop10-20&linkCode=ll1) | $2,198.00 | 4.3 | 14 | 63 |  |
 | 7 | [KATOOL 4-H95](https://www.amazon.com/dp/B0FX9CL7NH?tag=toolboxtop10-20&linkCode=ll1) | $3,358.00 | 4.3 | 8 | 63 | Money No Object |
 | 8 | [KATOOL M130](https://www.amazon.com/dp/B0HFMD4BV3?tag=toolboxtop10-20&linkCode=ll1) | $2,588.00 | 5.0 | 5 | 63 |  |
 | 9 | [AUTOKATO X78 Mid-Rise](https://www.amazon.com/dp/B0FYDK4CYN?tag=toolboxtop10-20&linkCode=ll1) | $1,898.00 | 4.0 | 15 | 62 |  |
-| 10 | [Albott JSJ111](https://www.amazon.com/dp/B0HFNTZ1Q2?tag=toolboxtop10-20&linkCode=ll1) | $1,399.99 | 4.1 | 14 | 59 |  |
+| 10 | [Albott JSJ111](https://www.amazon.com/dp/B0HFNTZ1Q2?tag=toolboxtop10-20&linkCode=ll1) | $1,399.99 | 4.0 | 15 | 58 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -63,33 +63,7 @@ Specs: type: Portable low-rise; capacity: 7,000 lb; height: 28 in.; install: Non
 Buy on Amazon: https://www.amazon.com/dp/B0DL62S4ZH?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/car-lifts.html#B0DL62S4ZH
 
-### 2. VEVOR JT-7000
-
-VEVOR 7,000 lb Portable Car Lift, 26.8 in. Max Height, with Extension Plates (JT-7000)
-
-Price $1,599.90, 3.9 stars from 252 Amazon reviews, score 74.
-
-VEVOR's two-frame portable lift: four adjustable columns, 11-inch extension plates for long-wheelbase trucks and SUVs, mechanical safety locks and handles for hanging it on a wall.
-
-Best for: A portable lift with 252 reviews, tied for the most among the portables here.
-
-Pros:
-
-- 11 in. extension plates
-- Folds and hangs on a wall
-- 252 reviews
-
-Cons:
-
-- 3.9 stars
-- The listing doesn't say what powers the pump
-
-Specs: type: Portable low-rise; capacity: 7,000 lb; height: 26.8 in. (6.5 in. min.); install: None, rolls on wheels
-
-Buy on Amazon: https://www.amazon.com/dp/B0D78XW11Z?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/car-lifts.html#B0D78XW11Z
-
-### 3. VEVOR MR8054-4 (Best Budget)
+### 2. VEVOR MR8054-4 (Best Budget)
 
 VEVOR Portable Car Lift 4400 lbs Capacity, Heavy Duty Steel Quick Lift, 23 in. Max Height (MR8054-4)
 
@@ -115,6 +89,32 @@ Specs: type: Portable low-rise; capacity: 4,400 lb; height: 23 in.; power: None,
 
 Buy on Amazon: https://www.amazon.com/dp/B0GK1BYJS8?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/car-lifts.html#B0GK1BYJS8
+
+### 3. VEVOR JT-7000
+
+VEVOR 7,000 lb Portable Car Lift, 26.8 in. Max Height, with Extension Plates (JT-7000)
+
+Price $1,599.90, 3.9 stars from 132 Amazon reviews, score 71.
+
+VEVOR's two-frame portable lift: four adjustable columns, 11-inch extension plates for long-wheelbase trucks and SUVs, mechanical safety locks and handles for hanging it on a wall.
+
+Best for: A portable lift with 252 reviews, tied for the most among the portables here.
+
+Pros:
+
+- 11 in. extension plates
+- Folds and hangs on a wall
+- 132 reviews
+
+Cons:
+
+- 3.9 stars
+- The listing doesn't say what powers the pump
+
+Specs: type: Portable low-rise; capacity: 7,000 lb; height: 26.8 in. (6.5 in. min.); install: None, rolls on wheels
+
+Buy on Amazon: https://www.amazon.com/dp/B0D78XW11Z?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/car-lifts.html#B0D78XW11Z
 
 ### 4. KATOOL M110
 
@@ -279,7 +279,7 @@ Review: https://toolboxtop10.com/car-lifts.html#B0FYDK4CYN
 
 Albott 8000 LBS Portable Car Lift for Home Garage Use (JSJ111)
 
-Price $1,399.99, 4.1 stars from 14 Amazon reviews, score 59.
+Price $1,399.99, 4.0 stars from 15 Amazon reviews, score 58.
 
 Albott's heavier-duty portable lift: 8,000 lb on Q355B steel frames, dual locking pins, and 8.3-inch extension plates for up to 75 inches of overall length.
 
@@ -341,6 +341,7 @@ Portable lifts ship by parcel or LTL to the curb. Full 2-post and 4-post lifts w
 
 ## What changed
 
+- 2026-12-24: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-18: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the EliteEdge 7,000 lb Portable Lift dropped from $1,098.99 to $944.
 - 2026-12-18: Four swaps. The Motool LM1100S listing is gone, and the APlusLift 8SXLT, Rueekfil RECL1422 and KATOOL 8,500 lb 4-post have dropped out of Amazon's top car-lift results. In their place: the KATOOL M130 13,000 lb 2-post ($2,588), the KATOOL 4-H95 9,500 lb 4-post ($3,358), the VEVOR MR8054-4 portable lift ($859.99) and the AUTOKATO X78 mid-rise ($1,898).
 - 2026-12-12: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

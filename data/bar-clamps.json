@@ -3,9 +3,10 @@
   "title": "The 10 Best Bar Clamps",
   "subtitle": "Quick-grip trigger clamps, steel F-clamps and parallel clamps for glue-ups and assembly, ranked from live Amazon data.",
   "intro": "Clamps are the tool you never have enough of. We ranked 10 best-selling bar clamp sets on rating, review volume and features (600 lbs or more of force, 24-inch or longer capacity, parallel jaws and spreader conversion). There are three types: one-handed trigger clamps for quick holds and light glue-ups (about 150 lbs), steel F-clamps for real pressure (400-600 lbs), and parallel clamps that stay square on cabinets and panels (1,100 lbs and up). Sets run from about $25 for four IRWIN 6-inch clamps to $166 for Bora's four parallel clamps.",
-  "data_captured": "2026-12-18",
+  "data_captured": "2026-12-24",
   "audited": "2026-12-18",
   "changelog": [
+    {"date": "2026-12-24", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-24", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Jorgensen 93724A rose from $33.59 to $39.99; the JORGENSEN 99036AC rose from $89.99 to $99.99."},
     {"date": "2026-12-22", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SEDY 88087 rose from $29.69 to $32.99."},
     {"date": "2026-12-18", "note": "Full audit. Replaced the WORKPRO W001413AR 2-pack, which has dropped out of Amazon's top bar-clamp results, with SEDY's 12-inch 6-pack with connectors ($29.69). The other nine picks stay."},
@@ -97,7 +98,7 @@
       "price_checked": "2026-12-24",
       "price": 24.99,
       "rating": 4.8,
-      "reviews_count": 18967,
+      "reviews_count": 18975,
       "bought": "5K+/mo",
       "specs": {
         "type": "One-handed trigger",
@@ -116,7 +117,7 @@
       "best_for": "Small assemblies, crafts and holding work while you drill.",
       "skip_if": "You're gluing panels; you need steel F-clamps or parallel clamps.",
       "pros": [
-        "18,967 reviews at 4.8 stars",
+        "18,975 reviews at 4.8 stars",
         "One-handed operation",
         "Hardened steel bars"
       ],
@@ -134,7 +135,7 @@
       "price_checked": "2026-12-24",
       "price": 39.99,
       "rating": 4.8,
-      "reviews_count": 1152,
+      "reviews_count": 1156,
       "bought": "1K+/mo",
       "specs": {
         "type": "Steel F-clamp",
@@ -171,7 +172,7 @@
       "price_checked": "2026-12-24",
       "price": 34.99,
       "rating": 4.7,
-      "reviews_count": 1268,
+      "reviews_count": 1275,
       "bought": "2K+/mo",
       "specs": {
         "type": "One-handed trigger + spring clamps",
@@ -209,7 +210,7 @@
       "price": 64.99,
       "rating": 4.8,
       "reviews_count": 2730,
-      "bought": "700+/mo",
+      "bought": "600+/mo",
       "specs": {
         "type": "One-handed, medium duty",
         "sizes": "24 in",
@@ -245,8 +246,8 @@
       "price_checked": "2026-12-24",
       "price": 39.99,
       "rating": 4.7,
-      "reviews_count": 1160,
-      "bought": "400+/mo",
+      "reviews_count": 1164,
+      "bought": "500+/mo",
       "specs": {
         "type": "Steel F-clamp",
         "sizes": "24 in",
@@ -282,7 +283,7 @@
       "price_checked": "2026-12-24",
       "price": 32.99,
       "rating": 4.4,
-      "reviews_count": 163,
+      "reviews_count": 167,
       "bought": "1K+/mo",
       "specs": {
         "type": "One-handed trigger",
@@ -320,7 +321,7 @@
       "price_checked": "2026-12-24",
       "price": 43.99,
       "rating": 4.6,
-      "reviews_count": 1634,
+      "reviews_count": 1636,
       "bought": "1K+/mo",
       "specs": {
         "type": "One-handed trigger",
@@ -357,8 +358,8 @@
       "price_checked": "2026-12-24",
       "price": 65.90,
       "rating": 4.6,
-      "reviews_count": 1341,
-      "bought": "100+/mo",
+      "reviews_count": 1367,
+      "bought": "200+/mo",
       "specs": {
         "type": "Cast iron F-clamp",
         "sizes": "36 in",
@@ -394,7 +395,7 @@
       "price_checked": "2026-12-24",
       "price": 99.99,
       "rating": 4.7,
-      "reviews_count": 392,
+      "reviews_count": 398,
       "bought": "1K+/mo",
       "specs": {
         "type": "Parallel clamp",
@@ -471,7 +472,7 @@
       "price_checked": "2026-12-24",
       "price": 9.88,
       "rating": 4.4,
-      "reviews_count": 555,
+      "reviews_count": 560,
       "bought": "900+/mo",
       "flag": "No clamping force listed; specs are placeholders",
       "verdict": "Five tiny clamps with nothing on the listing to tell you what they can hold. IRWIN's 4-pack costs more but lists 140 to 150 lbs and has 18,967 reviews.",

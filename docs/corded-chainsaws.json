@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Chainsaws",
  "subtitle": "Plug-in electric chainsaws for firewood, limbs and storm cleanup, ranked from live Amazon data.",
  "intro": "A corded chainsaw starts with a trigger, never needs a charge or a gas mix, and costs less than a battery saw of the same size. We ranked 10 best-sellers from Oregon, CRAFTSMAN, BLACK+DECKER, WEN, SENIX and Makita on rating, review volume and features (an 18-inch bar, a 15 A motor, tool-free chain tensioning and automatic oiling). For battery saws, see our cordless chainsaw page.",
- "data_captured": "2026-12-18",
+ "data_captured": "2026-12-24",
  "audited": "2026-10-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-24",
-  "lead": "Our top pick is the Oregon CS1500 at $133, rated 4.4 stars from 9,437 Amazon reviews (prices checked Dec 24, 2026).",
+  "lead": "Our top pick is the Oregon CS1500 at $133, rated 4.4 stars from 9,441 Amazon reviews (prices checked Dec 24, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Oregon CS1500",
     "price": 133.0,
     "rating": 4.4,
-    "reviews_count": 9437,
+    "reviews_count": 9441,
     "reason": "The most-reviewed saw on this page and the only one that sharpens its own chain. Pull the PowerSharp lever for 3 to 5 seconds and the chain is back in shape without a file.",
     "amazon_url": "https://www.amazon.com/dp/B00OIZ1XHW?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -47,8 +47,8 @@
     "asin": "B0FCZRMWYF",
     "name": "WEN CP1518",
     "price": 72.0,
-    "rating": 4.1,
-    "reviews_count": 141,
+    "rating": 4.2,
+    "reviews_count": 143,
     "reason": "The WEN CP1216's bigger sibling: an 18-inch bar and a 15 A motor with the same tensioning, oiling and kickback brake, for about $2 more.",
     "amazon_url": "https://www.amazon.com/dp/B0FCZRMWYF?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -87,11 +87,11 @@
    "price": 133.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 9437,
+   "reviews_count": 9441,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Homeowners who cut firewood every fall and don't want to learn to file a chain.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "The most-reviewed saw on this page and the only one that sharpens its own chain. Pull the PowerSharp lever for 3 to 5 seconds and the chain is back in shape without a file.",
    "pros": [
     "Built-in PowerSharp chain sharpening",
@@ -166,8 +166,8 @@
    "model": "CP1518",
    "price": 72.0,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 141,
+   "rating": 4.2,
+   "reviews_count": 143,
    "score": 92,
    "award": "Best Budget",
    "best_for": "Firewood cutters who want the most bar and motor for under $80.",
@@ -179,7 +179,7 @@
     "Replacement parts stocked by WEN"
    ],
    "cons": [
-    "4.1 stars so far",
+    "4.2 stars so far",
     "Listing doesn't give a weight"
    ],
    "specs": {
@@ -207,7 +207,7 @@
    "price": 118.0,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1497,
+   "reviews_count": 1499,
    "score": 90,
    "award": null,
    "best_for": "Buyers who want a 15 A Oregon and are happy to sharpen or swap chains themselves.",
@@ -247,11 +247,11 @@
    "price": 79.0,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 117,
-   "score": 88,
+   "reviews_count": 121,
+   "score": 89,
    "award": null,
    "best_for": "Tight budgets that still need an 18 in bar.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "An 18-inch, 15 A saw for $79, with tool-less tensioning and a 5.8 oz auto-oiling tank.",
    "pros": [
     "$79 for 18 in and 15 A",
@@ -287,11 +287,11 @@
    "price": 89.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2647,
+   "reviews_count": 2653,
    "score": 85,
    "award": null,
    "best_for": "Limbs, storm cleanup and small firewood rounds close to an outlet.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The top result in Amazon's corded chainsaw search, with 1K+ sold last month. A 12 A, 16-inch saw with tool-free tensioning, automatic oiling and a 3-year warranty.",
    "pros": [
     "1K+ sold last month",
@@ -327,7 +327,7 @@
    "price": 89.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 657,
+   "reviews_count": 658,
    "score": 85,
    "award": null,
    "best_for": "Pruning and light cleanup with a brand that's easy to find parts for.",
@@ -448,7 +448,7 @@
    "price": 48.0,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 142,
+   "reviews_count": 144,
    "score": 79,
    "award": null,
    "best_for": "Occasional cleanup when price matters most.",
@@ -532,6 +532,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-18",
    "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the KAKEI KR-405AZ dropped from $59.99 to $49.99."

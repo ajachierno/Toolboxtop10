@@ -2,7 +2,7 @@
 
 Magnetic, handheld, tool-battery and tripod work lights for engine bays, crawl spaces and job sites, ranked from live Amazon data.
 
-Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/rechargeable-work-lights.html  
 Data (JSON): https://toolboxtop10.com/rechargeable-work-lights.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/rechargeable-work-lights.csv
 
 ## Quick answer
 
-Our top pick is the HOTLIGH 1200 lm at $39.99, rated 4.7 stars from 2,915 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the HOTLIGH 1200 lm at $39.99, rated 4.7 stars from 2,927 Amazon reviews (prices checked Dec 24, 2026).
 
-- Best Overall: [HOTLIGH 1200 lm](https://www.amazon.com/dp/B0CC51Q3K2?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.7 stars (2,915 reviews). A machined-aluminum magnetic light with a 5,000 mAh USB-C battery, three light sources and a head that rotates 360° vertically and 180° sideways.
-- Money No Object: [Klein Tools 56416](https://www.amazon.com/dp/B0DSQ5DYBR?tag=toolboxtop10-20&linkCode=ll1), $59.98, 4.5 stars (130 reviews). Klein's MODbox area light with FL1-rated output (1,000 lumens for 9 hours on high), a 360° head, a pivoting kickstand, magnets, hooks and USB-C charging.
+- Best Overall: [HOTLIGH 1200 lm](https://www.amazon.com/dp/B0CC51Q3K2?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.7 stars (2,927 reviews). A machined-aluminum magnetic light with a 5,000 mAh USB-C battery, three light sources and a head that rotates 360° vertically and 180° sideways.
+- Money No Object: [Klein Tools 56416](https://www.amazon.com/dp/B0DSQ5DYBR?tag=toolboxtop10-20&linkCode=ll1), $59.98, 4.5 stars (135 reviews). Klein's MODbox area light with FL1-rated output (1,000 lumens for 9 hours on high), a 360° head, a pivoting kickstand, magnets, hooks and USB-C charging.
 - Skip: DANCINGBOAR RLW008. A $16 solar light sold on numbers it can't physically reach. For real area light, the TRESDA 7000 lists a 100 W system and a 10,800 mAh battery that fit its brightness.
 
 A rechargeable work light puts bright light exactly where you're working (under a hood, in a cabinet, in a crawl space) with no cord to trip on. We ranked 10 best-sellers on rating, review volume and features (a magnetic base, USB-C charging, a water-resistance rating and a tool-battery platform). Pocket mechanic lights stick to the car; tool-battery lights from DEWALT run on packs you already own; flood and tripod lights light a whole area. They run from about $14 for a Coquimbo 2-pack to $75 for a cordless tripod light.
@@ -22,16 +22,16 @@ A rechargeable work light puts bright light exactly where you're working (under 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [HOTLIGH 1200 lm](https://www.amazon.com/dp/B0CC51Q3K2?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.7 | 2915 | 87 | Best Overall |
-| 2 | [TRESDA 3000 lm](https://www.amazon.com/dp/B0B6BCSKBV?tag=toolboxtop10-20&linkCode=ll1) | $45.99 | 4.4 | 1461 | 86 |  |
-| 3 | [Coquimbo 2-pack](https://www.amazon.com/dp/B07G9X19G1?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.3 | 24998 | 84 |  |
-| 4 | [DEWALT DCL050](https://www.amazon.com/dp/B00KWRM78E?tag=toolboxtop10-20&linkCode=ll1) | $49.90 | 4.8 | 13826 | 83 |  |
-| 5 | [Klein Tools 56416](https://www.amazon.com/dp/B0DSQ5DYBR?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.5 | 130 | 83 | Money No Object |
-| 6 | [DEWALT DCL040](https://www.amazon.com/dp/B0052MILZM?tag=toolboxtop10-20&linkCode=ll1) | $38.85 | 4.7 | 11340 | 82 |  |
-| 7 | [Ruboliy WL02](https://www.amazon.com/dp/B0FR8D6RBZ?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.6 | 469 | 82 |  |
-| 8 | [Samyoung 2400 lm](https://www.amazon.com/dp/B0DD437BRD?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.4 | 629 | 81 |  |
-| 9 | [TRESDA 7000 lm](https://www.amazon.com/dp/B086QSKL4J?tag=toolboxtop10-20&linkCode=ll1) | $57.99 | 4.4 | 1043 | 80 |  |
-| 10 | [PARTPHONER Cordless tripod](https://www.amazon.com/dp/B0BHN322QV?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.6 | 715 | 76 |  |
+| 1 | [HOTLIGH 1200 lm](https://www.amazon.com/dp/B0CC51Q3K2?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.7 | 2927 | 87 | Best Overall |
+| 2 | [TRESDA 3000 lm](https://www.amazon.com/dp/B0B6BCSKBV?tag=toolboxtop10-20&linkCode=ll1) | $45.99 | 4.4 | 1467 | 86 |  |
+| 3 | [Coquimbo 2-pack](https://www.amazon.com/dp/B07G9X19G1?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.3 | 25049 | 84 |  |
+| 4 | [DEWALT DCL050](https://www.amazon.com/dp/B00KWRM78E?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.8 | 13839 | 83 |  |
+| 5 | [DEWALT DCL040](https://www.amazon.com/dp/B0052MILZM?tag=toolboxtop10-20&linkCode=ll1) | $48.95 | 4.8 | 11373 | 83 |  |
+| 6 | [Klein Tools 56416](https://www.amazon.com/dp/B0DSQ5DYBR?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.5 | 135 | 83 | Money No Object |
+| 7 | [Ruboliy WL02](https://www.amazon.com/dp/B0FR8D6RBZ?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.6 | 474 | 82 |  |
+| 8 | [Samyoung 2400 lm](https://www.amazon.com/dp/B0DD437BRD?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.4 | 636 | 81 |  |
+| 9 | [TRESDA 7000 lm](https://www.amazon.com/dp/B086QSKL4J?tag=toolboxtop10-20&linkCode=ll1) | $55.99 | 4.4 | 1043 | 80 |  |
+| 10 | [PARTPHONER Cordless tripod](https://www.amazon.com/dp/B0BHN322QV?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.6 | 721 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 HOTLIGH Rechargeable Work Light, 5000mAh Magnetic Flashlight, 360° Rotate, 1200 Lumens
 
-Price $39.99, 4.7 stars from 2915 Amazon reviews, score 87. 8K+/mo.
+Price $39.99, 4.7 stars from 2927 Amazon reviews, score 87. 7K+/mo.
 
 A machined-aluminum magnetic light with a 5,000 mAh USB-C battery, three light sources and a head that rotates 360° vertically and 180° sideways.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/rechargeable-work-lights.html#B0CC51Q3K2
 
 TRESDA 3000LM Rechargeable Work Light, Magnetic LED, Foldable & Portable
 
-Price $45.99, 4.4 stars from 1461 Amazon reviews, score 86. 2K+/mo.
+Price $45.99, 4.4 stars from 1467 Amazon reviews, score 86. 2K+/mo.
 
 A folding three-panel light that shapes a wide beam around an engine bay, with four magnets, five modes, an IP65 rating and a believable 30 W / 3,000-lumen spec.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/rechargeable-work-lights.html#B0B6BCSKBV
 
 Coquimbo 2 Pack Rechargeable Work Light, Magnetic, 5 Modes
 
-Price $19.99, 4.3 stars from 24998 Amazon reviews, score 84. 20K+/mo.
+Price $19.99, 4.3 stars from 25049 Amazon reviews, score 84. 30K+/mo.
 
 Two pocket-size magnetic lights for $14, the best seller here, with a hook, five modes and USB-C charging.
 
@@ -100,7 +100,7 @@ Best for: Glovebox, toolbox and stocking stuffers.
 Pros:
 
 - 2 lights for $19.99
-- 24,998 reviews; 8,000+ sold last month
+- 25,049 reviews; 8,000+ sold last month
 - Magnet, hook, USB-C
 
 Cons:
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/rechargeable-work-lights.html#B07G9X19G1
 
 DEWALT 20V MAX LED Work Light, Rechargeable Flashlight, Pivoting Head, Bare Tool (DCL050)
 
-Price $49.90, 4.8 stars from 13826 Amazon reviews, score 83. 6K+/mo.
+Price $49.99, 4.8 stars from 13839 Amazon reviews, score 83. 7K+/mo.
 
 The highest-rated work light here: three LEDs at 1,000 or 300 lumens, a head that pivots 140°, and a telescoping hook that hangs from 2-inch pipe or studs, on any DEWALT 20V battery.
 
@@ -125,7 +125,7 @@ Best for: DEWALT 20V owners who need area light on the job.
 
 Pros:
 
-- 4.8 stars across 13,826 reviews
+- 4.8 stars across 13,839 reviews
 - 1,000 lumens on a 20V pack
 - Telescoping, rotating hook
 
@@ -139,11 +139,37 @@ Specs: lumens: 1,000 / 300; battery: DEWALT 20V MAX (not included); mount: Teles
 Buy on Amazon: https://www.amazon.com/dp/B00KWRM78E?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/rechargeable-work-lights.html#B00KWRM78E
 
-### 5. Klein Tools 56416 (Money No Object)
+### 5. DEWALT DCL040
+
+DEWALT 20V MAX LED Work Light/Flashlight (DCL040)
+
+Price $48.95, 4.8 stars from 11373 Amazon reviews, score 83. 6K+/mo.
+
+DEWALT's classic 20V flashlight with a 120° rotating head and a hook. At 110 lumens it's a spotlight, not an area light, but it runs a long time on a 20V pack.
+
+Best for: DEWALT owners who want a long-running flashlight.
+
+Pros:
+
+- 11,373 reviews at 4.8 stars
+- Long runtime on 20V packs
+- Rotating head, hook
+
+Cons:
+
+- 110 lumens
+- Tool only
+
+Specs: lumens: 110; battery: DEWALT 20V MAX (not included); mount: Integral hook; style: Flashlight; extras: 120° rotating head
+
+Buy on Amazon: https://www.amazon.com/dp/B0052MILZM?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/rechargeable-work-lights.html#B0052MILZM
+
+### 6. Klein Tools 56416 (Money No Object)
 
 Klein Tools 56416 Rechargeable LED Work Light, 3 Modes, MODbox Compatible
 
-Price $59.98, 4.5 stars from 130 Amazon reviews, score 83. 200+/mo.
+Price $59.98, 4.5 stars from 135 Amazon reviews, score 83. 300+/mo.
 
 Klein's MODbox area light with FL1-rated output (1,000 lumens for 9 hours on high), a 360° head, a pivoting kickstand, magnets, hooks and USB-C charging.
 
@@ -165,37 +191,11 @@ Specs: lumens: 1,000 (9 hr on high); battery: Built-in, USB-C; mount: Stand, hoo
 Buy on Amazon: https://www.amazon.com/dp/B0DSQ5DYBR?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/rechargeable-work-lights.html#B0DSQ5DYBR
 
-### 6. DEWALT DCL040
-
-DEWALT 20V MAX LED Work Light/Flashlight (DCL040)
-
-Price $38.85, 4.7 stars from 11340 Amazon reviews, score 82. 5K+/mo.
-
-DEWALT's classic 20V flashlight with a 120° rotating head and a hook. At 110 lumens it's a spotlight, not an area light, but it runs a long time on a 20V pack.
-
-Best for: DEWALT owners who want a long-running flashlight.
-
-Pros:
-
-- 11,340 reviews at 4.7 stars
-- Long runtime on 20V packs
-- Rotating head, hook
-
-Cons:
-
-- 110 lumens
-- Tool only
-
-Specs: lumens: 110; battery: DEWALT 20V MAX (not included); mount: Integral hook; style: Flashlight; extras: 120° rotating head
-
-Buy on Amazon: https://www.amazon.com/dp/B0052MILZM?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/rechargeable-work-lights.html#B0052MILZM
-
 ### 7. Ruboliy WL02
 
 Ruboliy 6-Pack Magnetic Rechargeable LED Work Light/Flashlight for Mechanics (WL02)
 
-Price $35.99, 4.6 stars from 469 Amazon reviews, score 82. 2K+/mo.
+Price $35.99, 4.6 stars from 474 Amazon reviews, score 82. 2K+/mo.
 
 Six magnetic COB lights for about $6 each, so every toolbox, car and drawer gets one.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/rechargeable-work-lights.html#B0FR8D6RBZ
 
 Samyoung 2-Pack 2400LM Magnetic Rechargeable Work Light, Up to 80 Hours
 
-Price $39.98, 4.4 stars from 629 Amazon reviews, score 81. 1K+/mo.
+Price $39.98, 4.4 stars from 636 Amazon reviews, score 81. 1K+/mo.
 
 Two dual-sided lights with stepless brightness and color dials, a spotlight mode, a 360° stand and a magnet, at 10 oz each.
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/rechargeable-work-lights.html#B0DD437BRD
 
 TRESDA 7000LM Rechargeable LED Work Light, 100W Portable Flood Light
 
-Price $57.99, 4.4 stars from 1043 Amazon reviews, score 80. 300+/mo.
+Price $55.99, 4.4 stars from 1043 Amazon reviews, score 80. 200+/mo.
 
 A cordless flood light for a whole garage or campsite: 7,000 lumens from a stated 100 W, a 120° beam, a 10,800 mAh battery, a 360° stand and IP65 sealing.
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/rechargeable-work-lights.html#B086QSKL4J
 
 PARTPHONER Rechargeable LED Work Light with Stand, 67" Cordless, 8Ah Battery, 500/1500/2500 Lumen
 
-Price $62.99, 4.6 stars from 715 Amazon reviews, score 76. 500+/mo.
+Price $62.99, 4.6 stars from 721 Amazon reviews, score 76. 500+/mo.
 
 A cordless tripod light: three adjustable heads on a 67-inch aluminum tripod, three brightness levels, warm or daylight color and an 8 Ah battery, with a carry bag.
 
@@ -335,6 +335,7 @@ Runtime drops sharply on high. Pocket lights run 2-4 hours on high; tool-battery
 
 ## What changed
 
+- 2026-12-24: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the DEWALT DCL040 rose from $38.85 to $48.95.
 - 2026-12-24: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCL040 dropped from $44.99 to $38.85.
 - 2026-12-23: Prices re-checked on 10 of 11 listings. Biggest price moves: the DANCINGBOAR RLW008 dropped from $20.99 to $18.89.
 - 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCL050 rose from $46.50 to $51.49.

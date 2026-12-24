@@ -2,7 +2,7 @@
 
 Plug-in electric chainsaws for firewood, limbs and storm cleanup, ranked from live Amazon data.
 
-Data captured 2026-12-18 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-chainsaws.html  
 Data (JSON): https://toolboxtop10.com/corded-chainsaws.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/corded-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the Oregon CS1500 at $133, rated 4.4 stars from 9,437 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Oregon CS1500 at $133, rated 4.4 stars from 9,441 Amazon reviews (prices checked Dec 24, 2026).
 
-- Best Overall: [Oregon CS1500](https://www.amazon.com/dp/B00OIZ1XHW?tag=toolboxtop10-20&linkCode=ll1), $133.00, 4.4 stars (9,437 reviews). The most-reviewed saw on this page and the only one that sharpens its own chain. Pull the PowerSharp lever for 3 to 5 seconds and the chain is back in shape without a file.
-- Best Budget: [WEN CP1518](https://www.amazon.com/dp/B0FCZRMWYF?tag=toolboxtop10-20&linkCode=ll1), $72.00, 4.1 stars (141 reviews). The WEN CP1216's bigger sibling: an 18-inch bar and a 15 A motor with the same tensioning, oiling and kickback brake, for about $2 more.
+- Best Overall: [Oregon CS1500](https://www.amazon.com/dp/B00OIZ1XHW?tag=toolboxtop10-20&linkCode=ll1), $133.00, 4.4 stars (9,441 reviews). The most-reviewed saw on this page and the only one that sharpens its own chain. Pull the PowerSharp lever for 3 to 5 seconds and the chain is back in shape without a file.
+- Best Budget: [WEN CP1518](https://www.amazon.com/dp/B0FCZRMWYF?tag=toolboxtop10-20&linkCode=ll1), $72.00, 4.2 stars (143 reviews). The WEN CP1216's bigger sibling: an 18-inch bar and a 15 A motor with the same tensioning, oiling and kickback brake, for about $2 more.
 - Money No Object: [Makita UC4051A](https://www.amazon.com/dp/B00YFTA84U?tag=toolboxtop10-20&linkCode=ll1), $335.27, 4.6 stars (862 reviews). The highest-rated saw here at 4.6 stars. Makita adds a soft-start trigger and a current limiter that cuts power before the motor burns out under load.
 - Skip: KAKEI KR-405AZ. A 16-inch saw that sells wrench-only chain tensioning as an upgrade and lists power ratings that don't agree, for more money than an 18-inch WEN with tool-free tensioning.
 
@@ -23,16 +23,16 @@ A corded chainsaw starts with a trigger, never needs a charge or a gas mix, and 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Oregon CS1500](https://www.amazon.com/dp/B00OIZ1XHW?tag=toolboxtop10-20&linkCode=ll1) | $133.00 | 4.4 | 9437 | 95 | Best Overall |
+| 1 | [Oregon CS1500](https://www.amazon.com/dp/B00OIZ1XHW?tag=toolboxtop10-20&linkCode=ll1) | $133.00 | 4.4 | 9441 | 95 | Best Overall |
 | 2 | [BLACK+DECKER CS1518](https://www.amazon.com/dp/B00TJ3FBHG?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.4 | 1918 | 95 |  |
-| 3 | [WEN CP1518](https://www.amazon.com/dp/B0FCZRMWYF?tag=toolboxtop10-20&linkCode=ll1) | $72.00 | 4.1 | 141 | 92 | Best Budget |
-| 4 | [Oregon 603348](https://www.amazon.com/dp/B07GQ7T31Z?tag=toolboxtop10-20&linkCode=ll1) | $118.00 | 4.3 | 1497 | 90 |  |
-| 5 | [SENIX CSE15-M](https://www.amazon.com/dp/B0BQ3TW8ST?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.1 | 117 | 88 |  |
-| 6 | [CRAFTSMAN CMECS600](https://www.amazon.com/dp/B07KLG3X6G?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.4 | 2647 | 85 |  |
-| 7 | [BLACK+DECKER CS1216](https://www.amazon.com/dp/B00TJ3FBOY?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.4 | 657 | 85 |  |
+| 3 | [WEN CP1518](https://www.amazon.com/dp/B0FCZRMWYF?tag=toolboxtop10-20&linkCode=ll1) | $72.00 | 4.2 | 143 | 92 | Best Budget |
+| 4 | [Oregon 603348](https://www.amazon.com/dp/B07GQ7T31Z?tag=toolboxtop10-20&linkCode=ll1) | $118.00 | 4.3 | 1499 | 90 |  |
+| 5 | [SENIX CSE15-M](https://www.amazon.com/dp/B0BQ3TW8ST?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.1 | 121 | 89 |  |
+| 6 | [CRAFTSMAN CMECS600](https://www.amazon.com/dp/B07KLG3X6G?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.4 | 2653 | 85 |  |
+| 7 | [BLACK+DECKER CS1216](https://www.amazon.com/dp/B00TJ3FBOY?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.4 | 658 | 85 |  |
 | 8 | [WEN CP1216](https://www.amazon.com/dp/B01ENBNVNE?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 4383 | 84 |  |
 | 9 | [Makita UC4051A](https://www.amazon.com/dp/B00YFTA84U?tag=toolboxtop10-20&linkCode=ll1) | $335.27 | 4.6 | 862 | 81 | Money No Object |
-| 10 | [SENIX CSE12-M](https://www.amazon.com/dp/B07H9RWHKG?tag=toolboxtop10-20&linkCode=ll1) | $48.00 | 4.0 | 142 | 79 |  |
+| 10 | [SENIX CSE12-M](https://www.amazon.com/dp/B07H9RWHKG?tag=toolboxtop10-20&linkCode=ll1) | $48.00 | 4.0 | 144 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Oregon CS1500 Self-Sharpening Electric Chain Saw, 18-Inch Bar, 15 Amp
 
-Price $133.00, 4.4 stars from 9437 Amazon reviews, score 95. 500+/mo.
+Price $133.00, 4.4 stars from 9441 Amazon reviews, score 95. 600+/mo.
 
 The most-reviewed saw on this page and the only one that sharpens its own chain. Pull the PowerSharp lever for 3 to 5 seconds and the chain is back in shape without a file.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/corded-chainsaws.html#B00TJ3FBHG
 
 WEN Electric Chainsaw, Corded, 15-Amp, 18-Inch (CP1518)
 
-Price $72.00, 4.1 stars from 141 Amazon reviews, score 92. 100+/mo.
+Price $72.00, 4.2 stars from 143 Amazon reviews, score 92. 100+/mo.
 
 The WEN CP1216's bigger sibling: an 18-inch bar and a 15 A motor with the same tensioning, oiling and kickback brake, for about $2 more.
 
@@ -106,7 +106,7 @@ Pros:
 
 Cons:
 
-- 4.1 stars so far
+- 4.2 stars so far
 - Listing doesn't give a weight
 
 Specs: bar: 18 in; motor: 15 A; extras: 41 ft/s chain speed, kickback brake, sheath, 2-yr warranty
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/corded-chainsaws.html#B0FCZRMWYF
 
 Oregon 2400W Corded Electric Chainsaw with 16" Guide Bar & Saw Chain
 
-Price $118.00, 4.3 stars from 1497 Amazon reviews, score 90. 100+/mo.
+Price $118.00, 4.3 stars from 1499 Amazon reviews, score 90. 100+/mo.
 
 Oregon's standard-chain saw: a 15 A motor on a 16-inch bar with Lubri-Tec automatic oiling and tool-free tensioning. It skips the self-sharpener, so it takes ordinary chains.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/corded-chainsaws.html#B07GQ7T31Z
 
 SENIX Electric Chainsaw, 18" Corded, 15 Amp (CSE15-M)
 
-Price $79.00, 4.1 stars from 117 Amazon reviews, score 88. 300+/mo.
+Price $79.00, 4.1 stars from 121 Amazon reviews, score 89. 200+/mo.
 
 An 18-inch, 15 A saw for $79, with tool-less tensioning and a 5.8 oz auto-oiling tank.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/corded-chainsaws.html#B0BQ3TW8ST
 
 CRAFTSMAN Electric Chainsaw, 16 Inch, 12 Amp Corded Chain Saw (CMECS600)
 
-Price $89.00, 4.4 stars from 2647 Amazon reviews, score 85. 900+/mo.
+Price $89.00, 4.4 stars from 2653 Amazon reviews, score 85. 1K+/mo.
 
 The top result in Amazon's corded chainsaw search, with 1K+ sold last month. A 12 A, 16-inch saw with tool-free tensioning, automatic oiling and a 3-year warranty.
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/corded-chainsaws.html#B07KLG3X6G
 
 BLACK+DECKER 12 Amp 16 in. Electric Chainsaw (CS1216)
 
-Price $89.00, 4.4 stars from 657 Amazon reviews, score 85.
+Price $89.00, 4.4 stars from 658 Amazon reviews, score 85.
 
 BLACK+DECKER's 16-inch, 12 A saw with tool-free tensioning, automatic oiling and a clear oil window. It costs the same as the CRAFTSMAN CMECS600.
 
@@ -275,7 +275,7 @@ Review: https://toolboxtop10.com/corded-chainsaws.html#B00YFTA84U
 
 SENIX Electric Chainsaw, 16" Corded Chain Saw, 12 Amp (CSE12-M)
 
-Price $48.00, 4.0 stars from 142 Amazon reviews, score 79. 200+/mo.
+Price $48.00, 4.0 stars from 144 Amazon reviews, score 79. 200+/mo.
 
 The cheapest saw on the page at $48: a 12 A, 16-inch saw with a kickback brake, trigger lockout and a 3-year warranty.
 
@@ -343,6 +343,7 @@ Several listings print horsepower or 'peak watts' figures that a household outle
 
 ## What changed
 
+- 2026-12-24: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the KAKEI KR-405AZ dropped from $59.99 to $49.99.
 - 2026-12-12: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the KAKEI KR-405AZ dropped from $69.99 to $59.99.
 - 2026-12-03: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the KAKEI KR-405AZ dropped from $129.99 to $69.99.

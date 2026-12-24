@@ -7,7 +7,7 @@
  "title": "The 10 Best Pry Bars",
  "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
  "intro": "We pulled the best-selling pry bars on Amazon: flat bars for trim and nails, handled bars with strike caps, indexing-head bars for auto work, and long wrecking bars for demolition. Each one is scored on a 100-point scale built from its star rating, review volume and four features: a multi-piece set, a steel strike cap, a lifetime warranty and US manufacture. Pick by the job first; a 7-inch flat bar and a 36-inch wrecking bar don't do the same work.",
- "data_captured": "2026-12-17",
+ "data_captured": "2026-12-24",
  "audited": "2026-11-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-24",
-  "lead": "Our top pick is the Mayhew 61366 at $129.99, rated 4.8 stars from 1,425 Amazon reviews (prices checked Dec 24, 2026).",
+  "lead": "Our top pick is the Mayhew 61366 at $129.99, rated 4.8 stars from 1,426 Amazon reviews (prices checked Dec 24, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Mayhew 61366",
     "price": 129.99,
     "rating": 4.8,
-    "reviews_count": 1425,
+    "reviews_count": 1426,
     "reason": "Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.",
     "amazon_url": "https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "Spec Ops Tools SPEC-D15BAR",
     "price": 14.65,
     "rating": 4.8,
-    "reviews_count": 3233,
+    "reviews_count": 3240,
     "reason": "A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.",
     "amazon_url": "https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,11 +77,11 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1425,
+   "reviews_count": 1426,
    "score": 93,
    "award": "Best Overall",
    "best_for": "Pros who pry every day and want one set for life.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.",
    "pros": [
     "Strike caps sit on the shaft, not the handle",
@@ -117,11 +117,11 @@
    "price": 17.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 6548,
+   "reviews_count": 6557,
    "score": 88,
    "award": null,
    "best_for": "Trim, baseboard and small nail-pulling jobs.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "Three small forged flat bars with beveled nail pullers, sized for trim, molding and getting under things a big bar can't reach.",
    "pros": [
     "Forged steel",
@@ -150,55 +150,15 @@
   },
   {
    "rank": 3,
-   "asin": "B09KP2SKSG",
-   "name": "CRAFTSMAN Utility Pry Bar Set, 3 Piece, Includes 12\", 18\" & 24\" (CMMT98347)",
-   "brand": "CRAFTSMAN",
-   "model": "CMMT98347",
-   "price": 21.98,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 1765,
-   "score": 87,
-   "award": null,
-   "best_for": "A first set that covers light prying through moving heavy stuff.",
-   "bought_last_month": "1K+/mo",
-   "verdict": "Three handled bars in the lengths most people reach for, each with a strike cap so you can drive the tip in with a hammer without wrecking the grip.",
-   "pros": [
-    "12, 18 and 24 in bars",
-    "Strike cap on each handle",
-    "Bi-material grips"
-   ],
-   "cons": [
-    "The listing doesn't state the steel",
-    "No warranty terms in the bullets"
-   ],
-   "specs": {
-    "length": "12, 18 and 24 in",
-    "pieces": "3",
-    "type": "Handled bars with strike cap",
-    "material": null
-   },
-   "features": {
-    "set": true,
-    "strike_cap": true,
-    "lifetime_warranty": false,
-    "made_in_usa": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51ns7O0xNlL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B09KP2SKSG?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/pry-bars.html#B09KP2SKSG"
-  },
-  {
-   "rank": 4,
    "asin": "B075M948HV",
    "name": "TEKTON 36 Inch Angled End Handled Pry Bar, Made in USA (LSQ42036)",
    "brand": "TEKTON",
    "model": "LSQ42036",
    "price": 39.0,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 1208,
-   "score": 87,
+   "rating": 4.8,
+   "reviews_count": 665,
+   "score": 88,
    "award": null,
    "best_for": "Lifting and shifting heavy parts, from engines to fence posts.",
    "bought_last_month": "100+/mo",
@@ -229,6 +189,46 @@
    "page_url": "https://toolboxtop10.com/pry-bars.html#B075M948HV"
   },
   {
+   "rank": 4,
+   "asin": "B09KP2SKSG",
+   "name": "CRAFTSMAN Utility Pry Bar Set, 3 Piece, Includes 12\", 18\" & 24\" (CMMT98347)",
+   "brand": "CRAFTSMAN",
+   "model": "CMMT98347",
+   "price": 21.98,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 1768,
+   "score": 87,
+   "award": null,
+   "best_for": "A first set that covers light prying through moving heavy stuff.",
+   "bought_last_month": "2K+/mo",
+   "verdict": "Three handled bars in the lengths most people reach for, each with a strike cap so you can drive the tip in with a hammer without wrecking the grip.",
+   "pros": [
+    "12, 18 and 24 in bars",
+    "Strike cap on each handle",
+    "Bi-material grips"
+   ],
+   "cons": [
+    "The listing doesn't state the steel",
+    "No warranty terms in the bullets"
+   ],
+   "specs": {
+    "length": "12, 18 and 24 in",
+    "pieces": "3",
+    "type": "Handled bars with strike cap",
+    "material": null
+   },
+   "features": {
+    "set": true,
+    "strike_cap": true,
+    "lifetime_warranty": false,
+    "made_in_usa": false
+   },
+   "image": "https://m.media-amazon.com/images/I/51ns7O0xNlL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B09KP2SKSG?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/pry-bars.html#B09KP2SKSG"
+  },
+  {
    "rank": 5,
    "asin": "B089SQSXVW",
    "name": "Spec Ops Tools 15\" Flat Pry Bar, Crowbar for Demolition & Nail Pulling, High-Carbon Steel (SPEC-D15BAR)",
@@ -237,7 +237,7 @@
    "price": 14.65,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 3233,
+   "reviews_count": 3240,
    "score": 83,
    "award": "Best Budget",
    "best_for": "General demo and nail pulling where a thin bar might bend.",
@@ -317,7 +317,7 @@
    "price": 12.59,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 719,
+   "reviews_count": 722,
    "score": 83,
    "award": null,
    "best_for": "Demo, flooring and nail pulling on a budget.",
@@ -357,11 +357,11 @@
    "price": 72.16,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1489,
+   "reviews_count": 1492,
    "score": 82,
    "award": null,
    "best_for": "Auto work in cramped engine bays and wheel wells.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "800+/mo",
    "verdict": "Three indexing-head bars in shop sizes. The heads pivot and lock, so one bar can pry straight, at an angle or around an obstruction.",
    "pros": [
     "Three sizes with pivoting heads",
@@ -437,7 +437,7 @@
    "price": 74.97,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2450,
+   "reviews_count": 2453,
    "score": 78,
    "award": null,
    "best_for": "Mechanics working around suspension, exhaust and engine parts.",
@@ -446,7 +446,7 @@
    "pros": [
     "Head locks in 14 positions",
     "Extends for more reach and leverage",
-    "2,450 reviews at 4.8 stars"
+    "2,453 reviews at 4.8 stars"
    ],
    "cons": [
     "$74.97 for one bar",
@@ -478,7 +478,7 @@
    "price": 35.28,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1763,
+   "reviews_count": 1772,
    "flag": "A 5.7 in gift gadget sold as a heavy-duty pry bar",
    "verdict": "A pocket gadget with a pen, bottle opener and ratchet screwdriver that its listing calls a heavy-duty pry bar. At 5.7 inches it can't do a pry bar's job.",
    "reasons": [
@@ -515,6 +515,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-22",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the ESTWING EWB-36PS dropped from $36.22 to $32.52."

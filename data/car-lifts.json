@@ -3,9 +3,10 @@
   "title": "The 10 Best Car Lifts for Home Garages",
   "subtitle": "Portable, mid-rise, 2-post, and 4-post car lifts, ranked from live Amazon data.",
   "intro": "A car lift replaces jack stands and lets you work under the car in comfort. Amazon sells four kinds: portable low-rise frames ($860 to $1,600) that lift 23 to 28 inches and store against a wall, mid-rise scissor lifts around 39 inches, and anchored 2-post and drive-on 4-post lifts ($2,099 to $3,358) that raise a car to standing height. We ranked 10 on star rating, review volume, and features (portable, standing-height lift, published load testing, 110V power, and a 3-year warranty).",
-  "data_captured": "2026-12-18",
+  "data_captured": "2026-12-24",
   "audited": "2026-12-18",
   "changelog": [
+    {"date": "2026-12-24", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-18", "note": "Four swaps. The Motool LM1100S listing is gone, and the APlusLift 8SXLT, Rueekfil RECL1422 and KATOOL 8,500 lb 4-post have dropped out of Amazon's top car-lift results. In their place: the KATOOL M130 13,000 lb 2-post ($2,588), the KATOOL 4-H95 9,500 lb 4-post ($3,358), the VEVOR MR8054-4 portable lift ($859.99) and the AUTOKATO X78 mid-rise ($1,898)."},
     {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the EliteEdge 7,000 lb Portable Lift dropped from $1,098.99 to $944."},
     {"date": "2026-12-12", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
@@ -125,13 +126,13 @@
       "brand": "VEVOR", "model": "JT-7000",
       "image": "https://m.media-amazon.com/images/I/7186HxOSpvL._AC_SL1500_.jpg",
       "price_checked": "2026-12-24",
-      "price": 1599.90, "rating": 3.9, "reviews_count": 252,
+      "price": 1599.90, "rating": 3.9, "reviews_count": 132,
       "specs": { "type": "Portable low-rise", "capacity": "7,000 lb", "height": "26.8 in. (6.5 in. min.)", "power": null, "install": "None, rolls on wheels" },
       "features": { "portable": true, "standing_height": false, "load_tested": false, "runs_110v": false, "long_warranty": false },
       "verdict": "VEVOR's two-frame portable lift: four adjustable columns, 11-inch extension plates for long-wheelbase trucks and SUVs, mechanical safety locks and handles for hanging it on a wall.",
       "best_for": "A portable lift with 252 reviews, tied for the most among the portables here.",
       "skip_if": "You want a better rating; it sits at 3.9 stars.",
-      "pros": ["11 in. extension plates", "Folds and hangs on a wall", "252 reviews"],
+      "pros": ["11 in. extension plates", "Folds and hangs on a wall", "132 reviews"],
       "cons": ["3.9 stars", "The listing doesn't say what powers the pump"]
     },
     {
@@ -142,8 +143,8 @@
       "image": "https://m.media-amazon.com/images/I/710AO0p60EL._AC_SL1500_.jpg",
       "price_checked": "2026-12-24",
       "price": 1399.99,
-      "rating": 4.1,
-      "reviews_count": 14,
+      "rating": 4.0,
+      "reviews_count": 15,
       "specs": {
         "type": "Portable low-rise",
         "capacity": "8,000 lb",

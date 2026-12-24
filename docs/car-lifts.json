@@ -7,7 +7,7 @@
  "title": "The 10 Best Car Lifts for Home Garages",
  "subtitle": "Portable, mid-rise, 2-post, and 4-post car lifts, ranked from live Amazon data.",
  "intro": "A car lift replaces jack stands and lets you work under the car in comfort. Amazon sells four kinds: portable low-rise frames ($860 to $1,600) that lift 23 to 28 inches and store against a wall, mid-rise scissor lifts around 39 inches, and anchored 2-post and drive-on 4-post lifts ($2,099 to $3,358) that raise a car to standing height. We ranked 10 on star rating, review volume, and features (portable, standing-height lift, published load testing, 110V power, and a 3-year warranty).",
- "data_captured": "2026-12-18",
+ "data_captured": "2026-12-24",
  "audited": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -124,48 +124,6 @@
   },
   {
    "rank": 2,
-   "asin": "B0D78XW11Z",
-   "name": "VEVOR 7,000 lb Portable Car Lift, 26.8 in. Max Height, with Extension Plates (JT-7000)",
-   "brand": "VEVOR",
-   "model": "JT-7000",
-   "price": 1599.9,
-   "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 252,
-   "score": 74,
-   "award": null,
-   "best_for": "A portable lift with 252 reviews, tied for the most among the portables here.",
-   "bought_last_month": null,
-   "verdict": "VEVOR's two-frame portable lift: four adjustable columns, 11-inch extension plates for long-wheelbase trucks and SUVs, mechanical safety locks and handles for hanging it on a wall.",
-   "pros": [
-    "11 in. extension plates",
-    "Folds and hangs on a wall",
-    "252 reviews"
-   ],
-   "cons": [
-    "3.9 stars",
-    "The listing doesn't say what powers the pump"
-   ],
-   "specs": {
-    "type": "Portable low-rise",
-    "capacity": "7,000 lb",
-    "height": "26.8 in. (6.5 in. min.)",
-    "power": null,
-    "install": "None, rolls on wheels"
-   },
-   "features": {
-    "portable": true,
-    "standing_height": false,
-    "load_tested": false,
-    "runs_110v": false,
-    "long_warranty": false
-   },
-   "image": "https://m.media-amazon.com/images/I/7186HxOSpvL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D78XW11Z?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/car-lifts.html#B0D78XW11Z"
-  },
-  {
-   "rank": 3,
    "asin": "B0GK1BYJS8",
    "name": "VEVOR Portable Car Lift 4400 lbs Capacity, Heavy Duty Steel Quick Lift, 23 in. Max Height (MR8054-4)",
    "brand": "VEVOR",
@@ -206,6 +164,48 @@
    "image": "https://m.media-amazon.com/images/I/71R6woqv83L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0GK1BYJS8?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/car-lifts.html#B0GK1BYJS8"
+  },
+  {
+   "rank": 3,
+   "asin": "B0D78XW11Z",
+   "name": "VEVOR 7,000 lb Portable Car Lift, 26.8 in. Max Height, with Extension Plates (JT-7000)",
+   "brand": "VEVOR",
+   "model": "JT-7000",
+   "price": 1599.9,
+   "currency": "USD",
+   "rating": 3.9,
+   "reviews_count": 132,
+   "score": 71,
+   "award": null,
+   "best_for": "A portable lift with 252 reviews, tied for the most among the portables here.",
+   "bought_last_month": null,
+   "verdict": "VEVOR's two-frame portable lift: four adjustable columns, 11-inch extension plates for long-wheelbase trucks and SUVs, mechanical safety locks and handles for hanging it on a wall.",
+   "pros": [
+    "11 in. extension plates",
+    "Folds and hangs on a wall",
+    "132 reviews"
+   ],
+   "cons": [
+    "3.9 stars",
+    "The listing doesn't say what powers the pump"
+   ],
+   "specs": {
+    "type": "Portable low-rise",
+    "capacity": "7,000 lb",
+    "height": "26.8 in. (6.5 in. min.)",
+    "power": null,
+    "install": "None, rolls on wheels"
+   },
+   "features": {
+    "portable": true,
+    "standing_height": false,
+    "load_tested": false,
+    "runs_110v": false,
+    "long_warranty": false
+   },
+   "image": "https://m.media-amazon.com/images/I/7186HxOSpvL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D78XW11Z?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/car-lifts.html#B0D78XW11Z"
   },
   {
    "rank": 4,
@@ -470,9 +470,9 @@
    "model": "JSJ111",
    "price": 1399.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 14,
-   "score": 59,
+   "rating": 4.0,
+   "reviews_count": 15,
+   "score": 58,
    "award": null,
    "best_for": "Heavier SUVs and trucks that push past a 7,000 lb portable lift.",
    "bought_last_month": null,
@@ -551,6 +551,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-18",
    "note": "Four swaps. The Motool LM1100S listing is gone, and the APlusLift 8SXLT, Rueekfil RECL1422 and KATOOL 8,500 lb 4-post have dropped out of Amazon's top car-lift results. In their place: the KATOOL M130 13,000 lb 2-post ($2,588), the KATOOL 4-H95 9,500 lb 4-post ($3,358), the VEVOR MR8054-4 portable lift ($859.99) and the AUTOKATO X78 mid-rise ($1,898)."

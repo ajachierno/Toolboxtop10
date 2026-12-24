@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- Second most expensive pick here
+- Most expensive pick here
 - Swapping dies takes a minute
 
 Specs: type: Ratcheting, swappable dies; range: Varies by die (AWG-marked); terminals: 6 dies incl. heat shrink and insulated; extras: Carry case

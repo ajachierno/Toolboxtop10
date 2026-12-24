@@ -16,7 +16,7 @@ Our top pick is the Ingersoll Rand 2235TiMAX at $231.66, rated 4.7 stars from 2,
 - Best Budget: [BESWELL BW-112BN](https://www.amazon.com/dp/B0BTP57RHQ?tag=toolboxtop10-20&linkCode=ll1), $33.99, 4.6 stars (955 reviews). The cheapest gun here: a 4.6 lb composite gun with a 3-speed regulator for under $40. Treat the 1,180 ft-lb figure as optimistic.
 - Skip: Trivd Frol Not listed. A $60 gun claiming to out-torque Ingersoll Rand's $255 flagship. For the same price, the AEROPRO A398 lists a believable 810 ft-lb working torque and a twin hammer.
 
-An air impact wrench hammers lug nuts and rusted bolts loose in seconds, and in a shop with a compressor it's lighter and cheaper than a cordless equivalent. We ranked 10 best-selling 1/2-inch guns on rating, review volume and features (a twin-hammer mechanism, a weight of 4.6 lbs or less, and 1,000+ ft-lbs of breakaway torque). Ingersoll Rand dominates the list; budget brands quote bigger torque numbers with less to back them up. They run from about $40 for BESWELL's composite gun to $255 for Ingersoll Rand's titanium 2235TiMAX.
+An air impact wrench hammers lug nuts and rusted bolts loose in seconds, and in a shop with a compressor it's lighter and cheaper than a cordless equivalent. We ranked 10 best-selling 1/2-inch guns on rating, review volume and features (a twin-hammer mechanism, a weight of 4.6 lbs or less, and 1,000+ ft-lbs of breakaway torque). Ingersoll Rand dominates the list; budget brands quote bigger torque numbers with less to back them up. They run from about $34 for BESWELL's composite gun to $232 for Ingersoll Rand's titanium 2235TiMAX.
 
 ## Ranking
 
@@ -223,7 +223,7 @@ Ingersoll Rand 231HA-2 1/2"-Drive Air Impact Wrench, 2" Extended Anvil
 
 Price $162.35, 4.6 stars from 3350 Amazon reviews, score 83. 100+/mo.
 
-The 231 with a 2-inch extended anvil that reaches recessed lug nuts and bolts without an extension, for about $40 more than the 231C.
+The 231 with a 2-inch extended anvil that reaches recessed lug nuts and bolts without an extension, for about $32 more than the 231C.
 
 Best for: Deep-dish wheels and recessed bolts.
 

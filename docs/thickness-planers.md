@@ -67,7 +67,7 @@ DEWALT 13-Inch Two-Speed Thickness Planer, 3 Knife (DW735)
 
 Price $769.00, 4.7 stars from 2236 Amazon reviews, score 90.
 
-The same DW735 planer without the tables and spare knives of the X kit. At this capture it costs $120 more than the DW735X, so the X kit is the better buy.
+The same DW735 planer without the tables and spare knives of the X kit. At this capture it costs $44 more than the DW735X, so the X kit is the better buy.
 
 Best for: Buyers who find the DW735 cheaper than the DW735X at the time they shop.
 

@@ -3,9 +3,10 @@
   "title": "The 10 Best Car Ramps",
   "subtitle": "Plastic car ramps for oil changes and under-car maintenance, ranked from live Amazon data.",
   "intro": "Car ramps lift the front of your car in seconds so you can change the oil or inspect underneath without a jack. We ranked 10 best-sellers from Ironton, MaxxHaul, ROBLOCK, TOWKING and others on rating, review volume and features (6 inches or more of lift, a gentle incline, rubber feet, stackable storage and a matched pair).",
-  "data_captured": "2026-12-18",
+  "data_captured": "2026-12-24",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-24", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the WINMAX WT04J1290 dropped from $79.99 to $71.99."},
     {"date": "2026-12-18", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the ROBLOCK RBTS265 rose from $28.25 to $31.99; the ROBLOCK RBTS295AU rose from $89.99 to $99.99."},
     {"date": "2026-12-15", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the ROBLOCK RBTS265 dropped from $31.99 to $28.25; the ROBLOCK RBTS295AU dropped from $99.99 to $89.99."},
@@ -91,7 +92,7 @@
       "price_checked": "2026-12-24",
       "price": 59.99,
       "rating": 4.7,
-      "reviews_count": 1076,
+      "reviews_count": 1081,
       "bought": "4K+/mo",
       "specs": {
         "lift": null,
@@ -128,8 +129,8 @@
       "price_checked": "2026-12-24",
       "price": 69.99,
       "rating": 4.6,
-      "reviews_count": 1059,
-      "bought": "2K+/mo",
+      "reviews_count": 1062,
+      "bought": "1K+/mo",
       "specs": {
         "lift": "6.25 in",
         "capacity": "3,250 lb per ramp, 6,500 lb per pair",
@@ -144,7 +145,7 @@
         "stackable": false,
         "pair": true
       },
-      "verdict": "A 6.25-inch plastic ramp pair with rubber stops on the base and deep grooves for the tires, with 1,059 reviews.",
+      "verdict": "A 6.25-inch plastic ramp pair with rubber stops on the base and deep grooves for the tires, with 1,062 reviews.",
       "best_for": "Oil changes on cars and small SUVs.",
       "skip_if": "Your vehicle is heavy; it's rated 6,500 lb per pair.",
       "pros": [
@@ -165,7 +166,7 @@
       "price_checked": "2026-12-24",
       "price": 72.99,
       "rating": 4.5,
-      "reviews_count": 340,
+      "reviews_count": 341,
       "bought": "100+/mo",
       "specs": {
         "lift": "6.7 in",
@@ -202,7 +203,7 @@
       "price_checked": "2026-12-24",
       "price": 132.99,
       "rating": 4.6,
-      "reviews_count": 314,
+      "reviews_count": 315,
       "bought": "200+/mo",
       "specs": {
         "lift": "6-1/2 in",
@@ -240,7 +241,7 @@
       "price_checked": "2026-12-24",
       "price": 99.99,
       "rating": 4.5,
-      "reviews_count": 63,
+      "reviews_count": 64,
       "bought": "200+/mo",
       "specs": {
         "lift": "7.3 in",
@@ -265,7 +266,7 @@
         "Stackable"
       ],
       "cons": [
-        "Only 63 reviews"
+        "Only 64 reviews"
       ]
     },
     {
@@ -314,7 +315,7 @@
       "price_checked": "2026-12-24",
       "price": 99.99,
       "rating": 4.3,
-      "reviews_count": 1150,
+      "reviews_count": 1156,
       "bought": "50+/mo",
       "specs": {
         "lift": "6.1 in",
@@ -350,8 +351,8 @@
       "image": "https://m.media-amazon.com/images/I/71tP8OrqJKL._AC_SL1500_.jpg",
       "price": 71.99,
       "rating": 4.2,
-      "reviews_count": 52,
-      "bought": "100+/mo",
+      "reviews_count": 53,
+      "bought": "50+/mo",
       "specs": {
         "lift": "6.7 in",
         "capacity": "4,000 lb per ramp, 8,000 lb per pair (16,000 lb GVW)",
@@ -388,7 +389,7 @@
       "price_checked": "2026-12-24",
       "price": 31.99,
       "rating": 4.3,
-      "reviews_count": 1150,
+      "reviews_count": 1156,
       "bought": "400+/mo",
       "specs": {
         "lift": "2.6 in",
@@ -424,8 +425,8 @@
       "image": "https://m.media-amazon.com/images/I/51gtuTnCyVL._AC_SL1500_.jpg",
       "price_checked": "2026-12-24",
       "price": 34.99,
-      "rating": 4.3,
-      "reviews_count": 64,
+      "rating": 4.4,
+      "reviews_count": 66,
       "bought": "50+/mo",
       "specs": {
         "lift": "5.5 in",
@@ -450,7 +451,7 @@
       ],
       "cons": [
         "Sold singly",
-        "Only 64 reviews"
+        "Only 66 reviews"
       ]
     }
   ],
@@ -464,7 +465,7 @@
       "price_checked": "2026-12-24",
       "price": 113.77,
       "rating": 4.5,
-      "reviews_count": 140,
+      "reviews_count": 149,
       "flag": "Listing contradicts itself on capacity and lift",
       "verdict": "A ramp set whose listing gives two different lift heights and a capacity that doesn't add up, on a product you'll lie under.",
       "reasons": [

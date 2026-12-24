@@ -3,9 +3,10 @@
   "title": "The 10 Best Air Hammers",
   "subtitle": "Pneumatic air hammers and air chisels for exhaust work, rusted bolts, rivets and panel cutting, ranked from live Amazon data.",
   "intro": "An air hammer drives a chisel 1,800 to 5,000 times a minute off shop air: short-stroke models hit faster, long-stroke models hit harder. We ranked 10 best-sellers from Ingersoll Rand, Chicago Pneumatic, Astro, Performance Tool, DYNAMIC POWER and PROSHI on rating, review volume and features (chisels in the box, a built-in regulator, a quick-change retainer, vibration damping). Prices run from about $22 to $246.",
-  "data_captured": "2026-12-18",
+  "data_captured": "2026-12-24",
   "audited": "2026-12-18",
   "changelog": [
+    {"date": "2026-12-24", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-22", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Chicago Pneumatic CP7150K rose from $115.71 to $128.99."},
     {"date": "2026-12-21", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the FICHFOYE FLQ020 dropped from $53.09 to $47.49; the Ingersoll Rand 121-K6 rose from $147.46 to $162.12."},
     {"date": "2026-12-19", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the FICHFOYE FLQ020 rose from $47.49 to $53.09."},
@@ -82,7 +83,7 @@
       "price_checked": "2026-12-24",
       "price": 54.99,
       "rating": 4.6,
-      "reviews_count": 9060,
+      "reviews_count": 9065,
       "bought": "1K+/mo",
       "specs": {
         "stroke": "2-5/8 in",
@@ -102,7 +103,7 @@
       "best_for": "Mechanics who want a proven mid-stroke hammer for exhaust and front-end work at a low price.",
       "skip_if": "You need a built-in regulator to dial the hit down; the listing doesn't mention one.",
       "pros": [
-        "4.6 stars on 9,060 reviews",
+        "4.6 stars on 9,065 reviews",
         "1K+ bought last month",
         "Quick-change retainer and anti-vibration system",
         "Sold by Amazon.com"
@@ -120,10 +121,10 @@
       "model": "119MAXK",
       "image": "https://m.media-amazon.com/images/I/71tS1LuauwL._AC_SL1500_.jpg",
       "price_checked": "2026-12-24",
-      "price": 145.95,
+      "price": 145.99,
       "rating": 4.4,
-      "reviews_count": 2170,
-      "bought": "800+/mo",
+      "reviews_count": 2172,
+      "bought": "700+/mo",
       "specs": {
         "stroke": "3-1/2 in",
         "bpm": "2,530",
@@ -357,7 +358,7 @@
       "price": 109.99,
       "rating": 4.3,
       "reviews_count": 220,
-      "bought": "100+/mo",
+      "bought": "200+/mo",
       "specs": {
         "stroke": null,
         "bpm": null,
@@ -432,7 +433,7 @@
       "model": "4980",
       "image": "https://m.media-amazon.com/images/I/61ro-7vQMrL._AC_SL1500_.jpg",
       "price_checked": "2026-12-24",
-      "price": 245.00,
+      "price": 253.00,
       "rating": 4.6,
       "reviews_count": 326,
       "bought": null,
@@ -459,7 +460,7 @@
         "3/4 in bore, 2-11/16 in stroke"
       ],
       "cons": [
-        "About $245, the most expensive here",
+        "About $253, the most expensive here",
         "Bare tool; .498 in chisels sold separately",
         "Sold by a third-party seller",
         "Spec table wrongly lists it as corded electric"
@@ -476,8 +477,8 @@
       "image": "https://m.media-amazon.com/images/I/71oFnEwhDLL._AC_SL1500_.jpg",
       "price_checked": "2026-12-24",
       "price": 47.49,
-      "rating": 4.1,
-      "reviews_count": 28,
+      "rating": 4.2,
+      "reviews_count": 30,
       "flag": "Claims 3,500 BPM from a 3-5/8 in stroke; no shank size listed",
       "verdict": "Its headline numbers don't add up, and it never says which chisels fit. For about $7.50 more, the Ingersoll Rand 114GCQ has published specs and 9,060 reviews.",
       "reasons": [

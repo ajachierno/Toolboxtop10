@@ -2,7 +2,7 @@
 
 Infrared temperature guns for HVAC, electrical, automotive and cooking, ranked from live Amazon data.
 
-Data captured 2026-12-17 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/infrared-thermometers.html  
 Data (JSON): https://toolboxtop10.com/infrared-thermometers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/infrared-thermometers.csv
 
 ## Quick answer
 
-Our top pick is the Etekcity Lasergrip 1080 at $22.49, rated 4.6 stars from 32,995 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Etekcity Lasergrip 1080 at $22.49, rated 4.6 stars from 48,214 Amazon reviews (prices checked Dec 24, 2026).
 
-- Best Overall: [Etekcity Lasergrip 1080](https://www.amazon.com/dp/B00DMI632G?tag=toolboxtop10-20&linkCode=ll1), $22.49, 4.6 stars (32,995 reviews). Etekcity's step up: adjustable emissivity for accurate readings on different surfaces, a range to 1130°F for pizza ovens, and a max-temperature display.
-- Best Budget: [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1), $17.97, 4.6 stars (2,537 reviews). A 12:1 thermometer that reads up to 1112°F, high enough for pizza ovens, for under $20.
-- Money No Object: [Fluke 62 Max](https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1), $122.39, 4.7 stars (2,111 reviews). Fluke's industrial thermometer: IP54 dust and water resistance, a stated ±1.5% accuracy, and a 3-year warranty, rated 4.7 stars.
+- Best Overall: [Etekcity Lasergrip 1080](https://www.amazon.com/dp/B00DMI632G?tag=toolboxtop10-20&linkCode=ll1), $22.49, 4.6 stars (48,214 reviews). Etekcity's step up: adjustable emissivity for accurate readings on different surfaces, a range to 1130°F for pizza ovens, and a max-temperature display.
+- Best Budget: [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1), $17.97, 4.6 stars (2,544 reviews). A 12:1 thermometer that reads up to 1112°F, high enough for pizza ovens, for under $20.
+- Money No Object: [Fluke 62 Max](https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1), $122.39, 4.7 stars (2,007 reviews). Fluke's industrial thermometer: IP54 dust and water resistance, a stated ±1.5% accuracy, and a 3-year warranty, rated 4.7 stars.
 - Skip: SURPEER IR-1796. A $38 thermometer claiming a 50:1 distance-to-spot ratio, five times Fluke's industrial 62 Max and three times the best ratio on this page.
 
 An infrared thermometer reads surface temperature instantly from a distance, for anything from a breaker panel to a pizza stone. We ranked 10 best-sellers from Fluke, Klein Tools, Etekcity, TempPro and value brands on rating, review volume and features (adjustable emissivity, 12:1 or better distance-to-spot, a range over 1,000°F and max/min readings).
@@ -23,16 +23,16 @@ An infrared thermometer reads surface temperature instantly from a distance, for
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Etekcity Lasergrip 1080](https://www.amazon.com/dp/B00DMI632G?tag=toolboxtop10-20&linkCode=ll1) | $22.49 | 4.6 | 32995 | 96 | Best Overall |
-| 2 | [TempPro TP-30](https://www.amazon.com/dp/B07VTPJXH9?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.6 | 11351 | 96 |  |
-| 3 | [TempPro TP450](https://www.amazon.com/dp/B099WXX9DL?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.6 | 11351 | 96 |  |
-| 4 | [TempPro TP420](https://www.amazon.com/dp/B09Q8MPNWG?tag=toolboxtop10-20&linkCode=ll1) | $28.49 | 4.5 | 1520 | 96 |  |
-| 5 | [Klein Tools IR5](https://www.amazon.com/dp/B01DR066WU?tag=toolboxtop10-20&linkCode=ll1) | $61.19 | 4.6 | 1316 | 91 |  |
-| 6 | [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1) | $17.97 | 4.6 | 2537 | 86 | Best Budget |
-| 7 | [Etekcity Lasergrip 774](https://www.amazon.com/dp/B0B71HFH9K?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.7 | 9532 | 82 |  |
-| 8 | [Fluke 62 Max](https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1) | $122.39 | 4.7 | 2111 | 81 | Money No Object |
-| 9 | [Klein Tools IR1](https://www.amazon.com/dp/B0873T6SGR?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.7 | 3756 | 77 |  |
-| 10 | [Soonkoda GM50](https://www.amazon.com/dp/B0BN317X6Z?tag=toolboxtop10-20&linkCode=ll1) | $8.98 | 4.6 | 6872 | 76 |  |
+| 1 | [Etekcity Lasergrip 1080](https://www.amazon.com/dp/B00DMI632G?tag=toolboxtop10-20&linkCode=ll1) | $22.49 | 4.6 | 48214 | 96 | Best Overall |
+| 2 | [TempPro TP-30](https://www.amazon.com/dp/B07VTPJXH9?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.6 | 10475 | 96 |  |
+| 3 | [TempPro TP450](https://www.amazon.com/dp/B099WXX9DL?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.6 | 10475 | 96 |  |
+| 4 | [TempPro TP420](https://www.amazon.com/dp/B09Q8MPNWG?tag=toolboxtop10-20&linkCode=ll1) | $28.49 | 4.5 | 1523 | 96 |  |
+| 5 | [Klein Tools IR5](https://www.amazon.com/dp/B01DR066WU?tag=toolboxtop10-20&linkCode=ll1) | $61.19 | 4.6 | 1320 | 91 |  |
+| 6 | [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1) | $17.97 | 4.6 | 2544 | 86 | Best Budget |
+| 7 | [Etekcity Lasergrip 774](https://www.amazon.com/dp/B0B71HFH9K?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.6 | 48882 | 81 |  |
+| 8 | [Fluke 62 Max](https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1) | $122.39 | 4.7 | 2007 | 81 | Money No Object |
+| 9 | [Klein Tools IR1](https://www.amazon.com/dp/B0873T6SGR?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.7 | 3777 | 77 |  |
+| 10 | [Soonkoda GM50](https://www.amazon.com/dp/B0BN317X6Z?tag=toolboxtop10-20&linkCode=ll1) | $8.98 | 4.6 | 6907 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Etekcity Lasergrip 1080 Infrared Thermometer, -58 to 1130°F
 
-Price $22.49, 4.6 stars from 32995 Amazon reviews, score 96. 2K+/mo.
+Price $22.49, 4.6 stars from 48214 Amazon reviews, score 96. 2K+/mo.
 
 Etekcity's step up: adjustable emissivity for accurate readings on different surfaces, a range to 1130°F for pizza ovens, and a max-temperature display.
 
@@ -50,7 +50,7 @@ Pros:
 
 - Adjustable emissivity
 - Up to 1130°F
-- 32,995 reviews
+- 48,214 reviews
 
 Cons:
 
@@ -65,9 +65,9 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B00DMI632G
 
 TempPro TempScan Infrared Thermometer Gun (TP30)
 
-Price $21.99, 4.6 stars from 11351 Amazon reviews, score 96. 10K+/mo.
+Price $21.99, 4.6 stars from 10475 Amazon reviews, score 96. 10K+/mo.
 
-Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 11,351 reviews.
+Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 10,475 reviews.
 
 Best for: Pizza oven and griddle cooks who also check HVAC vents.
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B07VTPJXH9
 
 TempPro TempScan PLUS TP450 Infrared Thermometer with 2 Lasers
 
-Price $32.99, 4.6 stars from 11351 Amazon reviews, score 96. 3K+/mo.
+Price $32.99, 4.6 stars from 10475 Amazon reviews, score 96. 3K+/mo.
 
 TempPro's upgraded gun with dual lasers that frame the spot, a tighter 16:1 ratio, adjustable emissivity and MAX/MIN/AVG.
 
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B099WXX9DL
 
 TempPro TempScan PLUS TP420 2-in-1 Infrared Thermometer Gun with Meat Probe, 12:1 D:S
 
-Price $28.49, 4.5 stars from 1520 Amazon reviews, score 96. 2K+/mo.
+Price $28.49, 4.5 stars from 1523 Amazon reviews, score 96. 2K+/mo.
 
 A 12:1 infrared gun with a fold-out meat probe, so one tool reads a griddle's surface and a steak's center.
 
@@ -142,7 +142,7 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B09Q8MPNWG
 
 Klein Tools IR5 Infrared Thermometer with Dual Targeting Laser, 12:1
 
-Price $61.19, 4.6 stars from 1316 Amazon reviews, score 91. 700+/mo.
+Price $61.19, 4.6 stars from 1320 Amazon reviews, score 91. 700+/mo.
 
 A pro Klein with dual lasers, adjustable emissivity, max/min/avg/difference readings and high and low alarms.
 
@@ -167,7 +167,7 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B01DR066WU
 
 KNINE OUTDOORS Infrared Thermometer Gun, -58 to 1112°F (TG-2024-OG)
 
-Price $17.97, 4.6 stars from 2537 Amazon reviews, score 86. 7K+/mo.
+Price $17.97, 4.6 stars from 2544 Amazon reviews, score 86. 7K+/mo.
 
 A 12:1 thermometer that reads up to 1112°F, high enough for pizza ovens, for under $20.
 
@@ -192,7 +192,7 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B0DK51CTZX
 
 Etekcity Lasergrip 774 Infrared Thermometer
 
-Price $18.99, 4.7 stars from 9532 Amazon reviews, score 82. 10K+/mo.
+Price $18.99, 4.6 stars from 48882 Amazon reviews, score 81. 10K+/mo.
 
 One of the two best-selling thermometers here: 12:1 distance-to-spot, -58 to 842°F and a backlit screen, for under $20.
 
@@ -200,7 +200,7 @@ Best for: Checking griddles, ovens, AC vents and engines at home.
 
 Pros:
 
-- 9,532 reviews; 10,000+ sold last month
+- 48,882 reviews; 10,000+ sold last month
 - Under $20
 - 12:1
 
@@ -218,7 +218,7 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B0B71HFH9K
 
 Fluke 62 Max Industrial Infrared Thermometer, -22 to 932°F, IP54
 
-Price $122.39, 4.7 stars from 2111 Amazon reviews, score 81. 900+/mo.
+Price $122.39, 4.7 stars from 2007 Amazon reviews, score 81. 800+/mo.
 
 Fluke's industrial thermometer: IP54 dust and water resistance, a stated ±1.5% accuracy, and a 3-year warranty, rated 4.7 stars.
 
@@ -244,7 +244,7 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B008EW837S
 
 Klein Tools IR1 Infrared Thermometer with Targeting Laser
 
-Price $39.98, 4.7 stars from 3756 Amazon reviews, score 77. 3K+/mo.
+Price $39.98, 4.7 stars from 3777 Amazon reviews, score 77. 3K+/mo.
 
 Klein's basic IR thermometer for electricians and HVAC techs: 10:1, -4 to 752°F, and a fixed 0.95 emissivity that suits most non-shiny surfaces.
 
@@ -270,9 +270,9 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B0873T6SGR
 
 Soonkoda GM50 Digital Infrared Thermometer, -58 to 932°F
 
-Price $8.98, 4.6 stars from 6872 Amazon reviews, score 76. 7K+/mo.
+Price $8.98, 4.6 stars from 6907 Amazon reviews, score 76. 8K+/mo.
 
-A basic IR thermometer with a backlight and data hold for under $10, with 6,872 reviews.
+A basic IR thermometer with a backlight and data hold for under $10, with 6,907 reviews.
 
 Best for: Occasional kitchen or garage checks on a tight budget.
 
@@ -332,6 +332,7 @@ These are surface thermometers for objects. They aren't calibrated for body temp
 
 ## What changed
 
+- 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the Etekcity Lasergrip 774 rose from $16.99 to $18.99; the Etekcity Lasergrip 1080 dropped from $24.99 to $22.49.
 - 2026-12-23: Prices re-checked on 9 of 11 listings. Biggest price moves: the Klein Tools IR5 rose from $49.98 to $61.19.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the Klein Tools IR5 dropped from $61.19 to $49.98.

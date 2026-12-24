@@ -7,7 +7,7 @@
  "title": "The 10 Best Pneumatic Framing Nailers",
  "subtitle": "Air framing nailers for studs, decks, sheathing and fencing, ranked from live Amazon data.",
  "intro": "A pneumatic framing nailer drives 2- to 3-1/2-inch nails for walls, decks, roof sheathing and fences. Most use 21-degree plastic-collated strips; some take 30-degree paper strips or 15-degree wire coils, and the angle decides which nails you can buy. We ranked 10 best-sellers on rating, review volume and features (selectable trigger, tool-free depth, dry-fire lockout and a rafter hook). They run from about $91 to $270. A framing nailer needs a compressor with around 2 to 4 CFM; see our air compressor list.",
- "data_captured": "2026-12-17",
+ "data_captured": "2026-12-24",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-24",
-  "lead": "Our top pick is the NuMax SFR2190 at $124.73, rated 4.6 stars from 7,392 Amazon reviews (prices checked Dec 24, 2026).",
+  "lead": "Our top pick is the NuMax SFR2190 at $124.73, rated 4.6 stars from 7,393 Amazon reviews (prices checked Dec 24, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "NuMax SFR2190",
     "price": 124.73,
     "rating": 4.6,
-    "reviews_count": 7392,
+    "reviews_count": 7393,
     "reason": "The most-reviewed framing nailer on Amazon: a full-round-head 21° nailer with a dual-mode trigger, tool-free depth, anti-dry-fire mechanism and no-mar tip. Popular for decks, fences and pallets.",
     "amazon_url": "https://www.amazon.com/dp/B0032JTDPO?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "3PLUS H2190SP",
     "price": 88.14,
     "rating": 4.4,
-    "reviews_count": 424,
+    "reviews_count": 423,
     "reason": "The cheapest framing nailer here, with the full feature list: selectable trigger, tool-free depth, dry-fire lockout and a hardened claw tip for toe-nailing.",
     "amazon_url": "https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -56,9 +56,9 @@
     "label": "Money No Object",
     "asin": "B07MSW2W1G",
     "name": "Metabo HPT NR83A5",
-    "price": 279.94,
+    "price": 267.99,
     "rating": 4.5,
-    "reviews_count": 1004,
+    "reviews_count": 1005,
     "reason": "Metabo HPT's long-running pro framer: a cylinder-valve drive for fast, powerful driving, a rafter hook that mounts on either side, a rear-loading magazine and an open nose for jams.",
     "amazon_url": "https://www.amazon.com/dp/B07MSW2W1G?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,14 +87,14 @@
    "price": 124.73,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 7392,
+   "reviews_count": 7393,
    "score": 91,
    "award": "Best Overall",
    "best_for": "Decks, fences and DIY framing with a proven, well-reviewed tool.",
    "bought_last_month": null,
    "verdict": "The most-reviewed framing nailer on Amazon: a full-round-head 21° nailer with a dual-mode trigger, tool-free depth, anti-dry-fire mechanism and no-mar tip. Popular for decks, fences and pallets.",
    "pros": [
-    "7,392 reviews, the most here",
+    "7,393 reviews, the most here",
     "Dry-fire lockout and dual-mode trigger",
     "Tool-free depth, no-mar tip"
    ],
@@ -169,7 +169,7 @@
    "price": 88.14,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 424,
+   "reviews_count": 423,
    "score": 90,
    "award": "Best Budget",
    "best_for": "Occasional framing and decks for under $100.",
@@ -210,11 +210,11 @@
    "price": 169.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2546,
+   "reviews_count": 2550,
    "score": 88,
    "award": null,
    "best_for": "Most framing, decking and sheathing, from the pro-preferred nailer brand.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "The framing nailer most crews carry: a 7.5 lb Metabo HPT with a selectable trigger, tool-free depth and a 5-year warranty, the best-rated and best-selling nailer on the page.",
    "pros": [
     "4.7 stars and 1,000+ sold last month",
@@ -251,11 +251,11 @@
    "price": 169.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1377,
+   "reviews_count": 1378,
    "score": 86,
    "award": null,
    "best_for": "Tight corners and paper-collated nails that don't leave plastic shards.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "The 30-degree version of the NR90: paper-collated strips and a steeper magazine angle that reaches tighter corners between studs. 7 lbs and a 5-year warranty.",
    "pros": [
     "30° magazine fits tight spaces",
@@ -289,10 +289,10 @@
    "name": "Metabo HPT Framing Nailer, Pneumatic Selectable Trigger, 21° (NR83A5)",
    "brand": "Metabo HPT",
    "model": "NR83A5",
-   "price": 279.94,
+   "price": 267.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1004,
+   "reviews_count": 1005,
    "score": 86,
    "award": "Money No Object",
    "best_for": "Daily framing crews who want the proven pro workhorse.",
@@ -304,7 +304,7 @@
     "5-year warranty"
    ],
    "cons": [
-    "$279.94, about $111 more than the NR90AES1",
+    "$267.99, about $99 more than the NR90AES1",
     "The listing doesn't give a nail length range"
    ],
    "specs": {
@@ -337,7 +337,7 @@
    "score": 86,
    "award": null,
    "best_for": "Sheathing and subfloors, where a big coil means fewer reloads.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A coil framing nailer: each coil holds far more nails than a stick, so you reload less on sheathing and subfloor. Selectable trigger, tool-free depth and a 5-year warranty at 7.7 lbs.",
    "pros": [
     "Coil magazine holds more nails per load",
@@ -378,7 +378,7 @@
    "score": 81,
    "award": null,
    "best_for": "Rough jobsites, where durability matters more than features.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A heavy-duty framer the maker pitches on durability rather than features: one simple trigger, a one-piece safety, a hardened end cap and a rafter hook.",
    "pros": [
     "Built for durability: hardened end cap, one-piece safety",
@@ -415,7 +415,7 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 196,
+   "reviews_count": 198,
    "score": 80,
    "award": null,
    "best_for": "Careful, one-nail-at-a-time framing on a budget.",
@@ -534,6 +534,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-17",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

@@ -3,9 +3,10 @@
   "title": "The 10 Best Bolt Cutters",
   "subtitle": "Compact, 14-inch and long-handled bolt cutters for wire, chain and bolts, ranked from live Amazon data.",
   "intro": "Bolt cutters use compound leverage to cut wire, chain, bolts and rod that would defeat snips or a hacksaw. We ranked 10 best-sellers from KNIPEX, RIDGID, Klein Tools, WORKPRO, STEELMAN and value brands on rating, review volume and features (a rating for hard metal, adjustable jaws, cushioned grips and multi-cutter sets).",
-  "data_captured": "2026-12-18",
+  "data_captured": "2026-12-24",
   "audited": "2026-11-09",
   "changelog": [
+    {"date": "2026-12-24", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-23", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the RIDGID 14223 rose from $143.80 to $156.99."},
     {"date": "2026-12-21", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the RIDGID 14223 dropped from $156.99 to $143.80."},
     {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -89,8 +90,8 @@
       "price_checked": "2026-12-24",
       "price": 17.67,
       "rating": 4.4,
-      "reviews_count": 14692,
-      "bought": "2K+/mo",
+      "reviews_count": 14707,
+      "bought": "1K+/mo",
       "specs": {
         "length": "14 in",
         "capacity": "1/4 in under HRC 25; 7/32 in up to HRC 42",
@@ -125,7 +126,7 @@
       "price_checked": "2026-12-24",
       "price": 20.99,
       "rating": 4.5,
-      "reviews_count": 792,
+      "reviews_count": 793,
       "bought": "200+/mo",
       "specs": {
         "length": "18 in",
@@ -160,8 +161,8 @@
       "price_checked": "2026-12-24",
       "price": 18.24,
       "rating": 4.5,
-      "reviews_count": 514,
-      "bought": "200+/mo",
+      "reviews_count": 522,
+      "bought": "300+/mo",
       "specs": {
         "length": "14 in and 8 in, plus 8 in cable cutter",
         "capacity": "5 mm under HRC 30 (14 in)",
@@ -195,8 +196,8 @@
       "price_checked": "2026-12-24",
       "price": 25.99,
       "rating": 4.6,
-      "reviews_count": 1452,
-      "bought": "300+/mo",
+      "reviews_count": 1461,
+      "bought": "200+/mo",
       "specs": {
         "length": "14 in and 8 in, plus 8 in wire rope cutter",
         "capacity": "Max jaw opening 15 mm (14 in)",
@@ -215,7 +216,7 @@
       "pros": [
         "3 cutters",
         "Adjustable jaws",
-        "4.6 stars; 1,452 reviews"
+        "4.6 stars; 1,461 reviews"
       ],
       "cons": [
         "Cutting capacity not listed"
@@ -230,7 +231,7 @@
       "price_checked": "2026-12-24",
       "price": 49.62,
       "rating": 4.8,
-      "reviews_count": 166,
+      "reviews_count": 167,
       "bought": "50+/mo",
       "specs": {
         "length": "14 in",
@@ -253,7 +254,7 @@
         "Center-cut jaws"
       ],
       "cons": [
-        "Only 166 reviews",
+        "Only 167 reviews",
         "Costs over twice the WORKPRO"
       ]
     },
@@ -264,9 +265,9 @@
       "model": "71 01 200",
       "image": "https://m.media-amazon.com/images/I/61HlxCDkXgL._AC_SL1500_.jpg",
       "price_checked": "2026-12-24",
-      "price": 48.90,
+      "price": 49.90,
       "rating": 4.8,
-      "reviews_count": 4335,
+      "reviews_count": 4336,
       "bought": "1K+/mo",
       "specs": {
         "length": "8 in",
@@ -280,11 +281,11 @@
         "cushion_grip": false,
         "set": false
       },
-      "verdict": "KNIPEX's compact CoBolt: an 8-inch plier-size bolt cutter with induction-hardened blades and 4,335 reviews at 4.8 stars.",
+      "verdict": "KNIPEX's compact CoBolt: an 8-inch plier-size bolt cutter with induction-hardened blades and 4,336 reviews at 4.8 stars.",
       "best_for": "Tradespeople who want bolt cutter power in a tool pouch.",
       "skip_if": "You cut chain or padlocks; get a long-handled cutter.",
       "pros": [
-        "4.8 stars; 4,335 reviews",
+        "4.8 stars; 4,336 reviews",
         "900+ sold last month",
         "Pocket size"
       ],
@@ -302,7 +303,7 @@
       "price_checked": "2026-12-24",
       "price": 67.93,
       "rating": 4.8,
-      "reviews_count": 4335,
+      "reviews_count": 4336,
       "bought": "400+/mo",
       "specs": {
         "length": "10 in",
@@ -337,7 +338,7 @@
       "price_checked": "2026-12-24",
       "price": 59.50,
       "rating": 4.5,
-      "reviews_count": 149,
+      "reviews_count": 150,
       "bought": "50+/mo",
       "specs": {
         "length": "24 in, folds to 13.5 in",
@@ -360,7 +361,7 @@
         "Rust-resistant finish"
       ],
       "cons": [
-        "Only 149 reviews"
+        "Only 150 reviews"
       ]
     },
     {
@@ -371,7 +372,7 @@
       "model": "14223",
       "image": "https://m.media-amazon.com/images/I/31BDHbvBX7L._AC_SL1000_.jpg",
       "price_checked": "2026-12-24",
-      "price": 154.91,
+      "price": 156.99,
       "rating": 4.7,
       "reviews_count": 163,
       "specs": {
@@ -408,8 +409,8 @@
       "price_checked": "2026-12-24",
       "price": 39.99,
       "rating": 4.3,
-      "reviews_count": 486,
-      "bought": "200+/mo",
+      "reviews_count": 490,
+      "bought": "100+/mo",
       "specs": {
         "length": "30 in",
         "capacity": "1/2 in at 25 HRC; 3/8 in at 42 HRC",
@@ -446,7 +447,7 @@
       "price_checked": "2026-12-24",
       "price": 18.39,
       "rating": 4.5,
-      "reviews_count": 935,
+      "reviews_count": 948,
       "flag": "Sells padlock cutting with a 4 mm hard-steel limit",
       "verdict": "A 14-inch cutter marketed as ideal for padlocks, though its own listing limits it to 4 mm on hard steel.",
       "reasons": [
