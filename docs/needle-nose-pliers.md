@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/needle-nose-pliers.csv
 
 ## Quick answer
 
-Our top pick is the ZUZUAN 6 in & 8 in 2-Piece at $9.99, rated 4.6 stars from 1,590 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the ZUZUAN 6 in & 8 in 2-Piece at $9.99, rated 4.6 stars from 1,590 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [ZUZUAN 6 in & 8 in 2-Piece](https://www.amazon.com/dp/B0B5CQ6KNS?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (1,590 reviews). The two-pair starter. A 6-inch and an 8-inch long-nose, both with a wire cutter, for the price of one value pair. The 6-inch has a spring that opens the jaws for you; the 8-inch adds reach and leverage.
 - Best Budget: [Dykes 6-Inch](https://www.amazon.com/dp/B0733NWRCS?tag=toolboxtop10-20&linkCode=ll1), $4.99, 4.5 stars (3,820 reviews). The cheap hobby pair. Long tempered jaws with fine tips and a leaf-spring that opens the pliers for you — made for bending wire, jewelry, electronics, and gripping tiny parts in tight spots. Five dollars, and a repeat best-seller with crafters.
-- Money No Object: [KNIPEX 26 11 200](https://www.amazon.com/dp/B000I1LMDU?tag=toolboxtop10-20&linkCode=ll1), $30.40, 4.8 stars (2,627 reviews). The pro's long-nose. German chrome-vanadium steel, precision-ground jaws that meet perfectly at the tips, and a cutter that stays sharp — Knipex quality in an 8-inch long-nose. If you use needle-nose pliers hard and often, this is the buy-it-once pair.
+- Money No Object: [KNIPEX 26 11 200](https://www.amazon.com/dp/B000I1LMDU?tag=toolboxtop10-20&linkCode=ll1), $30.06, 4.8 stars (2,627 reviews). The pro's long-nose. German chrome-vanadium steel, precision-ground jaws that meet perfectly at the tips, and a cutter that stays sharp — Knipex quality in an 8-inch long-nose. If you use needle-nose pliers hard and often, this is the buy-it-once pair.
 - Skip: SINJEUN 15-Pack. The one to skip. Fifteen identical cheap needle-nose pliers is a bulk pack for a warehouse, not a tool for a home or shop — and at 3.9 stars, buyers say the quality isn't there anyway.
 
 We pulled the best-selling needle-nose (long-nose) pliers on Amazon — standard long-nose with side cutters, extra-long-reach sets for tight spots, and fine smooth-jaw pliers for jewelry and electronics — then scored each on a single 100-point scale built from its star rating, review volume, value, and the features that matter: an integrated wire cutter, extra reach, a comfort grip, and whether it comes as a set. General mixed pliers sets have their own page.
@@ -27,10 +27,10 @@ We pulled the best-selling needle-nose (long-nose) pliers on Amazon — standard
 | 2 | [Amazon Basics 3-Piece Long Reach](https://www.amazon.com/dp/B07TWFCV44?tag=toolboxtop10-20&linkCode=ll1) | $16.79 | 4.7 | 5611 | 90 |  |
 | 3 | [IRWIN 2078216](https://www.amazon.com/dp/B000A0OW2M?tag=toolboxtop10-20&linkCode=ll1) | $10.85 | 4.8 | 9339 | 89 |  |
 | 4 | [CRAFTSMAN CMHT81645](https://www.amazon.com/dp/B08PFK8YWQ?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.8 | 4104 | 89 |  |
-| 5 | [KNIPEX 26 11 200](https://www.amazon.com/dp/B000I1LMDU?tag=toolboxtop10-20&linkCode=ll1) | $30.40 | 4.8 | 2627 | 89 | Money No Object |
-| 6 | [Channellock 317](https://www.amazon.com/dp/B000RY7PXY?tag=toolboxtop10-20&linkCode=ll1) | $28.87 | 4.8 | 936 | 89 |  |
+| 5 | [KNIPEX 26 11 200](https://www.amazon.com/dp/B000I1LMDU?tag=toolboxtop10-20&linkCode=ll1) | $30.06 | 4.8 | 2627 | 89 | Money No Object |
+| 6 | [Channellock 317](https://www.amazon.com/dp/B000RY7PXY?tag=toolboxtop10-20&linkCode=ll1) | $28.89 | 4.8 | 936 | 89 |  |
 | 7 | [WORKPRO W031269](https://www.amazon.com/dp/B08F7F5C8N?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 3398 | 88 |  |
-| 8 | [Klein Tools D203-8](https://www.amazon.com/dp/B0000302WQ?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.7 | 859 | 88 |  |
+| 8 | [Klein Tools D203-8](https://www.amazon.com/dp/B0000302WQ?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.7 | 859 | 88 |  |
 | 9 | [Dykes 6-Inch](https://www.amazon.com/dp/B0733NWRCS?tag=toolboxtop10-20&linkCode=ll1) | $4.99 | 4.5 | 3820 | 84 | Best Budget |
 | 10 | [WORKPRO 6" Smooth Jaw](https://www.amazon.com/dp/B0B8SNTD7G?tag=toolboxtop10-20&linkCode=ll1) | $6.99 | 4.5 | 2245 | 80 |  |
 
@@ -152,7 +152,7 @@ Review: https://toolboxtop10.com/needle-nose-pliers.html#B08PFK8YWQ
 
 KNIPEX 26 11 200 Long Nose Pliers with Cutter, 8 in
 
-Price $30.40, 4.8 stars from 2627 Amazon reviews, score 89. 1K+/mo.
+Price $30.06, 4.8 stars from 2627 Amazon reviews, score 89. 1K+/mo.
 
 The pro's long-nose. German chrome-vanadium steel, precision-ground jaws that meet perfectly at the tips, and a cutter that stays sharp — Knipex quality in an 8-inch long-nose. If you use needle-nose pliers hard and often, this is the buy-it-once pair.
 
@@ -180,7 +180,7 @@ Review: https://toolboxtop10.com/needle-nose-pliers.html#B000I1LMDU
 
 Channellock 317 Long Nose Plier with Side Cutter, 8 in
 
-Price $28.87, 4.8 stars from 936 Amazon reviews, score 89. 100+/mo.
+Price $28.89, 4.8 stars from 936 Amazon reviews, score 89. 100+/mo.
 
 The American-made workhorse. Channellock's 317 has a crosshatched jaw forged from high-carbon steel for maximum grip, a knife-and-anvil side cutter, and a rust-preventive coating. A no-nonsense, long-lasting long-nose from a name synonymous with pliers.
 
@@ -236,7 +236,7 @@ Review: https://toolboxtop10.com/needle-nose-pliers.html#B08F7F5C8N
 
 Klein Tools D203-8 Needle Nose Pliers, Side Cutters, 8 in
 
-Price $28.99, 4.7 stars from 859 Amazon reviews, score 88. 400+/mo.
+Price $29.97, 4.7 stars from 859 Amazon reviews, score 88. 400+/mo.
 
 The electrician's long-nose. Klein's D203-8 pairs a long gripping nose with hardened side cutters and extended handles for extra leverage — the pair a lot of tradespeople keep on their belt. Built to take daily abuse.
 

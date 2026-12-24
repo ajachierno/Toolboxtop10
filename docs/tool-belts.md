@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tool-belts.csv
 
 ## Quick answer
 
-Our top pick is the LEFOR·Z 27-Pocket Rig at $28.99, rated 4.5 stars from 2,592 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the LEFOR·Z 27-Pocket Rig at $28.99, rated 4.5 stars from 2,592 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [LEFOR·Z 27-Pocket Rig](https://www.amazon.com/dp/B0DX1LXPYL?tag=toolboxtop10-20&linkCode=ll1), $28.99, 4.5 stars (2,592 reviews). Three detachable nylon pouches with 24 pockets and 3 magnet zones on a widened belt with four D-rings for suspenders. The suspenders themselves are sold separately.
 - Best Budget: [LEFOR·Z 14-Pocket Belt](https://www.amazon.com/dp/B0FGCMZTH7?tag=toolboxtop10-20&linkCode=ll1), $19.99, 4.6 stars (1,486 reviews). A single-pouch nylon belt for electricians and light work: 14 pockets, a steel hammer hole, a tape tether and a magnet, on a widened belt that fits 31 to 48 in waists. It weighs about a pound.
@@ -25,7 +25,7 @@ We pulled the best-selling tool belts on Amazon, from $20 canvas pouches to $150
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [LEFOR·Z 27-Pocket Rig](https://www.amazon.com/dp/B0DX1LXPYL?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.5 | 2592 | 90 | Best Overall |
 | 2 | [LEFOR·Z 14-Pocket Belt](https://www.amazon.com/dp/B0FGCMZTH7?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.6 | 1486 | 88 | Best Budget |
-| 3 | [UUP 26-Pocket Magnetic](https://www.amazon.com/dp/B0BW3G239D?tag=toolboxtop10-20&linkCode=ll1) | $22.90 | 4.5 | 1165 | 88 |  |
+| 3 | [UUP 26-Pocket Magnetic](https://www.amazon.com/dp/B0BW3G239D?tag=toolboxtop10-20&linkCode=ll1) | $26.45 | 4.5 | 1165 | 88 |  |
 | 4 | [DEWALT DWST540602](https://www.amazon.com/dp/B0BX8GNSMH?tag=toolboxtop10-20&linkCode=ll1) | $118.26 | 4.7 | 1063 | 85 | Money No Object |
 | 5 | [Gatorback B240](https://www.amazon.com/dp/B011VRPBRM?tag=toolboxtop10-20&linkCode=ll1) | $152.95 | 4.6 | 1835 | 81 |  |
 | 6 | [Dickies 57000](https://www.amazon.com/dp/B00GBSCFVC?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.6 | 1726 | 81 |  |
@@ -94,7 +94,7 @@ Review: https://toolboxtop10.com/tool-belts.html#B0FGCMZTH7
 
 UUP Magnetic Tool Belt, 26 Pockets, Heavy Duty Nail Tool Pouch with Detachable Pouches
 
-Price $22.90, 4.5 stars from 1165 Amazon reviews, score 88. 3K+/mo.
+Price $26.45, 4.5 stars from 1165 Amazon reviews, score 88. 3K+/mo.
 
 The top tool belt in Amazon's search results, with 3,000+ bought in the past month: three removable pouches with 26 pockets, magnets on the hammer holder and both pouch fronts, and a quick-release buckle for 31 to 48 in waists.
 
@@ -347,6 +347,7 @@ Magnets on the pouch front hold screws, nails and bits you're about to use, so f
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the UUP 26-Pocket Magnetic rose from $22.90 to $26.45.
 - 2026-12-23: Page published with 10 ranked picks and 1 tool to avoid.
 
 ---

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-compressors.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR DOF1500-50V-I at $212.31, rated 4.5 stars from 275 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the VEVOR DOF1500-50V-I at $212.31, rated 4.5 stars from 275 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [VEVOR DOF1500-50V-I](https://www.amazon.com/dp/B0FB2T1NNF?tag=toolboxtop10-20&linkCode=ll1), $212.31, 4.5 stars (275 reviews). A quiet 13-gallon compressor rated at 66 dB, with 4.6 SCFM and 7-inch wheels. Quiet enough for an attached garage or basement shop.
 - Best Budget: [VEVOR 4.8 Gallon 1.2 HP](https://www.amazon.com/dp/B0BV654FT9?tag=toolboxtop10-20&linkCode=ll1), $135.90, 4.5 stars (489 reviews). The smaller VEVOR: a 4.8-gallon oil-free tank on casters with a 1.2 HP motor, 2.2 CFM at 90 PSI and a 70 dB rating. It suits nail guns and inflation more than spraying.
@@ -26,7 +26,7 @@ A shop air compressor stores air in a tank so it can run nail guns, inflate tire
 | 1 | [VEVOR DOF1500-50V-I](https://www.amazon.com/dp/B0FB2T1NNF?tag=toolboxtop10-20&linkCode=ll1) | $212.31 | 4.5 | 275 | 88 | Best Overall |
 | 2 | [Klutch 20-gal 2 HP](https://www.amazon.com/dp/B0D95VWQB7?tag=toolboxtop10-20&linkCode=ll1) | $279.99 | 4.4 | 835 | 87 |  |
 | 3 | [Klutch 29-gal 2.5 HP](https://www.amazon.com/dp/B0DD36XCXB?tag=toolboxtop10-20&linkCode=ll1) | $379.99 | 4.4 | 835 | 87 | Money No Object |
-| 4 | [Limodot LJ8120K](https://www.amazon.com/dp/B0FM3JBX6Z?tag=toolboxtop10-20&linkCode=ll1) | $170.99 | 4.5 | 967 | 86 |  |
+| 4 | [Limodot LJ8120K](https://www.amazon.com/dp/B0FM3JBX6Z?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.5 | 967 | 86 |  |
 | 5 | [VEVOR 4.8 Gallon 1.2 HP](https://www.amazon.com/dp/B0BV654FT9?tag=toolboxtop10-20&linkCode=ll1) | $135.90 | 4.5 | 489 | 82 | Best Budget |
 | 6 | [VEVOR 6.3 Gallon 2 HP](https://www.amazon.com/dp/B0BV644LGX?tag=toolboxtop10-20&linkCode=ll1) | $159.90 | 4.3 | 696 | 81 |  |
 | 7 | [DEWALT DWFP55130](https://www.amazon.com/dp/B00HQYFZGM?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.3 | 923 | 78 |  |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/air-compressors.html#B0DD36XCXB
 
 Limodot Quiet Oil-Free Air Compressor, 68 dB, 2.8 CFM @ 90 PSI, 8 Gallon (LJ8120K)
 
-Price $170.99, 4.5 stars from 967 Amazon reviews, score 86. 100+/mo.
+Price $189.99, 4.5 stars from 967 Amazon reviews, score 86. 100+/mo.
 
 A quiet 8-gallon compressor with an induction motor rated at 68 dB, wheels, a 25 ft hose and an 11-piece accessory kit. Good for indoor nailing and inflation.
 
@@ -343,6 +343,7 @@ Standard pancake compressors are loud, often 80 dB or more. Quiet models with in
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 10 of 11 listings. Biggest price moves: the Limodot LJ8120K rose from $170.99 to $189.99.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR DOF1500-50V-I dropped from $235.90 to $212.31.
 - 2026-12-20: Replaced the Metabo HPT EC914S and CRAFTSMAN CMXECXA0210641C, which Amazon lists as unavailable, and the ECOMAX 0210673A and CRAFTSMAN CMXECXA0200244A, now sold only used, with the Ironton 3-gallon pancake, the CRAFTSMAN CMXECXA0210641B kit and two VEVOR compressors (6.3 and 4.8 gallon). Other prices and ratings re-checked.
 - 2026-12-17: Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes.

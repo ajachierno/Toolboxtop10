@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/hole-saw-kits.csv
 
 ## Quick answer
 
-Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 751 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 751 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Bosch HSBIM9](https://www.amazon.com/dp/B08NTW1613?tag=toolboxtop10-20&linkCode=ll1), $47.49, 4.4 stars (751 reviews). A compact name-brand starter kit: six 8% cobalt bi-metal hole saws, two SpinLOCK universal arbors that fit any brand's saws, a pilot bit and a case.
-- Best Budget: [KATA 25-piece](https://www.amazon.com/dp/B08JCHY2DM?tag=toolboxtop10-20&linkCode=ll1), $21.99, 4.3 stars (3,625 reviews). The best-selling hole saw kit on Amazon: saws from 3/4 to 6 in for recessed lights, speakers and drywall, in a case. It's carbon steel, so it's for wood, drywall and plastic, not metal.
+- Best Budget: [Amazon Basics 9-piece](https://www.amazon.com/dp/B08YGFGRBX?tag=toolboxtop10-20&linkCode=ll1), $28.65, 4.4 stars (595 reviews). One of the cheapest bi-metal sets here: six HSS-M3 hole saws from 25/32 to 2-11/16 in on a 1/4 in hex arbor, rated for mild steel, aluminum, plastic and drywall, in a case.
 - Skip: PETUOL 22-piece. The title calls it a "Metal Hole Saw Kit", but the listing's own bullets say the saws are carbon steel, not suitable for hard metal, and meant for softwood, plastic, drywall and thin PVC.
 
 A hole saw kit cuts clean round holes for door locks, recessed lights, pipes and wiring. We ranked 10 best-selling kits from Diablo, Milwaukee, Lenox, Bosch, Amazon Basics and value brands on rating, review volume and features: bi-metal or carbide teeth that can cut metal, sizes up to 4 in or more, a quick-change arbor, and a case. Carbon steel kits are cheap and cover big sizes but only cut wood, drywall and plastic. Prices run from $21.99 for KATA's 25-piece kit to $159.97 for Milwaukee's 28-piece contractor kit.
@@ -25,10 +25,10 @@ A hole saw kit cuts clean round holes for door locks, recessed lights, pipes and
 | 1 | [Bosch HSBIM9](https://www.amazon.com/dp/B08NTW1613?tag=toolboxtop10-20&linkCode=ll1) | $47.49 | 4.4 | 751 | 91 | Best Overall |
 | 2 | [Diablo DHS14SGP](https://www.amazon.com/dp/B01NCMMTQY?tag=toolboxtop10-20&linkCode=ll1) | $101.99 | 4.8 | 1042 | 89 |  |
 | 3 | [HYCHIKA 17-piece](https://www.amazon.com/dp/B086SQWZK5?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.5 | 1575 | 88 |  |
-| 4 | [Amazon Basics 9-piece](https://www.amazon.com/dp/B08YGFGRBX?tag=toolboxtop10-20&linkCode=ll1) | $35.69 | 4.4 | 595 | 87 |  |
+| 4 | [Amazon Basics 9-piece](https://www.amazon.com/dp/B08YGFGRBX?tag=toolboxtop10-20&linkCode=ll1) | $28.65 | 4.4 | 595 | 87 | Best Budget |
 | 5 | [Milwaukee 49-22-4025](https://www.amazon.com/dp/B0045CSOIY?tag=toolboxtop10-20&linkCode=ll1) | $94.90 | 4.6 | 533 | 87 |  |
-| 6 | [Milwaukee 49-22-4185](https://www.amazon.com/dp/B0017WOBLE?tag=toolboxtop10-20&linkCode=ll1) | $167.70 | 4.5 | 893 | 86 |  |
-| 7 | [KATA 25-piece](https://www.amazon.com/dp/B08JCHY2DM?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.3 | 3625 | 83 | Best Budget |
+| 6 | [Milwaukee 49-22-4185](https://www.amazon.com/dp/B0017WOBLE?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.5 | 893 | 86 |  |
+| 7 | [KATA 25-piece](https://www.amazon.com/dp/B08JCHY2DM?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.3 | 3625 | 83 |  |
 | 8 | [Lenox 1786647](https://www.amazon.com/dp/B004YKD68K?tag=toolboxtop10-20&linkCode=ll1) | $89.98 | 4.6 | 258 | 83 |  |
 | 9 | [GSTK 14-piece carbide](https://www.amazon.com/dp/B0B7RQ48JX?tag=toolboxtop10-20&linkCode=ll1) | $51.99 | 4.4 | 601 | 82 |  |
 | 10 | [ANGELSWORD 24-piece](https://www.amazon.com/dp/B0FQ598X65?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.3 | 192 | 78 |  |
@@ -113,11 +113,11 @@ Specs: pieces: 17; sizes: 3/4 to 2-11/16 in (19-68 mm); material: Bi-metal HSS; 
 Buy on Amazon: https://www.amazon.com/dp/B086SQWZK5?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/hole-saw-kits.html#B086SQWZK5
 
-### 4. Amazon Basics 9-piece
+### 4. Amazon Basics 9-piece (Best Budget)
 
 Amazon Basics 9-Piece Bi-Metal High Speed Steel Hole Saw Kit with Carrying Case, 25/32 in to 2-11/16 in
 
-Price $35.69, 4.4 stars from 595 Amazon reviews, score 87. 100+/mo.
+Price $28.65, 4.4 stars from 595 Amazon reviews, score 87. 100+/mo.
 
 One of the cheapest bi-metal sets here: six HSS-M3 hole saws from 25/32 to 2-11/16 in on a 1/4 in hex arbor, rated for mild steel, aluminum, plastic and drywall, in a case.
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/hole-saw-kits.html#B0045CSOIY
 
 Milwaukee 49-22-4185 All Purpose Professional Ice Hardened Hole Saw Kit, 28 Piece
 
-Price $167.70, 4.5 stars from 893 Amazon reviews, score 86. 100+/mo.
+Price $169.99, 4.5 stars from 893 Amazon reviews, score 86. 100+/mo.
 
 The big contractor kit: 22 bi-metal hole saws from 3/4 to 4-3/4 in plus three arbors, with Milwaukee's Ice Hardened teeth. It covers almost every hole a plumber or electrician cuts.
 
@@ -183,7 +183,7 @@ Pros:
 
 Cons:
 
-- $167.70, the most expensive set here
+- $169.99, the most expensive set here
 - Cutting depth not stated on the listing
 
 Specs: pieces: 28; sizes: 3/4 to 4-3/4 in; material: Bi-metal, Ice Hardened; arbor: 3 arbors
@@ -191,7 +191,7 @@ Specs: pieces: 28; sizes: 3/4 to 4-3/4 in; material: Bi-metal, Ice Hardened; arb
 Buy on Amazon: https://www.amazon.com/dp/B0017WOBLE?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/hole-saw-kits.html#B0017WOBLE
 
-### 7. KATA 25-piece (Best Budget)
+### 7. KATA 25-piece
 
 KATA 25 Piece Hole Saw Kit with 3/4 in to 6 in for Wood, Drywall, PVC and Plastic
 
@@ -335,6 +335,7 @@ Saws with wide slots let you push the plug out with a screwdriver. Some arbors, 
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 10 of 11 listings. Biggest price moves: the Amazon Basics 9-piece dropped from $35.69 to $28.65.
 - 2026-12-22: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-15: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-09: Prices, ratings and review counts re-checked on every listing. No price changes.

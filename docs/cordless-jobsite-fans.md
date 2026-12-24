@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-jobsite-fans.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCE512B at $105.69, rated 4.8 stars from 8,538 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the DEWALT DCE512B at $105.69, rated 4.8 stars from 8,538 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [DEWALT DCE512B](https://www.amazon.com/dp/B0989YML7R?tag=toolboxtop10-20&linkCode=ll1), $105.69, 4.8 stars (8,538 reviews). The best-selling and most-reviewed jobsite fan here: up to 650 CFM, a variable speed dial, IP54 dust and water resistance and up to 4.5 hours on a battery, rated 4.8 stars.
 - Best Budget: [CRAFTSMAN CMCE010B](https://www.amazon.com/dp/B0BCHBRPZR?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.7 stars (628 reviews). A small collapsible personal fan with variable speed up to 200 CFM, for about $25.
@@ -30,7 +30,7 @@ A cordless jobsite fan runs on the same batteries as your tools, so you can cool
 | 5 | [ohyes DW-08](https://www.amazon.com/dp/B0B28Y87J4?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 1361 | 80 |  |
 | 6 | [Ecarke SKU067800008-US-FBA-5](https://www.amazon.com/dp/B0GHF5LL2R?tag=toolboxtop10-20&linkCode=ll1) | $41.99 | 4.4 | 313 | 80 |  |
 | 7 | [FLEX FX5471-Z](https://www.amazon.com/dp/B0CT17X4BF?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.9 | 93 | 80 |  |
-| 8 | [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1) | $31.31 | 4.7 | 1226 | 77 |  |
+| 8 | [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1) | $30.18 | 4.7 | 1226 | 77 |  |
 | 9 | [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1) | $159.98 | 4.8 | 174 | 77 | Money No Object |
 | 10 | [Klein Tools PJSFM1](https://www.amazon.com/dp/B088CGFY1S?tag=toolboxtop10-20&linkCode=ll1) | $59.97 | 4.5 | 963 | 76 |  |
 
@@ -219,7 +219,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B0CT17X4BF
 
 RYOBI 18V ONE+ Cordless Clamp Fan, Tool Only (RCF18-0)
 
-Price $31.31, 4.7 stars from 1226 Amazon reviews, score 77. 1K+/mo.
+Price $30.18, 4.7 stars from 1226 Amazon reviews, score 77. 1K+/mo.
 
 A small RYOBI clamp fan that grips a ladder, shelf or pipe and points wherever you need it.
 

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-random-orbital-sanders.csv
 
 ## Quick answer
 
-Our top pick is the Bosch ROS20VSC at $69, rated 4.6 stars from 5,063 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Bosch ROS20VSC at $69, rated 4.6 stars from 5,063 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Bosch ROS20VSC](https://www.amazon.com/dp/B00BD5G9VA?tag=toolboxtop10-20&linkCode=ll1), $69.00, 4.6 stars (5,063 reviews). The most feature-complete sander here. Variable speed, a pad-dampening system that fights swirl marks on lift-off, and a twist-off dust canister with a microfilter that traps particles down to half a micron. Comes with the canister, a vacuum adapter, and a carrying bag, so it does everything out of the box.
 - Best Budget: [SKIL SR211601](https://www.amazon.com/dp/B07FKBDNNQ?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.5 stars (7,902 reviews). The value pick, and the best-selling random orbital sander on Amazon at 5,000+ a month. Under $40 gets you variable speed and a clear cyclonic dust box that snaps off to empty, plus three sanding sheets to start. A lot of tool for the money, and the reason it's the category's #1 seller.

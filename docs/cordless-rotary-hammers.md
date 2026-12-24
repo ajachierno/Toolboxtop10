@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-rotary-hammers.csv
 
 ## Quick answer
 
-Our top pick is the Seesii EH09P-US at $109.99, rated 4.4 stars from 208 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Seesii EH09P-US at $109.99, rated 4.4 stars from 208 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Seesii EH09P-US](https://www.amazon.com/dp/B0GTJ85MYG?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.4 stars (208 reviews). A complete kit for about $130: 2.5 J brushless hammer, two 4.0Ah batteries, charger, three bits, two chisels, and a case. A good pick for a homeowner who doesn't already own a battery platform.
 - Best Budget: [ACROPOW AC-RH01](https://www.amazon.com/dp/B0F1SGJQJ7?tag=toolboxtop10-20&linkCode=ll1), $76.95, 4.4 stars (151 reviews). A bare tool that runs on DEWALT 20V MAX batteries, for DEWALT owners who drill concrete a few times a year and don't want to pay $259 for the yellow one.

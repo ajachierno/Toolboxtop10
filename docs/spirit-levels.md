@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/spirit-levels.csv
 
 ## Quick answer
 
-Our top pick is the ARROW AHT06007 at $55.99, rated 4.8 stars from 243 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the ARROW AHT06007 at $69.99, rated 4.8 stars from 243 Amazon reviews (prices checked Dec 24, 2026).
 
-- Best Overall: [ARROW AHT06007](https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1), $55.99, 4.8 stars (243 reviews). Three aluminum levels, a 9-inch torpedo, a 16-inch and a 48-inch, with magnets on the two short ones and a carrying bag.
+- Best Overall: [ARROW AHT06007](https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.8 stars (243 reviews). Three aluminum levels, a 9-inch torpedo, a 16-inch and a 48-inch, with magnets on the two short ones and a carrying bag.
 - Best Budget: [WORKPRO W062071AE](https://www.amazon.com/dp/B09ZPB3FC7?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.7 stars (2,253 reviews). A 12-inch aluminum torpedo level with a fourth vial that reads drain-pipe slope in 1/8-inch-per-foot steps.
 - Skip: URASISTO YST040919. A five-level set that claims an accuracy no ordinary bubble level reaches.
 
@@ -22,14 +22,14 @@ A level tells you when something is truly flat or plumb, from a picture frame to
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [ARROW AHT06007](https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1) | $55.99 | 4.8 | 243 | 95 | Best Overall |
+| 1 | [ARROW AHT06007](https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.8 | 243 | 95 | Best Overall |
 | 2 | [WORKPRO W062071AE](https://www.amazon.com/dp/B09ZPB3FC7?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 2253 | 93 | Best Budget |
 | 3 | [Amazon Basics DS-SLAMZ003](https://www.amazon.com/dp/B081DDHP3Z?tag=toolboxtop10-20&linkCode=ll1) | $8.98 | 4.7 | 8004 | 89 |  |
 | 4 | [DOWELL HY030660](https://www.amazon.com/dp/B0BFVT4VYC?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.4 | 1474 | 88 |  |
 | 5 | [Firecore FSL230PC](https://www.amazon.com/dp/B08GJ9XB5C?tag=toolboxtop10-20&linkCode=ll1) | $5.99 | 4.7 | 2817 | 86 |  |
 | 6 | [CRAFTSMAN CMHT43191](https://www.amazon.com/dp/B08DJDWHQ9?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.7 | 1894 | 86 |  |
 | 7 | [PREXISO P1P20](https://www.amazon.com/dp/B0962ZGBZP?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 2771 | 85 |  |
-| 8 | [STABILA 02282](https://www.amazon.com/dp/B000C74WCI?tag=toolboxtop10-20&linkCode=ll1) | $25.79 | 4.7 | 842 | 84 |  |
+| 8 | [STABILA 02282](https://www.amazon.com/dp/B000C74WCI?tag=toolboxtop10-20&linkCode=ll1) | $27.40 | 4.7 | 842 | 84 |  |
 | 9 | [Franklin Sensors FSLiA12X02AZ](https://www.amazon.com/dp/B0D6WZZ418?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.8 | 2644 | 83 |  |
 | 10 | [MAYES 10101](https://www.amazon.com/dp/B000CFL9VM?tag=toolboxtop10-20&linkCode=ll1) | $24.66 | 4.7 | 131 | 79 |  |
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 ARROW 3-Piece Spirit Level Set, 9, 16 and 48-Inch, with Carrying Bag (AHT06007)
 
-Price $55.99, 4.8 stars from 243 Amazon reviews, score 95. 500+/mo.
+Price $69.99, 4.8 stars from 243 Amazon reviews, score 95. 500+/mo.
 
 Three aluminum levels, a 9-inch torpedo, a 16-inch and a 48-inch, with magnets on the two short ones and a carrying bag.
 
@@ -216,7 +216,7 @@ Review: https://toolboxtop10.com/spirit-levels.html#B0962ZGBZP
 
 STABILA Type 70 Spirit Level, 40 cm (02282)
 
-Price $25.79, 4.7 stars from 842 Amazon reviews, score 84.
+Price $27.40, 4.7 stars from 842 Amazon reviews, score 84.
 
 A 16-inch STABILA with an aluminum frame, a coated base that won't mark finishes, and a stated ±0.5 mm/m accuracy, the tightest here.
 
@@ -328,6 +328,7 @@ Digital and light-up levels are easier to read at odd angles and in the dark. Bu
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the ARROW AHT06007 rose from $55.99 to $69.99.
 - 2026-12-18: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-11: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-04: Prices re-checked on 11 of 11 listings. Biggest price moves: the ARROW AHT06007 dropped from $69.99 to $55.99; the MAYES 10101 rose from $21 to $24.66.

@@ -28,14 +28,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-23",
-  "lead": "Our top pick is the DEWALT DCF900P1 at $250.93, rated 4.7 stars from 2,863 Amazon reviews (prices checked Dec 23, 2026).",
+  "as_of": "2026-12-24",
+  "lead": "Our top pick is the DEWALT DCF900P1 at $253.98, rated 4.7 stars from 2,863 Amazon reviews (prices checked Dec 24, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0B9T821KC",
     "name": "DEWALT DCF900P1",
-    "price": 250.93,
+    "price": 253.98,
     "rating": 4.7,
     "reviews_count": 2863,
     "reason": "The strongest wrench on this list, sold as a complete kit. 1,400 ft-lbs of breakaway torque breaks loose truck lug nuts and seized hardware that the budget wrenches just hammer on.",
@@ -43,13 +43,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0GYZ3K3YP",
-    "name": "SOARFLY BS-7",
-    "price": 69.99,
+    "asin": "B0CGJ8H8K7",
+    "name": "Robustrue RT800B",
+    "price": 66.48,
     "rating": 4.5,
-    "reviews_count": 908,
-    "reason": "A brushless 1/2-inch kit with two 4.0Ah batteries, a charger, six metric sockets and a case, rated by the seller at 738 ft-lbs. It has three speeds, a variable trigger, an LED and a reverse auto-stop that halts the anvil once a nut is loose.",
-    "amazon_url": "https://www.amazon.com/dp/B0GYZ3K3YP?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 1473,
+    "reason": "A light, complete kit at about $70: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.",
+    "amazon_url": "https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -73,7 +73,7 @@
  },
  "picks": {
   "best_overall": "B0B9T821KC",
-  "best_budget": "B0GYZ3K3YP",
+  "best_budget": "B0CGJ8H8K7",
   "money_no_object": "B0CLF1DHHW"
  },
  "products": [
@@ -83,7 +83,7 @@
    "name": "DEWALT 20V MAX XR Brushless High Torque 1/2\" Impact Wrench Kit with Hog Ring Anvil, Battery, Charger and Bag (DCF900P1)",
    "brand": "DEWALT",
    "model": "DCF900P1",
-   "price": 250.93,
+   "price": 253.98,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2863,
@@ -99,7 +99,7 @@
     "2,700+ reviews at 4.7 stars"
    ],
    "cons": [
-    "$250.93 is about three times the price of the value kits",
+    "$253.98 is about three times the price of the value kits",
     "Overkill for rotating tires on a car"
    ],
    "specs": {
@@ -247,7 +247,7 @@
    "name": "JESIMAIK 1/2\" Brushless Cordless Impact Wrench, 900 ft-lbs, 4 Impact Modes, 2 x 4.0Ah Batteries, 5 Sockets and Case (Z1320)",
    "brand": "JESIMAIK",
    "model": "Z1320",
-   "price": 84.98,
+   "price": 84.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 313,
@@ -369,12 +369,12 @@
    "name": "Robustrue 1/2\" Brushless Cordless Impact Wrench, 590 ft-lbs, 2x 4.0Ah Batteries, Charger, 4 Sockets (RT800B)",
    "brand": "Robustrue",
    "model": "RT800B",
-   "price": 89.99,
+   "price": 66.48,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1473,
    "score": 89,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A light, complete kit with reverse auto-stop for about $70.",
    "bought_last_month": "900+/mo",
    "verdict": "A light, complete kit at about $70: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.",
@@ -414,7 +414,7 @@
    "rating": 4.5,
    "reviews_count": 908,
    "score": 89,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Lug nuts and mower or trailer work at home, with batteries and sockets in the box for about $60.",
    "bought_last_month": "1K+/mo",
    "verdict": "A brushless 1/2-inch kit with two 4.0Ah batteries, a charger, six metric sockets and a case, rated by the seller at 738 ft-lbs. It has three speeds, a variable trigger, an LED and a reverse auto-stop that halts the anvil once a nut is loose.",
@@ -536,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Robustrue RT800B dropped from $89.99 to $66.48."
+  },
   {
    "date": "2026-12-23",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCF900B rose from $212.19 to $239.95; the CloudDream Ratchet-7 rose from $18.04 to $19.99."

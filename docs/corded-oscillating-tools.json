@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-23",
-  "lead": "Our top pick is the DEWALT DWE315K at $199, rated 4.8 stars from 2,700 Amazon reviews (prices checked Dec 23, 2026).",
+  "as_of": "2026-12-24",
+  "lead": "Our top pick is the DEWALT DWE315K at $179, rated 4.8 stars from 2,700 Amazon reviews (prices checked Dec 24, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B00DQH1K2Q",
     "name": "DEWALT DWE315K",
-    "price": 199.0,
+    "price": 179.0,
     "rating": 4.8,
     "reviews_count": 2700,
     "reason": "The pro's corded pick. A refined DEWALT with a dual-grip body, tool-free blade change, and a big accessory kit — 4.8 stars over 2,600 reviews. Expensive, but the one to buy if price is no object.",
@@ -74,7 +74,7 @@
    "name": "DEWALT 3-Amp Corded Oscillating Multi-Tool Kit",
    "brand": "DEWALT",
    "model": "DWE315K",
-   "price": 199.0,
+   "price": 179.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2700,
@@ -238,7 +238,7 @@
    "name": "AVID POWER 3.5-Amp Oscillating Multi-Tool (4.5° oscillation)",
    "brand": "AVID POWER",
    "model": "3.5A",
-   "price": 53.99,
+   "price": 62.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 4031,
@@ -361,7 +361,7 @@
    "name": "DEWALT DWE315SK 3-Amp Oscillating Multi-Tool Kit",
    "brand": "DEWALT",
    "model": "DWE315SK",
-   "price": 149.99,
+   "price": 158.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 87,
@@ -443,7 +443,7 @@
    "name": "Hammerhead 2.2-Amp Oscillating Multi-Tool",
    "brand": "Hammerhead",
    "model": "2.2A",
-   "price": 36.75,
+   "price": 36.77,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2479,
@@ -527,6 +527,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AVID POWER 3.5A rose from $53.99 to $62.99; the DEWALT DWE315K dropped from $199 to $179."
+  },
   {
    "date": "2026-12-23",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GALAX PRO 2.4A rose from $54.99 to $59.99."

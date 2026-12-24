@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/motorcycle-lifts.csv
 
 ## Quick answer
 
-Our top pick is the Black Widow Hydraulic Lift Jack at $199.99, rated 4.5 stars from 265 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Black Widow Hydraulic Lift Jack at $199.99, rated 4.5 stars from 265 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Black Widow Hydraulic Lift Jack](https://www.amazon.com/dp/B00NJ3GFPE?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (265 reviews). A hydraulic jack that lifts a little higher than the imports (16 inches), with lock stops at 9.25, 12.5, and 15 inches and a 1-year warranty.
 - Best Budget: [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1), $59.90, 4.7 stars (1,463 reviews). The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.

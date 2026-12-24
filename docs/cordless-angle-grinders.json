@@ -30,14 +30,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-23",
-  "lead": "Our top pick is the SEESII AG0200S at $68.39, rated 4.4 stars from 752 Amazon reviews (prices checked Dec 23, 2026).",
+  "as_of": "2026-12-24",
+  "lead": "Our top pick is the SEESII AG0200S at $84.99, rated 4.4 stars from 752 Amazon reviews (prices checked Dec 24, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0DQ8T1JPN",
     "name": "SEESII AG0200S",
-    "price": 68.39,
+    "price": 84.99,
     "rating": 4.4,
     "reviews_count": 752,
     "reason": "A second complete kit option — two 4.0Ah batteries, a charger, cutting and flap wheels, and a carrying bag, with three speeds up to 10,000 RPM. Priced a little below the AOBEN kit, with a faster top speed.",
@@ -45,13 +45,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B07MFD6N3L",
-    "name": "CRAFTSMAN CMCG400B",
-    "price": 57.95,
-    "rating": 4.7,
-    "reviews_count": 3036,
-    "reason": "A straightforward, well-reviewed bare tool on the CRAFTSMAN V20 platform — 8,500 RPM, a tool-free guard, and a cast metal gear housing to dissipate heat, backed by nearly 3,036 reviews at 4.7 stars.",
-    "amazon_url": "https://www.amazon.com/dp/B07MFD6N3L?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0D256FJXF",
+    "name": "AOBEN AT-102D",
+    "price": 79.99,
+    "rating": 4.3,
+    "reviews_count": 1037,
+    "reason": "The value pick — a complete cordless kit with two 4.0Ah batteries, a charger, and a case full of wheels for about $80, backed by more reviews than any other kit here. Ready to cut out of the box, no platform required.",
+    "amazon_url": "https://www.amazon.com/dp/B0D256FJXF?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -75,7 +75,7 @@
  },
  "picks": {
   "best_overall": "B0DQ8T1JPN",
-  "best_budget": "B07MFD6N3L",
+  "best_budget": "B0D256FJXF",
   "money_no_object": "B08J8GNNTW"
  },
  "products": [
@@ -253,7 +253,7 @@
    "name": "SEESII Cordless Angle Grinder 4-1/2 Inch, 10000RPM Brushless Motor, 21V Battery Grinder Tool with 2x 4.0Ah Batteries, 3-Speed",
    "brand": "SEESII",
    "model": "AG0200S",
-   "price": 68.39,
+   "price": 84.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 752,
@@ -384,7 +384,7 @@
    "rating": 4.3,
    "reviews_count": 1037,
    "score": 87,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A complete grinder kit with two batteries and wheels, no platform needed.",
    "bought_last_month": "1K+/mo",
    "verdict": "The value pick — a complete cordless kit with two 4.0Ah batteries, a charger, and a case full of wheels for about $80, backed by more reviews than any other kit here. Ready to cut out of the box, no platform required.",
@@ -426,7 +426,7 @@
    "rating": 4.7,
    "reviews_count": 3036,
    "score": 77,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "CRAFTSMAN V20 owners who want a cheap, well-rated grinder.",
    "bought_last_month": "1K+/mo",
    "verdict": "A straightforward, well-reviewed bare tool on the CRAFTSMAN V20 platform — 8,500 RPM, a tool-free guard, and a cast metal gear housing to dissipate heat, backed by nearly 3,036 reviews at 4.7 stars.",
@@ -463,7 +463,7 @@
    "name": "RYOBI PCL445B 18V ONE+ Cordless 4-1/2 in. Angle Grinder, Tool Only",
    "brand": "RYOBI",
    "model": "PCL445B",
-   "price": 56.0,
+   "price": 55.95,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 414,
@@ -552,6 +552,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the SEESII AG0200S rose from $68.39 to $84.99."
+  },
   {
    "date": "2026-12-21",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL445B rose from $54.44 to $59."

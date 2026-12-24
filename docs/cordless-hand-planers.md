@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-hand-planers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCP580B at $147.19, rated 4.7 stars from 4,687 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the DEWALT DCP580B at $137.60, rated 4.7 stars from 4,687 Amazon reviews (prices checked Dec 24, 2026).
 
-- Best Overall: [DEWALT DCP580B](https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1), $147.19, 4.7 stars (4,687 reviews). The best-seller of this group: 1,000+ sold last month, ten times any other planer here. A brushless motor drives 30,000 cuts per minute, the depth knob is calibrated in steps of about 0.01 mm, and a kickstand keeps the blades off the work between passes.
+- Best Overall: [DEWALT DCP580B](https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1), $137.60, 4.7 stars (4,687 reviews). The best-seller of this group: 1,000+ sold last month, ten times any other planer here. A brushless motor drives 30,000 cuts per minute, the depth knob is calibrated in steps of about 0.01 mm, and a kickstand keeps the blades off the work between passes.
 - Best Budget: [MtiolHig 20V Brushless Planer](https://www.amazon.com/dp/B0F2N4YGTM?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.3 stars (310 reviews). The most-reviewed third-party planer here: a brushless 3-1/4 in planer that runs on DEWALT 20V batteries, for under half the DCP580B's price. It has a dual-switch safety start and a 0 to 2 mm depth knob.
 - Money No Object: [Makita XPK01Z](https://www.amazon.com/dp/B00NOVNV76?tag=toolboxtop10-20&linkCode=ll1), $182.65, 4.8 stars (1,344 reviews). Makita's long-running 18V planer and, at 4.8 stars, the best rated of the well-reviewed planers here. A two-blade head with double-edge carbide blades gives a clean finish, and the click depth knob reads from 0 to 5/64 in.
 - Skip: JEXUGK JEX-DB01. A kit on an unbranded battery that nothing else you own will use, and a listing that reads like it was pasted together from other products. The WEN 20653 kit costs about $28 more and comes from a brand with parts and a warranty.
@@ -23,8 +23,8 @@ A cordless hand planer trims doors, scribes cabinets and cleans up edges with no
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCP580B](https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1) | $147.19 | 4.7 | 4687 | 94 | Best Overall |
-| 2 | [Bosch GHO18V-26N](https://www.amazon.com/dp/B0D2YYCYB2?tag=toolboxtop10-20&linkCode=ll1) | $161.55 | 4.7 | 83 | 89 |  |
+| 1 | [DEWALT DCP580B](https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1) | $137.60 | 4.7 | 4687 | 94 | Best Overall |
+| 2 | [Bosch GHO18V-26N](https://www.amazon.com/dp/B0D2YYCYB2?tag=toolboxtop10-20&linkCode=ll1) | $161.44 | 4.7 | 83 | 89 |  |
 | 3 | [Makita XPK01Z](https://www.amazon.com/dp/B00NOVNV76?tag=toolboxtop10-20&linkCode=ll1) | $182.65 | 4.8 | 1344 | 88 | Money No Object |
 | 4 | [Milwaukee 2524-20](https://www.amazon.com/dp/B0CR5WW1MF?tag=toolboxtop10-20&linkCode=ll1) | $197.00 | 4.7 | 134 | 87 |  |
 | 5 | [MtiolHig 20V Brushless Planer](https://www.amazon.com/dp/B0F2N4YGTM?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 310 | 86 | Best Budget |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX Brushless Planer, 30,000 Cuts Per Minute, 2 mm Cut Depth, Bare Tool (DCP580B)
 
-Price $147.19, 4.7 stars from 4687 Amazon reviews, score 94. 2K+/mo.
+Price $137.60, 4.7 stars from 4687 Amazon reviews, score 94. 2K+/mo.
 
 The best-seller of this group: 1,000+ sold last month, ten times any other planer here. A brushless motor drives 30,000 cuts per minute, the depth knob is calibrated in steps of about 0.01 mm, and a kickstand keeps the blades off the work between passes.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-hand-planers.html#B01FHOWQQO
 
 Bosch GHO18V-26N 18V Brushless 3-1/4 in. Planer, Bare Tool
 
-Price $161.55, 4.7 stars from 83 Amazon reviews, score 89.
+Price $161.44, 4.7 stars from 83 Amazon reviews, score 89.
 
 Cuts up to 3/32 in (2.6 mm) per pass on a full 3-1/4 in width, deeper than every other bare tool here. It has a 28-position depth knob, an aluminum base plate, dual chip exhaust ports and blade changes that need no realignment.
 

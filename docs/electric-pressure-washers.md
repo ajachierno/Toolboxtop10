@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/electric-pressure-washers.csv
 
 ## Quick answer
 
-Our top pick is the Westinghouse WPX3000e at $279, rated 4.6 stars from 1,490 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Westinghouse WPX3000e at $279, rated 4.6 stars from 1,490 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Westinghouse WPX3000e](https://www.amazon.com/dp/B0CQMZ4BG5?tag=toolboxtop10-20&linkCode=ll1), $279.00, 4.6 stars (1,490 reviews). A step up to an induction motor (quieter and longer-lived than the usual universal motor), 2,600 rated PSI, a steel frame with 10-inch never-flat wheels and a 35-foot GFCI cord.
 - Best Budget: [Westinghouse ePX3100](https://www.amazon.com/dp/B083B2M9NT?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.5 stars (7,659 reviews). The ePX3500's slightly smaller sibling, with the same 25-foot hose, soap tank and compact body at 1,900 rated PSI.
-- Money No Object: [Westinghouse WPX3400e](https://www.amazon.com/dp/B0CQMHSPSG?tag=toolboxtop10-20&linkCode=ll1), $365.00, 4.4 stars (932 reviews). Westinghouse's strongest electric here: a brushless motor with 3,000 rated PSI, a steel frame, big never-flat wheels and an onboard soap tank.
+- Money No Object: [Westinghouse WPX3400e](https://www.amazon.com/dp/B0CQMHSPSG?tag=toolboxtop10-20&linkCode=ll1), $375.00, 4.4 stars (932 reviews). Westinghouse's strongest electric here: a brushless motor with 3,000 rated PSI, a steel frame, big never-flat wheels and an onboard soap tank.
 - Skip: Baococo YYJ079HWY12P. It claims 4,500 PSI and 2.8 GPM from an electric motor on a household outlet, numbers you normally see on large gas washers.
 
 An electric pressure washer plugs into the wall: no gas, no oil, and it starts with a button. We ranked 10 best-sellers from Westinghouse, Greenworks, Sun Joe, CRAFTSMAN and A-iPower on rating, review volume and features (independently rated performance, an onboard soap tank, a 25-foot or longer hose and an induction or brushless motor). Compare rated PSI and GPM, not the bigger max numbers on the box.
@@ -24,7 +24,7 @@ An electric pressure washer plugs into the wall: no gas, no oil, and it starts w
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Westinghouse WPX3000e](https://www.amazon.com/dp/B0CQMZ4BG5?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.6 | 1490 | 91 | Best Overall |
-| 2 | [Westinghouse WPX3400e](https://www.amazon.com/dp/B0CQMHSPSG?tag=toolboxtop10-20&linkCode=ll1) | $365.00 | 4.4 | 932 | 90 | Money No Object |
+| 2 | [Westinghouse WPX3400e](https://www.amazon.com/dp/B0CQMHSPSG?tag=toolboxtop10-20&linkCode=ll1) | $375.00 | 4.4 | 932 | 90 | Money No Object |
 | 3 | [Greenworks GPW3002A](https://www.amazon.com/dp/B0D9C524DD?tag=toolboxtop10-20&linkCode=ll1) | $449.00 | 4.5 | 534 | 90 |  |
 | 4 | [Westinghouse ePX3500](https://www.amazon.com/dp/B0BVGSX46M?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.6 | 8621 | 86 |  |
 | 5 | [Westinghouse ePX3100](https://www.amazon.com/dp/B083B2M9NT?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.5 | 7659 | 86 | Best Budget |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/electric-pressure-washers.html#B0CQMZ4BG5
 
 Westinghouse WPX3400e Electric Pressure Washer, 3400 Max PSI 2.0 Max GPM, Brushless Motor, Onboard Soap Tank, 5 Nozzles
 
-Price $365.00, 4.4 stars from 932 Amazon reviews, score 90. 700+/mo.
+Price $375.00, 4.4 stars from 932 Amazon reviews, score 90. 700+/mo.
 
 Westinghouse's strongest electric here: a brushless motor with 3,000 rated PSI, a steel frame, big never-flat wheels and an onboard soap tank.
 

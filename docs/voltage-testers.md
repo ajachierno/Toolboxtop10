@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/voltage-testers.csv
 
 ## Quick answer
 
-Our top pick is the KAIWEETS HT100s at $9.98, rated 4.6 stars from 6,085 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the KAIWEETS HT100s at $9.98, rated 4.6 stars from 6,085 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [KAIWEETS HT100s](https://www.amazon.com/dp/B0C2CNC624?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.6 stars (6,085 reviews). A budget tester with dual ranges, a screen that shows signal strength as a percentage, a flashlight and a CAT IV 600V rating.
 - Money No Object: [Klein Tools NCVT6](https://www.amazon.com/dp/B07SLFX6B2?tag=toolboxtop10-20&linkCode=ll1), $54.97, 4.6 stars (2,042 reviews). A Klein voltage pen with a 66-foot laser distance meter built in, CAT IV 1000V rated, for electricians who measure runs as they test.

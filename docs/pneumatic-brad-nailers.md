@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pneumatic-brad-nailers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH BTFP12233 at $99, rated 4.8 stars from 2,640 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the BOSTITCH BTFP12233 at $99, rated 4.8 stars from 2,640 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.8 stars (2,640 reviews). Tied for the best rating here at 4.8 stars, with every feature we score: a small Smart Point nose that fires without compressing a contact trip, oil-free operation, dial depth, tool-free jam release and a 7-year warranty.
 - Best Budget: [WEN 61723K](https://www.amazon.com/dp/B09JV7977X?tag=toolboxtop10-20&linkCode=ll1), $39.16, 4.7 stars (776 reviews). A brad-only WEN that takes nails as short as 3/8 inch, sold with 2,000 brads in four lengths and a case.

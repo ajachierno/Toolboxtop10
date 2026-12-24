@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-oscillating-tools.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCS356C1 at $157.99, rated 4.8 stars from 12,768 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the DEWALT DCS356C1 at $158, rated 4.8 stars from 12,768 Amazon reviews (prices checked Dec 24, 2026).
 
-- Best Overall: [DEWALT DCS356C1](https://www.amazon.com/dp/B085B253MD?tag=toolboxtop10-20&linkCode=ll1), $157.99, 4.8 stars (12,768 reviews). DEWALT's brushless DCS356 sold as a kit with one battery, a charger and blades. Three speed settings, a variable-speed trigger, an LED and DEWALT's quick-change accessory system that takes most brands' blades.
-- Best Budget: [WORKPRO W125282AE](https://www.amazon.com/dp/B0D3GTFJRM?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.3 stars (189 reviews). A brushless 20V multi-tool kit with six speeds up to 19,000 OPM, a 3.6° oscillation angle, tool-free blade changes, an LED, 21 accessories, a battery and a storage bag.
+- Best Overall: [DEWALT DCS356C1](https://www.amazon.com/dp/B085B253MD?tag=toolboxtop10-20&linkCode=ll1), $158.00, 4.8 stars (12,768 reviews). DEWALT's brushless DCS356 sold as a kit with one battery, a charger and blades. Three speed settings, a variable-speed trigger, an LED and DEWALT's quick-change accessory system that takes most brands' blades.
+- Best Budget: [DEKOPRO DKPOMTA20VA2](https://www.amazon.com/dp/B0FW4VFSD1?tag=toolboxtop10-20&linkCode=ll1), $59.99, 4.5 stars (69 reviews). A brushless 20V kit with a 4Ah battery, 25 accessories and a tool-free blade change for about $55. Its 3.2-degree swing sits between the common 2.8 and 4.0 degree tools.
 - Skip: GALAX PRO 98602-2. A cheap kit whose own listing can't agree on its battery voltage, and it carries the lowest star rating among the current top-40 cordless multi-tools. The AVID kit costs about $23 more and has close to 4,000 reviews at 4.5 stars.
 
 An oscillating multi-tool vibrates a blade side to side thousands of times a minute, which makes it the one tool that can flush-cut a door jamb, plunge-cut a drywall patch, scrape old caulk, or sand into a corner. Cordless models let you do all that anywhere. Most of the best sell as a bare tool (no battery), so check whether a pick is a bare tool or a ready-to-use kit, and which battery platform it rides. One tip: buy a tool that takes standard/universal blades so you're not locked into one brand's accessories.
@@ -22,16 +22,16 @@ An oscillating multi-tool vibrates a blade side to side thousands of times a min
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCS356C1](https://www.amazon.com/dp/B085B253MD?tag=toolboxtop10-20&linkCode=ll1) | $157.99 | 4.8 | 12768 | 98 | Best Overall |
+| 1 | [DEWALT DCS356C1](https://www.amazon.com/dp/B085B253MD?tag=toolboxtop10-20&linkCode=ll1) | $158.00 | 4.8 | 12768 | 98 | Best Overall |
 | 2 | [CRAFTSMAN V20 Kit](https://www.amazon.com/dp/B092RM6HJF?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.7 | 960 | 93 |  |
-| 3 | [WORKPRO W125282AE](https://www.amazon.com/dp/B0D3GTFJRM?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 189 | 93 | Best Budget |
+| 3 | [WORKPRO W125282AE](https://www.amazon.com/dp/B0D3GTFJRM?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 4.3 | 189 | 93 |  |
 | 4 | [DEWALT DCS356B](https://www.amazon.com/dp/B07VBB55X5?tag=toolboxtop10-20&linkCode=ll1) | $90.00 | 4.8 | 14636 | 92 |  |
-| 5 | [DEKOPRO DKPOMTA20VA2](https://www.amazon.com/dp/B0FW4VFSD1?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.5 | 69 | 92 |  |
-| 6 | [AVID POWER 20V Kit](https://www.amazon.com/dp/B0CZP39W53?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 4031 | 90 |  |
+| 5 | [DEKOPRO DKPOMTA20VA2](https://www.amazon.com/dp/B0FW4VFSD1?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.5 | 69 | 92 | Best Budget |
+| 6 | [AVID POWER 20V Kit](https://www.amazon.com/dp/B0CZP39W53?tag=toolboxtop10-20&linkCode=ll1) | $77.99 | 4.4 | 4031 | 90 |  |
 | 7 | [Makita XMT03Z](https://www.amazon.com/dp/B00LIV11RG?tag=toolboxtop10-20&linkCode=ll1) | $115.66 | 4.8 | 5480 | 86 |  |
 | 8 | [CRAFTSMAN CMCE500B](https://www.amazon.com/dp/B07KKH88YK?tag=toolboxtop10-20&linkCode=ll1) | $68.00 | 4.6 | 598 | 86 |  |
-| 9 | [Milwaukee 2626-20](https://www.amazon.com/dp/B00I3PNFVK?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 5746 | 85 |  |
-| 10 | [RYOBI PCL430B](https://www.amazon.com/dp/B0B11CJ52Y?tag=toolboxtop10-20&linkCode=ll1) | $57.54 | 4.4 | 1842 | 84 |  |
+| 9 | [Milwaukee 2626-20](https://www.amazon.com/dp/B00I3PNFVK?tag=toolboxtop10-20&linkCode=ll1) | $128.00 | 4.7 | 5746 | 85 |  |
+| 10 | [RYOBI PCL430B](https://www.amazon.com/dp/B0B11CJ52Y?tag=toolboxtop10-20&linkCode=ll1) | $55.95 | 4.4 | 1842 | 84 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX XR Oscillating Tool Kit with Blades, 3-Speed Cordless Brushless Multitool, Up to 20,000 OPM, LED Light, Battery and Charger (DCS356C1)
 
-Price $157.99, 4.8 stars from 12768 Amazon reviews, score 98. 1K+/mo.
+Price $158.00, 4.8 stars from 12768 Amazon reviews, score 98. 1K+/mo.
 
 DEWALT's brushless DCS356 sold as a kit with one battery, a charger and blades. Three speed settings, a variable-speed trigger, an LED and DEWALT's quick-change accessory system that takes most brands' blades.
 
@@ -87,11 +87,11 @@ Specs: type: Cordless; power: 20V; accessories: Battery, charger, blades
 Buy on Amazon: https://www.amazon.com/dp/B092RM6HJF?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-oscillating-tools.html#B092RM6HJF
 
-### 3. WORKPRO W125282AE (Best Budget)
+### 3. WORKPRO W125282AE
 
 WORKPRO 20V Brushless Cordless Oscillating Multi-Tool Kit, 6 Variable Speeds, 3.6° Oscillation, 21 Accessories, Battery and Bag (W125282AE)
 
-Price $69.99, 4.3 stars from 189 Amazon reviews, score 93. 100+/mo.
+Price $74.99, 4.3 stars from 189 Amazon reviews, score 93. 100+/mo.
 
 A brushless 20V multi-tool kit with six speeds up to 19,000 OPM, a 3.6° oscillation angle, tool-free blade changes, an LED, 21 accessories, a battery and a storage bag.
 
@@ -140,7 +140,7 @@ Specs: type: Cordless; power: 20V MAX; opm: 0-20,000 OPM; accessories: Bare tool
 Buy on Amazon: https://www.amazon.com/dp/B07VBB55X5?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-oscillating-tools.html#B07VBB55X5
 
-### 5. DEKOPRO DKPOMTA20VA2
+### 5. DEKOPRO DKPOMTA20VA2 (Best Budget)
 
 DEKOPRO 20V Cordless Oscillating Tool with 4Ah Battery, Brushless Variable Speed Multi-Tool with 3.2 Degree Oscillation Angle, 25 Accessories
 
@@ -171,7 +171,7 @@ Review: https://toolboxtop10.com/cordless-oscillating-tools.html#B0FW4VFSD1
 
 AVID POWER 20V Cordless Oscillating Tool Kit
 
-Price $59.99, 4.4 stars from 4031 Amazon reviews, score 90. 200+/mo.
+Price $77.99, 4.4 stars from 4031 Amazon reviews, score 90. 200+/mo.
 
 The value pick — a complete cordless kit with a battery, charger, and blades for around $60, backed by nearly 4,000 reviews. Ready to cut out of the box, no platform required.
 
@@ -250,7 +250,7 @@ Review: https://toolboxtop10.com/cordless-oscillating-tools.html#B07KKH88YK
 
 Milwaukee 2626-20 M18 Cordless Multi-Tool (tool only)
 
-Price $99.00, 4.7 stars from 5746 Amazon reviews, score 85. 1K+/mo.
+Price $128.00, 4.7 stars from 5746 Amazon reviews, score 85. 1K+/mo.
 
 The M18 pick, and Amazon's #3 best-selling oscillating tool. A 12-setting speed dial and an all-metal gear case on Milwaukee's full-size 18V platform. Bare tool, so bring an M18 battery.
 
@@ -277,7 +277,7 @@ Review: https://toolboxtop10.com/cordless-oscillating-tools.html#B00I3PNFVK
 
 RYOBI ONE+ 18V Cordless Oscillating Multi-Tool (tool only)
 
-Price $57.54, 4.4 stars from 1842 Amazon reviews, score 84. 1K+/mo.
+Price $55.95, 4.4 stars from 1842 Amazon reviews, score 84. 1K+/mo.
 
 The pick if you're on RYOBI ONE+. A simple, well-priced multi-tool with tool-free blade change and 1,700 reviews — just add a ONE+ battery.
 
@@ -339,6 +339,7 @@ Buy on the same platform as tools you already own (DEWALT 20V MAX, CRAFTSMAN V20
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 10 of 11 listings. Biggest price moves: the AVID POWER 20V Kit rose from $59.99 to $77.99; the Milwaukee 2626-20 rose from $99 to $128.
 - 2026-12-23: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2626-20 dropped from $128 to $99.
 - 2026-12-22: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL430B rose from $49 to $58.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI PCL430B dropped from $55.95 to $49.

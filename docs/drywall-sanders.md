@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/drywall-sanders.csv
 
 ## Quick answer
 
-Our top pick is the IMQUALI IM008R at $129.99, rated 4.4 stars from 783 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the IMQUALI IM008R at $129.99, rated 4.4 stars from 783 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [IMQUALI IM008R](https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.4 stars (783 reviews). An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.
 - Best Budget: [VEVOR 800W handheld](https://www.amazon.com/dp/B0CCV7YSY9?tag=toolboxtop10-20&linkCode=ll1), $69.90, 4.2 stars (165 reviews). A handheld drywall sander rather than a pole sander: 800 W, 1,200 to 2,300 rpm, a 180 mm pad, a double-layer LED and a side handle you can mount left or right. It weighs 7.4 lb and comes with 12 discs.

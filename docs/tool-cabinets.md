@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tool-cabinets.csv
 
 ## Quick answer
 
-Our top pick is the Reemoon EJ-N1D-DB-NB at $94.99, rated 4.2 stars from 411 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Reemoon EJ-N1D-DB-NB at $94.99, rated 4.2 stars from 411 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Reemoon EJ-N1D-DB-NB](https://www.amazon.com/dp/B0FLX8DK84?tag=toolboxtop10-20&linkCode=ll1), $94.99, 4.2 stars (411 reviews). A 71-inch cabinet with a full rear pegboard and hooks, a center drawer, two adjustable shelves, a keyed lock and four removable casters with brakes, in a 15-inch-deep frame that fits a narrow garage.
 - Money No Object: [SISESOL DBUSCK25024B](https://www.amazon.com/dp/B0FSDXNMDC?tag=toolboxtop10-20&linkCode=ll1), $289.99, 4.3 stars (1,000 reviews). The biggest cabinet here: 43.3 inches wide and 20 deep, with four adjustable shelves, two pegboards, a 3-point keyed lock and detachable locking casters.

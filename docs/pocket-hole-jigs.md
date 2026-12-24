@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pocket-hole-jigs.csv
 
 ## Quick answer
 
-Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,965 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,965 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Kreg KPHJ720PRO](https://www.amazon.com/dp/B08BQC8TGZ?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.8 stars (2,965 reviews). Kreg's 720PRO benchtop jig, with a clamp that sets itself to the board and an anti-slip drill guide, plus the bit, driver and screws to start.
 - Best Budget: [TBVHOMM PT-XKGDQM](https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.2 stars (1,479 reviews). A budget copy of the portable-jig idea that includes the clamp: nine positions, an 11-inch C-clamp held by magnets, a step bit and 20 screws.
@@ -29,7 +29,7 @@ A pocket hole jig guides a stepped bit into the board at about 15 degrees, so a 
 | 5 | [TBVHOMM PT-XKGDQM](https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.2 | 1479 | 89 | Best Budget |
 | 6 | [Milescraft 7336](https://www.amazon.com/dp/B084SW48T6?tag=toolboxtop10-20&linkCode=ll1) | $38.12 | 4.6 | 1853 | 88 |  |
 | 7 | [Kreg R3](https://www.amazon.com/dp/B000J43A7W?tag=toolboxtop10-20&linkCode=ll1) | $34.00 | 4.7 | 9311 | 87 |  |
-| 8 | [Trend PH/JIG](https://www.amazon.com/dp/B003G2Z626?tag=toolboxtop10-20&linkCode=ll1) | $83.94 | 4.7 | 1607 | 87 |  |
+| 8 | [Trend PH/JIG](https://www.amazon.com/dp/B003G2Z626?tag=toolboxtop10-20&linkCode=ll1) | $84.00 | 4.7 | 1607 | 87 |  |
 | 9 | [Kreg K4](https://www.amazon.com/dp/B001DYFISG?tag=toolboxtop10-20&linkCode=ll1) | $69.98 | 4.8 | 7524 | 84 |  |
 | 10 | [Kreg MKJKIT](https://www.amazon.com/dp/B00065WPP2?tag=toolboxtop10-20&linkCode=ll1) | $18.00 | 4.7 | 5516 | 77 |  |
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/pocket-hole-jigs.html#B000J43A7W
 
 Trend Pocket Hole Jig Kit with Dual Column Jig, Face Clamp, HSS Drill Bit, 2 Square Drive Bits and 100 Screws (PH/JIG)
 
-Price $83.94, 4.7 stars from 1607 Amazon reviews, score 87.
+Price $84.00, 4.7 stars from 1607 Amazon reviews, score 87.
 
 An all-metal two-guide jig from the British router-bit maker, with a face clamp, a drill bit with depth collar and 100 screws in the box.
 

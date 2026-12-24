@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-hammers.csv
 
 ## Quick answer
 
-Our top pick is the Ingersoll Rand 114GCQ at $54.99, rated 4.6 stars from 9,060 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Ingersoll Rand 114GCQ at $54.99, rated 4.6 stars from 9,060 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Ingersoll Rand 114GCQ](https://www.amazon.com/dp/B000VZAENC?tag=toolboxtop10-20&linkCode=ll1), $54.99, 4.6 stars (9,060 reviews). The best-selling air hammer in the search: a 2-5/8 in stroke at up to 3,500 blows per minute, with a quick-change retainer and three chisels for exhaust, bolt cutting and pin driving.
 - Best Budget: [Performance Tool M550DB](https://www.amazon.com/dp/B000BN77E8?tag=toolboxtop10-20&linkCode=ll1), $22.47, 4.2 stars (439 reviews). The cheapest hammer on the list, and it still has a built-in regulator, a quick-change spring retainer and four chisels: flat, spot weld breaker, tapered punch and rivet cutter.
@@ -24,7 +24,7 @@ An air hammer drives a chisel 1,800 to 5,000 times a minute off shop air: short-
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Ingersoll Rand 114GCQ](https://www.amazon.com/dp/B000VZAENC?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.6 | 9060 | 91 | Best Overall |
-| 2 | [Ingersoll Rand 119MAXK](https://www.amazon.com/dp/B0872JZ9PF?tag=toolboxtop10-20&linkCode=ll1) | $145.86 | 4.4 | 2170 | 90 |  |
+| 2 | [Ingersoll Rand 119MAXK](https://www.amazon.com/dp/B0872JZ9PF?tag=toolboxtop10-20&linkCode=ll1) | $145.95 | 4.4 | 2170 | 90 |  |
 | 3 | [Performance Tool M550DB](https://www.amazon.com/dp/B000BN77E8?tag=toolboxtop10-20&linkCode=ll1) | $22.47 | 4.2 | 439 | 89 | Best Budget |
 | 4 | [Ingersoll Rand 121-K6](https://www.amazon.com/dp/B00004XOT7?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.3 | 258 | 85 |  |
 | 5 | [Chicago Pneumatic CP7150K](https://www.amazon.com/dp/B004EVK9NY?tag=toolboxtop10-20&linkCode=ll1) | $128.99 | 4.3 | 202 | 85 |  |
@@ -68,7 +68,7 @@ Review: https://toolboxtop10.com/air-hammers.html#B000VZAENC
 
 Ingersoll Rand 119MAXK 3 1/2" Stroke Long-Barrel Air Hammer Kit
 
-Price $145.86, 4.4 stars from 2170 Amazon reviews, score 90. 800+/mo.
+Price $145.95, 4.4 stars from 2170 Amazon reviews, score 90. 800+/mo.
 
 A long-barrel Ingersoll Rand with a 3-1/2 in stroke for harder hits per blow, a swivel inlet that keeps the hose from tangling, and five long-barrel chisels.
 

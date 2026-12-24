@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/drill-bit-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DW1361 at $30.55, rated 4.8 stars from 29,208 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the DEWALT DW1361 at $30.55, rated 4.8 stars from 29,208 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [DEWALT DW1361](https://www.amazon.com/dp/B004GIO0F8?tag=toolboxtop10-20&linkCode=ll1), $30.55, 4.8 stars (29,208 reviews). The most-reviewed drill bit set on Amazon and the safe default: 21 titanium nitride coated bits from 1/16 to 1/2 inch, with doubles of the five smallest sizes that break most often. Pilot Point tips start on contact, and the shanks have flats so they don't spin in the chuck.
 - Best Budget: [CRAFTSMAN CMAM2214](https://www.amazon.com/dp/B07KHG79Z8?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.7 stars (3,071 reviews). The cheapest set here and still a full 1/16 to 1/2 inch run: 13 sizes with a spare 1/8 inch bit, split points and a gold oxide finish, all for $9.98. The bits are high-carbon steel, which is softer than HSS.
@@ -23,7 +23,7 @@ A good drill bit set matters more than most people think: a dull or wandering bi
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DW1361](https://www.amazon.com/dp/B004GIO0F8?tag=toolboxtop10-20&linkCode=ll1) | $30.55 | 4.8 | 29208 | 98 | Best Overall |
-| 2 | [Bosch CO21B](https://www.amazon.com/dp/B07Q64LTFB?tag=toolboxtop10-20&linkCode=ll1) | $75.59 | 4.6 | 7419 | 96 |  |
+| 2 | [Bosch CO21B](https://www.amazon.com/dp/B07Q64LTFB?tag=toolboxtop10-20&linkCode=ll1) | $72.79 | 4.6 | 7419 | 96 |  |
 | 3 | [DEWALT DWA1181](https://www.amazon.com/dp/B079VJMH6T?tag=toolboxtop10-20&linkCode=ll1) | $23.28 | 4.8 | 6094 | 94 |  |
 | 4 | [CRAFTSMAN CMAM2214](https://www.amazon.com/dp/B07KHG79Z8?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.7 | 3071 | 93 | Best Budget |
 | 5 | [Makita B-65399](https://www.amazon.com/dp/B07HSKJGYT?tag=toolboxtop10-20&linkCode=ll1) | $18.69 | 4.5 | 7239 | 90 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/drill-bit-sets.html#B004GIO0F8
 
 BOSCH CO21B 21-Piece Cobalt M42 Metal Drill Bit Set with Three-Flat Shank and Case
 
-Price $75.59, 4.6 stars from 7419 Amazon reviews, score 96. 1K+/mo.
+Price $72.79, 4.6 stars from 7419 Amazon reviews, score 96. 1K+/mo.
 
 The metal-drilling pick: M42 cobalt with 8% cobalt, rated for stainless steel, cast iron and titanium, in a 21-piece 1/16 to 1/2 inch set. Split points from 1/8 inch up and 3-flat shanks from 3/16 inch up.
 
@@ -79,7 +79,7 @@ Pros:
 
 Cons:
 
-- $75.59
+- $72.79
 - Smallest sizes have no split point
 
 Specs: pieces: 21; sizes: 1/16 to 1/2 in; material: M42 cobalt (8%); tip: 135° split point (1/8 in and up); shank: 3-flat (3/16 in and up)

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wood-lathes.csv
 
 ## Quick answer
 
-Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 664 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 664 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [JET JWL-1221VS](https://www.amazon.com/dp/B00BGBVJCU?tag=toolboxtop10-20&linkCode=ll1), $989.99, 4.4 stars (664 reviews). The most-reviewed serious lathe here: 1 HP, electronic variable speed down to 60 RPM, smooth forward-to-reverse, a digital speed readout and 24 indexing positions.
 - Best Budget: [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1), $208.12, 4.3 stars (273 reviews). A small variable-speed lathe for pens, small bowls, cups and chess pieces, with a soft-start motor.
@@ -337,6 +337,7 @@ Turning tools (a spindle gouge, bowl gouge, skew and parting tool), a face shiel
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the Jojoka akU-eQEh-WKxfwBQf-murQo9rb5bc rose from $142.99 to $193.99.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Jojoka 14 x 40 benchtop lathe dropped from $193.99 to $142.99.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the ArtyMaster WM101A Plus rose from $251.80 to $279.
 - 2026-12-14: Prices re-checked on 11 of 11 listings. Biggest price moves: the JET JWL-1440VS rose from $1,779 to $1,940.

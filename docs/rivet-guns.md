@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/rivet-guns.csv
 
 ## Quick answer
 
-Our top pick is the WETOLS WE-888 at $27.97, rated 4.5 stars from 11,201 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the WETOLS WE-888 at $27.97, rated 4.5 stars from 11,201 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [WETOLS WE-888](https://www.amazon.com/dp/B08FR1PDR9?tag=toolboxtop10-20&linkCode=ll1), $27.97, 4.5 stars (11,201 reviews). Amazon's top-selling riveter: four tool-free nosepieces from 3/32 to 3/16 inch, 200 rivets, matching drill bits and a hard case, with a 24-month warranty.
 - Best Budget: [LIBRATON 900913](https://www.amazon.com/dp/B08NWXBCX5?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.4 stars (8,358 reviews). An all-steel one-hand riveter with four nosepieces stored on the handle, 80 rivets and four drill bits, for about $11 less than the WETOLS kit.
-- Money No Object: [Marson 39000 HP-2](https://www.amazon.com/dp/B00063Y1F6?tag=toolboxtop10-20&linkCode=ll1), $68.80, 4.6 stars (1,334 reviews). A professional hand riveter with a drop-forged steel handle and a square-shoulder fulcrum pin that keeps the pivot holes from wearing oval, the failure point on cheaper riveters.
+- Money No Object: [Marson 39000 HP-2](https://www.amazon.com/dp/B00063Y1F6?tag=toolboxtop10-20&linkCode=ll1), $69.07, 4.6 stars (1,334 reviews). A professional hand riveter with a drop-forged steel handle and a square-shoulder fulcrum pin that keeps the pivot holes from wearing oval, the failure point on cheaper riveters.
 - Skip: Arrow RHT300. A swivel-head riveter whose listing can't agree on what it's made of, with the lowest rating of the riveters we looked at. Arrow's own RH200 kit costs about $4 more and includes 120 rivets.
 
 A hand rivet gun sets blind (pop) rivets from one side of the work, so it joins sheet metal, gutters, trailer skins and plastic where you can't reach the back. We ranked 10 best-sellers on rating, review volume and features (1/4-inch capacity, rivets and drill bits in the box, a case and a warranty of a year or more). Most one-hand guns top out at 3/16-inch rivets; for 1/4-inch and stainless rivets, buy a long-handle two-hand riveter. They run from about $14 to $73.
@@ -25,14 +25,14 @@ A hand rivet gun sets blind (pop) rivets from one side of the work, so it joins 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [WETOLS WE-888](https://www.amazon.com/dp/B08FR1PDR9?tag=toolboxtop10-20&linkCode=ll1) | $27.97 | 4.5 | 11201 | 92 | Best Overall |
 | 2 | [NEXTACK NT300](https://www.amazon.com/dp/B09ZTTY4DF?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.6 | 871 | 89 |  |
-| 3 | [GIANTISAN GT900](https://www.amazon.com/dp/B083S9LMLH?tag=toolboxtop10-20&linkCode=ll1) | $26.98 | 4.5 | 2302 | 88 |  |
+| 3 | [GIANTISAN GT900](https://www.amazon.com/dp/B083S9LMLH?tag=toolboxtop10-20&linkCode=ll1) | $24.98 | 4.5 | 2302 | 88 |  |
 | 4 | [KLRStec 4251805299953](https://www.amazon.com/dp/B08DJ9R38W?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 2086 | 88 |  |
 | 5 | [NEU MASTER NHR958](https://www.amazon.com/dp/B08PP4M5ZG?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.3 | 2640 | 86 |  |
 | 6 | [LIBRATON 900913](https://www.amazon.com/dp/B08NWXBCX5?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.4 | 8358 | 84 | Best Budget |
 | 7 | [Astro Pneumatic 1423](https://www.amazon.com/dp/B0039697ME?tag=toolboxtop10-20&linkCode=ll1) | $34.85 | 4.6 | 2901 | 80 |  |
 | 8 | [Arrow RH200SKITAM](https://www.amazon.com/dp/B07GDK8K71?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.5 | 2135 | 80 |  |
 | 9 | [BEETRO TC0246](https://www.amazon.com/dp/B08BX5GB2T?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.3 | 3129 | 79 |  |
-| 10 | [Marson 39000 HP-2](https://www.amazon.com/dp/B00063Y1F6?tag=toolboxtop10-20&linkCode=ll1) | $68.80 | 4.6 | 1334 | 76 | Money No Object |
+| 10 | [Marson 39000 HP-2](https://www.amazon.com/dp/B00063Y1F6?tag=toolboxtop10-20&linkCode=ll1) | $69.07 | 4.6 | 1334 | 76 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/rivet-guns.html#B09ZTTY4DF
 
 GIANTISAN Rivet Gun Kit with 200 Pop Rivets, 4 Drill Bits and a Case
 
-Price $26.98, 4.5 stars from 2302 Amazon reviews, score 88. 100+/mo.
+Price $24.98, 4.5 stars from 2302 Amazon reviews, score 88. 100+/mo.
 
 A complete kit like the WETOLS: four color-coded nosepieces, 200 rivets, four drill bits and a carrying box, for about $3 less.
 
@@ -272,7 +272,7 @@ Review: https://toolboxtop10.com/rivet-guns.html#B08BX5GB2T
 
 Sherman Marson 39000 HP-2 Professional Hand Riveter
 
-Price $68.80, 4.6 stars from 1334 Amazon reviews, score 76. 100+/mo.
+Price $69.07, 4.6 stars from 1334 Amazon reviews, score 76. 100+/mo.
 
 A professional hand riveter with a drop-forged steel handle and a square-shoulder fulcrum pin that keeps the pivot holes from wearing oval, the failure point on cheaper riveters.
 
@@ -286,7 +286,7 @@ Pros:
 
 Cons:
 
-- $68.80
+- $69.07
 - Listing doesn't state rivet capacity or what's in the box
 
 Specs: body: Aluminum alloy body, drop-forged carbon steel upper handle

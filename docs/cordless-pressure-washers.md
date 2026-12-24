@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-pressure-washers.csv
 
 ## Quick answer
 
-Our top pick is the EGO HPW3204-2 at $879, rated 4.3 stars from 562 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the EGO HPW3204-2 at $879, rated 4.3 stars from 562 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [EGO HPW3204-2](https://www.amazon.com/dp/B0CTJ7V9D5?tag=toolboxtop10-20&linkCode=ll1), $879.00, 4.3 stars (562 reviews). The only battery washer here that matches a full-size plug-in machine: two 56V batteries drive it to 3,200 PSI at 1.2 GPM, with ECO, High and Turbo modes and up to 60 minutes per charge. It's a 65.6 lb cart with a 5-year tool warranty and costs as much as a gas washer.
 - Best Budget: [Sun Joe WA24C-LTE](https://www.amazon.com/dp/B07FV12KP7?tag=toolboxtop10-20&linkCode=ll1), $84.99, 4.0 stars (1,279 reviews). A 5-gallon bucket with a battery pump and spray gun, rated 116 PSI with up to 38 minutes of runtime. It's a rinse station for camping, pets, muddy boots and cars, not a pressure washer in the usual sense, and its spec table is honest about that.
@@ -27,7 +27,7 @@ A cordless pressure washer runs on a battery and can pull water from a bucket, a
 | 3 | [WORX WG620](https://www.amazon.com/dp/B089F8LZ57?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.0 | 1534 | 87 |  |
 | 4 | [Sun Joe WA24C-LTE](https://www.amazon.com/dp/B07FV12KP7?tag=toolboxtop10-20&linkCode=ll1) | $84.99 | 4.0 | 1279 | 87 | Best Budget |
 | 5 | [SEESII S005](https://www.amazon.com/dp/B0GV3YL59M?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.2 | 402 | 87 |  |
-| 6 | [MIMYTH MBBT24015](https://www.amazon.com/dp/B0H7R2S6KS?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.4 | 105 | 85 |  |
+| 6 | [MIMYTH MBBT24015](https://www.amazon.com/dp/B0H7R2S6KS?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 105 | 85 |  |
 | 7 | [KEEPEAK XCSQ-02-55](https://www.amazon.com/dp/B0GYCKRBN8?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 3.9 | 487 | 80 |  |
 | 8 | [WORX WG620.9](https://www.amazon.com/dp/B08B4M2KTX?tag=toolboxtop10-20&linkCode=ll1) | $88.19 | 3.8 | 320 | 79 |  |
 | 9 | [AOODIL JH-12](https://www.amazon.com/dp/B0F32NWV8F?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.2 | 166 | 79 |  |
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/cordless-pressure-washers.html#B0GV3YL59M
 
 MIMYTH Cordless Pressure Washer, Handheld Battery Power Washer with 21V Battery, Foam Pot and 23 ft Hose
 
-Price $62.99, 4.4 stars from 105 Amazon reviews, score 85. 700+/mo.
+Price $59.99, 4.4 stars from 105 Amazon reviews, score 85. 700+/mo.
 
 The best-rated of the no-name handhelds at 4.4 stars, with a 23-foot hose, a weighted intake filter for drawing from a bucket or pond, and up to 40 minutes per charge. It uses a brushed 775 motor, so its 1,480 PSI / 3.3 GPM claim is optimistic.
 

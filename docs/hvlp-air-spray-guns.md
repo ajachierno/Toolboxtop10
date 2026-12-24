@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hvlp-air-spray-guns.csv
 
 ## Quick answer
 
-Our top pick is the AEROPRO R500/A610 at $73.99, rated 4.5 stars from 1,231 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the AEROPRO R500/A610 at $73.99, rated 4.5 stars from 1,231 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [AEROPRO R500/A610](https://www.amazon.com/dp/B0BMNWDL3X?tag=toolboxtop10-20&linkCode=ll1), $73.99, 4.5 stars (1,231 reviews). An LVLP gun that runs on 3.0 to 3.9 CFM, so it works on smaller compressors, with three nozzles for basecoat, primer and high-build coatings, rated 4.5 stars.
 - Best Budget: [Hotorda H-2000/H-827](https://www.amazon.com/dp/B08JGGDLYN?tag=toolboxtop10-20&linkCode=ll1), $34.30, 4.4 stars (1,263 reviews). A full-size 1.4 mm gun and a small 0.8 mm touch-up gun with a locking regulator, for about $35.
@@ -25,7 +25,7 @@ A gravity-feed spray gun atomizes paint finely for a smooth finish on cars, cabi
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [AEROPRO R500/A610](https://www.amazon.com/dp/B0BMNWDL3X?tag=toolboxtop10-20&linkCode=ll1) | $73.99 | 4.5 | 1231 | 92 | Best Overall |
 | 2 | [Hotorda H-2000/H-827](https://www.amazon.com/dp/B08JGGDLYN?tag=toolboxtop10-20&linkCode=ll1) | $34.30 | 4.4 | 1263 | 90 | Best Budget |
-| 3 | [REFINE RF601AG/RF602AG](https://www.amazon.com/dp/B0C77G52JM?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.5 | 250 | 90 |  |
+| 3 | [REFINE RF601AG/RF602AG](https://www.amazon.com/dp/B0C77G52JM?tag=toolboxtop10-20&linkCode=ll1) | $65.99 | 4.5 | 250 | 90 |  |
 | 4 | [GATTLELIC GATT-HVLP](https://www.amazon.com/dp/B0D3GXPR2V?tag=toolboxtop10-20&linkCode=ll1) | $49.59 | 4.2 | 321 | 89 |  |
 | 5 | [InoKraft D1](https://www.amazon.com/dp/B0CD1RNPWK?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.6 | 1297 | 87 | Money No Object |
 | 6 | [ENDOZER H827](https://www.amazon.com/dp/B0C72GFK66?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.4 | 758 | 81 |  |
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/hvlp-air-spray-guns.html#B08JGGDLYN
 
 REFINE HVLP Air Spray Gun Set, 2 Guns, 1.0/1.4/1.7 mm Nozzles and Regulator (RF601AG/RF602AG)
 
-Price $89.99, 4.5 stars from 250 Amazon reviews, score 90. 200+/mo.
+Price $65.99, 4.5 stars from 250 Amazon reviews, score 90. 200+/mo.
 
 Two die-cast aluminum HVLP guns with brass air caps, three nozzles and a regulator, rated 4.5 stars.
 
@@ -331,6 +331,7 @@ Run the right solvent through the gun after every use and take apart the nozzle 
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the REFINE RF601AG/RF602AG dropped from $89.99 to $65.99.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the REFINE RF601AG/RF602AG rose from $65.99 to $89.99.
 - 2026-12-22: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the BANG4BUCK HVLP gravity rose from $35.99 to $39.99.

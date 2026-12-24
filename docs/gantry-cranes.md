@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/gantry-cranes.csv
 
 ## Quick answer
 
-Our top pick is the JEGS 1-Ton Gantry at $729.99, rated 4.5 stars from 43 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the JEGS 1-Ton Gantry at $729.99, rated 4.5 stars from 43 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [JEGS 1-Ton Gantry](https://www.amazon.com/dp/B073Y9KBMM?tag=toolboxtop10-20&linkCode=ll1), $729.99, 4.5 stars (43 reviews). The most-reviewed gantry crane we found, from JEGS. A 1-ton frame with adjustable height and span that starts under 8 feet, so it rolls into a standard garage.
 - Best Budget: [Dkenicor 3 Ton with Trolley](https://www.amazon.com/dp/B0DSHWQHBQ?tag=toolboxtop10-20&linkCode=ll1), $694.39, 4.7 stars (14 reviews). A 4.7-star 3-ton gantry with a matching 3-ton manual trolley in the box. A 404-pound welded steel frame on 360-degree wheels.
@@ -32,7 +32,7 @@ A gantry crane straddles the work, so you can lift an engine, transmission, or m
 | 7 | [BSMTEK 3 Ton with Trolley](https://www.amazon.com/dp/B0GPW5Z2FJ?tag=toolboxtop10-20&linkCode=ll1) | $799.99 | 4.6 | 12 | 62 |  |
 | 8 | [Dkenicor 3 Ton Frame](https://www.amazon.com/dp/B0H94B9DHK?tag=toolboxtop10-20&linkCode=ll1) | $694.39 | 4.7 | 14 | 60 |  |
 | 9 | [VEVOR DW-AGCS-02](https://www.amazon.com/dp/B0H46WZXV3?tag=toolboxtop10-20&linkCode=ll1) | $1,329.90 | 4.7 | 4 | 60 |  |
-| 10 | [BSMTEK KF620036US-04](https://www.amazon.com/dp/B0H7WQMJ97?tag=toolboxtop10-20&linkCode=ll1) | $967.99 | 4.6 | 12 | 58 |  |
+| 10 | [BSMTEK KF620036US-04](https://www.amazon.com/dp/B0H7WQMJ97?tag=toolboxtop10-20&linkCode=ll1) | $1,199.99 | 4.6 | 12 | 58 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -256,7 +256,7 @@ Review: https://toolboxtop10.com/gantry-cranes.html#B0H46WZXV3
 
 BSMTEK 3 Ton Portable Gantry Crane, 6,600 lb, 9.06 ft Width, 8.53 to 12.47 ft Height
 
-Price $967.99, 4.6 stars from 12 Amazon reviews, score 58.
+Price $1,199.99, 4.6 stars from 12 Amazon reviews, score 58.
 
 Amazon's #1 seller in Gantry Cranes. A 3-ton I-beam frame with a triangular base, 9-foot span, and tool-free modular assembly.
 
@@ -317,6 +317,7 @@ If the manual allows moving under load at all, keep it to short moves on smooth,
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 8 of 11 listings. Biggest price moves: the BSMTEK KF620036US-04 rose from $967.99 to $1,199.99.
 - 2026-12-22: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Yannivia 2,000 lb Kit dropped from $1,199 to $1,099.
 - 2026-12-22: Full audit. All 10 picks were kept. Amazon's gantry crane results are mostly new listings with few or no reviews and twin listings of cranes already ranked here, so none qualified as a replacement.
 - 2026-12-20: Prices re-checked on 8 of 11 listings. Biggest price moves: the Yannivia 4,000 lb Kit dropped from $1,199 to $1,099.

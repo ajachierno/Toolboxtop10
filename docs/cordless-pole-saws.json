@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-23",
-  "lead": "Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 5,550 Amazon reviews (prices checked Dec 23, 2026).",
+  "as_of": "2026-12-24",
+  "lead": "Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 5,550 Amazon reviews (prices checked Dec 24, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -207,7 +207,7 @@
    "name": "DEWALT 20V MAX XR Brushless Cordless Pole Saw, 15 ft (DCPS620B)",
    "brand": "DEWALT",
    "model": "DCPS620B",
-   "price": 179.55,
+   "price": 189.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 8076,
@@ -249,7 +249,7 @@
    "name": "WORX 20V 10\" 2-in-1 Cordless Chainsaw and Pole Saw with Auto-Tension (WG323)",
    "brand": "WORX",
    "model": "WG323",
-   "price": 123.48,
+   "price": 169.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 4529,
@@ -484,7 +484,7 @@
    "name": "WORX 8 Amp 10-Inch 2-in-1 Electric Pole Saw and Chainsaw, Up to 10 ft Reach (WG311)",
    "brand": "WORX",
    "model": "WG311",
-   "price": 83.98,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 188,
@@ -524,6 +524,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG311 rose from $83.98 to $119.99; the WORX WG323 rose from $123.48 to $169.99."
+  },
   {
    "date": "2026-12-23",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

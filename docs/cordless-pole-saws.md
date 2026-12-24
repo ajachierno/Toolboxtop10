@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-pole-saws.csv
 
 ## Quick answer
 
-Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 5,550 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 5,550 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.4 stars (5,550 reviews). A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
 - Best Budget: [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.4 stars (6,004 reviews). A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
@@ -26,8 +26,8 @@ A cordless pole saw cuts branches high in a tree from the ground, no ladder need
 | 1 | [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 5550 | 95 | Best Overall |
 | 2 | [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.4 | 6004 | 89 | Best Budget |
 | 3 | [SEESII P6 Ace](https://www.amazon.com/dp/B0HC1KPJPF?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 18089 | 86 |  |
-| 4 | [DEWALT DCPS620B](https://www.amazon.com/dp/B07VQHQD2H?tag=toolboxtop10-20&linkCode=ll1) | $179.55 | 4.6 | 8076 | 86 |  |
-| 5 | [WORX WG323](https://www.amazon.com/dp/B075MZ7Y6K?tag=toolboxtop10-20&linkCode=ll1) | $123.48 | 4.4 | 4529 | 86 |  |
+| 4 | [DEWALT DCPS620B](https://www.amazon.com/dp/B07VQHQD2H?tag=toolboxtop10-20&linkCode=ll1) | $189.00 | 4.6 | 8076 | 86 |  |
+| 5 | [WORX WG323](https://www.amazon.com/dp/B075MZ7Y6K?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.4 | 4529 | 86 |  |
 | 6 | [CRAFTSMAN CMCCSP20M1](https://www.amazon.com/dp/B07KMPXLWR?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.4 | 3088 | 86 |  |
 | 7 | [EGO PS1001](https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1) | $389.00 | 4.5 | 414 | 86 | Money No Object |
 | 8 | [SEESII P8 Ace](https://www.amazon.com/dp/B0C5L18PKM?tag=toolboxtop10-20&linkCode=ll1) | $119.98 | 4.4 | 4350 | 85 |  |
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B0HC1KPJPF
 
 DEWALT 20V MAX XR Brushless Cordless Pole Saw, 15 ft (DCPS620B)
 
-Price $179.55, 4.6 stars from 8076 Amazon reviews, score 86. 1K+/mo.
+Price $189.00, 4.6 stars from 8076 Amazon reviews, score 86. 1K+/mo.
 
 DEWALT's 20V MAX brushless pole saw with automatic oiling and a listed 15-foot reach, rated 4.6 stars on 8,076 reviews.
 
@@ -149,7 +149,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B07VQHQD2H
 
 WORX 20V 10" 2-in-1 Cordless Chainsaw and Pole Saw with Auto-Tension (WG323)
 
-Price $123.48, 4.4 stars from 4529 Amazon reviews, score 86. 800+/mo.
+Price $169.99, 4.4 stars from 4529 Amazon reviews, score 86. 800+/mo.
 
 A WORX chainsaw that clips onto a pole in minutes without tools, for up to 12 feet of reach, with automatic chain tensioning.
 
@@ -335,6 +335,7 @@ Wear eye protection and a hard hat, stand to the side of the branch, and stay at
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG311 rose from $83.98 to $119.99; the WORX WG323 rose from $123.48 to $169.99.
 - 2026-12-23: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-17: Replaced the Greenworks PS24B210 and TIETOC MNCS-168, which dropped out of Amazon's current pole saw best-sellers, with the DEWALT DCPS620B and the SEESII P6 Ace. The AVADA pole saw to avoid now shows as a pre-order, so the corded WORX WG311 takes that spot. The Supstable S5 Sky dropped from $129.99 to $116.99.
 - 2026-12-14: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.

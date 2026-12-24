@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/bench-grinders.csv
 
 ## Quick answer
 
-Our top pick is the BUCKTOOL TDS-200C4HL at $196.46, rated 4.7 stars from 332 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the BUCKTOOL TDS-200C4HL at $186.63, rated 4.7 stars from 332 Amazon reviews (prices checked Dec 24, 2026).
 
-- Best Overall: [BUCKTOOL TDS-200C4HL](https://www.amazon.com/dp/B086JYS1Y3?tag=toolboxtop10-20&linkCode=ll1), $196.46, 4.7 stars (332 reviews). A low-speed 8-inch grinder built for woodturners: a 1-1/2-inch-wide wheel that also fits CBN wheels, a 3/4 HP motor, LED light, magnifying eye shield and cast iron base.
+- Best Overall: [BUCKTOOL TDS-200C4HL](https://www.amazon.com/dp/B086JYS1Y3?tag=toolboxtop10-20&linkCode=ll1), $186.63, 4.7 stars (332 reviews). A low-speed 8-inch grinder built for woodturners: a 1-1/2-inch-wide wheel that also fits CBN wheels, a 3/4 HP motor, LED light, magnifying eye shield and cast iron base.
 - Best Budget: [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1), $63.99, 4.6 stars (219 reviews). A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.
 - Money No Object: [JET JBG-8W](https://www.amazon.com/dp/B07FP5WKK7?tag=toolboxtop10-20&linkCode=ll1), $469.99, 4.6 stars (167 reviews). A 1 HP, 54 lb shop grinder with cast iron wheel guards and dust chutes, sealed ball bearings and a wire wheel in place of a second stone. UL listed, 2-year warranty.
 - Skip: Ecarke MDQW011D. A 3-inch hobby grinder sold for jobs it isn't built for. For about $16 more, the WEN BG4260 has 6-inch wheels, eye guards, tool rests and a 2-year warranty.
@@ -23,7 +23,7 @@ A bench grinder spins two abrasive wheels for sharpening mower blades, chisels a
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [BUCKTOOL TDS-200C4HL](https://www.amazon.com/dp/B086JYS1Y3?tag=toolboxtop10-20&linkCode=ll1) | $196.46 | 4.7 | 332 | 97 | Best Overall |
+| 1 | [BUCKTOOL TDS-200C4HL](https://www.amazon.com/dp/B086JYS1Y3?tag=toolboxtop10-20&linkCode=ll1) | $186.63 | 4.7 | 332 | 97 | Best Overall |
 | 2 | [BUCKTOOL TDS-200DS](https://www.amazon.com/dp/B07T3L1T8S?tag=toolboxtop10-20&linkCode=ll1) | $181.99 | 4.6 | 469 | 90 |  |
 | 3 | [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1) | $63.99 | 4.6 | 219 | 89 | Best Budget |
 | 4 | [WEN BG625V](https://www.amazon.com/dp/B09T3XHS56?tag=toolboxtop10-20&linkCode=ll1) | $123.00 | 4.5 | 176 | 88 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 BUCKTOOL 8" 3/4HP Low Speed Bench Grinder fit CBN Wheel, Wobble Free Wheels (TDS-200C4HL)
 
-Price $196.46, 4.7 stars from 332 Amazon reviews, score 97. 50+/mo.
+Price $186.63, 4.7 stars from 332 Amazon reviews, score 97. 50+/mo.
 
 A low-speed 8-inch grinder built for woodturners: a 1-1/2-inch-wide wheel that also fits CBN wheels, a 3/4 HP motor, LED light, magnifying eye shield and cast iron base.
 
@@ -54,7 +54,7 @@ Pros:
 
 Cons:
 
-- $196.46
+- $186.63
 - Low speed only
 
 Specs: wheels: 8 in, 80 grit (1 in) and 120 grit (1-1/2 in); speed: 1,750 rpm; motor: 3/4 HP, 4.8 A induction; weight: 37 lb; in box: 2 wheels, LED light, spark deflectors, tool rests, wheel dresser

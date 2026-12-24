@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-miter-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,564 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,564 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [DEWALT DWS780](https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1), $449.00, 4.7 stars (2,564 reviews). The contractor's standard: a 12-inch double-bevel slider that crosscuts a 2x14 and marks the cut with a shadow line that never needs calibrating.
 - Best Budget: [Metabo HPT C10FCG2](https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.6 stars (805 reviews). Amazon's #1 power miter saw right now and the cheapest name-brand saw here: a light 10-inch chop saw with a 5-year warranty for $139.
@@ -27,7 +27,7 @@ We ranked 10 corded miter saws from Amazon's power miter saw best-sellers on rat
 | 2 | [SKIL MS6305-00](https://www.amazon.com/dp/B08J7N3VYW?tag=toolboxtop10-20&linkCode=ll1) | $229.00 | 4.6 | 2304 | 96 |  |
 | 3 | [Makita LS1019L](https://www.amazon.com/dp/B073K99HWJ?tag=toolboxtop10-20&linkCode=ll1) | $799.00 | 4.6 | 475 | 96 | Money No Object |
 | 4 | [DEWALT DWS716XPS](https://www.amazon.com/dp/B07SHJTPMY?tag=toolboxtop10-20&linkCode=ll1) | $422.74 | 4.8 | 1112 | 93 |  |
-| 5 | [DOVAMAN DMS01A](https://www.amazon.com/dp/B0D98B1P3T?tag=toolboxtop10-20&linkCode=ll1) | $189.96 | 4.4 | 822 | 89 |  |
+| 5 | [DOVAMAN DMS01A](https://www.amazon.com/dp/B0D98B1P3T?tag=toolboxtop10-20&linkCode=ll1) | $229.97 | 4.4 | 822 | 89 |  |
 | 6 | [VEVOR J1G-ZP32-255](https://www.amazon.com/dp/B0F558MYPM?tag=toolboxtop10-20&linkCode=ll1) | $170.90 | 4.4 | 181 | 84 |  |
 | 7 | [DEWALT DWS715](https://www.amazon.com/dp/B07P8QTFRC?tag=toolboxtop10-20&linkCode=ll1) | $304.27 | 4.8 | 6954 | 83 |  |
 | 8 | [DEWALT DWS713](https://www.amazon.com/dp/B07P7LX9DF?tag=toolboxtop10-20&linkCode=ll1) | $289.00 | 4.8 | 1391 | 83 |  |
@@ -154,7 +154,7 @@ Review: https://toolboxtop10.com/corded-miter-saws.html#B07SHJTPMY
 
 DOVAMAN 10-Inch Sliding Miter Saw, Multi-Material, 2-Speed, 15A (DMS01A)
 
-Price $189.96, 4.4 stars from 822 Amazon reviews, score 89. 100+/mo.
+Price $229.97, 4.4 stars from 822 Amazon reviews, score 89. 100+/mo.
 
 The cheapest slider with a real following: 822 ratings, a 13-inch rail, and a low 3,200 rpm setting for plastic and soft metal. It's a budget brand sold by a third-party storefront.
 
@@ -363,6 +363,7 @@ The blade. Most saws ship with a 24- to 40-tooth general-purpose blade. A 60- to
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the DOVAMAN DMS01A rose from $189.96 to $229.97.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the DEWALT DWS715 rose from $299.99 to $324.74.
 - 2026-12-13: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the MarvTool JS-1017C3 dropped from $139.99 to $113.39.

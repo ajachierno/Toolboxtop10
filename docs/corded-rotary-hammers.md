@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-rotary-hammers.csv
 
 ## Quick answer
 
-Our top pick is the ENEACRO ENRH3201 at $109.95, rated 4.6 stars from 3,565 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the ENEACRO ENRH3201 at $109.95, rated 4.6 stars from 3,565 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [ENEACRO ENRH3201](https://www.amazon.com/dp/B07QW55TPV?tag=toolboxtop10-20&linkCode=ll1), $109.95, 4.6 stars (3,565 reviews). The most-reviewed hammer on the list at 3,500+ ratings, and the hardest hitting at 5.5 ft-lb. A heavy 13-amp tool for breaking tile and chiseling concrete, with bits, chisels, and a case in the box.
 - Best Budget: [DESHUO DS-LD26](https://www.amazon.com/dp/B0F6CK5VC5?tag=toolboxtop10-20&linkCode=ll1), $54.79, 4.5 stars (600 reviews). The best-selling rotary hammer in our search, at 1,000+ sold a month. At 7.2 lb it's the lightest tool here, and it has a clutch, reverse, and a lock-on trigger for about $55.
@@ -24,7 +24,7 @@ A rotary hammer drills concrete, brick, and block much faster than a regular ham
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [ENEACRO ENRH3201](https://www.amazon.com/dp/B07QW55TPV?tag=toolboxtop10-20&linkCode=ll1) | $109.95 | 4.6 | 3565 | 96 | Best Overall |
 | 2 | [ENEACRO 12.5 A 1-1/4 in](https://www.amazon.com/dp/B07ZQY2XVQ?tag=toolboxtop10-20&linkCode=ll1) | $99.92 | 4.6 | 2814 | 96 |  |
-| 3 | [AOBEN AB2132ZA](https://www.amazon.com/dp/B07X1S4SRM?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 1839 | 96 |  |
+| 3 | [AOBEN AB2132ZA](https://www.amazon.com/dp/B07X1S4SRM?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.5 | 1839 | 96 |  |
 | 4 | [DESHUO DS-LD26](https://www.amazon.com/dp/B0F6CK5VC5?tag=toolboxtop10-20&linkCode=ll1) | $54.79 | 4.5 | 600 | 96 | Best Budget |
 | 5 | [Dong Cheng DZC03-28](https://www.amazon.com/dp/B0BG54HMS9?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.6 | 388 | 96 |  |
 | 6 | [Seesii SE-EH09](https://www.amazon.com/dp/B0FFMXBKDQ?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 207 | 95 |  |
@@ -94,7 +94,7 @@ Review: https://toolboxtop10.com/corded-rotary-hammers.html#B07ZQY2XVQ
 
 AOBEN 13 Amp Heavy Duty 1-1/4 Inch SDS-Plus Rotary Hammer Drill with Vibration Control and Safety Clutch
 
-Price $79.99, 4.5 stars from 1839 Amazon reviews, score 96. 300+/mo.
+Price $109.99, 4.5 stars from 1839 Amazon reviews, score 96. 300+/mo.
 
 Another 13-amp, 1-1/4 inch demolition-style hammer with a full accessory kit. Same price as the ENEACRO ENRH3201, with fewer reviews and a thinner spec sheet.
 
@@ -352,6 +352,7 @@ If the bit catches on rebar or jams in the hole, the motor's torque can twist th
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 9 of 11 listings. Biggest price moves: the AOBEN AB2132ZA rose from $79.99 to $109.99.
 - 2026-12-22: Prices re-checked on 9 of 11 listings. Biggest price moves: the Dong Cheng DZC03-28 dropped from $75.99 to $62.99.
 - 2026-12-21: Prices re-checked on 9 of 11 listings. Biggest price moves: the Seesii SE-EH09 rose from $89.99 to $99.99.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. No price changes.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bar-clamps.csv
 
 ## Quick answer
 
-Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 490 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 490 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1), $165.98, 4.7 stars (490 reviews). A four-clamp parallel set with 3.5-inch wide padded jaws that spread pressure evenly, a passive lock that holds the jaw while you tighten, and reversible jaws for spreading.
 - Best Budget: [IRWIN 1964758](https://www.amazon.com/dp/B001DSY4QO?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.8 stars (18,967 reviews). The original Quick-Grip and the most-reviewed clamp here: one-handed trigger clamps with hardened steel bars that resist flexing and non-marring pads, for small glue-ups and holding work in tight spots.
@@ -23,8 +23,8 @@ Clamps are the tool you never have enough of. We ranked 10 best-selling bar clam
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1) | $165.98 | 4.7 | 490 | 97 | Best Overall |
-| 2 | [JORGENSEN 99036AC](https://www.amazon.com/dp/B0DPLXQGDZ?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.7 | 392 | 97 |  |
-| 3 | [Jorgensen 93724A](https://www.amazon.com/dp/B07KB1PYH5?tag=toolboxtop10-20&linkCode=ll1) | $33.59 | 4.7 | 1160 | 88 |  |
+| 2 | [JORGENSEN 99036AC](https://www.amazon.com/dp/B0DPLXQGDZ?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.7 | 392 | 97 |  |
+| 3 | [Jorgensen 93724A](https://www.amazon.com/dp/B07KB1PYH5?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.7 | 1160 | 88 |  |
 | 4 | [Jorgensen 93424A](https://www.amazon.com/dp/B07K9ZV8MZ?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.8 | 2730 | 87 |  |
 | 5 | [VEVOR 36 in F clamp 8-pack](https://www.amazon.com/dp/B0H5DWCXXW?tag=toolboxtop10-20&linkCode=ll1) | $65.90 | 4.6 | 1341 | 87 |  |
 | 6 | [JORGENSEN 370612KITAM](https://www.amazon.com/dp/B07W61GJ87?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.8 | 1152 | 84 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B07HNRQF2Z
 
 JORGENSEN 36-Inch Parallel Bar Clamps Set, 2200 lbs Load Limit, 2-Pack (99036AC)
 
-Price $89.99, 4.7 stars from 392 Amazon reviews, score 97. 1K+/mo.
+Price $99.99, 4.7 stars from 392 Amazon reviews, score 97. 1K+/mo.
 
 Two 36-inch parallel clamps with 2,200 lbs of force, jaws that stay square for cabinets and panels, a tool-free spreader conversion, and a Soft Landing System that stops the jaw dropping when carried.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B0DPLXQGDZ
 
 Jorgensen 24" Medium-Duty Steel Bar Clamp Set, 600 lbs Load Limit, 2-Pack (93724A)
 
-Price $33.59, 4.7 stars from 1160 Amazon reviews, score 88. 400+/mo.
+Price $39.99, 4.7 stars from 1160 Amazon reviews, score 88. 400+/mo.
 
 Two 24-inch steel bar clamps with 600 lbs of capacity, a 2-1/2-inch reach and a zinc-plated high-carbon bar, for about $20 each.
 
@@ -336,6 +336,7 @@ Steel jaws can dent softwood and stain wood with glue. Use the built-in pads, or
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the Jorgensen 93724A rose from $33.59 to $39.99; the JORGENSEN 99036AC rose from $89.99 to $99.99.
 - 2026-12-22: Prices re-checked on 10 of 11 listings. Biggest price moves: the SEDY 88087 rose from $29.69 to $32.99.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-18: Full audit. Replaced the WORKPRO W001413AR 2-pack, which has dropped out of Amazon's top bar-clamp results, with SEDY's 12-inch 6-pack with connectors ($29.69). The other nine picks stay.

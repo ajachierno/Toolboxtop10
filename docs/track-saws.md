@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/track-saws.csv
 
 ## Quick answer
 
-Our top pick is the Makita SP6000J1 at $589, rated 4.6 stars from 1,291 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Makita SP6000J1 at $589, rated 4.6 stars from 1,291 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Makita SP6000J1](https://www.amazon.com/dp/B00CHN6L74?tag=toolboxtop10-20&linkCode=ll1), $589.00, 4.6 stars (1,291 reviews). A complete pro kit: Makita's 12-amp plunge saw with variable speed, a 55-inch guide rail and a stackable case, so you can start cutting out of the box.
 - Best Budget: [Evolution R185CCSX](https://www.amazon.com/dp/B07T4CZP31?tag=toolboxtop10-20&linkCode=ll1), $135.00, 4.3 stars (327 reviews). A budget kit with a 40-inch track and a multi-material blade that cuts wood, plastic and metal without a blade change.
@@ -24,7 +24,7 @@ A track saw is a plunge circular saw that rides a guide rail for straight, splin
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Makita SP6000J1](https://www.amazon.com/dp/B00CHN6L74?tag=toolboxtop10-20&linkCode=ll1) | $589.00 | 4.6 | 1291 | 92 | Best Overall |
-| 2 | [Makita XPS01PTJ](https://www.amazon.com/dp/B01IVTAO8Y?tag=toolboxtop10-20&linkCode=ll1) | $688.51 | 4.8 | 722 | 87 |  |
+| 2 | [Makita XPS01PTJ](https://www.amazon.com/dp/B01IVTAO8Y?tag=toolboxtop10-20&linkCode=ll1) | $690.96 | 4.8 | 722 | 87 |  |
 | 3 | [Makita SP6000J](https://www.amazon.com/dp/B00CHN6LCE?tag=toolboxtop10-20&linkCode=ll1) | $519.00 | 4.7 | 713 | 87 |  |
 | 4 | [Evolution R185CCSX](https://www.amazon.com/dp/B07T4CZP31?tag=toolboxtop10-20&linkCode=ll1) | $135.00 | 4.3 | 327 | 85 | Best Budget |
 | 5 | [WEN CT1274](https://www.amazon.com/dp/B0C8LD15YD?tag=toolboxtop10-20&linkCode=ll1) | $161.00 | 4.4 | 311 | 85 |  |
@@ -32,7 +32,7 @@ A track saw is a plunge circular saw that rides a guide rail for straight, splin
 | 7 | [WEN 20691](https://www.amazon.com/dp/B0BR8LCVC8?tag=toolboxtop10-20&linkCode=ll1) | $176.68 | 4.4 | 105 | 84 |  |
 | 8 | [WEN CT1065](https://www.amazon.com/dp/B07VFXFTVP?tag=toolboxtop10-20&linkCode=ll1) | $99.90 | 4.4 | 1614 | 80 |  |
 | 9 | [DEWALT DWS520K](https://www.amazon.com/dp/B001J69QAO?tag=toolboxtop10-20&linkCode=ll1) | $506.77 | 4.3 | 194 | 79 |  |
-| 10 | [Milwaukee 2831-20](https://www.amazon.com/dp/B0F3NZ7H52?tag=toolboxtop10-20&linkCode=ll1) | $341.58 | 4.6 | 49 | 78 |  |
+| 10 | [Milwaukee 2831-20](https://www.amazon.com/dp/B0F3NZ7H52?tag=toolboxtop10-20&linkCode=ll1) | $348.70 | 4.6 | 49 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/track-saws.html#B00CHN6L74
 
 Makita XPS01PTJ 36V (18V X2) LXT Brushless Cordless 6-1/2" Plunge Saw Kit, 5.0Ah
 
-Price $688.51, 4.8 stars from 722 Amazon reviews, score 87. 50+/mo.
+Price $690.96, 4.8 stars from 722 Amazon reviews, score 87. 50+/mo.
 
 Makita's cordless 36V plunge saw kit with two 5.0Ah batteries, a brushless motor and automatic speed change, rated 4.8 stars.
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/track-saws.html#B001J69QAO
 
 Milwaukee M18 FUEL 6-1/2" Plunge Track Saw, Tool Only (2831-20)
 
-Price $341.58, 4.6 stars from 49 Amazon reviews, score 78. 300+/mo.
+Price $348.70, 4.6 stars from 49 Amazon reviews, score 78. 300+/mo.
 
 Milwaukee's M18 FUEL track saw with variable speed, a riving knife and a cam to dial in track fit for straight cuts.
 

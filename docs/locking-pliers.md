@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/locking-pliers.csv
 
 ## Quick answer
 
-Our top pick is the Crescent CLP5SETN-08 at $26.97, rated 4.6 stars from 880 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Crescent CLP5SETN-08 at $26.97, rated 4.6 stars from 880 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Crescent CLP5SETN-08](https://www.amazon.com/dp/B095THVMZV?tag=toolboxtop10-20&linkCode=ll1), $26.97, 4.6 stars (880 reviews). A brand-name five-piece set with curved and long-nose jaws, a wire cutter, padded handles and a limited lifetime warranty, for under $30.
 - Best Budget: [WORKPRO W001316A](https://www.amazon.com/dp/B019MDK0GE?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.7 stars (3,358 reviews). Five drop-forged chrome vanadium locking pliers: three curved jaws (5, 7 and 10 in) and two long noses (6-1/2 and 9 in), with a wire cutter in the curved jaws. It has as many pieces as IRWIN's 5-piece set for well under half the price.
@@ -28,7 +28,7 @@ Locking pliers clamp down and stay put, so they hold work for welding, grip stri
 | 3 | [WORKPRO W001316A](https://www.amazon.com/dp/B019MDK0GE?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.7 | 3358 | 93 | Best Budget |
 | 4 | [Evertools HDR10010](https://www.amazon.com/dp/B0DKF7B8VK?tag=toolboxtop10-20&linkCode=ll1) | $20.69 | 4.6 | 297 | 91 |  |
 | 5 | [Amazon Basics DS--LOPAMZ005](https://www.amazon.com/dp/B08L6S1V1Z?tag=toolboxtop10-20&linkCode=ll1) | $19.94 | 4.6 | 1236 | 87 |  |
-| 6 | [Klein Tools 38665](https://www.amazon.com/dp/B0F16M933X?tag=toolboxtop10-20&linkCode=ll1) | $38.99 | 4.8 | 183 | 87 |  |
+| 6 | [Klein Tools 38665](https://www.amazon.com/dp/B0F16M933X?tag=toolboxtop10-20&linkCode=ll1) | $40.95 | 4.8 | 183 | 87 |  |
 | 7 | [SK 5-piece](https://www.amazon.com/dp/B0DP645X7T?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.8 | 119 | 86 |  |
 | 8 | [WORKPRO W001308A](https://www.amazon.com/dp/B0109PTUYM?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.6 | 4183 | 85 |  |
 | 9 | [IRWIN 36](https://www.amazon.com/dp/B0015YJDNK?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.8 | 2781 | 83 |  |
@@ -168,7 +168,7 @@ Review: https://toolboxtop10.com/locking-pliers.html#B08L6S1V1Z
 
 Klein Tools 38665 Locking Pliers Set, 6-Inch Long Nose, 7 and 10-Inch Curved Jaw, 3-Piece
 
-Price $38.99, 4.8 stars from 183 Amazon reviews, score 87. 400+/mo.
+Price $40.95, 4.8 stars from 183 Amazon reviews, score 87. 400+/mo.
 
 Klein's three-piece set with molded grips and a lever-less release that won't pinch your hand, rated 4.8 stars.
 

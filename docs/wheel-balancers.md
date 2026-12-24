@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wheel-balancers.csv
 
 ## Quick answer
 
-Our top pick is the XK 580/690 combo at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the XK 580/690 combo at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [XK 580/690 combo](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.5 stars (171 reviews). Two machines in one order: XK's 690 spin balancer (±1 g, dynamic, static, Alu 1-3 and motorcycle modes, 6 to 9 second cycle) and its 580 tire changer.
 - Best Budget: [Hkysnoa 1-002](https://www.amazon.com/dp/B07NCKHTYX?tag=toolboxtop10-20&linkCode=ll1), $79.90, 4.4 stars (828 reviews). The top organic result for wheel balancer on Amazon and the most-reviewed bubble balancer here, with 828 ratings. An enamel-coated base, a machined aluminum head and a bull's-eye level for car and light-truck hubs from 1-1/2 to 4 in.
@@ -28,7 +28,7 @@ A wheel balancer lets you balance car and light-truck tires at home instead of p
 | 4 | [KATOOL KT-T800 + KT-B700](https://www.amazon.com/dp/B0D1Y5QZBR?tag=toolboxtop10-20&linkCode=ll1) | $1,748.00 | 4.3 | 15 | 73 |  |
 | 5 | [KATOOL ME-T500 + ME-B620](https://www.amazon.com/dp/B0D3TDWN5P?tag=toolboxtop10-20&linkCode=ll1) | $1,599.00 | 4.0 | 30 | 68 |  |
 | 6 | [KATOOL KT-B760](https://www.amazon.com/dp/B0GD6ZDN54?tag=toolboxtop10-20&linkCode=ll1) | $1,199.00 | 4.3 | 11 | 68 |  |
-| 7 | [wonofa wf0504](https://www.amazon.com/dp/B095HGW598?tag=toolboxtop10-20&linkCode=ll1) | $69.50 | 4.4 | 50 | 66 |  |
+| 7 | [wonofa wf0504](https://www.amazon.com/dp/B095HGW598?tag=toolboxtop10-20&linkCode=ll1) | $72.50 | 4.4 | 50 | 66 |  |
 | 8 | [KATOOL KT-B700](https://www.amazon.com/dp/B0G7G9D79R?tag=toolboxtop10-20&linkCode=ll1) | $999.00 | 5.0 | 1 | 63 |  |
 | 9 | [KATOOL KT-715S](https://www.amazon.com/dp/B0GQXDLKB2?tag=toolboxtop10-20&linkCode=ll1) | $649.00 | 5.0 | 1 | 59 |  |
 | 10 | [KATOOL KT-710G](https://www.amazon.com/dp/B0GHQQF49Q?tag=toolboxtop10-20&linkCode=ll1) | $668.00 | 5.0 | 1 | 59 |  |
@@ -200,7 +200,7 @@ Review: https://toolboxtop10.com/wheel-balancers.html#B0GD6ZDN54
 
 wonofa Portable Bubble Wheel Tire Balancer for Car and Truck Hubs, Heavy Duty Rim, Black
 
-Price $69.50, 4.4 stars from 50 Amazon reviews, score 66.
+Price $72.50, 4.4 stars from 50 Amazon reviews, score 66.
 
 A steel-bodied bubble balancer with an aluminum head that takes hubs from 1-1/2 to 4 in. It costs about $10 less than the Hkysnoa and carries the same 4.4-star rating on fewer reviews.
 
@@ -208,7 +208,7 @@ Best for: The cheapest way to balance car wheels at home on this list.
 
 Pros:
 
-- $69.50, the cheapest car balancer here
+- $72.50, the cheapest car balancer here
 - Fits hubs from 1-1/2 to 4 in.
 - 11-7/8 in. base and 0.813 in. center rod listed
 

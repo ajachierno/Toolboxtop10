@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/floor-jacks.csv
 
 ## Quick answer
 
-Our top pick is the AV Steel AV-300102F at $159.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the AV Steel AV-300102F at $159.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [AV Steel AV-300102F](https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1), $159.99, 4.6 stars (262 reviews). The widest lift range here: a 3-1/8-inch entry that slides under low cars and a 19-7/8-inch top that reaches SUVs, with a dual-piston pump, a 3-ton rating and the ANSI/ASME PASE standard.
 - Best Budget: [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1), $53.67, 4.4 stars (2,041 reviews). The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.

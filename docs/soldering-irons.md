@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/soldering-irons.csv
 
 ## Quick answer
 
-Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,566 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,566 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Liouhoum 936H](https://www.amazon.com/dp/B08PZBPXLZ?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.5 stars (5,566 reviews). The best-selling iron in the search: an 80 W plug-in pencil iron with an LCD temperature readout, a 5-minute auto sleep on the stand and temperature memory, sold as a kit for about $10.
 - Money No Object: [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1), $124.99, 4.8 stars (423 reviews). Hakko's updated FX-888D with a rotary encoder for setting the temperature and a 50-480°C range. It's the best-rated station on this list at 4.8 stars.
@@ -23,13 +23,13 @@ We ranked 10 corded best-sellers, from $10 pencil-iron kits to Hakko and Weller 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Liouhoum 936H](https://www.amazon.com/dp/B08PZBPXLZ?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.5 | 5566 | 96 | Best Overall |
-| 2 | [YIHUA 939D+](https://www.amazon.com/dp/B07RVMZNYR?tag=toolboxtop10-20&linkCode=ll1) | $50.99 | 4.5 | 4240 | 96 |  |
+| 2 | [YIHUA 939D+](https://www.amazon.com/dp/B07RVMZNYR?tag=toolboxtop10-20&linkCode=ll1) | $58.99 | 4.5 | 4240 | 96 |  |
 | 3 | [YIHUA 926 III](https://www.amazon.com/dp/B082F1WKP9?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.4 | 7380 | 95 |  |
 | 4 | [Weller WE1010NA](https://www.amazon.com/dp/B077JDGY1J?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 4726 | 93 |  |
-| 5 | [Q-MING 80W-BLUE](https://www.amazon.com/dp/B08R3515SF?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 7877 | 92 |  |
+| 5 | [Q-MING 80W-BLUE](https://www.amazon.com/dp/B08R3515SF?tag=toolboxtop10-20&linkCode=ll1) | $11.68 | 4.5 | 7877 | 92 |  |
 | 6 | [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.8 | 423 | 91 | Money No Object |
 | 7 | [PINE64 PINECIL-BB2](https://www.amazon.com/dp/B096X6SG13?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 2629 | 90 |  |
-| 8 | [Q-MING 60W kit](https://www.amazon.com/dp/B087767KNW?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.5 | 9669 | 88 |  |
+| 8 | [Q-MING 60W kit](https://www.amazon.com/dp/B087767KNW?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.5 | 9669 | 88 |  |
 | 9 | [MEAKEST 12-in-1 60W kit](https://www.amazon.com/dp/B0B3D96MN6?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 3383 | 87 |  |
 | 10 | [Hakko FX601-02](https://www.amazon.com/dp/B00FZPSX3G?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.6 | 1797 | 82 |  |
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/soldering-irons.html#B08PZBPXLZ
 
 YIHUA 939D+ Digital Soldering Station, 75W Equivalent, Built-in Transformer, ESD Safe
 
-Price $50.99, 4.5 stars from 4240 Amazon reviews, score 96. 1K+/mo.
+Price $58.99, 4.5 stars from 4240 Amazon reviews, score 96. 1K+/mo.
 
 A transformer-based station with a brushed aluminum panel, three temperature memories, sleep and auto shutdown, and a detachable 907F iron. YIHUA pitches it at people who solder regularly.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/soldering-irons.html#B077JDGY1J
 
 Q-MING 80W Soldering Iron Kit with LCD Digital Display, Ceramic Heater, 5 Tips, Stand, Solder Wire, Sponge and Flux
 
-Price $9.99, 4.5 stars from 7877 Amazon reviews, score 92. 9K+/mo.
+Price $11.68, 4.5 stars from 7877 Amazon reviews, score 92. 9K+/mo.
 
 An 80 W plug-in pencil iron with an LCD temperature readout, a 356-896°F range and a ceramic heater, sold as a starter kit with five tips, solder and flux for about $10.
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/soldering-irons.html#B096X6SG13
 
 Q-MING 60W Soldering Iron Kit with 5 Interchangeable Tips, 10-in-1 Adjustable Temperature
 
-Price $12.99, 4.5 stars from 9669 Amazon reviews, score 88. 10K+/mo.
+Price $13.99, 4.5 stars from 9669 Amazon reviews, score 88. 10K+/mo.
 
 A simple 60 W pencil iron with a temperature dial and a ceramic heater, packed with five tips, fine 0.6 mm solder and flux.
 
@@ -341,6 +341,7 @@ Spare tips fit only their own series (900M, T18, T19 and so on). Check what's in
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 9 of 11 listings. Biggest price moves: the Q-MING 80W-BLUE rose from $9.99 to $11.68; the YIHUA 939D+ rose from $50.99 to $58.99.
 - 2026-12-21: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-21: Full audit: re-checked every listing against Amazon. The HANDSKIT F Series kit is currently unavailable on Amazon, so it was replaced by the MEAKEST 60W kit.
 - 2026-12-20: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.

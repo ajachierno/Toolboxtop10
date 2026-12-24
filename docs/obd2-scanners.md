@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/obd2-scanners.csv
 
 ## Quick answer
 
-Our top pick is the Innova 5610 at $268.97, rated 4.4 stars from 4,426 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Innova 5610 at $268.97, rated 4.4 stars from 4,426 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1), $268.97, 4.4 stars (4,426 reviews). The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.
 - Best Budget: [Veepeak OBDCheck BLE](https://www.amazon.com/dp/B073XKQQQW?tag=toolboxtop10-20&linkCode=ll1), $27.19, 4.5 stars (24,714 reviews). A small Bluetooth LE adapter that turns your phone into a scanner through third-party apps, including vehicle-specific apps like BimmerCode.
@@ -27,10 +27,10 @@ An OBD2 scanner plugs into the port under your dash and tells you why the check 
 | 3 | [OBDLink MX+](https://www.amazon.com/dp/B07JFRFJG6?tag=toolboxtop10-20&linkCode=ll1) | $139.95 | 4.6 | 15982 | 92 |  |
 | 4 | [FOXWELL NT604 Elite](https://www.amazon.com/dp/B08PFJMTY3?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.4 | 5329 | 88 |  |
 | 5 | [Veepeak OBDCheck BLE](https://www.amazon.com/dp/B073XKQQQW?tag=toolboxtop10-20&linkCode=ll1) | $27.19 | 4.5 | 24714 | 84 | Best Budget |
-| 6 | [FOXWELL NT301](https://www.amazon.com/dp/B00UJV3E12?tag=toolboxtop10-20&linkCode=ll1) | $55.94 | 4.5 | 30469 | 82 |  |
+| 6 | [FOXWELL NT301](https://www.amazon.com/dp/B00UJV3E12?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 30469 | 82 |  |
 | 7 | [Autel AL319](https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 26305 | 82 |  |
-| 8 | [ANCEL AD410](https://www.amazon.com/dp/B071FSNL73?tag=toolboxtop10-20&linkCode=ll1) | $42.49 | 4.5 | 16119 | 82 |  |
-| 9 | [ANCEL AD310](https://www.amazon.com/dp/B01G5EA74I?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 68428 | 76 |  |
+| 8 | [ANCEL AD410](https://www.amazon.com/dp/B071FSNL73?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 16119 | 82 |  |
+| 9 | [ANCEL AD310](https://www.amazon.com/dp/B01G5EA74I?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.6 | 68428 | 76 |  |
 | 10 | [MOTOPOWER MP69033](https://www.amazon.com/dp/B07Z3HB7DR?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 53074 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/obd2-scanners.html#B073XKQQQW
 
 FOXWELL NT301 OBD2 Scanner Live Data Professional Mechanic OBDII Diagnostic Code Reader
 
-Price $55.94, 4.5 stars from 30469 Amazon reviews, score 82. 6K+/mo.
+Price $69.99, 4.5 stars from 30469 Amazon reviews, score 82. 6K+/mo.
 
 A step up from basic readers: graphs and logs live sensor data, runs O2 sensor and EVAP tests, and shows smog readiness with red-yellow-green lights.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/obd2-scanners.html#B007XE8C74
 
 ANCEL AD410 Enhanced OBD2 Scanner, Vehicle Code Reader for Check Engine Light
 
-Price $42.49, 4.5 stars from 16119 Amazon reviews, score 82. 10K+/mo.
+Price $39.99, 4.5 stars from 16119 Amazon reviews, score 82. 10K+/mo.
 
 ANCEL's step up from the AD310: live data such as RPM, coolant temperature, fuel trim and O2 readings, freeze frame and smog readiness, for $9 more.
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/obd2-scanners.html#B071FSNL73
 
 ANCEL AD310 Classic Enhanced Universal OBD II Scanner Car Engine Fault Code Reader
 
-Price $29.99, 4.6 stars from 68428 Amazon reviews, score 76. 30K+/mo.
+Price $26.99, 4.6 stars from 68428 Amazon reviews, score 76. 30K+/mo.
 
 The best-selling scanner here by a mile (30,000+ a month): a plug-in reader that reads and clears check engine codes on any 1996-or-newer OBD2 car, with a thick 2.5-foot cable.
 
@@ -335,6 +335,7 @@ A bidirectional tool can send commands to the car, such as turning on the fuel p
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT301 rose from $55.94 to $69.99; the ANCEL AD310 dropped from $29.99 to $26.99.
 - 2026-12-23: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT604 Elite rose from $135.99 to $169.99.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the Innova 5610 dropped from $349.99 to $268.97; the Veepeak OBDCheck BLE dropped from $31.99 to $27.19.

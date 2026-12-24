@@ -10,11 +10,10 @@ Data (CSV): https://toolboxtop10.com/thickness-planers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DW735X at $649, rated 4.7 stars from 7,543 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the DEWALT DW735X at $724.99, rated 4.7 stars from 7,543 Amazon reviews (prices checked Dec 24, 2026).
 
-- Best Overall: [DEWALT DW735X](https://www.amazon.com/dp/B003OX9KME?tag=toolboxtop10-20&linkCode=ll1), $649.00, 4.7 stars (7,543 reviews). The best-selling and most-reviewed planer here. It has a two-speed gearbox, a three-knife head, fan-assisted chip ejection, an automatic carriage lock against snipe, and the X kit adds infeed and outfeed tables and a spare set of knives.
+- Best Overall: [DEWALT DW735X](https://www.amazon.com/dp/B003OX9KME?tag=toolboxtop10-20&linkCode=ll1), $724.99, 4.7 stars (7,543 reviews). The best-selling and most-reviewed planer here. It has a two-speed gearbox, a three-knife head, fan-assisted chip ejection, an automatic carriage lock against snipe, and the X kit adds infeed and outfeed tables and a spare set of knives.
 - Best Budget: [VEVOR 13-inch with stand](https://www.amazon.com/dp/B09BHY57WH?tag=toolboxtop10-20&linkCode=ll1), $306.99, 4.3 stars (290 reviews). A 15-amp, 13-inch planer that comes with its own iron stand and folding extension tables, so it doesn't need a bench. It cuts boards from 0.2 to 6.3 inches thick with two HSS blades.
-- Money No Object: [JET JWP-13BTHH](https://www.amazon.com/dp/B0HJ4ZVRGT?tag=toolboxtop10-20&linkCode=ll1), $699.00, 4.5 stars (23 reviews). JET's helical benchtop planer: 30 four-sided carbide inserts, a 2 HP motor, a four-post head support, a depth stop and folding infeed and outfeed tables. Turn a dull insert 90 degrees instead of replacing a knife set.
 - Skip: WOODERS PL13-15AB. The listing's power and blade claims don't add up, and it rates 4.1 stars on 72 reviews. The WEN PL1252 and CRAFTSMAN CMEW320 cost about the same with hundreds more reviews.
 
 A benchtop thickness planer turns rough or uneven boards into flat, parallel stock at the exact thickness you want. We ranked 10 best-sellers from DEWALT, WEN, CRAFTSMAN, JET, RIKON, Cutech and VEVOR on rating, review volume and features (a helical cutterhead, two feed speeds, snipe control and 13-inch capacity). The DEWALT DW735X is the long-running favorite; helical heads cost more but cut quieter and smoother.
@@ -23,7 +22,7 @@ A benchtop thickness planer turns rough or uneven boards into flat, parallel sto
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DW735X](https://www.amazon.com/dp/B003OX9KME?tag=toolboxtop10-20&linkCode=ll1) | $649.00 | 4.7 | 7543 | 90 | Best Overall |
+| 1 | [DEWALT DW735X](https://www.amazon.com/dp/B003OX9KME?tag=toolboxtop10-20&linkCode=ll1) | $724.99 | 4.7 | 7543 | 90 | Best Overall |
 | 2 | [DEWALT DW735](https://www.amazon.com/dp/B0000CCXU8?tag=toolboxtop10-20&linkCode=ll1) | $769.00 | 4.7 | 2236 | 90 |  |
 | 3 | [RIKON 25-135H](https://www.amazon.com/dp/B08WT6V674?tag=toolboxtop10-20&linkCode=ll1) | $699.00 | 4.6 | 54 | 88 |  |
 | 4 | [WEN PL1337](https://www.amazon.com/dp/B0C1PY7L4L?tag=toolboxtop10-20&linkCode=ll1) | $604.99 | 4.5 | 95 | 87 |  |
@@ -31,7 +30,7 @@ A benchtop thickness planer turns rough or uneven boards into flat, parallel sto
 | 6 | [CRAFTSMAN CMEW320](https://www.amazon.com/dp/B07Y47LFH5?tag=toolboxtop10-20&linkCode=ll1) | $384.00 | 4.6 | 1525 | 76 |  |
 | 7 | [WEN PL1252](https://www.amazon.com/dp/B09486BBLJ?tag=toolboxtop10-20&linkCode=ll1) | $296.12 | 4.6 | 530 | 76 |  |
 | 8 | [Cutech 40700H](https://www.amazon.com/dp/B0BRTGYZB7?tag=toolboxtop10-20&linkCode=ll1) | $424.99 | 4.6 | 30 | 75 |  |
-| 9 | [JET JWP-13BTHH](https://www.amazon.com/dp/B0HJ4ZVRGT?tag=toolboxtop10-20&linkCode=ll1) | $699.00 | 4.5 | 23 | 75 | Money No Object |
+| 9 | [JET JWP-13BTHH](https://www.amazon.com/dp/B0HJ4ZVRGT?tag=toolboxtop10-20&linkCode=ll1) | $699.00 | 4.5 | 23 | 75 |  |
 | 10 | [VEVOR M1B-LS-3301](https://www.amazon.com/dp/B0FNX6WRLD?tag=toolboxtop10-20&linkCode=ll1) | $260.10 | 4.5 | 40 | 71 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -40,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 13-Inch Two-Speed Thickness Planer with Tables and Extra Knives (DW735X)
 
-Price $649.00, 4.7 stars from 7543 Amazon reviews, score 90. 600+/mo.
+Price $724.99, 4.7 stars from 7543 Amazon reviews, score 90. 600+/mo.
 
 The best-selling and most-reviewed planer here. It has a two-speed gearbox, a three-knife head, fan-assisted chip ejection, an automatic carriage lock against snipe, and the X kit adds infeed and outfeed tables and a spare set of knives.
 
@@ -240,7 +239,7 @@ Specs: width: 12-1/2 in; cutterhead: Spiral, carbide inserts; feed: 1 speed; ext
 Buy on Amazon: https://www.amazon.com/dp/B0BRTGYZB7?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/thickness-planers.html#B0BRTGYZB7
 
-### 9. JET JWP-13BTHH (Money No Object)
+### 9. JET JWP-13BTHH
 
 JET 13" Benchtop Thickness Planer, Helical Cutterhead, 30 Carbide Inserts, 2 HP (JWP-13BTHH)
 
@@ -334,6 +333,7 @@ Planers make a lot of chips. Hook one to a shop vac with a cyclone separator or 
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DW735X rose from $649 to $724.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-13: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-13: Full audit. Replaced the DEWALT DW734 and WEN PL1326, which no longer have a buy box on Amazon, with the VEVOR M1B-LS-3301 ($260.10) and VEVOR's 13-inch planer with stand ($306.99). The JET JWP-13BT dropped out of Amazon's best-sellers; JET's carbide-insert JWP-13BTHH ($699) takes its place.

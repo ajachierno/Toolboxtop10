@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/digital-calipers.csv
 
 ## Quick answer
 
-Our top pick is the VINCA DCLA-0605 at $21.45, rated 4.6 stars from 8,902 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the VINCA DCLA-0605 at $21.45, rated 4.6 stars from 8,902 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [VINCA DCLA-0605](https://www.amazon.com/dp/B017KUC6XQ?tag=toolboxtop10-20&linkCode=ll1), $21.45, 4.6 stars (8,902 reviews). The best value here: stainless steel with a glass scale, IP54 sealing, fraction readout and an RS232 data port, for about $21.
 - Best Budget: [Adoric 0-6 in](https://www.amazon.com/dp/B07DFFYCXS?tag=toolboxtop10-20&linkCode=ll1), $9.49, 4.5 stars (38,410 reviews). The most-reviewed caliper here, for under $10, and fine for rough household measuring. It's plastic and reads only to ±0.01 inch, ten times coarser than a steel caliper.

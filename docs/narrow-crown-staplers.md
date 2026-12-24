@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/narrow-crown-staplers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH SX1838K at $129.95, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the BOSTITCH SX1838K at $129.95, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1), $129.95, 4.7 stars (838 reviews). An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.
 - Best Budget: [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1), $41.79, 4.7 stars (326 reviews). WEN's 2-in-1 brad nailer and stapler with a depth wheel and a fastener gauge, in a case.
@@ -31,7 +31,7 @@ A narrow crown stapler drives 1/4-inch crown staples that hold thin panels and t
 | 7 | [Freeman PST9040Q](https://www.amazon.com/dp/B00VVFD99W?tag=toolboxtop10-20&linkCode=ll1) | $71.59 | 4.7 | 134 | 80 |  |
 | 8 | [RYOBI P361](https://www.amazon.com/dp/B0BHX4WVGX?tag=toolboxtop10-20&linkCode=ll1) | $134.99 | 4.5 | 365 | 76 |  |
 | 9 | [Senco LS61H1P](https://www.amazon.com/dp/B0CZVCLB1T?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.8 | 17 | 76 |  |
-| 10 | [CRAFTSMAN CMCN618NB](https://www.amazon.com/dp/B09NC1KX2R?tag=toolboxtop10-20&linkCode=ll1) | $128.70 | 4.4 | 97 | 75 |  |
+| 10 | [CRAFTSMAN CMCN618NB](https://www.amazon.com/dp/B09NC1KX2R?tag=toolboxtop10-20&linkCode=ll1) | $105.00 | 4.4 | 97 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -265,7 +265,7 @@ Review: https://toolboxtop10.com/narrow-crown-staplers.html#B0CZVCLB1T
 
 CRAFTSMAN V20 Cordless 18 Gauge Narrow Crown Stapler, Tool Only (CMCN618NB)
 
-Price $128.70, 4.4 stars from 97 Amazon reviews, score 75.
+Price $105.00, 4.4 stars from 97 Amazon reviews, score 75.
 
 A cordless narrow crown stapler with no hose or compressor, up to 425 staples per charge and LED work lights.
 
@@ -327,6 +327,7 @@ Pneumatic staplers are lighter and cheaper but need a compressor. Cordless ones 
 
 ## What changed
 
+- 2026-12-24: Prices re-checked on 9 of 11 listings. Biggest price moves: the CRAFTSMAN CMCN618NB dropped from $128.70 to $105.
 - 2026-12-20: Prices re-checked on 9 of 11 listings. Biggest price moves: the Senco LS61H1P dropped from $124.44 to $108.67.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Senco LS61H1P rose from $108.67 to $124.44.
 - 2026-12-17: Prices re-checked on 9 of 11 listings. Biggest price moves: the RYOBI P361 rose from $114 to $125.

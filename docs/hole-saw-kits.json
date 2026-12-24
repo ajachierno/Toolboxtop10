@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-23",
-  "lead": "Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 751 Amazon reviews (prices checked Dec 23, 2026).",
+  "as_of": "2026-12-24",
+  "lead": "Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 751 Amazon reviews (prices checked Dec 24, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B08JCHY2DM",
-    "name": "KATA 25-piece",
-    "price": 21.99,
-    "rating": 4.3,
-    "reviews_count": 3625,
-    "reason": "The best-selling hole saw kit on Amazon: saws from 3/4 to 6 in for recessed lights, speakers and drywall, in a case. It's carbon steel, so it's for wood, drywall and plastic, not metal.",
-    "amazon_url": "https://www.amazon.com/dp/B08JCHY2DM?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B08YGFGRBX",
+    "name": "Amazon Basics 9-piece",
+    "price": 28.65,
+    "rating": 4.4,
+    "reviews_count": 595,
+    "reason": "One of the cheapest bi-metal sets here: six HSS-M3 hole saws from 25/32 to 2-11/16 in on a 1/4 in hex arbor, rated for mild steel, aluminum, plastic and drywall, in a case.",
+    "amazon_url": "https://www.amazon.com/dp/B08YGFGRBX?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B08NTW1613",
-  "best_budget": "B08JCHY2DM",
+  "best_budget": "B08YGFGRBX",
   "money_no_object": null
  },
  "products": [
@@ -197,12 +197,12 @@
    "name": "Amazon Basics 9-Piece Bi-Metal High Speed Steel Hole Saw Kit with Carrying Case, 25/32 in to 2-11/16 in",
    "brand": "Amazon Basics",
    "model": "9-piece",
-   "price": 35.69,
+   "price": 28.65,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 595,
    "score": 87,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Occasional holes in mild steel, aluminum or drywall.",
    "bought_last_month": "100+/mo",
    "verdict": "One of the cheapest bi-metal sets here: six HSS-M3 hole saws from 25/32 to 2-11/16 in on a 1/4 in hex arbor, rated for mild steel, aluminum, plastic and drywall, in a case.",
@@ -279,7 +279,7 @@
    "name": "Milwaukee 49-22-4185 All Purpose Professional Ice Hardened Hole Saw Kit, 28 Piece",
    "brand": "Milwaukee",
    "model": "49-22-4185",
-   "price": 167.7,
+   "price": 169.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 893,
@@ -294,7 +294,7 @@
     "Ice Hardened, Matrix II bi-metal teeth"
    ],
    "cons": [
-    "$167.70, the most expensive set here",
+    "$169.99, the most expensive set here",
     "Cutting depth not stated on the listing"
    ],
    "specs": {
@@ -325,7 +325,7 @@
    "rating": 4.3,
    "reviews_count": 3625,
    "score": 83,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Recessed lights, speaker holes and drywall cutouts.",
    "bought_last_month": "1K+/mo",
    "verdict": "The best-selling hole saw kit on Amazon: saws from 3/4 to 6 in for recessed lights, speakers and drywall, in a case. It's carbon steel, so it's for wood, drywall and plastic, not metal.",
@@ -525,6 +525,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Amazon Basics 9-piece dropped from $35.69 to $28.65."
+  },
   {
    "date": "2026-12-22",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
