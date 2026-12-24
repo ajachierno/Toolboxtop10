@@ -2,10 +2,11 @@
   "slug": "cordless-jobsite-fans",
   "title": "The 10 Best Cordless Jobsite Fans",
   "subtitle": "Battery and hybrid fans for garages, attics and jobsites, ranked from live Amazon data.",
-  "intro": "A cordless jobsite fan runs on the same batteries as your tools, so you can cool an attic, garage or job without an outlet. We ranked 10 best-sellers from DEWALT, FLEX, Klein Tools, CRAFTSMAN, Milwaukee, RYOBI and value brands on rating, review volume and features (600 CFM or more, speed control, AC power and a weather rating).",
-  "data_captured": "2026-12-20",
-  "audited": "2026-12-03",
+  "intro": "A cordless jobsite fan runs on the same batteries as your tools, so you can cool an attic, garage or job without an outlet. We ranked 10 best-sellers from FLEX, Klein Tools, CRAFTSMAN, Milwaukee, RYOBI, Kobalt and value brands on rating, review volume and features (600 CFM or more, speed control, AC power and a weather rating).",
+  "data_captured": "2026-12-24",
+  "audited": "2026-12-24",
   "changelog": [
+    {"date": "2026-12-24", "note": "Full audit. Removed the DEWALT DCE512B and the Paxwrenx M18 fan (Amazon listings gone), the ohyes DW-08 (unavailable), and the CRAFTSMAN CMCE010B and Ecarke Makita fan, which fell out of Amazon's best-sellers. Added the Paxwrenx DEWALT 20V hybrid, Fallinep M18, Kobalt 24V hybrid, AEROZY and DeForce fans. Best Overall moved from the DCE512B to the Fallinep. The RYOBI RCF18-0 rose from $30.18 to $35.39, so the budget limit moved from $35 to $40."},
     {"date": "2026-12-22", "note": "Prices re-checked on 7 of 11 listings. Biggest price moves: the Ecarke SKU067800008-US-FBA-5 rose from $32.29 to $41.99."},
     {"date": "2026-12-21", "note": "Prices re-checked on 7 of 11 listings. Biggest price moves: the RYOBI RCF18-0 dropped from $34.99 to $30.97."},
     {"date": "2026-12-20", "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. Biggest price moves: the RYOBI RCF18-0 rose from $32.10 to $34.99."},
@@ -31,7 +32,7 @@
       "note": "Page published with 10 ranked picks and 1 tool to avoid."
     }
   ],
-  "budget_cap": 35,
+  "budget_cap": 40,
   "weights": {
     "rating": 0.45,
     "reviews": 0.35,
@@ -84,42 +85,6 @@
   ],
   "products": [
     {
-      "asin": "B0989YML7R",
-      "name": "DEWALT 20V MAX Cordless Jobsite Fan, 650 CFM, Variable Speed, Tool Only (DCE512B)",
-      "brand": "DEWALT",
-      "model": "DCE512B",
-      "image": "https://m.media-amazon.com/images/I/71axgOKVIQL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-14",
-      "price": 105.69,
-      "rating": 4.8,
-      "reviews_count": 8538,
-      "bought": "1K+/mo",
-      "specs": {
-        "size": "Floor/jobsite fan",
-        "airflow": "Up to 650 CFM",
-        "power": "DEWALT 20V MAX",
-        "extras": "IP54, up to 4.5 hr runtime, axial 3-blade design"
-      },
-      "features": {
-        "cfm_600": true,
-        "variable_speed": true,
-        "ac_power": false,
-        "weather_rated": true
-      },
-      "verdict": "The best-selling and most-reviewed jobsite fan here: up to 650 CFM, a variable speed dial, IP54 dust and water resistance and up to 4.5 hours on a battery, rated 4.8 stars.",
-      "best_for": "DEWALT owners cooling a garage, attic or jobsite.",
-      "skip_if": "You want to plug it in; no AC option is listed.",
-      "pros": [
-        "4.8 stars; 8,538 reviews",
-        "650 CFM, variable speed",
-        "IP54"
-      ],
-      "cons": [
-        "Bare tool",
-        "Battery only"
-      ]
-    },
-    {
       "asin": "B0CT17X4BF",
       "name": "FLEX 24V Brushless Cordless Jobsite Fan, 1,100 CFM, Tool Only (FX5471-Z)",
       "brand": "FLEX",
@@ -128,7 +93,7 @@
       "price_checked": "2026-12-24",
       "price": 99.00,
       "rating": 4.9,
-      "reviews_count": 93,
+      "reviews_count": 94,
       "bought": "50+/mo",
       "specs": {
         "size": "Jobsite fan",
@@ -151,7 +116,7 @@
         "4.9 stars"
       ],
       "cons": [
-        "Only 93 reviews",
+        "Only 94 reviews",
         "Bare tool"
       ]
     },
@@ -164,7 +129,7 @@
       "price_checked": "2026-12-24",
       "price": 59.97,
       "rating": 4.5,
-      "reviews_count": 963,
+      "reviews_count": 965,
       "bought": "50+/mo",
       "specs": {
         "size": "Personal fan",
@@ -201,7 +166,7 @@
       "price_checked": "2026-12-24",
       "price": 59.00,
       "rating": 4.6,
-      "reviews_count": 1612,
+      "reviews_count": 1615,
       "bought": "300+/mo",
       "specs": {
         "size": "Jobsite fan",
@@ -221,7 +186,7 @@
       "pros": [
         "Battery or AC",
         "Up to 8 hr on high",
-        "1,612 reviews"
+        "1,615 reviews"
       ],
       "cons": [
         "Airflow not listed"
@@ -265,50 +230,15 @@
       ]
     },
     {
-      "asin": "B0BCHBRPZR",
-      "name": "CRAFTSMAN V20 Cordless Personal Fan, Compact and Collapsible, Tool Only (CMCE010B)",
-      "brand": "CRAFTSMAN",
-      "model": "CMCE010B",
-      "image": "https://m.media-amazon.com/images/I/61b-hQuVS0L._SL1500_.jpg",
-      "price_checked": "2026-12-24",
-      "price": 24.99,
-      "rating": 4.7,
-      "reviews_count": 628,
-      "bought": "100+/mo",
-      "specs": {
-        "size": "Personal fan",
-        "airflow": "Up to 200 CFM",
-        "power": "CRAFTSMAN V20",
-        "extras": "Collapsible"
-      },
-      "features": {
-        "cfm_600": false,
-        "variable_speed": true,
-        "ac_power": false,
-        "weather_rated": false
-      },
-      "verdict": "A small collapsible personal fan with variable speed up to 200 CFM, for about $25.",
-      "best_for": "Personal cooling at a workbench or in a vehicle.",
-      "skip_if": "You need to cool a room.",
-      "pros": [
-        "Cheap",
-        "Collapsible",
-        "4.7 stars"
-      ],
-      "cons": [
-        "200 CFM"
-      ]
-    },
-    {
       "asin": "B09QQLTMHM",
       "name": "RYOBI 18V ONE+ Cordless Clamp Fan, Tool Only (RCF18-0)",
       "brand": "RYOBI",
       "model": "RCF18-0",
       "image": "https://m.media-amazon.com/images/I/71TbXZtTHfL._AC_SL1500_.jpg",
       "price_checked": "2026-12-24",
-      "price": 30.18,
+      "price": 35.39,
       "rating": 4.7,
-      "reviews_count": 1226,
+      "reviews_count": 1228,
       "bought": "1K+/mo",
       "specs": {
         "size": "10 cm clamp fan",
@@ -335,113 +265,11 @@
         "International model listing"
       ]
     },
-    {
-      "asin": "B0B28Y87J4",
-      "name": "ohyes 5\" Jobsite Fan for DEWALT 20V Max Battery (DW-08)",
-      "brand": "ohyes",
-      "model": "DW-08",
-      "image": "https://m.media-amazon.com/images/I/51XI7KeOu8L._AC_SX569_.jpg",
-      "price_checked": "2026-12-18",
-      "price": 29.99,
-      "rating": 4.4,
-      "reviews_count": 1361,
-      "bought": "100+/mo",
-      "specs": {
-        "size": "5 in personal fan",
-        "airflow": null,
-        "power": "DEWALT 20V MAX",
-        "extras": "3 speeds"
-      },
-      "features": {
-        "cfm_600": false,
-        "variable_speed": true,
-        "ac_power": false,
-        "weather_rated": false
-      },
-      "verdict": "A tiny fan that runs on DEWALT 20V batteries for about $30.",
-      "best_for": "DEWALT owners who want a cheap personal fan.",
-      "skip_if": "You need to cool more than yourself.",
-      "pros": [
-        "Cheap",
-        "Uses DEWALT batteries",
-        "1,361 reviews"
-      ],
-      "cons": [
-        "5 in",
-        "4.4 stars"
-      ]
-    },
-    {
-      "asin": "B0H14XSGSL",
-      "name": "Paxwrenx 11.5\" Jobsite Fan, 800 CFM, for Milwaukee M18, Hybrid Power (DDTI-F12-003)",
-      "brand": "Paxwrenx",
-      "model": "DDTI-F12-003",
-      "image": "https://m.media-amazon.com/images/I/71psZuB5x1L._AC_SL1500_.jpg",
-      "price_checked": "2026-12-12",
-      "price": 59.79,
-      "rating": 4.6,
-      "reviews_count": 101,
-      "bought": "100+/mo",
-      "specs": {
-        "size": "11.5 in jobsite fan",
-        "airflow": "800 CFM (claimed)",
-        "power": "Milwaukee M18 or AC (hybrid)",
-        "extras": "Variable speed"
-      },
-      "features": {
-        "cfm_600": true,
-        "variable_speed": true,
-        "ac_power": true,
-        "weather_rated": false
-      },
-      "verdict": "A third-party hybrid fan for Milwaukee M18 batteries or AC, claiming 800 CFM with variable speed.",
-      "best_for": "M18 owners who want a cheaper fan than Milwaukee's.",
-      "skip_if": "You want Milwaukee's warranty.",
-      "pros": [
-        "Battery or AC",
-        "Variable speed",
-        "Cheaper than Milwaukee's"
-      ],
-      "cons": [
-        "Only 101 reviews",
-        "Third-party"
-      ]
-    },
-    {
-      "asin": "B0GHF5LL2R",
-      "name": "Ecarke 8\" Cordless Jobsite Fan for Makita 18V, 2-Speed, Tool Only",
-      "brand": "Ecarke",
-      "model": "SKU067800008-US-FBA-5",
-      "image": "https://m.media-amazon.com/images/I/71Ug6gXOaJL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-24",
-      "price": 41.99,
-      "rating": 4.4,
-      "reviews_count": 313,
-      "bought": "50+/mo",
-      "specs": {
-        "size": "8 in fan",
-        "airflow": null,
-        "power": "Makita 18V",
-        "extras": "USB and USB-C charging ports, 50 W brushless"
-      },
-      "features": {
-        "cfm_600": false,
-        "variable_speed": true,
-        "ac_power": false,
-        "weather_rated": false
-      },
-      "verdict": "An 8-inch fan for Makita 18V owners that also charges your phone through USB and USB-C ports.",
-      "best_for": "Makita owners.",
-      "skip_if": "You want a tool-brand fan.",
-      "pros": [
-        "USB charging ports",
-        "Cheap"
-      ],
-      "cons": [
-        "4.4 stars",
-        "Third-party"
-      ]
-    }
+    {"asin": "B0H15565HH", "name": "Paxwrenx 11.5\" Hybrid Jobsite Fan, 800 CFM, for DEWALT 20V MAX Batteries, AC Adapter Included (Bare Tool)", "brand": "Paxwrenx", "model": "11.5 in hybrid (DEWALT 20V)", "image": "https://m.media-amazon.com/images/I/71XWOhAaFvL._AC_SL1500_.jpg", "price": 69.99, "rating": 4.5, "reviews_count": 51, "bought": "200+/mo", "specs": {"size": "11.5 in jobsite fan", "airflow": "800 CFM (claimed)", "power": "DEWALT 20V MAX or AC (hybrid)", "extras": "70-lumen LED light, 120° tilt, 4.4 lb"}, "features": {"cfm_600": true, "variable_speed": true, "ac_power": true, "weather_rated": false}, "verdict": "A hybrid 11.5-inch fan that runs on DEWALT 20V packs or the included AC adapter, with a 1,000 to 2,500 rpm speed dial and a built-in work light.", "best_for": "DEWALT owners who want one fan for battery and wall power.", "skip_if": "You need a weather rating; none is listed.", "pros": ["Runs on DEWALT 20V or AC", "800 CFM claimed", "Built-in 70-lumen LED light"], "cons": ["800 CFM is the maker's figure", "No weather rating listed"]},
+    {"asin": "B0HBV29CCN", "name": "Fallinep Battery Fan for Milwaukee M18, 4 Speeds, AC Adapter, USB-A/USB-C Output, LED Light, IP54 (No Battery)", "brand": "Fallinep", "model": "M18 fan", "image": "https://m.media-amazon.com/images/I/71dK46WPUHL._AC_SL1500_.jpg", "price": 99.99, "rating": 4.4, "reviews_count": 140, "bought": "400+/mo", "specs": {"size": "Jobsite fan, 11.4 x 7.8 x 13.5 in", "airflow": null, "power": "Milwaukee M18 or AC", "extras": "IP54, 4 speeds, USB-A/USB-C output, 270° tilt, 4 lb"}, "features": {"cfm_600": false, "variable_speed": true, "ac_power": true, "weather_rated": true}, "verdict": "A Milwaukee M18 fan that also runs on its AC adapter, with four speeds, an IP54 rating and USB ports for charging a phone.", "best_for": "M18 owners who want a weather-rated fan that also charges a phone.", "skip_if": "You want an airflow figure; the listing gives none.", "pros": ["Runs on M18 or AC", "IP54 rated", "USB-A and USB-C output"], "cons": ["$99.99", "No CFM rating listed"]},
+    {"asin": "B07SWJQ3MJ", "name": "Kobalt 24V Max Hybrid Jobsite Fan, Up to 600 CFM (Battery Not Included)", "brand": "Kobalt", "model": "24V Max hybrid", "image": "https://m.media-amazon.com/images/I/41Zg4PssIrL._AC_.jpg", "price": 108.99, "rating": 4.7, "reviews_count": 56, "specs": {"size": "Jobsite fan", "airflow": "Up to 600 CFM", "power": "Kobalt 24V Max or AC (hybrid)", "extras": "240° head rotation, 3 speeds, 5.5 lb"}, "features": {"cfm_600": true, "variable_speed": true, "ac_power": true, "weather_rated": false}, "verdict": "Kobalt's 24V hybrid fan moves up to 600 CFM on a battery or plugged in; the listing claims up to 60 hours on low with a 4.0Ah pack.", "best_for": "Kobalt 24V owners who want a full-size jobsite fan.", "skip_if": "You don't already own Kobalt 24V batteries.", "pros": ["4.7 stars", "Up to 600 CFM", "Battery or AC"], "cons": ["$108.99, sold by a third-party store when we checked", "Battery sold separately"]},
+    {"asin": "B0FQMKBJ72", "name": "AEROZY Battery Fan for DEWALT 20V Max, Stepless Speed, LED Light, USB Output, IP54 (Bare Tool)", "brand": "AEROZY", "model": "DEWALT 20V fan", "image": "https://m.media-amazon.com/images/I/91tZ+H94TOL._AC_SL1500_.jpg", "price": 59.99, "rating": 4.2, "reviews_count": 55, "specs": {"size": "Table/jobsite fan, 12.6 x 10.6 x 16.5 in", "airflow": null, "power": "DEWALT 20V MAX", "extras": "IP54, stepless 1,300-2,300 rpm, 180° tilt, USB output"}, "features": {"cfm_600": false, "variable_speed": true, "ac_power": false, "weather_rated": true}, "verdict": "A DEWALT 20V fan with a stepless speed dial, an IP54 rating, an LED light and a USB port for topping up a phone.", "best_for": "DEWALT owners who want a weather-rated fan for about $60.", "skip_if": "You want to plug it into the wall; it runs on battery only.", "pros": ["IP54 rated", "Stepless 1,300-2,300 rpm", "USB output"], "cons": ["4.2 stars", "No AC adapter", "6.4 lb"]},
+    {"asin": "B0F4R7W2L7", "name": "DeForce Tempest Battery Fan for DEWALT 20V Max, Variable Speed, Optional Corded Use, LED Light, IP54 (6601)", "brand": "DeForce", "model": "6601", "image": "https://m.media-amazon.com/images/I/817ex4TEmcL._AC_SL1500_.jpg", "price": 74.99, "rating": 4.3, "reviews_count": 662, "specs": {"size": "Jobsite fan, 11.4 x 7.9 x 15.8 in", "airflow": null, "power": "DEWALT 20V MAX or AC cord", "extras": "IP54, 1,300-2,200 rpm, 180° tilt, LED light, 5.9 lb"}, "features": {"cfm_600": false, "variable_speed": true, "ac_power": true, "weather_rated": true}, "verdict": "A DEWALT 20V fan that also runs from its included cord, with a 1,300 to 2,200 rpm speed range, IP54 sealing and a work light.", "best_for": "DEWALT owners who want battery and corded use in one fan.", "skip_if": "You need an airflow figure; the listing gives none.", "pros": ["662 reviews at 4.3 stars", "Battery or corded", "IP54 rated"], "cons": ["No CFM rating listed", "5.9 lb"]}
   ],
   "avoid": [
     {
@@ -454,11 +282,11 @@
       "rating": 4.1,
       "reviews_count": 24,
       "flag": "Claims 1,500 CFM from a 12-inch battery fan",
-      "verdict": "A 12-inch DEWALT-battery fan that claims more airflow than DEWALT's and FLEX's own jobsite fans.",
+      "verdict": "A 12-inch DEWALT-battery fan that claims more airflow than FLEX's own brushless jobsite fan.",
       "reasons": [
-        "It claims 'up to 1500CFM' from a 12-inch fan, more than double DEWALT's 650 CFM DCE512B and well above FLEX's 1,100 CFM brushless fan.",
+        "It claims 'up to 1500CFM' from a 12-inch fan, well above FLEX's 1,100 CFM brushless fan and nearly double the 800 CFM claimed for the 11.5-inch Paxwrenx here.",
         "No test standard or air speed is given to back the number.",
-        "It's rated 4.1 stars on 24 reviews; DEWALT's own fan is rated 4.8 on 8,409."
+        "It's rated 4.1 stars on 24 reviews; the FLEX FX5471-Z is rated 4.9."
       ]
     }
   ],
@@ -473,7 +301,7 @@
     },
     {
       "q": "How long will a battery last?",
-      "a": "Small fans run for hours on low. DEWALT lists up to 4.5 hours for the DCE512B and CRAFTSMAN up to 8 hours on high for the CMCE001B, depending on the battery."
+      "a": "Small fans run for hours on low. Paxwrenx lists up to 5.5 hours on a 4.0Ah pack for its 11.5-inch fan and CRAFTSMAN up to 8 hours on high for the CMCE001B, depending on the battery."
     },
     {
       "q": "Why IP54?",

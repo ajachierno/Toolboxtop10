@@ -6,9 +6,9 @@
  "slug": "oscillating-spindle-sanders",
  "title": "The 10 Best Oscillating Spindle Sanders",
  "subtitle": "Benchtop and portable spindle sanders for smoothing curves, arcs and band-saw cuts, ranked from live Amazon data.",
- "intro": "An oscillating spindle sander smooths curved edges (band-saw cuts, cabriole legs, templates) by spinning a sanding sleeve that also moves up and down, so it doesn't burn or groove the wood. We ranked 10 best-sellers on rating, review volume and features (variable speed, a cast iron table, a belt attachment for straight and convex edges, and a beveling table). Benchtop sanders are the norm; WEN and Triton also make portable ones that clamp upside down. They run from about $56 for WEN's portable HA5932 to $770 for JET's benchtop JBOS-5.",
- "data_captured": "2026-12-22",
- "audited": "2026-11-28",
+ "intro": "An oscillating spindle sander smooths curved edges (band-saw cuts, cabriole legs, templates) by spinning a sanding sleeve that also moves up and down, so it doesn't burn or groove the wood. We ranked 10 best-sellers on rating, review volume and features (variable speed, a cast iron table, a belt attachment for straight and convex edges, and a beveling table). Benchtop sanders are the norm; WEN and Triton also make portable ones that clamp upside down. They run from about $56 for WEN's portable HA5932 to $2,049 for JET's floor-standing JOSS-S.",
+ "data_captured": "2026-12-24",
+ "audited": "2026-12-24",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -48,7 +48,7 @@
     "name": "WEN HA5932",
     "price": 55.72,
     "rating": 4.5,
-    "reviews_count": 1272,
+    "reviews_count": 1274,
     "reason": "The cheapest sander here and the most versatile: use it handheld on work too big to lift, or clamp it upside down to the bench, with variable speed, four spindles, clamps and an edge guide.",
     "amazon_url": "https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -169,7 +169,7 @@
    "price": 55.72,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1272,
+   "reviews_count": 1274,
    "score": 80,
    "award": "Best Budget",
    "best_for": "Small shops and large workpieces.",
@@ -203,47 +203,6 @@
   },
   {
    "rank": 4,
-   "asin": "B0FQ1FK2BP",
-   "name": "VEVOR Oscillating Belt and Spindle Sander, 2400RPM, 5 Sleeves & 24\" x 3.86\" Belt",
-   "brand": "VEVOR",
-   "model": "Belt and spindle",
-   "price": 106.81,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 86,
-   "score": 79,
-   "award": null,
-   "best_for": "A budget combo sander with bevel capability.",
-   "bought_last_month": "50+/mo",
-   "verdict": "A belt-and-spindle combo with a tilting table, five sleeves, a 24-inch belt and onboard storage, for about $42 less than Woodskil's combo.",
-   "pros": [
-    "Belt and spindle",
-    "Tilting table",
-    "About $42 less than Woodskil's combo"
-   ],
-   "cons": [
-    "Single speed",
-    "4.1 stars"
-   ],
-   "specs": {
-    "type": "Belt and spindle combo",
-    "motor": "4 A",
-    "speed": "2,400 rpm, 5/8-in stroke",
-    "sleeves": "5, 1/2 to 2 in",
-    "table": "Tilting"
-   },
-   "features": {
-    "variable": false,
-    "cast_iron": false,
-    "belt": true,
-    "bevel": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71pOO82bxiL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FQ1FK2BP?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/oscillating-spindle-sanders.html#B0FQ1FK2BP"
-  },
-  {
-   "rank": 5,
    "asin": "B07M79PN4K",
    "name": "WEN AT6535 3.5-Amp Oscillating Spindle Sander with Extra Large Beveling Table",
    "brand": "WEN",
@@ -251,7 +210,7 @@
    "price": 209.66,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 180,
+   "reviews_count": 181,
    "score": 78,
    "award": null,
    "best_for": "Sanding beveled curves.",
@@ -284,7 +243,7 @@
    "page_url": "https://toolboxtop10.com/oscillating-spindle-sanders.html#B07M79PN4K"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B07KKXNWWX",
    "name": "WEN 6510T 3.5 Amp Oscillating Spindle Sander",
    "brand": "WEN",
@@ -325,7 +284,7 @@
    "page_url": "https://toolboxtop10.com/oscillating-spindle-sanders.html#B07KKXNWWX"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B07TTF589H",
    "name": "Triton TSPSP650 650W Portable Oscillating Spindle Sander",
    "brand": "Triton",
@@ -366,7 +325,7 @@
    "page_url": "https://toolboxtop10.com/oscillating-spindle-sanders.html#B07TTF589H"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B0015B9G0S",
    "name": "RIDGID EB4424 Oscillating Edge Belt / Spindle Sander",
    "brand": "RIDGID",
@@ -407,7 +366,7 @@
    "page_url": "https://toolboxtop10.com/oscillating-spindle-sanders.html#B0015B9G0S"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0D89VP5KP",
    "name": "Woodskil Variable Speed Oscillating Belt and Spindle Sander, 4x24\" Belt",
    "brand": "Woodskil",
@@ -448,7 +407,7 @@
    "page_url": "https://toolboxtop10.com/oscillating-spindle-sanders.html#B0D89VP5KP"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B0D89QNYVM",
    "name": "Woodskil Variable Speed Oscillating Spindle Sander for Wood, 4A (OSM-1V)",
    "brand": "Woodskil",
@@ -487,6 +446,48 @@
    "image": "https://m.media-amazon.com/images/I/61ueM7BVRXL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0D89QNYVM?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/oscillating-spindle-sanders.html#B0D89QNYVM"
+  },
+  {
+   "rank": 10,
+   "asin": "B00XRNBYNO",
+   "name": "JET JOSS-S Floor Oscillating Spindle Sander, 1 HP, 1,720 RPM, 115V",
+   "brand": "JET",
+   "model": "JOSS-S",
+   "price": 2049.0,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 6,
+   "score": 58,
+   "award": null,
+   "best_for": "Shops that sand curves all day.",
+   "bought_last_month": null,
+   "verdict": "JET's floor-standing shop sander: a 1 HP motor, a 1-1/2-inch stroke, ten spindles from 1/4 to 4 inches, and a 24.5-inch table that tilts 45 degrees forward.",
+   "pros": [
+    "Ten spindles, 1/4 to 4 in",
+    "Table tilts 45° forward and 15° back",
+    "Worm gear runs in an oil bath"
+   ],
+   "cons": [
+    "$2,049",
+    "216 lb",
+    "6 reviews"
+   ],
+   "specs": {
+    "type": "Floor-standing spindle sander",
+    "motor": "1 HP, 15 A",
+    "speed": "1,720 rpm, 1-1/2-in stroke",
+    "sleeves": "10 spindles, 1/4 to 4 in",
+    "table": "24.5 x 24.5 in, tilts 45° forward / 15° back"
+   },
+   "features": {
+    "variable": false,
+    "cast_iron": false,
+    "belt": false,
+    "bevel": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61B5-EAKCoL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00XRNBYNO?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/oscillating-spindle-sanders.html#B00XRNBYNO"
   }
  ],
  "avoid": [
@@ -535,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "note": "Full audit. Removed the VEVOR belt and spindle combo, which Amazon lists as unavailable, and added JET's floor-standing JOSS-S ($2,049). All other picks kept; prices, ratings and review counts re-checked."
+  },
   {
    "date": "2026-12-22",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

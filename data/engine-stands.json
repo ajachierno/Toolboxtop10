@@ -2,10 +2,11 @@
   "slug": "engine-stands",
   "title": "The 10 Best Engine Stands",
   "subtitle": "Rotating engine stands for rebuilds and swaps, ranked from live Amazon data.",
-  "intro": "An engine stand holds a pulled engine at working height and lets you roll it over to get at the bottom end. Amazon's best-sellers run from 750 lb stands around $70 to 2,000 lb folding stands near $170, with pro self-locking stands above $400. We ranked 10 on star rating, review volume, and features (1,000 lb or more capacity, a folding frame, locking casters, a tool tray, and self-locking rotation).",
-  "data_captured": "2026-12-21",
-  "audited": "2026-11-07",
+  "intro": "An engine stand holds a pulled engine at working height and lets you roll it over to get at the bottom end. Amazon's best-sellers run from 750 lb stands around $70 to 2,000 lb folding stands near $170, with geared stands above $300. We ranked 10 on star rating, review volume, and features (1,000 lb or more capacity, a folding frame, locking casters, a tool tray, and self-locking rotation).",
+  "data_captured": "2026-12-24",
+  "audited": "2026-12-24",
   "changelog": [
+    {"date": "2026-12-24", "note": "Full audit. Removed the Performance Tool W41025, the YELLOW JACKET 1/2-ton stand and the Jackco 71000R, which fell out of Amazon's best-sellers. Added the MOTOOS 1,000 lb stand ($69.99), the JEGS 80102 geared stand ($321.98) and the BIG RED TAM25671-2 ($129.10)."},
     {"date": "2026-12-22", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 750 lb Stand rose from $65.90 to $71.90."},
     {"date": "2026-12-21", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-17", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 750 lb Stand rose from $60.90 to $65.90."},
@@ -90,8 +91,8 @@
       "price_checked": "2026-12-24",
       "price": 71.90,
       "rating": 4.5,
-      "reviews_count": 594,
-      "bought": "1K+/mo",
+      "reviews_count": 597,
+      "bought": "900+/mo",
       "specs": {
         "capacity": "750 lb",
         "casters": "4 (1 locking)",
@@ -125,7 +126,7 @@
       "price_checked": "2026-12-24",
       "price": 105.90,
       "rating": 3.6,
-      "reviews_count": 339,
+      "reviews_count": 341,
       "bought": "200+/mo",
       "specs": {
         "capacity": "1,500 lb",
@@ -147,7 +148,7 @@
         "Folds to 14.8 in. wide"
       ],
       "cons": [
-        "3.6 stars, tied for the second-lowest rating on this list",
+        "3.6 stars, the lowest rating on this list",
         "62 lb; heavier to set up than the 750 lb stands"
       ]
     },
@@ -192,7 +193,7 @@
       "brand": "Tolpassa", "model": "Y-2000LBSFDJZJ-RED",
       "image": "https://m.media-amazon.com/images/I/61pO6gZ9jIL._AC_SL1500_.jpg",
       "price_checked": "2026-12-24",
-      "price": 161.99, "rating": 3.6, "reviews_count": 11,
+      "price": 161.99, "rating": 3.8, "reviews_count": 12,
       "specs": { "capacity": "2,000 lb", "casters": "6 swivel", "storage": "Folding frame", "weight": null },
       "features": { "high_capacity": true, "folding": true, "locking_casters": false, "tool_tray": false, "self_locking": false },
       "verdict": "The highest-capacity stand here: a powder-coated Q235 steel folding stand rated for 2,000 lb, on six swivel casters with a U-shaped base and a 360° head turned by a twist handle.",
@@ -251,55 +252,6 @@
       ]
     },
     {
-      "asin": "B001DKSQX4",
-      "name": "Performance Tool W41025 1,000 lb Rotating Vehicle Engine Stand",
-      "brand": "Performance Tool",
-      "model": "W41025",
-      "image": "https://m.media-amazon.com/images/I/61MoNE0kpaL._AC_SX425_.jpg",
-      "price_checked": "2026-12-24",
-      "price": 161.77,
-      "rating": 4.3,
-      "reviews_count": 288,
-      "specs": {
-        "capacity": "1,000 lb",
-        "casters": "Swivel casters",
-        "storage": "Fixed frame",
-        "weight": "30.4 lb"
-      },
-      "features": {
-        "high_capacity": true,
-        "folding": false,
-        "locking_casters": false,
-        "tool_tray": false,
-        "self_locking": false
-      },
-      "verdict": "A light, 30-pound stand rated for 1,000 lb, with a head that rotates 360 degrees and locks in six positions.",
-      "pros": [
-        "Head locks in six positions",
-        "Fully adjustable mounting head",
-        "Lightest stand here at 30.4 lb"
-      ],
-      "cons": [
-        "Only one was left in stock when we checked",
-        "No caster brakes listed"
-      ]
-    },
-    {
-      "asin": "B0G7ZGFSZY",
-      "name": "YELLOW JACKET 1,000 lb Rotating Engine Stand, 360° Head, 4 Adjustable Arms, Swivel Casters, Steel Triangular Base",
-      "brand": "YELLOW JACKET", "model": "1/2 ton stand",
-      "image": "https://m.media-amazon.com/images/I/51ZSyTaxBSL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-05",
-      "price": 89.99, "rating": 5.0, "reviews_count": 1,
-      "specs": { "capacity": "1,000 lb", "casters": "Swivel casters", "storage": "Fixed frame", "weight": null },
-      "features": { "high_capacity": true, "folding": false, "locking_casters": false, "tool_tray": false, "self_locking": false },
-      "verdict": "A 1,000 lb steel stand with a 360° head, four adjustable arms, swivel casters and a triangular base, for about $90.",
-      "best_for": "Car-engine rebuilds and teardowns on a budget.",
-      "skip_if": "You want a folding frame or caster locks; the listing lists neither.",
-      "pros": ["1,000 lb rating for about $90", "360° head, 4 adjustable arms", "5.0 stars"],
-      "cons": ["Stand weight and caster count not listed", "No model number on the listing"]
-    },
-    {
       "asin": "B0FSKJYK19",
       "name": "Maxority 1,500 lb Cast Iron Heavy-Duty Foldable Engine Motor Stand, 5 Casters",
       "brand": "Maxority",
@@ -333,41 +285,9 @@
         "Vague on what its \"secure locking mechanisms\" are"
       ]
     },
-    {
-      "asin": "B078HNR8LF",
-      "name": "Jackco Professional 1,000 lb Rotating Engine Stand with Tool Tray, 71000R",
-      "brand": "Jackco",
-      "model": "71000R",
-      "image": "https://m.media-amazon.com/images/I/71aEyfytWiL._AC_SX425_.jpg",
-      "price_checked": "2026-12-24",
-      "price": 439.95,
-      "rating": 4.4,
-      "reviews_count": 45,
-      "specs": {
-        "capacity": "1,000 lb",
-        "casters": "Front locking swivel",
-        "storage": "Fixed frame",
-        "weight": "95 lb"
-      },
-      "features": {
-        "high_capacity": true,
-        "folding": false,
-        "locking_casters": true,
-        "tool_tray": true,
-        "self_locking": true
-      },
-      "verdict": "A pro-shop stand with self-locking rotation: the engine stays put at any angle without a pin. It adds a tool tray and front locking casters on a 95-pound frame.",
-      "pros": [
-        "Self-locking rotation holds the engine at any angle",
-        "Built-in tool tray and front locking casters",
-        "Heavy 95 lb steel frame"
-      ],
-      "cons": [
-        "About $440, nearly three times the Big Red T25671",
-        "1,000 lb capacity is below the 1,500 lb imports"
-      ],
-      "premium": true
-    }
+    {"asin": "B0CDC224VB", "name": "MOTOOS 1,000 lb Rotating Engine Stand with 360° Head and 4 Adjustable Arms", "brand": "MOTOOS", "model": "RD-33007646-2307", "image": "https://m.media-amazon.com/images/I/61WfO-ZvhHL._AC_SL1500_.jpg", "price": 69.99, "rating": 4.2, "reviews_count": 29, "specs": {"capacity": "1,000 lb", "casters": "4 swivel wheels", "storage": "Fixed frame", "weight": "45.4 lb"}, "features": {"high_capacity": true, "folding": false, "locking_casters": false, "tool_tray": false, "self_locking": false}, "verdict": "A basic 1,000 lb stand with four adjustable arms, a 360-degree head and four swivel wheels, for about $70.", "best_for": "Occasional engine work on a tight budget.", "skip_if": "You want caster brakes; none are listed.", "pros": ["$69.99", "1,000 lb capacity", "360° rotating head"], "cons": ["No caster brakes listed", "29 reviews"]},
+    {"asin": "B082P87DRF", "name": "JEGS 80102 Geared Rotating Engine Stand, 1,500 lb, Folds for Vertical Storage", "brand": "JEGS", "model": "80102", "image": "https://m.media-amazon.com/images/I/61+-Ju-EEcL._AC_SL1500_.jpg", "price": 321.98, "rating": 3.7, "reviews_count": 34, "premium": true, "specs": {"capacity": "1,500 lb", "casters": null, "storage": "Folds for vertical storage", "weight": "97.7 lb"}, "features": {"high_capacity": true, "folding": true, "locking_casters": false, "tool_tray": false, "self_locking": false}, "verdict": "A 1,500 lb stand with a geared rotating head, an adjustable 360-degree mounting head and a square-tube frame that folds upright for storage.", "best_for": "Heavy blocks you want to turn with a gear instead of by hand.", "skip_if": "You want a well-rated stand; it holds 3.7 stars.", "pros": ["Geared rotating head", "1,500 lb capacity", "Folds for storage"], "cons": ["3.7 stars", "$321.98", "97.7 lb"]},
+    {"asin": "B0DNGMX2B9", "name": "BIG RED TAM25671-2 5/8 Ton (1,250 lb) Rotating Engine Stand with Tool Storage Tray", "brand": "BIG RED", "model": "TAM25671-2", "image": "https://m.media-amazon.com/images/I/6127gb8STvL._AC_SL1500_.jpg", "price": 129.1, "rating": 4.3, "reviews_count": 11, "specs": {"capacity": "1,250 lb", "casters": "2 front swivel casters", "storage": "Fixed frame", "weight": "60.5 lb"}, "features": {"high_capacity": true, "folding": false, "locking_casters": false, "tool_tray": true, "self_locking": false}, "verdict": "BIG RED's 1,250 lb stand with a built-in steel tool tray and a handle-turned 360-degree head, about $31 less than the T25671 here.", "best_for": "Buyers who want BIG RED's tray design for less.", "skip_if": "You want a frame that folds.", "pros": ["Steel tool tray", "1,250 lb capacity", "About $31 less than the T25671"], "cons": ["Fixed frame", "11 reviews"]}
   ],
   "avoid": [
     {
@@ -409,7 +329,7 @@
     },
     {
       "q": "Why does self-locking rotation matter?",
-      "a": "On a basic stand you pull a pin, rotate, and re-pin; the engine can swing if it's off-balance. A self-locking or geared head, like the Jackco's, holds the engine at any angle, which is safer with a heavy, top-heavy block."
+      "a": "On a basic stand you pull a pin, rotate, and re-pin; the engine can swing if it's off-balance. A self-locking or geared head holds the engine at any angle, which is safer with a heavy, top-heavy block. The JEGS 80102 here has a geared head."
     }
   ]
 }
