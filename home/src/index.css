@@ -266,7 +266,7 @@ main { padding-bottom: 72px; }
 .trust { padding: var(--s4); border-radius: var(--r); border: 1px solid var(--line); background: var(--surface); }
 .trust h3 { margin: 0 0 6px; font-size: 16px; }
 .trust p { font-size: 14px; color: var(--ink-2); margin: 0 0 8px; }
-.trust .big { font-size: 36px; font-weight: 800; color: var(--gold); margin: 0; line-height: 1; }
+.trust .big { display: block; font-size: 36px; font-weight: 800; color: var(--gold); margin: 0; line-height: 1; }
 .updates.mini a { padding: 6px 0; } .updates.mini span { font-size: 13px; }
 .report { display: inline-block; margin-top: 8px; font-size: 13px; color: var(--muted); text-decoration: underline; }
 @media (max-width: 1100px) { .trust-grid { grid-template-columns: 1fr 1fr; } }

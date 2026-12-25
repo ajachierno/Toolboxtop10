@@ -243,8 +243,7 @@ export function Trust() {
         </div>
         <div className="trust">
           <h3>Just audited</h3>
-          <p className="big">{audited}</p>
-          <p>rankings fully re-checked between {fmtDate(since)} and {fmtDate(data.captured)}.</p>
+          <p><span className="big">{audited}</span> rankings fully re-checked between {fmtDate(since)} and {fmtDate(data.captured)}.</p>
           <ul className="updates mini">
             {updates.slice(0, 3).map((u, i) => (
               <li key={i}><a href={rankUrl(u.page.slug)}><span>{u.note}</span><small>{u.page.type} · {fmtDate(u.date)}</small></a></li>
