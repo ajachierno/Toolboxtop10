@@ -18,6 +18,7 @@ from pathlib import Path
 
 import price_tracker  # price-tracker hub, monthly reports and data downloads (same folder)
 import best_of  # Best of 2026 table: live awards until the freeze, then data/best-of-2026.json (same folder)
+import analytics_gate  # Cloudflare Web Analytics, off in restricted regions (same file in both site repos)
 import policy_text  # wording of the privacy policy and terms (same file in both site repos)
 import request_form  # home-page request form that posts to the site-requests Worker (same folder)
 import listing_age  # review counts weighted by how long a listing has been on Amazon (same folder)
@@ -823,6 +824,7 @@ def jsonld(*objs):
 
 
 _TRACKING_FORMATS = {
+    "cloudflare_beacon_token": r"[0-9a-f]{32}",
     "ga4_measurement_id": r"G-[A-Z0-9]{4,16}",
     "google_site_verification": r"[A-Za-z0-9_-]{20,100}",
     "bing_site_verification": r"[A-F0-9]{32}",
@@ -859,6 +861,8 @@ def tracking_head(ids, is_home):
         tags.append(f'<meta name="msvalidate.01" content="{ids["bing_site_verification"]}">')
     if is_home and ids.get("pinterest_site_verification"):
         tags.append(f'<meta name="p:domain_verify" content="{ids["pinterest_site_verification"]}">')
+    if ids.get("cloudflare_beacon_token"):
+        tags.append(analytics_gate.tag(ids["cloudflare_beacon_token"]))
     if ids.get("ga4_measurement_id"):
         gid = ids["ga4_measurement_id"]
         tags.append(f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>\n'

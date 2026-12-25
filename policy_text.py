@@ -7,7 +7,7 @@ and bump the date. Request retention (RETENTION_DAYS) is enforced by the site-re
 """
 import html
 
-PRIVACY_UPDATED = "2026-12-24"
+PRIVACY_UPDATED = "2026-12-25"
 TERMS_UPDATED = "2026-12-21"
 RETENTION_DAYS = 90
 
@@ -45,7 +45,14 @@ def privacy(brand, email, saved_choice, disclosure_html):
     browser and is never sent to us. Clearing this site's data in your browser removes it.</p>
 
     <h2>Analytics</h2>
-    <p>We don't use any analytics or visitor tracking tools on this site.</p>
+    <p>We use Cloudflare Web Analytics in some places to count page views. It doesn't set cookies. We see
+    totals such as page views, referring sites, browsers and countries, not individual visitors. Where it
+    runs, Cloudflare receives your IP address and details of the page you're viewing.</p>
+    <p>We don't load it for visitors who appear to be in California, the European Economic Area, the UK or
+    Switzerland, or when we can't tell where a visitor is. To check, each page asks a small Cloudflare
+    service that works out your rough location from your IP address and answers yes or no. We don't store
+    your IP address or location from that check. Location by IP address can be wrong, for example if you
+    use a VPN.</p>
 
     <h2>Hosting</h2>
     <p>The site is hosted on GitHub Pages. Like any web host, GitHub records technical details of each
@@ -72,7 +79,7 @@ def privacy(brand, email, saved_choice, disclosure_html):
     Email <a href="mailto:{m}">{m}</a> from the address you used on the form.</p>
     <p>If you're in the UK or the European Economic Area: we use request form details because you asked us
     to act on your request, and IP addresses because we have a legitimate interest in stopping abuse of the
-    form. The services above may process data in the United States. You can object to our use of your
+    form and in checking where analytics should stay off. The services above may process data in the United States. You can object to our use of your
     data, and you can complain to your local data protection authority.</p>
 
     <h2>Children</h2>
