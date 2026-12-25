@@ -823,7 +823,6 @@ def jsonld(*objs):
 
 
 _TRACKING_FORMATS = {
-    "cloudflare_beacon_token": r"[0-9a-f]{32}",
     "ga4_measurement_id": r"G-[A-Z0-9]{4,16}",
     "google_site_verification": r"[A-Za-z0-9_-]{20,100}",
     "bing_site_verification": r"[A-F0-9]{32}",
@@ -860,9 +859,6 @@ def tracking_head(ids, is_home):
         tags.append(f'<meta name="msvalidate.01" content="{ids["bing_site_verification"]}">')
     if is_home and ids.get("pinterest_site_verification"):
         tags.append(f'<meta name="p:domain_verify" content="{ids["pinterest_site_verification"]}">')
-    if ids.get("cloudflare_beacon_token"):
-        tags.append("<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
-                    f"data-cf-beacon='{{\"token\": \"{ids['cloudflare_beacon_token']}\"}}'></script>")
     if ids.get("ga4_measurement_id"):
         gid = ids["ga4_measurement_id"]
         tags.append(f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>\n'
@@ -2713,17 +2709,14 @@ def build_disclosure(site):
 
 
 def build_privacy(site):
-    analytics = None
     if TRACKING.get("ga4_measurement_id"):  # cookies: policy_text's "no cookies" section would be wrong
         raise SystemExit("Google Analytics sets cookies: rewrite policy_text.privacy() and add consent for UK/EU "
                          "visitors before turning on ga4_measurement_id")
-    if not TRACKING.get("cloudflare_beacon_token"):
-        analytics = "<p>We don't run any analytics on this site.</p>"
     _policy_page(site, "privacy", "Privacy policy",
                  f"What {site['brand']} collects, how the request form uses your email address, and how to have "
                  f"it deleted.",
                  policy_text.privacy(site["brand"], site["contact_email"], "which battery platform you own",
-                                     'See our <a href="disclosure.html">affiliate disclosure</a>.', analytics)
+                                     'See our <a href="disclosure.html">affiliate disclosure</a>.')
                  + f"""
     <p class="muted">Last updated {_policy_date("privacy")}.</p>""")
 

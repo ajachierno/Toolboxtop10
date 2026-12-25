@@ -8,7 +8,7 @@ docs/index.json, llms.txt, the price tracker and the classic home (docs/index-cl
    local build, never from the live site.
 2. Copies home/ to a build folder outside OneDrive (node_modules must not sync), runs `npm ci`
    when package-lock.json changes, then `npm run build` (Vite + prerendered HTML).
-3. Adds build.py's tracking tags (Cloudflare beacon, site verification) and writes docs/index.html,
+3. Adds build.py's head tags (site verification) and writes docs/index.html,
    with the scripts and CSS in docs/home-assets/.
 
 If any step fails it prints a WARNING and keeps the last good docs/index.html. Only when no React
@@ -119,7 +119,7 @@ def prune_assets(keep):
 
 
 def finish(html, b):
-    """build.py's own tracking tags (analytics beacon, site verification) replace the placeholder."""
+    """build.py's own head tags (site verification) replace the placeholder."""
     if "<!--tracking-->" not in html:
         raise RuntimeError("built page has no <!--tracking--> placeholder")
     html = html.replace("<!--tracking-->", b.tracking_head(b.TRACKING, True).strip(), 1)

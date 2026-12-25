@@ -7,17 +7,14 @@ and bump the date. Request retention (RETENTION_DAYS) is enforced by the site-re
 """
 import html
 
-PRIVACY_UPDATED = "2026-12-21"
+PRIVACY_UPDATED = "2026-12-24"
 TERMS_UPDATED = "2026-12-21"
 RETENTION_DAYS = 90
 
 
-def privacy(brand, email, saved_choice, disclosure_html, analytics_html=None):
+def privacy(brand, email, saved_choice, disclosure_html):
     """saved_choice: what the home page remembers, e.g. "the smart home system you picked"."""
     b, m = html.escape(brand), html.escape(email)
-    analytics = analytics_html or """
-    <p>We use Cloudflare Web Analytics to count page views. It doesn't set cookies, and we see totals such
-    as page views, referring sites and countries, not individual visitors.</p>"""
     return f"""
     <p>{b} has no accounts, no comments and no newsletter. The only personal information we ask for is
     the email address on the request form, and using that form is optional.</p>
@@ -47,7 +44,8 @@ def privacy(brand, email, saved_choice, disclosure_html, analytics_html=None):
     browser remembers {html.escape(saved_choice)} so it's still set next time. That choice stays in your
     browser and is never sent to us. Clearing this site's data in your browser removes it.</p>
 
-    <h2>Analytics</h2>{analytics}
+    <h2>Analytics</h2>
+    <p>We don't use any analytics or visitor tracking tools on this site.</p>
 
     <h2>Hosting</h2>
     <p>The site is hosted on GitHub Pages. Like any web host, GitHub records technical details of each
