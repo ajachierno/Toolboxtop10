@@ -7,8 +7,8 @@
  "title": "The 10 Best Cordless Framing Nailers",
  "subtitle": "Battery-powered framing nailers for decks, sheds and remodels, ranked from live Amazon data.",
  "intro": "Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from Makita, Metabo HPT, CRAFTSMAN, RYOBI and FLEX on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.",
- "data_captured": "2026-12-24",
- "audited": "2026-12-18",
+ "data_captured": "2026-12-25",
+ "audited": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -309,7 +309,7 @@
    "price": 329.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 64,
+   "reviews_count": 66,
    "score": 69,
    "award": null,
    "best_for": "RYOBI ONE+ owners who frame with 21-degree plastic-strip nails.",
@@ -343,6 +343,47 @@
   },
   {
    "rank": 8,
+   "asin": "B0DDLH4WSP",
+   "name": "Paslode Cordless Xpro 30 Degree Framing Nailer 906800, No Compressor",
+   "brand": "Paslode",
+   "model": "906800",
+   "price": 349.0,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 74,
+   "score": 68,
+   "award": null,
+   "best_for": "Framers who want the lightest nailer on this page and already buy Paslode fuel cells.",
+   "bought_last_month": null,
+   "verdict": "A fuel-cell framing nailer: the battery fires the spark and a disposable fuel cell drives the nail, so there's no compressor or hose. Paslode lists it at 7.9 lb and 6,000 shots per charge.",
+   "pros": [
+    "7.9 lb, the lightest weight listed on this page",
+    "Listed at 6,000 shots per battery charge",
+    "No compressor or hose"
+   ],
+   "cons": [
+    "Needs Paslode fuel cells as well as a charged battery",
+    "The listing gives no nail length range and doesn't say what's in the box",
+    "Sold by a third-party store (USA Tool Depot) when we checked"
+   ],
+   "specs": {
+    "angle": "30°",
+    "nails": null,
+    "weight": "7.9 lb (listing claim)",
+    "platform": "Paslode battery plus fuel cell",
+    "included": null
+   },
+   "features": {
+    "kit": false,
+    "light": false,
+    "long_warranty": false
+   },
+   "image": "https://m.media-amazon.com/images/I/51d0BBhw4iL._SL1200_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DDLH4WSP?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-framing-nailers.html#B0DDLH4WSP"
+  },
+  {
+   "rank": 9,
    "asin": "B0FBXC9L4G",
    "name": "CRAFTSMAN V20 Brushless Cordless 30° Framing Nailer, Tool Only (CMCN630PTB)",
    "brand": "CRAFTSMAN",
@@ -380,47 +421,6 @@
    "image": "https://m.media-amazon.com/images/I/71uwytIFAJL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FBXC9L4G?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/cordless-framing-nailers.html#B0FBXC9L4G"
-  },
-  {
-   "rank": 9,
-   "asin": "B0CM9QFS4V",
-   "name": "RYOBI ONE+ HP 18V Brushless Cordless AirStrike 30° Framing Nailer, Tool Only (PBL350B)",
-   "brand": "RYOBI",
-   "model": "PBL350B",
-   "price": 328.0,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 44,
-   "score": 64,
-   "award": null,
-   "best_for": "RYOBI ONE+ owners who want a 30-degree framer without a compressor.",
-   "bought_last_month": "50+/mo",
-   "verdict": "RYOBI's brushless ONE+ HP framer for people already on RYOBI 18V batteries. The listing claims up to 750 nails per charge on a 4.0Ah battery, with sequential and contact modes and tool-free depth adjustment.",
-   "pros": [
-    "Takes clipped or full head nails up to 3-1/2 in",
-    "Sequential and contact modes",
-    "$328, the cheapest bare framer here, a dollar under the PBL345B"
-   ],
-   "cons": [
-    "Sold by a third-party seller, not Amazon",
-    "4.3 stars",
-    "Bare tool"
-   ],
-   "specs": {
-    "angle": "30°",
-    "nails": "Up to 3-1/2 in clipped or full head",
-    "weight": null,
-    "platform": "RYOBI ONE+ 18V",
-    "included": "Nailer only"
-   },
-   "features": {
-    "kit": false,
-    "light": false,
-    "long_warranty": false
-   },
-   "image": "https://m.media-amazon.com/images/I/317zGRCuikL.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CM9QFS4V?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-framing-nailers.html#B0CM9QFS4V"
   },
   {
    "rank": 10,
@@ -510,6 +510,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Replaced the RYOBI PBL350B, which Amazon lists as currently unavailable, with the Paslode 906800 fuel-cell nailer ($349). Other prices unchanged."
+  },
   {
    "date": "2026-12-24",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."

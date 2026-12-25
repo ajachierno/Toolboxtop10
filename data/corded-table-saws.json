@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded Table Saws",
   "subtitle": "Portable jobsite and benchtop table saws that plug in, ranked from live Amazon data.",
   "intro": "We ranked 10 corded jobsite and benchtop table saws from Amazon's table saw best-sellers on rating, review volume, and features: an included stand, a rack and pinion fence, dado capability, and soft start. They run from a $170 benchtop saw to $648 for the SKILSAW SPT99-11, with either a 10-inch blade or the more portable 8-1/4-inch size.",
-  "data_captured": "2026-12-20",
-  "audited": "2026-12-04",
+  "data_captured": "2026-12-25",
+  "audited": "2026-12-25",
   "changelog": [
+    {"date": "2026-12-25", "note": "Replaced the avoid pick: the VEVOR table saw no longer has a featured seller, so the Towallmark 10-inch saw takes its place for a listing that contradicts itself. All 10 picks kept."},
     {"date": "2026-12-22", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Prostormer ARMPSTS02D dropped from $209.99 to $188.99."},
     {"date": "2026-12-21", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the MarvTool MJT255VC1 dropped from $219.99 to $179.99."},
     {"date": "2026-12-20", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."},
@@ -101,7 +102,7 @@
       "price_checked": "2026-12-25",
       "price": 699.00,
       "rating": 4.7,
-      "reviews_count": 5821,
+      "reviews_count": 5824,
       "bought": "500+/mo",
       "specs": {
         "type": "Jobsite",
@@ -144,7 +145,7 @@
       "price_checked": "2026-12-25",
       "price": 400.00,
       "rating": 4.5,
-      "reviews_count": 214,
+      "reviews_count": 215,
       "bought": "100+/mo",
       "specs": {
         "type": "Jobsite",
@@ -185,7 +186,7 @@
       "price_checked": "2026-12-25",
       "price": 329.00,
       "rating": 4.8,
-      "reviews_count": 5846,
+      "reviews_count": 5855,
       "bought": "1K+/mo",
       "specs": {
         "type": "Compact jobsite",
@@ -203,7 +204,7 @@
         "dado": false,
         "soft_start": false
       },
-      "verdict": "The highest-rated saw on the list (4.8 stars across 5,846 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.",
+      "verdict": "The highest-rated saw on the list (4.8 stars across 5,855 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.",
       "best_for": "One-person carrying, with the highest rating here.",
       "skip_if": "You need full 10-inch cut depth or a stand included.",
       "pros": [
@@ -268,8 +269,8 @@
       "price_checked": "2026-12-25",
       "price": 648.00,
       "rating": 4.6,
-      "reviews_count": 1006,
-      "bought": "200+/mo",
+      "reviews_count": 1007,
+      "bought": "100+/mo",
       "specs": {
         "type": "Worm-drive jobsite",
         "power": "15 A",
@@ -310,7 +311,7 @@
       "price_checked": "2026-12-25",
       "price": 549.00,
       "rating": 4.8,
-      "reviews_count": 214,
+      "reviews_count": 215,
       "bought": "100+/mo",
       "specs": {
         "type": "Jobsite",
@@ -341,7 +342,7 @@
       "cons": [
         "$549, among the pricier saws here",
         "Listed 3,800 rpm no-load speed is the lowest here",
-        "Only 214 reviews so far",
+        "Only 215 reviews so far",
         "1-year limited warranty per the listing"
       ],
       "premium": true
@@ -355,7 +356,7 @@
       "price_checked": "2026-12-25",
       "price": 475.00,
       "rating": 4.5,
-      "reviews_count": 214,
+      "reviews_count": 215,
       "bought": "200+/mo",
       "specs": {
         "type": "Jobsite",
@@ -398,8 +399,8 @@
       "price_checked": "2026-12-25",
       "price": 229.00,
       "rating": 4.6,
-      "reviews_count": 157,
-      "bought": "100+/mo",
+      "reviews_count": 158,
+      "bought": "200+/mo",
       "specs": {
         "type": "Compact jobsite",
         "power": "15 A",
@@ -483,7 +484,7 @@
       "price_checked": "2026-12-25",
       "price": 179.99,
       "rating": 4.4,
-      "reviews_count": 103,
+      "reviews_count": 116,
       "bought": "100+/mo",
       "specs": {
         "type": "Benchtop",
@@ -507,7 +508,7 @@
       "pros": [
         "$185.99 for a 10\" 15-amp saw",
         "28.3 lb, the lightest saw here",
-        "3.4\" depth at 103 degrees, 2.1\" at 45",
+        "3.4\" depth at 116 degrees, 2.1\" at 45",
         "36-tooth blade included"
       ],
       "cons": [
@@ -519,21 +520,21 @@
   ],
   "avoid": [
     {
-      "asin": "B0D7CNL4HT",
-      "name": "VEVOR Table Saw with Stand, 10-inch 15-Amp, 25-in Max Rip Capacity, Cutting Speed up to 5000RPM, 40T Blade",
-      "brand": "VEVOR",
-      "model": "Table Saw with Stand",
-      "image": "https://m.media-amazon.com/images/I/61-C3uocfVL._AC_SL1500_.jpg",
-      "price": 269.91,
+      "asin": "B0DHZTR99Q",
+      "name": "Towallmark Table Saw 10 Inch, 15 Amp 5000RPM Tablesaw With Stand & Protective Cover, 0-45° Bevel Cut",
+      "brand": "Towallmark",
+      "model": "Table Saw 10 Inch",
+      "image": "https://m.media-amazon.com/images/I/61z7ZN3qEUL._AC_SL1500_.jpg",
+      "price": 199.99,
       "rating": 4.0,
-      "reviews_count": 42,
-      "flag": "Spec table says 240 V; \"-60 to 60 degree bevel\" is the miter gauge range",
-      "verdict": "The listing contradicts itself on voltage and on how far the blade tilts, and it has no model number. For less money, the SKIL TS6308 has a rack and pinion fence and a brand behind it.",
+      "reviews_count": 11,
+      "flag": "Spec table lists a rectangular blade and a random-character model number",
+      "verdict": "The listing gets basic facts about its own blade wrong and gives no model number you can look up. For $29 more, the SKIL TS6308-00 has a real model number and a brand with parts support.",
       "reasons": [
-        "The spec table lists 240 volts. The description says 120V/60Hz. Voltage is the one spec you can't get wrong on a saw you plug into a wall.",
-        "A bullet says you can set the blade anywhere from -60 to 60 degrees for bevel cuts. The description's own spec list shows -60 to +60 is the miter gauge range, and gives bevel depth only at 45 degrees.",
-        "The model number field just reads \"Table Saw with Stand\", so there's no model to look up for a manual, parts, or a replacement fence.",
-        "It's sold by a third-party storefront (VEMIXO) and the listing states no warranty term, only \"limited warranty\"."
+        "The spec table calls the 10-inch blade rectangular and stainless steel. A table saw blade is round and has carbide or steel teeth, so the data wasn't checked.",
+        "The model number field is a string of random characters (CsOm2aCi1xhN0woIp9MrogPGZ9B), so there's nothing to search for a manual, parts or a replacement fence.",
+        "The title promises a stand, but the listing's included-components line says bare tool.",
+        "It's sold by a third-party storefront (fenglin.), not by Amazon or a known tool brand."
       ]
     }
   ],

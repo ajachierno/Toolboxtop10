@@ -2,7 +2,7 @@
 
 Battery-powered framing nailers for decks, sheds and remodels, ranked from live Amazon data.
 
-Data captured 2026-12-24 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-framing-nailers.html  
 Data (JSON): https://toolboxtop10.com/cordless-framing-nailers.json  
@@ -27,9 +27,9 @@ Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose 
 | 4 | [FLEX FX4351A-1C](https://www.amazon.com/dp/B0DN8GWXMV?tag=toolboxtop10-20&linkCode=ll1) | $389.00 | 4.4 | 21 | 80 |  |
 | 5 | [Makita XNB03Z](https://www.amazon.com/dp/B0F6PM9ZLN?tag=toolboxtop10-20&linkCode=ll1) | $356.76 | 4.7 | 84 | 73 |  |
 | 6 | [Makita XNB03M1](https://www.amazon.com/dp/B0GQX9RBLL?tag=toolboxtop10-20&linkCode=ll1) | $457.78 | 5.0 | 14 | 71 |  |
-| 7 | [RYOBI PBL345B](https://www.amazon.com/dp/B0CF3HS7ZP?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 64 | 69 |  |
-| 8 | [CRAFTSMAN CMCN630PTB](https://www.amazon.com/dp/B0FBXC9L4G?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.4 | 58 | 68 |  |
-| 9 | [RYOBI PBL350B](https://www.amazon.com/dp/B0CM9QFS4V?tag=toolboxtop10-20&linkCode=ll1) | $328.00 | 4.3 | 44 | 64 |  |
+| 7 | [RYOBI PBL345B](https://www.amazon.com/dp/B0CF3HS7ZP?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 66 | 69 |  |
+| 8 | [Paslode 906800](https://www.amazon.com/dp/B0DDLH4WSP?tag=toolboxtop10-20&linkCode=ll1) | $349.00 | 4.4 | 74 | 68 |  |
+| 9 | [CRAFTSMAN CMCN630PTB](https://www.amazon.com/dp/B0FBXC9L4G?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.4 | 58 | 68 |  |
 | 10 | [Makita XNB07Z](https://www.amazon.com/dp/B0G1NCXJQX?tag=toolboxtop10-20&linkCode=ll1) | $396.99 | 4.6 | 25 | 63 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0GQX9RBLL
 
 RYOBI ONE+ HP 18V Brushless Cordless AirStrike 21° Framing Nailer, Tool Only (PBL345B)
 
-Price $329.00, 4.6 stars from 64 Amazon reviews, score 69.
+Price $329.00, 4.6 stars from 66 Amazon reviews, score 69.
 
 The 21-degree version of RYOBI's brushless ONE+ HP AirStrike framer, for RYOBI 18V owners who use plastic-strip nails. The listing gives little beyond the model, the angle and an 11 lb weight.
 
@@ -220,7 +220,34 @@ Specs: angle: 21°; weight: 11 lb; platform: RYOBI ONE+ 18V; included: Nailer on
 Buy on Amazon: https://www.amazon.com/dp/B0CF3HS7ZP?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0CF3HS7ZP
 
-### 8. CRAFTSMAN CMCN630PTB
+### 8. Paslode 906800
+
+Paslode Cordless Xpro 30 Degree Framing Nailer 906800, No Compressor
+
+Price $349.00, 4.4 stars from 74 Amazon reviews, score 68.
+
+A fuel-cell framing nailer: the battery fires the spark and a disposable fuel cell drives the nail, so there's no compressor or hose. Paslode lists it at 7.9 lb and 6,000 shots per charge.
+
+Best for: Framers who want the lightest nailer on this page and already buy Paslode fuel cells.
+
+Pros:
+
+- 7.9 lb, the lightest weight listed on this page
+- Listed at 6,000 shots per battery charge
+- No compressor or hose
+
+Cons:
+
+- Needs Paslode fuel cells as well as a charged battery
+- The listing gives no nail length range and doesn't say what's in the box
+- Sold by a third-party store (USA Tool Depot) when we checked
+
+Specs: angle: 30°; weight: 7.9 lb (listing claim); platform: Paslode battery plus fuel cell
+
+Buy on Amazon: https://www.amazon.com/dp/B0DDLH4WSP?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0DDLH4WSP
+
+### 9. CRAFTSMAN CMCN630PTB
 
 CRAFTSMAN V20 Brushless Cordless 30° Framing Nailer, Tool Only (CMCN630PTB)
 
@@ -245,33 +272,6 @@ Specs: angle: 30°; weight: 9.83 lb; platform: CRAFTSMAN V20; included: Nailer o
 
 Buy on Amazon: https://www.amazon.com/dp/B0FBXC9L4G?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0FBXC9L4G
-
-### 9. RYOBI PBL350B
-
-RYOBI ONE+ HP 18V Brushless Cordless AirStrike 30° Framing Nailer, Tool Only (PBL350B)
-
-Price $328.00, 4.3 stars from 44 Amazon reviews, score 64. 50+/mo.
-
-RYOBI's brushless ONE+ HP framer for people already on RYOBI 18V batteries. The listing claims up to 750 nails per charge on a 4.0Ah battery, with sequential and contact modes and tool-free depth adjustment.
-
-Best for: RYOBI ONE+ owners who want a 30-degree framer without a compressor.
-
-Pros:
-
-- Takes clipped or full head nails up to 3-1/2 in
-- Sequential and contact modes
-- $328, the cheapest bare framer here, a dollar under the PBL345B
-
-Cons:
-
-- Sold by a third-party seller, not Amazon
-- 4.3 stars
-- Bare tool
-
-Specs: angle: 30°; nails: Up to 3-1/2 in clipped or full head; platform: RYOBI ONE+ 18V; included: Nailer only
-
-Buy on Amazon: https://www.amazon.com/dp/B0CM9QFS4V?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-framing-nailers.html#B0CM9QFS4V
 
 ### 10. Makita XNB07Z
 
@@ -340,6 +340,7 @@ The listings here claim about 500 to 1,100 per charge, depending on the battery.
 
 ## What changed
 
+- 2026-12-25: Replaced the RYOBI PBL350B, which Amazon lists as currently unavailable, with the Paslode 906800 fuel-cell nailer ($349). Other prices unchanged.
 - 2026-12-24: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-18: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-18: Prices re-checked on 8 of 11 listings. Biggest price moves: the Makita XNB07Z rose from $348.67 to $399; the Makita XNB03M1 dropped from $506.02 to $459.86.

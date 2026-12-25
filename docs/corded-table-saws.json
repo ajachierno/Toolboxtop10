@@ -7,8 +7,8 @@
  "title": "The 10 Best Corded Table Saws",
  "subtitle": "Portable jobsite and benchtop table saws that plug in, ranked from live Amazon data.",
  "intro": "We ranked 10 corded jobsite and benchtop table saws from Amazon's table saw best-sellers on rating, review volume, and features: an included stand, a rack and pinion fence, dado capability, and soft start. They run from a $170 benchtop saw to $648 for the SKILSAW SPT99-11, with either a 10-inch blade or the more portable 8-1/4-inch size.",
- "data_captured": "2026-12-20",
- "audited": "2026-12-04",
+ "data_captured": "2026-12-25",
+ "audited": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the BOSCH GTS15-10 at $549, rated 4.8 stars from 214 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the BOSCH GTS15-10 at $549, rated 4.8 stars from 215 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "BOSCH GTS15-10",
     "price": 549.0,
     "rating": 4.8,
-    "reviews_count": 214,
+    "reviews_count": 215,
     "reason": "The most complete feature set here: soft start, electronic speed regulation under load, a blade brake that stops in about three seconds, and Bosch's gravity-rise wheeled stand. It costs the most, and it has far fewer reviews than the DEWALT.",
     "amazon_url": "https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,17 +48,17 @@
     "name": "SKIL TS6308-00",
     "price": 229.0,
     "rating": 4.6,
-    "reviews_count": 157,
+    "reviews_count": 158,
     "reason": "The cheapest saw here with a rack and pinion fence, from a brand with a real parts and service network. At 40 lb it's the lightest name-brand saw on the list. You'll need a bench or SKIL's folding stand.",
     "amazon_url": "https://www.amazon.com/dp/B0DHS4RHR8?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
    {
-    "asin": "B0D7CNL4HT",
-    "name": "VEVOR Table Saw with Stand",
-    "reason": "The listing contradicts itself on voltage and on how far the blade tilts, and it has no model number. For less money, the SKIL TS6308 has a rack and pinion fence and a brand behind it.",
-    "amazon_url": "https://www.amazon.com/dp/B0D7CNL4HT?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0DHZTR99Q",
+    "name": "Towallmark Table Saw 10 Inch",
+    "reason": "The listing gets basic facts about its own blade wrong and gives no model number you can look up. For $29 more, the SKIL TS6308-00 has a real model number and a brand with parts support.",
+    "amazon_url": "https://www.amazon.com/dp/B0DHZTR99Q?tag=toolboxtop10-20&linkCode=ll1"
    }
   ]
  },
@@ -77,7 +77,7 @@
    "price": 549.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 214,
+   "reviews_count": 215,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Shared jobsite circuits and quick setup with the gravity-rise stand.",
@@ -93,7 +93,7 @@
    "cons": [
     "$549, among the pricier saws here",
     "Listed 3,800 rpm no-load speed is the lowest here",
-    "Only 214 reviews so far",
+    "Only 215 reviews so far",
     "1-year limited warranty per the listing"
    ],
    "specs": {
@@ -125,7 +125,7 @@
    "price": 475.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 214,
+   "reviews_count": 215,
    "score": 95,
    "award": null,
    "best_for": "Cutting wood and metal, with dado plate and cross-cut sled included.",
@@ -217,7 +217,7 @@
    "price": 699.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5821,
+   "reviews_count": 5824,
    "score": 91,
    "award": null,
    "best_for": "Ripping full plywood sheets, with a rolling stand included.",
@@ -264,11 +264,11 @@
    "price": 648.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1006,
+   "reviews_count": 1007,
    "score": 90,
    "award": null,
    "best_for": "Framing crews cutting thick, wet or treated lumber.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "A worm-drive saw built for framing crews: the deepest cut here at 3-5/8 inches, a 30-1/2-inch rip, and a rolling stand with 16-inch wheels for rough ground.",
    "pros": [
     "Deepest cut on the list: 3-5/8\" at 90 degrees",
@@ -310,7 +310,7 @@
    "price": 400.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 214,
+   "reviews_count": 215,
    "score": 90,
    "award": null,
    "best_for": "Someone who wants dado capability and a rack and pinion fence without buying a full-size saw.",
@@ -355,12 +355,12 @@
    "price": 329.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 5846,
+   "reviews_count": 5855,
    "score": 88,
    "award": null,
    "best_for": "One-person carrying, with the highest rating here.",
    "bought_last_month": "1K+/mo",
-   "verdict": "The highest-rated saw on the list (4.8 stars across 5,846 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.",
+   "verdict": "The highest-rated saw on the list (4.8 stars across 5,855 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.",
    "pros": [
     "4.8 stars from over 5,800 reviews",
     "Rack and pinion telescoping fence rails",
@@ -401,11 +401,11 @@
    "price": 229.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 157,
+   "reviews_count": 158,
    "score": 84,
    "award": "Best Budget",
    "best_for": "A light saw with a real rack-and-pinion fence for $229.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The cheapest saw here with a rack and pinion fence, from a brand with a real parts and service network. At 40 lb it's the lightest name-brand saw on the list. You'll need a bench or SKIL's folding stand.",
    "pros": [
     "Rack and pinion fence rails at $229",
@@ -441,6 +441,52 @@
   },
   {
    "rank": 9,
+   "asin": "B0DZBH2HJ5",
+   "name": "MarvTool 15Amp Portable Table Saw 10 inch, 4600RPM Compact Tablesaw with 36T Blade",
+   "brand": "MarvTool",
+   "model": "MJT255VC1",
+   "price": 179.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 116,
+   "score": 76,
+   "award": null,
+   "best_for": "Occasional crosscuts and small rips on a light benchtop saw.",
+   "bought_last_month": "100+/mo",
+   "verdict": "The cheapest 10-inch saw on Amazon's table saw best-seller list, and one of its top sellers. It's a light benchtop saw for occasional crosscuts and small rips, and the listing doesn't describe the fence or give a rip capacity.",
+   "pros": [
+    "$185.99 for a 10\" 15-amp saw",
+    "28.3 lb, the lightest saw here",
+    "3.4\" depth at 116 degrees, 2.1\" at 45",
+    "36-tooth blade included"
+   ],
+   "cons": [
+    "Listing gives no rip capacity and doesn't list a rip fence among the box contents",
+    "No stand",
+    "Sold and shipped by a third-party seller (XXYD Official Direct)"
+   ],
+   "specs": {
+    "type": "Benchtop",
+    "power": "15 A",
+    "blade": "10\"",
+    "rip": null,
+    "max_rpm": 4600,
+    "fence": null,
+    "stand": "Sold separately",
+    "weight": "28.3 lb"
+   },
+   "features": {
+    "stand": false,
+    "rack_pinion_fence": false,
+    "dado": false,
+    "soft_start": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61O5HyQ+MYL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DZBH2HJ5?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-table-saws.html#B0DZBH2HJ5"
+  },
+  {
+   "rank": 10,
    "asin": "B0D9B6CNQC",
    "name": "Prostormer 10 Inch Table Saw with Stand, 15A 5000RPM Portable Benchtop Saw",
    "brand": "Prostormer",
@@ -484,76 +530,30 @@
    "image": "https://m.media-amazon.com/images/I/61gJA2EhnuL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0D9B6CNQC?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/corded-table-saws.html#B0D9B6CNQC"
-  },
-  {
-   "rank": 10,
-   "asin": "B0DZBH2HJ5",
-   "name": "MarvTool 15Amp Portable Table Saw 10 inch, 4600RPM Compact Tablesaw with 36T Blade",
-   "brand": "MarvTool",
-   "model": "MJT255VC1",
-   "price": 179.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 103,
-   "score": 75,
-   "award": null,
-   "best_for": "Occasional crosscuts and small rips on a light benchtop saw.",
-   "bought_last_month": "100+/mo",
-   "verdict": "The cheapest 10-inch saw on Amazon's table saw best-seller list, and one of its top sellers. It's a light benchtop saw for occasional crosscuts and small rips, and the listing doesn't describe the fence or give a rip capacity.",
-   "pros": [
-    "$185.99 for a 10\" 15-amp saw",
-    "28.3 lb, the lightest saw here",
-    "3.4\" depth at 103 degrees, 2.1\" at 45",
-    "36-tooth blade included"
-   ],
-   "cons": [
-    "Listing gives no rip capacity and doesn't list a rip fence among the box contents",
-    "No stand",
-    "Sold and shipped by a third-party seller (XXYD Official Direct)"
-   ],
-   "specs": {
-    "type": "Benchtop",
-    "power": "15 A",
-    "blade": "10\"",
-    "rip": null,
-    "max_rpm": 4600,
-    "fence": null,
-    "stand": "Sold separately",
-    "weight": "28.3 lb"
-   },
-   "features": {
-    "stand": false,
-    "rack_pinion_fence": false,
-    "dado": false,
-    "soft_start": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61O5HyQ+MYL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DZBH2HJ5?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-table-saws.html#B0DZBH2HJ5"
   }
  ],
  "avoid": [
   {
-   "asin": "B0D7CNL4HT",
-   "name": "VEVOR Table Saw with Stand, 10-inch 15-Amp, 25-in Max Rip Capacity, Cutting Speed up to 5000RPM, 40T Blade",
-   "brand": "VEVOR",
-   "model": "Table Saw with Stand",
-   "price": 269.91,
+   "asin": "B0DHZTR99Q",
+   "name": "Towallmark Table Saw 10 Inch, 15 Amp 5000RPM Tablesaw With Stand & Protective Cover, 0-45° Bevel Cut",
+   "brand": "Towallmark",
+   "model": "Table Saw 10 Inch",
+   "price": 199.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 42,
-   "flag": "Spec table says 240 V; \"-60 to 60 degree bevel\" is the miter gauge range",
-   "verdict": "The listing contradicts itself on voltage and on how far the blade tilts, and it has no model number. For less money, the SKIL TS6308 has a rack and pinion fence and a brand behind it.",
+   "reviews_count": 11,
+   "flag": "Spec table lists a rectangular blade and a random-character model number",
+   "verdict": "The listing gets basic facts about its own blade wrong and gives no model number you can look up. For $29 more, the SKIL TS6308-00 has a real model number and a brand with parts support.",
    "reasons": [
-    "The spec table lists 240 volts. The description says 120V/60Hz. Voltage is the one spec you can't get wrong on a saw you plug into a wall.",
-    "A bullet says you can set the blade anywhere from -60 to 60 degrees for bevel cuts. The description's own spec list shows -60 to +60 is the miter gauge range, and gives bevel depth only at 45 degrees.",
-    "The model number field just reads \"Table Saw with Stand\", so there's no model to look up for a manual, parts, or a replacement fence.",
-    "It's sold by a third-party storefront (VEMIXO) and the listing states no warranty term, only \"limited warranty\"."
+    "The spec table calls the 10-inch blade rectangular and stainless steel. A table saw blade is round and has carbide or steel teeth, so the data wasn't checked.",
+    "The model number field is a string of random characters (CsOm2aCi1xhN0woIp9MrogPGZ9B), so there's nothing to search for a manual, parts or a replacement fence.",
+    "The title promises a stand, but the listing's included-components line says bare tool.",
+    "It's sold by a third-party storefront (fenglin.), not by Amazon or a known tool brand."
    ],
    "bought_last_month": null,
-   "image": "https://m.media-amazon.com/images/I/61-C3uocfVL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D7CNL4HT?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-table-saws.html#avoid-B0D7CNL4HT"
+   "image": "https://m.media-amazon.com/images/I/61z7ZN3qEUL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DHZTR99Q?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-table-saws.html#avoid-B0DHZTR99Q"
   }
  ],
  "buyers_guide": [
@@ -583,6 +583,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Replaced the avoid pick: the VEVOR table saw no longer has a featured seller, so the Towallmark 10-inch saw takes its place for a listing that contradicts itself. All 10 picks kept."
+  },
   {
    "date": "2026-12-22",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Prostormer ARMPSTS02D dropped from $209.99 to $188.99."

@@ -7,8 +7,8 @@
  "title": "The 10 Best Corded Impact Wrenches",
  "subtitle": "Wired impact wrenches ranked from live Amazon data — the corded impact tool for lug nuts and bolts.",
  "intro": "Quick note on names: there is no such thing as a corded impact driver — the impact-driver format (1/4-inch hex, for screws) is inherently cordless. The corded impact tool that actually exists is the impact wrench: a 1/2-inch square drive that spins sockets to break loose and tighten lug nuts, suspension bolts, and rusted hardware. This list covers electric corded impact wrenches — the ones that plug into a wall outlet (120V) or a car's 12V socket. If you want to drive screws, you want an impact driver from the cordless list; if you want to wrench on a car without an air compressor, you're in the right place.",
- "data_captured": "2026-12-21",
- "audited": "2026-11-30",
+ "data_captured": "2026-12-25",
+ "audited": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -29,7 +29,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the CRAFTSMAN CMEF901 at $129, rated 4.6 stars from 724 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the CRAFTSMAN CMEF901 at $129, rated 4.6 stars from 725 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -37,8 +37,8 @@
     "name": "CRAFTSMAN CMEF901",
     "price": 129.0,
     "rating": 4.6,
-    "reviews_count": 724,
-    "reason": "The best corded impact wrench you can buy new right now. 450 ft-lbs from a wall outlet, a hog-ring anvil, a variable-speed trigger, and 724 reviews at 4.6 stars. It costs more than the off-brand 7.5-amp wrenches, and the brand and track record are what you're paying for.",
+    "reviews_count": 725,
+    "reason": "The best corded impact wrench you can buy new right now. 450 ft-lbs from a wall outlet, a hog-ring anvil, a variable-speed trigger, and 725 reviews at 4.6 stars. It costs more than the off-brand 7.5-amp wrenches, and the brand and track record are what you're paying for.",
     "amazon_url": "https://www.amazon.com/dp/B07QH3MBQ2?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
@@ -47,7 +47,7 @@
     "name": "Eastvolt 800W",
     "price": 42.99,
     "rating": 4.2,
-    "reviews_count": 1232,
+    "reviews_count": 1234,
     "reason": "The value pick: a genuine 7.5-amp corded impact wrench for about $43, rated for 450 ft-lbs, with 1,200 reviews behind it. It plugs into the wall and breaks loose lug nuts for a third of the CRAFTSMAN's price.",
     "amazon_url": "https://www.amazon.com/dp/B08K9MRX8Q?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -76,15 +76,15 @@
    "price": 129.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 724,
+   "reviews_count": 725,
    "score": 96,
    "award": "Best Overall",
    "best_for": "Garage use where you want 450 ft-lbs and a CRAFTSMAN warranty.",
    "bought_last_month": "100+/mo",
-   "verdict": "The best corded impact wrench you can buy new right now. 450 ft-lbs from a wall outlet, a hog-ring anvil, a variable-speed trigger, and 724 reviews at 4.6 stars. It costs more than the off-brand 7.5-amp wrenches, and the brand and track record are what you're paying for.",
+   "verdict": "The best corded impact wrench you can buy new right now. 450 ft-lbs from a wall outlet, a hog-ring anvil, a variable-speed trigger, and 725 reviews at 4.6 stars. It costs more than the off-brand 7.5-amp wrenches, and the brand and track record are what you're paying for.",
    "pros": [
     "450 ft-lbs of breakaway torque from a wall outlet",
-    "724 reviews at 4.6 stars, CRAFTSMAN warranty",
+    "725 reviews at 4.6 stars, CRAFTSMAN warranty",
     "Hog-ring anvil and variable-speed trigger"
    ],
    "cons": [
@@ -116,14 +116,14 @@
    "price": 109.97,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 687,
+   "reviews_count": 686,
    "score": 95,
    "award": null,
    "best_for": "Normal lug nuts with a well-reviewed metal-gearbox wrench.",
    "bought_last_month": null,
-   "verdict": "A well-reviewed 7.5-amp wrench with a metal gearbox and a friction-ring anvil, 687 reviews at 4.5 stars. Its 240 ft-lbs rating is lower than the 400-450 ft-lb wrenches here, so it suits normal lug nuts better than seized suspension bolts.",
+   "verdict": "A well-reviewed 7.5-amp wrench with a metal gearbox and a friction-ring anvil, 686 reviews at 4.5 stars. Its 240 ft-lbs rating is lower than the 400-450 ft-lb wrenches here, so it suits normal lug nuts better than seized suspension bolts.",
    "pros": [
-    "687 reviews at 4.5 stars",
+    "686 reviews at 4.5 stars",
     "Metal gearbox, friction-ring anvil",
     "Two-finger forward/reverse rocker switch"
    ],
@@ -156,7 +156,7 @@
    "price": 42.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1232,
+   "reviews_count": 1234,
    "score": 92,
    "award": "Best Budget",
    "best_for": "Breaking lug nuts loose at home for about $43.",
@@ -233,10 +233,10 @@
    "name": "Wagan EL2257 12V DC 1/2\" Impact Wrench (automotive)",
    "brand": "Wagan",
    "model": "EL2257",
-   "price": 82.79,
+   "price": 89.0,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1342,
+   "reviews_count": 1344,
    "score": 85,
    "award": null,
    "best_for": "Keeping in the trunk for flat tires far from an outlet.",
@@ -309,11 +309,52 @@
   },
   {
    "rank": 7,
+   "asin": "B085X916JX",
+   "name": "EVERDRAGON Corded Electric Impact Wrench 7.5A 1/2-Inch, 230 Ft-Lbs, with Sockets and Carrying Case (IW-03)",
+   "brand": "EVERDRAGON",
+   "model": "IW-03",
+   "price": 76.99,
+   "currency": "USD",
+   "rating": 4.1,
+   "reviews_count": 130,
+   "score": 83,
+   "award": null,
+   "best_for": "Rotating tires or swapping a spare at home, with the common lug sockets already in the case.",
+   "bought_last_month": null,
+   "verdict": "A plain 7.5-amp wall-plug wrench with a forward/reverse rocker switch, a friction-ring anvil, four SAE lug sockets and a case. Its 230 ft-lbs is about half what the 450 ft-lb wrenches here claim.",
+   "pros": [
+    "Four impact sockets: 11/16, 3/4, 13/16 and 7/8 in",
+    "Forward/reverse rocker switch",
+    "Sold by the brand's own store"
+   ],
+   "cons": [
+    "230 ft-lbs max, about half the 450 ft-lb models",
+    "10.15 lb listed weight",
+    "No metric sockets in the kit"
+   ],
+   "specs": {
+    "type": "Corded (AC)",
+    "power": "7.5 amp",
+    "drive": "1/2 in",
+    "torque": "230 ft-lbs",
+    "max_rpm": "2,100 rpm"
+   },
+   "features": {
+    "kit": true,
+    "heavy_duty": false,
+    "forward_reverse": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71r+e0C3m2L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B085X916JX?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-impact-wrenches.html#B085X916JX"
+  },
+  {
+   "rank": 8,
    "asin": "B07CZR2YH8",
    "name": "K Tool 81380A 1/2\" Electric Impact Wrench",
    "brand": "K Tool International",
    "model": "81380A",
-   "price": 44.86,
+   "price": 46.52,
    "currency": "USD",
    "rating": 5.0,
    "reviews_count": 6,
@@ -348,7 +389,7 @@
    "page_url": "https://toolboxtop10.com/corded-impact-wrenches.html#B07CZR2YH8"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "asin": "B000140B5O",
    "name": "Makita TW0350 1/2\" Impact Wrench w/Detent Pin Anvil",
    "brand": "Makita",
@@ -389,16 +430,16 @@
    "page_url": "https://toolboxtop10.com/corded-impact-wrenches.html#B000140B5O"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "asin": "B0H1QMXBBS",
    "name": "DEKOPRO 4-Amp Corded Impact Wrench (3,600 rpm)",
    "brand": "DEKOPRO",
    "model": "4A",
    "price": 37.99,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 23,
-   "score": 69,
+   "rating": 3.7,
+   "reviews_count": 24,
+   "score": 68,
    "award": null,
    "best_for": "Light automotive and household bolts with a compact wrench.",
    "bought_last_month": "50+/mo",
@@ -427,47 +468,6 @@
    "image": "https://m.media-amazon.com/images/I/614kRWqJJJL._AC_SX425_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0H1QMXBBS?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/corded-impact-wrenches.html#B0H1QMXBBS"
-  },
-  {
-   "rank": 10,
-   "asin": "B08QVD5SQX",
-   "name": "Performance Tool W50099 12V DC 1/2 in. Drive Impact Wrench Kit",
-   "brand": "Performance Tool",
-   "model": "W50099",
-   "price": 85.7,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 1,
-   "score": 51,
-   "award": null,
-   "best_for": "A flat-tire kit for the trunk with the lug sockets already included.",
-   "bought_last_month": null,
-   "verdict": "A trunk wrench that plugs into the car's 12V outlet, rated at 250 ft-lbs, with a 12 ft cord that reaches all four wheels and an in-line fuse. It comes with four impact sockets for common lug nuts, a case and a spare fuse.",
-   "pros": [
-    "12 ft cord reaches every wheel",
-    "Four impact sockets: 17, 19, 21 and 23 mm",
-    "In-line fuse plus a spare"
-   ],
-   "cons": [
-    "12V only, no wall plug",
-    "Only one rating on Amazon so far",
-    "Not for commercial use"
-   ],
-   "specs": {
-    "type": "Corded (12V DC)",
-    "power": "12V DC",
-    "drive": "1/2 in",
-    "torque": "250 ft-lbs",
-    "max_rpm": null
-   },
-   "features": {
-    "kit": true,
-    "heavy_duty": false,
-    "forward_reverse": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71ZCEvpXTEL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B08QVD5SQX?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-impact-wrenches.html#B08QVD5SQX"
   }
  ],
  "avoid": [
@@ -479,7 +479,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3349,
+   "reviews_count": 3353,
    "flag": "Excellent tool — but it's pneumatic and needs an air compressor",
    "verdict": "To be clear, this is a superb impact wrench and a shop standard. The catch: it's pneumatic. It doesn't plug into a wall outlet; it needs a good-sized air compressor to run. Buy it only if you already have one.",
    "reasons": [
@@ -517,6 +517,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Replaced the Performance Tool W50099, which Amazon lists as currently unavailable, with the EVERDRAGON IW-03 7.5-amp corded wrench ($76.99)."
+  },
   {
    "date": "2026-12-21",
    "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Wagan EL2257 rose from $61.74 to $82.79; the DEKOPRO 4A dropped from $49.99 to $37.99."

@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Framing Nailers",
   "subtitle": "Battery-powered framing nailers for decks, sheds and remodels, ranked from live Amazon data.",
   "intro": "Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from Makita, Metabo HPT, CRAFTSMAN, RYOBI and FLEX on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.",
-  "data_captured": "2026-12-24",
-  "audited": "2026-12-18",
+  "data_captured": "2026-12-25",
+  "audited": "2026-12-25",
   "changelog": [
+    {"date": "2026-12-25", "note": "Replaced the RYOBI PBL350B, which Amazon lists as currently unavailable, with the Paslode 906800 fuel-cell nailer ($349). Other prices unchanged."},
     {"date": "2026-12-24", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-18", "note": "Full audit. Replaced the DEWALT DCN930B, which Amazon lists as currently unavailable, with the Makita XNB03Z bare tool ($376.99, 4.7 stars). The other nine picks are still among Amazon's top framing-nailer results."},
     {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."},
@@ -230,40 +231,39 @@
       ]
     },
     {
-      "asin": "B0CM9QFS4V",
-      "name": "RYOBI ONE+ HP 18V Brushless Cordless AirStrike 30° Framing Nailer, Tool Only (PBL350B)",
-      "brand": "RYOBI",
-      "model": "PBL350B",
-      "image": "https://m.media-amazon.com/images/I/317zGRCuikL.jpg",
-      "price_checked": "2026-12-23",
-      "price": 328.00,
-      "rating": 4.3,
-      "reviews_count": 44,
-      "bought": "50+/mo",
+      "asin": "B0DDLH4WSP",
+      "name": "Paslode Cordless Xpro 30 Degree Framing Nailer 906800, No Compressor",
+      "brand": "Paslode",
+      "model": "906800",
+      "image": "https://m.media-amazon.com/images/I/51d0BBhw4iL._SL1200_.jpg",
+      "price": 349.0,
+      "rating": 4.4,
+      "reviews_count": 74,
+      "bought": null,
       "specs": {
         "angle": "30°",
-        "nails": "Up to 3-1/2 in clipped or full head",
-        "weight": null,
-        "platform": "RYOBI ONE+ 18V",
-        "included": "Nailer only"
+        "nails": null,
+        "weight": "7.9 lb (listing claim)",
+        "platform": "Paslode battery plus fuel cell",
+        "included": null
       },
       "features": {
         "kit": false,
         "light": false,
         "long_warranty": false
       },
-      "verdict": "RYOBI's brushless ONE+ HP framer for people already on RYOBI 18V batteries. The listing claims up to 750 nails per charge on a 4.0Ah battery, with sequential and contact modes and tool-free depth adjustment.",
-      "best_for": "RYOBI ONE+ owners who want a 30-degree framer without a compressor.",
-      "skip_if": "You have no RYOBI batteries; the battery and charger are extra.",
+      "verdict": "A fuel-cell framing nailer: the battery fires the spark and a disposable fuel cell drives the nail, so there's no compressor or hose. Paslode lists it at 7.9 lb and 6,000 shots per charge.",
+      "best_for": "Framers who want the lightest nailer on this page and already buy Paslode fuel cells.",
+      "skip_if": "You don't want a running cost; every fuel cell runs out and has to be replaced.",
       "pros": [
-        "Takes clipped or full head nails up to 3-1/2 in",
-        "Sequential and contact modes",
-        "$328, the cheapest bare framer here, a dollar under the PBL345B"
+        "7.9 lb, the lightest weight listed on this page",
+        "Listed at 6,000 shots per battery charge",
+        "No compressor or hose"
       ],
       "cons": [
-        "Sold by a third-party seller, not Amazon",
-        "4.3 stars",
-        "Bare tool"
+        "Needs Paslode fuel cells as well as a charged battery",
+        "The listing gives no nail length range and doesn't say what's in the box",
+        "Sold by a third-party store (USA Tool Depot) when we checked"
       ]
     },
     {
@@ -384,7 +384,7 @@
       "price_checked": "2026-12-25",
       "price": 329.00,
       "rating": 4.6,
-      "reviews_count": 64,
+      "reviews_count": 66,
       "specs": {
         "angle": "21°",
         "nails": null,
@@ -399,7 +399,7 @@
       },
       "verdict": "The 21-degree version of RYOBI's brushless ONE+ HP AirStrike framer, for RYOBI 18V owners who use plastic-strip nails. The listing gives little beyond the model, the angle and an 11 lb weight.",
       "best_for": "RYOBI ONE+ owners who frame with 21-degree plastic-strip nails.",
-      "skip_if": "You use 30-degree paper-tape nails; the PBL350B takes those for less.",
+      "skip_if": "You use 30-degree nails and don't own Makita batteries; the Paslode 906800 takes them for less.",
       "pros": [
         "Runs on RYOBI ONE+ 18V batteries",
         "Brushless",
