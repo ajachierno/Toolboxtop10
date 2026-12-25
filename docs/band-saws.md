@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/band-saws.csv
 
 ## Quick answer
 
-Our top pick is the WEN BA3962 at $391.02, rated 4.4 stars from 599 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the WEN BA3962 at $391.02, rated 4.4 stars from 599 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [WEN BA3962](https://www.amazon.com/dp/B09X1ZD8MH?tag=toolboxtop10-20&linkCode=ll1), $391.02, 4.4 stars (599 reviews). WEN's 10-inch on a stand: two speeds, a 6-inch cutting depth, a fence and miter gauge in the box, a work light and a 2-year warranty.
 - Best Budget: [WEN BA3959](https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.4 stars (1,433 reviews). The best-selling and most-reviewed band saw here: a 9-inch with 3-1/2 inches of cut depth, a rip fence, a miter gauge, a 2-1/2-inch dust port and an adjustable blade guard, for about $139.
@@ -25,7 +25,7 @@ A band saw cuts curves, rips small stock and resaws boards into thinner ones, wi
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [WEN BA3962](https://www.amazon.com/dp/B09X1ZD8MH?tag=toolboxtop10-20&linkCode=ll1) | $391.02 | 4.4 | 599 | 90 | Best Overall |
 | 2 | [QD-KYOHO 10 in](https://www.amazon.com/dp/B0DG5DMWWX?tag=toolboxtop10-20&linkCode=ll1) | $469.00 | 4.6 | 105 | 87 |  |
-| 3 | [WOODSKIL 10 in with stand](https://www.amazon.com/dp/B0FMJJJDRC?tag=toolboxtop10-20&linkCode=ll1) | $339.00 | 4.4 | 531 | 85 |  |
+| 3 | [WOODSKIL 10 in with stand](https://www.amazon.com/dp/B0FMJJJDRC?tag=toolboxtop10-20&linkCode=ll1) | $322.05 | 4.4 | 531 | 85 |  |
 | 4 | [SKIL BW9501-00](https://www.amazon.com/dp/B0BFR2BJQP?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.4 | 323 | 85 |  |
 | 5 | [JET 14 in 1.75 HP](https://www.amazon.com/dp/B07H1BBC6Z?tag=toolboxtop10-20&linkCode=ll1) | $1,349.00 | 4.4 | 196 | 85 | Money No Object |
 | 6 | [WEN BA3959](https://www.amazon.com/dp/B0BK2V91VW?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.4 | 1433 | 84 | Best Budget |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/band-saws.html#B0DG5DMWWX
 
 WOODSKIL 10-Inch Benchtop Bandsaw with Stand, 3.4A Dual-Speed
 
-Price $339.00, 4.4 stars from 531 Amazon reviews, score 85.
+Price $322.05, 4.4 stars from 531 Amazon reviews, score 85.
 
 A 10-inch on a stand with two speeds, six ball-bearing guides that stop drift, a quick tension lever and tool-free doors, with a 2-year warranty.
 
@@ -106,7 +106,7 @@ Pros:
 
 Cons:
 
-- $339
+- $322.05
 - Reviews shared with the 9-inch
 
 Specs: size: 10 in, with stand; motor: 3.4 A; speed: 2 speeds (2,360 ft/min for hardwood); table: Cast aluminum, 0-45°

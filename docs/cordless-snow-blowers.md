@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-snow-blowers.csv
 
 ## Quick answer
 
-Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,153 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,153 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [VOLTASK CSS004-160ARO](https://www.amazon.com/dp/B0HJ1C59F9?tag=toolboxtop10-20&linkCode=ll1), $206.99, 4.3 stars (1,153 reviews). A powered shovel that rolls on small wheels and runs two 24V packs as 48V. It's wider than the usual 12-13 in shovel, and it's Amazon's Choice for cordless snow blowers.
-- Best Budget: [Vibekio CSS012-120](https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1), $99.98, 4.4 stars (396 reviews). The cheapest kit on the list: an 11.5 lb brushless shovel with a 4.0Ah battery that charges in about 1.5 hours.
+- Best Budget: [Vibekio CSS012-120](https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1), $159.99, 4.4 stars (396 reviews). The cheapest kit on the list: an 11.5 lb brushless shovel with a 4.0Ah battery that charges in about 1.5 hours.
 - Money No Object: [EGO SNT2416](https://www.amazon.com/dp/B0CHLRYPK1?tag=toolboxtop10-20&linkCode=ll1), $1,979.00, 4.5 stars (92 reviews). A self-propelled two-stage machine that runs on batteries. EGO rates it for a 24-car driveway in 8 in of snow on one charge, with heated grips and trigger steering.
 - Skip: Westinghouse WSnow18 48V. It costs more than the STEELITE 20 in blower, cuts a narrower path and lists only 15 minutes of runtime. The listing also disagrees with itself on throw distance and voltage.
 
@@ -26,7 +26,7 @@ Battery snow removal splits into two kinds of tool. Powered snow shovels (12-16 
 | 1 | [VOLTASK CSS004-160ARO](https://www.amazon.com/dp/B0HJ1C59F9?tag=toolboxtop10-20&linkCode=ll1) | $206.99 | 4.3 | 1153 | 94 | Best Overall |
 | 2 | [STEELITE AZDG851](https://www.amazon.com/dp/B0HHQJ586V?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.6 | 52 | 92 |  |
 | 3 | [EGO SNT2416](https://www.amazon.com/dp/B0CHLRYPK1?tag=toolboxtop10-20&linkCode=ll1) | $1,979.00 | 4.5 | 92 | 86 | Money No Object |
-| 4 | [Vibekio CSS012-120](https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1) | $99.98 | 4.4 | 396 | 85 | Best Budget |
+| 4 | [Vibekio CSS012-120](https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.4 | 396 | 85 | Best Budget |
 | 5 | [Greenworks SN40B01-00](https://www.amazon.com/dp/B0FG7R4BHY?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.1 | 328 | 82 |  |
 | 6 | [VOLTASK SS-20B](https://www.amazon.com/dp/B0B1TXSFMK?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.4 | 2219 | 81 |  |
 | 7 | [WORX WG461](https://www.amazon.com/dp/B0GYDZVVJF?tag=toolboxtop10-20&linkCode=ll1) | $369.99 | 4.3 | 29 | 81 |  |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/cordless-snow-blowers.html#B0CHLRYPK1
 
 Vibekio 20V 12-Inch Cordless Snow Shovel with Brushless Motor, 1200W, 4.0Ah Battery and Charger
 
-Price $99.98, 4.4 stars from 396 Amazon reviews, score 85. 1K+/mo.
+Price $159.99, 4.4 stars from 396 Amazon reviews, score 85. 1K+/mo.
 
 The cheapest kit on the list: an 11.5 lb brushless shovel with a 4.0Ah battery that charges in about 1.5 hours.
 
@@ -126,7 +126,7 @@ Best for: A low-cost shovel for a porch, deck or short walk.
 
 Pros:
 
-- $99.98 with battery and charger
+- $159.99 with battery and charger
 - Brushless motor, 25 min listed runtime
 - Dual-button safety start
 
@@ -336,6 +336,7 @@ Width is the path cut in one pass. Depth is the deepest snow the intake handles.
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the Vibekio CSS012-120 rose from $99.98 to $159.99.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the VOLTASK SS-20B rose from $99.99 to $129.99.
 - 2026-12-21: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the Snow Joe 24V-SS13-TV1 rose from $159.99 to $189.99; the Westinghouse WSnow18 48V dropped from $299 to $249; the EGO SNT2122 dropped from $749.99 to $649.99.

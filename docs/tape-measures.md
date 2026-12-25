@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tape-measures.csv
 
 ## Quick answer
 
-Our top pick is the DURATECH 25 ft Magnetic at $13.99, rated 4.6 stars from 2,397 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the DURATECH 25 ft Magnetic at $13.99, rated 4.6 stars from 2,397 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [DURATECH 25 ft Magnetic](https://www.amazon.com/dp/B09F92S5VB?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.6 stars (2,397 reviews). The most feature-loaded tape for the money. A magnetic hook grabs steel studs and lets you measure solo, and the blade is printed on both edges with easy-read 1/8-inch fractions. A lot of tape for fourteen dollars.
 - Best Budget: [Mr. Pen 25 ft](https://www.amazon.com/dp/B09K4G8NX6?tag=toolboxtop10-20&linkCode=ll1), $7.99, 4.7 stars (3,829 reviews). The cheap everyday tape. A rubberized 25-footer with both imperial and metric markings and printed fractions, for about seven dollars. Nothing fancy, but it's accurate, reads easily, and it's a fraction of the price of a pro tape.
@@ -355,6 +355,7 @@ It does. The first few inches of a tape take the most abuse — dragged across c
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the YesBes 25 ft 5-pack rose from $21.99 to $23.99.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 48-22-0325 rose from $22.05 to $25.98.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 48-22-0325 dropped from $24.69 to $22.05.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the STANLEY 33-725 rose from $20.15 to $23.26.

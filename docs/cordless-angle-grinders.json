@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-24",
-  "lead": "Our top pick is the SEESII AG0200S at $84.99, rated 4.4 stars from 752 Amazon reviews (prices checked Dec 24, 2026).",
+  "as_of": "2026-12-25",
+  "lead": "Our top pick is the SEESII AG0200S at $84.99, rated 4.4 stars from 752 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -169,7 +169,7 @@
    "name": "Milwaukee 2880-20 M18 FUEL Brushless Lithium-Ion 4-1/2 in. / 5 in. Cordless Small Angle Grinder with No-Lock Paddle Switch (Tool Only)",
    "brand": "Milwaukee",
    "model": "2880-20",
-   "price": 125.0,
+   "price": 135.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2623,
@@ -421,7 +421,7 @@
    "name": "CRAFTSMAN V20 Angle Grinder, Small, 4-1/2-Inch, Tool Only (CMCG400B)",
    "brand": "CRAFTSMAN",
    "model": "CMCG400B",
-   "price": 57.95,
+   "price": 59.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3036,
@@ -463,7 +463,7 @@
    "name": "RYOBI PCL445B 18V ONE+ Cordless 4-1/2 in. Angle Grinder, Tool Only",
    "brand": "RYOBI",
    "model": "PCL445B",
-   "price": 55.95,
+   "price": 58.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 414,
@@ -552,6 +552,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Milwaukee 2880-20 rose from $125 to $135."
+  },
   {
    "date": "2026-12-24",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the SEESII AG0200S rose from $68.39 to $84.99."

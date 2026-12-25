@@ -6,6 +6,7 @@
   "data_captured": "2026-12-24",
   "audited": "2026-12-24",
   "changelog": [
+    {"date": "2026-12-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GOOLOO A3 (JS-506) rose from $69.99 to $89.99; the AstroAI S8 dropped from $49.48 to $42.18."},
     {"date": "2026-12-24", "note": "Full audit. Removed the Hulkman Alpha 85, which fell out of Amazon's best-sellers, and added the Sharmeal GL987 at $34.97. All other picks kept; prices, ratings and review counts re-checked."},
     {"date": "2026-12-22", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-22", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the S ZEVZO ET03 rose from $53.99 to $59.99."},
@@ -101,7 +102,7 @@
       "brand": "NOCO",
       "model": "GB40",
       "image": "https://m.media-amazon.com/images/I/71hJgp07X1L._AC_SL1500_.jpg",
-      "price_checked": "2026-12-24",
+      "price_checked": "2026-12-25",
       "price": 99.95,
       "rating": 4.6,
       "reviews_count": 131976,
@@ -139,8 +140,8 @@
       "brand": "NOCO",
       "model": "GB70",
       "image": "https://m.media-amazon.com/images/I/71HLDMPtodL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-24",
-      "price": 189.99,
+      "price_checked": "2026-12-25",
+      "price": 193.95,
       "rating": 4.7,
       "reviews_count": 31568,
       "bought": "40K+/mo",
@@ -167,7 +168,7 @@
         "IP65, 400-lumen light"
       ],
       "cons": [
-        "$189.99",
+        "$193.95",
         "1-year warranty"
       ]
     },
@@ -177,7 +178,7 @@
       "brand": "S ZEVZO",
       "model": "ET03",
       "image": "https://m.media-amazon.com/images/I/71eizV01IyL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-24",
+      "price_checked": "2026-12-25",
       "price": 59.99,
       "rating": 4.6,
       "reviews_count": 6975,
@@ -215,8 +216,8 @@
       "brand": "AstroAI",
       "model": "S8",
       "image": "https://m.media-amazon.com/images/I/812yhsIIClL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-24",
-      "price": 49.48,
+      "price_checked": "2026-12-25",
+      "price": 42.18,
       "rating": 4.4,
       "reviews_count": 11592,
       "bought": "10K+/mo",
@@ -238,7 +239,7 @@
       "best_for": "A GB40-class pack for about $58 less.",
       "skip_if": "You want weather sealing; none is listed.",
       "pros": [
-        "$49.48; under 1 lb",
+        "$42.18; under 1 lb",
         "Boost mode for drained batteries",
         "2-year warranty, California support"
       ],
@@ -253,8 +254,8 @@
       "brand": "GOOLOO",
       "model": "A3 (JS-506)",
       "image": "https://m.media-amazon.com/images/I/71d48Oif4AL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-24",
-      "price": 69.99,
+      "price_checked": "2026-12-25",
+      "price": 89.99,
       "rating": 4.4,
       "reviews_count": 5841,
       "bought": "40K+/mo",
@@ -291,7 +292,7 @@
       "brand": "WOLFBOX",
       "model": "MegaVolt24",
       "image": "https://m.media-amazon.com/images/I/718sPPLRBAL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-24",
+      "price_checked": "2026-12-25",
       "price": 107.99,
       "rating": 4.6,
       "reviews_count": 6531,
@@ -329,7 +330,7 @@
       "brand": "NOCO",
       "model": "GB50",
       "image": "https://m.media-amazon.com/images/I/71aYJKAOhbL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-24",
+      "price_checked": "2026-12-25",
       "price": 149.95,
       "rating": 4.6,
       "reviews_count": 17231,
@@ -367,7 +368,7 @@
       "brand": "Clore Automotive",
       "model": "JNC660",
       "image": "https://m.media-amazon.com/images/I/71x8G6clZDL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-24",
+      "price_checked": "2026-12-25",
       "price": 122.66,
       "rating": 4.6,
       "reviews_count": 20090,
@@ -406,8 +407,8 @@
       "brand": "NOCO",
       "model": "GB150",
       "image": "https://m.media-amazon.com/images/I/71BK9TytPEL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-24",
-      "price": 299.95,
+      "price_checked": "2026-12-25",
+      "price": 297.30,
       "rating": 4.6,
       "reviews_count": 13236,
       "bought": "8K+/mo",
@@ -434,11 +435,11 @@
         "IP65, 500-lumen light"
       ],
       "cons": [
-        "$299.95",
+        "$297.30",
         "7.5 lbs"
       ]
     },
-    {"asin": "B0GSZ7PHCZ", "name": "Sharmeal 7000A Portable Car Jump Starter, 12V Jump Box with Forced Start, LED Light and USB Power Bank (GL987)", "brand": "Sharmeal", "model": "GL987", "image": "https://m.media-amazon.com/images/I/710hag023EL._AC_SL1500_.jpg", "price": 34.97, "rating": 4.4, "reviews_count": 2421, "bought": "6K+/mo", "specs": {"peak": "7000 A (claimed)", "engines": "All gas / 12.0L diesel (claimed)", "battery": "Lithium, 8,000 mAh", "weight": "1 to 1.7 lb (listing gives both)", "warranty": "2 years"}, "features": {"weatherproof": false, "boost": true, "warranty_2yr": true, "power_bank": true, "display": false}, "verdict": "A pocket-size jump pack for under $35 with metal clamps, a forced-start button for fully dead batteries, a USB port and a flashlight.", "best_for": "A cheap glove-box pack for occasional jumps.", "skip_if": "You take peak-amp numbers at face value; 7000 A from a pack this small is a marketing figure.", "pros": ["$34.97", "Forced-start button for dead batteries", "2-year warranty"], "cons": ["7000 A is the maker's claim", "No weather sealing listed"]}
+    {"asin": "B0GSZ7PHCZ", "name": "Sharmeal 7000A Portable Car Jump Starter, 12V Jump Box with Forced Start, LED Light and USB Power Bank (GL987)", "brand": "Sharmeal", "model": "GL987", "image": "https://m.media-amazon.com/images/I/710hag023EL._AC_SL1500_.jpg", "price_checked": "2026-12-25", "price": 34.97, "rating": 4.4, "reviews_count": 2421, "bought": "6K+/mo", "specs": {"peak": "7000 A (claimed)", "engines": "All gas / 12.0L diesel (claimed)", "battery": "Lithium, 8,000 mAh", "weight": "1 to 1.7 lb (listing gives both)", "warranty": "2 years"}, "features": {"weatherproof": false, "boost": true, "warranty_2yr": true, "power_bank": true, "display": false}, "verdict": "A pocket-size jump pack for under $35 with metal clamps, a forced-start button for fully dead batteries, a USB port and a flashlight.", "best_for": "A cheap glove-box pack for occasional jumps.", "skip_if": "You take peak-amp numbers at face value; 7000 A from a pack this small is a marketing figure.", "pros": ["$34.97", "Forced-start button for dead batteries", "2-year warranty"], "cons": ["7000 A is the maker's claim", "No weather sealing listed"]}
   ],
   "avoid": [
     {
@@ -447,7 +448,7 @@
       "brand": "AIMAPOW",
       "model": "A20",
       "image": "https://m.media-amazon.com/images/I/81iKypo7ncL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-24",
+      "price_checked": "2026-12-25",
       "price": 49.99,
       "rating": 4.6,
       "reviews_count": 869,

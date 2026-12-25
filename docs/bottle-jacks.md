@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bottle-jacks.csv
 
 ## Quick answer
 
-Our top pick is the Powerbuilt 620471 at $78.30, rated 4.5 stars from 3,237 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Powerbuilt 620471 at $78.30, rated 4.5 stars from 3,237 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Powerbuilt 620471](https://www.amazon.com/dp/B00GJJZ5NI?tag=toolboxtop10-20&linkCode=ll1), $78.30, 4.5 stars (3,237 reviews). A bottle jack with a built-in jack stand: a ratcheting safety bar locks it in the raised position. It lifts from 11 to 21 inches on a wide base and meets ANSI standards.
 - Best Budget: [Pro-Lift B-004D](https://www.amazon.com/dp/B00DGXVVHE?tag=toolboxtop10-20&linkCode=ll1), $24.43, 4.4 stars (4,778 reviews). The cheapest jack here and the most reviewed, with a two-year warranty and an extension screw. The listing doesn't give a usable lift range.
@@ -24,7 +24,7 @@ A bottle jack lifts heavy loads from a small footprint, and it's the usual jack 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Powerbuilt 620471](https://www.amazon.com/dp/B00GJJZ5NI?tag=toolboxtop10-20&linkCode=ll1) | $78.30 | 4.5 | 3237 | 86 | Best Overall |
-| 2 | [BIG RED T92003B](https://www.amazon.com/dp/B000234IT4?tag=toolboxtop10-20&linkCode=ll1) | $87.88 | 4.4 | 2106 | 86 |  |
+| 2 | [BIG RED T92003B](https://www.amazon.com/dp/B000234IT4?tag=toolboxtop10-20&linkCode=ll1) | $78.80 | 4.4 | 2106 | 86 |  |
 | 3 | [BIG RED T90413](https://www.amazon.com/dp/B00NOWOGYC?tag=toolboxtop10-20&linkCode=ll1) | $32.29 | 4.4 | 4536 | 84 |  |
 | 4 | [Pro-Lift B-S12D](https://www.amazon.com/dp/B00E2P00LI?tag=toolboxtop10-20&linkCode=ll1) | $46.50 | 4.2 | 1137 | 83 |  |
 | 5 | [BIG RED TA92006](https://www.amazon.com/dp/B00026Z3HC?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.5 | 1794 | 82 | Money No Object |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/bottle-jacks.html#B00GJJZ5NI
 
 BIG RED T92003B Torin Hydraulic Welded Bottle Jack, 20 Ton (40,000 lb) Capacity, Red
 
-Price $87.88, 4.4 stars from 2106 Amazon reviews, score 86. 100+/mo.
+Price $78.80, 4.4 stars from 2106 Amazon reviews, score 86. 100+/mo.
 
 A 20-ton welded jack that lifts from 9-7/16 to 17-5/8 inches, with an oil bypass and overload valve. It meets the ASME PASE standard.
 
@@ -337,6 +337,7 @@ No. A jack is for lifting; set jack stands under the frame before you get under 
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 9 of 11 listings. Biggest price moves: the BIG RED T92003B dropped from $87.88 to $78.80.
 - 2026-12-24: Prices re-checked on 9 of 11 listings. Biggest price moves: the BIG RED T92003B rose from $71.69 to $87.88.
 - 2026-12-23: Prices re-checked on 9 of 11 listings. Biggest price moves: the Jack Boss AS91004D-G rose from $23.79 to $34.99; the BIG RED T92003B rose from $57.70 to $71.69.
 - 2026-12-22: Prices re-checked on 9 of 11 listings. Biggest price moves: the Jack Boss AS91004D-G rose from $19.99 to $23.79.

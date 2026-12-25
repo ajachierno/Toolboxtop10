@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-car-polishers.csv
 
 ## Quick answer
 
-Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 680 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 680 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1), $63.15, 4.4 stars (680 reviews). A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.
 - Best Budget: [Protmex 21V polisher (Deep Blue)](https://www.amazon.com/dp/B0HT3GWVW9?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.3 stars (3,268 reviews). Protmex's 21V orbital kit in its 2026 version, now the top organic result for cordless car polisher on Amazon. It carries the same 3,268 reviews as the earlier listing, with a copper motor and temperature protection.
@@ -30,7 +30,7 @@ A cordless polisher does the same waxing and swirl removal as a corded one witho
 | 5 | [CRAFTSMAN CMCE100B](https://www.amazon.com/dp/B0B9HRHM3C?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.6 | 405 | 86 |  |
 | 6 | [cotaros 8-speed 21V polisher](https://www.amazon.com/dp/B0GC63N21P?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.5 | 263 | 86 |  |
 | 7 | [Protmex 21V polisher (Deep Blue)](https://www.amazon.com/dp/B0HT3GWVW9?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.3 | 3268 | 85 | Best Budget |
-| 8 | [DEWALT DCM849B](https://www.amazon.com/dp/B07YQJLYNR?tag=toolboxtop10-20&linkCode=ll1) | $222.52 | 4.4 | 2078 | 84 |  |
+| 8 | [DEWALT DCM849B](https://www.amazon.com/dp/B07YQJLYNR?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.4 | 2078 | 84 |  |
 | 9 | [Milwaukee 2738-20](https://www.amazon.com/dp/B01N909O6H?tag=toolboxtop10-20&linkCode=ll1) | $214.99 | 4.4 | 1785 | 84 |  |
 | 10 | [Avhrit ZHP0052MG](https://www.amazon.com/dp/B0BBQXFRP1?tag=toolboxtop10-20&linkCode=ll1) | $45.99 | 4.3 | 1254 | 79 |  |
 
@@ -225,7 +225,7 @@ Review: https://toolboxtop10.com/cordless-car-polishers.html#B0HT3GWVW9
 
 DEWALT 20V MAX XR Cordless Polisher, Rotary, Variable Speed, 7-Inch, Tool Only (DCM849B)
 
-Price $222.52, 4.4 stars from 2078 Amazon reviews, score 84. 600+/mo.
+Price $219.00, 4.4 stars from 2078 Amazon reviews, score 84. 600+/mo.
 
 A brushless cordless rotary for pros: 800-2,200 rpm with trigger and dial control, a 7-inch plate, side and bail handles, and a rubber overmold that won't mar paint.
 
@@ -239,7 +239,7 @@ Pros:
 
 Cons:
 
-- $222.52 bare tool
+- $219 bare tool
 - Rotary takes practice
 
 Specs: type: Rotary; battery: DEWALT 20V MAX; speed: 800-2,200 rpm, variable; pad: 7-in backing plate; in box: Backing plate, side and bail handles

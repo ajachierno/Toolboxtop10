@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bar-clamps.csv
 
 ## Quick answer
 
-Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 490 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 490 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1), $165.98, 4.7 stars (490 reviews). A four-clamp parallel set with 3.5-inch wide padded jaws that spread pressure evenly, a passive lock that holds the jaw while you tighten, and reversible jaws for spreading.
 - Best Budget: [IRWIN 1964758](https://www.amazon.com/dp/B001DSY4QO?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.8 stars (18,975 reviews). The original Quick-Grip and the most-reviewed clamp here: one-handed trigger clamps with hardened steel bars that resist flexing and non-marring pads, for small glue-ups and holding work in tight spots.
@@ -23,7 +23,7 @@ Clamps are the tool you never have enough of. We ranked 10 best-selling bar clam
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1) | $165.98 | 4.7 | 490 | 97 | Best Overall |
-| 2 | [JORGENSEN 99036AC](https://www.amazon.com/dp/B0DPLXQGDZ?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.7 | 398 | 97 |  |
+| 2 | [JORGENSEN 99036AC](https://www.amazon.com/dp/B0DPLXQGDZ?tag=toolboxtop10-20&linkCode=ll1) | $94.99 | 4.7 | 398 | 97 |  |
 | 3 | [Jorgensen 93724A](https://www.amazon.com/dp/B07KB1PYH5?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.7 | 1164 | 88 |  |
 | 4 | [Jorgensen 93424A](https://www.amazon.com/dp/B07K9ZV8MZ?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.8 | 2730 | 87 |  |
 | 5 | [VEVOR 36 in F clamp 8-pack](https://www.amazon.com/dp/B0H5DWCXXW?tag=toolboxtop10-20&linkCode=ll1) | $65.90 | 4.6 | 1367 | 87 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B07HNRQF2Z
 
 JORGENSEN 36-Inch Parallel Bar Clamps Set, 2200 lbs Load Limit, 2-Pack (99036AC)
 
-Price $99.99, 4.7 stars from 398 Amazon reviews, score 97. 1K+/mo.
+Price $94.99, 4.7 stars from 398 Amazon reviews, score 97. 1K+/mo.
 
 Two 36-inch parallel clamps with 2,200 lbs of force, jaws that stay square for cabinets and panels, a tool-free spreader conversion, and a Soft Landing System that stops the jaw dropping when carried.
 

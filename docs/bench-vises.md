@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bench-vises.csv
 
 ## Quick answer
 
-Our top pick is the Wilton 674U at $149.99, rated 4.7 stars from 204 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Wilton 674U at $149.99, rated 4.7 stars from 204 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Wilton 674U](https://www.amazon.com/dp/B07V7YFRJK?tag=toolboxtop10-20&linkCode=ll1), $149.99, 4.7 stars (204 reviews). Wilton's utility vise: dual lockdowns on a 360° swivel, built-in pipe jaws, replaceable hardened serrated jaws and Wilton's lifetime warranty.
 - Best Budget: [Yost LV-4](https://www.amazon.com/dp/B00YS401X0?tag=toolboxtop10-20&linkCode=ll1), $27.16, 4.5 stars (10,845 reviews). The most-reviewed vise here: a light homeowner's vise in 30,000 psi gray iron with a 240° swivel, a 3.5 x 2.7-inch anvil and pipe capacity up to 1.85 inches.
@@ -28,7 +28,7 @@ A bench vise holds metal, pipe and wood rock-steady while you cut, file, drill o
 | 3 | [VEVOR 6 in bench vise](https://www.amazon.com/dp/B0BVRBP127?tag=toolboxtop10-20&linkCode=ll1) | $71.90 | 4.7 | 3704 | 91 |  |
 | 4 | [Forward DT08125A](https://www.amazon.com/dp/B07G58RDHV?tag=toolboxtop10-20&linkCode=ll1) | $118.99 | 4.7 | 2287 | 91 |  |
 | 5 | [VEVOR 6.5 in. rotating bench vise](https://www.amazon.com/dp/B0DRFHX9KD?tag=toolboxtop10-20&linkCode=ll1) | $101.69 | 4.7 | 514 | 91 |  |
-| 6 | [PONY 29055A](https://www.amazon.com/dp/B09XM36H9L?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.6 | 312 | 90 |  |
+| 6 | [PONY 29055A](https://www.amazon.com/dp/B09XM36H9L?tag=toolboxtop10-20&linkCode=ll1) | $107.99 | 4.6 | 312 | 90 |  |
 | 7 | [Forward CR40A](https://www.amazon.com/dp/B085RH87VZ?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.8 | 1469 | 88 |  |
 | 8 | [Forward CR60A](https://www.amazon.com/dp/B07G595JQ7?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.8 | 1469 | 88 |  |
 | 9 | [Yost LV-4](https://www.amazon.com/dp/B00YS401X0?tag=toolboxtop10-20&linkCode=ll1) | $27.16 | 4.5 | 10845 | 78 | Best Budget |
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/bench-vises.html#B0DRFHX9KD
 
 PONY 5 Inch Heavy Duty Bench Vise with 360-Degree Swivel Base and Head (29055A)
 
-Price $119.99, 4.6 stars from 312 Amazon reviews, score 90. 200+/mo.
+Price $107.99, 4.6 stars from 312 Amazon reviews, score 90. 200+/mo.
 
 A rotating-head vise with steel channel beams over the screw, permanent pipe jaws, dual lock nuts and up to 5,512 lbs of clamping force.
 
@@ -336,6 +336,7 @@ Light hammering, bending and riveting, yes. A vise anvil isn't a blacksmith's an
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the PONY 29055A dropped from $119.99 to $107.99.
 - 2026-12-24: Prices re-checked on 10 of 11 listings. Biggest price moves: the PONY 29055A rose from $101.99 to $119.99.
 - 2026-12-23: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Forward CR60A dropped from $149.99 to $79.99.
 - 2026-12-23: Prices re-checked on 10 of 11 listings. Biggest price moves: the Forward DT08125A dropped from $139.99 to $118.99.

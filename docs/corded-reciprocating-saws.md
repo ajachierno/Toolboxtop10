@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-reciprocating-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE305 at $127.62, rated 4.7 stars from 3,945 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the DEWALT DWE305 at $127.62, rated 4.7 stars from 3,945 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [DEWALT DWE305](https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1), $127.62, 4.7 stars (3,945 reviews). The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.7 stars. If price is no object and you want a demolition workhorse, this is it.
 - Best Budget: [SKIL 9206-02](https://www.amazon.com/dp/B008J1GNEO?tag=toolboxtop10-20&linkCode=ll1), $54.99, 4.6 stars (1,950 reviews). The value pick — a genuine 7.5-amp corded recip with variable speed and a tool-free blade change for around $55, backed by nearly 2,000 reviews. Everything a homeowner needs to demo and prune, nothing they don't.
@@ -23,7 +23,7 @@ A reciprocating saw (a.k.a. Sawzall) rips a long blade back and forth through wo
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DWE305](https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1) | $127.62 | 4.7 | 3945 | 94 | Best Overall |
-| 2 | [SKIL RAS900](https://www.amazon.com/dp/B075LPPW87?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 980 | 94 |  |
+| 2 | [SKIL RAS900](https://www.amazon.com/dp/B075LPPW87?tag=toolboxtop10-20&linkCode=ll1) | $97.81 | 4.7 | 980 | 94 |  |
 | 3 | [SKIL 9206-02](https://www.amazon.com/dp/B008J1GNEO?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.6 | 1950 | 93 | Best Budget |
 | 4 | [SKIL 9216-01](https://www.amazon.com/dp/B004W5ZAFO?tag=toolboxtop10-20&linkCode=ll1) | $69.00 | 4.6 | 643 | 93 |  |
 | 5 | [CRAFTSMAN CMES300](https://www.amazon.com/dp/B07MBS7MTT?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.6 | 627 | 93 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/corded-reciprocating-saws.html#B00N5FLVM8
 
 SKIL 13-Amp Reciprocating Saw with Buzzkill Anti-Vibration
 
-Price $99.00, 4.7 stars from 980 Amazon reviews, score 94. 300+/mo.
+Price $97.81, 4.7 stars from 980 Amazon reviews, score 94. 300+/mo.
 
 The most amps here (13) plus Buzzkill anti-vibration tech that noticeably reduces hand fatigue on long cuts. A smooth, powerful pick if you'll run it for hours.
 

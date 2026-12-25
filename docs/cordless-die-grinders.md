@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-die-grinders.csv
 
 ## Quick answer
 
-Our top pick is the Milwaukee 2984-20 at $239.90, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Milwaukee 2984-20 at $239.90, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Milwaukee 2984-20](https://www.amazon.com/dp/B0C2JRG2MZ?tag=toolboxtop10-20&linkCode=ll1), $239.90, 4.5 stars (195 reviews). An 18V FUEL die grinder with a brake that stops the bit fast, a paddle switch and five speeds, for heavy grinding.
 - Best Budget: [VERVEWAVE WT8801-02](https://www.amazon.com/dp/B0GR4HRXTR?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.6 stars (92 reviews). VERVEWAVE's updated DEWALT-battery die grinder, now brushless with six speeds and ten ceramic bits in the box. The earlier WT8801-01 listing is no longer sold.
@@ -30,7 +30,7 @@ A cordless die grinder spins small bits and wheels fast for grinding, porting an
 | 6 | [SEESII DG21 Pro](https://www.amazon.com/dp/B0HBX5B3QF?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 74 | 83 |  |
 | 7 | [Milwaukee 3485-20](https://www.amazon.com/dp/B0FHH943FJ?tag=toolboxtop10-20&linkCode=ll1) | $170.00 | 4.6 | 270 | 82 |  |
 | 8 | [PropeLannt DG460ES](https://www.amazon.com/dp/B0FJ1TFP4Z?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.0 | 103 | 81 |  |
-| 9 | [Makita XDG01Z](https://www.amazon.com/dp/B00LIV0R6W?tag=toolboxtop10-20&linkCode=ll1) | $214.99 | 4.5 | 266 | 76 |  |
+| 9 | [Makita XDG01Z](https://www.amazon.com/dp/B00LIV0R6W?tag=toolboxtop10-20&linkCode=ll1) | $215.00 | 4.5 | 266 | 76 |  |
 | 10 | [VEVOR DGD802](https://www.amazon.com/dp/B0HQMZFNDK?tag=toolboxtop10-20&linkCode=ll1) | $55.90 | 4.0 | 1 | 53 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -244,7 +244,7 @@ Review: https://toolboxtop10.com/cordless-die-grinders.html#B0FJ1TFP4Z
 
 Makita XDG01Z 18V LXT 1/4" Die Grinder, Tool Only
 
-Price $214.99, 4.5 stars from 266 Amazon reviews, score 76.
+Price $215.00, 4.5 stars from 266 Amazon reviews, score 76.
 
 Makita's 18V LXT die grinder with a slim barrel grip and slide switch, for Makita owners.
 

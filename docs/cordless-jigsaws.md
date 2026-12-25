@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-jigsaws.csv
 
 ## Quick answer
 
-Our top pick is the DEKOPRO 20V Jigsaw at $49.99, rated 4.5 stars from 1,145 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the DEKOPRO 20V Jigsaw at $49.99, rated 4.5 stars from 1,145 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [DEKOPRO 20V Jigsaw](https://www.amazon.com/dp/B0DS268BQX?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.5 stars (1,145 reviews). A complete 20V kit for about $38: the saw, a 2.0Ah battery, a charger, two blades and a parallel guide. Variable speed, three orbital settings and a 7/8-inch stroke cover basic DIY cuts.
 - Money No Object: [Makita XVJ04Z](https://www.amazon.com/dp/B0BDGQKRLS?tag=toolboxtop10-20&linkCode=ll1), $126.99, 4.7 stars (289 reviews). The Makita pick — a brushless 18V LXT jigsaw with a soft no-load start that ramps the blade up gradually for a cleaner starting cut, plus three orbital settings and a straight-cut mode. Bare tool on the LXT platform.
@@ -22,7 +22,7 @@ A jigsaw is the tool for curves, cutouts, and plunge cuts a circular saw can't m
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCS334B](https://www.amazon.com/dp/B07JPFHQKG?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.8 | 9808 | 92 |  |
+| 1 | [DEWALT DCS334B](https://www.amazon.com/dp/B07JPFHQKG?tag=toolboxtop10-20&linkCode=ll1) | $117.22 | 4.8 | 9808 | 92 |  |
 | 2 | [DEWALT DCS335B](https://www.amazon.com/dp/B07KSS2BGF?tag=toolboxtop10-20&linkCode=ll1) | $179.01 | 4.7 | 2450 | 91 |  |
 | 3 | [DEKOPRO 20V Jigsaw](https://www.amazon.com/dp/B0DS268BQX?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.5 | 1145 | 90 | Best Overall |
 | 4 | [Seesii 2x2.0Ah Kit](https://www.amazon.com/dp/B0DPKRX6Z1?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.7 | 294 | 87 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX XR Jig Saw, 3,200 Blade Speed, Cordless, Brushless Motor, LED Light, Bare Tool Only (DCS334B)
 
-Price $119.99, 4.8 stars from 9808 Amazon reviews, score 92. 8K+/mo.
+Price $117.22, 4.8 stars from 9808 Amazon reviews, score 92. 8K+/mo.
 
 The most-reviewed, highest-rated cordless jigsaw on Amazon, carrying an actual 'Overall Pick' badge on the listing — a brushless XR motor at 3,200 SPM, all-metal keyless blade and bevel adjustments, and a dust blower to keep the cut line clear. Bare tool, so budget for a 20V MAX battery.
 

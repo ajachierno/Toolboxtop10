@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/infrared-thermometers.csv
 
 ## Quick answer
 
-Our top pick is the Etekcity Lasergrip 1080 at $22.49, rated 4.6 stars from 48,214 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Etekcity Lasergrip 1080 at $22.49, rated 4.6 stars from 48,214 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Etekcity Lasergrip 1080](https://www.amazon.com/dp/B00DMI632G?tag=toolboxtop10-20&linkCode=ll1), $22.49, 4.6 stars (48,214 reviews). Etekcity's step up: adjustable emissivity for accurate readings on different surfaces, a range to 1130°F for pizza ovens, and a max-temperature display.
 - Best Budget: [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1), $17.97, 4.6 stars (2,544 reviews). A 12:1 thermometer that reads up to 1112°F, high enough for pizza ovens, for under $20.
@@ -26,7 +26,7 @@ An infrared thermometer reads surface temperature instantly from a distance, for
 | 1 | [Etekcity Lasergrip 1080](https://www.amazon.com/dp/B00DMI632G?tag=toolboxtop10-20&linkCode=ll1) | $22.49 | 4.6 | 48214 | 96 | Best Overall |
 | 2 | [TempPro TP-30](https://www.amazon.com/dp/B07VTPJXH9?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.6 | 10475 | 96 |  |
 | 3 | [TempPro TP450](https://www.amazon.com/dp/B099WXX9DL?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.6 | 10475 | 96 |  |
-| 4 | [TempPro TP420](https://www.amazon.com/dp/B09Q8MPNWG?tag=toolboxtop10-20&linkCode=ll1) | $28.49 | 4.5 | 1523 | 96 |  |
+| 4 | [TempPro TP420](https://www.amazon.com/dp/B09Q8MPNWG?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.5 | 1523 | 96 |  |
 | 5 | [Klein Tools IR5](https://www.amazon.com/dp/B01DR066WU?tag=toolboxtop10-20&linkCode=ll1) | $61.19 | 4.6 | 1320 | 91 |  |
 | 6 | [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1) | $17.97 | 4.6 | 2544 | 86 | Best Budget |
 | 7 | [Etekcity Lasergrip 774](https://www.amazon.com/dp/B0B71HFH9K?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.6 | 48882 | 81 |  |
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B099WXX9DL
 
 TempPro TempScan PLUS TP420 2-in-1 Infrared Thermometer Gun with Meat Probe, 12:1 D:S
 
-Price $28.49, 4.5 stars from 1523 Amazon reviews, score 96. 2K+/mo.
+Price $35.99, 4.5 stars from 1523 Amazon reviews, score 96. 2K+/mo.
 
 A 12:1 infrared gun with a fold-out meat probe, so one tool reads a griddle's surface and a steak's center.
 
@@ -332,6 +332,7 @@ These are surface thermometers for objects. They aren't calibrated for body temp
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the TempPro TP420 rose from $28.49 to $35.99.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the Etekcity Lasergrip 774 rose from $16.99 to $18.99; the Etekcity Lasergrip 1080 dropped from $24.99 to $22.49.
 - 2026-12-23: Prices re-checked on 9 of 11 listings. Biggest price moves: the Klein Tools IR5 rose from $49.98 to $61.19.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-leaf-blowers.csv
 
 ## Quick answer
 
-Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,743 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,743 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [EGO LB5302](https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (6,743 reviews). EGO's long-running blower, with 6,743 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.
 - Best Budget: [MZK ET1613](https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.3 stars (5,830 reviews). A budget 20V blower that claims 600 CFM and 200 mph with a battery in the box, for about $40.

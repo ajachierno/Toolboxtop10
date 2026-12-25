@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-compressors.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR DOF1500-50V-I at $212.31, rated 4.5 stars from 275 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the VEVOR DOF1500-50V-I at $212.31, rated 4.5 stars from 275 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [VEVOR DOF1500-50V-I](https://www.amazon.com/dp/B0FB2T1NNF?tag=toolboxtop10-20&linkCode=ll1), $212.31, 4.5 stars (275 reviews). A quiet 13-gallon compressor rated at 66 dB, with 4.6 SCFM and 7-inch wheels. Quiet enough for an attached garage or basement shop.
 - Best Budget: [VEVOR 4.8 Gallon 1.2 HP](https://www.amazon.com/dp/B0BV654FT9?tag=toolboxtop10-20&linkCode=ll1), $135.90, 4.5 stars (489 reviews). The smaller VEVOR: a 4.8-gallon oil-free tank on casters with a 1.2 HP motor, 2.2 CFM at 90 PSI and a 70 dB rating. It suits nail guns and inflation more than spraying.

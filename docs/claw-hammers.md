@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/claw-hammers.csv
 
 ## Quick answer
 
-Our top pick is the JORGENSEN 20 oz Rip Claw at $23.99, rated 4.7 stars from 521 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the JORGENSEN 20 oz Rip Claw at $23.99, rated 4.7 stars from 521 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [JORGENSEN 20 oz Rip Claw](https://www.amazon.com/dp/B0BLYY27BF?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.7 stars (521 reviews). The most feature-loaded hammer on the list for the money. One-piece forged steel, a magnetic nail starter, a shock-absorbing anti-slip grip, and a side nail puller notch — everything the pricier framing hammers have, at a mid-list price.
 - Best Budget: [Mr. Pen 8 oz Magnetic](https://www.amazon.com/dp/B08BJC7FZS?tag=toolboxtop10-20&linkCode=ll1), $6.99, 4.8 stars (10,329 reviews). The best small hammer, and the best-seller of the bunch by review count. At 8 oz it's built for hanging pictures, tacking trim, and drawer-kit jobs — not framing. The magnetic head starts small nails and brads so you don't hit your fingers.
@@ -361,6 +361,7 @@ On a two-piece hammer, the head is fixed to a separate handle, and years of hard
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the No-name 32 oz Adjustable rose from $28.34 to $34.99.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the No-name 32 oz Adjustable dropped from $34.99 to $28.34.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the Spec Ops SPEC-M22CF rose from $24.48 to $31.99.

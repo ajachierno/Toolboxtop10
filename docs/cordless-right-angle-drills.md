@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-right-angle-drills.csv
 
 ## Quick answer
 
-Our top pick is the RYOBI PSBRA02B at $99.99, rated 4.7 stars from 667 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the RYOBI PSBRA02B at $94.99, rated 4.7 stars from 667 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [RYOBI PSBRA02B](https://www.amazon.com/dp/B08XF7BWQ4?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.7 stars (667 reviews). A brushless RYOBI right-angle drill with 350 in-lb of torque, rated 4.7 stars, for RYOBI ONE+ owners.
+- Best Overall: [RYOBI PSBRA02B](https://www.amazon.com/dp/B08XF7BWQ4?tag=toolboxtop10-20&linkCode=ll1), $94.99, 4.7 stars (667 reviews). A brushless RYOBI right-angle drill with 350 in-lb of torque, rated 4.7 stars, for RYOBI ONE+ owners.
 - Best Budget: [ADOTOCAM ZJ-001Z](https://www.amazon.com/dp/B0GF7RLJ23?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.7 stars (91 reviews). A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.7 stars on 91 reviews.
 - Money No Object: [Makita XAD01Z](https://www.amazon.com/dp/B00K194TQQ?tag=toolboxtop10-20&linkCode=ll1), $244.00, 4.4 stars (146 reviews). Makita's 18V angle drill with a short 2-5/8-inch head for close quarters and variable speed to 1,800 RPM.
 - Skip: XIIW KBD03. A 12V angle drill with 18 N-m (about 160 in-lb) of torque and an 880 RPM top speed, on a battery that doesn't fit any major tool line.
@@ -23,7 +23,7 @@ A right-angle drill puts the chuck at 90 degrees so you can drill and drive betw
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [RYOBI PSBRA02B](https://www.amazon.com/dp/B08XF7BWQ4?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.7 | 667 | 89 | Best Overall |
+| 1 | [RYOBI PSBRA02B](https://www.amazon.com/dp/B08XF7BWQ4?tag=toolboxtop10-20&linkCode=ll1) | $94.99 | 4.7 | 667 | 89 | Best Overall |
 | 2 | [ADOTOCAM ZJ-001Z](https://www.amazon.com/dp/B0GF7RLJ23?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.7 | 91 | 89 | Best Budget |
 | 3 | [VEVOR DJZO5030-10](https://www.amazon.com/dp/B0FP8XTTDD?tag=toolboxtop10-20&linkCode=ll1) | $67.90 | 4.4 | 88 | 88 |  |
 | 4 | [Milwaukee 2807-20](https://www.amazon.com/dp/B08FF459QJ?tag=toolboxtop10-20&linkCode=ll1) | $208.66 | 4.3 | 607 | 81 |  |
@@ -31,7 +31,7 @@ A right-angle drill puts the chuck at 90 degrees so you can drill and drive betw
 | 6 | [Milwaukee C18RAD-0](https://www.amazon.com/dp/B005S38V3C?tag=toolboxtop10-20&linkCode=ll1) | $173.99 | 4.5 | 331 | 80 |  |
 | 7 | [Milwaukee 2808-20](https://www.amazon.com/dp/B08FVH5D13?tag=toolboxtop10-20&linkCode=ll1) | $241.98 | 4.2 | 321 | 80 |  |
 | 8 | [Milwaukee 2415-20](https://www.amazon.com/dp/B002SQK996?tag=toolboxtop10-20&linkCode=ll1) | $95.00 | 4.7 | 1836 | 77 |  |
-| 9 | [DEWALT DCD740B](https://www.amazon.com/dp/B007ML7DHS?tag=toolboxtop10-20&linkCode=ll1) | $158.49 | 4.6 | 2976 | 76 |  |
+| 9 | [DEWALT DCD740B](https://www.amazon.com/dp/B007ML7DHS?tag=toolboxtop10-20&linkCode=ll1) | $155.10 | 4.6 | 2976 | 76 |  |
 | 10 | [Makita XAD01Z](https://www.amazon.com/dp/B00K194TQQ?tag=toolboxtop10-20&linkCode=ll1) | $244.00 | 4.4 | 146 | 73 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 RYOBI ONE+ HP 18V Brushless Compact 3/8" Right Angle Drill, Tool Only (PSBRA02B)
 
-Price $99.99, 4.7 stars from 667 Amazon reviews, score 89. 300+/mo.
+Price $94.99, 4.7 stars from 667 Amazon reviews, score 89. 300+/mo.
 
 A brushless RYOBI right-angle drill with 350 in-lb of torque, rated 4.7 stars, for RYOBI ONE+ owners.
 
@@ -245,7 +245,7 @@ Review: https://toolboxtop10.com/cordless-right-angle-drills.html#B002SQK996
 
 DEWALT DCD740B 20-Volt MAX Li-Ion Right Angle Drill (Tool Only)
 
-Price $158.49, 4.6 stars from 2976 Amazon reviews, score 76. 300+/mo.
+Price $155.10, 4.6 stars from 2976 Amazon reviews, score 76. 300+/mo.
 
 DEWALT's 20V right-angle drill: a 4-inch head that fits between studs and joists, two speed ranges and a trigger you can reach from several grips.
 

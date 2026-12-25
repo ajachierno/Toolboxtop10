@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-car-polishers.csv
 
 ## Quick answer
 
-Our top pick is the SPTA DAPSET-US at $129.99, rated 4.7 stars from 1,937 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the SPTA DAPSET-US at $129.99, rated 4.7 stars from 1,937 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.7 stars (1,937 reviews). A complete beginner-friendly correction kit: a 6.5A dual-action polisher with electronic speed control and smooth start, eight pads in two sizes, coarse and fine compound, and a bag.
 - Best Budget: [WEN 10PMC](https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1), $31.50, 4.5 stars (3,452 reviews). A 10-inch waxer that covers big panels quickly, with three bonnets, a wash mitt and a storage case.
@@ -336,6 +336,7 @@ Yes. Polishers restore cloudy headlights with the right compound, and rotary buf
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the ZOTA P702 rose from $49.98 to $69.99.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the BLACK+DECKER WP900 dropped from $71.99 to $65.29.

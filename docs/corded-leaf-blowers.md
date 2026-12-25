@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-leaf-blowers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BV6000 at $99, rated 4.2 stars from 6,191 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the BLACK+DECKER BV6000 at $99, rated 4.2 stars from 6,191 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [BLACK+DECKER BV6000](https://www.amazon.com/dp/B00FREQC10?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.2 stars (6,191 reviews). A 12-amp 3-in-1 with a metal fan that resists clogging when mulching, 250 mph air speed and two speeds. It ships with a reusable bag and two disposable bags you can tie off and throw away.
 - Best Budget: [Sun Joe SBJ597E](https://www.amazon.com/dp/B01M3UK0VY?tag=toolboxtop10-20&linkCode=ll1), $32.35, 4.6 stars (32,331 reviews). The cheapest blower on this list and the most reviewed, with 32,300+ ratings at 4.6 stars. It moves 260 CFM, more than the BLACK+DECKER LB700, at 3.9 lb.
@@ -31,7 +31,7 @@ A corded leaf blower runs as long as the outlet does, weighs less than a battery
 | 7 | [Sun Joe SBJ601E](https://www.amazon.com/dp/B01BJ2YRPQ?tag=toolboxtop10-20&linkCode=ll1) | $45.97 | 4.4 | 3250 | 82 |  |
 | 8 | [CRAFTSMAN CMEBL700](https://www.amazon.com/dp/B07D9H8WXW?tag=toolboxtop10-20&linkCode=ll1) | $106.99 | 4.2 | 1590 | 79 |  |
 | 9 | [Sun Joe SBJ597E](https://www.amazon.com/dp/B01M3UK0VY?tag=toolboxtop10-20&linkCode=ll1) | $32.35 | 4.6 | 32331 | 76 | Best Budget |
-| 10 | [BLACK+DECKER LB700](https://www.amazon.com/dp/B01HIGWCQI?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.6 | 30656 | 76 |  |
+| 10 | [BLACK+DECKER LB700](https://www.amazon.com/dp/B01HIGWCQI?tag=toolboxtop10-20&linkCode=ll1) | $45.00 | 4.6 | 30656 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -285,7 +285,7 @@ Review: https://toolboxtop10.com/corded-leaf-blowers.html#B01M3UK0VY
 
 BLACK+DECKER 7-Amp Corded Handheld Leaf Blower (LB700)
 
-Price $49.00, 4.6 stars from 30656 Amazon reviews, score 76. 3K+/mo.
+Price $45.00, 4.6 stars from 30656 Amazon reviews, score 76. 3K+/mo.
 
 The best-selling corded blower on Amazon, with 30,500+ reviews and 5,000+ bought last month. At 4.4 lb with 180 CFM it suits decks, patios, garages and short walks more than a leaf-covered lawn.
 
@@ -349,6 +349,7 @@ Only on 3-in-1 models you use to vacuum a lot. A backpack bag moves the weight o
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER LB700 dropped from $49 to $45.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG520 dropped from $89.99 to $75.27.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMEBL700 rose from $84.20 to $106.99.

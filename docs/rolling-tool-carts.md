@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rolling-tool-carts.csv
 
 ## Quick answer
 
-Our top pick is the ELAFROS UDT252-2 at $109.99, rated 4.8 stars from 1,078 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the ELAFROS UDT252-2 at $109.99, rated 4.8 stars from 1,078 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [ELAFROS UDT252-2](https://www.amazon.com/dp/B09XB5Z5QT?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.8 stars (1,078 reviews). The best-rated cart here at 4.8 stars: a 550 lb polypropylene cart with four swivel casters (two lock), rubber-wrapped wheels and a storage compartment in the handle.
 - Best Budget: [Pelnuies 3-tier with drawer](https://www.amazon.com/dp/B0CS39GL1D?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.2 stars (189 reviews). The cheapest cart on the page: a cold-rolled steel 3-tier cart with a lockable sliding drawer, side hanging holes and two braking wheels, rated for 400 lbs.
@@ -26,7 +26,7 @@ A tool cart is an open, rolling shelf unit you push to the job: plastic service 
 | 1 | [ELAFROS UDT252-2](https://www.amazon.com/dp/B09XB5Z5QT?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.8 | 1078 | 90 | Best Overall |
 | 2 | [Rubbermaid Commercial FG452089BLA](https://www.amazon.com/dp/B00FZ318KS?tag=toolboxtop10-20&linkCode=ll1) | $174.60 | 4.7 | 1226 | 88 | Money No Object |
 | 3 | [WORKPRO 3-tier collapsible](https://www.amazon.com/dp/B0D7ZSSMK7?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.8 | 784 | 87 |  |
-| 4 | [VEVOR T271401](https://www.amazon.com/dp/B0F2MPLZFF?tag=toolboxtop10-20&linkCode=ll1) | $77.90 | 4.2 | 385 | 86 |  |
+| 4 | [VEVOR T271401](https://www.amazon.com/dp/B0F2MPLZFF?tag=toolboxtop10-20&linkCode=ll1) | $88.90 | 4.2 | 385 | 86 |  |
 | 5 | [Pelnuies 3-tier with drawer](https://www.amazon.com/dp/B0CS39GL1D?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.2 | 189 | 85 | Best Budget |
 | 6 | [WEN 73002](https://www.amazon.com/dp/B00H1V4EB2?tag=toolboxtop10-20&linkCode=ll1) | $79.19 | 4.7 | 4489 | 84 |  |
 | 7 | [MaxWorks 80855](https://www.amazon.com/dp/B07CK3DPPN?tag=toolboxtop10-20&linkCode=ll1) | $84.99 | 4.7 | 2681 | 84 |  |
@@ -119,7 +119,7 @@ Review: https://toolboxtop10.com/rolling-tool-carts.html#B0D7ZSSMK7
 
 VEVOR 4-Tier Tool Cart with Wheels, 350 lbs, Lockable Drawer & Pegboard (T271401)
 
-Price $77.90, 4.2 stars from 385 Amazon reviews, score 86. 400+/mo.
+Price $88.90, 4.2 stars from 385 Amazon reviews, score 86. 400+/mo.
 
 A steel mechanic cart with three trays, a lockable drawer lined with EVA foam, and pegboard sides with hooks, for about $89.
 
@@ -338,6 +338,7 @@ Five-inch casters roll over cords, cracks and expansion joints much more easily 
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR T271401 rose from $77.90 to $88.90.
 - 2026-12-22: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the VEVOR T271401 dropped from $88.90 to $77.90.
 - 2026-12-21: Prices re-checked on 10 of 11 listings. Biggest price moves: the JUNNUJ FY-GJC006 dropped from $99.99 to $63.99.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the Olympia Tools 85-188 rose from $114.43 to $158.99; the JUNNUJ FY-GJC006 dropped from $139.99 to $99.99.

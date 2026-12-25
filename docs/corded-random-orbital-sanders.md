@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-random-orbital-sanders.csv
 
 ## Quick answer
 
-Our top pick is the Bosch ROS20VSC at $69, rated 4.6 stars from 5,063 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Bosch ROS20VSC at $69, rated 4.6 stars from 5,063 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Bosch ROS20VSC](https://www.amazon.com/dp/B00BD5G9VA?tag=toolboxtop10-20&linkCode=ll1), $69.00, 4.6 stars (5,063 reviews). The most feature-complete sander here. Variable speed, a pad-dampening system that fights swirl marks on lift-off, and a twist-off dust canister with a microfilter that traps particles down to half a micron. Comes with the canister, a vacuum adapter, and a carrying bag, so it does everything out of the box.
 - Best Budget: [SKIL SR211601](https://www.amazon.com/dp/B07FKBDNNQ?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.5 stars (7,902 reviews). The value pick, and the best-selling random orbital sander on Amazon at 5,000+ a month. Under $40 gets you variable speed and a clear cyclonic dust box that snaps off to empty, plus three sanding sheets to start. A lot of tool for the money, and the reason it's the category's #1 seller.
@@ -29,7 +29,7 @@ A random orbital sander spins and orbits its pad at the same time, so it smooths
 | 4 | [DEWALT DWE6421K](https://www.amazon.com/dp/B00ZWJDPTC?tag=toolboxtop10-20&linkCode=ll1) | $64.89 | 4.7 | 5644 | 87 |  |
 | 5 | [DEWALT DWE6423](https://www.amazon.com/dp/B0858C7X3M?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.6 | 3726 | 87 |  |
 | 6 | [DEKOPRO DKOS30A125Y](https://www.amazon.com/dp/B0D9VTX51B?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 3597 | 86 |  |
-| 7 | [HYCHIKA OS300W](https://www.amazon.com/dp/B098L66VWW?tag=toolboxtop10-20&linkCode=ll1) | $29.15 | 4.5 | 1962 | 86 |  |
+| 7 | [HYCHIKA OS300W](https://www.amazon.com/dp/B098L66VWW?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.5 | 1962 | 86 |  |
 | 8 | [Makita BO5041](https://www.amazon.com/dp/B0076I69H2?tag=toolboxtop10-20&linkCode=ll1) | $95.99 | 4.7 | 1819 | 83 | Money No Object |
 | 9 | [CRAFTSMAN CMEW231](https://www.amazon.com/dp/B07KHJT6P8?tag=toolboxtop10-20&linkCode=ll1) | $69.00 | 4.7 | 1705 | 82 |  |
 | 10 | [BLACK+DECKER BDERO100](https://www.amazon.com/dp/B00MLSS1SW?tag=toolboxtop10-20&linkCode=ll1) | $52.98 | 4.6 | 15660 | 76 |  |
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/corded-random-orbital-sanders.html#B0D9VTX51B
 
 HYCHIKA 5-Inch Random Orbital Sander, 6 Variable Speeds, 13,000 OPM, 12pc Sandpaper
 
-Price $29.15, 4.5 stars from 1962 Amazon reviews, score 86. 300+/mo.
+Price $26.99, 4.5 stars from 1962 Amazon reviews, score 86. 300+/mo.
 
 One of the two cheapest tools on the list and a genuine best-seller at 1,000+ a month. Six speed settings, a 300-watt motor, and 12 sanding discs in three grits for about $31. It's an off-brand DIY sander, not a jobsite tool, but the price-to-features ratio is hard to argue with.
 

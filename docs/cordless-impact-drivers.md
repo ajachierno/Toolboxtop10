@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-impact-drivers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,952 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,952 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [DEWALT DCF787D1](https://www.amazon.com/dp/B0BV17VLYG?tag=toolboxtop10-20&linkCode=ll1), $98.99, 4.8 stars (1,952 reviews). The one to buy if you're starting fresh. Brushless DEWALT power, 4.8 stars, and it comes with a battery and charger so you can work the day it arrives.
 - Best Budget: [AVID POWER Impact Kit](https://www.amazon.com/dp/B0FQNW74FL?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.4 stars (1,892 reviews). The value champ. A brushless, two-speed impact driver with the highest torque rating of the budget kits, a battery, charger, and sockets — all for around $40.
@@ -26,7 +26,7 @@ An impact driver is the tool you reach for when a drill starts to stall: it adds
 | 1 | [Milwaukee 3453-20](https://www.amazon.com/dp/B0BPD1C7S2?tag=toolboxtop10-20&linkCode=ll1) | $95.99 | 4.8 | 1903 | 95 |  |
 | 2 | [DEWALT DCF845B](https://www.amazon.com/dp/B0BQCWH5KF?tag=toolboxtop10-20&linkCode=ll1) | $114.00 | 4.7 | 3357 | 94 |  |
 | 3 | [DEWALT DCF787D1](https://www.amazon.com/dp/B0BV17VLYG?tag=toolboxtop10-20&linkCode=ll1) | $98.99 | 4.8 | 1952 | 94 | Best Overall |
-| 4 | [GoYwato CID-300-Y](https://www.amazon.com/dp/B0FT2SDD5F?tag=toolboxtop10-20&linkCode=ll1) | $68.99 | 4.5 | 380 | 94 |  |
+| 4 | [GoYwato CID-300-Y](https://www.amazon.com/dp/B0FT2SDD5F?tag=toolboxtop10-20&linkCode=ll1) | $62.09 | 4.5 | 380 | 94 |  |
 | 5 | [AVID POWER Impact Kit](https://www.amazon.com/dp/B0FQNW74FL?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 1892 | 92 | Best Budget |
 | 6 | [DEWALT DCF870B](https://www.amazon.com/dp/B0DQYPZLMR?tag=toolboxtop10-20&linkCode=ll1) | $167.00 | 4.6 | 957 | 91 | Money No Object |
 | 7 | [CRAFTSMAN CMCF800C1](https://www.amazon.com/dp/B07ZK6PM4N?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.7 | 2428 | 90 |  |
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/cordless-impact-drivers.html#B0BV17VLYG
 
 GoYwato 21V Brushless 1/4 in Cordless Impact Driver Set, 2655 in-lbs, 2 x 4.0Ah Batteries, Charger, Sockets and Bits (CID-300-Y)
 
-Price $68.99, 4.5 stars from 380 Amazon reviews, score 94. 800+/mo.
+Price $62.09, 4.5 stars from 380 Amazon reviews, score 94. 800+/mo.
 
 A brushless 21V kit with two 4.0Ah batteries, a charger, 14 sockets and 10 bits for under $70. The listing claims 2,655 in-lbs but gives only 1,400 rpm, so treat the torque figure as a sales number.
 
@@ -129,7 +129,7 @@ Best for: A cheap kit with two big batteries for occasional driving and light bo
 
 Pros:
 
-- Two 4.0Ah batteries and a charger for $68.99
+- Two 4.0Ah batteries and a charger for $62.09
 - Brushless motor, two speed modes
 - 14 sockets and 10 bits included
 - 300+ bought last month
@@ -348,6 +348,7 @@ Only within the same brand and platform. A DEWALT 20V MAX battery fits DEWALT 20
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 9 of 11 listings. Biggest price moves: the GoYwato CID-300-Y dropped from $68.99 to $62.09.
 - 2026-12-22: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 3453-20 dropped from $106.99 to $94; the Milwaukee 2953-20 dropped from $139 to $125.
 - 2026-12-21: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Milwaukee 3453-20 rose from $94 to $106.99.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

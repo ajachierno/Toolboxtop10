@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/stud-finders.csv
 
 ## Quick answer
 
-Our top pick is the Franklin Sensors ProSensor M210 at $59.97, rated 4.6 stars from 6,926 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Franklin Sensors ProSensor M210 at $59.97, rated 4.6 stars from 6,926 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Franklin Sensors ProSensor M210](https://www.amazon.com/dp/B0917VXLDK?tag=toolboxtop10-20&linkCode=ll1), $59.97, 4.6 stars (6,926 reviews). The best-selling stud finder here: 13 sensors light up the full width of every stud under it at once, including double studs, with no calibration, a 1.7-inch depth, live wire detection, a bubble level and a pencil caddy.
 - Best Budget: [StudBuddy 001](https://www.amazon.com/dp/B00E4690X4?tag=toolboxtop10-20&linkCode=ll1), $9.97, 4.5 stars (16,260 reviews). One of the cheapest stud finders here: neodymium magnets stick to the wall where a drywall screw is, and the screw is in a stud. No batteries, no calibration, no false readings from wall density.
@@ -336,6 +336,7 @@ Studs are usually 16 inches apart on center. Find two, check the spacing, and dr
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the Klein Tools ESF150LL dropped from $63.99 to $49.98.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the Zircon A200 rose from $44.99 to $49.99.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the Klein Tools ESF150LL rose from $44.98 to $63.99.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the Klein Tools ESF150LL dropped from $63.99 to $44.98.

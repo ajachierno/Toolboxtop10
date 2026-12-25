@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/oscillating-spindle-sanders.csv
 
 ## Quick answer
 
-Our top pick is the WEN 6524 at $188.49, rated 4.4 stars from 1,455 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the WEN 6524 at $188.49, rated 4.4 stars from 1,455 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1), $188.49, 4.4 stars (1,455 reviews). A belt and spindle combo with a 4 x 24 in. belt, five spindle sizes from 1/2 to 2 inches and a beveling table, with onboard storage for the drums and throat plates. It has far more reviews than any other combo here.
 - Best Budget: [WEN HA5932](https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1), $55.72, 4.5 stars (1,274 reviews). The cheapest sander here and the most versatile: use it handheld on work too big to lift, or clamp it upside down to the bench, with variable speed, four spindles, clamps and an edge guide.
@@ -31,7 +31,7 @@ An oscillating spindle sander smooths curved edges (band-saw cuts, cabriole legs
 | 6 | [Triton TSPSP650](https://www.amazon.com/dp/B07TTF589H?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.2 | 64 | 70 |  |
 | 7 | [RIDGID EB4424](https://www.amazon.com/dp/B0015B9G0S?tag=toolboxtop10-20&linkCode=ll1) | $295.40 | 3.9 | 78 | 69 |  |
 | 8 | [Woodskil Belt and spindle](https://www.amazon.com/dp/B0D89VP5KP?tag=toolboxtop10-20&linkCode=ll1) | $218.00 | 4.0 | 33 | 69 |  |
-| 9 | [Woodskil OSM-1V](https://www.amazon.com/dp/B0D89QNYVM?tag=toolboxtop10-20&linkCode=ll1) | $150.00 | 3.8 | 29 | 62 |  |
+| 9 | [Woodskil OSM-1V](https://www.amazon.com/dp/B0D89QNYVM?tag=toolboxtop10-20&linkCode=ll1) | $135.00 | 3.8 | 29 | 62 |  |
 | 10 | [JET JOSS-S](https://www.amazon.com/dp/B00XRNBYNO?tag=toolboxtop10-20&linkCode=ll1) | $2,049.00 | 4.5 | 6 | 58 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/oscillating-spindle-sanders.html#B0D89VP5KP
 
 Woodskil Variable Speed Oscillating Spindle Sander for Wood, 4A (OSM-1V)
 
-Price $150.00, 3.8 stars from 29 Amazon reviews, score 62. 50+/mo.
+Price $135.00, 3.8 stars from 29 Amazon reviews, score 62. 50+/mo.
 
 A benchtop sander with variable speed, which few here have, a 4A motor and six sleeves up to 3 inches, at 26 lbs.
 
@@ -337,6 +337,7 @@ Yes. Spindle sanders throw fine dust. Connect a shop vac to the dust port and we
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the Woodskil OSM-1V dropped from $150 to $135.
 - 2026-12-24: Full audit. Removed the VEVOR belt and spindle combo, which Amazon lists as unavailable, and added JET's floor-standing JOSS-S ($2,049). All other picks kept; prices, ratings and review counts re-checked.
 - 2026-12-22: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-17: Prices re-checked on 10 of 11 listings. Biggest price moves: the RIKON 50-300 rose from $594.99 to $699.99.

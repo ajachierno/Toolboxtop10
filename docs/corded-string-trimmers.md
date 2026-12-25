@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-string-trimmers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BESTA510 at $59, rated 4.4 stars from 16,403 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the BLACK+DECKER BESTA510 at $59, rated 4.4 stars from 16,403 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [BLACK+DECKER BESTA510](https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.4 stars (16,403 reviews). The best seller and the most-reviewed corded trimmer on Amazon, with 16,403 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $59.
 - Best Budget: [BLACK+DECKER BEST935](https://www.amazon.com/dp/B08W2BKMX6?tag=toolboxtop10-20&linkCode=ll1), $39.00, 4.3 stars (753 reviews). The cheapest BLACK+DECKER corded trimmer here at $39.00, with a 4-amp motor, a 13-inch swath and automatic line feed. It rates 4.3 stars on 753 reviews.
@@ -25,7 +25,7 @@ A corded string trimmer never needs a charge or a gas mix, and it costs less tha
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [BLACK+DECKER BESTA510](https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.4 | 16403 | 95 | Best Overall |
 | 2 | [BLACK+DECKER BESTE620](https://www.amazon.com/dp/B08BHMM8V3?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.2 | 1187 | 93 |  |
-| 3 | [WORX WG119](https://www.amazon.com/dp/B00GRL9UTS?tag=toolboxtop10-20&linkCode=ll1) | $48.99 | 4.0 | 991 | 91 |  |
+| 3 | [WORX WG119](https://www.amazon.com/dp/B00GRL9UTS?tag=toolboxtop10-20&linkCode=ll1) | $65.46 | 4.0 | 991 | 91 |  |
 | 4 | [CRAFTSMAN CMEST913](https://www.amazon.com/dp/B083WPHY59?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.0 | 527 | 91 |  |
 | 5 | [BLACK+DECKER ST8600](https://www.amazon.com/dp/B01MUDO55B?tag=toolboxtop10-20&linkCode=ll1) | $45.62 | 4.4 | 5131 | 90 |  |
 | 6 | [BLACK+DECKER BESTA512CM](https://www.amazon.com/dp/B078YYPWLY?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.1 | 9769 | 87 | Money No Object |
@@ -94,9 +94,9 @@ Review: https://toolboxtop10.com/corded-string-trimmers.html#B08BHMM8V3
 
 WORX 15-Inch 2-in-1 Corded String Trimmer and Lawn Edger, 5.5 Amp (WG119)
 
-Price $48.99, 4.0 stars from 991 Amazon reviews, score 91.
+Price $65.46, 4.0 stars from 991 Amazon reviews, score 91.
 
-The widest swath here at 15 inches, with dual-line auto feed, a head that pivots 90 degrees for slopes and a telescoping shaft. It costs $48.99 and rates 4.0 stars on 991 reviews.
+The widest swath here at 15 inches, with dual-line auto feed, a head that pivots 90 degrees for slopes and a telescoping shaft. It costs $65.46 and rates 4.0 stars on 991 reviews.
 
 Best for: Larger yards and slopes where a wide cut saves passes.
 
@@ -352,6 +352,7 @@ On a trimmer-edger the head rotates 90 degrees so the line cuts vertically along
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG119 rose from $48.99 to $65.46.
 - 2026-12-20: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER ST8600 dropped from $59 to $45.62; the BLACK+DECKER BESTA510 rose from $44.99 to $54.99.
 - 2026-12-16: Prices re-checked on 11 of 11 listings. Biggest price moves: the Sun Joe TRJ13STE dropped from $59.97 to $53.97.

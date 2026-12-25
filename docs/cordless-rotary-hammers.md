@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-rotary-hammers.csv
 
 ## Quick answer
 
-Our top pick is the Seesii EH09P-US at $109.99, rated 4.4 stars from 208 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Seesii EH09P-US at $109.99, rated 4.4 stars from 208 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Seesii EH09P-US](https://www.amazon.com/dp/B0GTJ85MYG?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.4 stars (208 reviews). A complete kit for about $130: 2.5 J brushless hammer, two 4.0Ah batteries, charger, three bits, two chisels, and a case. A good pick for a homeowner who doesn't already own a battery platform.
 - Best Budget: [ACROPOW AC-RH01](https://www.amazon.com/dp/B0F1SGJQJ7?tag=toolboxtop10-20&linkCode=ll1), $76.95, 4.4 stars (151 reviews). A bare tool that runs on DEWALT 20V MAX batteries, for DEWALT owners who drill concrete a few times a year and don't want to pay $259 for the yellow one.
@@ -26,13 +26,13 @@ We ranked 10 cordless SDS-Plus best-sellers on rating, review volume, and featur
 | 1 | [Bosch GBH18V-22N](https://www.amazon.com/dp/B0CKM1DZJJ?tag=toolboxtop10-20&linkCode=ll1) | $162.94 | 4.7 | 142 | 89 |  |
 | 2 | [ACROPOW AC-RH01](https://www.amazon.com/dp/B0F1SGJQJ7?tag=toolboxtop10-20&linkCode=ll1) | $76.95 | 4.4 | 151 | 88 | Best Budget |
 | 3 | [Seesii EH09P-US](https://www.amazon.com/dp/B0GTJ85MYG?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.4 | 208 | 87 | Best Overall |
-| 4 | [DEWALT DCH273B](https://www.amazon.com/dp/B00YDZI9BA?tag=toolboxtop10-20&linkCode=ll1) | $279.20 | 4.7 | 3497 | 85 |  |
-| 5 | [Makita XRH06ZB](https://www.amazon.com/dp/B074BLH4Q9?tag=toolboxtop10-20&linkCode=ll1) | $280.55 | 4.7 | 247 | 85 |  |
+| 4 | [DEWALT DCH273B](https://www.amazon.com/dp/B00YDZI9BA?tag=toolboxtop10-20&linkCode=ll1) | $262.25 | 4.7 | 3497 | 85 |  |
+| 5 | [Makita XRH06ZB](https://www.amazon.com/dp/B074BLH4Q9?tag=toolboxtop10-20&linkCode=ll1) | $281.75 | 4.7 | 247 | 85 |  |
 | 6 | [MtiolHig 1" SDS-Plus 3J](https://www.amazon.com/dp/B0GVRYCPLD?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.1 | 71 | 84 |  |
 | 7 | [Milwaukee 2912-20](https://www.amazon.com/dp/B09PMSKXRV?tag=toolboxtop10-20&linkCode=ll1) | $294.99 | 4.6 | 652 | 82 | Money No Object |
 | 8 | [Seesii 1-Inch 2.8J](https://www.amazon.com/dp/B0G4W971BT?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.5 | 138 | 82 |  |
 | 9 | [PandaTOP SDS Plus 20V](https://www.amazon.com/dp/B0FLPKZGWR?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.4 | 93 | 80 |  |
-| 10 | [Milwaukee 2712-20](https://www.amazon.com/dp/B00NOL9BNE?tag=toolboxtop10-20&linkCode=ll1) | $312.97 | 4.8 | 1027 | 78 |  |
+| 10 | [Milwaukee 2712-20](https://www.amazon.com/dp/B00NOL9BNE?tag=toolboxtop10-20&linkCode=ll1) | $311.97 | 4.8 | 1027 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -124,7 +124,7 @@ Review: https://toolboxtop10.com/cordless-rotary-hammers.html#B0GTJ85MYG
 
 DEWALT 20V MAX SDS Rotary Hammer Drill, Cordless, 3 Application Modes, Bare Tool Only (DCH273B)
 
-Price $279.20, 4.7 stars from 3497 Amazon reviews, score 85. 1K+/mo.
+Price $262.25, 4.7 stars from 3497 Amazon reviews, score 85. 1K+/mo.
 
 The best-selling cordless rotary hammer on Amazon by a wide margin: a 1" L-shape hammer with DEWALT's SHOCKS vibration control, three modes including chipping, and a 3-year warranty. Sold and shipped by Amazon.
 
@@ -152,7 +152,7 @@ Review: https://toolboxtop10.com/cordless-rotary-hammers.html#B00YDZI9BA
 
 Makita XRH06ZB 18V LXT Sub-Compact Brushless Cordless 11/16" Rotary Hammer, Accepts SDS-Plus Bits, Tool Only
 
-Price $280.55, 4.7 stars from 247 Amazon reviews, score 85.
+Price $281.75, 4.7 stars from 247 Amazon reviews, score 85.
 
 A sub-compact 10-3/4" hammer for overhead and tight-space anchor work on Makita batteries. It's the smallest tool on the list, and the least powerful.
 
@@ -286,9 +286,9 @@ Review: https://toolboxtop10.com/cordless-rotary-hammers.html#B0FLPKZGWR
 
 Milwaukee M18 1" SDS Plus Rotary Hammer (2712-20)
 
-Price $312.97, 4.8 stars from 1027 Amazon reviews, score 78. 100+/mo.
+Price $311.97, 4.8 stars from 1027 Amazon reviews, score 78. 100+/mo.
 
-Milwaukee's M18 1" SDS Plus hammer, rated 4.8 stars on 1,027 reviews with a 5-year tool warranty. The listing is thin: it gives no impact energy and doesn't mention anti-vibration or a clutch, and at $312.97 from a third-party seller it is the most expensive hammer on the page, about $18 more than the 2912-20.
+Milwaukee's M18 1" SDS Plus hammer, rated 4.8 stars on 1,027 reviews with a 5-year tool warranty. The listing is thin: it gives no impact energy and doesn't mention anti-vibration or a clutch, and at $311.97 from a third-party seller it is the most expensive hammer on the page, about $18 more than the 2912-20.
 
 Best for: M18 owners who want a well-reviewed 1" hammer and don't mind paying for it.
 
@@ -300,7 +300,7 @@ Pros:
 
 Cons:
 
-- $312.97, the most expensive hammer here
+- $311.97, the most expensive hammer here
 - No impact energy, modes, vibration control or clutch listed
 - Bare tool only, sold by a third-party seller (MARK'S DEALS)
 

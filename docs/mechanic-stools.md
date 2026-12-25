@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mechanic-stools.csv
 
 ## Quick answer
 
-Our top pick is the MaxWorks 80771 at $37.99, rated 4.7 stars from 1,225 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the MaxWorks 80771 at $37.99, rated 4.7 stars from 1,225 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [MaxWorks 80771](https://www.amazon.com/dp/B077VW227N?tag=toolboxtop10-20&linkCode=ll1), $37.99, 4.7 stars (1,225 reviews). A pneumatic stool that adjusts from 15 to 20 inches, with five non-marring casters and a built-in tool tray, rated 4.7 stars, for about $36.
 - Best Budget: [VEVOR creeper seat](https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1), $27.90, 4.4 stars (2,479 reviews). A low, fixed-height creeper seat with a three-section tray, for about $27.

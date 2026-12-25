@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/impact-driver-bit-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWA2FTS100 at $66.85, rated 4.7 stars from 9,310 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the DEWALT DWA2FTS100 at $66.85, rated 4.7 stars from 9,310 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [DEWALT DWA2FTS100](https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1), $66.85, 4.7 stars (9,310 reviews). Three FlexTorq bit sets plus 14 drill bits in one ToughCase: 35 Phillips, 17 square, 15 Torx and 14 slotted bits, with nut drivers and a magnetic holder. The one-box answer for a contractor's truck.
 - Best Budget: [DEWALT DWA2T40IR](https://www.amazon.com/dp/B00GMXFK3G?tag=toolboxtop10-20&linkCode=ll1), $19.98, 4.8 stars (48,393 reviews). The most-reviewed impact bit set on Amazon and the safe default: 25 one-inch bits, 9 longer 2-1/4 inch bits, two nut drivers and a magnetic holder with a screw lock sleeve, all impact rated with DEWALT's FlexTorq zone.
@@ -29,7 +29,7 @@ An impact driver hits a screw with short bursts of torque that snap ordinary bit
 | 5 | [GEINXURN GAIM082-A](https://www.amazon.com/dp/B0FBGBZYXY?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.4 | 1711 | 92 |  |
 | 6 | [CRAFTSMAN CMAF140SET](https://www.amazon.com/dp/B0CQWV8YZK?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.7 | 217 | 89 |  |
 | 7 | [Wiha 76885](https://www.amazon.com/dp/B0BZTFC29H?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.6 | 367 | 84 |  |
-| 8 | [Milwaukee 48-32-4083](https://www.amazon.com/dp/B08BJD6FR9?tag=toolboxtop10-20&linkCode=ll1) | $72.00 | 4.8 | 475 | 82 |  |
+| 8 | [Milwaukee 48-32-4083](https://www.amazon.com/dp/B08BJD6FR9?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.8 | 475 | 82 |  |
 | 9 | [Amazon Basics DS-AMZ023](https://www.amazon.com/dp/B07V91S5XC?tag=toolboxtop10-20&linkCode=ll1) | $14.99 | 4.6 | 6409 | 81 |  |
 | 10 | [RLVKEAZ 88-PCS Impact Screwdriver Bits Set](https://www.amazon.com/dp/B0DN8ZX733?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.5 | 121 | 81 |  |
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/impact-driver-bit-sets.html#B0BZTFC29H
 
 Milwaukee Shockwave Impact Driver Bit Set (100 Piece) 48-32-4083
 
-Price $72.00, 4.8 stars from 475 Amazon reviews, score 82. 1K+/mo.
+Price $75.99, 4.8 stars from 475 Amazon reviews, score 82. 1K+/mo.
 
 Milwaukee's 100-piece Shockwave set for Phillips, slotted and Torx screws plus nutsetters. The Amazon listing gives almost no detail beyond the piece count and weight, so check Milwaukee's own sheet for the bit mix before you buy.
 
@@ -236,7 +236,7 @@ Pros:
 
 Cons:
 
-- Most expensive set here at $72
+- Most expensive set here at $75.99
 - Listing names no torsion zone, holder or bit lengths
 
 Specs: pieces: 100; material: Alloy steel; includes: Nutsetters

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/impact-socket-sets.csv
 
 ## Quick answer
 
-Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,683 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,683 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [NEIKO 02448A](https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1), $126.94, 4.8 stars (5,683 reviews). The third most-reviewed set here: 65 pieces of deep and shallow 1/2-inch impact sockets from 3/8 to 1-1/4 inches and 10 to 24 mm, in a labeled case with lever locks, rated 4.8 stars on 5,683 reviews.
 - Best Budget: [OTLOOMTBT 32-piece](https://www.amazon.com/dp/B0F8BKVY1S?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.8 stars (1,741 reviews). A 32-piece set of 78 mm deep sockets in every metric size from 10 to 24 mm plus 11 SAE, with extensions and a universal joint.

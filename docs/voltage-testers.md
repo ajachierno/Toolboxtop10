@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/voltage-testers.csv
 
 ## Quick answer
 
-Our top pick is the AstroAI VTS1000H at $9.99, rated 4.7 stars from 1,084 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the AstroAI VTS1000H at $9.99, rated 4.7 stars from 1,084 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [AstroAI VTS1000H](https://www.amazon.com/dp/B0DCNWJKZX?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.7 stars (1,084 reviews). A tester with a steel screwdriver in its tail, dual ranges, a backlit screen, a flashlight and a CAT IV 600V rating.
 - Best Budget: [KAIWEETS HT100s](https://www.amazon.com/dp/B0C2CNC624?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.6 stars (6,137 reviews). A budget tester with dual ranges, a screen that shows signal strength as a percentage, a flashlight and a CAT IV 600V rating.

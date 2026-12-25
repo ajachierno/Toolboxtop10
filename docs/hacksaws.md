@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hacksaws.csv
 
 ## Quick answer
 
-Our top pick is the LENOX HT50 at $34.35, rated 4.8 stars from 1,489 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the LENOX HT50 at $34.35, rated 4.8 stars from 1,489 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [LENOX HT50](https://www.amazon.com/dp/B000LGBZDE?tag=toolboxtop10-20&linkCode=ll1), $34.35, 4.8 stars (1,489 reviews). The best-rated hacksaw here at 4.8 stars: an I-beam frame that tensions blades to 50,000 psi, stores five spares and doubles as a jab saw with reciprocating saw blades.
 - Best Budget: [CRAFTSMAN CMHT20138](https://www.amazon.com/dp/B07R92S9YZ?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (4,843 reviews). The most-reviewed hacksaw here: a solid metal frame that tensions the blade to 225 lb, with 90- and 180-degree blade positions for flush cuts, for about $10.
@@ -29,7 +29,7 @@ A hacksaw holds a thin blade under tension for clean, controlled cuts in metal, 
 | 5 | [AIRAJ 12-inch](https://www.amazon.com/dp/B0DK2TJ44N?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.6 | 159 | 86 |  |
 | 6 | [LENOX 1213188300](https://www.amazon.com/dp/B0024OW0F8?tag=toolboxtop10-20&linkCode=ll1) | $21.49 | 4.5 | 153 | 85 |  |
 | 7 | [Klein Tools 31430](https://www.amazon.com/dp/B0F1Z2RS83?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.7 | 74 | 83 |  |
-| 8 | [KATA 10-inch](https://www.amazon.com/dp/B09PYHS642?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.4 | 2069 | 80 |  |
+| 8 | [KATA 10-inch](https://www.amazon.com/dp/B09PYHS642?tag=toolboxtop10-20&linkCode=ll1) | $10.04 | 4.4 | 2069 | 80 |  |
 | 9 | [HAUTMEC HT0398](https://www.amazon.com/dp/B0D8VFQZ77?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 140 | 79 |  |
 | 10 | [Milwaukee 48-22-0012](https://www.amazon.com/dp/B003VY8WA2?tag=toolboxtop10-20&linkCode=ll1) | $16.18 | 4.6 | 1698 | 76 |  |
 
@@ -215,7 +215,7 @@ Review: https://toolboxtop10.com/hacksaws.html#B0F1Z2RS83
 
 KATA 10-Inch Mini Hacksaw with 3 Bi-Metal Blades
 
-Price $8.99, 4.4 stars from 2069 Amazon reviews, score 80. 1K+/mo.
+Price $10.04, 4.4 stars from 2069 Amazon reviews, score 80. 1K+/mo.
 
 A compact aluminum mini hacksaw with two spare blades for light cuts in PVC, rod and bolts.
 
@@ -327,6 +327,7 @@ Bi-metal blades combine hard teeth with a flexible back, so they last longer and
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the KATA 10-inch rose from $8.99 to $10.04.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 48-22-0012 dropped from $17.97 to $16.18.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the TOOLAN 8-in-1 dropped from $19.98 to $16.98.

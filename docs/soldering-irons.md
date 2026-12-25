@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/soldering-irons.csv
 
 ## Quick answer
 
-Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,566 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,566 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Liouhoum 936H](https://www.amazon.com/dp/B08PZBPXLZ?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.5 stars (5,566 reviews). The best-selling iron in the search: an 80 W plug-in pencil iron with an LCD temperature readout, a 5-minute auto sleep on the stand and temperature memory, sold as a kit for about $10.
 - Money No Object: [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1), $124.99, 4.8 stars (423 reviews). Hakko's updated FX-888D with a rotary encoder for setting the temperature and a 50-480°C range. It's the best-rated station on this list at 4.8 stars.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mig-welders.csv
 
 ## Quick answer
 
-Our top pick is the YESWELDER MIG-205DS PRO at $369.99, rated 4.5 stars from 1,487 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the YESWELDER MIG-205DS PRO at $369.99, rated 4.5 stars from 1,487 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [YESWELDER MIG-205DS PRO](https://www.amazon.com/dp/B07TVCWDGW?tag=toolboxtop10-20&linkCode=ll1), $369.99, 4.5 stars (1,487 reviews). A 200-amp YESWELDER that adds spool-gun aluminum welding to gas MIG, flux core, stick and lift TIG, with 1,487 reviews.
 - Best Budget: [BESTMIG FLUX-135](https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.6 stars (483 reviews). A beginner flux-core welder that ships with a helmet and gloves, so you can start welding with one purchase.
@@ -24,7 +24,7 @@ A MIG welder feeds wire through a gun to join steel quickly, the easiest kind of
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [YESWELDER MIG-205DS PRO](https://www.amazon.com/dp/B07TVCWDGW?tag=toolboxtop10-20&linkCode=ll1) | $369.99 | 4.5 | 1487 | 96 | Best Overall |
-| 2 | [ARCCAPTAIN MIG200](https://www.amazon.com/dp/B0B1TGZ8XN?tag=toolboxtop10-20&linkCode=ll1) | $369.99 | 4.5 | 1004 | 96 |  |
+| 2 | [ARCCAPTAIN MIG200](https://www.amazon.com/dp/B0B1TGZ8XN?tag=toolboxtop10-20&linkCode=ll1) | $349.99 | 4.5 | 1004 | 96 |  |
 | 3 | [ARCCAPTAIN MIG250](https://www.amazon.com/dp/B0DKHCFZXV?tag=toolboxtop10-20&linkCode=ll1) | $624.99 | 4.6 | 207 | 96 | Money No Object |
 | 4 | [YESWELDER YWM-160](https://www.amazon.com/dp/B0BX3VRGW3?tag=toolboxtop10-20&linkCode=ll1) | $179.99 | 4.5 | 962 | 90 |  |
 | 5 | [ARCCAPTAIN MIG165](https://www.amazon.com/dp/B0F89XL34N?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.4 | 346 | 90 |  |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/mig-welders.html#B07TVCWDGW
 
 ARCCAPTAIN MIG200 200A MIG Welder, 110V/220V 6-in-1, Aluminum Capable
 
-Price $369.99, 4.5 stars from 1004 Amazon reviews, score 96. 700+/mo.
+Price $349.99, 4.5 stars from 1004 Amazon reviews, score 96. 700+/mo.
 
 A 200-amp, six-process welder that can take an optional spool gun for aluminum, with synergic control and pro features like crater fill and burn-back adjustment.
 

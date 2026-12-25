@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,233 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,233 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Greenworks 20312](https://www.amazon.com/dp/B00DRBBRU6?tag=toolboxtop10-20&linkCode=ll1), $179.99, 4.4 stars (6,233 reviews). The most-reviewed saw here with its own review count (6,233): a 16-inch brushless Greenworks with a 4.0Ah battery and automatic oiler.
 - Best Budget: [SEESII M12 Studio](https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1), $88.99, 4.5 stars (18,033 reviews). A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 18,033 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.

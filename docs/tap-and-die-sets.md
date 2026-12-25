@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tap-and-die-sets.csv
 
 ## Quick answer
 
-Our top pick is the GEARWRENCH 3887 at $159.99, rated 4.7 stars from 4,664 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the GEARWRENCH 3887 at $159.99, rated 4.7 stars from 4,664 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [GEARWRENCH 3887](https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1), $159.99, 4.7 stars (4,664 reviews). The best-rated set here at 4.7 stars: ratcheting T-handles that wind taps and dies with a 5-degree swing, and a Twist Lock guide that keeps dies centered so threads start straight.
 - Best Budget: [Hi-Spec 39-piece](https://www.amazon.com/dp/B00NY5K9P4?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.4 stars (1,142 reviews). A compact SAE and metric set with plug and taper taps and a 16-blade pitch gauge, for about $30.
@@ -31,7 +31,7 @@ A tap and die set cuts new threads and cleans up damaged ones on bolts and holes
 | 6 | [Wakuka 110-piece](https://www.amazon.com/dp/B0BDM6N7VZ?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.6 | 315 | 86 |  |
 | 7 | [OMT 66-piece](https://www.amazon.com/dp/B082S89P7S?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.3 | 507 | 85 |  |
 | 8 | [VEVOR 116-piece](https://www.amazon.com/dp/B0CJFPFMGJ?tag=toolboxtop10-20&linkCode=ll1) | $88.90 | 4.2 | 579 | 84 |  |
-| 9 | [EFFICERE 60-piece](https://www.amazon.com/dp/B07TYXR42R?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.5 | 4096 | 82 |  |
+| 9 | [EFFICERE 60-piece](https://www.amazon.com/dp/B07TYXR42R?tag=toolboxtop10-20&linkCode=ll1) | $39.85 | 4.5 | 4096 | 82 |  |
 | 10 | [EFFICERE 40-piece](https://www.amazon.com/dp/B073YC3S8F?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.5 | 4791 | 80 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -242,7 +242,7 @@ Review: https://toolboxtop10.com/tap-and-die-sets.html#B0CJFPFMGJ
 
 EFFICERE 60-Piece Master Tap and Die Set, SAE #4 to 1/2 in and Metric M3 to M12
 
-Price $44.99, 4.5 stars from 4096 Amazon reviews, score 82. 800+/mo.
+Price $39.85, 4.5 stars from 4096 Amazon reviews, score 82. 800+/mo.
 
 A 60-piece SAE and metric set in GCr15 bearing steel hardened to 60 HRC, rated 4.5 stars on 4,096 reviews.
 
@@ -328,6 +328,7 @@ Drill the correct tap-drill size, use cutting oil, and back the tap off a half t
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE 60-piece dropped from $44.99 to $39.85.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the OMT 80-piece dropped from $59.99 to $53.99.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE 60-piece rose from $39.85 to $44.99.
 - 2026-12-19: Prices re-checked on 10 of 11 listings. Biggest price moves: the OMT 66-piece rose from $39.99 to $44.99.

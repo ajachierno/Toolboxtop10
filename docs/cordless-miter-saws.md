@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-miter-saws.csv
 
 ## Quick answer
 
-Our top pick is the Makita XSL06PT at $1,139, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Makita XSL06PT at $1,139, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Makita XSL06PT](https://www.amazon.com/dp/B0764S2BL6?tag=toolboxtop10-20&linkCode=ll1), $1,139.00, 4.4 stars (214 reviews). A 10-inch dual-bevel slider that runs on two 18V LXT packs, sold as a complete kit. It's the most capable saw here and priced like it.
 - Best Budget: [RYOBI PBT01B](https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1), $238.99, 4.7 stars (95 reviews). The cheapest name-brand slider here, and it crosscuts a 2x10. If you already own RYOBI ONE+ batteries, it costs about $60 less than DEWALT's non-sliding DCS714B.
@@ -25,7 +25,7 @@ We ranked 10 cordless miter saws from Amazon's miter saw search results on ratin
 | 1 | [Makita XSL06PT](https://www.amazon.com/dp/B0764S2BL6?tag=toolboxtop10-20&linkCode=ll1) | $1,139.00 | 4.4 | 214 | 95 | Best Overall |
 | 2 | [CRAFTSMAN CMCS714M1](https://www.amazon.com/dp/B07LFPYPCQ?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.7 | 730 | 88 |  |
 | 3 | [Makita XSL05Z](https://www.amazon.com/dp/B0794FNP1N?tag=toolboxtop10-20&linkCode=ll1) | $669.00 | 4.9 | 97 | 86 |  |
-| 4 | [DEWALT DCS785B](https://www.amazon.com/dp/B004HASE0W?tag=toolboxtop10-20&linkCode=ll1) | $559.17 | 4.7 | 92 | 86 |  |
+| 4 | [DEWALT DCS785B](https://www.amazon.com/dp/B004HASE0W?tag=toolboxtop10-20&linkCode=ll1) | $699.00 | 4.7 | 92 | 86 |  |
 | 5 | [Makita XSL02Z](https://www.amazon.com/dp/B017ZBCMQ6?tag=toolboxtop10-20&linkCode=ll1) | $819.00 | 4.4 | 162 | 83 |  |
 | 6 | [DEWALT DCS714B](https://www.amazon.com/dp/B0FCHG4YJL?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.7 | 77 | 81 |  |
 | 7 | [Bosch GCM18V-07SN](https://www.amazon.com/dp/B0BCXG16GG?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.5 | 75 | 79 |  |
@@ -123,7 +123,7 @@ Review: https://toolboxtop10.com/cordless-miter-saws.html#B0794FNP1N
 
 DEWALT 20V MAX XR 12-Inch Double Bevel Sliding Miter Saw, Tool Only (DCS785B)
 
-Price $559.17, 4.7 stars from 92 Amazon reviews, score 86. 100+/mo.
+Price $699.00, 4.7 stars from 92 Amazon reviews, score 86. 100+/mo.
 
 A full-size 12-inch dual-bevel slider that runs on a single 20V MAX or FLEXVOLT battery. It cuts 14 inches wide and 6-1/2-inch base standing up, which covers almost everything a corded 12-inch saw does.
 
@@ -138,7 +138,7 @@ Pros:
 
 Cons:
 
-- $559.17 without a battery
+- $699 without a battery
 - 51.7 lb tool only, heavy to carry between rooms
 - Only 92 ratings so far
 
@@ -359,6 +359,7 @@ A single-bevel saw tilts one way, so for the opposite bevel you flip the board. 
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCS785B rose from $559.17 to $699.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR J0XL-DU04-185 rose from $201.37 to $236.90.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P553 rose from $146.42 to $160.
 - 2026-12-21: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI P553 dropped from $161.74 to $146.42.

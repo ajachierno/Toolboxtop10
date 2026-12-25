@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-string-trimmers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER LST136 at $159, rated 4.4 stars from 8,413 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the BLACK+DECKER LST136 at $159, rated 4.4 stars from 8,413 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [BLACK+DECKER LST136](https://www.amazon.com/dp/B00I2F51SG?tag=toolboxtop10-20&linkCode=ll1), $159.00, 4.4 stars (8,413 reviews). A 40V trimmer with a dial that trades power for runtime, auto feed and a telescoping pole that suits taller users.
 - Best Budget: [HEYWORK G-DC2505-HY](https://www.amazon.com/dp/B0HG9FGW99?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.8 stars (319 reviews). A budget kit with two 4.0Ah batteries, automatic line feed, an edging mode and eight spare spools.

@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-24",
-  "lead": "Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,957 Amazon reviews (prices checked Dec 24, 2026).",
+  "as_of": "2026-12-25",
+  "lead": "Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,957 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -46,7 +46,7 @@
     "label": "Best Budget",
     "asin": "B0C93X6XPH",
     "name": "THINKWORK W6150",
-    "price": 8.99,
+    "price": 9.99,
     "rating": 4.2,
     "reviews_count": 2059,
     "reason": "A light-duty squeeze stapler for JT21 staples, with 1,600 staples in three sizes, a magnetic staple remover and a handle lock. The gun weighs about 5 oz.",
@@ -56,7 +56,7 @@
     "label": "Money No Object",
     "asin": "B017ROH41Y",
     "name": "DEWALT DWHTTR510",
-    "price": 29.99,
+    "price": 32.45,
     "rating": 4.5,
     "reviews_count": 1458,
     "reason": "A die-cast aluminum multi-tacker with easy-squeeze action and an anti-jam magazine that takes T50 and TRA700 staples plus 18-gauge brads, with a 3-year warranty.",
@@ -207,7 +207,7 @@
    "name": "DEWALT DWHTTR510 5-in-1 Multi-Tacker",
    "brand": "DEWALT",
    "model": "DWHTTR510",
-   "price": 29.99,
+   "price": 32.45,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1458,
@@ -223,7 +223,7 @@
    ],
    "cons": [
     "No staples included",
-    "$29.99"
+    "$32.45"
    ],
    "specs": {
     "staples": "DEWALT/Arrow T50, Stanley TRA700, 18-ga brads",
@@ -371,7 +371,7 @@
    "name": "THINKWORK Light Duty Staple Gun - Upholstery Staple Gun for Wood",
    "brand": "THINKWORK",
    "model": "W6150",
-   "price": 8.99,
+   "price": 9.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 2059,
@@ -381,7 +381,7 @@
    "bought_last_month": "2K+/mo",
    "verdict": "A light-duty squeeze stapler for JT21 staples, with 1,600 staples in three sizes, a magnetic staple remover and a handle lock. The gun weighs about 5 oz.",
    "pros": [
-    "$8.99 with 1,600 staples",
+    "$9.99 with 1,600 staples",
     "Handle lock",
     "2,000+ sold last month"
    ],
@@ -453,7 +453,7 @@
    "name": "CRAFTSMAN Heavy Duty Reverse Squeeze Stapler (CMHT82643)",
    "brand": "CRAFTSMAN",
    "model": "CMHT82643",
-   "price": 25.99,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1368,
@@ -465,7 +465,7 @@
    "pros": [
     "Less kickback",
     "Bottom load, locks closed",
-    "$25.99"
+    "$29.99"
    ],
    "cons": [
     "Staple sizes not listed",
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMHT82643 rose from $25.99 to $29.99; the THINKWORK W6150 rose from $8.99 to $9.99; the DEWALT DWHTTR510 rose from $29.99 to $32.45."
+  },
   {
    "date": "2026-12-24",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMHT82643 dropped from $31.99 to $25.99."

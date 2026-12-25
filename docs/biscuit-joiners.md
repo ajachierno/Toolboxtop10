@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/biscuit-joiners.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCW682B at $292.97, rated 4.8 stars from 448 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the DEWALT DCW682B at $285, rated 4.8 stars from 448 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1), $292.97, 4.8 stars (448 reviews). The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.
+- Best Overall: [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1), $285.00, 4.8 stars (448 reviews). The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.
 - Best Budget: [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1), $57.99, 4.5 stars (2,560 reviews). WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.
 - Money No Object: [Lamello Zeta P2](https://www.amazon.com/dp/B07QWB3N9Q?tag=toolboxtop10-20&linkCode=ll1), $2,175.00, 5.0 stars (16 reviews). Lamello's P-System joiner. It cuts standard biscuit slots and the profiled slots for Lamello's Clamex and Tenso connectors, which pull joints tight or let cabinets knock down and reassemble.
 - Skip: Ecarke FPCAG 001. A Makita-battery joiner whose listing contradicts itself on the fence, and it has the lowest rating of the joiners we looked at.
@@ -23,7 +23,7 @@ A biscuit joiner cuts slots for glued wooden biscuits that align and strengthen 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1) | $292.97 | 4.8 | 448 | 91 | Best Overall |
+| 1 | [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1) | $285.00 | 4.8 | 448 | 91 | Best Overall |
 | 2 | [Makita XJP03Z](https://www.amazon.com/dp/B00Z04WRXY?tag=toolboxtop10-20&linkCode=ll1) | $319.00 | 4.8 | 382 | 91 |  |
 | 3 | [DEWALT DW682K](https://www.amazon.com/dp/B00002232S?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.7 | 2864 | 87 |  |
 | 4 | [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1) | $57.99 | 4.5 | 2560 | 82 | Best Budget |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX XR Brushless Biscuit Joiner, Tool Only (DCW682B)
 
-Price $292.97, 4.8 stars from 448 Amazon reviews, score 91. 200+/mo.
+Price $285.00, 4.8 stars from 448 Amazon reviews, score 91. 200+/mo.
 
 The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.
 

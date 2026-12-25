@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tool-bags.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWST560104 at $82.96, rated 4.8 stars from 721 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the DEWALT DWST560104 at $82.96, rated 4.8 stars from 721 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [DEWALT DWST560104](https://www.amazon.com/dp/B0BWSPLN9S?tag=toolboxtop10-20&linkCode=ll1), $82.96, 4.8 stars (721 reviews). DEWALT's large jobsite bag: 33 pockets including one sized for a drill and battery, an IP54 water-resistant zippered compartment, a waterproof hard base and a hi-vis yellow lining so tools are easy to spot.
 - Best Budget: [WORKPRO W136007A](https://www.amazon.com/dp/B017SODKZ2?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.7 stars (17,084 reviews). A wide-mouth zippered bag on a molded waterproof base, with a metal frame that holds the opening wide. 16,000+ reviews at 4.7 stars and a 2-year warranty for about $26.
@@ -27,7 +27,7 @@ We pulled the best-selling tool bags on Amazon — open-top totes, zippered tech
 | 2 | [WORKPRO W136007A](https://www.amazon.com/dp/B017SODKZ2?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.7 | 17084 | 95 | Best Budget |
 | 3 | [Klein Tools 5541610-14](https://www.amazon.com/dp/B00MS16CU6?tag=toolboxtop10-20&linkCode=ll1) | $108.73 | 4.8 | 2015 | 93 | Money No Object |
 | 4 | [WORKPRO 18 in Open Top](https://www.amazon.com/dp/B09P4Y2VK5?tag=toolboxtop10-20&linkCode=ll1) | $25.98 | 4.7 | 4786 | 92 |  |
-| 5 | [UUP TB01-BLGN-01](https://www.amazon.com/dp/B0D2RH3NHK?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.7 | 1730 | 91 |  |
+| 5 | [UUP TB01-BLGN-01](https://www.amazon.com/dp/B0D2RH3NHK?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.7 | 1730 | 91 |  |
 | 6 | [Amazon Basics 12 in, 16-pocket](https://www.amazon.com/dp/B0788C34VB?tag=toolboxtop10-20&linkCode=ll1) | $15.74 | 4.7 | 11365 | 88 |  |
 | 7 | [CLC 1539](https://www.amazon.com/dp/B000EDTSZG?tag=toolboxtop10-20&linkCode=ll1) | $100.00 | 4.7 | 2682 | 88 |  |
 | 8 | [Veitorld STB-03](https://www.amazon.com/dp/B0HD779YBS?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.4 | 594 | 88 |  |
@@ -148,7 +148,7 @@ Review: https://toolboxtop10.com/tool-bags.html#B09P4Y2VK5
 
 UUP Heavy Duty Tool Bag 15 Inch, 16-Pocket, Water-Resistant, MOLLE Webbing
 
-Price $34.99, 4.7 stars from 1730 Amazon reviews, score 91. 8K+/mo.
+Price $32.99, 4.7 stars from 1730 Amazon reviews, score 91. 8K+/mo.
 
 A 15-inch zippered bag in PVC-coated fabric with MOLLE webbing on the outside for extra pouches or a flashlight. Rubber feet instead of a molded base. Over 1,000 sold last month.
 

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-impact-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCF900P1 at $253.98, rated 4.7 stars from 2,863 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the DEWALT DCF900P1 at $253.98, rated 4.7 stars from 2,863 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [DEWALT DCF900P1](https://www.amazon.com/dp/B0B9T821KC?tag=toolboxtop10-20&linkCode=ll1), $253.98, 4.7 stars (2,863 reviews). The strongest wrench on this list, sold as a complete kit. 1,400 ft-lbs of breakaway torque breaks loose truck lug nuts and seized hardware that the budget wrenches just hammer on.
 - Best Budget: [Robustrue RT800B](https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1), $66.48, 4.5 stars (1,473 reviews). A light, complete kit at about $70: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.
@@ -24,7 +24,7 @@ These are the best-selling cordless impact wrenches on Amazon right now, scored 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCF900P1](https://www.amazon.com/dp/B0B9T821KC?tag=toolboxtop10-20&linkCode=ll1) | $253.98 | 4.7 | 2863 | 97 | Best Overall |
-| 2 | [Milwaukee 2854-20](https://www.amazon.com/dp/B08P3SRT5P?tag=toolboxtop10-20&linkCode=ll1) | $138.40 | 4.8 | 2074 | 90 |  |
+| 2 | [Milwaukee 2854-20](https://www.amazon.com/dp/B08P3SRT5P?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.8 | 2074 | 90 |  |
 | 3 | [MAGSEN 21V 1/2" kit](https://www.amazon.com/dp/B0F8NYXVJP?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 1149 | 90 |  |
 | 4 | [DEWALT DCF921B](https://www.amazon.com/dp/B09M3TL9BB?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.8 | 1100 | 90 |  |
 | 5 | [JESIMAIK Z1320](https://www.amazon.com/dp/B0G42F9TRM?tag=toolboxtop10-20&linkCode=ll1) | $84.99 | 4.6 | 313 | 90 |  |
@@ -32,7 +32,7 @@ These are the best-selling cordless impact wrenches on Amazon right now, scored 
 | 7 | [Milwaukee 2967-20](https://www.amazon.com/dp/B0CLF1DHHW?tag=toolboxtop10-20&linkCode=ll1) | $270.00 | 4.7 | 2006 | 89 | Money No Object |
 | 8 | [Robustrue RT800B](https://www.amazon.com/dp/B0CGJ8H8K7?tag=toolboxtop10-20&linkCode=ll1) | $66.48 | 4.5 | 1473 | 89 | Best Budget |
 | 9 | [SOARFLY BS-7](https://www.amazon.com/dp/B0GYZ3K3YP?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 908 | 89 |  |
-| 10 | [Seesii WH9 Pro](https://www.amazon.com/dp/B09ZTVZG2T?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 1914 | 83 |  |
+| 10 | [Seesii WH9 Pro](https://www.amazon.com/dp/B09ZTVZG2T?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 1914 | 83 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0B9T821KC
 
 Milwaukee M18 FUEL 3/8" Compact Impact Wrench with Friction Ring, Tool Only (2854-20)
 
-Price $138.40, 4.8 stars from 2074 Amazon reviews, score 90. 3K+/mo.
+Price $139.00, 4.8 stars from 2074 Amazon reviews, score 90. 3K+/mo.
 
 A 4.8-inch-long 3/8-inch wrench built for engine bays and under-dash work. Its auto shut-off mode stops at 20 ft-lbs, which keeps you from stripping small fasteners.
 
@@ -281,7 +281,7 @@ Review: https://toolboxtop10.com/cordless-impact-wrenches.html#B0GYZ3K3YP
 
 Seesii 1/2" Cordless Impact Wrench, 665 ft-lbs, 21V, 2x 4.0Ah Batteries, 6 Sockets and Case (WH9 Pro)
 
-Price $99.99, 4.5 stars from 1914 Amazon reviews, score 83. 3K+/mo.
+Price $79.99, 4.5 stars from 1914 Amazon reviews, score 83. 3K+/mo.
 
 The best-selling budget kit: two 4Ah batteries, a charger, six sockets, and a case for $100. Plenty for rotating tires and yard-equipment bolts.
 
@@ -348,6 +348,7 @@ It is a spring ring around the square drive that holds a socket on by friction. 
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the Seesii WH9 Pro dropped from $99.99 to $79.99.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the Robustrue RT800B dropped from $89.99 to $66.48.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCF900B rose from $212.19 to $239.95; the CloudDream Ratchet-7 rose from $18.04 to $19.99.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the Robustrue RT800B rose from $69.97 to $89.99; the DEWALT DCF900B dropped from $231.95 to $212.19.

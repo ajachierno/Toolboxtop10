@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/pin-nailers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWFP2350K at $168.99, rated 4.5 stars from 457 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the DEWALT DWFP2350K at $168.99, rated 4.5 stars from 457 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [DEWALT DWFP2350K](https://www.amazon.com/dp/B07K4YTZ4K?tag=toolboxtop10-20&linkCode=ll1), $168.99, 4.5 stars (457 reviews). A 2-inch pinner that DEWALT says sinks 2-inch pins into oak, with tool-free jam release and depth adjustment, oil-free operation and a low-nail lockout.
 - Best Budget: [KEENTECH KT-P635A](https://www.amazon.com/dp/B0D95PXDY4?tag=toolboxtop10-20&linkCode=ll1), $52.99, 4.5 stars (243 reviews). A budget pinner that ships with 2,160 pins in three lengths, takes pins up to 1-3/8 inch, and comes with a 3-year replacement policy from the seller.
-- Money No Object: [GREX P635L](https://www.amazon.com/dp/B0CRNKLMPW?tag=toolboxtop10-20&linkCode=ll1), $225.00, 4.4 stars (19 reviews). A pro pinner from Grex with what it calls a proven 20-year design, an auto lock-out when pins run low and an on-board edge guide.
+- Money No Object: [GREX P635L](https://www.amazon.com/dp/B0CRNKLMPW?tag=toolboxtop10-20&linkCode=ll1), $218.00, 4.4 stars (19 reviews). A pro pinner from Grex with what it calls a proven 20-year design, an auto lock-out when pins run low and an on-board edge guide.
 - Skip: RYOBI PCL310B. A cordless pinner listed under a brand ('ONEAND') that doesn't match the brand Amazon shows (RYOBI), with no product description and only a 30-day warranty.
 
 A 23-gauge pin nailer drives headless pins that leave nearly invisible holes, ideal for holding trim and glued parts. We ranked 10 best-sellers from Metabo HPT, DEWALT, Arrow, PORTER-CABLE, Grex and value brands on rating, review volume and features (1-3/8 inch or longer pins, oil-free operation, a dry-fire lockout, depth adjustment and a case). All need an air compressor.
@@ -32,7 +32,7 @@ A 23-gauge pin nailer drives headless pins that leave nearly invisible holes, id
 | 7 | [meite MP635B](https://www.amazon.com/dp/B0G1413CPH?tag=toolboxtop10-20&linkCode=ll1) | $57.98 | 4.3 | 68 | 76 |  |
 | 8 | [Freeman PP123](https://www.amazon.com/dp/B002EVPO7W?tag=toolboxtop10-20&linkCode=ll1) | $37.89 | 4.2 | 305 | 73 |  |
 | 9 | [meite P630C](https://www.amazon.com/dp/B00XKX1OK4?tag=toolboxtop10-20&linkCode=ll1) | $49.98 | 4.3 | 94 | 69 |  |
-| 10 | [GREX P635L](https://www.amazon.com/dp/B0CRNKLMPW?tag=toolboxtop10-20&linkCode=ll1) | $225.00 | 4.4 | 19 | 69 | Money No Object |
+| 10 | [GREX P635L](https://www.amazon.com/dp/B0CRNKLMPW?tag=toolboxtop10-20&linkCode=ll1) | $218.00 | 4.4 | 19 | 69 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -270,7 +270,7 @@ Review: https://toolboxtop10.com/pin-nailers.html#B00XKX1OK4
 
 Grex P635L 23 Gauge Headless Pinner with Auto Lock-Out and Edge Guide
 
-Price $225.00, 4.4 stars from 19 Amazon reviews, score 69.
+Price $218.00, 4.4 stars from 19 Amazon reviews, score 69.
 
 A pro pinner from Grex with what it calls a proven 20-year design, an auto lock-out when pins run low and an on-board edge guide.
 

@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-24",
-  "lead": "Our top pick is the Fallinep M18 fan at $99.99, rated 4.4 stars from 140 Amazon reviews (prices checked Dec 24, 2026).",
+  "as_of": "2026-12-25",
+  "lead": "Our top pick is the Fallinep M18 fan at $89.99, rated 4.4 stars from 140 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0HBV29CCN",
     "name": "Fallinep M18 fan",
-    "price": 99.99,
+    "price": 89.99,
     "rating": 4.4,
     "reviews_count": 140,
     "reason": "A Milwaukee M18 fan that also runs on its AC adapter, with four speeds, an IP54 rating and USB ports for charging a phone.",
@@ -46,7 +46,7 @@
     "label": "Best Budget",
     "asin": "B09QQLTMHM",
     "name": "RYOBI RCF18-0",
-    "price": 35.39,
+    "price": 30.18,
     "rating": 4.7,
     "reviews_count": 1228,
     "reason": "A small RYOBI clamp fan that grips a ladder, shelf or pipe and points wherever you need it.",
@@ -84,7 +84,7 @@
    "name": "Fallinep Battery Fan for Milwaukee M18, 4 Speeds, AC Adapter, USB-A/USB-C Output, LED Light, IP54 (No Battery)",
    "brand": "Fallinep",
    "model": "M18 fan",
-   "price": 99.99,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 140,
@@ -99,7 +99,7 @@
     "USB-A and USB-C output"
    ],
    "cons": [
-    "$99.99",
+    "$89.99",
     "No CFM rating listed"
    ],
    "specs": {
@@ -323,7 +323,7 @@
    "name": "RYOBI 18V ONE+ Cordless Clamp Fan, Tool Only (RCF18-0)",
    "brand": "RYOBI",
    "model": "RCF18-0",
-   "price": 35.39,
+   "price": 30.18,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1228,
@@ -526,6 +526,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI RCF18-0 dropped from $35.39 to $30.18; the Fallinep M18 fan dropped from $99.99 to $89.99."
+  },
   {
    "date": "2026-12-24",
    "note": "Full audit. Removed the DEWALT DCE512B and the Paxwrenx M18 fan (Amazon listings gone), the ohyes DW-08 (unavailable), and the CRAFTSMAN CMCE010B and Ecarke Makita fan, which fell out of Amazon's best-sellers. Added the Paxwrenx DEWALT 20V hybrid, Fallinep M18, Kobalt 24V hybrid, AEROZY and DeForce fans. Best Overall moved from the DCE512B to the Fallinep. The RYOBI RCF18-0 rose from $30.18 to $35.39, so the budget limit moved from $35 to $40."

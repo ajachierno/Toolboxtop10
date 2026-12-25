@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/car-ramps.csv
 
 ## Quick answer
 
-Our top pick is the TOWKING TK-CR992004 at $99.99, rated 4.5 stars from 64 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the TOWKING TK-CR992004 at $99.99, rated 4.5 stars from 64 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [TOWKING TK-CR992004](https://www.amazon.com/dp/B0GTTWGPLY?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.5 stars (64 reviews). Stackable ramps with the most lift here at 7.3 inches, a 17-degree incline and 18 rubber feet per ramp.
-- Best Budget: [ROBLOCK RBTS265](https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1), $31.99, 4.3 stars (1,156 reviews). Short 2.6-inch ramps that lift a low car just enough to slide a floor jack under it.
+- Best Budget: [ROBLOCK RBTS265](https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1), $28.25, 4.3 stars (1,156 reviews). Short 2.6-inch ramps that lift a low car just enough to slide a floor jack under it.
 - Money No Object: [MaxxHaul 50709](https://www.amazon.com/dp/B0BP5C3749?tag=toolboxtop10-20&linkCode=ll1), $132.99, 4.6 stars (315 reviews). Long, gentle ramps with a 9.5-degree incline for low cars, and a front section that detaches once you're up to free space under the car.
 - Skip: VEVOR TS295DT. A ramp set whose listing gives two different lift heights and a capacity that doesn't add up, on a product you'll lie under.
 
@@ -30,7 +30,7 @@ Car ramps lift the front of your car in seconds so you can change the oil or ins
 | 5 | [TOWKING CR992003](https://www.amazon.com/dp/B0FW4VX2MW?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 98 | 87 |  |
 | 6 | [Ironton 3469234](https://www.amazon.com/dp/B07N8GNGBT?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.7 | 1081 | 84 |  |
 | 7 | [ROBLOCK RBTS295AU](https://www.amazon.com/dp/B0C5T2XLJK?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.3 | 1156 | 83 |  |
-| 8 | [ROBLOCK RBTS265](https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.3 | 1156 | 81 | Best Budget |
+| 8 | [ROBLOCK RBTS265](https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1) | $28.25 | 4.3 | 1156 | 81 | Best Budget |
 | 9 | [WINMAX WT04J1290](https://www.amazon.com/dp/B0F8B8GNGQ?tag=toolboxtop10-20&linkCode=ll1) | $71.99 | 4.2 | 53 | 75 |  |
 | 10 | [Florety HONGZIEN12](https://www.amazon.com/dp/B0GYK3Q6LM?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 66 | 72 |  |
 
@@ -215,7 +215,7 @@ Review: https://toolboxtop10.com/car-ramps.html#B0C5T2XLJK
 
 ROBLOCK Low Profile Car Ramps, 2.6-Inch Lift, for Low-Chassis Cars (RBTS265)
 
-Price $31.99, 4.3 stars from 1156 Amazon reviews, score 81. 400+/mo.
+Price $28.25, 4.3 stars from 1156 Amazon reviews, score 81. 400+/mo.
 
 Short 2.6-inch ramps that lift a low car just enough to slide a floor jack under it.
 
@@ -327,6 +327,7 @@ Ramps are faster for oil changes. Jack stands are needed when the wheels must co
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the ROBLOCK RBTS265 dropped from $31.99 to $28.25.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the WINMAX WT04J1290 dropped from $79.99 to $71.99.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the ROBLOCK RBTS265 rose from $28.25 to $31.99; the ROBLOCK RBTS295AU rose from $89.99 to $99.99.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/laser-distance-measures.csv
 
 ## Quick answer
 
-Our top pick is the MILESEEY D5 at $29.99, rated 4.5 stars from 9,909 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the MILESEEY D5 at $29.99, rated 4.5 stars from 9,909 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [MILESEEY D5](https://www.amazon.com/dp/B085NX87K3?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.5 stars (9,909 reviews). A budget laser measure with an electronic angle sensor, 229 ft range and ±1/16 inch accuracy, rated IP54 with a 2-year assurance.
 - Best Budget: [RockSeed S2](https://www.amazon.com/dp/B0FPLD3LL7?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.4 stars (22,910 reviews). Tied for the best seller and the most-reviewed laser measure here: 165 ft range, ±1/16 inch, two bubble levels, area and volume modes, IP54, for about $24.
@@ -32,7 +32,7 @@ A laser distance measure reads distance with a button press, then works out area
 | 7 | [Bosch GLM400C](https://www.amazon.com/dp/B07L8LWXZB?tag=toolboxtop10-20&linkCode=ll1) | $214.00 | 4.5 | 586 | 86 | Money No Object |
 | 8 | [Fanttik A10 Pro](https://www.amazon.com/dp/B0F8VQVS28?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 636 | 85 |  |
 | 9 | [Bosch GLM100-23](https://www.amazon.com/dp/B0C76CPGC7?tag=toolboxtop10-20&linkCode=ll1) | $44.92 | 4.6 | 2876 | 82 |  |
-| 10 | [Klein Tools 93LDM100C](https://www.amazon.com/dp/B09VJS94G3?tag=toolboxtop10-20&linkCode=ll1) | $31.98 | 4.5 | 1193 | 82 |  |
+| 10 | [Klein Tools 93LDM100C](https://www.amazon.com/dp/B09VJS94G3?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.5 | 1193 | 82 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/laser-distance-measures.html#B0C76CPGC7
 
 Klein Tools Laser Distance Measure, 100 ft (93LDM100C)
 
-Price $31.98, 4.5 stars from 1193 Amazon reviews, score 82. 1K+/mo.
+Price $39.98, 4.5 stars from 1193 Amazon reviews, score 82. 1K+/mo.
 
 A pocket-clip laser measure from Klein with a reverse-contrast display that reads well in dim rooms, accurate to ±1/16 inch out to 30 ft.
 
@@ -330,6 +330,7 @@ Some dual-laser models advertise the two directions added together, so a '656 ft
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the Klein Tools 93LDM100C rose from $31.98 to $39.98.
 - 2026-12-24: Prices re-checked on 10 of 11 listings. Biggest price moves: the Klein Tools 93LDM100C dropped from $39.98 to $31.98; the DTAPE S5V dropped from $29.99 to $26.99.
 - 2026-12-22: Prices re-checked on 10 of 11 listings. Biggest price moves: the Fanttik A10 Pro rose from $59.99 to $69.99.
 - 2026-12-19: All 10 picks and the avoid pick kept after a best-seller check. Prices, ratings and review counts re-checked.

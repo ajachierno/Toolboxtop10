@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-caulking-guns.csv
 
 ## Quick answer
 
-Our top pick is the Uaoaii CZ100 at $63.99, rated 4.4 stars from 568 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Uaoaii CZ100 at $63.99, rated 4.4 stars from 568 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Uaoaii CZ100](https://www.amazon.com/dp/B0C4GH9Y2P?tag=toolboxtop10-20&linkCode=ll1), $63.99, 4.4 stars (568 reviews). A kit with two batteries, four speeds, anti-drip and an LED aimed at the nozzle, at one of the lowest prices for a battery kit here.
 - Best Budget: [CRAFTSMAN CMCE600B](https://www.amazon.com/dp/B0C15RWCCW?tag=toolboxtop10-20&linkCode=ll1), $49.00, 4.6 stars (576 reviews). A CRAFTSMAN V20 caulk gun with a speed dial, anti-drip and a cartridge holder that rotates 360 degrees so the nozzle points where you need it.
@@ -32,7 +32,7 @@ A cordless caulking gun drives the plunger with a motor, so you get a steady bea
 | 7 | [MARSOSAUR MSR6V03](https://www.amazon.com/dp/B0C3C5B54Y?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.2 | 618 | 82 |  |
 | 8 | [Milwaukee 2441-20](https://www.amazon.com/dp/B00AAGVZVW?tag=toolboxtop10-20&linkCode=ll1) | $159.23 | 4.7 | 775 | 77 |  |
 | 9 | [Milwaukee 2641-20](https://www.amazon.com/dp/B008XLM7QI?tag=toolboxtop10-20&linkCode=ll1) | $190.00 | 4.6 | 397 | 76 |  |
-| 10 | [RYOBI PCL901B](https://www.amazon.com/dp/B0BWZWSQ6C?tag=toolboxtop10-20&linkCode=ll1) | $84.00 | 4.6 | 319 | 76 |  |
+| 10 | [RYOBI PCL901B](https://www.amazon.com/dp/B0BWZWSQ6C?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.6 | 319 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -275,7 +275,7 @@ Review: https://toolboxtop10.com/cordless-caulking-guns.html#B008XLM7QI
 
 RYOBI 18V ONE+ 10 Oz. Caulk and Adhesive Gun, Tool Only (PCL901B)
 
-Price $84.00, 4.6 stars from 319 Amazon reviews, score 76. 300+/mo.
+Price $79.99, 4.6 stars from 319 Amazon reviews, score 76. 300+/mo.
 
 RYOBI's ONE+ caulk gun sells well and rates 4.6 stars, but the listing's only bullet is 'TOOL ONLY'.
 

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-grease-guns.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,670 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,670 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [DEWALT DCGG571M1](https://www.amazon.com/dp/B00FL2SOXW?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.8 stars (6,670 reviews). The same DEWALT grease gun with a 4.0Ah battery and charger in the box, for anyone starting from scratch.
 - Best Budget: [TaskStar HNNEW-SL-LD-B001](https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.5 stars (438 reviews). A complete kit with two 2.0Ah batteries, a charger, a case and a shoulder strap. It matches DEWALT's 10,000 PSI and 5 oz per minute, adds a lock-on trigger, and weighs 5.6 lb.
@@ -32,7 +32,7 @@ A cordless grease gun pumps grease with a motor instead of your hand, which save
 | 7 | [Milwaukee 2646-20](https://www.amazon.com/dp/B00CMV6DT2?tag=toolboxtop10-20&linkCode=ll1) | $190.00 | 4.6 | 3666 | 86 |  |
 | 8 | [Alloyman HYQ-03](https://www.amazon.com/dp/B0FNQPWDQW?tag=toolboxtop10-20&linkCode=ll1) | $98.99 | 4.4 | 139 | 85 |  |
 | 9 | [RYOBI P3410](https://www.amazon.com/dp/B07VV78V43?tag=toolboxtop10-20&linkCode=ll1) | $132.00 | 4.7 | 1294 | 81 |  |
-| 10 | [Ecarke 20V for DeWalt](https://www.amazon.com/dp/B0FJ8GLMQD?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 494 | 79 |  |
+| 10 | [Ecarke 20V for DeWalt](https://www.amazon.com/dp/B0FJ8GLMQD?tag=toolboxtop10-20&linkCode=ll1) | $88.99 | 4.4 | 494 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/cordless-grease-guns.html#B07VV78V43
 
 Ecarke Cordless Grease Gun Compatible with DeWalt 20V Battery, 12,000 PSI, 39 in Hose and 4 Couplers (Tool Only)
 
-Price $119.99, 4.4 stars from 494 Amazon reviews, score 79. 400+/mo.
+Price $88.99, 4.4 stars from 494 Amazon reviews, score 79. 400+/mo.
 
 A bare tool that runs on DEWALT 20V MAX batteries, with a handle that turns between pistol and straight grips and a listed 8 oz/min flow. It loads cartridges or bulk grease and comes in a hard case with four couplers.
 
@@ -337,6 +337,7 @@ Forty inches or more lets you reach fittings under a mower deck or up on a loade
 
 ## What changed
 
+- 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the Ecarke 20V for DeWalt dropped from $119.99 to $88.99.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the Ecarke 20V for DeWalt rose from $92.83 to $119.99; the DEWALT DCGG571B rose from $171.95 to $194.99; the RYOBI P3410 rose from $120.21 to $132.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCGG571B dropped from $194.99 to $171.95.
 - 2026-12-20: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCGG571B rose from $171.95 to $194.99.
