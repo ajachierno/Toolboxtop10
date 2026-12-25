@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "products_json": "https://toolboxtop10.com/products.json",
@@ -705,7 +705,7 @@
    "title": "The 10 Best Corded Angle Grinders",
    "url": "https://toolboxtop10.com/corded-angle-grinders.html",
    "json": "https://toolboxtop10.com/corded-angle-grinders.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-11-28",
    "products": 10,
    "best_overall": {
@@ -884,7 +884,7 @@
    "title": "The 10 Best Corded Drills",
    "url": "https://toolboxtop10.com/corded-drills.html",
    "json": "https://toolboxtop10.com/corded-drills.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-11-07",
    "products": 10,
    "best_overall": {
@@ -906,7 +906,7 @@
    "title": "The 10 Best Corded Hammer Drills",
    "url": "https://toolboxtop10.com/corded-hammer-drills.html",
    "json": "https://toolboxtop10.com/corded-hammer-drills.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-11-08",
    "products": 10,
    "best_overall": {
@@ -950,7 +950,7 @@
    "title": "The 10 Best Corded Hedge Trimmers",
    "url": "https://toolboxtop10.com/corded-hedge-trimmers.html",
    "json": "https://toolboxtop10.com/corded-hedge-trimmers.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-11-15",
    "products": 10,
    "best_overall": {
@@ -1026,7 +1026,7 @@
    "title": "The 10 Best Corded Leaf Blowers",
    "url": "https://toolboxtop10.com/corded-leaf-blowers.html",
    "json": "https://toolboxtop10.com/corded-leaf-blowers.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-11-15",
    "products": 10,
    "best_overall": {
@@ -1038,7 +1038,7 @@
    "best_budget": {
     "asin": "B01M3UK0VY",
     "name": "Sun Joe SBJ597E",
-    "price": 32.35,
+    "price": 32.97,
     "amazon_url": "https://www.amazon.com/dp/B01M3UK0VY?tag=toolboxtop10-20&linkCode=ll1"
    },
    "money_no_object": null
@@ -1070,7 +1070,7 @@
    "title": "The 10 Best Corded Miter Saws",
    "url": "https://toolboxtop10.com/corded-miter-saws.html",
    "json": "https://toolboxtop10.com/corded-miter-saws.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-10-27",
    "products": 10,
    "best_overall": {
@@ -1097,7 +1097,7 @@
    "title": "The 10 Best Corded Oscillating Tools",
    "url": "https://toolboxtop10.com/corded-oscillating-tools.html",
    "json": "https://toolboxtop10.com/corded-oscillating-tools.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-11-28",
    "products": 10,
    "best_overall": {
@@ -1119,7 +1119,7 @@
    "title": "The 10 Best Corded Random Orbital Sanders",
    "url": "https://toolboxtop10.com/corded-random-orbital-sanders.html",
    "json": "https://toolboxtop10.com/corded-random-orbital-sanders.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-12-03",
    "products": 10,
    "best_overall": {
@@ -1137,7 +1137,7 @@
    "money_no_object": {
     "asin": "B0076I69H2",
     "name": "Makita BO5041",
-    "price": 95.99,
+    "price": 81.71,
     "amazon_url": "https://www.amazon.com/dp/B0076I69H2?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -1146,7 +1146,7 @@
    "title": "The 10 Best Corded Reciprocating Saws",
    "url": "https://toolboxtop10.com/corded-reciprocating-saws.html",
    "json": "https://toolboxtop10.com/corded-reciprocating-saws.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-11-27",
    "products": 10,
    "best_overall": {
@@ -1168,7 +1168,7 @@
    "title": "The 10 Best Corded Rotary Hammers",
    "url": "https://toolboxtop10.com/corded-rotary-hammers.html",
    "json": "https://toolboxtop10.com/corded-rotary-hammers.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-11-08",
    "products": 10,
    "best_overall": {
@@ -1190,7 +1190,7 @@
    "title": "The 10 Best Corded Rotary Tools",
    "url": "https://toolboxtop10.com/corded-rotary-tools.html",
    "json": "https://toolboxtop10.com/corded-rotary-tools.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-12-04",
    "products": 10,
    "best_overall": {
@@ -1261,7 +1261,7 @@
    "title": "The 10 Best Corded Snow Blowers",
    "url": "https://toolboxtop10.com/corded-snow-blowers.html",
    "json": "https://toolboxtop10.com/corded-snow-blowers.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-11-15",
    "products": 10,
    "best_overall": {
@@ -1621,7 +1621,7 @@
    "title": "The 10 Best Cordless Grease Guns",
    "url": "https://toolboxtop10.com/cordless-grease-guns.html",
    "json": "https://toolboxtop10.com/cordless-grease-guns.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-25",
    "audited": "2026-12-18",
    "products": 10,
    "best_overall": {
@@ -2084,13 +2084,13 @@
    "title": "The 10 Best Cordless Random Orbital Sanders",
    "url": "https://toolboxtop10.com/cordless-random-orbital-sanders.html",
    "json": "https://toolboxtop10.com/cordless-random-orbital-sanders.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-12-19",
    "products": 10,
    "best_overall": {
     "asin": "B07JY2MWLF",
     "name": "DEWALT DCW210P1",
-    "price": 183.0,
+    "price": 184.99,
     "amazon_url": "https://www.amazon.com/dp/B07JY2MWLF?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -2268,7 +2268,7 @@
    "title": "The 10 Best Cordless Screwdrivers",
    "url": "https://toolboxtop10.com/cordless-screwdrivers.html",
    "json": "https://toolboxtop10.com/cordless-screwdrivers.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-12-19",
    "products": 10,
    "best_overall": {
@@ -2286,7 +2286,7 @@
    "money_no_object": {
     "asin": "B00BYFN9FI",
     "name": "Milwaukee 2101-22",
-    "price": 157.98,
+    "price": 149.99,
     "amazon_url": "https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -2376,7 +2376,7 @@
    "title": "The 10 Best Cordless Tire Inflators",
    "url": "https://toolboxtop10.com/cordless-tire-inflators.html",
    "json": "https://toolboxtop10.com/cordless-tire-inflators.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-25",
    "audited": "2026-12-12",
    "products": 10,
    "best_overall": {
@@ -2572,7 +2572,7 @@
    "title": "The 10 Best Electric Hand Planers",
    "url": "https://toolboxtop10.com/corded-hand-planers.html",
    "json": "https://toolboxtop10.com/corded-hand-planers.json",
-   "data_captured": "2026-12-19",
+   "data_captured": "2026-12-25",
    "audited": "2026-11-13",
    "products": 10,
    "best_overall": {
@@ -3842,7 +3842,7 @@
    "title": "The 10 Best Roofing Nailers",
    "url": "https://toolboxtop10.com/roofing-nailers.html",
    "json": "https://toolboxtop10.com/roofing-nailers.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-25",
    "audited": "2026-11-14",
    "products": 10,
    "best_overall": {
@@ -3860,7 +3860,7 @@
    "money_no_object": {
     "asin": "B088Y413MP",
     "name": "DEWALT DCN45RND1",
-    "price": 374.93,
+    "price": 374.94,
     "amazon_url": "https://www.amazon.com/dp/B088Y413MP?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -4011,7 +4011,7 @@
    "title": "The 10 Best Spirit Levels",
    "url": "https://toolboxtop10.com/spirit-levels.html",
    "json": "https://toolboxtop10.com/spirit-levels.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-25",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -4033,7 +4033,7 @@
    "title": "The 10 Best Staple Guns",
    "url": "https://toolboxtop10.com/staple-guns.html",
    "json": "https://toolboxtop10.com/staple-guns.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-25",
    "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
@@ -4060,7 +4060,7 @@
    "title": "The 10 Best Stud Finders",
    "url": "https://toolboxtop10.com/stud-finders.html",
    "json": "https://toolboxtop10.com/stud-finders.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-25",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -4087,13 +4087,13 @@
    "title": "The 10 Best Tap and Die Sets",
    "url": "https://toolboxtop10.com/tap-and-die-sets.html",
    "json": "https://toolboxtop10.com/tap-and-die-sets.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-25",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
     "asin": "B000HBDW48",
     "name": "GEARWRENCH 3887",
-    "price": 159.99,
+    "price": 166.06,
     "amazon_url": "https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -4114,7 +4114,7 @@
    "title": "The 10 Best Tape Measures",
    "url": "https://toolboxtop10.com/tape-measures.html",
    "json": "https://toolboxtop10.com/tape-measures.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-25",
    "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
@@ -4168,7 +4168,7 @@
    "title": "The 10 Best Tire Bead Seaters",
    "url": "https://toolboxtop10.com/tire-bead-seaters.html",
    "json": "https://toolboxtop10.com/tire-bead-seaters.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-25",
    "audited": "2026-11-15",
    "products": 10,
    "best_overall": {
@@ -4217,7 +4217,7 @@
    "title": "The 10 Best Tire Pressure Gauges",
    "url": "https://toolboxtop10.com/tire-pressure-gauges.html",
    "json": "https://toolboxtop10.com/tire-pressure-gauges.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-25",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -4320,13 +4320,13 @@
    "title": "The 10 Best Tool Cabinets",
    "url": "https://toolboxtop10.com/tool-cabinets.html",
    "json": "https://toolboxtop10.com/tool-cabinets.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-25",
    "audited": "2026-12-11",
    "products": 10,
    "best_overall": {
     "asin": "B0FLX8DK84",
     "name": "Reemoon EJ-N1D-DB-NB",
-    "price": 94.99,
+    "price": 85.49,
     "amazon_url": "https://www.amazon.com/dp/B0FLX8DK84?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": null,
@@ -4364,7 +4364,7 @@
    "title": "The 10 Best Track Saws",
    "url": "https://toolboxtop10.com/track-saws.html",
    "json": "https://toolboxtop10.com/track-saws.json",
-   "data_captured": "2026-12-18",
+   "data_captured": "2026-12-25",
    "audited": "2026-12-11",
    "products": 10,
    "best_overall": {

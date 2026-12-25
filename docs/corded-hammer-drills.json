@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Hammer Drills",
  "subtitle": "Plug-in 1/2-inch hammer drills for brick, block and the odd concrete anchor, ranked from live Amazon data.",
  "intro": "A hammer drill is a regular drill with a hammer mode that rattles the bit forward while it spins, so it can bore into brick, block and concrete as well as wood and metal. We ranked 10 corded best-sellers on rating, review volume and features (a two-speed gearbox, bits or a case in the box, a depth gauge, a slip clutch and a metal gear housing). They run from about $28 for a DEKOPRO kit to $169 for the Bosch HD18-2. For drilling a lot of concrete, see our rotary hammer list instead.",
- "data_captured": "2026-12-19",
+ "data_captured": "2026-12-25",
  "audited": "2026-11-08",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the Bosch HD18-2 at $169, rated 4.5 stars from 452 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the Bosch HD18-2 at $169, rated 4.5 stars from 453 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "Bosch HD18-2",
     "price": 169.0,
     "rating": 4.5,
-    "reviews_count": 452,
+    "reviews_count": 453,
     "reason": "A pro-grade 8.5-amp Bosch with a two-speed gearbox, a metal gear housing and a slip clutch that lets go if the bit binds. The listing's spec table gives only 1,200 rpm, so check the speed before buying for fast wood drilling.",
     "amazon_url": "https://www.amazon.com/dp/B01AX4AEGM?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "GALAX PRO 5A kit",
     "price": 49.99,
     "rating": 4.4,
-    "reviews_count": 1001,
+    "reviews_count": 1004,
     "reason": "A 5-amp drill with a speed-setting dial, 105 accessories (bits, anchors and screws) and a case for about $43.",
     "amazon_url": "https://www.amazon.com/dp/B07Z1BTGK8?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -78,7 +78,7 @@
    "price": 169.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 452,
+   "reviews_count": 453,
    "score": 90,
    "award": "Best Overall",
    "best_for": "Big holes and hard use, with a slip clutch that protects your wrist.",
@@ -122,7 +122,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1001,
+   "reviews_count": 1004,
    "score": 83,
    "award": "Best Budget",
    "best_for": "Light home jobs like wall anchors, with everything in the box for about $43.",
@@ -165,7 +165,7 @@
    "price": 89.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 706,
+   "reviews_count": 708,
    "score": 83,
    "award": null,
    "best_for": "Small anchor holes with a light drill that comes in a case.",
@@ -250,9 +250,9 @@
    "model": "DKPDIDE071C1",
    "price": 32.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 111,
-   "score": 80,
+   "rating": 4.0,
+   "reviews_count": 114,
+   "score": 79,
    "award": null,
    "best_for": "Occasional holes in brick or concrete on a small budget.",
    "bought_last_month": "400+/mo",
@@ -263,8 +263,8 @@
     "Side handle, depth gauge and 12 bits"
    ],
    "cons": [
-    "4.1 stars, lowest of the 10",
-    "Only 111 reviews so far"
+    "4.0 stars, lowest of the 10",
+    "Only 114 reviews so far"
    ],
    "specs": {
     "amps": "6 A",
@@ -294,11 +294,11 @@
    "price": 32.94,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2377,
+   "reviews_count": 2386,
    "score": 78,
    "award": null,
    "best_for": "Wall anchors and occasional brick or block holes on a tight budget.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A 7.5-amp hammer drill with a keyless 1/2-inch metal chuck and six bits for about $30, and the best seller on the page this month. The listing says it is not meant for reinforced concrete.",
    "pros": [
     "7.5-amp motor for about $30",
@@ -336,10 +336,10 @@
    "name": "DEWALT Hammer Drill, 1/2-Inch, 7.8-Amp (DW511)",
    "brand": "DEWALT",
    "model": "DW511",
-   "price": 117.58,
+   "price": 118.01,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 725,
+   "reviews_count": 726,
    "score": 78,
    "award": null,
    "best_for": "Overhead anchor holes, where a light 4.3 lb body saves your arms.",
@@ -383,7 +383,7 @@
    "price": 64.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 921,
+   "reviews_count": 922,
    "score": 77,
    "award": null,
    "best_for": "Owners of a bit set who want a 7.5-amp hammer drill from a known brand.",
@@ -553,6 +553,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-23",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEKOPRO DKPDIDE071C1 rose from $28.30 to $32.99."

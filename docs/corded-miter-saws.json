@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Miter Saws",
  "subtitle": "Plug-in miter saws from 10 to 12 inches, sliding and fixed, ranked from live Amazon data.",
  "intro": "We ranked 10 corded miter saws from Amazon's power miter saw best-sellers on rating, review volume, and three features: sliding rails, dual bevel, and a laser or LED cut guide. They run from $139 for the Metabo HPT C10FCG2 to $799 for the Makita LS1019L. Cordless saws and metal-cutting chop saws are left out.",
- "data_captured": "2026-12-19",
+ "data_captured": "2026-12-25",
  "audited": "2026-10-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -29,7 +29,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,564 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,572 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -37,7 +37,7 @@
     "name": "DEWALT DWS780",
     "price": 449.0,
     "rating": 4.7,
-    "reviews_count": 2564,
+    "reviews_count": 2572,
     "reason": "The contractor's standard: a 12-inch double-bevel slider that crosscuts a 2x14 and marks the cut with a shadow line that never needs calibrating.",
     "amazon_url": "https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -47,7 +47,7 @@
     "name": "Metabo HPT C10FCG2",
     "price": 139.0,
     "rating": 4.6,
-    "reviews_count": 805,
+    "reviews_count": 812,
     "reason": "Amazon's #1 power miter saw right now and the cheapest name-brand saw here: a light 10-inch chop saw with a 5-year warranty for $139.",
     "amazon_url": "https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -86,11 +86,11 @@
    "price": 449.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2564,
+   "reviews_count": 2572,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Contractors who crosscut 2x14 and want a shadow-line guide.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The contractor's standard: a 12-inch double-bevel slider that crosscuts a 2x14 and marks the cut with a shadow line that never needs calibrating.",
    "pros": [
     "Crosscuts 2x14 at 90° and 2x10 at 45°",
@@ -132,7 +132,7 @@
    "price": 229.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2304,
+   "reviews_count": 2312,
    "score": 96,
    "award": null,
    "best_for": "Sliding, dual-bevel and a shadow line for $229.",
@@ -223,7 +223,7 @@
    "price": 422.74,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1112,
+   "reviews_count": 1114,
    "score": 93,
    "award": null,
    "best_for": "Crown and bevels both ways without flipping boards.",
@@ -268,12 +268,12 @@
    "price": 229.97,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 822,
+   "reviews_count": 837,
    "score": 89,
    "award": null,
    "best_for": "The cheapest slider with a real following and a low speed for plastic.",
    "bought_last_month": "100+/mo",
-   "verdict": "The cheapest slider with a real following: 822 ratings, a 13-inch rail, and a low 3,200 rpm setting for plastic and soft metal. It's a budget brand sold by a third-party storefront.",
+   "verdict": "The cheapest slider with a real following: 837 ratings, a 13-inch rail, and a low 3,200 rpm setting for plastic and soft metal. It's a budget brand sold by a third-party storefront.",
    "pros": [
     "Sliding rails for about a 13\" crosscut at $190",
     "Two speeds, 4,500 and 3,200 rpm",
@@ -307,63 +307,19 @@
   },
   {
    "rank": 6,
-   "asin": "B0F558MYPM",
-   "name": "VEVOR 10-Inch Compound Miter Saw, 15 Amp, Single Bevel, LED Guide",
-   "brand": "VEVOR",
-   "model": "J1G-ZP32-255",
-   "price": 170.9,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 181,
-   "score": 84,
-   "award": null,
-   "best_for": "A light 10-inch chop saw with a cut-line guide for trim and DIY work.",
-   "bought_last_month": null,
-   "verdict": "A 10-inch, 15-amp chop saw with an LED cut line and a 60-tooth blade, sold by Amazon for about $171. It weighs 24.3 lb on an aluminum base, so it's easy to carry to a job.",
-   "pros": [
-    "LED cut-line guide",
-    "24.3 lb with an aluminum base",
-    "60-tooth blade included, sold by Amazon"
-   ],
-   "cons": [
-    "Single bevel, left only, and no sliding rails",
-    "The listing claims 2,800-3,000 W, more than a 15-amp, 120 V motor can draw",
-    "No crosscut capacity on the listing"
-   ],
-   "specs": {
-    "blade": "10\"",
-    "power": "15 A",
-    "type": "Compound",
-    "bevel": "Single, 0-45° L",
-    "crosscut": null,
-    "speed": "5000 rpm",
-    "guide": "LED",
-    "weight": "24.3 lb"
-   },
-   "features": {
-    "sliding": false,
-    "dual_bevel": false,
-    "cut_guide": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61fduzs-nnL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F558MYPM?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-miter-saws.html#B0F558MYPM"
-  },
-  {
-   "rank": 7,
    "asin": "B07P8QTFRC",
    "name": "DEWALT 12-Inch Miter Saw, 15-Amp, Single Bevel, Compound (DWS715)",
    "brand": "DEWALT",
    "model": "DWS715",
-   "price": 294.55,
+   "price": 304.27,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 6954,
+   "reviews_count": 6957,
    "score": 83,
    "award": null,
    "best_for": "Most people: a proven 12-inch chop saw that cuts a 2x8.",
    "bought_last_month": "500+/mo",
-   "verdict": "The most-reviewed miter saw on Amazon, with 6,954 ratings at 4.8 stars. A 12-inch blade on a fixed arm, so it cuts a 2x8 square without the cost or bulk of a slider.",
+   "verdict": "The most-reviewed miter saw on Amazon, with 6,957 ratings at 4.8 stars. A 12-inch blade on a fixed arm, so it cuts a 2x8 square without the cost or bulk of a slider.",
    "pros": [
     "14 positive stops on a stainless-steel miter detent plate",
     "Tall sliding fence holds 5-1/2\" base molding upright",
@@ -395,7 +351,7 @@
    "page_url": "https://toolboxtop10.com/corded-miter-saws.html#B07P8QTFRC"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B07P7LX9DF",
    "name": "DEWALT Miter Saw, Single Bevel, Compound, 10-Inch, 15-Amp (DWS713)",
    "brand": "DEWALT",
@@ -403,7 +359,7 @@
    "price": 289.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1391,
+   "reviews_count": 1395,
    "score": 83,
    "award": null,
    "best_for": "A light, cheap-to-feed 10-inch DEWALT for trim and 2x6 cuts.",
@@ -440,7 +396,7 @@
    "page_url": "https://toolboxtop10.com/corded-miter-saws.html#B07P7LX9DF"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0000223I4",
    "name": "Makita LS1040 10\" Compound Miter Saw",
    "brand": "Makita",
@@ -485,6 +441,50 @@
    "page_url": "https://toolboxtop10.com/corded-miter-saws.html#B0000223I4"
   },
   {
+   "rank": 9,
+   "asin": "B0F558MYPM",
+   "name": "VEVOR 10-Inch Compound Miter Saw, 15 Amp, Single Bevel, LED Guide",
+   "brand": "VEVOR",
+   "model": "J1G-ZP32-255",
+   "price": 170.9,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 184,
+   "score": 82,
+   "award": null,
+   "best_for": "A light 10-inch chop saw with a cut-line guide for trim and DIY work.",
+   "bought_last_month": null,
+   "verdict": "A 10-inch, 15-amp chop saw with an LED cut line and a 60-tooth blade, sold by Amazon for about $171. It weighs 24.3 lb on an aluminum base, so it's easy to carry to a job.",
+   "pros": [
+    "LED cut-line guide",
+    "24.3 lb with an aluminum base",
+    "60-tooth blade included, sold by Amazon"
+   ],
+   "cons": [
+    "Single bevel, left only, and no sliding rails",
+    "The listing claims 2,800-3,000 W, more than a 15-amp, 120 V motor can draw",
+    "No crosscut capacity on the listing"
+   ],
+   "specs": {
+    "blade": "10\"",
+    "power": "15 A",
+    "type": "Compound",
+    "bevel": "Single, 0-45° L",
+    "crosscut": null,
+    "speed": "5000 rpm",
+    "guide": "LED",
+    "weight": "24.3 lb"
+   },
+   "features": {
+    "sliding": false,
+    "dual_bevel": false,
+    "cut_guide": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61fduzs-nnL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0F558MYPM?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-miter-saws.html#B0F558MYPM"
+  },
+  {
    "rank": 10,
    "asin": "B0FBPB1MJ8",
    "name": "Metabo HPT 10-Inch Compound Miter Saw, 15-Amp, Single Bevel, C10FCG2",
@@ -493,11 +493,11 @@
    "price": 139.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 805,
+   "reviews_count": 812,
    "score": 81,
    "award": "Best Budget",
    "best_for": "A light, cheap chop saw with a 5-year warranty.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "Amazon's #1 power miter saw right now and the cheapest name-brand saw here: a light 10-inch chop saw with a 5-year warranty for $139.",
    "pros": [
     "$139 from Amazon, with a 5-year warranty",
@@ -539,7 +539,7 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 361,
+   "reviews_count": 364,
    "flag": "Sold \"for Metal\" with a 36T wood blade at 5,000 rpm; listing contradicts itself on bevel and miter",
    "verdict": "The title sells it as a saw for metal, but it spins a 36-tooth blade at 5,000 rpm, and the listing can't agree with itself on which way it bevels or miters. For about $13 more, the Metabo HPT C10FCG2 has none of these problems.",
    "reasons": [
@@ -581,6 +581,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-25",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the MarvTool JS-1017C3 rose from $113.39 to $139.99."

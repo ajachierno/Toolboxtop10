@@ -3,9 +3,10 @@
   "title": "The 10 Best Tire Pressure Gauges",
   "subtitle": "Digital, dial and pencil tire pressure gauges for cars, trucks and RVs, ranked from live Amazon data.",
   "intro": "A good tire gauge takes the guesswork out of tire pressure, which affects grip, mileage and tire wear. We ranked 10 best-sellers from AstroAI, ETENWOLF, JACO and TIRETEK on rating, review volume and features (±1 PSI or ±1% accuracy, ANSI calibration, a bleed valve, a lit display and battery-free operation).",
-  "data_captured": "2026-12-18",
+  "data_captured": "2026-12-25",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-25", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the TIRETEK TT-GS06-QBR2 rose from $9.98 to $12.99; the ETENWOLF G200 dropped from $11.99 to $9.99."},
     {"date": "2026-12-21", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Geartronics 150psi rose from $9.99 to $12.99."},
     {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -89,8 +90,8 @@
       "price_checked": "2026-12-25",
       "price": 6.99,
       "rating": 4.4,
-      "reviews_count": 73408,
-      "bought": "40K+/mo",
+      "reviews_count": 83443,
+      "bought": "50K+/mo",
       "specs": {
         "type": "Digital",
         "range": "0-150 PSI",
@@ -104,11 +105,11 @@
         "lit_display": true,
         "battery_free": false
       },
-      "verdict": "The best-selling and most-reviewed tire gauge here by far, with 73,408 reviews: a digital gauge calibrated to ±1 PSI with a backlit screen and a lit nozzle, for about $7.",
+      "verdict": "The best-selling and most-reviewed tire gauge here by far, with 83,443 reviews: a digital gauge calibrated to ±1 PSI with a backlit screen and a lit nozzle, for about $7.",
       "best_for": "Monthly tire checks on cars, SUVs and motorcycles.",
       "skip_if": "You want a gauge that never needs batteries.",
       "pros": [
-        "73,408 reviews; 20,000+ sold last month",
+        "83,443 reviews; 20,000+ sold last month",
         "±1 PSI",
         "About $7"
       ],
@@ -127,7 +128,7 @@
       "price_checked": "2026-12-25",
       "price": 29.90,
       "rating": 4.7,
-      "reviews_count": 7322,
+      "reviews_count": 7344,
       "bought": "4K+/mo",
       "specs": {
         "type": "Digital",
@@ -148,7 +149,7 @@
       "pros": [
         "±0.5% accuracy",
         "Bleeder valve",
-        "4.7 stars; 7,322 reviews"
+        "4.7 stars; 7,344 reviews"
       ],
       "cons": [
         "Most expensive here",
@@ -164,7 +165,7 @@
       "price_checked": "2026-12-25",
       "price": 7.98,
       "rating": 4.6,
-      "reviews_count": 10302,
+      "reviews_count": 10391,
       "bought": "20K+/mo",
       "specs": {
         "type": "Digital",
@@ -200,7 +201,7 @@
       "price_checked": "2026-12-25",
       "price": 9.99,
       "rating": 4.7,
-      "reviews_count": 3015,
+      "reviews_count": 3039,
       "bought": "5K+/mo",
       "specs": {
         "type": "Dial",
@@ -236,7 +237,7 @@
       "price_checked": "2026-12-25",
       "price": 23.99,
       "rating": 4.6,
-      "reviews_count": 34984,
+      "reviews_count": 35006,
       "bought": "10K+/mo",
       "specs": {
         "type": "Digital inflator gauge",
@@ -257,7 +258,7 @@
       "pros": [
         "Inflate, deflate and measure",
         "±0.5% accuracy",
-        "34,984 reviews"
+        "35,006 reviews"
       ],
       "cons": [
         "Needs a compressor"
@@ -272,7 +273,7 @@
       "price_checked": "2026-12-25",
       "price": 22.90,
       "rating": 4.5,
-      "reviews_count": 9397,
+      "reviews_count": 9403,
       "bought": "2K+/mo",
       "specs": {
         "type": "Dial",
@@ -287,7 +288,7 @@
         "lit_display": true,
         "battery_free": true
       },
-      "verdict": "A solid brass dial gauge with a glow dial, a reading that holds until reset, and a bleeder valve, with 9,397 reviews.",
+      "verdict": "A solid brass dial gauge with a glow dial, a reading that holds until reset, and a bleeder valve, with 9,403 reviews.",
       "best_for": "Drivers who prefer a dial with a bleed valve.",
       "skip_if": "You want tighter accuracy; it's ±1.5%.",
       "pros": [
@@ -309,7 +310,7 @@
       "price_checked": "2026-12-25",
       "price": 12.99,
       "rating": 4.5,
-      "reviews_count": 9945,
+      "reviews_count": 9953,
       "bought": "3K+/mo",
       "specs": {
         "type": "Dial",
@@ -330,7 +331,7 @@
       "pros": [
         "Relief valve",
         "No batteries",
-        "9,945 reviews"
+        "9,953 reviews"
       ],
       "cons": [
         "±2%",
@@ -346,7 +347,7 @@
       "price_checked": "2026-12-25",
       "price": 5.48,
       "rating": 4.7,
-      "reviews_count": 6499,
+      "reviews_count": 6526,
       "bought": "10K+/mo",
       "specs": {
         "type": "Pencil, 2-pack",
@@ -382,7 +383,7 @@
       "price_checked": "2026-12-25",
       "price": 5.49,
       "rating": 4.6,
-      "reviews_count": 15616,
+      "reviews_count": 15636,
       "bought": "9K+/mo",
       "specs": {
         "type": "Pencil, 2-pack",
@@ -397,11 +398,11 @@
         "lit_display": false,
         "battery_free": true
       },
-      "verdict": "Two stainless pencil gauges with pocket clips and deflator valves, with 15,616 reviews.",
+      "verdict": "Two stainless pencil gauges with pocket clips and deflator valves, with 15,636 reviews.",
       "best_for": "A cheap backup in every car.",
       "skip_if": "You want stated accuracy; none is listed.",
       "pros": [
-        "15,616 reviews",
+        "15,636 reviews",
         "2 gauges",
         "About $6"
       ],
@@ -418,7 +419,7 @@
       "price_checked": "2026-12-25",
       "price": 23.99,
       "rating": 4.6,
-      "reviews_count": 16201,
+      "reviews_count": 16235,
       "bought": "4K+/mo",
       "specs": {
         "type": "Digital",
@@ -439,7 +440,7 @@
       "pros": [
         "Up to 230 PSI",
         "Flashlight",
-        "16,201 reviews"
+        "16,235 reviews"
       ],
       "cons": [
         "Accuracy not listed",
@@ -457,7 +458,7 @@
       "price_checked": "2026-12-25",
       "price": 12.99,
       "rating": 4.4,
-      "reviews_count": 2149,
+      "reviews_count": 2153,
       "flag": "No accuracy stated at all",
       "verdict": "A two-pack of digital gauges whose listing never says how accurate they are, the one spec a gauge exists for.",
       "reasons": [

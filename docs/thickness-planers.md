@@ -79,7 +79,7 @@ Pros:
 Cons:
 
 - No tables or spare knives
-- Costs $120 more than the DW735X when captured
+- Costs $44 more than the DW735X when captured
 
 Specs: width: 13 in; cutterhead: 3 knives; feed: 2 speeds (96 or 179 CPI); extras: Dust hose adapter, fan-assisted chip ejection
 

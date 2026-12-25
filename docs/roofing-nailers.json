@@ -7,7 +7,7 @@
  "title": "The 10 Best Roofing Nailers",
  "subtitle": "Pneumatic and cordless coil roofing nailers for asphalt shingles, ranked from live Amazon data.",
  "intro": "A coil roofing nailer drives shingle nails fast and to a consistent depth, which matters for a roof that keeps water out. We ranked 10 best-sellers from BOSTITCH, Metabo HPT, DEWALT, WEN and value brands on rating, review volume and features (depth adjustment, a selectable trigger, a shingle guide, dry-fire lockout and carbide nose inserts).",
- "data_captured": "2026-12-18",
+ "data_captured": "2026-12-25",
  "audited": "2026-11-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the BOSTITCH RN46-1 at $200.38, rated 4.6 stars from 2,474 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the BOSTITCH RN46-1 at $200.38, rated 4.6 stars from 2,477 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,8 +39,8 @@
     "name": "BOSTITCH RN46-1",
     "price": 200.38,
     "rating": 4.6,
-    "reviews_count": 2474,
-    "reason": "The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,474 reviews.",
+    "reviews_count": 2477,
+    "reason": "The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,477 reviews.",
     "amazon_url": "https://www.amazon.com/dp/B0000AMK5F?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
@@ -57,7 +57,7 @@
     "label": "Money No Object",
     "asin": "B088Y413MP",
     "name": "DEWALT DCN45RND1",
-    "price": 374.93,
+    "price": 374.94,
     "rating": 4.4,
     "reviews_count": 221,
     "reason": "DEWALT's cordless roofing nailer kit, with no compressor or hose to drag across the roof. The listing gives almost no detail.",
@@ -88,14 +88,14 @@
    "price": 200.38,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2474,
+   "reviews_count": 2477,
    "score": 92,
    "award": "Best Overall",
    "best_for": "Roofers and DIYers re-roofing a house.",
    "bought_last_month": "300+/mo",
-   "verdict": "The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,474 reviews.",
+   "verdict": "The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,477 reviews.",
    "pros": [
-    "2,474 reviews; 4.6 stars",
+    "2,477 reviews; 4.6 stars",
     "Dry-fire lockout",
     "Carbide nose"
    ],
@@ -208,14 +208,14 @@
    "price": 126.66,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1038,
+   "reviews_count": 1039,
    "score": 85,
    "award": null,
    "best_for": "Occasional roofing jobs.",
    "bought_last_month": null,
-   "verdict": "A budget roofing nailer with a 120-nail magazine, shingle guide and quick jam release, with 1,038 reviews.",
+   "verdict": "A budget roofing nailer with a 120-nail magazine, shingle guide and quick jam release, with 1,039 reviews.",
    "pros": [
-    "1,038 reviews",
+    "1,039 reviews",
     "Case",
     "Shingle guide"
    ],
@@ -287,12 +287,12 @@
    "price": 259.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2016,
+   "reviews_count": 2021,
    "score": 82,
    "award": null,
    "best_for": "Professional roofing crews.",
    "bought_last_month": "200+/mo",
-   "verdict": "Metabo HPT's 5.7 lb roofing nailer that drives up to 10 nails per second, with tool-less depth adjustment, rated 4.6 stars on 2,016 reviews.",
+   "verdict": "Metabo HPT's 5.7 lb roofing nailer that drives up to 10 nails per second, with tool-less depth adjustment, rated 4.6 stars on 2,021 reviews.",
    "pros": [
     "Up to 10 nails per second",
     "5.7 lb",
@@ -331,7 +331,7 @@
    "score": 81,
    "award": null,
    "best_for": "DIYers who want a light gun.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "A 5.5 lb roofing nailer with tool-less depth adjustment and a 120-nail magazine, rated 4.5 stars.",
    "pros": [
     "5.5 lb",
@@ -367,11 +367,11 @@
    "price": 206.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 208,
+   "reviews_count": 212,
    "score": 76,
    "award": null,
    "best_for": "DIYers who want a big-brand look for less.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A roofing nailer toolant says is tested to over 500,000 shots, with an aluminum shell and a 120-nail coil.",
    "pros": [
     "800+ sold last month",
@@ -379,7 +379,7 @@
    ],
    "cons": [
     "Expensive for a value brand",
-    "Only 208 reviews"
+    "Only 212 reviews"
    ],
    "specs": {
     "nails": "15° coil, 3/4 to 1-3/4 in",
@@ -407,7 +407,7 @@
    "price": 209.95,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 604,
+   "reviews_count": 610,
    "score": 75,
    "award": null,
    "best_for": "Roofers who want spares in the box.",
@@ -444,7 +444,7 @@
    "name": "DEWALT DCN45RND1 20V MAX Cordless 15 Degree Coil Roofing Nailer Kit",
    "brand": "DEWALT",
    "model": "DCN45RND1",
-   "price": 374.93,
+   "price": 374.94,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 221,
@@ -525,6 +525,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-22",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the BOSTITCH RN46-1 rose from $199 to $219.96; the HBT HBCN45P dropped from $103.48 to $95.20."

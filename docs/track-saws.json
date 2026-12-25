@@ -7,7 +7,7 @@
  "title": "The 10 Best Track Saws",
  "subtitle": "Corded and cordless plunge track saws for plywood, doors and sheet goods, ranked from live Amazon data.",
  "intro": "A track saw is a plunge circular saw that rides a guide rail for straight, splinter-free cuts, the easiest way to cut plywood without a table saw. We ranked 10 best-sellers from WEN, DEWALT, Makita, Milwaukee, Festool and Evolution on rating, review volume and features (a track in the box, variable speed, cordless power and 2 inches or more of depth).",
- "data_captured": "2026-12-18",
+ "data_captured": "2026-12-25",
  "audited": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the Makita SP6000J1 at $589, rated 4.6 stars from 1,291 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the Makita SP6000J1 at $589, rated 4.6 stars from 1,298 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Makita SP6000J1",
     "price": 589.0,
     "rating": 4.6,
-    "reviews_count": 1291,
+    "reviews_count": 1298,
     "reason": "A complete pro kit: Makita's 12-amp plunge saw with variable speed, a 55-inch guide rail and a stackable case, so you can start cutting out of the box.",
     "amazon_url": "https://www.amazon.com/dp/B00CHN6L74?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -87,7 +87,7 @@
    "price": 589.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1291,
+   "reviews_count": 1298,
    "score": 92,
    "award": "Best Overall",
    "best_for": "Woodworkers who want a complete pro track saw kit.",
@@ -127,7 +127,7 @@
    "price": 699.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 722,
+   "reviews_count": 724,
    "score": 87,
    "award": null,
    "best_for": "Pros who want cordless track-saw cuts on site.",
@@ -168,7 +168,7 @@
    "price": 519.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 713,
+   "reviews_count": 714,
    "score": 87,
    "award": null,
    "best_for": "Makita or Festool rail owners.",
@@ -247,11 +247,11 @@
    "price": 161.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 311,
+   "reviews_count": 312,
    "score": 85,
    "award": null,
    "best_for": "Cutting thicker stock and using cheap, common blades.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A track saw that takes standard 7-1/4-inch circular saw blades and cuts 2.6 inches deep, the deepest here.",
    "pros": [
     "2.6 in depth",
@@ -331,7 +331,7 @@
    "score": 84,
    "award": null,
    "best_for": "DIYers who want cordless on a budget.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A budget cordless track saw kit with two 4.0Ah batteries, a brushless motor and variable speed.",
    "pros": [
     "Batteries included",
@@ -368,14 +368,14 @@
    "price": 99.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1614,
+   "reviews_count": 1618,
    "score": 80,
    "award": null,
    "best_for": "DIYers breaking down plywood without a table saw.",
    "bought_last_month": "1K+/mo",
    "verdict": "The best-selling and most-reviewed track saw here, at a fraction of pro prices: a 10-amp plunge saw that rips boards up to 2-1/3 inches thick. Tracks are sold separately.",
    "pros": [
-    "1,614 reviews; 500+ sold last month",
+    "1,618 reviews; 500+ sold last month",
     "About $100",
     "2-1/3 in depth"
    ],
@@ -449,9 +449,9 @@
    "model": "2831-20",
    "price": 348.7,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 49,
-   "score": 78,
+   "rating": 4.7,
+   "reviews_count": 54,
+   "score": 79,
    "award": null,
    "best_for": "Milwaukee M18 crews.",
    "bought_last_month": "300+/mo",
@@ -459,10 +459,10 @@
    "pros": [
     "Brushless FUEL",
     "Riving knife",
-    "4.6 stars"
+    "4.7 stars"
    ],
    "cons": [
-    "Only 49 reviews",
+    "Only 54 reviews",
     "Bare tool"
    ],
    "specs": {
@@ -492,7 +492,7 @@
    "price": 112.9,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 35,
+   "reviews_count": 37,
    "flag": "Sold as a 'track saw kit' with no track; 3.8 stars",
    "verdict": "It's called a track saw kit, but the listing tells you to buy VEVOR's track separately, and it's rated 3.8 stars.",
    "reasons": [
@@ -529,6 +529,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-18",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

@@ -2,7 +2,7 @@
 
 Plug-in electric hedge trimmers and pole trimmers for shrubs and hedges, ranked from live Amazon data.
 
-Data captured 2026-12-19 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-hedge-trimmers.html  
 Data (JSON): https://toolboxtop10.com/corded-hedge-trimmers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/corded-hedge-trimmers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BEHT350FF at $59, rated 4.6 stars from 4,154 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the BLACK+DECKER BEHT350FF at $59, rated 4.6 stars from 4,161 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [BLACK+DECKER BEHT350FF](https://www.amazon.com/dp/B07CBYR1DN?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.6 stars (4,154 reviews). The corded hedge trimmer most homeowners should buy: a 22-inch dual-action blade, 3/4-inch branch capacity and a 4.0 A motor for $59, with 4.6 stars on 4,154 reviews.
-- Best Budget: [BLACK+DECKER BEHT150](https://www.amazon.com/dp/B00GLI10C2?tag=toolboxtop10-20&linkCode=ll1), $44.10, 4.6 stars (15,491 reviews). The best-selling corded hedge trimmer on Amazon: 15,491 reviews at 4.6 stars and 2,000+ sold last month. The 17-inch blade and 3.9 lb weight suit small shrubs and foundation plantings.
+- Best Overall: [BLACK+DECKER BEHT350FF](https://www.amazon.com/dp/B07CBYR1DN?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.6 stars (4,161 reviews). The corded hedge trimmer most homeowners should buy: a 22-inch dual-action blade, 3/4-inch branch capacity and a 4.0 A motor for $59, with 4.6 stars on 4,161 reviews.
+- Best Budget: [BLACK+DECKER BEHT150](https://www.amazon.com/dp/B00GLI10C2?tag=toolboxtop10-20&linkCode=ll1), $44.10, 4.6 stars (15,502 reviews). The best-selling corded hedge trimmer on Amazon: 15,502 reviews at 4.6 stars and 2,000+ sold last month. The 17-inch blade and 3.9 lb weight suit small shrubs and foundation plantings.
 - Money No Object: [GARCARE GPHT07](https://www.amazon.com/dp/B01GJCHG2W?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.1 stars (1,183 reviews). A corded pole hedge trimmer that extends from 6.4 to 8.2 feet, with a two-switch start and a shoulder strap. At $129.99 it is the second most expensive pick here, after the GARCARE GPHT06.
 - Skip: GRASSTIGON Gt-24c-4.5a. The listing can't agree on its own motor: the title and bullets say 5 A, the part number says 4.5 A, and the spec table gives a 6.38-inch cutting width for a 24-inch blade.
 
@@ -23,13 +23,13 @@ A corded hedge trimmer runs as long as you like and costs less than a battery mo
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [BLACK+DECKER BEHT350FF](https://www.amazon.com/dp/B07CBYR1DN?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 4154 | 92 | Best Overall |
-| 2 | [GARCARE GHT25](https://www.amazon.com/dp/B0DX71V2Q6?tag=toolboxtop10-20&linkCode=ll1) | $71.99 | 4.4 | 243 | 89 |  |
+| 1 | [BLACK+DECKER BEHT350FF](https://www.amazon.com/dp/B07CBYR1DN?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 4161 | 92 | Best Overall |
+| 2 | [GARCARE GHT25](https://www.amazon.com/dp/B0DX71V2Q6?tag=toolboxtop10-20&linkCode=ll1) | $71.99 | 4.4 | 245 | 89 |  |
 | 3 | [BLACK+DECKER BEHTS300](https://www.amazon.com/dp/B077ZC3NGZ?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.5 | 1579 | 86 |  |
-| 4 | [GARCARE GHT08](https://www.amazon.com/dp/B01GJBTWB6?tag=toolboxtop10-20&linkCode=ll1) | $80.99 | 4.5 | 458 | 86 |  |
-| 5 | [BLACK+DECKER BEHT150](https://www.amazon.com/dp/B00GLI10C2?tag=toolboxtop10-20&linkCode=ll1) | $44.10 | 4.6 | 15491 | 80 | Best Budget |
-| 6 | [BLACK+DECKER BEHT100](https://www.amazon.com/dp/B077Z9KM29?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.6 | 9847 | 80 |  |
-| 7 | [SENIX HTE3.8-L](https://www.amazon.com/dp/B0BPYNBQKP?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 82 | 79 |  |
+| 4 | [GARCARE GHT08](https://www.amazon.com/dp/B01GJBTWB6?tag=toolboxtop10-20&linkCode=ll1) | $80.99 | 4.5 | 459 | 86 |  |
+| 5 | [BLACK+DECKER BEHT150](https://www.amazon.com/dp/B00GLI10C2?tag=toolboxtop10-20&linkCode=ll1) | $44.10 | 4.6 | 15502 | 80 | Best Budget |
+| 6 | [BLACK+DECKER BEHT100](https://www.amazon.com/dp/B077Z9KM29?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.6 | 9880 | 80 |  |
+| 7 | [SENIX HTE3.8-L](https://www.amazon.com/dp/B0BPYNBQKP?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 84 | 79 |  |
 | 8 | [GARCARE 24 in 4.8A rotating handle](https://www.amazon.com/dp/B0GJCRXFQB?tag=toolboxtop10-20&linkCode=ll1) | $89.90 | 5.0 | 9 | 74 |  |
 | 9 | [GARCARE GPHT07](https://www.amazon.com/dp/B01GJCHG2W?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.1 | 1183 | 72 | Money No Object |
 | 10 | [GARCARE GPHT06](https://www.amazon.com/dp/B08JTZNCMB?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 3.9 | 138 | 72 |  |
@@ -40,9 +40,9 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 BLACK+DECKER 22" Electric Hedge Trimmer, 4.0 Amp Corded Dual Action (BEHT350FF)
 
-Price $59.00, 4.6 stars from 4154 Amazon reviews, score 92. 700+/mo.
+Price $59.00, 4.6 stars from 4161 Amazon reviews, score 92. 700+/mo.
 
-The corded hedge trimmer most homeowners should buy: a 22-inch dual-action blade, 3/4-inch branch capacity and a 4.0 A motor for $59, with 4.6 stars on 4,154 reviews.
+The corded hedge trimmer most homeowners should buy: a 22-inch dual-action blade, 3/4-inch branch capacity and a 4.0 A motor for $59, with 4.6 stars on 4,161 reviews.
 
 Best for: Average yards with long hedge runs and branches up to 3/4 inch.
 
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/corded-hedge-trimmers.html#B07CBYR1DN
 
 GARCARE Electric Hedge Trimmer Corded 4.5Amp 24-Inch, Rotary Handle (GHT25)
 
-Price $71.99, 4.4 stars from 243 Amazon reviews, score 89.
+Price $71.99, 4.4 stars from 245 Amazon reviews, score 89.
 
 A 24-inch trimmer with a rear handle that turns 90 degrees either way and a cord retainer, for $10 less than GARCARE's GHT08.
 
@@ -119,7 +119,7 @@ Review: https://toolboxtop10.com/corded-hedge-trimmers.html#B077ZC3NGZ
 
 GARCARE Corded Electric Hedge Trimmer 4.8A, 24" (610mm) Laser-Cut Blade (GHT08)
 
-Price $80.99, 4.5 stars from 458 Amazon reviews, score 86.
+Price $80.99, 4.5 stars from 459 Amazon reviews, score 86.
 
 The longest blade and strongest motor among the handheld picks: 24 inches and 4.8 A, with a rear handle that rotates for cutting the sides of a hedge.
 
@@ -146,9 +146,9 @@ Review: https://toolboxtop10.com/corded-hedge-trimmers.html#B01GJBTWB6
 
 BLACK+DECKER Electric Hedge Trimmer, 17-Inch Corded 3.2 Amp, Dual Action (BEHT150)
 
-Price $44.10, 4.6 stars from 15491 Amazon reviews, score 80. 1K+/mo.
+Price $44.10, 4.6 stars from 15502 Amazon reviews, score 80. 1K+/mo.
 
-The best-selling corded hedge trimmer on Amazon: 15,491 reviews at 4.6 stars and 2,000+ sold last month. The 17-inch blade and 3.9 lb weight suit small shrubs and foundation plantings.
+The best-selling corded hedge trimmer on Amazon: 15,502 reviews at 4.6 stars and 2,000+ sold last month. The 17-inch blade and 3.9 lb weight suit small shrubs and foundation plantings.
 
 Best for: Small yards with a few shrubs and a tight budget.
 
@@ -172,16 +172,16 @@ Review: https://toolboxtop10.com/corded-hedge-trimmers.html#B00GLI10C2
 
 BLACK+DECKER Electric Hedge Trimmer, 16-Inch 3.0 Amp Compact Corded (BEHT100)
 
-Price $39.00, 4.6 stars from 9847 Amazon reviews, score 80. 100+/mo.
+Price $39.00, 4.6 stars from 9880 Amazon reviews, score 80. 100+/mo.
 
-The cheapest pick here at $39: a 16-inch blade, 3.0 A motor and 5/8-inch capacity for light shaping work, rated 4.6 stars on 9,847 reviews.
+The cheapest pick here at $39: a 16-inch blade, 3.0 A motor and 5/8-inch capacity for light shaping work, rated 4.6 stars on 9,880 reviews.
 
 Best for: Touch-ups on small shrubs and boxwoods.
 
 Pros:
 
 - Lowest price here
-- 4.6 stars on 9,847 reviews
+- 4.6 stars on 9,880 reviews
 - Compact for tight beds
 
 Cons:
@@ -198,7 +198,7 @@ Review: https://toolboxtop10.com/corded-hedge-trimmers.html#B077Z9KM29
 
 SENIX HTE3.8-L 21-Inch 120V Electric Hedge Trimmer, 3/4" Cut
 
-Price $39.99, 4.4 stars from 82 Amazon reviews, score 79. 50+/mo.
+Price $39.99, 4.4 stars from 84 Amazon reviews, score 79. 50+/mo.
 
 A 21-inch, 3/4-inch-capacity trimmer for $39.99, about the price of BLACK+DECKER's 16-inch model, with a 3-year warranty.
 
@@ -338,6 +338,7 @@ An outdoor-rated cord. For a 3 to 5 amp trimmer, a 16-gauge cord is fine up to 1
 
 ## What changed
 
+- 2026-12-25: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER BEHT100 dropped from $43.78 to $39; the GARCARE GHT25 dropped from $79.99 to $71.99; the GARCARE GHT08 dropped from $89.99 to $80.99.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER BEHT100 rose from $39 to $43.78.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. No price changes.

@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Screwdrivers",
  "subtitle": "Rechargeable 4V to 8V power screwdrivers for furniture, outlets and small repairs, ranked from live Amazon data.",
  "intro": "A cordless screwdriver is a small, light power driver for the jobs where a drill is overkill: flat-pack furniture, switch plates, cabinet hinges, battery covers. Most run on a built-in 4V battery that charges over USB. We ranked 10 best-sellers on rating, review volume and features (adjustable torque, an LED, a pivoting or two-position grip and a bit set in the box). They run from about $23 to $156 for Milwaukee's M4 kit. For heavier driving, see our impact driver list.",
- "data_captured": "2026-12-19",
+ "data_captured": "2026-12-25",
  "audited": "2026-12-19",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the SKIL SD5619-02 at $44.99, rated 4.7 stars from 2,005 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the SKIL SD5619-02 at $44.99, rated 4.7 stars from 2,035 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "SKIL SD5619-02",
     "price": 44.99,
     "rating": 4.7,
-    "reviews_count": 2005,
+    "reviews_count": 2035,
     "reason": "The screwdriver here with every feature we score: a head that pivots and locks at 0, 22.5 and 45 degrees, three torque settings, an LED, USB-C charging and 28 bits in a case.",
     "amazon_url": "https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "HOTO QWLSD011",
     "price": 29.99,
     "rating": 4.7,
-    "reviews_count": 2991,
+    "reviews_count": 3026,
     "reason": "The best seller on the page by far, with 40,000+ sold last month: a pen-style driver with three torque settings, a shadowless ring light and 25 hardened bits in a magnetic case. A popular gift.",
     "amazon_url": "https://www.amazon.com/dp/B0BLMQ8BXB?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -56,9 +56,9 @@
     "label": "Money No Object",
     "asin": "B00BYFN9FI",
     "name": "Milwaukee 2101-22",
-    "price": 157.98,
+    "price": 149.99,
     "rating": 4.7,
-    "reviews_count": 705,
+    "reviews_count": 710,
     "reason": "Milwaukee's M4 screwdriver kit with two batteries, rated 4.7 stars and selling 1,000+ a month. The Amazon listing gives almost no specs, so check Milwaukee's site for torque and clutch details before buying.",
     "amazon_url": "https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,7 +87,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2005,
+   "reviews_count": 2035,
    "score": 97,
    "award": "Best Overall",
    "best_for": "The most complete 4V kit: pivoting head, torque settings and 28 bits.",
@@ -130,7 +130,7 @@
    "price": 39.89,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 5767,
+   "reviews_count": 5771,
    "score": 94,
    "award": null,
    "best_for": "Wood screws and light drilling, with more than double the torque of the 4V drivers.",
@@ -172,11 +172,11 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2991,
+   "reviews_count": 3026,
    "score": 93,
    "award": "Best Budget",
    "best_for": "Furniture and gadget repairs with 25 bits, including Torx and tri-wing.",
-   "bought_last_month": "40K+/mo",
+   "bought_last_month": "30K+/mo",
    "verdict": "The best seller on the page by far, with 40,000+ sold last month: a pen-style driver with three torque settings, a shadowless ring light and 25 hardened bits in a magnetic case. A popular gift.",
    "pros": [
     "40,000+ bought in the past month",
@@ -214,11 +214,11 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2646,
+   "reviews_count": 2669,
    "score": 93,
    "award": null,
    "best_for": "PC builds, electronics and furniture where you want torque control.",
-   "bought_last_month": "10K+/mo",
+   "bought_last_month": "20K+/mo",
    "verdict": "A stick-style electric screwdriver with three torque settings (1.5, 3 and 4.2 N·m), a 220 rpm motor, an LED and 16 S2 steel bits stored in a magnetic aluminum case. It charges over USB-C, and the cable is in the box.",
    "pros": [
     "4.7 stars, tied for the highest rating here",
@@ -256,7 +256,7 @@
    "price": 41.2,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 3004,
+   "reviews_count": 3033,
    "score": 92,
    "award": null,
    "best_for": "Mixed jobs, from electronics to furniture, with 7 torque settings.",
@@ -298,11 +298,11 @@
    "price": 24.97,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4937,
+   "reviews_count": 4956,
    "score": 91,
    "award": null,
    "best_for": "Tight spots: a slim stick driver with torque settings for about $25.",
-   "bought_last_month": "5K+/mo",
+   "bought_last_month": "6K+/mo",
    "verdict": "A slim stick screwdriver made by SKIL under the Amazon Basics name, with three torque settings, an LED and nine bits for about $25. Slim enough to reach into cabinets.",
    "pros": [
     "3 torque settings and an LED for about $25",
@@ -340,7 +340,7 @@
    "price": 81.75,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2527,
+   "reviews_count": 2567,
    "score": 91,
    "award": null,
    "best_for": "Trades use: a screwdriver-shaped power driver with 6 torque stages and a 3-year warranty.",
@@ -383,15 +383,15 @@
    "price": 22.79,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 9103,
+   "reviews_count": 9126,
    "score": 86,
    "award": null,
    "best_for": "Switch plates, outlets and light fixtures on a small budget.",
-   "bought_last_month": "5K+/mo",
+   "bought_last_month": "6K+/mo",
    "verdict": "SKIL's 4V pistol-grip screwdriver with a built-in circuit sensor that warns when an outlet, switch or fixture is live, two LEDs, nine bits and a holder. The cheapest driver here at about $23.",
    "pros": [
     "Circuit sensor detects live current at outlets and switches",
-    "9,103 reviews at 4.5 stars",
+    "9,126 reviews at 4.5 stars",
     "$22.79, the lowest price here"
    ],
    "cons": [
@@ -426,14 +426,14 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 15169,
+   "reviews_count": 15182,
    "score": 84,
    "award": null,
    "best_for": "Awkward angles: the handle pivots to three positions and has a built-in light.",
    "bought_last_month": "3K+/mo",
    "verdict": "The most-reviewed screwdriver on the page: a 4V driver whose handle pivots into three positions and doubles as a flashlight. Only two bits in the box.",
    "pros": [
-    "15,169 reviews, the most here",
+    "15,182 reviews, the most here",
     "3-position pivoting handle",
     "Doubles as a flashlight; 2-year warranty"
    ],
@@ -466,10 +466,10 @@
    "name": "Milwaukee 2101-22 M4 1/4\" Hex Screwdriver Kit with 2 Batteries",
    "brand": "Milwaukee",
    "model": "2101-22",
-   "price": 157.98,
+   "price": 149.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 705,
+   "reviews_count": 710,
    "score": 77,
    "award": "Money No Object",
    "best_for": "Pros already on Milwaukee who want a pro-grade compact screwdriver.",
@@ -481,7 +481,7 @@
     "1,000+ bought in the past month"
    ],
    "cons": [
-    "$157.98, the most expensive here",
+    "$149.99, the most expensive here",
     "The listing has three generic bullets and no torque, speed or clutch figures"
    ],
    "specs": {
@@ -512,7 +512,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2141,
+   "reviews_count": 2148,
    "flag": "Listing names a different brand and contradicts its own specs",
    "verdict": "A budget kit whose listing can't keep its own name or numbers straight. The Amazon Basics by SKIL driver costs about $10 more, comes from a known maker and has three torque settings.",
    "reasons": [
@@ -550,6 +550,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-24",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WX242L rose from $31.26 to $41.09; the SKIL SD5619-02 rose from $34.99 to $44.99."

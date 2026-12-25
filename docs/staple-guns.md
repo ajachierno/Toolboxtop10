@@ -2,7 +2,7 @@
 
 Manual heavy-duty and light-duty staple guns for upholstery, insulation, wire and crafts, ranked from live Amazon data.
 
-Data captured 2026-12-18 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/staple-guns.html  
 Data (JSON): https://toolboxtop10.com/staple-guns.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/staple-guns.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,957 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,969 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [WORKPRO W023035](https://www.amazon.com/dp/B087BP39S5?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.5 stars (6,957 reviews). A 6-in-1 gun that takes T50 staples and five other fastener types with no adjustment, a high/low power lever and a handle lock for storage.
-- Best Budget: [THINKWORK W6150](https://www.amazon.com/dp/B0C93X6XPH?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.2 stars (2,059 reviews). A light-duty squeeze stapler for JT21 staples, with 1,600 staples in three sizes, a magnetic staple remover and a handle lock. The gun weighs about 5 oz.
-- Money No Object: [DEWALT DWHTTR510](https://www.amazon.com/dp/B017ROH41Y?tag=toolboxtop10-20&linkCode=ll1), $32.45, 4.5 stars (1,458 reviews). A die-cast aluminum multi-tacker with easy-squeeze action and an anti-jam magazine that takes T50 and TRA700 staples plus 18-gauge brads, with a 3-year warranty.
+- Best Overall: [WORKPRO W023035](https://www.amazon.com/dp/B087BP39S5?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.5 stars (6,969 reviews). A 6-in-1 gun that takes T50 staples and five other fastener types with no adjustment, a high/low power lever and a handle lock for storage.
+- Best Budget: [THINKWORK W6150](https://www.amazon.com/dp/B0C93X6XPH?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.2 stars (2,075 reviews). A light-duty squeeze stapler for JT21 staples, with 1,600 staples in three sizes, a magnetic staple remover and a handle lock. The gun weighs about 5 oz.
+- Money No Object: [DEWALT DWHTTR510](https://www.amazon.com/dp/B017ROH41Y?tag=toolboxtop10-20&linkCode=ll1), $32.45, 4.5 stars (1,468 reviews). A die-cast aluminum multi-tacker with easy-squeeze action and an anti-jam magazine that takes T50 and TRA700 staples plus 18-gauge brads, with a 3-year warranty.
 - Skip: PHITRIC PTHT-010. A 4-in-1 kit that can't say how many staples you get. The YEAHOME 4-in-1 is $2 more with 4,000 staples and nearly five times the reviews.
 
 A manual staple gun fastens fabric, screen, insulation, wire and house wrap with no battery or hose. We ranked 10 best-sellers on rating, review volume and features (adjustable driving power, the ability to drive brad nails, staples in the box and a long warranty). Check the staple type: heavy-duty guns take T50 staples (Arrow's standard, also sold by others) up to 9/16 inch, while light-duty guns take smaller JT21 staples for crafts and fabric. They run from about $8 for HAUSHOF's light-duty gun to $42 for DEWALT's carbon fiber tacker.
@@ -23,16 +23,16 @@ A manual staple gun fastens fabric, screen, insulation, wire and house wrap with
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [WORKPRO W023035](https://www.amazon.com/dp/B087BP39S5?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.5 | 6957 | 90 | Best Overall |
-| 2 | [Arrow 3-in-1 Heavy Duty](https://www.amazon.com/dp/B0FJ9RNRMT?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.4 | 201 | 90 |  |
-| 3 | [YEAHOME ST12](https://www.amazon.com/dp/B082R1PJTD?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.2 | 15883 | 88 |  |
-| 4 | [DEWALT DWHTTR510](https://www.amazon.com/dp/B017ROH41Y?tag=toolboxtop10-20&linkCode=ll1) | $32.45 | 4.5 | 1458 | 86 | Money No Object |
-| 5 | [NEU MASTER NHT0050](https://www.amazon.com/dp/B0895MZFXL?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.4 | 4115 | 85 |  |
-| 6 | [Arrow T50 kit](https://www.amazon.com/dp/B099NLPH1T?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 1733 | 81 |  |
-| 7 | [Spec Ops Heavy duty](https://www.amazon.com/dp/B089SQYPMC?tag=toolboxtop10-20&linkCode=ll1) | $25.88 | 4.4 | 1117 | 80 |  |
-| 8 | [THINKWORK W6150](https://www.amazon.com/dp/B0C93X6XPH?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.2 | 2059 | 78 | Best Budget |
-| 9 | [Arrow T50](https://www.amazon.com/dp/B00002ND61?tag=toolboxtop10-20&linkCode=ll1) | $19.63 | 4.5 | 5289 | 76 |  |
-| 10 | [CRAFTSMAN CMHT82643](https://www.amazon.com/dp/B0B5VVNZCW?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 1368 | 75 |  |
+| 1 | [WORKPRO W023035](https://www.amazon.com/dp/B087BP39S5?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.5 | 6969 | 90 | Best Overall |
+| 2 | [Arrow 3-in-1 Heavy Duty](https://www.amazon.com/dp/B0FJ9RNRMT?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.5 | 214 | 90 |  |
+| 3 | [YEAHOME ST12](https://www.amazon.com/dp/B082R1PJTD?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.3 | 15905 | 89 |  |
+| 4 | [DEWALT DWHTTR510](https://www.amazon.com/dp/B017ROH41Y?tag=toolboxtop10-20&linkCode=ll1) | $32.45 | 4.5 | 1468 | 86 | Money No Object |
+| 5 | [NEU MASTER NHT0050](https://www.amazon.com/dp/B0895MZFXL?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.4 | 4131 | 85 |  |
+| 6 | [Arrow T50 kit](https://www.amazon.com/dp/B099NLPH1T?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 1747 | 81 |  |
+| 7 | [Spec Ops Heavy duty](https://www.amazon.com/dp/B089SQYPMC?tag=toolboxtop10-20&linkCode=ll1) | $25.88 | 4.4 | 1118 | 80 |  |
+| 8 | [THINKWORK W6150](https://www.amazon.com/dp/B0C93X6XPH?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.2 | 2075 | 78 | Best Budget |
+| 9 | [Arrow T50](https://www.amazon.com/dp/B00002ND61?tag=toolboxtop10-20&linkCode=ll1) | $19.63 | 4.5 | 5298 | 76 |  |
+| 10 | [CRAFTSMAN CMHT82643](https://www.amazon.com/dp/B0B5VVNZCW?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 1378 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 WORKPRO 6-in-1 Staple Gun, Manual Brad Nailer with 4000 Staples (W023035)
 
-Price $25.99, 4.5 stars from 6957 Amazon reviews, score 90. 700+/mo.
+Price $25.99, 4.5 stars from 6969 Amazon reviews, score 90. 600+/mo.
 
 A 6-in-1 gun that takes T50 staples and five other fastener types with no adjustment, a high/low power lever and a handle lock for storage.
 
@@ -50,7 +50,7 @@ Pros:
 
 - 6 fastener types including T50
 - High/low power lever
-- 6,957 reviews at 4.5 stars
+- 6,969 reviews at 4.5 stars
 
 Cons:
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/staple-guns.html#B087BP39S5
 
 Arrow Heavy Duty 3-in-1 Upholstery Staple Gun with 3000 Staples
 
-Price $22.99, 4.4 stars from 201 Amazon reviews, score 90. 3K+/mo.
+Price $22.99, 4.5 stars from 214 Amazon reviews, score 90. 3K+/mo.
 
 Arrow's 3-in-1 gun takes T50 and T18 staples plus BN18 brads, with a knob for high and low power and 3,000 fasteners in the box.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/staple-guns.html#B0FJ9RNRMT
 
 YEAHOME 4-in-1 Heavy Duty Upholstery Staple Gun with 4000 Staples (ST12)
 
-Price $16.99, 4.2 stars from 15883 Amazon reviews, score 88. 6K+/mo.
+Price $16.99, 4.3 stars from 15905 Amazon reviews, score 89. 6K+/mo.
 
 The most-reviewed staple gun here: a steel gun with adjustable power that takes four fastener types, including small brad-style pins, with 4,000 in the box.
 
@@ -100,13 +100,13 @@ Best for: Upholstery and DIY on a budget.
 
 Pros:
 
-- 15,883 reviews; 9,000+ sold last month
+- 15,905 reviews; 9,000+ sold last month
 - Adjustable power
 - 4 fastener types, 4,000 included
 
 Cons:
 
-- 4.2 stars
+- 4.3 stars
 - Warranty not listed
 
 Specs: staples: D, U and T-shaped, plus pins; body: Chromed steel; in box: 4,000 staples and pins
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/staple-guns.html#B082R1PJTD
 
 DEWALT DWHTTR510 5-in-1 Multi-Tacker
 
-Price $32.45, 4.5 stars from 1458 Amazon reviews, score 86. 1K+/mo.
+Price $32.45, 4.5 stars from 1468 Amazon reviews, score 86. 1K+/mo.
 
 A die-cast aluminum multi-tacker with easy-squeeze action and an anti-jam magazine that takes T50 and TRA700 staples plus 18-gauge brads, with a 3-year warranty.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/staple-guns.html#B017ROH41Y
 
 NEU MASTER Staple Gun with Staple Remover, Upholstery Staple Gun (NHT0050)
 
-Price $17.99, 4.4 stars from 4115 Amazon reviews, score 85. 4K+/mo.
+Price $17.99, 4.4 stars from 4131 Amazon reviews, score 85. 3K+/mo.
 
 An all-steel gun with a top-mounted power knob, bottom loading, a built-in jam clear and 2,000 staples plus a remover.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/staple-guns.html#B0895MZFXL
 
 Arrow T50 Heavy Duty Staple Gun Kit with 3750 Pieces T50 Staples
 
-Price $29.99, 4.6 stars from 1733 Amazon reviews, score 81. 4K+/mo.
+Price $29.99, 4.6 stars from 1747 Amazon reviews, score 81. 3K+/mo.
 
 The Arrow T50 with 1,250 staples each in 1/4, 3/8 and 1/2 inch, so you're ready for most jobs.
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/staple-guns.html#B099NLPH1T
 
 Spec Ops Tools Heavy Duty Staple Gun for Construction & Roofing, 1/4" to 9/16" Staples and 18-Gauge Brads
 
-Price $25.88, 4.4 stars from 1117 Amazon reviews, score 80. 500+/mo.
+Price $25.88, 4.4 stars from 1118 Amazon reviews, score 80. 400+/mo.
 
 A jobsite gun with a patented torsion spring that's up to 50% easier to squeeze, a flip-out wire guide for stapling over cable, a composite body and a metal belt hook.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/staple-guns.html#B089SQYPMC
 
 THINKWORK Light Duty Staple Gun - Upholstery Staple Gun for Wood
 
-Price $9.99, 4.2 stars from 2059 Amazon reviews, score 78. 2K+/mo.
+Price $9.99, 4.2 stars from 2075 Amazon reviews, score 78. 1K+/mo.
 
 A light-duty squeeze stapler for JT21 staples, with 1,600 staples in three sizes, a magnetic staple remover and a handle lock. The gun weighs about 5 oz.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/staple-guns.html#B0C93X6XPH
 
 Arrow T50 Heavy-Duty Staple Gun, Manual Stapler
 
-Price $19.63, 4.5 stars from 5289 Amazon reviews, score 76. 1K+/mo.
+Price $19.63, 4.5 stars from 5298 Amazon reviews, score 76. 1K+/mo.
 
 The staple gun that set the standard: an all-chromed-steel body, a high-leverage handle, a jam-resistant rear-load magazine and a staple-view window. T50 staples are sold everywhere.
 
@@ -256,7 +256,7 @@ Best for: Insulation, house wrap, upholstery and general fastening.
 
 Pros:
 
-- 5,289 reviews; 2,000+ sold last month
+- 5,298 reviews; 2,000+ sold last month
 - All-steel, high-leverage handle
 - Takes T50 staples to 9/16 in
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/staple-guns.html#B00002ND61
 
 CRAFTSMAN Heavy Duty Reverse Squeeze Stapler (CMHT82643)
 
-Price $29.99, 4.4 stars from 1368 Amazon reviews, score 75. 500+/mo.
+Price $29.99, 4.4 stars from 1378 Amazon reviews, score 75. 500+/mo.
 
 A reverse-squeeze heavy-duty stapler: PUSHFIRE puts the leverage over the staple for less kickback and more control, with a pinch-latch bottom load and a lock for storage.
 
@@ -336,6 +336,7 @@ Use a gun with a wire guide and staples sized for the cable, and never pierce th
 
 ## What changed
 
+- 2026-12-25: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMHT82643 rose from $25.99 to $29.99; the THINKWORK W6150 rose from $8.99 to $9.99; the DEWALT DWHTTR510 rose from $29.99 to $32.45.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMHT82643 dropped from $31.99 to $25.99.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the YEAHOME ST12 rose from $13.99 to $16.99.

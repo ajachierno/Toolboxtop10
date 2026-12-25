@@ -3,9 +3,10 @@
   "title": "The 10 Best Tire Bead Seaters",
   "subtitle": "Tank and handheld bead blasters for seating stubborn tubeless tires, ranked from live Amazon data.",
   "intro": "A bead seater stores a tank of compressed air and dumps it into the gap between a tubeless tire and the rim in one blast, snapping the bead into place when an air chuck can't. Amazon's best-sellers are 5-gallon tanks and handheld blasters from about $55 to $110, with pro tools from TSI and LAUCO above $200. We ranked 10 on star rating, review volume, and features (pressure gauge, safety valve, a CE or ASME-certified tank, and a push-button trigger).",
-  "data_captured": "2026-12-18",
+  "data_captured": "2026-12-25",
   "audited": "2026-11-15",
   "changelog": [
+    {"date": "2026-12-25", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the VEVOR XJC-026 rose from $59.23 to $122.09."},
     {"date": "2026-12-18", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the TUFFIOM 5 Gallon Bead Seater dropped from $74.42 to $67.99."},
     {"date": "2026-12-11", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -85,8 +86,8 @@
       "price_checked": "2026-12-25",
       "price": 65.90,
       "rating": 4.5,
-      "reviews_count": 843,
-      "bought": "600+/mo",
+      "reviews_count": 853,
+      "bought": "700+/mo",
       "specs": {
         "tank": "5 gal, aluminum alloy",
         "max_psi": "145 psi",
@@ -121,8 +122,8 @@
       "price_checked": "2026-12-13",
       "price": 122.09,
       "rating": 4.5,
-      "reviews_count": 843,
-      "bought": "200+/mo",
+      "reviews_count": 853,
+      "bought": "300+/mo",
       "specs": {
         "tank": "2.1 gal, steel",
         "max_psi": "120 psi",
@@ -172,7 +173,7 @@
       "price_checked": "2026-12-25",
       "price": 109.95,
       "rating": 4.1,
-      "reviews_count": 732,
+      "reviews_count": 735,
       "bought": "400+/mo",
       "specs": {
         "tank": "3.2 gal, steel",
@@ -208,8 +209,8 @@
       "price_checked": "2026-12-25",
       "price": 91.13,
       "rating": 4.6,
-      "reviews_count": 889,
-      "bought": "100+/mo",
+      "reviews_count": 892,
+      "bought": "50+/mo",
       "specs": {
         "tank": "5 gal, steel",
         "max_psi": "145 psi",
@@ -228,7 +229,7 @@
       "pros": [
         "CE-approved steel tank",
         "Automatic safety valve pops off above operating pressure",
-        "4.6 stars across 889 reviews"
+        "4.6 stars across 892 reviews"
       ],
       "cons": [
         "22 lb",
@@ -244,8 +245,8 @@
       "price_checked": "2026-12-25",
       "price": 77.96,
       "rating": 4.4,
-      "reviews_count": 1158,
-      "bought": "100+/mo",
+      "reviews_count": 1163,
+      "bought": "50+/mo",
       "specs": {
         "tank": "5 gal, steel",
         "max_psi": null,
@@ -312,10 +313,10 @@
       "brand": "SCITOO", "model": "2.1 Gallon",
       "image": "https://m.media-amazon.com/images/I/615BFrYEfQL._AC_SL1500_.jpg",
       "price_checked": "2026-12-25",
-      "price": 53.99, "rating": 4.1, "reviews_count": 92, "bought": "50+/mo",
+      "price": 53.99, "rating": 4.2, "reviews_count": 91, "bought": "50+/mo",
       "specs": { "tank": "2.1 gal, steel", "max_psi": null, "operating": "87 to 116 psi", "tires": "Car, truck and ATV" },
       "features": { "gauge": false, "safety_valve": false, "certified_tank": false, "push_button": true },
-      "verdict": "A compact 8-liter steel bead seater you hold in one hand and fire with a trigger. Runs at 92 to 116 PSI.",
+      "verdict": "A compact 8-liter steel bead seater you hold in one hand and fire with a trigger. Runs at 91 to 116 PSI.",
       "best_for": "Occasional bead seating on cars, light trucks and ATVs.",
       "skip_if": "You want a gauge or safety valve; the listing mentions neither.",
       "pros": ["$53.99, one of the cheapest picks here", "Trigger release", "13.7 lb"],
@@ -328,7 +329,7 @@
       "model": "CH-5",
       "image": "https://m.media-amazon.com/images/I/71h9b39p53L._AC_SX425_.jpg",
       "price_checked": "2026-12-25",
-      "price": 219.99,
+      "price": 225.00,
       "rating": 4.6,
       "reviews_count": 346,
       "bought": "50+/mo",
@@ -353,7 +354,7 @@
         "15 lb"
       ],
       "cons": [
-        "$219.99, more than three times the imports",
+        "$225, more than three times the imports",
         "Bare listing: no gauge, safety valve, or pressure figures published"
       ]
     },
@@ -382,8 +383,8 @@
       "image": "https://m.media-amazon.com/images/I/71+9shkXCdL._SL1500_.jpg",
       "price_checked": "2026-12-25",
       "price": 86.99,
-      "rating": 4.1,
-      "reviews_count": 9,
+      "rating": 4.2,
+      "reviews_count": 10,
       "flag": "Advertises a pressure above every tank rating",
       "verdict": "Its title advertises up to 166 psi, more than any bead seater tank on this list is rated for, and its own bullets say 85 to 116. A pressure vessel listing that can't keep its numbers straight isn't one to stand next to. The TOOLUXE is CE-approved and costs about the same.",
       "reasons": [

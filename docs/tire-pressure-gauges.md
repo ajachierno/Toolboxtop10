@@ -2,7 +2,7 @@
 
 Digital, dial and pencil tire pressure gauges for cars, trucks and RVs, ranked from live Amazon data.
 
-Data captured 2026-12-18 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/tire-pressure-gauges.html  
 Data (JSON): https://toolboxtop10.com/tire-pressure-gauges.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/tire-pressure-gauges.csv
 
 ## Quick answer
 
-Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,322 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,344 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [JACO JSP-045](https://www.amazon.com/dp/B07VV78RZ1?tag=toolboxtop10-20&linkCode=ll1), $29.90, 4.7 stars (7,322 reviews). A pro digital gauge with dual sensors certified to ±0.5% of full scale, a reading that locks until you reset it, a bleed valve, and solid brass and steel parts.
-- Best Budget: [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1), $5.48, 4.7 stars (6,499 reviews). Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.
+- Best Overall: [JACO JSP-045](https://www.amazon.com/dp/B07VV78RZ1?tag=toolboxtop10-20&linkCode=ll1), $29.90, 4.7 stars (7,344 reviews). A pro digital gauge with dual sensors certified to ±0.5% of full scale, a reading that locks until you reset it, a bleed valve, and solid brass and steel parts.
+- Best Budget: [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1), $5.48, 4.7 stars (6,526 reviews). Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.
 - Skip: Geartronics 150psi. A two-pack of digital gauges whose listing never says how accurate they are, the one spec a gauge exists for.
 
 A good tire gauge takes the guesswork out of tire pressure, which affects grip, mileage and tire wear. We ranked 10 best-sellers from AstroAI, ETENWOLF, JACO and TIRETEK on rating, review volume and features (±1 PSI or ±1% accuracy, ANSI calibration, a bleed valve, a lit display and battery-free operation).
@@ -22,16 +22,16 @@ A good tire gauge takes the guesswork out of tire pressure, which affects grip, 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [JACO JSP-045](https://www.amazon.com/dp/B07VV78RZ1?tag=toolboxtop10-20&linkCode=ll1) | $29.90 | 4.7 | 7322 | 94 | Best Overall |
-| 2 | [ETENWOLF G200](https://www.amazon.com/dp/B0D41ZWR68?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 3015 | 93 |  |
-| 3 | [AstroAI 250PSI-M](https://www.amazon.com/dp/B07D3PVBJ4?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 34984 | 90 |  |
-| 4 | [JACO JSP-014](https://www.amazon.com/dp/B016R9KKCU?tag=toolboxtop10-20&linkCode=ll1) | $22.90 | 4.5 | 9397 | 90 |  |
-| 5 | [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1) | $5.48 | 4.7 | 6499 | 88 | Best Budget |
-| 6 | [ETENWOLF T300](https://www.amazon.com/dp/B0BY2GD9VC?tag=toolboxtop10-20&linkCode=ll1) | $7.98 | 4.6 | 10302 | 86 |  |
-| 7 | [TIRETEK TT-GS06-QBR2](https://www.amazon.com/dp/B00PT18QAQ?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.5 | 9945 | 86 |  |
-| 8 | [AstroAI GL-0801A](https://www.amazon.com/dp/B01J8DLGU2?tag=toolboxtop10-20&linkCode=ll1) | $6.99 | 4.4 | 73408 | 84 |  |
-| 9 | [AstroAI GL-1203](https://www.amazon.com/dp/B07X8GLGK3?tag=toolboxtop10-20&linkCode=ll1) | $5.49 | 4.6 | 15616 | 83 |  |
-| 10 | [AstroAI ATG180](https://www.amazon.com/dp/B01NCX3H1G?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 16201 | 79 |  |
+| 1 | [JACO JSP-045](https://www.amazon.com/dp/B07VV78RZ1?tag=toolboxtop10-20&linkCode=ll1) | $29.90 | 4.7 | 7344 | 94 | Best Overall |
+| 2 | [ETENWOLF G200](https://www.amazon.com/dp/B0D41ZWR68?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 3039 | 93 |  |
+| 3 | [AstroAI 250PSI-M](https://www.amazon.com/dp/B07D3PVBJ4?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 35006 | 90 |  |
+| 4 | [JACO JSP-014](https://www.amazon.com/dp/B016R9KKCU?tag=toolboxtop10-20&linkCode=ll1) | $22.90 | 4.5 | 9403 | 90 |  |
+| 5 | [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1) | $5.48 | 4.7 | 6526 | 88 | Best Budget |
+| 6 | [ETENWOLF T300](https://www.amazon.com/dp/B0BY2GD9VC?tag=toolboxtop10-20&linkCode=ll1) | $7.98 | 4.6 | 10391 | 86 |  |
+| 7 | [TIRETEK TT-GS06-QBR2](https://www.amazon.com/dp/B00PT18QAQ?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.5 | 9953 | 86 |  |
+| 8 | [AstroAI GL-0801A](https://www.amazon.com/dp/B01J8DLGU2?tag=toolboxtop10-20&linkCode=ll1) | $6.99 | 4.4 | 83443 | 84 |  |
+| 9 | [AstroAI GL-1203](https://www.amazon.com/dp/B07X8GLGK3?tag=toolboxtop10-20&linkCode=ll1) | $5.49 | 4.6 | 15636 | 83 |  |
+| 10 | [AstroAI ATG180](https://www.amazon.com/dp/B01NCX3H1G?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 16235 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 JACO ElitePro Digital Tire Pressure Gauge, 100 PSI (JSP-045)
 
-Price $29.90, 4.7 stars from 7322 Amazon reviews, score 94. 4K+/mo.
+Price $29.90, 4.7 stars from 7344 Amazon reviews, score 94. 4K+/mo.
 
 A pro digital gauge with dual sensors certified to ±0.5% of full scale, a reading that locks until you reset it, a bleed valve, and solid brass and steel parts.
 
@@ -49,7 +49,7 @@ Pros:
 
 - ±0.5% accuracy
 - Bleeder valve
-- 4.7 stars; 7,322 reviews
+- 4.7 stars; 7,344 reviews
 
 Cons:
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B07VV78RZ1
 
 ETENWOLF Tire Pressure Gauge, 0-75 PSI, Large Glow Dial (G200)
 
-Price $9.99, 4.7 stars from 3015 Amazon reviews, score 93. 5K+/mo.
+Price $9.99, 4.7 stars from 3039 Amazon reviews, score 93. 5K+/mo.
 
 A dial gauge calibrated to ANSI Grade A (±1%) with a glow-in-the-dark face and a swivel chuck, and no batteries to die.
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B0D41ZWR68
 
 AstroAI Digital Tire Pressure Gauge with Inflator, 3-250 PSI (250PSI-M)
 
-Price $23.99, 4.6 stars from 34984 Amazon reviews, score 90. 10K+/mo.
+Price $23.99, 4.6 stars from 35006 Amazon reviews, score 90. 10K+/mo.
 
 An inflator gauge for your air compressor: squeeze to inflate, press to deflate, and read to ±0.5% on the digital display.
 
@@ -100,7 +100,7 @@ Pros:
 
 - Inflate, deflate and measure
 - ±0.5% accuracy
-- 34,984 reviews
+- 35,006 reviews
 
 Cons:
 
@@ -115,9 +115,9 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B07D3PVBJ4
 
 JACO ElitePro Dial Tire Pressure Gauge, 100 PSI (JSP-014)
 
-Price $22.90, 4.5 stars from 9397 Amazon reviews, score 90. 2K+/mo.
+Price $22.90, 4.5 stars from 9403 Amazon reviews, score 90. 2K+/mo.
 
-A solid brass dial gauge with a glow dial, a reading that holds until reset, and a bleeder valve, with 9,397 reviews.
+A solid brass dial gauge with a glow dial, a reading that holds until reset, and a bleeder valve, with 9,403 reviews.
 
 Best for: Drivers who prefer a dial with a bleed valve.
 
@@ -141,7 +141,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B016R9KKCU
 
 ETENWOLF Pencil Tire Pressure Gauge, 2-Pack (10-50 PSI and 20-120 PSI)
 
-Price $5.48, 4.7 stars from 6499 Amazon reviews, score 88. 10K+/mo.
+Price $5.48, 4.7 stars from 6526 Amazon reviews, score 88. 10K+/mo.
 
 Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.
 
@@ -166,7 +166,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B09YYJ58R6
 
 ETENWOLF T300 Digital Tire Pressure Gauge, 200 PSI
 
-Price $7.98, 4.6 stars from 10302 Amazon reviews, score 86. 20K+/mo.
+Price $7.98, 4.6 stars from 10391 Amazon reviews, score 86. 20K+/mo.
 
 A digital gauge calibrated to ANSI Grade 2A (±1 PSI) with temperature compensation and a range to 200 PSI for RV and truck tires.
 
@@ -191,7 +191,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B0BY2GD9VC
 
 TIRETEK Tire Pressure Gauge, ANSI Certified, 60 PSI Dial (TT-GS06-QBR2)
 
-Price $12.99, 4.5 stars from 9945 Amazon reviews, score 86. 3K+/mo.
+Price $12.99, 4.5 stars from 9953 Amazon reviews, score 86. 3K+/mo.
 
 A steel and brass dial gauge with a swivel chuck and a relief valve you can press while the gauge is still on the tire.
 
@@ -201,7 +201,7 @@ Pros:
 
 - Relief valve
 - No batteries
-- 9,945 reviews
+- 9,953 reviews
 
 Cons:
 
@@ -217,15 +217,15 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B00PT18QAQ
 
 AstroAI Digital Tire Pressure Gauge, 150 PSI, ±1 PSI (GL-0801A)
 
-Price $6.99, 4.4 stars from 73408 Amazon reviews, score 84. 40K+/mo.
+Price $6.99, 4.4 stars from 83443 Amazon reviews, score 84. 50K+/mo.
 
-The best-selling and most-reviewed tire gauge here by far, with 73,408 reviews: a digital gauge calibrated to ±1 PSI with a backlit screen and a lit nozzle, for about $7.
+The best-selling and most-reviewed tire gauge here by far, with 83,443 reviews: a digital gauge calibrated to ±1 PSI with a backlit screen and a lit nozzle, for about $7.
 
 Best for: Monthly tire checks on cars, SUVs and motorcycles.
 
 Pros:
 
-- 73,408 reviews; 20,000+ sold last month
+- 83,443 reviews; 20,000+ sold last month
 - ±1 PSI
 - About $7
 
@@ -243,15 +243,15 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B01J8DLGU2
 
 AstroAI Pencil Tire Pressure Gauge, 2-Pack, 10-75 PSI (GL-1203)
 
-Price $5.49, 4.6 stars from 15616 Amazon reviews, score 83. 9K+/mo.
+Price $5.49, 4.6 stars from 15636 Amazon reviews, score 83. 9K+/mo.
 
-Two stainless pencil gauges with pocket clips and deflator valves, with 15,616 reviews.
+Two stainless pencil gauges with pocket clips and deflator valves, with 15,636 reviews.
 
 Best for: A cheap backup in every car.
 
 Pros:
 
-- 15,616 reviews
+- 15,636 reviews
 - 2 gauges
 - About $6
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B07X8GLGK3
 
 AstroAI Heavy Duty Digital Tire Pressure Gauge, 0-230 PSI (ATG180)
 
-Price $23.99, 4.6 stars from 16201 Amazon reviews, score 79. 4K+/mo.
+Price $23.99, 4.6 stars from 16235 Amazon reviews, score 79. 4K+/mo.
 
 A stainless steel digital gauge reading to 230 PSI with a backlight and a flashlight, built for RVs and trucks.
 
@@ -278,7 +278,7 @@ Pros:
 
 - Up to 230 PSI
 - Flashlight
-- 16,201 reviews
+- 16,235 reviews
 
 Cons:
 
@@ -330,6 +330,7 @@ Check cold tires, before driving or after the car has sat for a few hours. Use t
 
 ## What changed
 
+- 2026-12-25: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the TIRETEK TT-GS06-QBR2 rose from $9.98 to $12.99; the ETENWOLF G200 dropped from $11.99 to $9.99.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the Geartronics 150psi rose from $9.99 to $12.99.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. No price changes.

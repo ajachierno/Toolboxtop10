@@ -7,7 +7,7 @@
  "title": "The 10 Best Spirit Levels",
  "subtitle": "Torpedo, 24-inch and long spirit levels and level sets, ranked from live Amazon data.",
  "intro": "A level tells you when something is truly flat or plumb, from a picture frame to a deck ledger. We ranked 10 best-sellers from STABILA, CRAFTSMAN, ARROW, Franklin Sensors, Amazon Basics and value brands on rating, review volume and features (a magnetic edge, an aluminum frame, a 45-degree vial, 24 inches or longer and a stated accuracy).",
- "data_captured": "2026-12-18",
+ "data_captured": "2026-12-25",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the ARROW AHT06007 at $69.99, rated 4.8 stars from 243 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the ARROW AHT06007 at $69.99, rated 4.8 stars from 255 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "ARROW AHT06007",
     "price": 69.99,
     "rating": 4.8,
-    "reviews_count": 243,
+    "reviews_count": 255,
     "reason": "Three aluminum levels, a 9-inch torpedo, a 16-inch and a 48-inch, with magnets on the two short ones and a carrying bag.",
     "amazon_url": "https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "WORKPRO W062071AE",
     "price": 9.99,
     "rating": 4.7,
-    "reviews_count": 2253,
+    "reviews_count": 2266,
     "reason": "A 12-inch aluminum torpedo level with a fourth vial that reads drain-pipe slope in 1/8-inch-per-foot steps.",
     "amazon_url": "https://www.amazon.com/dp/B09ZPB3FC7?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -78,7 +78,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 243,
+   "reviews_count": 255,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Homeowners who want a long level for framing, decks and doors plus short ones for small jobs.",
@@ -91,7 +91,7 @@
    ],
    "cons": [
     "Most expensive here",
-    "Only 243 reviews"
+    "Only 255 reviews"
    ],
    "specs": {
     "length": "9, 16 and 48 in",
@@ -120,7 +120,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2253,
+   "reviews_count": 2266,
    "score": 93,
    "award": "Best Budget",
    "best_for": "Plumbers and DIYers running drain lines.",
@@ -161,14 +161,14 @@
    "price": 8.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 8004,
+   "reviews_count": 8041,
    "score": 89,
    "award": null,
    "best_for": "Everyday jobs: hanging pictures and shelves, setting appliances, checking pipe.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "The most-reviewed level here: a 9-inch magnetic torpedo level with three vials, a stated 1 mm/m accuracy and a built-in ruler, for under $10.",
    "pros": [
-    "8,004 reviews; 4.7 stars",
+    "8,041 reviews; 4.7 stars",
     "Accuracy stated",
     "Built-in ruler"
    ],
@@ -202,11 +202,11 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1474,
+   "reviews_count": 1481,
    "score": 88,
    "award": null,
    "best_for": "A bright, easy-to-find level for the toolbox.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A 12-inch aluminum magnetic torpedo level with top-view vials and rubber ends, for under $10.",
    "pros": [
     "Aluminum, magnetic",
@@ -243,11 +243,11 @@
    "price": 5.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2817,
+   "reviews_count": 2839,
    "score": 86,
    "award": null,
    "best_for": "A spare level for the junk drawer or truck.",
-   "bought_last_month": "7K+/mo",
+   "bought_last_month": "6K+/mo",
    "verdict": "The best-selling level here: a 9-inch magnetic torpedo level with rubber end caps, for about $6.",
    "pros": [
     "7,000+ sold last month",
@@ -285,12 +285,12 @@
    "price": 9.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1894,
+   "reviews_count": 1900,
    "score": 86,
    "award": null,
    "best_for": "Anyone who wants a CRAFTSMAN in the toolbox.",
    "bought_last_month": "1K+/mo",
-   "verdict": "A brand-name 9-inch aluminum torpedo level rated 4.7 stars on 1,894 reviews. The listing gives almost no detail.",
+   "verdict": "A brand-name 9-inch aluminum torpedo level rated 4.7 stars on 1,900 reviews. The listing gives almost no detail.",
    "pros": [
     "Aluminum",
     "Magnetic",
@@ -326,7 +326,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2771,
+   "reviews_count": 2774,
    "score": 85,
    "award": null,
    "best_for": "Hanging a row of pictures or shelves across a wall.",
@@ -335,7 +335,7 @@
    "pros": [
     "Laser point and line",
     "Lit vials",
-    "2,771 reviews"
+    "2,774 reviews"
    ],
    "cons": [
     "Not a distance measure"
@@ -408,16 +408,16 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2644,
+   "reviews_count": 2666,
    "score": 83,
    "award": null,
    "best_for": "Leveling RVs and campers at night, or working overhead and in crawlspaces.",
-   "bought_last_month": "8K+/mo",
+   "bought_last_month": "9K+/mo",
    "verdict": "A 12-inch level with lights that turn green at level or plumb, readable from any angle and in the dark, plus two backup bubble vials. Rated 4.8 stars.",
    "pros": [
     "Turns green at level",
     "Readable in the dark",
-    "4.8 stars; 2,644 reviews"
+    "4.8 stars; 2,666 reviews"
    ],
    "cons": [
     "Needs batteries"
@@ -448,21 +448,21 @@
    "model": "10101",
    "price": 24.66,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 131,
-   "score": 79,
+   "rating": 4.6,
+   "reviews_count": 135,
+   "score": 78,
    "award": null,
    "best_for": "Hanging cabinets, shelves and frames on painted walls.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A 2-foot plastic level made in the USA with a ruled edge, light and gentle on finished surfaces, for under $20.",
    "pros": [
     "24 in for under $20",
     "Made in USA",
-    "4.7 stars"
+    "4.6 stars"
    ],
    "cons": [
     "Plastic frame",
-    "Only 131 reviews"
+    "Only 135 reviews"
    ],
    "specs": {
     "length": "24 in",
@@ -529,6 +529,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-24",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the ARROW AHT06007 rose from $55.99 to $69.99."

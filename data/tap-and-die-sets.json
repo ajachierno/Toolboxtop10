@@ -3,9 +3,10 @@
   "title": "The 10 Best Tap and Die Sets",
   "subtitle": "SAE and metric tap and die sets for cutting and repairing threads, ranked from live Amazon data.",
   "intro": "A tap and die set cuts new threads and cleans up damaged ones on bolts and holes. We ranked 10 best-sellers from GEARWRENCH, OMT, EFFICERE and value brands on rating, review volume and features (metric and SAE sizes, ratcheting handles, a thread pitch gauge and sizes past 1/2 inch).",
-  "data_captured": "2026-12-18",
+  "data_captured": "2026-12-25",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-25", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE 60-piece dropped from $44.99 to $39.85."},
     {"date": "2026-12-22", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the OMT 80-piece dropped from $59.99 to $53.99."},
     {"date": "2026-12-20", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE 60-piece rose from $39.85 to $44.99."},
@@ -94,9 +95,9 @@
       "model": "3887",
       "image": "https://m.media-amazon.com/images/I/81q1n62gAXL._AC_SL1500_.jpg",
       "price_checked": "2026-12-25",
-      "price": 159.99,
+      "price": 166.06,
       "rating": 4.7,
-      "reviews_count": 4664,
+      "reviews_count": 4668,
       "bought": "300+/mo",
       "specs": {
         "pieces": "77",
@@ -115,7 +116,7 @@
       "best_for": "Mechanics who cut and chase threads often.",
       "skip_if": "You need a thread pitch gauge in the box.",
       "pros": [
-        "4.7 stars; 4,664 reviews",
+        "4.7 stars; 4,668 reviews",
         "Ratcheting handles",
         "Die guide keeps threads straight"
       ],
@@ -133,8 +134,8 @@
       "price_checked": "2026-12-25",
       "price": 39.85,
       "rating": 4.5,
-      "reviews_count": 4096,
-      "bought": "800+/mo",
+      "reviews_count": 4098,
+      "bought": "900+/mo",
       "specs": {
         "pieces": "60",
         "sizes": "#4 to 1/2 in, M3 to M12, coarse and fine",
@@ -148,11 +149,11 @@
         "pitch_gauge": false,
         "wide_range": false
       },
-      "verdict": "A 60-piece SAE and metric set in GCr15 bearing steel hardened to 60 HRC, rated 4.5 stars on 4,096 reviews.",
+      "verdict": "A 60-piece SAE and metric set in GCr15 bearing steel hardened to 60 HRC, rated 4.5 stars on 4,098 reviews.",
       "best_for": "DIYers and mechanics who want both systems for a fair price.",
       "skip_if": "You need sizes over 1/2 inch or M12.",
       "pros": [
-        "4,096 reviews",
+        "4,098 reviews",
         "Coarse and fine threads",
         "60 HRC"
       ],
@@ -169,8 +170,8 @@
       "price_checked": "2026-12-25",
       "price": 53.99,
       "rating": 4.4,
-      "reviews_count": 2237,
-      "bought": "1K+/mo",
+      "reviews_count": 2242,
+      "bought": "700+/mo",
       "specs": {
         "pieces": "80 (68 taps and dies)",
         "sizes": "#4 to 1/2 in plus metric, coarse and fine",
@@ -205,8 +206,8 @@
       "price_checked": "2026-12-25",
       "price": 29.99,
       "rating": 4.5,
-      "reviews_count": 4791,
-      "bought": "200+/mo",
+      "reviews_count": 4792,
+      "bought": "100+/mo",
       "specs": {
         "pieces": "40",
         "sizes": "#4 to 1/2 in UNC and UNF, 1/8-27 NPT",
@@ -224,7 +225,7 @@
       "best_for": "Anyone working on American-made equipment.",
       "skip_if": "You need metric.",
       "pros": [
-        "4,791 reviews",
+        "4,792 reviews",
         "Includes NPT",
         "Meets ANSI/ASME B1.1"
       ],
@@ -242,8 +243,8 @@
       "price_checked": "2026-12-25",
       "price": 199.99,
       "rating": 4.5,
-      "reviews_count": 844,
-      "bought": "800+/mo",
+      "reviews_count": 848,
+      "bought": "700+/mo",
       "specs": {
         "pieces": "127",
         "sizes": "SAE and metric",
@@ -279,7 +280,7 @@
       "price_checked": "2026-12-25",
       "price": 119.99,
       "rating": 4.6,
-      "reviews_count": 315,
+      "reviews_count": 316,
       "bought": "100+/mo",
       "specs": {
         "pieces": "110 (35 taper taps, 35 plug taps, 35 dies)",
@@ -303,7 +304,7 @@
         "4.6 stars"
       ],
       "cons": [
-        "Only 315 reviews"
+        "Only 316 reviews"
       ]
     },
     {
@@ -315,7 +316,7 @@
       "price_checked": "2026-12-25",
       "price": 62.99,
       "rating": 4.4,
-      "reviews_count": 1087,
+      "reviews_count": 1093,
       "bought": "600+/mo",
       "specs": {
         "pieces": "80",
@@ -336,7 +337,7 @@
       "pros": [
         "Two pitch gauges",
         "Two of each wrench",
-        "1,087 reviews"
+        "1,093 reviews"
       ],
       "cons": [
         "4.4 stars"
@@ -422,9 +423,9 @@
       "image": "https://m.media-amazon.com/images/I/81MTOWGHMAL._AC_SL1500_.jpg",
       "price_checked": "2026-12-25",
       "price": 88.90,
-      "rating": 4.2,
-      "reviews_count": 579,
-      "bought": "300+/mo",
+      "rating": 4.3,
+      "reviews_count": 586,
+      "bought": "200+/mo",
       "specs": {
         "pieces": "116 (51 taps, 51 dies)",
         "sizes": "Metric and SAE, wrenches to M20",
@@ -440,13 +441,13 @@
       },
       "verdict": "A large 102-tap-and-die VEVOR set with tap wrenches up to M20 and a case.",
       "best_for": "Budget shops that want lots of sizes.",
-      "skip_if": "You want better reviews; it's rated 4.2 stars.",
+      "skip_if": "You want better reviews; it's rated 4.3 stars.",
       "pros": [
         "102 taps and dies",
         "Case included"
       ],
       "cons": [
-        "4.2 stars",
+        "4.3 stars",
         "56 HRC, softer than most here"
       ]
     }

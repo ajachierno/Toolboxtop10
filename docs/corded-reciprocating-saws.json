@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Reciprocating Saws",
  "subtitle": "Wired demo saws ranked from live Amazon data — endless power for cutting, pruning, and tear-out.",
  "intro": "A reciprocating saw (a.k.a. Sawzall) rips a long blade back and forth through wood, metal, PVC, nail-embedded lumber, and tree branches — the go-to for demolition and rough cuts. Corded models give you full, sustained power for the least money and never run flat, which matters when you're tearing out a wall or bucking a pile of branches. Amps are the number to watch: 7-8 amps handles most jobs, and 10-13 amps is heavy demolition. Want to cut anywhere with no cord? See the cordless list.",
- "data_captured": "2026-12-19",
+ "data_captured": "2026-12-25",
  "audited": "2026-11-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the DEWALT DWE305 at $127.62, rated 4.7 stars from 3,945 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the DEWALT DWE305 at $127.62, rated 4.7 stars from 3,950 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "DEWALT DWE305",
     "price": 127.62,
     "rating": 4.7,
-    "reviews_count": 3945,
+    "reviews_count": 3950,
     "reason": "The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.7 stars. If price is no object and you want a demolition workhorse, this is it.",
     "amazon_url": "https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -77,7 +77,7 @@
    "price": 127.62,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3945,
+   "reviews_count": 3950,
    "score": 94,
    "award": "Best Overall",
    "best_for": "Demolition work, with a 12-amp motor and a blade clamp for flush cuts.",
@@ -115,10 +115,10 @@
    "name": "SKIL 13-Amp Reciprocating Saw with Buzzkill Anti-Vibration",
    "brand": "SKIL",
    "model": "RAS900",
-   "price": 97.81,
+   "price": 99.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 980,
+   "reviews_count": 981,
    "score": 94,
    "award": null,
    "best_for": "Long cutting sessions where anti-vibration saves your hands.",
@@ -200,7 +200,7 @@
    "price": 69.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 643,
+   "reviews_count": 645,
    "score": 93,
    "award": null,
    "best_for": "More motor than the budget saws for under $75.",
@@ -241,7 +241,7 @@
    "price": 89.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 627,
+   "reviews_count": 628,
    "score": 93,
    "award": null,
    "best_for": "Pruning and remodeling with a balanced, well-rated corded saw.",
@@ -282,7 +282,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 599,
+   "reviews_count": 601,
    "score": 91,
    "award": null,
    "best_for": "Occasional pruning, PVC and pallet breakdown for under $40.",
@@ -364,7 +364,7 @@
    "price": 66.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 232,
+   "reviews_count": 233,
    "score": 91,
    "award": null,
    "best_for": "Light pruning, PVC and small demo jobs with a light saw.",
@@ -405,7 +405,7 @@
    "price": 47.54,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 77,
+   "reviews_count": 80,
    "score": 84,
    "award": null,
    "best_for": "Occasional demolition and pruning on a small budget, blades included.",
@@ -419,7 +419,7 @@
    "cons": [
     "7 amp motor",
     "No stated variable speed or orbital action",
-    "Newer listing with 77 reviews"
+    "Newer listing with 80 reviews"
    ],
    "specs": {
     "type": "Corded",
@@ -527,6 +527,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-19",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

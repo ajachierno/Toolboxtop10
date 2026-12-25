@@ -184,7 +184,7 @@ Pros:
 Cons:
 
 - Engine and emissions only
-- About $26 more than the Autel AL319
+- About $40 more than the Autel AL319
 
 Specs: type: Handheld scanner; systems: Engine / emissions; display: Color screen with graphs; extras: I/M hotkey with red-yellow-green LEDs, O2 sensor and EVAP tests
 

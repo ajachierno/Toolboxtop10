@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Tire Inflators",
  "subtitle": "Battery-powered tire inflators with auto shut-off for cars, trucks, bikes and balls, ranked from live Amazon data.",
  "intro": "A cordless tire inflator tops off a low tire in a minute or two with no gas station and no cord. Set the pressure, clamp it on, and it stops itself. We ranked 10 best-sellers on rating, review volume and features (dual battery and 12V power, ±1 PSI accuracy, a tool battery platform and high airflow). Small built-in-battery units fit a glovebox; tool-battery inflators from DEWALT, Milwaukee and CRAFTSMAN suit the garage. They run from about $23 for AstroAI's L7 to $126 for DEWALT's 3-way inflator.",
- "data_captured": "2026-12-18",
+ "data_captured": "2026-12-25",
  "audited": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the DEWALT DCC020IB at $124.67, rated 4.6 stars from 18,927 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the DEWALT DCC020IB at $124.67, rated 4.6 stars from 18,983 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "DEWALT DCC020IB",
     "price": 124.67,
     "rating": 4.6,
-    "reviews_count": 18927,
+    "reviews_count": 18983,
     "reason": "Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.",
     "amazon_url": "https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "AstroAI L7",
     "price": 26.99,
     "rating": 4.3,
-    "reviews_count": 22512,
+    "reviews_count": 22767,
     "reason": "By far the best-selling inflator here (40,000+ a month): a sub-1-lb pump with presets, auto-off and a 4,000 mAh battery that tops up about 8 tires per charge.",
     "amazon_url": "https://www.amazon.com/dp/B0CS3B7MD8?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 124.67,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 18927,
+   "reviews_count": 18983,
    "score": 91,
    "award": "Best Overall",
    "best_for": "DEWALT owners who want one inflator for the garage, car and camping gear.",
@@ -86,7 +86,7 @@
    "pros": [
     "Battery, 12V or 110V power",
     "High-volume mode for inflatables",
-    "18,927 reviews; 3-year warranty"
+    "18,983 reviews; 3-year warranty"
    ],
    "cons": [
     "6.4 lbs",
@@ -118,14 +118,14 @@
    "price": 65.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 28979,
+   "reviews_count": 28997,
    "score": 86,
    "award": null,
    "best_for": "Car and SUV tires with a backup 12V cord.",
    "bought_last_month": "5K+/mo",
    "verdict": "One of the two most-reviewed inflators here: a 20V pump with a 9.8-foot 12V cord, an all-metal cylinder and metal gears, and a 4-unit anti-glare display.",
    "pros": [
-    "28,979 reviews",
+    "28,997 reviews",
     "Battery or 12V with 9.8-ft cord",
     "Metal cylinder and gears"
    ],
@@ -159,7 +159,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 6774,
+   "reviews_count": 6785,
    "score": 86,
    "award": null,
    "best_for": "Precise top-offs in a pocket-size pump.",
@@ -200,7 +200,7 @@
    "price": 119.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3336,
+   "reviews_count": 3357,
    "score": 86,
    "award": null,
    "best_for": "Pickups, off-road tires and airing up after the trail.",
@@ -241,15 +241,15 @@
    "price": 54.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 17137,
+   "reviews_count": 17164,
    "score": 82,
    "award": null,
    "best_for": "A trunk inflator that never runs out of battery.",
-   "bought_last_month": "4K+/mo",
-   "verdict": "A metal-bodied inflator that runs on its 20V battery or the car's 12V socket, with auto shut-off, a digital gauge, a storage bag and nozzles, rated 4.6 across 17,137 reviews.",
+   "bought_last_month": "5K+/mo",
+   "verdict": "A metal-bodied inflator that runs on its 20V battery or the car's 12V socket, with auto shut-off, a digital gauge, a storage bag and nozzles, rated 4.6 across 17,164 reviews.",
    "pros": [
     "Battery or 12V power",
-    "17,137 reviews at 4.5 stars",
+    "17,164 reviews at 4.5 stars",
     "160 psi, metal build"
    ],
    "cons": [
@@ -282,7 +282,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 3769,
+   "reviews_count": 3793,
    "score": 81,
    "award": null,
    "best_for": "A dual-power inflator under $65.",
@@ -323,11 +323,11 @@
    "price": 62.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 4316,
+   "reviews_count": 4333,
    "score": 80,
    "award": null,
    "best_for": "Drivers without a tool battery platform who want a complete kit.",
-   "bought_last_month": "7K+/mo",
+   "bought_last_month": "8K+/mo",
    "verdict": "A handheld inflator with its own 21V battery and charger, plus a 12V car cord for when the pack runs down. It shuts off at the set pressure and has a flashlight with SOS and strobe modes.",
    "pros": [
     "Battery and charger included",
@@ -364,7 +364,7 @@
    "price": 39.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1878,
+   "reviews_count": 1891,
    "score": 80,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners.",
@@ -405,7 +405,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 22512,
+   "reviews_count": 22767,
    "score": 74,
    "award": "Best Budget",
    "best_for": "Glovebox top-offs and bikes for under $30.",
@@ -446,14 +446,14 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 29980,
+   "reviews_count": 30065,
    "score": 73,
    "award": null,
    "best_for": "A compact gift for a car owner.",
    "bought_last_month": "50K+/mo",
    "verdict": "The most-reviewed inflator here and a gift favorite: a compact pump with an LCD, auto shut-off, Schrader and Presta attachments and an LED light.",
    "pros": [
-    "29,980 reviews",
+    "30,065 reviews",
     "7,000+ sold last month",
     "Presta and Schrader adapters"
    ],
@@ -488,14 +488,14 @@
    "price": 30.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 4160,
+   "reviews_count": 4239,
    "flag": "Spec table says 160 psi; listing limits it to 51 PSI tires",
    "verdict": "A best-selling $30 pump whose listing contradicts itself on pressure and weight. The AstroAI L7 costs less and lists its battery capacity and weight.",
    "reasons": [
     "The spec table rates it at 160 psi, but the listing's own description says it can only inflate tires up to 51 PSI and isn't for heavy-duty pickups or RVs.",
     "The spec table gives 1.86 lb while the description says 1.2 lb, so you can't trust either number."
    ],
-   "bought_last_month": "50K+/mo",
+   "bought_last_month": "60K+/mo",
    "image": "https://m.media-amazon.com/images/I/81qS8GRkcvL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FDWMP57L?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/cordless-tire-inflators.html#avoid-B0FDWMP57L"
@@ -524,6 +524,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-25",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the KeenPower KPYC218 rose from $49.99 to $62.99; the AVID POWER 20V inflator rose from $54.99 to $65.99."
