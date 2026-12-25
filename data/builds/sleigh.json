@@ -1,0 +1,51 @@
+{
+ "slug": "sleigh",
+ "title": "Mort Builds a Sleigh",
+ "checked": "2026-12-25",
+ "hook": "Mort is a moose and he wants to deliver presents by sleigh. He lives in the desert. He spent $263.92 on four tools and built a full-size sleigh anyway. There is no snow for four hundred miles.",
+ "extra": "Not included: a sleigh's worth of pine boards, pocket-hole screws beyond the sample pack, a quart of red paint, any snow.",
+ "total": 263.92,
+ "tools": [
+  {
+   "label": "IRWIN 2011201 Hand Saw",
+   "model": "2011201 15 in. coarse-cut hand saw, ProTouch handle",
+   "role": "cross-cuts the sleigh side boards",
+   "price": 20.99,
+   "asin": "B000B3CSHY",
+   "review": "hand-saws"
+  },
+  {
+   "label": "Kreg K4 Pocket Hole Jig",
+   "model": "K4 pocket-hole jig, 3-hole drill guide for 1/2 to 1-1/2 in. stock",
+   "role": "guides the drill for the pocket holes",
+   "price": 69.98,
+   "asin": "B001DYFISG",
+   "review": "pocket-hole-jigs"
+  },
+  {
+   "label": "DEWALT DCK240C2 Combo Kit",
+   "model": "DCK240C2 20V MAX drill/driver and impact driver combo kit, 2 batteries, charger, bag",
+   "role": "the drill bores the pocket holes, the impact driver drives the screws",
+   "price": 115.95,
+   "asin": "B00IJ0ALYS",
+   "review": "cordless-combo-kits"
+  },
+  {
+   "label": "HomeRight Super Finish Max",
+   "model": "Super Finish Max C800971 HVLP paint and stain sprayer, 3 brass tips",
+   "role": "sprays the sleigh red",
+   "price": 57.0,
+   "asin": "B071X9FZ7R",
+   "review": "hvlp-paint-sprayers"
+  }
+ ],
+ "notes": [
+  "The DEWALT DCK240C2 kit has both tools Mort uses after the saw: the DCD771 drill runs Kreg's stepped bit for the pocket holes, and the DCF885 impact driver drives the screws. Its two 20V MAX batteries and the charger run both.",
+  "The Kreg K4 comes with its stepped drill bit, stop collar, 6 in. square-drive bit, hex wrench and a sample pack of screws. It doesn't come with a drill. Kreg pocket holes are drilled at 15 degrees.",
+  "The HomeRight Super Finish Max is corded. Its manual says to wear a mask and goggles, keep the area ventilated, and never aim it at yourself or anyone else. It comes with three brass tips (1.5, 2.0 and 4.0 mm) and a 40 oz cup.",
+  "The IRWIN 2011201 is a 15 in. coarse-cut saw, 9 teeth per inch. Support the offcut when you cross-cut near the end of a board.",
+  "Wear eye protection with every tool here. Mort does.",
+  "Thirteen minutes is a lie. A real sleigh is a few weekends, plus finding snow."
+ ],
+ "video": ""
+}
