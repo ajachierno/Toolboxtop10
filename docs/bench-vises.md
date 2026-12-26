@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bench-vises.csv
 
 ## Quick answer
 
-Our top pick is the Wilton 674U at $149.99, rated 4.7 stars from 204 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Wilton 674U at $149.99, rated 4.7 stars from 204 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Wilton 674U](https://www.amazon.com/dp/B07V7YFRJK?tag=toolboxtop10-20&linkCode=ll1), $149.99, 4.7 stars (204 reviews). Wilton's utility vise: dual lockdowns on a 360° swivel, built-in pipe jaws, replaceable hardened serrated jaws and Wilton's lifetime warranty.
 - Best Budget: [Yost LV-4](https://www.amazon.com/dp/B00YS401X0?tag=toolboxtop10-20&linkCode=ll1), $27.16, 4.5 stars (10,845 reviews). The most-reviewed vise here: a light homeowner's vise in 30,000 psi gray iron with a 240° swivel, a 3.5 x 2.7-inch anvil and pipe capacity up to 1.85 inches.

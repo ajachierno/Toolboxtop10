@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/obd2-scanners.csv
 
 ## Quick answer
 
-Our top pick is the Innova 5610 at $268.97, rated 4.4 stars from 4,426 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Innova 5610 at $268.97, rated 4.4 stars from 4,426 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1), $268.97, 4.4 stars (4,426 reviews). The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.
 - Best Budget: [Veepeak OBDCheck BLE](https://www.amazon.com/dp/B073XKQQQW?tag=toolboxtop10-20&linkCode=ll1), $27.19, 4.5 stars (24,714 reviews). A small Bluetooth LE adapter that turns your phone into a scanner through third-party apps, including vehicle-specific apps like BimmerCode.
@@ -25,9 +25,9 @@ An OBD2 scanner plugs into the port under your dash and tells you why the check 
 | 1 | [Innova 5610](https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1) | $268.97 | 4.4 | 4426 | 95 | Best Overall |
 | 2 | [BlueDriver Pro (LSB2)](https://www.amazon.com/dp/B00652G4TS?tag=toolboxtop10-20&linkCode=ll1) | $139.95 | 4.5 | 63610 | 92 |  |
 | 3 | [OBDLink MX+](https://www.amazon.com/dp/B07JFRFJG6?tag=toolboxtop10-20&linkCode=ll1) | $139.95 | 4.6 | 15982 | 92 |  |
-| 4 | [FOXWELL NT604 Elite](https://www.amazon.com/dp/B08PFJMTY3?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.4 | 5329 | 88 |  |
+| 4 | [FOXWELL NT604 Elite](https://www.amazon.com/dp/B08PFJMTY3?tag=toolboxtop10-20&linkCode=ll1) | $135.99 | 4.4 | 5329 | 88 |  |
 | 5 | [Veepeak OBDCheck BLE](https://www.amazon.com/dp/B073XKQQQW?tag=toolboxtop10-20&linkCode=ll1) | $27.19 | 4.5 | 24714 | 84 | Best Budget |
-| 6 | [FOXWELL NT301](https://www.amazon.com/dp/B00UJV3E12?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 30469 | 82 |  |
+| 6 | [FOXWELL NT301](https://www.amazon.com/dp/B00UJV3E12?tag=toolboxtop10-20&linkCode=ll1) | $55.99 | 4.5 | 30469 | 82 |  |
 | 7 | [Autel AL319](https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 26305 | 82 |  |
 | 8 | [ANCEL AD410](https://www.amazon.com/dp/B071FSNL73?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 16119 | 82 |  |
 | 9 | [ANCEL AD310](https://www.amazon.com/dp/B01G5EA74I?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.6 | 68428 | 76 |  |
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/obd2-scanners.html#B07JFRFJG6
 
 FOXWELL NT604 Elite OBD2 Scanner ABS SRS Transmission
 
-Price $169.99, 4.4 stars from 5329 Amazon reviews, score 88. 2K+/mo.
+Price $135.99, 4.4 stars from 5329 Amazon reviews, score 88. 2K+/mo.
 
 A handheld that reads engine, ABS, airbag and transmission codes with AutoVIN, a hard case and lifetime updates, for people who'd rather not use a phone.
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/obd2-scanners.html#B073XKQQQW
 
 FOXWELL NT301 OBD2 Scanner Live Data Professional Mechanic OBDII Diagnostic Code Reader
 
-Price $69.99, 4.5 stars from 30469 Amazon reviews, score 82. 6K+/mo.
+Price $55.99, 4.5 stars from 30469 Amazon reviews, score 82. 6K+/mo.
 
 A step up from basic readers: graphs and logs live sensor data, runs O2 sensor and EVAP tests, and shows smog readiness with red-yellow-green lights.
 
@@ -335,6 +335,7 @@ A bidirectional tool can send commands to the car, such as turning on the fuel p
 
 ## What changed
 
+- 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT301 dropped from $69.99 to $55.99; the FOXWELL NT604 Elite dropped from $169.99 to $135.99.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT301 rose from $55.94 to $69.99; the ANCEL AD310 dropped from $29.99 to $26.99.
 - 2026-12-23: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT604 Elite rose from $135.99 to $169.99.

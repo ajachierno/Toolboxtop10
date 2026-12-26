@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/pneumatic-finish-nailers.csv
 
 ## Quick answer
 
-Our top pick is the Metabo HPT NT65MA4 at $129, rated 4.7 stars from 2,298 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Metabo HPT NT65MA4 at $129, rated 4.7 stars from 2,298 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Metabo HPT NT65MA4](https://www.amazon.com/dp/B07M62L77L?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.7 stars (2,298 reviews). The most-reviewed finish nailer here: a 15-gauge angled nailer for crown, door and window casing and chair rail, with an angled magazine that reaches into corners, a 360° exhaust and a 5-year warranty.
-- Best Budget: [HBT HBT64P](https://www.amazon.com/dp/B07ZWXHN38?tag=toolboxtop10-20&linkCode=ll1), $57.88, 4.5 stars (340 reviews). A magnesium-housed 16-gauge with a flip switch between bump and sequential fire, tool-free depth and jam release, a spare no-mar tip and a case, for under $60.
+- Best Budget: [HBT HBT64P](https://www.amazon.com/dp/B07ZWXHN38?tag=toolboxtop10-20&linkCode=ll1), $54.41, 4.5 stars (340 reviews). A magnesium-housed 16-gauge with a flip switch between bump and sequential fire, tool-free depth and jam release, a spare no-mar tip and a case, for under $60.
 - Money No Object: [BOSTITCH BTFP72156](https://www.amazon.com/dp/B00JTYO2AW?tag=toolboxtop10-20&linkCode=ll1), $208.98, 4.6 stars (333 reviews). A pro 15-gauge kit with an integrated air blower to clear dust before you nail, a flip-out 16-inch on-center gauge for wall trim, Smart Point nose, Dial-A-Depth and a 7-year warranty.
 - Skip: NuMax SL31. A do-everything gun that's short on the one thing a finish nailer is for. For about the same money, the 3PLUS HT64SP drives 16-gauge nails to 2-1/2 inches.
 
@@ -27,10 +27,10 @@ A finish nailer drives 15- or 16-gauge nails up to 2-1/2 inches, long enough to 
 | 2 | [Metabo HPT NT65M2S](https://www.amazon.com/dp/B07MDDT2LV?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.7 | 1968 | 97 |  |
 | 3 | [BOSTITCH BTFP71917](https://www.amazon.com/dp/B00JTYO2C0?tag=toolboxtop10-20&linkCode=ll1) | $164.70 | 4.6 | 571 | 92 |  |
 | 4 | [BOSTITCH BTFP72156](https://www.amazon.com/dp/B00JTYO2AW?tag=toolboxtop10-20&linkCode=ll1) | $208.98 | 4.6 | 333 | 90 | Money No Object |
-| 5 | [HBT HBT64P](https://www.amazon.com/dp/B07ZWXHN38?tag=toolboxtop10-20&linkCode=ll1) | $57.88 | 4.5 | 340 | 86 | Best Budget |
+| 5 | [HBT HBT64P](https://www.amazon.com/dp/B07ZWXHN38?tag=toolboxtop10-20&linkCode=ll1) | $54.41 | 4.5 | 340 | 86 | Best Budget |
 | 6 | [DEWALT DWFP72155](https://www.amazon.com/dp/B00YIPB8Y0?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.6 | 272 | 86 |  |
 | 7 | [3PLUS HDA1564SP](https://www.amazon.com/dp/B015O5Q27U?tag=toolboxtop10-20&linkCode=ll1) | $66.88 | 4.6 | 664 | 82 |  |
-| 8 | [3PLUS HT64SP](https://www.amazon.com/dp/B015ODI46E?tag=toolboxtop10-20&linkCode=ll1) | $47.88 | 4.4 | 331 | 81 |  |
+| 8 | [3PLUS HT64SP](https://www.amazon.com/dp/B015ODI46E?tag=toolboxtop10-20&linkCode=ll1) | $45.01 | 4.4 | 331 | 81 |  |
 | 9 | [DOTOOL T64C](https://www.amazon.com/dp/B09TDDGH3C?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.2 | 152 | 71 |  |
 | 10 | [meite T64A](https://www.amazon.com/dp/B0F3CLRKG6?tag=toolboxtop10-20&linkCode=ll1) | $72.99 | 4.0 | 26 | 62 |  |
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/pneumatic-finish-nailers.html#B00JTYO2AW
 
 HBT HBT64P 16 Gauge Finish Nailer with Magnesium Housing and Carrying Case
 
-Price $57.88, 4.5 stars from 340 Amazon reviews, score 86. 50+/mo.
+Price $54.41, 4.5 stars from 340 Amazon reviews, score 86. 50+/mo.
 
 A magnesium-housed 16-gauge with a flip switch between bump and sequential fire, tool-free depth and jam release, a spare no-mar tip and a case, for under $60.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/pneumatic-finish-nailers.html#B015O5Q27U
 
 3PLUS HT64SP 16 Gauge Pneumatic Straight Finish Nailer
 
-Price $47.88, 4.4 stars from 331 Amazon reviews, score 81. 50+/mo.
+Price $45.01, 4.4 stars from 331 Amazon reviews, score 81. 50+/mo.
 
 The cheapest finish nailer here, with tool-free depth, a 360° exhaust, quick jam release and interchangeable triggers for single or bump fire.
 
@@ -230,7 +230,7 @@ Best for: A one-room trim job on a budget.
 
 Pros:
 
-- $47.88
+- $45.01
 - Takes 3/4 to 2-1/2-in nails
 - Tool-free depth and jam release
 

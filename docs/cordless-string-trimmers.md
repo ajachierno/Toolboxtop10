@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-string-trimmers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER LST136 at $159, rated 4.4 stars from 8,413 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the BLACK+DECKER LST136 at $159, rated 4.4 stars from 8,413 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [BLACK+DECKER LST136](https://www.amazon.com/dp/B00I2F51SG?tag=toolboxtop10-20&linkCode=ll1), $159.00, 4.4 stars (8,413 reviews). A 40V trimmer with a dial that trades power for runtime, auto feed and a telescoping pole that suits taller users.
 - Best Budget: [HEYWORK G-DC2505-HY](https://www.amazon.com/dp/B0HG9FGW99?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.8 stars (319 reviews). A budget kit with two 4.0Ah batteries, automatic line feed, an edging mode and eight spare spools.
@@ -32,7 +32,7 @@ A cordless string trimmer handles edges, fences and weeds without gas or a pull 
 | 7 | [WORX WG170](https://www.amazon.com/dp/B07FKVBXT6?tag=toolboxtop10-20&linkCode=ll1) | $110.81 | 4.4 | 6449 | 89 |  |
 | 8 | [EGO ST1502SA](https://www.amazon.com/dp/B07RHVS77W?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.2 | 3357 | 89 |  |
 | 9 | [VIBOGEN HG0556-A](https://www.amazon.com/dp/B0GVJ5J8KY?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 370 | 89 |  |
-| 10 | [WORX WG163](https://www.amazon.com/dp/B018S68U40?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.3 | 28823 | 88 |  |
+| 10 | [WORX WG163](https://www.amazon.com/dp/B018S68U40?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.3 | 28823 | 88 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -270,7 +270,7 @@ Review: https://toolboxtop10.com/cordless-string-trimmers.html#B0GVJ5J8KY
 
 WORX 20V 12" 2-in-1 Cordless String Trimmer and Edger (WG163)
 
-Price $124.99, 4.3 stars from 28823 Amazon reviews, score 88. 2K+/mo.
+Price $139.99, 4.3 stars from 28823 Amazon reviews, score 88. 2K+/mo.
 
 The best seller and most-reviewed trimmer here, with 28,823 reviews: a light 20V trimmer that converts to an edger, with a push-button line feed and a head that tilts for slopes.
 
@@ -332,6 +332,7 @@ If you want clean lines along sidewalks and driveways, yes. 2-in-1 trimmers rota
 
 ## What changed
 
+- 2026-12-26: Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG163 rose from $124.99 to $139.99.
 - 2026-12-24: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO ST1623T dropped from $359 to $229; the EGO ST1511T dropped from $219 to $199.99.
 - 2026-12-24: Full audit. Removed the WORX WG154, Greenworks ST60L413 and EGO ST1511T, which fell out of Amazon's best-sellers. Added the BLACK+DECKER LST522, VIBOGEN HG0556-A and HEYWORK G-DC2505-HY. Best Budget moved from the BLACK+DECKER LST300 to the HEYWORK ($49.99).
 - 2026-12-21: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.

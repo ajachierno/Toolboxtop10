@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hole-saw-kits.csv
 
 ## Quick answer
 
-Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 751 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 751 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Bosch HSBIM9](https://www.amazon.com/dp/B08NTW1613?tag=toolboxtop10-20&linkCode=ll1), $47.49, 4.4 stars (751 reviews). A compact name-brand starter kit: six 8% cobalt bi-metal hole saws, two SpinLOCK universal arbors that fit any brand's saws, a pilot bit and a case.
 - Best Budget: [Amazon Basics 9-piece](https://www.amazon.com/dp/B08YGFGRBX?tag=toolboxtop10-20&linkCode=ll1), $28.65, 4.4 stars (595 reviews). One of the cheapest bi-metal sets here: six HSS-M3 hole saws from 25/32 to 2-11/16 in on a 1/4 in hex arbor, rated for mild steel, aluminum, plastic and drywall, in a case.

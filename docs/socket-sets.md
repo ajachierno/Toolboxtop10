@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/socket-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWMT75049 at $159.98, rated 4.8 stars from 8,094 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the DEWALT DWMT75049 at $159.98, rated 4.8 stars from 8,094 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [DEWALT DWMT75049](https://www.amazon.com/dp/B01BHJE0J4?tag=toolboxtop10-20&linkCode=ll1), $159.98, 4.8 stars (8,094 reviews). The set to buy once. Three drive sizes, SAE and metric, 6-point DirectTorque sockets, combination wrenches and hex keys in one hard case, backed by DEWALT's limited lifetime warranty and 8,000 reviews at 4.8 stars.
 - Best Budget: [EPAuto ST-03A-1](https://www.amazon.com/dp/B01LZEMYOD?tag=toolboxtop10-20&linkCode=ll1), $29.97, 4.6 stars (13,054 reviews). The best cheap socket set. Chrome-vanadium sockets in SAE and metric, a 72-tooth reversible 3/8 in ratchet, and a plastic organizer case, made in Taiwan, for about $30.
@@ -29,7 +29,7 @@ We pulled the best-selling socket sets on Amazon, from $25 starter kits to 262-p
 | 5 | [WORKPRO W003067](https://www.amazon.com/dp/B07RBV3LZT?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.6 | 5470 | 89 |  |
 | 6 | [NEIKO 02448A](https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1) | $126.94 | 4.8 | 5684 | 88 |  |
 | 7 | [CRAFTSMAN CMMT12125](https://www.amazon.com/dp/B0D8SDFVJY?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 857 | 88 |  |
-| 8 | [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1) | $35.97 | 4.7 | 5945 | 87 |  |
+| 8 | [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1) | $39.97 | 4.7 | 5945 | 87 |  |
 | 9 | [CRAFTSMAN CMMT45256](https://www.amazon.com/dp/B0D5TTKNZD?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 579 | 87 |  |
 | 10 | [DEWALT DWMT73801](https://www.amazon.com/dp/B00U0P0GHM?tag=toolboxtop10-20&linkCode=ll1) | $70.81 | 4.8 | 7620 | 84 |  |
 
@@ -232,7 +232,7 @@ Review: https://toolboxtop10.com/socket-sets.html#B0D8SDFVJY
 
 CASOMAN 3/8 in Drive Impact Socket Set, 49-Piece, SAE 5/16-3/4 in and Metric 8-22 mm, 6-Point Cr-V (CS041)
 
-Price $35.97, 4.7 stars from 5945 Amazon reviews, score 87. 1K+/mo.
+Price $39.97, 4.7 stars from 5945 Amazon reviews, score 87. 1K+/mo.
 
 An inexpensive impact set sized for a 3/8 in cordless impact wrench. Deep and shallow 6-point sockets in both standards, with extensions, a universal joint and a 1/2 to 3/8 in reducer.
 
@@ -357,6 +357,7 @@ Only partly. Piece counts include every bit, hex key and adapter, so a 200-piece
 
 ## What changed
 
+- 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the CASOMAN CS041 rose from $35.97 to $39.97.
 - 2026-12-23: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the CASOMAN CS041 dropped from $39.97 to $35.97.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMMT45309 rose from $129 to $149.

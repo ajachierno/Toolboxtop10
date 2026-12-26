@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/demolition-hammers.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 1400W 2900 BPM at $70.46, rated 4.4 stars from 424 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the VEVOR 1400W 2900 BPM at $70.46, rated 4.4 stars from 424 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [VEVOR 1400W 2900 BPM](https://www.amazon.com/dp/B0BS96YLCS?tag=toolboxtop10-20&linkCode=ll1), $70.46, 4.4 stars (424 reviews). The cheapest jack hammer here, with two chisels, gloves, a case and a shock-absorbing handle. It's rated 19 J, enough for tile and light chipping.
 - Money No Object: [Makita HM0870C](https://www.amazon.com/dp/B003ANBKXA?tag=toolboxtop10-20&linkCode=ll1), $425.00, 4.7 stars (165 reviews). One of two big-brand demolition hammers here: Makita's 11 lb SDS-Max hammer with constant speed control that holds speed under load, soft start, and a tool case.
@@ -30,7 +30,7 @@ An electric demolition hammer chisels without drilling: light ones strip tile an
 | 6 | [Berserker 65F](https://www.amazon.com/dp/B08QR5W1FZ?tag=toolboxtop10-20&linkCode=ll1) | $249.79 | 4.7 | 278 | 88 |  |
 | 7 | [Berserker 45HM](https://www.amazon.com/dp/B08QRT91YK?tag=toolboxtop10-20&linkCode=ll1) | $109.79 | 4.6 | 524 | 86 |  |
 | 8 | [Makita HM0870C](https://www.amazon.com/dp/B003ANBKXA?tag=toolboxtop10-20&linkCode=ll1) | $425.00 | 4.7 | 165 | 86 | Money No Object |
-| 9 | [XtremepowerUS 61108-XP](https://www.amazon.com/dp/B00IO3Z5MS?tag=toolboxtop10-20&linkCode=ll1) | $149.95 | 4.5 | 4718 | 84 |  |
+| 9 | [XtremepowerUS 61108-XP](https://www.amazon.com/dp/B00IO3Z5MS?tag=toolboxtop10-20&linkCode=ll1) | $159.95 | 4.5 | 4718 | 84 |  |
 | 10 | [ENEACRO ENDH45](https://www.amazon.com/dp/B0CH4D9HX4?tag=toolboxtop10-20&linkCode=ll1) | $119.93 | 4.7 | 377 | 83 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/demolition-hammers.html#B003ANBKXA
 
 XtremepowerUS 2200W Demolition Jack Hammer with Flat and Bull Point Chisels, Concrete Breaker
 
-Price $149.95, 4.5 stars from 4718 Amazon reviews, score 84. 100+/mo.
+Price $159.95, 4.5 stars from 4718 Amazon reviews, score 84. 100+/mo.
 
 The best-selling and most-reviewed jack hammer here, sold with 16-inch point and flat chisels, gloves, goggles and a carrying case. It lists a 20-amp draw, more than a standard 15-amp household circuit is meant to supply.
 

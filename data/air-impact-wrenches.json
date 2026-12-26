@@ -6,6 +6,7 @@
   "data_captured": "2026-12-23",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-26", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Ingersoll Rand 2235TiMAX rose from $231.66 to $257.39."},
     {"date": "2026-12-24", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Astro Pneumatic 1822 rose from $114.17 to $133.92."},
     {"date": "2026-12-23", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Astro Pneumatic 1822 dropped from $129.90 to $114.17."},
     {"date": "2026-12-17", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -97,7 +98,7 @@
       "brand": "Ingersoll Rand",
       "model": "231C",
       "image": "https://m.media-amazon.com/images/I/61Fw0IhPrIL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-25",
+      "price_checked": "2026-12-26",
       "price": 129.99,
       "rating": 4.6,
       "reviews_count": 3350,
@@ -133,8 +134,8 @@
       "brand": "Ingersoll Rand",
       "model": "231HA-2",
       "image": "https://m.media-amazon.com/images/I/610hBjttVAL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-25",
-      "price": 164.79,
+      "price_checked": "2026-12-26",
+      "price": 170.00,
       "rating": 4.6,
       "reviews_count": 3350,
       "bought": "100+/mo",
@@ -159,7 +160,7 @@
         "4.6 stars"
       ],
       "cons": [
-        "$164.79",
+        "$170",
         "Weight not listed accurately"
       ]
     },
@@ -169,8 +170,8 @@
       "brand": "Astro Pneumatic",
       "model": "1822",
       "image": "https://m.media-amazon.com/images/I/610EY+jrUxL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-25",
-      "price": 133.92,
+      "price_checked": "2026-12-26",
+      "price": 129.04,
       "rating": 4.6,
       "reviews_count": 2125,
       "bought": "100+/mo",
@@ -205,8 +206,8 @@
       "brand": "Ingersoll Rand",
       "model": "2135QXPA",
       "image": "https://m.media-amazon.com/images/I/51kTjpjCZcL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-25",
-      "price": 192.49,
+      "price_checked": "2026-12-26",
+      "price": 192.37,
       "rating": 4.4,
       "reviews_count": 1235,
       "bought": "50+/mo",
@@ -232,7 +233,7 @@
       ],
       "cons": [
         "4.4 stars",
-        "$192.49"
+        "$192.37"
       ]
     },
     {
@@ -241,8 +242,8 @@
       "brand": "Ingersoll Rand",
       "model": "36QMAX",
       "image": "https://m.media-amazon.com/images/I/618kVAaWIIL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-25",
-      "price": 154.91,
+      "price_checked": "2026-12-26",
+      "price": 154.93,
       "rating": 4.3,
       "reviews_count": 442,
       "bought": "100+/mo",
@@ -277,7 +278,7 @@
       "brand": "CRAFTSMAN",
       "model": "CMXPTSG1003NB",
       "image": "https://m.media-amazon.com/images/I/61vUcp53GWL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-25",
+      "price_checked": "2026-12-26",
       "price": 119.99,
       "rating": 4.7,
       "reviews_count": 298,
@@ -312,7 +313,7 @@
       "brand": "ACDelco",
       "model": "ANI405A",
       "image": "https://m.media-amazon.com/images/I/71DB+MDJYtL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-25",
+      "price_checked": "2026-12-26",
       "price": 59.49,
       "rating": 4.5,
       "reviews_count": 1985,
@@ -348,7 +349,7 @@
       "brand": "AEROPRO",
       "model": "A398",
       "image": "https://m.media-amazon.com/images/I/71v3ZfI94RL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-25",
+      "price_checked": "2026-12-26",
       "price": 59.99,
       "rating": 4.6,
       "reviews_count": 600,
@@ -384,7 +385,7 @@
       "brand": "BESWELL",
       "model": "BW-112BN",
       "image": "https://m.media-amazon.com/images/I/61jzZtss2iL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-25",
+      "price_checked": "2026-12-26",
       "price": 33.99,
       "rating": 4.6,
       "reviews_count": 955,
@@ -421,8 +422,8 @@
       "brand": "Ingersoll Rand",
       "model": "2235TiMAX",
       "image": "https://m.media-amazon.com/images/I/61cum3uXVpL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-25",
-      "price": 231.66,
+      "price_checked": "2026-12-26",
+      "price": 257.39,
       "rating": 4.7,
       "reviews_count": 2802,
       "bought": "400+/mo",
@@ -447,7 +448,7 @@
         "2,802 reviews at 4.7 stars"
       ],
       "cons": [
-        "$231.66",
+        "$257.39",
         "Bare tool"
       ]
     }
@@ -459,7 +460,7 @@
       "brand": "Trivd Frol",
       "model": "Not listed",
       "image": "https://m.media-amazon.com/images/I/71rqb3Kmw7L._AC_SL1500_.jpg",
-      "price_checked": "2026-12-25",
+      "price_checked": "2026-12-26",
       "price": 59.99,
       "rating": 4.5,
       "reviews_count": 365,

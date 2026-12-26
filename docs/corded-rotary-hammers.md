@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-rotary-hammers.csv
 
 ## Quick answer
 
-Our top pick is the ENEACRO ENRH3201 at $109.95, rated 4.6 stars from 3,574 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the ENEACRO ENRH3201 at $109.95, rated 4.6 stars from 3,574 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [ENEACRO ENRH3201](https://www.amazon.com/dp/B07QW55TPV?tag=toolboxtop10-20&linkCode=ll1), $109.95, 4.6 stars (3,574 reviews). The most-reviewed hammer on the list at 3,500+ ratings, and the hardest hitting at 5.5 ft-lb. A heavy 13-amp tool for breaking tile and chiseling concrete, with bits, chisels, and a case in the box.
 - Best Budget: [DESHUO DS-LD26](https://www.amazon.com/dp/B0F6CK5VC5?tag=toolboxtop10-20&linkCode=ll1), $54.79, 4.5 stars (605 reviews). The best-selling rotary hammer in our search, at 1,000+ sold a month. At 7.2 lb it's the lightest tool here, and it has a clutch, reverse, and a lock-on trigger for about $55.
@@ -26,7 +26,7 @@ A rotary hammer drills concrete, brick, and block much faster than a regular ham
 | 2 | [ENEACRO 12.5 A 1-1/4 in](https://www.amazon.com/dp/B07ZQY2XVQ?tag=toolboxtop10-20&linkCode=ll1) | $99.92 | 4.6 | 2817 | 96 |  |
 | 3 | [AOBEN AB2132ZA](https://www.amazon.com/dp/B07X1S4SRM?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.5 | 1845 | 96 |  |
 | 4 | [DESHUO DS-LD26](https://www.amazon.com/dp/B0F6CK5VC5?tag=toolboxtop10-20&linkCode=ll1) | $54.79 | 4.5 | 605 | 96 | Best Budget |
-| 5 | [Dong Cheng DZC03-28](https://www.amazon.com/dp/B0BG54HMS9?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.6 | 390 | 96 |  |
+| 5 | [Dong Cheng DZC03-28](https://www.amazon.com/dp/B0BG54HMS9?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.6 | 390 | 96 |  |
 | 6 | [Seesii SE-EH09](https://www.amazon.com/dp/B0FFMXBKDQ?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 210 | 96 |  |
 | 7 | [Makita HR2641](https://www.amazon.com/dp/B00Z5LTQYU?tag=toolboxtop10-20&linkCode=ll1) | $255.00 | 4.7 | 231 | 91 |  |
 | 8 | [Berserker 26FA](https://www.amazon.com/dp/B08QRXN5JZ?tag=toolboxtop10-20&linkCode=ll1) | $79.79 | 4.6 | 933 | 88 |  |
@@ -149,7 +149,7 @@ Review: https://toolboxtop10.com/corded-rotary-hammers.html#B0F6CK5VC5
 
 DongCheng 1-1/8 Inch SDS-Plus Rotary Hammer, 9.2A Motor, 3.6J Impact Energy (DZC03-28)
 
-Price $62.99, 4.6 stars from 390 Amazon reviews, score 96. 100+/mo.
+Price $75.99, 4.6 stars from 390 Amazon reviews, score 96. 100+/mo.
 
 A 9.2-amp, 1-1/8 inch hammer with 3.6 J of impact energy and a full bit-and-chisel kit for about $73.
 
@@ -352,6 +352,7 @@ If the bit catches on rebar or jams in the hole, the motor's torque can twist th
 
 ## What changed
 
+- 2026-12-26: Prices re-checked on 9 of 11 listings. Biggest price moves: the Dong Cheng DZC03-28 rose from $62.99 to $75.99.
 - 2026-12-25: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-24: Prices re-checked on 9 of 11 listings. Biggest price moves: the AOBEN AB2132ZA rose from $79.99 to $109.99.
 - 2026-12-22: Prices re-checked on 9 of 11 listings. Biggest price moves: the Dong Cheng DZC03-28 dropped from $75.99 to $62.99.

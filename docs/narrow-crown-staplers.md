@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/narrow-crown-staplers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH SX1838K at $129.95, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the BOSTITCH SX1838K at $129.95, rated 4.7 stars from 838 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1), $129.95, 4.7 stars (838 reviews). An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.
 - Best Budget: [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1), $41.79, 4.7 stars (326 reviews). WEN's 2-in-1 brad nailer and stapler with a depth wheel and a fastener gauge, in a case.
@@ -23,7 +23,7 @@ A narrow crown stapler drives 1/4-inch crown staples that hold thin panels and t
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1) | $129.95 | 4.7 | 838 | 94 | Best Overall |
-| 2 | [Metabo HPT N3804AB3](https://www.amazon.com/dp/B07MBHLV95?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.7 | 1487 | 87 |  |
+| 2 | [Metabo HPT N3804AB3](https://www.amazon.com/dp/B07MBHLV95?tag=toolboxtop10-20&linkCode=ll1) | $78.96 | 4.7 | 1487 | 87 |  |
 | 3 | [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1) | $41.79 | 4.7 | 326 | 86 | Best Budget |
 | 4 | [Makita AT638A](https://www.amazon.com/dp/B01M10EO3Q?tag=toolboxtop10-20&linkCode=ll1) | $147.00 | 4.5 | 290 | 86 |  |
 | 5 | [3PLUS H9040SP](https://www.amazon.com/dp/B015W10UAG?tag=toolboxtop10-20&linkCode=ll1) | $38.88 | 4.6 | 364 | 84 |  |
@@ -64,7 +64,7 @@ Review: https://toolboxtop10.com/narrow-crown-staplers.html#B001QFYD2E
 
 Metabo HPT 18 Gauge Narrow Crown Stapler, Pneumatic (N3804AB3)
 
-Price $79.00, 4.7 stars from 1487 Amazon reviews, score 87. 500+/mo.
+Price $78.96, 4.7 stars from 1487 Amazon reviews, score 87. 500+/mo.
 
 The best-selling narrow crown stapler here: a 2.3 lb Metabo HPT for trim, furniture and cabinet work, rated 4.7 stars on 1,487 reviews.
 

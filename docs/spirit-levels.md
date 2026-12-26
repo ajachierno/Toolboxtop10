@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/spirit-levels.csv
 
 ## Quick answer
 
-Our top pick is the ARROW AHT06007 at $69.99, rated 4.8 stars from 255 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the ARROW AHT06007 at $69.99, rated 4.8 stars from 255 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [ARROW AHT06007](https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.8 stars (255 reviews). Three aluminum levels, a 9-inch torpedo, a 16-inch and a 48-inch, with magnets on the two short ones and a carrying bag.
 - Best Budget: [WORKPRO W062071AE](https://www.amazon.com/dp/B09ZPB3FC7?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.7 stars (2,266 reviews). A 12-inch aluminum torpedo level with a fourth vial that reads drain-pipe slope in 1/8-inch-per-foot steps.

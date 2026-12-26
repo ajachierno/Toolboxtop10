@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-brad-nailers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCN680D1 at $419.99, rated 4.7 stars from 3,451 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the DEWALT DCN680D1 at $419.99, rated 4.7 stars from 3,451 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [DEWALT DCN680D1](https://www.amazon.com/dp/B06XF8KV58?tag=toolboxtop10-20&linkCode=ll1), $419.99, 4.7 stars (3,451 reviews). The DCN680 with a battery and charger. Same 4.8-star tool as the bare version, for buyers starting on DEWALT 20V.
 - Best Budget: [WEN 20512](https://www.amazon.com/dp/B0CH3R5G59?tag=toolboxtop10-20&linkCode=ll1), $108.00, 4.2 stars (722 reviews). The cheapest real kit on the list: battery, charger, and 400 brads for $108. Fine for occasional trim work.
@@ -28,10 +28,10 @@ These are the best-selling cordless 18-gauge brad nailers on Amazon right now, s
 | 4 | [DEWALT DCN680B](https://www.amazon.com/dp/B06XF6MZJ5?tag=toolboxtop10-20&linkCode=ll1) | $291.99 | 4.7 | 3784 | 90 |  |
 | 5 | [SKIL NA1800B-10](https://www.amazon.com/dp/B0CRYYLPZC?tag=toolboxtop10-20&linkCode=ll1) | $138.99 | 4.6 | 239 | 89 |  |
 | 6 | [Milwaukee 2746-20](https://www.amazon.com/dp/B07VYJQ1KP?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.6 | 827 | 86 |  |
-| 7 | [WORX WX842L](https://www.amazon.com/dp/B0C9FV7SJ9?tag=toolboxtop10-20&linkCode=ll1) | $170.04 | 4.5 | 775 | 85 |  |
+| 7 | [WORX WX842L](https://www.amazon.com/dp/B0C9FV7SJ9?tag=toolboxtop10-20&linkCode=ll1) | $169.79 | 4.5 | 775 | 85 |  |
 | 8 | [Metabo HPT NT1850DG](https://www.amazon.com/dp/B0D19V5RTY?tag=toolboxtop10-20&linkCode=ll1) | $148.99 | 4.7 | 1036 | 84 |  |
 | 9 | [WEN 20512](https://www.amazon.com/dp/B0CH3R5G59?tag=toolboxtop10-20&linkCode=ll1) | $108.00 | 4.2 | 722 | 79 | Best Budget |
-| 10 | [RYOBI P322](https://www.amazon.com/dp/B0BXQZ1QFK?tag=toolboxtop10-20&linkCode=ll1) | $171.38 | 4.4 | 119 | 77 |  |
+| 10 | [RYOBI P322](https://www.amazon.com/dp/B0BXQZ1QFK?tag=toolboxtop10-20&linkCode=ll1) | $168.89 | 4.4 | 119 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -203,7 +203,7 @@ Review: https://toolboxtop10.com/cordless-brad-nailers.html#B07VYJQ1KP
 
 WORX NITRO 20V Cordless 18GA Brad Nailer with Battery and Charger (WX842L)
 
-Price $170.04, 4.5 stars from 775 Amazon reviews, score 85. 100+/mo.
+Price $169.79, 4.5 stars from 775 Amazon reviews, score 85. 100+/mo.
 
 A full kit with a carry bag and 200 nails. The battery runs 140+ other WORX Power Share tools.
 
@@ -286,7 +286,7 @@ Review: https://toolboxtop10.com/cordless-brad-nailers.html#B0CH3R5G59
 
 RYOBI P322 ONE+ HP 18V 18-Gauge Brushless Cordless AirStrike Brad Nailer (Tool Only)
 
-Price $171.38, 4.4 stars from 119 Amazon reviews, score 77. 50+/mo.
+Price $168.89, 4.4 stars from 119 Amazon reviews, score 77. 50+/mo.
 
 The brushless version of Ryobi's AirStrike nailer. Worth a look if you already own ONE+ batteries.
 

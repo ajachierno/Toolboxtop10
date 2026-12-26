@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pry-bars.csv
 
 ## Quick answer
 
-Our top pick is the Mayhew 61366 at $129.99, rated 4.8 stars from 1,426 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Mayhew 61366 at $129.99, rated 4.8 stars from 1,426 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.8 stars (1,426 reviews). Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.
 - Best Budget: [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1), $14.65, 4.8 stars (3,240 reviews). A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.
@@ -335,6 +335,7 @@ You can, but you'll likely bend the shaft or chip the tip, and a slipping screwd
 
 ## What changed
 
+- 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the GIRIAITUS X9 rose from $35.28 to $38.99.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the ESTWING EWB-36PS dropped from $36.22 to $32.52.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the ESTWING EWB-36PS rose from $32.52 to $36.22.

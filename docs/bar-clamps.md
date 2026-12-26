@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bar-clamps.csv
 
 ## Quick answer
 
-Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 490 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 490 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1), $165.98, 4.7 stars (490 reviews). A four-clamp parallel set with 3.5-inch wide padded jaws that spread pressure evenly, a passive lock that holds the jaw while you tighten, and reversible jaws for spreading.
 - Best Budget: [IRWIN 1964758](https://www.amazon.com/dp/B001DSY4QO?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.8 stars (18,975 reviews). The original Quick-Grip and the most-reviewed clamp here: one-handed trigger clamps with hardened steel bars that resist flexing and non-marring pads, for small glue-ups and holding work in tight spots.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-blow-guns.csv
 
 ## Quick answer
 
-Our top pick is the Flexzilla AG1502FZ at $18.99, rated 4.6 stars from 811 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Flexzilla AG1502FZ at $18.99, rated 4.6 stars from 811 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Flexzilla AG1502FZ](https://www.amazon.com/dp/B002Z32OLI?tag=toolboxtop10-20&linkCode=ll1), $18.99, 4.6 stars (811 reviews). An aluminum blow gun with a high-flow safety nozzle that meets OSHA standards and modular extensions and tips.
 - Best Budget: [JASTIND JABG-01D](https://www.amazon.com/dp/B07FNP6V7Q?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.5 stars (2,334 reviews). A metal gun with an extended aluminum nozzle and a rubber guard that won't scratch paint, for about $10.
@@ -25,7 +25,7 @@ A blow gun turns your compressor into a fast way to clear dust, chips and water 
 | 1 | [Flexzilla AG1502FZ](https://www.amazon.com/dp/B002Z32OLI?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.6 | 811 | 91 | Best Overall |
 | 2 | [JASTIND JTABG103A](https://www.amazon.com/dp/B07GJQJJMQ?tag=toolboxtop10-20&linkCode=ll1) | $11.99 | 4.6 | 12658 | 85 |  |
 | 3 | [JASTIND JABG-01C](https://www.amazon.com/dp/B07DQJDZNR?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.6 | 6264 | 85 |  |
-| 4 | [NEIKO 31121A](https://www.amazon.com/dp/B07KY1TQYG?tag=toolboxtop10-20&linkCode=ll1) | $12.58 | 4.6 | 1046 | 85 |  |
+| 4 | [NEIKO 31121A](https://www.amazon.com/dp/B07KY1TQYG?tag=toolboxtop10-20&linkCode=ll1) | $14.29 | 4.6 | 1046 | 85 |  |
 | 5 | [Milton S-153](https://www.amazon.com/dp/B0002SRL0C?tag=toolboxtop10-20&linkCode=ll1) | $15.26 | 4.7 | 1200 | 82 |  |
 | 6 | [Capri Tools CP21072-SET](https://www.amazon.com/dp/B09VB8MW12?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.7 | 1746 | 81 |  |
 | 7 | [JASTIND JABG-01D](https://www.amazon.com/dp/B07FNP6V7Q?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 2334 | 80 | Best Budget |
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/air-blow-guns.html#B07DQJDZNR
 
 NEIKO 31121A High Flow Air Blow Gun with 3 Nozzles
 
-Price $12.58, 4.6 stars from 1046 Amazon reviews, score 85. 500+/mo.
+Price $14.29, 4.6 stars from 1046 Amazon reviews, score 85. 500+/mo.
 
 A palm-size gun with a thumb trigger and three nozzles, including a long needle for tight spots.
 
@@ -328,6 +328,7 @@ Wear eye protection, never point a blow gun at anyone, and never use it to clean
 
 ## What changed
 
+- 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the NEIKO 31121A rose from $12.58 to $14.29.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the JASTIND JABG-01C rose from $11.69 to $12.99.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. No price changes.

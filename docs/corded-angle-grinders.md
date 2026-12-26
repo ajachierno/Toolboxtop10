@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-angle-grinders.csv
 
 ## Quick answer
 
-Our top pick is the Makita 9557PBX1 at $124, rated 4.8 stars from 3,980 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Makita 9557PBX1 at $124, rated 4.8 stars from 3,980 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Makita 9557PBX1](https://www.amazon.com/dp/B0010DHFTK?tag=toolboxtop10-20&linkCode=ll1), $124.00, 4.8 stars (3,980 reviews). The one to buy if you want the whole package. It's the highest-rated grinder on the list at 4.8 stars, and it ships as a real kit: the tool, a diamond blade, five grinding wheels, both a grinding and a cut-off guard, and a case. Labyrinth-sealed motor and a metal gear housing back up the price.
 - Best Budget: [AVID POWER AG589](https://www.amazon.com/dp/B07P5D6M4V?tag=toolboxtop10-20&linkCode=ll1), $45.99, 4.5 stars (6,351 reviews). The value pick, and the best-selling grinder on the list at 800+ a month. About $46 gets you a 7.5-amp tool plus two cutting wheels, two grinding wheels, and a flap disc, so you can cut and grind the day it arrives. It's a DIY-grade tool, not a jobsite one, and reviewers say to keep the spare carbon brushes handy.
@@ -28,7 +28,7 @@ A corded angle grinder trades the freedom of a battery for a motor that never fa
 | 4 | [Metabo HPT G12SR4](https://www.amazon.com/dp/B07L21GNHL?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.6 | 5008 | 81 |  |
 | 5 | [CRAFTSMAN CMEG100](https://www.amazon.com/dp/B07KKB4C78?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 3031 | 81 |  |
 | 6 | [PORTER-CABLE PC750AG](https://www.amazon.com/dp/B001EYU8TO?tag=toolboxtop10-20&linkCode=ll1) | $67.31 | 4.6 | 2808 | 81 |  |
-| 7 | [DEWALT DWE4011](https://www.amazon.com/dp/B009ELXH1K?tag=toolboxtop10-20&linkCode=ll1) | $79.98 | 4.6 | 2528 | 81 |  |
+| 7 | [DEWALT DWE4011](https://www.amazon.com/dp/B009ELXH1K?tag=toolboxtop10-20&linkCode=ll1) | $78.11 | 4.6 | 2528 | 81 |  |
 | 8 | [Bosch GWS8-45](https://www.amazon.com/dp/B01HD4EH4A?tag=toolboxtop10-20&linkCode=ll1) | $66.00 | 4.6 | 2232 | 81 |  |
 | 9 | [WEN 944](https://www.amazon.com/dp/B01FJLKS1K?tag=toolboxtop10-20&linkCode=ll1) | $25.88 | 4.5 | 931 | 76 |  |
 | 10 | [DEWALT DWE43116](https://www.amazon.com/dp/B06WW85XHR?tag=toolboxtop10-20&linkCode=ll1) | $134.99 | 4.4 | 1425 | 75 |  |
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/corded-angle-grinders.html#B001EYU8TO
 
 DEWALT Angle Grinder, One-Touch Guard, 4-1/2-Inch (DWE4011)
 
-Price $79.98, 4.6 stars from 2528 Amazon reviews, score 81. 1K+/mo.
+Price $78.11, 4.6 stars from 2528 Amazon reviews, score 81. 1K+/mo.
 
 The default pick for most people: a light 3.9-pound DEWALT with a One-Touch guard you rotate by hand, at 1,000+ sold a month. The 7-amp motor is smaller than the 11-amp tools here, but for cutting bolts, grinding welds, and stripping rust it has the power you'll actually use.
 

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/track-saws.csv
 
 ## Quick answer
 
-Our top pick is the Makita SP6000J1 at $589, rated 4.6 stars from 1,298 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Makita SP6000J1 at $589, rated 4.6 stars from 1,298 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Makita SP6000J1](https://www.amazon.com/dp/B00CHN6L74?tag=toolboxtop10-20&linkCode=ll1), $589.00, 4.6 stars (1,298 reviews). A complete pro kit: Makita's 12-amp plunge saw with variable speed, a 55-inch guide rail and a stackable case, so you can start cutting out of the box.
 - Best Budget: [Evolution R185CCSX](https://www.amazon.com/dp/B07T4CZP31?tag=toolboxtop10-20&linkCode=ll1), $135.00, 4.3 stars (327 reviews). A budget kit with a 40-inch track and a multi-material blade that cuts wood, plastic and metal without a blade change.
@@ -24,7 +24,7 @@ A track saw is a plunge circular saw that rides a guide rail for straight, splin
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Makita SP6000J1](https://www.amazon.com/dp/B00CHN6L74?tag=toolboxtop10-20&linkCode=ll1) | $589.00 | 4.6 | 1298 | 92 | Best Overall |
-| 2 | [Makita XPS01PTJ](https://www.amazon.com/dp/B01IVTAO8Y?tag=toolboxtop10-20&linkCode=ll1) | $699.00 | 4.8 | 724 | 87 |  |
+| 2 | [Makita XPS01PTJ](https://www.amazon.com/dp/B01IVTAO8Y?tag=toolboxtop10-20&linkCode=ll1) | $690.61 | 4.8 | 724 | 87 |  |
 | 3 | [Makita SP6000J](https://www.amazon.com/dp/B00CHN6LCE?tag=toolboxtop10-20&linkCode=ll1) | $519.00 | 4.7 | 714 | 87 |  |
 | 4 | [Evolution R185CCSX](https://www.amazon.com/dp/B07T4CZP31?tag=toolboxtop10-20&linkCode=ll1) | $135.00 | 4.3 | 327 | 85 | Best Budget |
 | 5 | [WEN CT1274](https://www.amazon.com/dp/B0C8LD15YD?tag=toolboxtop10-20&linkCode=ll1) | $161.00 | 4.4 | 312 | 85 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/track-saws.html#B00CHN6L74
 
 Makita XPS01PTJ 36V (18V X2) LXT Brushless Cordless 6-1/2" Plunge Saw Kit, 5.0Ah
 
-Price $699.00, 4.8 stars from 724 Amazon reviews, score 87. 50+/mo.
+Price $690.61, 4.8 stars from 724 Amazon reviews, score 87. 50+/mo.
 
 Makita's cordless 36V plunge saw kit with two 5.0Ah batteries, a brushless motor and automatic speed change, rated 4.8 stars.
 

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/transmission-jacks.csv
 
 ## Quick answer
 
-Our top pick is the Sunex Tools 7796 at $1,266.42, rated 4.6 stars from 143 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Sunex Tools 7796 at $1,266.42, rated 4.6 stars from 143 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Sunex Tools 7796](https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1), $1,266.42, 4.6 stars (143 reviews). A shop-grade jack: an air-powered first stage on the foot pedal, a hydraulic second stage on the hand pump, and four ratcheting saddle arms that grab the oil-pan flange.
 - Best Budget: [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.2 stars (110 reviews). A $110 low-profile jack for cars up on jack stands. It rolls under at 7 inches, lifts to 23, and comes with 2-meter straps to hold the transmission down.
@@ -23,7 +23,7 @@ A transmission jack holds a transmission level while you unbolt it and lower it 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Sunex Tools 7796](https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1) | $1,266.42 | 4.6 | 143 | 90 | Best Overall |
-| 2 | [VEVOR 1,322 lb Telescoping](https://www.amazon.com/dp/B0CLLM96VP?tag=toolboxtop10-20&linkCode=ll1) | $160.17 | 4.2 | 225 | 89 |  |
+| 2 | [VEVOR 1,322 lb Telescoping](https://www.amazon.com/dp/B0CLLM96VP?tag=toolboxtop10-20&linkCode=ll1) | $172.22 | 4.2 | 225 | 89 |  |
 | 3 | [JustSmart Dual Plunger 1,322 lb](https://www.amazon.com/dp/B0DB8JJ2LZ?tag=toolboxtop10-20&linkCode=ll1) | $239.99 | 4.5 | 74 | 89 |  |
 | 4 | [Sunex Tools 7793B](https://www.amazon.com/dp/B00AC8KGV8?tag=toolboxtop10-20&linkCode=ll1) | $1,040.14 | 4.5 | 226 | 86 |  |
 | 5 | [KAFLLA 1,660 lb Telescoping](https://www.amazon.com/dp/B0CJY5R8W3?tag=toolboxtop10-20&linkCode=ll1) | $127.99 | 4.6 | 125 | 84 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/transmission-jacks.html#B0082LTO10
 
 VEVOR Transmission Jack, 1,322 lb Hydraulic Telescoping, High Lift with Foot Pedal
 
-Price $160.17, 4.2 stars from 225 Amazon reviews, score 89. 300+/mo.
+Price $172.22, 4.2 stars from 225 Amazon reviews, score 89. 300+/mo.
 
 The best-selling telescoping transmission jack on Amazon. It lifts 1,322 lb from about 34 to 68 inches with a foot pedal, for cars on a two-post lift.
 

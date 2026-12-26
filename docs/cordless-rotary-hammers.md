@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-rotary-hammers.csv
 
 ## Quick answer
 
-Our top pick is the Seesii EH09P-US at $109.99, rated 4.4 stars from 208 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Seesii EH09P-US at $109.99, rated 4.4 stars from 208 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Seesii EH09P-US](https://www.amazon.com/dp/B0GTJ85MYG?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.4 stars (208 reviews). A complete kit for about $130: 2.5 J brushless hammer, two 4.0Ah batteries, charger, three bits, two chisels, and a case. A good pick for a homeowner who doesn't already own a battery platform.
 - Best Budget: [ACROPOW AC-RH01](https://www.amazon.com/dp/B0F1SGJQJ7?tag=toolboxtop10-20&linkCode=ll1), $76.95, 4.4 stars (151 reviews). A bare tool that runs on DEWALT 20V MAX batteries, for DEWALT owners who drill concrete a few times a year and don't want to pay $259 for the yellow one.
@@ -27,7 +27,7 @@ We ranked 10 cordless SDS-Plus best-sellers on rating, review volume, and featur
 | 2 | [ACROPOW AC-RH01](https://www.amazon.com/dp/B0F1SGJQJ7?tag=toolboxtop10-20&linkCode=ll1) | $76.95 | 4.4 | 151 | 88 | Best Budget |
 | 3 | [Seesii EH09P-US](https://www.amazon.com/dp/B0GTJ85MYG?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.4 | 208 | 87 | Best Overall |
 | 4 | [DEWALT DCH273B](https://www.amazon.com/dp/B00YDZI9BA?tag=toolboxtop10-20&linkCode=ll1) | $262.25 | 4.7 | 3497 | 85 |  |
-| 5 | [Makita XRH06ZB](https://www.amazon.com/dp/B074BLH4Q9?tag=toolboxtop10-20&linkCode=ll1) | $281.75 | 4.7 | 247 | 85 |  |
+| 5 | [Makita XRH06ZB](https://www.amazon.com/dp/B074BLH4Q9?tag=toolboxtop10-20&linkCode=ll1) | $280.55 | 4.7 | 247 | 85 |  |
 | 6 | [MtiolHig 1" SDS-Plus 3J](https://www.amazon.com/dp/B0GVRYCPLD?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.1 | 71 | 84 |  |
 | 7 | [Milwaukee 2912-20](https://www.amazon.com/dp/B09PMSKXRV?tag=toolboxtop10-20&linkCode=ll1) | $294.99 | 4.6 | 652 | 82 | Money No Object |
 | 8 | [Seesii 1-Inch 2.8J](https://www.amazon.com/dp/B0G4W971BT?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.5 | 138 | 82 |  |
@@ -152,7 +152,7 @@ Review: https://toolboxtop10.com/cordless-rotary-hammers.html#B00YDZI9BA
 
 Makita XRH06ZB 18V LXT Sub-Compact Brushless Cordless 11/16" Rotary Hammer, Accepts SDS-Plus Bits, Tool Only
 
-Price $281.75, 4.7 stars from 247 Amazon reviews, score 85.
+Price $280.55, 4.7 stars from 247 Amazon reviews, score 85.
 
 A sub-compact 10-3/4" hammer for overhead and tight-space anchor work on Makita batteries. It's the smallest tool on the list, and the least powerful.
 

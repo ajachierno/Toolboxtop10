@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/oscillating-spindle-sanders.csv
 
 ## Quick answer
 
-Our top pick is the WEN 6524 at $188.49, rated 4.4 stars from 1,455 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the WEN 6524 at $188.49, rated 4.4 stars from 1,455 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1), $188.49, 4.4 stars (1,455 reviews). A belt and spindle combo with a 4 x 24 in. belt, five spindle sizes from 1/2 to 2 inches and a beveling table, with onboard storage for the drums and throat plates. It has far more reviews than any other combo here.
 - Best Budget: [WEN HA5932](https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1), $55.72, 4.5 stars (1,274 reviews). The cheapest sander here and the most versatile: use it handheld on work too big to lift, or clamp it upside down to the bench, with variable speed, four spindles, clamps and an edge guide.

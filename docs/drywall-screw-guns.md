@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/drywall-screw-guns.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCK265D2 at $344, rated 4.4 stars from 421 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the DEWALT DCK265D2 at $344, rated 4.4 stars from 421 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1), $344.00, 4.4 stars (421 reviews). A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.
 - Best Budget: [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1), $98.00, 4.4 stars (369 reviews). A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.
@@ -25,12 +25,12 @@ A drywall screw gun sets every screw at the same depth so you don't tear the pap
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCK265D2](https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1) | $344.00 | 4.4 | 421 | 95 | Best Overall |
 | 2 | [Milwaukee 2866-20](https://www.amazon.com/dp/B01M1UQ7NJ?tag=toolboxtop10-20&linkCode=ll1) | $160.00 | 4.6 | 1457 | 93 |  |
-| 3 | [DEWALT DCF630B](https://www.amazon.com/dp/B0BPY8L57P?tag=toolboxtop10-20&linkCode=ll1) | $124.00 | 4.5 | 2277 | 92 |  |
+| 3 | [DEWALT DCF630B](https://www.amazon.com/dp/B0BPY8L57P?tag=toolboxtop10-20&linkCode=ll1) | $124.01 | 4.5 | 2277 | 92 |  |
 | 4 | [DEWALT DCF630E1](https://www.amazon.com/dp/B0BVXQJW1L?tag=toolboxtop10-20&linkCode=ll1) | $238.00 | 4.6 | 69 | 89 |  |
 | 5 | [RYOBI P225](https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1) | $98.00 | 4.4 | 369 | 87 | Best Budget |
 | 6 | [DEWALT DCF620CM2](https://www.amazon.com/dp/B0858KY2RN?tag=toolboxtop10-20&linkCode=ll1) | $444.00 | 4.5 | 242 | 84 | Money No Object |
-| 7 | [DEWALT DW268](https://www.amazon.com/dp/B0000224J5?tag=toolboxtop10-20&linkCode=ll1) | $197.85 | 4.6 | 180 | 76 |  |
-| 8 | [DEWALT DW276](https://www.amazon.com/dp/B00004RH3X?tag=toolboxtop10-20&linkCode=ll1) | $179.98 | 4.5 | 163 | 74 |  |
+| 7 | [DEWALT DW268](https://www.amazon.com/dp/B0000224J5?tag=toolboxtop10-20&linkCode=ll1) | $194.99 | 4.6 | 180 | 76 |  |
+| 8 | [DEWALT DW276](https://www.amazon.com/dp/B00004RH3X?tag=toolboxtop10-20&linkCode=ll1) | $180.98 | 4.5 | 163 | 74 |  |
 | 9 | [DEWALT DW257](https://www.amazon.com/dp/B00002233W?tag=toolboxtop10-20&linkCode=ll1) | $115.82 | 4.2 | 94 | 68 |  |
 | 10 | [Hoteche P800206A](https://www.amazon.com/dp/B0D69LP496?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 3.8 | 44 | 59 |  |
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B01M1UQ7NJ
 
 DEWALT 20V MAX XR Brushless Drywall Screwgun, Tool Only (DCF630B)
 
-Price $124.00, 4.5 stars from 2277 Amazon reviews, score 92. 1K+/mo.
+Price $124.01, 4.5 stars from 2277 Amazon reviews, score 92. 1K+/mo.
 
 The best-selling and most-reviewed drywall screw gun here: brushless, 2.6 lb, with four modes including PushStart, where the motor only spins when the screw meets the board.
 
@@ -194,7 +194,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B0858KY2RN
 
 DEWALT VSR Versa-Clutch Screw Gun, 6.5-Amp (DW268)
 
-Price $197.85, 4.6 stars from 180 Amazon reviews, score 76.
+Price $194.99, 4.6 stars from 180 Amazon reviews, score 76.
 
 A corded screw gun with DEWALT's Versa-Clutch, which sets torque instead of depth, for metal fastening.
 
@@ -220,7 +220,7 @@ Review: https://toolboxtop10.com/drywall-screw-guns.html#B0000224J5
 
 DEWALT Drywall Screw Gun, Variable Speed Reversible, 6.5-Amp (DW276)
 
-Price $179.98, 4.5 stars from 163 Amazon reviews, score 74.
+Price $180.98, 4.5 stars from 163 Amazon reviews, score 74.
 
 A slower, higher-torque corded screw gun for decks and heavy-gauge steel studs as well as drywall, with a metal gear housing.
 

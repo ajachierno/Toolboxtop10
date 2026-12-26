@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/multitools.csv
 
 ## Quick answer
 
-Our top pick is the Leatherman Wave+ (832533) at $103.95, rated 4.7 stars from 4,710 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Leatherman Wave+ (832533) at $103.95, rated 4.7 stars from 4,710 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1), $103.95, 4.7 stars (4,710 reviews). Leatherman's best-selling all-rounder: 18 tools with blades you can open one-handed from the outside, replaceable wire cutters, spring scissors, locking tools and a 25-year warranty.
 - Best Budget: [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1), $23.97, 4.6 stars (13,471 reviews). A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.
@@ -27,7 +27,7 @@ A multi-tool folds pliers, a knife, screwdrivers and more into one pocket-size t
 | 3 | [PERWIN TR-01](https://www.amazon.com/dp/B09YLPWXTX?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.7 | 2714 | 91 |  |
 | 4 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.6 | 8385 | 90 |  |
 | 5 | [Mossy Oak MO19012](https://www.amazon.com/dp/B084VJFX9M?tag=toolboxtop10-20&linkCode=ll1) | $27.97 | 4.7 | 8308 | 86 |  |
-| 6 | [Gerber 31-003884](https://www.amazon.com/dp/B089WFYM1Z?tag=toolboxtop10-20&linkCode=ll1) | $62.00 | 4.7 | 1956 | 86 |  |
+| 6 | [Gerber 31-003884](https://www.amazon.com/dp/B089WFYM1Z?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.7 | 1956 | 86 |  |
 | 7 | [SOG PP1001-CP](https://www.amazon.com/dp/B077LYXB6B?tag=toolboxtop10-20&linkCode=ll1) | $40.34 | 4.6 | 2102 | 82 |  |
 | 8 | [Gerber 30-001364N](https://www.amazon.com/dp/B07DD69QN3?tag=toolboxtop10-20&linkCode=ll1) | $40.76 | 4.6 | 23955 | 81 |  |
 | 9 | [Gerber 30-000469N](https://www.amazon.com/dp/B006M9NIDO?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 22401 | 81 |  |
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/multitools.html#B084VJFX9M
 
 Gerber Truss 17-in-1 Multitool Pliers, Pocket Knife, MOLLE Sheath, Black
 
-Price $62.00, 4.7 stars from 1956 Amazon reviews, score 86. 5K+/mo.
+Price $64.99, 4.7 stars from 1956 Amazon reviews, score 86. 5K+/mo.
 
 A full-size Gerber with 17 tools, including needle-nose and standard pliers, a saw and both a serrated and a plain blade, with a tool lock and a MOLLE-compatible sheath.
 
@@ -184,7 +184,7 @@ Pros:
 
 Cons:
 
-- $62, about $25 more than the Suspension NXT
+- $64.99, about $25 more than the Suspension NXT
 - No warranty listed
 
 Specs: tools: 17; size: 8.4 oz; extras: Butterfly opening, tool lock, saw, serrated and plain blades, MOLLE sheath

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/moisture-meters.csv
 
 ## Quick answer
 
-Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 551 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 551 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [LASELION MS03](https://www.amazon.com/dp/B0DRVF2ZXQ?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.6 stars (551 reviews). A cheap meter with both modes: pinless for finished surfaces and pins for exact readings in lumber and drywall, plus an ambient temperature readout.
 - Best Budget: [RDINSCOS MT28](https://www.amazon.com/dp/B09BJJX1B8?tag=toolboxtop10-20&linkCode=ll1), $24.65, 4.4 stars (4,115 reviews). A budget pinless meter with a built-in flashlight for crawl spaces, attics and under-sink cabinets.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/staple-guns.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,969 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the WORKPRO W023035 at $25.99, rated 4.5 stars from 6,969 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [WORKPRO W023035](https://www.amazon.com/dp/B087BP39S5?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.5 stars (6,969 reviews). A 6-in-1 gun that takes T50 staples and five other fastener types with no adjustment, a high/low power lever and a handle lock for storage.
 - Best Budget: [THINKWORK W6150](https://www.amazon.com/dp/B0C93X6XPH?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.2 stars (2,075 reviews). A light-duty squeeze stapler for JT21 staples, with 1,600 staples in three sizes, a magnetic staple remover and a handle lock. The gun weighs about 5 oz.
@@ -32,7 +32,7 @@ A manual staple gun fastens fabric, screen, insulation, wire and house wrap with
 | 7 | [Spec Ops Heavy duty](https://www.amazon.com/dp/B089SQYPMC?tag=toolboxtop10-20&linkCode=ll1) | $25.88 | 4.4 | 1118 | 80 |  |
 | 8 | [THINKWORK W6150](https://www.amazon.com/dp/B0C93X6XPH?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.2 | 2075 | 78 | Best Budget |
 | 9 | [Arrow T50](https://www.amazon.com/dp/B00002ND61?tag=toolboxtop10-20&linkCode=ll1) | $19.63 | 4.5 | 5298 | 76 |  |
-| 10 | [CRAFTSMAN CMHT82643](https://www.amazon.com/dp/B0B5VVNZCW?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 1378 | 75 |  |
+| 10 | [CRAFTSMAN CMHT82643](https://www.amazon.com/dp/B0B5VVNZCW?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.4 | 1378 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/staple-guns.html#B00002ND61
 
 CRAFTSMAN Heavy Duty Reverse Squeeze Stapler (CMHT82643)
 
-Price $29.99, 4.4 stars from 1378 Amazon reviews, score 75. 500+/mo.
+Price $31.99, 4.4 stars from 1378 Amazon reviews, score 75. 500+/mo.
 
 A reverse-squeeze heavy-duty stapler: PUSHFIRE puts the leverage over the staple for less kickback and more control, with a pinch-latch bottom load and a lock for storage.
 
@@ -284,7 +284,7 @@ Pros:
 
 - Less kickback
 - Bottom load, locks closed
-- $29.99
+- $31.99
 
 Cons:
 

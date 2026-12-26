@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-shop-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the CRAFTSMAN CMXEVBE17595 at $124.99, rated 4.7 stars from 8,665 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the CRAFTSMAN CMXEVBE17595 at $124.99, rated 4.7 stars from 8,665 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [CRAFTSMAN CMXEVBE17595](https://www.amazon.com/dp/B07H84CNG9?tag=toolboxtop10-20&linkCode=ll1), $124.99, 4.7 stars (8,665 reviews). The big garage vac: 16 gallons, 6.5 peak HP, a 2-1/2 in. hose, and an oversized drain for flooded basements. It's 26 lb and needs floor space, but it swallows sawdust and water that would choke a small vac.
 - Best Budget: [STANLEY SL18116P](https://www.amazon.com/dp/B00IS94BWS?tag=toolboxtop10-20&linkCode=ll1), $57.39, 4.6 stars (14,691 reviews). The most-reviewed shop vac on Amazon: a 6-gallon, 4 peak HP vac with a rear blower port for under $60. It suits garage, car, and small-shop cleanup where you don't need a big tank.
@@ -31,7 +31,7 @@ A shop vac picks up sawdust, drywall dust, water, and whatever else would wreck 
 | 7 | [Vacmaster VBVB611PF 1101](https://www.amazon.com/dp/B0989THQLK?tag=toolboxtop10-20&linkCode=ll1) | $78.97 | 4.5 | 2324 | 82 |  |
 | 8 | [Shop-Vac 5922805](https://www.amazon.com/dp/B0DF93DC4H?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.5 | 609 | 82 |  |
 | 9 | [Vacmaster VOC508S 1101](https://www.amazon.com/dp/B08P1M8NX2?tag=toolboxtop10-20&linkCode=ll1) | $67.48 | 4.5 | 3095 | 78 |  |
-| 10 | [Amazon Basics VO407S](https://www.amazon.com/dp/B09T3W8VSY?tag=toolboxtop10-20&linkCode=ll1) | $58.49 | 4.4 | 2852 | 78 |  |
+| 10 | [Amazon Basics VO407S](https://www.amazon.com/dp/B09T3W8VSY?tag=toolboxtop10-20&linkCode=ll1) | $65.99 | 4.4 | 2852 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/corded-shop-vacuums.html#B08P1M8NX2
 
 Amazon Basics Wet Dry Shop Vacuum Cleaner, 4 Gallon, 3 Peak HP, Stainless Steel
 
-Price $58.49, 4.4 stars from 2852 Amazon reviews, score 78. 2K+/mo.
+Price $65.99, 4.4 stars from 2852 Amazon reviews, score 78. 2K+/mo.
 
 A 4-gallon stainless vac with a locking hose, a cloth dry filter, and a foam wet filter. It's a solid home and garage vac and one of the category's biggest sellers.
 
@@ -337,6 +337,7 @@ Stainless tanks resist dents and cost a little more. Poly tanks are lighter, can
 
 ## What changed
 
+- 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics VO407S rose from $58.49 to $65.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DXV12P dropped from $119 to $109.
 - 2026-12-14: Full audit: all 10 picks and the avoid kept. Prices and ratings re-checked.

@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/loppers.csv
 
 ## Quick answer
 
-Our top pick is the Spear & Jackson 8290RS at $60.49, rated 4.6 stars from 5,289 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Spear & Jackson 8290RS at $60.79, rated 4.6 stars from 5,289 Amazon reviews (prices checked Dec 26, 2026).
 
-- Best Overall: [Spear & Jackson 8290RS](https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1), $60.49, 4.6 stars (5,289 reviews). A ratchet anvil lopper with aluminum handles that extend from 28 to 40-1/2 inches. The ratchet takes a thick cut in short steps, and Spear & Jackson backs it for 10 years.
+- Best Overall: [Spear & Jackson 8290RS](https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1), $60.79, 4.6 stars (5,289 reviews). A ratchet anvil lopper with aluminum handles that extend from 28 to 40-1/2 inches. The ratchet takes a thick cut in short steps, and Spear & Jackson backs it for 10 years.
 - Best Budget: [GARTOL HA949](https://www.amazon.com/dp/B0GDXFB8BG?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.5 stars (1,747 reviews). An extendable bypass lopper with gear-driven cutting, rated for live branches up to 2 inches. The aluminum handles lock in five positions from 26 to 36 inches.
 - Money No Object: [FELCO F211-60](https://www.amazon.com/dp/B078771XHF?tag=toolboxtop10-20&linkCode=ll1), $83.98, 4.6 stars (410 reviews). A Swiss-made 24-inch bypass lopper with aluminum handles, carbon steel blades and a micrometric adjustment. Every part can be replaced.
 - Skip: AIRAJ PRO 616c91f. The listing can't say which kind of lopper it is: the title calls it an anvil lopper, the spec table says bypass, and buyers rate it 3.7 stars.
@@ -23,7 +23,7 @@ Loppers handle the branches that are too thick for hand pruners and too thin to 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Spear & Jackson 8290RS](https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1) | $60.49 | 4.6 | 5289 | 96 | Best Overall |
+| 1 | [Spear & Jackson 8290RS](https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1) | $60.79 | 4.6 | 5289 | 96 | Best Overall |
 | 2 | [Fiskars 394801-1003](https://www.amazon.com/dp/B00QMWETPM?tag=toolboxtop10-20&linkCode=ll1) | $42.43 | 4.6 | 7519 | 93 |  |
 | 3 | [GARTOL HA949](https://www.amazon.com/dp/B0GDXFB8BG?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.5 | 1747 | 92 | Best Budget |
 | 4 | [TABOR TOOLS GG12A](https://www.amazon.com/dp/B01E5NQ2U4?tag=toolboxtop10-20&linkCode=ll1) | $52.90 | 4.8 | 5502 | 91 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Spear & Jackson 8290RS Razorsharp Heavy Duty Telescopic Ratchet Anvil Loppers, Extendable 40 1/2" Handles
 
-Price $60.49, 4.6 stars from 5289 Amazon reviews, score 96. 50+/mo.
+Price $60.79, 4.6 stars from 5289 Amazon reviews, score 96. 50+/mo.
 
 A ratchet anvil lopper with aluminum handles that extend from 28 to 40-1/2 inches. The ratchet takes a thick cut in short steps, and Spear & Jackson backs it for 10 years.
 

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/sewer-inspection-cameras.csv
 
 ## Quick answer
 
-Our top pick is the ChoosePRO HD1080P 100 ft at $254.99, rated 4.2 stars from 135 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the ChoosePRO HD1080P 100 ft at $254.99, rated 4.2 stars from 135 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [ChoosePRO HD1080P 100 ft](https://www.amazon.com/dp/B0FFGFV5J8?tag=toolboxtop10-20&linkCode=ll1), $254.99, 4.2 stars (135 reviews). The most-reviewed dedicated sewer camera we found, with a 4.3-star average. A 1080p head, a 7-inch screen that clamps to the reel, and a twist-lock reel brake that's easier to use than the usual thumb screws.
 - Best Budget: [VEVOR 98 ft Sewer Camera](https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1), $219.90, 4.0 stars (135 reviews). The cheapest real sewer camera with a solid review count. It records to a 16GB card and has distance markings on a 98-foot fiberglass cable.

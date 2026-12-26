@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/battery-chargers.csv
 
 ## Quick answer
 
-Our top pick is the NOCO GENIUS5 at $69.95, rated 4.6 stars from 21,652 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the NOCO GENIUS5 at $69.95, rated 4.6 stars from 21,652 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [NOCO GENIUS5](https://www.amazon.com/dp/B07W8KJH44?tag=toolboxtop10-20&linkCode=ll1), $69.95, 4.6 stars (21,652 reviews). The all-rounder: 5 amps is enough to charge a flat car battery overnight and gentle enough to maintain one all winter. It handles lead-acid and lithium, 6V and 12V, and adjusts for temperature.
 - Best Budget: [NOCO GENIUS1](https://www.amazon.com/dp/B07W46BX31?tag=toolboxtop10-20&linkCode=ll1), $29.95, 4.4 stars (64,750 reviews). The best-selling and most-reviewed charger here: a small 1-amp maintainer for keeping a stored car, motorcycle, mower or boat battery topped up, lithium included.

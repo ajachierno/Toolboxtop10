@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-compressor-hoses.csv
 
 ## Quick answer
 
-Our top pick is the YOTOO 3/8 x 50 coupler at $29.99, rated 4.7 stars from 2,478 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the YOTOO 3/8 x 50 coupler at $29.99, rated 4.7 stars from 2,478 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [YOTOO 3/8 x 50 coupler](https://www.amazon.com/dp/B07TV2F4YC?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.7 stars (2,478 reviews). A 3/8-inch hybrid hose with an industrial quick coupler already installed, rated 300 PSI with a 1,200 PSI burst, and 4.7 stars on 2,478 reviews.
 - Best Budget: [JOROY 3/8 x 50](https://www.amazon.com/dp/B095PG6J9K?tag=toolboxtop10-20&linkCode=ll1), $25.18, 4.5 stars (1,163 reviews). A 3/8-inch three-layer hybrid hose with a coupler and plug installed, for about $25.

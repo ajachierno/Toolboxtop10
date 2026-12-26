@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tool-bags.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWST560104 at $82.96, rated 4.8 stars from 721 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the DEWALT DWST560104 at $82.96, rated 4.8 stars from 721 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [DEWALT DWST560104](https://www.amazon.com/dp/B0BWSPLN9S?tag=toolboxtop10-20&linkCode=ll1), $82.96, 4.8 stars (721 reviews). DEWALT's large jobsite bag: 33 pockets including one sized for a drill and battery, an IP54 water-resistant zippered compartment, a waterproof hard base and a hi-vis yellow lining so tools are easy to spot.
 - Best Budget: [WORKPRO W136007A](https://www.amazon.com/dp/B017SODKZ2?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.7 stars (17,084 reviews). A wide-mouth zippered bag on a molded waterproof base, with a metal frame that holds the opening wide. 16,000+ reviews at 4.7 stars and a 2-year warranty for about $26.
@@ -29,7 +29,7 @@ We pulled the best-selling tool bags on Amazon — open-top totes, zippered tech
 | 4 | [WORKPRO 18 in Open Top](https://www.amazon.com/dp/B09P4Y2VK5?tag=toolboxtop10-20&linkCode=ll1) | $25.98 | 4.7 | 4786 | 92 |  |
 | 5 | [UUP TB01-BLGN-01](https://www.amazon.com/dp/B0D2RH3NHK?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.7 | 1730 | 91 |  |
 | 6 | [Amazon Basics 12 in, 16-pocket](https://www.amazon.com/dp/B0788C34VB?tag=toolboxtop10-20&linkCode=ll1) | $15.74 | 4.7 | 11365 | 88 |  |
-| 7 | [CLC 1539](https://www.amazon.com/dp/B000EDTSZG?tag=toolboxtop10-20&linkCode=ll1) | $100.00 | 4.7 | 2682 | 88 |  |
+| 7 | [CLC 1539](https://www.amazon.com/dp/B000EDTSZG?tag=toolboxtop10-20&linkCode=ll1) | $103.30 | 4.7 | 2682 | 88 |  |
 | 8 | [Veitorld STB-03](https://www.amazon.com/dp/B0HD779YBS?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.4 | 594 | 88 |  |
 | 9 | [Carhartt Utility Medium 14 in](https://www.amazon.com/dp/B0CVSF9NPM?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 4.6 | 283 | 87 |  |
 | 10 | [AWP 1L-20015](https://www.amazon.com/dp/B097CQ7RLY?tag=toolboxtop10-20&linkCode=ll1) | $12.91 | 4.7 | 2264 | 85 |  |
@@ -200,7 +200,7 @@ Review: https://toolboxtop10.com/tool-bags.html#B0788C34VB
 
 CLC Custom Leathercraft 1539 Multi-Compartment 50-Pocket Tool Bag
 
-Price $100.00, 4.7 stars from 2682 Amazon reviews, score 88. 400+/mo.
+Price $103.30, 4.7 stars from 2682 Amazon reviews, score 88. 400+/mo.
 
 The tradesperson's default. Fifty pockets around a big zippered center that swallows power tools — the bag most pros reach for first.
 

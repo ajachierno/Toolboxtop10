@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/corded-leaf-blowers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BV6000 at $99, rated 4.2 stars from 6,199 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the BLACK+DECKER BV6000 at $99, rated 4.2 stars from 6,199 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [BLACK+DECKER BV6000](https://www.amazon.com/dp/B00FREQC10?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.2 stars (6,199 reviews). A 12-amp 3-in-1 with a metal fan that resists clogging when mulching, 250 mph air speed and two speeds. It ships with a reusable bag and two disposable bags you can tie off and throw away.
-- Best Budget: [Sun Joe SBJ597E](https://www.amazon.com/dp/B01M3UK0VY?tag=toolboxtop10-20&linkCode=ll1), $32.97, 4.6 stars (32,334 reviews). The cheapest blower on this list and the most reviewed, with 32,300+ ratings at 4.6 stars. It moves 260 CFM, more than the BLACK+DECKER LB700, at 3.9 lb.
+- Best Budget: [Sun Joe SBJ597E](https://www.amazon.com/dp/B01M3UK0VY?tag=toolboxtop10-20&linkCode=ll1), $32.35, 4.6 stars (32,334 reviews). The cheapest blower on this list and the most reviewed, with 32,300+ ratings at 4.6 stars. It moves 260 CFM, more than the BLACK+DECKER LB700, at 3.9 lb.
 - Skip: Generic 3000W turbine. A no-name corded blower that claims 3,000 watts. A standard 15-amp, 120-volt household outlet tops out around 1,800 watts, so the headline number can't be true, and the listing also describes a lithium-ion battery on a corded tool.
 
 A corded leaf blower runs as long as the outlet does, weighs less than a battery model with the same airflow, and costs less. We ranked 10 best-sellers from WORX, BLACK+DECKER, Sun Joe and CRAFTSMAN on rating, review volume and features (400 CFM or more, a speed control, and a vacuum/mulcher mode). Compare CFM first: it says how much air moves, while MPH only says how fast. None of them comes with the outdoor extension cord you'll need.
@@ -23,14 +23,14 @@ A corded leaf blower runs as long as the outlet does, weighs less than a battery
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [BLACK+DECKER BV6000](https://www.amazon.com/dp/B00FREQC10?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.2 | 6199 | 93 | Best Overall |
-| 2 | [WORX WG512](https://www.amazon.com/dp/B07PGX4SXW?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.1 | 7457 | 92 |  |
+| 2 | [WORX WG512](https://www.amazon.com/dp/B07PGX4SXW?tag=toolboxtop10-20&linkCode=ll1) | $90.99 | 4.1 | 7457 | 92 |  |
 | 3 | [BLACK+DECKER BEBL7000](https://www.amazon.com/dp/B07253C39S?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.1 | 6575 | 92 |  |
 | 4 | [WORX WG520](https://www.amazon.com/dp/B01B79BD6C?tag=toolboxtop10-20&linkCode=ll1) | $75.27 | 4.7 | 12737 | 91 |  |
 | 5 | [BLACK+DECKER BEBL750](https://www.amazon.com/dp/B07JL9PZH2?tag=toolboxtop10-20&linkCode=ll1) | $69.00 | 4.7 | 2449 | 91 |  |
 | 6 | [WORX WG509](https://www.amazon.com/dp/B00MN4YCKK?tag=toolboxtop10-20&linkCode=ll1) | $76.99 | 4.1 | 12182 | 85 |  |
 | 7 | [Sun Joe SBJ601E](https://www.amazon.com/dp/B01BJ2YRPQ?tag=toolboxtop10-20&linkCode=ll1) | $45.97 | 4.4 | 3252 | 82 |  |
 | 8 | [CRAFTSMAN CMEBL700](https://www.amazon.com/dp/B07D9H8WXW?tag=toolboxtop10-20&linkCode=ll1) | $106.99 | 4.2 | 1591 | 79 |  |
-| 9 | [Sun Joe SBJ597E](https://www.amazon.com/dp/B01M3UK0VY?tag=toolboxtop10-20&linkCode=ll1) | $32.97 | 4.6 | 32334 | 76 | Best Budget |
+| 9 | [Sun Joe SBJ597E](https://www.amazon.com/dp/B01M3UK0VY?tag=toolboxtop10-20&linkCode=ll1) | $32.35 | 4.6 | 32334 | 76 | Best Budget |
 | 10 | [BLACK+DECKER LB700](https://www.amazon.com/dp/B01HIGWCQI?tag=toolboxtop10-20&linkCode=ll1) | $45.00 | 4.6 | 30672 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/corded-leaf-blowers.html#B00FREQC10
 
 WORX Trivac 3-in-1 Leaf Blower/Vacuum/Mulcher, 600 CFM (WG512)
 
-Price $79.99, 4.1 stars from 7457 Amazon reviews, score 92. 4K+/mo.
+Price $90.99, 4.1 stars from 7457 Amazon reviews, score 92. 4K+/mo.
 
 The highest-airflow 3-in-1 here: 600 CFM, a 50 L bag and a 16:1 mulch ratio. It trades air speed for volume, so it pushes big dry piles well but is slower on wet, stuck leaves.
 
@@ -84,7 +84,7 @@ Cons:
 
 - 70-75 mph air speed, the lowest on this list
 - Listing gives both 70 and 75 mph
-- $79.99
+- $90.99
 
 Specs: cfm: 600 CFM; mph: 70-75 mph; amps: 12 A; weight: 9.1 lb; extras: 50 L bag, 16:1 mulch ratio, flip-lever mode switch
 
@@ -258,7 +258,7 @@ Review: https://toolboxtop10.com/corded-leaf-blowers.html#B07D9H8WXW
 
 Sun Joe 6-Amp Corded Electric Leaf Blower (SBJ597E)
 
-Price $32.97, 4.6 stars from 32334 Amazon reviews, score 76. 400+/mo.
+Price $32.35, 4.6 stars from 32334 Amazon reviews, score 76. 400+/mo.
 
 The cheapest blower on this list and the most reviewed, with 32,300+ ratings at 4.6 stars. It moves 260 CFM, more than the BLACK+DECKER LB700, at 3.9 lb.
 
@@ -266,7 +266,7 @@ Best for: Patios, steps, sidewalks and small yards on a tight budget.
 
 Pros:
 
-- Lowest price here at $32.97
+- Lowest price here at $32.35
 - 32,300+ reviews at 4.6 stars
 - 3.9 lb
 - More airflow than the LB700 for less money
@@ -349,6 +349,7 @@ Only on 3-in-1 models you use to vacuum a lot. A backpack bag moves the weight o
 
 ## What changed
 
+- 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG512 rose from $79.99 to $90.99.
 - 2026-12-25: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER LB700 dropped from $49 to $45.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG520 dropped from $89.99 to $75.27.

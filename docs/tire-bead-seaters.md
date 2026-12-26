@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tire-bead-seaters.csv
 
 ## Quick answer
 
-Our top pick is the TOOLUXE 30007L at $91.13, rated 4.6 stars from 892 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the TOOLUXE 30007L at $91.13, rated 4.6 stars from 892 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [TOOLUXE 30007L](https://www.amazon.com/dp/B007SWZ7EC?tag=toolboxtop10-20&linkCode=ll1), $91.13, 4.6 stars (892 reviews). A CE-approved steel tank with an automatic safety valve and a lipped metal barrel, rated 4.6 stars across nearly 900 reviews.
 - Best Budget: [VEVOR XJC-019](https://www.amazon.com/dp/B0CB8M75GC?tag=toolboxtop10-20&linkCode=ll1), $65.90, 4.5 stars (853 reviews). The best-selling bead seater we found. A 5-gallon aluminum tank with a liquid-damped gauge, a safety valve that vents above 135 to 145 psi, and a long duck-bill barrel.
@@ -27,7 +27,7 @@ A bead seater stores a tank of compressed air and dumps it into the gap between 
 | 2 | [VEVOR XJC-026](https://www.amazon.com/dp/B0CB8NGFCR?tag=toolboxtop10-20&linkCode=ll1) | $122.09 | 4.5 | 853 | 90 |  |
 | 3 | [VEVOR XJC-019](https://www.amazon.com/dp/B0CB8M75GC?tag=toolboxtop10-20&linkCode=ll1) | $65.90 | 4.5 | 853 | 86 | Best Budget |
 | 4 | [TUFFIOM 5 Gallon Bead Seater](https://www.amazon.com/dp/B0836ZWJ6V?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.5 | 559 | 86 |  |
-| 5 | [Tire Service Equipment CH-5](https://www.amazon.com/dp/B000VNHWUM?tag=toolboxtop10-20&linkCode=ll1) | $225.00 | 4.6 | 346 | 82 |  |
+| 5 | [Tire Service Equipment CH-5](https://www.amazon.com/dp/B000VNHWUM?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.6 | 346 | 82 |  |
 | 6 | [XtremepowerUS 12L Handheld](https://www.amazon.com/dp/B0D84J33T2?tag=toolboxtop10-20&linkCode=ll1) | $109.95 | 4.1 | 735 | 80 |  |
 | 7 | [Mallofusa 2039MU007](https://www.amazon.com/dp/B075431DKH?tag=toolboxtop10-20&linkCode=ll1) | $77.96 | 4.4 | 1163 | 79 |  |
 | 8 | [higehio 5 Gallon](https://www.amazon.com/dp/B0C5WLHV48?tag=toolboxtop10-20&linkCode=ll1) | $65.99 | 4.3 | 72 | 77 |  |
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/tire-bead-seaters.html#B0836ZWJ6V
 
 TSI Cheetah Bead Seating Tool, 5 Gallon, CH-5
 
-Price $225.00, 4.6 stars from 346 Amazon reviews, score 82. 50+/mo.
+Price $219.99, 4.6 stars from 346 Amazon reviews, score 82. 50+/mo.
 
 The Cheetah is the bead seater tire shops have used for years. A 5-gallon ASME-certified steel tank, and nothing else to go wrong.
 
@@ -158,7 +158,7 @@ Pros:
 
 Cons:
 
-- $225, more than three times the imports
+- $219.99, more than three times the imports
 - Bare listing: no gauge, safety valve, or pressure figures published
 
 Specs: tank: 5 gal, ASME-certified steel; tires: Car to truck

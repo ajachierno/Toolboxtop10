@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-impact-drivers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,952 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,952 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [DEWALT DCF787D1](https://www.amazon.com/dp/B0BV17VLYG?tag=toolboxtop10-20&linkCode=ll1), $98.99, 4.8 stars (1,952 reviews). The one to buy if you're starting fresh. Brushless DEWALT power, 4.8 stars, and it comes with a battery and charger so you can work the day it arrives.
 - Best Budget: [AVID POWER Impact Kit](https://www.amazon.com/dp/B0FQNW74FL?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.4 stars (1,892 reviews). The value champ. A brushless, two-speed impact driver with the highest torque rating of the budget kits, a battery, charger, and sockets — all for around $40.
@@ -24,7 +24,7 @@ An impact driver is the tool you reach for when a drill starts to stall: it adds
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Milwaukee 3453-20](https://www.amazon.com/dp/B0BPD1C7S2?tag=toolboxtop10-20&linkCode=ll1) | $95.99 | 4.8 | 1903 | 95 |  |
-| 2 | [DEWALT DCF845B](https://www.amazon.com/dp/B0BQCWH5KF?tag=toolboxtop10-20&linkCode=ll1) | $114.00 | 4.7 | 3357 | 94 |  |
+| 2 | [DEWALT DCF845B](https://www.amazon.com/dp/B0BQCWH5KF?tag=toolboxtop10-20&linkCode=ll1) | $113.71 | 4.7 | 3357 | 94 |  |
 | 3 | [DEWALT DCF787D1](https://www.amazon.com/dp/B0BV17VLYG?tag=toolboxtop10-20&linkCode=ll1) | $98.99 | 4.8 | 1952 | 94 | Best Overall |
 | 4 | [GoYwato CID-300-Y](https://www.amazon.com/dp/B0FT2SDD5F?tag=toolboxtop10-20&linkCode=ll1) | $62.09 | 4.5 | 380 | 94 |  |
 | 5 | [AVID POWER Impact Kit](https://www.amazon.com/dp/B0FQNW74FL?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 1892 | 92 | Best Budget |
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/cordless-impact-drivers.html#B0BPD1C7S2
 
 DEWALT DCF845B 20V MAX XR 3-Speed Impact Driver (tool only)
 
-Price $114.00, 4.7 stars from 3357 Amazon reviews, score 94. 3K+/mo.
+Price $113.71, 4.7 stars from 3357 Amazon reviews, score 94. 3K+/mo.
 
 The one pros pick: XR brushless, 1,825 in-lbs, and a 3-speed selector. Just remember it's bare — you'll need a 20V battery.
 

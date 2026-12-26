@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-combo-kits.csv
 
 ## Quick answer
 
-Our top pick is the Milwaukee 2892-22CT at $262, rated 4.6 stars from 1,018 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Milwaukee 2892-22CT at $262, rated 4.6 stars from 1,018 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Milwaukee 2892-22CT](https://www.amazon.com/dp/B07JND2WZ9?tag=toolboxtop10-20&linkCode=ll1), $262.00, 4.6 stars (1,018 reviews). Milwaukee's compact brushless M18 pair: a 1/2-inch drill/driver and a 1/4-inch impact driver with two 2Ah batteries, a charger that also takes M12 packs, and a carrying case.
 - Best Budget: [Greenworks CK321](https://www.amazon.com/dp/B0F91652KM?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.6 stars (277 reviews). A brushless kit with a 400 in-lb drill and a 1,950 in-lb impact driver, plus two batteries that also work as USB-C power banks.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rolling-tool-carts.csv
 
 ## Quick answer
 
-Our top pick is the ELAFROS UDT252-2 at $109.99, rated 4.8 stars from 1,078 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the ELAFROS UDT252-2 at $109.99, rated 4.8 stars from 1,078 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [ELAFROS UDT252-2](https://www.amazon.com/dp/B09XB5Z5QT?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.8 stars (1,078 reviews). The best-rated cart here at 4.8 stars: a 550 lb polypropylene cart with four swivel casters (two lock), rubber-wrapped wheels and a storage compartment in the handle.
 - Best Budget: [Pelnuies 3-tier with drawer](https://www.amazon.com/dp/B0CS39GL1D?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.2 stars (189 reviews). The cheapest cart on the page: a cold-rolled steel 3-tier cart with a lockable sliding drawer, side hanging holes and two braking wheels, rated for 400 lbs.

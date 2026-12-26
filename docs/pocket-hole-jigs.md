@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pocket-hole-jigs.csv
 
 ## Quick answer
 
-Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,965 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,965 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Kreg KPHJ720PRO](https://www.amazon.com/dp/B08BQC8TGZ?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.8 stars (2,965 reviews). Kreg's 720PRO benchtop jig, with a clamp that sets itself to the board and an anti-slip drill guide, plus the bit, driver and screws to start.
 - Best Budget: [TBVHOMM PT-XKGDQM](https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.2 stars (1,479 reviews). A budget copy of the portable-jig idea that includes the clamp: nine positions, an 11-inch C-clamp held by magnets, a step bit and 20 screws.

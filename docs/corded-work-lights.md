@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-work-lights.csv
 
 ## Quick answer
 
-Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.4 stars from 200 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.4 stars from 200 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Szwbee 4-head tripod](https://www.amazon.com/dp/B0FCF85D97?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.4 stars (200 reviews). A 4-head, 280 W IP66 tripod light with a remote that switches it on and off, dims it and changes color temperature from warm 3000K to daylight 6500K. The heads detach.
 - Best Budget: [Wufoty 2-head tripod](https://www.amazon.com/dp/B0D3HZP3B9?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.6 stars (507 reviews). Tied for the best rating here: a 2-head stand light with heads that rotate 360°.

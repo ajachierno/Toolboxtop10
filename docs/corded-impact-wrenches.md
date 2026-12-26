@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-impact-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the CRAFTSMAN CMEF901 at $129, rated 4.6 stars from 725 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the CRAFTSMAN CMEF901 at $129, rated 4.6 stars from 725 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [CRAFTSMAN CMEF901](https://www.amazon.com/dp/B07QH3MBQ2?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.6 stars (725 reviews). The best corded impact wrench you can buy new right now. 450 ft-lbs from a wall outlet, a hog-ring anvil, a variable-speed trigger, and 725 reviews at 4.6 stars. It costs more than the off-brand 7.5-amp wrenches, and the brand and track record are what you're paying for.
 - Best Budget: [Eastvolt 800W](https://www.amazon.com/dp/B08K9MRX8Q?tag=toolboxtop10-20&linkCode=ll1), $42.99, 4.2 stars (1,234 reviews). The value pick: a genuine 7.5-amp corded impact wrench for about $43, rated for 450 ft-lbs, with 1,200 reviews behind it. It plugs into the wall and breaks loose lug nuts for a third of the CRAFTSMAN's price.
@@ -29,7 +29,7 @@ Quick note on names: there is no such thing as a corded impact driver — the im
 | 5 | [Wagan EL2257](https://www.amazon.com/dp/B0038KNJQ6?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.0 | 1344 | 85 |  |
 | 6 | [WEN 49439](https://www.amazon.com/dp/B0CLFJG2ZH?tag=toolboxtop10-20&linkCode=ll1) | $50.16 | 4.2 | 57 | 84 |  |
 | 7 | [EVERDRAGON IW-03](https://www.amazon.com/dp/B085X916JX?tag=toolboxtop10-20&linkCode=ll1) | $76.99 | 4.1 | 130 | 83 |  |
-| 8 | [K Tool International 81380A](https://www.amazon.com/dp/B07CZR2YH8?tag=toolboxtop10-20&linkCode=ll1) | $46.52 | 5.0 | 6 | 78 |  |
+| 8 | [K Tool International 81380A](https://www.amazon.com/dp/B07CZR2YH8?tag=toolboxtop10-20&linkCode=ll1) | $44.86 | 5.0 | 6 | 78 |  |
 | 9 | [Makita TW0350](https://www.amazon.com/dp/B000140B5O?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 3.9 | 70 | 72 |  |
 | 10 | [DEKOPRO 4A](https://www.amazon.com/dp/B0H1QMXBBS?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 3.7 | 24 | 68 |  |
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/corded-impact-wrenches.html#B085X916JX
 
 K Tool 81380A 1/2" Electric Impact Wrench
 
-Price $46.52, 5.0 stars from 6 Amazon reviews, score 78. 50+/mo.
+Price $44.86, 5.0 stars from 6 Amazon reviews, score 78. 50+/mo.
 
 From K Tool International, a real automotive tool brand. A straightforward corded 1/2-inch impact wrench at the low end of the price range — newer to Amazon, but a legitimate name in the trade.
 

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mini-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,350 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,350 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [SEESII M8 Max](https://www.amazon.com/dp/B0G7DY678V?tag=toolboxtop10-20&linkCode=ll1), $49.98, 4.4 stars (4,350 reviews). SEESII's step-up mini saw: brushless, an auto oiler, both bar sizes and two batteries at 3.2 lb.
 - Best Budget: [Tietoc MNCS-118](https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.4 stars (23,310 reviews). The most-reviewed mini saw here, with 23,310 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $29.99.

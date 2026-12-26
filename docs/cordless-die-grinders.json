@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-25",
-  "lead": "Our top pick is the Milwaukee 2984-20 at $246.99, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 25, 2026).",
+  "as_of": "2026-12-26",
+  "lead": "Our top pick is the Milwaukee 2984-20 at $239.90, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0C2JRG2MZ",
     "name": "Milwaukee 2984-20",
-    "price": 246.99,
+    "price": 239.9,
     "rating": 4.5,
     "reviews_count": 195,
     "reason": "An 18V FUEL die grinder with a brake that stops the bit fast, a paddle switch and five speeds, for heavy grinding.",
@@ -74,7 +74,7 @@
    "name": "Milwaukee M18 FUEL Braking Die Grinder, Paddle Switch, ONE-KEY, Tool Only (2984-20)",
    "brand": "Milwaukee",
    "model": "2984-20",
-   "price": 246.99,
+   "price": 239.9,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 195,
@@ -155,7 +155,7 @@
    "name": "DEWALT 20V MAX Brushless Variable Speed Die Grinder, Tool Only (DCG426B)",
    "brand": "DEWALT",
    "model": "DCG426B",
-   "price": 179.94,
+   "price": 160.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2708,
@@ -194,7 +194,7 @@
    "name": "Milwaukee M12 FUEL 1/4\" Straight Die Grinder, Tool Only (2486-20)",
    "brand": "Milwaukee",
    "model": "2486-20",
-   "price": 194.65,
+   "price": 189.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 210,
@@ -274,7 +274,7 @@
    "name": "Milwaukee M12 FUEL 1/4\" Right Angle Die Grinder Kit with 2 Batteries (3485-22)",
    "brand": "Milwaukee",
    "model": "3485-22",
-   "price": 305.0,
+   "price": 299.98,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 91,
@@ -392,7 +392,7 @@
    "name": "Makita XDG01Z 18V LXT 1/4\" Die Grinder, Tool Only",
    "brand": "Makita",
    "model": "XDG01Z",
-   "price": 214.99,
+   "price": 215.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 266,
@@ -512,6 +512,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-26",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCG426B dropped from $179.94 to $160."
+  },
   {
    "date": "2026-12-25",
    "note": "Replaced the SEESII DG21 Pro, which Amazon lists as currently unavailable, with the Bosch GWG12V-20SB23 right-angle kit ($259). The DEWALT DCG426B rose from $153.01 to $179.94."

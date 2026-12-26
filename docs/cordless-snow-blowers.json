@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-25",
-  "lead": "Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,153 Amazon reviews (prices checked Dec 25, 2026).",
+  "as_of": "2026-12-26",
+  "lead": "Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,153 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -46,7 +46,7 @@
     "label": "Best Budget",
     "asin": "B0HKW8FWSS",
     "name": "Vibekio CSS012-120",
-    "price": 159.99,
+    "price": 99.99,
     "rating": 4.4,
     "reviews_count": 396,
     "reason": "The cheapest kit on the list: an 11.5 lb brushless shovel with a 4.0Ah battery that charges in about 1.5 hours.",
@@ -210,7 +210,7 @@
    "name": "Vibekio 20V 12-Inch Cordless Snow Shovel with Brushless Motor, 1200W, 4.0Ah Battery and Charger",
    "brand": "Vibekio",
    "model": "CSS012-120",
-   "price": 159.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 396,
@@ -220,7 +220,7 @@
    "bought_last_month": "1K+/mo",
    "verdict": "The cheapest kit on the list: an 11.5 lb brushless shovel with a 4.0Ah battery that charges in about 1.5 hours.",
    "pros": [
-    "$159.99 with battery and charger",
+    "$99.99 with battery and charger",
     "Brushless motor, 25 min listed runtime",
     "Dual-button safety start"
    ],
@@ -336,7 +336,7 @@
    "name": "WORX 40V 20\" Brushless Cordless Snow Blower, (2) 20V 6.0Ah PowerShare Batteries and Charger (WG461)",
    "brand": "WORX",
    "model": "WG461",
-   "price": 369.99,
+   "price": 419.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 29,
@@ -352,7 +352,7 @@
    ],
    "cons": [
     "Only 29 ratings so far",
-    "$369.99"
+    "$419.99"
    ],
    "specs": {
     "type": "Single-stage, 20 in",
@@ -545,6 +545,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-26",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Vibekio CSS012-120 dropped from $159.99 to $99.99; the WORX WG461 rose from $369.99 to $419.99."
+  },
   {
    "date": "2026-12-25",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Vibekio CSS012-120 rose from $99.98 to $159.99."

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-car-polishers.csv
 
 ## Quick answer
 
-Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 680 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the SPTA LD601US-MIX at $63.15, rated 4.4 stars from 680 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [SPTA LD601US-MIX](https://www.amazon.com/dp/B09QPQN84R?tag=toolboxtop10-20&linkCode=ll1), $63.15, 4.4 stars (680 reviews). A brushless 8 mm dual-action kit with 5- and 6-inch backing plates, foam and microfiber pads and two batteries, from the maker of the corded SPTA DA kit we also rank.
 - Best Budget: [Protmex 21V polisher (Deep Blue)](https://www.amazon.com/dp/B0HT3GWVW9?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.3 stars (3,268 reviews). Protmex's 21V orbital kit in its 2026 version, now the top organic result for cordless car polisher on Amazon. It carries the same 3,268 reviews as the earlier listing, with a copper motor and temperature protection.

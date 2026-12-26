@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wire-strippers.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,292 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,292 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Klein Tools 11063W](https://www.amazon.com/dp/B00BC39YFQ?tag=toolboxtop10-20&linkCode=ll1), $30.97, 4.8 stars (11,292 reviews). A heavy-duty automatic stripper with a cast alloy body that strips 8-20 AWG solid wire in one squeeze and rates 4.8 stars.
 - Best Budget: [haisstronica HX1519](https://www.amazon.com/dp/B0B2NWK1QX?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.6 stars (4,174 reviews). A self-adjusting stripper with a built-in crimper and cutter for 24-10 AWG, for about $9 less than the Klein 11061.
@@ -31,7 +31,7 @@ A wire stripper removes insulation without nicking the copper, which a knife can
 | 6 | [KNIPEX 13 72 8](https://www.amazon.com/dp/B08L8D54FB?tag=toolboxtop10-20&linkCode=ll1) | $59.51 | 4.8 | 3888 | 86 | Money No Object |
 | 7 | [Amazon Basics DS-SWP](https://www.amazon.com/dp/B07TS6KCXD?tag=toolboxtop10-20&linkCode=ll1) | $14.69 | 4.2 | 5197 | 85 |  |
 | 8 | [VCELINK GJ702BL-1P](https://www.amazon.com/dp/B08G48R47N?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 4515 | 82 |  |
-| 9 | [KNIPEX 12 62 180](https://www.amazon.com/dp/B003B8WB5U?tag=toolboxtop10-20&linkCode=ll1) | $52.10 | 4.4 | 1917 | 82 |  |
+| 9 | [KNIPEX 12 62 180](https://www.amazon.com/dp/B003B8WB5U?tag=toolboxtop10-20&linkCode=ll1) | $51.15 | 4.4 | 1917 | 82 |  |
 | 10 | [WGGE WG-015](https://www.amazon.com/dp/B073YG65N2?tag=toolboxtop10-20&linkCode=ll1) | $7.99 | 4.6 | 17408 | 81 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -242,7 +242,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B08G48R47N
 
 KNIPEX 12 62 180 Automatic Wire Stripper, 10-24 AWG, 7.25 in
 
-Price $52.10, 4.4 stars from 1917 Amazon reviews, score 82. 1K+/mo.
+Price $51.15, 4.4 stars from 1917 Amazon reviews, score 82. 1K+/mo.
 
 KNIPEX's automatic stripper for 10-24 AWG. The listing bullets are generic marketing, but it's a widely used pro tool.
 

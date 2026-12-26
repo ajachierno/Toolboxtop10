@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tool-belts.csv
 
 ## Quick answer
 
-Our top pick is the LEFOR·Z 27-Pocket Rig at $28.99, rated 4.5 stars from 2,592 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the LEFOR·Z 27-Pocket Rig at $28.99, rated 4.5 stars from 2,592 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [LEFOR·Z 27-Pocket Rig](https://www.amazon.com/dp/B0DX1LXPYL?tag=toolboxtop10-20&linkCode=ll1), $28.99, 4.5 stars (2,592 reviews). Three detachable nylon pouches with 24 pockets and 3 magnet zones on a widened belt with four D-rings for suspenders. The suspenders themselves are sold separately.
 - Best Budget: [LEFOR·Z 14-Pocket Belt](https://www.amazon.com/dp/B0FGCMZTH7?tag=toolboxtop10-20&linkCode=ll1), $19.99, 4.6 stars (1,486 reviews). A single-pouch nylon belt for electricians and light work: 14 pockets, a steel hammer hole, a tape tether and a magnet, on a widened belt that fits 31 to 48 in waists. It weighs about a pound.

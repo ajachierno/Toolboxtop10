@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/multimeters.csv
 
 ## Quick answer
 
-Our top pick is the ZMIWNIED FS899L at $39.99, rated 4.4 stars from 298 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the ZMIWNIED FS899L at $39.99, rated 4.4 stars from 298 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [ZMIWNIED FS899L](https://www.amazon.com/dp/B0GRZ9ZJV8?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.4 stars (298 reviews). A 6000-count True RMS auto-ranging meter with non-contact voltage detection, a 4.8 in backlit color screen and a USB-C rechargeable battery, sold with a 20-piece lead and clip kit. It lists CAT III 1000V / CAT IV 600V ratings.
 - Best Budget: [KAIWEETS Basic DMM](https://www.amazon.com/dp/B08CX9W7G3?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.5 stars (25,729 reviews). The cheapest meter here with a CAT III 600V rating: AC/DC voltage, DC current, resistance, continuity and diodes, with double fuses, a backlight and a case.
@@ -25,7 +25,7 @@ A digital multimeter measures voltage, current, resistance and continuity, the b
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [ZMIWNIED FS899L](https://www.amazon.com/dp/B0GRZ9ZJV8?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 298 | 95 | Best Overall |
 | 2 | [Klein Tools MM420](https://www.amazon.com/dp/B0B57PFFYX?tag=toolboxtop10-20&linkCode=ll1) | $64.98 | 4.7 | 815 | 93 |  |
-| 3 | [Crenova MS8233D](https://www.amazon.com/dp/B00KXX2OYY?tag=toolboxtop10-20&linkCode=ll1) | $21.84 | 4.6 | 9161 | 91 |  |
+| 3 | [Crenova MS8233D](https://www.amazon.com/dp/B00KXX2OYY?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.6 | 9161 | 91 |  |
 | 4 | [AstroAI TRMS 6000](https://www.amazon.com/dp/B071JL6LLL?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.6 | 20484 | 85 |  |
 | 5 | [Fluke 17B+](https://www.amazon.com/dp/B0779621KZ?tag=toolboxtop10-20&linkCode=ll1) | $138.39 | 4.8 | 1123 | 85 | Money No Object |
 | 6 | [Fluke 15B+](https://www.amazon.com/dp/B01IH41CUW?tag=toolboxtop10-20&linkCode=ll1) | $122.39 | 4.8 | 1057 | 85 |  |
@@ -94,7 +94,7 @@ Review: https://toolboxtop10.com/multimeters.html#B0B57PFFYX
 
 Crenova MS8233D Multimeter TRMS 6000 Counts Auto-Ranging Live Wire NCV
 
-Price $21.84, 4.6 stars from 9161 Amazon reviews, score 91. 1K+/mo.
+Price $26.99, 4.6 stars from 9161 Amazon reviews, score 91. 1K+/mo.
 
 A 6000-count CAT III meter with switchable auto or manual ranging, non-contact voltage detection with sound and light alarms, max/min and capacitance.
 
@@ -340,6 +340,7 @@ Set DC volts, red lead to positive, black to negative. About 12.6 V is fully cha
 
 ## What changed
 
+- 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the ANENG SZ301 rose from $9.99 to $13.99; the Crenova MS8233D rose from $21.84 to $26.99.
 - 2026-12-23: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-16: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-11: Prices re-checked on 11 of 11 listings. Biggest price moves: the Fluke 15B+ rose from $118.51 to $129.99.
