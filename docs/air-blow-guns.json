@@ -7,8 +7,8 @@
  "title": "The 10 Best Air Blow Guns",
  "subtitle": "Air compressor blow guns for blowoff, drying and cleaning, ranked from live Amazon data.",
  "intro": "A blow gun turns your compressor into a fast way to clear dust, chips and water from parts and tools. We ranked 10 best-sellers from Milton, Flexzilla, JASTIND, Capri Tools, Astro Pneumatic and NEIKO on rating, review volume and features (an OSHA safety nozzle, stated flow or pressure ratings, a metal body and extra nozzles).",
- "data_captured": "2026-12-24",
- "audited": "2026-12-12",
+ "data_captured": "2026-12-26",
+ "audited": "2026-12-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-26",
-  "lead": "Our top pick is the Flexzilla AG1502FZ at $18.99, rated 4.6 stars from 811 Amazon reviews (prices checked Dec 26, 2026).",
+  "lead": "Our top pick is the Flexzilla AG1502FZ at $18.99, rated 4.6 stars from 812 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Flexzilla AG1502FZ",
     "price": 18.99,
     "rating": 4.6,
-    "reviews_count": 811,
+    "reviews_count": 812,
     "reason": "An aluminum blow gun with a high-flow safety nozzle that meets OSHA standards and modular extensions and tips.",
     "amazon_url": "https://www.amazon.com/dp/B002Z32OLI?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "JASTIND JABG-01D",
     "price": 9.99,
     "rating": 4.5,
-    "reviews_count": 2334,
+    "reviews_count": 2335,
     "reason": "A metal gun with an extended aluminum nozzle and a rubber guard that won't scratch paint, for about $10.",
     "amazon_url": "https://www.amazon.com/dp/B07FNP6V7Q?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 18.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 811,
+   "reviews_count": 812,
    "score": 91,
    "award": "Best Overall",
    "best_for": "Pro shops that need OSHA-compliant blowoff.",
@@ -116,14 +116,14 @@
    "price": 11.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 12658,
+   "reviews_count": 12668,
    "score": 85,
    "award": null,
    "best_for": "Shop cleanup, blowing out parts and drying.",
-   "bought_last_month": "6K+/mo",
-   "verdict": "The best-selling and most-reviewed blow gun here: an all-metal gun with an adjustable brass nozzle and two extensions, rated 4.6 stars on 12,658 reviews.",
+   "bought_last_month": "5K+/mo",
+   "verdict": "The best-selling and most-reviewed blow gun here: an all-metal gun with an adjustable brass nozzle and two extensions, rated 4.6 stars on 12,668 reviews.",
    "pros": [
-    "12,658 reviews; 6,000+ sold last month",
+    "12,668 reviews; 6,000+ sold last month",
     "Adjustable flow",
     "All metal"
    ],
@@ -156,7 +156,7 @@
    "price": 12.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 6264,
+   "reviews_count": 6263,
    "score": 85,
    "award": null,
    "best_for": "Blowing out long cavities, radiators and machine beds.",
@@ -165,7 +165,7 @@
    "pros": [
     "Reaches 26 in",
     "All metal",
-    "6,264 reviews"
+    "6,263 reviews"
    ],
    "cons": [
     "No safety nozzle"
@@ -195,7 +195,7 @@
    "price": 14.29,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1046,
+   "reviews_count": 1047,
    "score": 85,
    "award": null,
    "best_for": "Quick one-handed blowoff and tight spots.",
@@ -234,7 +234,7 @@
    "price": 15.26,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1200,
+   "reviews_count": 1199,
    "score": 82,
    "award": null,
    "best_for": "Buyers who want a USA-made gun.",
@@ -273,7 +273,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1746,
+   "reviews_count": 1747,
    "score": 81,
    "award": null,
    "best_for": "Mechanics who want a short gun and a long reach.",
@@ -312,7 +312,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2334,
+   "reviews_count": 2335,
    "score": 80,
    "award": "Best Budget",
    "best_for": "Detailing and painted parts.",
@@ -351,7 +351,7 @@
    "price": 13.32,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1699,
+   "reviews_count": 1701,
    "score": 76,
    "award": null,
    "best_for": "Everyday blowoff at a compressor.",
@@ -394,7 +394,7 @@
    "score": 76,
    "award": null,
    "best_for": "Reaching around obstacles on a budget.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A plastic gun with a curved rubber-tipped nozzle for reaching around corners, one of the cheapest here.",
    "pros": [
     "Curved nozzle",
@@ -428,9 +428,9 @@
    "model": "TH1166",
    "price": 17.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 72,
-   "score": 70,
+   "rating": 4.2,
+   "reviews_count": 73,
+   "score": 71,
    "award": null,
    "best_for": "Shops that want a gun at every air drop for the price of one name-brand gun.",
    "bought_last_month": "400+/mo",
@@ -443,7 +443,7 @@
    "cons": [
     "Plastic body",
     "No safety or rubber tip",
-    "Rated 4.1 stars"
+    "Rated 4.2 stars"
    ],
    "specs": {
     "body": "Impact-resistant plastic",
@@ -508,6 +508,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-26",
+   "note": "Full audit: all 10 picks kept; every one is still in Amazon's best-seller results for air blow guns. Prices and ratings re-checked."
+  },
   {
    "date": "2026-12-26",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the NEIKO 31121A rose from $12.58 to $14.29."
