@@ -2,7 +2,7 @@
 
 Mini, midi and full-size woodturning lathes for pens, bowls and spindles, ranked from live Amazon data.
 
-Data captured 2026-12-19 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/wood-lathes.html  
 Data (JSON): https://toolboxtop10.com/wood-lathes.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/wood-lathes.csv
 Our top pick is the JET JWL-1221VS at $989.99, rated 4.4 stars from 664 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [JET JWL-1221VS](https://www.amazon.com/dp/B00BGBVJCU?tag=toolboxtop10-20&linkCode=ll1), $989.99, 4.4 stars (664 reviews). The most-reviewed serious lathe here: 1 HP, electronic variable speed down to 60 RPM, smooth forward-to-reverse, a digital speed readout and 24 indexing positions.
-- Best Budget: [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1), $208.12, 4.3 stars (273 reviews). A small variable-speed lathe for pens, small bowls, cups and chess pieces, with a soft-start motor.
+- Best Budget: [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1), $208.12, 4.3 stars (275 reviews). A small variable-speed lathe for pens, small bowls, cups and chess pieces, with a soft-start motor.
 - Money No Object: [JET JWL-1640EVS](https://www.amazon.com/dp/B01CYS58VQ?tag=toolboxtop10-20&linkCode=ll1), $3,519.00, 4.6 stars (91 reviews). The biggest lathe here: a 377 lb, 1-1/2 HP machine with a 16-inch swing, speed down to 40 RPM, reverse and 36 indexing positions.
 - Skip: Jojoka akU-eQEh-WKxfwBQf-murQo9rb5bc. It advertises a 14-inch swing, but its slowest speed is 1,040 RPM, far too fast for a blank that size. Rated 5.0 stars.
 
@@ -27,12 +27,12 @@ A wood lathe spins the wood while you shape it with handheld tools, for bowls, p
 | 2 | [JET JWL-1015VS](https://www.amazon.com/dp/B00F2ZC48E?tag=toolboxtop10-20&linkCode=ll1) | $607.70 | 4.7 | 111 | 93 |  |
 | 3 | [JET JWL-1640EVS](https://www.amazon.com/dp/B01CYS58VQ?tag=toolboxtop10-20&linkCode=ll1) | $3,519.00 | 4.6 | 91 | 91 | Money No Object |
 | 4 | [JET JWL-1440VS](https://www.amazon.com/dp/B00OC6WN9Y?tag=toolboxtop10-20&linkCode=ll1) | $1,940.00 | 4.5 | 38 | 85 |  |
-| 5 | [VEVOR WL1218V](https://www.amazon.com/dp/B0FH45FQDB?tag=toolboxtop10-20&linkCode=ll1) | $389.90 | 3.9 | 600 | 84 |  |
-| 6 | [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1) | $208.12 | 4.3 | 273 | 82 | Best Budget |
+| 5 | [VEVOR WL1218V](https://www.amazon.com/dp/B0FH45FQDB?tag=toolboxtop10-20&linkCode=ll1) | $389.90 | 3.9 | 610 | 84 |  |
+| 6 | [WEN LA3421](https://www.amazon.com/dp/B0B6YDYVZD?tag=toolboxtop10-20&linkCode=ll1) | $208.12 | 4.3 | 275 | 82 | Best Budget |
 | 7 | [WEN 34035](https://www.amazon.com/dp/B0992RZXK9?tag=toolboxtop10-20&linkCode=ll1) | $779.30 | 4.4 | 112 | 79 |  |
-| 8 | [ArtyMaster WM101A Plus](https://www.amazon.com/dp/B0CPF111ZR?tag=toolboxtop10-20&linkCode=ll1) | $237.15 | 4.2 | 104 | 77 |  |
+| 8 | [ArtyMaster WM101A Plus](https://www.amazon.com/dp/B0CPF111ZR?tag=toolboxtop10-20&linkCode=ll1) | $237.15 | 4.2 | 106 | 77 |  |
 | 9 | [WEN LA3424](https://www.amazon.com/dp/B07MQ2VM7Q?tag=toolboxtop10-20&linkCode=ll1) | $362.29 | 4.5 | 298 | 76 |  |
-| 10 | [VEVOR MCS1000](https://www.amazon.com/dp/B0CW5LLB2R?tag=toolboxtop10-20&linkCode=ll1) | $242.90 | 3.9 | 600 | 70 |  |
+| 10 | [VEVOR MCS1000](https://www.amazon.com/dp/B0CW5LLB2R?tag=toolboxtop10-20&linkCode=ll1) | $242.90 | 3.9 | 610 | 70 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/wood-lathes.html#B00OC6WN9Y
 
 VEVOR Woodworking Lathe, 1 HP, 150-3800 RPM Variable Speed, 12 x 18", Brushless DC Motor, Cast Iron
 
-Price $389.90, 3.9 stars from 600 Amazon reviews, score 84.
+Price $389.90, 3.9 stars from 610 Amazon reviews, score 84.
 
 A 1 HP brushless lathe with variable speed from 150 RPM and a cast iron body, for much less than JET. It shares its 3.9-star rating with other VEVOR lathes.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/wood-lathes.html#B0FH45FQDB
 
 WEN LA3421 Mini Benchtop Wood Lathe, 8-Inch by 13-Inch, Variable Speed
 
-Price $208.12, 4.3 stars from 273 Amazon reviews, score 82.
+Price $208.12, 4.3 stars from 275 Amazon reviews, score 82.
 
 A small variable-speed lathe for pens, small bowls, cups and chess pieces, with a soft-start motor.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/wood-lathes.html#B0992RZXK9
 
 ArtyMaster WM101A-Plus Mini Wood Lathe, 24VDC 96W, Variable Speed, with Turning Tools
 
-Price $237.15, 4.2 stars from 104 Amazon reviews, score 77. 100+/mo.
+Price $237.15, 4.2 stars from 106 Amazon reviews, score 77. 100+/mo.
 
 A tabletop mini lathe with a 96 W DC motor, variable speed and a set of turning tools, for pens, beads and very small parts.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/wood-lathes.html#B07MQ2VM7Q
 
 VEVOR Wood Lathe, 14 x 40 in, 4 Speed 885-2425 RPM, 0.5 HP 370W, with Chisels and Faceplate
 
-Price $242.90, 3.9 stars from 600 Amazon reviews, score 70.
+Price $242.90, 3.9 stars from 610 Amazon reviews, score 70.
 
 A cheap long-bed lathe for spindles and table legs, with three chisels and a faceplate included. Its slowest speed is 885 RPM, too fast for a blank anywhere near its 14-inch swing.
 
@@ -337,6 +337,7 @@ Turning tools (a spindle gouge, bowl gouge, skew and parting tool), a face shiel
 
 ## What changed
 
+- 2026-12-26: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the ArtyMaster WM101A Plus dropped from $279 to $237.15.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the Jojoka akU-eQEh-WKxfwBQf-murQo9rb5bc rose from $142.99 to $193.99.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Jojoka 14 x 40 benchtop lathe dropped from $193.99 to $142.99.

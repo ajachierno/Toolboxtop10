@@ -7,7 +7,7 @@
  "title": "The 10 Best Torque Wrenches",
  "subtitle": "Click, micrometer and digital torque wrenches for lug nuts, spark plugs, bikes and engine work, ranked from live Amazon data.",
  "intro": "A torque wrench tightens a bolt to a set spec and tells you when to stop, so wheels stay on and threads don't strip. We ranked 10 best-sellers on rating, review volume and features (accuracy of ±3% or better, measuring in both directions, a calibration certificate and a storage case). Pick the drive size by the job: 1/4-inch in inch-pounds for bikes and small fasteners, 3/8-inch for spark plugs and engine work, 1/2-inch for lug nuts and suspension. They run from about $30 for Hairich's 1/2-inch to $99 for TEKTON's micrometer wrench.",
- "data_captured": "2026-12-19",
+ "data_captured": "2026-12-26",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-26",
-  "lead": "Our top pick is the Hairich 6CVB at $23.39, rated 4.6 stars from 1,697 Amazon reviews (prices checked Dec 26, 2026).",
+  "lead": "Our top pick is the Hairich 6CVB at $23.39, rated 4.6 stars from 1,715 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Hairich 6CVB",
     "price": 23.39,
     "rating": 4.6,
-    "reviews_count": 1697,
+    "reviews_count": 1715,
     "reason": "The cheapest wrench here, and on paper one of the best equipped: ±3%, measures in both directions, a 72-tooth ratchet, a calibration certificate and a storage box.",
     "amazon_url": "https://www.amazon.com/dp/B0C9BLJYMH?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "TEKTON TRQ51402",
     "price": 99.0,
     "rating": 4.7,
-    "reviews_count": 119,
+    "reviews_count": 122,
     "reason": "Calibrated across the full range to the ISO standard, ±3% in both directions, with a serialized certificate listing the actual test results and a 90-tooth head that keeps 9 teeth engaged so it won't skip.",
     "amazon_url": "https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 23.39,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1697,
+   "reviews_count": 1715,
    "score": 96,
    "award": "Best Overall",
    "best_for": "A 1/2-inch wrench on a tight budget, including left-hand threads.",
@@ -118,7 +118,7 @@
    "price": 99.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 119,
+   "reviews_count": 122,
    "score": 93,
    "award": "Money No Object",
    "best_for": "Engine builders and anyone who wants documented accuracy both ways.",
@@ -131,7 +131,7 @@
    ],
    "cons": [
     "$99",
-    "New listing with 119 reviews"
+    "New listing with 122 reviews"
    ],
    "specs": {
     "drive": "3/8 in",
@@ -159,7 +159,7 @@
    "price": 56.69,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 741,
+   "reviews_count": 749,
    "score": 92,
    "award": null,
    "best_for": "Covering bikes, engines and wheels in one purchase.",
@@ -200,11 +200,11 @@
    "price": 85.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 201,
+   "reviews_count": 203,
    "score": 82,
    "award": null,
    "best_for": "Precise work across a wide range, and people who hate reading scales.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A digital wrench with the tightest accuracy here (±2% clockwise), a backlit color screen, 9 presets, peak and track modes, 5 units, and a buzzer, vibration and lights that warn you as you approach the setting.",
    "pros": [
     "±2% clockwise",
@@ -241,14 +241,14 @@
    "price": 44.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 12333,
+   "reviews_count": 12352,
    "score": 81,
    "award": null,
    "best_for": "Lug nuts, suspension and most car work.",
    "bought_last_month": "4K+/mo",
    "verdict": "The best-selling torque wrench here: a Taiwan-made 1/2-inch click wrench with a calibration certificate, a high-contrast dual scale that reads in low light, and a corrosion-resistant black finish.",
    "pros": [
-    "4,000+ sold last month; 12,333 reviews at 4.7 stars",
+    "4,000+ sold last month; 12,352 reviews at 4.7 stars",
     "Calibration certificate with serial number",
     "Easy-to-read yellow-on-black scale"
    ],
@@ -282,7 +282,7 @@
    "price": 69.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 9010,
+   "reviews_count": 9020,
    "score": 81,
    "award": null,
    "best_for": "Trucks, axle nuts and anything over 150 ft-lb.",
@@ -290,7 +290,7 @@
    "verdict": "The long one: almost 25 inches and up to 250 ft-lb, for truck lug nuts, axle nuts and crank bolts that a 150 ft-lb wrench can't reach.",
    "pros": [
     "Up to 250 ft-lb",
-    "4.7 stars across 9,010 reviews",
+    "4.7 stars across 9,020 reviews",
     "Calibration certificate"
    ],
    "cons": [
@@ -323,14 +323,14 @@
    "price": 36.87,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 23869,
+   "reviews_count": 23889,
    "score": 80,
    "award": null,
    "best_for": "Rotating tires and doing brakes on a budget.",
    "bought_last_month": "2K+/mo",
    "verdict": "The most-reviewed torque wrench here: the same 10-150 ft-lb range as the LEXIVON for about $8 less, with a case and a 5-inch extension in the box. Made in Taiwan.",
    "pros": [
-    "23,869 reviews at 4.6 stars",
+    "23,889 reviews at 4.6 stars",
     "Case and 5-inch extension included",
     "About $8 less than the LEXIVON LX-183"
    ],
@@ -364,7 +364,7 @@
    "price": 39.97,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 7946,
+   "reviews_count": 7962,
    "score": 80,
    "award": null,
    "best_for": "Engine bay work from 10 to 80 ft-lb.",
@@ -405,7 +405,7 @@
    "price": 37.97,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 7827,
+   "reviews_count": 7833,
    "score": 80,
    "award": null,
    "best_for": "Bicycles, small engines and other low-torque work.",
@@ -485,10 +485,10 @@
    "name": "INGJER Torque Wrench, Mini 20-240in.lb, 1/4 Torque Wrench",
    "brand": "INGJER",
    "model": "Mini 1/4 in",
-   "price": 16.99,
+   "price": 13.76,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 739,
+   "reviews_count": 753,
    "flag": "Listing contradicts itself on scale and size",
    "verdict": "A $17 inch-pound wrench whose listing can't keep its own specs straight. If you need inch-pounds, the LEXIVON LX-181 is $21 more and comes with a calibration certificate from a brand with 7,760 reviews on it.",
    "reasons": [
@@ -525,6 +525,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-26",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the INGJER Mini 1/4 in dropped from $16.99 to $13.76."
+  },
   {
    "date": "2026-12-22",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Hairich 6CVB dropped from $29.99 to $23.39."

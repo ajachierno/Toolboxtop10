@@ -2,7 +2,7 @@
 
 4-ton to 20-ton hydraulic bottle jacks for cars, trucks and equipment, ranked from live Amazon data.
 
-Data captured 2026-12-20 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/bottle-jacks.html  
 Data (JSON): https://toolboxtop10.com/bottle-jacks.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/bottle-jacks.csv
 
 ## Quick answer
 
-Our top pick is the Powerbuilt 620471 at $78.30, rated 4.5 stars from 3,237 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Powerbuilt 620471 at $78.30, rated 4.5 stars from 3,239 Amazon reviews (prices checked Dec 26, 2026).
 
-- Best Overall: [Powerbuilt 620471](https://www.amazon.com/dp/B00GJJZ5NI?tag=toolboxtop10-20&linkCode=ll1), $78.30, 4.5 stars (3,237 reviews). A bottle jack with a built-in jack stand: a ratcheting safety bar locks it in the raised position. It lifts from 11 to 21 inches on a wide base and meets ANSI standards.
-- Best Budget: [Pro-Lift B-004D](https://www.amazon.com/dp/B00DGXVVHE?tag=toolboxtop10-20&linkCode=ll1), $24.43, 4.4 stars (4,778 reviews). The cheapest jack here and the most reviewed, with a two-year warranty and an extension screw. The listing doesn't give a usable lift range.
-- Money No Object: [BIG RED TA92006](https://www.amazon.com/dp/B00026Z3HC?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.5 stars (1,794 reviews). BIG RED's air-and-hand 20-ton jack, with an aluminum pump, a chrome-plated rod and a lift to 20-1/16 inches. It costs about $24 more than the VEVOR air jack.
+- Best Overall: [Powerbuilt 620471](https://www.amazon.com/dp/B00GJJZ5NI?tag=toolboxtop10-20&linkCode=ll1), $78.30, 4.5 stars (3,239 reviews). A bottle jack with a built-in jack stand: a ratcheting safety bar locks it in the raised position. It lifts from 11 to 21 inches on a wide base and meets ANSI standards.
+- Best Budget: [Pro-Lift B-004D](https://www.amazon.com/dp/B00DGXVVHE?tag=toolboxtop10-20&linkCode=ll1), $24.43, 4.4 stars (4,777 reviews). The cheapest jack here and the most reviewed, with a two-year warranty and an extension screw. The listing doesn't give a usable lift range.
+- Money No Object: [BIG RED TA92006](https://www.amazon.com/dp/B00026Z3HC?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.5 stars (1,795 reviews). BIG RED's air-and-hand 20-ton jack, with an aluminum pump, a chrome-plated rod and a lift to 20-1/16 inches. It costs about $24 more than the VEVOR air jack.
 - Skip: Jack Boss AS91004D-G. The cheapest 10-ton jack in the results, but its rating isn't its own and its spec table leaves out the numbers that matter. The DNA Motoring 6-ton costs $10 more and rates higher.
 
 A bottle jack lifts heavy loads from a small footprint, and it's the usual jack for trucks, trailers and equipment that a floor jack can't reach. Amazon's best-sellers run from about $24 for a 4-ton jack to $120 for a 20-ton air-hydraulic model. We ranked 10 on rating, review volume and features (a stated ASME or ANSI safety standard, a lift of 17 inches or more, a low starting height, an air pump and a carrying case).
@@ -23,16 +23,16 @@ A bottle jack lifts heavy loads from a small footprint, and it's the usual jack 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Powerbuilt 620471](https://www.amazon.com/dp/B00GJJZ5NI?tag=toolboxtop10-20&linkCode=ll1) | $78.30 | 4.5 | 3237 | 86 | Best Overall |
-| 2 | [BIG RED T92003B](https://www.amazon.com/dp/B000234IT4?tag=toolboxtop10-20&linkCode=ll1) | $78.80 | 4.4 | 2106 | 86 |  |
-| 3 | [BIG RED T90413](https://www.amazon.com/dp/B00NOWOGYC?tag=toolboxtop10-20&linkCode=ll1) | $32.29 | 4.4 | 4536 | 84 |  |
+| 1 | [Powerbuilt 620471](https://www.amazon.com/dp/B00GJJZ5NI?tag=toolboxtop10-20&linkCode=ll1) | $78.30 | 4.5 | 3239 | 86 | Best Overall |
+| 2 | [BIG RED T92003B](https://www.amazon.com/dp/B000234IT4?tag=toolboxtop10-20&linkCode=ll1) | $78.80 | 4.4 | 2107 | 86 |  |
+| 3 | [BIG RED T90413](https://www.amazon.com/dp/B00NOWOGYC?tag=toolboxtop10-20&linkCode=ll1) | $32.29 | 4.4 | 4544 | 84 |  |
 | 4 | [Pro-Lift B-S12D](https://www.amazon.com/dp/B00E2P00LI?tag=toolboxtop10-20&linkCode=ll1) | $46.50 | 4.2 | 1137 | 83 |  |
-| 5 | [BIG RED TA92006](https://www.amazon.com/dp/B00026Z3HC?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.5 | 1794 | 82 | Money No Object |
+| 5 | [BIG RED TA92006](https://www.amazon.com/dp/B00026Z3HC?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.5 | 1795 | 82 | Money No Object |
 | 6 | [VEVOR QJD-Q01-020A](https://www.amazon.com/dp/B0D93XV8M9?tag=toolboxtop10-20&linkCode=ll1) | $95.90 | 4.5 | 348 | 82 |  |
-| 7 | [Pro-Lift B-004D](https://www.amazon.com/dp/B00DGXVVHE?tag=toolboxtop10-20&linkCode=ll1) | $24.43 | 4.4 | 4778 | 81 | Best Budget |
-| 8 | [DNA Motoring TOOLS-00356](https://www.amazon.com/dp/B0CT8P98NX?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 569 | 81 |  |
-| 9 | [YELLOW JACKET AS90404CS](https://www.amazon.com/dp/B0CCHZ4NLR?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.5 | 340 | 78 |  |
-| 10 | [VEVOR QJD-020S-01](https://www.amazon.com/dp/B0DRNBXMGQ?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.2 | 268 | 77 |  |
+| 7 | [Pro-Lift B-004D](https://www.amazon.com/dp/B00DGXVVHE?tag=toolboxtop10-20&linkCode=ll1) | $24.43 | 4.4 | 4777 | 81 | Best Budget |
+| 8 | [DNA Motoring TOOLS-00356](https://www.amazon.com/dp/B0CT8P98NX?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 577 | 81 |  |
+| 9 | [YELLOW JACKET AS90404CS](https://www.amazon.com/dp/B0CCHZ4NLR?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.5 | 342 | 78 |  |
+| 10 | [VEVOR QJD-020S-01](https://www.amazon.com/dp/B0DRNBXMGQ?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.2 | 272 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Powerbuilt 3 Ton Bottle Jack and Jack Stand in One, 6000 Pound Capacity, All-in-One Car Lift, Wide Base (620471)
 
-Price $78.30, 4.5 stars from 3237 Amazon reviews, score 86. 800+/mo.
+Price $78.30, 4.5 stars from 3239 Amazon reviews, score 86. 900+/mo.
 
 A bottle jack with a built-in jack stand: a ratcheting safety bar locks it in the raised position. It lifts from 11 to 21 inches on a wide base and meets ANSI standards.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/bottle-jacks.html#B00GJJZ5NI
 
 BIG RED T92003B Torin Hydraulic Welded Bottle Jack, 20 Ton (40,000 lb) Capacity, Red
 
-Price $78.80, 4.4 stars from 2106 Amazon reviews, score 86. 100+/mo.
+Price $78.80, 4.4 stars from 2107 Amazon reviews, score 86. 100+/mo.
 
 A 20-ton welded jack that lifts from 9-7/16 to 17-5/8 inches, with an oil bypass and overload valve. It meets the ASME PASE standard.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/bottle-jacks.html#B000234IT4
 
 BIG RED 4 Ton (8,000 LBs) Hydraulic Welded Bottle Jack with Storage Case (T90413)
 
-Price $32.29, 4.4 stars from 4536 Amazon reviews, score 84.
+Price $32.29, 4.4 stars from 4544 Amazon reviews, score 84.
 
 A 4-ton welded bottle jack with a screw-top extension and a carrying case, rated to the ASME standard. At 6.22 lb it's easy to keep in a trunk.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/bottle-jacks.html#B00E2P00LI
 
 BIG RED 20 Ton Hydraulic Aluminum Alloy Pump/Pneumatic Quick Lift Welded Car Bottle Jack (TA92006)
 
-Price $119.99, 4.5 stars from 1794 Amazon reviews, score 82. 50+/mo.
+Price $119.99, 4.5 stars from 1795 Amazon reviews, score 82. 50+/mo.
 
 BIG RED's air-and-hand 20-ton jack, with an aluminum pump, a chrome-plated rod and a lift to 20-1/16 inches. It costs about $24 more than the VEVOR air jack.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/bottle-jacks.html#B00026Z3HC
 
 VEVOR Air Hydraulic Bottle Jack, 20 Ton/40000 LBS All Welded Bottle Jack, 10.4-19.7 inch Lifting Range, Manual Handle and Air Pump (QJD-Q01-020A)
 
-Price $95.90, 4.5 stars from 348 Amazon reviews, score 82. 900+/mo.
+Price $95.90, 4.5 stars from 348 Amazon reviews, score 82. 700+/mo.
 
 A 20-ton jack that lifts on shop air through a quick-connect fitting or by hand when there's no compressor. It reaches 19.7 inches.
 
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/bottle-jacks.html#B0D93XV8M9
 
 Pro-Lift B-004D Grey Hydraulic Bottle Jack for Truck - 4 Ton Capacity
 
-Price $24.43, 4.4 stars from 4778 Amazon reviews, score 81. 50+/mo.
+Price $24.43, 4.4 stars from 4777 Amazon reviews, score 81. 50+/mo.
 
 The cheapest jack here and the most reviewed, with a two-year warranty and an extension screw. The listing doesn't give a usable lift range.
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/bottle-jacks.html#B00DGXVVHE
 
 DNA Motoring 6 Tons Hydraulic Car Bottle Jack, Blue, 12000 lbs Capacity (TOOLS-00356)
 
-Price $29.99, 4.6 stars from 569 Amazon reviews, score 81. 300+/mo.
+Price $29.99, 4.6 stars from 577 Amazon reviews, score 81. 300+/mo.
 
 A 6-ton jack that reaches 17.1 inches for $29.99, with a detachable handle and a wide base. It has the highest star rating on this list.
 
@@ -249,7 +249,7 @@ Review: https://toolboxtop10.com/bottle-jacks.html#B0CT8P98NX
 
 YELLOW JACKET 4 Ton Multi-Directional Welded Bottle Jack (8,000lb) with Carrying Case (AS90404CS)
 
-Price $29.99, 4.5 stars from 340 Amazon reviews, score 78. 300+/mo.
+Price $29.99, 4.5 stars from 342 Amazon reviews, score 78. 300+/mo.
 
 A 4-ton jack that also works lying on its side, so it can push as well as lift. It comes with a carrying case.
 
@@ -275,7 +275,7 @@ Review: https://toolboxtop10.com/bottle-jacks.html#B0CCHZ4NLR
 
 VEVOR Low Profile Hydraulic Bottle Jack 20 Ton 44092Lbs 6.69''-12.6'' Lift (QJD-020S-01)
 
-Price $36.99, 4.2 stars from 268 Amazon reviews, score 77. 600+/mo.
+Price $36.99, 4.2 stars from 272 Amazon reviews, score 77. 500+/mo.
 
 A squat 20-ton jack that starts at 6.69 inches, so it fits under lower frames than most bottle jacks. It has a three-section handle and an overload valve, but it only reaches 12.6 inches.
 
@@ -307,7 +307,7 @@ Why we flag it: Rating shared with a 12-ton listing
 
 The cheapest 10-ton jack in the results, but its rating isn't its own and its spec table leaves out the numbers that matter. The DNA Motoring 6-ton costs $10 more and rates higher.
 
-- Its 4.2 stars and 142 reviews also appear on the Jack Boss 12-ton listing, so you can't tell which jack the reviews are about.
+- Its 4.2 stars and 146 reviews also appear on the Jack Boss 12-ton listing, so you can't tell which jack the reviews are about.
 - The spec table gives no capacity, lift height or safety standard; those figures appear only in the bullets.
 - It claims no ASME or ANSI standard, while the 4-ton BIG RED and Pro-Lift jacks here state one.
 
@@ -337,6 +337,7 @@ No. A jack is for lifting; set jack stands under the frame before you get under 
 
 ## What changed
 
+- 2026-12-26: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-25: Prices re-checked on 9 of 11 listings. Biggest price moves: the BIG RED T92003B dropped from $87.88 to $78.80.
 - 2026-12-24: Prices re-checked on 9 of 11 listings. Biggest price moves: the BIG RED T92003B rose from $71.69 to $87.88.
 - 2026-12-23: Prices re-checked on 9 of 11 listings. Biggest price moves: the Jack Boss AS91004D-G rose from $23.79 to $34.99; the BIG RED T92003B rose from $57.70 to $71.69.

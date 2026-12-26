@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Brad Nailers",
  "subtitle": "Battery-powered 18-gauge brad nailers ranked from live Amazon data, for trim, baseboard, and cabinet work.",
  "intro": "These are the best-selling cordless 18-gauge brad nailers on Amazon right now, scored on rating, review volume, and a few features that matter on this tool: a complete kit, a brushless motor, a firing-mode switch, and tool-free jam release. The list runs from a $108 WEN kit to $300+ DEWALT and Milwaukee bare tools. Where a listing doesn't state a spec, we leave it blank rather than guess.",
- "data_captured": "2026-12-20",
+ "data_captured": "2026-12-26",
  "audited": "2026-10-07",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-26",
-  "lead": "Our top pick is the DEWALT DCN680D1 at $419.99, rated 4.7 stars from 3,451 Amazon reviews (prices checked Dec 26, 2026).",
+  "lead": "Our top pick is the DEWALT DCN680D1 at $419.99, rated 4.7 stars from 3,453 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "DEWALT DCN680D1",
     "price": 419.99,
     "rating": 4.7,
-    "reviews_count": 3451,
+    "reviews_count": 3453,
     "reason": "The DCN680 with a battery and charger. Same 4.8-star tool as the bare version, for buyers starting on DEWALT 20V.",
     "amazon_url": "https://www.amazon.com/dp/B06XF8KV58?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -77,7 +77,7 @@
    "price": 419.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3451,
+   "reviews_count": 3453,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Starting on DEWALT 20V with the best-rated nailer.",
@@ -119,7 +119,7 @@
    "price": 219.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3159,
+   "reviews_count": 3165,
    "score": 92,
    "award": null,
    "best_for": "Starting fresh: a complete brad nailer kit sold by Amazon.",
@@ -157,11 +157,11 @@
    "name": "Metabo HPT 18 Gauge Brushless Cordless Brad Nailer Kit (NT1850DFT)",
    "brand": "Metabo HPT",
    "model": "NT1850DFT",
-   "price": 279.8,
+   "price": 280.8,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 258,
-   "score": 92,
+   "rating": 4.4,
+   "reviews_count": 264,
+   "score": 91,
    "award": null,
    "best_for": "Metabo HPT users who want brushless speed and a firing-mode switch.",
    "bought_last_month": "100+/mo",
@@ -173,7 +173,7 @@
     "Metabo HPT lifetime warranty"
    ],
    "cons": [
-    "$279.80 against $141.37 for the NT1850DG",
+    "$280.80 against $155.63 for the NT1850DG",
     "Sold by a third-party seller (AB Promise)"
    ],
    "specs": {
@@ -198,10 +198,10 @@
    "name": "DEWALT DCN680B 20V MAX* XR 18 GA Cordless Brad Nailer (Tool Only)",
    "brand": "DEWALT",
    "model": "DCN680B",
-   "price": 291.99,
+   "price": 295.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3784,
+   "reviews_count": 3789,
    "score": 90,
    "award": null,
    "best_for": "DEWALT 20V MAX owners: the best-selling brad nailer.",
@@ -240,10 +240,10 @@
    "name": "SKIL PWR CORE 20 Brushless 20V 18Ga Brad Nailer Kit with 2.0Ah USB-C Battery and Charger (NA1800B-10)",
    "brand": "SKIL",
    "model": "NA1800B-10",
-   "price": 138.99,
+   "price": 135.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 239,
+   "reviews_count": 241,
    "score": 89,
    "award": null,
    "best_for": "A brushless kit with a USB-C battery at a mid-range price.",
@@ -284,7 +284,7 @@
    "price": 279.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 827,
+   "reviews_count": 832,
    "score": 86,
    "award": null,
    "best_for": "Milwaukee M18 owners who want zero ramp-up and two firing modes.",
@@ -325,11 +325,11 @@
    "price": 169.79,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 775,
+   "reviews_count": 781,
    "score": 85,
    "award": null,
    "best_for": "A full kit with bag and nails on the WORX battery platform.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "A full kit with a carry bag and 200 nails. The battery runs 140+ other WORX Power Share tools.",
    "pros": [
     "Drives up to 2 in brads into hardwood, up to 80 nails per minute",
@@ -364,15 +364,15 @@
    "name": "Metabo HPT 18 Gauge Cordless Brad Nailer, 18V Kit (NT1850DG)",
    "brand": "Metabo HPT",
    "model": "NT1850DG",
-   "price": 148.99,
+   "price": 155.63,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1036,
+   "reviews_count": 1048,
    "score": 84,
    "award": null,
    "best_for": "A name-brand kit from a nailer specialist without DEWALT prices.",
    "bought_last_month": "2K+/mo",
-   "verdict": "A $148.99 kit from a nailer specialist, rated 4.7 stars. The value pick if you want a name brand without paying DEWALT prices.",
+   "verdict": "A $155.63 kit from a nailer specialist, rated 4.7 stars. The value pick if you want a name brand without paying DEWALT prices.",
    "pros": [
     "Drives 5/8 to 2 in brads",
     "Up to 700 nails per charge on the included 2.0Ah battery",
@@ -382,7 +382,7 @@
    "cons": [
     "Listing doesn't claim a brushless motor",
     "No selectable firing mode listed",
-    "The price moves: $239, $169, $119, $99, $151.90, $147.55, $151.35, $141.14, $147.41, $139.90, $143.72, $141.28 and $146.38 at earlier checks, $148.99 now"
+    "The price moves: $239, $169, $119, $99, $151.90, $147.55, $151.35, $141.14, $147.41, $139.90, $143.72, $141.28, $146.38 and $148.99 at earlier checks, $155.63 now"
    ],
    "specs": {
     "voltage": "18V (MultiVolt)",
@@ -450,7 +450,7 @@
    "price": 168.89,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 119,
+   "reviews_count": 120,
    "score": 77,
    "award": null,
    "best_for": "RYOBI ONE+ owners who want a brushless nailer.",
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-26",
+   "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-21",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI P322 dropped from $184.99 to $162."

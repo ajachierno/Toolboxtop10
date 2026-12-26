@@ -3,9 +3,10 @@
   "title": "The 10 Best Pneumatic Finish Nailers",
   "subtitle": "15- and 16-gauge air finish nailers for baseboard, casing, crown and cabinets, ranked from live Amazon data.",
   "intro": "A finish nailer drives 15- or 16-gauge nails up to 2-1/2 inches, long enough to hold door casing, baseboard and crown into framing, where an 18-gauge brad nailer is too light. We ranked 10 best-sellers on rating, review volume and features (switchable sequential and bump fire, a 5-year-plus warranty, a weight under 4.5 lbs and a carrying case). 16-gauge nailers use straight strips; 15-gauge angled nailers hold heavier nails and reach into corners. They run from about $48 for 3PLUS's 16-gauge to $204 for BOSTITCH's 15-gauge kit. Each needs an air compressor.",
-  "data_captured": "2026-12-19",
+  "data_captured": "2026-12-26",
   "audited": "2026-12-12",
   "changelog": [
+    {"date": "2026-12-26", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-19", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-12", "note": "Removed the DEWALT DWFP71917, which Amazon now shows only from a used seller, and added DEWALT's 15-gauge DWFP72155 ($199.99). Other prices and ratings re-checked."},
     {"date": "2026-12-10", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -88,7 +89,7 @@
       "price_checked": "2026-12-26",
       "price": 109.00,
       "rating": 4.7,
-      "reviews_count": 1968,
+      "reviews_count": 1975,
       "bought": "800+/mo",
       "specs": {
         "gauge": "16, straight",
@@ -125,8 +126,8 @@
       "price_checked": "2026-12-26",
       "price": 129.00,
       "rating": 4.7,
-      "reviews_count": 2298,
-      "bought": "400+/mo",
+      "reviews_count": 2303,
+      "bought": "300+/mo",
       "specs": {
         "gauge": "15, angled (DA)",
         "nails": "1-1/4 to 2-1/2 in",
@@ -144,7 +145,7 @@
       "best_for": "Crown molding, door jambs and heavier trim.",
       "skip_if": "You want smaller holes to fill; 16-gauge nails leave less to putty.",
       "pros": [
-        "2,298 reviews at 4.7 stars",
+        "2,303 reviews at 4.7 stars",
         "Angled magazine reaches corners",
         "5-year warranty, case included"
       ],
@@ -162,7 +163,7 @@
       "price_checked": "2026-12-26",
       "price": 45.01,
       "rating": 4.4,
-      "reviews_count": 331,
+      "reviews_count": 332,
       "bought": "50+/mo",
       "specs": {
         "gauge": "16, straight",
@@ -199,7 +200,7 @@
       "price_checked": "2026-12-26",
       "price": 66.88,
       "rating": 4.6,
-      "reviews_count": 664,
+      "reviews_count": 663,
       "bought": "100+/mo",
       "specs": {
         "gauge": "15, angled (DA)",
@@ -236,7 +237,7 @@
       "price_checked": "2026-12-26",
       "price": 54.41,
       "rating": 4.5,
-      "reviews_count": 340,
+      "reviews_count": 341,
       "bought": "50+/mo",
       "specs": {
         "gauge": "16, straight",
@@ -273,7 +274,7 @@
       "price_checked": "2026-12-26",
       "price": 164.70,
       "rating": 4.6,
-      "reviews_count": 571,
+      "reviews_count": 573,
       "bought": "50+/mo",
       "specs": {
         "gauge": "16, straight",
@@ -347,7 +348,7 @@
       "price": 72.99,
       "rating": 4.0,
       "reviews_count": 26,
-      "bought": "100+/mo",
+      "bought": "50+/mo",
       "specs": {
         "gauge": "16, straight",
         "nails": "1-1/4 to 2-1/2 in",
@@ -383,7 +384,7 @@
       "price_checked": "2026-12-26",
       "price": 199.99,
       "rating": 4.6,
-      "reviews_count": 272,
+      "reviews_count": 273,
       "specs": {
         "gauge": "15, angled",
         "nails": null,
@@ -418,7 +419,7 @@
       "model": "BTFP72156",
       "image": "https://m.media-amazon.com/images/I/61HBsc26D6L._AC_SL1000_.jpg",
       "price_checked": "2026-12-26",
-      "price": 208.98,
+      "price": 208.99,
       "rating": 4.6,
       "reviews_count": 333,
       "specs": {
@@ -443,7 +444,7 @@
         "7-year warranty, 4.3 lbs"
       ],
       "cons": [
-        "$208.98",
+        "$208.99",
         "FN-style nails, not DA"
       ]
     }
@@ -458,7 +459,7 @@
       "price_checked": "2026-12-26",
       "price": 47.69,
       "rating": 4.2,
-      "reviews_count": 1269,
+      "reviews_count": 1272,
       "bought": "100+/mo",
       "flag": "16-gauge nails only to 2 in; one gun for three fasteners",
       "verdict": "A do-everything gun that's short on the one thing a finish nailer is for. For about the same money, the 3PLUS HT64SP drives 16-gauge nails to 2-1/2 inches.",

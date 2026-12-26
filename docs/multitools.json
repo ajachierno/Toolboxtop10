@@ -7,7 +7,7 @@
  "title": "The 10 Best Multi-Tools",
  "subtitle": "Pliers multi-tools from Leatherman, Gerber, SOG and budget brands, ranked from live Amazon data.",
  "intro": "A multi-tool folds pliers, a knife, screwdrivers and more into one pocket-size tool. We ranked 10 best-sellers from Leatherman, Gerber, SOG and value brands on rating, review volume and features (a long warranty, locking tools, one-hand opening and a sheath). Many make good gifts under $50 for anyone who fixes things.",
- "data_captured": "2026-12-19",
+ "data_captured": "2026-12-26",
  "audited": "2026-12-19",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-26",
-  "lead": "Our top pick is the Leatherman Wave+ (832533) at $103.95, rated 4.7 stars from 4,710 Amazon reviews (prices checked Dec 26, 2026).",
+  "lead": "Our top pick is the Leatherman Wave+ (832533) at $103.95, rated 4.7 stars from 4,725 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Leatherman Wave+ (832533)",
     "price": 103.95,
     "rating": 4.7,
-    "reviews_count": 4710,
+    "reviews_count": 4725,
     "reason": "Leatherman's best-selling all-rounder: 18 tools with blades you can open one-handed from the outside, replaceable wire cutters, spring scissors, locking tools and a 25-year warranty.",
     "amazon_url": "https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "WETOLS WE-182",
     "price": 23.97,
     "rating": 4.6,
-    "reviews_count": 13471,
+    "reviews_count": 5891,
     "reason": "A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.",
     "amazon_url": "https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,11 +77,11 @@
    "price": 103.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 4710,
+   "reviews_count": 4725,
    "score": 93,
    "award": "Best Overall",
    "best_for": "Anyone who wants one multi-tool that does everything and lasts decades.",
-   "bought_last_month": "8K+/mo",
+   "bought_last_month": "9K+/mo",
    "verdict": "Leatherman's best-selling all-rounder: 18 tools with blades you can open one-handed from the outside, replaceable wire cutters, spring scissors, locking tools and a 25-year warranty.",
    "pros": [
     "25-year warranty",
@@ -117,14 +117,14 @@
    "price": 23.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 13471,
+   "reviews_count": 5891,
    "score": 91,
    "award": "Best Budget",
    "best_for": "A budget gift with a warranty.",
-   "bought_last_month": "6K+/mo",
+   "bought_last_month": "7K+/mo",
    "verdict": "A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.",
    "pros": [
-    "13,471 reviews (shared across WETOLS models)",
+    "5,891 reviews (shared across WETOLS models)",
     "Limited lifetime warranty",
     "Pouch included"
    ],
@@ -150,55 +150,15 @@
   },
   {
    "rank": 3,
-   "asin": "B09YLPWXTX",
-   "name": "PERWIN 17-in-1 Stainless Steel Multitool Pliers with Self-Locking, Pocket Knife, Nylon Sheath",
-   "brand": "PERWIN",
-   "model": "TR-01",
-   "price": 24.99,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 2714,
-   "score": 91,
-   "award": null,
-   "best_for": "A budget all-rounder with a sheath.",
-   "bought_last_month": "9K+/mo",
-   "verdict": "A 17-tool budget multi-tool in 440A stainless with side locks on every tool and a nylon sheath. The listing says it opens with one hand.",
-   "pros": [
-    "2,000+ sold last month",
-    "Locking tools",
-    "Sheath included"
-   ],
-   "cons": [
-    "10.56 oz",
-    "No warranty listed"
-   ],
-   "specs": {
-    "tools": "17",
-    "size": "4.3 in, 10.56 oz",
-    "warranty": null,
-    "extras": "440A stainless, side-lock tools, nylon sheath"
-   },
-   "features": {
-    "long_warranty": false,
-    "locking": true,
-    "one_hand": true,
-    "sheath": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71U-bksN5EL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B09YLPWXTX?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/multitools.html#B09YLPWXTX"
-  },
-  {
-   "rank": 4,
    "asin": "B000VORS1E",
    "name": "Gerber Multi-Plier 600 14-in-1 Multitool with Sheath",
    "brand": "Gerber",
    "model": "47550N",
-   "price": 79.99,
+   "price": 84.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 8385,
-   "score": 90,
+   "rating": 4.7,
+   "reviews_count": 3565,
+   "score": 91,
    "award": null,
    "best_for": "Anyone who uses the pliers most and wants them out fast.",
    "bought_last_month": "1K+/mo",
@@ -229,6 +189,46 @@
    "page_url": "https://toolboxtop10.com/multitools.html#B000VORS1E"
   },
   {
+   "rank": 4,
+   "asin": "B09YLPWXTX",
+   "name": "PERWIN 17-in-1 Stainless Steel Multitool Pliers with Self-Locking, Pocket Knife, Nylon Sheath",
+   "brand": "PERWIN",
+   "model": "TR-01",
+   "price": 24.99,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 2750,
+   "score": 91,
+   "award": null,
+   "best_for": "A budget all-rounder with a sheath.",
+   "bought_last_month": "10K+/mo",
+   "verdict": "A 17-tool budget multi-tool in 440A stainless with side locks on every tool and a nylon sheath. The listing says it opens with one hand.",
+   "pros": [
+    "2,000+ sold last month",
+    "Locking tools",
+    "Sheath included"
+   ],
+   "cons": [
+    "10.56 oz",
+    "No warranty listed"
+   ],
+   "specs": {
+    "tools": "17",
+    "size": "4.3 in, 10.56 oz",
+    "warranty": null,
+    "extras": "440A stainless, side-lock tools, nylon sheath"
+   },
+   "features": {
+    "long_warranty": false,
+    "locking": true,
+    "one_hand": true,
+    "sheath": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71U-bksN5EL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B09YLPWXTX?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/multitools.html#B09YLPWXTX"
+  },
+  {
    "rank": 5,
    "asin": "B084VJFX9M",
    "name": "MOSSY OAK 21-in-1 Multitool, Stainless Steel Pliers with Pocket Knife and Pouch",
@@ -237,14 +237,14 @@
    "price": 27.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 8308,
+   "reviews_count": 8341,
    "score": 86,
    "award": null,
    "best_for": "A cheap, well-equipped gift or glovebox tool.",
-   "bought_last_month": "7K+/mo",
+   "bought_last_month": "10K+/mo",
    "verdict": "A budget multi-tool with 21 functions, including a saw, leather punch and an 8-piece bit set, self-locking tools and a pouch with a pocket for bits.",
    "pros": [
-    "8,308 reviews; 4.7 stars",
+    "8,341 reviews; 4.7 stars",
     "Bit set and saw",
     "Self-locking tools"
    ],
@@ -277,7 +277,7 @@
    "price": 64.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1956,
+   "reviews_count": 1972,
    "score": 86,
    "award": null,
    "best_for": "Anyone who wants a saw and two blades without paying Leatherman prices.",
@@ -315,10 +315,10 @@
    "name": "SOG PowerPint Mini Compact Stainless Steel Multi-Tool, 18 Tools, Stone Wash",
    "brand": "SOG",
    "model": "PP1001-CP",
-   "price": 40.34,
+   "price": 40.51,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2102,
+   "reviews_count": 2107,
    "score": 82,
    "award": null,
    "best_for": "A small tool with stronger pliers than its size suggests.",
@@ -357,14 +357,14 @@
    "price": 40.76,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 23955,
+   "reviews_count": 23987,
    "score": 81,
    "award": null,
    "best_for": "A capable everyday multi-tool for not much money.",
    "bought_last_month": "8K+/mo",
-   "verdict": "The most-reviewed multi-tool here, with 23,955 reviews: 15 tools including pliers, a wire stripper, scissors and a partially serrated blade, with a tool lock and pocket clip.",
+   "verdict": "The most-reviewed multi-tool here, with 23,987 reviews: 15 tools including pliers, a wire stripper, scissors and a partially serrated blade, with a tool lock and pocket clip.",
    "pros": [
-    "23,955 reviews",
+    "23,987 reviews",
     "Tool lock and pocket clip",
     "6.4 oz"
    ],
@@ -397,15 +397,15 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 22401,
+   "reviews_count": 22415,
    "score": 81,
    "award": null,
    "best_for": "A keychain or purse tool for small jobs.",
    "bought_last_month": "7K+/mo",
-   "verdict": "A keychain-size multi-tool at 2.2 oz with spring-loaded pliers, scissors and tweezers, and 22,401 reviews.",
+   "verdict": "A keychain-size multi-tool at 2.2 oz with spring-loaded pliers, scissors and tweezers, and 22,415 reviews.",
    "pros": [
     "2.2 oz, keychain size",
-    "22,401 reviews",
+    "22,415 reviews",
     "Limited lifetime warranty"
    ],
    "cons": [
@@ -437,7 +437,7 @@
    "price": 14.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1486,
+   "reviews_count": 1491,
    "score": 79,
    "award": null,
    "best_for": "Driving screws with real bits on a small budget.",
@@ -479,7 +479,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 7028,
+   "reviews_count": 7054,
    "flag": "Padded tool count; placeholder part number",
    "verdict": "A basic pliers multi-tool whose '14-in-1' count is padded and whose listing data is placeholder text. For about $20 more, the Gerber Suspension NXT has a known brand and 23,830 reviews behind it.",
    "reasons": [
@@ -516,6 +516,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-26",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-24",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Mossy Oak MO19012 rose from $17.59 to $27.97."

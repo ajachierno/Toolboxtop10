@@ -2,7 +2,7 @@
 
 Pneumatic 23-gauge pin nailers for trim, cabinets, crafts and glue-ups, ranked from live Amazon data.
 
-Data captured 2026-12-19 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/pin-nailers.html  
 Data (JSON): https://toolboxtop10.com/pin-nailers.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/pin-nailers.csv
 Our top pick is the DEWALT DWFP2350K at $168.99, rated 4.5 stars from 457 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [DEWALT DWFP2350K](https://www.amazon.com/dp/B07K4YTZ4K?tag=toolboxtop10-20&linkCode=ll1), $168.99, 4.5 stars (457 reviews). A 2-inch pinner that DEWALT says sinks 2-inch pins into oak, with tool-free jam release and depth adjustment, oil-free operation and a low-nail lockout.
-- Best Budget: [KEENTECH KT-P635A](https://www.amazon.com/dp/B0D95PXDY4?tag=toolboxtop10-20&linkCode=ll1), $52.99, 4.5 stars (243 reviews). A budget pinner that ships with 2,160 pins in three lengths, takes pins up to 1-3/8 inch, and comes with a 3-year replacement policy from the seller.
+- Best Budget: [KEENTECH KT-P635A](https://www.amazon.com/dp/B0D95PXDY4?tag=toolboxtop10-20&linkCode=ll1), $52.99, 4.5 stars (246 reviews). A budget pinner that ships with 2,160 pins in three lengths, takes pins up to 1-3/8 inch, and comes with a 3-year replacement policy from the seller.
 - Money No Object: [GREX P635L](https://www.amazon.com/dp/B0CRNKLMPW?tag=toolboxtop10-20&linkCode=ll1), $218.00, 4.4 stars (19 reviews). A pro pinner from Grex with what it calls a proven 20-year design, an auto lock-out when pins run low and an on-board edge guide.
 - Skip: RYOBI PCL310B. A cordless pinner listed under a brand ('ONEAND') that doesn't match the brand Amazon shows (RYOBI), with no product description and only a 30-day warranty.
 
@@ -24,14 +24,14 @@ A 23-gauge pin nailer drives headless pins that leave nearly invisible holes, id
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DWFP2350K](https://www.amazon.com/dp/B07K4YTZ4K?tag=toolboxtop10-20&linkCode=ll1) | $168.99 | 4.5 | 457 | 96 | Best Overall |
-| 2 | [Metabo HPT NP50A](https://www.amazon.com/dp/B07KXM64Q5?tag=toolboxtop10-20&linkCode=ll1) | $151.56 | 4.5 | 370 | 86 |  |
-| 3 | [Metabo HPT NP35A](https://www.amazon.com/dp/B07LCGT4KW?tag=toolboxtop10-20&linkCode=ll1) | $122.33 | 4.6 | 1855 | 82 |  |
-| 4 | [KEENTECH KT-P635A](https://www.amazon.com/dp/B0D95PXDY4?tag=toolboxtop10-20&linkCode=ll1) | $52.99 | 4.5 | 243 | 82 | Best Budget |
-| 5 | [Arrow PT23G](https://www.amazon.com/dp/B00MBVFQFK?tag=toolboxtop10-20&linkCode=ll1) | $52.74 | 4.4 | 1522 | 79 |  |
+| 2 | [Metabo HPT NP50A](https://www.amazon.com/dp/B07KXM64Q5?tag=toolboxtop10-20&linkCode=ll1) | $151.56 | 4.5 | 371 | 86 |  |
+| 3 | [Metabo HPT NP35A](https://www.amazon.com/dp/B07LCGT4KW?tag=toolboxtop10-20&linkCode=ll1) | $122.33 | 4.6 | 1858 | 82 |  |
+| 4 | [KEENTECH KT-P635A](https://www.amazon.com/dp/B0D95PXDY4?tag=toolboxtop10-20&linkCode=ll1) | $52.99 | 4.5 | 246 | 82 | Best Budget |
+| 5 | [Arrow PT23G](https://www.amazon.com/dp/B00MBVFQFK?tag=toolboxtop10-20&linkCode=ll1) | $52.74 | 4.4 | 1524 | 79 |  |
 | 6 | [PORTER-CABLE PIN138](https://www.amazon.com/dp/B0049ZBOUM?tag=toolboxtop10-20&linkCode=ll1) | $131.18 | 4.2 | 665 | 79 |  |
-| 7 | [meite MP635B](https://www.amazon.com/dp/B0G1413CPH?tag=toolboxtop10-20&linkCode=ll1) | $57.98 | 4.3 | 68 | 76 |  |
+| 7 | [meite MP635B](https://www.amazon.com/dp/B0G1413CPH?tag=toolboxtop10-20&linkCode=ll1) | $57.98 | 4.2 | 72 | 76 |  |
 | 8 | [Freeman PP123](https://www.amazon.com/dp/B002EVPO7W?tag=toolboxtop10-20&linkCode=ll1) | $37.89 | 4.2 | 305 | 73 |  |
-| 9 | [meite P630C](https://www.amazon.com/dp/B00XKX1OK4?tag=toolboxtop10-20&linkCode=ll1) | $49.98 | 4.3 | 94 | 69 |  |
+| 9 | [meite P630C](https://www.amazon.com/dp/B00XKX1OK4?tag=toolboxtop10-20&linkCode=ll1) | $49.98 | 4.3 | 95 | 69 |  |
 | 10 | [GREX P635L](https://www.amazon.com/dp/B0CRNKLMPW?tag=toolboxtop10-20&linkCode=ll1) | $218.00 | 4.4 | 19 | 69 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/pin-nailers.html#B07K4YTZ4K
 
 Metabo HPT 23 Gauge Pin Nailer Kit with Aluminum Magazine (NP50A)
 
-Price $151.56, 4.5 stars from 370 Amazon reviews, score 86. 50+/mo.
+Price $151.56, 4.5 stars from 371 Amazon reviews, score 86. 50+/mo.
 
 Metabo HPT's longer pinner kit with depth-of-drive adjustment, a trigger lock, a dry-fire lockout that stops it firing with 6 pins or fewer, and a case.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/pin-nailers.html#B07KXM64Q5
 
 Metabo HPT 23 Gauge Pneumatic Pin Nailer, Lightweight (NP35A)
 
-Price $122.33, 4.6 stars from 1855 Amazon reviews, score 82. 200+/mo.
+Price $122.33, 4.6 stars from 1858 Amazon reviews, score 82. 200+/mo.
 
 The best-selling and most-reviewed pin nailer here: a light 23-gauge pinner that adjusts automatically to five pin lengths up to 1-3/8 inch, with a rear exhaust and no-mar tip.
 
@@ -99,7 +99,7 @@ Best for: Trim carpenters and woodworkers who want the proven standard pinner.
 
 Pros:
 
-- 1,855 reviews; 500+ sold last month
+- 1,858 reviews; 500+ sold last month
 - Up to 1-3/8 in pins
 - Rear exhaust keeps oil off the work
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/pin-nailers.html#B07LCGT4KW
 
 KEENTECH 23 Gauge Pneumatic Pin Nailer with 2,160 1/2" to 1-3/8" Pins
 
-Price $52.99, 4.5 stars from 243 Amazon reviews, score 82. 200+/mo.
+Price $52.99, 4.5 stars from 246 Amazon reviews, score 82. 100+/mo.
 
 A budget pinner that ships with 2,160 pins in three lengths, takes pins up to 1-3/8 inch, and comes with a 3-year replacement policy from the seller.
 
@@ -143,9 +143,9 @@ Review: https://toolboxtop10.com/pin-nailers.html#B0D95PXDY4
 
 Arrow PT23G 23 Gauge Compact Pneumatic Pin Nailer, Oil-Free
 
-Price $52.74, 4.4 stars from 1522 Amazon reviews, score 79. 100+/mo.
+Price $52.74, 4.4 stars from 1524 Amazon reviews, score 79. 100+/mo.
 
-A compact, oil-free pinner for crafts, trim and hobby work, with an easy side-load magazine and a two-step safety trigger, rated 4.4 on 1,522 reviews.
+A compact, oil-free pinner for crafts, trim and hobby work, with an easy side-load magazine and a two-step safety trigger, rated 4.4 on 1,524 reviews.
 
 Best for: Crafters and DIYers doing light trim.
 
@@ -153,7 +153,7 @@ Pros:
 
 - Oil-free
 - Compact
-- 1,522 reviews
+- 1,524 reviews
 
 Cons:
 
@@ -194,7 +194,7 @@ Review: https://toolboxtop10.com/pin-nailers.html#B0049ZBOUM
 
 meite MP635B 23 Gauge Pneumatic Pin Nailer with 6,000 Pins (1/2" to 1-3/8")
 
-Price $57.98, 4.3 stars from 68 Amazon reviews, score 76.
+Price $57.98, 4.2 stars from 72 Amazon reviews, score 76.
 
 A pinner kit with 6,000 galvanized pins, 1,000 each in six lengths, so you have the right length on hand.
 
@@ -208,7 +208,7 @@ Pros:
 
 Cons:
 
-- Only 68 reviews
+- Only 72 reviews
 
 Specs: pins: 1/2 to 1-3/8 in; extras: 6,000 galvanized pins in 6 lengths, safety switch, 360° exhaust
 
@@ -245,7 +245,7 @@ Review: https://toolboxtop10.com/pin-nailers.html#B002EVPO7W
 
 meite P630C 23 Gauge Pneumatic Micro Pin Nailer, 3/8 to 1-3/16 in
 
-Price $49.98, 4.3 stars from 94 Amazon reviews, score 69.
+Price $49.98, 4.3 stars from 95 Amazon reviews, score 69.
 
 A cheap micro pinner for 3/8 to 1-3/16-inch pins with a safety trigger that won't fire if dropped.
 
@@ -259,7 +259,7 @@ Pros:
 Cons:
 
 - 1-3/16 in max
-- 94 reviews
+- 95 reviews
 
 Specs: pins: 3/8 to 1-3/16 in; pressure: 70-100 PSI; extras: Safety trigger, 150-pin magazine
 
@@ -332,6 +332,7 @@ Almost any. Pinners use very little air; a small pancake compressor at 70 to 100
 
 ## What changed
 
+- 2026-12-26: Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%.
 - 2026-12-19: All 10 picks and the avoid pick kept after a best-seller check. Prices, ratings and review counts re-checked.
 - 2026-12-16: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the PORTER-CABLE PIN138 rose from $92 to $131.18.
 - 2026-12-16: Prices re-checked on 10 of 11 listings. Biggest price moves: the meite MP635B rose from $52.18 to $57.98.

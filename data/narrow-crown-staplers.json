@@ -3,9 +3,10 @@
   "title": "The 10 Best Narrow Crown Staplers",
   "subtitle": "18-gauge pneumatic and cordless narrow crown staplers, ranked from live Amazon data.",
   "intro": "A narrow crown stapler drives 1/4-inch crown staples that hold thin panels and trim backing better than brads. We ranked 10 best-sellers from Metabo HPT, BOSTITCH, Makita, Senco, CRAFTSMAN, RYOBI and value brands on rating, review volume and features (depth adjustment, a selectable trigger, a case, dry-fire lockout and a no-mar tip).",
-  "data_captured": "2026-12-19",
+  "data_captured": "2026-12-26",
   "audited": "2026-12-12",
   "changelog": [
+    {"date": "2026-12-26", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the CRAFTSMAN CMCN618NB rose from $105 to $138.89; the Senco LS61H1P rose from $109 to $122.62."},
     {"date": "2026-12-24", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the CRAFTSMAN CMCN618NB dropped from $128.70 to $105."},
     {"date": "2026-12-20", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Senco LS61H1P dropped from $124.44 to $108.67."},
     {"date": "2026-12-19", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Senco LS61H1P rose from $108.67 to $124.44."},
@@ -94,8 +95,8 @@
       "image": "https://m.media-amazon.com/images/I/613G3g2IEbL._AC_SL1500_.jpg",
       "price_checked": "2026-12-26",
       "price": 78.96,
-      "rating": 4.7,
-      "reviews_count": 1487,
+      "rating": 4.6,
+      "reviews_count": 1491,
       "bought": "500+/mo",
       "specs": {
         "fasteners": "18 ga, 1/4 in crown, 1/2 to 1-1/2 in",
@@ -110,11 +111,11 @@
         "dry_fire_lockout": false,
         "no_mar_tip": false
       },
-      "verdict": "The best-selling narrow crown stapler here: a 2.3 lb Metabo HPT for trim, furniture and cabinet work, rated 4.7 stars on 1,487 reviews.",
+      "verdict": "The best-selling narrow crown stapler here: a 2.3 lb Metabo HPT for trim, furniture and cabinet work, rated 4.6 stars on 1,491 reviews.",
       "best_for": "Trim carpenters and cabinet makers.",
       "skip_if": "You want a case or dry-fire lockout.",
       "pros": [
-        "1,487 reviews; 4.7 stars",
+        "1,491 reviews; 4.6 stars",
         "2.3 lb",
         "Contact or sequential"
       ],
@@ -131,7 +132,7 @@
       "price_checked": "2026-12-26",
       "price": 129.95,
       "rating": 4.7,
-      "reviews_count": 838,
+      "reviews_count": 837,
       "bought": "100+/mo",
       "specs": {
         "fasteners": "18 ga narrow crown",
@@ -201,7 +202,7 @@
       "model": "LS61H1P",
       "image": "https://m.media-amazon.com/images/I/71gZj3XA-UL._AC_SL1500_.jpg",
       "price_checked": "2026-12-26",
-      "price": 109.00,
+      "price": 122.62,
       "rating": 4.8,
       "reviews_count": 17,
       "bought": "50+/mo",
@@ -227,7 +228,7 @@
         "Tool-free depth, case included"
       ],
       "cons": [
-        "$109, in the pricier half of this list",
+        "$122.62, in the pricier half of this list",
         "No dry-fire lockout listed"
       ]
     },
@@ -275,7 +276,7 @@
       "price_checked": "2026-12-26",
       "price": 71.59,
       "rating": 4.7,
-      "reviews_count": 134,
+      "reviews_count": 135,
       "specs": {
         "fasteners": "18 ga, 1/4 in crown, 1/2 to 1-5/8 in",
         "power": "Pneumatic",
@@ -297,7 +298,7 @@
         "4.7 stars"
       ],
       "cons": [
-        "Only 134 reviews"
+        "Only 135 reviews"
       ]
     },
     {
@@ -309,7 +310,7 @@
       "price_checked": "2026-12-26",
       "price": 36.54,
       "rating": 4.5,
-      "reviews_count": 1769,
+      "reviews_count": 1772,
       "bought": "300+/mo",
       "specs": {
         "fasteners": "18 ga brads and 18 ga staples",
@@ -324,12 +325,12 @@
         "dry_fire_lockout": false,
         "no_mar_tip": false
       },
-      "verdict": "A 2-in-1 that fires both 18-gauge brads and narrow crown staples, with fasteners in the box, and 1,769 reviews.",
+      "verdict": "A 2-in-1 that fires both 18-gauge brads and narrow crown staples, with fasteners in the box, and 1,772 reviews.",
       "best_for": "DIYers who want one tool for brads and staples.",
       "skip_if": "You staple all day; a dedicated stapler is better.",
       "pros": [
         "Brads and staples",
-        "1,769 reviews",
+        "1,772 reviews",
         "Fasteners included"
       ],
       "cons": [
@@ -345,7 +346,7 @@
       "price_checked": "2026-12-26",
       "price": 41.79,
       "rating": 4.7,
-      "reviews_count": 326,
+      "reviews_count": 328,
       "bought": "100+/mo",
       "specs": {
         "fasteners": "18 ga brads 5/8 to 2 in; 1/4 in crown staples 5/8 to 1-5/8 in",
@@ -369,7 +370,7 @@
         "Under $45"
       ],
       "cons": [
-        "Only 326 reviews"
+        "Only 328 reviews"
       ]
     },
     {
@@ -380,9 +381,9 @@
       "model": "CMCN618NB",
       "image": "https://m.media-amazon.com/images/I/61blxAGD1uL._AC_SL1000_.jpg",
       "price_checked": "2026-12-26",
-      "price": 105.00,
+      "price": 138.89,
       "rating": 4.4,
-      "reviews_count": 97,
+      "reviews_count": 98,
       "specs": {
         "fasteners": "18 ga narrow crown",
         "power": "Cordless, CRAFTSMAN V20 (not included)",
@@ -416,7 +417,7 @@
       "model": "P361",
       "image": "https://m.media-amazon.com/images/I/71PqQ4ftkgL._AC_SL1500_.jpg",
       "price_checked": "2026-12-26",
-      "price": 134.99,
+      "price": 129.99,
       "rating": 4.5,
       "reviews_count": 365,
       "bought": "100+/mo",
@@ -456,7 +457,7 @@
       "price_checked": "2026-12-09",
       "price": 39.97,
       "rating": 4.4,
-      "reviews_count": 220,
+      "reviews_count": 231,
       "flag": "Calls an 18-gauge brad nailer a finish nailer",
       "verdict": "A 2-in-1 brad nailer and stapler that markets itself as a finish nailer for crown molding and door casing, jobs an 18-gauge brad isn't meant to hold.",
       "reasons": [

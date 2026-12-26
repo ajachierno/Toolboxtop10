@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Heat Guns",
  "subtitle": "Plug-in heat guns ranked from live Amazon data: paint stripping, shrink tubing, and PVC bending for the least money.",
  "intro": "A heat gun strips paint, softens adhesive, shrinks tubing and wrap, bends PVC, and thaws frozen pipes. The best-sellers run 1,200 to 2,000 watts and range from $18 two-setting guns to digital kits that set temperature in 50°F steps. We ranked 10 full-size corded guns on rating, review volume, and features (variable temperature, a digital readout, separate fan speeds, and included nozzles), and left the small 300-watt craft guns off the list.",
- "data_captured": "2026-12-20",
+ "data_captured": "2026-12-26",
  "audited": "2026-12-20",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-26",
-  "lead": "Our top pick is the Makita HG6530VK at $140, rated 4.7 stars from 485 Amazon reviews (prices checked Dec 26, 2026).",
+  "lead": "Our top pick is the Makita HG6530VK at $140, rated 4.7 stars from 486 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Makita HG6530VK",
     "price": 140.0,
     "rating": 4.7,
-    "reviews_count": 485,
+    "reviews_count": 486,
     "reason": "Makita's pro kit: push-button temperature control from 122 to 1,202°F in 50°F steps with an LCD readout, a three-position airflow switch (cool, low, high), and a case with four nozzles. Built for vehicle wraps, tinting, and daily trade use.",
     "amazon_url": "https://www.amazon.com/dp/B07QJMH2F4?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "SEEKONE SDL-2816",
     "price": 26.99,
     "rating": 4.6,
-    "reviews_count": 38729,
+    "reviews_count": 38782,
     "reason": "Amazon's best-selling heat gun by a wide margin, with more than 38,000 ratings. A temperature dial from 122 to 1,202°F, two airflow modes, and four nozzles for about $26. The most gun for the money if you want a dial.",
     "amazon_url": "https://www.amazon.com/dp/B078S5QMFG?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,11 +77,11 @@
    "price": 140.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 485,
+   "reviews_count": 486,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Vehicle wraps, tinting and daily professional use.",
-   "bought_last_month": "50+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "Makita's pro kit: push-button temperature control from 122 to 1,202°F in 50°F steps with an LCD readout, a three-position airflow switch (cool, low, high), and a case with four nozzles. Built for vehicle wraps, tinting, and daily trade use.",
    "pros": [
     "LCD readout with 50°F steps",
@@ -118,7 +118,7 @@
    "price": 54.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1570,
+   "reviews_count": 1572,
    "score": 96,
    "award": null,
    "best_for": "Most people: repeatable digital temperature settings and a 3-year warranty.",
@@ -159,7 +159,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 38729,
+   "reviews_count": 38782,
    "score": 92,
    "award": "Best Budget",
    "best_for": "A temperature dial and two airflow modes for about $26.",
@@ -200,7 +200,7 @@
    "price": 35.45,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5630,
+   "reviews_count": 5634,
    "score": 88,
    "award": null,
    "best_for": "Setting heat and airflow separately with a dial and fan switch.",
@@ -238,10 +238,10 @@
    "name": "CRAFTSMAN Heat Gun, Corded, Variable Heat Setting up to 1200 Degrees, 1500 Watt (CMEE531)",
    "brand": "CRAFTSMAN",
    "model": "CMEE531",
-   "price": 68.71,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 676,
+   "reviews_count": 679,
    "score": 87,
    "award": null,
    "best_for": "CRAFTSMAN buyers who want a wide 120–1,200°F dial.",
@@ -281,7 +281,7 @@
    "price": 82.67,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1050,
+   "reviews_count": 1051,
    "score": 82,
    "award": null,
    "best_for": "Steady paint stripping and pipe work from a gun that stands up on its own.",
@@ -322,7 +322,7 @@
    "price": 17.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 17569,
+   "reviews_count": 17577,
    "score": 81,
    "award": null,
    "best_for": "Paint stripping, shrink tubing and thawing pipes on a budget.",
@@ -363,7 +363,7 @@
    "price": 16.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 4558,
+   "reviews_count": 4574,
    "score": 81,
    "award": null,
    "best_for": "Shrink tubing, resin and crafts for about $19.",
@@ -404,7 +404,7 @@
    "price": 27.5,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2892,
+   "reviews_count": 2895,
    "score": 81,
    "award": null,
    "best_for": "Paint stripping, heat shrink and thawing pipes on a tight budget.",
@@ -445,7 +445,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 10974,
+   "reviews_count": 10981,
    "score": 77,
    "award": null,
    "best_for": "A light, simple gun for paint and adhesive removal.",
@@ -487,7 +487,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 412,
+   "reviews_count": 413,
    "flag": "350 W battery clone that costs more than a corded gun",
    "verdict": "A tool-only knockoff that runs on DeWALT 20V packs and puts out 350 watts, a fraction of any corded gun above. It costs more than the budget corded picks and you still need a battery. If you need a cordless heat gun, buy one from the company that makes your batteries.",
    "reasons": [
@@ -529,6 +529,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-26",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-20",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

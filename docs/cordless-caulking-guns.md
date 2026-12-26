@@ -2,7 +2,7 @@
 
 Battery-powered caulk and adhesive guns for trim, windows, tubs and construction adhesive, ranked from live Amazon data.
 
-Data captured 2026-12-20 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-caulking-guns.html  
 Data (JSON): https://toolboxtop10.com/cordless-caulking-guns.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-caulking-guns.csv
 
 ## Quick answer
 
-Our top pick is the Uaoaii CZ100 at $63.99, rated 4.4 stars from 568 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Uaoaii CZ100 at $63.99, rated 4.4 stars from 571 Amazon reviews (prices checked Dec 26, 2026).
 
-- Best Overall: [Uaoaii CZ100](https://www.amazon.com/dp/B0C4GH9Y2P?tag=toolboxtop10-20&linkCode=ll1), $63.99, 4.4 stars (568 reviews). A kit with two batteries, four speeds, anti-drip and an LED aimed at the nozzle, at one of the lowest prices for a battery kit here.
-- Best Budget: [CRAFTSMAN CMCE600B](https://www.amazon.com/dp/B0C15RWCCW?tag=toolboxtop10-20&linkCode=ll1), $49.00, 4.6 stars (576 reviews). A CRAFTSMAN V20 caulk gun with a speed dial, anti-drip and a cartridge holder that rotates 360 degrees so the nozzle points where you need it.
+- Best Overall: [Uaoaii CZ100](https://www.amazon.com/dp/B0C4GH9Y2P?tag=toolboxtop10-20&linkCode=ll1), $63.99, 4.4 stars (571 reviews). A kit with two batteries, four speeds, anti-drip and an LED aimed at the nozzle, at one of the lowest prices for a battery kit here.
+- Best Budget: [CRAFTSMAN CMCE600B](https://www.amazon.com/dp/B0C15RWCCW?tag=toolboxtop10-20&linkCode=ll1), $49.00, 4.6 stars (577 reviews). A CRAFTSMAN V20 caulk gun with a speed dial, anti-drip and a cartridge holder that rotates 360 degrees so the nozzle points where you need it.
 - Money No Object: [DEWALT DCE560B](https://www.amazon.com/dp/B01J6KTBI6?tag=toolboxtop10-20&linkCode=ll1), $199.00, 4.5 stars (1,841 reviews). The most-reviewed cordless caulk gun here: a variable speed trigger plus a dial that sets the minimum and maximum flow, anti-drip, an LED and quick-change trays for different cartridge sizes.
 - Skip: byczone Ccg-2000. A DEWALT-battery caulk gun that claims 800 kg of thrust and has the lowest rating of the guns we looked at, 3.7 stars.
 
@@ -23,16 +23,16 @@ A cordless caulking gun drives the plunger with a motor, so you get a steady bea
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Uaoaii CZ100](https://www.amazon.com/dp/B0C4GH9Y2P?tag=toolboxtop10-20&linkCode=ll1) | $63.99 | 4.4 | 568 | 95 | Best Overall |
+| 1 | [Uaoaii CZ100](https://www.amazon.com/dp/B0C4GH9Y2P?tag=toolboxtop10-20&linkCode=ll1) | $63.99 | 4.4 | 571 | 95 | Best Overall |
 | 2 | [SEESII CG120](https://www.amazon.com/dp/B0FR9BCKVQ?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 397 | 94 |  |
 | 3 | [DEWALT DCE560B](https://www.amazon.com/dp/B01J6KTBI6?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.5 | 1841 | 90 | Money No Object |
-| 4 | [SEESII CG100](https://www.amazon.com/dp/B0FJRJKFDK?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 291 | 90 |  |
-| 5 | [RexLeLXB caulk gun-mwq-01-ca](https://www.amazon.com/dp/B0D3CYBR39?tag=toolboxtop10-20&linkCode=ll1) | $69.29 | 4.2 | 392 | 88 |  |
-| 6 | [CRAFTSMAN CMCE600B](https://www.amazon.com/dp/B0C15RWCCW?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.6 | 576 | 87 | Best Budget |
-| 7 | [MARSOSAUR MSR6V03](https://www.amazon.com/dp/B0C3C5B54Y?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.2 | 618 | 82 |  |
-| 8 | [Milwaukee 2441-20](https://www.amazon.com/dp/B00AAGVZVW?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.7 | 775 | 77 |  |
-| 9 | [Milwaukee 2641-20](https://www.amazon.com/dp/B008XLM7QI?tag=toolboxtop10-20&linkCode=ll1) | $190.00 | 4.6 | 397 | 76 |  |
-| 10 | [RYOBI PCL901B](https://www.amazon.com/dp/B0BWZWSQ6C?tag=toolboxtop10-20&linkCode=ll1) | $83.95 | 4.6 | 319 | 76 |  |
+| 4 | [SEESII CG100](https://www.amazon.com/dp/B0FJRJKFDK?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 293 | 90 |  |
+| 5 | [RexLeLXB caulk gun-mwq-01-ca](https://www.amazon.com/dp/B0D3CYBR39?tag=toolboxtop10-20&linkCode=ll1) | $69.29 | 4.3 | 397 | 89 |  |
+| 6 | [CRAFTSMAN CMCE600B](https://www.amazon.com/dp/B0C15RWCCW?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.6 | 577 | 87 | Best Budget |
+| 7 | [MARSOSAUR MSR6V03](https://www.amazon.com/dp/B0C3C5B54Y?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.2 | 622 | 82 |  |
+| 8 | [Milwaukee 2441-20](https://www.amazon.com/dp/B00AAGVZVW?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.7 | 785 | 77 |  |
+| 9 | [Milwaukee 2641-20](https://www.amazon.com/dp/B008XLM7QI?tag=toolboxtop10-20&linkCode=ll1) | $190.00 | 4.6 | 402 | 76 |  |
+| 10 | [RYOBI PCL901B](https://www.amazon.com/dp/B0BWZWSQ6C?tag=toolboxtop10-20&linkCode=ll1) | $84.00 | 4.5 | 321 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Electric Caulking Gun, Cordless Caulk Gun with 2 x 2.0Ah Batteries
 
-Price $63.99, 4.4 stars from 568 Amazon reviews, score 95. 300+/mo.
+Price $63.99, 4.4 stars from 571 Amazon reviews, score 95. 200+/mo.
 
 A kit with two batteries, four speeds, anti-drip and an LED aimed at the nozzle, at one of the lowest prices for a battery kit here.
 
@@ -50,7 +50,7 @@ Pros:
 
 - Two batteries included
 - 4 speeds, anti-drip, LED
-- 568 reviews
+- 571 reviews
 
 Cons:
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/cordless-caulking-guns.html#B01J6KTBI6
 
 SEESII Cordless Caulking Gun with 2 x 2.0Ah Batteries
 
-Price $69.99, 4.3 stars from 291 Amazon reviews, score 90. 500+/mo.
+Price $69.99, 4.3 stars from 293 Amazon reviews, score 90. 500+/mo.
 
 The best seller here: a complete kit with two batteries, four speeds, a no-drip plunger and a claimed 300 kg of push force, for well under the brand-name bare tools.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/cordless-caulking-guns.html#B0FJRJKFDK
 
 Cordless Caulking Gun for Milwaukee 18V Battery, 450lm LED, 4 Speeds, Drip-Free, 10oz (Tool Only)
 
-Price $69.29, 4.2 stars from 392 Amazon reviews, score 88. 50+/mo.
+Price $69.29, 4.3 stars from 397 Amazon reviews, score 89. 50+/mo.
 
 A third-party caulk gun that runs on Milwaukee M18 batteries, with four speeds, a bright 450-lumen LED and anti-drip, for much less than Milwaukee's own.
 
@@ -158,7 +158,7 @@ Pros:
 
 Cons:
 
-- 4.2 stars
+- 4.3 stars
 - Third-party, not Milwaukee
 
 Specs: power: Milwaukee M18 batteries (not included); capacity: 10 oz; speeds: 4 speeds, up to 220 mm/min; extras: 450 lm LED, auto power cut-off at end of stroke
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/cordless-caulking-guns.html#B0D3CYBR39
 
 CRAFTSMAN V20 Cordless Caulk Gun, Anti-Drip, Variable Speed, Tool Only (CMCE600B)
 
-Price $49.00, 4.6 stars from 576 Amazon reviews, score 87. 600+/mo.
+Price $49.00, 4.6 stars from 577 Amazon reviews, score 87. 600+/mo.
 
 A CRAFTSMAN V20 caulk gun with a speed dial, anti-drip and a cartridge holder that rotates 360 degrees so the nozzle points where you need it.
 
@@ -180,7 +180,7 @@ Pros:
 
 - Anti-drip plus speed dial
 - Rotating cartridge holder
-- 4.6 stars, 576 reviews
+- 4.6 stars, 577 reviews
 
 Cons:
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/cordless-caulking-guns.html#B0C15RWCCW
 
 MARSOSAUR Non-Drip Electric Caulking Gun, 300 KG Thrust, AA Battery Powered, 10oz, LED
 
-Price $36.99, 4.2 stars from 618 Amazon reviews, score 82. 50+/mo.
+Price $36.99, 4.2 stars from 622 Amazon reviews, score 82. 50+/mo.
 
 The cheapest gun here runs on four AA batteries instead of a tool pack. It's light at 1.98 lb with a non-drip mechanism and constant-flow motor, and the seller lists a 10-year warranty.
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/cordless-caulking-guns.html#B0C3C5B54Y
 
 Milwaukee 2441-20 M12 10 oz Caulk Gun, Tool Only
 
-Price $179.00, 4.7 stars from 775 Amazon reviews, score 77. 100+/mo.
+Price $179.00, 4.7 stars from 785 Amazon reviews, score 77. 50+/mo.
 
 The smaller M12 version, lighter in the hand for overhead and trim work. Like the M18 listing, it's light on details but well reviewed, with a 5-year tool warranty.
 
@@ -231,7 +231,7 @@ Best for: M12 owners doing trim, windows and bathrooms.
 
 Pros:
 
-- 775 reviews; 4.7 stars
+- 785 reviews; 4.7 stars
 - M12 is smaller and lighter than 18V/20V
 - 5-year tool warranty
 
@@ -249,7 +249,7 @@ Review: https://toolboxtop10.com/cordless-caulking-guns.html#B00AAGVZVW
 
 Milwaukee 2641-20 M18 10 oz Caulk Gun, Tool Only
 
-Price $190.00, 4.6 stars from 397 Amazon reviews, score 76. 300+/mo.
+Price $190.00, 4.6 stars from 402 Amazon reviews, score 76. 300+/mo.
 
 Milwaukee's M18 caulk gun is rated 4.6 stars and carries a 5-year tool warranty, but the listing gives no feature details beyond the 10 oz capacity.
 
@@ -275,16 +275,16 @@ Review: https://toolboxtop10.com/cordless-caulking-guns.html#B008XLM7QI
 
 RYOBI 18V ONE+ 10 Oz. Caulk and Adhesive Gun, Tool Only (PCL901B)
 
-Price $83.95, 4.6 stars from 319 Amazon reviews, score 76. 300+/mo.
+Price $84.00, 4.5 stars from 321 Amazon reviews, score 76. 300+/mo.
 
-RYOBI's ONE+ caulk gun sells well and rates 4.6 stars, but the listing's only bullet is 'TOOL ONLY'.
+RYOBI's ONE+ caulk gun sells well and rates 4.5 stars, but the listing's only bullet is 'TOOL ONLY'.
 
 Best for: RYOBI ONE+ owners who want a cheap powered caulk gun.
 
 Pros:
 
 - 300+ sold last month
-- 4.6 stars
+- 4.5 stars
 - Costs less than half what the Milwaukee and DEWALT guns do
 
 Cons:
@@ -337,6 +337,7 @@ If you own DEWALT, Milwaukee, CRAFTSMAN or RYOBI batteries, the bare tool keeps 
 
 ## What changed
 
+- 2026-12-26: Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%.
 - 2026-12-26: Prices re-checked on 8 of 11 listings. Biggest price moves: the Milwaukee 2441-20 rose from $159.23 to $179.
 - 2026-12-24: Prices re-checked on 7 of 11 listings. Biggest price moves: the SEESII CG100 rose from $63.99 to $69.99.
 - 2026-12-23: Prices re-checked on 7 of 11 listings. Biggest price moves: the SEESII CG100 dropped from $69.99 to $63.99.

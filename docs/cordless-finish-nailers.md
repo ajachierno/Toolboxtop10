@@ -2,7 +2,7 @@
 
 Battery-powered 15- and 16-gauge finish nailers for trim with no compressor or hose, ranked from live Amazon data.
 
-Data captured 2026-12-20 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-finish-nailers.html  
 Data (JSON): https://toolboxtop10.com/cordless-finish-nailers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-finish-nailers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCN660D1 at $414.95, rated 4.7 stars from 844 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the DEWALT DCN660D1 at $414.95, rated 4.7 stars from 845 Amazon reviews (prices checked Dec 26, 2026).
 
-- Best Overall: [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1), $414.95, 4.7 stars (844 reviews). The DCN660 as a kit with a 2.0Ah battery, charger and box: the highest-rated cordless finish nailer here.
-- Best Budget: [CRAFTSMAN CMCN616B](https://www.amazon.com/dp/B09NC27Q8B?tag=toolboxtop10-20&linkCode=ll1), $149.00, 4.4 stars (237 reviews). A V20 16-gauge for about $150 less than DEWALT's, with tool-free jam and stall settings and a 3-year warranty, rated for up to 375 nails per charge.
+- Best Overall: [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1), $414.95, 4.7 stars (845 reviews). The DCN660 as a kit with a 2.0Ah battery, charger and box: the highest-rated cordless finish nailer here.
+- Best Budget: [CRAFTSMAN CMCN616B](https://www.amazon.com/dp/B09NC27Q8B?tag=toolboxtop10-20&linkCode=ll1), $149.00, 4.4 stars (241 reviews). A V20 16-gauge for about $150 less than DEWALT's, with tool-free jam and stall settings and a 3-year warranty, rated for up to 375 nails per charge.
 - Skip: Ecarke 16GA DeWalt-fit. A DEWALT-battery clone that costs more than CRAFTSMAN's CMCN616B and rates far worse. If you're on DEWALT batteries, save for the DCN662B or DCN660B.
 
 A cordless finish nailer drives 15 or 16-gauge trim nails with no compressor, hose or gas cartridge, which makes punch-list and single-room trim jobs far quicker to set up. We ranked 10 best-sellers on rating, review volume and features (a brushless motor, switchable sequential and bump fire, a battery in the box and a 3-year-plus warranty). Expect 6 to 9 lbs, heavier than an air nailer. They run from about $149 for CRAFTSMAN's bare CMCN616B to $412 for the DEWALT DCN660D1 kit.
@@ -22,14 +22,14 @@ A cordless finish nailer drives 15 or 16-gauge trim nails with no compressor, ho
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1) | $414.95 | 4.7 | 844 | 93 | Best Overall |
-| 2 | [DEWALT DCN660B](https://www.amazon.com/dp/B0195KBAVI?tag=toolboxtop10-20&linkCode=ll1) | $367.80 | 4.6 | 1919 | 88 |  |
-| 3 | [DEWALT DCN650B](https://www.amazon.com/dp/B073GVKSM3?tag=toolboxtop10-20&linkCode=ll1) | $312.99 | 4.5 | 861 | 88 |  |
+| 1 | [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1) | $414.95 | 4.7 | 845 | 93 | Best Overall |
+| 2 | [DEWALT DCN660B](https://www.amazon.com/dp/B0195KBAVI?tag=toolboxtop10-20&linkCode=ll1) | $367.80 | 4.6 | 1920 | 88 |  |
+| 3 | [DEWALT DCN650B](https://www.amazon.com/dp/B073GVKSM3?tag=toolboxtop10-20&linkCode=ll1) | $314.00 | 4.5 | 864 | 88 |  |
 | 4 | [DEWALT DCN662B](https://www.amazon.com/dp/B07K75LZKX?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 338 | 88 |  |
-| 5 | [Metabo HPT NT1865DAA](https://www.amazon.com/dp/B0DWZ5WT5W?tag=toolboxtop10-20&linkCode=ll1) | $399.00 | 4.4 | 59 | 87 |  |
+| 5 | [Metabo HPT NT1865DAA](https://www.amazon.com/dp/B0DWZ5WT5W?tag=toolboxtop10-20&linkCode=ll1) | $399.00 | 4.4 | 60 | 87 |  |
 | 6 | [Metabo HPT NT1865DMST](https://www.amazon.com/dp/B0BTTYJWF3?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.6 | 40 | 86 |  |
 | 7 | [CRAFTSMAN CMCN616C1](https://www.amazon.com/dp/B07KH6P3D2?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 484 | 80 |  |
-| 8 | [CRAFTSMAN CMCN616B](https://www.amazon.com/dp/B09NC27Q8B?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.4 | 237 | 79 | Best Budget |
+| 8 | [CRAFTSMAN CMCN616B](https://www.amazon.com/dp/B09NC27Q8B?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.4 | 241 | 79 | Best Budget |
 | 9 | [Makita XNB02Z](https://www.amazon.com/dp/B01JOX9EJG?tag=toolboxtop10-20&linkCode=ll1) | $262.95 | 4.3 | 987 | 78 |  |
 | 10 | [Milwaukee 3020-20](https://www.amazon.com/dp/B0DDJ57P8B?tag=toolboxtop10-20&linkCode=ll1) | $377.80 | 4.5 | 46 | 78 |  |
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX XR Finish Nailer, Angled, 16GA, Kit (DCN660D1)
 
-Price $414.95, 4.7 stars from 844 Amazon reviews, score 93.
+Price $414.95, 4.7 stars from 845 Amazon reviews, score 93.
 
 The DCN660 as a kit with a 2.0Ah battery, charger and box: the highest-rated cordless finish nailer here.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-finish-nailers.html#B016ERLYE8
 
 DEWALT 20V MAX Finish Nailer, Angled, 16GA, Tool Only (DCN660B)
 
-Price $367.80, 4.6 stars from 1919 Amazon reviews, score 88. 300+/mo.
+Price $367.80, 4.6 stars from 1920 Amazon reviews, score 88. 300+/mo.
 
 The most-reviewed cordless finish nailer here: a brushless 16-gauge angled nailer with a tool-free sequential/contact switch, depth adjustment and jam release.
 
@@ -73,7 +73,7 @@ Best for: DEWALT 20V owners doing trim regularly.
 
 Pros:
 
-- 1,919 reviews at 4.6 stars
+- 1,920 reviews at 4.6 stars
 - Brushless
 - Tool-free mode, depth and jam release
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/cordless-finish-nailers.html#B0195KBAVI
 
 DEWALT 20V MAX XR Cordless 15-Gauge Angled Finish Nailer, Tool Only (DCN650B)
 
-Price $312.99, 4.5 stars from 861 Amazon reviews, score 88. 300+/mo.
+Price $314.00, 4.5 stars from 864 Amazon reviews, score 88. 300+/mo.
 
 DEWALT's 15-gauge for crown, casing and hardwood flooring, with a micro nose for seeing where the nail goes.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/cordless-finish-nailers.html#B07K75LZKX
 
 Metabo HPT 18V Brushless 15 Gauge Angled Finish Nailer, Kit (NT1865DAA)
 
-Price $399.00, 4.4 stars from 59 Amazon reviews, score 87. 100+/mo.
+Price $399.00, 4.4 stars from 60 Amazon reviews, score 87. 100+/mo.
 
 Metabo HPT's new 15-gauge kit: 13% lighter and smaller than its predecessor, rated for flush drives into hardwood and fiber cement, up to 700 nails per charge, and a lifetime tool-body warranty.
 
@@ -158,7 +158,7 @@ Pros:
 Cons:
 
 - $399
-- 59 reviews
+- 60 reviews
 
 Specs: battery: Metabo HPT 18V (2.0Ah included); gauge: 15, angled; weight: 5.9 lb (no battery); per charge: Up to 700
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/cordless-finish-nailers.html#B07KH6P3D2
 
 CRAFTSMAN V20 Cordless Finish Nailer, 16 Gauge, Bare Tool Only (CMCN616B)
 
-Price $149.00, 4.4 stars from 237 Amazon reviews, score 79. 400+/mo.
+Price $149.00, 4.4 stars from 241 Amazon reviews, score 79. 400+/mo.
 
 A V20 16-gauge for about $150 less than DEWALT's, with tool-free jam and stall settings and a 3-year warranty, rated for up to 375 nails per charge.
 
@@ -335,6 +335,7 @@ No. Finish nailers drive 15 or 16-gauge nails for trim. Framing, sheathing and s
 
 ## What changed
 
+- 2026-12-26: Prices, ratings and review counts re-checked on 8 of 11 listings. Price changes were all under 8%.
 - 2026-12-20: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Ecarke 16GA DeWalt-fit dropped from $199.99 to $109.99.
 - 2026-12-14: Prices, ratings and review counts re-checked on 8 of 11 listings. Price changes were all under 8%.
 - 2026-12-09: Prices re-checked on 8 of 11 listings. Biggest price moves: the DEWALT DCN660D1 rose from $379 to $418.95.

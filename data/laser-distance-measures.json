@@ -3,9 +3,10 @@
   "title": "The 10 Best Laser Distance Measures",
   "subtitle": "Laser measures for rooms, flooring, paint estimates and outdoor distances, ranked from live Amazon data.",
   "intro": "A laser distance measure reads distance with a button press, then works out area, volume and height for you. We ranked 10 best-sellers from Bosch, Klein, MILESEEY, RockSeed, DTAPE and Fanttik on rating, review volume and features (±1/16 inch accuracy, 165 ft or more range, a green beam and angle or app functions). Even the cheap ones are accurate enough for most home projects.",
-  "data_captured": "2026-12-19",
+  "data_captured": "2026-12-26",
   "audited": "2026-12-19",
   "changelog": [
+    {"date": "2026-12-26", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-26", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Klein Tools 93LDM100C dropped from $39.98 to $31.98; the Bosch GLM165-40 rose from $89.75 to $99."},
     {"date": "2026-12-25", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Klein Tools 93LDM100C rose from $31.98 to $39.98."},
     {"date": "2026-12-24", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Klein Tools 93LDM100C dropped from $39.98 to $31.98; the DTAPE S5V dropped from $29.99 to $26.99."},
@@ -102,7 +103,7 @@
       "price_checked": "2026-12-26",
       "price": 99.00,
       "rating": 4.7,
-      "reviews_count": 5912,
+      "reviews_count": 5918,
       "bought": "1K+/mo",
       "specs": {
         "range": "165 ft",
@@ -121,7 +122,7 @@
       "best_for": "Contractors and DIYers who want a reliable everyday laser measure.",
       "skip_if": "You measure outdoors in bright sun at long range; a green beam or camera helps there.",
       "pros": [
-        "4.7 stars; 5,912 reviews",
+        "4.7 stars; 5,918 reviews",
         "165 ft, ±1/16 in",
         "IP54"
       ],
@@ -138,7 +139,7 @@
       "price_checked": "2026-12-26",
       "price": 23.99,
       "rating": 4.4,
-      "reviews_count": 22910,
+      "reviews_count": 22968,
       "bought": "10K+/mo",
       "specs": {
         "range": "165 ft",
@@ -157,7 +158,7 @@
       "best_for": "Homeowners measuring rooms for flooring and paint.",
       "skip_if": "You want a name brand's warranty.",
       "pros": [
-        "22,910 reviews; 7,000+ sold last month",
+        "22,968 reviews; 7,000+ sold last month",
         "165 ft, ±1/16 in",
         "Low price"
       ],
@@ -174,8 +175,8 @@
       "price_checked": "2026-12-26",
       "price": 44.92,
       "rating": 4.6,
-      "reviews_count": 2876,
-      "bought": "9K+/mo",
+      "reviews_count": 2901,
+      "bought": "10K+/mo",
       "specs": {
         "range": "100 ft",
         "accuracy": "±1/16 in",
@@ -210,7 +211,7 @@
       "price_checked": "2026-12-26",
       "price": 29.99,
       "rating": 4.5,
-      "reviews_count": 9909,
+      "reviews_count": 7873,
       "bought": "4K+/mo",
       "specs": {
         "range": "229 ft (70 m)",
@@ -231,7 +232,7 @@
       "pros": [
         "Angle sensor",
         "229 ft, ±1/16 in",
-        "9,909 reviews"
+        "7,873 reviews"
       ],
       "cons": [
         "4.5 stars"
@@ -245,8 +246,8 @@
       "image": "https://m.media-amazon.com/images/I/41+dwBZVqgL._AC_SL1000_.jpg",
       "price_checked": "2026-12-26",
       "price": 31.98,
-      "rating": 4.5,
-      "reviews_count": 1193,
+      "rating": 4.4,
+      "reviews_count": 1133,
       "bought": "1K+/mo",
       "specs": {
         "range": "2 in to 100 ft",
@@ -267,7 +268,7 @@
       "pros": [
         "Pocket clip",
         "Reverse-contrast LCD",
-        "4.5 stars"
+        "4.4 stars"
       ],
       "cons": [
         "100 ft range",
@@ -283,7 +284,7 @@
       "price_checked": "2026-12-26",
       "price": 129.00,
       "rating": 4.5,
-      "reviews_count": 585,
+      "reviews_count": 586,
       "bought": "1K+/mo",
       "specs": {
         "range": "400 ft (120 m)",
@@ -308,7 +309,7 @@
       ],
       "cons": [
         "Accuracy not stated in the bullets",
-        "585 reviews"
+        "586 reviews"
       ]
     },
     {
@@ -320,7 +321,7 @@
       "price_checked": "2026-12-26",
       "price": 139.00,
       "rating": 4.6,
-      "reviews_count": 1583,
+      "reviews_count": 1594,
       "bought": "1K+/mo",
       "specs": {
         "range": "165 ft",
@@ -357,7 +358,7 @@
       "price_checked": "2026-12-26",
       "price": 214.00,
       "rating": 4.5,
-      "reviews_count": 586,
+      "reviews_count": 478,
       "bought": "100+/mo",
       "specs": {
         "range": "400 ft",
@@ -393,8 +394,8 @@
       "image": "https://m.media-amazon.com/images/I/61gk-MeE-5L._AC_SL1500_.jpg",
       "price_checked": "2026-12-26",
       "price": 26.99,
-      "rating": 4.5,
-      "reviews_count": 5282,
+      "rating": 4.4,
+      "reviews_count": 254,
       "bought": "1K+/mo",
       "specs": {
         "range": "330 ft",
@@ -415,10 +416,10 @@
       "pros": [
         "330 ft claimed",
         "IP54",
-        "5,282 reviews"
+        "254 reviews"
       ],
       "cons": [
-        "4.5 stars"
+        "4.4 stars"
       ]
     },
     {
@@ -430,7 +431,7 @@
       "price_checked": "2026-12-26",
       "price": 69.99,
       "rating": 4.4,
-      "reviews_count": 636,
+      "reviews_count": 644,
       "bought": "10K+/mo",
       "specs": {
         "range": "165 ft laser + digital tape",

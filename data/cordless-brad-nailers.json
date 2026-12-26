@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Brad Nailers",
   "subtitle": "Battery-powered 18-gauge brad nailers ranked from live Amazon data, for trim, baseboard, and cabinet work.",
   "intro": "These are the best-selling cordless 18-gauge brad nailers on Amazon right now, scored on rating, review volume, and a few features that matter on this tool: a complete kit, a brushless motor, a firing-mode switch, and tool-free jam release. The list runs from a $108 WEN kit to $300+ DEWALT and Milwaukee bare tools. Where a listing doesn't state a spec, we leave it blank rather than guess.",
-  "data_captured": "2026-12-20",
+  "data_captured": "2026-12-26",
   "audited": "2026-10-07",
   "changelog": [
+    {"date": "2026-12-26", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-21", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI P322 dropped from $184.99 to $162."},
     {"date": "2026-12-20", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the RYOBI P322 rose from $165.51 to $184.99."},
     {"date": "2026-12-14", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI P322 dropped from $172.95 to $158.01."},
@@ -95,7 +96,7 @@
       "price_checked": "2026-12-26",
       "price": 219.00,
       "rating": 4.6,
-      "reviews_count": 3159,
+      "reviews_count": 3165,
       "bought": "100+/mo",
       "specs": {
         "voltage": "20V",
@@ -132,7 +133,7 @@
       "price_checked": "2026-12-26",
       "price": 419.99,
       "rating": 4.7,
-      "reviews_count": 3451,
+      "reviews_count": 3453,
       "bought": "100+/mo",
       "specs": {
         "voltage": "20V",
@@ -168,9 +169,9 @@
       "model": "DCN680B",
       "image": "https://m.media-amazon.com/images/I/51kBDTdMnJL._AC_SX425_.jpg",
       "price_checked": "2026-12-26",
-      "price": 291.99,
+      "price": 295.99,
       "rating": 4.7,
-      "reviews_count": 3784,
+      "reviews_count": 3789,
       "bought": "1K+/mo",
       "specs": {
         "voltage": "20V",
@@ -206,9 +207,9 @@
       "model": "NT1850DG",
       "image": "https://m.media-amazon.com/images/I/81LJ+Uj5uxL._AC_SX425_.jpg",
       "price_checked": "2026-12-26",
-      "price": 148.99,
+      "price": 155.63,
       "rating": 4.7,
-      "reviews_count": 1036,
+      "reviews_count": 1048,
       "bought": "2K+/mo",
       "specs": {
         "voltage": "18V (MultiVolt)",
@@ -222,7 +223,7 @@
         "mode_select": false,
         "tool_free_jam": false
       },
-      "verdict": "A $148.99 kit from a nailer specialist, rated 4.7 stars. The value pick if you want a name brand without paying DEWALT prices.",
+      "verdict": "A $155.63 kit from a nailer specialist, rated 4.7 stars. The value pick if you want a name brand without paying DEWALT prices.",
       "best_for": "A name-brand kit from a nailer specialist without DEWALT prices.",
       "skip_if": "You want brushless or a firing-mode switch.",
       "pros": [
@@ -234,7 +235,7 @@
       "cons": [
         "Listing doesn't claim a brushless motor",
         "No selectable firing mode listed",
-        "The price moves: $239, $169, $119, $99, $151.90, $147.55, $151.35, $141.14, $147.41, $139.90, $143.72, $141.28 and $146.38 at earlier checks, $148.99 now"
+        "The price moves: $239, $169, $119, $99, $151.90, $147.55, $151.35, $141.14, $147.41, $139.90, $143.72, $141.28, $146.38 and $148.99 at earlier checks, $155.63 now"
       ]
     },
     {
@@ -246,7 +247,7 @@
       "price_checked": "2026-12-26",
       "price": 279.00,
       "rating": 4.6,
-      "reviews_count": 827,
+      "reviews_count": 832,
       "bought": "200+/mo",
       "specs": {
         "voltage": "18V (M18)",
@@ -283,7 +284,7 @@
       "price_checked": "2026-12-26",
       "price": 168.89,
       "rating": 4.4,
-      "reviews_count": 119,
+      "reviews_count": 120,
       "bought": "50+/mo",
       "specs": {
         "voltage": "18V (ONE+)",
@@ -321,8 +322,8 @@
       "price_checked": "2026-12-26",
       "price": 169.79,
       "rating": 4.5,
-      "reviews_count": 775,
-      "bought": "100+/mo",
+      "reviews_count": 781,
+      "bought": "200+/mo",
       "specs": {
         "voltage": "20V (Power Share)",
         "nails": "Up to 2 in",
@@ -357,9 +358,9 @@
       "model": "NA1800B-10",
       "image": "https://m.media-amazon.com/images/I/61gSYrKuu0L._AC_SX425_.jpg",
       "price_checked": "2026-12-26",
-      "price": 138.99,
+      "price": 135.00,
       "rating": 4.6,
-      "reviews_count": 239,
+      "reviews_count": 241,
       "bought": "400+/mo",
       "specs": {
         "voltage": "20V (PWR CORE 20)",
@@ -394,9 +395,9 @@
       "model": "NT1850DFT",
       "image": "https://m.media-amazon.com/images/I/71N94ToykCL._AC_SX425_.jpg",
       "price_checked": "2026-12-26",
-      "price": 279.80,
-      "rating": 4.5,
-      "reviews_count": 258,
+      "price": 280.80,
+      "rating": 4.4,
+      "reviews_count": 264,
       "bought": "100+/mo",
       "specs": {
         "voltage": "18V (MultiVolt)",
@@ -420,7 +421,7 @@
         "Metabo HPT lifetime warranty"
       ],
       "cons": [
-        "$279.80 against $141.37 for the NT1850DG",
+        "$280.80 against $155.63 for the NT1850DG",
         "Sold by a third-party seller (AB Promise)"
       ]
     },

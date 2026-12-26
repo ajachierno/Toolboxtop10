@@ -2,7 +2,7 @@
 
 7-inch tabletop, 10-inch sliding and handheld wet saws for ceramic, porcelain and stone, ranked from live Amazon data.
 
-Data captured 2026-12-19 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/wet-tile-saws.html  
 Data (JSON): https://toolboxtop10.com/wet-tile-saws.json  
@@ -13,6 +13,7 @@ Data (CSV): https://toolboxtop10.com/wet-tile-saws.csv
 Our top pick is the DEWALT D24000S at $999, rated 4.7 stars from 826 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [DEWALT D24000S](https://www.amazon.com/dp/B000J0BG7W?tag=toolboxtop10-20&linkCode=ll1), $999.00, 4.7 stars (826 reviews). The highest-rated tile saw here and the pro standard: a 10-inch sliding saw on a stand that cuts within 1/32 inch over 18 inches, with a porcelain blade and submersible pump included.
+- Best Budget: [RYOBI TC401](https://www.amazon.com/dp/B00R7NUWZG?tag=toolboxtop10-20&linkCode=ll1), $93.64, 4.3 stars (440 reviews). A small 12-amp RYOBI wet saw with a 4-inch blade, at 9.3 lb the lightest corded saw here. It suits trimming wall tile and small floor jobs.
 - Money No Object: [DEWALT D36000S](https://www.amazon.com/dp/B08526D2PK?tag=toolboxtop10-20&linkCode=ll1), $1,379.00, 4.6 stars (444 reviews). Built for large-format porcelain: a 37-inch rip that handles 36 x 36-inch tile, an 8-1/2-inch crosscut for 8 x 48-inch planks, accurate to 1/32 inch over 30 inches, and still narrow enough to fit through a 30-inch door.
 - Skip: Hoteche 8 in with stand. A $310 tile saw rated 2.0 stars whose listing can't decide what it cuts. The PORTER-CABLE PCE980 costs $40 less with a sliding cart and 4.4 stars.
 
@@ -24,14 +25,14 @@ A wet tile saw cuts ceramic, porcelain and stone cleanly with a water-cooled dia
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT D24000S](https://www.amazon.com/dp/B000J0BG7W?tag=toolboxtop10-20&linkCode=ll1) | $999.00 | 4.7 | 826 | 97 | Best Overall |
 | 2 | [DEWALT D36000S](https://www.amazon.com/dp/B08526D2PK?tag=toolboxtop10-20&linkCode=ll1) | $1,379.00 | 4.6 | 444 | 96 | Money No Object |
-| 3 | [VEVOR 10 in with stand](https://www.amazon.com/dp/B0HGWV7CRN?tag=toolboxtop10-20&linkCode=ll1) | $829.90 | 4.1 | 114 | 88 |  |
-| 4 | [PORTER-CABLE PCE980](https://www.amazon.com/dp/B078J22VN5?tag=toolboxtop10-20&linkCode=ll1) | $269.99 | 4.4 | 1601 | 85 |  |
+| 3 | [VEVOR 10 in with stand](https://www.amazon.com/dp/B0HGWV7CRN?tag=toolboxtop10-20&linkCode=ll1) | $829.90 | 4.1 | 115 | 88 |  |
+| 4 | [PORTER-CABLE PCE980](https://www.amazon.com/dp/B078J22VN5?tag=toolboxtop10-20&linkCode=ll1) | $269.99 | 4.4 | 1604 | 85 |  |
 | 5 | [Makita XCC01Z](https://www.amazon.com/dp/B09FCW88FH?tag=toolboxtop10-20&linkCode=ll1) | $262.69 | 4.4 | 171 | 84 |  |
 | 6 | [SKIL 3550-02](https://www.amazon.com/dp/B00J21SL6S?tag=toolboxtop10-20&linkCode=ll1) | $148.00 | 4.2 | 1861 | 83 |  |
-| 7 | [DEWALT DWC860W](https://www.amazon.com/dp/B003BVW5NU?tag=toolboxtop10-20&linkCode=ll1) | $170.99 | 4.3 | 1297 | 80 |  |
-| 8 | [SKIL 3540-02](https://www.amazon.com/dp/B003HIWR08?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.4 | 6512 | 75 |  |
-| 9 | [RYOBI TC401](https://www.amazon.com/dp/B00R7NUWZG?tag=toolboxtop10-20&linkCode=ll1) | $110.95 | 4.3 | 440 | 74 |  |
-| 10 | [VEVOR TC180](https://www.amazon.com/dp/B0HGC6L2CD?tag=toolboxtop10-20&linkCode=ll1) | $113.90 | 4.1 | 114 | 72 |  |
+| 7 | [DEWALT DWC860W](https://www.amazon.com/dp/B003BVW5NU?tag=toolboxtop10-20&linkCode=ll1) | $170.99 | 4.3 | 1300 | 80 |  |
+| 8 | [SKIL 3540-02](https://www.amazon.com/dp/B003HIWR08?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.4 | 6517 | 75 |  |
+| 9 | [RYOBI TC401](https://www.amazon.com/dp/B00R7NUWZG?tag=toolboxtop10-20&linkCode=ll1) | $93.64 | 4.3 | 440 | 74 | Best Budget |
+| 10 | [VEVOR TC180](https://www.amazon.com/dp/B0HGC6L2CD?tag=toolboxtop10-20&linkCode=ll1) | $113.90 | 4.1 | 115 | 72 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -91,7 +92,7 @@ Review: https://toolboxtop10.com/wet-tile-saws.html#B08526D2PK
 
 VEVOR Wet Tile Saw with Stand 10 Inch, 15 Amp, 4500 RPM
 
-Price $829.90, 4.1 stars from 114 Amazon reviews, score 88.
+Price $829.90, 4.1 stars from 115 Amazon reviews, score 88.
 
 A 10-inch sliding saw on a wheeled stand with a 15A motor, a water pump, an infrared cut line and bevel stops.
 
@@ -117,7 +118,7 @@ Review: https://toolboxtop10.com/wet-tile-saws.html#B0HGWV7CRN
 
 PORTER-CABLE Tile Saw, Wet Saw with 7-inch Cutting Capacity and On-Board Cutting Guide (PCE980)
 
-Price $269.99, 4.4 stars from 1601 Amazon reviews, score 85.
+Price $269.99, 4.4 stars from 1604 Amazon reviews, score 85.
 
 A step up to a sliding cutting cart for straighter cuts, with an onboard miter square, a stainless deck, a splash guard, a drain plug and a protective roll cage.
 
@@ -195,7 +196,7 @@ Review: https://toolboxtop10.com/wet-tile-saws.html#B00J21SL6S
 
 DEWALT Wet Tile Saw, Masonry, 4-3/8-Inch (DWC860W)
 
-Price $170.99, 4.3 stars from 1297 Amazon reviews, score 80.
+Price $170.99, 4.3 stars from 1300 Amazon reviews, score 80.
 
 A handheld wet/dry saw that goes to the tile instead of the other way round: cut installed tile, countertops, granite and pavers up to 1-3/8 inches deep.
 
@@ -221,7 +222,7 @@ Review: https://toolboxtop10.com/wet-tile-saws.html#B003BVW5NU
 
 SKIL 7-Inch Wet Tile Saw (3540-02)
 
-Price $109.00, 4.4 stars from 6512 Amazon reviews, score 75.
+Price $109.00, 4.4 stars from 6517 Amazon reviews, score 75.
 
 The most-reviewed tile saw here by a wide margin: a 7-inch tabletop with a corrosion-resistant stainless steel top, a rip fence and miter gauge, a water reservoir and 0-45° bevels, for about $109.
 
@@ -229,7 +230,7 @@ Best for: Bathrooms, backsplashes and 12-inch floor tile.
 
 Pros:
 
-- 6,512 reviews at 4.4 stars
+- 6,517 reviews at 4.4 stars
 - Stainless steel top
 - Rip fence, miter gauge, 45° bevel
 
@@ -243,11 +244,11 @@ Specs: type: 7 in tabletop; blade: 7 in; capacity: 12 x 12 in tile; 7.75 in cros
 Buy on Amazon: https://www.amazon.com/dp/B003HIWR08?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/wet-tile-saws.html#B003HIWR08
 
-### 9. RYOBI TC401
+### 9. RYOBI TC401 (Best Budget)
 
 RYOBI TC401 12 Amp 4 in. Blade Corded Wet Tile Saw
 
-Price $110.95, 4.3 stars from 440 Amazon reviews, score 74. 50+/mo.
+Price $93.64, 4.3 stars from 440 Amazon reviews, score 74. 50+/mo.
 
 A small 12-amp RYOBI wet saw with a 4-inch blade, at 9.3 lb the lightest corded saw here. It suits trimming wall tile and small floor jobs.
 
@@ -274,7 +275,7 @@ Review: https://toolboxtop10.com/wet-tile-saws.html#B00R7NUWZG
 
 VEVOR Wet Tile Saw 7 Inch, 3600 RPM (TC180)
 
-Price $113.90, 4.1 stars from 114 Amazon reviews, score 72.
+Price $113.90, 4.1 stars from 115 Amazon reviews, score 72.
 
 One of the cheapest tabletops here: a 7-inch with a galvanized table, a detachable water reservoir, 0-45° angle cuts and a reset switch that stops it restarting after a power cut.
 
@@ -288,7 +289,7 @@ Pros:
 
 Cons:
 
-- 114 reviews
+- 115 reviews
 - 4.1 stars
 
 Specs: type: 7 in tabletop; blade: 7 in, 65Mn steel; capacity: 1.2 in depth at 90°; motor: 3,600 rpm; extras: Galvanized table, detachable reservoir, reset switch
@@ -336,6 +337,7 @@ Yes, with a splash guard or containment like SKIL's HydroLock and a drop cloth. 
 
 ## What changed
 
+- 2026-12-26: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the RYOBI TC401 dropped from $110.95 to $93.64.
 - 2026-12-19: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-12: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the SKIL 3540-02 rose from $79 to $109; the Makita XCC01Z rose from $236.90 to $272.45.
 - 2026-12-02: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Makita XCC01Z dropped from $284 to $236.90.

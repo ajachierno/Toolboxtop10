@@ -2,7 +2,7 @@
 
 Plug-in GFCI and receptacle testers for checking outlet wiring, ranked from live Amazon data.
 
-Data captured 2026-12-19 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/outlet-testers.html  
 Data (JSON): https://toolboxtop10.com/outlet-testers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/outlet-testers.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools RT390 at $159.99, rated 4.8 stars from 324 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Klein Tools RT390 at $159.99, rated 4.8 stars from 325 Amazon reviews (prices checked Dec 26, 2026).
 
-- Best Overall: [Klein Tools RT390](https://www.amazon.com/dp/B0BT87LJRL?tag=toolboxtop10-20&linkCode=ll1), $159.99, 4.8 stars (324 reviews). A full circuit analyzer: it checks wiring faults, trips AFCI and GFCI devices while timing them, and load-tests the circuit at 12, 15 and 20 amps to show voltage drop.
-- Best Budget: [Gardner Bender GFI-3501](https://www.amazon.com/dp/B00170KUPC?tag=toolboxtop10-20&linkCode=ll1), $4.99, 4.7 stars (3,282 reviews). A GFCI tester that states its 6-9 mA trip current and also checks extension cords.
+- Best Overall: [Klein Tools RT390](https://www.amazon.com/dp/B0BT87LJRL?tag=toolboxtop10-20&linkCode=ll1), $159.99, 4.8 stars (325 reviews). A full circuit analyzer: it checks wiring faults, trips AFCI and GFCI devices while timing them, and load-tests the circuit at 12, 15 and 20 amps to show voltage drop.
+- Best Budget: [Gardner Bender GFI-3501](https://www.amazon.com/dp/B00170KUPC?tag=toolboxtop10-20&linkCode=ll1), $4.99, 4.7 stars (3,285 reviews). A GFCI tester that states its 6-9 mA trip current and also checks extension cords.
 - Skip: Sahanula SA051. A plug-in tester whose listing never says which wiring faults it detects or what standard it meets, for a tool you trust to tell you a circuit is safe.
 
 An outlet tester plugs into a receptacle and shows in seconds whether it's wired correctly and whether a GFCI trips. We ranked 10 best-sellers from Klein Tools, Fluke, Sperry, Gardner Bender and value brands on rating, review volume and features (a GFCI test, a voltage readout, open-fault detection, a safety listing and extra functions).
@@ -22,16 +22,16 @@ An outlet tester plugs into a receptacle and shows in seconds whether it's wired
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Klein Tools RT390](https://www.amazon.com/dp/B0BT87LJRL?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.8 | 324 | 98 | Best Overall |
-| 2 | [Klein Tools RT250](https://www.amazon.com/dp/B08QW7K1JJ?tag=toolboxtop10-20&linkCode=ll1) | $21.97 | 4.8 | 11783 | 92 |  |
-| 3 | [KAIWEETS KT301T](https://www.amazon.com/dp/B0FDLG18Y6?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.6 | 560 | 89 |  |
-| 4 | [Fluke ST120+](https://www.amazon.com/dp/B0B3VCZ4XK?tag=toolboxtop10-20&linkCode=ll1) | $21.00 | 4.8 | 1753 | 86 |  |
-| 5 | [Klein Tools 80025](https://www.amazon.com/dp/B0912Z1W88?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.7 | 1374 | 85 |  |
-| 6 | [Sperry VD7504GFI](https://www.amazon.com/dp/B0152U89DC?tag=toolboxtop10-20&linkCode=ll1) | $27.19 | 4.5 | 2746 | 84 |  |
-| 7 | [Klein Tools RT210](https://www.amazon.com/dp/B01AKX8L0M?tag=toolboxtop10-20&linkCode=ll1) | $10.98 | 4.8 | 9017 | 83 |  |
-| 8 | [Gardner Bender GFI-3501](https://www.amazon.com/dp/B00170KUPC?tag=toolboxtop10-20&linkCode=ll1) | $4.99 | 4.7 | 3282 | 82 | Best Budget |
-| 9 | [Klein Tools RT110](https://www.amazon.com/dp/B01AKX3AYE?tag=toolboxtop10-20&linkCode=ll1) | $9.97 | 4.8 | 3670 | 81 |  |
-| 10 | [Gardner Bender GRT-3500](https://www.amazon.com/dp/B000NBDTQI?tag=toolboxtop10-20&linkCode=ll1) | $7.59 | 4.6 | 1130 | 79 |  |
+| 1 | [Klein Tools RT390](https://www.amazon.com/dp/B0BT87LJRL?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.8 | 325 | 98 | Best Overall |
+| 2 | [Klein Tools RT250](https://www.amazon.com/dp/B08QW7K1JJ?tag=toolboxtop10-20&linkCode=ll1) | $21.97 | 4.8 | 11806 | 92 |  |
+| 3 | [KAIWEETS KT301T](https://www.amazon.com/dp/B0FDLG18Y6?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.7 | 570 | 90 |  |
+| 4 | [Fluke ST120+](https://www.amazon.com/dp/B0B3VCZ4XK?tag=toolboxtop10-20&linkCode=ll1) | $21.00 | 4.8 | 1759 | 86 |  |
+| 5 | [Klein Tools 80025](https://www.amazon.com/dp/B0912Z1W88?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.7 | 1394 | 85 |  |
+| 6 | [Sperry VD7504GFI](https://www.amazon.com/dp/B0152U89DC?tag=toolboxtop10-20&linkCode=ll1) | $31.06 | 4.5 | 2747 | 84 |  |
+| 7 | [Klein Tools RT210](https://www.amazon.com/dp/B01AKX8L0M?tag=toolboxtop10-20&linkCode=ll1) | $10.98 | 4.8 | 9028 | 83 |  |
+| 8 | [Gardner Bender GFI-3501](https://www.amazon.com/dp/B00170KUPC?tag=toolboxtop10-20&linkCode=ll1) | $4.99 | 4.7 | 3285 | 82 | Best Budget |
+| 9 | [Klein Tools RT110](https://www.amazon.com/dp/B01AKX3AYE?tag=toolboxtop10-20&linkCode=ll1) | $9.97 | 4.8 | 3675 | 81 |  |
+| 10 | [Gardner Bender GRT-3500](https://www.amazon.com/dp/B000NBDTQI?tag=toolboxtop10-20&linkCode=ll1) | $7.59 | 4.6 | 1134 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Klein Tools RT390 Circuit Analyzer with Large LCD, AFCI and GFCI Tester
 
-Price $159.99, 4.8 stars from 324 Amazon reviews, score 98. 400+/mo.
+Price $159.99, 4.8 stars from 325 Amazon reviews, score 98. 500+/mo.
 
 A full circuit analyzer: it checks wiring faults, trips AFCI and GFCI devices while timing them, and load-tests the circuit at 12, 15 and 20 amps to show voltage drop.
 
@@ -49,7 +49,7 @@ Pros:
 
 - AFCI and GFCI trip-time readout
 - Load test with voltage drop
-- 4.8 stars from 324 reviews
+- 4.8 stars from 325 reviews
 
 Cons:
 
@@ -65,15 +65,15 @@ Review: https://toolboxtop10.com/outlet-testers.html#B0BT87LJRL
 
 Klein Tools RT250 GFCI Outlet Tester with LCD Display
 
-Price $21.97, 4.8 stars from 11783 Amazon reviews, score 92. 5K+/mo.
+Price $21.97, 4.8 stars from 11806 Amazon reviews, score 92. 5K+/mo.
 
-The best-selling and most-reviewed outlet tester here: a backlit LCD that shows voltage, wiring faults and how long a GFCI takes to trip, rated 4.8 stars on 11,783 reviews.
+The best-selling and most-reviewed outlet tester here: a backlit LCD that shows voltage, wiring faults and how long a GFCI takes to trip, rated 4.8 stars on 11,806 reviews.
 
 Best for: Homeowners and electricians who want a clear readout instead of light codes.
 
 Pros:
 
-- 11,783 reviews; 4.8 stars
+- 11,806 reviews; 4.8 stars
 - Shows voltage
 - GFCI trip time
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B08QW7K1JJ
 
 KAIWEETS GFCI Outlet Tester with LCD Display and Voltage Test (KT301T)
 
-Price $17.99, 4.6 stars from 560 Amazon reviews, score 89. 1K+/mo.
+Price $17.99, 4.7 stars from 570 Amazon reviews, score 90. 1K+/mo.
 
 A color-LCD tester that shows voltage and seven wiring faults and holds the reading so you can check outlets behind furniture.
 
@@ -104,7 +104,7 @@ Pros:
 
 Cons:
 
-- Only 560 reviews
+- Only 570 reviews
 
 Specs: display: Color LCD plus indicators; tests: Voltage, 7 wiring faults, GFCI; rating: CAT II 300V; extras: Auto hold for outlets behind furniture
 
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B0FDLG18Y6
 
 Fluke ST120+ GFCI Socket Tester with Audible Beeper
 
-Price $21.00, 4.8 stars from 1753 Amazon reviews, score 86. 1K+/mo.
+Price $21.00, 4.8 stars from 1759 Amazon reviews, score 86. 800+/mo.
 
 Fluke's GFCI tester with a beeper that sounds while the outlet is live, so you can flip breakers until it goes quiet without a helper.
 
@@ -140,7 +140,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B0B3VCZ4XK
 
 Klein Tools 80025 Outlet Tester Kit, 2-Piece
 
-Price $26.99, 4.7 stars from 1374 Amazon reviews, score 85. 2K+/mo.
+Price $26.99, 4.7 stars from 1394 Amazon reviews, score 85. 2K+/mo.
 
 Klein's RT210 GFCI outlet tester paired with an NCVT1P non-contact voltage pen, so you can check receptacles and confirm a circuit is dead before you open a box.
 
@@ -150,7 +150,7 @@ Pros:
 
 - Outlet tester and voltage pen in one kit
 - 2,000+ sold last month
-- 4.7 stars on 1,374 reviews
+- 4.7 stars on 1,394 reviews
 
 Cons:
 
@@ -166,7 +166,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B0912Z1W88
 
 Sperry Instruments VD7504GFI DualCheck 2-in-1 Non-Contact Voltage Detector and GFCI Outlet Tester
 
-Price $27.19, 4.5 stars from 2746 Amazon reviews, score 84. 100+/mo.
+Price $31.06, 4.5 stars from 2747 Amazon reviews, score 84. 100+/mo.
 
 Two testers in one: a GFCI outlet analyzer on one end and a non-contact voltage detector on the other.
 
@@ -175,7 +175,7 @@ Best for: DIYers who want one tool for outlets and wires.
 Pros:
 
 - Outlet tester plus voltage detector
-- 2,746 reviews
+- 2,747 reviews
 
 Cons:
 
@@ -190,15 +190,15 @@ Review: https://toolboxtop10.com/outlet-testers.html#B0152U89DC
 
 Klein Tools RT210 GFCI Outlet Tester
 
-Price $10.98, 4.8 stars from 9017 Amazon reviews, score 83. 5K+/mo.
+Price $10.98, 4.8 stars from 9028 Amazon reviews, score 83. 5K+/mo.
 
-Klein's standard light-code tester with a GFCI test button, rated 4.8 stars on 9,017 reviews.
+Klein's standard light-code tester with a GFCI test button, rated 4.8 stars on 9,028 reviews.
 
 Best for: Checking outlets and GFCIs when you buy or remodel a house.
 
 Pros:
 
-- 4.8 stars; 9,017 reviews
+- 4.8 stars; 9,028 reviews
 - GFCI test
 - Survives a 6.6 ft drop
 
@@ -215,7 +215,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B01AKX8L0M
 
 Gardner Bender GFI-3501 GFCI Outlet Tester and Circuit Analyzer
 
-Price $4.99, 4.7 stars from 3282 Amazon reviews, score 82. 1K+/mo.
+Price $4.99, 4.7 stars from 3285 Amazon reviews, score 82. 1K+/mo.
 
 A GFCI tester that states its 6-9 mA trip current and also checks extension cords.
 
@@ -225,7 +225,7 @@ Pros:
 
 - Stated trip current
 - Tests extension cords
-- 3,282 reviews
+- 3,285 reviews
 
 Cons:
 
@@ -240,7 +240,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B00170KUPC
 
 Klein Tools RT110 Outlet Tester
 
-Price $9.97, 4.8 stars from 3670 Amazon reviews, score 81. 600+/mo.
+Price $9.97, 4.8 stars from 3675 Amazon reviews, score 81. 600+/mo.
 
 Klein's basic plug-in tester: a light sequence shows whether an outlet is wired correctly, for under $10.
 
@@ -265,7 +265,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B01AKX3AYE
 
 Gardner Bender GRT-3500 Outlet Receptacle Tester & Circuit Analyzer, Indicates 5 Wiring Errors, 120 VAC
 
-Price $7.59, 4.6 stars from 1130 Amazon reviews, score 79. 400+/mo.
+Price $7.59, 4.6 stars from 1134 Amazon reviews, score 79. 500+/mo.
 
 A basic three-light plug-in tester that reads five common wiring errors on standard outlets and extension cords.
 
@@ -327,6 +327,7 @@ Newer homes use arc-fault breakers in bedrooms and living areas. Only testers wi
 
 ## What changed
 
+- 2026-12-26: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Sperry VD7504GFI rose from $27.19 to $31.06.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the KAIWEETS KT301T rose from $16.49 to $17.99.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the Sperry VD7504GFI dropped from $31.06 to $27.19.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Sperry VD7504GFI rose from $27.19 to $31.06.

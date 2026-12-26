@@ -230,7 +230,7 @@ Best for: A rolling, waist-high cabinet that doubles as a work surface.
 
 Pros:
 
-- $99.99, $5 more than the cheapest cabinet here
+- $99.99, $14.50 more than the cheapest cabinet here
 - Top holds 200 lbs, with a guardrail
 - Locking casters and a side handle
 
@@ -276,7 +276,7 @@ GREATMEET Garage Storage Cabinet with Wheels, Mobile Rolling Tool Cabinet
 
 Price $99.99, 4.5 stars from 18 Amazon reviews, score 75. 50+/mo.
 
-One of the two cheapest cabinets here: a compact 32-inch rolling cabinet with a push handle, side hanging holes with 6 hooks, a raised-edge top and an anti-tip kit.
+Tied for second-cheapest cabinet here: a compact 32-inch rolling cabinet with a push handle, side hanging holes with 6 hooks, a raised-edge top and an anti-tip kit.
 
 Best for: A compact locking cabinet you can push to the job, for about $100.
 

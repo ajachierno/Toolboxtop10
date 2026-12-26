@@ -3,9 +3,10 @@
   "title": "The 10 Best Air Compressors",
   "subtitle": "Pancake, portable and upright shop compressors for nailers, tires and air tools, ranked from live Amazon data.",
   "intro": "A shop air compressor stores air in a tank so it can run nail guns, inflate tires, blow off parts and power air tools. The number that matters most is airflow (CFM at 90 PSI): small pancakes run brad and finish nailers, and bigger tanks with more CFM keep up with framing nailers, impact wrenches and spray guns. We ranked 10 best-sellers on rating, review volume and features (4+ CFM, 150+ PSI, quiet operation, wheels and an accessory kit). They run from about $140 for a 2-gallon hot dog to $400 for a 29-gallon upright. Tire inflators are left out.",
-  "data_captured": "2026-12-20",
+  "data_captured": "2026-12-26",
   "audited": "2026-12-20",
   "changelog": [
+    {"date": "2026-12-26", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-24", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Limodot LJ8120K rose from $170.99 to $189.99."},
     {"date": "2026-12-23", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR DOF1500-50V-I dropped from $235.90 to $212.31."},
     {"date": "2026-12-20", "note": "Replaced the Metabo HPT EC914S and CRAFTSMAN CMXECXA0210641C, which Amazon lists as unavailable, and the ECOMAX 0210673A and CRAFTSMAN CMXECXA0200244A, now sold only used, with the Ironton 3-gallon pancake, the CRAFTSMAN CMXECXA0210641B kit and two VEVOR compressors (6.3 and 4.8 gallon). Other prices and ratings re-checked."},
@@ -101,8 +102,8 @@
       "image": "https://m.media-amazon.com/images/I/71jlCjXe06L._AC_SL1500_.jpg",
       "price_checked": "2026-12-26",
       "price": 229.99,
-      "rating": 4.2,
-      "reviews_count": 42,
+      "rating": 4.3,
+      "reviews_count": 45,
       "bought": "100+/mo",
       "specs": {
         "tank": "6 gal pancake",
@@ -142,7 +143,7 @@
       "price_checked": "2026-12-26",
       "price": 159.90,
       "rating": 4.3,
-      "reviews_count": 696,
+      "reviews_count": 699,
       "bought": "50+/mo",
       "specs": {
         "tank": "6.3 gal",
@@ -179,7 +180,7 @@
       "brand": "Klutch", "model": "20-gal 2 HP",
       "image": "https://m.media-amazon.com/images/I/61BDfEqoS3L._AC_SL1500_.jpg",
       "price_checked": "2026-12-26",
-      "price": 279.99, "rating": 4.4, "reviews_count": 835, "bought": "1K+/mo",
+      "price": 279.99, "rating": 4.5, "reviews_count": 871, "bought": "1K+/mo",
       "specs": { "tank": "20 gal portable", "cfm": "4.2 SCFM", "psi": "175 PSI", "hp": "2 HP", "noise": null, "weight": "90 lb" },
       "features": { "high_cfm": true, "high_psi": true, "quiet": false, "wheels": true, "accessory_kit": false },
       "verdict": "A 20-gallon garage compressor on big rubber wheels: 175 PSI and 4.2 SCFM for impact wrenches, framing nailers and longer air-tool runs, with a 2-year warranty.",
@@ -194,7 +195,7 @@
       "brand": "Klutch", "model": "29-gal 2.5 HP",
       "image": "https://m.media-amazon.com/images/I/71+MqWE828L._AC_SL1500_.jpg",
       "price_checked": "2026-12-26",
-      "price": 379.99, "rating": 4.4, "reviews_count": 835, "bought": "600+/mo",
+      "price": 379.99, "rating": 4.5, "reviews_count": 871, "bought": "700+/mo",
       "specs": { "tank": "29 gal upright", "cfm": "5.1 SCFM", "psi": "175 PSI", "hp": "2.5 HP", "noise": null, "weight": "127 lb" },
       "features": { "high_cfm": true, "high_psi": true, "quiet": false, "wheels": true, "accessory_kit": false },
       "verdict": "The biggest compressor here that still runs on a normal 120V outlet: 29 gallons, 5.1 SCFM and 175 PSI, on flat-free tires. It keeps up with continuous air-tool use and spray painting.",
@@ -209,7 +210,7 @@
       "brand": "VEVOR", "model": "DOF1500-50V-I",
       "image": "https://m.media-amazon.com/images/I/714J+KhAZoL._AC_SL1500_.jpg",
       "price_checked": "2026-12-26",
-      "price": 212.31, "rating": 4.5, "reviews_count": 275, "bought": "400+/mo",
+      "price": 212.31, "rating": 4.4, "reviews_count": 281, "bought": "200+/mo",
       "specs": { "tank": "13 gal upright", "cfm": "4.6 SCFM", "psi": "125 PSI", "hp": "2 HP", "noise": "66 dB", "weight": "71 lb" },
       "features": { "high_cfm": true, "high_psi": false, "quiet": true, "wheels": true, "accessory_kit": false },
       "verdict": "A quiet 13-gallon compressor rated at 66 dB, with 4.6 SCFM and 7-inch wheels. Quiet enough for an attached garage or basement shop.",
@@ -224,7 +225,7 @@
       "brand": "Limodot", "model": "LJ8120K",
       "image": "https://m.media-amazon.com/images/I/71+QUB4cKgL._AC_SL1500_.jpg",
       "price_checked": "2026-12-26",
-      "price": 189.99, "rating": 4.5, "reviews_count": 967, "bought": "100+/mo",
+      "price": 189.99, "rating": 4.5, "reviews_count": 975, "bought": "100+/mo",
       "specs": { "tank": "8 gal", "cfm": "2.8 CFM", "psi": null, "hp": "1.2 HP", "noise": "68 dB", "weight": null },
       "features": { "high_cfm": false, "high_psi": false, "quiet": true, "wheels": true, "accessory_kit": true },
       "verdict": "A quiet 8-gallon compressor with an induction motor rated at 68 dB, wheels, a 25 ft hose and an 11-piece accessory kit. Good for indoor nailing and inflation.",
@@ -239,14 +240,14 @@
       "brand": "Limodot", "model": "6-gal 150 PSI quiet",
       "image": "https://m.media-amazon.com/images/I/71-LyO-YkpL._AC_SL1500_.jpg",
       "price_checked": "2026-12-26",
-      "price": 199.99, "rating": 4.7, "reviews_count": 19, "bought": "200+/mo",
+      "price": 199.99, "rating": 4.8, "reviews_count": 20, "bought": "100+/mo",
       "specs": { "tank": "6 gal", "cfm": "2.9 CFM", "psi": "150 PSI", "hp": "1.2 HP", "noise": "68 dB", "weight": null },
       "features": { "high_cfm": false, "high_psi": true, "quiet": true, "wheels": true, "accessory_kit": true },
       "verdict": "A 6-gallon oil-free compressor with a 68 dB induction motor, 150 PSI max and 2.9 CFM at 90 PSI. It comes with wheels, a 25 ft hose and a 13-piece accessory kit.",
       "best_for": "Quiet nailing and inflation in a garage or indoors, with a hose and fittings in the box.",
       "skip_if": "You run framing nailers back to back or air tools; 2.9 CFM at 90 PSI is modest.",
       "pros": ["68 dB induction motor", "150 PSI max", "Wheels, 25 ft hose and 13-piece kit"],
-      "cons": ["2.9 CFM at 90 PSI", "Weight not listed", "Only 19 reviews so far"]
+      "cons": ["2.9 CFM at 90 PSI", "Weight not listed", "Only 20 reviews so far"]
     },
     {
       "asin": "B00HQYFZGM",
@@ -272,7 +273,7 @@
       "price_checked": "2026-12-26",
       "price": 135.90,
       "rating": 4.5,
-      "reviews_count": 489,
+      "reviews_count": 490,
       "bought": "50+/mo",
       "specs": {
         "tank": "4.8 gal",
@@ -294,7 +295,7 @@
       "skip_if": "You spray paint or run impact tools; 2.2 CFM is too little.",
       "pros": [
         "Rated 70 dB",
-        "4.5 stars on 489 reviews",
+        "4.5 stars on 490 reviews",
         "Casters and a 34 lb weight"
       ],
       "cons": [

@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded LED Work Lights",
   "subtitle": "Tripod and hanging LED work lights for job sites, garages and remodels, ranked from live Amazon data.",
   "intro": "A corded LED work light floods a room, garage or job site with daylight-white light all day without a battery. We ranked 10 best-sellers on rating, review volume and features (a wet-location or IP66 rating, a stated wattage, dimming or color control and a telescoping tripod). Be careful with brightness claims: most budget lights quote 21,000-32,000 lumens without a test standard. A listed wattage is a better reality check, since today's LEDs make roughly 100-150 lumens per watt. They run from about $49 for Wufoty's 2-head tripod light to $120 for LUTEC's tripod light or NS's 150 W hanging light.",
-  "data_captured": "2026-12-20",
+  "data_captured": "2026-12-26",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-26", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Zetunlo 3-head tripod dropped from $64.99 to $59.52."},
     {"date": "2026-12-24", "note": "Prices re-checked on 7 of 11 listings. Biggest price moves: the Wufoty 2-head tripod dropped from $58.88 to $49.99."},
     {"date": "2026-12-23", "note": "Prices re-checked on 7 of 11 listings. Biggest price moves: the Wufoty 2-head tripod rose from $49.98 to $58.88; the Jefedana 3-head tripod rose from $56.69 to $62.99."},
     {"date": "2026-12-21", "note": "Prices re-checked on 7 of 11 listings. Biggest price moves: the LUTEC 15000 lm tripod rose from $99.99 to $109.99."},
@@ -133,7 +134,7 @@
       "image": "https://m.media-amazon.com/images/I/71O9EQtp0EL._AC_SL1500_.jpg",
       "price": 63.49,
       "rating": 4.6,
-      "reviews_count": 731,
+      "reviews_count": 741,
       "specs": {
         "lumens": "22,000 (title) / 21,000 (spec)",
         "watts": null,
@@ -166,9 +167,9 @@
       "brand": "Zetunlo",
       "model": "3-head tripod",
       "image": "https://m.media-amazon.com/images/I/61tT1KI5PlL._AC_SL1500_.jpg",
-      "price": 64.99,
+      "price": 59.52,
       "rating": 4.5,
-      "reviews_count": 1004,
+      "reviews_count": 1006,
       "specs": {
         "lumens": "21,000",
         "watts": "210 W",
@@ -204,8 +205,8 @@
       "price_checked": "2026-12-26",
       "price": 55.99,
       "rating": 4.6,
-      "reviews_count": 222,
-      "bought": "400+/mo",
+      "reviews_count": 225,
+      "bought": "500+/mo",
       "specs": {
         "lumens": "21,000",
         "watts": null,
@@ -241,7 +242,7 @@
       "price_checked": "2026-12-26",
       "price": 49.99,
       "rating": 4.6,
-      "reviews_count": 507,
+      "reviews_count": 518,
       "specs": {
         "lumens": "14,000",
         "watts": null,
@@ -276,7 +277,7 @@
       "image": "https://m.media-amazon.com/images/I/61E3YR8kgfL._AC_SL1500_.jpg",
       "price": 69.99,
       "rating": 4.4,
-      "reviews_count": 200,
+      "reviews_count": 203,
       "bought": "1K+/mo",
       "specs": {
         "lumens": "32,000",
@@ -313,7 +314,7 @@
       "price_checked": "2026-12-26",
       "price": 62.99,
       "rating": 4.5,
-      "reviews_count": 402,
+      "reviews_count": 412,
       "bought": "700+/mo",
       "specs": {
         "lumens": "21,000",
@@ -349,7 +350,7 @@
       "image": "https://m.media-amazon.com/images/I/61vMaMg9-uL._AC_SL1500_.jpg",
       "price": 56.99,
       "rating": 4.5,
-      "reviews_count": 435,
+      "reviews_count": 438,
       "specs": {
         "lumens": "21,000",
         "watts": null,
@@ -385,7 +386,7 @@
       "price_checked": "2026-12-26",
       "price": 87.99,
       "rating": 4.5,
-      "reviews_count": 112,
+      "reviews_count": 113,
       "bought": "100+/mo",
       "specs": {
         "lumens": "12,000",
@@ -422,7 +423,7 @@
       "price_checked": "2026-12-26",
       "price": 107.99,
       "rating": 4.6,
-      "reviews_count": 78,
+      "reviews_count": 79,
       "specs": {
         "lumens": "23,550",
         "watts": "150 W",
@@ -446,7 +447,7 @@
       ],
       "cons": [
         "$107.99",
-        "78 reviews"
+        "79 reviews"
       ]
     }
   ],
@@ -460,7 +461,7 @@
       "price_checked": "2026-12-26",
       "price": 47.59,
       "rating": 4.6,
-      "reviews_count": 204,
+      "reviews_count": 207,
       "bought": "50+/mo",
       "flag": "Sold as 14,000 lumens and 21,000 lumens at once",
       "verdict": "A tripod light whose listing gives two different brightness figures. The Wufoty is $5 more, with the same 2-head design and one consistent 14,000-lumen claim.",

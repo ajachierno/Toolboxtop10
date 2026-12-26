@@ -7,7 +7,7 @@
  "title": "The 10 Best 23-Gauge Pin Nailers",
  "subtitle": "Pneumatic 23-gauge pin nailers for trim, cabinets, crafts and glue-ups, ranked from live Amazon data.",
  "intro": "A 23-gauge pin nailer drives headless pins that leave nearly invisible holes, ideal for holding trim and glued parts. We ranked 10 best-sellers from Metabo HPT, DEWALT, Arrow, PORTER-CABLE, Grex and value brands on rating, review volume and features (1-3/8 inch or longer pins, oil-free operation, a dry-fire lockout, depth adjustment and a case). All need an air compressor.",
- "data_captured": "2026-12-19",
+ "data_captured": "2026-12-26",
  "audited": "2026-12-19",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -49,7 +49,7 @@
     "name": "KEENTECH KT-P635A",
     "price": 52.99,
     "rating": 4.5,
-    "reviews_count": 243,
+    "reviews_count": 246,
     "reason": "A budget pinner that ships with 2,160 pins in three lengths, takes pins up to 1-3/8 inch, and comes with a 3-year replacement policy from the seller.",
     "amazon_url": "https://www.amazon.com/dp/B0D95PXDY4?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -128,7 +128,7 @@
    "price": 151.56,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 370,
+   "reviews_count": 371,
    "score": 86,
    "award": null,
    "best_for": "Pros who want adjustable depth and a lockout from a trusted brand.",
@@ -169,14 +169,14 @@
    "price": 122.33,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1855,
+   "reviews_count": 1858,
    "score": 82,
    "award": null,
    "best_for": "Trim carpenters and woodworkers who want the proven standard pinner.",
    "bought_last_month": "200+/mo",
    "verdict": "The best-selling and most-reviewed pin nailer here: a light 23-gauge pinner that adjusts automatically to five pin lengths up to 1-3/8 inch, with a rear exhaust and no-mar tip.",
    "pros": [
-    "1,855 reviews; 500+ sold last month",
+    "1,858 reviews; 500+ sold last month",
     "Up to 1-3/8 in pins",
     "Rear exhaust keeps oil off the work"
    ],
@@ -210,11 +210,11 @@
    "price": 52.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 243,
+   "reviews_count": 246,
    "score": 82,
    "award": "Best Budget",
    "best_for": "First-time pinner buyers who want pins in the box.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "A budget pinner that ships with 2,160 pins in three lengths, takes pins up to 1-3/8 inch, and comes with a 3-year replacement policy from the seller.",
    "pros": [
     "2,160 pins included",
@@ -251,16 +251,16 @@
    "price": 52.74,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1522,
+   "reviews_count": 1524,
    "score": 79,
    "award": null,
    "best_for": "Crafters and DIYers doing light trim.",
    "bought_last_month": "100+/mo",
-   "verdict": "A compact, oil-free pinner for crafts, trim and hobby work, with an easy side-load magazine and a two-step safety trigger, rated 4.4 on 1,522 reviews.",
+   "verdict": "A compact, oil-free pinner for crafts, trim and hobby work, with an easy side-load magazine and a two-step safety trigger, rated 4.4 on 1,524 reviews.",
    "pros": [
     "Oil-free",
     "Compact",
-    "1,522 reviews"
+    "1,524 reviews"
    ],
    "cons": [
     "1 in max pins"
@@ -331,8 +331,8 @@
    "model": "MP635B",
    "price": 57.98,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 68,
+   "rating": 4.2,
+   "reviews_count": 72,
    "score": 76,
    "award": null,
    "best_for": "Starting out with a full assortment of pins.",
@@ -344,7 +344,7 @@
     "360° exhaust"
    ],
    "cons": [
-    "Only 68 reviews"
+    "Only 72 reviews"
    ],
    "specs": {
     "pins": "1/2 to 1-3/8 in",
@@ -413,7 +413,7 @@
    "price": 49.98,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 94,
+   "reviews_count": 95,
    "score": 69,
    "award": null,
    "best_for": "Crafts and small trim on a budget.",
@@ -425,7 +425,7 @@
    ],
    "cons": [
     "1-3/16 in max",
-    "94 reviews"
+    "95 reviews"
    ],
    "specs": {
     "pins": "3/8 to 1-3/16 in",
@@ -492,10 +492,10 @@
    "name": "ONEAND 18V Cordless AIRSTRIKE 23-Gauge PIN Nailer Tool ONLY",
    "brand": "RYOBI",
    "model": "PCL310B",
-   "price": 142.99,
+   "price": 139.0,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 120,
+   "reviews_count": 121,
    "flag": "Sold as 'ONEAND'; listing has no description and a 30-day warranty",
    "verdict": "A cordless pinner listed under a brand ('ONEAND') that doesn't match the brand Amazon shows (RYOBI), with no product description and only a 30-day warranty.",
    "reasons": [
@@ -532,6 +532,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-26",
+   "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-19",
    "note": "All 10 picks and the avoid pick kept after a best-seller check. Prices, ratings and review counts re-checked."

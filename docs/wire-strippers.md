@@ -2,7 +2,7 @@
 
 Manual and self-adjusting wire strippers for house wiring, car wiring and electronics, ranked from live Amazon data.
 
-Data captured 2026-12-19 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/wire-strippers.html  
 Data (JSON): https://toolboxtop10.com/wire-strippers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/wire-strippers.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,292 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,312 Amazon reviews (prices checked Dec 26, 2026).
 
-- Best Overall: [Klein Tools 11063W](https://www.amazon.com/dp/B00BC39YFQ?tag=toolboxtop10-20&linkCode=ll1), $30.97, 4.8 stars (11,292 reviews). A heavy-duty automatic stripper with a cast alloy body that strips 8-20 AWG solid wire in one squeeze and rates 4.8 stars.
-- Best Budget: [haisstronica HX1519](https://www.amazon.com/dp/B0B2NWK1QX?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.6 stars (4,174 reviews). A self-adjusting stripper with a built-in crimper and cutter for 24-10 AWG, for about $9 less than the Klein 11061.
-- Money No Object: [KNIPEX 13 72 8](https://www.amazon.com/dp/B08L8D54FB?tag=toolboxtop10-20&linkCode=ll1), $59.51, 4.8 stars (3,888 reviews). A premium forged KNIPEX stripper with locating ridges to find the right hole by feel, screw cutting and shear blades KNIPEX says cut 50% more than competitors.
+- Best Overall: [Klein Tools 11063W](https://www.amazon.com/dp/B00BC39YFQ?tag=toolboxtop10-20&linkCode=ll1), $30.97, 4.8 stars (11,312 reviews). A heavy-duty automatic stripper with a cast alloy body that strips 8-20 AWG solid wire in one squeeze and rates 4.8 stars.
+- Best Budget: [haisstronica HX1519](https://www.amazon.com/dp/B0B2NWK1QX?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.6 stars (4,198 reviews). A self-adjusting stripper with a built-in crimper and cutter for 24-10 AWG, for about $9 less than the Klein 11061.
+- Money No Object: [KNIPEX 13 72 8](https://www.amazon.com/dp/B08L8D54FB?tag=toolboxtop10-20&linkCode=ll1), $59.51, 4.8 stars (3,900 reviews). A premium forged KNIPEX stripper with locating ridges to find the right hole by feel, screw cutting and shear blades KNIPEX says cut 50% more than competitors.
 - Skip: Htaexpu Wire Stripper. A $4 stripper whose listing disagrees with itself on the wire sizes it handles and doesn't even spell its own brand consistently.
 
 A wire stripper removes insulation without nicking the copper, which a knife can't do reliably. We ranked 10 best-sellers from Klein, KNIPEX, IRWIN and value brands on rating, review volume and features (self-adjusting jaws, a crimper, screw or bolt cutters and separate solid and stranded markings). Klein makes three of the ten picks.
@@ -23,16 +23,16 @@ A wire stripper removes insulation without nicking the copper, which a knife can
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Klein Tools 11063W](https://www.amazon.com/dp/B00BC39YFQ?tag=toolboxtop10-20&linkCode=ll1) | $30.97 | 4.8 | 11292 | 89 | Best Overall |
-| 2 | [haisstronica HX1519](https://www.amazon.com/dp/B0B2NWK1QX?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.6 | 4174 | 88 | Best Budget |
-| 3 | [Klein Tools 11061](https://www.amazon.com/dp/B00CXKOEQ6?tag=toolboxtop10-20&linkCode=ll1) | $22.96 | 4.6 | 10683 | 87 |  |
-| 4 | [IRWIN 2078309](https://www.amazon.com/dp/B000JNNWQ2?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.7 | 21356 | 86 |  |
-| 5 | [Klein Tools 11055](https://www.amazon.com/dp/B00080DPNQ?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.8 | 8472 | 86 |  |
-| 6 | [KNIPEX 13 72 8](https://www.amazon.com/dp/B08L8D54FB?tag=toolboxtop10-20&linkCode=ll1) | $59.51 | 4.8 | 3888 | 86 | Money No Object |
-| 7 | [Amazon Basics DS-SWP](https://www.amazon.com/dp/B07TS6KCXD?tag=toolboxtop10-20&linkCode=ll1) | $14.69 | 4.2 | 5197 | 85 |  |
-| 8 | [VCELINK GJ702BL-1P](https://www.amazon.com/dp/B08G48R47N?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 4515 | 82 |  |
-| 9 | [KNIPEX 12 62 180](https://www.amazon.com/dp/B003B8WB5U?tag=toolboxtop10-20&linkCode=ll1) | $51.15 | 4.4 | 1917 | 82 |  |
-| 10 | [WGGE WG-015](https://www.amazon.com/dp/B073YG65N2?tag=toolboxtop10-20&linkCode=ll1) | $7.99 | 4.6 | 17408 | 81 |  |
+| 1 | [Klein Tools 11063W](https://www.amazon.com/dp/B00BC39YFQ?tag=toolboxtop10-20&linkCode=ll1) | $30.97 | 4.8 | 11312 | 89 | Best Overall |
+| 2 | [haisstronica HX1519](https://www.amazon.com/dp/B0B2NWK1QX?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.6 | 4198 | 88 | Best Budget |
+| 3 | [Klein Tools 11061](https://www.amazon.com/dp/B00CXKOEQ6?tag=toolboxtop10-20&linkCode=ll1) | $22.96 | 4.6 | 10705 | 87 |  |
+| 4 | [IRWIN 2078309](https://www.amazon.com/dp/B000JNNWQ2?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.7 | 21365 | 86 |  |
+| 5 | [Klein Tools 11055](https://www.amazon.com/dp/B00080DPNQ?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.8 | 8480 | 86 |  |
+| 6 | [KNIPEX 13 72 8](https://www.amazon.com/dp/B08L8D54FB?tag=toolboxtop10-20&linkCode=ll1) | $59.51 | 4.8 | 3900 | 86 | Money No Object |
+| 7 | [Amazon Basics DS-SWP](https://www.amazon.com/dp/B07TS6KCXD?tag=toolboxtop10-20&linkCode=ll1) | $14.69 | 4.2 | 5222 | 85 |  |
+| 8 | [VCELINK GJ702BL-1P](https://www.amazon.com/dp/B08G48R47N?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 4548 | 82 |  |
+| 9 | [KNIPEX 12 62 180](https://www.amazon.com/dp/B003B8WB5U?tag=toolboxtop10-20&linkCode=ll1) | $52.10 | 4.4 | 1922 | 82 |  |
+| 10 | [WGGE WG-015](https://www.amazon.com/dp/B073YG65N2?tag=toolboxtop10-20&linkCode=ll1) | $7.99 | 4.6 | 17457 | 81 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Klein Tools 11063W 7-Inch Heavy-Duty Automatic Wire Cutter/Stripper
 
-Price $30.97, 4.8 stars from 11292 Amazon reviews, score 89. 3K+/mo.
+Price $30.97, 4.8 stars from 11312 Amazon reviews, score 89. 3K+/mo.
 
 A heavy-duty automatic stripper with a cast alloy body that strips 8-20 AWG solid wire in one squeeze and rates 4.8 stars.
 
@@ -48,7 +48,7 @@ Best for: Fast, repetitive stripping of individual conductors.
 
 Pros:
 
-- 4.8 stars; 11,292 reviews
+- 4.8 stars; 11,312 reviews
 - Strips down to 8 AWG
 - Cast alloy body
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B00BC39YFQ
 
 haisstronica 3-in-1 Self-Adjusting Wire Stripper, Cutter and Crimper, AWG 24-10
 
-Price $13.99, 4.6 stars from 4174 Amazon reviews, score 88. 5K+/mo.
+Price $13.99, 4.6 stars from 4198 Amazon reviews, score 88. 4K+/mo.
 
 A self-adjusting stripper with a built-in crimper and cutter for 24-10 AWG, for about $9 less than the Klein 11061.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B0B2NWK1QX
 
 Klein Tools 11061 8-Inch Self-Adjusting Wire Stripper/Cutter
 
-Price $22.96, 4.6 stars from 10683 Amazon reviews, score 87. 2K+/mo.
+Price $22.96, 4.6 stars from 10705 Amazon reviews, score 87. 2K+/mo.
 
 Klein's self-adjusting stripper grabs and strips in one squeeze and handles 12/2 and 14/3 Romex sheathing, not just individual conductors.
 
@@ -101,7 +101,7 @@ Pros:
 
 - Self-adjusting
 - Strips Romex sheathing
-- 10,683 reviews
+- 10,705 reviews
 
 Cons:
 
@@ -117,15 +117,15 @@ Review: https://toolboxtop10.com/wire-strippers.html#B00CXKOEQ6
 
 IRWIN VISE-GRIP Wire Stripping Tool / Wire Cutter, 8 inch, 10-22 AWG (2078309)
 
-Price $12.99, 4.7 stars from 21356 Amazon reviews, score 86. 2K+/mo.
+Price $12.99, 4.7 stars from 21365 Amazon reviews, score 86. 2K+/mo.
 
-The most-reviewed stripper here, with 21,356 reviews: a VISE-GRIP manual stripper with an induction-hardened cutter, a bolt cutter that leaves clean threads, and a crimper.
+The most-reviewed stripper here, with 21,365 reviews: a VISE-GRIP manual stripper with an induction-hardened cutter, a bolt cutter that leaves clean threads, and a crimper.
 
 Best for: One affordable tool that strips, cuts, crimps and trims bolts.
 
 Pros:
 
-- 21,356 reviews; 4.7 stars
+- 21,365 reviews; 4.7 stars
 - Bolt cutter and crimper
 - Hardened cutting edge
 
@@ -142,7 +142,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B000JNNWQ2
 
 Klein Tools 11055EP Wire Cutter and Stripper, Made in USA, Solid and Stranded
 
-Price $20.99, 4.8 stars from 8472 Amazon reviews, score 86. 3K+/mo.
+Price $20.99, 4.8 stars from 8480 Amazon reviews, score 86. 4K+/mo.
 
 The classic electrician's stripper: made in the USA, with precision-ground holes marked for solid and stranded wire, a serrated nose for bending loops, and screw shears for 6-32 and 8-32 screws.
 
@@ -150,7 +150,7 @@ Best for: Electricians doing outlets, switches and fixtures.
 
 Pros:
 
-- 4.8 stars; 8,472 reviews
+- 4.8 stars; 8,480 reviews
 - Solid and stranded markings
 - Shears 6-32 and 8-32 screws
 
@@ -167,7 +167,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B00080DPNQ
 
 KNIPEX 13 72 8 Forged Wire Stripper, 8-Inch
 
-Price $59.51, 4.8 stars from 3888 Amazon reviews, score 86. 5K+/mo.
+Price $59.51, 4.8 stars from 3900 Amazon reviews, score 86. 5K+/mo.
 
 A premium forged KNIPEX stripper with locating ridges to find the right hole by feel, screw cutting and shear blades KNIPEX says cut 50% more than competitors.
 
@@ -192,7 +192,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B08L8D54FB
 
 Amazon Basics Self-Adjusting Wire Stripper and Crimping Tool, 10-24 AWG
 
-Price $14.69, 4.2 stars from 5197 Amazon reviews, score 85. 2K+/mo.
+Price $14.69, 4.2 stars from 5222 Amazon reviews, score 85. 2K+/mo.
 
 A cheap self-adjusting stripper that also crimps insulated and non-insulated terminals and 7-9 mm ignition terminals.
 
@@ -217,7 +217,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B07TS6KCXD
 
 VCELINK Quick Strip Automatic Wire Stripper and Cutter, 14-24 AWG
 
-Price $9.99, 4.5 stars from 4515 Amazon reviews, score 82. 2K+/mo.
+Price $9.99, 4.5 stars from 4548 Amazon reviews, score 82. 1K+/mo.
 
 A small spring-loaded automatic stripper for 14-24 AWG wire, handy for speaker wire, low-voltage and electronics.
 
@@ -242,7 +242,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B08G48R47N
 
 KNIPEX 12 62 180 Automatic Wire Stripper, 10-24 AWG, 7.25 in
 
-Price $51.15, 4.4 stars from 1917 Amazon reviews, score 82. 1K+/mo.
+Price $52.10, 4.4 stars from 1922 Amazon reviews, score 82. 1K+/mo.
 
 KNIPEX's automatic stripper for 10-24 AWG. The listing bullets are generic marketing, but it's a widely used pro tool.
 
@@ -267,7 +267,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B003B8WB5U
 
 WGGE WG-015 Professional Wire Stripper, Wire Cutter and Wire Crimper, 8-inch
 
-Price $7.99, 4.6 stars from 17408 Amazon reviews, score 81. 10K+/mo.
+Price $7.99, 4.6 stars from 17457 Amazon reviews, score 81. 10K+/mo.
 
 The best-selling stripper here by far: a cheap 8-inch manual stripper, cutter and crimper with gauge holes for 10-22 AWG solid wire.
 
@@ -275,7 +275,7 @@ Best for: Occasional household and car wiring on a budget.
 
 Pros:
 
-- 10,000+ sold last month; 17,408 reviews
+- 10,000+ sold last month; 17,457 reviews
 - Crimper built in
 - Under $10
 
@@ -329,6 +329,7 @@ Holes for 6-32 and 8-32 screws let you cut outlet and switch screws to length wi
 
 ## What changed
 
+- 2026-12-26: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics DS-SWP rose from $13.11 to $14.69.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the haisstronica HX1519 rose from $12.49 to $13.99.
 - 2026-12-19: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
