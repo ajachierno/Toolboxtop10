@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Hedge Trimmers",
   "subtitle": "Battery-powered hedge trimmers for shrubs and hedges, ranked from live Amazon data.",
   "intro": "A cordless hedge trimmer shapes shrubs and hedges with no cord to cut and no engine to start. We ranked 10 best-sellers from BLACK+DECKER, WORX, EGO, Greenworks, CRAFTSMAN and budget brands on rating, review volume and features (a 22-inch or longer blade, a battery in the box, 3/4-inch or bigger cut capacity and dual-action blades).",
-  "data_captured": "2026-12-20",
+  "data_captured": "2026-12-27",
   "audited": "2026-12-03",
   "changelog": [
+    {"date": "2026-12-27", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-27", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO HT2601 dropped from $279 to $254."},
     {"date": "2026-12-24", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO HT2601 rose from $254 to $279."},
     {"date": "2026-12-20", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
@@ -103,8 +104,8 @@
       "price_checked": "2026-12-27",
       "price": 99.00,
       "rating": 4.7,
-      "reviews_count": 7439,
-      "bought": "2K+/mo",
+      "reviews_count": 7449,
+      "bought": "1K+/mo",
       "specs": {
         "blade": "22 in dual-action",
         "capacity": "3/4 in",
@@ -118,7 +119,7 @@
         "cut_3_4": true,
         "dual_action": true
       },
-      "verdict": "The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,439 reviews.",
+      "verdict": "The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,449 reviews.",
       "best_for": "Most homeowners with hedges and shrubs.",
       "skip_if": "You have overgrown hedges with 1 inch branches.",
       "pros": [
@@ -139,7 +140,7 @@
       "price_checked": "2026-12-27",
       "price": 79.00,
       "rating": 4.6,
-      "reviews_count": 1118,
+      "reviews_count": 1122,
       "bought": "300+/mo",
       "specs": {
         "blade": "18 in dual-action",
@@ -176,8 +177,8 @@
       "price_checked": "2026-12-27",
       "price": 109.99,
       "rating": 4.6,
-      "reviews_count": 6628,
-      "bought": "1K+/mo",
+      "reviews_count": 6639,
+      "bought": "900+/mo",
       "specs": {
         "blade": "22 in dual-action",
         "capacity": null,
@@ -197,7 +198,7 @@
       "pros": [
         "5.5 lb",
         "22 in blade",
-        "6,628 reviews"
+        "6,639 reviews"
       ],
       "cons": [
         "Cut capacity not listed",
@@ -214,7 +215,7 @@
       "price_checked": "2026-12-27",
       "price": 254.00,
       "rating": 4.6,
-      "reviews_count": 2047,
+      "reviews_count": 2050,
       "bought": "200+/mo",
       "specs": {
         "blade": "26 in dual-action",
@@ -250,8 +251,8 @@
       "price_checked": "2026-12-27",
       "price": 209.99,
       "rating": 4.6,
-      "reviews_count": 994,
-      "bought": "300+/mo",
+      "reviews_count": 997,
+      "bought": "200+/mo",
       "specs": {
         "blade": "26 in steel",
         "capacity": "1 in",
@@ -287,7 +288,7 @@
       "price_checked": "2026-12-27",
       "price": 69.59,
       "rating": 4.5,
-      "reviews_count": 1387,
+      "reviews_count": 1397,
       "bought": "100+/mo",
       "specs": {
         "blade": "20.67 in dual-action",
@@ -308,7 +309,7 @@
       "pros": [
         "Brushless",
         "Two batteries",
-        "1,387 reviews"
+        "1,397 reviews"
       ],
       "cons": [
         "Unknown brand",
@@ -324,8 +325,8 @@
       "price_checked": "2026-12-27",
       "price": 167.99,
       "rating": 4.6,
-      "reviews_count": 376,
-      "bought": "700+/mo",
+      "reviews_count": 380,
+      "bought": "600+/mo",
       "specs": {
         "blade": "26 in dual-action steel",
         "capacity": null,
@@ -398,7 +399,7 @@
       "price_checked": "2026-12-27",
       "price": 129.99,
       "rating": 4.7,
-      "reviews_count": 112,
+      "reviews_count": 118,
       "bought": "200+/mo",
       "specs": {
         "blade": "20 in dual-action",
@@ -422,7 +423,7 @@
         "4.7 stars"
       ],
       "cons": [
-        "Only 112 reviews"
+        "Only 118 reviews"
       ]
     },
     {
@@ -434,7 +435,7 @@
       "price_checked": "2026-12-27",
       "price": 69.99,
       "rating": 4.7,
-      "reviews_count": 585,
+      "reviews_count": 595,
       "bought": "300+/mo",
       "specs": {
         "blade": "22 in dual-action",
@@ -459,7 +460,7 @@
       ],
       "cons": [
         "Small 1.5Ah batteries",
-        "585 reviews"
+        "595 reviews"
       ]
     }
   ],
@@ -473,7 +474,7 @@
       "price_checked": "2026-12-27",
       "price": 35.99,
       "rating": 4.5,
-      "reviews_count": 236,
+      "reviews_count": 244,
       "flag": "No blade length or cut capacity listed; 600 W claim",
       "verdict": "A $20 handheld shear sold as a hedge trimmer, with no blade length or cutting capacity anywhere in the listing.",
       "reasons": [

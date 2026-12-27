@@ -3,9 +3,10 @@
   "title": "The 10 Best Electric Demolition Hammers",
   "subtitle": "Electric demolition and jack hammers for tile removal, chipping and breaking concrete, ranked from live Amazon data.",
   "intro": "An electric demolition hammer chisels without drilling: light ones strip tile and mortar, heavy ones break slabs. We ranked 10 best-sellers from Berserker, VEVOR, XtremepowerUS, ENEACRO, Makita and Bosch on rating, review volume and features (a listed impact energy, vibration control, chisels and a case in the box). Wattage claims on this category run high, so compare amps and joules instead.",
-  "data_captured": "2026-12-21",
+  "data_captured": "2026-12-27",
   "audited": "2026-11-13",
   "changelog": [
+    {"date": "2026-12-27", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 1400W 2900 BPM rose from $70.46 to $82.90."},
     {"date": "2026-12-21", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-15", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-09", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 2200W 1350 BPM rose from $173.69 to $199.90."},
@@ -91,7 +92,7 @@
       "price_checked": "2026-12-27",
       "price": 159.95,
       "rating": 4.5,
-      "reviews_count": 4718,
+      "reviews_count": 4725,
       "bought": "100+/mo",
       "specs": {
         "impact": null,
@@ -110,7 +111,7 @@
       "best_for": "Breaking up a patio, sidewalk or footing on a budget.",
       "skip_if": "You'll run it from a standard 15 A garage outlet all day; it lists 20 A.",
       "pros": [
-        "4,718 reviews",
+        "4,725 reviews",
         "Chisels, gloves, goggles and case included",
         "1,900 BPM"
       ],
@@ -128,7 +129,7 @@
       "price_checked": "2026-12-27",
       "price": 109.79,
       "rating": 4.6,
-      "reviews_count": 524,
+      "reviews_count": 526,
       "bought": "50+/mo",
       "specs": {
         "impact": "15 J (11.1 ft-lb)",
@@ -162,9 +163,9 @@
       "brand": "VEVOR",
       "model": "1400W 2900 BPM",
       "image": "https://m.media-amazon.com/images/I/71SgooTbulL._AC_SL1500_.jpg",
-      "price": 70.46,
-      "rating": 4.4,
-      "reviews_count": 424,
+      "price": 82.90,
+      "rating": 4.3,
+      "reviews_count": 427,
       "bought": "100+/mo",
       "specs": {
         "impact": "19 J",
@@ -189,7 +190,7 @@
       ],
       "cons": [
         "19 J",
-        "4.4 stars"
+        "4.3 stars"
       ]
     },
     {
@@ -200,8 +201,8 @@
       "image": "https://m.media-amazon.com/images/I/71FTVo9-4fL._AC_SL1500_.jpg",
       "price_checked": "2026-12-27",
       "price": 249.79,
-      "rating": 4.7,
-      "reviews_count": 278,
+      "rating": 4.6,
+      "reviews_count": 279,
       "bought": "100+/mo",
       "specs": {
         "impact": "55 J (40.6 ft-lb)",
@@ -222,7 +223,7 @@
       "pros": [
         "55 J impact energy",
         "Anti-vibration design",
-        "4.7 stars"
+        "4.6 stars"
       ],
       "cons": [
         "31 lb",
@@ -238,7 +239,7 @@
       "price_checked": "2026-12-27",
       "price": 210.99,
       "rating": 4.4,
-      "reviews_count": 389,
+      "reviews_count": 394,
       "bought": "200+/mo",
       "specs": {"impact": "Listed 66 J", "bpm": "1,350", "weight": null, "shank": "1-1/8 in hex", "motor": "Listed 2,200 W max"},
       "features": {"listed_impact": true, "vibration_control": false, "bits_included": true, "case": true},
@@ -255,9 +256,9 @@
       "model": "ENDH45",
       "image": "https://m.media-amazon.com/images/I/71452a7bTML._AC_SL1300_.jpg",
       "price_checked": "2026-12-27",
-      "price": 119.93,
+      "price": 119.95,
       "rating": 4.7,
-      "reviews_count": 377,
+      "reviews_count": 381,
       "bought": "50+/mo",
       "specs": {
         "impact": "15.7 J (11.6 ft-lb)",
@@ -294,15 +295,15 @@
       "price_checked": "2026-12-27",
       "price": 119.79,
       "rating": 4.5,
-      "reviews_count": 72,
-      "bought": "100+/mo",
+      "reviews_count": 73,
+      "bought": "50+/mo",
       "specs": {"impact": "15 J (11.1 ft-lb)", "bpm": "4,100", "weight": "12 lb", "shank": "SDS-Max", "motor": "11 A, 1,300 W"},
       "features": {"listed_impact": true, "vibration_control": true, "bits_included": true, "case": true},
       "verdict": "A 12 lb SDS-Max chipping hammer with 15 J, 12-position chisel lock and anti-vibration handling. Comes with three chisels, a spare brush and a case. Hammer only, no drilling.",
       "best_for": "Tile, thinset and mortar removal where a light tool matters.",
       "skip_if": "You're breaking thick slabs; 15 J is light for that.",
       "pros": ["12 lb", "Three SDS-Max chisels and a case", "Spare carbon brush included"],
-      "cons": ["72 reviews", "Hammer only, no drill mode"]
+      "cons": ["73 reviews", "Hammer only, no drill mode"]
     },
     {
       "asin": "B003ANBKXA",
@@ -406,7 +407,7 @@
       "price_checked": "2026-12-27",
       "price": 149.00,
       "rating": 4.5,
-      "reviews_count": 728,
+      "reviews_count": 830,
       "flag": "Claims 3,500 W; its own spec table says 13 A",
       "verdict": "The listing advertises a 3,500 W motor and 60 J, but its own spec table lists 13 amps at 110 V, about 1,430 W.",
       "reasons": [

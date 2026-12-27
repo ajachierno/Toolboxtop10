@@ -2,7 +2,7 @@
 
 Battery snow blowers and powered snow shovels for driveways, walks and decks, ranked from live Amazon data.
 
-Data captured 2026-12-21 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-snow-blowers.html  
 Data (JSON): https://toolboxtop10.com/cordless-snow-blowers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-snow-blowers.csv
 
 ## Quick answer
 
-Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,153 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,169 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [VOLTASK CSS004-160ARO](https://www.amazon.com/dp/B0HJ1C59F9?tag=toolboxtop10-20&linkCode=ll1), $206.99, 4.3 stars (1,153 reviews). A powered shovel that rolls on small wheels and runs two 24V packs as 48V. It's wider than the usual 12-13 in shovel, and it's Amazon's Choice for cordless snow blowers.
-- Best Budget: [Vibekio CSS012-120](https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.4 stars (396 reviews). The cheapest kit on the list: an 11.5 lb brushless shovel with a 4.0Ah battery that charges in about 1.5 hours.
+- Best Overall: [VOLTASK CSS004-160ARO](https://www.amazon.com/dp/B0HJ1C59F9?tag=toolboxtop10-20&linkCode=ll1), $206.99, 4.3 stars (1,169 reviews). A powered shovel that rolls on small wheels and runs two 24V packs as 48V. It's wider than the usual 12-13 in shovel, and it's Amazon's Choice for cordless snow blowers.
+- Best Budget: [Vibekio CSS012-120](https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.4 stars (407 reviews). The cheapest kit on the list: an 11.5 lb brushless shovel with a 4.0Ah battery that charges in about 1.5 hours.
 - Money No Object: [EGO SNT2416](https://www.amazon.com/dp/B0CHLRYPK1?tag=toolboxtop10-20&linkCode=ll1), $1,979.00, 4.5 stars (92 reviews). A self-propelled two-stage machine that runs on batteries. EGO rates it for a 24-car driveway in 8 in of snow on one charge, with heated grips and trigger steering.
 - Skip: Westinghouse WSnow18 48V. It costs more than the STEELITE 20 in blower, cuts a narrower path and lists only 15 minutes of runtime. The listing also disagrees with itself on throw distance and voltage.
 
@@ -23,15 +23,15 @@ Battery snow removal splits into two kinds of tool. Powered snow shovels (12-16 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [VOLTASK CSS004-160ARO](https://www.amazon.com/dp/B0HJ1C59F9?tag=toolboxtop10-20&linkCode=ll1) | $206.99 | 4.3 | 1153 | 94 | Best Overall |
-| 2 | [STEELITE AZDG851](https://www.amazon.com/dp/B0HHQJ586V?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.6 | 52 | 92 |  |
-| 3 | [EGO SNT2416](https://www.amazon.com/dp/B0CHLRYPK1?tag=toolboxtop10-20&linkCode=ll1) | $1,979.00 | 4.5 | 92 | 86 | Money No Object |
-| 4 | [Vibekio CSS012-120](https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 396 | 85 | Best Budget |
-| 5 | [Greenworks SN40B01-00](https://www.amazon.com/dp/B0FG7R4BHY?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.1 | 328 | 82 |  |
-| 6 | [VOLTASK SS-20B](https://www.amazon.com/dp/B0B1TXSFMK?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.4 | 2219 | 81 |  |
-| 7 | [WORX WG461](https://www.amazon.com/dp/B0GYDZVVJF?tag=toolboxtop10-20&linkCode=ll1) | $369.99 | 4.3 | 29 | 81 |  |
-| 8 | [EGO SNS1200](https://www.amazon.com/dp/B0DLQHWY77?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.3 | 140 | 79 |  |
-| 9 | [Snow Joe 24V-SS13-TV1](https://www.amazon.com/dp/B09SBVD81J?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 3.9 | 1248 | 76 |  |
+| 1 | [VOLTASK CSS004-160ARO](https://www.amazon.com/dp/B0HJ1C59F9?tag=toolboxtop10-20&linkCode=ll1) | $206.99 | 4.3 | 1169 | 94 | Best Overall |
+| 2 | [STEELITE AZDG851](https://www.amazon.com/dp/B0HHQJ586V?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.5 | 53 | 91 |  |
+| 3 | [WORX WG461](https://www.amazon.com/dp/B0GYDZVVJF?tag=toolboxtop10-20&linkCode=ll1) | $369.99 | 4.4 | 36 | 88 |  |
+| 4 | [EGO SNT2416](https://www.amazon.com/dp/B0CHLRYPK1?tag=toolboxtop10-20&linkCode=ll1) | $1,979.00 | 4.5 | 92 | 86 | Money No Object |
+| 5 | [Vibekio CSS012-120](https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 407 | 85 | Best Budget |
+| 6 | [Greenworks SN40B01-00](https://www.amazon.com/dp/B0FG7R4BHY?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.1 | 336 | 82 |  |
+| 7 | [VOLTASK SS-20B](https://www.amazon.com/dp/B0B1TXSFMK?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.4 | 2242 | 81 |  |
+| 8 | [EGO SNS1200](https://www.amazon.com/dp/B0DLQHWY77?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.3 | 146 | 80 |  |
+| 9 | [Snow Joe 24V-SS13-TV1](https://www.amazon.com/dp/B09SBVD81J?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 3.9 | 1250 | 76 |  |
 | 10 | [EGO SNT2122](https://www.amazon.com/dp/B0H7RHDZ7B?tag=toolboxtop10-20&linkCode=ll1) | $649.99 | 4.3 | 22 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 VOLTASK 48V 16-Inch Cordless Snow Shovel with Wheels, 1200W Brushless Motor, (2) 24V 4.0Ah Batteries and Dual Charger
 
-Price $206.99, 4.3 stars from 1153 Amazon reviews, score 94. 1K+/mo.
+Price $206.99, 4.3 stars from 1169 Amazon reviews, score 94. 1K+/mo.
 
 A powered shovel that rolls on small wheels and runs two 24V packs as 48V. It's wider than the usual 12-13 in shovel, and it's Amazon's Choice for cordless snow blowers.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-snow-blowers.html#B0HJ1C59F9
 
 STEELITE 40V (2 x 20V) 20-Inch Cordless Snow Blower with 2 x 4.0Ah Batteries and Chargers, Brushless Motor
 
-Price $229.99, 4.6 stars from 52 Amazon reviews, score 92. 900+/mo.
+Price $229.99, 4.5 stars from 53 Amazon reviews, score 91. 700+/mo.
 
 A 26 lb walk-behind blower with a 20-inch path, a brushless motor and two 20V 4.0Ah batteries in the box. It lists a 12-inch intake depth, a 25 ft throw and a 180-degree chute.
 
@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- 52 reviews
+- 53 reviews
 - Runtime not listed
 
 Specs: type: Single-stage, 20 in; width: 20 in; depth: 12 in; throw: Up to 25 ft; battery: 2x 20V 4.0Ah, included
@@ -88,7 +88,33 @@ Specs: type: Single-stage, 20 in; width: 20 in; depth: 12 in; throw: Up to 25 ft
 Buy on Amazon: https://www.amazon.com/dp/B0HHQJ586V?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-snow-blowers.html#B0HHQJ586V
 
-### 3. EGO SNT2416 (Money No Object)
+### 3. WORX WG461
+
+WORX 40V 20" Brushless Cordless Snow Blower, (2) 20V 6.0Ah PowerShare Batteries and Charger (WG461)
+
+Price $369.99, 4.4 stars from 36 Amazon reviews, score 88. 600+/mo.
+
+WORX's 20 in blower runs on two 20V PowerShare packs, which also fit WORX drills, trimmers and blowers. Its 35 ft throw is beaten only by the two EGO blowers.
+
+Best for: WORX PowerShare owners who want a full-size blower.
+
+Pros:
+
+- 35 ft throw, 20 in x 10 in path
+- Two 6.0Ah batteries included
+- Batteries shared across WORX 20V/40V tools
+
+Cons:
+
+- Only 36 ratings so far
+- $369.99
+
+Specs: type: Single-stage, 20 in; width: 20 in; depth: 10 in; throw: Up to 35 ft; battery: 2x 20V 6.0Ah PowerShare, included; runtime: Up to a 15-car driveway in 6 in (listed)
+
+Buy on Amazon: https://www.amazon.com/dp/B0GYDZVVJF?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-snow-blowers.html#B0GYDZVVJF
+
+### 4. EGO SNT2416 (Money No Object)
 
 EGO Power+ 24" Cordless Self-Propelled 2-Stage XP Snow Blower, (2) 56V 10.0Ah Batteries and Dual Port Charger (SNT2416)
 
@@ -114,11 +140,11 @@ Specs: type: Two-stage, self-propelled; width: 24 in; depth: 20 in intake; throw
 Buy on Amazon: https://www.amazon.com/dp/B0CHLRYPK1?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-snow-blowers.html#B0CHLRYPK1
 
-### 4. Vibekio CSS012-120 (Best Budget)
+### 5. Vibekio CSS012-120 (Best Budget)
 
 Vibekio 20V 12-Inch Cordless Snow Shovel with Brushless Motor, 1200W, 4.0Ah Battery and Charger
 
-Price $99.99, 4.4 stars from 396 Amazon reviews, score 85. 1K+/mo.
+Price $99.99, 4.4 stars from 407 Amazon reviews, score 85. 1K+/mo.
 
 The cheapest kit on the list: an 11.5 lb brushless shovel with a 4.0Ah battery that charges in about 1.5 hours.
 
@@ -140,11 +166,11 @@ Specs: type: Snow shovel; width: 12 in; depth: 7 in; throw: 22 ft (spec table; b
 Buy on Amazon: https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-snow-blowers.html#B0HKW8FWSS
 
-### 5. Greenworks SN40B01-00
+### 6. Greenworks SN40B01-00
 
 Greenworks 40V 16" Gen 2 Cordless Snow Blower, Battery and Charger Not Included (SN40B01-00)
 
-Price $199.99, 4.1 stars from 328 Amazon reviews, score 82. 100+/mo.
+Price $199.99, 4.1 stars from 336 Amazon reviews, score 82. 100+/mo.
 
 The second-generation Greenworks 16 in blower, sold as a bare tool for the Greenworks 40V system, with a 180-degree chute and a 30 ft throw.
 
@@ -152,25 +178,25 @@ Best for: Greenworks 40V owners who already have a battery and charger.
 
 Pros:
 
-- 16 in x 328 in path
+- 16 in x 336 in path
 - 30 ft throw, 180-degree chute
 - Runs on Greenworks 40V packs you may own
 
 Cons:
 
 - Battery and charger not included
-- Only 328 ratings so far
+- Only 336 ratings so far
 
 Specs: type: Single-stage, 16 in; width: 16 in; depth: 10 in; throw: Up to 30 ft; battery: Greenworks 40V, not included
 
 Buy on Amazon: https://www.amazon.com/dp/B0FG7R4BHY?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-snow-blowers.html#B0FG7R4BHY
 
-### 6. VOLTASK SS-20B
+### 7. VOLTASK SS-20B
 
 VOLTASK 24V 13-Inch Cordless Snow Shovel with 4.0Ah Battery and Quick Charger
 
-Price $129.99, 4.4 stars from 2219 Amazon reviews, score 81. 7K+/mo.
+Price $129.99, 4.4 stars from 2242 Amazon reviews, score 81. 7K+/mo.
 
 The most-reviewed pick on the page: a 9.3 lb powered shovel with a battery and charger in the box, built for steps, decks and walks.
 
@@ -180,7 +206,7 @@ Pros:
 
 - 9.3 lb, easy to carry up steps
 - Battery and charger included
-- 2,219 ratings at 4.4 stars
+- 2,242 ratings at 4.4 stars
 
 Cons:
 
@@ -192,37 +218,11 @@ Specs: type: Snow shovel; width: 13 in; depth: 6.5 in; throw: Up to 20 ft; batte
 Buy on Amazon: https://www.amazon.com/dp/B0B1TXSFMK?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-snow-blowers.html#B0B1TXSFMK
 
-### 7. WORX WG461
-
-WORX 40V 20" Brushless Cordless Snow Blower, (2) 20V 6.0Ah PowerShare Batteries and Charger (WG461)
-
-Price $369.99, 4.3 stars from 29 Amazon reviews, score 81. 900+/mo.
-
-WORX's 20 in blower runs on two 20V PowerShare packs, which also fit WORX drills, trimmers and blowers. Its 35 ft throw is beaten only by the two EGO blowers.
-
-Best for: WORX PowerShare owners who want a full-size blower.
-
-Pros:
-
-- 35 ft throw, 20 in x 10 in path
-- Two 6.0Ah batteries included
-- Batteries shared across WORX 20V/40V tools
-
-Cons:
-
-- Only 29 ratings so far
-- $369.99
-
-Specs: type: Single-stage, 20 in; width: 20 in; depth: 10 in; throw: Up to 35 ft; battery: 2x 20V 6.0Ah PowerShare, included; runtime: Up to a 15-car driveway in 6 in (listed)
-
-Buy on Amazon: https://www.amazon.com/dp/B0GYDZVVJF?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-snow-blowers.html#B0GYDZVVJF
-
 ### 8. EGO SNS1200
 
 EGO Power+ 12" Cordless Snow Shovel, Battery and Charger Not Included (SNS1200)
 
-Price $279.00, 4.3 stars from 140 Amazon reviews, score 79. 1K+/mo.
+Price $279.00, 4.3 stars from 146 Amazon reviews, score 80. 1K+/mo.
 
 A bare-tool EGO shovel for people who already own EGO 56V batteries. Two speeds, a 60-degree chute dial and a hinged shaft that folds for storage.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/cordless-snow-blowers.html#B0DLQHWY77
 
 Snow Joe 24V 13-Inch Cordless Snow Shovel Kit with 4.0Ah Battery, Charger, Cover and Ice Scraper (24V-SS13-TV1)
 
-Price $189.99, 3.9 stars from 1248 Amazon reviews, score 76. 2K+/mo.
+Price $189.99, 3.9 stars from 1250 Amazon reviews, score 76. 2K+/mo.
 
 Snow Joe's long-running 13 in shovel, bundled with a cover and an ice scraper. Snow Joe rates it to move up to 1,620 lb of snow per charge.
 
@@ -257,7 +257,7 @@ Best for: Light snow on steps and walks, plus a scraper for ice.
 Pros:
 
 - Battery, charger, cover and scraper included
-- 1,248 ratings
+- 1,250 ratings
 - 2-year warranty
 
 Cons:
@@ -336,6 +336,7 @@ Width is the path cut in one pass. Depth is the deepest snow the intake handles.
 
 ## What changed
 
+- 2026-12-27: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-27: Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG461 dropped from $419.99 to $369.99.
 - 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the Vibekio CSS012-120 dropped from $159.99 to $99.99; the WORX WG461 rose from $369.99 to $419.99.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the Vibekio CSS012-120 rose from $99.98 to $159.99.

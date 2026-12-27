@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Snow Blowers",
  "subtitle": "Battery snow blowers and powered snow shovels for driveways, walks and decks, ranked from live Amazon data.",
  "intro": "Battery snow removal splits into two kinds of tool. Powered snow shovels (12-16 in wide) clear steps, decks and walks after a light snowfall; walk-behind blowers (16-24 in) handle driveways. We ranked 10 best-sellers from EGO, VOLTASK, WORX, Greenworks, Snow Joe and Vibekio on rating, review volume and features (a battery in the box, a path 16 in or wider, a brushless motor and a throw of 25 ft or more). Check whether the battery is included: two picks are bare tools.",
- "data_captured": "2026-12-21",
+ "data_captured": "2026-12-27",
  "audited": "2026-10-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-27",
-  "lead": "Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,153 Amazon reviews (prices checked Dec 27, 2026).",
+  "lead": "Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,169 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "VOLTASK CSS004-160ARO",
     "price": 206.99,
     "rating": 4.3,
-    "reviews_count": 1153,
+    "reviews_count": 1169,
     "reason": "A powered shovel that rolls on small wheels and runs two 24V packs as 48V. It's wider than the usual 12-13 in shovel, and it's Amazon's Choice for cordless snow blowers.",
     "amazon_url": "https://www.amazon.com/dp/B0HJ1C59F9?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "Vibekio CSS012-120",
     "price": 99.99,
     "rating": 4.4,
-    "reviews_count": 396,
+    "reviews_count": 407,
     "reason": "The cheapest kit on the list: an 11.5 lb brushless shovel with a 4.0Ah battery that charges in about 1.5 hours.",
     "amazon_url": "https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -87,7 +87,7 @@
    "price": 206.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1153,
+   "reviews_count": 1169,
    "score": 94,
    "award": "Best Overall",
    "best_for": "Walkways, decks and short driveways after light snow.",
@@ -128,12 +128,12 @@
    "model": "AZDG851",
    "price": 229.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 52,
-   "score": 92,
+   "rating": 4.5,
+   "reviews_count": 53,
+   "score": 91,
    "award": null,
    "best_for": "Walks and short driveways, for buyers who want a light machine.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A 26 lb walk-behind blower with a 20-inch path, a brushless motor and two 20V 4.0Ah batteries in the box. It lists a 12-inch intake depth, a 25 ft throw and a 180-degree chute.",
    "pros": [
     "26 lb",
@@ -141,7 +141,7 @@
     "LED lights and 180-degree chute"
    ],
    "cons": [
-    "52 reviews",
+    "53 reviews",
     "Runtime not listed"
    ],
    "specs": {
@@ -164,6 +164,48 @@
   },
   {
    "rank": 3,
+   "asin": "B0GYDZVVJF",
+   "name": "WORX 40V 20\" Brushless Cordless Snow Blower, (2) 20V 6.0Ah PowerShare Batteries and Charger (WG461)",
+   "brand": "WORX",
+   "model": "WG461",
+   "price": 369.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 36,
+   "score": 88,
+   "award": null,
+   "best_for": "WORX PowerShare owners who want a full-size blower.",
+   "bought_last_month": "600+/mo",
+   "verdict": "WORX's 20 in blower runs on two 20V PowerShare packs, which also fit WORX drills, trimmers and blowers. Its 35 ft throw is beaten only by the two EGO blowers.",
+   "pros": [
+    "35 ft throw, 20 in x 10 in path",
+    "Two 6.0Ah batteries included",
+    "Batteries shared across WORX 20V/40V tools"
+   ],
+   "cons": [
+    "Only 36 ratings so far",
+    "$369.99"
+   ],
+   "specs": {
+    "type": "Single-stage, 20 in",
+    "width": "20 in",
+    "depth": "10 in",
+    "throw": "Up to 35 ft",
+    "battery": "2x 20V 6.0Ah PowerShare, included",
+    "runtime": "Up to a 15-car driveway in 6 in (listed)"
+   },
+   "features": {
+    "battery_included": true,
+    "wide_path": true,
+    "brushless": true,
+    "long_throw": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61FZQFrZOhL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GYDZVVJF?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-snow-blowers.html#B0GYDZVVJF"
+  },
+  {
+   "rank": 4,
    "asin": "B0CHLRYPK1",
    "name": "EGO Power+ 24\" Cordless Self-Propelled 2-Stage XP Snow Blower, (2) 56V 10.0Ah Batteries and Dual Port Charger (SNT2416)",
    "brand": "EGO",
@@ -205,7 +247,7 @@
    "page_url": "https://toolboxtop10.com/cordless-snow-blowers.html#B0CHLRYPK1"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "asin": "B0HKW8FWSS",
    "name": "Vibekio 20V 12-Inch Cordless Snow Shovel with Brushless Motor, 1200W, 4.0Ah Battery and Charger",
    "brand": "Vibekio",
@@ -213,7 +255,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 396,
+   "reviews_count": 407,
    "score": 85,
    "award": "Best Budget",
    "best_for": "A low-cost shovel for a porch, deck or short walk.",
@@ -247,7 +289,7 @@
    "page_url": "https://toolboxtop10.com/cordless-snow-blowers.html#B0HKW8FWSS"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "asin": "B0FG7R4BHY",
    "name": "Greenworks 40V 16\" Gen 2 Cordless Snow Blower, Battery and Charger Not Included (SN40B01-00)",
    "brand": "Greenworks",
@@ -255,20 +297,20 @@
    "price": 199.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 328,
+   "reviews_count": 336,
    "score": 82,
    "award": null,
    "best_for": "Greenworks 40V owners who already have a battery and charger.",
    "bought_last_month": "100+/mo",
    "verdict": "The second-generation Greenworks 16 in blower, sold as a bare tool for the Greenworks 40V system, with a 180-degree chute and a 30 ft throw.",
    "pros": [
-    "16 in x 328 in path",
+    "16 in x 336 in path",
     "30 ft throw, 180-degree chute",
     "Runs on Greenworks 40V packs you may own"
    ],
    "cons": [
     "Battery and charger not included",
-    "Only 328 ratings so far"
+    "Only 336 ratings so far"
    ],
    "specs": {
     "type": "Single-stage, 16 in",
@@ -289,7 +331,7 @@
    "page_url": "https://toolboxtop10.com/cordless-snow-blowers.html#B0FG7R4BHY"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "asin": "B0B1TXSFMK",
    "name": "VOLTASK 24V 13-Inch Cordless Snow Shovel with 4.0Ah Battery and Quick Charger",
    "brand": "VOLTASK",
@@ -297,7 +339,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2219,
+   "reviews_count": 2242,
    "score": 81,
    "award": null,
    "best_for": "Steps, decks and sidewalks after a light snowfall.",
@@ -306,7 +348,7 @@
    "pros": [
     "9.3 lb, easy to carry up steps",
     "Battery and charger included",
-    "2,219 ratings at 4.4 stars"
+    "2,242 ratings at 4.4 stars"
    ],
    "cons": [
     "6.5 in clearing depth",
@@ -331,48 +373,6 @@
    "page_url": "https://toolboxtop10.com/cordless-snow-blowers.html#B0B1TXSFMK"
   },
   {
-   "rank": 7,
-   "asin": "B0GYDZVVJF",
-   "name": "WORX 40V 20\" Brushless Cordless Snow Blower, (2) 20V 6.0Ah PowerShare Batteries and Charger (WG461)",
-   "brand": "WORX",
-   "model": "WG461",
-   "price": 369.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 29,
-   "score": 81,
-   "award": null,
-   "best_for": "WORX PowerShare owners who want a full-size blower.",
-   "bought_last_month": "900+/mo",
-   "verdict": "WORX's 20 in blower runs on two 20V PowerShare packs, which also fit WORX drills, trimmers and blowers. Its 35 ft throw is beaten only by the two EGO blowers.",
-   "pros": [
-    "35 ft throw, 20 in x 10 in path",
-    "Two 6.0Ah batteries included",
-    "Batteries shared across WORX 20V/40V tools"
-   ],
-   "cons": [
-    "Only 29 ratings so far",
-    "$369.99"
-   ],
-   "specs": {
-    "type": "Single-stage, 20 in",
-    "width": "20 in",
-    "depth": "10 in",
-    "throw": "Up to 35 ft",
-    "battery": "2x 20V 6.0Ah PowerShare, included",
-    "runtime": "Up to a 15-car driveway in 6 in (listed)"
-   },
-   "features": {
-    "battery_included": true,
-    "wide_path": true,
-    "brushless": true,
-    "long_throw": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61FZQFrZOhL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GYDZVVJF?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-snow-blowers.html#B0GYDZVVJF"
-  },
-  {
    "rank": 8,
    "asin": "B0DLQHWY77",
    "name": "EGO Power+ 12\" Cordless Snow Shovel, Battery and Charger Not Included (SNS1200)",
@@ -381,8 +381,8 @@
    "price": 279.0,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 140,
-   "score": 79,
+   "reviews_count": 146,
+   "score": 80,
    "award": null,
    "best_for": "EGO owners who want a light shovel for walks and steps.",
    "bought_last_month": "1K+/mo",
@@ -423,7 +423,7 @@
    "price": 189.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1248,
+   "reviews_count": 1250,
    "score": 76,
    "award": null,
    "best_for": "Light snow on steps and walks, plus a scraper for ice.",
@@ -431,7 +431,7 @@
    "verdict": "Snow Joe's long-running 13 in shovel, bundled with a cover and an ice scraper. Snow Joe rates it to move up to 1,620 lb of snow per charge.",
    "pros": [
     "Battery, charger, cover and scraper included",
-    "1,248 ratings",
+    "1,250 ratings",
     "2-year warranty"
    ],
    "cons": [
@@ -508,7 +508,7 @@
    "price": 249.0,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 504,
+   "reviews_count": 511,
    "flag": "15 min runtime; listing contradicts itself",
    "verdict": "It costs more than the STEELITE 20 in blower, cuts a narrower path and lists only 15 minutes of runtime. The listing also disagrees with itself on throw distance and voltage.",
    "reasons": [
@@ -545,6 +545,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-27",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-27",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG461 dropped from $419.99 to $369.99."

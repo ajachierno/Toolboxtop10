@@ -223,7 +223,7 @@ Ingersoll Rand 231HA-2 1/2"-Drive Air Impact Wrench, 2" Extended Anvil
 
 Price $159.88, 4.6 stars from 3350 Amazon reviews, score 83. 100+/mo.
 
-The 231 with a 2-inch extended anvil that reaches recessed lug nuts and bolts without an extension, for about $32 more than the 231C.
+The 231 with a 2-inch extended anvil that reaches recessed lug nuts and bolts without an extension, for about $16 more than the 231C.
 
 Best for: Deep-dish wheels and recessed bolts.
 

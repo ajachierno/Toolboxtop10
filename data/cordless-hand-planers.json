@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Hand Planers",
   "subtitle": "Battery hand planers for doors, scribes and edge work, ranked from live Amazon data.",
   "intro": "A cordless hand planer trims doors, scribes cabinets and cleans up edges with no cord to drag around. We ranked 10 best-sellers from DEWALT, Makita, Milwaukee, Bosch, CRAFTSMAN, WEN and four battery-compatible brands on rating, review volume and features (brushless motor, full 3-1/4 in width, a name brand behind it, and whether a battery is included). Most are sold as bare tools, so the right pick usually depends on which batteries you already own.",
-  "data_captured": "2026-12-20",
+  "data_captured": "2026-12-27",
   "audited": "2026-12-20",
   "changelog": [
+    {"date": "2026-12-27", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2524-20 rose from $197 to $213.99."},
     {"date": "2026-12-20", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Milwaukee 2524-20 rose from $197 to $213.99."},
     {"date": "2026-12-20", "note": "Replaced the Bosch GHO12V-08N, which has dropped out of Amazon's top planer results, with the SXGSXG PC-Y for DEWALT 20V batteries. The Milwaukee 2524-20 rose from $197 to $213.99."},
     {"date": "2026-12-17", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCP580B rose from $132.82 to $149.99."},
@@ -92,9 +93,9 @@
       "model": "DCP580B",
       "image": "https://m.media-amazon.com/images/I/61MjlEQNimL._AC_SL1000_.jpg",
       "price_checked": "2026-12-27",
-      "price": 147.20,
-      "rating": 4.7,
-      "reviews_count": 4687,
+      "price": 155.68,
+      "rating": 4.6,
+      "reviews_count": 4698,
       "bought": "2K+/mo",
       "specs": {
         "battery": "DEWALT 20V MAX (not included)",
@@ -113,7 +114,7 @@
       "best_for": "Anyone already on DEWALT 20V batteries who trims doors, scribes cabinets or cleans up framing.",
       "skip_if": "You have no DEWALT batteries; it's a bare tool.",
       "pros": [
-        "4,687 reviews; 1,000+ sold last month",
+        "4,698 reviews; 1,000+ sold last month",
         "Brushless, 30,000 cuts per minute",
         "Kickstand protects blades and work"
       ],
@@ -130,9 +131,9 @@
       "model": "XPK01Z",
       "image": "https://m.media-amazon.com/images/I/61LpELDiuuL._AC_SL1500_.jpg",
       "price_checked": "2026-12-26",
-      "price": 192.94,
+      "price": 189.99,
       "rating": 4.8,
-      "reviews_count": 1344,
+      "reviews_count": 1346,
       "bought": "100+/mo",
       "specs": {
         "battery": "Makita 18V LXT (not included)",
@@ -151,7 +152,7 @@
       "best_for": "Makita 18V owners who want a proven planer with carbide blades.",
       "skip_if": "You want brushless; Makita's XPK02Z is the brushless version.",
       "pros": [
-        "4.8 stars; 1,344 reviews",
+        "4.8 stars; 1,346 reviews",
         "Double-edge carbide blades",
         "3-year limited warranty"
       ],
@@ -167,9 +168,9 @@
       "model": "2524-20",
       "image": "https://m.media-amazon.com/images/I/51k5LKpNTsL._AC_SL1000_.jpg",
       "price_checked": "2026-12-27",
-      "price": 197.00,
+      "price": 213.99,
       "rating": 4.7,
-      "reviews_count": 134,
+      "reviews_count": 135,
       "bought": "100+/mo",
       "specs": {
         "battery": "Milwaukee M12 (not included)",
@@ -205,8 +206,8 @@
       "image": "https://m.media-amazon.com/images/I/71Q3B5HxAiL._AC_SL1500_.jpg",
       "price_checked": "2026-12-27",
       "price": 56.99,
-      "rating": 4.3,
-      "reviews_count": 29,
+      "rating": 4.4,
+      "reviews_count": 30,
       "bought": "50+/mo",
       "specs": {
         "battery": "Fits DEWALT 20V MAX (not included)",
@@ -230,7 +231,7 @@
         "Full 3-1/4 in width"
       ],
       "cons": [
-        "29 reviews",
+        "30 reviews",
         "Conflicting depth figures on the listing",
         "4.82 lb, sold by a third-party store"
       ]
@@ -244,7 +245,7 @@
       "price_checked": "2026-12-27",
       "price": 156.56,
       "rating": 4.7,
-      "reviews_count": 83,
+      "reviews_count": 84,
       "specs": {
         "battery": "Bosch 18V (not included)",
         "width": "3-1/4 in",
@@ -267,7 +268,7 @@
         "Brushless"
       ],
       "cons": [
-        "83 reviews",
+        "84 reviews",
         "Battery sold separately"
       ]
     },
@@ -279,7 +280,7 @@
       "image": "https://m.media-amazon.com/images/I/71hqVMWnzuL._AC_SL1500_.jpg",
       "price_checked": "2026-12-27",
       "price": 149.00,
-      "rating": 4.5,
+      "rating": 4.9,
       "reviews_count": 16,
       "bought": "100+/mo",
       "specs": {
@@ -301,7 +302,7 @@
       "pros": [
         "Dust bag, guide and vac adapter included",
         "Brushless, 30,000 cuts per minute",
-        "4.5 stars"
+        "4.9 stars"
       ],
       "cons": [
         "Only 16 reviews",
@@ -354,7 +355,7 @@
       "price": 69.99,
       "rating": 4.3,
       "reviews_count": 310,
-      "bought": "200+/mo",
+      "bought": "100+/mo",
       "specs": {
         "battery": "Fits DEWALT 20V (not included)",
         "width": "3-1/4 in",
@@ -389,8 +390,8 @@
       "image": "https://m.media-amazon.com/images/I/61Hefe8nsKL._AC_SL1500_.jpg",
       "price_checked": "2026-12-27",
       "price": 73.14,
-      "rating": 4.3,
-      "reviews_count": 64,
+      "rating": 4.4,
+      "reviews_count": 65,
       "bought": "100+/mo",
       "specs": {
         "battery": "Fits DEWALT 20V MAX / 60V Flex (not included)",
@@ -409,12 +410,12 @@
       "best_for": "DEWALT 20V or 60V Flex owners who want a V-groove for chamfers.",
       "skip_if": "You want the cheapest DEWALT-battery option; the SXGSXG is about $16 less.",
       "pros": [
-        "Works with 20V MAX and 64V Flex packs",
+        "Works with 20V MAX and 65V Flex packs",
         "V-groove for chamfers",
-        "4.3 stars"
+        "4.4 stars"
       ],
       "cons": [
-        "64 reviews",
+        "65 reviews",
         "Unknown brand"
       ]
     },
@@ -465,15 +466,15 @@
       "image": "https://m.media-amazon.com/images/I/71R0lugB95L._AC_SL1500_.jpg",
       "price_checked": "2026-12-27",
       "price": 69.99,
-      "rating": 3.5,
-      "reviews_count": 6,
+      "rating": 3.8,
+      "reviews_count": 8,
       "flag": "Off-brand '21V' battery; parts list names a router stand",
       "verdict": "A kit on an unbranded battery that nothing else you own will use, and a listing that reads like it was pasted together from other products. The WEN 20653 kit costs about $28 more and comes from a brand with parts and a warranty.",
       "reasons": [
         "It runs on its own '21V' 4.0 Ah packs. They don't fit DEWALT, Makita, Milwaukee or any other tool line, so when a pack dies you're shopping for a part that may not exist.",
         "'21V' is the fully charged reading of an ordinary 18V or 20V-class pack, a number some sellers use to look stronger than 18V and 20V tools.",
         "The included-parts list starts with '1 x electric router stand' and ends with 'customized logo', and the bullets switch to Spanish product names mid-sentence. It isn't clear what actually ships in the box.",
-        "It rates 3.5 stars."
+        "It rates 3.8 stars."
       ]
     }
   ],

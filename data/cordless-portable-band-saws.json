@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Portable Band Saws",
   "subtitle": "Battery-powered deep-cut and compact band saws for conduit, pipe and strut, ranked from live Amazon data.",
   "intro": "A portable band saw cuts metal cleanly and quietly with almost no sparks, which is why electricians and plumbers carry them. We ranked 10 best-sellers from DEWALT, Milwaukee, Makita, FLEX and value brands on rating, review volume and features (a deep cut capacity, a brushless motor, variable speed and a work light).",
-  "data_captured": "2026-12-21",
+  "data_captured": "2026-12-27",
   "audited": "2026-12-05",
   "changelog": [
+    {"date": "2026-12-27", "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-25", "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the Ecarke BDJZ021D0A01 rose from $125.99 to $139.99."},
     {"date": "2026-12-24", "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the VEVOR BW2111 bare rose from $120.71 to $169.90."},
     {"date": "2026-12-21", "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. Price changes were all under 8%."},
@@ -92,9 +93,9 @@
       "model": "DCS374P2",
       "image": "https://m.media-amazon.com/images/I/515NrhhUqOL._AC_SL1000_.jpg",
       "price_checked": "2026-12-27",
-      "price": 539.99,
+      "price": 520.00,
       "rating": 4.8,
-      "reviews_count": 240,
+      "reviews_count": 241,
       "specs": {
         "capacity": "5 in",
         "speed": "Variable",
@@ -116,7 +117,7 @@
         "Two 5.0Ah batteries and a charger included"
       ],
       "cons": [
-        "$539.99, the most expensive saw here",
+        "$520, the most expensive saw here",
         "25 lb shipping weight with the kit"
       ]
     },
@@ -129,7 +130,7 @@
       "price_checked": "2026-12-27",
       "price": 349.00,
       "rating": 4.8,
-      "reviews_count": 299,
+      "reviews_count": 302,
       "bought": "300+/mo",
       "specs": {
         "capacity": "3-3/8 in",
@@ -163,9 +164,9 @@
       "model": "2929-20",
       "image": "https://m.media-amazon.com/images/I/712yqTn-dPL._AC_SL1500_.jpg",
       "price_checked": "2026-12-27",
-      "price": 325.48,
-      "rating": 4.7,
-      "reviews_count": 116,
+      "price": 310.00,
+      "rating": 4.6,
+      "reviews_count": 118,
       "bought": "400+/mo",
       "specs": {
         "capacity": "5 x 5 in",
@@ -189,7 +190,7 @@
       ],
       "cons": [
         "Bare tool",
-        "Only 116 reviews"
+        "Only 118 reviews"
       ]
     },
     {
@@ -273,7 +274,7 @@
       "price_checked": "2026-12-27",
       "price": 434.00,
       "rating": 4.8,
-      "reviews_count": 373,
+      "reviews_count": 372,
       "bought": "50+/mo",
       "specs": {
         "capacity": "4-3/4 in",
@@ -307,7 +308,7 @@
       "model": "FX2331-Z",
       "image": "https://m.media-amazon.com/images/I/51tX0Ydm2GL._AC_SL1000_.jpg",
       "price_checked": "2026-12-27",
-      "price": 209.97,
+      "price": 197.99,
       "rating": 5.0,
       "reviews_count": 18,
       "specs": {
@@ -342,8 +343,8 @@
       "image": "https://m.media-amazon.com/images/I/71dN8GcLzGL._AC_SL1500_.jpg",
       "price_checked": "2026-12-27",
       "price": 169.90,
-      "rating": 4.2,
-      "reviews_count": 15,
+      "rating": 4.3,
+      "reviews_count": 17,
       "specs": {
         "capacity": "5 x 4.53 in",
         "speed": "Variable, 0-120 m/min",
@@ -366,7 +367,7 @@
       ],
       "cons": [
         "Battery and charger not included",
-        "15 reviews"
+        "17 reviews"
       ]
     },
     {
@@ -413,7 +414,7 @@
       "price_checked": "2026-12-27",
       "price": 139.99,
       "rating": 4.4,
-      "reviews_count": 54,
+      "reviews_count": 55,
       "bought": "100+/mo",
       "specs": {
         "capacity": "2.5 in",
@@ -436,7 +437,7 @@
       ],
       "cons": [
         "Third-party tool",
-        "54 reviews"
+        "55 reviews"
       ]
     }
   ],
@@ -448,9 +449,9 @@
       "model": "P590",
       "image": "https://m.media-amazon.com/images/I/51-0KfZpNBL._AC_SL1000_.jpg",
       "price_checked": "2026-12-27",
-      "price": 160.00,
+      "price": 162.95,
       "rating": 4.7,
-      "reviews_count": 655,
+      "reviews_count": 656,
       "flag": "Listing's only bullet is about lawn-mower parts",
       "verdict": "A RYOBI band saw listing whose only description is a line about Stens lawn and landscape parts, under a garbled 'ONEAND' title.",
       "reasons": [

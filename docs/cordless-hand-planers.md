@@ -2,7 +2,7 @@
 
 Battery hand planers for doors, scribes and edge work, ranked from live Amazon data.
 
-Data captured 2026-12-20 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-hand-planers.html  
 Data (JSON): https://toolboxtop10.com/cordless-hand-planers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-hand-planers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCP580B at $147.20, rated 4.7 stars from 4,687 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the DEWALT DCP580B at $155.68, rated 4.6 stars from 4,698 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [DEWALT DCP580B](https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1), $147.20, 4.7 stars (4,687 reviews). The best-seller of this group: 1,000+ sold last month, ten times any other planer here. A brushless motor drives 30,000 cuts per minute, the depth knob is calibrated in steps of about 0.01 mm, and a kickstand keeps the blades off the work between passes.
+- Best Overall: [DEWALT DCP580B](https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1), $155.68, 4.6 stars (4,698 reviews). The best-seller of this group: 1,000+ sold last month, ten times any other planer here. A brushless motor drives 30,000 cuts per minute, the depth knob is calibrated in steps of about 0.01 mm, and a kickstand keeps the blades off the work between passes.
 - Best Budget: [MtiolHig 20V Brushless Planer](https://www.amazon.com/dp/B0F2N4YGTM?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.3 stars (310 reviews). The most-reviewed third-party planer here: a brushless 3-1/4 in planer that runs on DEWALT 20V batteries, for under half the DCP580B's price. It has a dual-switch safety start and a 0 to 2 mm depth knob.
-- Money No Object: [Makita XPK01Z](https://www.amazon.com/dp/B00NOVNV76?tag=toolboxtop10-20&linkCode=ll1), $192.94, 4.8 stars (1,344 reviews). Makita's long-running 18V planer and, at 4.8 stars, the best rated of the well-reviewed planers here. A two-blade head with double-edge carbide blades gives a clean finish, and the click depth knob reads from 0 to 5/64 in.
+- Money No Object: [Makita XPK01Z](https://www.amazon.com/dp/B00NOVNV76?tag=toolboxtop10-20&linkCode=ll1), $189.99, 4.8 stars (1,346 reviews). Makita's long-running 18V planer and, at 4.8 stars, the best rated of the well-reviewed planers here. A two-blade head with double-edge carbide blades gives a clean finish, and the click depth knob reads from 0 to 5/64 in.
 - Skip: JEXUGK JEX-DB01. A kit on an unbranded battery that nothing else you own will use, and a listing that reads like it was pasted together from other products. The WEN 20653 kit costs about $28 more and comes from a brand with parts and a warranty.
 
 A cordless hand planer trims doors, scribes cabinets and cleans up edges with no cord to drag around. We ranked 10 best-sellers from DEWALT, Makita, Milwaukee, Bosch, CRAFTSMAN, WEN and four battery-compatible brands on rating, review volume and features (brushless motor, full 3-1/4 in width, a name brand behind it, and whether a battery is included). Most are sold as bare tools, so the right pick usually depends on which batteries you already own.
@@ -23,16 +23,16 @@ A cordless hand planer trims doors, scribes cabinets and cleans up edges with no
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCP580B](https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1) | $147.20 | 4.7 | 4687 | 94 | Best Overall |
-| 2 | [Bosch GHO18V-26N](https://www.amazon.com/dp/B0D2YYCYB2?tag=toolboxtop10-20&linkCode=ll1) | $156.56 | 4.7 | 83 | 89 |  |
-| 3 | [Makita XPK01Z](https://www.amazon.com/dp/B00NOVNV76?tag=toolboxtop10-20&linkCode=ll1) | $192.94 | 4.8 | 1344 | 88 | Money No Object |
-| 4 | [Milwaukee 2524-20](https://www.amazon.com/dp/B0CR5WW1MF?tag=toolboxtop10-20&linkCode=ll1) | $197.00 | 4.7 | 134 | 87 |  |
+| 1 | [DEWALT DCP580B](https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1) | $155.68 | 4.6 | 4698 | 93 | Best Overall |
+| 2 | [Bosch GHO18V-26N](https://www.amazon.com/dp/B0D2YYCYB2?tag=toolboxtop10-20&linkCode=ll1) | $156.56 | 4.7 | 84 | 89 |  |
+| 3 | [Makita XPK01Z](https://www.amazon.com/dp/B00NOVNV76?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.8 | 1346 | 88 | Money No Object |
+| 4 | [Milwaukee 2524-20](https://www.amazon.com/dp/B0CR5WW1MF?tag=toolboxtop10-20&linkCode=ll1) | $213.99 | 4.7 | 135 | 87 |  |
 | 5 | [MtiolHig 20V Brushless Planer](https://www.amazon.com/dp/B0F2N4YGTM?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 310 | 86 | Best Budget |
-| 6 | [TengXcel EPT698S](https://www.amazon.com/dp/B0FR4FN9VB?tag=toolboxtop10-20&linkCode=ll1) | $73.14 | 4.3 | 64 | 81 |  |
+| 6 | [TengXcel EPT698S](https://www.amazon.com/dp/B0FR4FN9VB?tag=toolboxtop10-20&linkCode=ll1) | $73.14 | 4.4 | 65 | 82 |  |
 | 7 | [WEN 20653](https://www.amazon.com/dp/B09MJQ37GY?tag=toolboxtop10-20&linkCode=ll1) | $97.80 | 4.2 | 31 | 81 |  |
 | 8 | [Heimerdinger LB294N](https://www.amazon.com/dp/B0DM8Z259W?tag=toolboxtop10-20&linkCode=ll1) | $56.89 | 4.4 | 71 | 80 |  |
-| 9 | [CRAFTSMAN CMCW350B](https://www.amazon.com/dp/B0GT6P7LHH?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.5 | 16 | 76 |  |
-| 10 | [SXGSXG PC-Y](https://www.amazon.com/dp/B0H2GT13W6?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.3 | 29 | 73 |  |
+| 9 | [CRAFTSMAN CMCW350B](https://www.amazon.com/dp/B0GT6P7LHH?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.9 | 16 | 80 |  |
+| 10 | [SXGSXG PC-Y](https://www.amazon.com/dp/B0H2GT13W6?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.4 | 30 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX Brushless Planer, 30,000 Cuts Per Minute, 2 mm Cut Depth, Bare Tool (DCP580B)
 
-Price $147.20, 4.7 stars from 4687 Amazon reviews, score 94. 2K+/mo.
+Price $155.68, 4.6 stars from 4698 Amazon reviews, score 93. 2K+/mo.
 
 The best-seller of this group: 1,000+ sold last month, ten times any other planer here. A brushless motor drives 30,000 cuts per minute, the depth knob is calibrated in steps of about 0.01 mm, and a kickstand keeps the blades off the work between passes.
 
@@ -48,7 +48,7 @@ Best for: Anyone already on DEWALT 20V batteries who trims doors, scribes cabine
 
 Pros:
 
-- 4,687 reviews; 1,000+ sold last month
+- 4,698 reviews; 1,000+ sold last month
 - Brushless, 30,000 cuts per minute
 - Kickstand protects blades and work
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-hand-planers.html#B01FHOWQQO
 
 Bosch GHO18V-26N 18V Brushless 3-1/4 in. Planer, Bare Tool
 
-Price $156.56, 4.7 stars from 83 Amazon reviews, score 89.
+Price $156.56, 4.7 stars from 84 Amazon reviews, score 89.
 
 Cuts up to 3/32 in (2.6 mm) per pass on a full 3-1/4 in width, deeper than every other bare tool here. It has a 28-position depth knob, an aluminum base plate, dual chip exhaust ports and blade changes that need no realignment.
 
@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- 83 reviews
+- 84 reviews
 - Battery sold separately
 
 Specs: battery: Bosch 18V (not included); width: 3-1/4 in; depth: 3/32 in (2.6 mm); speed: 13,600 rpm; extras: 28-position depth knob, dual exhaust ports
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/cordless-hand-planers.html#B0D2YYCYB2
 
 Makita XPK01Z 18V LXT Lithium-Ion Cordless 3-1/4-Inch Planer, Tool Only
 
-Price $192.94, 4.8 stars from 1344 Amazon reviews, score 88. 100+/mo.
+Price $189.99, 4.8 stars from 1346 Amazon reviews, score 88. 100+/mo.
 
 Makita's long-running 18V planer and, at 4.8 stars, the best rated of the well-reviewed planers here. A two-blade head with double-edge carbide blades gives a clean finish, and the click depth knob reads from 0 to 5/64 in.
 
@@ -100,7 +100,7 @@ Best for: Makita 18V owners who want a proven planer with carbide blades.
 
 Pros:
 
-- 4.8 stars; 1,344 reviews
+- 4.8 stars; 1,346 reviews
 - Double-edge carbide blades
 - 3-year limited warranty
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/cordless-hand-planers.html#B00NOVNV76
 
 Milwaukee M12 Brushless 2 in. Planer, Tool Only (2524-20)
 
-Price $197.00, 4.7 stars from 134 Amazon reviews, score 87. 100+/mo.
+Price $213.99, 4.7 stars from 135 Amazon reviews, score 87. 100+/mo.
 
 A small brushless planer on Milwaukee's 12V battery. At 4.4 lb it's light enough to use one-handed on door edges and scribes. Reviewers praise its power for the size, its onboard tool holder and the spare blades.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/cordless-hand-planers.html#B0CR5WW1MF
 
 MtiolHig Brushless Cordless Planer for DeWalt 20V Battery, 3-1/4 Inch, Tool Only
 
-Price $69.99, 4.3 stars from 310 Amazon reviews, score 86. 200+/mo.
+Price $69.99, 4.3 stars from 310 Amazon reviews, score 86. 100+/mo.
 
 The most-reviewed third-party planer here: a brushless 3-1/4 in planer that runs on DEWALT 20V batteries, for under half the DCP580B's price. It has a dual-switch safety start and a 0 to 2 mm depth knob.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/cordless-hand-planers.html#B0F2N4YGTM
 
 TengXcel Brushless Cordless Planer for DeWalt 20V Battery, 3-1/4 in, 2 mm Depth, Tool Only (EPT698S)
 
-Price $73.14, 4.3 stars from 64 Amazon reviews, score 81. 100+/mo.
+Price $73.14, 4.4 stars from 65 Amazon reviews, score 82. 100+/mo.
 
 A brushless DEWALT-battery planer with matched front and rear shoes and a V-groove in the front shoe for chamfering. TengXcel also sells the same EPT698S for Milwaukee 18V batteries.
 
@@ -178,13 +178,13 @@ Best for: DEWALT 20V or 60V Flex owners who want a V-groove for chamfers.
 
 Pros:
 
-- Works with 20V MAX and 64V Flex packs
+- Works with 20V MAX and 65V Flex packs
 - V-groove for chamfers
-- 4.3 stars
+- 4.4 stars
 
 Cons:
 
-- 64 reviews
+- 65 reviews
 - Unknown brand
 
 Specs: battery: Fits DEWALT 20V MAX / 60V Flex (not included); width: 3-1/4 in; depth: 5/64 in (2 mm); speed: 30,000 cuts/min; extras: V-groove front shoe
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/cordless-hand-planers.html#B0DM8Z259W
 
 CRAFTSMAN V20 Cordless Brushless Hand Planer, 3-1/4 In., with Dust Bag, Tool Only (CMCW350B)
 
-Price $149.00, 4.5 stars from 16 Amazon reviews, score 76. 100+/mo.
+Price $149.00, 4.9 stars from 16 Amazon reviews, score 80. 100+/mo.
 
 CRAFTSMAN's new brushless V20 planer, rated at up to 30 passes per charge. It comes with a dust bag, a parallel guide and a vacuum adapter, and the chip exhaust can be switched to either side.
 
@@ -258,7 +258,7 @@ Pros:
 
 - Dust bag, guide and vac adapter included
 - Brushless, 30,000 cuts per minute
-- 4.5 stars
+- 4.9 stars
 
 Cons:
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/cordless-hand-planers.html#B0GT6P7LHH
 
 SXGSXG Cordless Wood Planer for DeWalt 20V Max Battery, 3-1/4 in, Brushless, Tool Only
 
-Price $56.99, 4.3 stars from 29 Amazon reviews, score 73. 50+/mo.
+Price $56.99, 4.4 stars from 30 Amazon reviews, score 79. 50+/mo.
 
 A brushless 3-1/4 in planer for DEWALT 20V MAX batteries with a depth knob, a dust port and a lock-off switch. The listing gives two different maximum depths (2 mm in the bullets, 1 mm in the spec table), so we leave that blank.
 
@@ -288,7 +288,7 @@ Pros:
 
 Cons:
 
-- 29 reviews
+- 30 reviews
 - Conflicting depth figures on the listing
 - 4.82 lb, sold by a third-party store
 
@@ -310,7 +310,7 @@ A kit on an unbranded battery that nothing else you own will use, and a listing 
 - It runs on its own '21V' 4.0 Ah packs. They don't fit DEWALT, Makita, Milwaukee or any other tool line, so when a pack dies you're shopping for a part that may not exist.
 - '21V' is the fully charged reading of an ordinary 18V or 20V-class pack, a number some sellers use to look stronger than 18V and 20V tools.
 - The included-parts list starts with '1 x electric router stand' and ends with 'customized logo', and the bullets switch to Spanish product names mid-sentence. It isn't clear what actually ships in the box.
-- It rates 3.5 stars.
+- It rates 3.8 stars.
 
 Amazon listing: https://www.amazon.com/dp/B0H5NYNPT1?tag=toolboxtop10-20&linkCode=ll1
 
@@ -342,6 +342,7 @@ A brushless motor gets more runtime from the same battery and needs no brush cha
 
 ## What changed
 
+- 2026-12-27: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2524-20 rose from $197 to $213.99.
 - 2026-12-20: Replaced the Bosch GHO12V-08N, which has dropped out of Amazon's top planer results, with the SXGSXG PC-Y for DEWALT 20V batteries. The Milwaukee 2524-20 rose from $197 to $213.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Milwaukee 2524-20 rose from $197 to $213.99.
 - 2026-12-17: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCP580B rose from $132.82 to $149.99.

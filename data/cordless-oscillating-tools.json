@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Oscillating Tools",
   "subtitle": "Battery-powered multi-tools ranked from live Amazon data — flush cuts, plunge cuts, sanding, scraping.",
   "intro": "An oscillating multi-tool vibrates a blade side to side thousands of times a minute, which makes it the one tool that can flush-cut a door jamb, plunge-cut a drywall patch, scrape old caulk, or sand into a corner. Cordless models let you do all that anywhere. Most of the best sell as a bare tool (no battery), so check whether a pick is a bare tool or a ready-to-use kit, and which battery platform it rides. One tip: buy a tool that takes standard/universal blades so you're not locked into one brand's accessories.",
-  "data_captured": "2026-12-20",
+  "data_captured": "2026-12-27",
   "audited": "2026-11-29",
   "changelog": [
+    {"date": "2026-12-27", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI PCL430B dropped from $57.62 to $47."},
     {"date": "2026-12-25", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the AVID POWER 20V Kit dropped from $77.99 to $59.99."},
     {"date": "2026-12-24", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the AVID POWER 20V Kit rose from $59.99 to $77.99; the Milwaukee 2626-20 rose from $99 to $128."},
     {"date": "2026-12-23", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2626-20 dropped from $128 to $99."},
@@ -60,7 +61,7 @@
       "brand": "DEWALT", "model": "DCS356B",
       "image": "https://m.media-amazon.com/images/I/61DExRdcCRL._AC_SX425_.jpg",
       "price_checked": "2026-12-27",
-      "price": 91.00, "rating": 4.8, "reviews_count": 14636, "bought": "8K+/mo",
+      "price": 91.00, "rating": 4.8, "reviews_count": 14672, "bought": "8K+/mo",
       "specs": { "type": "Cordless", "power": "20V MAX", "oscillation": null, "opm": "0-20,000 OPM", "accessories": "Bare tool" },
       "features": { "kit": false, "brushless": true, "variable_speed": true, "tool_free": true, "accessories": false },
       "verdict": "The best cordless multi-tool, and it's not close — 14,000+ reviews at 4.8 stars. A brushless, 3-speed DEWALT that takes standard blades and rides the huge 20V MAX platform. Bare tool, so add a battery.",
@@ -75,7 +76,7 @@
       "brand": "AVID POWER", "model": "20V Kit",
       "image": "https://m.media-amazon.com/images/I/719FX+c2PaL._AC_SX425_.jpg",
       "price_checked": "2026-12-27",
-      "price": 59.99, "rating": 4.4, "reviews_count": 4031, "bought": "200+/mo",
+      "price": 59.99, "rating": 4.4, "reviews_count": 4039, "bought": "200+/mo",
       "specs": { "type": "Cordless", "power": "20V", "oscillation": null, "opm": null, "accessories": "Included" },
       "features": { "kit": true, "brushless": false, "variable_speed": true, "tool_free": true, "accessories": true },
       "verdict": "The value pick — a complete cordless kit with a battery, charger, and blades for around $60, backed by nearly 4,000 reviews. Ready to cut out of the box, no platform required.",
@@ -91,9 +92,9 @@
       "model": "DCS356C1",
       "image": "https://m.media-amazon.com/images/I/81Q8G3zu0yL._AC_SL1500_.jpg",
       "price_checked": "2026-12-27",
-      "price": 157.99,
+      "price": 158.00,
       "rating": 4.8,
-      "reviews_count": 12768,
+      "reviews_count": 12815,
       "bought": "1K+/mo",
       "specs": {
         "type": "Cordless",
@@ -115,7 +116,7 @@
       "pros": [
         "Brushless, up to 20,000 OPM",
         "Battery, charger and blades in the box",
-        "12,768 reviews at 4.8 stars"
+        "12,815 reviews at 4.8 stars"
       ],
       "cons": [
         "One battery only",
@@ -129,7 +130,7 @@
       "brand": "CRAFTSMAN", "model": "V20 Kit",
       "image": "https://m.media-amazon.com/images/I/7100vVh4fEL._AC_SX425_.jpg",
       "price_checked": "2026-12-27",
-      "price": 79.00, "rating": 4.7, "reviews_count": 960, "bought": "3K+/mo",
+      "price": 79.00, "rating": 4.7, "reviews_count": 970, "bought": "2K+/mo",
       "specs": { "type": "Cordless", "power": "20V", "oscillation": null, "opm": null, "accessories": "Battery, charger, blades" },
       "features": { "kit": true, "brushless": false, "variable_speed": true, "tool_free": true, "accessories": true },
       "verdict": "A complete name-brand kit on the CRAFTSMAN V20 platform. Battery, charger, and blades included, with a tool-free blade change and solid 4.7-star reviews.",
@@ -144,7 +145,7 @@
       "brand": "Milwaukee", "model": "2626-20",
       "image": "https://m.media-amazon.com/images/I/41Kpq3+VC-L._AC_SX425_.jpg",
       "price_checked": "2026-12-27",
-      "price": 122.00, "rating": 4.7, "reviews_count": 5746, "bought": "1K+/mo",
+      "price": 130.52, "rating": 4.7, "reviews_count": 5761, "bought": "1K+/mo",
       "specs": { "type": "Cordless", "power": "18V M18", "oscillation": null, "opm": "11,000-18,000 OPM", "accessories": "Blade + sanding pad" },
       "features": { "kit": false, "brushless": false, "variable_speed": true, "tool_free": false, "accessories": false },
       "verdict": "The M18 pick, and Amazon's #3 best-selling oscillating tool. A 12-setting speed dial and an all-metal gear case on Milwaukee's full-size 18V platform. Bare tool, so bring an M18 battery.",
@@ -160,16 +161,16 @@
       "image": "https://m.media-amazon.com/images/I/81Gfh6yCkML._AC_SL1500_.jpg",
       "price_checked": "2026-12-27",
       "price": 74.99,
-      "rating": 4.3,
-      "reviews_count": 189,
-      "bought": "100+/mo",
+      "rating": 4.4,
+      "reviews_count": 190,
+      "bought": "200+/mo",
       "specs": {"type": "Cordless", "power": "20V", "oscillation": "3.6°", "opm": "Up to 19,000", "accessories": "21 accessories, 1 battery, bag"},
       "features": {"kit": true, "brushless": true, "variable_speed": true, "tool_free": true, "accessories": true},
       "verdict": "A brushless 20V multi-tool kit with six speeds up to 19,000 OPM, a 3.6° oscillation angle, tool-free blade changes, an LED, 21 accessories, a battery and a storage bag.",
       "best_for": "A brushless starter kit with accessories, without buying into a pro platform.",
       "skip_if": "You want a tool that shares batteries with a big-brand lineup.",
       "pros": ["Brushless motor and a wide 3.6° oscillation angle", "Tool-free universal blade fit", "21 accessories, battery and bag included"],
-      "cons": ["WORKPRO's own 20V battery", "The listing title doesn't name a charger", "4.3 stars"]
+      "cons": ["WORKPRO's own 20V battery", "The listing title doesn't name a charger", "4.4 stars"]
     },
     {
       "asin": "B0B11CJ52Y",
@@ -177,7 +178,7 @@
       "brand": "RYOBI", "model": "PCL430B",
       "image": "https://m.media-amazon.com/images/I/51w007uMfeL._AC_SX425_.jpg",
       "price_checked": "2026-12-27",
-      "price": 57.62, "rating": 4.4, "reviews_count": 1842, "bought": "1K+/mo",
+      "price": 47.00, "rating": 4.4, "reviews_count": 1847, "bought": "1K+/mo",
       "specs": { "type": "Cordless", "power": "18V ONE+", "oscillation": null, "opm": null, "accessories": "Bare tool" },
       "features": { "kit": false, "brushless": false, "variable_speed": true, "tool_free": true, "accessories": false },
       "verdict": "The pick if you're on RYOBI ONE+. A simple, well-priced multi-tool with tool-free blade change and 1,700 reviews — just add a ONE+ battery.",
@@ -194,8 +195,8 @@
       "image": "https://m.media-amazon.com/images/I/71L5idPW0OL._AC_SL1500_.jpg",
       "price_checked": "2026-12-27",
       "price": 59.99,
-      "rating": 4.5,
-      "reviews_count": 69,
+      "rating": 4.6,
+      "reviews_count": 71,
       "bought": "300+/mo",
       "specs": {
         "type": "Cordless",
@@ -222,7 +223,7 @@
       "cons": [
         "Tops out at 18,000 OPM, below DEWALT's 20,000",
         "Battery isn't shared with a major tool line",
-        "69 reviews; on Amazon since October 2025"
+        "71 reviews; on Amazon since October 2025"
       ]
     },
     {
@@ -231,7 +232,7 @@
       "brand": "CRAFTSMAN", "model": "CMCE500B",
       "image": "https://m.media-amazon.com/images/I/71djj9y2+EL._AC_SX425_.jpg",
       "price_checked": "2026-12-27",
-      "price": 66.00, "rating": 4.6, "reviews_count": 598, "bought": "100+/mo",
+      "price": 66.00, "rating": 4.6, "reviews_count": 602, "bought": "100+/mo",
       "specs": { "type": "Cordless", "power": "20V", "oscillation": null, "opm": null, "accessories": "Bare tool" },
       "features": { "kit": false, "brushless": false, "variable_speed": true, "tool_free": true, "accessories": false },
       "verdict": "The bare-tool version of the CRAFTSMAN V20 multi-tool — grab it if you already own V20 batteries. Tool-free blade change and a universal accessory fit.",
@@ -246,7 +247,7 @@
       "brand": "Makita", "model": "XMT03Z",
       "image": "https://m.media-amazon.com/images/I/51pyzYIzFEL._AC_SX425_.jpg",
       "price_checked": "2026-12-21",
-      "price": 115.66, "rating": 4.8, "reviews_count": 5480, "bought": "1K+/mo",
+      "price": 106.85, "rating": 4.8, "reviews_count": 5486, "bought": "1K+/mo",
       "specs": { "type": "Cordless", "power": "18V LXT", "oscillation": "3.2°", "opm": "6,000-20,000 OPM", "accessories": "Plunge blade + adapters" },
       "features": { "kit": false, "brushless": false, "variable_speed": true, "tool_free": false, "accessories": false },
       "verdict": "The Makita LXT pick: a 4.8-star multi-tool with a wide 3.2° swing for faster cuts and a slim 2-3/8\" grip. Ships with adapters for other brands' blades. Bare tool, so bring an 18V LXT battery.",
@@ -263,12 +264,12 @@
       "brand": "GALAX PRO", "model": "98602-2",
       "image": "https://m.media-amazon.com/images/I/71GqtZgyZRL._AC_SX425_.jpg",
       "price_checked": "2026-12-27",
-      "price": 39.99, "rating": 3.6, "reviews_count": 89,
+      "price": 39.99, "rating": 3.7, "reviews_count": 92,
       "flag": "Sold as 20V, spec sheet says 12V battery; lowest rating in the top 40",
       "verdict": "A cheap kit whose own listing can't agree on its battery voltage, and it carries the lowest star rating among the current top-40 cordless multi-tools. The AVID kit costs about $23 more and has close to 4,000 reviews at 4.5 stars.",
       "reasons": [
         "The title and bullets sell it as a 20V tool, but the listing's own spec table says it takes one 12V battery. A seller who can't state the voltage consistently leaves you guessing what you're actually getting.",
-        "At 3.6 stars it's the lowest-rated cordless oscillating tool in Amazon's current top 40 for this search.",
+        "At 3.7 stars it's the lowest-rated cordless oscillating tool in Amazon's current top 40 for this search.",
         "It tops out at 18,000 OPM, below the 20,000 OPM of the DEWALT picks above."
       ]
     }

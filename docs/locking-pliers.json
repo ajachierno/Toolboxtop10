@@ -7,7 +7,7 @@
  "title": "The 10 Best Locking Pliers Sets",
  "subtitle": "Vise-grip style locking pliers and sets, curved, straight and long nose, ranked from live Amazon data.",
  "intro": "Locking pliers clamp down and stay put, so they hold work for welding, grip stripped bolts and act as a third hand. We ranked 10 best-sellers from IRWIN, Crescent, Klein Tools, SK, Amazon Basics and value brands on rating, review volume and features (4 or more pieces, a long-nose plier, a wire cutter and cushioned grips).",
- "data_captured": "2026-12-20",
+ "data_captured": "2026-12-27",
  "audited": "2026-12-20",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-27",
-  "lead": "Our top pick is the Crescent CLP5SETN-08 at $26.97, rated 4.6 stars from 880 Amazon reviews (prices checked Dec 27, 2026).",
+  "lead": "Our top pick is the Crescent CLP5SETN-08 at $26.97, rated 4.6 stars from 883 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Crescent CLP5SETN-08",
     "price": 26.97,
     "rating": 4.6,
-    "reviews_count": 880,
+    "reviews_count": 883,
     "reason": "A brand-name five-piece set with curved and long-nose jaws, a wire cutter, padded handles and a limited lifetime warranty, for under $30.",
     "amazon_url": "https://www.amazon.com/dp/B095THVMZV?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "WORKPRO W001316A",
     "price": 25.99,
     "rating": 4.7,
-    "reviews_count": 3358,
+    "reviews_count": 3371,
     "reason": "Five drop-forged chrome vanadium locking pliers: three curved jaws (5, 7 and 10 in) and two long noses (6-1/2 and 9 in), with a wire cutter in the curved jaws. It has as many pieces as IRWIN's 5-piece set for well under half the price.",
     "amazon_url": "https://www.amazon.com/dp/B019MDK0GE?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -87,7 +87,7 @@
    "price": 26.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 880,
+   "reviews_count": 883,
    "score": 96,
    "award": "Best Overall",
    "best_for": "DIYers who want a full brand-name set without IRWIN prices.",
@@ -166,7 +166,7 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3358,
+   "reviews_count": 3371,
    "score": 93,
    "award": "Best Budget",
    "best_for": "Building a full set of locking pliers on a budget.",
@@ -174,7 +174,7 @@
    "verdict": "Five drop-forged chrome vanadium locking pliers: three curved jaws (5, 7 and 10 in) and two long noses (6-1/2 and 9 in), with a wire cutter in the curved jaws. It has as many pieces as IRWIN's 5-piece set for well under half the price.",
    "pros": [
     "5 pliers including two long noses",
-    "4.7 stars on 3,358 reviews",
+    "4.7 stars on 3,371 reviews",
     "Wire cutter in the curved jaws"
    ],
    "cons": [
@@ -206,11 +206,11 @@
    "price": 20.69,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 297,
+   "reviews_count": 300,
    "score": 91,
    "award": null,
    "best_for": "Welders and woodworkers who want a C-clamp in the set.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "Six pieces including two needle-nose sizes and a locking C-clamp, for about $23.",
    "pros": [
     "Includes a C-clamp",
@@ -218,7 +218,7 @@
     "700+ sold last month"
    ],
    "cons": [
-    "Only 297 reviews"
+    "Only 300 reviews"
    ],
    "specs": {
     "pieces": "6",
@@ -245,11 +245,11 @@
    "price": 19.94,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1236,
+   "reviews_count": 1241,
    "score": 87,
    "award": null,
    "best_for": "Stocking a home toolbox cheaply.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "Five locking pliers from 5 to 10 inches with wire cutters and a carrying case, for about $20.",
    "pros": [
     "About $20 for 5 pliers",
@@ -285,7 +285,7 @@
    "price": 40.95,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 183,
+   "reviews_count": 185,
    "score": 87,
    "award": null,
    "best_for": "Electricians and anyone who's been pinched by a release lever.",
@@ -298,7 +298,7 @@
    ],
    "cons": [
     "3 pieces",
-    "Only 183 reviews"
+    "Only 185 reviews"
    ],
    "specs": {
     "pieces": "3",
@@ -325,11 +325,11 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 119,
+   "reviews_count": 121,
    "score": 86,
    "award": null,
    "best_for": "Mechanics who want a pouch to keep the set together.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "SK's five-piece set in nickel-plated CR-V steel with a trigger release and a rolling pouch.",
    "pros": [
     "Rolling pouch",
@@ -338,7 +338,7 @@
    ],
    "cons": [
     "Expensive",
-    "Only 119 reviews"
+    "Only 121 reviews"
    ],
    "specs": {
     "pieces": "5",
@@ -365,14 +365,14 @@
    "price": 18.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 4183,
+   "reviews_count": 4190,
    "score": 85,
    "award": null,
    "best_for": "A cheap starter set for home repairs.",
-   "bought_last_month": "200+/mo",
-   "verdict": "A three-piece set with rubberized grips for under $20, with 4,183 reviews.",
+   "bought_last_month": "300+/mo",
+   "verdict": "A three-piece set with rubberized grips for under $20, with 4,190 reviews.",
    "pros": [
-    "4,183 reviews",
+    "4,190 reviews",
     "Under $20",
     "Rubberized grips"
    ],
@@ -404,14 +404,14 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2781,
+   "reviews_count": 2789,
    "score": 83,
    "award": null,
    "best_for": "Anyone who wants the real thing in the two sizes used most.",
-   "bought_last_month": "1K+/mo",
-   "verdict": "The original Vise-Grip in a two-piece set, tied for the best rating here at 4.8 stars on 2,781 reviews.",
+   "bought_last_month": "2K+/mo",
+   "verdict": "The original Vise-Grip in a two-piece set, tied for the best rating here at 4.8 stars on 2,789 reviews.",
    "pros": [
-    "4.8 stars; 2,781 reviews",
+    "4.8 stars; 2,789 reviews",
     "Wire cutter",
     "Classic trigger release"
    ],
@@ -444,11 +444,11 @@
    "price": 11.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2180,
+   "reviews_count": 2206,
    "score": 78,
    "award": null,
    "best_for": "Adding one big locking plier to a toolbox for about $12.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A single 10-inch curved-jaw locking plier in chrome vanadium steel with a one-hand release trigger and a textured grip. One bullet on the listing says the box holds a 7-inch plier; the title, spec table and included-components line all say 10-inch.",
    "pros": [
     "$11.99",
@@ -486,7 +486,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1331,
+   "reviews_count": 1347,
    "flag": "Placeholder model number; specs don't match the set",
    "verdict": "A six-piece set whose listing uses a French placeholder for its model number and lists specs that can't fit the tools.",
    "reasons": [
@@ -523,6 +523,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-27",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-20",
    "note": "Replaced the IRWIN 323S and FASTPRO F00158-A, which have dropped out of Amazon's top locking-plier results, with the WORKPRO 10-inch curved-jaw plier and the WORKPRO 5-piece set. Other prices and ratings re-checked."

@@ -7,7 +7,7 @@
  "title": "The 10 Best Drywall Sanders",
  "subtitle": "Electric drywall and ceiling sanders with dust collection, ranked from live Amazon data.",
  "intro": "A drywall sander spins a round 9-inch pad on the end of a long handle so you can smooth joint compound on walls and ceilings without a ladder for every pass. Most pull the dust through the head into a hose and bag. We ranked 10 corded best-sellers on rating, review volume and features (dust collection, variable speed, an extending handle and a work light). They run from about $70 for VEVOR's handheld 800 W model to $599 for DEWALT's DWE7800, which is built to run off a dust extractor.",
- "data_captured": "2026-12-21",
+ "data_captured": "2026-12-27",
  "audited": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,15 +30,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-27",
-  "lead": "Our top pick is the IMQUALI IM008R at $129.99, rated 4.4 stars from 783 Amazon reviews (prices checked Dec 27, 2026).",
+  "lead": "Our top pick is the IMQUALI IM008R at $129.99, rated 4.3 stars from 785 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0GJZ1G942",
     "name": "IMQUALI IM008R",
     "price": 129.99,
-    "rating": 4.4,
-    "reviews_count": 783,
+    "rating": 4.3,
+    "reviews_count": 785,
     "reason": "An 8 A pole sander with a built-in vacuum, seven speeds from 800 to 1,800 rpm, a 360-degree LED strip and a detachable edge piece for corners. The rod collapses into the included carry bag.",
     "amazon_url": "https://www.amazon.com/dp/B0GJZ1G942?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "VEVOR 800W handheld",
     "price": 69.9,
     "rating": 4.2,
-    "reviews_count": 165,
+    "reviews_count": 167,
     "reason": "A handheld drywall sander rather than a pole sander: 800 W, 1,200 to 2,300 rpm, a 180 mm pad, a double-layer LED and a side handle you can mount left or right. It weighs 7.4 lb and comes with 12 discs.",
     "amazon_url": "https://www.amazon.com/dp/B0CCV7YSY9?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -86,9 +86,9 @@
    "model": "IM008R",
    "price": 129.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 783,
-   "score": 95,
+   "rating": 4.3,
+   "reviews_count": 785,
+   "score": 94,
    "award": "Best Overall",
    "best_for": "Ceilings and popcorn removal where you want light on the work and a lot of power.",
    "bought_last_month": "100+/mo",
@@ -128,7 +128,7 @@
    "price": 179.97,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 455,
+   "reviews_count": 457,
    "score": 93,
    "award": null,
    "best_for": "High ceilings, where the 6.2 ft handle and 26 ft cord save moving the ladder.",
@@ -169,7 +169,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 392,
+   "reviews_count": 397,
    "score": 93,
    "award": null,
    "best_for": "Heavy ceiling work where you want the most motor for the money.",
@@ -210,11 +210,11 @@
    "price": 99.9,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 424,
+   "reviews_count": 426,
    "score": 92,
    "award": null,
    "best_for": "Wall and ceiling prep on a mid-range budget, with a light for spotting ridges.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A 7.5 A, 9-inch pole sander that measures 63 inches fully extended, with variable speed, an LED light and a foldable handle. The listing is plain about its limits: inside corners still need a hand sander.",
    "pros": [
     "63 in long fully extended",
@@ -251,7 +251,7 @@
    "price": 143.19,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 5230,
+   "reviews_count": 5232,
    "score": 91,
    "award": null,
    "best_for": "Sanding a few rooms of new drywall with a proven, well-reviewed tool.",
@@ -292,7 +292,7 @@
    "price": 69.9,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 165,
+   "reviews_count": 167,
    "score": 87,
    "award": "Best Budget",
    "best_for": "Patch jobs and walls you can reach from the floor or a step stool.",
@@ -333,7 +333,7 @@
    "price": 549.0,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 127,
+   "reviews_count": 128,
    "score": 87,
    "award": null,
    "best_for": "Drywall crews and remodelers who sand ceilings for hours.",
@@ -374,7 +374,7 @@
    "price": 75.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 417,
+   "reviews_count": 419,
    "score": 86,
    "award": null,
    "best_for": "Occasional wall sanding on a tight budget.",
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-27",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-27",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the POPULO 810 dropped from $139.99 to $99.90."

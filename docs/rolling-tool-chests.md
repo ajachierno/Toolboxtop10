@@ -2,7 +2,7 @@
 
 Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.
 
-Data captured 2026-12-20 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/rolling-tool-chests.html  
 Data (JSON): https://toolboxtop10.com/rolling-tool-chests.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/rolling-tool-chests.csv
 
 ## Quick answer
 
-Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,605 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,636 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1), $118.99, 4.6 stars (1,605 reviews). The budget answer to PACKOUT. A rolling cart, toolbox, and clear-lid parts organizer that latch together, for under $90.
-- Money No Object: [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1), $799.99, 4.2 stars (60 reviews). The whole garage in one unit. A 62 in workbench with a wood top, seven drawers, two locking doors, and a built-in power strip — the money-no-object shop centerpiece.
+- Best Overall: [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1), $118.99, 4.6 stars (1,636 reviews). The budget answer to PACKOUT. A rolling cart, toolbox, and clear-lid parts organizer that latch together, for under $90.
+- Money No Object: [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1), $799.99, 4.3 stars (61 reviews). The whole garage in one unit. A 62 in workbench with a wood top, seven drawers, two locking doors, and a built-in power strip — the money-no-object shop centerpiece.
 - Skip: Garvee 5-Drawer. The rolling chest we'd skip. Its own listing can't agree on how many drawers it has, it gives no real model number or load rating, and it costs more than better-rated five-drawer chests on this page.
 
 We pulled the best-selling rolling tool chests and cabinets on Amazon, then scored each one on a single 100-point scale built from its star rating, how many people have reviewed it, its value for the price, and the features that matter for shop storage. Heavy steel with ball-bearing drawers, modular stacking systems, or a full workbench on wheels — here is where each lands.
@@ -22,16 +22,16 @@ We pulled the best-selling rolling tool chests and cabinets on Amazon, then scor
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1) | $118.99 | 4.6 | 1605 | 83 | Best Overall |
-| 2 | [INTERGREAT 8-Drawer](https://www.amazon.com/dp/B0FJLDXC87?tag=toolboxtop10-20&linkCode=ll1) | $174.99 | 4.3 | 444 | 83 |  |
-| 3 | [LARBANKE 7-Drawer](https://www.amazon.com/dp/B0FPFRW31P?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 136 | 83 |  |
-| 4 | [Maxority AMAX2207-PRO](https://www.amazon.com/dp/B0FFSJBBR9?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.1 | 120 | 82 |  |
-| 5 | [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1) | $799.99 | 4.2 | 60 | 82 | Money No Object |
-| 6 | [LARBANKE 020507C](https://www.amazon.com/dp/B0H494TL8S?tag=toolboxtop10-20&linkCode=ll1) | $215.99 | 4.1 | 154 | 81 |  |
-| 7 | [Goplus 5-Drawer Tool Chest](https://www.amazon.com/dp/B0DLBKHXLS?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.0 | 2778 | 80 |  |
+| 1 | [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1) | $118.99 | 4.6 | 1636 | 83 | Best Overall |
+| 2 | [INTERGREAT 8-Drawer](https://www.amazon.com/dp/B0FJLDXC87?tag=toolboxtop10-20&linkCode=ll1) | $174.99 | 4.3 | 450 | 83 |  |
+| 3 | [LARBANKE 7-Drawer](https://www.amazon.com/dp/B0FPFRW31P?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 140 | 83 |  |
+| 4 | [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1) | $799.99 | 4.3 | 61 | 83 | Money No Object |
+| 5 | [LARBANKE 020507C](https://www.amazon.com/dp/B0H494TL8S?tag=toolboxtop10-20&linkCode=ll1) | $215.99 | 4.1 | 155 | 81 |  |
+| 6 | [Maxority AMAX2207-PRO](https://www.amazon.com/dp/B0FFSJBBR9?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.0 | 122 | 81 |  |
+| 7 | [Goplus 5-Drawer Tool Chest](https://www.amazon.com/dp/B0DLBKHXLS?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.0 | 2810 | 80 |  |
 | 8 | [VEVOR TBC112015](https://www.amazon.com/dp/B0FNP7X1P1?tag=toolboxtop10-20&linkCode=ll1) | $131.99 | 4.3 | 206 | 80 |  |
 | 9 | [WEN GG532B](https://www.amazon.com/dp/B0DF37XDBB?tag=toolboxtop10-20&linkCode=ll1) | $660.14 | 4.4 | 43 | 76 |  |
-| 10 | [Eltean YDGZT-01](https://www.amazon.com/dp/B0F93RF25S?tag=toolboxtop10-20&linkCode=ll1) | $289.99 | 3.9 | 105 | 75 |  |
+| 10 | [Eltean YDGZT-01](https://www.amazon.com/dp/B0F93RF25S?tag=toolboxtop10-20&linkCode=ll1) | $289.99 | 3.9 | 105 | 74 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Keter Stack N Rolling Tool Box Modular Storage System, 3 Piece
 
-Price $118.99, 4.6 stars from 1605 Amazon reviews, score 83. 3K+/mo.
+Price $118.99, 4.6 stars from 1636 Amazon reviews, score 83. 2K+/mo.
 
 The budget answer to PACKOUT. A rolling cart, toolbox, and clear-lid parts organizer that latch together, for under $90.
 
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/rolling-tool-chests.html#B0CSQYFQ5C
 
 INTERGREAT 8-Drawer Rolling Tool Chest with Detachable Top Tool Box
 
-Price $174.99, 4.3 stars from 444 Amazon reviews, score 83. 400+/mo.
+Price $174.99, 4.3 stars from 450 Amazon reviews, score 83. 400+/mo.
 
 Eight drawers split between a lift-off top box and a rolling base with a cabinet underneath, for about $170.
 
@@ -95,7 +95,7 @@ Review: https://toolboxtop10.com/rolling-tool-chests.html#B0FJLDXC87
 
 LARBANKE 7-Drawer Rolling Tool Chest with Wheels and Lock, Blue
 
-Price $199.99, 4.5 stars from 136 Amazon reviews, score 83. 300+/mo.
+Price $199.99, 4.5 stars from 140 Amazon reviews, score 83. 200+/mo.
 
 A 24.6 in steel chest with seven foam-lined drawers in two depths, a keyed lock and an anti-tip design. Connecting rods let it stack on the matching LARBANKE 5-drawer cabinet later.
 
@@ -119,39 +119,11 @@ Specs: drawers: 7; width: 24.6 in; material: Powder-coated steel, plastic top; c
 Buy on Amazon: https://www.amazon.com/dp/B0FPFRW31P?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/rolling-tool-chests.html#B0FPFRW31P
 
-### 4. Maxority AMAX2207-PRO
-
-Maxority 7-Drawer Heavy-Duty Rolling Tool Chest with Lock
-
-Price $189.99, 4.1 stars from 120 Amazon reviews, score 82. 100+/mo.
-
-The cheapest ball-bearing drawers on the page. Seven drawers on real ball-bearing slides with a keyed lock, all under $170.
-
-Best for: Ball-bearing drawers and a keyed lock for under $170.
-
-Pros:
-
-- Ball-bearing slides on all seven drawers
-- Keyed lock
-- All four swivel casters lock
-- 30 in tall, so it slides under most benches
-
-Cons:
-
-- No per-drawer or total load rating given
-- One-piece unit, no detachable top box
-- Some assembly required
-
-Specs: drawers: 7; width: 24 in; slides: Ball-bearing; material: Steel; casters: 4 locking swivel; lock type: Keyed; weight: 60 lb
-
-Buy on Amazon: https://www.amazon.com/dp/B0FFSJBBR9?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/rolling-tool-chests.html#B0FFSJBBR9
-
-### 5. WORKPRO W009068A (Money No Object)
+### 4. WORKPRO W009068A (Money No Object)
 
 WORKPRO 62 in. 7-Drawer & 2-Door Rolling Tool Chest with Wood Top
 
-Price $799.99, 4.2 stars from 60 Amazon reviews, score 82. 300+/mo.
+Price $799.99, 4.3 stars from 61 Amazon reviews, score 83. 300+/mo.
 
 The whole garage in one unit. A 62 in workbench with a wood top, seven drawers, two locking doors, and a built-in power strip — the money-no-object shop centerpiece.
 
@@ -175,11 +147,11 @@ Specs: drawers: 7 + 2 doors; width: 62 in; capacity: 1000 lbs; slides: Ball-bear
 Buy on Amazon: https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/rolling-tool-chests.html#B0CX16FF1D
 
-### 6. LARBANKE 020507C
+### 5. LARBANKE 020507C
 
 LARBANKE 20-Drawer Rolling Tool Chest Combo with Stainless Steel Top, Wheels and Padded Feet, Blue
 
-Price $215.99, 4.1 stars from 154 Amazon reviews, score 81.
+Price $215.99, 4.1 stars from 155 Amazon reviews, score 81.
 
 A 77 in wide set of linked chests with 20 lined drawers, a lift-off top toolbox and a stainless steel work surface. It ships with both wheels and padded feet, so it can roll or stand still.
 
@@ -203,11 +175,39 @@ Specs: drawers: 20; width: 77 in; material: Steel, stainless steel top; casters:
 Buy on Amazon: https://www.amazon.com/dp/B0H494TL8S?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/rolling-tool-chests.html#B0H494TL8S
 
+### 6. Maxority AMAX2207-PRO
+
+Maxority 7-Drawer Heavy-Duty Rolling Tool Chest with Lock
+
+Price $189.99, 4.0 stars from 122 Amazon reviews, score 81. 100+/mo.
+
+The cheapest ball-bearing drawers on the page. Seven drawers on real ball-bearing slides with a keyed lock, all under $170.
+
+Best for: Ball-bearing drawers and a keyed lock for under $170.
+
+Pros:
+
+- Ball-bearing slides on all seven drawers
+- Keyed lock
+- All four swivel casters lock
+- 30 in tall, so it slides under most benches
+
+Cons:
+
+- No per-drawer or total load rating given
+- One-piece unit, no detachable top box
+- Some assembly required
+
+Specs: drawers: 7; width: 24 in; slides: Ball-bearing; material: Steel; casters: 4 locking swivel; lock type: Keyed; weight: 60 lb
+
+Buy on Amazon: https://www.amazon.com/dp/B0FFSJBBR9?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/rolling-tool-chests.html#B0FFSJBBR9
+
 ### 7. Goplus 5-Drawer Tool Chest
 
 Goplus 5-Drawer Rolling Tool Chest with Detachable Top Toolbox
 
-Price $189.99, 4.0 stars from 2778 Amazon reviews, score 80. 600+/mo.
+Price $189.99, 4.0 stars from 2810 Amazon reviews, score 80. 300+/mo.
 
 A steel five-drawer chest with a top box that lifts off and carries on its own, for about $128. It's the best-selling rolling chest on Amazon right now, with more than 2,600 ratings behind it.
 
@@ -291,7 +291,7 @@ Review: https://toolboxtop10.com/rolling-tool-chests.html#B0DF37XDBB
 
 Eltean 55 in. Rolling Workbench with 6 Drawers and Storage Cabinet
 
-Price $289.99, 3.9 stars from 105 Amazon reviews, score 75. 100+/mo.
+Price $289.99, 3.9 stars from 105 Amazon reviews, score 74. 100+/mo.
 
 A rolling workbench for a third of the WORKPRO's price. Fifty-five inches of bench with six drawers, a keyed cabinet, and a pegboard, rated for 1,000 lb.
 
@@ -356,6 +356,7 @@ Bigger casters roll better over cracks, cords, and gravel. Look for 5 in casters
 
 ## What changed
 
+- 2026-12-27: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-23: Prices re-checked on 8 of 11 listings. Biggest price moves: the Garvee 5-Drawer rose from $163.99 to $183.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-13: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the LARBANKE 020507C dropped from $629.99 to $215.99.

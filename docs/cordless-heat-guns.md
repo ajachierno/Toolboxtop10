@@ -2,7 +2,7 @@
 
 Battery-powered heat guns ranked from live Amazon data: shrink tubing, vinyl, and quick heat jobs away from an outlet.
 
-Data captured 2026-12-21 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-heat-guns.html  
 Data (JSON): https://toolboxtop10.com/cordless-heat-guns.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-heat-guns.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO W125372AE at $34.99, rated 4.2 stars from 353 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the WORKPRO W125372AE at $34.99, rated 4.2 stars from 362 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [WORKPRO W125372AE](https://www.amazon.com/dp/B0F59R37B9?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.2 stars (353 reviews). A pocket-size craft heat gun with its own USB-C battery, so it needs no tool platform at all. It handles shrink tubing, resin and vinyl, and it's the best-selling gun in this search, but it tops out at 842°F and isn't meant for paint stripping or soldering.
-- Money No Object: [Milwaukee M18 BHG-0](https://www.amazon.com/dp/B07BKZGLCP?tag=toolboxtop10-20&linkCode=ll1), $148.99, 4.4 stars (475 reviews). Milwaukee's own M18 heat gun, sold here under its international part number (4933459771). It's the pick for M18 owners who want the battery maker's tool rather than a compatible one, but the listing is thin: no temperature, airflow or runtime figures.
+- Best Overall: [WORKPRO W125372AE](https://www.amazon.com/dp/B0F59R37B9?tag=toolboxtop10-20&linkCode=ll1), $34.99, 4.2 stars (362 reviews). A pocket-size craft heat gun with its own USB-C battery, so it needs no tool platform at all. It handles shrink tubing, resin and vinyl, and it's the best-selling gun in this search, but it tops out at 842°F and isn't meant for paint stripping or soldering.
+- Money No Object: [Milwaukee M18 BHG-0](https://www.amazon.com/dp/B07BKZGLCP?tag=toolboxtop10-20&linkCode=ll1), $145.26, 4.4 stars (483 reviews). Milwaukee's own M18 heat gun, sold here under its international part number (4933459771). It's the pick for M18 owners who want the battery maker's tool rather than a compatible one, but the listing is thin: no temperature, airflow or runtime figures.
 - Skip: Performance Tool W2082. A 3.6-volt pocket heater sold as a heat gun. It tops out at 600°F, runs 15 to 20 minutes, and the battery is built in, so it can't strip paint or thaw a pipe and it's finished when the cell wears out.
 
 A cordless heat gun runs on the same battery pack as your drill, which makes it the tool for shrink tubing on a truck, a frozen fitting in a crawlspace, or vinyl trim on a ladder. The best-sellers are mostly bare tools for DEWALT, Milwaukee, RYOBI, and CRAFTSMAN packs, plus cheaper 350-watt guns built to fit those batteries and a few all-in-one kits. We ranked 10 on rating, review volume, and features (adjustable temperature, included nozzles, a work light, and whether a battery comes in the box).
@@ -22,16 +22,16 @@ A cordless heat gun runs on the same battery pack as your drill, which makes it 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [WORKPRO W125372AE](https://www.amazon.com/dp/B0F59R37B9?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.2 | 353 | 90 | Best Overall |
-| 2 | [DEWALT DCE530P1](https://www.amazon.com/dp/B07RJDLQXH?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.4 | 727 | 89 |  |
-| 3 | [FULLYEA FHG001-037A](https://www.amazon.com/dp/B0H6HFCLGN?tag=toolboxtop10-20&linkCode=ll1) | $51.99 | 4.1 | 64 | 86 |  |
-| 4 | [Fanttik H3 Master](https://www.amazon.com/dp/B0H8XY1M5B?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 3.8 | 84 | 85 |  |
-| 5 | [DEWALT DCE530B](https://www.amazon.com/dp/B07RJDRS6Y?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.4 | 6277 | 82 |  |
-| 6 | [LIVOWALNY SKU070120001](https://www.amazon.com/dp/B0BVB9XBBM?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.1 | 1102 | 82 |  |
-| 7 | [CRAFTSMAN CMCE530B](https://www.amazon.com/dp/B07Y47CKZX?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.5 | 335 | 80 |  |
-| 8 | [RIWELF R-Heat Gun-01](https://www.amazon.com/dp/B0HMWGNKFK?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.5 | 35 | 79 |  |
-| 9 | [RYOBI P3150](https://www.amazon.com/dp/B07SGYWXRY?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 1325 | 78 |  |
-| 10 | [Milwaukee M18 BHG-0](https://www.amazon.com/dp/B07BKZGLCP?tag=toolboxtop10-20&linkCode=ll1) | $148.99 | 4.4 | 475 | 75 | Money No Object |
+| 1 | [WORKPRO W125372AE](https://www.amazon.com/dp/B0F59R37B9?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.2 | 362 | 90 | Best Overall |
+| 2 | [DEWALT DCE530P1](https://www.amazon.com/dp/B07RJDLQXH?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.4 | 728 | 89 |  |
+| 3 | [Fanttik H3 Master](https://www.amazon.com/dp/B0H8XY1M5B?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 3.9 | 95 | 87 |  |
+| 4 | [FULLYEA FHG001-037A](https://www.amazon.com/dp/B0H6HFCLGN?tag=toolboxtop10-20&linkCode=ll1) | $51.99 | 4.0 | 65 | 85 |  |
+| 5 | [DEWALT DCE530B](https://www.amazon.com/dp/B07RJDRS6Y?tag=toolboxtop10-20&linkCode=ll1) | $94.59 | 4.4 | 6288 | 82 |  |
+| 6 | [LIVOWALNY SKU070120001](https://www.amazon.com/dp/B0BVB9XBBM?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.1 | 1105 | 82 |  |
+| 7 | [CRAFTSMAN CMCE530B](https://www.amazon.com/dp/B07Y47CKZX?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.4 | 336 | 79 |  |
+| 8 | [RYOBI P3150](https://www.amazon.com/dp/B07SGYWXRY?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.3 | 1328 | 78 |  |
+| 9 | [RIWELF R-Heat Gun-01](https://www.amazon.com/dp/B0HMWGNKFK?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.3 | 37 | 77 |  |
+| 10 | [Milwaukee M18 BHG-0](https://www.amazon.com/dp/B07BKZGLCP?tag=toolboxtop10-20&linkCode=ll1) | $145.26 | 4.4 | 483 | 75 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 WORKPRO 7.2V Cordless Mini Heat Gun, Fast Heating
 
-Price $34.99, 4.2 stars from 353 Amazon reviews, score 90. 1K+/mo.
+Price $34.99, 4.2 stars from 362 Amazon reviews, score 90. 1K+/mo.
 
 A pocket-size craft heat gun with its own USB-C battery, so it needs no tool platform at all. It handles shrink tubing, resin and vinyl, and it's the best-selling gun in this search, but it tops out at 842°F and isn't meant for paint stripping or soldering.
 
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/cordless-heat-guns.html#B0F59R37B9
 
 DEWALT 20V MAX Heat Gun Kit, Cordless, Up to 990 Degrees, 42 Minutes of Run Time, LED Light, Battery and Charger Included (DCE530P1)
 
-Price $159.99, 4.4 stars from 727 Amazon reviews, score 89. 300+/mo.
+Price $159.99, 4.4 stars from 728 Amazon reviews, score 89. 400+/mo.
 
 The DCE530 heat gun with a DEWALT 5.0Ah battery and charger in the box. It's the same gun as the best-selling DCE530B, and this kit is the simplest way to own one if you don't have DEWALT packs yet.
 
@@ -90,11 +90,38 @@ Specs: battery: DEWALT 20V MAX 5.0Ah + charger (included); temp: Up to 990°F; a
 Buy on Amazon: https://www.amazon.com/dp/B07RJDLQXH?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-heat-guns.html#B07RJDLQXH
 
-### 3. FULLYEA FHG001-037A
+### 3. Fanttik H3 Master
+
+Fanttik H3 Master 70W Max Cordless Heat Gun for 3D Printing & Small Crafts
+
+Price $69.99, 3.9 stars from 95 Amazon reviews, score 87. 1K+/mo.
+
+A 9.6-ounce craft heat gun with a built-in battery, five heat levels up to 842°F, three airflow settings and three nozzles. Fanttik says it isn't meant for heavy-duty work.
+
+Best for: Heat-shrink tubing, 3D-print touch-ups and craft work with no tool battery needed.
+
+Pros:
+
+- 5 heat levels and 3 airflow settings
+- Charges over USB-C, no tool battery needed
+- Three nozzles included
+
+Cons:
+
+- 3.9 stars
+- Up to 15 minutes at max power
+- Light-duty by the maker's own description
+
+Specs: battery: Built-in 2 x 2500mAh, USB-C charging; temp: 5 levels, 86-842°F; airflow: 25 L/min, 3 settings; runtime: Up to 15 min at max power; weight: 9.6 oz; warranty: 12 months
+
+Buy on Amazon: https://www.amazon.com/dp/B0H8XY1M5B?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-heat-guns.html#B0H8XY1M5B
+
+### 4. FULLYEA FHG001-037A
 
 FULLYEA Cordless Heat Gun Max 1022°F, Portable Hot Air Gun with 2 x 4.0Ah Batteries (FHG001-037A)
 
-Price $51.99, 4.1 stars from 64 Amazon reviews, score 86. 100+/mo.
+Price $51.99, 4.0 stars from 65 Amazon reviews, score 85. 100+/mo.
 
 A kit with the gun, two 4.0Ah batteries that fit Makita 18V tools, a charger and five nozzles for $51.99. FULLYEA rates it at up to 20 minutes on high per battery.
 
@@ -117,38 +144,11 @@ Specs: battery: Makita-compatible, 2 x 4.0Ah + charger (included); temp: 572°F 
 Buy on Amazon: https://www.amazon.com/dp/B0H6HFCLGN?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-heat-guns.html#B0H6HFCLGN
 
-### 4. Fanttik H3 Master
-
-Fanttik H3 Master 70W Max Cordless Heat Gun for 3D Printing & Small Crafts
-
-Price $69.99, 3.8 stars from 84 Amazon reviews, score 85. 1K+/mo.
-
-A 9.6-ounce craft heat gun with a built-in battery, five heat levels up to 842°F, three airflow settings and three nozzles. Fanttik says it isn't meant for heavy-duty work.
-
-Best for: Heat-shrink tubing, 3D-print touch-ups and craft work with no tool battery needed.
-
-Pros:
-
-- 5 heat levels and 3 airflow settings
-- Charges over USB-C, no tool battery needed
-- Three nozzles included
-
-Cons:
-
-- 3.8 stars
-- Up to 15 minutes at max power
-- Light-duty by the maker's own description
-
-Specs: battery: Built-in 2 x 2500mAh, USB-C charging; temp: 5 levels, 86-842°F; airflow: 25 L/min, 3 settings; runtime: Up to 15 min at max power; weight: 9.6 oz; warranty: 12 months
-
-Buy on Amazon: https://www.amazon.com/dp/B0H8XY1M5B?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-heat-guns.html#B0H8XY1M5B
-
 ### 5. DEWALT DCE530B
 
 DEWALT 20V MAX Cordless Heat Gun, Up to 990 Degrees, 42 Minutes of Run Time, LED Light, Flat and Hook Nozzles, Tool Only (DCE530B)
 
-Price $89.99, 4.4 stars from 6277 Amazon reviews, score 82. 3K+/mo.
+Price $94.59, 4.4 stars from 6288 Amazon reviews, score 82. 4K+/mo.
 
 The best-selling cordless heat gun on Amazon by a wide margin, with over 6,000 reviews and 2,000+ sold a month. If you run DEWALT 20V batteries, this is the default choice.
 
@@ -156,7 +156,7 @@ Best for: DEWALT 20V owners who want the proven, most-reviewed cordless heat gun
 
 Pros:
 
-- Most-reviewed cordless heat gun on Amazon (6,277 ratings, 4.4 stars)
+- Most-reviewed cordless heat gun on Amazon (6,288 ratings, 4.4 stars)
 - Up to 990°F and 6.7 CFM
 - Light at 1.17 lb before the battery
 - Flat and hook nozzles and an LED work light
@@ -175,7 +175,7 @@ Review: https://toolboxtop10.com/cordless-heat-guns.html#B07RJDRS6Y
 
 LIVOWALNY Cordless Heat Gun Compatible with DEWALT 20V Battery (Tool Only)
 
-Price $39.99, 4.1 stars from 1102 Amazon reviews, score 82. 400+/mo.
+Price $39.99, 4.1 stars from 1105 Amazon reviews, score 82. 200+/mo.
 
 A 350-watt, two-setting heat gun that runs on DEWALT 20V packs for less than half the price of the DCE530B. Good for shrink tubing and small jobs; the battery drains fast.
 
@@ -203,7 +203,7 @@ Review: https://toolboxtop10.com/cordless-heat-guns.html#B0BVB9XBBM
 
 CRAFTSMAN V20 Cordless Heat Gun, Up to 950 Degrees, Portable Heat Gun, Tool Only (CMCE530B)
 
-Price $119.00, 4.5 stars from 335 Amazon reviews, score 80. 100+/mo.
+Price $119.00, 4.4 stars from 336 Amazon reviews, score 79. 100+/mo.
 
 CRAFTSMAN's V20 heat gun: 950°F, at temperature in 7 seconds, with two nozzles. It makes sense if you're already on V20 batteries.
 
@@ -225,11 +225,38 @@ Specs: battery: CRAFTSMAN V20 (not included); temp: Up to 950°F; runtime: Up to
 Buy on Amazon: https://www.amazon.com/dp/B07Y47CKZX?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-heat-guns.html#B07Y47CKZX
 
-### 8. RIWELF R-Heat Gun-01
+### 8. RYOBI P3150
+
+Ryobi ONE+ 18V Cordless Heat Gun (Tool Only)
+
+Price $67.99, 4.3 stars from 1328 Amazon reviews, score 78. 900+/mo.
+
+The cheapest name-brand cordless heat gun on the list, on the biggest homeowner battery platform. For RYOBI owners it's an easy add-on for shrink tubing, thawing, and light paint work.
+
+Best for: RYOBI ONE+ owners who want a cordless heat gun for under $70.
+
+Pros:
+
+- Lowest price of the name-brand guns at $67.99
+- Up to 875°F, at operating temperature in under 10 seconds
+- Deflector and concentrator nozzles included
+- Runs on any RYOBI ONE+ 18V battery
+
+Cons:
+
+- Tool only: battery and charger cost extra
+- One temperature setting, and no runtime or airflow figure published
+
+Specs: battery: RYOBI ONE+ 18V (not included); temp: Up to 875°F; weight: 1.8 lb
+
+Buy on Amazon: https://www.amazon.com/dp/B07SGYWXRY?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-heat-guns.html#B07SGYWXRY
+
+### 9. RIWELF R-Heat Gun-01
 
 RIWELF Cordless Heat Gun Compatible with Milwaukee M18 Battery, Variable Temp (122°F-1112°F), LCD Display, 4 Nozzles
 
-Price $43.99, 4.5 stars from 35 Amazon reviews, score 79. 300+/mo.
+Price $43.99, 4.3 stars from 37 Amazon reviews, score 77. 400+/mo.
 
 A 350-watt gun for M18 batteries with an LCD that shows temperature and airflow, two adjustable ranges up to 1,112°F, and a trigger lock for hands-free use. It's the low-cost way to get adjustable heat on a Milwaukee pack.
 
@@ -246,45 +273,18 @@ Cons:
 
 - Not a Milwaukee product; it fits M18 packs only
 - No runtime figure on the listing
-- Few ratings so far (35)
+- Few ratings so far (37)
 
 Specs: battery: Fits Milwaukee M18 (not included); temp: 122-572°F / 122-1,112°F (LCD); airflow: 50-250 L/min; weight: 1.32 lb
 
 Buy on Amazon: https://www.amazon.com/dp/B0HMWGNKFK?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-heat-guns.html#B0HMWGNKFK
 
-### 9. RYOBI P3150
-
-Ryobi ONE+ 18V Cordless Heat Gun (Tool Only)
-
-Price $69.99, 4.3 stars from 1325 Amazon reviews, score 78. 900+/mo.
-
-The cheapest name-brand cordless heat gun on the list, on the biggest homeowner battery platform. For RYOBI owners it's an easy add-on for shrink tubing, thawing, and light paint work.
-
-Best for: RYOBI ONE+ owners who want a cordless heat gun for under $70.
-
-Pros:
-
-- Lowest price of the name-brand guns at $69.99
-- Up to 875°F, at operating temperature in under 10 seconds
-- Deflector and concentrator nozzles included
-- Runs on any RYOBI ONE+ 18V battery
-
-Cons:
-
-- Tool only: battery and charger cost extra
-- One temperature setting, and no runtime or airflow figure published
-
-Specs: battery: RYOBI ONE+ 18V (not included); temp: Up to 875°F; weight: 1.8 lb
-
-Buy on Amazon: https://www.amazon.com/dp/B07SGYWXRY?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-heat-guns.html#B07SGYWXRY
-
 ### 10. Milwaukee M18 BHG-0 (Money No Object)
 
 Milwaukee M18 BHG-0 Cordless Heat Gun 18V Bare Unit, RED
 
-Price $148.99, 4.4 stars from 475 Amazon reviews, score 75. 400+/mo.
+Price $145.26, 4.4 stars from 483 Amazon reviews, score 75. 500+/mo.
 
 Milwaukee's own M18 heat gun, sold here under its international part number (4933459771). It's the pick for M18 owners who want the battery maker's tool rather than a compatible one, but the listing is thin: no temperature, airflow or runtime figures.
 
@@ -293,7 +293,7 @@ Best for: M18 owners who want a Milwaukee-branded gun for their packs.
 Pros:
 
 - Made by Milwaukee for M18 batteries
-- 4.4 stars over 475 ratings, 76% of them 5-star
+- 4.4 stars over 483 ratings, 76% of them 5-star
 - Light at 1.08 kg
 
 Cons:
@@ -353,6 +353,7 @@ Take it off when you're done. The LIVOWALNY listing warns that the gun drains th
 
 ## What changed
 
+- 2026-12-27: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-21: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-21: Full audit: re-checked every listing against Amazon. Replaced the Makita XGH02ZK and FULLYEA FHG101 with the Fanttik H3 Master and FULLYEA FHG001; the Milwaukee M18 is now the premium pick.
 - 2026-12-18: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee M18 BHG-0 dropped from $169.95 to $150.

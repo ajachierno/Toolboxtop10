@@ -2,7 +2,7 @@
 
 Electric demolition and jack hammers for tile removal, chipping and breaking concrete, ranked from live Amazon data.
 
-Data captured 2026-12-21 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/demolition-hammers.html  
 Data (JSON): https://toolboxtop10.com/demolition-hammers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/demolition-hammers.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 1400W 2900 BPM at $70.46, rated 4.4 stars from 424 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the VEVOR 1400W 2900 BPM at $82.90, rated 4.3 stars from 427 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [VEVOR 1400W 2900 BPM](https://www.amazon.com/dp/B0BS96YLCS?tag=toolboxtop10-20&linkCode=ll1), $70.46, 4.4 stars (424 reviews). The cheapest jack hammer here, with two chisels, gloves, a case and a shock-absorbing handle. It's rated 19 J, enough for tile and light chipping.
+- Best Overall: [VEVOR 1400W 2900 BPM](https://www.amazon.com/dp/B0BS96YLCS?tag=toolboxtop10-20&linkCode=ll1), $82.90, 4.3 stars (427 reviews). The cheapest jack hammer here, with two chisels, gloves, a case and a shock-absorbing handle. It's rated 19 J, enough for tile and light chipping.
 - Money No Object: [Makita HM0870C](https://www.amazon.com/dp/B003ANBKXA?tag=toolboxtop10-20&linkCode=ll1), $425.00, 4.7 stars (165 reviews). One of two big-brand demolition hammers here: Makita's 11 lb SDS-Max hammer with constant speed control that holds speed under load, soft start, and a tool case.
 - Skip: VEVOR 3500W 1900 BPM. The listing advertises a 3,500 W motor and 60 J, but its own spec table lists 13 amps at 110 V, about 1,430 W.
 
@@ -22,16 +22,16 @@ An electric demolition hammer chisels without drilling: light ones strip tile an
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [VEVOR 1400W 2900 BPM](https://www.amazon.com/dp/B0BS96YLCS?tag=toolboxtop10-20&linkCode=ll1) | $70.46 | 4.4 | 424 | 95 | Best Overall |
-| 2 | [Berserker 45HMC](https://www.amazon.com/dp/B0FQNS7GSP?tag=toolboxtop10-20&linkCode=ll1) | $119.79 | 4.5 | 72 | 92 |  |
+| 1 | [VEVOR 1400W 2900 BPM](https://www.amazon.com/dp/B0BS96YLCS?tag=toolboxtop10-20&linkCode=ll1) | $82.90 | 4.3 | 427 | 94 | Best Overall |
+| 2 | [Berserker 45HMC](https://www.amazon.com/dp/B0FQNS7GSP?tag=toolboxtop10-20&linkCode=ll1) | $119.79 | 4.5 | 73 | 92 |  |
 | 3 | [XtremepowerUS 61102](https://www.amazon.com/dp/B08231X1DN?tag=toolboxtop10-20&linkCode=ll1) | $89.95 | 4.5 | 406 | 90 |  |
-| 4 | [VEVOR 2200W 1350 BPM](https://www.amazon.com/dp/B0BTSLPBQ4?tag=toolboxtop10-20&linkCode=ll1) | $210.99 | 4.4 | 389 | 90 |  |
+| 4 | [VEVOR 2200W 1350 BPM](https://www.amazon.com/dp/B0BTSLPBQ4?tag=toolboxtop10-20&linkCode=ll1) | $210.99 | 4.4 | 394 | 90 |  |
 | 5 | [Bosch 11316EVS](https://www.amazon.com/dp/B00004SUPW?tag=toolboxtop10-20&linkCode=ll1) | $779.00 | 4.8 | 263 | 89 |  |
-| 6 | [Berserker 65F](https://www.amazon.com/dp/B08QR5W1FZ?tag=toolboxtop10-20&linkCode=ll1) | $249.79 | 4.7 | 278 | 88 |  |
-| 7 | [Berserker 45HM](https://www.amazon.com/dp/B08QRT91YK?tag=toolboxtop10-20&linkCode=ll1) | $109.79 | 4.6 | 524 | 86 |  |
+| 6 | [Berserker 65F](https://www.amazon.com/dp/B08QR5W1FZ?tag=toolboxtop10-20&linkCode=ll1) | $249.79 | 4.6 | 279 | 87 |  |
+| 7 | [Berserker 45HM](https://www.amazon.com/dp/B08QRT91YK?tag=toolboxtop10-20&linkCode=ll1) | $109.79 | 4.6 | 526 | 86 |  |
 | 8 | [Makita HM0870C](https://www.amazon.com/dp/B003ANBKXA?tag=toolboxtop10-20&linkCode=ll1) | $425.00 | 4.7 | 165 | 86 | Money No Object |
-| 9 | [XtremepowerUS 61108-XP](https://www.amazon.com/dp/B00IO3Z5MS?tag=toolboxtop10-20&linkCode=ll1) | $159.95 | 4.5 | 4718 | 84 |  |
-| 10 | [ENEACRO ENDH45](https://www.amazon.com/dp/B0CH4D9HX4?tag=toolboxtop10-20&linkCode=ll1) | $119.93 | 4.7 | 377 | 83 |  |
+| 9 | [XtremepowerUS 61108-XP](https://www.amazon.com/dp/B00IO3Z5MS?tag=toolboxtop10-20&linkCode=ll1) | $159.95 | 4.5 | 4725 | 84 |  |
+| 10 | [ENEACRO ENDH45](https://www.amazon.com/dp/B0CH4D9HX4?tag=toolboxtop10-20&linkCode=ll1) | $119.95 | 4.7 | 381 | 83 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 VEVOR Demolition Jack Hammer, MAX 1400W, 2900 BPM, 2 Chisels, Case, Gloves
 
-Price $70.46, 4.4 stars from 424 Amazon reviews, score 95. 100+/mo.
+Price $82.90, 4.3 stars from 427 Amazon reviews, score 94. 100+/mo.
 
 The cheapest jack hammer here, with two chisels, gloves, a case and a shock-absorbing handle. It's rated 19 J, enough for tile and light chipping.
 
@@ -54,7 +54,7 @@ Pros:
 Cons:
 
 - 19 J
-- 4.4 stars
+- 4.3 stars
 
 Specs: impact: 19 J; bpm: 2,900; shank: 5/8 in hex; motor: 5.8 A listed
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/demolition-hammers.html#B0BS96YLCS
 
 Berserker 1300W 12-Pound SDS-Max Demolition Jack Hammer 45HMC, 11-Amp Corded
 
-Price $119.79, 4.5 stars from 72 Amazon reviews, score 92. 100+/mo.
+Price $119.79, 4.5 stars from 73 Amazon reviews, score 92. 50+/mo.
 
 A 12 lb SDS-Max chipping hammer with 15 J, 12-position chisel lock and anti-vibration handling. Comes with three chisels, a spare brush and a case. Hammer only, no drilling.
 
@@ -79,7 +79,7 @@ Pros:
 
 Cons:
 
-- 72 reviews
+- 73 reviews
 - Hammer only, no drill mode
 
 Specs: impact: 15 J (11.1 ft-lb); bpm: 4,100; weight: 12 lb; shank: SDS-Max; motor: 11 A, 1,300 W
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/demolition-hammers.html#B08231X1DN
 
 VEVOR Demolition Jack Hammer, MAX 2200W, 1350 BPM, 6 Chisels, with Case
 
-Price $210.99, 4.4 stars from 389 Amazon reviews, score 90. 200+/mo.
+Price $210.99, 4.4 stars from 394 Amazon reviews, score 90. 200+/mo.
 
 A large VEVOR breaker sold with six chisels (point, flat, two spades and two scrapers), a 360-degree side handle and a carrying case.
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/demolition-hammers.html#B00004SUPW
 
 Berserker 1700W 30-Pound Demolition Jack Hammer 65F with 1-3/16" Hex, 14 Amp
 
-Price $249.79, 4.7 stars from 278 Amazon reviews, score 88. 100+/mo.
+Price $249.79, 4.6 stars from 279 Amazon reviews, score 87. 100+/mo.
 
 A heavy 31 lb breaker that turns its weight into 55 J of impact energy for slabs and footings, with anti-vibration tech and a longer air cushion. It takes 1-3/16 inch hex bits only.
 
@@ -179,7 +179,7 @@ Pros:
 
 - 55 J impact energy
 - Anti-vibration design
-- 4.7 stars
+- 4.6 stars
 
 Cons:
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/demolition-hammers.html#B08QR5W1FZ
 
 Berserker 1300W 12-Pound SDS-Max Demolition Jack Hammer 45HM, 11-Amp
 
-Price $109.79, 4.6 stars from 524 Amazon reviews, score 86. 50+/mo.
+Price $109.79, 4.6 stars from 526 Amazon reviews, score 86. 50+/mo.
 
 A light 12 lb SDS-Max chipping hammer for tile, thinset and light concrete, with 12 chisel positions. It's hammer-only, with no drilling mode.
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/demolition-hammers.html#B003ANBKXA
 
 XtremepowerUS 2200W Demolition Jack Hammer with Flat and Bull Point Chisels, Concrete Breaker
 
-Price $159.95, 4.5 stars from 4718 Amazon reviews, score 84. 100+/mo.
+Price $159.95, 4.5 stars from 4725 Amazon reviews, score 84. 100+/mo.
 
 The best-selling and most-reviewed jack hammer here, sold with 16-inch point and flat chisels, gloves, goggles and a carrying case. It lists a 20-amp draw, more than a standard 15-amp household circuit is meant to supply.
 
@@ -255,7 +255,7 @@ Best for: Breaking up a patio, sidewalk or footing on a budget.
 
 Pros:
 
-- 4,718 reviews
+- 4,725 reviews
 - Chisels, gloves, goggles and case included
 - 1,900 BPM
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/demolition-hammers.html#B00IO3Z5MS
 
 ENEACRO ENDH45 SDS-Max Demolition Jack Hammer, 11 Amp
 
-Price $119.93, 4.7 stars from 377 Amazon reviews, score 83. 50+/mo.
+Price $119.95, 4.7 stars from 381 Amazon reviews, score 83. 50+/mo.
 
 A light SDS-Max chipping hammer like the Berserker 45HM, with an anti-scald front housing and 4.7 stars, one step below the Bosch 11316EVS, the highest-rated breaker here.
 
@@ -335,6 +335,7 @@ Eye protection, hearing protection, gloves and a dust mask or respirator: breaki
 
 ## What changed
 
+- 2026-12-27: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 1400W 2900 BPM rose from $70.46 to $82.90.
 - 2026-12-21: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-09: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 2200W 1350 BPM rose from $173.69 to $199.90.
