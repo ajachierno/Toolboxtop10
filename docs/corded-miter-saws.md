@@ -2,7 +2,7 @@
 
 Plug-in miter saws from 10 to 12 inches, sliding and fixed, ranked from live Amazon data.
 
-Data captured 2026-12-25 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-miter-saws.html  
 Data (JSON): https://toolboxtop10.com/corded-miter-saws.json  
@@ -10,29 +10,28 @@ Data (CSV): https://toolboxtop10.com/corded-miter-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,572 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,574 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [DEWALT DWS780](https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1), $449.00, 4.7 stars (2,572 reviews). The contractor's standard: a 12-inch double-bevel slider that crosscuts a 2x14 and marks the cut with a shadow line that never needs calibrating.
-- Best Budget: [Metabo HPT C10FCG2](https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.6 stars (812 reviews). Amazon's #1 power miter saw right now and the cheapest name-brand saw here: a light 10-inch chop saw with a 5-year warranty for $139.
-- Money No Object: [Makita LS1019L](https://www.amazon.com/dp/B073K99HWJ?tag=toolboxtop10-20&linkCode=ll1), $799.00, 4.6 stars (475 reviews). Makita's 10-inch slider with a two-rail system that runs flush to a wall. It handles 6-5/8-inch nested crown, the same as a typical 12-inch saw.
-- Skip: MarvTool JS-1017C3. The title sells it as a saw for metal, but it spins a 36-tooth blade at 5,000 rpm, and the listing can't agree with itself on which way it bevels or miters. For about $13 more, the Metabo HPT C10FCG2 has none of these problems.
+- Best Overall: [DEWALT DWS780](https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1), $449.00, 4.7 stars (2,574 reviews). The contractor's standard: a 12-inch double-bevel slider that crosscuts a 2x14 and marks the cut with a shadow line that never needs calibrating.
+- Best Budget: [Metabo HPT C10FCG2](https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.6 stars (819 reviews). Amazon's #1 power miter saw right now: a light 10-inch chop saw with a 5-year warranty for $139.
+- Skip: MarvTool JS-1017C3. The title sells it as a saw for metal, but it spins a 36-tooth blade at 5,000 rpm, and the listing can't agree with itself on which way it bevels or miters. For about the same money ($139), the Metabo HPT C10FCG2 has none of these problems.
 
-We ranked 10 corded miter saws from Amazon's power miter saw best-sellers on rating, review volume, and three features: sliding rails, dual bevel, and a laser or LED cut guide. They run from $139 for the Metabo HPT C10FCG2 to $799 for the Makita LS1019L. Cordless saws and metal-cutting chop saws are left out.
+We ranked 10 corded miter saws from Amazon's power miter saw best-sellers on rating, review volume, and three features: sliding rails, dual bevel, and a laser or LED cut guide. They run from $99.99 for the SEESII MS02 to $449 for the DEWALT DWS780. Cordless saws and metal-cutting chop saws are left out.
 
 ## Ranking
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DWS780](https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1) | $449.00 | 4.7 | 2572 | 97 | Best Overall |
-| 2 | [SKIL MS6305-00](https://www.amazon.com/dp/B08J7N3VYW?tag=toolboxtop10-20&linkCode=ll1) | $229.00 | 4.6 | 2312 | 96 |  |
-| 3 | [Makita LS1019L](https://www.amazon.com/dp/B073K99HWJ?tag=toolboxtop10-20&linkCode=ll1) | $799.00 | 4.6 | 475 | 96 | Money No Object |
-| 4 | [DEWALT DWS716XPS](https://www.amazon.com/dp/B07SHJTPMY?tag=toolboxtop10-20&linkCode=ll1) | $422.74 | 4.8 | 1114 | 93 |  |
-| 5 | [DOVAMAN DMS01A](https://www.amazon.com/dp/B0D98B1P3T?tag=toolboxtop10-20&linkCode=ll1) | $229.97 | 4.4 | 837 | 89 |  |
-| 6 | [DEWALT DWS715](https://www.amazon.com/dp/B07P8QTFRC?tag=toolboxtop10-20&linkCode=ll1) | $294.55 | 4.8 | 6957 | 83 |  |
-| 7 | [DEWALT DWS713](https://www.amazon.com/dp/B07P7LX9DF?tag=toolboxtop10-20&linkCode=ll1) | $289.00 | 4.8 | 1395 | 83 |  |
-| 8 | [Makita LS1040](https://www.amazon.com/dp/B0000223I4?tag=toolboxtop10-20&linkCode=ll1) | $369.00 | 4.7 | 663 | 82 |  |
-| 9 | [VEVOR J1G-ZP32-255](https://www.amazon.com/dp/B0F558MYPM?tag=toolboxtop10-20&linkCode=ll1) | $170.90 | 4.3 | 184 | 82 |  |
-| 10 | [Metabo HPT C10FCG2](https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 812 | 81 | Best Budget |
+| 1 | [DEWALT DWS780](https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1) | $449.00 | 4.7 | 2574 | 97 | Best Overall |
+| 2 | [SKIL MS6305-00](https://www.amazon.com/dp/B08J7N3VYW?tag=toolboxtop10-20&linkCode=ll1) | $229.00 | 4.6 | 2320 | 96 |  |
+| 3 | [DEWALT DWS716XPS](https://www.amazon.com/dp/B07SHJTPMY?tag=toolboxtop10-20&linkCode=ll1) | $422.74 | 4.8 | 1115 | 93 |  |
+| 4 | [DOVAMAN DMS01A](https://www.amazon.com/dp/B0D98B1P3T?tag=toolboxtop10-20&linkCode=ll1) | $229.97 | 4.5 | 838 | 90 |  |
+| 5 | [DEWALT DWS715](https://www.amazon.com/dp/B07P8QTFRC?tag=toolboxtop10-20&linkCode=ll1) | $301.83 | 4.8 | 6961 | 83 |  |
+| 6 | [DEWALT DWS713](https://www.amazon.com/dp/B07P7LX9DF?tag=toolboxtop10-20&linkCode=ll1) | $289.00 | 4.8 | 1398 | 83 |  |
+| 7 | [Makita LS1040](https://www.amazon.com/dp/B0000223I4?tag=toolboxtop10-20&linkCode=ll1) | $369.00 | 4.7 | 663 | 82 |  |
+| 8 | [Metabo HPT C10FCG2](https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 819 | 81 | Best Budget |
+| 9 | [SEESII MS02](https://www.amazon.com/dp/B0HJ4XMBLQ?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 52 | 79 |  |
+| 10 | [Evolution R210CMS](https://www.amazon.com/dp/B0CPF54P1T?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.1 | 128 | 73 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 12-inch Double Bevel Sliding Compound Miter Saw with XPS LED Shadow Light System (DWS780)
 
-Price $449.00, 4.7 stars from 2572 Amazon reviews, score 97. 1K+/mo.
+Price $449.00, 4.7 stars from 2574 Amazon reviews, score 97. 1K+/mo.
 
 The contractor's standard: a 12-inch double-bevel slider that crosscuts a 2x14 and marks the cut with a shadow line that never needs calibrating.
 
@@ -69,7 +68,7 @@ Review: https://toolboxtop10.com/corded-miter-saws.html#B00540JS7C
 
 SKIL 10" Dual Bevel Sliding Compound Miter Saw (MS6305-00)
 
-Price $229.00, 4.6 stars from 2312 Amazon reviews, score 96. 1K+/mo.
+Price $229.00, 4.6 stars from 2320 Amazon reviews, score 96. 1K+/mo.
 
 Amazon's #2 power miter saw and the cheapest saw here with all three upgrades: sliding rails, dual bevel, and an LED shadow line. It crosscuts a 2x12 for $229.
 
@@ -94,39 +93,11 @@ Specs: blade: 10"; power: 15 A; type: Sliding compound; bevel: Dual, 48° L / 45
 Buy on Amazon: https://www.amazon.com/dp/B08J7N3VYW?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-miter-saws.html#B08J7N3VYW
 
-### 3. Makita LS1019L (Money No Object)
-
-Makita LS1019L 10" Dual-Bevel Sliding Compound Miter Saw with Laser
-
-Price $799.00, 4.6 stars from 475 Amazon reviews, score 96. 50+/mo.
-
-Makita's 10-inch slider with a two-rail system that runs flush to a wall. It handles 6-5/8-inch nested crown, the same as a typical 12-inch saw.
-
-Best for: Wall-flush setups that still handle big crown.
-
-Pros:
-
-- Rail design lets it sit flush against a wall
-- 6-5/8" nested crown and 5-1/4" vertical capacity
-- 15 A direct-drive motor with soft start
-- Laser guide and 60-tooth blade included
-
-Cons:
-
-- $799, the most expensive saw here
-- Some reviewers report the 45° bevel needing adjustment
-- A laser has to be kept calibrated, unlike a shadow line
-
-Specs: blade: 10"; power: 15 A; type: Sliding compound; bevel: Dual; speed: 3200 rpm; guide: Laser; weight: 57.9 lb
-
-Buy on Amazon: https://www.amazon.com/dp/B073K99HWJ?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/corded-miter-saws.html#B073K99HWJ
-
-### 4. DEWALT DWS716XPS
+### 3. DEWALT DWS716XPS
 
 DEWALT Miter Saw, 12-Inch, Double Bevel, Compound, XPS Cutline, 15-Amp (DWS716XPS)
 
-Price $422.74, 4.8 stars from 1114 Amazon reviews, score 93. 50+/mo.
+Price $422.74, 4.8 stars from 1115 Amazon reviews, score 93. 50+/mo.
 
 A 12-inch double-bevel chop saw with DEWALT's XPS cutline light. Pick it over the DWS715 if you cut a lot of crown or bevel both ways and don't want to flip boards.
 
@@ -150,26 +121,25 @@ Specs: blade: 12"; power: 15 A; type: Compound; bevel: Dual, 0-48° L/R; speed: 
 Buy on Amazon: https://www.amazon.com/dp/B07SHJTPMY?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-miter-saws.html#B07SHJTPMY
 
-### 5. DOVAMAN DMS01A
+### 4. DOVAMAN DMS01A
 
 DOVAMAN 10-Inch Sliding Miter Saw, Multi-Material, 2-Speed, 15A (DMS01A)
 
-Price $229.97, 4.4 stars from 837 Amazon reviews, score 89. 100+/mo.
+Price $229.97, 4.5 stars from 838 Amazon reviews, score 90. 50+/mo.
 
-The cheapest slider with a real following: 837 ratings, a 13-inch rail, and a low 3,200 rpm setting for plastic and soft metal. It's a budget brand sold by a third-party storefront.
+A budget slider with a real following: 838 ratings, a 13-inch rail, and a low 3,200 rpm setting for plastic and soft metal. It's a budget brand sold by a third-party storefront.
 
-Best for: The cheapest slider with a real following and a low speed for plastic.
+Best for: A budget slider with a real following and a low speed for plastic.
 
 Pros:
 
-- Sliding rails for about a 13" crosscut at $190
+- Sliding rails for about a 13" crosscut at $229.97
 - Two speeds, 4,500 and 3,200 rpm
 - Ships with three TCT blades, a laser, and spare brushes
 - Extendable side tables
 
 Cons:
 
-- Rated 4.4, the lowest here
 - Sold by a third party (MilkyWay Galaxy), not Amazon
 - Single bevel
 - The listing gives the max cut as both 4 x 13" and 3.5 x 13.4"
@@ -179,13 +149,13 @@ Specs: blade: 10"; power: 15 A; type: Sliding compound; bevel: 45° (single); cr
 Buy on Amazon: https://www.amazon.com/dp/B0D98B1P3T?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-miter-saws.html#B0D98B1P3T
 
-### 6. DEWALT DWS715
+### 5. DEWALT DWS715
 
 DEWALT 12-Inch Miter Saw, 15-Amp, Single Bevel, Compound (DWS715)
 
-Price $294.55, 4.8 stars from 6957 Amazon reviews, score 83. 500+/mo.
+Price $301.83, 4.8 stars from 6961 Amazon reviews, score 83. 500+/mo.
 
-The most-reviewed miter saw on Amazon, with 6,957 ratings at 4.8 stars. A 12-inch blade on a fixed arm, so it cuts a 2x8 square without the cost or bulk of a slider.
+The most-reviewed miter saw on Amazon, with 6,961 ratings at 4.8 stars. A 12-inch blade on a fixed arm, so it cuts a 2x8 square without the cost or bulk of a slider.
 
 Best for: Most people: a proven 12-inch chop saw that cuts a 2x8.
 
@@ -207,11 +177,11 @@ Specs: blade: 12"; power: 15 A; type: Compound; bevel: 48° L / 3° R; crosscut:
 Buy on Amazon: https://www.amazon.com/dp/B07P8QTFRC?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-miter-saws.html#B07P8QTFRC
 
-### 7. DEWALT DWS713
+### 6. DEWALT DWS713
 
 DEWALT Miter Saw, Single Bevel, Compound, 10-Inch, 15-Amp (DWS713)
 
-Price $289.00, 4.8 stars from 1395 Amazon reviews, score 83. 100+/mo.
+Price $289.00, 4.8 stars from 1398 Amazon reviews, score 83. 100+/mo.
 
 The 10-inch version of the DWS715. Lighter and cheaper, with the same detent plate and fence, but it crosscuts only a 2x6.
 
@@ -235,7 +205,7 @@ Specs: blade: 10"; power: 15 A; type: Compound; bevel: 48° L / 3° R; crosscut:
 Buy on Amazon: https://www.amazon.com/dp/B07P7LX9DF?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-miter-saws.html#B07P7LX9DF
 
-### 8. Makita LS1040
+### 7. Makita LS1040
 
 Makita LS1040 10" Compound Miter Saw
 
@@ -263,40 +233,13 @@ Specs: blade: 10"; power: 15 A; type: Compound; bevel: 45° L; speed: 4600 rpm; 
 Buy on Amazon: https://www.amazon.com/dp/B0000223I4?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-miter-saws.html#B0000223I4
 
-### 9. VEVOR J1G-ZP32-255
-
-VEVOR 10-Inch Compound Miter Saw, 15 Amp, Single Bevel, LED Guide
-
-Price $170.90, 4.3 stars from 184 Amazon reviews, score 82.
-
-A 10-inch, 15-amp chop saw with an LED cut line and a 60-tooth blade, sold by Amazon for about $171. It weighs 24.3 lb on an aluminum base, so it's easy to carry to a job.
-
-Best for: A light 10-inch chop saw with a cut-line guide for trim and DIY work.
-
-Pros:
-
-- LED cut-line guide
-- 24.3 lb with an aluminum base
-- 60-tooth blade included, sold by Amazon
-
-Cons:
-
-- Single bevel, left only, and no sliding rails
-- The listing claims 2,800-3,000 W, more than a 15-amp, 120 V motor can draw
-- No crosscut capacity on the listing
-
-Specs: blade: 10"; power: 15 A; type: Compound; bevel: Single, 0-45° L; speed: 5000 rpm; guide: LED; weight: 24.3 lb
-
-Buy on Amazon: https://www.amazon.com/dp/B0F558MYPM?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/corded-miter-saws.html#B0F558MYPM
-
-### 10. Metabo HPT C10FCG2 (Best Budget)
+### 8. Metabo HPT C10FCG2 (Best Budget)
 
 Metabo HPT 10-Inch Compound Miter Saw, 15-Amp, Single Bevel, C10FCG2
 
-Price $139.00, 4.6 stars from 812 Amazon reviews, score 81. 3K+/mo.
+Price $139.00, 4.6 stars from 819 Amazon reviews, score 81. 2K+/mo.
 
-Amazon's #1 power miter saw right now and the cheapest name-brand saw here: a light 10-inch chop saw with a 5-year warranty for $139.
+Amazon's #1 power miter saw right now: a light 10-inch chop saw with a 5-year warranty for $139.
 
 Best for: A light, cheap chop saw with a 5-year warranty.
 
@@ -318,6 +261,63 @@ Specs: blade: 10"; power: 15 A; type: Compound; bevel: 45° L; speed: 5000 rpm; 
 Buy on Amazon: https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/corded-miter-saws.html#B0FBPB1MJ8
 
+### 9. SEESII MS02
+
+SEESII 8-1/4" Compound Miter Saw with 4900RPM Laser, Single Bevel 0-45° (MS02)
+
+Price $99.99, 4.4 stars from 52 Amazon reviews, score 79. 200+/mo.
+
+A compact 8-1/4-inch chop saw with a laser line, a dust bag and clamps, for trim, crown and picture frames. It crosscuts about 4.5 inches, so it's a trim saw, not a framing saw.
+
+Best for: Trim and small projects on a budget, in a saw light enough to carry with one hand.
+
+Pros:
+
+- Laser cut line
+- 15 lb
+- Up to 3-year warranty with registration
+- 200+ bought last month
+
+Cons:
+
+- About 4.5" crosscut
+- Single bevel, no slide
+- The spec table lists 49,010 rpm and 12V batteries for a 4,900 rpm corded saw
+- Small review base (52)
+
+Specs: blade: 8-1/4"; power: 1,400 W; type: Compound (chop); bevel: 45° (single); crosscut: 4.5" (115 mm); speed: 4,900 rpm; guide: Laser; weight: 15 lb
+
+Buy on Amazon: https://www.amazon.com/dp/B0HJ4XMBLQ?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/corded-miter-saws.html#B0HJ4XMBLQ
+
+### 10. Evolution R210CMS
+
+Evolution Power Tools R210CMS 8-1/4" Compound Miter Saw, Multi-Material TCT Blade, Cuts Wood, Metal and Plastic, 1200W
+
+Price $119.00, 4.1 stars from 128 Amazon reviews, score 73.
+
+Evolution's most compact saw runs a carbide multi-material blade at 3,750 rpm, so the same blade cuts wood, steel, aluminum and wood with nails in it. It miters 45° both ways, bevels to 45°, and Amazon sells it directly.
+
+Best for: Cutting thin steel, aluminum and nail-embedded wood as well as trim, with one blade.
+
+Pros:
+
+- Low 3,750 rpm with a multi-material TCT blade
+- 12.8 lb
+- 3-year limited warranty
+- Sold by Amazon
+
+Cons:
+
+- 4.1 stars, the lowest here
+- No laser or LED guide
+- Crosscut capacity not listed
+
+Specs: blade: 8-1/4"; power: 1,200 W; type: Compound (multi-material); bevel: 45° (single); speed: 3,750 rpm; weight: 12.8 lb
+
+Buy on Amazon: https://www.amazon.com/dp/B0CPF54P1T?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/corded-miter-saws.html#B0CPF54P1T
+
 ## Listing to avoid
 
 ### MarvTool JS-1017C3
@@ -326,7 +326,7 @@ Review: https://toolboxtop10.com/corded-miter-saws.html#B0FBPB1MJ8
 
 Why we flag it: Sold "for Metal" with a 36T wood blade at 5,000 rpm; listing contradicts itself on bevel and miter
 
-The title sells it as a saw for metal, but it spins a 36-tooth blade at 5,000 rpm, and the listing can't agree with itself on which way it bevels or miters. For about $13 more, the Metabo HPT C10FCG2 has none of these problems.
+The title sells it as a saw for metal, but it spins a 36-tooth blade at 5,000 rpm, and the listing can't agree with itself on which way it bevels or miters. For about the same money ($139), the Metabo HPT C10FCG2 has none of these problems.
 
 - The title says "Power Saw for Metal", yet it ships with a 36-tooth blade running at 5,000 rpm. Saws that actually cut metal slow down for it (the DOVAMAN here drops to 3,200 rpm) and use a blade made for metal. The bullets quietly narrow the claim to "soft metal".
 - The title says single bevel 0-45°. A bullet says the base adjusts "on both sides" for bevels, and the same bullet says miters go left only. The brand's own comparison chart says the bevel is left only. You can't tell from the listing what the saw does.
@@ -363,6 +363,8 @@ The blade. Most saws ship with a 24- to 40-tooth general-purpose blade. A 60- to
 
 ## What changed
 
+- 2026-12-27: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
+- 2026-12-27: Full audit. The Makita LS1019L and the VEVOR 10-inch compound saw dropped out of Amazon's best-seller window; the SEESII MS02 ($99.99) and the Evolution R210CMS multi-material saw ($119) replace them. The DEWALT DWS716XPS is now the Money No Object pick.
 - 2026-12-25: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the MarvTool JS-1017C3 rose from $113.39 to $139.99.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the DOVAMAN DMS01A rose from $189.96 to $229.97.

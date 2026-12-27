@@ -6,9 +6,9 @@
  "slug": "torque-wrenches",
  "title": "The 10 Best Torque Wrenches",
  "subtitle": "Click, micrometer and digital torque wrenches for lug nuts, spark plugs, bikes and engine work, ranked from live Amazon data.",
- "intro": "A torque wrench tightens a bolt to a set spec and tells you when to stop, so wheels stay on and threads don't strip. We ranked 10 best-sellers on rating, review volume and features (accuracy of ±3% or better, measuring in both directions, a calibration certificate and a storage case). Pick the drive size by the job: 1/4-inch in inch-pounds for bikes and small fasteners, 3/8-inch for spark plugs and engine work, 1/2-inch for lug nuts and suspension. They run from about $30 for Hairich's 1/2-inch to $99 for TEKTON's micrometer wrench.",
- "data_captured": "2026-12-26",
- "audited": "2026-10-10",
+ "intro": "A torque wrench tightens a bolt to a set spec and tells you when to stop, so wheels stay on and threads don't strip. We ranked 10 best-sellers on rating, review volume and features (accuracy of ±3% or better, measuring in both directions, a calibration certificate and a storage case). Pick the drive size by the job: 1/4-inch in inch-pounds for bikes and small fasteners, 3/8-inch for spark plugs and engine work, 1/2-inch for lug nuts and suspension. They run from about $23 for Hairich's 1/2-inch to $99 for TEKTON's micrometer wrench.",
+ "data_captured": "2026-12-27",
+ "audited": "2026-12-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-27",
-  "lead": "Our top pick is the Hairich 6CVB at $23.39, rated 4.6 stars from 1,715 Amazon reviews (prices checked Dec 27, 2026).",
+  "lead": "Our top pick is the Hairich 6CVB at $23.39, rated 4.6 stars from 1,719 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Hairich 6CVB",
     "price": 23.39,
     "rating": 4.6,
-    "reviews_count": 1715,
+    "reviews_count": 1719,
     "reason": "The cheapest wrench here, and on paper one of the best equipped: ±3%, measures in both directions, a 72-tooth ratchet, a calibration certificate and a storage box.",
     "amazon_url": "https://www.amazon.com/dp/B0C9BLJYMH?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -77,7 +77,7 @@
    "price": 23.39,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1715,
+   "reviews_count": 1719,
    "score": 96,
    "award": "Best Overall",
    "best_for": "A 1/2-inch wrench on a tight budget, including left-hand threads.",
@@ -193,6 +193,47 @@
   },
   {
    "rank": 4,
+   "asin": "B0D83LBS6Q",
+   "name": "SUZUME Torque Wrench Set 1/2, 3/8, 1/4 Inch Drive Click, ±3% Accuracy, 10-170 ft-lb, 5-45 ft-lb, 20-220 in-lb (SM3106)",
+   "brand": "SUZUME",
+   "model": "SM3106",
+   "price": 67.58,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 776,
+   "score": 88,
+   "award": null,
+   "best_for": "One purchase that covers bikes, engine bolts and lug nuts.",
+   "bought_last_month": "2K+/mo",
+   "verdict": "Three click wrenches, one per drive size, with an extension bar for each: 20-220 in-lb on the 1/4-inch, 5-45 ft-lb on the 3/8-inch and 10-170 ft-lb on the 1/2-inch. All three click in both directions and are rated ±3%.",
+   "pros": [
+    "All three drive sizes for $67.58",
+    "Clicks in both directions, ±3%",
+    "2K+ bought last month"
+   ],
+   "cons": [
+    "1/2-inch wrench stops at 170 ft-lb",
+    "No case or calibration certificate listed"
+   ],
+   "specs": {
+    "drive": "1/4, 3/8 and 1/2 in",
+    "range": "20-220 in-lb, 5-45 ft-lb, 10-170 ft-lb",
+    "accuracy": "±3%",
+    "length": "17.3 in (1/2 in)",
+    "in_box": "3 wrenches, 3 extension bars"
+   },
+   "features": {
+    "accuracy_3": true,
+    "dual_direction": true,
+    "certificate": false,
+    "case": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71pWS1fmw-L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D83LBS6Q?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/torque-wrenches.html#B0D83LBS6Q"
+  },
+  {
+   "rank": 5,
    "asin": "B0DJSW28XT",
    "name": "coobeast 3/8 Drive Digital Torque Wrench (1.5-99.5 Ft-lbs./2-135Nm)",
    "brand": "coobeast",
@@ -200,7 +241,7 @@
    "price": 85.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 203,
+   "reviews_count": 204,
    "score": 82,
    "award": null,
    "best_for": "Precise work across a wide range, and people who hate reading scales.",
@@ -233,7 +274,7 @@
    "page_url": "https://toolboxtop10.com/torque-wrenches.html#B0DJSW28XT"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "asin": "B07MP1Q3W8",
    "name": "LEXIVON Torque Wrench 1/2-Inch Drive Click 10~150 Ft-Lb/13.6~203.5 Nm (LX-183)",
    "brand": "LEXIVON",
@@ -241,14 +282,14 @@
    "price": 44.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 12352,
+   "reviews_count": 12359,
    "score": 81,
    "award": null,
    "best_for": "Lug nuts, suspension and most car work.",
    "bought_last_month": "4K+/mo",
    "verdict": "The best-selling torque wrench here: a Taiwan-made 1/2-inch click wrench with a calibration certificate, a high-contrast dual scale that reads in low light, and a corrosion-resistant black finish.",
    "pros": [
-    "4,000+ sold last month; 12,352 reviews at 4.7 stars",
+    "4,000+ sold last month; 12,359 reviews at 4.7 stars",
     "Calibration certificate with serial number",
     "Easy-to-read yellow-on-black scale"
    ],
@@ -274,7 +315,7 @@
    "page_url": "https://toolboxtop10.com/torque-wrenches.html#B07MP1Q3W8"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "asin": "B07MKSJ4SG",
    "name": "LEXIVON 1/2-Inch Drive Click Torque Wrench 25-250 Ft-Lb/33.9-338.9 Nm (LX-184)",
    "brand": "LEXIVON",
@@ -282,7 +323,7 @@
    "price": 69.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 9020,
+   "reviews_count": 9025,
    "score": 81,
    "award": null,
    "best_for": "Trucks, axle nuts and anything over 150 ft-lb.",
@@ -290,7 +331,7 @@
    "verdict": "The long one: almost 25 inches and up to 250 ft-lb, for truck lug nuts, axle nuts and crank bolts that a 150 ft-lb wrench can't reach.",
    "pros": [
     "Up to 250 ft-lb",
-    "4.7 stars across 9,020 reviews",
+    "4.7 stars across 9,025 reviews",
     "Calibration certificate"
    ],
    "cons": [
@@ -315,7 +356,7 @@
    "page_url": "https://toolboxtop10.com/torque-wrenches.html#B07MKSJ4SG"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "asin": "B01M1D17AW",
    "name": "EPAuto 1/2-inch Drive Click Torque Wrench, 10-150 ft/lb, 13.6-203.5 N/m",
    "brand": "EPAuto",
@@ -323,14 +364,14 @@
    "price": 36.87,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 23889,
+   "reviews_count": 23893,
    "score": 80,
    "award": null,
    "best_for": "Rotating tires and doing brakes on a budget.",
    "bought_last_month": "2K+/mo",
    "verdict": "The most-reviewed torque wrench here: the same 10-150 ft-lb range as the LEXIVON for about $8 less, with a case and a 5-inch extension in the box. Made in Taiwan.",
    "pros": [
-    "23,889 reviews at 4.6 stars",
+    "23,893 reviews at 4.6 stars",
     "Case and 5-inch extension included",
     "About $8 less than the LEXIVON LX-183"
    ],
@@ -356,7 +397,7 @@
    "page_url": "https://toolboxtop10.com/torque-wrenches.html#B01M1D17AW"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "asin": "B07M68G49R",
    "name": "LEXIVON 3/8-Inch Drive Click Torque Wrench 10~80 Ft-Lb/13.6~108.5 Nm (LX-182)",
    "brand": "LEXIVON",
@@ -364,7 +405,7 @@
    "price": 39.97,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 7962,
+   "reviews_count": 7965,
    "score": 80,
    "award": null,
    "best_for": "Engine bay work from 10 to 80 ft-lb.",
@@ -397,7 +438,7 @@
    "page_url": "https://toolboxtop10.com/torque-wrenches.html#B07M68G49R"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "asin": "B07M68FY3X",
    "name": "LEXIVON Inch Pound Torque Wrench 1/4-Inch Drive, 20~200 in-lb/2.26~22.6 Nm (LX-181)",
    "brand": "LEXIVON",
@@ -405,7 +446,7 @@
    "price": 37.97,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 7833,
+   "reviews_count": 7834,
    "score": 80,
    "award": null,
    "best_for": "Bicycles, small engines and other low-torque work.",
@@ -436,47 +477,6 @@
    "image": "https://m.media-amazon.com/images/I/81+90yssc9L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B07M68FY3X?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/torque-wrenches.html#B07M68FY3X"
-  },
-  {
-   "rank": 10,
-   "asin": "B07VZZDFL9",
-   "name": "CRAFTSMAN Torque Wrench, 3/8\" Drive Micrometer (CMMT99433)",
-   "brand": "CRAFTSMAN",
-   "model": "CMMT99433",
-   "price": 59.98,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 1782,
-   "score": 80,
-   "award": null,
-   "best_for": "A brand-name 3/8-inch wrench from a store you can walk into.",
-   "bought_last_month": "900+/mo",
-   "verdict": "A brand-name 3/8-inch micrometer wrench that meets ASME specs, with scales stamped into the housing, a quick lock and a case.",
-   "pros": [
-    "Meets or exceeds ASME specs",
-    "Stamped scales won't wear off",
-    "Case included"
-   ],
-   "cons": [
-    "Accuracy and minimum torque not listed",
-    "No certificate listed"
-   ],
-   "specs": {
-    "drive": "3/8 in",
-    "range": "Up to 100 ft-lb",
-    "accuracy": null,
-    "length": "17.2 in",
-    "in_box": "Wrench, case"
-   },
-   "features": {
-    "accuracy_3": false,
-    "dual_direction": false,
-    "certificate": false,
-    "case": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51l6H4XLiZL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B07VZZDFL9?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/torque-wrenches.html#B07VZZDFL9"
   }
  ],
  "avoid": [
@@ -488,7 +488,7 @@
    "price": 13.76,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 753,
+   "reviews_count": 759,
    "flag": "Listing contradicts itself on scale and size",
    "verdict": "A $17 inch-pound wrench whose listing can't keep its own specs straight. If you need inch-pounds, the LEXIVON LX-181 is $21 more and comes with a calibration certificate from a brand with 7,760 reviews on it.",
    "reasons": [
@@ -525,6 +525,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-27",
+   "note": "Full audit. The CRAFTSMAN CMMT99433 dropped out of Amazon's best-seller window; the SUZUME SM3106 three-wrench set ($67.58) replaces it. Every other pick kept."
+  },
+  {
+   "date": "2026-12-27",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-26",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the INGJER Mini 1/4 in dropped from $16.99 to $13.76."

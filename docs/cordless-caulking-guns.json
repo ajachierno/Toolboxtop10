@@ -6,9 +6,9 @@
  "slug": "cordless-caulking-guns",
  "title": "The 10 Best Cordless Caulking Guns",
  "subtitle": "Battery-powered caulk and adhesive guns for trim, windows, tubs and construction adhesive, ranked from live Amazon data.",
- "intro": "A cordless caulking gun drives the plunger with a motor, so you get a steady bead without squeezing a trigger hundreds of times. We ranked 10 best-sellers from DEWALT, Milwaukee, CRAFTSMAN, RYOBI and budget brands on rating, review volume and features (batteries in the box, anti-drip, speed control and a work light). Brand-name guns are bare tools; the budget kits include batteries that fit nothing else.",
- "data_captured": "2026-12-26",
- "audited": "2026-10-10",
+ "intro": "A cordless caulking gun drives the plunger with a motor, so you get a steady bead without squeezing a trigger hundreds of times. We ranked 10 best-sellers from Milwaukee, CRAFTSMAN, RYOBI and budget brands on rating, review volume and features (batteries in the box, anti-drip, speed control and a work light). Brand-name guns are bare tools. Some budget guns run on DEWALT 20V packs; the budget kits include batteries that fit nothing else.",
+ "data_captured": "2026-12-27",
+ "audited": "2026-12-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -44,23 +44,23 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0C15RWCCW",
-    "name": "CRAFTSMAN CMCE600B",
-    "price": 49.0,
-    "rating": 4.6,
-    "reviews_count": 577,
-    "reason": "A CRAFTSMAN V20 caulk gun with a speed dial, anti-drip and a cartridge holder that rotates 360 degrees so the nozzle points where you need it.",
-    "amazon_url": "https://www.amazon.com/dp/B0C15RWCCW?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0H2V4ZNTH",
+    "name": "SPRHUIIG Q0V-CX51-20",
+    "price": 59.99,
+    "rating": 4.3,
+    "reviews_count": 62,
+    "reason": "A complete kit with two 2.0Ah batteries and a charger, four speeds, a motor that reverses to stop drips when you let go, and a 450-lumen light. The batteries don't fit any tool platform.",
+    "amazon_url": "https://www.amazon.com/dp/B0H2V4ZNTH?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
-    "asin": "B01J6KTBI6",
-    "name": "DEWALT DCE560B",
-    "price": 199.0,
-    "rating": 4.5,
-    "reviews_count": 1841,
-    "reason": "The most-reviewed cordless caulk gun here: a variable speed trigger plus a dial that sets the minimum and maximum flow, anti-drip, an LED and quick-change trays for different cartridge sizes.",
-    "amazon_url": "https://www.amazon.com/dp/B01J6KTBI6?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B008XLM7QI",
+    "name": "Milwaukee 2641-20",
+    "price": 190.0,
+    "rating": 4.6,
+    "reviews_count": 402,
+    "reason": "Milwaukee's M18 caulk gun is rated 4.6 stars and carries a 5-year tool warranty, but the listing gives no feature details beyond the 10 oz capacity.",
+    "amazon_url": "https://www.amazon.com/dp/B008XLM7QI?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -74,8 +74,8 @@
  },
  "picks": {
   "best_overall": "B0C4GH9Y2P",
-  "best_budget": "B0C15RWCCW",
-  "money_no_object": "B01J6KTBI6"
+  "best_budget": "B0H2V4ZNTH",
+  "money_no_object": "B008XLM7QI"
  },
  "products": [
   {
@@ -120,95 +120,15 @@
   },
   {
    "rank": 2,
-   "asin": "B0FR9BCKVQ",
-   "name": "SEESII Electric Caulking Gun, Brushless Motor, 2 x 2.0Ah Batteries",
-   "brand": "SEESII",
-   "model": "CG120",
-   "price": 69.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 397,
-   "score": 94,
-   "award": null,
-   "best_for": "Anyone buying a kit who wants finer speed control and a light.",
-   "bought_last_month": "100+/mo",
-   "verdict": "SEESII's brushless version, with stepless speed instead of four steps, a ring-shaped LED around the nozzle and a drip-proof plunger. It shares its review count with the CG100.",
-   "pros": [
-    "Brushless motor",
-    "Stepless speed",
-    "Ring LED around the nozzle"
-   ],
-   "cons": [
-    "Proprietary batteries",
-    "Reviews shared with the CG100"
-   ],
-   "specs": {
-    "power": "2 x 2.0Ah batteries (included)",
-    "capacity": "10 oz",
-    "speeds": "Stepless",
-    "extras": "Brushless motor, ring LED"
-   },
-   "features": {
-    "kit": true,
-    "anti_drip": true,
-    "speed_control": true,
-    "led": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71XabPz7dXL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FR9BCKVQ?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-caulking-guns.html#B0FR9BCKVQ"
-  },
-  {
-   "rank": 3,
-   "asin": "B01J6KTBI6",
-   "name": "DEWALT 20V MAX Cordless Caulking Gun, 10oz, Variable Speed Trigger, Interchangeable Canister Trays, Tool Only (DCE560B)",
-   "brand": "DEWALT",
-   "model": "DCE560B",
-   "price": 199.0,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 1841,
-   "score": 90,
-   "award": "Money No Object",
-   "best_for": "Contractors and remodelers who run a lot of caulk and adhesive.",
-   "bought_last_month": "200+/mo",
-   "verdict": "The most-reviewed cordless caulk gun here: a variable speed trigger plus a dial that sets the minimum and maximum flow, anti-drip, an LED and quick-change trays for different cartridge sizes.",
-   "pros": [
-    "1,841 reviews; 400+ sold last month",
-    "Variable trigger plus speed dial",
-    "Interchangeable canister trays"
-   ],
-   "cons": [
-    "Most expensive here",
-    "Bare tool"
-   ],
-   "specs": {
-    "power": "DEWALT 20V MAX",
-    "capacity": "10 oz, interchangeable trays",
-    "speeds": "Variable trigger plus max/min dial",
-    "extras": "LED light"
-   },
-   "features": {
-    "kit": false,
-    "anti_drip": true,
-    "speed_control": true,
-    "led": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51JxyRebKCL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B01J6KTBI6?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-caulking-guns.html#B01J6KTBI6"
-  },
-  {
-   "rank": 4,
    "asin": "B0FJRJKFDK",
    "name": "SEESII Cordless Caulking Gun with 2 x 2.0Ah Batteries",
    "brand": "SEESII",
    "model": "CG100",
    "price": 69.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 293,
-   "score": 90,
+   "rating": 4.4,
+   "reviews_count": 294,
+   "score": 91,
    "award": null,
    "best_for": "Homeowners who don't own tool batteries and want a powered caulk gun ready to go.",
    "bought_last_month": "500+/mo",
@@ -220,7 +140,7 @@
    ],
    "cons": [
     "Proprietary batteries",
-    "4.3 stars"
+    "4.4 stars"
    ],
    "specs": {
     "power": "2 x 2.0Ah batteries (included)",
@@ -239,7 +159,47 @@
    "page_url": "https://toolboxtop10.com/cordless-caulking-guns.html#B0FJRJKFDK"
   },
   {
-   "rank": 5,
+   "rank": 3,
+   "asin": "B0H2V4ZNTH",
+   "name": "SPRHUIIG Cordless Electric Caulking Gun with 21V 2 x 2000mAh Batteries, 4 Speeds, Auto-Retract Anti-Drip, LED, 10 oz",
+   "brand": "SPRHUIIG",
+   "model": "Q0V-CX51-20",
+   "price": 59.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 62,
+   "score": 91,
+   "award": "Best Budget",
+   "best_for": "Someone with no tool batteries who wants a full kit for about $60.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A complete kit with two 2.0Ah batteries and a charger, four speeds, a motor that reverses to stop drips when you let go, and a 450-lumen light. The batteries don't fit any tool platform.",
+   "pros": [
+    "Two batteries and charger for $59.99",
+    "Auto-retract anti-drip",
+    "450-lumen LED"
+   ],
+   "cons": [
+    "Batteries fit nothing else",
+    "4.3 stars on 62 reviews"
+   ],
+   "specs": {
+    "power": "21V, 2 x 2.0Ah batteries + charger included",
+    "capacity": "10 oz",
+    "speeds": "4 speeds",
+    "extras": "450-lumen LED, auto-retract anti-drip"
+   },
+   "features": {
+    "kit": true,
+    "anti_drip": true,
+    "speed_control": true,
+    "led": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71AOozp2jvL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0H2V4ZNTH?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-caulking-guns.html#B0H2V4ZNTH"
+  },
+  {
+   "rank": 4,
    "asin": "B0D3CYBR39",
    "name": "Cordless Caulking Gun for Milwaukee 18V Battery, 450lm LED, 4 Speeds, Drip-Free, 10oz (Tool Only)",
    "brand": "RexLeLXB",
@@ -279,6 +239,46 @@
    "page_url": "https://toolboxtop10.com/cordless-caulking-guns.html#B0D3CYBR39"
   },
   {
+   "rank": 5,
+   "asin": "B0G91NCGS2",
+   "name": "winmitool Cordless Caulking Gun for DeWalt 20V Max Battery, 10 oz, 4 Speeds, No-Drip, LED Light (Tool Only)",
+   "brand": "winmitool",
+   "model": "Cordless 2.0Pro",
+   "price": 49.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 75,
+   "score": 88,
+   "award": null,
+   "best_for": "DEWALT battery owners who want a powered caulk gun for about $50.",
+   "bought_last_month": null,
+   "verdict": "A bare caulk gun that runs on DEWALT 20V MAX packs, with four speeds, anti-drip that stops the flow when you let go, and an LED. It's the top organic result on Amazon for cordless caulking guns right now.",
+   "pros": [
+    "$49.99 bare tool on DEWALT 20V packs",
+    "Four speeds, anti-drip, LED",
+    "4.4 stars"
+   ],
+   "cons": [
+    "Battery and charger sold separately",
+    "Listed since March 2026, so a short track record"
+   ],
+   "specs": {
+    "power": "DEWALT 20V MAX battery (not included)",
+    "capacity": "10 oz",
+    "speeds": "4 speeds",
+    "extras": "LED light, anti-drip, needle and nozzle pads included"
+   },
+   "features": {
+    "kit": false,
+    "anti_drip": true,
+    "speed_control": true,
+    "led": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71kS4ejVvHL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0G91NCGS2?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-caulking-guns.html#B0G91NCGS2"
+  },
+  {
    "rank": 6,
    "asin": "B0C15RWCCW",
    "name": "CRAFTSMAN V20 Cordless Caulk Gun, Anti-Drip, Variable Speed, Tool Only (CMCE600B)",
@@ -287,16 +287,16 @@
    "price": 49.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 577,
+   "reviews_count": 580,
    "score": 87,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "CRAFTSMAN V20 owners caulking windows, trim and baths.",
    "bought_last_month": "600+/mo",
    "verdict": "A CRAFTSMAN V20 caulk gun with a speed dial, anti-drip and a cartridge holder that rotates 360 degrees so the nozzle points where you need it.",
    "pros": [
     "Anti-drip plus speed dial",
     "Rotating cartridge holder",
-    "4.6 stars, 577 reviews"
+    "4.6 stars, 580 reviews"
    ],
    "cons": [
     "Bare tool",
@@ -327,7 +327,7 @@
    "price": 36.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 622,
+   "reviews_count": 623,
    "score": 82,
    "award": null,
    "best_for": "Light caulking around the house with no tool batteries at all.",
@@ -361,46 +361,6 @@
   },
   {
    "rank": 8,
-   "asin": "B00AAGVZVW",
-   "name": "Milwaukee 2441-20 M12 10 oz Caulk Gun, Tool Only",
-   "brand": "Milwaukee",
-   "model": "2441-20",
-   "price": 179.0,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 785,
-   "score": 77,
-   "award": null,
-   "best_for": "M12 owners doing trim, windows and bathrooms.",
-   "bought_last_month": "50+/mo",
-   "verdict": "The smaller M12 version, lighter in the hand for overhead and trim work. Like the M18 listing, it's light on details but well reviewed, with a 5-year tool warranty.",
-   "pros": [
-    "785 reviews; 4.7 stars",
-    "M12 is smaller and lighter than 18V/20V",
-    "5-year tool warranty"
-   ],
-   "cons": [
-    "Listing gives few details",
-    "Bare tool"
-   ],
-   "specs": {
-    "power": "Milwaukee M12",
-    "capacity": "10 oz",
-    "speeds": null,
-    "extras": "5-year tool warranty"
-   },
-   "features": {
-    "kit": false,
-    "anti_drip": false,
-    "speed_control": false,
-    "led": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51904k-u3NL._AC_SL1024_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B00AAGVZVW?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-caulking-guns.html#B00AAGVZVW"
-  },
-  {
-   "rank": 9,
    "asin": "B008XLM7QI",
    "name": "Milwaukee 2641-20 M18 10 oz Caulk Gun, Tool Only",
    "brand": "Milwaukee",
@@ -410,7 +370,7 @@
    "rating": 4.6,
    "reviews_count": 402,
    "score": 76,
-   "award": null,
+   "award": "Money No Object",
    "best_for": "Milwaukee M18 owners who want a pro caulk gun.",
    "bought_last_month": "300+/mo",
    "verdict": "Milwaukee's M18 caulk gun is rated 4.6 stars and carries a 5-year tool warranty, but the listing gives no feature details beyond the 10 oz capacity.",
@@ -440,7 +400,7 @@
    "page_url": "https://toolboxtop10.com/cordless-caulking-guns.html#B008XLM7QI"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B0BWZWSQ6C",
    "name": "RYOBI 18V ONE+ 10 Oz. Caulk and Adhesive Gun, Tool Only (PCL901B)",
    "brand": "RYOBI",
@@ -457,7 +417,7 @@
    "pros": [
     "300+ sold last month",
     "4.5 stars",
-    "Costs less than half what the Milwaukee and DEWALT guns do"
+    "Costs less than half what the Milwaukee 2641-20 does"
    ],
    "cons": [
     "Listing describes nothing",
@@ -478,6 +438,47 @@
    "image": "https://m.media-amazon.com/images/I/51ZWltZ1I0L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0BWZWSQ6C?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/cordless-caulking-guns.html#B0BWZWSQ6C"
+  },
+  {
+   "rank": 10,
+   "asin": "B0HTJSS1W1",
+   "name": "Siloon Electric Caulking Gun for Dewalt 20V Max Battery, 10 oz, 6 Speeds, LED Light and Display (Tool Only)",
+   "brand": "Siloon",
+   "model": "CCG-DW-DX",
+   "price": 89.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 17,
+   "score": 75,
+   "award": null,
+   "best_for": "DEWALT battery owners who switch between thin sealant and thick adhesive and want fine speed steps.",
+   "bought_last_month": null,
+   "verdict": "Another DEWALT-pack caulk gun, with six flow settings up to 200 mm per minute, an anti-drip pullback, an LED and a small display for battery voltage and run time. Five profiling tools come in the box.",
+   "pros": [
+    "Six speeds",
+    "Voltage and run-time display",
+    "4.5 stars"
+   ],
+   "cons": [
+    "$89.99 bare tool, more than the winmitool",
+    "17 reviews so far",
+    "Battery sold separately"
+   ],
+   "specs": {
+    "power": "DEWALT 20V MAX battery (not included)",
+    "capacity": "10 oz",
+    "speeds": "6 speeds (0-200 mm/min)",
+    "extras": "LED light, display shows voltage and run time"
+   },
+   "features": {
+    "kit": false,
+    "anti_drip": true,
+    "speed_control": true,
+    "led": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71UjakTc7LL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HTJSS1W1?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-caulking-guns.html#B0HTJSS1W1"
   }
  ],
  "avoid": [
@@ -489,13 +490,13 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 141,
+   "reviews_count": 142,
    "flag": "Claims 800 kg of thrust, nearly 3 times other battery guns",
    "verdict": "A DEWALT-battery caulk gun that claims 800 kg of thrust and has the lowest rating of the guns we looked at, 3.7 stars.",
    "reasons": [
     "It claims '800kg(±50kg) of thrust'. The other battery caulk guns here that list a figure claim about 300 kg; a 10 oz caulk tube doesn't need anything close to 800.",
     "At 3.7 stars it's rated well below every gun on our list, including the cheaper SEESII and Uaoaii kits that include batteries.",
-    "If you're on DEWALT batteries, DEWALT's own DCE560B has 1,816 reviews and 4.5 stars."
+    "If you're on DEWALT batteries, the winmitool (4.4 stars) and Siloon (4.5 stars) guns here take the same pack."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/715XHP2hLfL._AC_SL1500_.jpg",
@@ -518,7 +519,7 @@
   },
   {
    "q": "Will it take sausage packs or 29 oz tubes?",
-   "a": "Most guns here take standard 10 oz cartridges only. DEWALT's DCE560B has interchangeable trays for other canister sizes."
+   "a": "Every gun here is listed for standard 10 oz cartridges. None of the current picks lists trays or a barrel for sausage packs or 29 oz tubes."
   },
   {
    "q": "Kit or bare tool?",
@@ -526,6 +527,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-27",
+   "note": "Full audit. Removed the DEWALT DCE560B and Milwaukee 2441-20 (both currently unavailable on Amazon) and the SEESII CG120 (unavailable). Added the winmitool and Siloon guns for DEWALT 20V packs ($49.99 and $89.99) and the SPRHUIIG two-battery kit ($59.99). The Milwaukee 2641-20 is now the Money No Object pick."
+  },
+  {
+   "date": "2026-12-27",
+   "note": "Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-26",
    "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%."
