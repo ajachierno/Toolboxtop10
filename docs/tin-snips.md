@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tin-snips.csv
 
 ## Quick answer
 
-Our top pick is the Amazon Basics AMAS01 at $16.97, rated 4.6 stars from 3,667 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Amazon Basics AMAS01 at $16.97, rated 4.6 stars from 3,667 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [Amazon Basics AMAS01](https://www.amazon.com/dp/B07RWV2N8C?tag=toolboxtop10-20&linkCode=ll1), $16.97, 4.6 stars (3,667 reviews). A complete left, right and straight set rated for 18-gauge cold-rolled steel, for about the price of one name-brand snip.
 - Best Budget: [STANLEY 14-563](https://www.amazon.com/dp/B00009OYFY?tag=toolboxtop10-20&linkCode=ll1), $11.19, 4.7 stars (1,566 reviews). A cheap name-brand straight snip rated for 18-gauge cold-rolled steel with serrated jaws and a quick release.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pry-bars.csv
 
 ## Quick answer
 
-Our top pick is the Mayhew 61366 at $129.99, rated 4.8 stars from 1,426 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Mayhew 61366 at $129.99, rated 4.8 stars from 1,426 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.8 stars (1,426 reviews). Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.
 - Best Budget: [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1), $14.65, 4.8 stars (3,240 reviews). A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.
@@ -23,7 +23,7 @@ We pulled the best-selling pry bars on Amazon: flat bars for trim and nails, han
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.8 | 1426 | 93 | Best Overall |
-| 2 | [Titan 17121](https://www.amazon.com/dp/B0GTRV9FTK?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.8 | 6557 | 88 |  |
+| 2 | [Titan 17121](https://www.amazon.com/dp/B0GTRV9FTK?tag=toolboxtop10-20&linkCode=ll1) | $17.68 | 4.8 | 6557 | 88 |  |
 | 3 | [TEKTON LSQ42036](https://www.amazon.com/dp/B075M948HV?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.8 | 665 | 88 |  |
 | 4 | [CRAFTSMAN CMMT98347](https://www.amazon.com/dp/B09KP2SKSG?tag=toolboxtop10-20&linkCode=ll1) | $21.98 | 4.7 | 1768 | 87 |  |
 | 5 | [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1) | $14.65 | 4.8 | 3240 | 83 | Best Budget |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/pry-bars.html#B006WZOJFE
 
 Titan 17121 3-Piece Flat Pry Bar Set, 5.5", 7.5" & 9.5" Utility Claw Bars with Nail Puller, Forged Steel
 
-Price $17.99, 4.8 stars from 6557 Amazon reviews, score 88. 800+/mo.
+Price $17.68, 4.8 stars from 6557 Amazon reviews, score 88. 800+/mo.
 
 Three small forged flat bars with beveled nail pullers, sized for trim, molding and getting under things a big bar can't reach.
 

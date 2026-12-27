@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-26",
-  "lead": "Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,987 Amazon reviews (prices checked Dec 26, 2026).",
+  "as_of": "2026-12-27",
+  "lead": "Our top pick is the DEWALT DCF787D1 at $98.99, rated 4.8 stars from 1,987 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -57,7 +57,7 @@
     "label": "Money No Object",
     "asin": "B0DQYPZLMR",
     "name": "DEWALT DCF870B",
-    "price": 168.95,
+    "price": 167.0,
     "rating": 4.6,
     "reviews_count": 964,
     "reason": "The quiet one. A hydraulic impact driver trades the machine-gun rattle for a low hum — worth it if you drive fasteners indoors or near sleeping kids. Premium price, bare tool.",
@@ -85,7 +85,7 @@
    "name": "Milwaukee 3453-20 M12 FUEL 1/4\" Hex Impact Driver (tool only)",
    "brand": "Milwaukee",
    "model": "3453-20",
-   "price": 106.99,
+   "price": 97.98,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1913,
@@ -102,7 +102,7 @@
    "cons": [
     "Tool only — no battery or charger",
     "M12 batteries don't fit Milwaukee's M18 tools",
-    "$106.99 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)"
+    "$97.98 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)"
    ],
    "specs": {
     "voltage": "12V",
@@ -131,7 +131,7 @@
    "name": "DEWALT DCF845B 20V MAX XR 3-Speed Impact Driver (tool only)",
    "brand": "DEWALT",
    "model": "DCF845B",
-   "price": 109.99,
+   "price": 114.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3375,
@@ -361,7 +361,7 @@
    "name": "DEWALT DCF870B 20V MAX Hydraulic Impact Driver (tool only)",
    "brand": "DEWALT",
    "model": "DCF870B",
-   "price": 168.95,
+   "price": 167.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 964,
@@ -587,6 +587,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-27",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 3453-20 dropped from $106.99 to $97.98."
+  },
   {
    "date": "2026-12-26",
    "note": "Full audit: replaced the Milwaukee 2953-20, which dropped out of Amazon's best-seller results for impact drivers, with the DEWALT DCF860B ($113.98, 2,500 in-lbs). The Milwaukee M12 FUEL 3453-20 rose from $95.99 to $106.99."

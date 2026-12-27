@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/multitools.csv
 
 ## Quick answer
 
-Our top pick is the Leatherman Wave+ (832533) at $103.95, rated 4.7 stars from 4,725 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Leatherman Wave+ (832533) at $103.95, rated 4.7 stars from 4,725 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1), $103.95, 4.7 stars (4,725 reviews). Leatherman's best-selling all-rounder: 18 tools with blades you can open one-handed from the outside, replaceable wire cutters, spring scissors, locking tools and a 25-year warranty.
 - Best Budget: [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1), $23.97, 4.6 stars (5,891 reviews). A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.
@@ -24,11 +24,11 @@ A multi-tool folds pliers, a knife, screwdrivers and more into one pocket-size t
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1) | $103.95 | 4.7 | 4725 | 93 | Best Overall |
 | 2 | [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1) | $23.97 | 4.6 | 5891 | 91 | Best Budget |
-| 3 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $84.99 | 4.7 | 3565 | 91 |  |
+| 3 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $76.21 | 4.7 | 3565 | 91 |  |
 | 4 | [PERWIN TR-01](https://www.amazon.com/dp/B09YLPWXTX?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.7 | 2750 | 91 |  |
-| 5 | [Mossy Oak MO19012](https://www.amazon.com/dp/B084VJFX9M?tag=toolboxtop10-20&linkCode=ll1) | $27.97 | 4.7 | 8341 | 86 |  |
+| 5 | [Mossy Oak MO19012](https://www.amazon.com/dp/B084VJFX9M?tag=toolboxtop10-20&linkCode=ll1) | $20.70 | 4.7 | 8341 | 86 |  |
 | 6 | [Gerber 31-003884](https://www.amazon.com/dp/B089WFYM1Z?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.7 | 1972 | 86 |  |
-| 7 | [SOG PP1001-CP](https://www.amazon.com/dp/B077LYXB6B?tag=toolboxtop10-20&linkCode=ll1) | $40.51 | 4.6 | 2107 | 82 |  |
+| 7 | [SOG PP1001-CP](https://www.amazon.com/dp/B077LYXB6B?tag=toolboxtop10-20&linkCode=ll1) | $41.44 | 4.6 | 2107 | 82 |  |
 | 8 | [Gerber 30-001364N](https://www.amazon.com/dp/B07DD69QN3?tag=toolboxtop10-20&linkCode=ll1) | $40.76 | 4.6 | 23987 | 81 |  |
 | 9 | [Gerber 30-000469N](https://www.amazon.com/dp/B006M9NIDO?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 22415 | 81 |  |
 | 10 | [Grand Way 2238](https://www.amazon.com/dp/B0881TVT9Y?tag=toolboxtop10-20&linkCode=ll1) | $14.99 | 4.4 | 1491 | 79 |  |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/multitools.html#B082VBWGTZ
 
 Gerber Multi-Plier 600 14-in-1 Multitool with Sheath
 
-Price $84.99, 4.7 stars from 3565 Amazon reviews, score 91. 1K+/mo.
+Price $76.21, 4.7 stars from 3565 Amazon reviews, score 91. 1K+/mo.
 
 A classic Gerber whose pliers slide out with one hand, with Saf.T.Plus locking tools and a sheath, popular with tradespeople and hunters.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/multitools.html#B09YLPWXTX
 
 MOSSY OAK 21-in-1 Multitool, Stainless Steel Pliers with Pocket Knife and Pouch
 
-Price $27.97, 4.7 stars from 8341 Amazon reviews, score 86. 10K+/mo.
+Price $20.70, 4.7 stars from 8341 Amazon reviews, score 86. 10K+/mo.
 
 A budget multi-tool with 21 functions, including a saw, leather punch and an 8-piece bit set, self-locking tools and a pouch with a pocket for bits.
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/multitools.html#B089WFYM1Z
 
 SOG PowerPint Mini Compact Stainless Steel Multi-Tool, 18 Tools, Stone Wash
 
-Price $40.51, 4.6 stars from 2107 Amazon reviews, score 82. 2K+/mo.
+Price $41.44, 4.6 stars from 2107 Amazon reviews, score 82. 2K+/mo.
 
 A compact 4.2 oz tool with 18 functions and SOG's compound-leverage pliers, which the listing says double your grip force.
 
@@ -336,6 +336,7 @@ Not in carry-on luggage in the US if it has a knife blade. Pack it in checked lu
 
 ## What changed
 
+- 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the Mossy Oak MO19012 dropped from $27.97 to $20.70; the Gerber 47550N dropped from $84.99 to $76.21.
 - 2026-12-26: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the Mossy Oak MO19012 rose from $17.59 to $27.97.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the Gerber 47550N rose from $72.33 to $79.99.

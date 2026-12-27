@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/loppers.csv
 
 ## Quick answer
 
-Our top pick is the Spear & Jackson 8290RS at $60.79, rated 4.6 stars from 5,289 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Spear & Jackson 8290RS at $60.79, rated 4.6 stars from 5,289 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [Spear & Jackson 8290RS](https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1), $60.79, 4.6 stars (5,289 reviews). A ratchet anvil lopper with aluminum handles that extend from 28 to 40-1/2 inches. The ratchet takes a thick cut in short steps, and Spear & Jackson backs it for 10 years.
 - Best Budget: [GARTOL HA949](https://www.amazon.com/dp/B0GDXFB8BG?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.5 stars (1,747 reviews). An extendable bypass lopper with gear-driven cutting, rated for live branches up to 2 inches. The aluminum handles lock in five positions from 26 to 36 inches.
@@ -27,7 +27,7 @@ Loppers handle the branches that are too thick for hand pruners and too thin to 
 | 2 | [Fiskars 394801-1003](https://www.amazon.com/dp/B00QMWETPM?tag=toolboxtop10-20&linkCode=ll1) | $42.43 | 4.6 | 7519 | 93 |  |
 | 3 | [GARTOL HA949](https://www.amazon.com/dp/B0GDXFB8BG?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.5 | 1747 | 92 | Best Budget |
 | 4 | [TABOR TOOLS GG12A](https://www.amazon.com/dp/B01E5NQ2U4?tag=toolboxtop10-20&linkCode=ll1) | $52.90 | 4.8 | 5502 | 91 |  |
-| 5 | [Corona FL 3420](https://www.amazon.com/dp/B00004R9Y2?tag=toolboxtop10-20&linkCode=ll1) | $44.09 | 4.7 | 1388 | 90 |  |
+| 5 | [Corona FL 3420](https://www.amazon.com/dp/B00004R9Y2?tag=toolboxtop10-20&linkCode=ll1) | $51.66 | 4.7 | 1388 | 90 |  |
 | 6 | [Fiskars 391661-1002](https://www.amazon.com/dp/B007E22C2G?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.6 | 3094 | 83 |  |
 | 7 | [Fiskars 391461-1003](https://www.amazon.com/dp/B000BX1IB6?tag=toolboxtop10-20&linkCode=ll1) | $17.46 | 4.8 | 13729 | 82 |  |
 | 8 | [TABOR TOOLS GL16A](https://www.amazon.com/dp/B01E5LAHHA?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.7 | 1351 | 77 |  |
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/loppers.html#B01E5NQ2U4
 
 Corona Tools Compound Action Anvil Lopper – 32-Inch Heavy-Duty Branch Cutter for Tree Trimming & Pruning
 
-Price $44.09, 4.7 stars from 1388 Amazon reviews, score 90. 100+/mo.
+Price $51.66, 4.7 stars from 1388 Amazon reviews, score 90. 100+/mo.
 
 A 32-inch compound-action anvil lopper for dry and dead branches up to 2 inches. At 2.7 lb it is lighter than the other 2-inch picks.
 
@@ -337,6 +337,7 @@ About 24 to 28 inches suits shrubs and work around beds. 30 to 32 inches adds le
 
 ## What changed
 
+- 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the Corona FL 3420 rose from $44.09 to $51.66.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the Corona FL 3420 dropped from $53.06 to $44.09.
 - 2026-12-21: Page published with 10 ranked picks and 1 tool to avoid.
 

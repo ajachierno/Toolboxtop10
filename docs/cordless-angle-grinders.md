@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-angle-grinders.csv
 
 ## Quick answer
 
-Our top pick is the SEESII AG0200S at $84.99, rated 4.4 stars from 763 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the SEESII AG0200S at $84.99, rated 4.4 stars from 763 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [SEESII AG0200S](https://www.amazon.com/dp/B0DQ8T1JPN?tag=toolboxtop10-20&linkCode=ll1), $84.99, 4.4 stars (763 reviews). A second complete kit option — two 4.0Ah batteries, a charger, cutting and flap wheels, and a carrying bag, with three speeds up to 10,000 RPM. Priced a little below the AOBEN kit, with a faster top speed.
-- Best Budget: [AOBEN AT-102D](https://www.amazon.com/dp/B0D256FJXF?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.3 stars (1,053 reviews). The value pick — a complete cordless kit with two 4.0Ah batteries, a charger, and a case full of wheels for about $80, backed by more reviews than any other kit here. Ready to cut out of the box, no platform required.
+- Best Budget: [AOBEN AT-102D](https://www.amazon.com/dp/B0D256FJXF?tag=toolboxtop10-20&linkCode=ll1), $67.99, 4.3 stars (1,053 reviews). The value pick — a complete cordless kit with two 4.0Ah batteries, a charger, and a case full of wheels for about $80, backed by more reviews than any other kit here. Ready to cut out of the box, no platform required.
 - Money No Object: [DEWALT DCG416B](https://www.amazon.com/dp/B08J8GNNTW?tag=toolboxtop10-20&linkCode=ll1), $138.75, 4.6 stars (3,103 reviews). The most capable grinder here — up to 54% more power when paired with a FLEXVOLT battery, plus a Kickback Brake and an E-CLUTCH that shuts the motor down in under a tenth of a second on a pinch or stall. If money's no object, this is the one to own.
 - Skip: TEENO T-3608. A 3-inch mini cut-off tool sold under the angle grinder name. It can't take the 4-1/2 inch wheels every other grinder here uses, and its own spec table lists the wrong voltage.
 
@@ -25,14 +25,14 @@ An angle grinder is the tool that cuts, grinds, deburrs, and polishes metal, til
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCG413B](https://www.amazon.com/dp/B07457BXJW?tag=toolboxtop10-20&linkCode=ll1) | $149.95 | 4.8 | 9714 | 89 |  |
 | 2 | [Makita XAG04Z](https://www.amazon.com/dp/B071KD1CHB?tag=toolboxtop10-20&linkCode=ll1) | $106.39 | 4.7 | 3173 | 89 |  |
-| 3 | [Milwaukee 2880-20](https://www.amazon.com/dp/B09RX4R3TR?tag=toolboxtop10-20&linkCode=ll1) | $146.99 | 4.8 | 2639 | 89 |  |
+| 3 | [Milwaukee 2880-20](https://www.amazon.com/dp/B09RX4R3TR?tag=toolboxtop10-20&linkCode=ll1) | $135.00 | 4.8 | 2639 | 89 |  |
 | 4 | [SEESII AG0200S](https://www.amazon.com/dp/B0DQ8T1JPN?tag=toolboxtop10-20&linkCode=ll1) | $84.99 | 4.4 | 763 | 88 | Best Overall |
-| 5 | [DEWALT DCG408B](https://www.amazon.com/dp/B0DQYLSHKF?tag=toolboxtop10-20&linkCode=ll1) | $117.95 | 4.7 | 480 | 88 |  |
-| 6 | [Milwaukee 2888-20](https://www.amazon.com/dp/B0CDQQMY6Q?tag=toolboxtop10-20&linkCode=ll1) | $138.97 | 4.7 | 317 | 88 |  |
+| 5 | [DEWALT DCG408B](https://www.amazon.com/dp/B0DQYLSHKF?tag=toolboxtop10-20&linkCode=ll1) | $117.00 | 4.7 | 480 | 88 |  |
+| 6 | [Milwaukee 2888-20](https://www.amazon.com/dp/B0CDQQMY6Q?tag=toolboxtop10-20&linkCode=ll1) | $145.54 | 4.7 | 317 | 88 |  |
 | 7 | [DEWALT DCG416B](https://www.amazon.com/dp/B08J8GNNTW?tag=toolboxtop10-20&linkCode=ll1) | $138.75 | 4.6 | 3103 | 87 | Money No Object |
-| 8 | [AOBEN AT-102D](https://www.amazon.com/dp/B0D256FJXF?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.3 | 1053 | 87 | Best Budget |
+| 8 | [AOBEN AT-102D](https://www.amazon.com/dp/B0D256FJXF?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.3 | 1053 | 87 | Best Budget |
 | 9 | [CRAFTSMAN CMCG400B](https://www.amazon.com/dp/B07MFD6N3L?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.7 | 3054 | 77 |  |
-| 10 | [RYOBI PCL445B](https://www.amazon.com/dp/B0DQVRYQMJ?tag=toolboxtop10-20&linkCode=ll1) | $58.95 | 4.5 | 423 | 76 |  |
+| 10 | [RYOBI PCL445B](https://www.amazon.com/dp/B0DQVRYQMJ?tag=toolboxtop10-20&linkCode=ll1) | $59.37 | 4.5 | 423 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/cordless-angle-grinders.html#B071KD1CHB
 
 Milwaukee 2880-20 M18 FUEL Brushless Lithium-Ion 4-1/2 in. / 5 in. Cordless Small Angle Grinder with No-Lock Paddle Switch (Tool Only)
 
-Price $146.99, 4.8 stars from 2639 Amazon reviews, score 89. 2K+/mo.
+Price $135.00, 4.8 stars from 2639 Amazon reviews, score 89. 2K+/mo.
 
 The M18 FUEL pick — a brushless grinder with an Electronic Clutch for kickback protection and a no-lock paddle switch, backed by 2,639 reviews at 4.8 stars. The pick if you're already on Milwaukee M18 batteries.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/cordless-angle-grinders.html#B0DQ8T1JPN
 
 DEWALT 20V MAX Cordless 4-1/2 Inch Paddle-Switch Grinder, Bare Tool Only (DCG408B)
 
-Price $117.95, 4.7 stars from 480 Amazon reviews, score 88. 3K+/mo.
+Price $117.00, 4.7 stars from 480 Amazon reviews, score 88. 3K+/mo.
 
 A newer DEWALT paddle-switch grinder that maintains constant speed under load, with up to 850 MWO and 9,000 RPM no-load. Anti-rotation Kickback Brake and E-Clutch, and 1,000+ bought last month despite a smaller review base so far.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/cordless-angle-grinders.html#B0DQYLSHKF
 
 Milwaukee 2888-20 18V Cordless 4.5"/5" Grinder w/ Variable Speed, Tool Only
 
-Price $138.97, 4.7 stars from 317 Amazon reviews, score 88. 1K+/mo.
+Price $145.54, 4.7 stars from 317 Amazon reviews, score 88. 1K+/mo.
 
 The one to reach for when the job needs a dialed-in speed — five settings from 3,500 to 8,500 RPM, a paddle switch, and a brake that stops the wheel in under 2 seconds. 4.7 stars across 317 reviews.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/cordless-angle-grinders.html#B08J8GNNTW
 
 AOBEN Cordless Angle Grinder 4-1/2 Inch, 21V Battery Grinder Kit, Brushless Motor, 2x4.0Ah Battery & Charger
 
-Price $79.99, 4.3 stars from 1053 Amazon reviews, score 87. 900+/mo.
+Price $67.99, 4.3 stars from 1053 Amazon reviews, score 87. 900+/mo.
 
 The value pick — a complete cordless kit with two 4.0Ah batteries, a charger, and a case full of wheels for about $80, backed by more reviews than any other kit here. Ready to cut out of the box, no platform required.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/cordless-angle-grinders.html#B07MFD6N3L
 
 RYOBI PCL445B 18V ONE+ Cordless 4-1/2 in. Angle Grinder, Tool Only
 
-Price $58.95, 4.5 stars from 423 Amazon reviews, score 76. 900+/mo.
+Price $59.37, 4.5 stars from 423 Amazon reviews, score 76. 900+/mo.
 
 The pick if you're on RYOBI ONE+. A 9,000 RPM motor, spindle lock for fast wheel changes, and a die-cast metal gear case, all for under $60 — just add a ONE+ battery.
 
@@ -342,6 +342,7 @@ Most cordless angle grinders run 8,500-10,000 RPM, which is plenty for cutting, 
 
 ## What changed
 
+- 2026-12-27: Prices re-checked on 9 of 11 listings. Biggest price moves: the AOBEN AT-102D dropped from $79.99 to $67.99; the Milwaukee 2880-20 dropped from $146.99 to $135.
 - 2026-12-26: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Milwaukee 2880-20 rose from $131.67 to $146.99.
 - 2026-12-25: Prices re-checked on 9 of 11 listings. Biggest price moves: the Milwaukee 2880-20 rose from $125 to $135.
 - 2026-12-24: Prices re-checked on 9 of 11 listings. Biggest price moves: the SEESII AG0200S rose from $68.39 to $84.99.

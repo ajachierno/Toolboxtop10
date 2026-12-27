@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/adjustable-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools D5072 at $29.98, rated 4.8 stars from 214 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Klein Tools D5072 at $29.98, rated 4.8 stars from 214 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [Klein Tools D5072](https://www.amazon.com/dp/B0CVMFY8PM?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.8 stars (214 reviews). The two-wrench pro pick. The 6 and 10-inch pairing covers most jobs, with the same extra-capacity jaws, smooth adjusting knurl, and dipped handles as the 3-piece — the highest-rated set on the list. Buy this if you don't need the 8-inch.
 - Best Budget: [Amazon Basics 6-Inch](https://www.amazon.com/dp/B08L6WJ5SM?tag=toolboxtop10-20&linkCode=ll1), $9.40, 4.5 stars (5,283 reviews). The cheap single done right. A drop-forged 6-inch with a wide jaw, soft grip, and SAE/metric scales for under ten dollars — more features than most budget singles, in the compact size that lives in a kitchen drawer or glovebox.
@@ -328,7 +328,7 @@ The one to skip if you want a real wrench. Cramming nine functions into a 4-inch
 
 - A 4-inch handle gives almost no leverage. The whole point of an adjustable wrench is to break a nut loose, and there's simply not enough handle here to do it on anything tight.
 - Nine-in-one multitools do each of their jobs poorly. A dedicated 8- or 10-inch wrench grips and turns far better than a gadget trying to also be a bottle opener and a bit driver.
-- At $16.99 it costs more than the full-size Amazon Basics 10-inch locking wrench on this list — you're paying a premium for novelty, not capability.
+- At $18.99 it costs more than the full-size Amazon Basics 10-inch locking wrench on this list — you're paying a premium for novelty, not capability.
 - Buy this as a keychain curiosity if you like, but not as the adjustable wrench you actually reach for when something's stuck.
 
 Amazon listing: https://www.amazon.com/dp/B0GPVVLXDY?tag=toolboxtop10-20&linkCode=ll1
@@ -357,6 +357,7 @@ They're a nice convenience, not essential. Laser-etched scales let you dial the 
 
 ## What changed
 
+- 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 9-in-1 Mini rose from $16.99 to $18.99.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 8-Inch rose from $8.99 to $12.99.
 - 2026-12-23: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-18: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 6-Inch Compact dropped from $9.99 to $8.99.

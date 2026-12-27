@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tap-and-die-sets.csv
 
 ## Quick answer
 
-Our top pick is the GEARWRENCH 3887 at $159.99, rated 4.7 stars from 4,668 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the GEARWRENCH 3887 at $159.99, rated 4.7 stars from 4,668 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [GEARWRENCH 3887](https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1), $159.99, 4.7 stars (4,668 reviews). The best-rated set here at 4.7 stars: ratcheting T-handles that wind taps and dies with a 5-degree swing, and a Twist Lock guide that keeps dies centered so threads start straight.
 - Best Budget: [Hi-Spec 39-piece](https://www.amazon.com/dp/B00NY5K9P4?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.4 stars (1,142 reviews). A compact SAE and metric set with plug and taper taps and a 16-blade pitch gauge, for about $30.
@@ -24,7 +24,7 @@ A tap and die set cuts new threads and cleans up damaged ones on bolts and holes
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [GEARWRENCH 3887](https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.7 | 4668 | 88 | Best Overall |
-| 2 | [OMT 80-piece](https://www.amazon.com/dp/B07SQQZFDC?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.4 | 2242 | 86 |  |
+| 2 | [OMT 80-piece](https://www.amazon.com/dp/B07SQQZFDC?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 2242 | 86 |  |
 | 3 | [Hi-Spec 39-piece](https://www.amazon.com/dp/B00NY5K9P4?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 1142 | 86 | Best Budget |
 | 4 | [Anfrere 80-piece](https://www.amazon.com/dp/B098KFYB47?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.4 | 1093 | 86 |  |
 | 5 | [toolant 127-piece](https://www.amazon.com/dp/B0C338LLFC?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 848 | 86 | Money No Object |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/tap-and-die-sets.html#B000HBDW48
 
 OMT 80-Piece SAE and Metric Tap and Die Set with Thread Pitch Gauges
 
-Price $53.99, 4.4 stars from 2242 Amazon reviews, score 86. 700+/mo.
+Price $59.99, 4.4 stars from 2242 Amazon reviews, score 86. 700+/mo.
 
 The best-selling set here: 68 taps and dies in 34 common SAE and metric sizes with long and T-handle wrenches and thread pitch gauges.
 
@@ -328,6 +328,7 @@ Drill the correct tap-drill size, use cutting oil, and back the tap off a half t
 
 ## What changed
 
+- 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the OMT 80-piece rose from $53.99 to $59.99.
 - 2026-12-25: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE 60-piece dropped from $44.99 to $39.85.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the OMT 80-piece dropped from $59.99 to $53.99.

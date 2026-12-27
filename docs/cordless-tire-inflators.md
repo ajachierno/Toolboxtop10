@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-tire-inflators.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCC020IB at $122.52, rated 4.6 stars from 18,983 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the DEWALT DCC020IB at $122.52, rated 4.6 stars from 18,983 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [DEWALT DCC020IB](https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1), $122.52, 4.6 stars (18,983 reviews). Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.
 - Best Budget: [AstroAI L7](https://www.amazon.com/dp/B0CS3B7MD8?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.3 stars (22,767 reviews). By far the best-selling inflator here (40,000+ a month): a sub-1-lb pump with presets, auto-off and a 4,000 mAh battery that tops up about 8 tires per charge.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-reciprocating-saws.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BDCR20C at $69.99, rated 4.6 stars from 10,104 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the BLACK+DECKER BDCR20C at $69.99, rated 4.6 stars from 10,104 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [BLACK+DECKER BDCR20C](https://www.amazon.com/dp/B076HPKK19?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.6 stars (10,104 reviews). BLACK+DECKER's 20V MAX saw sold as a kit with a battery and charger, so it cuts out of the box. Tool-free blade changes, a pivoting shoe and a variable-speed trigger.
 - Best Budget: [SEESII Recip Kit](https://www.amazon.com/dp/B0DPW3VYX5?tag=toolboxtop10-20&linkCode=ll1), $53.99, 4.4 stars (850 reviews). A loaded budget kit — two 4.0Ah batteries, charger, and blades for about $70. No brand pedigree, but a lot of runtime and everything you need to start cutting out of the box.

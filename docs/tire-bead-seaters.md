@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/tire-bead-seaters.csv
 
 ## Quick answer
 
-Our top pick is the TOOLUXE 30007L at $91.13, rated 4.6 stars from 892 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the TOOLUXE 30007L at $80.94, rated 4.6 stars from 892 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [TOOLUXE 30007L](https://www.amazon.com/dp/B007SWZ7EC?tag=toolboxtop10-20&linkCode=ll1), $91.13, 4.6 stars (892 reviews). A CE-approved steel tank with an automatic safety valve and a lipped metal barrel, rated 4.6 stars across nearly 900 reviews.
+- Best Overall: [TOOLUXE 30007L](https://www.amazon.com/dp/B007SWZ7EC?tag=toolboxtop10-20&linkCode=ll1), $80.94, 4.6 stars (892 reviews). A CE-approved steel tank with an automatic safety valve and a lipped metal barrel, rated 4.6 stars across nearly 900 reviews.
 - Best Budget: [VEVOR XJC-019](https://www.amazon.com/dp/B0CB8M75GC?tag=toolboxtop10-20&linkCode=ll1), $65.90, 4.5 stars (853 reviews). The best-selling bead seater we found. A 5-gallon aluminum tank with a liquid-damped gauge, a safety valve that vents above 135 to 145 psi, and a long duck-bill barrel.
 - Money No Object: [LAUCO Handheld 12L](https://www.amazon.com/dp/B0CRX2K5NR?tag=toolboxtop10-20&linkCode=ll1), $259.99, 4.2 stars (33 reviews). A shop-grade handheld bead seater with a fast-release valve, a 12-liter tank with a corrosion-resistant lining, and two handles. 11.7 lb.
 - Skip: EliteEdge 10 Gallon Bead Seater. Its title advertises up to 166 psi, more than any bead seater tank on this list is rated for, and its own bullets say 85 to 116. A pressure vessel listing that can't keep its numbers straight isn't one to stand next to. The TOOLUXE is CE-approved and costs about the same.
@@ -23,7 +23,7 @@ A bead seater stores a tank of compressed air and dumps it into the gap between 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [TOOLUXE 30007L](https://www.amazon.com/dp/B007SWZ7EC?tag=toolboxtop10-20&linkCode=ll1) | $91.13 | 4.6 | 892 | 92 | Best Overall |
+| 1 | [TOOLUXE 30007L](https://www.amazon.com/dp/B007SWZ7EC?tag=toolboxtop10-20&linkCode=ll1) | $80.94 | 4.6 | 892 | 92 | Best Overall |
 | 2 | [VEVOR XJC-026](https://www.amazon.com/dp/B0CB8NGFCR?tag=toolboxtop10-20&linkCode=ll1) | $122.09 | 4.5 | 853 | 90 |  |
 | 3 | [VEVOR XJC-019](https://www.amazon.com/dp/B0CB8M75GC?tag=toolboxtop10-20&linkCode=ll1) | $65.90 | 4.5 | 853 | 86 | Best Budget |
 | 4 | [TUFFIOM 5 Gallon Bead Seater](https://www.amazon.com/dp/B0836ZWJ6V?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.5 | 559 | 86 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 TOOLUXE 30007L 5 Gallon Air Tire Bead Seater, 145 PSI Max
 
-Price $91.13, 4.6 stars from 892 Amazon reviews, score 92. 50+/mo.
+Price $80.94, 4.6 stars from 892 Amazon reviews, score 92. 50+/mo.
 
 A CE-approved steel tank with an automatic safety valve and a lipped metal barrel, rated 4.6 stars across nearly 900 reviews.
 
@@ -338,6 +338,7 @@ Most 5-gallon tanks here are rated for tires up to 24.5 in. (semi-truck size). T
 
 ## What changed
 
+- 2026-12-27: Prices re-checked on 9 of 11 listings. Biggest price moves: the TOOLUXE 30007L dropped from $91.13 to $80.94.
 - 2026-12-25: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the VEVOR XJC-026 rose from $59.23 to $122.09.
 - 2026-12-18: Prices re-checked on 9 of 11 listings. Biggest price moves: the TUFFIOM 5 Gallon Bead Seater dropped from $74.42 to $67.99.

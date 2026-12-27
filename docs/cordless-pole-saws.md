@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-pole-saws.csv
 
 ## Quick answer
 
-Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 5,550 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 5,550 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.4 stars (5,550 reviews). A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
 - Best Budget: [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.4 stars (6,004 reviews). A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
@@ -335,6 +335,7 @@ Wear eye protection and a hard hat, stand to the side of the branch, and stay at
 
 ## What changed
 
+- 2026-12-27: Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG311 dropped from $119.99 to $79.99.
 - 2026-12-24: Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG311 rose from $83.98 to $119.99; the WORX WG323 rose from $123.48 to $169.99.
 - 2026-12-23: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-17: Replaced the Greenworks PS24B210 and TIETOC MNCS-168, which dropped out of Amazon's current pole saw best-sellers, with the DEWALT DCPS620B and the SEESII P6 Ace. The AVADA pole saw to avoid now shows as a pre-order, so the corded WORX WG311 takes that spot. The Supstable S5 Sky dropped from $129.99 to $116.99.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-die-grinders.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE4887 at $159.32, rated 4.7 stars from 963 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the DEWALT DWE4887 at $159.32, rated 4.7 stars from 963 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1), $159.32, 4.7 stars (963 reviews). The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.
 - Best Budget: [SENCAN SC-702517](https://www.amazon.com/dp/B0F842WS8M?tag=toolboxtop10-20&linkCode=ll1), $65.89, 4.0 stars (71 reviews). The standard-length version of SENCAN's budget grinder: a 5.5 A, 600 W motor and a six-position speed dial from 10,000 to 33,000 rpm, at 3.7 lb.

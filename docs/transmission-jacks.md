@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/transmission-jacks.csv
 
 ## Quick answer
 
-Our top pick is the Sunex Tools 7796 at $1,266.42, rated 4.6 stars from 143 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Sunex Tools 7796 at $1,266.42, rated 4.6 stars from 143 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [Sunex Tools 7796](https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1), $1,266.42, 4.6 stars (143 reviews). A shop-grade jack: an air-powered first stage on the foot pedal, a hydraulic second stage on the hand pump, and four ratcheting saddle arms that grab the oil-pan flange.
 - Best Budget: [Garvee 450 lb Low Profile](https://www.amazon.com/dp/B0GPPRRBNN?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.2 stars (111 reviews). A $111 low-profile jack for cars up on jack stands. It rolls under at 7 inches, lifts to 23, and comes with 2-meter straps to hold the transmission down.

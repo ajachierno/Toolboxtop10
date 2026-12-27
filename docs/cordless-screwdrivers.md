@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-screwdrivers.csv
 
 ## Quick answer
 
-Our top pick is the SKIL SD5619-02 at $44.99, rated 4.7 stars from 2,035 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the SKIL SD5619-02 at $44.99, rated 4.7 stars from 2,035 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [SKIL SD5619-02](https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1), $44.99, 4.7 stars (2,035 reviews). The screwdriver here with every feature we score: a head that pivots and locks at 0, 22.5 and 45 degrees, three torque settings, an LED, USB-C charging and 28 bits in a case.
 - Best Budget: [HOTO QWLSD011](https://www.amazon.com/dp/B0BLMQ8BXB?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.7 stars (3,026 reviews). The best seller on the page by far, with 40,000+ sold last month: a pen-style driver with three torque settings, a shadowless ring light and 25 hardened bits in a magnetic case. A popular gift.

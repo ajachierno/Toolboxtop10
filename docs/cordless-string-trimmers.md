@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-string-trimmers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER LST136 at $159, rated 4.4 stars from 8,413 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the BLACK+DECKER LST136 at $159, rated 4.4 stars from 8,413 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [BLACK+DECKER LST136](https://www.amazon.com/dp/B00I2F51SG?tag=toolboxtop10-20&linkCode=ll1), $159.00, 4.4 stars (8,413 reviews). A 40V trimmer with a dial that trades power for runtime, auto feed and a telescoping pole that suits taller users.
 - Best Budget: [HEYWORK G-DC2505-HY](https://www.amazon.com/dp/B0HG9FGW99?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.8 stars (319 reviews). A budget kit with two 4.0Ah batteries, automatic line feed, an edging mode and eight spare spools.
-- Money No Object: [EGO ST1623T](https://www.amazon.com/dp/B09RND55QM?tag=toolboxtop10-20&linkCode=ll1), $229.00, 4.4 stars (2,351 reviews). EGO's top trimmer: a 16-inch swath, LINE IQ that feeds line automatically as it senses wear, POWERLOAD winding and a carbon fiber shaft.
+- Money No Object: [EGO ST1623T](https://www.amazon.com/dp/B09RND55QM?tag=toolboxtop10-20&linkCode=ll1), $259.00, 4.4 stars (2,351 reviews). EGO's top trimmer: a 16-inch swath, LINE IQ that feeds line automatically as it senses wear, POWERLOAD winding and a carbon fiber shaft.
 - Skip: Houselife HL-DST30A-0DB. A DEWALT-battery knockoff sold as a 'professional-grade' 3-in-1 that runs thinner line than anything we rank and feeds line every time you start it.
 
 A cordless string trimmer handles edges, fences and weeds without gas or a pull cord. We ranked 10 best-sellers from WORX, BLACK+DECKER, EGO, CRAFTSMAN, VIBOGEN and HEYWORK on rating, review volume and features (a 13-inch or wider swath, auto or push-button line feed, an edger mode and a battery in the box).
@@ -25,7 +25,7 @@ A cordless string trimmer handles edges, fences and weeds without gas or a pull 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [BLACK+DECKER LST136](https://www.amazon.com/dp/B00I2F51SG?tag=toolboxtop10-20&linkCode=ll1) | $159.00 | 4.4 | 8413 | 95 | Best Overall |
 | 2 | [HEYWORK G-DC2505-HY](https://www.amazon.com/dp/B0HG9FGW99?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.8 | 319 | 92 | Best Budget |
-| 3 | [EGO ST1623T](https://www.amazon.com/dp/B09RND55QM?tag=toolboxtop10-20&linkCode=ll1) | $229.00 | 4.4 | 2351 | 91 | Money No Object |
+| 3 | [EGO ST1623T](https://www.amazon.com/dp/B09RND55QM?tag=toolboxtop10-20&linkCode=ll1) | $259.00 | 4.4 | 2351 | 91 | Money No Object |
 | 4 | [CRAFTSMAN CMCST901M1](https://www.amazon.com/dp/B0GFYJ2WYD?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 271 | 91 |  |
 | 5 | [BLACK+DECKER LST522](https://www.amazon.com/dp/B019Z72FM4?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.5 | 6561 | 90 |  |
 | 6 | [BLACK+DECKER LST300](https://www.amazon.com/dp/B00HH4K4HQ?tag=toolboxtop10-20&linkCode=ll1) | $87.59 | 4.4 | 9817 | 89 |  |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/cordless-string-trimmers.html#B0HG9FGW99
 
 EGO POWER+ 16" Cordless String Trimmer with LINE IQ and Carbon Fiber Shaft (ST1623T)
 
-Price $229.00, 4.4 stars from 2351 Amazon reviews, score 91. 2K+/mo.
+Price $259.00, 4.4 stars from 2351 Amazon reviews, score 91. 2K+/mo.
 
 EGO's top trimmer: a 16-inch swath, LINE IQ that feeds line automatically as it senses wear, POWERLOAD winding and a carbon fiber shaft.
 
@@ -332,6 +332,7 @@ If you want clean lines along sidewalks and driveways, yes. 2-in-1 trimmers rota
 
 ## What changed
 
+- 2026-12-27: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO ST1623T rose from $229 to $259.
 - 2026-12-26: Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG163 rose from $124.99 to $139.99.
 - 2026-12-24: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO ST1623T dropped from $359 to $229; the EGO ST1511T dropped from $219 to $199.99.
 - 2026-12-24: Full audit. Removed the WORX WG154, Greenworks ST60L413 and EGO ST1511T, which fell out of Amazon's best-sellers. Added the BLACK+DECKER LST522, VIBOGEN HG0556-A and HEYWORK G-DC2505-HY. Best Budget moved from the BLACK+DECKER LST300 to the HEYWORK ($49.99).

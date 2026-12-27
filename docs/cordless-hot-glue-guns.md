@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-hot-glue-guns.csv
 
 ## Quick answer
 
-Our top pick is the AOZOY 4000mAh Mini at $29.99, rated 4.7 stars from 575 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the AOZOY 4000mAh Mini at $29.99, rated 4.7 stars from 575 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [AOZOY 4000mAh Mini](https://www.amazon.com/dp/B0HVZ9QXZG?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.7 stars (575 reviews). A mini gun with a built-in 4000mAh battery, twice the capacity of the usual 2000mAh minis. It heats in about 30 seconds, shuts itself off after 3 minutes idle and comes with 25 sticks.
 - Best Budget: [Surebonder CL-195F](https://www.amazon.com/dp/B07T5FGFVQ?tag=toolboxtop10-20&linkCode=ll1), $15.29, 4.4 stars (3,953 reviews). A high-temperature mini gun that heats on a plug-in stand and runs cordless for up to 2 minutes when you lift it off. Plug the cord into the gun itself and it works as a normal corded gun. It's the cheapest gun here and Amazon's #1 seller in heavy-duty glue guns.

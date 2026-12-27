@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hacksaws.csv
 
 ## Quick answer
 
-Our top pick is the LENOX HT50 at $34.35, rated 4.8 stars from 1,489 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the LENOX HT50 at $34.35, rated 4.8 stars from 1,489 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [LENOX HT50](https://www.amazon.com/dp/B000LGBZDE?tag=toolboxtop10-20&linkCode=ll1), $34.35, 4.8 stars (1,489 reviews). The best-rated hacksaw here at 4.8 stars: an I-beam frame that tensions blades to 50,000 psi, stores five spares and doubles as a jab saw with reciprocating saw blades.
 - Best Budget: [CRAFTSMAN CMHT20138](https://www.amazon.com/dp/B07R92S9YZ?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.6 stars (4,843 reviews). The most-reviewed hacksaw here: a solid metal frame that tensions the blade to 225 lb, with 90- and 180-degree blade positions for flush cuts, for about $10.
@@ -31,7 +31,7 @@ A hacksaw holds a thin blade under tension for clean, controlled cuts in metal, 
 | 7 | [Klein Tools 31430](https://www.amazon.com/dp/B0F1Z2RS83?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.7 | 74 | 83 |  |
 | 8 | [KATA 10-inch](https://www.amazon.com/dp/B09PYHS642?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.4 | 2069 | 80 |  |
 | 9 | [HAUTMEC HT0398](https://www.amazon.com/dp/B0D8VFQZ77?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 140 | 79 |  |
-| 10 | [Milwaukee 48-22-0012](https://www.amazon.com/dp/B003VY8WA2?tag=toolboxtop10-20&linkCode=ll1) | $16.18 | 4.6 | 1698 | 76 |  |
+| 10 | [Milwaukee 48-22-0012](https://www.amazon.com/dp/B003VY8WA2?tag=toolboxtop10-20&linkCode=ll1) | $17.97 | 4.6 | 1698 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -265,7 +265,7 @@ Review: https://toolboxtop10.com/hacksaws.html#B0D8VFQZ77
 
 Milwaukee 48-22-0012 Compact Hacksaw with Tool-Less Blade Change, 10-Inch Blade
 
-Price $16.18, 4.6 stars from 1698 Amazon reviews, score 76. 900+/mo.
+Price $17.97, 4.6 stars from 1698 Amazon reviews, score 76. 900+/mo.
 
 A compact Milwaukee saw for tight spots, with tool-free blade changes Milwaukee says are up to 10 times faster.
 
@@ -327,6 +327,7 @@ Bi-metal blades combine hard teeth with a flexible back, so they last longer and
 
 ## What changed
 
+- 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 48-22-0012 rose from $16.18 to $17.97.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the KATA 10-inch rose from $8.99 to $10.04.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 48-22-0012 dropped from $17.97 to $16.18.
