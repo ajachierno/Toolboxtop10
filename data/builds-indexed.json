@@ -1,0 +1,11 @@
+{
+  "_readme": "Growth freeze (Adam, 2026-12-27). Build pages listed here stay indexable and in the sitemap; any build page not listed is built with noindex and left out of the sitemap. Don't add slugs while the freeze is on. Delete this file when Adam ends the freeze.",
+  "slugs": [
+    "eiffel-tower",
+    "leaning-tower",
+    "pirate-ship",
+    "sleigh",
+    "trojan-horse",
+    "windmill"
+  ]
+}

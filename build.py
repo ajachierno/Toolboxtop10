@@ -2755,10 +2755,17 @@ def build_builds(site, today):
                 f'<script>location.replace("../{target}" + location.search + location.hash);</script>\n'
                 f'</head><body><p><a href="../{target}">{esc(title)}</a></p></body></html>\n')
 
-    out, cards = [], []
+    # Growth freeze (Adam, 2026-12-27): while data/builds-indexed.json exists, only the build pages it lists
+    # stay indexable and in the sitemap. A build page added later is still built and linked from its video,
+    # but carries noindex and stays out of the sitemap. Delete the file to end the freeze.
+    _keep = DATA / "builds-indexed.json"
+    indexed = set(json.loads(_keep.read_text(encoding="utf-8"))["slugs"]) if _keep.exists() else None
+    out, cards, dates = [], [], []
     for f in src:
         b = json.loads(f.read_text(encoding="utf-8"))
         slug, name = b["slug"], f"build-{b['slug']}"
+        hidden = indexed is not None and slug not in indexed
+        dates.append(b["checked"])
         # one row per tool: name and job on the left, price and buy button on the right (phone-first: people
         # arrive here from a Short)
         rows = "".join(
@@ -2791,10 +2798,12 @@ def build_builds(site, today):
         (OUT / f"{name}.html").write_text(
             page(site, f"{b['title']}: the tools and prices", body,
                  description=f"{b['hook']} Every tool from the video with its price.",
-                 canonical=f"{base}/{name}.html" if base else None, updated=_short_date(b["checked"])),
+                 canonical=f"{base}/{name}.html" if base else None, updated=_short_date(b["checked"]),
+                 noindex=hidden),
             encoding="utf-8")
         (OUT / "build" / f"{slug}.html").write_text(redirect(f"{name}.html", f"{b['title']} tools"), encoding="utf-8")
-        out.append((name, b["checked"]))
+        if not hidden:
+            out.append((name, b["checked"]))
         cards.append(f'<li><a href="{name}.html" {link}><b>{esc(b["title"])}</b></a> ({money(b["total"])}): '
                      f'{esc(b["hook"])}</li>')
     hub = f"""
@@ -2804,7 +2813,7 @@ def build_builds(site, today):
     These pages list every tool, what it does in the video and what it costs.</p>
   </section>
   <section><ul>{"".join(cards)}</ul></section>"""
-    newest = max(d for _, d in out)
+    newest = max(dates)
     (OUT / "build.html").write_text(
         page(site, "Builds from our videos", hub,
              description="Every tool and price from the ToolboxTop10 YouTube Shorts.",
