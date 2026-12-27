@@ -599,14 +599,14 @@ def warn_long_names():
 def product_ld(p, site):
     """schema.org Product for one pick. Amazon's star rating is deliberately not emitted as
     aggregateRating (those are Amazon's ratings, not ours); it stays in the visible text,
-    the data-* attributes and the JSON twin."""
+    the data-* attributes and the JSON twin.
+    No offers either: Google reserves price/Offer markup for pages that sell the product,
+    and these pages link out to Amazon. The price stays in the visible text."""
     url = amazon_url(p["asin"], site["affiliate_tag"], site["amazon_domain"])
     out = {"@type": "Product", "name": ld_name(p), "brand": {"@type": "Brand", "name": p["brand"]},
            "model": p["model"], "sku": p["asin"], "image": p["image"], "url": url}
     if p.get("verdict"):
         out["description"] = p["verdict"]
-    if isinstance(p.get("price"), (int, float)):
-        out["offers"] = {"@type": "Offer", "price": f"{p['price']:.2f}", "priceCurrency": "USD", "url": url}
     return out
 
 
