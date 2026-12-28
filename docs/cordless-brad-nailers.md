@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-brad-nailers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCN680D1 at $419.98, rated 4.7 stars from 3,453 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the DEWALT DCN680D1 at $419.98, rated 4.7 stars from 3,453 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [DEWALT DCN680D1](https://www.amazon.com/dp/B06XF8KV58?tag=toolboxtop10-20&linkCode=ll1), $419.98, 4.7 stars (3,453 reviews). The DCN680 with a battery and charger. Same 4.8-star tool as the bare version, for buyers starting on DEWALT 20V.
 - Best Budget: [WEN 20512](https://www.amazon.com/dp/B0CH3R5G59?tag=toolboxtop10-20&linkCode=ll1), $108.00, 4.2 stars (722 reviews). The cheapest real kit on the list: battery, charger, and 400 brads for $108. Fine for occasional trim work.
@@ -24,14 +24,14 @@ These are the best-selling cordless 18-gauge brad nailers on Amazon right now, s
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCN680D1](https://www.amazon.com/dp/B06XF8KV58?tag=toolboxtop10-20&linkCode=ll1) | $419.98 | 4.7 | 3453 | 97 | Best Overall |
 | 2 | [CRAFTSMAN CMCN618C1](https://www.amazon.com/dp/B07KHBZ2BP?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.6 | 3165 | 92 |  |
-| 3 | [Metabo HPT NT1850DFT](https://www.amazon.com/dp/B0BRTC5VN7?tag=toolboxtop10-20&linkCode=ll1) | $278.98 | 4.4 | 264 | 91 |  |
-| 4 | [DEWALT DCN680B](https://www.amazon.com/dp/B06XF6MZJ5?tag=toolboxtop10-20&linkCode=ll1) | $291.99 | 4.7 | 3789 | 90 |  |
+| 3 | [Metabo HPT NT1850DFT](https://www.amazon.com/dp/B0BRTC5VN7?tag=toolboxtop10-20&linkCode=ll1) | $279.80 | 4.4 | 264 | 91 |  |
+| 4 | [DEWALT DCN680B](https://www.amazon.com/dp/B06XF6MZJ5?tag=toolboxtop10-20&linkCode=ll1) | $296.89 | 4.7 | 3789 | 90 |  |
 | 5 | [SKIL NA1800B-10](https://www.amazon.com/dp/B0CRYYLPZC?tag=toolboxtop10-20&linkCode=ll1) | $138.99 | 4.6 | 241 | 89 |  |
 | 6 | [Milwaukee 2746-20](https://www.amazon.com/dp/B07VYJQ1KP?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.6 | 832 | 86 |  |
 | 7 | [WORX WX842L](https://www.amazon.com/dp/B0C9FV7SJ9?tag=toolboxtop10-20&linkCode=ll1) | $169.79 | 4.5 | 781 | 85 |  |
 | 8 | [Metabo HPT NT1850DG](https://www.amazon.com/dp/B0D19V5RTY?tag=toolboxtop10-20&linkCode=ll1) | $148.99 | 4.7 | 1048 | 84 |  |
 | 9 | [WEN 20512](https://www.amazon.com/dp/B0CH3R5G59?tag=toolboxtop10-20&linkCode=ll1) | $108.00 | 4.2 | 722 | 79 | Best Budget |
-| 10 | [RYOBI P322](https://www.amazon.com/dp/B0BXQZ1QFK?tag=toolboxtop10-20&linkCode=ll1) | $164.78 | 4.4 | 120 | 77 |  |
+| 10 | [RYOBI P322](https://www.amazon.com/dp/B0BXQZ1QFK?tag=toolboxtop10-20&linkCode=ll1) | $155.62 | 4.4 | 120 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -94,7 +94,7 @@ Review: https://toolboxtop10.com/cordless-brad-nailers.html#B07KHBZ2BP
 
 Metabo HPT 18 Gauge Brushless Cordless Brad Nailer Kit (NT1850DFT)
 
-Price $278.98, 4.4 stars from 264 Amazon reviews, score 91. 100+/mo.
+Price $279.80, 4.4 stars from 264 Amazon reviews, score 91. 100+/mo.
 
 Metabo HPT's brushless air-spring nailer: lighter and faster than the NT1850DG, with a firing-mode switch.
 
@@ -109,7 +109,7 @@ Pros:
 
 Cons:
 
-- $278.98 against $148.99 for the NT1850DG
+- $279.80 against $148.99 for the NT1850DG
 - Sold by a third-party seller (AB Promise)
 
 Specs: voltage: 18V (MultiVolt); nails: 5/8 to 2 in; battery: 2.0Ah battery + charger; mechanism: Air spring
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/cordless-brad-nailers.html#B0BRTC5VN7
 
 DEWALT DCN680B 20V MAX* XR 18 GA Cordless Brad Nailer (Tool Only)
 
-Price $291.99, 4.7 stars from 3789 Amazon reviews, score 90. 1K+/mo.
+Price $296.89, 4.7 stars from 3789 Amazon reviews, score 90. 1K+/mo.
 
 The best-selling cordless brad nailer on Amazon, with 1K+ sold last month. Buy the bare tool if you already have DEWALT 20V batteries.
 
@@ -286,7 +286,7 @@ Review: https://toolboxtop10.com/cordless-brad-nailers.html#B0CH3R5G59
 
 RYOBI P322 ONE+ HP 18V 18-Gauge Brushless Cordless AirStrike Brad Nailer (Tool Only)
 
-Price $164.78, 4.4 stars from 120 Amazon reviews, score 77. 50+/mo.
+Price $155.62, 4.4 stars from 120 Amazon reviews, score 77. 50+/mo.
 
 The brushless version of Ryobi's AirStrike nailer. Worth a look if you already own ONE+ batteries.
 

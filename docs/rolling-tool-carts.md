@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rolling-tool-carts.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 2-shelf 550 lb at $69.33, rated 4.7 stars from 633 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the VEVOR 2-shelf 550 lb at $69.33, rated 4.7 stars from 633 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [VEVOR 2-shelf 550 lb](https://www.amazon.com/dp/B0D948DG53?tag=toolboxtop10-20&linkCode=ll1), $69.33, 4.7 stars (633 reviews). A two-tray polypropylene service cart rated for 550 lbs, with a storage well in the push handle, side holes for hooks and 5-inch casters, two of them lockable swivels. Amazon sells it directly.
 - Money No Object: [Rubbermaid Commercial FG452089BLA](https://www.amazon.com/dp/B00FZ318KS?tag=toolboxtop10-20&linkCode=ll1), $174.60, 4.7 stars (1,225 reviews). The commercial-grade cart you see in warehouses and schools: structural-foam shelves, molded-in holsters, hooks and a pipe-cutting V-notch, and replacement casters sold as parts. Made in Virginia.
@@ -25,7 +25,7 @@ A tool cart is an open, rolling shelf unit you push to the job: plastic service 
 | 1 | [VEVOR 2-shelf 550 lb](https://www.amazon.com/dp/B0D948DG53?tag=toolboxtop10-20&linkCode=ll1) | $69.33 | 4.7 | 633 | 93 | Best Overall |
 | 2 | [ELAFROS UDT252-2](https://www.amazon.com/dp/B09XB5Z5QT?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.8 | 1081 | 90 |  |
 | 3 | [Rubbermaid Commercial FG452089BLA](https://www.amazon.com/dp/B00FZ318KS?tag=toolboxtop10-20&linkCode=ll1) | $174.60 | 4.7 | 1225 | 88 | Money No Object |
-| 4 | [WORKPRO 3-tier collapsible](https://www.amazon.com/dp/B0D7ZSSMK7?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.8 | 794 | 87 |  |
+| 4 | [WORKPRO 3-tier collapsible](https://www.amazon.com/dp/B0D7ZSSMK7?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.8 | 794 | 87 |  |
 | 5 | [VEVOR T271401](https://www.amazon.com/dp/B0F2MPLZFF?tag=toolboxtop10-20&linkCode=ll1) | $88.90 | 4.2 | 393 | 86 |  |
 | 6 | [AIRAJ 151515](https://www.amazon.com/dp/B0HPFNHBDZ?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.2 | 100 | 86 |  |
 | 7 | [WEN 73002](https://www.amazon.com/dp/B00H1V4EB2?tag=toolboxtop10-20&linkCode=ll1) | $79.19 | 4.7 | 4494 | 84 |  |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/rolling-tool-carts.html#B00FZ318KS
 
 WORKPRO 3-Tier Collapsible Utility Cart, 210 LBS Cart with Wheels
 
-Price $89.99, 4.8 stars from 794 Amazon reviews, score 87. 1K+/mo.
+Price $99.99, 4.8 stars from 794 Amazon reviews, score 87. 1K+/mo.
 
 A three-tray service cart that unfolds with no assembly and folds flat for storage, on four swivel casters with two brakes, rated 4.8 stars on 794 reviews.
 
@@ -337,6 +337,7 @@ Five-inch casters roll over cords, cracks and expansion joints much more easily 
 
 ## What changed
 
+- 2026-12-28: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 3-tier collapsible rose from $89.99 to $99.99.
 - 2026-12-27: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-27: Full audit. The Olympia Tools 85-188 and the Pelnuies 3-tier cart dropped out of Amazon's best-seller window; the VEVOR 2-shelf 550 lb service cart ($69.33) and the AIRAJ 3-tier steel cart with a locking drawer ($99.99) replace them.
 - 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR T271401 rose from $77.90 to $88.90.

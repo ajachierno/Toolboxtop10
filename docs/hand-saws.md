@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hand-saws.csv
 
 ## Quick answer
 
-Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,048 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,048 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.7 stars (1,048 reviews). A 10-inch double-edge pull saw with induction-hardened SK5 teeth: a coarse 7-12 TPI rip edge and an 18 TPI crosscut edge. The blade swaps out with one screw.
 - Best Budget: [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.6 stars (5,262 reviews). IRWIN's coping saw: a flat-bar frame with a 5-1/2 inch throat and a 6-1/2 inch, 17-point high-speed steel blade for tight curves and coped trim joints.
@@ -24,10 +24,10 @@ A hand saw is still the quickest way to make one cut without dragging out a powe
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.7 | 1048 | 97 | Best Overall |
-| 2 | [RUITOOL 6 in Ryoba](https://www.amazon.com/dp/B09NW2R5HQ?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.6 | 6672 | 90 |  |
+| 2 | [RUITOOL 6 in Ryoba](https://www.amazon.com/dp/B09NW2R5HQ?tag=toolboxtop10-20&linkCode=ll1) | $10.58 | 4.6 | 6672 | 90 |  |
 | 3 | [SUIZAN Ryoba 9.5 in](https://www.amazon.com/dp/B0D2QRLYBN?tag=toolboxtop10-20&linkCode=ll1) | $42.80 | 4.6 | 354 | 89 | Money No Object |
 | 4 | [IRWIN 2011201](https://www.amazon.com/dp/B000B3CSHY?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.8 | 1007 | 85 |  |
-| 5 | [JORGENSEN 15-Inch 8 TPI](https://www.amazon.com/dp/B09XWB5ZPC?tag=toolboxtop10-20&linkCode=ll1) | $22.49 | 4.8 | 419 | 85 |  |
+| 5 | [JORGENSEN 15-Inch 8 TPI](https://www.amazon.com/dp/B09XWB5ZPC?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.8 | 419 | 85 |  |
 | 6 | [SUIZAN Flush Cut 5 in](https://www.amazon.com/dp/B07T9K59D1?tag=toolboxtop10-20&linkCode=ll1) | $19.80 | 4.7 | 7241 | 84 |  |
 | 7 | [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.6 | 5262 | 82 | Best Budget |
 | 8 | [QYQRQF 14 in. Pro Hand Saw](https://www.amazon.com/dp/B093FFK927?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 1527 | 82 |  |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/hand-saws.html#B0CQSZGF35
 
 RUITOOL Japanese Hand Saw 6 Inch Double Edge Ryoba Pull Saw for Flush Cuts
 
-Price $19.99, 4.6 stars from 6672 Amazon reviews, score 90. 10K+/mo.
+Price $10.58, 4.6 stars from 6672 Amazon reviews, score 90. 10K+/mo.
 
 A 6-inch double-edge Ryoba pull saw: 14 TPI on one edge for softwood and rip cuts, 17 TPI on the other for hardwood and crosscuts. The flexible SK5 blade bends for flush cuts.
 
@@ -146,7 +146,7 @@ Review: https://toolboxtop10.com/hand-saws.html#B000B3CSHY
 
 JORGENSEN 15-Inch Hand Saw, 8 TPI Coarse Blade for Wood Cutting
 
-Price $22.49, 4.8 stars from 419 Amazon reviews, score 85. 1K+/mo.
+Price $24.99, 4.8 stars from 419 Amazon reviews, score 85. 1K+/mo.
 
 A 15-inch, 8 TPI rough-cut saw with triple-ground SK5 teeth and a Teflon-coated blade that cuts friction and buildup. A plastic edge protector comes in the box.
 
@@ -344,6 +344,7 @@ Only if you cut curves or cope trim joints. Its thin, tensioned blade turns corn
 
 ## What changed
 
+- 2026-12-28: Prices re-checked on 11 of 11 listings. Biggest price moves: the RUITOOL 6 in Ryoba dropped from $19.99 to $10.58; the JORGENSEN 15-Inch 8 TPI rose from $22.49 to $24.99.
 - 2026-12-22: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2011201 rose from $18.74 to $20.99.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the SUIZAN Ryoba 9.5 in rose from $34.24 to $42.80.

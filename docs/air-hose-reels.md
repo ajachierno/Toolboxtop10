@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/air-hose-reels.csv
 
 ## Quick answer
 
-Our top pick is the AIRZILLA ZA19-20-20 at $149.99, rated 4.7 stars from 656 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the AIRZILLA ZA19-20-20 at $149.98, rated 4.7 stars from 656 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [AIRZILLA ZA19-20-20](https://www.amazon.com/dp/B0BW5KN9KP?tag=toolboxtop10-20&linkCode=ll1), $149.99, 4.7 stars (656 reviews). A longer 65 ft hose on a heavy steel reel with an adjustable dual-arm roller guide that keeps the hose winding smoothly.
-- Best Budget: [VEVOR NT-A15](https://www.amazon.com/dp/B0C37548K6?tag=toolboxtop10-20&linkCode=ll1), $73.89, 4.4 stars (1,447 reviews). The best seller here: a steel auto-rewind reel with a 50 ft hybrid hose, a 180-degree swivel bracket and a spring guard at the hose exit, for about $75.
+- Best Overall: [AIRZILLA ZA19-20-20](https://www.amazon.com/dp/B0BW5KN9KP?tag=toolboxtop10-20&linkCode=ll1), $149.98, 4.7 stars (656 reviews). A longer 65 ft hose on a heavy steel reel with an adjustable dual-arm roller guide that keeps the hose winding smoothly.
+- Best Budget: [VEVOR NT-A15](https://www.amazon.com/dp/B0C37548K6?tag=toolboxtop10-20&linkCode=ll1), $73.90, 4.4 stars (1,447 reviews). The best seller here: a steel auto-rewind reel with a 50 ft hybrid hose, a 180-degree swivel bracket and a spring guard at the hose exit, for about $75.
 - Money No Object: [Lincoln 83753](https://www.amazon.com/dp/B000OCHEOY?tag=toolboxtop10-20&linkCode=ll1), $222.60, 4.5 stars (251 reviews). An industrial-style all-steel reel from Lincoln Industrial with a rubber hose, a five-position arm and a rating for air or water.
 - Skip: Amazon Basics Retractable Reel. A spring-retract reel sold without a hose, for about the price of reels that include one.
 
@@ -23,11 +23,11 @@ An air hose reel keeps your compressor hose off the floor and out from under you
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [AIRZILLA ZA19-20-20](https://www.amazon.com/dp/B0BW5KN9KP?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.7 | 656 | 97 | Best Overall |
+| 1 | [AIRZILLA ZA19-20-20](https://www.amazon.com/dp/B0BW5KN9KP?tag=toolboxtop10-20&linkCode=ll1) | $149.98 | 4.7 | 656 | 97 | Best Overall |
 | 2 | [Goodyear L815153G](https://www.amazon.com/dp/B01GFA35N2?tag=toolboxtop10-20&linkCode=ll1) | $133.99 | 4.6 | 1383 | 96 |  |
 | 3 | [Flexzilla L8611FZ](https://www.amazon.com/dp/B003O556QG?tag=toolboxtop10-20&linkCode=ll1) | $193.98 | 4.5 | 321 | 96 |  |
 | 4 | [Lincoln 83753](https://www.amazon.com/dp/B000OCHEOY?tag=toolboxtop10-20&linkCode=ll1) | $222.60 | 4.5 | 251 | 96 | Money No Object |
-| 5 | [VEVOR NT-A15](https://www.amazon.com/dp/B0C37548K6?tag=toolboxtop10-20&linkCode=ll1) | $73.89 | 4.4 | 1447 | 95 | Best Budget |
+| 5 | [VEVOR NT-A15](https://www.amazon.com/dp/B0C37548K6?tag=toolboxtop10-20&linkCode=ll1) | $73.90 | 4.4 | 1447 | 95 | Best Budget |
 | 6 | [Giraffe Tools TA](https://www.amazon.com/dp/B0CHB3GDSV?tag=toolboxtop10-20&linkCode=ll1) | $87.99 | 4.3 | 3175 | 94 |  |
 | 7 | [Flexzilla L8250FZ](https://www.amazon.com/dp/B007QV1RLM?tag=toolboxtop10-20&linkCode=ll1) | $97.99 | 4.4 | 1655 | 91 |  |
 | 8 | [DEWALT DXCM024-0434](https://www.amazon.com/dp/B0B9NXLKXV?tag=toolboxtop10-20&linkCode=ll1) | $96.73 | 4.0 | 327 | 87 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 AIRZILLA Premium Steel Retractable Air Hose Reel with Dual Arm, 3/8 in x 65 ft Hybrid Hose
 
-Price $149.99, 4.7 stars from 656 Amazon reviews, score 97. 600+/mo.
+Price $149.98, 4.7 stars from 656 Amazon reviews, score 97. 600+/mo.
 
 A longer 65 ft hose on a heavy steel reel with an adjustable dual-arm roller guide that keeps the hose winding smoothly.
 
@@ -141,7 +141,7 @@ Review: https://toolboxtop10.com/air-hose-reels.html#B000OCHEOY
 
 VEVOR Retractable Air Hose Reel, 3/8 in x 50 ft Hybrid Hose, 300 PSI
 
-Price $73.89, 4.4 stars from 1447 Amazon reviews, score 95. 3K+/mo.
+Price $73.90, 4.4 stars from 1447 Amazon reviews, score 95. 3K+/mo.
 
 The best seller here: a steel auto-rewind reel with a 50 ft hybrid hose, a 180-degree swivel bracket and a spring guard at the hose exit, for about $75.
 

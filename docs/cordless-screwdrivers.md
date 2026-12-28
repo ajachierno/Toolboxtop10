@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-screwdrivers.csv
 
 ## Quick answer
 
-Our top pick is the SKIL SD5619-02 at $44.99, rated 4.7 stars from 2,035 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the SKIL SD5619-02 at $44.99, rated 4.7 stars from 2,035 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [SKIL SD5619-02](https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1), $44.99, 4.7 stars (2,035 reviews). The screwdriver here with every feature we score: a head that pivots and locks at 0, 22.5 and 45 degrees, three torque settings, an LED, USB-C charging and 28 bits in a case.
 - Best Budget: [HOTO QWLSD011](https://www.amazon.com/dp/B0BLMQ8BXB?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.7 stars (3,026 reviews). The best seller on the page by far, with 40,000+ sold last month: a pen-style driver with three torque settings, a shadowless ring light and 25 hardened bits in a magnetic case. A popular gift.
@@ -27,7 +27,7 @@ A cordless screwdriver is a small, light power driver for the jobs where a drill
 | 2 | [ENERTWIST ET-CS-8](https://www.amazon.com/dp/B0812ZHY5N?tag=toolboxtop10-20&linkCode=ll1) | $39.89 | 4.3 | 5771 | 94 |  |
 | 3 | [HOTO QWLSD011](https://www.amazon.com/dp/B0BLMQ8BXB?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.7 | 3026 | 93 | Best Budget |
 | 4 | [Fanttik S1 Pro](https://www.amazon.com/dp/B0C141QZVL?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.7 | 2669 | 93 |  |
-| 5 | [WORX WX242L](https://www.amazon.com/dp/B0DV3XNC3C?tag=toolboxtop10-20&linkCode=ll1) | $41.05 | 4.5 | 3033 | 92 |  |
+| 5 | [WORX WX242L](https://www.amazon.com/dp/B0DV3XNC3C?tag=toolboxtop10-20&linkCode=ll1) | $41.00 | 4.5 | 3033 | 92 |  |
 | 6 | [Amazon Basics ASD2401-01](https://www.amazon.com/dp/B09PFCX8Q1?tag=toolboxtop10-20&linkCode=ll1) | $24.97 | 4.4 | 4956 | 91 |  |
 | 7 | [DEWALT DWHT66719](https://www.amazon.com/dp/B0DJBQ9ZBF?tag=toolboxtop10-20&linkCode=ll1) | $81.75 | 4.4 | 2567 | 91 |  |
 | 8 | [SKIL SD561201](https://www.amazon.com/dp/B07C4916LS?tag=toolboxtop10-20&linkCode=ll1) | $22.79 | 4.5 | 9126 | 86 |  |
@@ -145,7 +145,7 @@ Review: https://toolboxtop10.com/cordless-screwdrivers.html#B0C141QZVL
 
 WORX Cordless Screwdriver, 4V, 30-Piece Accessory Kit (WX242L)
 
-Price $41.05, 4.5 stars from 3033 Amazon reviews, score 92. 6K+/mo.
+Price $41.00, 4.5 stars from 3033 Amazon reviews, score 92. 6K+/mo.
 
 A 4V driver with the most torque settings among the 4V picks (seven), a magnetic quick-release chuck, a safety switch and a battery gauge, sold with 30 accessories.
 

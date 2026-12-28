@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,238 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,238 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [Greenworks 20312](https://www.amazon.com/dp/B00DRBBRU6?tag=toolboxtop10-20&linkCode=ll1), $179.99, 4.4 stars (6,238 reviews). The most-reviewed saw here with its own review count (6,238): a 16-inch brushless Greenworks with a 4.0Ah battery and automatic oiler.
 - Best Budget: [SEESII M12 Studio](https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1), $88.99, 4.5 stars (18,157 reviews). A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 18,157 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.
@@ -28,7 +28,7 @@ A cordless chainsaw starts with a trigger, needs no gas or pull cord, and is qui
 | 3 | [Husqvarna Power Axe 350i](https://www.amazon.com/dp/B0CFBJPPQ5?tag=toolboxtop10-20&linkCode=ll1) | $479.00 | 4.3 | 423 | 91 | Money No Object |
 | 4 | [EGO CS1613](https://www.amazon.com/dp/B09SBX1MW6?tag=toolboxtop10-20&linkCode=ll1) | $329.99 | 4.6 | 1021 | 90 |  |
 | 5 | [SEESII M16 Ace](https://www.amazon.com/dp/B0H9S39MHZ?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.4 | 1626 | 89 |  |
-| 6 | [CRAFTSMAN CMCCS620M1](https://www.amazon.com/dp/B07KKC6RHH?tag=toolboxtop10-20&linkCode=ll1) | $204.32 | 4.5 | 1160 | 86 |  |
+| 6 | [CRAFTSMAN CMCCS620M1](https://www.amazon.com/dp/B07KKC6RHH?tag=toolboxtop10-20&linkCode=ll1) | $204.33 | 4.5 | 1160 | 86 |  |
 | 7 | [SEESII M12 Studio](https://www.amazon.com/dp/B0FJF9NVYB?tag=toolboxtop10-20&linkCode=ll1) | $88.99 | 4.5 | 18157 | 84 | Best Budget |
 | 8 | [BLACK+DECKER LCS1020B](https://www.amazon.com/dp/B00SSLE0QS?tag=toolboxtop10-20&linkCode=ll1) | $74.79 | 4.5 | 2847 | 82 |  |
 | 9 | [WORX WG322](https://www.amazon.com/dp/B075MYLPQS?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.4 | 3940 | 78 |  |
@@ -167,7 +167,7 @@ Review: https://toolboxtop10.com/cordless-chainsaws.html#B0H9S39MHZ
 
 CRAFTSMAN V20 12-Inch Cordless Chainsaw with 4.0Ah Battery and Charger (CMCCS620M1)
 
-Price $204.32, 4.5 stars from 1160 Amazon reviews, score 86. 100+/mo.
+Price $204.33, 4.5 stars from 1160 Amazon reviews, score 86. 100+/mo.
 
 A CRAFTSMAN kit with a 4.0Ah battery, auto oiling, tool-free tensioning and a bubble level for straight cuts.
 

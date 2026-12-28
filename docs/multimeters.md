@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/multimeters.csv
 
 ## Quick answer
 
-Our top pick is the ZMIWNIED FS899L at $39.99, rated 4.4 stars from 298 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the ZMIWNIED FS899L at $39.99, rated 4.4 stars from 298 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [ZMIWNIED FS899L](https://www.amazon.com/dp/B0GRZ9ZJV8?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.4 stars (298 reviews). A 6000-count True RMS auto-ranging meter with non-contact voltage detection, a 4.8 in backlit color screen and a USB-C rechargeable battery, sold with a 20-piece lead and clip kit. It lists CAT III 1000V / CAT IV 600V ratings.
 - Best Budget: [KAIWEETS Basic DMM](https://www.amazon.com/dp/B08CX9W7G3?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.5 stars (25,729 reviews). The cheapest meter here with a CAT III 600V rating: AC/DC voltage, DC current, resistance, continuity and diodes, with double fuses, a backlight and a case.
@@ -26,7 +26,7 @@ A digital multimeter measures voltage, current, resistance and continuity, the b
 | 1 | [ZMIWNIED FS899L](https://www.amazon.com/dp/B0GRZ9ZJV8?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 298 | 95 | Best Overall |
 | 2 | [Klein Tools MM420](https://www.amazon.com/dp/B0B57PFFYX?tag=toolboxtop10-20&linkCode=ll1) | $67.51 | 4.7 | 815 | 93 |  |
 | 3 | [Crenova MS8233D](https://www.amazon.com/dp/B00KXX2OYY?tag=toolboxtop10-20&linkCode=ll1) | $21.84 | 4.6 | 9161 | 91 |  |
-| 4 | [AstroAI TRMS 6000](https://www.amazon.com/dp/B071JL6LLL?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.6 | 20484 | 85 |  |
+| 4 | [AstroAI TRMS 6000](https://www.amazon.com/dp/B071JL6LLL?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.6 | 20484 | 85 |  |
 | 5 | [Fluke 17B+](https://www.amazon.com/dp/B0779621KZ?tag=toolboxtop10-20&linkCode=ll1) | $138.39 | 4.8 | 1123 | 85 | Money No Object |
 | 6 | [Fluke 15B+](https://www.amazon.com/dp/B01IH41CUW?tag=toolboxtop10-20&linkCode=ll1) | $122.39 | 4.8 | 1057 | 85 |  |
 | 7 | [Klein Tools MM325](https://www.amazon.com/dp/B0B57L9FNL?tag=toolboxtop10-20&linkCode=ll1) | $34.97 | 4.7 | 3184 | 84 |  |
@@ -120,7 +120,7 @@ Review: https://toolboxtop10.com/multimeters.html#B00KXX2OYY
 
 AstroAI Digital Multimeter, True RMS 6000 Counts Auto-Ranging
 
-Price $34.99, 4.6 stars from 20484 Amazon reviews, score 85. 8K+/mo.
+Price $35.99, 4.6 stars from 20484 Amazon reviews, score 85. 8K+/mo.
 
 A feature-packed True RMS auto-ranging meter that adds capacitance, frequency, duty cycle and temperature, popular for automotive diagnostics.
 
@@ -135,7 +135,7 @@ Pros:
 Cons:
 
 - No CAT safety rating listed
-- $34.99
+- $35.99
 
 Specs: safety: Not listed; voltage: 1000 V DC; current: AC/DC; ranging: Auto; extras: Capacitance, frequency, duty cycle, temperature, kickstand
 

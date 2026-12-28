@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-table-saws.csv
 
 ## Quick answer
 
-Our top pick is the BOSCH GTS15-10 at $549, rated 4.8 stars from 215 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the BOSCH GTS15-10 at $549, rated 4.8 stars from 215 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [BOSCH GTS15-10](https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1), $549.00, 4.8 stars (215 reviews). The most complete feature set here: soft start, electronic speed regulation under load, a blade brake that stops in about three seconds, and Bosch's gravity-rise wheeled stand. It costs the most, and it has far fewer reviews than the DEWALT.
 - Best Budget: [SKIL TS6308-00](https://www.amazon.com/dp/B0DHS4RHR8?tag=toolboxtop10-20&linkCode=ll1), $229.00, 4.6 stars (158 reviews). The cheapest saw here with a rack and pinion fence, from a brand with a real parts and service network. At 40 lb it's the lightest name-brand saw on the list. You'll need a bench or SKIL's folding stand.
@@ -24,7 +24,7 @@ We ranked 10 corded jobsite and benchtop table saws from Amazon's table saw best
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [BOSCH GTS15-10](https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1) | $549.00 | 4.8 | 215 | 95 | Best Overall |
 | 2 | [EVOLUTION R10TBLX](https://www.amazon.com/dp/B0FKHGHLZZ?tag=toolboxtop10-20&linkCode=ll1) | $475.00 | 4.5 | 215 | 95 |  |
-| 3 | [DEWALT DWE7485WS](https://www.amazon.com/dp/B08ZH2HG6G?tag=toolboxtop10-20&linkCode=ll1) | $424.99 | 4.8 | 1109 | 92 |  |
+| 3 | [DEWALT DWE7485WS](https://www.amazon.com/dp/B08ZH2HG6G?tag=toolboxtop10-20&linkCode=ll1) | $340.00 | 4.8 | 1109 | 92 |  |
 | 4 | [DEWALT DWE7491RS](https://www.amazon.com/dp/B00F2CGXGG?tag=toolboxtop10-20&linkCode=ll1) | $699.00 | 4.7 | 5824 | 91 |  |
 | 5 | [SKILSAW SPT99-11](https://www.amazon.com/dp/B07657FP2G?tag=toolboxtop10-20&linkCode=ll1) | $648.00 | 4.6 | 1007 | 90 |  |
 | 6 | [EVOLUTION R10TS](https://www.amazon.com/dp/B0DVCZWB19?tag=toolboxtop10-20&linkCode=ll1) | $400.00 | 4.5 | 215 | 90 |  |
@@ -98,7 +98,7 @@ Review: https://toolboxtop10.com/corded-table-saws.html#B0FKHGHLZZ
 
 DEWALT Portable Table Saw with Stand, 8-1/4 inch, up to 48-Degree Angle Cuts (DWE7485WS)
 
-Price $424.99, 4.8 stars from 1109 Amazon reviews, score 92. 100+/mo.
+Price $340.00, 4.8 stars from 1109 Amazon reviews, score 92. 100+/mo.
 
 The same DWE7485 saw bundled with DEWALT's jobsite stand for about $55 more than the bare saw. If you don't already have a stand or a bench to bolt it to, this is the better buy of the two.
 
@@ -363,6 +363,7 @@ Every saw here draws 15 amps, the full rating of a standard household circuit. R
 
 ## What changed
 
+- 2026-12-28: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWE7485WS dropped from $424.99 to $340.
 - 2026-12-25: Replaced the avoid pick: the VEVOR table saw no longer has a featured seller, so the Towallmark 10-inch saw takes its place for a listing that contradicts itself. All 10 picks kept.
 - 2026-12-22: Prices re-checked on 10 of 11 listings. Biggest price moves: the Prostormer ARMPSTS02D dropped from $209.99 to $188.99.
 - 2026-12-21: Prices re-checked on 10 of 11 listings. Biggest price moves: the MarvTool MJT255VC1 dropped from $219.99 to $179.99.

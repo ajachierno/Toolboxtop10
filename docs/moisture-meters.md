@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/moisture-meters.csv
 
 ## Quick answer
 
-Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 551 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 551 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [LASELION MS03](https://www.amazon.com/dp/B0DRVF2ZXQ?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.6 stars (551 reviews). A cheap meter with both modes: pinless for finished surfaces and pins for exact readings in lumber and drywall, plus an ambient temperature readout.
 - Best Budget: [RDINSCOS MT28](https://www.amazon.com/dp/B09BJJX1B8?tag=toolboxtop10-20&linkCode=ll1), $24.65, 4.4 stars (4,115 reviews). A budget pinless meter with a built-in flashlight for crawl spaces, attics and under-sink cabinets.
@@ -31,7 +31,7 @@ A moisture meter tells you how wet wood, drywall or flooring is, to find leaks, 
 | 6 | [RDINSCOS MT28](https://www.amazon.com/dp/B09BJJX1B8?tag=toolboxtop10-20&linkCode=ll1) | $24.65 | 4.4 | 4115 | 81 | Best Budget |
 | 7 | [General Tools MM8](https://www.amazon.com/dp/B01BLXVDFA?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.4 | 920 | 81 |  |
 | 8 | [General Tools MMD4E](https://www.amazon.com/dp/B00275F5O2?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.5 | 15332 | 80 |  |
-| 9 | [RDINSCOS MT19B](https://www.amazon.com/dp/B0967ZP5B1?tag=toolboxtop10-20&linkCode=ll1) | $19.23 | 4.4 | 5868 | 80 |  |
+| 9 | [RDINSCOS MT19B](https://www.amazon.com/dp/B0967ZP5B1?tag=toolboxtop10-20&linkCode=ll1) | $19.24 | 4.4 | 5868 | 80 |  |
 | 10 | [Protimeter BLD5375](https://www.amazon.com/dp/B0DT1M5VT2?tag=toolboxtop10-20&linkCode=ll1) | $759.00 | 4.5 | 38 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -243,7 +243,7 @@ Review: https://toolboxtop10.com/moisture-meters.html#B00275F5O2
 
 RDINSCOS Replaceable Pins Moisture Meter
 
-Price $19.23, 4.4 stars from 5868 Amazon reviews, score 80. 1K+/mo.
+Price $19.24, 4.4 stars from 5868 Amazon reviews, score 80. 1K+/mo.
 
 The cheapest pin meter here, with replaceable pins, aimed at checking firewood and drywall after a leak.
 

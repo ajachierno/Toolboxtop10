@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/oscillating-spindle-sanders.csv
 
 ## Quick answer
 
-Our top pick is the WEN 6524 at $188.49, rated 4.4 stars from 1,455 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the WEN 6524 at $188.49, rated 4.4 stars from 1,455 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1), $188.49, 4.4 stars (1,455 reviews). A belt and spindle combo with a 4 x 24 in. belt, five spindle sizes from 1/2 to 2 inches and a beveling table, with onboard storage for the drums and throat plates. It has far more reviews than any other combo here.
 - Best Budget: [WEN HA5932](https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1), $55.72, 4.5 stars (1,274 reviews). The cheapest sander here and the most versatile: use it handheld on work too big to lift, or clamp it upside down to the bench, with variable speed, four spindles, clamps and an edge guide.
@@ -29,7 +29,7 @@ An oscillating spindle sander smooths curved edges (band-saw cuts, cabriole legs
 | 4 | [WEN AT6535](https://www.amazon.com/dp/B07M79PN4K?tag=toolboxtop10-20&linkCode=ll1) | $209.66 | 4.3 | 181 | 78 |  |
 | 5 | [WEN 6510T](https://www.amazon.com/dp/B07KKXNWWX?tag=toolboxtop10-20&linkCode=ll1) | $154.19 | 4.7 | 1989 | 77 |  |
 | 6 | [Triton TSPSP650](https://www.amazon.com/dp/B07TTF589H?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.2 | 64 | 70 |  |
-| 7 | [RIDGID EB4424](https://www.amazon.com/dp/B0015B9G0S?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 3.9 | 78 | 69 |  |
+| 7 | [RIDGID EB4424](https://www.amazon.com/dp/B0015B9G0S?tag=toolboxtop10-20&linkCode=ll1) | $295.40 | 3.9 | 78 | 69 |  |
 | 8 | [Woodskil Belt and spindle](https://www.amazon.com/dp/B0D89VP5KP?tag=toolboxtop10-20&linkCode=ll1) | $218.00 | 4.0 | 33 | 69 |  |
 | 9 | [Woodskil OSM-1V](https://www.amazon.com/dp/B0D89QNYVM?tag=toolboxtop10-20&linkCode=ll1) | $135.00 | 3.8 | 29 | 62 |  |
 | 10 | [JET JOSS-S](https://www.amazon.com/dp/B00XRNBYNO?tag=toolboxtop10-20&linkCode=ll1) | $2,049.00 | 4.5 | 6 | 58 |  |
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/oscillating-spindle-sanders.html#B07TTF589H
 
 RIDGID EB4424 Oscillating Edge Belt / Spindle Sander
 
-Price $299.00, 3.9 stars from 78 Amazon reviews, score 69.
+Price $295.40, 3.9 stars from 78 Amazon reviews, score 69.
 
 The classic belt-and-spindle combo, with ball bearing construction and a 5A motor, made in Taiwan.
 
@@ -210,7 +210,7 @@ Pros:
 
 Cons:
 
-- $299
+- $295.40
 - 3.9 stars, sparse listing
 
 Specs: type: Belt and spindle combo; motor: 5 A; speed: 1,725 rpm

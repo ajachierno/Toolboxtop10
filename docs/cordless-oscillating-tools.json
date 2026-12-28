@@ -30,14 +30,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-27",
-  "lead": "Our top pick is the DEWALT DCS356C1 at $158, rated 4.8 stars from 12,815 Amazon reviews (prices checked Dec 27, 2026).",
+  "as_of": "2026-12-28",
+  "lead": "Our top pick is the DEWALT DCS356C1 at $157.99, rated 4.8 stars from 12,815 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B085B253MD",
     "name": "DEWALT DCS356C1",
-    "price": 158.0,
+    "price": 157.99,
     "rating": 4.8,
     "reviews_count": 12815,
     "reason": "DEWALT's brushless DCS356 sold as a kit with one battery, a charger and blades. Three speed settings, a variable-speed trigger, an LED and DEWALT's quick-change accessory system that takes most brands' blades.",
@@ -75,7 +75,7 @@
    "name": "DEWALT 20V MAX XR Oscillating Tool Kit with Blades, 3-Speed Cordless Brushless Multitool, Up to 20,000 OPM, LED Light, Battery and Charger (DCS356C1)",
    "brand": "DEWALT",
    "model": "DCS356C1",
-   "price": 158.0,
+   "price": 157.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 12815,
@@ -245,7 +245,7 @@
    "name": "DEWALT DCS356B 20V MAX XR Brushless Oscillating Tool (tool only)",
    "brand": "DEWALT",
    "model": "DCS356B",
-   "price": 91.0,
+   "price": 90.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 14672,
@@ -372,7 +372,7 @@
    "name": "CRAFTSMAN V20 CMCE500B Oscillating Tool (tool only)",
    "brand": "CRAFTSMAN",
    "model": "CMCE500B",
-   "price": 66.0,
+   "price": 68.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 602,
@@ -414,7 +414,7 @@
    "name": "Milwaukee 2626-20 M18 Cordless Multi-Tool (tool only)",
    "brand": "Milwaukee",
    "model": "2626-20",
-   "price": 130.52,
+   "price": 128.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 5761,
@@ -457,7 +457,7 @@
    "name": "RYOBI ONE+ 18V Cordless Oscillating Multi-Tool (tool only)",
    "brand": "RYOBI",
    "model": "PCL430B",
-   "price": 47.0,
+   "price": 53.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1847,
@@ -540,6 +540,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-28",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI PCL430B rose from $47 to $53.99."
+  },
   {
    "date": "2026-12-27",
    "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI PCL430B dropped from $57.62 to $47."

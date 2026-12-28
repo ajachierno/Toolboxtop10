@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rechargeable-work-lights.csv
 
 ## Quick answer
 
-Our top pick is the HOTLIGH 1200 lm at $39.99, rated 4.7 stars from 2,927 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the HOTLIGH 1200 lm at $39.99, rated 4.7 stars from 2,927 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [HOTLIGH 1200 lm](https://www.amazon.com/dp/B0CC51Q3K2?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.7 stars (2,927 reviews). A machined-aluminum magnetic light with a 5,000 mAh USB-C battery, three light sources and a head that rotates 360° vertically and 180° sideways.
 - Money No Object: [Klein Tools 56416](https://www.amazon.com/dp/B0DSQ5DYBR?tag=toolboxtop10-20&linkCode=ll1), $59.98, 4.5 stars (135 reviews). Klein's MODbox area light with FL1-rated output (1,000 lumens for 9 hours on high), a 360° head, a pivoting kickstand, magnets, hooks and USB-C charging.
@@ -28,10 +28,10 @@ A rechargeable work light puts bright light exactly where you're working (under 
 | 4 | [DEWALT DCL050](https://www.amazon.com/dp/B00KWRM78E?tag=toolboxtop10-20&linkCode=ll1) | $49.90 | 4.8 | 13839 | 83 |  |
 | 5 | [DEWALT DCL040](https://www.amazon.com/dp/B0052MILZM?tag=toolboxtop10-20&linkCode=ll1) | $44.95 | 4.8 | 11373 | 83 |  |
 | 6 | [Klein Tools 56416](https://www.amazon.com/dp/B0DSQ5DYBR?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.5 | 135 | 83 | Money No Object |
-| 7 | [Ruboliy WL02](https://www.amazon.com/dp/B0FR8D6RBZ?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.6 | 474 | 82 |  |
+| 7 | [Ruboliy WL02](https://www.amazon.com/dp/B0FR8D6RBZ?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.6 | 474 | 82 |  |
 | 8 | [Samyoung 2400 lm](https://www.amazon.com/dp/B0DD437BRD?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.4 | 636 | 81 |  |
 | 9 | [TRESDA 7000 lm](https://www.amazon.com/dp/B086QSKL4J?tag=toolboxtop10-20&linkCode=ll1) | $55.99 | 4.4 | 1043 | 80 |  |
-| 10 | [PARTPHONER Cordless tripod](https://www.amazon.com/dp/B0BHN322QV?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.6 | 721 | 76 |  |
+| 10 | [PARTPHONER Cordless tripod](https://www.amazon.com/dp/B0BHN322QV?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 721 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/rechargeable-work-lights.html#B0DSQ5DYBR
 
 Ruboliy 6-Pack Magnetic Rechargeable LED Work Light/Flashlight for Mechanics (WL02)
 
-Price $42.99, 4.6 stars from 474 Amazon reviews, score 82. 2K+/mo.
+Price $35.99, 4.6 stars from 474 Amazon reviews, score 82. 2K+/mo.
 
 Six magnetic COB lights for about $6 each, so every toolbox, car and drawer gets one.
 
@@ -203,7 +203,7 @@ Best for: Shops and fleets that lose lights.
 
 Pros:
 
-- 6 lights for $42.99
+- 6 lights for $35.99
 - 4.6 stars
 - Magnet and hook
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/rechargeable-work-lights.html#B086QSKL4J
 
 PARTPHONER Rechargeable LED Work Light with Stand, 67" Cordless, 8Ah Battery, 500/1500/2500 Lumen
 
-Price $62.99, 4.6 stars from 721 Amazon reviews, score 76. 500+/mo.
+Price $59.99, 4.6 stars from 721 Amazon reviews, score 76. 500+/mo.
 
 A cordless tripod light: three adjustable heads on a 67-inch aluminum tripod, three brightness levels, warm or daylight color and an 8 Ah battery, with a carry bag.
 
@@ -288,7 +288,7 @@ Pros:
 Cons:
 
 - 2,500 lumens max
-- $62.99
+- $59.99
 
 Specs: lumens: 500 / 1,500 / 2,500; battery: 8 Ah; mount: 67-in telescoping tripod; style: 3-head tripod; extras: 4000/6500K, dimmable, carry bag
 
@@ -335,6 +335,7 @@ Runtime drops sharply on high. Pocket lights run 2-4 hours on high; tool-battery
 
 ## What changed
 
+- 2026-12-28: Prices re-checked on 10 of 11 listings. Biggest price moves: the Ruboliy WL02 dropped from $42.99 to $35.99.
 - 2026-12-27: Prices re-checked on 10 of 11 listings. Biggest price moves: the Ruboliy WL02 rose from $35.99 to $42.99.
 - 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEWALT DCL040 dropped from $48.95 to $44.99.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the DEWALT DCL040 rose from $38.85 to $48.95.

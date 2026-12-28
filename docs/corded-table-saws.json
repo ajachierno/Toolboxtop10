@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-27",
-  "lead": "Our top pick is the BOSCH GTS15-10 at $549, rated 4.8 stars from 215 Amazon reviews (prices checked Dec 27, 2026).",
+  "as_of": "2026-12-28",
+  "lead": "Our top pick is the BOSCH GTS15-10 at $549, rated 4.8 stars from 215 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -169,7 +169,7 @@
    "name": "DEWALT Portable Table Saw with Stand, 8-1/4 inch, up to 48-Degree Angle Cuts (DWE7485WS)",
    "brand": "DEWALT",
    "model": "DWE7485WS",
-   "price": 424.99,
+   "price": 340.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1109,
@@ -583,6 +583,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-28",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWE7485WS dropped from $424.99 to $340."
+  },
   {
    "date": "2026-12-25",
    "note": "Replaced the avoid pick: the VEVOR table saw no longer has a featured seller, so the Towallmark 10-inch saw takes its place for a listing that contradicts itself. All 10 picks kept."

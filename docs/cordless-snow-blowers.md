@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-snow-blowers.csv
 
 ## Quick answer
 
-Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,169 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the VOLTASK CSS004-160ARO at $206.99, rated 4.3 stars from 1,169 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [VOLTASK CSS004-160ARO](https://www.amazon.com/dp/B0HJ1C59F9?tag=toolboxtop10-20&linkCode=ll1), $206.99, 4.3 stars (1,169 reviews). A powered shovel that rolls on small wheels and runs two 24V packs as 48V. It's wider than the usual 12-13 in shovel, and it's Amazon's Choice for cordless snow blowers.
 - Best Budget: [Vibekio CSS012-120](https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.4 stars (407 reviews). The cheapest kit on the list: an 11.5 lb brushless shovel with a 4.0Ah battery that charges in about 1.5 hours.
@@ -24,7 +24,7 @@ Battery snow removal splits into two kinds of tool. Powered snow shovels (12-16 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [VOLTASK CSS004-160ARO](https://www.amazon.com/dp/B0HJ1C59F9?tag=toolboxtop10-20&linkCode=ll1) | $206.99 | 4.3 | 1169 | 94 | Best Overall |
-| 2 | [STEELITE AZDG851](https://www.amazon.com/dp/B0HHQJ586V?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.5 | 53 | 91 |  |
+| 2 | [STEELITE AZDG851](https://www.amazon.com/dp/B0HHQJ586V?tag=toolboxtop10-20&linkCode=ll1) | $209.99 | 4.5 | 53 | 91 |  |
 | 3 | [WORX WG461](https://www.amazon.com/dp/B0GYDZVVJF?tag=toolboxtop10-20&linkCode=ll1) | $369.99 | 4.4 | 36 | 88 |  |
 | 4 | [EGO SNT2416](https://www.amazon.com/dp/B0CHLRYPK1?tag=toolboxtop10-20&linkCode=ll1) | $1,979.00 | 4.5 | 92 | 86 | Money No Object |
 | 5 | [Vibekio CSS012-120](https://www.amazon.com/dp/B0HKW8FWSS?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 407 | 85 | Best Budget |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-snow-blowers.html#B0HJ1C59F9
 
 STEELITE 40V (2 x 20V) 20-Inch Cordless Snow Blower with 2 x 4.0Ah Batteries and Chargers, Brushless Motor
 
-Price $229.99, 4.5 stars from 53 Amazon reviews, score 91. 700+/mo.
+Price $209.99, 4.5 stars from 53 Amazon reviews, score 91. 700+/mo.
 
 A 26 lb walk-behind blower with a 20-inch path, a brushless motor and two 20V 4.0Ah batteries in the box. It lists a 12-inch intake depth, a 25 ft throw and a 180-degree chute.
 
@@ -336,6 +336,7 @@ Width is the path cut in one pass. Depth is the deepest snow the intake handles.
 
 ## What changed
 
+- 2026-12-28: Prices re-checked on 10 of 11 listings. Biggest price moves: the STEELITE AZDG851 dropped from $229.99 to $209.99.
 - 2026-12-27: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-27: Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG461 dropped from $419.99 to $369.99.
 - 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the Vibekio CSS012-120 dropped from $159.99 to $99.99; the WORX WG461 rose from $369.99 to $419.99.

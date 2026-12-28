@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wood-chisel-sets.csv
 
 ## Quick answer
 
-Our top pick is the ENERTWIST ET-WCS-13 at $40.84, rated 4.7 stars from 456 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the ENERTWIST ET-WCS-13 at $40.84, rated 4.7 stars from 456 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [ENERTWIST ET-WCS-13](https://www.amazon.com/dp/B08LGFVNSC?tag=toolboxtop10-20&linkCode=ll1), $40.84, 4.7 stars (456 reviews). Eight chisels from 1/4 to 1-1/2 inches, the most sizes here, with strike caps, a sharpening stone, a honing guide and a hard case.
 - Best Budget: [HURRICANE HK-BBPR-ZWV0](https://www.amazon.com/dp/B07GGYNHSQ?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.7 stars (7,110 reviews). The best-selling chisel set here: four CR-V bevel-edge chisels in the four sizes most people use, with blade guards, for about $13.
@@ -24,15 +24,15 @@ A good set of chisels fits hinges, cleans out joints and pares wood to a line. W
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [ENERTWIST ET-WCS-13](https://www.amazon.com/dp/B08LGFVNSC?tag=toolboxtop10-20&linkCode=ll1) | $40.84 | 4.7 | 456 | 97 | Best Overall |
-| 2 | [WORKPRO W043013AR](https://www.amazon.com/dp/B0DPY6TRFZ?tag=toolboxtop10-20&linkCode=ll1) | $28.82 | 4.6 | 273 | 96 |  |
+| 2 | [WORKPRO W043013AR](https://www.amazon.com/dp/B0DPY6TRFZ?tag=toolboxtop10-20&linkCode=ll1) | $28.91 | 4.6 | 273 | 96 |  |
 | 3 | [Amazon Basics DS-CHAMZ004](https://www.amazon.com/dp/B07V8X5W5R?tag=toolboxtop10-20&linkCode=ll1) | $25.56 | 4.7 | 8270 | 92 |  |
-| 4 | [DEWALT DWHT16862](https://www.amazon.com/dp/B085G4WXP1?tag=toolboxtop10-20&linkCode=ll1) | $16.49 | 4.8 | 1156 | 87 |  |
+| 4 | [DEWALT DWHT16862](https://www.amazon.com/dp/B085G4WXP1?tag=toolboxtop10-20&linkCode=ll1) | $16.50 | 4.8 | 1156 | 87 |  |
 | 5 | [IRWIN 1768781](https://www.amazon.com/dp/B003M68TY8?tag=toolboxtop10-20&linkCode=ll1) | $29.75 | 4.8 | 673 | 87 |  |
-| 6 | [EZARC 812295](https://www.amazon.com/dp/B07M87G655?tag=toolboxtop10-20&linkCode=ll1) | $43.97 | 4.6 | 928 | 86 |  |
+| 6 | [EZARC 812295](https://www.amazon.com/dp/B07M87G655?tag=toolboxtop10-20&linkCode=ll1) | $39.57 | 4.6 | 928 | 86 |  |
 | 7 | [Narex 853053](https://www.amazon.com/dp/B0165WKKY2?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 698 | 86 | Money No Object |
-| 8 | [Narex 863010](https://www.amazon.com/dp/B00GPC74ZQ?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.8 | 982 | 78 |  |
+| 8 | [Narex 863010](https://www.amazon.com/dp/B00GPC74ZQ?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.8 | 982 | 78 |  |
 | 9 | [HURRICANE HK-BBPR-ZWV0](https://www.amazon.com/dp/B07GGYNHSQ?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.7 | 7110 | 77 | Best Budget |
-| 10 | [GREBSTK 4-piece](https://www.amazon.com/dp/B07WPHDX7L?tag=toolboxtop10-20&linkCode=ll1) | $13.77 | 4.6 | 7993 | 76 |  |
+| 10 | [GREBSTK 4-piece](https://www.amazon.com/dp/B07WPHDX7L?tag=toolboxtop10-20&linkCode=ll1) | $13.95 | 4.6 | 7993 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/wood-chisel-sets.html#B08LGFVNSC
 
 WORKPRO 10-Piece Wood Chisel Set with Sharpening Stone, Honing Guide and Case (W043013AR)
 
-Price $28.82, 4.6 stars from 273 Amazon reviews, score 96. 800+/mo.
+Price $28.91, 4.6 stars from 273 Amazon reviews, score 96. 800+/mo.
 
 Six chisels with strike caps, a two-sided stone, a honing guide and a case, the most complete kit here for under $30.
 
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/wood-chisel-sets.html#B07V8X5W5R
 
 DEWALT Pro Wood Chisel Set, 3-Piece (DWHT16862)
 
-Price $16.49, 4.8 stars from 1156 Amazon reviews, score 87. 2K+/mo.
+Price $16.50, 4.8 stars from 1156 Amazon reviews, score 87. 2K+/mo.
 
 Three DEWALT chisels with a thick metal strike cap for hammer work and a folding wallet, rated 4.8 stars.
 
@@ -166,7 +166,7 @@ Review: https://toolboxtop10.com/wood-chisel-sets.html#B003M68TY8
 
 EZARC 6-Piece Wood Chisel Set, 1/4 to 1 Inch CR-V Chisels with Wooden Case (812295)
 
-Price $43.97, 4.6 stars from 928 Amazon reviews, score 86. 700+/mo.
+Price $39.57, 4.6 stars from 928 Amazon reviews, score 86. 700+/mo.
 
 Six CR-V chisels hardened to HRC 60 with beech handles in a wooden case.
 
@@ -217,7 +217,7 @@ Review: https://toolboxtop10.com/wood-chisel-sets.html#B0165WKKY2
 
 Narex Bevel Edge Chisel Set with Wooden Handles, 4 pcs (863010)
 
-Price $47.99, 4.8 stars from 982 Amazon reviews, score 78. 400+/mo.
+Price $49.99, 4.8 stars from 982 Amazon reviews, score 78. 400+/mo.
 
 Four Narex bevel-edge chisels in Rc 59 chrome-manganese steel with oval wood handles.
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/wood-chisel-sets.html#B07GGYNHSQ
 
 GREBSTK 4-Piece Wood Chisel Set, CR-V Steel Bevel Edge
 
-Price $13.77, 4.6 stars from 7993 Amazon reviews, score 76. 1K+/mo.
+Price $13.95, 4.6 stars from 7993 Amazon reviews, score 76. 1K+/mo.
 
 Four CR-V chisels with beech handles and a factory-honed 25-degree bevel, with 7,993 reviews.
 
@@ -330,6 +330,7 @@ Use a wooden or rubber mallet on wood handles. Chisels with a steel strike cap c
 
 ## What changed
 
+- 2026-12-28: Prices re-checked on 10 of 11 listings. Biggest price moves: the EZARC 812295 dropped from $43.97 to $39.57.
 - 2026-12-26: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the IRWIN 1768781 rose from $25.99 to $29.75.
 - 2026-12-22: Prices re-checked on 10 of 11 listings. Biggest price moves: the HURRICANE HK-BBPR-ZWV0 rose from $11.54 to $13.99.

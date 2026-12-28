@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/roofing-nailers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH RN46-1 at $199, rated 4.6 stars from 2,477 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the BOSTITCH RN46-1 at $199, rated 4.6 stars from 2,477 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [BOSTITCH RN46-1](https://www.amazon.com/dp/B0000AMK5F?tag=toolboxtop10-20&linkCode=ll1), $199.00, 4.6 stars (2,477 reviews). The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,477 reviews.
 - Best Budget: [HBT HBCN45P](https://www.amazon.com/dp/B07BHRCX9M?tag=toolboxtop10-20&linkCode=ll1), $95.20, 4.5 stars (233 reviews). A magnesium-bodied budget nailer with a selectable trigger, tool-free depth and a shingle guide, rated 4.5 stars.
-- Money No Object: [DEWALT DCN45RND1](https://www.amazon.com/dp/B088Y413MP?tag=toolboxtop10-20&linkCode=ll1), $374.93, 4.4 stars (221 reviews). DEWALT's cordless roofing nailer kit, with no compressor or hose to drag across the roof. The listing gives almost no detail.
+- Money No Object: [DEWALT DCN45RND1](https://www.amazon.com/dp/B088Y413MP?tag=toolboxtop10-20&linkCode=ll1), $373.47, 4.4 stars (221 reviews). DEWALT's cordless roofing nailer kit, with no compressor or hose to drag across the roof. The listing gives almost no detail.
 - Skip: UPWOOD CN55. A coil nailer built for pallets and fencing that shows up in roofing searches, with an exaggerated speed claim.
 
 A coil roofing nailer drives shingle nails fast and to a consistent depth, which matters for a roof that keeps water out. We ranked 10 best-sellers from BOSTITCH, Metabo HPT, DEWALT, WEN and value brands on rating, review volume and features (depth adjustment, a selectable trigger, a shingle guide, dry-fire lockout and carbide nose inserts).
@@ -29,10 +29,10 @@ A coil roofing nailer drives shingle nails fast and to a consistent depth, which
 | 4 | [WEN 61783](https://www.amazon.com/dp/B07M79PN4H?tag=toolboxtop10-20&linkCode=ll1) | $126.66 | 4.4 | 1039 | 85 |  |
 | 5 | [BOSTITCH BRN175A](https://www.amazon.com/dp/B07C4G5TCR?tag=toolboxtop10-20&linkCode=ll1) | $256.68 | 4.3 | 477 | 83 |  |
 | 6 | [Metabo HPT NV45AB2](https://www.amazon.com/dp/B07MLFZYZN?tag=toolboxtop10-20&linkCode=ll1) | $259.00 | 4.6 | 2021 | 82 |  |
-| 7 | [AEROPRO CN45RC](https://www.amazon.com/dp/B09ZY4SY5L?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 181 | 81 |  |
+| 7 | [AEROPRO CN45RC](https://www.amazon.com/dp/B09ZY4SY5L?tag=toolboxtop10-20&linkCode=ll1) | $198.99 | 4.5 | 181 | 81 |  |
 | 8 | [toolant TA01105](https://www.amazon.com/dp/B0FBWLY5VL?tag=toolboxtop10-20&linkCode=ll1) | $206.99 | 4.5 | 212 | 76 |  |
 | 9 | [AeroPro CN45RN](https://www.amazon.com/dp/B072FGQG6T?tag=toolboxtop10-20&linkCode=ll1) | $199.95 | 4.4 | 610 | 75 |  |
-| 10 | [DEWALT DCN45RND1](https://www.amazon.com/dp/B088Y413MP?tag=toolboxtop10-20&linkCode=ll1) | $374.93 | 4.4 | 221 | 75 | Money No Object |
+| 10 | [DEWALT DCN45RND1](https://www.amazon.com/dp/B088Y413MP?tag=toolboxtop10-20&linkCode=ll1) | $373.47 | 4.4 | 221 | 75 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -189,7 +189,7 @@ Review: https://toolboxtop10.com/roofing-nailers.html#B07MLFZYZN
 
 AEROPRO 15 Degree Coil Roofing Nailer, 3/4 to 1-3/4 Inch (CN45RC)
 
-Price $199.99, 4.5 stars from 181 Amazon reviews, score 81. 100+/mo.
+Price $198.99, 4.5 stars from 181 Amazon reviews, score 81. 100+/mo.
 
 A 5.5 lb roofing nailer with tool-less depth adjustment and a 120-nail magazine, rated 4.5 stars.
 
@@ -264,7 +264,7 @@ Review: https://toolboxtop10.com/roofing-nailers.html#B072FGQG6T
 
 DEWALT DCN45RND1 20V MAX Cordless 15 Degree Coil Roofing Nailer Kit
 
-Price $374.93, 4.4 stars from 221 Amazon reviews, score 75. 50+/mo.
+Price $373.47, 4.4 stars from 221 Amazon reviews, score 75. 50+/mo.
 
 DEWALT's cordless roofing nailer kit, with no compressor or hose to drag across the roof. The listing gives almost no detail.
 

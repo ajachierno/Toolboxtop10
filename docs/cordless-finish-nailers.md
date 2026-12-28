@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-finish-nailers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCN660D1 at $414.95, rated 4.7 stars from 845 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the DEWALT DCN660D1 at $414.95, rated 4.7 stars from 845 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1), $414.95, 4.7 stars (845 reviews). The DCN660 as a kit with a 2.0Ah battery, charger and box: the highest-rated cordless finish nailer here.
 - Best Budget: [CRAFTSMAN CMCN616B](https://www.amazon.com/dp/B09NC27Q8B?tag=toolboxtop10-20&linkCode=ll1), $149.00, 4.4 stars (241 reviews). A V20 16-gauge for about $150 less than DEWALT's, with tool-free jam and stall settings and a 3-year warranty, rated for up to 375 nails per charge.
@@ -24,7 +24,7 @@ A cordless finish nailer drives 15 or 16-gauge trim nails with no compressor, ho
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1) | $414.95 | 4.7 | 845 | 93 | Best Overall |
 | 2 | [DEWALT DCN660B](https://www.amazon.com/dp/B0195KBAVI?tag=toolboxtop10-20&linkCode=ll1) | $369.95 | 4.6 | 1920 | 88 |  |
-| 3 | [DEWALT DCN650B](https://www.amazon.com/dp/B073GVKSM3?tag=toolboxtop10-20&linkCode=ll1) | $314.00 | 4.5 | 864 | 88 |  |
+| 3 | [DEWALT DCN650B](https://www.amazon.com/dp/B073GVKSM3?tag=toolboxtop10-20&linkCode=ll1) | $311.19 | 4.5 | 864 | 88 |  |
 | 4 | [DEWALT DCN662B](https://www.amazon.com/dp/B07K75LZKX?tag=toolboxtop10-20&linkCode=ll1) | $329.00 | 4.6 | 338 | 88 |  |
 | 5 | [Metabo HPT NT1865DAA](https://www.amazon.com/dp/B0DWZ5WT5W?tag=toolboxtop10-20&linkCode=ll1) | $399.00 | 4.4 | 60 | 87 |  |
 | 6 | [Metabo HPT NT1865DMST](https://www.amazon.com/dp/B0BTTYJWF3?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.6 | 40 | 86 |  |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/cordless-finish-nailers.html#B0195KBAVI
 
 DEWALT 20V MAX XR Cordless 15-Gauge Angled Finish Nailer, Tool Only (DCN650B)
 
-Price $314.00, 4.5 stars from 864 Amazon reviews, score 88. 300+/mo.
+Price $311.19, 4.5 stars from 864 Amazon reviews, score 88. 300+/mo.
 
 DEWALT's 15-gauge for crown, casing and hardwood flooring, with a micro nose for seeing where the nail goes.
 

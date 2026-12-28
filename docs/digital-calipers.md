@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/digital-calipers.csv
 
 ## Quick answer
 
-Our top pick is the VINCA DCLA-0605 at $21.45, rated 4.6 stars from 8,906 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the VINCA DCLA-0605 at $21.45, rated 4.6 stars from 8,906 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [VINCA DCLA-0605](https://www.amazon.com/dp/B017KUC6XQ?tag=toolboxtop10-20&linkCode=ll1), $21.45, 4.6 stars (8,906 reviews). The best value here: stainless steel with a glass scale, IP54 sealing, fraction readout and an RS232 data port, for about $21.
 - Best Budget: [Adoric 0-6 in](https://www.amazon.com/dp/B07DFFYCXS?tag=toolboxtop10-20&linkCode=ll1), $9.49, 4.5 stars (38,443 reviews). The most-reviewed caliper here, for under $10, and fine for rough household measuring. It's plastic and reads only to ±0.01 inch, ten times coarser than a steel caliper.
@@ -26,7 +26,7 @@ A digital caliper measures outside, inside, depth and step dimensions to a thous
 | 1 | [VINCA DCLA-0605](https://www.amazon.com/dp/B017KUC6XQ?tag=toolboxtop10-20&linkCode=ll1) | $21.45 | 4.6 | 8906 | 96 | Best Overall |
 | 2 | [iGaging IP54 0-6 in](https://www.amazon.com/dp/B001AQEZ2W?tag=toolboxtop10-20&linkCode=ll1) | $37.99 | 4.6 | 3370 | 92 |  |
 | 3 | [iGAGING Absolute Origin](https://www.amazon.com/dp/B00INL0BTS?tag=toolboxtop10-20&linkCode=ll1) | $47.77 | 4.5 | 1920 | 92 |  |
-| 4 | [General Tools 147](https://www.amazon.com/dp/B000UCIGCW?tag=toolboxtop10-20&linkCode=ll1) | $37.39 | 4.7 | 907 | 88 |  |
+| 4 | [General Tools 147](https://www.amazon.com/dp/B000UCIGCW?tag=toolboxtop10-20&linkCode=ll1) | $36.18 | 4.7 | 907 | 88 |  |
 | 5 | [Kynup 170](https://www.amazon.com/dp/B07X8JQ8L5?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.6 | 12231 | 87 |  |
 | 6 | [NEIKO 01407A](https://www.amazon.com/dp/B000GSLKIW?tag=toolboxtop10-20&linkCode=ll1) | $27.99 | 4.4 | 23257 | 86 |  |
 | 7 | [Jiavarry 6 in](https://www.amazon.com/dp/B08Y8M54M9?tag=toolboxtop10-20&linkCode=ll1) | $19.98 | 4.5 | 10056 | 86 |  |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/digital-calipers.html#B00INL0BTS
 
 General Tools Digital Caliper #147, 6", Stainless Steel
 
-Price $37.39, 4.7 stars from 907 Amazon reviews, score 88. 200+/mo.
+Price $36.18, 4.7 stars from 907 Amazon reviews, score 88. 200+/mo.
 
 The highest-rated caliper here: stainless steel with non-marring carbon fiber, an extra-large display and three modes, from a long-established precision tool maker.
 
@@ -133,7 +133,7 @@ Pros:
 Cons:
 
 - No IP rating
-- $37.39
+- $36.18
 
 Specs: body: Stainless steel and carbon fiber; accuracy: ±0.001 in / 0.02 mm; modes: 3 modes; extras: Extra-large LCD, auto power off
 

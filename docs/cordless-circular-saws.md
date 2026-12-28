@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-circular-saws.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO Mini 20V at $109.99, rated 4.6 stars from 687 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the WORKPRO Mini 20V at $109.99, rated 4.6 stars from 687 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [WORKPRO Mini 20V](https://www.amazon.com/dp/B0C27CF6JC?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.6 stars (687 reviews). A one-handed mini saw that ships with a big 4.0Ah battery. Great for plywood, laminate, and paneling in tight spots — just not deep enough for framing lumber.
 - Best Budget: [GALAX PRO Mini 20V](https://www.amazon.com/dp/B07V2919RV?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.2 stars (2,532 reviews). A cheap mini saw that comes with a battery and two blades. Handy one-handed for plywood, PVC, and flooring — know the limit: a 4-1/2" blade won't cut through a 2x4 in one pass.
-- Money No Object: [DEWALT DCS590B](https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1), $193.80, 4.4 stars (519 reviews). The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)
+- Money No Object: [DEWALT DCS590B](https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1), $201.34, 4.4 stars (519 reviews). The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)
 - Skip: Bigheimer 4" 2-in-1. This isn't a circular saw — it's a 4-inch angle grinder with a saw guard bolted on. It cuts 5/8 of an inch deep and spins at grinder speed. Wrong, and genuinely unsafe, for the work a circular saw does.
 
 A cordless circular saw trades a little sustained power for the freedom to cut anywhere — up a ladder, out in the yard, on a job site with no outlet. The catch is the battery: most of the best cordless saws sell as a bare tool (no battery or charger), which is a bargain if you already own that brand's packs and a trap if you don't. Each pick below says whether it's a bare tool or a ready-to-use kit, and which battery platform it rides. Want the most power for the least money? See the corded list.
@@ -24,15 +24,15 @@ A cordless circular saw trades a little sustained power for the freedom to cut a
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [WORKPRO Mini 20V](https://www.amazon.com/dp/B0C27CF6JC?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 687 | 89 | Best Overall |
-| 2 | [DEWALT DCS590B](https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1) | $193.80 | 4.4 | 519 | 86 | Money No Object |
+| 2 | [DEWALT DCS590B](https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1) | $201.34 | 4.4 | 519 | 86 | Money No Object |
 | 3 | [DEKOPRO 20V](https://www.amazon.com/dp/B0DLG2C7SG?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.6 | 334 | 86 |  |
 | 4 | [GALAX PRO Mini 20V](https://www.amazon.com/dp/B07V2919RV?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.2 | 2532 | 85 | Best Budget |
-| 5 | [Extbtfor 97630L](https://www.amazon.com/dp/B0FT7MHLV3?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.2 | 244 | 85 |  |
+| 5 | [Extbtfor 97630L](https://www.amazon.com/dp/B0FT7MHLV3?tag=toolboxtop10-20&linkCode=ll1) | $56.22 | 4.2 | 244 | 85 |  |
 | 6 | [WORX WX526L](https://www.amazon.com/dp/B0DLB75JLR?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.5 | 123 | 85 |  |
 | 7 | [DEWALT DCS391B](https://www.amazon.com/dp/B007NVSTO8?tag=toolboxtop10-20&linkCode=ll1) | $113.00 | 4.6 | 11395 | 84 |  |
-| 8 | [RYOBI P505](https://www.amazon.com/dp/B01GUM6YQU?tag=toolboxtop10-20&linkCode=ll1) | $42.98 | 4.6 | 3576 | 84 |  |
-| 9 | [Milwaukee 2630-20](https://www.amazon.com/dp/B005UQNS3U?tag=toolboxtop10-20&linkCode=ll1) | $132.00 | 4.6 | 1739 | 84 |  |
-| 10 | [CRAFTSMAN CMCS551B](https://www.amazon.com/dp/B0B9HPSB27?tag=toolboxtop10-20&linkCode=ll1) | $137.87 | 4.5 | 433 | 83 |  |
+| 8 | [RYOBI P505](https://www.amazon.com/dp/B01GUM6YQU?tag=toolboxtop10-20&linkCode=ll1) | $42.63 | 4.6 | 3576 | 84 |  |
+| 9 | [Milwaukee 2630-20](https://www.amazon.com/dp/B005UQNS3U?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.6 | 1739 | 84 |  |
+| 10 | [CRAFTSMAN CMCS551B](https://www.amazon.com/dp/B0B9HPSB27?tag=toolboxtop10-20&linkCode=ll1) | $135.00 | 4.5 | 433 | 83 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-circular-saws.html#B0C27CF6JC
 
 DEWALT DCS590B 20V MAX XR Brushless 7-1/4" Saw (tool only)
 
-Price $193.80, 4.4 stars from 519 Amazon reviews, score 86. 2K+/mo.
+Price $201.34, 4.4 stars from 519 Amazon reviews, score 86. 2K+/mo.
 
 The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/cordless-circular-saws.html#B07V2919RV
 
 Extbtfor 20V Cordless Mini Circular Saw with 2.0Ah Battery, Charger, Laser Guide, 3 Blades, 45° Bevel (97630L)
 
-Price $59.99, 4.2 stars from 244 Amazon reviews, score 85. 400+/mo.
+Price $56.22, 4.2 stars from 244 Amazon reviews, score 85. 400+/mo.
 
 A 4-pound mini saw kit with a 2.0Ah battery, charger, laser guide, rip guide and three blades. It cuts 1-11/16 in deep at 90°, enough for plywood, paneling and trim.
 
@@ -152,7 +152,7 @@ Best for: Light cuts in plywood, paneling and trim, one-handed.
 
 Pros:
 
-- Battery, charger and three blades for $59.99
+- Battery, charger and three blades for $56.22
 - Laser guide and rip guide included
 - 500+ bought last month
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/cordless-circular-saws.html#B007NVSTO8
 
 RYOBI ONE+ P505 18V 5-1/2" Circular Saw (tool only)
 
-Price $42.98, 4.6 stars from 3576 Amazon reviews, score 84. 300+/mo.
+Price $42.63, 4.6 stars from 3576 Amazon reviews, score 84. 300+/mo.
 
 The cheapest way into a cordless saw — if you're on RYOBI ONE+. The 5-1/2" blade is light and handy for plywood, trim, and breaking down sheet goods. A bare tool, so grab a ONE+ battery.
 
@@ -249,7 +249,7 @@ Review: https://toolboxtop10.com/cordless-circular-saws.html#B01GUM6YQU
 
 Milwaukee M18 2630-20 6-1/2" Circular Saw (tool only)
 
-Price $132.00, 4.6 stars from 1739 Amazon reviews, score 84. 200+/mo.
+Price $149.00, 4.6 stars from 1739 Amazon reviews, score 84. 200+/mo.
 
 The pick for anyone already on Milwaukee M18. Solid and well-balanced for a bare tool; not the fastest, but it taps into one of the best battery platforms out there.
 
@@ -275,7 +275,7 @@ Review: https://toolboxtop10.com/cordless-circular-saws.html#B005UQNS3U
 
 CRAFTSMAN V20 RP 7-1/4" Brushless Circular Saw (tool only)
 
-Price $137.87, 4.5 stars from 433 Amazon reviews, score 83. 100+/mo.
+Price $135.00, 4.5 stars from 433 Amazon reviews, score 83. 100+/mo.
 
 A full 7-1/4" brushless cordless saw with an LED worklight and a 56° bevel, on the CRAFTSMAN V20 platform. Priced up from where it sat a year ago, so it's no longer the budget play — buy it for the platform, not the discount.
 
@@ -338,6 +338,7 @@ Plenty of cheap 'mini' cordless saws in the search results have 4-1/2" or smalle
 
 ## What changed
 
+- 2026-12-28: Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2630-20 rose from $132 to $149.
 - 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the Extbtfor 97630L dropped from $75.99 to $59.99; the WORX WX526L dropped from $101.99 to $89.99.
 - 2026-12-26: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-26: Prices re-checked on 10 of 11 listings. Biggest price moves: the Extbtfor 97630L rose from $59.99 to $75.99.

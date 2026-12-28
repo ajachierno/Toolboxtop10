@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/impact-socket-sets.csv
 
 ## Quick answer
 
-Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,683 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the NEIKO 02448A at $126.94, rated 4.8 stars from 5,683 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [NEIKO 02448A](https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1), $126.94, 4.8 stars (5,683 reviews). The third most-reviewed set here: 65 pieces of deep and shallow 1/2-inch impact sockets from 3/8 to 1-1/4 inches and 10 to 24 mm, in a labeled case with lever locks, rated 4.8 stars on 5,683 reviews.
-- Best Budget: [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1), $39.97, 4.7 stars (5,942 reviews). A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,942 reviews.
+- Best Budget: [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1), $35.97, 4.7 stars (5,942 reviews). A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,942 reviews.
 - Skip: VEVOR SS213878655. A 65-piece VEVOR set that covers the same sizes as VEVOR's other 65-piece listing, with a muddled description.
 
 Impact sockets are built to survive the hammering of an impact wrench without cracking. We ranked 10 best-sellers from NEIKO, DEWALT, VEVOR, CASOMAN and value brands on rating, review volume and features (1/2-inch drive, deep and shallow sockets, a case and extensions or adapters).
@@ -24,10 +24,10 @@ Impact sockets are built to survive the hammering of an impact wrench without cr
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [NEIKO 02448A](https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1) | $126.94 | 4.8 | 5683 | 98 | Best Overall |
 | 2 | [SEDY 84018](https://www.amazon.com/dp/B0CC1Z35Y7?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.8 | 1458 | 98 |  |
-| 3 | [VEVOR 69300004](https://www.amazon.com/dp/B0G4LBWPKK?tag=toolboxtop10-20&linkCode=ll1) | $125.90 | 4.7 | 4311 | 97 |  |
+| 3 | [VEVOR 69300004](https://www.amazon.com/dp/B0G4LBWPKK?tag=toolboxtop10-20&linkCode=ll1) | $113.31 | 4.7 | 4311 | 97 |  |
 | 4 | [DEWALT DWMT74739](https://www.amazon.com/dp/B01IFSX9M4?tag=toolboxtop10-20&linkCode=ll1) | $65.99 | 4.8 | 9390 | 93 |  |
 | 5 | [OTLOOMTBT 32-piece](https://www.amazon.com/dp/B0F8BKVY1S?tag=toolboxtop10-20&linkCode=ll1) | $46.99 | 4.8 | 1741 | 93 |  |
-| 6 | [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1) | $39.97 | 4.7 | 5942 | 92 | Best Budget |
+| 6 | [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1) | $35.97 | 4.7 | 5942 | 92 | Best Budget |
 | 7 | [VEVOR 65-piece plastic case](https://www.amazon.com/dp/B0CQYKL24F?tag=toolboxtop10-20&linkCode=ll1) | $79.98 | 4.7 | 2540 | 92 |  |
 | 8 | [EACELIY EC031](https://www.amazon.com/dp/B0CJTWZS55?tag=toolboxtop10-20&linkCode=ll1) | $58.99 | 4.7 | 998 | 92 |  |
 | 9 | [HORUSDY 84153](https://www.amazon.com/dp/B0GZ2CHJL2?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.6 | 5198 | 91 |  |
@@ -89,7 +89,7 @@ Review: https://toolboxtop10.com/impact-socket-sets.html#B0CC1Z35Y7
 
 VEVOR 91-Piece 1/2-Inch Drive Impact Socket Set, Deep and Shallow
 
-Price $125.90, 4.7 stars from 4311 Amazon reviews, score 97. 1K+/mo.
+Price $113.31, 4.7 stars from 4311 Amazon reviews, score 97. 1K+/mo.
 
 The biggest set here at 91 pieces, with deep and shallow sockets, extensions and a universal joint in a carrying case.
 
@@ -166,7 +166,7 @@ Review: https://toolboxtop10.com/impact-socket-sets.html#B0F8BKVY1S
 
 CASOMAN 3/8-Inch Drive Impact Socket Set, 49 Piece, SAE and Metric (CS041)
 
-Price $39.97, 4.7 stars from 5942 Amazon reviews, score 92. 1K+/mo.
+Price $35.97, 4.7 stars from 5942 Amazon reviews, score 92. 1K+/mo.
 
 A 3/8-inch deep and shallow set for smaller fasteners, with extensions, a universal joint and a reducer, rated 4.7 stars on 5,942 reviews.
 
@@ -329,6 +329,7 @@ Yes, impact sockets work with hand ratchets. The reverse isn't true: don't use c
 
 ## What changed
 
+- 2026-12-28: Prices re-checked on 10 of 11 listings. Biggest price moves: the CASOMAN CS041 dropped from $39.97 to $35.97; the VEVOR 69300004 dropped from $125.90 to $113.31.
 - 2026-12-26: Prices re-checked on 10 of 11 listings. Biggest price moves: the CASOMAN CS041 rose from $35.97 to $39.97.
 - 2026-12-23: Prices re-checked on 10 of 11 listings. Biggest price moves: the OTLOOMTBT 32-piece dropped from $47.99 to $43.99.
 - 2026-12-22: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

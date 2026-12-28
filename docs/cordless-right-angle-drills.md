@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-right-angle-drills.csv
 
 ## Quick answer
 
-Our top pick is the RYOBI PSBRA02B at $94.99, rated 4.7 stars from 667 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the RYOBI PSBRA02B at $94.99, rated 4.7 stars from 667 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [RYOBI PSBRA02B](https://www.amazon.com/dp/B08XF7BWQ4?tag=toolboxtop10-20&linkCode=ll1), $94.99, 4.7 stars (667 reviews). A brushless RYOBI right-angle drill with 350 in-lb of torque, rated 4.7 stars, for RYOBI ONE+ owners.
 - Best Budget: [ADOTOCAM ZJ-001Z](https://www.amazon.com/dp/B0GF7RLJ23?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.7 stars (91 reviews). A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.7 stars on 91 reviews.
@@ -26,12 +26,12 @@ A right-angle drill puts the chuck at 90 degrees so you can drill and drive betw
 | 1 | [RYOBI PSBRA02B](https://www.amazon.com/dp/B08XF7BWQ4?tag=toolboxtop10-20&linkCode=ll1) | $94.99 | 4.7 | 667 | 89 | Best Overall |
 | 2 | [ADOTOCAM ZJ-001Z](https://www.amazon.com/dp/B0GF7RLJ23?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.7 | 91 | 89 | Best Budget |
 | 3 | [VEVOR DJZO5030-10](https://www.amazon.com/dp/B0FP8XTTDD?tag=toolboxtop10-20&linkCode=ll1) | $67.90 | 4.4 | 88 | 88 |  |
-| 4 | [Milwaukee 2807-20](https://www.amazon.com/dp/B08FF459QJ?tag=toolboxtop10-20&linkCode=ll1) | $208.45 | 4.3 | 607 | 81 |  |
+| 4 | [Milwaukee 2807-20](https://www.amazon.com/dp/B08FF459QJ?tag=toolboxtop10-20&linkCode=ll1) | $239.99 | 4.3 | 607 | 81 |  |
 | 5 | [Bosch PS11-102](https://www.amazon.com/dp/B00BD5G3UC?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.5 | 1037 | 80 |  |
 | 6 | [Milwaukee C18RAD-0](https://www.amazon.com/dp/B005S38V3C?tag=toolboxtop10-20&linkCode=ll1) | $173.99 | 4.5 | 331 | 80 |  |
 | 7 | [Milwaukee 2808-20](https://www.amazon.com/dp/B08FVH5D13?tag=toolboxtop10-20&linkCode=ll1) | $239.96 | 4.2 | 321 | 80 |  |
-| 8 | [Milwaukee 2415-20](https://www.amazon.com/dp/B002SQK996?tag=toolboxtop10-20&linkCode=ll1) | $95.00 | 4.7 | 1836 | 77 |  |
-| 9 | [DEWALT DCD740B](https://www.amazon.com/dp/B007ML7DHS?tag=toolboxtop10-20&linkCode=ll1) | $156.88 | 4.6 | 2976 | 76 |  |
+| 8 | [Milwaukee 2415-20](https://www.amazon.com/dp/B002SQK996?tag=toolboxtop10-20&linkCode=ll1) | $98.00 | 4.7 | 1836 | 77 |  |
+| 9 | [DEWALT DCD740B](https://www.amazon.com/dp/B007ML7DHS?tag=toolboxtop10-20&linkCode=ll1) | $161.55 | 4.6 | 2976 | 76 |  |
 | 10 | [Makita XAD01Z](https://www.amazon.com/dp/B00K194TQQ?tag=toolboxtop10-20&linkCode=ll1) | $244.00 | 4.4 | 146 | 73 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/cordless-right-angle-drills.html#B0FP8XTTDD
 
 Milwaukee M18 FUEL HOLE HAWG 1/2" Right Angle Drill, Tool Only (2807-20)
 
-Price $208.45, 4.3 stars from 607 Amazon reviews, score 81. 300+/mo.
+Price $239.99, 4.3 stars from 607 Amazon reviews, score 81. 300+/mo.
 
 The tool electricians and plumbers use to bore big holes through studs and joists: Milwaukee's brushless M18 FUEL HOLE HAWG with a 1/2-inch chuck.
 
@@ -219,7 +219,7 @@ Review: https://toolboxtop10.com/cordless-right-angle-drills.html#B08FVH5D13
 
 Milwaukee M12 3/8" Cordless Right Angle Drill, Tool Only (2415-20)
 
-Price $95.00, 4.7 stars from 1836 Amazon reviews, score 77. 1K+/mo.
+Price $98.00, 4.7 stars from 1836 Amazon reviews, score 77. 1K+/mo.
 
 The best-selling right-angle drill here: Milwaukee's compact M12 for drilling and driving between joists and inside cabinets. The listing's bullets are filler, but it's rated 4.7 stars on 1,836 reviews.
 
@@ -245,7 +245,7 @@ Review: https://toolboxtop10.com/cordless-right-angle-drills.html#B002SQK996
 
 DEWALT DCD740B 20-Volt MAX Li-Ion Right Angle Drill (Tool Only)
 
-Price $156.88, 4.6 stars from 2976 Amazon reviews, score 76. 300+/mo.
+Price $161.55, 4.6 stars from 2976 Amazon reviews, score 76. 300+/mo.
 
 DEWALT's 20V right-angle drill: a 4-inch head that fits between studs and joists, two speed ranges and a trigger you can reach from several grips.
 
@@ -334,6 +334,7 @@ Yes for regular use: brushless motors run cooler and get more done per charge.
 
 ## What changed
 
+- 2026-12-28: Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2807-20 rose from $208.45 to $239.99.
 - 2026-12-24: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2807-20 dropped from $239.49 to $208.66.
 - 2026-12-22: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the DEWALT DCD740B rose from $128.64 to $164.99.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the ADOTOCAM ZJ-001Z dropped from $79.99 to $69.99.

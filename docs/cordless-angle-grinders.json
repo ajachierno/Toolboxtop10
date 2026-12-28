@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-27",
-  "lead": "Our top pick is the SEESII AG0200S at $84.99, rated 4.4 stars from 763 Amazon reviews (prices checked Dec 27, 2026).",
+  "as_of": "2026-12-28",
+  "lead": "Our top pick is the SEESII AG0200S at $84.99, rated 4.4 stars from 763 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -47,7 +47,7 @@
     "label": "Best Budget",
     "asin": "B0D256FJXF",
     "name": "AOBEN AT-102D",
-    "price": 67.99,
+    "price": 63.99,
     "rating": 4.3,
     "reviews_count": 1053,
     "reason": "The value pick — a complete cordless kit with two 4.0Ah batteries, a charger, and a case full of wheels for about $80, backed by more reviews than any other kit here. Ready to cut out of the box, no platform required.",
@@ -57,7 +57,7 @@
     "label": "Money No Object",
     "asin": "B08J8GNNTW",
     "name": "DEWALT DCG416B",
-    "price": 138.75,
+    "price": 137.98,
     "rating": 4.6,
     "reviews_count": 3103,
     "reason": "The most capable grinder here — up to 54% more power when paired with a FLEXVOLT battery, plus a Kickback Brake and an E-CLUTCH that shuts the motor down in under a tenth of a second on a pinch or stall. If money's no object, this is the one to own.",
@@ -169,7 +169,7 @@
    "name": "Milwaukee 2880-20 M18 FUEL Brushless Lithium-Ion 4-1/2 in. / 5 in. Cordless Small Angle Grinder with No-Lock Paddle Switch (Tool Only)",
    "brand": "Milwaukee",
    "model": "2880-20",
-   "price": 135.0,
+   "price": 120.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2639,
@@ -295,7 +295,7 @@
    "name": "Milwaukee 2888-20 18V Cordless 4.5\"/5\" Grinder w/ Variable Speed, Tool Only",
    "brand": "Milwaukee",
    "model": "2888-20",
-   "price": 145.54,
+   "price": 145.06,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 317,
@@ -337,7 +337,7 @@
    "name": "DEWALT FLEXVOLT ADVANTAGE 20V MAX Angle Grinder, Paddle Switch, 4-1/2-Inch to 5-Inch, Tool Only (DCG416B)",
    "brand": "DEWALT",
    "model": "DCG416B",
-   "price": 138.75,
+   "price": 137.98,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 3103,
@@ -379,7 +379,7 @@
    "name": "AOBEN Cordless Angle Grinder 4-1/2 Inch, 21V Battery Grinder Kit, Brushless Motor, 2x4.0Ah Battery & Charger",
    "brand": "AOBEN",
    "model": "AT-102D",
-   "price": 67.99,
+   "price": 63.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1053,
@@ -463,7 +463,7 @@
    "name": "RYOBI PCL445B 18V ONE+ Cordless 4-1/2 in. Angle Grinder, Tool Only",
    "brand": "RYOBI",
    "model": "PCL445B",
-   "price": 59.37,
+   "price": 59.16,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 423,
@@ -552,6 +552,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-28",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Milwaukee 2880-20 dropped from $135 to $120."
+  },
   {
    "date": "2026-12-27",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the AOBEN AT-102D dropped from $79.99 to $67.99; the Milwaukee 2880-20 dropped from $146.99 to $135."

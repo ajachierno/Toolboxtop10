@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-pole-saws.csv
 
 ## Quick answer
 
-Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 5,550 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 5,550 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.4 stars (5,550 reviews). A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
 - Best Budget: [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.4 stars (6,004 reviews). A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
@@ -30,7 +30,7 @@ A cordless pole saw cuts branches high in a tree from the ground, no ladder need
 | 5 | [WORX WG323](https://www.amazon.com/dp/B075MZ7Y6K?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.4 | 4529 | 86 |  |
 | 6 | [CRAFTSMAN CMCCSP20M1](https://www.amazon.com/dp/B07KMPXLWR?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.4 | 3088 | 86 |  |
 | 7 | [EGO PS1001](https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1) | $389.00 | 4.5 | 414 | 86 | Money No Object |
-| 8 | [SEESII P8 Ace](https://www.amazon.com/dp/B0C5L18PKM?tag=toolboxtop10-20&linkCode=ll1) | $119.98 | 4.4 | 4350 | 85 |  |
+| 8 | [SEESII P8 Ace](https://www.amazon.com/dp/B0C5L18PKM?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 4350 | 85 |  |
 | 9 | [Greenworks PS40B210](https://www.amazon.com/dp/B07M9YC1CZ?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.5 | 2568 | 84 |  |
 | 10 | [Greenworks PSPH40B210](https://www.amazon.com/dp/B01ID88KUW?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.3 | 3436 | 83 |  |
 
@@ -224,7 +224,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B0BRXJKRLP
 
 SEESII 2-in-1 Cordless 8 Inch Pole Saw and Mini Chainsaw, 2 x 4.0Ah Batteries (P8 Ace)
 
-Price $119.98, 4.4 stars from 4350 Amazon reviews, score 85. 1K+/mo.
+Price $119.99, 4.4 stars from 4350 Amazon reviews, score 85. 1K+/mo.
 
 An 8-inch SEESII 2-in-1 with a pole that telescopes from 6 to 10 feet and two batteries.
 
