@@ -7,7 +7,7 @@
  "title": "The 10 Best Gantry Cranes for Garages",
  "subtitle": "Portable adjustable gantry cranes for engines and heavy parts, ranked from live Amazon data.",
  "intro": "A gantry crane straddles the work, so you can lift an engine, transmission, or machine and roll it across the shop without an engine hoist's legs in the way. Amazon's portable gantries run from about $700 for a 3-ton frame to $1,600 for a 10.5-foot-wide kit with hoist. We ranked 10 on star rating, review volume, and features (included trolley, included hoist, published load test, locking casters, and a minimum height that fits under an 8-foot ceiling).",
- "data_captured": "2026-12-22",
+ "data_captured": "2026-12-28",
  "audited": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -58,8 +58,8 @@
     "asin": "B0G4LR8713",
     "name": "LYFOO 10.5 ft 4,000 lb",
     "price": 1599.0,
-    "rating": 5.0,
-    "reviews_count": 4,
+    "rating": 4.7,
+    "reviews_count": 5,
     "reason": "The widest and tallest gantry here: up to 10.5 feet wide with 115 inches inside and up to 13.9 feet tall, with a hoist, trolley, slings, and an engine-leveling lever included.",
     "amazon_url": "https://www.amazon.com/dp/B0G4LR8713?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -211,8 +211,8 @@
    "price": 1099.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 17,
-   "score": 67,
+   "reviews_count": 18,
+   "score": 68,
    "award": null,
    "best_for": null,
    "bought_last_month": null,
@@ -223,7 +223,7 @@
     "One-person height adjustment"
    ],
    "cons": [
-    "The spec table lists the product as 17 x 4 x 17 inches, which is clearly the trolley, not the crane",
+    "The spec table lists the product as 18 x 4 x 18 inches, which is clearly the trolley, not the crane",
     "8.53 ft minimum height"
    ],
    "specs": {
@@ -245,47 +245,6 @@
   },
   {
    "rank": 5,
-   "asin": "B0G4LR8713",
-   "name": "LYFOO 10.5 ft Wide Adjustable Gantry Crane, 4,000 lb, with Hoist and Rigging Kit",
-   "brand": "LYFOO",
-   "model": "10.5 ft 4,000 lb",
-   "price": 1599.0,
-   "currency": "USD",
-   "rating": 5.0,
-   "reviews_count": 4,
-   "score": 65,
-   "award": "Money No Object",
-   "best_for": null,
-   "bought_last_month": null,
-   "verdict": "The widest and tallest gantry here: up to 10.5 feet wide with 115 inches inside and up to 13.9 feet tall, with a hoist, trolley, slings, and an engine-leveling lever included.",
-   "pros": [
-    "115 in. inside clearance fits a full-size truck",
-    "Adjustable width (9 to 10.5 ft) and height (9.85 to 13.9 ft)",
-    "Includes an engine hoisting lever, 4 slings, and 8 shackles"
-   ],
-   "cons": [
-    "Needs a ceiling near 10 ft even at its lowest",
-    "$1,599 and 450 lb"
-   ],
-   "specs": {
-    "capacity": "4,000 lb",
-    "height": "9.85 to 13.9 ft",
-    "width": "9 to 10.5 ft (115 in. inside)",
-    "included": "Frame, trolley, hoist, slings, engine lever"
-   },
-   "features": {
-    "trolley": true,
-    "hoist": true,
-    "load_tested": false,
-    "locking_casters": false,
-    "fits_8ft": false
-   },
-   "image": "https://m.media-amazon.com/images/I/81h07Gv92IL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0G4LR8713?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/gantry-cranes.html#B0G4LR8713"
-  },
-  {
-   "rank": 6,
    "asin": "B0DSHWQHBQ",
    "name": "Dkenicor 3 Ton 6,600 lb Gantry Crane with 3 Ton Manual Trolley, 8.53 ft Width, Black",
    "brand": "Dkenicor",
@@ -324,6 +283,47 @@
    "image": "https://m.media-amazon.com/images/I/71PoMN+4MDL._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DSHWQHBQ?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/gantry-cranes.html#B0DSHWQHBQ"
+  },
+  {
+   "rank": 6,
+   "asin": "B0G4LR8713",
+   "name": "LYFOO 10.5 ft Wide Adjustable Gantry Crane, 4,000 lb, with Hoist and Rigging Kit",
+   "brand": "LYFOO",
+   "model": "10.5 ft 4,000 lb",
+   "price": 1599.0,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 5,
+   "score": 63,
+   "award": "Money No Object",
+   "best_for": null,
+   "bought_last_month": null,
+   "verdict": "The widest and tallest gantry here: up to 10.5 feet wide with 115 inches inside and up to 13.9 feet tall, with a hoist, trolley, slings, and an engine-leveling lever included.",
+   "pros": [
+    "115 in. inside clearance fits a full-size truck",
+    "Adjustable width (9 to 10.5 ft) and height (9.85 to 13.9 ft)",
+    "Includes an engine hoisting lever, 5 slings, and 8 shackles"
+   ],
+   "cons": [
+    "Needs a ceiling near 10 ft even at its lowest",
+    "$1,599 and 450 lb"
+   ],
+   "specs": {
+    "capacity": "4,000 lb",
+    "height": "9.85 to 13.9 ft",
+    "width": "9 to 10.5 ft (115 in. inside)",
+    "included": "Frame, trolley, hoist, slings, engine lever"
+   },
+   "features": {
+    "trolley": true,
+    "hoist": true,
+    "load_tested": false,
+    "locking_casters": false,
+    "fits_8ft": false
+   },
+   "image": "https://m.media-amazon.com/images/I/81h07Gv92IL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0G4LR8713?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/gantry-cranes.html#B0G4LR8713"
   },
   {
    "rank": 7,
@@ -537,6 +537,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-28",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-24",
    "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the BSMTEK KF620036US-04 rose from $967.99 to $1,199.99."

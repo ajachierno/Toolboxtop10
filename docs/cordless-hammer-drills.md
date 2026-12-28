@@ -2,7 +2,7 @@
 
 Battery-powered 1/2-inch hammer drills for wood, metal and masonry, ranked from live Amazon data.
 
-Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-hammer-drills.html  
 Data (JSON): https://toolboxtop10.com/cordless-hammer-drills.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-hammer-drills.csv
 
 ## Quick answer
 
-Our top pick is the DCK KDJZ05-13 at $67.99, rated 4.6 stars from 842 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the DCK KDJZ05-13 at $67.99, rated 4.6 stars from 850 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [DCK KDJZ05-13](https://www.amazon.com/dp/B09ZYHHTMK?tag=toolboxtop10-20&linkCode=ll1), $67.99, 4.6 stars (842 reviews). A complete brushless kit with a 4.0Ah battery, a charger, bits and a bag for under $80, and the highest blow rate on the page at 36,000 bpm.
-- Best Budget: [DCA ADJZ2055i](https://www.amazon.com/dp/B0F1F6WD1P?tag=toolboxtop10-20&linkCode=ll1), $50.69, 4.6 stars (290 reviews). One of the cheapest kits on the page: a brushless hammer drill with a 2.0Ah battery, a charger, 28 bits, a flexible shaft and a bag, and a 2-year warranty.
-- Money No Object: [DEWALT DCD1007B](https://www.amazon.com/dp/B0D8TM5MW4?tag=toolboxtop10-20&linkCode=ll1), $180.00, 4.6 stars (665 reviews). DEWALT's most powerful 20V MAX 1/2-inch hammer drill: brushless, a three-speed all-metal transmission, 2,100 in-lb of max torque by DEWALT's figure, and an anti-rotation system that shuts the motor off if the drill twists hard in a bind.
+- Best Overall: [DCK KDJZ05-13](https://www.amazon.com/dp/B09ZYHHTMK?tag=toolboxtop10-20&linkCode=ll1), $67.99, 4.6 stars (850 reviews). A complete brushless kit with a 4.0Ah battery, a charger, bits and a bag for under $80, and the highest blow rate on the page at 36,000 bpm.
+- Best Budget: [DCA ADJZ2055i](https://www.amazon.com/dp/B0F1F6WD1P?tag=toolboxtop10-20&linkCode=ll1), $50.69, 4.6 stars (292 reviews). One of the cheapest kits on the page: a brushless hammer drill with a 2.0Ah battery, a charger, 28 bits, a flexible shaft and a bag, and a 2-year warranty.
+- Money No Object: [DEWALT DCD1007B](https://www.amazon.com/dp/B0D8TM5MW4?tag=toolboxtop10-20&linkCode=ll1), $179.56, 4.6 stars (688 reviews). DEWALT's most powerful 20V MAX 1/2-inch hammer drill: brushless, a three-speed all-metal transmission, 2,100 in-lb of max torque by DEWALT's figure, and an anti-rotation system that shuts the motor off if the drill twists hard in a bind.
 - Skip: GoYwato ID01. A no-name kit whose headline numbers don't add up. The Dong Cheng kit costs the same, comes with two batteries, and is rated 4.6.
 
 A cordless hammer drill is a drill/driver with a hammer mode for brick, block and concrete anchor holes. Most of the best sellers are sold as bare tools for people who already own the batteries, so check whether a pick is a kit before you buy. We ranked 10 best-sellers on rating, review volume and features (brushless motor, battery included, a two-speed gearbox and an LED). They run from about $63 for a complete kit to $210 for DEWALT's flagship bare tool.
@@ -23,16 +23,16 @@ A cordless hammer drill is a drill/driver with a hammer mode for brick, block an
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DCK KDJZ05-13](https://www.amazon.com/dp/B09ZYHHTMK?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.6 | 842 | 96 | Best Overall |
-| 2 | [DCA ADJZ2055i](https://www.amazon.com/dp/B0F1F6WD1P?tag=toolboxtop10-20&linkCode=ll1) | $50.69 | 4.6 | 290 | 96 | Best Budget |
-| 3 | [Dong Cheng DCJZ2050i](https://www.amazon.com/dp/B0CWQPPJKX?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 477 | 92 |  |
-| 4 | [DEWALT DCD1007B](https://www.amazon.com/dp/B0D8TM5MW4?tag=toolboxtop10-20&linkCode=ll1) | $180.00 | 4.6 | 665 | 90 | Money No Object |
-| 5 | [DEWALT DCD806B](https://www.amazon.com/dp/B0F8P55L5D?tag=toolboxtop10-20&linkCode=ll1) | $104.99 | 4.6 | 516 | 90 |  |
-| 6 | [DEWALT DCD799B](https://www.amazon.com/dp/B0BY184ZY2?tag=toolboxtop10-20&linkCode=ll1) | $83.50 | 4.7 | 784 | 87 |  |
-| 7 | [DCA ADJZ20V-120i](https://www.amazon.com/dp/B0GG9X2DG6?tag=toolboxtop10-20&linkCode=ll1) | $77.99 | 4.4 | 33 | 87 |  |
-| 8 | [CRAFTSMAN CMCD711C2](https://www.amazon.com/dp/B07KK7RBBZ?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.6 | 1217 | 86 |  |
-| 9 | [DEWALT DCD798B](https://www.amazon.com/dp/B0BY19V6S3?tag=toolboxtop10-20&linkCode=ll1) | $99.95 | 4.7 | 334 | 83 |  |
-| 10 | [Milwaukee 2904-20](https://www.amazon.com/dp/B0BB854SJ8?tag=toolboxtop10-20&linkCode=ll1) | $159.80 | 4.5 | 1427 | 80 |  |
+| 1 | [DCK KDJZ05-13](https://www.amazon.com/dp/B09ZYHHTMK?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.6 | 850 | 96 | Best Overall |
+| 2 | [DCA ADJZ2055i](https://www.amazon.com/dp/B0F1F6WD1P?tag=toolboxtop10-20&linkCode=ll1) | $50.69 | 4.6 | 292 | 96 | Best Budget |
+| 3 | [Dong Cheng DCJZ2050i](https://www.amazon.com/dp/B0CWQPPJKX?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 483 | 92 |  |
+| 4 | [DEWALT DCD1007B](https://www.amazon.com/dp/B0D8TM5MW4?tag=toolboxtop10-20&linkCode=ll1) | $179.56 | 4.6 | 688 | 90 | Money No Object |
+| 5 | [DEWALT DCD806B](https://www.amazon.com/dp/B0F8P55L5D?tag=toolboxtop10-20&linkCode=ll1) | $110.34 | 4.6 | 531 | 90 |  |
+| 6 | [DCA ADJZ20V-120i](https://www.amazon.com/dp/B0GG9X2DG6?tag=toolboxtop10-20&linkCode=ll1) | $77.99 | 4.4 | 37 | 88 |  |
+| 7 | [CRAFTSMAN CMCD711C2](https://www.amazon.com/dp/B07KK7RBBZ?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.6 | 1228 | 86 |  |
+| 8 | [DEWALT DCD799B](https://www.amazon.com/dp/B0BY184ZY2?tag=toolboxtop10-20&linkCode=ll1) | $84.05 | 4.6 | 793 | 86 |  |
+| 9 | [DEWALT DCD798B](https://www.amazon.com/dp/B0BY19V6S3?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.7 | 339 | 83 |  |
+| 10 | [Milwaukee 2904-20](https://www.amazon.com/dp/B0BB854SJ8?tag=toolboxtop10-20&linkCode=ll1) | $159.80 | 4.5 | 1442 | 80 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DCK 20V Brushless Hammer Drill Kit, 531 in.lbs, 36000 BPM, 4.0Ah Battery (KDJZ05-13)
 
-Price $67.99, 4.6 stars from 842 Amazon reviews, score 96. 400+/mo.
+Price $67.99, 4.6 stars from 850 Amazon reviews, score 96. 200+/mo.
 
 A complete brushless kit with a 4.0Ah battery, a charger, bits and a bag for under $80, and the highest blow rate on the page at 36,000 bpm.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-hammer-drills.html#B09ZYHHTMK
 
 DCA 20V Brushless Cordless Hammer Drill, 492 in-lb, 2.0Ah Battery & Charger (ADJZ2055i)
 
-Price $50.69, 4.6 stars from 290 Amazon reviews, score 96. 400+/mo.
+Price $50.69, 4.6 stars from 292 Amazon reviews, score 96. 400+/mo.
 
 One of the cheapest kits on the page: a brushless hammer drill with a 2.0Ah battery, a charger, 28 bits, a flexible shaft and a bag, and a 2-year warranty.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/cordless-hammer-drills.html#B0F1F6WD1P
 
 Dong Cheng 20V Brushless Hammer Drill, 443 in-lbs, 27000 IPM, 2 Battery Kit (DCJZ2050i)
 
-Price $59.99, 4.6 stars from 477 Amazon reviews, score 92. 200+/mo.
+Price $59.99, 4.6 stars from 483 Amazon reviews, score 92. 200+/mo.
 
 A light brushless kit with two batteries and a charger for about $46, from a brand that also makes the budget rotary hammers on our site.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/cordless-hammer-drills.html#B0CWQPPJKX
 
 DEWALT 20V MAX XR 1/2 Inch Brushless Cordless Hammer Drill, Battery Not Included (DCD1007B)
 
-Price $180.00, 4.6 stars from 665 Amazon reviews, score 90. 1K+/mo.
+Price $179.56, 4.6 stars from 688 Amazon reviews, score 90. 1K+/mo.
 
 DEWALT's most powerful 20V MAX 1/2-inch hammer drill: brushless, a three-speed all-metal transmission, 2,100 in-lb of max torque by DEWALT's figure, and an anti-rotation system that shuts the motor off if the drill twists hard in a bind.
 
@@ -129,7 +129,7 @@ Pros:
 - Anti-rotation shutoff for big bits
 - 3-speed all-metal transmission
 - Pivoting 3-position LED
-- 4.6 stars on 665 reviews
+- 4.6 stars on 688 reviews
 
 Cons:
 
@@ -146,7 +146,7 @@ Review: https://toolboxtop10.com/cordless-hammer-drills.html#B0D8TM5MW4
 
 DEWALT 20V MAX XR Brushless Cordless 1/2 in. Hammer Drill, Tool Only (DCD806B)
 
-Price $104.99, 4.6 stars from 516 Amazon reviews, score 90. 3K+/mo.
+Price $110.34, 4.6 stars from 531 Amazon reviews, score 90. 3K+/mo.
 
 DEWALT's newest XR hammer drill, which DEWALT calls its most powerful 20V MAX two-speed hammer drill: brushless, up to 2,000 rpm, a metal ratcheting chuck and an anti-rotation system that shuts the tool off if it kicks.
 
@@ -169,11 +169,64 @@ Specs: battery: DEWALT 20V MAX; max rpm: 2000; chuck: 1/2 in metal ratcheting; i
 Buy on Amazon: https://www.amazon.com/dp/B0F8P55L5D?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-hammer-drills.html#B0F8P55L5D
 
-### 6. DEWALT DCD799B
+### 6. DCA ADJZ20V-120i
+
+DCA 20V Brushless Hammer Drill, 1062 in-lb Torque, 1/2" Keyless All-Metal Chuck, 32000 IPM, Cordless Drill Kit with 4.0Ah Battery
+
+Price $77.99, 4.4 stars from 37 Amazon reviews, score 88. 200+/mo.
+
+A brushless 20V hammer drill kit with a 4.0Ah battery, two speeds (0-500 and 0-2,000 rpm), a 24+1+1 clutch and a claimed 1,062 in-lb of torque, for about $60.
+
+Best for: Buyers without a battery platform who want a brushless kit for about $60.
+
+Pros:
+
+- Brushless motor
+- 4.0Ah battery and charger included
+- All-metal 1/2 in chuck
+- LED light
+
+Cons:
+
+- DCA's own battery platform
+- 37 reviews so far
+
+Specs: battery: DCA 20V; torque: 1,062 in-lb; max rpm: 2000; bpm: 32,000 bpm; chuck: 1/2 in all-metal keyless; in box: 4.0Ah battery, charger
+
+Buy on Amazon: https://www.amazon.com/dp/B0GG9X2DG6?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-hammer-drills.html#B0GG9X2DG6
+
+### 7. CRAFTSMAN CMCD711C2
+
+CRAFTSMAN V20 Cordless Hammer Drill Kit, 1/2 inch, 2 Batteries and Charger Included (CMCD711C2)
+
+Price $99.00, 4.6 stars from 1228 Amazon reviews, score 86. 1K+/mo.
+
+The best-rated name-brand kit on the page: a V20 hammer drill with two batteries and a charger, a two-speed gearbox and a ratcheting chuck. The pick if you don't own a battery platform yet.
+
+Best for: Starting fresh: a name-brand hammer drill with two batteries in the box.
+
+Pros:
+
+- Two V20 batteries and a charger included
+- Two-speed gearbox, 25,500 bpm
+- 1,228 reviews at 4.6 stars
+
+Cons:
+
+- Brushed motor
+- 1.3Ah batteries are small for long masonry runs
+
+Specs: battery: CRAFTSMAN V20; torque: 280 UWO; max rpm: 1500; bpm: 25,500 bpm; chuck: 1/2 in ratcheting; in box: 2 x 1.3Ah batteries, charger
+
+Buy on Amazon: https://www.amazon.com/dp/B07KK7RBBZ?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-hammer-drills.html#B07KK7RBBZ
+
+### 8. DEWALT DCD799B
 
 DEWALT DCD799B 20V MAX ATOMIC COMPACT SERIES Brushless 1/2 in. Cordless Hammer Drill (Tool Only)
 
-Price $83.50, 4.7 stars from 784 Amazon reviews, score 87. 1K+/mo.
+Price $84.05, 4.6 stars from 793 Amazon reviews, score 86. 900+/mo.
 
 DEWALT's shortest 20V hammer drill, 6.49 inches head length, for tight spots between studs and joists. Brushless, with an LED and 28,050 bpm.
 
@@ -196,64 +249,11 @@ Specs: battery: DEWALT 20V MAX; torque: 552 UWO; max rpm: 1650; bpm: 28,050 bpm;
 Buy on Amazon: https://www.amazon.com/dp/B0BY184ZY2?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-hammer-drills.html#B0BY184ZY2
 
-### 7. DCA ADJZ20V-120i
-
-DCA 20V Brushless Hammer Drill, 1062 in-lb Torque, 1/2" Keyless All-Metal Chuck, 32000 IPM, Cordless Drill Kit with 4.0Ah Battery
-
-Price $77.99, 4.4 stars from 33 Amazon reviews, score 87. 200+/mo.
-
-A brushless 20V hammer drill kit with a 4.0Ah battery, two speeds (0-500 and 0-2,000 rpm), a 24+1+1 clutch and a claimed 1,062 in-lb of torque, for about $60.
-
-Best for: Buyers without a battery platform who want a brushless kit for about $60.
-
-Pros:
-
-- Brushless motor
-- 4.0Ah battery and charger included
-- All-metal 1/2 in chuck
-- LED light
-
-Cons:
-
-- DCA's own battery platform
-- 33 reviews so far
-
-Specs: battery: DCA 20V; torque: 1,062 in-lb; max rpm: 2000; bpm: 32,000 bpm; chuck: 1/2 in all-metal keyless; in box: 4.0Ah battery, charger
-
-Buy on Amazon: https://www.amazon.com/dp/B0GG9X2DG6?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-hammer-drills.html#B0GG9X2DG6
-
-### 8. CRAFTSMAN CMCD711C2
-
-CRAFTSMAN V20 Cordless Hammer Drill Kit, 1/2 inch, 2 Batteries and Charger Included (CMCD711C2)
-
-Price $99.00, 4.6 stars from 1217 Amazon reviews, score 86. 1K+/mo.
-
-The best-rated name-brand kit on the page: a V20 hammer drill with two batteries and a charger, a two-speed gearbox and a ratcheting chuck. The pick if you don't own a battery platform yet.
-
-Best for: Starting fresh: a name-brand hammer drill with two batteries in the box.
-
-Pros:
-
-- Two V20 batteries and a charger included
-- Two-speed gearbox, 25,500 bpm
-- 1,217 reviews at 4.6 stars
-
-Cons:
-
-- Brushed motor
-- 1.3Ah batteries are small for long masonry runs
-
-Specs: battery: CRAFTSMAN V20; torque: 280 UWO; max rpm: 1500; bpm: 25,500 bpm; chuck: 1/2 in ratcheting; in box: 2 x 1.3Ah batteries, charger
-
-Buy on Amazon: https://www.amazon.com/dp/B07KK7RBBZ?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-hammer-drills.html#B07KK7RBBZ
-
 ### 9. DEWALT DCD798B
 
 DEWALT DCD798B 20V MAX Brushless 1/2 in. Cordless Hammer Drill Driver (Tool Only)
 
-Price $99.95, 4.7 stars from 334 Amazon reviews, score 83. 700+/mo.
+Price $89.99, 4.7 stars from 339 Amazon reviews, score 83. 600+/mo.
 
 A brushless DEWALT hammer drill/driver at about half the DCD1007B's price, and the second-best seller here last month. The listing is thin: one bullet and a spec table with errors.
 
@@ -280,7 +280,7 @@ Review: https://toolboxtop10.com/cordless-hammer-drills.html#B0BY19V6S3
 
 Milwaukee M18 FUEL 1/2" Hammer Drill/Driver, Tool Only (2904-20)
 
-Price $159.80, 4.5 stars from 1427 Amazon reviews, score 80. 1K+/mo.
+Price $159.80, 4.5 stars from 1442 Amazon reviews, score 80. 1K+/mo.
 
 Milwaukee's M18 FUEL hammer drill, the best seller on the page last month, with 1,400 in-lb of torque, an all-metal carbide-tooth chuck and a mechanical clutch. Bare tool for M18 owners.
 
@@ -344,6 +344,7 @@ It can drill anchor holes up to about 1/2 inch in concrete, slowly. If you're dr
 
 ## What changed
 
+- 2026-12-28: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the DEWALT DCD798B dropped from $99.95 to $89.99.
 - 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the DCA ADJZ20V-120i rose from $56.99 to $77.99; the DEWALT DCD1007B rose from $162.81 to $180.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCD798B rose from $87.63 to $99.95.
 - 2026-12-22: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Milwaukee 2904-20 rose from $157.25 to $174.99; the DEWALT DCD798B dropped from $99.95 to $89.99.

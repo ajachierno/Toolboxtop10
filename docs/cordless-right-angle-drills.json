@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Right Angle Drills",
  "subtitle": "Compact and heavy-duty right-angle drills for tight spaces, ranked from live Amazon data.",
  "intro": "A right-angle drill puts the chuck at 90 degrees so you can drill and drive between studs, inside cabinets and under sinks. We ranked 10 best-sellers from Milwaukee, RYOBI, Bosch, Makita and value brands on rating, review volume and features (a brushless motor, 300 in-lb or more of torque, a clutch and a battery in the box).",
- "data_captured": "2026-12-22",
+ "data_captured": "2026-12-28",
  "audited": "2026-12-16",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-28",
-  "lead": "Our top pick is the RYOBI PSBRA02B at $94.99, rated 4.7 stars from 667 Amazon reviews (prices checked Dec 28, 2026).",
+  "lead": "Our top pick is the RYOBI PSBRA02B at $94.99, rated 4.7 stars from 670 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "RYOBI PSBRA02B",
     "price": 94.99,
     "rating": 4.7,
-    "reviews_count": 667,
+    "reviews_count": 670,
     "reason": "A brushless RYOBI right-angle drill with 350 in-lb of torque, rated 4.7 stars, for RYOBI ONE+ owners.",
     "amazon_url": "https://www.amazon.com/dp/B08XF7BWQ4?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,8 +48,8 @@
     "name": "ADOTOCAM ZJ-001Z",
     "price": 69.99,
     "rating": 4.7,
-    "reviews_count": 91,
-    "reason": "A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.7 stars on 91 reviews.",
+    "reviews_count": 93,
+    "reason": "A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.7 stars on 93 reviews.",
     "amazon_url": "https://www.amazon.com/dp/B0GF7RLJ23?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
@@ -87,11 +87,11 @@
    "price": 94.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 667,
+   "reviews_count": 670,
    "score": 89,
    "award": "Best Overall",
    "best_for": "RYOBI owners who need to drill in tight spots.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "A brushless RYOBI right-angle drill with 350 in-lb of torque, rated 4.7 stars, for RYOBI ONE+ owners.",
    "pros": [
     "Brushless, 350 in-lb",
@@ -127,12 +127,12 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 91,
+   "reviews_count": 93,
    "score": 89,
    "award": "Best Budget",
    "best_for": "DEWALT owners who want a cheap right-angle drill.",
-   "bought_last_month": "400+/mo",
-   "verdict": "A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.7 stars on 91 reviews.",
+   "bought_last_month": "300+/mo",
+   "verdict": "A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.7 stars on 93 reviews.",
    "pros": [
     "Uses DEWALT batteries",
     "Brushless",
@@ -140,7 +140,7 @@
    ],
    "cons": [
     "Third-party tool",
-    "Only 91 reviews"
+    "Only 93 reviews"
    ],
    "specs": {
     "chuck": "3/8 in ratchet",
@@ -209,16 +209,16 @@
    "price": 239.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 607,
+   "reviews_count": 610,
    "score": 81,
    "award": null,
    "best_for": "Pros running wire and pipe through framing.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The tool electricians and plumbers use to bore big holes through studs and joists: Milwaukee's brushless M18 FUEL HOLE HAWG with a 1/2-inch chuck.",
    "pros": [
     "Heavy-duty 1/2 in chuck",
     "Brushless FUEL",
-    "607 reviews"
+    "610 reviews"
    ],
    "cons": [
     "Bare tool",
@@ -250,7 +250,7 @@
    "price": 139.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1037,
+   "reviews_count": 1040,
    "score": 80,
    "award": null,
    "best_for": "Light drilling and driving in cabinets and tight frames.",
@@ -287,10 +287,10 @@
    "name": "Milwaukee M18 Cordless Right Angle Drill Driver, Tool Only (C18RAD-0)",
    "brand": "Milwaukee",
    "model": "C18RAD-0",
-   "price": 173.99,
+   "price": 179.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 331,
+   "reviews_count": 333,
    "score": 80,
    "award": null,
    "best_for": "M18 owners who drive screws in tight spaces.",
@@ -327,14 +327,14 @@
    "name": "Milwaukee M18 FUEL HOLE HAWG Right Angle Drill with 7/16\" QUIK-LOK, Tool Only (2808-20)",
    "brand": "Milwaukee",
    "model": "2808-20",
-   "price": 239.96,
+   "price": 251.69,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 321,
+   "reviews_count": 324,
    "score": 80,
    "award": null,
    "best_for": "Pros who change bits constantly.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "The HOLE HAWG with a QUIK-LOK chuck for fast bit changes with self-feed and auger bits.",
    "pros": [
     "QUIK-LOK chuck",
@@ -368,17 +368,17 @@
    "name": "Milwaukee M12 3/8\" Cordless Right Angle Drill, Tool Only (2415-20)",
    "brand": "Milwaukee",
    "model": "2415-20",
-   "price": 98.0,
+   "price": 108.75,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1836,
+   "reviews_count": 1854,
    "score": 77,
    "award": null,
    "best_for": "Electricians, plumbers and cabinet installers with M12 batteries.",
-   "bought_last_month": "1K+/mo",
-   "verdict": "The best-selling right-angle drill here: Milwaukee's compact M12 for drilling and driving between joists and inside cabinets. The listing's bullets are filler, but it's rated 4.7 stars on 1,836 reviews.",
+   "bought_last_month": "900+/mo",
+   "verdict": "The best-selling right-angle drill here: Milwaukee's compact M12 for drilling and driving between joists and inside cabinets. The listing's bullets are filler, but it's rated 4.7 stars on 1,854 reviews.",
    "pros": [
-    "4.7 stars; 1,836 reviews",
+    "4.7 stars; 1,854 reviews",
     "Compact M12",
     "700+ sold last month"
    ],
@@ -409,17 +409,17 @@
    "name": "DEWALT DCD740B 20-Volt MAX Li-Ion Right Angle Drill (Tool Only)",
    "brand": "DEWALT",
    "model": "DCD740B",
-   "price": 161.55,
+   "price": 174.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2976,
+   "reviews_count": 2977,
    "score": 76,
    "award": null,
    "best_for": "DEWALT 20V owners who need a compact angle drill for cabinets and framing bays.",
    "bought_last_month": "300+/mo",
    "verdict": "DEWALT's 20V right-angle drill: a 4-inch head that fits between studs and joists, two speed ranges and a trigger you can reach from several grips.",
    "pros": [
-    "4.6 stars on 2,976 reviews",
+    "4.6 stars on 2,977 reviews",
     "4 in front-to-back head",
     "Two speed ranges up to 2,000 RPM"
    ],
@@ -495,7 +495,7 @@
    "price": 55.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 48,
+   "reviews_count": 51,
    "flag": "880 RPM top speed; battery fits nothing else; 3.8 stars",
    "verdict": "A 12V angle drill with 18 N-m (about 160 in-lb) of torque and an 880 RPM top speed, on a battery that doesn't fit any major tool line.",
    "reasons": [
@@ -533,6 +533,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-28",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Milwaukee 2415-20 rose from $98 to $108.75; the DEWALT DCD740B rose from $161.55 to $174.95."
+  },
   {
    "date": "2026-12-28",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2807-20 rose from $208.45 to $239.99."

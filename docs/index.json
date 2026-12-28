@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "products_json": "https://toolboxtop10.com/products.json",
@@ -303,7 +303,7 @@
    "title": "The 10 Best Band Saws",
    "url": "https://toolboxtop10.com/band-saws.html",
    "json": "https://toolboxtop10.com/band-saws.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-09",
    "products": 10,
    "best_overall": {
@@ -406,7 +406,7 @@
    "title": "The 10 Best Benchtop Drill Presses",
    "url": "https://toolboxtop10.com/drill-presses.html",
    "json": "https://toolboxtop10.com/drill-presses.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-01",
    "products": 10,
    "best_overall": {
@@ -1528,13 +1528,13 @@
    "title": "The 10 Best Cordless Drill and Impact Driver Combo Kits",
    "url": "https://toolboxtop10.com/cordless-combo-kits.html",
    "json": "https://toolboxtop10.com/cordless-combo-kits.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-22",
    "products": 10,
    "best_overall": {
     "asin": "B07JND2WZ9",
     "name": "Milwaukee 2892-22CT",
-    "price": 262.0,
+    "price": 252.0,
     "amazon_url": "https://www.amazon.com/dp/B07JND2WZ9?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -1643,7 +1643,7 @@
    "title": "The 10 Best Cordless Hammer Drills",
    "url": "https://toolboxtop10.com/cordless-hammer-drills.html",
    "json": "https://toolboxtop10.com/cordless-hammer-drills.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-22",
    "products": 10,
    "best_overall": {
@@ -1661,7 +1661,7 @@
    "money_no_object": {
     "asin": "B0D8TM5MW4",
     "name": "DEWALT DCD1007B",
-    "price": 180.0,
+    "price": 179.56,
     "amazon_url": "https://www.amazon.com/dp/B0D8TM5MW4?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -2155,7 +2155,7 @@
    "title": "The 10 Best Cordless Right Angle Drills",
    "url": "https://toolboxtop10.com/cordless-right-angle-drills.html",
    "json": "https://toolboxtop10.com/cordless-right-angle-drills.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-16",
    "products": 10,
    "best_overall": {
@@ -2236,7 +2236,7 @@
    "title": "The 10 Best Cordless Routers",
    "url": "https://toolboxtop10.com/cordless-routers.html",
    "json": "https://toolboxtop10.com/cordless-routers.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-22",
    "products": 10,
    "best_overall": {
@@ -2518,7 +2518,7 @@
    "title": "The 10 Best Drywall Screw Guns",
    "url": "https://toolboxtop10.com/drywall-screw-guns.html",
    "json": "https://toolboxtop10.com/drywall-screw-guns.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-16",
    "products": 10,
    "best_overall": {
@@ -2675,13 +2675,13 @@
    "title": "The 10 Best Floor Jacks",
    "url": "https://toolboxtop10.com/floor-jacks.html",
    "json": "https://toolboxtop10.com/floor-jacks.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
     "asin": "B0DJMM1Q7S",
     "name": "AV Steel AV-300102F",
-    "price": 159.99,
+    "price": 169.99,
     "amazon_url": "https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -2690,19 +2690,14 @@
     "price": 53.67,
     "amazon_url": "https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1"
    },
-   "money_no_object": {
-    "asin": "B099JPWCPC",
-    "name": "Jack Boss AS830011L",
-    "price": 169.99,
-    "amazon_url": "https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1"
-   }
+   "money_no_object": null
   },
   {
    "slug": "gantry-cranes",
    "title": "The 10 Best Gantry Cranes for Garages",
    "url": "https://toolboxtop10.com/gantry-cranes.html",
    "json": "https://toolboxtop10.com/gantry-cranes.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-22",
    "products": 10,
    "best_overall": {
@@ -2751,7 +2746,7 @@
    "title": "The 10 Best Hand Saws",
    "url": "https://toolboxtop10.com/hand-saws.html",
    "json": "https://toolboxtop10.com/hand-saws.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-11-11",
    "products": 10,
    "best_overall": {
@@ -2778,7 +2773,7 @@
    "title": "The 10 Best Hole Saw Kits",
    "url": "https://toolboxtop10.com/hole-saw-kits.html",
    "json": "https://toolboxtop10.com/hole-saw-kits.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-11-04",
    "products": 10,
    "best_overall": {
@@ -2800,7 +2795,7 @@
    "title": "The 10 Best Home Tool Kits",
    "url": "https://toolboxtop10.com/home-tool-kits.html",
    "json": "https://toolboxtop10.com/home-tool-kits.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-09",
    "products": 10,
    "best_overall": {
@@ -2822,7 +2817,7 @@
    "title": "The 10 Best Hot Glue Guns",
    "url": "https://toolboxtop10.com/hot-glue-guns.html",
    "json": "https://toolboxtop10.com/hot-glue-guns.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2849,7 +2844,7 @@
    "title": "The 10 Best HVLP and LVLP Spray Guns",
    "url": "https://toolboxtop10.com/hvlp-air-spray-guns.html",
    "json": "https://toolboxtop10.com/hvlp-air-spray-guns.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-15",
    "products": 10,
    "best_overall": {
@@ -2876,7 +2871,7 @@
    "title": "The 10 Best HVLP Paint Sprayers",
    "url": "https://toolboxtop10.com/hvlp-paint-sprayers.html",
    "json": "https://toolboxtop10.com/hvlp-paint-sprayers.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-11-13",
    "products": 10,
    "best_overall": {
@@ -2920,7 +2915,7 @@
    "title": "The 10 Best Impact Socket Sets",
    "url": "https://toolboxtop10.com/impact-socket-sets.html",
    "json": "https://toolboxtop10.com/impact-socket-sets.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -2969,7 +2964,7 @@
    "title": "The 10 Best Jack Stands",
    "url": "https://toolboxtop10.com/jack-stands.html",
    "json": "https://toolboxtop10.com/jack-stands.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -3072,7 +3067,7 @@
    "title": "The 10 Best Laser Levels",
    "url": "https://toolboxtop10.com/laser-levels.html",
    "json": "https://toolboxtop10.com/laser-levels.json",
-   "data_captured": "2026-12-21",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-14",
    "products": 10,
    "best_overall": {
@@ -3126,7 +3121,7 @@
    "title": "The 10 Best Loppers",
    "url": "https://toolboxtop10.com/loppers.html",
    "json": "https://toolboxtop10.com/loppers.json",
-   "data_captured": "2026-12-21",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-21",
    "products": 10,
    "best_overall": {
@@ -3153,7 +3148,7 @@
    "title": "The 10 Best Mechanic Creepers",
    "url": "https://toolboxtop10.com/mechanic-creepers.html",
    "json": "https://toolboxtop10.com/mechanic-creepers.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-28",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3261,7 +3256,7 @@
    "title": "The 10 Best Moisture Meters",
    "url": "https://toolboxtop10.com/moisture-meters.html",
    "json": "https://toolboxtop10.com/moisture-meters.json",
-   "data_captured": "2026-12-21",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-21",
    "products": 10,
    "best_overall": {
@@ -3288,7 +3283,7 @@
    "title": "The 10 Best Motorcycle Lifts",
    "url": "https://toolboxtop10.com/motorcycle-lifts.html",
    "json": "https://toolboxtop10.com/motorcycle-lifts.json",
-   "data_captured": "2026-12-21",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-14",
    "products": 10,
    "best_overall": {
@@ -3663,7 +3658,7 @@
    "title": "The 10 Best Portable Tool Boxes",
    "url": "https://toolboxtop10.com/portable-tool-boxes.html",
    "json": "https://toolboxtop10.com/portable-tool-boxes.json",
-   "data_captured": "2026-12-21",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-04",
    "products": 10,
    "best_overall": {
@@ -3908,7 +3903,7 @@
    "title": "The 10 Best Sewer Inspection Cameras",
    "url": "https://toolboxtop10.com/sewer-inspection-cameras.html",
    "json": "https://toolboxtop10.com/sewer-inspection-cameras.json",
-   "data_captured": "2026-12-21",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-14",
    "products": 10,
    "best_overall": {
@@ -3952,7 +3947,7 @@
    "title": "The 10 Best Soldering Irons",
    "url": "https://toolboxtop10.com/soldering-irons.html",
    "json": "https://toolboxtop10.com/soldering-irons.json",
-   "data_captured": "2026-12-21",
+   "data_captured": "2026-12-28",
    "audited": "2026-12-21",
    "products": 10,
    "best_overall": {

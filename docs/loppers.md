@@ -2,7 +2,7 @@
 
 Bypass, anvil, geared and extendable loppers for branches up to 2 inches, ranked from live Amazon data.
 
-Data captured 2026-12-21 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/loppers.html  
 Data (JSON): https://toolboxtop10.com/loppers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/loppers.csv
 
 ## Quick answer
 
-Our top pick is the Spear & Jackson 8290RS at $60.80, rated 4.6 stars from 5,289 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Spear & Jackson 8290RS at $60.80, rated 4.6 stars from 5,295 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [Spear & Jackson 8290RS](https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1), $60.80, 4.6 stars (5,289 reviews). A ratchet anvil lopper with aluminum handles that extend from 28 to 40-1/2 inches. The ratchet takes a thick cut in short steps, and Spear & Jackson backs it for 10 years.
-- Best Budget: [GARTOL HA949](https://www.amazon.com/dp/B0GDXFB8BG?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.5 stars (1,747 reviews). An extendable bypass lopper with gear-driven cutting, rated for live branches up to 2 inches. The aluminum handles lock in five positions from 26 to 36 inches.
-- Money No Object: [FELCO F211-60](https://www.amazon.com/dp/B078771XHF?tag=toolboxtop10-20&linkCode=ll1), $83.98, 4.6 stars (410 reviews). A Swiss-made 24-inch bypass lopper with aluminum handles, carbon steel blades and a micrometric adjustment. Every part can be replaced.
+- Best Overall: [Spear & Jackson 8290RS](https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1), $60.80, 4.6 stars (5,295 reviews). A ratchet anvil lopper with aluminum handles that extend from 28 to 40-1/2 inches. The ratchet takes a thick cut in short steps, and Spear & Jackson backs it for 10 years.
+- Best Budget: [GARTOL HA949](https://www.amazon.com/dp/B0GDXFB8BG?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.5 stars (1,750 reviews). An extendable bypass lopper with gear-driven cutting, rated for live branches up to 2 inches. The aluminum handles lock in five positions from 26 to 36 inches.
+- Money No Object: [FELCO F211-60](https://www.amazon.com/dp/B078771XHF?tag=toolboxtop10-20&linkCode=ll1), $83.98, 4.6 stars (414 reviews). A Swiss-made 24-inch bypass lopper with aluminum handles, carbon steel blades and a micrometric adjustment. Every part can be replaced.
 - Skip: AIRAJ PRO 616c91f. The listing can't say which kind of lopper it is: the title calls it an anvil lopper, the spec table says bypass, and buyers rate it 3.7 stars.
 
 Loppers handle the branches that are too thick for hand pruners and too thin to bother with a saw. We ranked 10 best-sellers from Fiskars, TABOR TOOLS, Corona, Spear & Jackson, FELCO and GARTOL on rating, review volume and features (a 2-inch cut, a gear, compound or ratchet mechanism, extendable handles, and a warranty of 10 years or more). They run from $17.46 for the Fiskars 28 in bypass lopper to $83.98 for the FELCO F211-60.
@@ -23,15 +23,15 @@ Loppers handle the branches that are too thick for hand pruners and too thin to 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Spear & Jackson 8290RS](https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1) | $60.80 | 4.6 | 5289 | 96 | Best Overall |
-| 2 | [Fiskars 394801-1003](https://www.amazon.com/dp/B00QMWETPM?tag=toolboxtop10-20&linkCode=ll1) | $42.43 | 4.6 | 7519 | 93 |  |
-| 3 | [GARTOL HA949](https://www.amazon.com/dp/B0GDXFB8BG?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.5 | 1747 | 92 | Best Budget |
-| 4 | [TABOR TOOLS GG12A](https://www.amazon.com/dp/B01E5NQ2U4?tag=toolboxtop10-20&linkCode=ll1) | $52.90 | 4.8 | 5502 | 91 |  |
-| 5 | [Corona FL 3420](https://www.amazon.com/dp/B00004R9Y2?tag=toolboxtop10-20&linkCode=ll1) | $51.66 | 4.7 | 1388 | 90 |  |
-| 6 | [Fiskars 391661-1002](https://www.amazon.com/dp/B007E22C2G?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.6 | 3094 | 83 |  |
-| 7 | [Fiskars 391461-1003](https://www.amazon.com/dp/B000BX1IB6?tag=toolboxtop10-20&linkCode=ll1) | $17.46 | 4.8 | 13729 | 82 |  |
+| 1 | [Spear & Jackson 8290RS](https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1) | $60.80 | 4.6 | 5295 | 96 | Best Overall |
+| 2 | [Fiskars 394801-1003](https://www.amazon.com/dp/B00QMWETPM?tag=toolboxtop10-20&linkCode=ll1) | $42.43 | 4.6 | 7530 | 93 |  |
+| 3 | [GARTOL HA949](https://www.amazon.com/dp/B0GDXFB8BG?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.5 | 1750 | 92 | Best Budget |
+| 4 | [TABOR TOOLS GG12A](https://www.amazon.com/dp/B01E5NQ2U4?tag=toolboxtop10-20&linkCode=ll1) | $52.90 | 4.8 | 5505 | 91 |  |
+| 5 | [Corona FL 3420](https://www.amazon.com/dp/B00004R9Y2?tag=toolboxtop10-20&linkCode=ll1) | $51.66 | 4.7 | 1389 | 90 |  |
+| 6 | [Fiskars 391661-1002](https://www.amazon.com/dp/B007E22C2G?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.6 | 3101 | 83 |  |
+| 7 | [Fiskars 391461-1003](https://www.amazon.com/dp/B000BX1IB6?tag=toolboxtop10-20&linkCode=ll1) | $17.46 | 4.8 | 13758 | 82 |  |
 | 8 | [TABOR TOOLS GL16A](https://www.amazon.com/dp/B01E5LAHHA?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.7 | 1351 | 77 |  |
-| 9 | [FELCO F211-60](https://www.amazon.com/dp/B078771XHF?tag=toolboxtop10-20&linkCode=ll1) | $83.98 | 4.6 | 410 | 76 | Money No Object |
+| 9 | [FELCO F211-60](https://www.amazon.com/dp/B078771XHF?tag=toolboxtop10-20&linkCode=ll1) | $83.98 | 4.6 | 414 | 76 | Money No Object |
 | 10 | [Corona WL 3351](https://www.amazon.com/dp/B00004R9Y4?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.6 | 304 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Spear & Jackson 8290RS Razorsharp Heavy Duty Telescopic Ratchet Anvil Loppers, Extendable 40 1/2" Handles
 
-Price $60.80, 4.6 stars from 5289 Amazon reviews, score 96. 50+/mo.
+Price $60.80, 4.6 stars from 5295 Amazon reviews, score 96. 50+/mo.
 
 A ratchet anvil lopper with aluminum handles that extend from 28 to 40-1/2 inches. The ratchet takes a thick cut in short steps, and Spear & Jackson backs it for 10 years.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/loppers.html#B004N9BSQE
 
 Fiskars 32” PowerGear2 Garden Bypass Loppers, 2" Cut Capacity Tree Trimmer
 
-Price $42.43, 4.6 stars from 7519 Amazon reviews, score 93. 1K+/mo.
+Price $42.43, 4.6 stars from 7530 Amazon reviews, score 93. 1K+/mo.
 
 A 32-inch bypass lopper with Fiskars' PowerGear2 gearing, which adds leverage through the middle of the cut. It handles live branches up to 2 inches.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/loppers.html#B00QMWETPM
 
 GARTOL 26-36 Inch Extendable Bypass Loppers, 2-Inch Cut
 
-Price $29.99, 4.5 stars from 1747 Amazon reviews, score 92.
+Price $29.99, 4.5 stars from 1750 Amazon reviews, score 92.
 
 An extendable bypass lopper with gear-driven cutting, rated for live branches up to 2 inches. The aluminum handles lock in five positions from 26 to 36 inches.
 
@@ -118,15 +118,15 @@ Review: https://toolboxtop10.com/loppers.html#B0GDXFB8BG
 
 TABOR TOOLS GG12A Anvil Lopper with Compound Action, 30 Inch Tree Trimmer & Branch Cutter, 2 Inch Cut Capacity
 
-Price $52.90, 4.8 stars from 5502 Amazon reviews, score 91. 300+/mo.
+Price $52.90, 4.8 stars from 5505 Amazon reviews, score 91. 300+/mo.
 
-A 30-inch anvil lopper with compound action, built for dry, dead branches up to 2 inches. Rated 4.8 stars on 5,502 reviews.
+A 30-inch anvil lopper with compound action, built for dry, dead branches up to 2 inches. Rated 4.8 stars on 5,505 reviews.
 
 Best for: Clearing dead and dry wood, where an anvil blade cuts best.
 
 Pros:
 
-- 4.8 stars on 5,502 reviews
+- 4.8 stars on 5,505 reviews
 - Compound action multiplies cutting force
 - Replacement blades available
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/loppers.html#B01E5NQ2U4
 
 Corona Tools Compound Action Anvil Lopper – 32-Inch Heavy-Duty Branch Cutter for Tree Trimming & Pruning
 
-Price $51.66, 4.7 stars from 1388 Amazon reviews, score 90. 100+/mo.
+Price $51.66, 4.7 stars from 1389 Amazon reviews, score 90. 50+/mo.
 
 A 32-inch compound-action anvil lopper for dry and dead branches up to 2 inches. At 2.7 lb it is lighter than the other 2-inch picks.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/loppers.html#B00004R9Y2
 
 Fiskars 25-37" Extendable Garden Bypass Loppers, 1.5" Cut Capacity
 
-Price $19.99, 4.6 stars from 3094 Amazon reviews, score 83. 400+/mo.
+Price $19.99, 4.6 stars from 3101 Amazon reviews, score 83. 500+/mo.
 
 A bypass lopper whose steel handles extend from 24.5 to 37 inches, so one tool covers close work and higher branches. Cuts live wood up to 1-1/2 inches.
 
@@ -196,15 +196,15 @@ Review: https://toolboxtop10.com/loppers.html#B007E22C2G
 
 Fiskars 28” Garden Bypass Loppers, Tree Trimmer with 1.5" Cut Capacity
 
-Price $17.46, 4.8 stars from 13729 Amazon reviews, score 82. 5K+/mo.
+Price $17.46, 4.8 stars from 13758 Amazon reviews, score 82. 5K+/mo.
 
-The best-selling hand lopper on Amazon: a plain 28-inch bypass lopper that cuts live branches up to 1-1/2 inches, rated 4.8 stars on 13,729 reviews, for $17.46.
+The best-selling hand lopper on Amazon: a plain 28-inch bypass lopper that cuts live branches up to 1-1/2 inches, rated 4.8 stars on 13,758 reviews, for $17.46.
 
 Best for: Routine pruning of shrubs and small live branches on a tight budget.
 
 Pros:
 
-- 4.8 stars on 13,729 reviews
+- 4.8 stars on 13,758 reviews
 - Low-friction coated steel blade
 - Fiskars lifetime warranty
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/loppers.html#B01E5LAHHA
 
 FELCO F211-60 Swiss Made Loppers for Gardening – 24" Lightweight Precision Loppers for Tree Trimming
 
-Price $83.98, 4.6 stars from 410 Amazon reviews, score 76. 200+/mo.
+Price $83.98, 4.6 stars from 414 Amazon reviews, score 76. 100+/mo.
 
 A Swiss-made 24-inch bypass lopper with aluminum handles, carbon steel blades and a micrometric adjustment. Every part can be replaced.
 
@@ -275,7 +275,7 @@ Review: https://toolboxtop10.com/loppers.html#B078771XHF
 
 Corona Tools WL 3351 26″ Bypass Loppers – Heavy-Duty Branch Cutter for Trees, Shrubs & Landscaping
 
-Price $36.99, 4.6 stars from 304 Amazon reviews, score 76. 100+/mo.
+Price $36.99, 4.6 stars from 304 Amazon reviews, score 76. 50+/mo.
 
 A 26-inch bypass lopper with a drop-forged, resharpenable blade and a sap groove on the hook. It cuts live wood up to 1-1/2 inches.
 
@@ -337,6 +337,7 @@ About 24 to 28 inches suits shrubs and work around beds. 30 to 32 inches adds le
 
 ## What changed
 
+- 2026-12-28: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the Corona FL 3420 rose from $44.09 to $51.66.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the Corona FL 3420 dropped from $53.06 to $44.09.
 - 2026-12-21: Page published with 10 ranked picks and 1 tool to avoid.

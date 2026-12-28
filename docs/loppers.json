@@ -7,7 +7,7 @@
  "title": "The 10 Best Loppers",
  "subtitle": "Bypass, anvil, geared and extendable loppers for branches up to 2 inches, ranked from live Amazon data.",
  "intro": "Loppers handle the branches that are too thick for hand pruners and too thin to bother with a saw. We ranked 10 best-sellers from Fiskars, TABOR TOOLS, Corona, Spear & Jackson, FELCO and GARTOL on rating, review volume and features (a 2-inch cut, a gear, compound or ratchet mechanism, extendable handles, and a warranty of 10 years or more). They run from $17.46 for the Fiskars 28 in bypass lopper to $83.98 for the FELCO F211-60.",
- "data_captured": "2026-12-21",
+ "data_captured": "2026-12-28",
  "audited": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-28",
-  "lead": "Our top pick is the Spear & Jackson 8290RS at $60.80, rated 4.6 stars from 5,289 Amazon reviews (prices checked Dec 28, 2026).",
+  "lead": "Our top pick is the Spear & Jackson 8290RS at $60.80, rated 4.6 stars from 5,295 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Spear & Jackson 8290RS",
     "price": 60.8,
     "rating": 4.6,
-    "reviews_count": 5289,
+    "reviews_count": 5295,
     "reason": "A ratchet anvil lopper with aluminum handles that extend from 28 to 40-1/2 inches. The ratchet takes a thick cut in short steps, and Spear & Jackson backs it for 10 years.",
     "amazon_url": "https://www.amazon.com/dp/B004N9BSQE?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "GARTOL HA949",
     "price": 29.99,
     "rating": 4.5,
-    "reviews_count": 1747,
+    "reviews_count": 1750,
     "reason": "An extendable bypass lopper with gear-driven cutting, rated for live branches up to 2 inches. The aluminum handles lock in five positions from 26 to 36 inches.",
     "amazon_url": "https://www.amazon.com/dp/B0GDXFB8BG?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "FELCO F211-60",
     "price": 83.98,
     "rating": 4.6,
-    "reviews_count": 410,
+    "reviews_count": 414,
     "reason": "A Swiss-made 24-inch bypass lopper with aluminum handles, carbon steel blades and a micrometric adjustment. Every part can be replaced.",
     "amazon_url": "https://www.amazon.com/dp/B078771XHF?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,7 +87,7 @@
    "price": 60.8,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5289,
+   "reviews_count": 5295,
    "score": 96,
    "award": "Best Overall",
    "best_for": "Thick, high, dead branches, where reach and a ratchet both help.",
@@ -128,7 +128,7 @@
    "price": 42.43,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 7519,
+   "reviews_count": 7530,
    "score": 93,
    "award": null,
    "best_for": "Thicker live branches, up to 2 inches, without a saw.",
@@ -169,7 +169,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1747,
+   "reviews_count": 1750,
    "score": 92,
    "award": "Best Budget",
    "best_for": "A geared, extendable bypass lopper for 2-inch live branches at $29.99.",
@@ -210,14 +210,14 @@
    "price": 52.9,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 5502,
+   "reviews_count": 5505,
    "score": 91,
    "award": null,
    "best_for": "Clearing dead and dry wood, where an anvil blade cuts best.",
    "bought_last_month": "300+/mo",
-   "verdict": "A 30-inch anvil lopper with compound action, built for dry, dead branches up to 2 inches. Rated 4.8 stars on 5,502 reviews.",
+   "verdict": "A 30-inch anvil lopper with compound action, built for dry, dead branches up to 2 inches. Rated 4.8 stars on 5,505 reviews.",
    "pros": [
-    "4.8 stars on 5,502 reviews",
+    "4.8 stars on 5,505 reviews",
     "Compound action multiplies cutting force",
     "Replacement blades available"
    ],
@@ -251,11 +251,11 @@
    "price": 51.66,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1388,
+   "reviews_count": 1389,
    "score": 90,
    "award": null,
    "best_for": "Dead-wood cleanup with long handles and less weight.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A 32-inch compound-action anvil lopper for dry and dead branches up to 2 inches. At 2.7 lb it is lighter than the other 2-inch picks.",
    "pros": [
     "2 in capacity at 2.7 lb",
@@ -292,11 +292,11 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3094,
+   "reviews_count": 3101,
    "score": 83,
    "award": null,
    "best_for": "Reaching higher branches without a ladder or a pole saw, for under $20.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A bypass lopper whose steel handles extend from 24.5 to 37 inches, so one tool covers close work and higher branches. Cuts live wood up to 1-1/2 inches.",
    "pros": [
     "Handles extend 24.5 to 37 in",
@@ -333,14 +333,14 @@
    "price": 17.46,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 13729,
+   "reviews_count": 13758,
    "score": 82,
    "award": null,
    "best_for": "Routine pruning of shrubs and small live branches on a tight budget.",
    "bought_last_month": "5K+/mo",
-   "verdict": "The best-selling hand lopper on Amazon: a plain 28-inch bypass lopper that cuts live branches up to 1-1/2 inches, rated 4.8 stars on 13,729 reviews, for $17.46.",
+   "verdict": "The best-selling hand lopper on Amazon: a plain 28-inch bypass lopper that cuts live branches up to 1-1/2 inches, rated 4.8 stars on 13,758 reviews, for $17.46.",
    "pros": [
-    "4.8 stars on 13,729 reviews",
+    "4.8 stars on 13,758 reviews",
     "Low-friction coated steel blade",
     "Fiskars lifetime warranty"
    ],
@@ -415,11 +415,11 @@
    "price": 83.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 410,
+   "reviews_count": 414,
    "score": 76,
    "award": "Money No Object",
    "best_for": "Gardeners who want a precise, serviceable tool and will pay for it.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "A Swiss-made 24-inch bypass lopper with aluminum handles, carbon steel blades and a micrometric adjustment. Every part can be replaced.",
    "pros": [
     "Every part replaceable",
@@ -461,7 +461,7 @@
    "score": 76,
    "award": null,
    "best_for": "People who want a forged blade they can sharpen for years.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A 26-inch bypass lopper with a drop-forged, resharpenable blade and a sap groove on the hook. It cuts live wood up to 1-1/2 inches.",
    "pros": [
     "Drop-forged Coronium steel blade",
@@ -536,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-28",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-27",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Corona FL 3420 rose from $44.09 to $51.66."

@@ -2,7 +2,7 @@
 
 Portable adjustable gantry cranes for engines and heavy parts, ranked from live Amazon data.
 
-Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/gantry-cranes.html  
 Data (JSON): https://toolboxtop10.com/gantry-cranes.json  
@@ -14,7 +14,7 @@ Our top pick is the JEGS 1-Ton Gantry at $729.99, rated 4.5 stars from 43 Amazon
 
 - Best Overall: [JEGS 1-Ton Gantry](https://www.amazon.com/dp/B073Y9KBMM?tag=toolboxtop10-20&linkCode=ll1), $729.99, 4.5 stars (43 reviews). The most-reviewed gantry crane we found, from JEGS. A 1-ton frame with adjustable height and span that starts under 8 feet, so it rolls into a standard garage.
 - Best Budget: [Dkenicor 3 Ton with Trolley](https://www.amazon.com/dp/B0DSHWQHBQ?tag=toolboxtop10-20&linkCode=ll1), $694.39, 4.7 stars (14 reviews). A 4.7-star 3-ton gantry with a matching 3-ton manual trolley in the box. A 404-pound welded steel frame on 360-degree wheels.
-- Money No Object: [LYFOO 10.5 ft 4,000 lb](https://www.amazon.com/dp/B0G4LR8713?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 5.0 stars (4 reviews). The widest and tallest gantry here: up to 10.5 feet wide with 115 inches inside and up to 13.9 feet tall, with a hoist, trolley, slings, and an engine-leveling lever included.
+- Money No Object: [LYFOO 10.5 ft 4,000 lb](https://www.amazon.com/dp/B0G4LR8713?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.7 stars (5 reviews). The widest and tallest gantry here: up to 10.5 feet wide with 115 inches inside and up to 13.9 feet tall, with a hoist, trolley, slings, and an engine-leveling lever included.
 - Skip: HUAGHEE 1 Ton Kit. It's a complete kit like the Yannivia, but the listing gives three different numbers for how much it can lift. The Yannivia 1-ton kit costs the same, states 2,000 lb, and backs it with a 1.5x load test.
 
 A gantry crane straddles the work, so you can lift an engine, transmission, or machine and roll it across the shop without an engine hoist's legs in the way. Amazon's portable gantries run from about $700 for a 3-ton frame to $1,600 for a 10.5-foot-wide kit with hoist. We ranked 10 on star rating, review volume, and features (included trolley, included hoist, published load test, locking casters, and a minimum height that fits under an 8-foot ceiling).
@@ -26,9 +26,9 @@ A gantry crane straddles the work, so you can lift an engine, transmission, or m
 | 1 | [JEGS 1-Ton Gantry](https://www.amazon.com/dp/B073Y9KBMM?tag=toolboxtop10-20&linkCode=ll1) | $729.99 | 4.5 | 43 | 72 | Best Overall |
 | 2 | [Yannivia 2,000 lb Kit](https://www.amazon.com/dp/B0DX21BCY5?tag=toolboxtop10-20&linkCode=ll1) | $1,099.00 | 5.0 | 3 | 71 |  |
 | 3 | [Yannivia 4,000 lb Kit](https://www.amazon.com/dp/B0DX22KV74?tag=toolboxtop10-20&linkCode=ll1) | $1,099.00 | 5.0 | 3 | 71 |  |
-| 4 | [LDHTHOPI KF620036US-01](https://www.amazon.com/dp/B0GQZ8SLR4?tag=toolboxtop10-20&linkCode=ll1) | $1,099.99 | 4.6 | 17 | 67 |  |
-| 5 | [LYFOO 10.5 ft 4,000 lb](https://www.amazon.com/dp/B0G4LR8713?tag=toolboxtop10-20&linkCode=ll1) | $1,599.00 | 5.0 | 4 | 65 | Money No Object |
-| 6 | [Dkenicor 3 Ton with Trolley](https://www.amazon.com/dp/B0DSHWQHBQ?tag=toolboxtop10-20&linkCode=ll1) | $694.39 | 4.7 | 14 | 64 | Best Budget |
+| 4 | [LDHTHOPI KF620036US-01](https://www.amazon.com/dp/B0GQZ8SLR4?tag=toolboxtop10-20&linkCode=ll1) | $1,099.99 | 4.6 | 18 | 68 |  |
+| 5 | [Dkenicor 3 Ton with Trolley](https://www.amazon.com/dp/B0DSHWQHBQ?tag=toolboxtop10-20&linkCode=ll1) | $694.39 | 4.7 | 14 | 64 | Best Budget |
+| 6 | [LYFOO 10.5 ft 4,000 lb](https://www.amazon.com/dp/B0G4LR8713?tag=toolboxtop10-20&linkCode=ll1) | $1,599.00 | 4.7 | 5 | 63 | Money No Object |
 | 7 | [BSMTEK 3 Ton with Trolley](https://www.amazon.com/dp/B0GPW5Z2FJ?tag=toolboxtop10-20&linkCode=ll1) | $799.99 | 4.6 | 12 | 62 |  |
 | 8 | [Dkenicor 3 Ton Frame](https://www.amazon.com/dp/B0H94B9DHK?tag=toolboxtop10-20&linkCode=ll1) | $694.39 | 4.7 | 14 | 60 |  |
 | 9 | [VEVOR DW-AGCS-02](https://www.amazon.com/dp/B0H46WZXV3?tag=toolboxtop10-20&linkCode=ll1) | $1,329.90 | 4.7 | 4 | 60 |  |
@@ -112,7 +112,7 @@ Review: https://toolboxtop10.com/gantry-cranes.html#B0DX22KV74
 
 LDHTHOPI 3 Ton Gantry Crane, 6,600 lb, Manual Trolley, Hook and Shackles, 8.53 to 12.47 ft
 
-Price $1,099.99, 4.6 stars from 17 Amazon reviews, score 67.
+Price $1,099.99, 4.6 stars from 18 Amazon reviews, score 68.
 
 A 3-ton gantry with a manual trolley, hooks, and shackles in the box, plus swivel casters that lock. LDHTHOPI says one person can adjust the height.
 
@@ -124,7 +124,7 @@ Pros:
 
 Cons:
 
-- The spec table lists the product as 17 x 4 x 17 inches, which is clearly the trolley, not the crane
+- The spec table lists the product as 18 x 4 x 18 inches, which is clearly the trolley, not the crane
 - 8.53 ft minimum height
 
 Specs: capacity: 6,600 lb; height: 8.53 to 12.47 ft; included: Frame + trolley, hooks, shackles
@@ -132,31 +132,7 @@ Specs: capacity: 6,600 lb; height: 8.53 to 12.47 ft; included: Frame + trolley, 
 Buy on Amazon: https://www.amazon.com/dp/B0GQZ8SLR4?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/gantry-cranes.html#B0GQZ8SLR4
 
-### 5. LYFOO 10.5 ft 4,000 lb (Money No Object)
-
-LYFOO 10.5 ft Wide Adjustable Gantry Crane, 4,000 lb, with Hoist and Rigging Kit
-
-Price $1,599.00, 5.0 stars from 4 Amazon reviews, score 65.
-
-The widest and tallest gantry here: up to 10.5 feet wide with 115 inches inside and up to 13.9 feet tall, with a hoist, trolley, slings, and an engine-leveling lever included.
-
-Pros:
-
-- 115 in. inside clearance fits a full-size truck
-- Adjustable width (9 to 10.5 ft) and height (9.85 to 13.9 ft)
-- Includes an engine hoisting lever, 4 slings, and 8 shackles
-
-Cons:
-
-- Needs a ceiling near 10 ft even at its lowest
-- $1,599 and 450 lb
-
-Specs: capacity: 4,000 lb; height: 9.85 to 13.9 ft; width: 9 to 10.5 ft (115 in. inside); included: Frame, trolley, hoist, slings, engine lever
-
-Buy on Amazon: https://www.amazon.com/dp/B0G4LR8713?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/gantry-cranes.html#B0G4LR8713
-
-### 6. Dkenicor 3 Ton with Trolley (Best Budget)
+### 5. Dkenicor 3 Ton with Trolley (Best Budget)
 
 Dkenicor 3 Ton 6,600 lb Gantry Crane with 3 Ton Manual Trolley, 8.53 ft Width, Black
 
@@ -179,6 +155,30 @@ Specs: capacity: 6,600 lb; height: 8.53 to 12.47 ft; width: 8.53 ft; included: F
 
 Buy on Amazon: https://www.amazon.com/dp/B0DSHWQHBQ?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/gantry-cranes.html#B0DSHWQHBQ
+
+### 6. LYFOO 10.5 ft 4,000 lb (Money No Object)
+
+LYFOO 10.5 ft Wide Adjustable Gantry Crane, 4,000 lb, with Hoist and Rigging Kit
+
+Price $1,599.00, 4.7 stars from 5 Amazon reviews, score 63.
+
+The widest and tallest gantry here: up to 10.5 feet wide with 115 inches inside and up to 13.9 feet tall, with a hoist, trolley, slings, and an engine-leveling lever included.
+
+Pros:
+
+- 115 in. inside clearance fits a full-size truck
+- Adjustable width (9 to 10.5 ft) and height (9.85 to 13.9 ft)
+- Includes an engine hoisting lever, 5 slings, and 8 shackles
+
+Cons:
+
+- Needs a ceiling near 10 ft even at its lowest
+- $1,599 and 450 lb
+
+Specs: capacity: 4,000 lb; height: 9.85 to 13.9 ft; width: 9 to 10.5 ft (115 in. inside); included: Frame, trolley, hoist, slings, engine lever
+
+Buy on Amazon: https://www.amazon.com/dp/B0G4LR8713?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/gantry-cranes.html#B0G4LR8713
 
 ### 7. BSMTEK 3 Ton with Trolley
 
@@ -317,6 +317,7 @@ If the manual allows moving under load at all, keep it to short moves on smooth,
 
 ## What changed
 
+- 2026-12-28: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-24: Prices re-checked on 8 of 11 listings. Biggest price moves: the BSMTEK KF620036US-04 rose from $967.99 to $1,199.99.
 - 2026-12-22: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Yannivia 2,000 lb Kit dropped from $1,199 to $1,099.
 - 2026-12-22: Full audit. All 10 picks were kept. Amazon's gantry crane results are mostly new listings with few or no reviews and twin listings of cranes already ranked here, so none qualified as a replacement.

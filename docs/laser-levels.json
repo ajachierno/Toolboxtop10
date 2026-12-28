@@ -7,7 +7,7 @@
  "title": "The 10 Best Laser Levels",
  "subtitle": "Self-leveling cross-line and 360-degree laser levels for hanging pictures, cabinets, tile and ceilings, ranked from live Amazon data.",
  "intro": "A self-leveling laser projects a level (and plumb) line across a wall or a whole room, so you can hang a row of cabinets or tile a backsplash without a 4-foot level and a pencil. We ranked 10 best-sellers on rating, review volume and features (a green beam, full 360-degree lines, a rechargeable battery, a pulse mode for outdoor detectors and a tripod in the box). Cross-line lasers cover one wall at a time; 3x360 lasers wrap the whole room. They run from about $35 to $499 for DEWALT's 3x360 green kit.",
- "data_captured": "2026-12-21",
+ "data_captured": "2026-12-28",
  "audited": "2026-12-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-28",
-  "lead": "Our top pick is the Alloyman ALT16-20 at $69.99, rated 4.3 stars from 1,050 Amazon reviews (prices checked Dec 28, 2026).",
+  "lead": "Our top pick is the Alloyman ALT16-20 at $69.99, rated 4.3 stars from 1,059 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "Alloyman ALT16-20",
     "price": 69.99,
     "rating": 4.3,
-    "reviews_count": 1050,
+    "reviews_count": 1059,
     "reason": "The most complete kit here: 4x360 green lines (including a floor plane), two rechargeable batteries, a tripod, a magnetic swivel stand, a remote and a target plate, for the same price as the IKOVWUK.",
     "amazon_url": "https://www.amazon.com/dp/B0F626NYWM?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "Fanttik D2",
     "price": 39.99,
     "rating": 4.6,
-    "reviews_count": 1220,
+    "reviews_count": 1233,
     "reason": "A pocket-size 0.56 lb green laser that charges by USB-C and runs about 10 hours, with a magnetic bracket and a pulse mode that reaches 164 feet with a receiver.",
     "amazon_url": "https://www.amazon.com/dp/B0CFF83CWW?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -59,7 +59,7 @@
     "name": "DEWALT DW089LG",
     "price": 499.0,
     "rating": 4.6,
-    "reviews_count": 3669,
+    "reviews_count": 3673,
     "reason": "The pro's 3x360: green planes, ±3 mm at 10 m, IP65 sealing, a locking pendulum, full-time pulse mode for a detector, a magnetic bracket with two thread sizes and a 3-year warranty. Runs on DEWALT 12V batteries.",
     "amazon_url": "https://www.amazon.com/dp/B017LTFSSG?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -88,11 +88,11 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1050,
+   "reviews_count": 1059,
    "score": 94,
    "award": "Best Overall",
    "best_for": "Floor and ceiling layout with everything in the box.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "The most complete kit here: 4x360 green lines (including a floor plane), two rechargeable batteries, a tripod, a magnetic swivel stand, a remote and a target plate, for the same price as the IKOVWUK.",
    "pros": [
     "4x360 lines with floor plane",
@@ -130,7 +130,7 @@
    "price": 499.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3669,
+   "reviews_count": 3673,
    "score": 93,
    "award": "Money No Object",
    "best_for": "Contractors laying out whole rooms every day.",
@@ -172,15 +172,15 @@
    "price": 74.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2130,
+   "reviews_count": 2056,
    "score": 93,
    "award": null,
    "best_for": "Whole-room layout (ceilings, chair rails, wall-to-wall tile) on a budget.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The best-rated budget 3x360: one horizontal and two vertical 360-degree green planes that wrap the room, a remote, pulse mode, a 5,200 mAh battery and an 18-month warranty.",
    "pros": [
     "3x360 green lines",
-    "4.6 stars across 2,130 reviews",
+    "4.6 stars across 2,056 reviews",
     "Remote, pulse mode, 18-month warranty"
    ],
    "cons": [
@@ -214,7 +214,7 @@
    "price": 169.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 494,
+   "reviews_count": 505,
    "score": 90,
    "award": null,
    "best_for": "Electricians and remodelers who want a brand-name 3x360 for well under DEWALT's price.",
@@ -256,7 +256,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1220,
+   "reviews_count": 1233,
    "score": 88,
    "award": "Best Budget",
    "best_for": "Homeowners who want a small, rechargeable green laser.",
@@ -298,7 +298,7 @@
    "price": 37.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 4391,
+   "reviews_count": 1281,
    "score": 85,
    "award": null,
    "best_for": "A green laser with tripod and pulse mode for about $50.",
@@ -340,14 +340,14 @@
    "price": 120.94,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 7978,
+   "reviews_count": 7991,
    "score": 80,
    "award": null,
    "best_for": "Cabinets, tile and trim where a laser has to survive a jobsite.",
    "bought_last_month": "1K+/mo",
    "verdict": "The highest-rated and most-reviewed laser here: a tough cross-line laser with a 1-meter drop rating, IP54 sealing, a built-in magnetic bracket, 1/8-inch accuracy at 30 feet and a 3-year warranty. Works with a detector out to 165 feet.",
    "pros": [
-    "7,978 reviews at 4.7 stars",
+    "7,991 reviews at 4.7 stars",
     "1-meter drop rating, IP54",
     "3-year warranty; detector range to 165 ft"
    ],
@@ -382,7 +382,7 @@
    "price": 114.82,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 434,
+   "reviews_count": 374,
    "score": 80,
    "award": null,
    "best_for": "A compact brand-name green laser for interior work.",
@@ -423,12 +423,12 @@
    "model": "Green cross line",
    "price": 34.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 393,
-   "score": 80,
+   "rating": 4.0,
+   "reviews_count": 365,
+   "score": 79,
    "award": null,
    "best_for": "Hanging pictures and shelves for under $35.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The cheapest laser here, and it still has a green beam, ±1/9-inch accuracy at 33 feet, a tilt alarm and a 50-inch tripod.",
    "pros": [
     "$34.99 with a 50-inch tripod",
@@ -466,14 +466,14 @@
    "price": 36.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 6310,
+   "reviews_count": 6336,
    "score": 78,
    "award": null,
    "best_for": "Indoor DIY for under $40.",
    "bought_last_month": "3K+/mo",
    "verdict": "A best-selling budget cross-line laser with a 40-inch tripod, a rotating base, IP54 sealing and a 2-year service promise.",
    "pros": [
-    "6,310 reviews; 3,000+ sold last month",
+    "6,336 reviews; 3,000+ sold last month",
     "±1/8 in at 30 ft",
     "IP54, tripod included"
    ],
@@ -509,7 +509,7 @@
    "price": 9.95,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 16412,
+   "reviews_count": 16180,
    "flag": "Not self-leveling; you level it by eye",
    "verdict": "A $10 laser pointer with bubble vials, sold as a laser level. For $25 more, the Lusweimi actually levels itself and lists its accuracy.",
    "reasons": [
@@ -546,6 +546,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-28",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-28",
    "note": "Prices re-checked on 8 of 11 listings. Biggest price moves: the IKOVWUK 3x360 rose from $66.44 to $74.99."

@@ -7,7 +7,7 @@
  "title": "The 10 Best Moisture Meters",
  "subtitle": "Pin and pinless moisture meters for firewood, lumber, drywall and leak detection, ranked from live Amazon data.",
  "intro": "A moisture meter tells you how wet wood, drywall or flooring is, to find leaks, check firewood or know when lumber is ready to use. We ranked 10 best-sellers from General Tools, Protimeter, Tramex, LASELION and others on rating, review volume and features (pinless scanning, pins, wood species settings and room temperature or humidity readings).",
- "data_captured": "2026-12-21",
+ "data_captured": "2026-12-28",
  "audited": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-28",
-  "lead": "Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 551 Amazon reviews (prices checked Dec 28, 2026).",
+  "lead": "Our top pick is the LASELION MS03 at $29.99, rated 4.6 stars from 564 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "LASELION MS03",
     "price": 29.99,
     "rating": 4.6,
-    "reviews_count": 551,
+    "reviews_count": 564,
     "reason": "A cheap meter with both modes: pinless for finished surfaces and pins for exact readings in lumber and drywall, plus an ambient temperature readout.",
     "amazon_url": "https://www.amazon.com/dp/B0DRVF2ZXQ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "RDINSCOS MT28",
     "price": 24.65,
     "rating": 4.4,
-    "reviews_count": 4115,
+    "reviews_count": 4141,
     "reason": "A budget pinless meter with a built-in flashlight for crawl spaces, attics and under-sink cabinets.",
     "amazon_url": "https://www.amazon.com/dp/B09BJJX1B8?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -87,7 +87,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 551,
+   "reviews_count": 564,
    "score": 92,
    "award": "Best Overall",
    "best_for": "DIYers who want both meter types for about $30.",
@@ -99,7 +99,7 @@
     "Low price"
    ],
    "cons": [
-    "551 reviews",
+    "564 reviews",
     "4.6 stars"
    ],
    "specs": {
@@ -167,16 +167,16 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1926,
+   "reviews_count": 1941,
    "score": 85,
    "award": null,
    "best_for": "Firewood and woodworking where species matters.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "A pin meter with seven calibration scales for different wood groups and a backlight that turns green, orange or red for dry, moist or wet.",
    "pros": [
     "7 calibration scales",
     "Color-coded backlight",
-    "1,926 reviews"
+    "1,941 reviews"
    ],
    "cons": [
     "Pin only"
@@ -238,45 +238,6 @@
   },
   {
    "rank": 5,
-   "asin": "B00HARYVUQ",
-   "name": "General Tools MMD7NP Pinless Digital Moisture Meter",
-   "brand": "General Tools",
-   "model": "MMD7NP",
-   "price": 48.95,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 4169,
-   "score": 81,
-   "award": null,
-   "best_for": "Scanning floors and walls without damage.",
-   "bought_last_month": "2K+/mo",
-   "verdict": "General Tools' pinless meter reads up to 3/4 inch deep with a 0-53% wood range, an LED bar graph, hold button and audible alert.",
-   "pros": [
-    "Pinless, 3/4 in",
-    "Audible alert",
-    "4,169 reviews"
-   ],
-   "cons": [
-    "4.4 stars"
-   ],
-   "specs": {
-    "type": "Pinless",
-    "depth": "Up to 3/4 in",
-    "range": "0-53% wood",
-    "extras": "Auto-calibrating, LED bar graph, hold, audible alert"
-   },
-   "features": {
-    "pinless_mode": true,
-    "pin_mode": false,
-    "species_scales": false,
-    "ambient_readings": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61cQ9+0e5PL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B00HARYVUQ?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/moisture-meters.html#B00HARYVUQ"
-  },
-  {
-   "rank": 6,
    "asin": "B09BJJX1B8",
    "name": "RDINSCOS Pinless Moisture Meter for Wood, Digital Wall Moisture Detector",
    "brand": "RDINSCOS",
@@ -284,7 +245,7 @@
    "price": 24.65,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4115,
+   "reviews_count": 4141,
    "score": 81,
    "award": "Best Budget",
    "best_for": "Home inspections on a budget.",
@@ -315,7 +276,7 @@
    "page_url": "https://toolboxtop10.com/moisture-meters.html#B09BJJX1B8"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B01BLXVDFA",
    "name": "General Tools MM8 Pinless Moisture Meter for Wood, Walls and Mold Detection",
    "brand": "General Tools",
@@ -354,7 +315,7 @@
    "page_url": "https://toolboxtop10.com/moisture-meters.html#B01BLXVDFA"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B00275F5O2",
    "name": "General Tools MMD4E Pin Moisture Meter for Wood, Walls and Water Leak Detection",
    "brand": "General Tools",
@@ -362,14 +323,14 @@
    "price": 39.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 15332,
+   "reviews_count": 15348,
    "score": 80,
    "award": null,
    "best_for": "Checking firewood, lumber and drywall after a leak.",
    "bought_last_month": "6K+/mo",
    "verdict": "The best-selling and most-reviewed moisture meter here: a pin meter with a backlit display, spare 8 mm pins and a cap that checks calibration.",
    "pros": [
-    "15,332 reviews; 8,000+ sold last month",
+    "15,348 reviews; 8,000+ sold last month",
     "Calibration-check cap",
     "Spare pins"
    ],
@@ -394,7 +355,7 @@
    "page_url": "https://toolboxtop10.com/moisture-meters.html#B00275F5O2"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0967ZP5B1",
    "name": "RDINSCOS Replaceable Pins Moisture Meter",
    "brand": "RDINSCOS",
@@ -402,7 +363,7 @@
    "price": 19.24,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 5868,
+   "reviews_count": 5890,
    "score": 80,
    "award": null,
    "best_for": "Checking firewood before burning.",
@@ -411,7 +372,7 @@
    "pros": [
     "Lowest price here",
     "Replaceable pins",
-    "5,868 reviews"
+    "5,890 reviews"
    ],
    "cons": [
     "4.4 stars",
@@ -434,6 +395,45 @@
    "page_url": "https://toolboxtop10.com/moisture-meters.html#B0967ZP5B1"
   },
   {
+   "rank": 9,
+   "asin": "B00HARYVUQ",
+   "name": "General Tools MMD7NP Pinless Digital Moisture Meter",
+   "brand": "General Tools",
+   "model": "MMD7NP",
+   "price": 48.95,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 4173,
+   "score": 80,
+   "award": null,
+   "best_for": "Scanning floors and walls without damage.",
+   "bought_last_month": "2K+/mo",
+   "verdict": "General Tools' pinless meter reads up to 3/4 inch deep with a 0-53% wood range, an LED bar graph, hold button and audible alert.",
+   "pros": [
+    "Pinless, 3/4 in",
+    "Audible alert",
+    "4,173 reviews"
+   ],
+   "cons": [
+    "4.3 stars"
+   ],
+   "specs": {
+    "type": "Pinless",
+    "depth": "Up to 3/4 in",
+    "range": "0-53% wood",
+    "extras": "Auto-calibrating, LED bar graph, hold, audible alert"
+   },
+   "features": {
+    "pinless_mode": true,
+    "pin_mode": false,
+    "species_scales": false,
+    "ambient_readings": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61cQ9+0e5PL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00HARYVUQ?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/moisture-meters.html#B00HARYVUQ"
+  },
+  {
    "rank": 10,
    "asin": "B0DT1M5VT2",
    "name": "Protimeter Survey Master Dual-Function Moisture Meter, Pin and Non-Invasive (BLD5375)",
@@ -442,7 +442,7 @@
    "price": 759.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 38,
+   "reviews_count": 39,
    "score": 76,
    "award": null,
    "best_for": "Inspectors and restoration crews who need logged readings for reports.",
@@ -483,7 +483,7 @@
    "price": 17.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 3350,
+   "reviews_count": 3386,
    "flag": "Names a different brand; claims 'no power supply required'",
    "verdict": "A pin meter whose listing names two different brands and claims an electronic meter needs no power supply.",
    "reasons": [
@@ -520,6 +520,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-28",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-21",
    "note": "Full audit: re-checked every listing against Amazon and Amazon's best-seller list. All 10 picks and the avoid pick still hold their spots."

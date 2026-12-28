@@ -7,7 +7,7 @@
  "title": "The 10 Best Drywall Screw Guns",
  "subtitle": "Cordless and corded drywall screw guns for hanging sheetrock, ranked from live Amazon data.",
  "intro": "A drywall screw gun sets every screw at the same depth so you don't tear the paper or leave screws proud. We ranked 10 best-sellers from DEWALT, Milwaukee, RYOBI and a budget brand on rating, review volume and features (a brushless motor, cordless power, push or auto start and a battery in the box).",
- "data_captured": "2026-12-22",
+ "data_captured": "2026-12-28",
  "audited": "2026-12-16",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-28",
-  "lead": "Our top pick is the DEWALT DCK265D2 at $344, rated 4.4 stars from 421 Amazon reviews (prices checked Dec 28, 2026).",
+  "lead": "Our top pick is the DEWALT DCK265D2 at $344, rated 4.4 stars from 427 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "DEWALT DCK265D2",
     "price": 344.0,
     "rating": 4.4,
-    "reviews_count": 421,
+    "reviews_count": 427,
     "reason": "A full drywall kit: DEWALT's brushless screw gun plus a 26,000 RPM cut-out tool for outlet and window openings, with two batteries and a charger.",
     "amazon_url": "https://www.amazon.com/dp/B0BZ3VDDBL?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "RYOBI P225",
     "price": 98.0,
     "rating": 4.4,
-    "reviews_count": 369,
+    "reviews_count": 372,
     "reason": "A brushless RYOBI screw gun at 4,700 RPM for ONE+ owners. The listing is thin, with only the title as a description.",
     "amazon_url": "https://www.amazon.com/dp/B07MHML6K9?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -87,7 +87,7 @@
    "price": 344.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 421,
+   "reviews_count": 427,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Anyone starting from scratch who wants both drywall tools.",
@@ -123,10 +123,10 @@
    "name": "Milwaukee M18 FUEL Drywall Screw Gun, Tool Only (2866-20)",
    "brand": "Milwaukee",
    "model": "2866-20",
-   "price": 162.98,
+   "price": 169.27,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1457,
+   "reviews_count": 1458,
    "score": 93,
    "award": null,
    "best_for": "Milwaukee M18 crews.",
@@ -134,7 +134,7 @@
    "verdict": "Milwaukee's M18 FUEL screw gun with an Auto Start mode that keeps the motor off until the screw touches the board, which Milwaukee says triples runtime.",
    "pros": [
     "Auto Start mode",
-    "4.6 stars; 1,457 reviews",
+    "4.6 stars; 1,458 reviews",
     "Up to 64 sheets per charge (XC5.0)"
    ],
    "cons": [
@@ -162,17 +162,17 @@
    "name": "DEWALT 20V MAX XR Brushless Drywall Screwgun, Tool Only (DCF630B)",
    "brand": "DEWALT",
    "model": "DCF630B",
-   "price": 124.0,
+   "price": 123.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2277,
+   "reviews_count": 2294,
    "score": 92,
    "award": null,
    "best_for": "DEWALT owners hanging drywall, from one room to a whole house.",
    "bought_last_month": "1K+/mo",
    "verdict": "The best-selling and most-reviewed drywall screw gun here: brushless, 2.6 lb, with four modes including PushStart, where the motor only spins when the screw meets the board.",
    "pros": [
-    "2,277 reviews; 1,000+ sold last month",
+    "2,294 reviews; 1,000+ sold last month",
     "PushStart and lock-on modes",
     "2.6 lb"
    ],
@@ -244,7 +244,7 @@
    "price": 98.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 369,
+   "reviews_count": 372,
    "score": 87,
    "award": "Best Budget",
    "best_for": "RYOBI owners doing a room or two.",
@@ -322,7 +322,7 @@
    "name": "DEWALT VSR Versa-Clutch Screw Gun, 6.5-Amp (DW268)",
    "brand": "DEWALT",
    "model": "DW268",
-   "price": 194.99,
+   "price": 178.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 180,
@@ -444,7 +444,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 44,
+   "reviews_count": 45,
    "score": 59,
    "award": null,
    "best_for": "One small drywall patch or project.",
@@ -456,7 +456,7 @@
    ],
    "cons": [
     "3.8 stars",
-    "Only 44 reviews"
+    "Only 45 reviews"
    ],
    "specs": {
     "power": "Corded, 4.5 A",
@@ -483,14 +483,14 @@
    "model": "8504+1901",
    "price": 128.99,
    "currency": "USD",
-   "rating": 3.4,
-   "reviews_count": 71,
-   "flag": "Contradictory listing; 3.4 stars",
+   "rating": 3.5,
+   "reviews_count": 73,
+   "flag": "Contradictory listing; 3.5 stars",
    "verdict": "A 2-in-1 screw gun and router whose listing contradicts itself on what's in the box, with the lowest rating of the guns we looked at.",
    "reasons": [
     "The title says 'Tool Only', but the spec table lists 'Batteries' as the included component.",
     "The model number is two part numbers joined with a plus sign, and the spec table gives the 'maximum chuck size' as 5.7 centimeters, which is the longest screw it sets, not a chuck size.",
-    "It's rated 3.4 stars. The RYOBI P225 is brushless, cheaper, and rated 4.4."
+    "It's rated 3.5 stars. The RYOBI P225 is brushless, cheaper, and rated 4.4."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/71Ku42R1ucL._AC_SL1500_.jpg",
@@ -521,6 +521,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-28",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the DEWALT DW268 dropped from $194.99 to $178."
+  },
   {
    "date": "2026-12-23",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI P225 rose from $89.97 to $98."

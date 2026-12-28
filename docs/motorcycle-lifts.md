@@ -2,7 +2,7 @@
 
 Scissor jacks, hydraulic lifts, and lift tables for motorcycles and ATVs, ranked from live Amazon data.
 
-Data captured 2026-12-21 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/motorcycle-lifts.html  
 Data (JSON): https://toolboxtop10.com/motorcycle-lifts.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/motorcycle-lifts.csv
 Our top pick is the Black Widow Hydraulic Lift Jack at $199.99, rated 4.5 stars from 265 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [Black Widow Hydraulic Lift Jack](https://www.amazon.com/dp/B00NJ3GFPE?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (265 reviews). A hydraulic jack that lifts a little higher than the imports (16 inches), with lock stops at 9.25, 12.5, and 15 inches and a 1-year warranty.
-- Best Budget: [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1), $59.90, 4.7 stars (1,463 reviews). The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.
+- Best Budget: [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1), $59.90, 4.7 stars (1,474 reviews). The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.
 - Money No Object: [APlusLift MT1500X](https://www.amazon.com/dp/B075HTDCJQ?tag=toolboxtop10-20&linkCode=ll1), $1,589.00, 4.6 stars (417 reviews). A full 48-inch-wide lift table that puts the bike at standing work height. It includes a service jack, traction tape, and residential liftgate delivery.
 - Skip: SEKAM SK-MOLPF-ORANGE-1. A crank scissor jack whose own listing can't agree on how much it lifts. The VEVOR 1,200 lb scissor jack costs about $2 more, states one rating, and rates far better with its buyers.
 
@@ -24,15 +24,15 @@ A motorcycle lift gets both wheels off the ground for tire, chain, and suspensio
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Black Widow Hydraulic Lift Jack](https://www.amazon.com/dp/B00NJ3GFPE?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 265 | 92 | Best Overall |
-| 2 | [VEVOR JL-M03108](https://www.amazon.com/dp/B0F78SB4W3?tag=toolboxtop10-20&linkCode=ll1) | $877.90 | 4.6 | 188 | 92 |  |
-| 3 | [VEVOR 1,500 lb Hydraulic Jack](https://www.amazon.com/dp/B0C4KQH4SC?tag=toolboxtop10-20&linkCode=ll1) | $101.90 | 4.3 | 2219 | 89 |  |
-| 4 | [VIVOHOME 1,500 lb Hydraulic Jack](https://www.amazon.com/dp/B0732WP8D9?tag=toolboxtop10-20&linkCode=ll1) | $151.99 | 4.3 | 1924 | 89 |  |
+| 2 | [VEVOR JL-M03108](https://www.amazon.com/dp/B0F78SB4W3?tag=toolboxtop10-20&linkCode=ll1) | $877.90 | 4.6 | 190 | 92 |  |
+| 3 | [VIVOHOME 1,500 lb Hydraulic Jack](https://www.amazon.com/dp/B0732WP8D9?tag=toolboxtop10-20&linkCode=ll1) | $151.99 | 4.3 | 1930 | 89 |  |
+| 4 | [VEVOR 1,500 lb Hydraulic Jack](https://www.amazon.com/dp/B0C4KQH4SC?tag=toolboxtop10-20&linkCode=ll1) | $118.06 | 4.2 | 2245 | 88 |  |
 | 5 | [APlusLift MT1500X](https://www.amazon.com/dp/B075HTDCJQ?tag=toolboxtop10-20&linkCode=ll1) | $1,589.00 | 4.6 | 417 | 88 | Money No Object |
-| 6 | [VEVOR 350 lb Dirt Bike Lift](https://www.amazon.com/dp/B0CQ2DMK86?tag=toolboxtop10-20&linkCode=ll1) | $152.90 | 4.0 | 409 | 87 |  |
-| 7 | [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1) | $59.90 | 4.7 | 1463 | 77 | Best Budget |
-| 8 | [Orion Motor Tech 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0B3X85X4Q?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 4764 | 76 |  |
-| 9 | [VIVOHOME 1,100 lb Scissor Jack](https://www.amazon.com/dp/B06X9CYNJF?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 2659 | 76 |  |
-| 10 | [VEVOR JL-M01101](https://www.amazon.com/dp/B0F4WYQ62Q?tag=toolboxtop10-20&linkCode=ll1) | $71.90 | 4.6 | 214 | 76 |  |
+| 6 | [VEVOR 350 lb Dirt Bike Lift](https://www.amazon.com/dp/B0CQ2DMK86?tag=toolboxtop10-20&linkCode=ll1) | $152.90 | 4.0 | 418 | 87 |  |
+| 7 | [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1) | $59.90 | 4.7 | 1474 | 77 | Best Budget |
+| 8 | [Orion Motor Tech 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0B3X85X4Q?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 4773 | 76 |  |
+| 9 | [VIVOHOME 1,100 lb Scissor Jack](https://www.amazon.com/dp/B06X9CYNJF?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 2682 | 76 |  |
+| 10 | [VEVOR JL-M01101](https://www.amazon.com/dp/B0F4WYQ62Q?tag=toolboxtop10-20&linkCode=ll1) | $71.90 | 4.6 | 219 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/motorcycle-lifts.html#B00NJ3GFPE
 
 VEVOR Motorcycle Lift Table, 1000 lbs, 360° Moving Motorcycle Jack Stand, 8.6-31 in Height Range, Security Lock (JL-M03108)
 
-Price $877.90, 4.6 stars from 188 Amazon reviews, score 92.
+Price $877.90, 4.6 stars from 190 Amazon reviews, score 92.
 
 A rolling hydraulic lift table that raises the bike from 8.6 to 31 inches, so you work at bench height instead of on the floor. It has an adjustable wheel chock, a security pin, and four casters, two of them locking.
 
@@ -89,37 +89,11 @@ Specs: type: Lift table; capacity: 1,000 lb; range: 8.6 to 31 in.; operation: Fo
 Buy on Amazon: https://www.amazon.com/dp/B0F78SB4W3?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/motorcycle-lifts.html#B0F78SB4W3
 
-### 3. VEVOR 1,500 lb Hydraulic Jack
-
-VEVOR Hydraulic Motorcycle Lift Jack, 1,500 lb, Foot-Operated, 4 Wheels
-
-Price $101.90, 4.3 stars from 2219 Amazon reviews, score 89. 1K+/mo.
-
-The best-selling hydraulic motorcycle jack: a foot pedal lifts 1,500 lb, it rolls under the bike on casters, and two ratchet straps come in the box.
-
-Best for: Foot-pedal lifting with straps and casters included.
-
-Pros:
-
-- Foot-pedal hydraulics, no cranking
-- Two ratchet straps included; three-position safety pin
-- #2 in Amazon's Motorcycle Lifts category
-
-Cons:
-
-- 4.3 stars, below the scissor jacks
-- Needs about 4.7 in. of clearance under the bike
-
-Specs: type: Hydraulic jack; capacity: 1,500 lb; range: 4.7 to 15 in.; operation: Foot pedal
-
-Buy on Amazon: https://www.amazon.com/dp/B0C4KQH4SC?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/motorcycle-lifts.html#B0C4KQH4SC
-
-### 4. VIVOHOME 1,500 lb Hydraulic Jack
+### 3. VIVOHOME 1,500 lb Hydraulic Jack
 
 VIVOHOME 1,500 lb Hydraulic Motorcycle Lift Jack
 
-Price $151.99, 4.3 stars from 1924 Amazon reviews, score 89. 200+/mo.
+Price $151.99, 4.3 stars from 1930 Amazon reviews, score 89. 100+/mo.
 
 VIVOHOME's hydraulic jack, with a published fitment note that's worth reading: it needs 4.5 inches of ground clearance and won't fit bikes with full lower fairings.
 
@@ -140,6 +114,32 @@ Specs: type: Hydraulic jack; capacity: 1,500 lb; range: 4.5 to 14.8 in.; operati
 
 Buy on Amazon: https://www.amazon.com/dp/B0732WP8D9?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/motorcycle-lifts.html#B0732WP8D9
+
+### 4. VEVOR 1,500 lb Hydraulic Jack
+
+VEVOR Hydraulic Motorcycle Lift Jack, 1,500 lb, Foot-Operated, 4 Wheels
+
+Price $118.06, 4.2 stars from 2245 Amazon reviews, score 88. 900+/mo.
+
+The best-selling hydraulic motorcycle jack: a foot pedal lifts 1,500 lb, it rolls under the bike on casters, and two ratchet straps come in the box.
+
+Best for: Foot-pedal lifting with straps and casters included.
+
+Pros:
+
+- Foot-pedal hydraulics, no cranking
+- Two ratchet straps included; three-position safety pin
+- #2 in Amazon's Motorcycle Lifts category
+
+Cons:
+
+- 4.2 stars, below the scissor jacks
+- Needs about 4.7 in. of clearance under the bike
+
+Specs: type: Hydraulic jack; capacity: 1,500 lb; range: 4.7 to 15 in.; operation: Foot pedal
+
+Buy on Amazon: https://www.amazon.com/dp/B0C4KQH4SC?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/motorcycle-lifts.html#B0C4KQH4SC
 
 ### 5. APlusLift MT1500X (Money No Object)
 
@@ -171,7 +171,7 @@ Review: https://toolboxtop10.com/motorcycle-lifts.html#B075HTDCJQ
 
 VEVOR Hydraulic Motorcycle Lift Table, 350 lb, Wide Deck, J-Hooks, 4 Wheels, for Dirt Bikes
 
-Price $152.90, 4.0 stars from 409 Amazon reviews, score 87. 1K+/mo.
+Price $152.90, 4.0 stars from 418 Amazon reviews, score 87. 1K+/mo.
 
 The dirt-bike pick. It lifts a 350 lb off-road bike from 13.8 to 36 inches with a foot pedal, so you can work on it standing up.
 
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/motorcycle-lifts.html#B0CQ2DMK86
 
 VEVOR Motorcycle Lift, 1,100 lb Scissor Lift Jack with Wide Deck and Safety Pin
 
-Price $59.90, 4.7 stars from 1463 Amazon reviews, score 77. 1K+/mo.
+Price $59.90, 4.7 stars from 1474 Amazon reviews, score 77. 1K+/mo.
 
 The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/motorcycle-lifts.html#B0C4KQGQ92
 
 OMT 1,100 lb Motorcycle Scissor Lift Jack, Wide Deck
 
-Price $69.99, 4.5 stars from 4764 Amazon reviews, score 76. 100+/mo.
+Price $69.99, 4.5 stars from 4773 Amazon reviews, score 76. 100+/mo.
 
 The most-reviewed motorcycle lift we found, with 4,700+ ratings at 4.5 stars. A wide-deck scissor jack that cranks with the included T-handle or a 3/8-inch ratchet and locks with a safety bar in five positions.
 
@@ -249,7 +249,7 @@ Review: https://toolboxtop10.com/motorcycle-lifts.html#B0B3X85X4Q
 
 VIVOHOME 1,100 lb Motorcycle Lift Scissor Jack, Wide Deck Hoist Stand
 
-Price $69.99, 4.6 stars from 2659 Amazon reviews, score 76. 600+/mo.
+Price $69.99, 4.6 stars from 2682 Amazon reviews, score 76. 700+/mo.
 
 A 4.6-star wide-deck scissor jack for about $80, with adjustable feet for uneven floors and a textured rubber pad.
 
@@ -275,7 +275,7 @@ Review: https://toolboxtop10.com/motorcycle-lifts.html#B06X9CYNJF
 
 VEVOR Motorcycle Lift, 1200 lbs Capacity, Anti-Slip Scissor Jack Stand, 4.1-15 in Height Range (JL-M01101)
 
-Price $71.90, 4.6 stars from 214 Amazon reviews, score 76. 100+/mo.
+Price $71.90, 4.6 stars from 219 Amazon reviews, score 76. 50+/mo.
 
 A wide-deck scissor jack rated at 1,200 lb, a little more than the 1,100 lb crank jacks here. It comes with a ratchet wrench and crank, and a six-hole security pin locks the height.
 
@@ -338,6 +338,7 @@ For nearly every motorcycle, yes. Big touring bikes run around 900 lb wet. The 1
 
 ## What changed
 
+- 2026-12-28: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the VEVOR 1,500 lb Hydraulic Jack rose from $101.90 to $118.06.
 - 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the Orion Motor Tech 1,100 lb Scissor Jack dropped from $79.99 to $69.99.
 - 2026-12-21: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the VIVOHOME 1,100 lb Scissor Jack rose from $55.98 to $69.99.

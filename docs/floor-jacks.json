@@ -7,7 +7,7 @@
  "title": "The 10 Best Floor Jacks",
  "subtitle": "2-ton to 3-ton hydraulic floor jacks for cars, SUVs and trucks, low-profile and high-lift, ranked from live Amazon data.",
  "intro": "A floor jack lifts one corner or end of a vehicle so you can set jack stands under it. We ranked 10 best-sellers on rating, review volume and features (a dual-piston pump for faster lifting, a low entry height, at least 18 inches of lift, 3-ton capacity and a stated ANSI/ASME safety standard). Match the jack to the vehicle: low-profile jacks slide under sports cars and sedans, high-lift jacks reach SUVs and trucks. They run from about $46 for DNA Motoring's 2-ton to $170 for Jack Boss's aluminum 3-ton. Never work under a car held only by a jack.",
- "data_captured": "2026-12-22",
+ "data_captured": "2026-12-28",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,13 +31,13 @@
  },
  "quick_answer": {
   "as_of": "2026-12-28",
-  "lead": "Our top pick is the AV Steel AV-300102F at $159.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 28, 2026).",
+  "lead": "Our top pick is the AV Steel AV-300102F at $169.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0DJMM1Q7S",
     "name": "AV Steel AV-300102F",
-    "price": 159.99,
+    "price": 169.99,
     "rating": 4.6,
     "reviews_count": 262,
     "reason": "The widest lift range here: a 3-1/8-inch entry that slides under low cars and a 19-7/8-inch top that reaches SUVs, with a dual-piston pump, a 3-ton rating and the ANSI/ASME PASE standard.",
@@ -49,19 +49,9 @@
     "name": "DNA Motoring TOOLS-00234",
     "price": 53.67,
     "rating": 4.4,
-    "reviews_count": 2041,
+    "reviews_count": 2054,
     "reason": "The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.",
     "amazon_url": "https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1"
-   },
-   {
-    "label": "Money No Object",
-    "asin": "B099JPWCPC",
-    "name": "Jack Boss AS830011L",
-    "price": 169.99,
-    "rating": 4.4,
-    "reviews_count": 902,
-    "reason": "An aluminum-and-steel racing jack, each one factory tested to 1.5 times its 3-ton rating, with a dual-piston pump, an 18-inch lift and the ANSI/ASME PASE standard.",
-    "amazon_url": "https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -76,7 +66,7 @@
  "picks": {
   "best_overall": "B0DJMM1Q7S",
   "best_budget": "B0BCD9JVK4",
-  "money_no_object": "B099JPWCPC"
+  "money_no_object": null
  },
  "products": [
   {
@@ -85,7 +75,7 @@
    "name": "AV Steel Low Profile Floor Jack 3 Ton (6600 lbs), Dual Pistons Quick Lift Pump, 3-1/8\" to 19-7/8\" (AV-300102F)",
    "brand": "AV Steel",
    "model": "AV-300102F",
-   "price": 159.99,
+   "price": 169.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 262,
@@ -100,7 +90,7 @@
     "Meets ANSI/ASME PASE; 1-year warranty"
    ],
    "cons": [
-    "$159.99",
+    "$169.99",
     "Weight not listed"
    ],
    "specs": {
@@ -130,9 +120,9 @@
    "price": 169.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 902,
+   "reviews_count": 910,
    "score": 95,
-   "award": "Money No Object",
+   "award": null,
    "best_for": "Track days and anyone who moves the jack around a lot.",
    "bought_last_month": "1K+/mo",
    "verdict": "An aluminum-and-steel racing jack, each one factory tested to 1.5 times its 3-ton rating, with a dual-piston pump, an 18-inch lift and the ANSI/ASME PASE standard.",
@@ -172,11 +162,11 @@
    "price": 159.56,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 495,
+   "reviews_count": 501,
    "score": 95,
    "award": null,
    "best_for": "Frequent lifting of everything from low cars to SUVs.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A full-size low-profile 3-ton with a dual pump that reaches full height in 7 strokes and a 52-inch handle for leverage, certified to ASME PALD.",
    "pros": [
     "3.35 to 19.69-in range",
@@ -214,7 +204,7 @@
    "price": 138.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 361,
+   "reviews_count": 362,
    "score": 87,
    "award": null,
    "best_for": "SUVs, minivans and pickups.",
@@ -256,7 +246,7 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 652,
+   "reviews_count": 654,
    "score": 85,
    "award": null,
    "best_for": "A 3-ton dual-piston jack under $150.",
@@ -298,11 +288,11 @@
    "price": 67.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1772,
+   "reviews_count": 1805,
    "score": 82,
    "award": null,
    "best_for": "Low cars on a budget.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "A low-profile 2.5-ton jack that slides under lowered cars at 3.35 inches, with a 360-degree saddle, a foam handle bumper and CE and ASME PALD certifications, for about $64.",
    "pros": [
     "3.35-in entry height",
@@ -339,17 +329,17 @@
    "model": "S460-X",
    "price": 119.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 337,
+   "rating": 4.5,
+   "reviews_count": 347,
    "score": 82,
    "award": null,
    "best_for": "SUVs and standard-height cars.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "A 3-ton carbon-steel jack with an 18-inch lift, padded saddle and handle, and steel casters, and at 46 lbs it's the lightest of the 3-ton jacks here that list a weight.",
    "pros": [
     "18.11-in lift",
     "46 lbs for a 3-ton",
-    "4.4 stars"
+    "4.5 stars"
    ],
    "cons": [
     "Pump type and warranty not listed",
@@ -382,15 +372,15 @@
    "price": 122.62,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3963,
+   "reviews_count": 3971,
    "score": 81,
    "award": null,
    "best_for": "Trucks and SUVs.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "The most-reviewed jack here and the highest lift: an extra-long saddle neck reaches 20-7/8 inches for trucks and SUVs, with a 3-ton rating for about $90.",
    "pros": [
     "20-7/8-in max lift, the highest here",
-    "3,963 reviews",
+    "3,971 reviews",
     "3 ton for $122.62"
    ],
    "cons": [
@@ -424,7 +414,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 561,
+   "reviews_count": 563,
    "score": 80,
    "award": null,
    "best_for": "Cars, coupes and lowered sedans.",
@@ -466,7 +456,7 @@
    "price": 53.67,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2041,
+   "reviews_count": 2054,
    "score": 75,
    "award": "Best Budget",
    "best_for": "Tire swaps and brake jobs on a sedan.",
@@ -508,14 +498,14 @@
    "model": "TD050114",
    "price": 39.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 2830,
+   "rating": 3.9,
+   "reviews_count": 1404,
    "flag": "Capacity contradicts itself; 11.8-in max lift",
    "verdict": "A small jack with an unclear rating and too little lift for most vehicles. For $6 more, the DNA Motoring 2-ton has a clear rating, lifts higher and rates better.",
    "reasons": [
     "The title and bullets rate it at 3,800 lb, but the spec table says 2 tons (4,000 lb). On a lifting tool, the capacity is the one number that has to be right.",
     "It tops out at 11.8 inches, the lowest of any jack we compared. That's not enough to get a tire off the ground on most SUVs and trucks, and barely enough to fit a jack stand under many cars.",
-    "At 4.0 stars it's the lowest-rated floor jack we looked at."
+    "At 3.9 stars it's the lowest-rated floor jack we looked at."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/71H5T0H-+VL._AC_SL1500_.jpg",
@@ -546,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-28",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-22",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

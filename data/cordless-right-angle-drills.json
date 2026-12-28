@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Right Angle Drills",
   "subtitle": "Compact and heavy-duty right-angle drills for tight spaces, ranked from live Amazon data.",
   "intro": "A right-angle drill puts the chuck at 90 degrees so you can drill and drive between studs, inside cabinets and under sinks. We ranked 10 best-sellers from Milwaukee, RYOBI, Bosch, Makita and value brands on rating, review volume and features (a brushless motor, 300 in-lb or more of torque, a clutch and a battery in the box).",
-  "data_captured": "2026-12-22",
+  "data_captured": "2026-12-28",
   "audited": "2026-12-16",
   "changelog": [
+    {"date": "2026-12-28", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Milwaukee 2415-20 rose from $98 to $108.75; the DEWALT DCD740B rose from $161.55 to $174.95."},
     {"date": "2026-12-28", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Milwaukee 2807-20 rose from $208.45 to $239.99."},
     {"date": "2026-12-24", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2807-20 dropped from $239.49 to $208.66."},
     {"date": "2026-12-22", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the DEWALT DCD740B rose from $128.64 to $164.99."},
@@ -96,10 +97,10 @@
       "model": "2415-20",
       "image": "https://m.media-amazon.com/images/I/51FSsTrLKVL._AC_SL1500_.jpg",
       "price_checked": "2026-12-28",
-      "price": 98.00,
+      "price": 108.75,
       "rating": 4.7,
-      "reviews_count": 1836,
-      "bought": "1K+/mo",
+      "reviews_count": 1854,
+      "bought": "900+/mo",
       "specs": {
         "chuck": "3/8 in",
         "torque": null,
@@ -113,11 +114,11 @@
         "torque_300": false,
         "clutch": false
       },
-      "verdict": "The best-selling right-angle drill here: Milwaukee's compact M12 for drilling and driving between joists and inside cabinets. The listing's bullets are filler, but it's rated 4.7 stars on 1,836 reviews.",
+      "verdict": "The best-selling right-angle drill here: Milwaukee's compact M12 for drilling and driving between joists and inside cabinets. The listing's bullets are filler, but it's rated 4.7 stars on 1,854 reviews.",
       "best_for": "Electricians, plumbers and cabinet installers with M12 batteries.",
       "skip_if": "You need to bore big holes through studs; get a HOLE HAWG.",
       "pros": [
-        "4.7 stars; 1,836 reviews",
+        "4.7 stars; 1,854 reviews",
         "Compact M12",
         "700+ sold last month"
       ],
@@ -135,8 +136,8 @@
       "price_checked": "2026-12-28",
       "price": 94.99,
       "rating": 4.7,
-      "reviews_count": 667,
-      "bought": "300+/mo",
+      "reviews_count": 670,
+      "bought": "200+/mo",
       "specs": {
         "chuck": "3/8 in",
         "torque": "350 in-lb",
@@ -171,7 +172,7 @@
       "price_checked": "2026-12-28",
       "price": 139.00,
       "rating": 4.5,
-      "reviews_count": 1037,
+      "reviews_count": 1040,
       "bought": "50+/mo",
       "specs": {
         "chuck": "3/8 in auto-lock",
@@ -207,8 +208,8 @@
       "price_checked": "2026-12-28",
       "price": 239.99,
       "rating": 4.3,
-      "reviews_count": 607,
-      "bought": "300+/mo",
+      "reviews_count": 610,
+      "bought": "200+/mo",
       "specs": {
         "chuck": "1/2 in",
         "torque": null,
@@ -228,7 +229,7 @@
       "pros": [
         "Heavy-duty 1/2 in chuck",
         "Brushless FUEL",
-        "607 reviews"
+        "610 reviews"
       ],
       "cons": [
         "Bare tool",
@@ -242,10 +243,10 @@
       "model": "2808-20",
       "image": "https://m.media-amazon.com/images/I/61kPo56hX4L._AC_SL1500_.jpg",
       "price_checked": "2026-12-28",
-      "price": 239.96,
+      "price": 251.69,
       "rating": 4.2,
-      "reviews_count": 321,
-      "bought": "200+/mo",
+      "reviews_count": 324,
+      "bought": "100+/mo",
       "specs": {
         "chuck": "7/16 in QUIK-LOK",
         "torque": null,
@@ -315,9 +316,9 @@
       "model": "C18RAD-0",
       "image": "https://m.media-amazon.com/images/I/51eEqLqk0wL._AC_SL1500_.jpg",
       "price_checked": "2026-12-28",
-      "price": 173.99,
+      "price": 179.00,
       "rating": 4.5,
-      "reviews_count": 331,
+      "reviews_count": 333,
       "bought": "200+/mo",
       "specs": {
         "chuck": "3/8 in",
@@ -389,8 +390,8 @@
       "price_checked": "2026-12-28",
       "price": 69.99,
       "rating": 4.7,
-      "reviews_count": 91,
-      "bought": "400+/mo",
+      "reviews_count": 93,
+      "bought": "300+/mo",
       "specs": {
         "chuck": "3/8 in ratchet",
         "torque": "Up to 400 in-lb (claimed)",
@@ -404,7 +405,7 @@
         "torque_300": true,
         "clutch": false
       },
-      "verdict": "A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.7 stars on 91 reviews.",
+      "verdict": "A DEWALT-battery right-angle drill with a brushless motor and a claimed 400 in-lb, rated 4.7 stars on 93 reviews.",
       "best_for": "DEWALT owners who want a cheap right-angle drill.",
       "skip_if": "You want DEWALT's warranty.",
       "pros": [
@@ -414,13 +415,13 @@
       ],
       "cons": [
         "Third-party tool",
-        "Only 91 reviews"
+        "Only 93 reviews"
       ]
     },
-    {"asin": "B007ML7DHS", "name": "DEWALT DCD740B 20-Volt MAX Li-Ion Right Angle Drill (Tool Only)", "brand": "DEWALT", "model": "DCD740B", "image": "https://m.media-amazon.com/images/I/51r4CoQs0PL._AC_SL1000_.jpg", "price_checked": "2026-12-28", "price": 161.55, "rating": 4.6, "reviews_count": 2976, "bought": "300+/mo", "specs": {"chuck": "3/8 in ratcheting", "torque": null, "speed": "Two speeds, 0-650 / 0-2,000 RPM", "platform": "DEWALT 20V MAX, not included", "extras": "4 in head length, multi-grip trigger, deep hex pocket for 2 in bits"}, "features": {"brushless": false, "battery_included": false, "torque_300": false, "clutch": false}, "verdict": "DEWALT's 20V right-angle drill: a 4-inch head that fits between studs and joists, two speed ranges and a trigger you can reach from several grips.", "best_for": "DEWALT 20V owners who need a compact angle drill for cabinets and framing bays.", "skip_if": "You want a brushless motor or a published torque figure; the listing gives neither.", "pros": ["4.6 stars on 2,976 reviews", "4 in front-to-back head", "Two speed ranges up to 2,000 RPM"], "cons": ["Bare tool, battery and charger sold separately", "Brushed motor", "Sold by a third-party store when we checked"]}
+    {"asin": "B007ML7DHS", "name": "DEWALT DCD740B 20-Volt MAX Li-Ion Right Angle Drill (Tool Only)", "brand": "DEWALT", "model": "DCD740B", "image": "https://m.media-amazon.com/images/I/51r4CoQs0PL._AC_SL1000_.jpg", "price_checked": "2026-12-28", "price": 174.95, "rating": 4.6, "reviews_count": 2977, "bought": "300+/mo", "specs": {"chuck": "3/8 in ratcheting", "torque": null, "speed": "Two speeds, 0-650 / 0-2,000 RPM", "platform": "DEWALT 20V MAX, not included", "extras": "4 in head length, multi-grip trigger, deep hex pocket for 2 in bits"}, "features": {"brushless": false, "battery_included": false, "torque_300": false, "clutch": false}, "verdict": "DEWALT's 20V right-angle drill: a 4-inch head that fits between studs and joists, two speed ranges and a trigger you can reach from several grips.", "best_for": "DEWALT 20V owners who need a compact angle drill for cabinets and framing bays.", "skip_if": "You want a brushless motor or a published torque figure; the listing gives neither.", "pros": ["4.6 stars on 2,977 reviews", "4 in front-to-back head", "Two speed ranges up to 2,000 RPM"], "cons": ["Bare tool, battery and charger sold separately", "Brushed motor", "Sold by a third-party store when we checked"]}
   ],
   "avoid": [
-    {"asin": "B0H5WLXKRP", "name": "XIIW Cordless Right Angle Drill 12V, Compact 90 Degree Drill with 2.0Ah Battery (KBD03)", "brand": "XIIW", "model": "KBD03", "image": "https://m.media-amazon.com/images/I/71TPs1hD3UL._AC_SL1500_.jpg", "price_checked": "2026-12-28", "price": 55.99, "rating": 3.8, "reviews_count": 48, "flag": "880 RPM top speed; battery fits nothing else; 3.8 stars", "verdict": "A 12V angle drill with 18 N-m (about 160 in-lb) of torque and an 880 RPM top speed, on a battery that doesn't fit any major tool line.", "reasons": ["The listing rates it at 18 N-m, about 160 in-lb, less than half the 350 in-lb of the RYOBI PSBRA02B and the 400 in-lb claimed for the VEVOR and ADOTOCAM drills.", "Its top speed is 880 RPM, so drilling holes in studs is slow next to the 2,000 RPM DEWALT DCD740B.", "The 12V battery is a no-name pack, so it won't swap with any DEWALT, Milwaukee or RYOBI tool and a replacement depends on one seller.", "It's rated 3.8 stars, the lowest of the right-angle drills we looked at."]}
+    {"asin": "B0H5WLXKRP", "name": "XIIW Cordless Right Angle Drill 12V, Compact 90 Degree Drill with 2.0Ah Battery (KBD03)", "brand": "XIIW", "model": "KBD03", "image": "https://m.media-amazon.com/images/I/71TPs1hD3UL._AC_SL1500_.jpg", "price_checked": "2026-12-28", "price": 55.99, "rating": 3.8, "reviews_count": 51, "flag": "880 RPM top speed; battery fits nothing else; 3.8 stars", "verdict": "A 12V angle drill with 18 N-m (about 160 in-lb) of torque and an 880 RPM top speed, on a battery that doesn't fit any major tool line.", "reasons": ["The listing rates it at 18 N-m, about 160 in-lb, less than half the 350 in-lb of the RYOBI PSBRA02B and the 400 in-lb claimed for the VEVOR and ADOTOCAM drills.", "Its top speed is 880 RPM, so drilling holes in studs is slow next to the 2,000 RPM DEWALT DCD740B.", "The 12V battery is a no-name pack, so it won't swap with any DEWALT, Milwaukee or RYOBI tool and a replacement depends on one seller.", "It's rated 3.8 stars, the lowest of the right-angle drills we looked at."]}
   ],
   "buyers_guide": [
     {

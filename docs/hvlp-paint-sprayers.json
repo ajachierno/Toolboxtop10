@@ -7,7 +7,7 @@
  "title": "The 10 Best HVLP Paint Sprayers",
  "subtitle": "Electric HVLP paint and stain sprayers for furniture, cabinets, fences and walls, ranked from live Amazon data.",
  "intro": "An HVLP sprayer atomizes paint with a high volume of low-pressure air, giving a smooth finish with less overspray than an airless sprayer. We ranked 10 best-sellers from HomeRight, Wagner, Fuji Spray, Graco and budget brands on rating, review volume and features (spraying unthinned paint, a separate turbine base, brass nozzles and flow control). Cheap handhelds need thinned paint; the turbine systems give the finest finish.",
- "data_captured": "2026-12-22",
+ "data_captured": "2026-12-28",
  "audited": "2026-11-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,7 +48,7 @@
     "name": "HomeRight C800971",
     "price": 57.0,
     "rating": 4.4,
-    "reviews_count": 10737,
+    "reviews_count": 10750,
     "reason": "The best-selling and most-reviewed sprayer here: a handheld HVLP with three brass tips and two air caps for furniture, cabinets, fences and decks. It needs less thinning than HomeRight's older Finish Max but isn't sold as an unthinned sprayer.",
     "amazon_url": "https://www.amazon.com/dp/B071X9FZ7R?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -157,14 +157,14 @@
    "price": 57.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 10737,
+   "reviews_count": 10750,
    "score": 84,
    "award": "Best Budget",
    "best_for": "DIYers refinishing furniture, cabinets, fences and decks.",
    "bought_last_month": "1K+/mo",
    "verdict": "The best-selling and most-reviewed sprayer here: a handheld HVLP with three brass tips and two air caps for furniture, cabinets, fences and decks. It needs less thinning than HomeRight's older Finish Max but isn't sold as an unthinned sprayer.",
    "pros": [
-    "10,737 reviews; 3,000+ sold last month",
+    "10,750 reviews; 3,000+ sold last month",
     "3 brass tips and 2 air caps",
     "Low price"
    ],
@@ -197,7 +197,7 @@
    "price": 150.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 4032,
+   "reviews_count": 4034,
    "score": 84,
    "award": null,
    "best_for": "Furniture, doors and trim with a lighter gun than a handheld.",
@@ -205,7 +205,7 @@
    "verdict": "A budget turbine-base HVLP with a two-stage turbine and a 20-foot hose, so the gun stays light. Wagner says it sprays thinned latex and thinner materials like stain and poly.",
    "pros": [
     "Turbine on the floor, 20 ft hose",
-    "4,032 reviews",
+    "4,034 reviews",
     "Pressure and flow controls"
    ],
    "cons": [
@@ -234,14 +234,14 @@
    "name": "Wagner Spraytech FLEXiO 595 Handheld HVLP Paint and Stain Sprayer",
    "brand": "Wagner",
    "model": "FLEXiO 595 (2419307)",
-   "price": 185.19,
+   "price": 187.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 425,
+   "reviews_count": 428,
    "score": 84,
    "award": null,
    "best_for": "Painting walls, ceilings and siding without thinning.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "Wagner's handheld that sprays unthinned interior and exterior paints and stains through its iSpray nozzle, with nine power settings and a second nozzle for detail work. Wagner says it covers an 8x10 wall in 5 minutes.",
    "pros": [
     "Sprays unthinned paint",
@@ -276,9 +276,9 @@
    "model": "EVO Plus",
    "price": 67.05,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 78,
-   "score": 81,
+   "rating": 4.2,
+   "reviews_count": 82,
+   "score": 82,
    "award": null,
    "best_for": "Cabinets, furniture, doors and trim without thinning.",
    "bought_last_month": "200+/mo",
@@ -289,8 +289,8 @@
     "300+ sold last month"
    ],
    "cons": [
-    "4.1 stars",
-    "Only 78 reviews"
+    "4.2 stars",
+    "Only 82 reviews"
    ],
    "specs": {
     "type": "Handheld",
@@ -317,14 +317,14 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 8409,
+   "reviews_count": 8445,
    "score": 79,
    "award": null,
    "best_for": "Small DIY jobs on a tight budget.",
    "bought_last_month": null,
    "verdict": "A cheap handheld sprayer with four nozzle sizes, three patterns, a flow knob and a dust-blowing attachment to clean surfaces before spraying.",
    "pros": [
-    "8,409 reviews",
+    "8,445 reviews",
     "4 nozzle sizes",
     "Very low price"
    ],
@@ -357,7 +357,7 @@
    "price": 34.59,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 112,
+   "reviews_count": 114,
    "score": 75,
    "award": null,
    "best_for": "Fences, doors and furniture on a small budget.",
@@ -397,7 +397,7 @@
    "price": 206.44,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 20,
+   "reviews_count": 21,
    "score": 75,
    "award": null,
    "best_for": "Bigger jobs like rooms, siding and fences where you want unthinned spraying without the weight in your hand.",
@@ -409,7 +409,7 @@
     "Two nozzles"
    ],
    "cons": [
-    "Only 20 reviews",
+    "Only 21 reviews",
     "4.3 stars"
    ],
    "specs": {
@@ -478,7 +478,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2934,
+   "reviews_count": 2954,
    "flag": "Placeholder model number and 1 x 1 inch dimensions",
    "verdict": "A generic four-nozzle sprayer whose listing data is placeholder text, so you can't trace the model, parts or support. The near-identical VONFORN VF803-Y costs about the same.",
    "reasons": [
@@ -515,6 +515,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-28",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-28",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the VONFORN VF803-Y rose from $39.95 to $59.99."
