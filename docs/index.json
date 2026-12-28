@@ -1327,8 +1327,8 @@
    "title": "The 10 Best Cordless Angle Grinders",
    "url": "https://toolboxtop10.com/cordless-angle-grinders.html",
    "json": "https://toolboxtop10.com/cordless-angle-grinders.json",
-   "data_captured": "2026-12-26",
-   "audited": "2026-12-14",
+   "data_captured": "2026-12-28",
+   "audited": "2026-12-28",
    "products": 10,
    "best_overall": {
     "asin": "B0DQ8T1JPN",
@@ -2442,8 +2442,8 @@
    "title": "The 10 Best Digital Multimeters",
    "url": "https://toolboxtop10.com/multimeters.html",
    "json": "https://toolboxtop10.com/multimeters.json",
-   "data_captured": "2026-12-23",
-   "audited": "2026-11-09",
+   "data_captured": "2026-12-28",
+   "audited": "2026-12-28",
    "products": 10,
    "best_overall": {
     "asin": "B0GRZ9ZJV8",
@@ -2893,8 +2893,8 @@
    "title": "The 10 Best Impact Driver Bit Sets",
    "url": "https://toolboxtop10.com/impact-driver-bit-sets.html",
    "json": "https://toolboxtop10.com/impact-driver-bit-sets.json",
-   "data_captured": "2026-12-22",
-   "audited": "2026-11-06",
+   "data_captured": "2026-12-28",
+   "audited": "2026-12-28",
    "products": 10,
    "best_overall": {
     "asin": "B00VQCBTXS",
@@ -2991,14 +2991,14 @@
    "title": "The 10 Best Jobsite Radios",
    "url": "https://toolboxtop10.com/jobsite-radios.html",
    "json": "https://toolboxtop10.com/jobsite-radios.json",
-   "data_captured": "2026-12-22",
-   "audited": "2026-10-10",
+   "data_captured": "2026-12-28",
+   "audited": "2026-12-28",
    "products": 10,
    "best_overall": {
-    "asin": "B07YVDLDLR",
-    "name": "Milwaukee 2950-20",
-    "price": 349.0,
-    "amazon_url": "https://www.amazon.com/dp/B07YVDLDLR?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B01N5G8N0U",
+    "name": "Sangean BB-100",
+    "price": 131.85,
+    "amazon_url": "https://www.amazon.com/dp/B01N5G8N0U?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
     "asin": "B0033WSDY2",
@@ -3006,7 +3006,12 @@
     "price": 96.11,
     "amazon_url": "https://www.amazon.com/dp/B0033WSDY2?tag=toolboxtop10-20&linkCode=ll1"
    },
-   "money_no_object": null
+   "money_no_object": {
+    "asin": "B01H9BLN3K",
+    "name": "DEWALT DCR025",
+    "price": 248.09,
+    "amazon_url": "https://www.amazon.com/dp/B01H9BLN3K?tag=toolboxtop10-20&linkCode=ll1"
+   }
   },
   {
    "slug": "jump-starters",
@@ -4469,8 +4474,8 @@
    "title": "The 10 Best Wire Crimping Tools",
    "url": "https://toolboxtop10.com/crimping-tools.html",
    "json": "https://toolboxtop10.com/crimping-tools.json",
-   "data_captured": "2026-12-27",
-   "audited": "2026-11-13",
+   "data_captured": "2026-12-28",
+   "audited": "2026-12-28",
    "products": 10,
    "best_overall": {
     "asin": "B08VVX6PWJ",
@@ -4479,10 +4484,10 @@
     "amazon_url": "https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
-    "asin": "B0069TRKJ0",
-    "name": "TITAN 11477",
-    "price": 19.99,
-    "amazon_url": "https://www.amazon.com/dp/B0069TRKJ0?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0BGXDD5Z8",
+    "name": "Plustool Heat shrink ratcheting crimper",
+    "price": 16.99,
+    "amazon_url": "https://www.amazon.com/dp/B0BGXDD5Z8?tag=toolboxtop10-20&linkCode=ll1"
    },
    "money_no_object": {
     "asin": "B0BJVH4J6Q",

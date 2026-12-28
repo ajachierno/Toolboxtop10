@@ -2,7 +2,7 @@
 
 Handheld multimeters for home electrical, automotive and electronics troubleshooting, ranked from live Amazon data.
 
-Data captured 2026-12-23 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/multimeters.html  
 Data (JSON): https://toolboxtop10.com/multimeters.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/multimeters.csv
 
 ## Quick answer
 
-Our top pick is the ZMIWNIED FS899L at $39.99, rated 4.4 stars from 298 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the ZMIWNIED FS899L at $39.99, rated 4.4 stars from 316 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [ZMIWNIED FS899L](https://www.amazon.com/dp/B0GRZ9ZJV8?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.4 stars (298 reviews). A 6000-count True RMS auto-ranging meter with non-contact voltage detection, a 4.8 in backlit color screen and a USB-C rechargeable battery, sold with a 20-piece lead and clip kit. It lists CAT III 1000V / CAT IV 600V ratings.
-- Best Budget: [KAIWEETS Basic DMM](https://www.amazon.com/dp/B08CX9W7G3?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.5 stars (25,729 reviews). The cheapest meter here with a CAT III 600V rating: AC/DC voltage, DC current, resistance, continuity and diodes, with double fuses, a backlight and a case.
-- Money No Object: [Fluke 17B+](https://www.amazon.com/dp/B0779621KZ?tag=toolboxtop10-20&linkCode=ll1), $138.39, 4.8 stars (1,123 reviews). The 15B+ plus temperature measurement to 400°C with an included type K thermocouple, for HVAC work as well as electrical.
+- Best Overall: [ZMIWNIED FS899L](https://www.amazon.com/dp/B0GRZ9ZJV8?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.4 stars (316 reviews). A 6000-count True RMS auto-ranging meter with non-contact voltage detection, a 4.8 in backlit color screen and a USB-C rechargeable battery, sold with a 20-piece lead and clip kit. It lists CAT III 1000V / CAT IV 600V ratings.
+- Best Budget: [KAIWEETS Basic DMM](https://www.amazon.com/dp/B08CX9W7G3?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.5 stars (25,781 reviews). The cheapest meter here with a CAT III 600V rating: AC/DC voltage, DC current, resistance, continuity and diodes, with double fuses, a backlight and a case.
+- Money No Object: [Fluke 17B+](https://www.amazon.com/dp/B0779621KZ?tag=toolboxtop10-20&linkCode=ll1), $138.39, 4.8 stars (1,131 reviews). The 15B+ plus temperature measurement to 400°C with an included type K thermocouple, for HVAC work as well as electrical.
 - Skip: ANENG SZ301. A $10 meter whose listing describes multimeters in general rather than this one. The KAIWEETS is $4 more with a CAT III 600V rating and 25,214 reviews.
 
 A digital multimeter measures voltage, current, resistance and continuity, the basics of finding a dead outlet, a bad fuse, a drained car battery or a broken wire. We ranked 10 best-sellers on rating, review volume and features (a stated CAT III or higher safety rating, True RMS, auto-ranging and non-contact voltage detection). If you'll test household wiring or panels, the CAT rating matters most: it tells you the meter is built to survive voltage spikes on mains circuits. They run from about $14 for KAIWEETS' basic meter to $144 for Fluke's 17B+.
@@ -23,16 +23,16 @@ A digital multimeter measures voltage, current, resistance and continuity, the b
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [ZMIWNIED FS899L](https://www.amazon.com/dp/B0GRZ9ZJV8?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 298 | 95 | Best Overall |
+| 1 | [ZMIWNIED FS899L](https://www.amazon.com/dp/B0GRZ9ZJV8?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 316 | 95 | Best Overall |
 | 2 | [Klein Tools MM420](https://www.amazon.com/dp/B0B57PFFYX?tag=toolboxtop10-20&linkCode=ll1) | $67.51 | 4.7 | 815 | 93 |  |
-| 3 | [Crenova MS8233D](https://www.amazon.com/dp/B00KXX2OYY?tag=toolboxtop10-20&linkCode=ll1) | $21.84 | 4.6 | 9161 | 91 |  |
-| 4 | [AstroAI TRMS 6000](https://www.amazon.com/dp/B071JL6LLL?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.6 | 20484 | 85 |  |
-| 5 | [Fluke 17B+](https://www.amazon.com/dp/B0779621KZ?tag=toolboxtop10-20&linkCode=ll1) | $138.39 | 4.8 | 1123 | 85 | Money No Object |
-| 6 | [Fluke 15B+](https://www.amazon.com/dp/B01IH41CUW?tag=toolboxtop10-20&linkCode=ll1) | $122.39 | 4.8 | 1057 | 85 |  |
-| 7 | [Klein Tools MM325](https://www.amazon.com/dp/B0B57L9FNL?tag=toolboxtop10-20&linkCode=ll1) | $34.97 | 4.7 | 3184 | 84 |  |
-| 8 | [KAIWEETS Basic DMM](https://www.amazon.com/dp/B08CX9W7G3?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.5 | 25729 | 82 | Best Budget |
-| 9 | [Klein Tools 69149P](https://www.amazon.com/dp/B09C6MGD7J?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.6 | 4093 | 80 |  |
-| 10 | [AstroAI 2000 count](https://www.amazon.com/dp/B01ISAMUA6?tag=toolboxtop10-20&linkCode=ll1) | $15.99 | 4.5 | 57339 | 76 |  |
+| 3 | [Crenova MS8233D](https://www.amazon.com/dp/B00KXX2OYY?tag=toolboxtop10-20&linkCode=ll1) | $21.84 | 4.6 | 9163 | 91 |  |
+| 4 | [AstroAI TRMS 6000](https://www.amazon.com/dp/B071JL6LLL?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.6 | 20508 | 85 |  |
+| 5 | [Klein Tools MM325](https://www.amazon.com/dp/B0B57L9FNL?tag=toolboxtop10-20&linkCode=ll1) | $34.97 | 4.8 | 3201 | 85 |  |
+| 6 | [Fluke 17B+](https://www.amazon.com/dp/B0779621KZ?tag=toolboxtop10-20&linkCode=ll1) | $138.39 | 4.8 | 1131 | 85 | Money No Object |
+| 7 | [Fluke 15B+](https://www.amazon.com/dp/B01IH41CUW?tag=toolboxtop10-20&linkCode=ll1) | $122.39 | 4.8 | 1075 | 85 |  |
+| 8 | [KAIWEETS Basic DMM](https://www.amazon.com/dp/B08CX9W7G3?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.5 | 25781 | 82 | Best Budget |
+| 9 | [Klein Tools 69149P](https://www.amazon.com/dp/B09C6MGD7J?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.6 | 4109 | 80 |  |
+| 10 | [AstroAI 2000 count](https://www.amazon.com/dp/B01ISAMUA6?tag=toolboxtop10-20&linkCode=ll1) | $15.99 | 4.5 | 57458 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 ZMIWNIED FS899L Digital Multimeter, 6000 Counts True RMS, Auto-Ranging, NCV, Color Screen, USB-C Rechargeable, 20-Piece Test Lead Kit
 
-Price $39.99, 4.4 stars from 298 Amazon reviews, score 95. 1K+/mo.
+Price $39.99, 4.4 stars from 316 Amazon reviews, score 95. 1K+/mo.
 
 A 6000-count True RMS auto-ranging meter with non-contact voltage detection, a 4.8 in backlit color screen and a USB-C rechargeable battery, sold with a 20-piece lead and clip kit. It lists CAT III 1000V / CAT IV 600V ratings.
 
@@ -56,7 +56,7 @@ Pros:
 Cons:
 
 - Listing says 1000V CAT III while voltage tops out at 600V
-- 298 reviews so far
+- 316 reviews so far
 - No published warranty on the listing
 
 Specs: safety: CAT III 1000V / CAT IV 600V; voltage: 600 V AC/DC; current: 10 A AC/DC; ranging: Auto; extras: NCV, capacitance, frequency, 4.8 in color screen, flashlight, USB-C battery
@@ -94,7 +94,7 @@ Review: https://toolboxtop10.com/multimeters.html#B0B57PFFYX
 
 Crenova MS8233D Multimeter TRMS 6000 Counts Auto-Ranging Live Wire NCV
 
-Price $21.84, 4.6 stars from 9161 Amazon reviews, score 91. 1K+/mo.
+Price $21.84, 4.6 stars from 9163 Amazon reviews, score 91. 1K+/mo.
 
 A 6000-count CAT III meter with switchable auto or manual ranging, non-contact voltage detection with sound and light alarms, max/min and capacitance.
 
@@ -120,7 +120,7 @@ Review: https://toolboxtop10.com/multimeters.html#B00KXX2OYY
 
 AstroAI Digital Multimeter, True RMS 6000 Counts Auto-Ranging
 
-Price $35.99, 4.6 stars from 20484 Amazon reviews, score 85. 8K+/mo.
+Price $35.99, 4.6 stars from 20508 Amazon reviews, score 85. 7K+/mo.
 
 A feature-packed True RMS auto-ranging meter that adds capacitance, frequency, duty cycle and temperature, popular for automotive diagnostics.
 
@@ -130,7 +130,7 @@ Pros:
 
 - True RMS, 6000 counts, auto-ranging
 - Capacitance, frequency, duty cycle, temperature
-- 20,484 reviews
+- 20,508 reviews
 
 Cons:
 
@@ -142,11 +142,37 @@ Specs: safety: Not listed; voltage: 1000 V DC; current: AC/DC; ranging: Auto; ex
 Buy on Amazon: https://www.amazon.com/dp/B071JL6LLL?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/multimeters.html#B071JL6LLL
 
-### 5. Fluke 17B+ (Money No Object)
+### 5. Klein Tools MM325
+
+Klein Tools MM325 Digital Manual-Ranging Multimeter
+
+Price $34.97, 4.8 stars from 3201 Amazon reviews, score 85. 8K+/mo.
+
+Tied for the best seller here: a CAT III-rated Klein meter with LEDs that light up to show where the test leads go, a battery test mode, a backlit display and a kickstand, for about $35.
+
+Best for: Homeowners doing outlets, switches, fixtures and car batteries.
+
+Pros:
+
+- CAT III 600V
+- Lead-alert LEDs prevent wrong-jack mistakes
+- 8,000+ sold last month; 4.8 stars
+
+Cons:
+
+- Manual ranging
+- DC current only
+
+Specs: safety: CAT III 600V; voltage: 600 V AC/DC; current: 10 A DC; ranging: Manual; extras: Lead-alert LEDs, battery test, backlight, kickstand
+
+Buy on Amazon: https://www.amazon.com/dp/B0B57L9FNL?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/multimeters.html#B0B57L9FNL
+
+### 6. Fluke 17B+ (Money No Object)
 
 Fluke 17B+ Digital Multimeter, AC/DC Voltage 1000V, Current to 10A, Temperature
 
-Price $138.39, 4.8 stars from 1123 Amazon reviews, score 85. 3K+/mo.
+Price $138.39, 4.8 stars from 1131 Amazon reviews, score 85. 3K+/mo.
 
 The 15B+ plus temperature measurement to 400°C with an included type K thermocouple, for HVAC work as well as electrical.
 
@@ -168,11 +194,11 @@ Specs: safety: CAT III 600V; voltage: 1000 V; current: 10 A AC/DC; extras: Tempe
 Buy on Amazon: https://www.amazon.com/dp/B0779621KZ?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/multimeters.html#B0779621KZ
 
-### 6. Fluke 15B+
+### 7. Fluke 15B+
 
 Fluke 15B+ Digital Multimeter, AC/DC Voltage to 1000V and Current to 10A
 
-Price $122.39, 4.8 stars from 1057 Amazon reviews, score 85. 1K+/mo.
+Price $122.39, 4.8 stars from 1075 Amazon reviews, score 85. 1K+/mo.
 
 Fluke's entry meter, tied for the highest rating here: CAT III 600V, AC and DC voltage to 1000 V and current to 10 A, with capacitance.
 
@@ -194,37 +220,11 @@ Specs: safety: CAT III 600V; voltage: 1000 V; current: 10 A AC/DC; extras: Capac
 Buy on Amazon: https://www.amazon.com/dp/B01IH41CUW?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/multimeters.html#B01IH41CUW
 
-### 7. Klein Tools MM325
-
-Klein Tools MM325 Digital Manual-Ranging Multimeter
-
-Price $34.97, 4.7 stars from 3184 Amazon reviews, score 84. 8K+/mo.
-
-Tied for the best seller here: a CAT III-rated Klein meter with LEDs that light up to show where the test leads go, a battery test mode, a backlit display and a kickstand, for about $35.
-
-Best for: Homeowners doing outlets, switches, fixtures and car batteries.
-
-Pros:
-
-- CAT III 600V
-- Lead-alert LEDs prevent wrong-jack mistakes
-- 8,000+ sold last month; 4.7 stars
-
-Cons:
-
-- Manual ranging
-- DC current only
-
-Specs: safety: CAT III 600V; voltage: 600 V AC/DC; current: 10 A DC; ranging: Manual; extras: Lead-alert LEDs, battery test, backlight, kickstand
-
-Buy on Amazon: https://www.amazon.com/dp/B0B57L9FNL?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/multimeters.html#B0B57L9FNL
-
 ### 8. KAIWEETS Basic DMM (Best Budget)
 
 KAIWEETS Digital Multimeter Voltmeter with Case
 
-Price $13.99, 4.5 stars from 25729 Amazon reviews, score 82. 2K+/mo.
+Price $13.99, 4.5 stars from 25781 Amazon reviews, score 82. 2K+/mo.
 
 The cheapest meter here with a CAT III 600V rating: AC/DC voltage, DC current, resistance, continuity and diodes, with double fuses, a backlight and a case.
 
@@ -233,7 +233,7 @@ Best for: A safe, cheap meter for household checks.
 Pros:
 
 - $13.99 with CAT III 600V
-- 25,729 reviews
+- 25,781 reviews
 - Case included
 
 Cons:
@@ -250,7 +250,7 @@ Review: https://toolboxtop10.com/multimeters.html#B08CX9W7G3
 
 Klein Tools 69149P Electrical Test Kit, 3 Piece
 
-Price $39.98, 4.6 stars from 4093 Amazon reviews, score 80. 6K+/mo.
+Price $39.98, 4.6 stars from 4109 Amazon reviews, score 80. 6K+/mo.
 
 Klein's starter kit pairs the MM320 manual-ranging multimeter with a non-contact voltage tester and a plug-in outlet tester. It is the third-best seller in Amazon's multimeter search and covers most household electrical checks.
 
@@ -278,7 +278,7 @@ Review: https://toolboxtop10.com/multimeters.html#B09C6MGD7J
 
 AstroAI Digital Multimeter Tester 2000 Counts, DC/AC Voltmeter and Ohm Volt Amp Meter
 
-Price $15.99, 4.5 stars from 57339 Amazon reviews, score 76. 10K+/mo.
+Price $15.99, 4.5 stars from 57458 Amazon reviews, score 76. 10K+/mo.
 
 The most-reviewed multimeter here: a basic 2000-count meter with double fuses, a silicone cover, a backlight and data hold for car batteries, fuses and electronics.
 
@@ -286,7 +286,7 @@ Best for: Car batteries, fuses, batteries and low-voltage electronics.
 
 Pros:
 
-- 57,339 reviews
+- 57,458 reviews
 - $15.99
 - Double fuse, protective cover
 
@@ -340,6 +340,7 @@ Set DC volts, red lead to positive, black to negative. About 12.6 V is fully cha
 
 ## What changed
 
+- 2026-12-28: Full audit: all 10 picks kept. The Klein MM420 is now sold by a third-party store at $67.51 instead of Amazon. Prices, ratings and review counts re-checked.
 - 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the Crenova MS8233D dropped from $26.99 to $21.84.
 - 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the ANENG SZ301 rose from $9.99 to $13.99; the Crenova MS8233D rose from $21.84 to $26.99.
 - 2026-12-23: Prices, ratings and review counts re-checked on every listing. No price changes.

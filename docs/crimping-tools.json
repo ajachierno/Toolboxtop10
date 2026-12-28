@@ -6,9 +6,9 @@
  "slug": "crimping-tools",
  "title": "The 10 Best Wire Crimping Tools",
  "subtitle": "Ratcheting and plier-style crimpers for insulated, non-insulated and heat-shrink terminals, ranked from live Amazon data.",
- "intro": "A crimper squeezes a terminal or butt connector onto stripped wire so it holds without solder. We ranked 10 best-sellers from Klein, Channellock, IRWIN, TITAN, haisstronica and value brands on rating, review volume and features (a ratchet that won't release until the crimp is complete, heat-shrink dies, interchangeable dies, a built-in cutter and color-coded cavities). Plier crimpers are cheap and double as cutters; ratcheting crimpers give the same crimp every time. They run from about $12 for IRWIN's 2078310 to $50 for haisstronica's six-die set.",
- "data_captured": "2026-12-27",
- "audited": "2026-11-13",
+ "intro": "A crimper squeezes a terminal or butt connector onto stripped wire so it holds without solder. We ranked 10 best-sellers from Klein, Channellock, haisstronica, WGGE and value brands on rating, review volume and features (a ratchet that won't release until the crimp is complete, heat-shrink dies, interchangeable dies, a built-in cutter and color-coded cavities). Plier crimpers are cheap and double as cutters; ratcheting crimpers give the same crimp every time. They run from about $8 for WGGE's WG-015 to $50 for haisstronica's six-die set.",
+ "data_captured": "2026-12-28",
+ "audited": "2026-12-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-28",
-  "lead": "Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,549 Amazon reviews (prices checked Dec 28, 2026).",
+  "lead": "Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,552 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,19 +39,19 @@
     "name": "Klein Tools 80013",
     "price": 47.99,
     "rating": 4.8,
-    "reviews_count": 2549,
+    "reviews_count": 2552,
     "reason": "The Klein 3005CR ratcheting crimper paired with Klein's automatic wire stripper and cutter, so one purchase covers stripping, cutting and crimping.",
     "amazon_url": "https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B0069TRKJ0",
-    "name": "TITAN 11477",
-    "price": 19.99,
-    "rating": 4.7,
-    "reviews_count": 7103,
-    "reason": "A ratcheting double-crimp tool for nylon insulated terminals with adjustable force and a quick-release lever. TITAN says not to use it on heat-shrink connectors.",
-    "amazon_url": "https://www.amazon.com/dp/B0069TRKJ0?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0BGXDD5Z8",
+    "name": "Plustool Heat shrink ratcheting crimper",
+    "price": 16.99,
+    "rating": 4.6,
+    "reviews_count": 1958,
+    "reason": "A low-cost ratcheting crimper for heat-shrink connectors, with a star wheel that adjusts crimp height and cushioned handles.",
+    "amazon_url": "https://www.amazon.com/dp/B0BGXDD5Z8?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -59,7 +59,7 @@
     "name": "haisstronica HS-1586",
     "price": 49.99,
     "rating": 4.6,
-    "reviews_count": 1005,
+    "reviews_count": 1006,
     "reason": "One ratcheting handle with six AWG-marked dies that swap in for heat-shrink, insulated and other terminal types.",
     "amazon_url": "https://www.amazon.com/dp/B0BJVH4J6Q?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -75,7 +75,7 @@
  },
  "picks": {
   "best_overall": "B08VVX6PWJ",
-  "best_budget": "B0069TRKJ0",
+  "best_budget": "B0BGXDD5Z8",
   "money_no_object": "B0BJVH4J6Q"
  },
  "products": [
@@ -88,7 +88,7 @@
    "price": 47.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2549,
+   "reviews_count": 2552,
    "score": 91,
    "award": "Best Overall",
    "best_for": "Setting up a wiring kit from scratch with name-brand tools.",
@@ -129,11 +129,11 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1005,
+   "reviews_count": 1006,
    "score": 90,
    "award": "Money No Object",
    "best_for": "Hobbyists and mechanics who crimp many connector types.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "One ratcheting handle with six AWG-marked dies that swap in for heat-shrink, insulated and other terminal types.",
    "pros": [
     "Six interchangeable dies",
@@ -170,15 +170,15 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 4333,
+   "reviews_count": 4335,
    "score": 89,
    "award": null,
    "best_for": "Boat, car and trailer wiring with heat-shrink connectors.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A ratcheting crimper with jaws shaped for heat-shrink butt connectors, from 26 up to 10 AWG, with a quick-release lever inside the handle.",
    "pros": [
     "Heat-shrink dies",
-    "4.8 stars across 4,333 reviews",
+    "4.8 stars across 4,335 reviews",
     "2K+ bought in the past month"
    ],
    "cons": [
@@ -204,47 +204,6 @@
   },
   {
    "rank": 4,
-   "asin": "B0069TRKJ0",
-   "name": "TITAN 11477 Ratcheting Wire Terminal Crimper Tool for Insulated Terminals, Fixed Jaw Crimper",
-   "brand": "TITAN",
-   "model": "11477",
-   "price": 19.99,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 7103,
-   "score": 87,
-   "award": "Best Budget",
-   "best_for": "DIYers who want a ratcheting crimper for insulated terminals at about $20.",
-   "bought_last_month": "50+/mo",
-   "verdict": "A ratcheting double-crimp tool for nylon insulated terminals with adjustable force and a quick-release lever. TITAN says not to use it on heat-shrink connectors.",
-   "pros": [
-    "7,103 reviews",
-    "Double crimp resists pull-out",
-    "Adjustable crimp force"
-   ],
-   "cons": [
-    "Not for heat-shrink connectors",
-    "No cutter"
-   ],
-   "specs": {
-    "type": "Ratcheting",
-    "range": "10-22 AWG",
-    "terminals": "Nylon insulated (red, blue, yellow)",
-    "extras": "Double crimp die, adjustable force, quick release"
-   },
-   "features": {
-    "ratcheting": true,
-    "heat_shrink": false,
-    "interchangeable_dies": false,
-    "cutter": false,
-    "color_coded": true
-   },
-   "image": "https://m.media-amazon.com/images/I/615dOueOITL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0069TRKJ0?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/crimping-tools.html#B0069TRKJ0"
-  },
-  {
-   "rank": 5,
    "asin": "B07WMB61J5",
    "name": "Klein Tools 3005CR Wire Crimper Tool for Insulated Terminals",
    "brand": "Klein Tools",
@@ -285,7 +244,7 @@
    "page_url": "https://toolboxtop10.com/crimping-tools.html#B07WMB61J5"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B0BGXDD5Z8",
    "name": "Plustool Crimping Tool for Heat Shrink Connectors AWG26-10, Ratcheting Wire Terminal Crimper",
    "brand": "Plustool",
@@ -293,9 +252,9 @@
    "price": 16.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1956,
+   "reviews_count": 1958,
    "score": 87,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Car and appliance repairs with heat-shrink butt connectors on a budget.",
    "bought_last_month": "2K+/mo",
    "verdict": "A low-cost ratcheting crimper for heat-shrink connectors, with a star wheel that adjusts crimp height and cushioned handles.",
@@ -326,12 +285,53 @@
    "page_url": "https://toolboxtop10.com/crimping-tools.html#B0BGXDD5Z8"
   },
   {
+   "rank": 6,
+   "asin": "B08F3JKDD3",
+   "name": "haisstronica HS-9327 Ratcheting Crimping Tool for Insulated Terminals, AWG 22-10",
+   "brand": "haisstronica",
+   "model": "HS-9327",
+   "price": 23.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 1224,
+   "score": 86,
+   "award": null,
+   "best_for": "DIYers wiring with standard nylon insulated terminals.",
+   "bought_last_month": "600+/mo",
+   "verdict": "A ratcheting crimper for red, blue and yellow insulated terminals, with a star wheel to set crimp height and a quick-release lever. Amazon lists it at #1 in Crimpers.",
+   "pros": [
+    "Full-cycle ratchet with adjustable crimp height",
+    "Color-coded jaws",
+    "12-month replacement warranty"
+   ],
+   "cons": [
+    "Insulated terminals only",
+    "No cutter or stripper"
+   ],
+   "specs": {
+    "type": "Ratcheting",
+    "range": "22-10 AWG",
+    "terminals": "Nylon insulated (red, blue, yellow)",
+    "extras": "Adjustable star wheel, quick release"
+   },
+   "features": {
+    "ratcheting": true,
+    "heat_shrink": false,
+    "interchangeable_dies": false,
+    "cutter": false,
+    "color_coded": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71DcrlRHwoL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B08F3JKDD3?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/crimping-tools.html#B08F3JKDD3"
+  },
+  {
    "rank": 7,
    "asin": "B00004SBDI",
    "name": "Channellock 909 9.5-Inch Wire Crimping Tool, Terminal Crimp Pliers with Cutter for Insulated and Non-Insulated Connections",
    "brand": "Channellock",
    "model": "909",
-   "price": 30.88,
+   "price": 30.85,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 4860,
@@ -375,14 +375,14 @@
    "price": 29.97,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 4537,
+   "reviews_count": 4539,
    "score": 81,
    "award": null,
    "best_for": "Electricians who want one slim tool that crimps and cuts.",
    "bought_last_month": "1K+/mo",
    "verdict": "A made-in-USA plier crimper with marked dies for insulated and non-insulated terminals, a hardened wire cutter in the nose and a tapered tip for tight boxes.",
    "pros": [
-    "4.8 stars across 4,537 reviews",
+    "4.8 stars across 4,539 reviews",
     "Built-in cutter",
     "Made in USA"
    ],
@@ -416,7 +416,7 @@
    "price": 16.19,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 636,
+   "reviews_count": 637,
    "score": 81,
    "award": null,
    "best_for": "A cheap all-round crimp-and-cut plier for the toolbox.",
@@ -429,7 +429,7 @@
    ],
    "cons": [
     "No ratchet",
-    "636 reviews"
+    "637 reviews"
    ],
    "specs": {
     "type": "Plier",
@@ -450,33 +450,33 @@
   },
   {
    "rank": 10,
-   "asin": "B001LOVEGS",
-   "name": "IRWIN 2078310 Vise-Grip Forged Wire Crimper with ProTouch Grips, 10-Inch",
-   "brand": "IRWIN",
-   "model": "2078310",
-   "price": 9.79,
+   "asin": "B073YG65N2",
+   "name": "WGGE WG-015 Professional Wire Stripper, Wire Cutter and Wire Crimper 8-inch",
+   "brand": "WGGE",
+   "model": "WG-015",
+   "price": 7.99,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 739,
-   "score": 80,
+   "rating": 4.6,
+   "reviews_count": 17475,
+   "score": 79,
    "award": null,
-   "best_for": "Occasional crimping on a tight budget.",
-   "bought_last_month": "300+/mo",
-   "verdict": "IRWIN's forged 10-inch Vise-Grip crimper for 10-22 AWG terminals, with a wire cutter and cushioned grips. The cheapest name-brand crimper here.",
+   "best_for": "Occasional wiring jobs where one cheap tool strips, cuts and crimps.",
+   "bought_last_month": "10K+/mo",
+   "verdict": "An 8 in high-carbon steel stripper, cutter and crimper for 10-22 AWG copper wire, with jaws for insulated and non-insulated terminals. It's a multi-tool, not a ratcheting crimper, so crimp force is up to your grip.",
    "pros": [
-    "About $12",
-    "Forged, name-brand",
-    "Cuts wire too"
+    "17,475 reviews at 4.6 stars",
+    "Strips, cuts and crimps in one tool",
+    "24-month warranty"
    ],
    "cons": [
     "No ratchet",
-    "739 reviews"
+    "Cutter is for copper only, not steel wire"
    ],
    "specs": {
-    "type": "Plier",
+    "type": "Plier-style stripper/crimper",
     "range": "10-22 AWG",
     "terminals": "Insulated and non-insulated",
-    "extras": "Cuts wire; ProTouch grips"
+    "extras": "Wire stripper, cutter, looping holes"
    },
    "features": {
     "ratcheting": false,
@@ -485,9 +485,9 @@
     "cutter": true,
     "color_coded": false
    },
-   "image": "https://m.media-amazon.com/images/I/41Cb5lnC9JL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B001LOVEGS?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/crimping-tools.html#B001LOVEGS"
+   "image": "https://m.media-amazon.com/images/I/61+2C6ZFCFL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B073YG65N2?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/crimping-tools.html#B073YG65N2"
   }
  ],
  "avoid": [
@@ -499,13 +499,13 @@
    "price": 7.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 809,
+   "reviews_count": 812,
    "flag": "Plier sold as a heat-shrink crimper; specs contradict",
    "verdict": "An $8 plier sold as a heat-shrink crimper, with a listing whose own details disagree with each other.",
    "reasons": [
     "The title claims heat-shrink connectors, but it is a plain plier with no ratchet. Heat-shrink butt connectors need a ratcheting die to crimp without splitting the sleeve, which is why the Plustool and haisstronica tools exist.",
     "The material field says carbon steel while the bullets say CR-V steel, and the model number field is a random ID string.",
-    "The IRWIN 2078310 costs a few dollars more, is forged, and is honest about what it crimps."
+    "The WGGE WG-015 costs the same $7.99 and is honest about what it crimps."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/71vOL6wsXWL._AC_SL1500_.jpg",
@@ -536,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-28",
+   "note": "Amazon lists the IRWIN 2078310 as currently unavailable, and the TITAN 11477 has dropped out of the best-seller results. In: the WGGE WG-015 stripper and crimper ($7.99) and the haisstronica HS-9327 ratcheting crimper ($23.99)."
+  },
   {
    "date": "2026-12-27",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."

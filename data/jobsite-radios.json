@@ -3,9 +3,10 @@
   "title": "The 10 Best Jobsite Radios",
   "subtitle": "Battery and plug-in jobsite radios and Bluetooth speakers for the garage, shop and jobsite, ranked from live Amazon data.",
   "intro": "A jobsite radio is built to take drops and dust and to run on the same batteries as your tools. We ranked 10 best-sellers from DEWALT, Milwaukee, Bosch, Makita, RYOBI and Sangean on rating, review volume and features (Bluetooth, AC power, charging your tool batteries and a weather rating). Start with the battery platform you already own.",
-  "data_captured": "2026-12-22",
-  "audited": "2026-10-10",
+  "data_captured": "2026-12-28",
+  "audited": "2026-12-28",
   "changelog": [
+    {"date": "2026-12-28", "note": "Amazon lists the DEWALT DCR028B, Milwaukee 2950-20 and Bosch GPB18V-5CN as currently unavailable, so they're out. In: the Makita GRM02 40V radio ($164.99), the Sangean BB-100 ($131.85) and the Makita MR052 12V radio ($97.63)."},
     {"date": "2026-12-28", "note": "Prices re-checked on 7 of 11 listings. Biggest price moves: the RIDGID R84089B rose from $122.99 to $135.25."},
     {"date": "2026-12-23", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Sangean LB-100 dropped from $113 to $96.19; the Milwaukee 2952-20 dropped from $143.99 to $129; the RIDGID R84089B rose from $112.94 to $122.99."},
     {"date": "2026-12-22", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2952-20 rose from $129 to $143.99; the RIDGID R84089B dropped from $122.99 to $112.94."},
@@ -92,39 +93,38 @@
   ],
   "products": [
     {
-      "asin": "B088XW3HND",
-      "name": "DEWALT 12V/20V MAX Portable Bluetooth Radio, Cordless, 100 ft Range, 3.5\" Subwoofers (DCR028B)",
-      "brand": "DEWALT",
-      "model": "DCR028B",
-      "image": "https://m.media-amazon.com/images/I/61FAv4QeAbL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-26",
-      "price": 174.50,
+      "asin": "B093L952CP",
+      "name": "Makita GRM02 40V Max XGT Cordless Bluetooth Job Site Radio",
+      "brand": "Makita",
+      "model": "GRM02",
+      "image": "https://m.media-amazon.com/images/I/61A4aq4a9LS._SL1000_.jpg",
+      "price": 164.99,
       "rating": 4.7,
-      "reviews_count": 4287,
-      "bought": "1K+/mo",
+      "reviews_count": 50,
+      "bought": null,
       "specs": {
-        "power": "DEWALT 12V, 20V MAX, FLEXVOLT or AC cord",
-        "bluetooth_range": "Up to 100 ft",
-        "tuner": "AM/FM, 6 presets",
-        "extras": "Roll cage, USB charging port, aux input"
+        "power": "Makita 40V max XGT",
+        "bluetooth_range": "Bluetooth",
+        "tuner": "AM/FM",
+        "extras": "USB port, metal enclosure"
       },
       "features": {
         "bluetooth": true,
-        "ac_power": true,
+        "ac_power": false,
         "charges_batteries": false,
         "weather_rated": false
       },
-      "verdict": "The best seller and the most-reviewed radio here. It runs on any DEWALT 12V, 20V MAX or FLEXVOLT battery or the included AC cord, with dual 3.5-inch woofers, Bluetooth and a roll cage.",
-      "best_for": "DEWALT owners who want a tough, good-sounding radio for the shop or jobsite.",
-      "skip_if": "You want it to charge your batteries; the DCR025 does that.",
+      "verdict": "Makita's Bluetooth AM/FM radio for its 40V max XGT batteries, with a USB port and an LCD. The listing is thin: it gives no runtime, speaker size or weather rating.",
+      "best_for": "Makita XGT owners who want a radio on the batteries they already run.",
+      "skip_if": "You're on Makita's 18V LXT line; this one takes 40V XGT packs.",
       "pros": [
-        "800+ sold last month; 4,287 reviews",
-        "Runs on 12V, 20V, FLEXVOLT or AC",
-        "Roll cage and USB charging port"
+        "Runs on Makita 40V max XGT batteries",
+        "Bluetooth plus AM/FM",
+        "4.7 stars on 50 reviews"
       ],
       "cons": [
-        "Doesn't charge tool batteries",
-        "No weather rating listed"
+        "Listing gives little detail",
+        "No AC power or battery charging listed"
       ]
     },
     {
@@ -134,9 +134,9 @@
       "model": "2952-20",
       "image": "https://m.media-amazon.com/images/I/51k5-6-WShL._AC_SL1206_.jpg",
       "price_checked": "2026-12-28",
-      "price": 137.98,
+      "price": 149.99,
       "rating": 4.6,
-      "reviews_count": 288,
+      "reviews_count": 300,
       "bought": "1K+/mo",
       "specs": {
         "power": "Milwaukee M18 or AC adapter",
@@ -166,13 +166,14 @@
     {
       "asin": "B01H9BLN3K",
       "name": "DEWALT 20V MAX Bluetooth Radio, 100 ft Range, Portable for Jobsites (DCR025)",
+      "premium": true,
       "brand": "DEWALT",
       "model": "DCR025",
       "image": "https://m.media-amazon.com/images/I/81TeKnMxn3L._AC_SL1500_.jpg",
       "price_checked": "2026-12-28",
       "price": 248.09,
       "rating": 4.5,
-      "reviews_count": 2525,
+      "reviews_count": 2530,
       "bought": "400+/mo",
       "specs": {
         "power": "DEWALT 20V MAX, FLEXVOLT or AC",
@@ -192,11 +193,11 @@
       "pros": [
         "Charges DEWALT batteries at 3 A on AC",
         "2 extra AC outlets",
-        "2,525 reviews"
+        "2,530 reviews"
       ],
       "cons": [
         "Bulky",
-        "Costs more than the DCR028B"
+        "The priciest radio here at $248.09"
       ]
     },
     {
@@ -206,9 +207,9 @@
       "model": "2951-20",
       "image": "https://m.media-amazon.com/images/I/41NFa-9n2yL._AC_SX425_.jpg",
       "price_checked": "2026-12-28",
-      "price": 147.76,
+      "price": 147.69,
       "rating": 4.7,
-      "reviews_count": 1388,
+      "reviews_count": 1390,
       "bought": "500+/mo",
       "specs": {
         "power": "Milwaukee M12 or 12V DC port",
@@ -236,22 +237,20 @@
       ]
     },
     {
-      "asin": "B07YVDLDLR",
-      "premium": true,
-      "name": "Milwaukee M18 PACKOUT Radio + Charger (2950-20)",
-      "brand": "Milwaukee",
-      "model": "2950-20",
-      "image": "https://m.media-amazon.com/images/I/61QvFs2psoL._AC_SL1500_.jpg",
-      "price_checked": "2026-12-19",
-      "price": 349.00,
-      "rating": 4.4,
-      "reviews_count": 507,
-      "bought": "100+/mo",
+      "asin": "B01N5G8N0U",
+      "name": "Sangean BB-100 AM/FM Bluetooth Ultra-Rugged Digital Radio (BlueBox)",
+      "brand": "Sangean",
+      "model": "BB-100",
+      "image": "https://m.media-amazon.com/images/I/A1ekZUNXiaL._AC_SL1500_.jpg",
+      "price": 131.85,
+      "rating": 4.6,
+      "reviews_count": 637,
+      "bought": "50+/mo",
       "specs": {
-        "power": "Milwaukee M18 or AC",
-        "bluetooth_range": "Bluetooth",
+        "power": "AC or C-cell batteries",
+        "bluetooth_range": "Bluetooth 4.1",
         "tuner": "AM/FM",
-        "extras": "Charges M18 batteries, PACKOUT-compatible"
+        "extras": "IPX4, roll cage, charges C-cells, AUX in"
       },
       "features": {
         "bluetooth": true,
@@ -259,52 +258,52 @@
         "charges_batteries": true,
         "weather_rated": true
       },
-      "verdict": "Milwaukee's big radio-and-charger that locks into the PACKOUT storage system. The listing is short, but it plays Bluetooth and AM/FM, charges M18 batteries and lists a waterproof rating.",
-      "best_for": "Milwaukee crews already using PACKOUT boxes.",
-      "skip_if": "You don't use PACKOUT; it's built around that system and priced to match.",
+      "verdict": "A tool-brand-free rugged radio: AM/FM and Bluetooth 4.1 through a 5.25 in speaker, an IPX4 rating and a roll cage. It runs on AC or C-cell batteries and recharges C-cells inside the unit.",
+      "best_for": "Anyone who wants a rugged radio that doesn't depend on one tool brand's batteries.",
+      "skip_if": "You want it to run on your power tool batteries; it takes C-cells or AC.",
       "pros": [
-        "Charges M18 batteries",
-        "Locks into PACKOUT stacks",
-        "Water resistance listed"
+        "IPX4 rain, dust and shock resistance with a roll cage",
+        "Recharges C-cell batteries inside the unit",
+        "AUX input and a backlit LCD"
       ],
       "cons": [
-        "The priciest radio here",
-        "Listing gives little detail"
+        "C-cell batteries not included",
+        "7 lb"
       ]
     },
     {
-      "asin": "B09FYP4GQ3",
-      "name": "BOSCH GPB18V-5CN 18V Jobsite Radio with Bluetooth 5.0 and Power Station",
-      "brand": "Bosch",
-      "model": "GPB18V-5CN",
-      "image": "https://m.media-amazon.com/images/I/61MJPuomvML._AC_SL1000_.jpg",
-      "price_checked": "2026-12-27",
-      "price": 214.00,
-      "rating": 4.6,
-      "reviews_count": 400,
+      "asin": "B01I4RHJ40",
+      "name": "Makita MR052 Cordless Radio, 12V max CXT",
+      "brand": "Makita",
+      "model": "MR052",
+      "image": "https://m.media-amazon.com/images/I/81ByKQ1eyqL._AC_SL1500_.jpg",
+      "price": 97.63,
+      "rating": 4.3,
+      "reviews_count": 1292,
+      "bought": null,
       "specs": {
-        "power": "Bosch 18V or 120V AC cord",
-        "bluetooth_range": "Up to 100 ft (Bluetooth 5.0)",
-        "tuner": "AM/FM, 8 presets",
-        "extras": "Four 120V outlets, 2.1 A USB, 360-degree speakers"
+        "power": "Makita 12V max CXT (10.8V)",
+        "bluetooth_range": null,
+        "tuner": "Radio",
+        "extras": "2 x 2.0 W stereo speakers, 12.8 oz"
       },
       "features": {
-        "bluetooth": true,
-        "ac_power": true,
+        "bluetooth": false,
+        "ac_power": false,
         "charges_batteries": false,
         "weather_rated": false
       },
-      "verdict": "A Bosch radio and power station with four 120V outlets, a 2.1-amp USB port and four-way speakers with a subwoofer that project in all directions.",
-      "best_for": "Bosch 18V users who want a radio that also powers lights and chargers.",
-      "skip_if": "You need it to charge batteries; the listing doesn't say it does.",
+      "verdict": "A pocket-size radio for Makita's 12V max CXT batteries: two 36 mm 2.0 W stereo speakers in a 12.8 oz body. The listing doesn't mention Bluetooth, so plan on radio only.",
+      "best_for": "Makita 12V CXT owners who want a small radio for a shop or van.",
+      "skip_if": "You want to stream from your phone; the listing lists no Bluetooth.",
       "pros": [
-        "Four 120V AC outlets",
-        "360-degree stereo sound",
-        "Battery or AC power"
+        "12.8 oz, about 6.7 in long",
+        "Runs on Makita CXT batteries (BL1020B, BL1021B, BL1040, BL1041B)",
+        "1,292 reviews"
       ],
       "cons": [
-        "Bosch 18V only",
-        "Large"
+        "No Bluetooth listed",
+        "Listing showed only 2 left in stock"
       ]
     },
     {
@@ -316,7 +315,7 @@
       "price_checked": "2026-12-28",
       "price": 96.11,
       "rating": 4.6,
-      "reviews_count": 2360,
+      "reviews_count": 2361,
       "bought": "200+/mo",
       "specs": {
         "power": "AC cord",
@@ -336,7 +335,7 @@
       "pros": [
         "Works with no tool batteries at all",
         "Water and dust resistant",
-        "2,360 reviews"
+        "2,361 reviews"
       ],
       "cons": [
         "No Bluetooth",
@@ -352,7 +351,7 @@
       "price_checked": "2026-12-28",
       "price": 160.86,
       "rating": 4.3,
-      "reviews_count": 300,
+      "reviews_count": 304,
       "specs": {
         "power": "Bosch 18V or AC/DC adapter",
         "bluetooth_range": "Up to 100 ft (Bluetooth 5.0)",
@@ -387,7 +386,7 @@
       "price_checked": "2026-12-28",
       "price": 209.00,
       "rating": 4.5,
-      "reviews_count": 901,
+      "reviews_count": 902,
       "bought": "50+/mo",
       "specs": {
         "power": "Makita 7.2V to 18V LXT batteries",
@@ -407,7 +406,7 @@
       "pros": [
         "Up to 35 hours on a 5.0Ah battery",
         "Runs on 7.2V to 18V Makita packs",
-        "901 reviews"
+        "902 reviews"
       ],
       "cons": [
         "No AC power listed",
@@ -420,9 +419,9 @@
       "brand": "RYOBI",
       "model": "PCL600B",
       "image": "https://m.media-amazon.com/images/I/51daOtAAS0L._AC_SL1000_.jpg",
-      "price": 52.99,
-      "rating": 4.0,
-      "reviews_count": 154,
+      "price": 53.79,
+      "rating": 4.1,
+      "reviews_count": 156,
       "bought": "200+/mo",
       "specs": {
         "power": "RYOBI 18V ONE+",
@@ -446,7 +445,7 @@
       ],
       "cons": [
         "Not water resistant",
-        "4.0 stars",
+        "4.1 stars",
         "Battery only, no AC"
       ]
     }
@@ -459,7 +458,7 @@
       "model": "R84089B",
       "image": "https://m.media-amazon.com/images/I/71udVYRzcXL._AC_SL1500_.jpg",
       "price_checked": "2026-12-28",
-      "price": 135.25,
+      "price": 112.94,
       "rating": 4.4,
       "reviews_count": 53,
       "flag": "Listing's only bullet describes lawn-mower parts",
