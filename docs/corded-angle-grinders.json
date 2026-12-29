@@ -6,9 +6,9 @@
  "slug": "corded-angle-grinders",
  "title": "The 10 Best Corded Angle Grinders",
  "subtitle": "Wired angle grinders ranked from live Amazon data — full power for the least money, with no battery to run down.",
- "intro": "A corded angle grinder trades the freedom of a battery for a motor that never fades, which is why these are still the workhorse for cutting, grinding, and rust removal at a bench or anywhere a cord reaches. The price gap is the real story: most of the best-sellers here cost less than a single pro battery. This list covers 4-1/2\" grinders (one also takes 5\" wheels) from 6 to 13 amps, with a mix of slide and paddle switches and a few that ship as ready-to-use kits with wheels and a case.",
- "data_captured": "2026-12-25",
- "audited": "2026-11-28",
+ "intro": "A corded angle grinder trades the freedom of a battery for a motor that never fades, which is why these are still the workhorse for cutting, grinding, and rust removal at a bench or anywhere a cord reaches. The price gap is the real story: most of the best-sellers here cost less than a single pro battery. This list covers 4-1/2\" grinders from 6 to 11 amps, with a mix of slide and paddle switches and a few that ship as ready-to-use kits with wheels and a case.",
+ "data_captured": "2026-12-29",
+ "audited": "2026-12-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -48,7 +48,7 @@
     "name": "AVID POWER AG589",
     "price": 39.99,
     "rating": 4.5,
-    "reviews_count": 6351,
+    "reviews_count": 6353,
     "reason": "The value pick, and the best-selling grinder on the list at 800+ a month. About $46 gets you a 7.5-amp tool plus two cutting wheels, two grinding wheels, and a flap disc, so you can cut and grind the day it arrives. It's a DIY-grade tool, not a jobsite one, and reviewers say to keep the spare carbon brushes handy.",
     "amazon_url": "https://www.amazon.com/dp/B07P5D6M4V?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -89,7 +89,7 @@
     "Labyrinth-sealed motor and metal gear housing for tool life"
    ],
    "cons": [
-    "Second most expensive tool here",
+    "Most expensive tool here",
     "1-year warranty, shorter than DEWALT's 3-year"
    ],
    "specs": {
@@ -112,6 +112,49 @@
   },
   {
    "rank": 2,
+   "asin": "B00RVZ7DNO",
+   "name": "DEWALT Angle Grinder, 4.5 Inch, 11 Amp, 11,000 rpm, With Paddle Switch, Ergonomic Compact Design Grinder Tool (DWE402)",
+   "brand": "DEWALT",
+   "model": "DWE402",
+   "price": 99.99,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 5512,
+   "score": 87,
+   "award": null,
+   "best_for": "Heavy or frequent cutting and grinding where a 6 or 7 amp motor bogs down.",
+   "bought_last_month": "1K+/mo",
+   "verdict": "DEWALT's 11-amp paddle-switch grinder, the biggest motor on this list and a top seller at 1,000+ a month. The One-Touch guard rotates 360 degrees in one move, the Quick-Change release takes wheels off without a wrench, and a Dust Ejection System clears grit from the motor.",
+   "pros": [
+    "11 A motor, the most power on this list",
+    "Paddle switch and tool-free One-Touch guard",
+    "5,512 reviews at 4.7 stars",
+    "3-year limited warranty"
+   ],
+   "cons": [
+    "$99.99, among the priciest picks",
+    "Sold bare, no wheels in the box"
+   ],
+   "specs": {
+    "amps": "11 A",
+    "wheel_size": "4-1/2\"",
+    "max_rpm": 11000,
+    "switch": "Paddle",
+    "weight": "6.2 lb (listing)",
+    "accessories": "2-position side handle, One-Touch guard, wrench"
+   },
+   "features": {
+    "paddle_switch": true,
+    "tool_free_guard": true,
+    "kit": false,
+    "metal_gear_case": false
+   },
+   "image": "https://m.media-amazon.com/images/I/512aDnM3TbL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B00RVZ7DNO?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-angle-grinders.html#B00RVZ7DNO"
+  },
+  {
+   "rank": 3,
    "asin": "B07P5D6M4V",
    "name": "AVID POWER Angle Grinder, 7.5-Amp 4-1/2 inch, with Grinding & Cutting Wheels, Flap Disc and Handle",
    "brand": "AVID POWER",
@@ -119,14 +162,14 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 6351,
+   "reviews_count": 6353,
    "score": 86,
    "award": "Best Budget",
    "best_for": "Cutting and grinding the day it arrives, about $46 with wheels included.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "The value pick, and the best-selling grinder on the list at 800+ a month. About $46 gets you a 7.5-amp tool plus two cutting wheels, two grinding wheels, and a flap disc, so you can cut and grind the day it arrives. It's a DIY-grade tool, not a jobsite one, and reviewers say to keep the spare carbon brushes handy.",
    "pros": [
-    "6,351 reviews at 4.5 stars, most of any grinder here",
+    "6,353 reviews at 4.5 stars, most of any grinder here",
     "About $46 with 4 wheels and a flap disc included",
     "Tool-free guard and a light 3.6-pound body"
    ],
@@ -153,7 +196,7 @@
    "page_url": "https://toolboxtop10.com/corded-angle-grinders.html#B07P5D6M4V"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "asin": "B0036WBGI4",
    "name": "SKIL 6 Amp 4-1/2-Inch Corded Angle Grinder (9295-01)",
    "brand": "SKIL",
@@ -161,14 +204,14 @@
    "price": 32.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1963,
+   "reviews_count": 1971,
    "score": 86,
    "award": null,
    "best_for": "A $33 grinder with a metal gear housing for light and medium jobs.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A dependable $33 grinder that punches above its price: a metal gear housing, a tool-less guard, and a vibration-reducing handle with onboard wrench storage. The 6-amp motor keeps it to light and medium jobs, but the build is better than the number suggests.",
    "pros": [
-    "1,963 reviews at 4.6 stars for $33",
+    "1,971 reviews at 4.6 stars for $33",
     "Heavy-duty metal gear housing",
     "Tool-less guard and a handle that stores the wrench"
    ],
@@ -195,7 +238,7 @@
    "page_url": "https://toolboxtop10.com/corded-angle-grinders.html#B0036WBGI4"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "asin": "B07L21GNHL",
    "name": "Metabo HPT 4-1/2-Inch Angle Grinder, 5 Grinding Wheels & Hard Case, 6.2-Amp (G12SR4)",
    "brand": "Metabo HPT",
@@ -203,14 +246,14 @@
    "price": 49.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5008,
+   "reviews_count": 5009,
    "score": 81,
    "award": null,
    "best_for": "Occasional jobs with 5 wheels and a case included, about $49.",
-   "bought_last_month": "1K+/mo",
-   "verdict": "One of the most-reviewed value picks: 5,008 ratings at 4.6 stars for a $49 tool that comes with five grinding wheels and a hard case. At 4 pounds with a slide switch and a low-profile gear case, it's a clean, cheap grinder for occasional and light shop use.",
+   "bought_last_month": "600+/mo",
+   "verdict": "One of the most-reviewed value picks: 5,009 ratings at 4.6 stars for a $49 tool that comes with five grinding wheels and a hard case. At 4 pounds with a slide switch and a low-profile gear case, it's a clean, cheap grinder for occasional and light shop use.",
    "pros": [
-    "5,008 reviews at 4.6 stars for under $50",
+    "5,009 reviews at 4.6 stars for under $50",
     "Ships with 5 grinding wheels and a hard case",
     "Only 4 pounds, with a quick-off slide switch"
    ],
@@ -237,7 +280,7 @@
    "page_url": "https://toolboxtop10.com/corded-angle-grinders.html#B07L21GNHL"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "asin": "B07KKB4C78",
    "name": "CRAFTSMAN Small Angle Grinder Tool 4-1/2 inch, 6 Amp, 12,000 RPM, Corded (CMEG100)",
    "brand": "CRAFTSMAN",
@@ -245,14 +288,14 @@
    "price": 59.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3031,
+   "reviews_count": 3035,
    "score": 81,
    "award": null,
    "best_for": "Budget buyers who want a 3-year warranty and a tool-free guard.",
    "bought_last_month": "300+/mo",
    "verdict": "A solid budget CRAFTSMAN with a genuinely useful tool-free guard and a spindle lock for fast wheel changes, backed by a 3-year warranty that's rare at this price. Works with the VERSATRACK wall system if you hang your tools.",
    "pros": [
-    "3,031 reviews at 4.6 stars",
+    "3,035 reviews at 4.6 stars",
     "Tool-free guard and spindle lock for quick changes",
     "3-year limited warranty, long for a grinder under $50"
    ],
@@ -279,7 +322,7 @@
    "page_url": "https://toolboxtop10.com/corded-angle-grinders.html#B07KKB4C78"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "asin": "B001EYU8TO",
    "name": "PORTER-CABLE Angle Grinder Tool, 4-1/2-Inch, 7.5-Amp (PC750AG)",
    "brand": "PORTER-CABLE",
@@ -287,14 +330,14 @@
    "price": 67.31,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2808,
+   "reviews_count": 2813,
    "score": 81,
    "award": null,
    "best_for": "Hard use where a cast metal gear housing handles the heat.",
    "bought_last_month": "100+/mo",
    "verdict": "A 7.5-amp grinder built around a cast metal gear housing, which is where a corded grinder takes the most abuse and heat. The 3-position handle and spindle lock are standard, and the 3-year warranty plus 90-day money-back is generous.",
    "pros": [
-    "2,808 reviews at 4.6 stars",
+    "2,813 reviews at 4.6 stars",
     "Cast metal gear housing for durability and heat",
     "3-year warranty and 90-day money-back guarantee"
    ],
@@ -321,7 +364,7 @@
    "page_url": "https://toolboxtop10.com/corded-angle-grinders.html#B001EYU8TO"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "asin": "B009ELXH1K",
    "name": "DEWALT Angle Grinder, One-Touch Guard, 4-1/2-Inch (DWE4011)",
    "brand": "DEWALT",
@@ -329,14 +372,14 @@
    "price": 78.11,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2528,
+   "reviews_count": 2532,
    "score": 81,
    "award": null,
    "best_for": "Most DIY cutting and grinding with a light, well-rated DEWALT.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "The default pick for most people: a light 3.9-pound DEWALT with a One-Touch guard you rotate by hand, at 1,000+ sold a month. The 7-amp motor is smaller than the 11-amp tools here, but for cutting bolts, grinding welds, and stripping rust it has the power you'll actually use.",
    "pros": [
-    "2,528 reviews at 4.6 stars, and 1K+ bought last month",
+    "2,532 reviews at 4.6 stars, and 1K+ bought last month",
     "One-Touch guard rotates 360 degrees without a tool",
     "Only 3.9 pounds, so it stays comfortable overhead"
    ],
@@ -363,7 +406,7 @@
    "page_url": "https://toolboxtop10.com/corded-angle-grinders.html#B009ELXH1K"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "asin": "B01HD4EH4A",
    "name": "Bosch GWS8-45 4-1/2 In. Angle Grinder",
    "brand": "Bosch",
@@ -371,14 +414,14 @@
    "price": 66.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2232,
+   "reviews_count": 2238,
    "score": 81,
    "award": null,
    "best_for": "Bosch fans who want brushes that stop the tool before the motor dies.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "A pro-grade 7.5-amp Bosch with a slim grip and Service Minder brushes that shut the tool off when the brushes are due, so you replace them before they take the motor with them. A quiet, well-built option if you'd rather buy Bosch than DEWALT.",
    "pros": [
-    "2,232 reviews at 4.6 stars",
+    "2,238 reviews at 4.6 stars",
     "Service Minder brushes stop the tool before the motor is damaged",
     "Slim grip and a quick-adjust burst-protection guard"
    ],
@@ -405,7 +448,7 @@
    "page_url": "https://toolboxtop10.com/corded-angle-grinders.html#B01HD4EH4A"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "asin": "B01FJLKS1K",
    "name": "WEN 7-Amp Angle Grinder with 4-1/2-Inch Wheel and Reversible Handle (944)",
    "brand": "WEN",
@@ -413,7 +456,7 @@
    "price": 25.88,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 931,
+   "reviews_count": 935,
    "score": 76,
    "award": null,
    "best_for": "A first grinder or a spare for under $26.",
@@ -445,50 +488,6 @@
    "image": "https://m.media-amazon.com/images/I/81J7AlOUFDL._AC_SX425_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B01FJLKS1K?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/corded-angle-grinders.html#B01FJLKS1K"
-  },
-  {
-   "rank": 10,
-   "asin": "B06WW85XHR",
-   "name": "DEWALT Angle Grinder Tool, 4-1/2-Inch to 5-Inch, Trigger Switch (DWE43116)",
-   "brand": "DEWALT",
-   "model": "DWE43116",
-   "price": 134.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 1425,
-   "score": 75,
-   "award": null,
-   "best_for": "Long grinding and cutting sessions where a 7 A motor bogs down.",
-   "bought_last_month": "500+/mo",
-   "verdict": "DEWALT's 13-amp grinder takes 4-1/2 or 5 in wheels and ships with three Type 27 guards, including a 6 in guard. It is the most powerful motor on this list, with a Dust Ejection System that clears grit from the air intake.",
-   "pros": [
-    "13 A motor, the most power on this list",
-    "Takes 4-1/2 or 5 in wheels; 4.5, 5 and 6 in guards included",
-    "Dust Ejection System",
-    "400+ bought last month"
-   ],
-   "cons": [
-    "$134.99, among the priciest picks",
-    "Trigger switch, not a no-lock paddle",
-    "5.7 lb, heavier than the 4-1/2 in compacts"
-   ],
-   "specs": {
-    "amps": "13 A",
-    "wheel_size": "4-1/2\" to 5\"",
-    "max_rpm": 9000,
-    "switch": "Trigger",
-    "weight": "5.7 lb",
-    "accessories": "Side handle, flanges, 4.5, 5 and 6 in Type 27 guards"
-   },
-   "features": {
-    "paddle_switch": false,
-    "tool_free_guard": false,
-    "kit": false,
-    "metal_gear_case": false
-   },
-   "image": "https://m.media-amazon.com/images/I/615UqxnU+rL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B06WW85XHR?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-angle-grinders.html#B06WW85XHR"
   }
  ],
  "avoid": [
@@ -522,7 +521,7 @@
   },
   {
    "q": "How many amps do I need?",
-   "a": "6 amps handles light and occasional cutting, grinding, and rust removal. 7 to 7.5 amps is the sweet spot for most DIY and home-shop work. 11 to 13 amps, like the 13-amp DEWALT DWE43116, is for heavy or frequent metal removal where you don't want the motor bogging down."
+   "a": "6 amps handles light and occasional cutting, grinding, and rust removal. 7 to 7.5 amps is the sweet spot for most DIY and home-shop work. 11 to 13 amps, like the 11-amp DEWALT DWE402, is for heavy or frequent metal removal where you don't want the motor bogging down."
   },
   {
    "q": "Paddle switch or slide switch?",
@@ -542,6 +541,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-29",
+   "note": "Amazon lists the DEWALT DWE43116 as currently unavailable, so it's out. In: the DEWALT DWE402 11-amp paddle-switch grinder ($99.99), one of the best-selling corded grinders on Amazon."
+  },
+  {
+   "date": "2026-12-29",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-27",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AVID POWER AG589 dropped from $45.99 to $39.99."

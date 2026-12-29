@@ -7,8 +7,8 @@
  "title": "The 10 Best Corded Circular Saws",
  "subtitle": "Wired saws ranked from live Amazon data — full power for the least money, no batteries.",
  "intro": "A corded circular saw plugs in and gives you full, unlimited power for as long as you're cutting — no battery to charge or run flat, and the lowest price for the most muscle. It's the right choice for a fixed shop, long rip cuts, and anyone who'd rather not buy into a battery platform. SKIL and DEWALT own this category; a couple of names here, the SKIL 5280 and the SKILSAW worm drive, are near-legendary. If you want to cut anywhere without a cord, see the cordless list instead.",
- "data_captured": "2026-12-26",
- "audited": "2026-12-05",
+ "data_captured": "2026-12-29",
+ "audited": "2026-12-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-29",
-  "lead": "Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,249 Amazon reviews (prices checked Dec 29, 2026).",
+  "lead": "Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,255 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "DEWALT DWE575SB",
     "price": 143.99,
     "rating": 4.8,
-    "reviews_count": 5249,
+    "reviews_count": 5255,
     "reason": "The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.",
     "amazon_url": "https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "SKIL 5280-01",
     "price": 59.0,
     "rating": 4.6,
-    "reviews_count": 14328,
+    "reviews_count": 14357,
     "reason": "The value legend: 14,000 reviews at 4.6 stars, full 15-amp power, and a laser guide for around $59. The most saw per dollar you can buy.",
     "amazon_url": "https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "SKILSAW SPT77WML-01",
     "price": 169.0,
     "rating": 4.8,
-    "reviews_count": 2548,
+    "reviews_count": 2551,
     "reason": "The pro's saw. A worm-drive gearbox puts more torque to the blade for wet lumber and long rips, and the magnesium body keeps it to a light-for-a-worm-drive 11.5 lb. Overkill for a bookshelf; perfect if you frame houses.",
     "amazon_url": "https://www.amazon.com/dp/B00B7EUS46?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,11 +87,11 @@
    "price": 143.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 5249,
+   "reviews_count": 5255,
    "score": 95,
    "award": "Best Overall",
    "best_for": "The best all-round corded saw, with a blade brake for safety.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.",
    "pros": [
     "4.8 stars over 5,000+ reviews",
@@ -129,14 +129,14 @@
    "price": 59.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 14328,
+   "reviews_count": 14357,
    "score": 92,
    "award": "Best Budget",
    "best_for": "The most saw per dollar: 15 amps and a laser guide for about $59.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "The value legend: 14,000 reviews at 4.6 stars, full 15-amp power, and a laser guide for around $59. The most saw per dollar you can buy.",
    "pros": [
-    "Most-reviewed saw here — 14,328 ratings at 4.6 stars",
+    "Most-reviewed saw here — 14,357 ratings at 4.6 stars",
     "Full 15-amp power under $70",
     "Single-beam laser guide"
    ],
@@ -171,7 +171,7 @@
    "price": 169.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2548,
+   "reviews_count": 2551,
    "score": 91,
    "award": "Money No Object",
    "best_for": "Framing and long rips in wet or thick lumber.",
@@ -210,10 +210,10 @@
    "name": "DEWALT DWE575 7-1/4\" Lightweight Circular Saw",
    "brand": "DEWALT",
    "model": "DWE575",
-   "price": 158.07,
+   "price": 169.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2236,
+   "reviews_count": 2239,
    "score": 90,
    "award": null,
    "best_for": "The DEWALT build for less, if you can live without the brake.",
@@ -259,7 +259,7 @@
    "score": 90,
    "award": null,
    "best_for": "Long cuts where a cooler-running motor matters, without worm-drive weight.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "Worm-drive power in a lighter sidewinder body. The Dual-Field motor runs cooler under load and the 56° bevel is generous — a great middle ground between the budget SKIL and the full worm drive.",
    "pros": [
     "Dual-Field motor stays cool on long cuts",
@@ -297,15 +297,15 @@
    "price": 39.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5560,
+   "reviews_count": 5590,
    "score": 89,
    "award": null,
    "best_for": "Occasional cuts around the house at the lowest price for a name-brand full-size saw.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The cheapest name-brand 7-1/4\" saw here. A 13-amp motor is a touch less muscle than the 15-amp models, but for occasional cuts around the house it's hard to argue with $44 and 5,000+ reviews.",
    "pros": [
     "Cheapest name-brand full-size saw here",
-    "13-amp power, 5,560 reviews at 4.6 stars",
+    "13-amp power, 5,590 reviews at 4.6 stars",
     "Just plug in and cut"
    ],
    "cons": [
@@ -336,7 +336,7 @@
    "name": "Makita 5007F 7-1/4\" Circular Saw",
    "brand": "Makita",
    "model": "5007F",
-   "price": 155.11,
+   "price": 159.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1542,
@@ -378,10 +378,10 @@
    "name": "SKIL 5180-01 14 Amp 7-1/4\" Circular Saw",
    "brand": "SKIL",
    "model": "5180-01",
-   "price": 58.55,
+   "price": 59.26,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 880,
+   "reviews_count": 886,
    "score": 89,
    "award": null,
    "best_for": "A no-drama 14-amp saw under $60.",
@@ -465,7 +465,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 177,
+   "reviews_count": 180,
    "score": 82,
    "award": null,
    "best_for": "Occasional cuts in 2x4s, plywood and PVC on the smallest budget.",
@@ -509,8 +509,8 @@
    "model": "4\" 2-in-1",
    "price": 56.99,
    "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 36,
+   "rating": 3.7,
+   "reviews_count": 37,
    "flag": "A 4\" angle grinder with a saw guard — cuts 5/8\" deep",
    "verdict": "This isn't a circular saw — it's a 4-inch angle grinder with a saw guard bolted on. It cuts 5/8 of an inch deep and spins at grinder speed. Wrong, and genuinely unsafe, for the work a circular saw does.",
    "reasons": [
@@ -549,6 +549,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-29",
+   "note": "All 10 picks kept: each is still among Amazon's best-selling corded circular saws. The Makita 5007F and DEWALT DWE575 are now sold new by TheHardwareSource rather than Amazon."
+  },
+  {
+   "date": "2026-12-29",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-26",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

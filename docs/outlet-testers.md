@@ -2,7 +2,7 @@
 
 Plug-in GFCI and receptacle testers for checking outlet wiring, ranked from live Amazon data.
 
-Data captured 2026-12-26 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/outlet-testers.html  
 Data (JSON): https://toolboxtop10.com/outlet-testers.json  
@@ -23,15 +23,15 @@ An outlet tester plugs into a receptacle and shows in seconds whether it's wired
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Klein Tools RT390](https://www.amazon.com/dp/B0BT87LJRL?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.8 | 325 | 98 | Best Overall |
-| 2 | [Klein Tools RT250](https://www.amazon.com/dp/B08QW7K1JJ?tag=toolboxtop10-20&linkCode=ll1) | $24.97 | 4.8 | 11806 | 92 |  |
-| 3 | [KAIWEETS KT301T](https://www.amazon.com/dp/B0FDLG18Y6?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.7 | 570 | 90 |  |
+| 2 | [Klein Tools RT250](https://www.amazon.com/dp/B08QW7K1JJ?tag=toolboxtop10-20&linkCode=ll1) | $24.97 | 4.8 | 11826 | 92 |  |
+| 3 | [KAIWEETS KT301T](https://www.amazon.com/dp/B0FDLG18Y6?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.7 | 577 | 90 |  |
 | 4 | [Fluke ST120+](https://www.amazon.com/dp/B0B3VCZ4XK?tag=toolboxtop10-20&linkCode=ll1) | $21.00 | 4.8 | 1759 | 86 |  |
-| 5 | [Klein Tools 80025](https://www.amazon.com/dp/B0912Z1W88?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.7 | 1394 | 85 |  |
-| 6 | [Sperry VD7504GFI](https://www.amazon.com/dp/B0152U89DC?tag=toolboxtop10-20&linkCode=ll1) | $27.19 | 4.5 | 2747 | 84 |  |
-| 7 | [Klein Tools RT210](https://www.amazon.com/dp/B01AKX8L0M?tag=toolboxtop10-20&linkCode=ll1) | $10.98 | 4.8 | 9028 | 83 |  |
+| 5 | [Klein Tools 80025](https://www.amazon.com/dp/B0912Z1W88?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.7 | 1401 | 85 |  |
+| 6 | [Sperry VD7504GFI](https://www.amazon.com/dp/B0152U89DC?tag=toolboxtop10-20&linkCode=ll1) | $27.19 | 4.5 | 2746 | 84 |  |
+| 7 | [Klein Tools RT210](https://www.amazon.com/dp/B01AKX8L0M?tag=toolboxtop10-20&linkCode=ll1) | $10.98 | 4.8 | 9034 | 83 |  |
 | 8 | [Gardner Bender GFI-3501](https://www.amazon.com/dp/B00170KUPC?tag=toolboxtop10-20&linkCode=ll1) | $4.99 | 4.7 | 3285 | 82 | Best Budget |
-| 9 | [Klein Tools RT110](https://www.amazon.com/dp/B01AKX3AYE?tag=toolboxtop10-20&linkCode=ll1) | $9.97 | 4.8 | 3675 | 81 |  |
-| 10 | [Gardner Bender GRT-3500](https://www.amazon.com/dp/B000NBDTQI?tag=toolboxtop10-20&linkCode=ll1) | $7.59 | 4.6 | 1134 | 79 |  |
+| 9 | [Klein Tools RT110](https://www.amazon.com/dp/B01AKX3AYE?tag=toolboxtop10-20&linkCode=ll1) | $9.97 | 4.8 | 3678 | 81 |  |
+| 10 | [Gardner Bender GRT-3500](https://www.amazon.com/dp/B000NBDTQI?tag=toolboxtop10-20&linkCode=ll1) | $7.59 | 4.6 | 1136 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -65,15 +65,15 @@ Review: https://toolboxtop10.com/outlet-testers.html#B0BT87LJRL
 
 Klein Tools RT250 GFCI Outlet Tester with LCD Display
 
-Price $24.97, 4.8 stars from 11806 Amazon reviews, score 92. 5K+/mo.
+Price $24.97, 4.8 stars from 11826 Amazon reviews, score 92. 5K+/mo.
 
-The best-selling and most-reviewed outlet tester here: a backlit LCD that shows voltage, wiring faults and how long a GFCI takes to trip, rated 4.8 stars on 11,806 reviews.
+The best-selling and most-reviewed outlet tester here: a backlit LCD that shows voltage, wiring faults and how long a GFCI takes to trip, rated 4.8 stars on 11,826 reviews.
 
 Best for: Homeowners and electricians who want a clear readout instead of light codes.
 
 Pros:
 
-- 11,806 reviews; 4.8 stars
+- 11,826 reviews; 4.8 stars
 - Shows voltage
 - GFCI trip time
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B08QW7K1JJ
 
 KAIWEETS GFCI Outlet Tester with LCD Display and Voltage Test (KT301T)
 
-Price $17.99, 4.7 stars from 570 Amazon reviews, score 90. 1K+/mo.
+Price $17.99, 4.7 stars from 577 Amazon reviews, score 90. 1K+/mo.
 
 A color-LCD tester that shows voltage and seven wiring faults and holds the reading so you can check outlets behind furniture.
 
@@ -104,7 +104,7 @@ Pros:
 
 Cons:
 
-- Only 570 reviews
+- Only 577 reviews
 
 Specs: display: Color LCD plus indicators; tests: Voltage, 7 wiring faults, GFCI; rating: CAT II 300V; extras: Auto hold for outlets behind furniture
 
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B0FDLG18Y6
 
 Fluke ST120+ GFCI Socket Tester with Audible Beeper
 
-Price $21.00, 4.8 stars from 1759 Amazon reviews, score 86. 800+/mo.
+Price $21.00, 4.8 stars from 1759 Amazon reviews, score 86. 600+/mo.
 
 Fluke's GFCI tester with a beeper that sounds while the outlet is live, so you can flip breakers until it goes quiet without a helper.
 
@@ -140,7 +140,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B0B3VCZ4XK
 
 Klein Tools 80025 Outlet Tester Kit, 2-Piece
 
-Price $26.99, 4.7 stars from 1394 Amazon reviews, score 85. 2K+/mo.
+Price $26.99, 4.7 stars from 1401 Amazon reviews, score 85. 2K+/mo.
 
 Klein's RT210 GFCI outlet tester paired with an NCVT1P non-contact voltage pen, so you can check receptacles and confirm a circuit is dead before you open a box.
 
@@ -150,7 +150,7 @@ Pros:
 
 - Outlet tester and voltage pen in one kit
 - 2,000+ sold last month
-- 4.7 stars on 1,394 reviews
+- 4.7 stars on 1,401 reviews
 
 Cons:
 
@@ -166,7 +166,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B0912Z1W88
 
 Sperry Instruments VD7504GFI DualCheck 2-in-1 Non-Contact Voltage Detector and GFCI Outlet Tester
 
-Price $27.19, 4.5 stars from 2747 Amazon reviews, score 84. 100+/mo.
+Price $27.19, 4.5 stars from 2746 Amazon reviews, score 84. 100+/mo.
 
 Two testers in one: a GFCI outlet analyzer on one end and a non-contact voltage detector on the other.
 
@@ -175,7 +175,7 @@ Best for: DIYers who want one tool for outlets and wires.
 Pros:
 
 - Outlet tester plus voltage detector
-- 2,747 reviews
+- 2,746 reviews
 
 Cons:
 
@@ -190,15 +190,15 @@ Review: https://toolboxtop10.com/outlet-testers.html#B0152U89DC
 
 Klein Tools RT210 GFCI Outlet Tester
 
-Price $10.98, 4.8 stars from 9028 Amazon reviews, score 83. 5K+/mo.
+Price $10.98, 4.8 stars from 9034 Amazon reviews, score 83. 4K+/mo.
 
-Klein's standard light-code tester with a GFCI test button, rated 4.8 stars on 9,028 reviews.
+Klein's standard light-code tester with a GFCI test button, rated 4.8 stars on 9,034 reviews.
 
 Best for: Checking outlets and GFCIs when you buy or remodel a house.
 
 Pros:
 
-- 4.8 stars; 9,028 reviews
+- 4.8 stars; 9,034 reviews
 - GFCI test
 - Survives a 6.6 ft drop
 
@@ -240,7 +240,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B00170KUPC
 
 Klein Tools RT110 Outlet Tester
 
-Price $9.97, 4.8 stars from 3675 Amazon reviews, score 81. 600+/mo.
+Price $9.97, 4.8 stars from 3678 Amazon reviews, score 81. 600+/mo.
 
 Klein's basic plug-in tester: a light sequence shows whether an outlet is wired correctly, for under $10.
 
@@ -265,7 +265,7 @@ Review: https://toolboxtop10.com/outlet-testers.html#B01AKX3AYE
 
 Gardner Bender GRT-3500 Outlet Receptacle Tester & Circuit Analyzer, Indicates 5 Wiring Errors, 120 VAC
 
-Price $7.59, 4.6 stars from 1134 Amazon reviews, score 79. 500+/mo.
+Price $7.59, 4.6 stars from 1136 Amazon reviews, score 79. 500+/mo.
 
 A basic three-light plug-in tester that reads five common wiring errors on standard outlets and extension cords.
 
@@ -327,6 +327,8 @@ Newer homes use arc-fault breakers in bedrooms and living areas. Only testers wi
 
 ## What changed
 
+- 2026-12-29: Prices, ratings and review counts re-checked on every listing. No price changes.
+- 2026-12-29: All 10 picks kept: each is still among Amazon's best-selling outlet testers. Prices, ratings and review counts re-checked.
 - 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the Klein Tools RT250 rose from $21.97 to $24.97; the Sperry VD7504GFI dropped from $31.06 to $27.19.
 - 2026-12-26: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Sperry VD7504GFI rose from $27.19 to $31.06.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the KAIWEETS KT301T rose from $16.49 to $17.99.

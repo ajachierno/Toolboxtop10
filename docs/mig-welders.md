@@ -2,7 +2,7 @@
 
 Flux-core and gas MIG welders for home garages, farms and fabrication, ranked from live Amazon data.
 
-Data captured 2026-12-22 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/mig-welders.html  
 Data (JSON): https://toolboxtop10.com/mig-welders.json  
@@ -10,29 +10,29 @@ Data (CSV): https://toolboxtop10.com/mig-welders.csv
 
 ## Quick answer
 
-Our top pick is the YESWELDER MIG-205DS PRO at $369.99, rated 4.5 stars from 1,487 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the YESWELDER MIG-205DS PRO at $369.99, rated 4.6 stars from 1,494 Amazon reviews (prices checked Dec 29, 2026).
 
-- Best Overall: [YESWELDER MIG-205DS PRO](https://www.amazon.com/dp/B07TVCWDGW?tag=toolboxtop10-20&linkCode=ll1), $369.99, 4.5 stars (1,487 reviews). A 200-amp YESWELDER that adds spool-gun aluminum welding to gas MIG, flux core, stick and lift TIG, with 1,487 reviews.
-- Best Budget: [BESTMIG FLUX-135](https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.6 stars (483 reviews). A beginner flux-core welder that ships with a helmet and gloves, so you can start welding with one purchase.
-- Money No Object: [ARCCAPTAIN MIG250](https://www.amazon.com/dp/B0DKHCFZXV?tag=toolboxtop10-20&linkCode=ll1), $499.99, 4.6 stars (207 reviews). The most powerful welder here: 250 amps on 220V, six processes including spool-gun aluminum, and pre/post-flow gas control. It's tied for the best rating here at 4.6 stars.
+- Best Overall: [YESWELDER MIG-205DS PRO](https://www.amazon.com/dp/B07TVCWDGW?tag=toolboxtop10-20&linkCode=ll1), $369.99, 4.6 stars (1,494 reviews). A 200-amp YESWELDER that adds spool-gun aluminum welding to gas MIG, flux core, stick and lift TIG, with 1,494 reviews.
+- Best Budget: [BESTMIG FLUX-135](https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.6 stars (489 reviews). A beginner flux-core welder that ships with a helmet and gloves, so you can start welding with one purchase.
+- Money No Object: [Lincoln Electric K5256-1](https://www.amazon.com/dp/B0BTMVVG35?tag=toolboxtop10-20&linkCode=ll1), $433.08, 4.6 stars (312 reviews). Lincoln's portable 120V welder does gas MIG and flux core, weighs 15 lb, and comes with a gas regulator, both drive rolls and contact tips.
 - Skip: Futelo MIG-145. A flux-core welder sold as a 3-in-1 'MIG' welder whose listing contradicts itself on what's in the box and offers only a 30-day money-back guarantee.
 
-A MIG welder feeds wire through a gun to join steel quickly, the easiest kind of welding to learn. We ranked 10 best-sellers from YESWELDER, ARCCAPTAIN, Lincoln Electric, BESTMIG and FEMEROL on rating, review volume and features (gas MIG capability, 110V/220V input, spool-gun aluminum and synergic setup). Flux-core-only machines are the cheapest way to start.
+A MIG welder feeds wire through a gun to join steel quickly, the easiest kind of welding to learn. We ranked 10 best-sellers from YESWELDER, ARCCAPTAIN, Lincoln Electric, BESTMIG and SEESII on rating, review volume and features (gas MIG capability, 110V/220V input, spool-gun aluminum and synergic setup). Flux-core-only machines are the cheapest way to start.
 
 ## Ranking
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [YESWELDER MIG-205DS PRO](https://www.amazon.com/dp/B07TVCWDGW?tag=toolboxtop10-20&linkCode=ll1) | $369.99 | 4.5 | 1487 | 96 | Best Overall |
-| 2 | [ARCCAPTAIN MIG200](https://www.amazon.com/dp/B0B1TGZ8XN?tag=toolboxtop10-20&linkCode=ll1) | $349.99 | 4.5 | 1004 | 96 |  |
-| 3 | [ARCCAPTAIN MIG250](https://www.amazon.com/dp/B0DKHCFZXV?tag=toolboxtop10-20&linkCode=ll1) | $499.99 | 4.6 | 207 | 96 | Money No Object |
-| 4 | [YESWELDER YWM-160](https://www.amazon.com/dp/B0BX3VRGW3?tag=toolboxtop10-20&linkCode=ll1) | $179.98 | 4.5 | 962 | 90 |  |
-| 5 | [ARCCAPTAIN MIG165](https://www.amazon.com/dp/B0F89XL34N?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.4 | 346 | 90 |  |
-| 6 | [Lincoln Electric K5256-1](https://www.amazon.com/dp/B0BTMVVG35?tag=toolboxtop10-20&linkCode=ll1) | $433.08 | 4.5 | 307 | 82 |  |
-| 7 | [BESTMIG FLUX-135](https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 483 | 80 | Best Budget |
-| 8 | [FEMEROL MIG 130A](https://www.amazon.com/dp/B0D2226R5Q?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.5 | 315 | 80 |  |
-| 9 | [YESWELDER FLUX-135PRO](https://www.amazon.com/dp/B08CBBHFX5?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.4 | 3129 | 79 |  |
-| 10 | [Lincoln Electric K5255-1](https://www.amazon.com/dp/B0BTV38YKM?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.6 | 599 | 76 |  |
+| 1 | [YESWELDER MIG-205DS PRO](https://www.amazon.com/dp/B07TVCWDGW?tag=toolboxtop10-20&linkCode=ll1) | $369.99 | 4.6 | 1494 | 96 | Best Overall |
+| 2 | [ARCCAPTAIN MIG200](https://www.amazon.com/dp/B0B1TGZ8XN?tag=toolboxtop10-20&linkCode=ll1) | $349.99 | 4.5 | 1007 | 96 |  |
+| 3 | [BESTMIG MIG145](https://www.amazon.com/dp/B0HMQTK81Z?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.9 | 80 | 93 |  |
+| 4 | [YESWELDER YWM-160](https://www.amazon.com/dp/B0BX3VRGW3?tag=toolboxtop10-20&linkCode=ll1) | $179.98 | 4.5 | 1067 | 90 |  |
+| 5 | [ARCCAPTAIN MIG165](https://www.amazon.com/dp/B0F89XL34N?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.4 | 347 | 90 |  |
+| 6 | [Lincoln Electric K5256-1](https://www.amazon.com/dp/B0BTMVVG35?tag=toolboxtop10-20&linkCode=ll1) | $433.08 | 4.6 | 312 | 82 | Money No Object |
+| 7 | [BESTMIG FLUX-135](https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 489 | 80 | Best Budget |
+| 8 | [SEESII MIG-135](https://www.amazon.com/dp/B0G48XCZ1R?tag=toolboxtop10-20&linkCode=ll1) | $98.99 | 4.6 | 162 | 80 |  |
+| 9 | [YESWELDER FLUX-135PRO](https://www.amazon.com/dp/B08CBBHFX5?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.4 | 3140 | 79 |  |
+| 10 | [Lincoln Electric K5255-1](https://www.amazon.com/dp/B0BTV38YKM?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.6 | 605 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,9 +40,9 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 YESWELDER MIG-205DS PRO 205A MIG Welder, 110V/220V 5-in-1 with Spool Gun Support
 
-Price $369.99, 4.5 stars from 1487 Amazon reviews, score 96. 800+/mo.
+Price $369.99, 4.6 stars from 1494 Amazon reviews, score 96. 500+/mo.
 
-A 200-amp YESWELDER that adds spool-gun aluminum welding to gas MIG, flux core, stick and lift TIG, with 1,487 reviews.
+A 200-amp YESWELDER that adds spool-gun aluminum welding to gas MIG, flux core, stick and lift TIG, with 1,494 reviews.
 
 Best for: Fabricators who want aluminum capability without a pro price.
 
@@ -50,7 +50,7 @@ Pros:
 
 - Spool gun aluminum MIG
 - 110V and 220V
-- 4.5 stars
+- 4.6 stars
 
 Cons:
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/mig-welders.html#B07TVCWDGW
 
 ARCCAPTAIN MIG200 200A MIG Welder, 110V/220V 6-in-1, Aluminum Capable
 
-Price $349.99, 4.5 stars from 1004 Amazon reviews, score 96. 700+/mo.
+Price $349.99, 4.5 stars from 1007 Amazon reviews, score 96. 600+/mo.
 
 A 200-amp, six-process welder that can take an optional spool gun for aluminum, with synergic control and pro features like crater fill and burn-back adjustment.
 
@@ -76,7 +76,7 @@ Pros:
 
 - 6 processes incl. spool gun
 - 110V and 220V
-- 4.5 stars, 1,004 reviews
+- 4.5 stars, 1,007 reviews
 
 Cons:
 
@@ -87,37 +87,37 @@ Specs: amps: 200 A; input: 110V/220V; processes: Gas MIG, flux core, stick, spot
 Buy on Amazon: https://www.amazon.com/dp/B0B1TGZ8XN?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/mig-welders.html#B0B1TGZ8XN
 
-### 3. ARCCAPTAIN MIG250 (Money No Object)
+### 3. BESTMIG MIG145
 
-ARCCAPTAIN MIG250 250A MIG Welder 110V/220V 6-in-1, Aluminum Capable
+BESTMIG 145A 4-in-1 Multi-Process Welder, 110V/220V Gas and Gasless MIG, Stick, Lift TIG, with Helmet and Gloves
 
-Price $499.99, 4.6 stars from 207 Amazon reviews, score 96. 200+/mo.
+Price $149.99, 4.9 stars from 80 Amazon reviews, score 93. 400+/mo.
 
-The most powerful welder here: 250 amps on 220V, six processes including spool-gun aluminum, and pre/post-flow gas control. It's tied for the best rating here at 4.6 stars.
+A dual-voltage 145-amp welder that runs gas MIG as well as flux core, stick and lift TIG. It ships with an auto-darkening helmet, gloves, a dual-voltage adapter cable and both flux-core and solid wire.
 
-Best for: Serious hobby fabricators welding thicker steel and aluminum.
+Best for: Beginners who want gas MIG and 220V input without paying for a big-name machine.
 
 Pros:
 
-- 250 A
-- Spool gun aluminum
-- 4.6 stars
+- Gas MIG and flux core on 110V or 220V
+- Helmet, gloves and two wire types in the box
+- 4.9 stars
 
 Cons:
 
-- Most expensive here
-- Spool gun and TIG torch extra
+- 80 reviews so far
+- Solid wire limited to 0.8 mm (listing)
 
-Specs: amps: 250 A; input: 110V/220V; processes: Gas MIG, flux core, stick, spot, lift TIG, spool gun; extras: Synergic and manual MIG, pre-flow/post-flow, 32.7 lb
+Specs: amps: 145 A; input: 110V/220V; processes: Gas MIG, flux core, stick, lift TIG; extras: Auto-darkening helmet, gloves, flux-core and solid wire included
 
-Buy on Amazon: https://www.amazon.com/dp/B0DKHCFZXV?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/mig-welders.html#B0DKHCFZXV
+Buy on Amazon: https://www.amazon.com/dp/B0HMQTK81Z?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/mig-welders.html#B0HMQTK81Z
 
 ### 4. YESWELDER YWM-160
 
 YESWELDER 160A MIG Welder, 110V/220V, MIG/Flux Core/Lift TIG/Stick (YWM-160)
 
-Price $179.98, 4.5 stars from 962 Amazon reviews, score 90. 600+/mo.
+Price $179.98, 4.5 stars from 1067 Amazon reviews, score 90. 400+/mo.
 
 A versatile 160-amp machine that runs on 110V or 220V and does gas MIG, flux core, stick and lift TIG, with synergic control that sets voltage for you.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/mig-welders.html#B0BX3VRGW3
 
 ARCCAPTAIN 165A MIG Welder 110V/220V 4-in-1 Gas/Gasless MIG, Stick, Lift TIG
 
-Price $189.99, 4.4 stars from 346 Amazon reviews, score 90. 900+/mo.
+Price $189.99, 4.4 stars from 347 Amazon reviews, score 90. 800+/mo.
 
 A 165-amp, dual-voltage welder with synergic and manual MIG modes and a stated 60% rated duty cycle.
 
@@ -158,18 +158,18 @@ Pros:
 Cons:
 
 - TIG torch extra
-- 346 reviews
+- 347 reviews
 
 Specs: amps: 165 A; input: 110V/220V; processes: Gas MIG, flux core, stick, lift TIG (torch extra); extras: 60% rated duty cycle, synergic and manual MIG
 
 Buy on Amazon: https://www.amazon.com/dp/B0F89XL34N?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/mig-welders.html#B0F89XL34N
 
-### 6. Lincoln Electric K5256-1
+### 6. Lincoln Electric K5256-1 (Money No Object)
 
 Lincoln Electric Weld-PAK 90i MIG and Flux Core Wire Feed Welder, 120V (K5256-1)
 
-Price $433.08, 4.5 stars from 307 Amazon reviews, score 82. 100+/mo.
+Price $433.08, 4.6 stars from 312 Amazon reviews, score 82. 100+/mo.
 
 Lincoln's portable 120V welder does gas MIG and flux core, weighs 15 lb, and comes with a gas regulator, both drive rolls and contact tips.
 
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/mig-welders.html#B0BTMVVG35
 
 BESTMIG FLUX-135 135A 3-in-1 Flux Core Welder with Helmet and Gloves, 110V
 
-Price $109.99, 4.6 stars from 483 Amazon reviews, score 80. 300+/mo.
+Price $109.99, 4.6 stars from 489 Amazon reviews, score 80. 300+/mo.
 
 A beginner flux-core welder that ships with a helmet and gloves, so you can start welding with one purchase.
 
@@ -217,37 +217,37 @@ Specs: amps: 135 A; input: 110V; processes: Flux core, stick, lift TIG; capacity
 Buy on Amazon: https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/mig-welders.html#B0DQ4D33GD
 
-### 8. FEMEROL MIG 130A
+### 8. SEESII MIG-135
 
-FEMEROL 130A Gasless Flux Core MIG/Stick Welder, 110V, Synergic IGBT Inverter
+SEESII 135A MIG Welder 110V, 3-in-1 Flux Core MIG, Stick and Lift TIG, Synergic Control (MIG-135)
 
-Price $59.99, 4.5 stars from 315 Amazon reviews, score 80. 50+/mo.
+Price $98.99, 4.6 stars from 162 Amazon reviews, score 80. 800+/mo.
 
-The cheapest welder here: a 130-amp flux-core and stick inverter with synergic control for small repairs.
+A 135-amp, 110V flux-core welder that also does stick and lift TIG. Synergic control sets voltage and wire speed from the current you pick, and you can still trim both by hand. At $98.99 it's the cheapest welder here.
 
-Best for: Trying welding for very little money.
+Best for: Beginners on a 110V outlet who want flux core now and stick or TIG later.
 
 Pros:
 
-- Lowest price here
-- Synergic control
-- 4.5 stars
+- Lowest price here at $98.99
+- Synergic setup plus manual fine-tuning
+- 2-year warranty (listing)
 
 Cons:
 
-- Flux core and stick only
-- 315 reviews
+- No gas MIG
+- No TIG torch in the listed box contents
 
-Specs: amps: 130 A; input: 110V; processes: Flux core, stick; capacity: Mild steel up to 4.0 mm; extras: Synergic control, takes 2.2 lb wire rolls
+Specs: amps: 135 A; input: 110V; processes: Flux core, stick, lift TIG; extras: Synergic control with manual wire-speed and +/-3V trim, 7.7 lb machine
 
-Buy on Amazon: https://www.amazon.com/dp/B0D2226R5Q?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/mig-welders.html#B0D2226R5Q
+Buy on Amazon: https://www.amazon.com/dp/B0G48XCZ1R?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/mig-welders.html#B0G48XCZ1R
 
 ### 9. YESWELDER FLUX-135PRO
 
 YESWELDER 135A Flux Core Gasless MIG Welder, 110V, MIG/Lift TIG/Stick 3-in-1
 
-Price $109.99, 4.4 stars from 3129 Amazon reviews, score 79. 4K+/mo.
+Price $109.99, 4.4 stars from 3140 Amazon reviews, score 79. 3K+/mo.
 
 The best-selling and most-reviewed welder here: a light 110V flux-core machine with synergic control, for beginners repairing gates, trailers and farm gear.
 
@@ -255,7 +255,7 @@ Best for: Beginners who want to start welding steel cheaply, indoors or out.
 
 Pros:
 
-- 3,129 reviews; 1,000+ sold last month
+- 3,140 reviews; 1,000+ sold last month
 - Low price
 - No gas bottle needed
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/mig-welders.html#B08CBBHFX5
 
 Lincoln Electric Weld-PAK 90i FC Flux Core Wire Feed Welder, 120V (K5255-1)
 
-Price $299.00, 4.6 stars from 599 Amazon reviews, score 76. 300+/mo.
+Price $299.00, 4.6 stars from 605 Amazon reviews, score 76. 300+/mo.
 
 The flux-core-only version of Lincoln's 90i, rated 4.6 stars, for outdoor repairs where wind would blow away shielding gas.
 
@@ -323,7 +323,7 @@ Flux-core wire makes its own shielding, so there's no gas bottle and it works ou
 
 ### Can I weld aluminum?
 
-Usually only with a spool gun (sold separately) and argon gas. Welders marked spool-gun ready, like the ARCCAPTAIN MIG200/MIG250 and YESWELDER MIG-205DS, can do it.
+Usually only with a spool gun (sold separately) and argon gas. Welders marked spool-gun ready, like the ARCCAPTAIN MIG200 and YESWELDER MIG-205DS, can do it.
 
 ### What is synergic control?
 
@@ -335,7 +335,9 @@ An auto-darkening helmet, leather gloves and jacket, a wire brush and grinder, c
 
 ## What changed
 
+- 2026-12-29: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-29: Prices re-checked on 8 of 11 listings. Biggest price moves: the YESWELDER FLUX-135PRO dropped from $149.99 to $109.99; the YESWELDER MIG-205DS PRO dropped from $479.99 to $369.99; the Lincoln Electric K5255-1 dropped from $328 to $299.
+- 2026-12-29: Amazon lists the FEMEROL MIG 130A as currently unavailable, and the ARCCAPTAIN MIG250 has dropped out of the best-seller results, so both are out. In: the SEESII MIG-135 3-in-1 flux-core welder ($98.99) and the BESTMIG 145A dual-voltage multi-process welder ($149.99).
 - 2026-12-28: Prices re-checked on 8 of 11 listings. Biggest price moves: the YESWELDER YWM-160 dropped from $225.99 to $179.98.
 - 2026-12-27: Prices re-checked on 8 of 11 listings. Biggest price moves: the ARCCAPTAIN MIG250 dropped from $624.99 to $499.99; the ARCCAPTAIN MIG165 dropped from $229.99 to $189.99.
 - 2026-12-26: Prices re-checked on 8 of 11 listings. Biggest price moves: the YESWELDER FLUX-135PRO rose from $109.99 to $149.99; the YESWELDER MIG-205DS PRO rose from $369.99 to $479.99; the YESWELDER YWM-160 rose from $179.99 to $225.99.
