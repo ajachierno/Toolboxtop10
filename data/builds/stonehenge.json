@@ -1,0 +1,52 @@
+{
+ "slug": "stonehenge",
+ "title": "Fern Builds Stonehenge",
+ "checked": "2026-12-29",
+ "hook": "Fern is a fox and she never knows what day it is, so she spent $187.93 on four tools and built Stonehenge out of boards. She still does not know what day it is.",
+ "extra": "Not included: a henge's worth of boards, a box of nails, a pencil, a druid.",
+ "total": 187.93,
+ "tools": [
+  {
+   "label": "Swanson S0101 Speed Square",
+   "model": "S0101 7 in. aluminum Speed Square with Blue Book",
+   "role": "marks a square cut line across the board",
+   "price": 9.98,
+   "asin": "B00002255O",
+   "review": "speed-squares"
+  },
+  {
+   "label": "DEWALT DWE575SB Circular Saw",
+   "model": "DWE575SB 7-1/4 in. corded circular saw, 15 amp, electric brake",
+   "role": "cuts the board on the line",
+   "price": 143.99,
+   "asin": "B007QUZ16A",
+   "review": "corded-circular-saws"
+  },
+  {
+   "label": "Amazon Basics Torpedo Level",
+   "model": "DS-SLAMZ003 9 in. magnetic torpedo level, level, plumb and 45 degree vials",
+   "role": "checks that the top beam is level",
+   "price": 8.98,
+   "asin": "B081DDHP3Z",
+   "review": "spirit-levels"
+  },
+  {
+   "label": "ESTWING E3-16S Rip Hammer",
+   "model": "E3-16S 16 oz rip hammer, smooth face, one-piece steel",
+   "role": "nails the top beam to the posts",
+   "price": 24.98,
+   "asin": "B0000224VG",
+   "review": "claw-hammers"
+  }
+ ],
+ "notes": [
+  "The DEWALT DWE575SB is corded (15 amp), so it needs an outlet and no battery. It comes with a 7-1/4 in. carbide blade and cuts 2-9/16 in. deep at 90 degrees, enough for a 2x board in one pass. Its electric brake stops the blade after you let go of the trigger. The manual says to wear safety glasses and to support the board near the cut.",
+  "The Swanson S0101 Speed Square has a lip that hooks the edge of a board, so a line drawn along it is square to that edge. It comes with Swanson's Blue Book. It doesn't come with a pencil.",
+  "The Amazon Basics torpedo level has three vials: level, plumb and 45 degrees. Its magnet only holds on steel, so on a wooden beam it just sits there.",
+  "The ESTWING E3-16S is forged in one piece, with a 16 oz head and a smooth face.",
+  "The square, the level and the hammer need no power.",
+  "Wear eye protection with every tool here. Fern does, and ear muffs for the saw.",
+  "Nine minutes is a lie. The real Stonehenge is stone, and nobody built it in an afternoon."
+ ],
+ "video": ""
+}
