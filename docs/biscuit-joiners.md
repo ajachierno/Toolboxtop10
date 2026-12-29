@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/biscuit-joiners.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCW682B at $285, rated 4.8 stars from 448 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the DEWALT DCW682B at $285, rated 4.8 stars from 448 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1), $285.00, 4.8 stars (448 reviews). The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.
 - Best Budget: [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1), $57.99, 4.5 stars (2,560 reviews). WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.

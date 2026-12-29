@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/corded-hand-planers.csv
 
 ## Quick answer
 
-Our top pick is the WEN 6530 at $42.44, rated 4.5 stars from 8,026 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the WEN 6530 at $42.44, rated 4.5 stars from 8,026 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [WEN 6530](https://www.amazon.com/dp/B00OW5AJTG?tag=toolboxtop10-20&linkCode=ll1), $42.44, 4.5 stars (8,026 reviews). The best-selling and most-reviewed planer here: a 6A, 3-1/4-inch planer with 16 depth stops to 1/8 inch, a rabbeting guide for rabbets up to 1 inch, a kickstand, a dust bag and a 2-year warranty, for about $43.
 - Best Budget: [WEN 6528](https://www.amazon.com/dp/B079FBDPF4?tag=toolboxtop10-20&linkCode=ll1), $31.35, 4.5 stars (2,312 reviews). The cheapest and lightest planer here: a 4.3 lb, 2-3/8-inch planer for edges, doors and small trim, with a kickstand and onboard wrench storage.
-- Money No Object: [Makita KP0800K](https://www.amazon.com/dp/B0033WSK5O?tag=toolboxtop10-20&linkCode=ll1), $204.73, 4.7 stars (828 reviews). The highest-rated planer here: a 17,000 rpm two-blade cutter head, a spring-loaded stand, an easy blade-setting system, a guide rule and a tool case.
+- Money No Object: [Makita KP0800K](https://www.amazon.com/dp/B0033WSK5O?tag=toolboxtop10-20&linkCode=ll1), $207.17, 4.7 stars (828 reviews). The highest-rated planer here: a 17,000 rpm two-blade cutter head, a spring-loaded stand, an easy blade-setting system, a guide rule and a tool case.
 - Skip: Masitke 191. A $65 planer that costs more than the WEN 6530 and can't agree on its own size. Buy the WEN.
 
 An electric hand planer shaves wood down fast: trim a sticking door, flatten a cupped board, or take a beam down to size. We ranked 10 corded best-sellers on rating, review volume and features (a cut depth of 1/8 inch or more, a rabbeting guide, dust ejection to either side and a kickstand that protects the blades). Most cut 3-1/4 inches wide; WEN also sells a narrow 2-3/8-inch model and a wide 4-3/8-inch one for 2x4s. They run from about $31 for WEN's 6528 to $292 for Makita's KP0810.
@@ -27,7 +27,7 @@ An electric hand planer shaves wood down fast: trim a sticking door, flatten a c
 | 2 | [WEN 6534](https://www.amazon.com/dp/B079FH788Z?tag=toolboxtop10-20&linkCode=ll1) | $56.44 | 4.5 | 2718 | 90 |  |
 | 3 | [SKIL PL2012-00](https://www.amazon.com/dp/B086ZDQGXM?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.5 | 678 | 90 |  |
 | 4 | [Makita KP0810](https://www.amazon.com/dp/B001ASDU7G?tag=toolboxtop10-20&linkCode=ll1) | $292.90 | 4.7 | 388 | 87 |  |
-| 5 | [Makita KP0800K](https://www.amazon.com/dp/B0033WSK5O?tag=toolboxtop10-20&linkCode=ll1) | $204.73 | 4.7 | 828 | 82 | Money No Object |
+| 5 | [Makita KP0800K](https://www.amazon.com/dp/B0033WSK5O?tag=toolboxtop10-20&linkCode=ll1) | $207.17 | 4.7 | 828 | 82 | Money No Object |
 | 6 | [WEN 6528](https://www.amazon.com/dp/B079FBDPF4?tag=toolboxtop10-20&linkCode=ll1) | $31.35 | 4.5 | 2312 | 80 | Best Budget |
 | 7 | [CRAFTSMAN CMEW300](https://www.amazon.com/dp/B07Y4867BB?tag=toolboxtop10-20&linkCode=ll1) | $104.00 | 4.5 | 795 | 80 |  |
 | 8 | [DEKOPRO DKPEHP0006](https://www.amazon.com/dp/B0H8RSZGW7?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.3 | 44 | 78 |  |
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/corded-hand-planers.html#B001ASDU7G
 
 Makita KP0800K 3-1/4" Planer, with Tool Case
 
-Price $204.73, 4.7 stars from 828 Amazon reviews, score 82. 50+/mo.
+Price $207.17, 4.7 stars from 828 Amazon reviews, score 82. 50+/mo.
 
 The highest-rated planer here: a 17,000 rpm two-blade cutter head, a spring-loaded stand, an easy blade-setting system, a guide rule and a tool case.
 
@@ -158,7 +158,7 @@ Pros:
 
 Cons:
 
-- $204.73
+- $207.17
 - 1-year warranty
 
 Specs: width: 3-1/4 in; depth: 3/32 in; motor: 6.5 A; speed: 17,000 rpm; weight: 10.1 lb (with case)

@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-28",
-  "lead": "Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,552 Amazon reviews (prices checked Dec 28, 2026).",
+  "as_of": "2026-12-29",
+  "lead": "Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,552 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -331,7 +331,7 @@
    "name": "Channellock 909 9.5-Inch Wire Crimping Tool, Terminal Crimp Pliers with Cutter for Insulated and Non-Insulated Connections",
    "brand": "Channellock",
    "model": "909",
-   "price": 30.85,
+   "price": 29.94,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 4860,
@@ -496,7 +496,7 @@
    "name": "Wire Crimping tool Wire crimper, stripper and cutter for Insulated/Bare/Heat Shrink Connectors (22-10 AWG)",
    "brand": "smseace",
    "model": "11475",
-   "price": 7.99,
+   "price": 6.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 812,
@@ -505,7 +505,7 @@
    "reasons": [
     "The title claims heat-shrink connectors, but it is a plain plier with no ratchet. Heat-shrink butt connectors need a ratcheting die to crimp without splitting the sleeve, which is why the Plustool and haisstronica tools exist.",
     "The material field says carbon steel while the bullets say CR-V steel, and the model number field is a random ID string.",
-    "The WGGE WG-015 costs the same $7.99 and is honest about what it crimps."
+    "The WGGE WG-015 costs a dollar more, $7.99, and is honest about what it crimps."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/71vOL6wsXWL._AC_SL1500_.jpg",
@@ -536,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-29",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the smseace 11475 dropped from $7.99 to $6.99."
+  },
   {
    "date": "2026-12-28",
    "note": "Amazon lists the IRWIN 2078310 as currently unavailable, and the TITAN 11477 has dropped out of the best-seller results. In: the WGGE WG-015 stripper and crimper ($7.99) and the haisstronica HS-9327 ratcheting crimper ($23.99)."

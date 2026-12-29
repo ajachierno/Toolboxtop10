@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pliers.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,250 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,250 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [WORKPRO 5-Piece Cr-V](https://www.amazon.com/dp/B087CN1ZDJ?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.6 stars (2,250 reviews). The value set that comes rolled up. Five Cr-V pliers covering long-nose, diagonal, groove-joint, slip-joint, and linesman, in a storage pouch that keeps them together in a bag or drawer. A step up in steel from the base WORKPRO set.
 - Best Budget: [CRAFTSMAN CMHT82547](https://www.amazon.com/dp/B07QN1PYYM?tag=toolboxtop10-20&linkCode=ll1), $14.98, 4.7 stars (11,946 reviews). The two you'll grab most. A pair of Craftsman groove-joint (tongue-and-groove) pliers in 8 and 10 inch — the go-to for plumbing, nuts, bolts, and anything round. If you don't need a whole mixed set, these two cover most gripping jobs.
@@ -25,7 +25,7 @@ We pulled the best-selling pliers sets on Amazon — mixed sets that cover the e
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [WORKPRO 5-Piece Cr-V](https://www.amazon.com/dp/B087CN1ZDJ?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 2250 | 96 | Best Overall |
 | 2 | [IRWIN 2078707](https://www.amazon.com/dp/B000CFMCTK?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.8 | 2021 | 94 |  |
-| 3 | [GEARWRENCH 82204C](https://www.amazon.com/dp/B08JMCWMN7?tag=toolboxtop10-20&linkCode=ll1) | $85.97 | 4.7 | 1008 | 93 |  |
+| 3 | [GEARWRENCH 82204C](https://www.amazon.com/dp/B08JMCWMN7?tag=toolboxtop10-20&linkCode=ll1) | $136.39 | 4.7 | 1008 | 93 |  |
 | 4 | [WORKPRO 7-Piece (Blue)](https://www.amazon.com/dp/B0105SSMRO?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.5 | 18767 | 92 |  |
 | 5 | [WORKPRO W001329A](https://www.amazon.com/dp/B07G9LKCML?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.6 | 3009 | 92 |  |
 | 6 | [KNIPEX 00 20 06 US1](https://www.amazon.com/dp/B000X4KNTG?tag=toolboxtop10-20&linkCode=ll1) | $112.96 | 4.9 | 4001 | 90 | Money No Object |
@@ -96,7 +96,7 @@ Review: https://toolboxtop10.com/pliers.html#B000CFMCTK
 
 GEARWRENCH 6-Pc Pitbull Dual-Material Mixed Plier Set (82204C)
 
-Price $85.97, 4.7 stars from 1008 Amazon reviews, score 93. 300+/mo.
+Price $136.39, 4.7 stars from 1008 Amazon reviews, score 93. 300+/mo.
 
 The high-leverage set. Gearwrench's Pitbull joint design delivers up to 35% more cutting power, with aggressive angled teeth that bite and cross-hatched jaws that grip and pull. Six pliers covering the everyday types, built a notch above the value sets.
 
@@ -357,6 +357,7 @@ A slip-joint plier has two jaw positions and is compact and light — great for 
 
 ## What changed
 
+- 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the GEARWRENCH 82204C rose from $85.97 to $136.39.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-10: Prices, ratings and review counts re-checked on every listing. No price changes.

@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/jack-stands.csv
 
 ## Quick answer
 
-Our top pick is the Pro-LifT PL3300 at $47.99, rated 4.7 stars from 7,707 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Pro-LifT PL3300 at $47.99, rated 4.7 stars from 7,707 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [Pro-LifT PL3300](https://www.amazon.com/dp/B09TPXRHF8?tag=toolboxtop10-20&linkCode=ll1), $47.99, 4.7 stars (7,707 reviews). Double locking and a stated safety standard for about $40: a handle lock and a mobility pin, a cast ductile iron ratchet bar and testing to meet or exceed ANSI/PALD.
 - Best Budget: [VEVOR HM3141C](https://www.amazon.com/dp/B0C8B2NWKK?tag=toolboxtop10-20&linkCode=ll1), $33.90, 4.6 stars (1,928 reviews). The 3-ton version of VEVOR's double-locking stands, sold by Amazon for about $25 a pair. A ratchet bar plus a metal pin hold the load, on a wide pyramid base with a notched saddle.
-- Money No Object: [Sunex 1310](https://www.amazon.com/dp/B0093NBQNA?tag=toolboxtop10-20&linkCode=ll1), $215.19, 4.7 stars (327 reviews). Shop-grade 10-ton pin stands: a four-leg steel base, a schedule-pipe support tube, six pin heights with an attached pin, and a saddle with locating lugs for frames.
+- Money No Object: [Sunex 1310](https://www.amazon.com/dp/B0093NBQNA?tag=toolboxtop10-20&linkCode=ll1), $231.18, 4.7 stars (327 reviews). Shop-grade 10-ton pin stands: a four-leg steel base, a schedule-pipe support tube, six pin heights with an attached pin, and a saddle with locating lugs for frames.
 - Skip: Powerbuilt 620471. A jack-and-stand combo whose listing can't agree on how much it holds, sold as one unit for the price of two or three pairs of real stands. Buy a floor jack and a pair of Amazon Basics stands instead.
 
 Jack stands are what actually hold the car while you're under it; the floor jack only lifts it. We ranked 10 best-selling pairs on rating, review volume and features (a second locking pin, a stated ASME or ANSI safety standard, 3-ton or higher capacity, and a tall reach for trucks). Most stands use a ratchet bar that locks as you raise it; double-locking stands add a pin through the bar as a backup. They run from about $25 a pair to $215 for Sunex's 10-ton pin stands.
@@ -31,7 +31,7 @@ Jack stands are what actually hold the car while you're under it; the floor jack
 | 6 | [VEVOR HM3141C](https://www.amazon.com/dp/B0C8B2NWKK?tag=toolboxtop10-20&linkCode=ll1) | $33.90 | 4.6 | 1928 | 87 | Best Budget |
 | 7 | [VEVOR HM6](https://www.amazon.com/dp/B0C8B5QRJS?tag=toolboxtop10-20&linkCode=ll1) | $42.76 | 4.6 | 1928 | 87 |  |
 | 8 | [TONDA T210107](https://www.amazon.com/dp/B0CW2ZWHJG?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 568 | 83 |  |
-| 9 | [Sunex 1310](https://www.amazon.com/dp/B0093NBQNA?tag=toolboxtop10-20&linkCode=ll1) | $215.19 | 4.7 | 327 | 81 | Money No Object |
+| 9 | [Sunex 1310](https://www.amazon.com/dp/B0093NBQNA?tag=toolboxtop10-20&linkCode=ll1) | $231.18 | 4.7 | 327 | 81 | Money No Object |
 | 10 | [Jack Boss AS42002X](https://www.amazon.com/dp/B0928W86YB?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.7 | 2015 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -249,7 +249,7 @@ Review: https://toolboxtop10.com/jack-stands.html#B0CW2ZWHJG
 
 Sunex 1310 10-Ton Medium Height Pin Type Jack Stands, Pair
 
-Price $215.19, 4.7 stars from 327 Amazon reviews, score 81.
+Price $231.18, 4.7 stars from 327 Amazon reviews, score 81.
 
 Shop-grade 10-ton pin stands: a four-leg steel base, a schedule-pipe support tube, six pin heights with an attached pin, and a saddle with locating lugs for frames.
 
@@ -263,7 +263,7 @@ Pros:
 
 Cons:
 
-- $215.19, 87 lbs
+- $231.18, 87 lbs
 - Listing showed only 3 left in stock
 
 Specs: capacity: 10 ton; range: 6 pin positions; lock: Pin type; warranty: 1 year

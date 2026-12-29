@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/narrow-crown-staplers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH SX1838K at $128.65, rated 4.7 stars from 837 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the BOSTITCH SX1838K at $129.99, rated 4.7 stars from 837 Amazon reviews (prices checked Dec 29, 2026).
 
-- Best Overall: [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1), $128.65, 4.7 stars (837 reviews). An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.
+- Best Overall: [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.7 stars (837 reviews). An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.
 - Best Budget: [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1), $41.79, 4.7 stars (328 reviews). WEN's 2-in-1 brad nailer and stapler with a depth wheel and a fastener gauge, in a case.
 - Skip: POPULO ABN-5040. A 2-in-1 brad nailer and stapler that markets itself as a finish nailer for crown molding and door casing, jobs an 18-gauge brad isn't meant to hold.
 
@@ -22,7 +22,7 @@ A narrow crown stapler drives 1/4-inch crown staples that hold thin panels and t
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1) | $128.65 | 4.7 | 837 | 94 | Best Overall |
+| 1 | [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.7 | 837 | 94 | Best Overall |
 | 2 | [Metabo HPT N3804AB3](https://www.amazon.com/dp/B07MBHLV95?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.6 | 1491 | 86 |  |
 | 3 | [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1) | $41.79 | 4.7 | 328 | 86 | Best Budget |
 | 4 | [Makita AT638A](https://www.amazon.com/dp/B01M10EO3Q?tag=toolboxtop10-20&linkCode=ll1) | $147.00 | 4.5 | 290 | 86 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 BOSTITCH 18 Gauge Narrow Crown Stapler Kit (SX1838K)
 
-Price $128.65, 4.7 stars from 837 Amazon reviews, score 94. 100+/mo.
+Price $129.99, 4.7 stars from 837 Amazon reviews, score 94. 100+/mo.
 
 An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.
 

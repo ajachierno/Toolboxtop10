@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-jobsite-fans.csv
 
 ## Quick answer
 
-Our top pick is the Fallinep M18 fan at $89.99, rated 4.4 stars from 140 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Fallinep M18 fan at $89.99, rated 4.4 stars from 140 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [Fallinep M18 fan](https://www.amazon.com/dp/B0HBV29CCN?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.4 stars (140 reviews). A Milwaukee M18 fan that also runs on its AC adapter, with four speeds, an IP54 rating and USB ports for charging a phone.
-- Best Budget: [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1), $34.95, 4.7 stars (1,228 reviews). A small RYOBI clamp fan that grips a ladder, shelf or pipe and points wherever you need it.
+- Best Budget: [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1), $31.29, 4.7 stars (1,228 reviews). A small RYOBI clamp fan that grips a ladder, shelf or pipe and points wherever you need it.
 - Money No Object: [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1), $159.98, 4.8 stars (174 reviews). Milwaukee's brushless M18 fan that locks into PACKOUT storage, rated 4.8 stars. The listing gives almost no specs.
 - Skip: T-SUNiceM TS-F6410. A 12-inch DEWALT-battery fan that claims more airflow than FLEX's own brushless jobsite fan.
 
@@ -29,7 +29,7 @@ A cordless jobsite fan runs on the same batteries as your tools, so you can cool
 | 4 | [CRAFTSMAN CMCE001B](https://www.amazon.com/dp/B07Y46YNMG?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 1615 | 86 |  |
 | 5 | [Kobalt 24V Max hybrid](https://www.amazon.com/dp/B07SWJQ3MJ?tag=toolboxtop10-20&linkCode=ll1) | $108.99 | 4.7 | 56 | 85 |  |
 | 6 | [FLEX FX5471-Z](https://www.amazon.com/dp/B0CT17X4BF?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.9 | 94 | 80 |  |
-| 7 | [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1) | $34.95 | 4.7 | 1228 | 77 | Best Budget |
+| 7 | [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1) | $31.29 | 4.7 | 1228 | 77 | Best Budget |
 | 8 | [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1) | $159.98 | 4.8 | 174 | 77 | Money No Object |
 | 9 | [Klein Tools PJSFM1](https://www.amazon.com/dp/B088CGFY1S?tag=toolboxtop10-20&linkCode=ll1) | $59.97 | 4.5 | 965 | 76 |  |
 | 10 | [AEROZY DEWALT 20V fan](https://www.amazon.com/dp/B0FQMKBJ72?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.2 | 55 | 76 |  |
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B0CT17X4BF
 
 RYOBI 18V ONE+ Cordless Clamp Fan, Tool Only (RCF18-0)
 
-Price $34.95, 4.7 stars from 1228 Amazon reviews, score 77. 1K+/mo.
+Price $31.29, 4.7 stars from 1228 Amazon reviews, score 77. 1K+/mo.
 
 A small RYOBI clamp fan that grips a ladder, shelf or pipe and points wherever you need it.
 
@@ -337,6 +337,7 @@ Tool-brand ratings are the most reliable. Treat no-name claims that beat DEWALT 
 
 ## What changed
 
+- 2026-12-29: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI RCF18-0 dropped from $34.95 to $31.29.
 - 2026-12-28: Prices re-checked on 10 of 11 listings. Biggest price moves: the DeForce 6601 dropped from $74.99 to $49.99; the RYOBI RCF18-0 rose from $32 to $34.95.
 - 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI RCF18-0 dropped from $35.39 to $30.18; the Fallinep M18 fan dropped from $99.99 to $89.99.
 - 2026-12-24: Full audit. Removed the DEWALT DCE512B and the Paxwrenx M18 fan (Amazon listings gone), the ohyes DW-08 (unavailable), and the CRAFTSMAN CMCE010B and Ecarke Makita fan, which fell out of Amazon's best-sellers. Added the Paxwrenx DEWALT 20V hybrid, Fallinep M18, Kobalt 24V hybrid, AEROZY and DeForce fans. Best Overall moved from the DCE512B to the Fallinep. The RYOBI RCF18-0 rose from $30.18 to $35.39, so the budget limit moved from $35 to $40.

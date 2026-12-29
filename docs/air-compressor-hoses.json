@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-28",
-  "lead": "Our top pick is the YOTOO 3/8 x 50 coupler at $29.99, rated 4.7 stars from 2,478 Amazon reviews (prices checked Dec 28, 2026).",
+  "as_of": "2026-12-29",
+  "lead": "Our top pick is the YOTOO 3/8 x 50 coupler at $29.99, rated 4.7 stars from 2,478 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -45,13 +45,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B095PG6J9K",
-    "name": "JOROY 3/8 x 50",
-    "price": 25.18,
-    "rating": 4.5,
-    "reviews_count": 1163,
-    "reason": "A 3/8-inch three-layer hybrid hose with a coupler and plug installed, for about $25.",
-    "amazon_url": "https://www.amazon.com/dp/B095PG6J9K?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B08TZV5FWC",
+    "name": "Hromee 1/4 x 50",
+    "price": 25.99,
+    "rating": 4.7,
+    "reviews_count": 972,
+    "reason": "A 1/4-inch hybrid hose with a coupler and plug already on, rated to -40°F.",
+    "amazon_url": "https://www.amazon.com/dp/B08TZV5FWC?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -75,7 +75,7 @@
  },
  "picks": {
   "best_overall": "B07TV2F4YC",
-  "best_budget": "B095PG6J9K",
+  "best_budget": "B08TZV5FWC",
   "money_no_object": "B001C6NC7O"
  },
  "products": [
@@ -250,12 +250,12 @@
    "name": "JOROY Hybrid Air Hose, 3/8 in x 50 ft, with 1/4-Inch Brass Coupler and Plug",
    "brand": "JOROY",
    "model": "3/8 x 50",
-   "price": 25.18,
+   "price": 26.18,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1163,
    "score": 92,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Budget buyers who want a ready-to-use 3/8-inch hose.",
    "bought_last_month": "1K+/mo",
    "verdict": "A 3/8-inch three-layer hybrid hose with a coupler and plug installed, for about $25.",
@@ -337,7 +337,7 @@
    "rating": 4.7,
    "reviews_count": 972,
    "score": 91,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Nailers and inflators.",
    "bought_last_month": "200+/mo",
    "verdict": "A 1/4-inch hybrid hose with a coupler and plug already on, rated to -40°F.",

@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-28",
-  "lead": "Our top pick is the AOZOY 4000mAh Mini at $22.99, rated 4.7 stars from 575 Amazon reviews (prices checked Dec 28, 2026).",
+  "as_of": "2026-12-29",
+  "lead": "Our top pick is the AOZOY 4000mAh Mini at $21.99, rated 4.7 stars from 575 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0HVZ9QXZG",
     "name": "AOZOY 4000mAh Mini",
-    "price": 22.99,
+    "price": 21.99,
     "rating": 4.7,
     "reviews_count": 575,
     "reason": "A mini gun with a built-in 4000mAh battery, twice the capacity of the usual 2000mAh minis. It heats in about 30 seconds, shuts itself off after 3 minutes idle and comes with 25 sticks.",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B07T5FGFVQ",
-    "name": "Surebonder CL-195F",
-    "price": 15.29,
-    "rating": 4.4,
-    "reviews_count": 3953,
-    "reason": "A high-temperature mini gun that heats on a plug-in stand and runs cordless for up to 2 minutes when you lift it off. Plug the cord into the gun itself and it works as a normal corded gun. It's the cheapest gun here and Amazon's #1 seller in heavy-duty glue guns.",
-    "amazon_url": "https://www.amazon.com/dp/B07T5FGFVQ?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0CF5HMR69",
+    "name": "GoGonova GGU4-Li",
+    "price": 20.99,
+    "rating": 4.2,
+    "reviews_count": 5745,
+    "reason": "The second most-reviewed cordless gun we found and a 1,000+ a month seller. It's a mini gun with a built-in 2Ah battery that charges over USB-C in about 1.5 hours, heats in 15 seconds by GoGonova's figure, and shuts itself off after 5 idle minutes. LEDs on top show the charge left.",
+    "amazon_url": "https://www.amazon.com/dp/B0CF5HMR69?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B0HVZ9QXZG",
-  "best_budget": "B07T5FGFVQ",
+  "best_budget": "B0CF5HMR69",
   "money_no_object": null
  },
  "products": [
@@ -116,7 +116,7 @@
    "name": "AOZOY Cordless Hot Glue Gun, USB-C Rechargeable 4000mAh Mini Glue Gun with 25 Glue Sticks, Smart Power-Off",
    "brand": "AOZOY",
    "model": "4000mAh Mini",
-   "price": 22.99,
+   "price": 21.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 575,
@@ -199,7 +199,7 @@
    "name": "CLEVAST Cordless Hot Glue Gun, Mini, Rechargeable 5000mAh, 30 Glue Sticks (HG01)",
    "brand": "CLEVAST",
    "model": "HG01",
-   "price": 29.99,
+   "price": 27.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 174,
@@ -324,12 +324,12 @@
    "name": "GoGonova Cordless Hot Glue Gun Kit, 2Ah Built-in Battery, USB-C, 25 Mini Sticks",
    "brand": "GoGonova",
    "model": "GGU4-Li",
-   "price": 29.99,
+   "price": 20.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 5745,
    "score": 82,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Crafts and quick fixes with no batteries or cords to manage.",
    "bought_last_month": "2K+/mo",
    "verdict": "The second most-reviewed cordless gun we found and a 1,000+ a month seller. It's a mini gun with a built-in 2Ah battery that charges over USB-C in about 1.5 hours, heats in 15 seconds by GoGonova's figure, and shuts itself off after 5 idle minutes. LEDs on top show the charge left.",
@@ -413,7 +413,7 @@
    "rating": 4.4,
    "reviews_count": 3953,
    "score": 80,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Detail work in short bursts near an outlet, on a tight budget.",
    "bought_last_month": "7K+/mo",
    "verdict": "A high-temperature mini gun that heats on a plug-in stand and runs cordless for up to 2 minutes when you lift it off. Plug the cord into the gun itself and it works as a normal corded gun. It's the cheapest gun here and Amazon's #1 seller in heavy-duty glue guns.",
@@ -533,6 +533,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-29",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GoGonova GGU4-Li dropped from $29.99 to $20.99."
+  },
   {
    "date": "2026-12-28",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AOZOY 4000mAh Mini dropped from $29.99 to $22.99; the MONVICT SD-830 dropped from $29.99 to $26.99."

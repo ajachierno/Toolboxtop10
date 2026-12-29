@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/combination-wrench-sets.csv
 
 ## Quick answer
 
-Our top pick is the EFFICERE MA-24PC-MULTI-COMBO-ES at $24.95, rated 4.6 stars from 7,404 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the EFFICERE MA-24PC-MULTI-COMBO-ES at $29.95, rated 4.6 stars from 7,404 Amazon reviews (prices checked Dec 29, 2026).
 
-- Best Overall: [EFFICERE MA-24PC-MULTI-COMBO-ES](https://www.amazon.com/dp/B0745LSPRD?tag=toolboxtop10-20&linkCode=ll1), $24.95, 4.6 stars (7,404 reviews). The best-selling and most-reviewed set here: 24 drop-forged chrome vanadium wrenches in SAE and metric, raised-panel bodies, a heavy-duty roll pouch and a lifetime guarantee, for very little money.
-- Best Budget: [CRAFTSMAN CMMT21085](https://www.amazon.com/dp/B09D951XQ9?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.7 stars (905 reviews). A small, cheap CRAFTSMAN SAE set with full polish chrome, 12-point box ends and a pouch, for a kitchen drawer or a bike bag.
+- Best Overall: [EFFICERE MA-24PC-MULTI-COMBO-ES](https://www.amazon.com/dp/B0745LSPRD?tag=toolboxtop10-20&linkCode=ll1), $29.95, 4.6 stars (7,404 reviews). The best-selling and most-reviewed set here: 24 drop-forged chrome vanadium wrenches in SAE and metric, raised-panel bodies, a heavy-duty roll pouch and a lifetime guarantee, for very little money.
+- Best Budget: [EFFICERE WR-009](https://www.amazon.com/dp/B07Y7ZTDMM?tag=toolboxtop10-20&linkCode=ll1), $24.95, 4.7 stars (4,131 reviews). A metric set with long-pattern bodies for more leverage and a V-cut open end that grips four flats of a nut, plus a folding storage rack.
 - Money No Object: [GEARWRENCH 81919](https://www.amazon.com/dp/B00H2W7LVK?tag=toolboxtop10-20&linkCode=ll1), $263.33, 4.6 stars (1,276 reviews). A pro master set with 44 long-pattern wrenches whose box ends grip the flats of the fastener (off-corner loading) to reduce rounding.
 - Skip: VEVOR L0044BGY. You can't tell from the listing whether you're getting 44 wrenches or 25.
 
@@ -23,16 +23,16 @@ A combination wrench has an open end on one side and a closed box end on the oth
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [EFFICERE MA-24PC-MULTI-COMBO-ES](https://www.amazon.com/dp/B0745LSPRD?tag=toolboxtop10-20&linkCode=ll1) | $24.95 | 4.6 | 7404 | 92 | Best Overall |
+| 1 | [EFFICERE MA-24PC-MULTI-COMBO-ES](https://www.amazon.com/dp/B0745LSPRD?tag=toolboxtop10-20&linkCode=ll1) | $29.95 | 4.6 | 7404 | 92 | Best Overall |
 | 2 | [SEDY 81061](https://www.amazon.com/dp/B0D9VM25JD?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.7 | 299 | 88 |  |
 | 3 | [HORUSDY 26-Piece](https://www.amazon.com/dp/B09BYWBHRT?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 1441 | 87 |  |
 | 4 | [CRAFTSMAN CMMT12080](https://www.amazon.com/dp/B07KH6F8WL?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.6 | 683 | 87 |  |
 | 5 | [VEVOR L0032BGY](https://www.amazon.com/dp/B0GHBX2G91?tag=toolboxtop10-20&linkCode=ll1) | $45.90 | 4.6 | 662 | 87 |  |
-| 6 | [EFFICERE WR-009](https://www.amazon.com/dp/B07Y7ZTDMM?tag=toolboxtop10-20&linkCode=ll1) | $24.95 | 4.7 | 4131 | 86 |  |
+| 6 | [EFFICERE WR-009](https://www.amazon.com/dp/B07Y7ZTDMM?tag=toolboxtop10-20&linkCode=ll1) | $24.95 | 4.7 | 4131 | 86 | Best Budget |
 | 7 | [GEARWRENCH 81919](https://www.amazon.com/dp/B00H2W7LVK?tag=toolboxtop10-20&linkCode=ll1) | $263.33 | 4.6 | 1276 | 86 | Money No Object |
 | 8 | [TEKTON WCB91202](https://www.amazon.com/dp/B08FSGSNYQ?tag=toolboxtop10-20&linkCode=ll1) | $115.00 | 4.8 | 316 | 83 |  |
 | 9 | [NEIKO 03574A](https://www.amazon.com/dp/B0013VBIXS?tag=toolboxtop10-20&linkCode=ll1) | $44.19 | 4.7 | 1713 | 82 |  |
-| 10 | [CRAFTSMAN CMMT21085](https://www.amazon.com/dp/B09D951XQ9?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.7 | 905 | 82 | Best Budget |
+| 10 | [CRAFTSMAN CMMT21085](https://www.amazon.com/dp/B09D951XQ9?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.7 | 905 | 82 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 EFFICERE 24-Piece Master Combination Wrench Set with Roll-up Pouch, SAE 1/4" to 1", Metric 8mm to 24mm
 
-Price $24.95, 4.6 stars from 7404 Amazon reviews, score 92. 1K+/mo.
+Price $29.95, 4.6 stars from 7404 Amazon reviews, score 92. 1K+/mo.
 
 The best-selling and most-reviewed set here: 24 drop-forged chrome vanadium wrenches in SAE and metric, raised-panel bodies, a heavy-duty roll pouch and a lifetime guarantee, for very little money.
 
@@ -164,7 +164,7 @@ Specs: pieces: 32; sizes: SAE 1/4-1 in, metric 7-22 mm; box end: 12-point; stora
 Buy on Amazon: https://www.amazon.com/dp/B0GHBX2G91?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/combination-wrench-sets.html#B0GHBX2G91
 
-### 6. EFFICERE WR-009
+### 6. EFFICERE WR-009 (Best Budget)
 
 EFFICERE Max Torque 15-Piece Long Pattern Combination Wrench Set, Metric 8-22 mm
 
@@ -267,7 +267,7 @@ Specs: pieces: 16; sizes: SAE 1/4-1-1/4 in; box end: 12-point chamfered; storage
 Buy on Amazon: https://www.amazon.com/dp/B0013VBIXS?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/combination-wrench-sets.html#B0013VBIXS
 
-### 10. CRAFTSMAN CMMT21085 (Best Budget)
+### 10. CRAFTSMAN CMMT21085
 
 CRAFTSMAN 7-Piece SAE Wrench Set in Pouch (CMMT21085)
 
@@ -333,6 +333,7 @@ CRAFTSMAN lists a full lifetime warranty on the 32-piece set, and EFFICERE backs
 
 ## What changed
 
+- 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE MA-24PC-MULTI-COMBO-ES rose from $24.95 to $29.95.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE WR-009 dropped from $39.99 to $24.95; the EFFICERE MA-24PC-MULTI-COMBO-ES dropped from $39.99 to $24.95; the VEVOR L0032BGY rose from $39.02 to $45.90.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE WR-009 rose from $24.95 to $39.99; the EFFICERE MA-24PC-MULTI-COMBO-ES rose from $24.95 to $39.99.

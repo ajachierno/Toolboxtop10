@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/engine-stands.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 1,300 lb Stand at $105.90, rated 4.4 stars from 290 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the VEVOR 1,300 lb Stand at $105.90, rated 4.4 stars from 290 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [VEVOR 1,300 lb Stand](https://www.amazon.com/dp/B0BZTVNRMQ?tag=toolboxtop10-20&linkCode=ll1), $105.90, 4.4 stars (290 reviews). The middle VEVOR: 1,300 lb on a U-shaped base with four swivel casters, two of them locking, for about $98.
-- Best Budget: [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1), $71.90, 4.5 stars (597 reviews). One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.
+- Best Budget: [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1), $62.50, 4.5 stars (597 reviews). One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.
 - Money No Object: [JEGS 80102](https://www.amazon.com/dp/B082P87DRF?tag=toolboxtop10-20&linkCode=ll1), $321.98, 3.7 stars (34 reviews). A 1,500 lb stand with a geared rotating head, an adjustable 360-degree mounting head and a square-tube frame that folds upright for storage.
 - Skip: EliteEdge 1,600 lb Stand. It claims more capacity than the 1,500 lb stands on our list, on a frame that weighs about the same as a 750 lb stand. The VEVOR 1,300 lb costs about $38 more and publishes a believable rating.
 
@@ -26,7 +26,7 @@ An engine stand holds a pulled engine at working height and lets you roll it ove
 | 1 | [VEVOR 1,300 lb Stand](https://www.amazon.com/dp/B0BZTVNRMQ?tag=toolboxtop10-20&linkCode=ll1) | $105.90 | 4.4 | 290 | 85 | Best Overall |
 | 2 | [VEVOR 1,500 lb Folding Stand](https://www.amazon.com/dp/B0CJ9KLTWM?tag=toolboxtop10-20&linkCode=ll1) | $105.90 | 3.6 | 341 | 82 |  |
 | 3 | [BIG RED T25671](https://www.amazon.com/dp/B00A54H71G?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.3 | 298 | 82 |  |
-| 4 | [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1) | $71.90 | 4.5 | 597 | 80 | Best Budget |
+| 4 | [VEVOR 750 lb Stand](https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1) | $62.50 | 4.5 | 597 | 80 | Best Budget |
 | 5 | [Maxority MAX1110-4A](https://www.amazon.com/dp/B0FSKJYK19?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.4 | 22 | 71 |  |
 | 6 | [JEGS 80102](https://www.amazon.com/dp/B082P87DRF?tag=toolboxtop10-20&linkCode=ll1) | $321.98 | 3.7 | 34 | 68 | Money No Object |
 | 7 | [MOTOOS RD-33007646-2307](https://www.amazon.com/dp/B0CDC224VB?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.2 | 29 | 66 |  |
@@ -112,7 +112,7 @@ Review: https://toolboxtop10.com/engine-stands.html#B00A54H71G
 
 VEVOR Engine Stand, 750 lb Rotating Engine Motor Stand with 360 Degree Head, H-Base
 
-Price $71.90, 4.5 stars from 597 Amazon reviews, score 80. 900+/mo.
+Price $62.50, 4.5 stars from 597 Amazon reviews, score 80. 900+/mo.
 
 One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.
 
@@ -328,6 +328,7 @@ On a basic stand you pull a pin, rotate, and re-pin; the engine can swing if it'
 
 ## What changed
 
+- 2026-12-29: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 750 lb Stand dropped from $71.90 to $62.50.
 - 2026-12-24: Full audit. Removed the Performance Tool W41025, the YELLOW JACKET 1/2-ton stand and the Jackco 71000R, which fell out of Amazon's best-sellers. Added the MOTOOS 1,000 lb stand ($69.99), the JEGS 80102 geared stand ($321.98) and the BIG RED TAM25671-2 ($129.10).
 - 2026-12-22: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 750 lb Stand rose from $65.90 to $71.90.
 - 2026-12-21: Prices, ratings and review counts re-checked on every listing. No price changes.

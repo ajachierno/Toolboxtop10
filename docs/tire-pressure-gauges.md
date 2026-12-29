@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tire-pressure-gauges.csv
 
 ## Quick answer
 
-Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,344 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,344 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [JACO JSP-045](https://www.amazon.com/dp/B07VV78RZ1?tag=toolboxtop10-20&linkCode=ll1), $29.90, 4.7 stars (7,344 reviews). A pro digital gauge with dual sensors certified to ±0.5% of full scale, a reading that locks until you reset it, a bleed valve, and solid brass and steel parts.
 - Best Budget: [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1), $5.48, 4.7 stars (6,526 reviews). Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.
@@ -28,7 +28,7 @@ A good tire gauge takes the guesswork out of tire pressure, which affects grip, 
 | 4 | [JACO JSP-014](https://www.amazon.com/dp/B016R9KKCU?tag=toolboxtop10-20&linkCode=ll1) | $22.90 | 4.5 | 9403 | 90 |  |
 | 5 | [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1) | $5.48 | 4.7 | 6526 | 88 | Best Budget |
 | 6 | [ETENWOLF T300](https://www.amazon.com/dp/B0BY2GD9VC?tag=toolboxtop10-20&linkCode=ll1) | $7.98 | 4.6 | 10391 | 86 |  |
-| 7 | [TIRETEK TT-GS06-QBR2](https://www.amazon.com/dp/B00PT18QAQ?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.5 | 9953 | 86 |  |
+| 7 | [TIRETEK TT-GS06-QBR2](https://www.amazon.com/dp/B00PT18QAQ?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.5 | 9953 | 86 |  |
 | 8 | [AstroAI GL-0801A](https://www.amazon.com/dp/B01J8DLGU2?tag=toolboxtop10-20&linkCode=ll1) | $6.99 | 4.4 | 83443 | 84 |  |
 | 9 | [AstroAI GL-1203](https://www.amazon.com/dp/B07X8GLGK3?tag=toolboxtop10-20&linkCode=ll1) | $5.49 | 4.6 | 15636 | 83 |  |
 | 10 | [AstroAI ATG180](https://www.amazon.com/dp/B01NCX3H1G?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.6 | 16235 | 79 |  |
@@ -191,7 +191,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B0BY2GD9VC
 
 TIRETEK Tire Pressure Gauge, ANSI Certified, 60 PSI Dial (TT-GS06-QBR2)
 
-Price $12.99, 4.5 stars from 9953 Amazon reviews, score 86. 3K+/mo.
+Price $9.98, 4.5 stars from 9953 Amazon reviews, score 86. 3K+/mo.
 
 A steel and brass dial gauge with a swivel chuck and a relief valve you can press while the gauge is still on the tire.
 
@@ -330,6 +330,7 @@ Check cold tires, before driving or after the car has sat for a few hours. Use t
 
 ## What changed
 
+- 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the TIRETEK TT-GS06-QBR2 dropped from $12.99 to $9.98.
 - 2026-12-25: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the TIRETEK TT-GS06-QBR2 rose from $9.98 to $12.99; the ETENWOLF G200 dropped from $11.99 to $9.99.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the Geartronics 150psi rose from $9.99 to $12.99.

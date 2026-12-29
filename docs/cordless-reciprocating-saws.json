@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-28",
-  "lead": "Our top pick is the BLACK+DECKER BDCR20C at $69.99, rated 4.6 stars from 10,110 Amazon reviews (prices checked Dec 28, 2026).",
+  "as_of": "2026-12-29",
+  "lead": "Our top pick is the BLACK+DECKER BDCR20C at $69.99, rated 4.6 stars from 10,110 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -45,13 +45,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0DPW3VYX5",
-    "name": "SEESII Recip Kit",
-    "price": 53.99,
+    "asin": "B0FSS9PWPV",
+    "name": "FULLYEA FSS103-004A",
+    "price": 39.99,
     "rating": 4.4,
-    "reviews_count": 854,
-    "reason": "A loaded budget kit — two 4.0Ah batteries, charger, and blades for about $70. No brand pedigree, but a lot of runtime and everything you need to start cutting out of the box.",
-    "amazon_url": "https://www.amazon.com/dp/B0DPW3VYX5?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 166,
+    "reason": "A $39.99 kit with two 2.0Ah batteries, a charger, four blades and a case. FULLYEA rates it to cut 50 mm in wood and 20 mm in metal, so it suits pruning, PVC and light demolition.",
+    "amazon_url": "https://www.amazon.com/dp/B0FSS9PWPV?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -75,7 +75,7 @@
  },
  "picks": {
   "best_overall": "B076HPKK19",
-  "best_budget": "B0DPW3VYX5",
+  "best_budget": "B0FSS9PWPV",
   "money_no_object": "B01M69K91R"
  },
  "products": [
@@ -127,7 +127,7 @@
    "name": "DEWALT ATOMIC 20V MAX Reciprocating Saw, One-Handed, Cordless, Tool Only (DCS369B)",
    "brand": "DEWALT",
    "model": "DCS369B",
-   "price": 129.0,
+   "price": 128.5,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 8572,
@@ -211,12 +211,12 @@
    "name": "SEESII Cordless Reciprocating Saw Kit (2 x 4.0Ah)",
    "brand": "SEESII",
    "model": "Recip Kit",
-   "price": 53.99,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 854,
    "score": 88,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "A kit with two 4.0Ah batteries for long cutting sessions for about $63.",
    "bought_last_month": "2K+/mo",
    "verdict": "A loaded budget kit — two 4.0Ah batteries, charger, and blades for about $70. No brand pedigree, but a lot of runtime and everything you need to start cutting out of the box.",
@@ -258,7 +258,7 @@
    "rating": 4.4,
    "reviews_count": 166,
    "score": 88,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Occasional cuts around the house with everything in the box for under $40.",
    "bought_last_month": "300+/mo",
    "verdict": "A $39.99 kit with two 2.0Ah batteries, a charger, four blades and a case. FULLYEA rates it to cut 50 mm in wood and 20 mm in metal, so it suits pruning, PVC and light demolition.",
@@ -339,7 +339,7 @@
    "name": "Milwaukee 2719-20 M18 FUEL HACKZALL (tool only)",
    "brand": "Milwaukee",
    "model": "2719-20",
-   "price": 139.99,
+   "price": 136.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 7057,
@@ -553,6 +553,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-29",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SEESII Recip Kit rose from $53.99 to $69.99."
+  },
   {
    "date": "2026-12-28",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the RYOBI PCL515B rose from $52.99 to $59.98."

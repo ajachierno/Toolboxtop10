@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-ratchets.csv
 
 ## Quick answer
 
-Our top pick is the ALLOY POWER JLBS-12V-DM03 at $84.99, rated 4.5 stars from 742 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the ALLOY POWER JLBS-12V-DM03 at $84.99, rated 4.5 stars from 742 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [ALLOY POWER JLBS-12V-DM03](https://www.amazon.com/dp/B0DLVSJ9KY?tag=toolboxtop10-20&linkCode=ll1), $84.99, 4.5 stars (742 reviews). An extended-reach kit: a 5.5-inch neck and slim head for bolts deep in an engine bay, 60 ft-lb, two batteries and a socket set in a case.
 - Best Budget: [Seesii 21V ratchet](https://www.amazon.com/dp/B0DHVZ3PN8?tag=toolboxtop10-20&linkCode=ll1), $58.99, 4.4 stars (458 reviews). The cheapest kit here, and tied for the most torque among the kits: 60 ft-lb, two batteries, a charger, metric sockets, both drive adapters and a hard case, backed by a 3-year warranty.
@@ -32,7 +32,7 @@ A cordless ratchet does the spinning for you: break a bolt loose by hand, then l
 | 7 | [Milwaukee 2457-21](https://www.amazon.com/dp/B006GKFWSS?tag=toolboxtop10-20&linkCode=ll1) | $134.99 | 4.5 | 1548 | 82 |  |
 | 8 | [AOBEN 5808](https://www.amazon.com/dp/B07CZWBYBK?tag=toolboxtop10-20&linkCode=ll1) | $62.97 | 4.4 | 11246 | 81 |  |
 | 9 | [CRAFTSMAN CMCF935B](https://www.amazon.com/dp/B0GX7P68PK?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.7 | 116 | 77 |  |
-| 10 | [Milwaukee 2457-20](https://www.amazon.com/dp/B006CSRBTC?tag=toolboxtop10-20&linkCode=ll1) | $80.00 | 4.6 | 12219 | 76 |  |
+| 10 | [Milwaukee 2457-20](https://www.amazon.com/dp/B006CSRBTC?tag=toolboxtop10-20&linkCode=ll1) | $95.00 | 4.6 | 12219 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/cordless-ratchets.html#B0GX7P68PK
 
 Milwaukee 2457-20 M12 Cordless 3/8" Sub-Compact Ratchet, 35 ft-lbs, 250 RPM
 
-Price $80.00, 4.6 stars from 12219 Amazon reviews, score 76. 3K+/mo.
+Price $95.00, 4.6 stars from 12219 Amazon reviews, score 76. 3K+/mo.
 
 The best-selling cordless ratchet by a wide margin: a 1-pound M12 ratchet with a low-profile head for engine bays, a recessed direction switch you won't bump, a fuel gauge and LED.
 
@@ -336,6 +336,7 @@ No. Run the bolt down with the ratchet, then finish with a torque wrench.
 
 ## What changed
 
+- 2026-12-29: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2457-20 rose from $80 to $95.
 - 2026-12-28: Prices re-checked on 10 of 11 listings. Biggest price moves: the AOBEN 5808 dropped from $74.99 to $62.97; the Milwaukee 2457-20 dropped from $92 to $80.
 - 2026-12-27: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-23: Prices re-checked on 10 of 11 listings. Biggest price moves: the ALLOY POWER JLBS-12V-DM03 rose from $75.99 to $84.99.

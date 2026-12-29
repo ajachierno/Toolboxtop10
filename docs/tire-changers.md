@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tire-changers.csv
 
 ## Quick answer
 
-Our top pick is the XK 580-690 at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the XK 580-690 at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [XK 580-690](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.5 stars (171 reviews). A shop tire changer and a computer wheel balancer sold together for $1,599, with a 5,600 lb bead breaker, rims up to 20 inches and tires up to 37 inches.
 - Best Budget: [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1), $60.13, 4.4 stars (525 reviews). The best-rated manual tire changer with a big review count. It breaks the bead, holds the wheel with a locking collar, and handles car, trailer, and mower tires up to 16 inches.
@@ -27,7 +27,7 @@ A tire changer pays for itself fast if you swap your own tires, run a trailer, o
 | 3 | [Rabaconda Street Bike Tire Changer](https://www.amazon.com/dp/B0BMQQBX5T?tag=toolboxtop10-20&linkCode=ll1) | $759.00 | 4.5 | 171 | 85 |  |
 | 4 | [KATOOL ME-T500](https://www.amazon.com/dp/B0D7PHNVHX?tag=toolboxtop10-20&linkCode=ll1) | $1,048.00 | 4.7 | 46 | 85 |  |
 | 5 | [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1) | $60.13 | 4.4 | 525 | 80 | Best Budget |
-| 6 | [BILT HARD Changer and balancer combo](https://www.amazon.com/dp/B0GC353LJ5?tag=toolboxtop10-20&linkCode=ll1) | $2,199.99 | 4.5 | 14 | 78 |  |
+| 6 | [BILT HARD Changer and balancer combo](https://www.amazon.com/dp/B0GC353LJ5?tag=toolboxtop10-20&linkCode=ll1) | $2,249.99 | 4.5 | 14 | 78 |  |
 | 7 | [EASYBERG FY0781](https://www.amazon.com/dp/B08BC2JKLW?tag=toolboxtop10-20&linkCode=ll1) | $90.99 | 4.1 | 231 | 77 |  |
 | 8 | [VEVOR Manual Tire Changer](https://www.amazon.com/dp/B0CNRMWHRG?tag=toolboxtop10-20&linkCode=ll1) | $69.90 | 4.0 | 850 | 76 |  |
 | 9 | [KATOOL KT-T810](https://www.amazon.com/dp/B0FYFGBHC4?tag=toolboxtop10-20&linkCode=ll1) | $1,199.00 | 4.7 | 9 | 70 |  |
@@ -173,7 +173,7 @@ Review: https://toolboxtop10.com/tire-changers.html#B085FTHNT6
 
 BILT HARD 24 in. Capacity Tire Changer and Balancer Combo with Bead Blaster and Dual Assist Arms
 
-Price $2,199.99, 4.5 stars from 14 Amazon reviews, score 78.
+Price $2,249.99, 4.5 stars from 14 Amazon reviews, score 78.
 
 A tire machine with pneumatic assist arms and a handheld bead blaster, sold with a wheel balancer. Both run on standard 110V power, and the balancer has four alloy-wheel modes for hidden weights.
 
@@ -187,7 +187,7 @@ Pros:
 
 Cons:
 
-- $2,199.99, the most expensive pick here
+- $2,249.99, the most expensive pick here
 - 805 lb shipped; needs floor space and shop air
 - 14 reviews so far
 

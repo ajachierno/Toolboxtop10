@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hvlp-air-spray-guns.csv
 
 ## Quick answer
 
-Our top pick is the AEROPRO R500/A610 at $73.99, rated 4.5 stars from 1,241 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the AEROPRO R500/A610 at $73.99, rated 4.5 stars from 1,241 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [AEROPRO R500/A610](https://www.amazon.com/dp/B0BMNWDL3X?tag=toolboxtop10-20&linkCode=ll1), $73.99, 4.5 stars (1,241 reviews). An LVLP gun that runs on 3.0 to 3.9 CFM, so it works on smaller compressors, with three nozzles for basecoat, primer and high-build coatings, rated 4.5 stars.
 - Best Budget: [Hotorda H-2000/H-827](https://www.amazon.com/dp/B08JGGDLYN?tag=toolboxtop10-20&linkCode=ll1), $34.30, 4.4 stars (1,267 reviews). A full-size 1.4 mm gun and a small 0.8 mm touch-up gun with a locking regulator, for about $35.
@@ -30,7 +30,7 @@ A gravity-feed spray gun atomizes paint finely for a smooth finish on cars, cabi
 | 5 | [InoKraft D1](https://www.amazon.com/dp/B0CD1RNPWK?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.6 | 1315 | 87 | Money No Object |
 | 6 | [ENDOZER H827](https://www.amazon.com/dp/B0C72GFK66?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 763 | 81 |  |
 | 7 | [TCP Global G6600-20](https://www.amazon.com/dp/B002PK2TD4?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 2300 | 80 |  |
-| 8 | [BANG4BUCK HVLP gravity](https://www.amazon.com/dp/B07YS54VBD?tag=toolboxtop10-20&linkCode=ll1) | $32.39 | 4.3 | 1740 | 80 |  |
+| 8 | [BANG4BUCK HVLP gravity](https://www.amazon.com/dp/B07YS54VBD?tag=toolboxtop10-20&linkCode=ll1) | $33.99 | 4.3 | 1740 | 80 |  |
 | 9 | [BENTOHKLE H2008](https://www.amazon.com/dp/B0D59BQNNZ?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.3 | 209 | 80 |  |
 | 10 | [NEIKO 31216A](https://www.amazon.com/dp/B000UVHM3W?tag=toolboxtop10-20&linkCode=ll1) | $37.38 | 4.2 | 879 | 73 |  |
 
@@ -218,7 +218,7 @@ Review: https://toolboxtop10.com/hvlp-air-spray-guns.html#B002PK2TD4
 
 BANG4BUCK High Performance HVLP Gravity Feed Spray Gun, 1.4/1.7/2.5 mm, 1000 cc Aluminum Cup
 
-Price $32.39, 4.3 stars from 1740 Amazon reviews, score 80. 100+/mo.
+Price $33.99, 4.3 stars from 1740 Amazon reviews, score 80. 100+/mo.
 
 An HVLP gun with three nozzles from clearcoat to primer and a 1-liter aluminum cup, with 1,740 reviews.
 

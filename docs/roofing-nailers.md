@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/roofing-nailers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH RN46-1 at $199, rated 4.6 stars from 2,477 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the BOSTITCH RN46-1 at $199, rated 4.6 stars from 2,477 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [BOSTITCH RN46-1](https://www.amazon.com/dp/B0000AMK5F?tag=toolboxtop10-20&linkCode=ll1), $199.00, 4.6 stars (2,477 reviews). The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,477 reviews.
 - Best Budget: [HBT HBCN45P](https://www.amazon.com/dp/B07BHRCX9M?tag=toolboxtop10-20&linkCode=ll1), $95.20, 4.5 stars (233 reviews). A magnesium-bodied budget nailer with a selectable trigger, tool-free depth and a shingle guide, rated 4.5 stars.
@@ -30,7 +30,7 @@ A coil roofing nailer drives shingle nails fast and to a consistent depth, which
 | 5 | [BOSTITCH BRN175A](https://www.amazon.com/dp/B07C4G5TCR?tag=toolboxtop10-20&linkCode=ll1) | $256.68 | 4.3 | 477 | 83 |  |
 | 6 | [Metabo HPT NV45AB2](https://www.amazon.com/dp/B07MLFZYZN?tag=toolboxtop10-20&linkCode=ll1) | $259.00 | 4.6 | 2021 | 82 |  |
 | 7 | [AEROPRO CN45RC](https://www.amazon.com/dp/B09ZY4SY5L?tag=toolboxtop10-20&linkCode=ll1) | $198.99 | 4.5 | 181 | 81 |  |
-| 8 | [toolant TA01105](https://www.amazon.com/dp/B0FBWLY5VL?tag=toolboxtop10-20&linkCode=ll1) | $206.99 | 4.5 | 212 | 76 |  |
+| 8 | [toolant TA01105](https://www.amazon.com/dp/B0FBWLY5VL?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.5 | 212 | 76 |  |
 | 9 | [AeroPro CN45RN](https://www.amazon.com/dp/B072FGQG6T?tag=toolboxtop10-20&linkCode=ll1) | $199.95 | 4.4 | 610 | 75 |  |
 | 10 | [DEWALT DCN45RND1](https://www.amazon.com/dp/B088Y413MP?tag=toolboxtop10-20&linkCode=ll1) | $373.47 | 4.4 | 221 | 75 | Money No Object |
 
@@ -214,7 +214,7 @@ Review: https://toolboxtop10.com/roofing-nailers.html#B09ZY4SY5L
 
 toolant Pneumatic Roofing Coil Nailer, 3/4 to 1-3/4 Inch, 15 Degree
 
-Price $206.99, 4.5 stars from 212 Amazon reviews, score 76. 700+/mo.
+Price $229.99, 4.5 stars from 212 Amazon reviews, score 76. 700+/mo.
 
 A roofing nailer toolant says is tested to over 500,000 shots, with an aluminum shell and a 120-nail coil.
 
@@ -325,6 +325,7 @@ Pneumatic roofers are lighter and faster for whole roofs. Cordless suits repairs
 
 ## What changed
 
+- 2026-12-29: Prices re-checked on 10 of 11 listings. Biggest price moves: the toolant TA01105 rose from $206.99 to $229.99.
 - 2026-12-25: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the BOSTITCH RN46-1 rose from $199 to $219.96; the HBT HBCN45P dropped from $103.48 to $95.20.
 - 2026-12-20: Prices re-checked on 11 of 11 listings. Biggest price moves: the Metabo HPT NV45AB2 rose from $229 to $259.

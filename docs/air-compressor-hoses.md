@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/air-compressor-hoses.csv
 
 ## Quick answer
 
-Our top pick is the YOTOO 3/8 x 50 coupler at $29.99, rated 4.7 stars from 2,478 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the YOTOO 3/8 x 50 coupler at $29.99, rated 4.7 stars from 2,478 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [YOTOO 3/8 x 50 coupler](https://www.amazon.com/dp/B07TV2F4YC?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.7 stars (2,478 reviews). A 3/8-inch hybrid hose with an industrial quick coupler already installed, rated 300 PSI with a 1,200 PSI burst, and 4.7 stars on 2,478 reviews.
-- Best Budget: [JOROY 3/8 x 50](https://www.amazon.com/dp/B095PG6J9K?tag=toolboxtop10-20&linkCode=ll1), $25.18, 4.5 stars (1,163 reviews). A 3/8-inch three-layer hybrid hose with a coupler and plug installed, for about $25.
+- Best Budget: [Hromee 1/4 x 50](https://www.amazon.com/dp/B08TZV5FWC?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.7 stars (972 reviews). A 1/4-inch hybrid hose with a coupler and plug already on, rated to -40°F.
 - Money No Object: [Flexzilla 3/8 x 50](https://www.amazon.com/dp/B001C6NC7O?tag=toolboxtop10-20&linkCode=ll1), $38.89, 4.6 stars (5,992 reviews). The best-known hybrid hose and the most-reviewed here: stays flexible down to -40°F, won't kink under pressure and lays flat, with crush-resistant aluminum fittings.
 - Skip: Goodyear 3/8 x 50. A Goodyear-branded hose whose listing gives two different pressure ratings, with the lowest rating of the hoses we looked at.
 
@@ -27,9 +27,9 @@ The right air hose stays flexible, doesn't kink and delivers enough air to your 
 | 2 | [YOTOO 3/8 x 50 male](https://www.amazon.com/dp/B08R1HY6G2?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.7 | 1775 | 94 |  |
 | 3 | [Furesn 3/8 x 50](https://www.amazon.com/dp/B0CMCZ5GSL?tag=toolboxtop10-20&linkCode=ll1) | $31.99 | 4.3 | 356 | 94 |  |
 | 4 | [Flexzilla 3/8 x 50](https://www.amazon.com/dp/B001C6NC7O?tag=toolboxtop10-20&linkCode=ll1) | $38.89 | 4.6 | 5992 | 92 | Money No Object |
-| 5 | [JOROY 3/8 x 50](https://www.amazon.com/dp/B095PG6J9K?tag=toolboxtop10-20&linkCode=ll1) | $25.18 | 4.5 | 1163 | 92 | Best Budget |
+| 5 | [JOROY 3/8 x 50](https://www.amazon.com/dp/B095PG6J9K?tag=toolboxtop10-20&linkCode=ll1) | $26.18 | 4.5 | 1163 | 92 |  |
 | 6 | [Estwing E3850PVCR](https://www.amazon.com/dp/B082YSB9CK?tag=toolboxtop10-20&linkCode=ll1) | $29.00 | 4.7 | 4833 | 91 |  |
-| 7 | [Hromee 1/4 x 50](https://www.amazon.com/dp/B08TZV5FWC?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.7 | 972 | 91 |  |
+| 7 | [Hromee 1/4 x 50](https://www.amazon.com/dp/B08TZV5FWC?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.7 | 972 | 91 | Best Budget |
 | 8 | [YOTOO 1/4 x 25 recoil](https://www.amazon.com/dp/B07G2VF9CZ?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.7 | 5647 | 87 |  |
 | 9 | [Flexzilla 1/4 x 50](https://www.amazon.com/dp/B000R8LH3E?tag=toolboxtop10-20&linkCode=ll1) | $29.62 | 4.6 | 3283 | 86 |  |
 | 10 | [YOTOO 1/4 x 50 recoil](https://www.amazon.com/dp/B0828QRKXR?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 875 | 86 |  |
@@ -137,11 +137,11 @@ Specs: size: 3/8 in x 50 ft; material: Hybrid polymer; pressure: 300 PSI; fittin
 Buy on Amazon: https://www.amazon.com/dp/B001C6NC7O?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/air-compressor-hoses.html#B001C6NC7O
 
-### 5. JOROY 3/8 x 50 (Best Budget)
+### 5. JOROY 3/8 x 50
 
 JOROY Hybrid Air Hose, 3/8 in x 50 ft, with 1/4-Inch Brass Coupler and Plug
 
-Price $25.18, 4.5 stars from 1163 Amazon reviews, score 92. 1K+/mo.
+Price $26.18, 4.5 stars from 1163 Amazon reviews, score 92. 1K+/mo.
 
 A 3/8-inch three-layer hybrid hose with a coupler and plug installed, for about $25.
 
@@ -187,7 +187,7 @@ Specs: size: 3/8 in x 50 ft; material: PVC/rubber hybrid; pressure: 300 PSI; fit
 Buy on Amazon: https://www.amazon.com/dp/B082YSB9CK?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/air-compressor-hoses.html#B082YSB9CK
 
-### 7. Hromee 1/4 x 50
+### 7. Hromee 1/4 x 50 (Best Budget)
 
 Hromee Air Compressor Hose, 1/4 in x 50 ft, Hybrid, with Industrial Coupler and Plug
 

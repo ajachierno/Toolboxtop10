@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-grease-guns.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,676 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,676 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [DEWALT DCGG571M1](https://www.amazon.com/dp/B00FL2SOXW?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.8 stars (6,676 reviews). The same DEWALT grease gun with a 4.0Ah battery and charger in the box, for anyone starting from scratch.
 - Best Budget: [TaskStar HNNEW-SL-LD-B001](https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1), $75.99, 4.5 stars (456 reviews). A complete kit with two 2.0Ah batteries, a charger, a case and a shoulder strap. It matches DEWALT's 10,000 PSI and 5 oz per minute, adds a lock-on trigger, and weighs 5.6 lb.
@@ -29,9 +29,9 @@ A cordless grease gun pumps grease with a motor instead of your hand, which save
 | 4 | [TaskStar HNNEW-SL-LD-B001](https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.5 | 456 | 90 | Best Budget |
 | 5 | [Seesii SE-SL-LD-B003](https://www.amazon.com/dp/B0D3FW4VMY?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 197 | 90 |  |
 | 6 | [CRAFTSMAN CMCGG001B](https://www.amazon.com/dp/B0BWHHL7WR?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.7 | 141 | 89 |  |
-| 7 | [Milwaukee 2646-20](https://www.amazon.com/dp/B00CMV6DT2?tag=toolboxtop10-20&linkCode=ll1) | $190.00 | 4.6 | 3676 | 86 |  |
+| 7 | [Milwaukee 2646-20](https://www.amazon.com/dp/B00CMV6DT2?tag=toolboxtop10-20&linkCode=ll1) | $192.48 | 4.6 | 3676 | 86 |  |
 | 8 | [Alloyman HYQ-03](https://www.amazon.com/dp/B0FNQPWDQW?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 138 | 85 |  |
-| 9 | [RYOBI P3410](https://www.amazon.com/dp/B07VV78V43?tag=toolboxtop10-20&linkCode=ll1) | $132.00 | 4.7 | 1295 | 81 |  |
+| 9 | [RYOBI P3410](https://www.amazon.com/dp/B07VV78V43?tag=toolboxtop10-20&linkCode=ll1) | $131.95 | 4.7 | 1295 | 81 |  |
 | 10 | [Ecarke 20V for DeWalt](https://www.amazon.com/dp/B0FJ8GLMQD?tag=toolboxtop10-20&linkCode=ll1) | $88.99 | 4.4 | 501 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/cordless-grease-guns.html#B0BWHHL7WR
 
 Milwaukee 2646-20 M18 2-Speed Grease Gun, Bare Tool
 
-Price $190.00, 4.6 stars from 3676 Amazon reviews, score 86. 2K+/mo.
+Price $192.48, 4.6 stars from 3676 Amazon reviews, score 86. 2K+/mo.
 
 Milwaukee's M18 grease gun with two speeds, a 48-inch hose, an air bleeder valve for quick priming and a lock-on trigger. Milwaukee lists a 5-year tool warranty.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/cordless-grease-guns.html#B0FNQPWDQW
 
 RYOBI 18V ONE+ Cordless Grease Gun P3410 (Tool Only)
 
-Price $132.00, 4.7 stars from 1295 Amazon reviews, score 81. 500+/mo.
+Price $131.95, 4.7 stars from 1295 Amazon reviews, score 81. 500+/mo.
 
 RYOBI's ONE+ grease gun claims a fast 7.5 oz per minute at 10,000 PSI, with a steel grease tube and an LED light. The 30-inch hose is the shortest here.
 

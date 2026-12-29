@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/screwdrivers.csv
 
 ## Quick answer
 
-Our top pick is the JOREST Precision Set at $9.99, rated 4.7 stars from 28,894 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the JOREST Precision Set at $9.99, rated 4.7 stars from 28,894 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [JOREST Precision Set](https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.7 stars (28,894 reviews). The electronics pick. A magnetic precision driver with the odd bits — Torx, tri-wing, pentalobe — that open phones, laptops, game consoles, and glasses. More than 27,000 ratings and ten dollars for the kit that a full-size set can't replace.
 - Money No Object: [Klein Tools 85076](https://www.amazon.com/dp/B0007ZA29C?tag=toolboxtop10-20&linkCode=ll1), $49.97, 4.8 stars (1,485 reviews). The buy-it-for-life set. Seven individual American-made drivers with Klein's Tip-Ident handles so you can spot the size at a glance. Dedicated drivers beat a multi-bit for grip and torque, and these are built to outlast the job.
@@ -28,7 +28,7 @@ We pulled the best-selling manual screwdriver sets on Amazon — fixed-handle se
 | 4 | [Amartisan 10-Piece Magnetic](https://www.amazon.com/dp/B07RFD9JWZ?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 13422 | 82 |  |
 | 5 | [ROTATION 6-Piece Magnetic](https://www.amazon.com/dp/B08XY5C41N?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 6975 | 82 |  |
 | 6 | [CRAFTSMAN CMHT68001](https://www.amazon.com/dp/B07SGVXKZ9?tag=toolboxtop10-20&linkCode=ll1) | $16.98 | 4.6 | 7860 | 81 |  |
-| 7 | [CRAFTSMAN CMHT65044](https://www.amazon.com/dp/B07QK2PFKY?tag=toolboxtop10-20&linkCode=ll1) | $24.98 | 4.8 | 7506 | 78 |  |
+| 7 | [CRAFTSMAN CMHT65044](https://www.amazon.com/dp/B07QK2PFKY?tag=toolboxtop10-20&linkCode=ll1) | $21.98 | 4.8 | 7506 | 78 |  |
 | 8 | [CRAFTSMAN CMHT65046](https://www.amazon.com/dp/B07QRCNT6L?tag=toolboxtop10-20&linkCode=ll1) | $42.71 | 4.8 | 3729 | 78 |  |
 | 9 | [CRAFTSMAN CMHT65075N](https://www.amazon.com/dp/B0B39PHCVZ?tag=toolboxtop10-20&linkCode=ll1) | $23.59 | 4.8 | 2139 | 78 |  |
 | 10 | [Klein Tools 85076](https://www.amazon.com/dp/B0007ZA29C?tag=toolboxtop10-20&linkCode=ll1) | $49.97 | 4.8 | 1485 | 78 | Money No Object |
@@ -207,7 +207,7 @@ Review: https://toolboxtop10.com/screwdrivers.html#B07SGVXKZ9
 
 CRAFTSMAN Screwdriver Set, Assorted, 12-Piece (CMHT65044)
 
-Price $24.98, 4.8 stars from 7506 Amazon reviews, score 78. 1K+/mo.
+Price $21.98, 4.8 stars from 7506 Amazon reviews, score 78. 1K+/mo.
 
 The trusted-name fixed set. Twelve individual Phillips and slotted drivers with Craftsman's bi-material handles — a full range of sizes for everyday household and shop work from a brand most people already own.
 
@@ -356,6 +356,7 @@ If you ever open a phone, laptop, game console, glasses, or a watch, yes — tho
 
 ## What changed
 
+- 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMHT65044 dropped from $24.98 to $21.98.
 - 2026-12-23: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-21: Prices re-checked on 10 of 11 listings. Biggest price moves: the CRAFTSMAN CMHT65046 dropped from $48.98 to $42.71.
 - 2026-12-16: Prices, ratings and review counts re-checked on every listing. No price changes.

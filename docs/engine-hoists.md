@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/engine-hoists.csv
 
 ## Quick answer
 
-Our top pick is the GarveeTech 2-Ton Hoist with Leveler at $232.99, rated 4.0 stars from 83 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the GarveeTech 2-Ton Hoist with Leveler at $232.99, rated 4.0 stars from 83 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [GarveeTech 2-Ton Hoist with Leveler](https://www.amazon.com/dp/B0GWPY7JF9?tag=toolboxtop10-20&linkCode=ll1), $232.99, 4.0 stars (83 reviews). A 2-ton hoist with a 1,500 lb leveler included, and the second-largest review count on the page.
 - Best Budget: [Parts-Diyer SD-G33001972-2307](https://www.amazon.com/dp/B0D25Z84XZ?tag=toolboxtop10-20&linkCode=ll1), $179.99, 4.0 stars (252 reviews). The most-reviewed hoist here, with a 4.0-star average: a 128 lb folding frame with retractable outriggers and locking casters.
@@ -31,7 +31,7 @@ An engine hoist (also called a cherry picker or shop crane) lifts an engine or t
 | 6 | [Sunex Tools 5222](https://www.amazon.com/dp/B00YTNC7NC?tag=toolboxtop10-20&linkCode=ll1) | $808.99 | 3.9 | 18 | 62 | Money No Object |
 | 7 | [TBVECHI 2-Ton Folding Hoist (6 wheels)](https://www.amazon.com/dp/B0CQ4NYHBB?tag=toolboxtop10-20&linkCode=ll1) | $107.99 | 5.0 | 4 | 60 |  |
 | 8 | [Maxsa Innovations 2-Ton Folding Hoist](https://www.amazon.com/dp/B0HKC22LXG?tag=toolboxtop10-20&linkCode=ll1) | $209.99 | 3.9 | 16 | 54 |  |
-| 9 | [Garvee 2-Ton Hoist + 3/4-Ton Stand Combo](https://www.amazon.com/dp/B0H44XRHF9?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.3 | 9 | 54 |  |
+| 9 | [Garvee 2-Ton Hoist + 3/4-Ton Stand Combo](https://www.amazon.com/dp/B0H44XRHF9?tag=toolboxtop10-20&linkCode=ll1) | $249.99 | 4.3 | 9 | 54 |  |
 | 10 | [Maxsa Innovations 1.5-Ton Hoist](https://www.amazon.com/dp/B0HKRYYWDM?tag=toolboxtop10-20&linkCode=ll1) | $179.99 | 4.1 | 6 | 50 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -250,7 +250,7 @@ Review: https://toolboxtop10.com/engine-hoists.html#B0HKC22LXG
 
 Garvee 2-Ton Folding Engine Hoist and 3/4-Ton Support Stand Combo
 
-Price $189.99, 4.3 stars from 9 Amazon reviews, score 54. 50+/mo.
+Price $249.99, 4.3 stars from 9 Amazon reviews, score 54. 50+/mo.
 
 A folding 2-ton hoist bundled with a 3/4-ton underhoist support stand that adjusts from 51.2 to 74.8 inches, so a transmission or exhaust can be held from below with the same purchase.
 
@@ -266,7 +266,7 @@ Cons:
 
 - 9 ratings so far
 - No leveler
-- $189.99 for the hoist and stand together
+- $249.99 for the hoist and stand together
 
 Specs: capacity: 4,000 lb (1,814 kg); boom: 4 positions, 39.4 to 70.9 in.; leveler: No; weight: 156.1 lb (hoist and stand)
 
@@ -340,6 +340,7 @@ Only slowly, a short distance, on smooth level concrete, with the engine as low 
 
 ## What changed
 
+- 2026-12-29: Prices re-checked on 10 of 11 listings. Biggest price moves: the Garvee 2-Ton Hoist + 3/4-Ton Stand Combo rose from $189.99 to $249.99.
 - 2026-12-26: Prices re-checked on 10 of 11 listings. Biggest price moves: the Maxsa Innovations 1.5-Ton Hoist dropped from $199.99 to $179.99.
 - 2026-12-24: Prices re-checked on 10 of 11 listings. Biggest price moves: the Garvee 2-Ton Hoist + 3/4-Ton Stand Combo dropped from $249.99 to $189.99.
 - 2026-12-23: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

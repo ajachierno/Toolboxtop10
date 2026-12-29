@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-rotary-tools.csv
 
 ## Quick answer
 
-Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 427 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 427 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [Dremel 8150](https://www.amazon.com/dp/B0FHX128X8?tag=toolboxtop10-20&linkCode=ll1), $59.98, 4.7 stars (427 reviews). Dremel's new 8V brushless rotary tool, #2 in Amazon's cordless rotary tool results. It charges over USB-C, has an LED at the nose and takes standard Dremel accessories.
 - Best Budget: [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.3 stars (13,489 reviews). The best-selling rotary tool here: a pen-size 3.7V tool with five speeds, an LED and 69 accessories for resin, 3D prints and crafts.
@@ -30,7 +30,7 @@ A cordless rotary tool does the same cutting, sanding, engraving and polishing a
 | 5 | [Fanttik F2 Master](https://www.amazon.com/dp/B0DN1GBTDG?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 3587 | 84 |  |
 | 6 | [Fanttik F2 Pro](https://www.amazon.com/dp/B0DRXRH9DQ?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 1335 | 80 |  |
 | 7 | [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.3 | 13489 | 79 | Best Budget |
-| 8 | [GINELSON YJ007](https://www.amazon.com/dp/B0BBWKKQWV?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.3 | 1123 | 79 |  |
+| 8 | [GINELSON YJ007](https://www.amazon.com/dp/B0BBWKKQWV?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.3 | 1123 | 79 |  |
 | 9 | [Dremel 7760-N/10](https://www.amazon.com/dp/B07R9PNRBD?tag=toolboxtop10-20&linkCode=ll1) | $64.97 | 4.6 | 10940 | 76 |  |
 | 10 | [Dremel 7350-5](https://www.amazon.com/dp/B08YKH9JRH?tag=toolboxtop10-20&linkCode=ll1) | $36.97 | 4.4 | 4180 | 75 |  |
 
@@ -225,15 +225,15 @@ Review: https://toolboxtop10.com/cordless-rotary-tools.html#B08VHYX96W
 
 GINELSON Cordless Mini Rotary Tool Kit, 3.7V USB-C, 5 Speeds, 70 Accessories (YJ007)
 
-Price $19.99, 4.3 stars from 1123 Amazon reviews, score 79. 300+/mo.
+Price $22.99, 4.3 stars from 1123 Amazon reviews, score 79. 300+/mo.
 
-A pen-sized 3.7V rotary tool with 70 accessories for $19.99. It tops out at 18,000 rpm, so it suits engraving, nail and craft work rather than cutting metal.
+A pen-sized 3.7V rotary tool with 70 accessories for $22.99. It tops out at 18,000 rpm, so it suits engraving, nail and craft work rather than cutting metal.
 
 Best for: Crafts, engraving and pet-nail work on the smallest budget.
 
 Pros:
 
-- $19.99 with 70 accessories
+- $22.99 with 70 accessories
 - USB-C charging, about 240 minutes listed runtime
 - 4.8 oz
 - 700+ bought last month
@@ -341,6 +341,7 @@ Eye protection every time; cut-off wheels can shatter. Wear a dust mask when san
 
 ## What changed
 
+- 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the GINELSON YJ007 rose from $19.99 to $22.99.
 - 2026-12-27: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W123015 rose from $39.99 to $49.99.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the Fanttik F2 Master rose from $52.99 to $69.99; the Fanttik F2 Pro rose from $62.99 to $79.99.
