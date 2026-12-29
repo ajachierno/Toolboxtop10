@@ -3,9 +3,10 @@
   "title": "The 10 Best Car Battery Chargers and Maintainers",
   "subtitle": "Smart battery chargers and maintainers for cars, trucks, motorcycles, boats and mowers, ranked from live Amazon data.",
   "intro": "A smart battery charger refills a flat battery and then holds it at full charge without overcharging. We ranked 10 best-sellers from NOCO, Battery Tender, Schumacher, CTEK and MOTOPOWER on rating, review volume and features (4 A or more charging, lithium support, a 5-year or longer warranty and 6V support). Pick the amps for the battery: small for bikes and mowers, bigger for cars and trucks.",
-  "data_captured": "2026-12-23",
+  "data_captured": "2026-12-29",
   "audited": "2026-11-25",
   "changelog": [
+    {"date": "2026-12-29", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-28", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the MOTOPOWER MP00205A dropped from $19.99 to $17.99."},
     {"date": "2026-12-27", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Schumacher SC1355 rose from $34.99 to $37.98."},
     {"date": "2026-12-23", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
@@ -95,7 +96,7 @@
       "price_checked": "2026-12-29",
       "price": 69.95,
       "rating": 4.6,
-      "reviews_count": 21652,
+      "reviews_count": 21727,
       "bought": "20K+/mo",
       "specs": {
         "amps": "5 A",
@@ -115,7 +116,7 @@
       "pros": [
         "5 A charge, 6V and 12V",
         "Lithium and lead-acid",
-        "21,652 reviews"
+        "21,727 reviews"
       ],
       "cons": [
         "No engine start",
@@ -131,8 +132,8 @@
       "price_checked": "2026-12-29",
       "price": 29.95,
       "rating": 4.4,
-      "reviews_count": 64750,
-      "bought": "50K+/mo",
+      "reviews_count": 64914,
+      "bought": "40K+/mo",
       "specs": {
         "amps": "1 A",
         "volts": "6 V / 12 V",
@@ -149,7 +150,7 @@
       "best_for": "Keeping a stored vehicle's battery healthy over winter.",
       "skip_if": "Your battery is dead; 1 A takes a very long time to recharge a car battery.",
       "pros": [
-        "64,750 reviews; 10,000+ sold last month",
+        "64,914 reviews; 10,000+ sold last month",
         "Lithium and lead-acid",
         "Small"
       ],
@@ -167,7 +168,7 @@
       "price_checked": "2026-12-29",
       "price": 39.98,
       "rating": 4.8,
-      "reviews_count": 50244,
+      "reviews_count": 50292,
       "bought": "10K+/mo",
       "specs": {
         "amps": "0.75 A",
@@ -185,7 +186,7 @@
       "best_for": "Motorcycles, ATVs and mowers that sit for weeks.",
       "skip_if": "You need lithium charging or a 6V battery.",
       "pros": [
-        "4.8 stars; 50,244 reviews",
+        "4.8 stars; 50,292 reviews",
         "5-year warranty",
         "Leave-on harness"
       ],
@@ -203,8 +204,8 @@
       "price_checked": "2026-12-29",
       "price": 47.99,
       "rating": 4.7,
-      "reviews_count": 21817,
-      "bought": "8K+/mo",
+      "reviews_count": 21836,
+      "bought": "7K+/mo",
       "specs": {
         "amps": "1.25 A",
         "volts": "12 V",
@@ -222,7 +223,7 @@
       "skip_if": "Your battery is flat and you need it charged today.",
       "pros": [
         "10-year warranty",
-        "4.7 stars; 21,817 reviews",
+        "4.7 stars; 21,836 reviews",
         "Quick-disconnect harness"
       ],
       "cons": [
@@ -239,8 +240,8 @@
       "price_checked": "2026-12-29",
       "price": 64.99,
       "rating": 4.6,
-      "reviews_count": 9753,
-      "bought": "4K+/mo",
+      "reviews_count": 9762,
+      "bought": "3K+/mo",
       "specs": {
         "amps": "15 A",
         "volts": "6 V / 12 V",
@@ -259,7 +260,7 @@
       "pros": [
         "15 A fast charging",
         "Battery tester",
-        "9,753 reviews; 4.6 stars"
+        "9,762 reviews; 4.6 stars"
       ],
       "cons": [
         "No lithium mode"
@@ -274,7 +275,7 @@
       "price_checked": "2026-12-29",
       "price": 161.49,
       "rating": 4.4,
-      "reviews_count": 1253,
+      "reviews_count": 1260,
       "bought": "2K+/mo",
       "specs": {"amps": "10 A, 25 and 50 A boost, 250 A engine start", "volts": "6 V / 12 V", "chemistry": "Standard, AGM, gel and deep-cycle lead-acid", "extras": "Wheeled cart, 135-minute manual timer"},
       "features": {"fast_charge": true, "lithium": false, "long_warranty": false, "six_volt": true},
@@ -293,7 +294,7 @@
       "price_checked": "2026-12-29",
       "price": 34.99,
       "rating": 4.5,
-      "reviews_count": 3186,
+      "reviews_count": 3203,
       "bought": "2K+/mo",
       "specs": {
         "amps": "1.5 A",
@@ -328,9 +329,9 @@
       "model": "MXS 5.0",
       "image": "https://m.media-amazon.com/images/I/71b8ejrAv5S._AC_SL1500_.jpg",
       "price_checked": "2026-12-29",
-      "price": 94.99,
+      "price": 98.00,
       "rating": 4.7,
-      "reviews_count": 6938,
+      "reviews_count": 6948,
       "bought": "2K+/mo",
       "specs": {
         "amps": "4.3 A",
@@ -349,7 +350,7 @@
       "skip_if": "You need lithium or 6V.",
       "pros": [
         "8-step charging",
-        "4.7 stars; 6,938 reviews",
+        "4.7 stars; 6,948 reviews",
         "Reconditioning mode"
       ],
       "cons": [
@@ -366,8 +367,8 @@
       "price_checked": "2026-12-29",
       "price": 17.99,
       "rating": 4.5,
-      "reviews_count": 17153,
-      "bought": "10K+/mo",
+      "reviews_count": 17213,
+      "bought": "6K+/mo",
       "specs": {
         "amps": "0.8 A",
         "volts": "12 V",
@@ -385,7 +386,7 @@
       "skip_if": "You want a long warranty or lithium support.",
       "pros": [
         "Lowest price here",
-        "17,153 reviews",
+        "17,213 reviews",
         "No standby drain"
       ],
       "cons": [
@@ -402,7 +403,7 @@
       "price_checked": "2026-12-29",
       "price": 89.99,
       "rating": 4.5,
-      "reviews_count": 12182,
+      "reviews_count": 12194,
       "bought": "1K+/mo",
       "specs": {
         "amps": "2-6 A, 12-30 A boost",
@@ -422,7 +423,7 @@
       "pros": [
         "100 A engine start",
         "30 A boost charge",
-        "12,182 reviews"
+        "12,194 reviews"
       ],
       "cons": [
         "Bulky",
@@ -439,8 +440,8 @@
       "image": "https://m.media-amazon.com/images/I/61NgkQGEFaL._AC_SL1500_.jpg",
       "price_checked": "2026-12-29",
       "price": 14.99,
-      "rating": 4.3,
-      "reviews_count": 165,
+      "rating": 4.4,
+      "reviews_count": 172,
       "flag": "Says it supports AGM, then says no float charge for AGM",
       "verdict": "A cheap charger whose listing contradicts itself on which batteries it can maintain, the one job a maintainer has.",
       "reasons": [

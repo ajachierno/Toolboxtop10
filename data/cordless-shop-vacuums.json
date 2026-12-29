@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Shop Vacuums",
   "subtitle": "Battery-powered wet/dry shop vacs ranked from live Amazon data, from 2-gallon jobsite vacs to a 9-gallon garage vac.",
   "intro": "A cordless shop vac handles spills, car interiors, and jobsite dust without hunting for an outlet. Most best-sellers are 2 to 2.6-gallon vacs sold as bare tools for an existing battery platform; a few come as kits with batteries. We ranked 10 on rating, review volume, and features (a HEPA-rated filter, a blower function, a brushless motor, and whether a battery is included).",
-  "data_captured": "2026-12-23",
+  "data_captured": "2026-12-29",
   "audited": "2026-12-17",
   "changelog": [
+    {"date": "2026-12-29", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-24", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Milwaukee 0880-20 rose from $145 to $157.98."},
     {"date": "2026-12-23", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 0880-20 dropped from $157.98 to $145."},
     {"date": "2026-12-23", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Vacmaster DVOM202P dropped from $69.99 to $56.96."},
@@ -95,7 +96,7 @@
     }
   ],
   "products": [
-    {"asin": "B0D23RX8NH", "name": "RYOBI ONE+ 18V Link Cordless 3 Gallon Wet/Dry Vacuum, Tool Only (PCL734B)", "brand": "RYOBI", "model": "PCL734B", "image": "https://m.media-amazon.com/images/I/61zZ4svjQML._SL1000_.jpg", "price_checked": "2026-12-29", "price": 129.90, "rating": 4.5, "reviews_count": 285, "bought": "800+/mo", "specs": {"capacity": "3 gal", "battery": "Not included (RYOBI ONE+ 18V)", "suction": null, "hose": "1.8 m (about 5.9 ft)", "runtime": null, "warranty": "30-day limited (as listed)"}, "features": {"hepa": true, "blower": false, "brushless": false, "kit": false}, "verdict": "RYOBI's ONE+ 18V wet/dry vac with a 3-gallon tank, two power settings and a HEPA filter, for owners of RYOBI batteries.", "best_for": "RYOBI ONE+ owners who want a bigger tank than the 2- and 2.5-gallon DEWALT and Milwaukee vacs.", "skip_if": "You want a long warranty in writing; this third-party listing shows only a 30-day limited warranty.", "pros": ["3 gal tank", "HEPA filter (listed)", "Two power settings"], "cons": ["Tool only: battery and charger sold separately", "Sold by a third-party store", "No suction or runtime figures listed"]},
+    {"asin": "B0D23RX8NH", "name": "RYOBI ONE+ 18V Link Cordless 3 Gallon Wet/Dry Vacuum, Tool Only (PCL734B)", "brand": "RYOBI", "model": "PCL734B", "image": "https://m.media-amazon.com/images/I/61zZ4svjQML._SL1000_.jpg", "price_checked": "2026-12-29", "price": 129.90, "rating": 4.5, "reviews_count": 288, "bought": "800+/mo", "specs": {"capacity": "3 gal", "battery": "Not included (RYOBI ONE+ 18V)", "suction": null, "hose": "1.8 m (about 5.9 ft)", "runtime": null, "warranty": "30-day limited (as listed)"}, "features": {"hepa": true, "blower": false, "brushless": false, "kit": false}, "verdict": "RYOBI's ONE+ 18V wet/dry vac with a 3-gallon tank, two power settings and a HEPA filter, for owners of RYOBI batteries.", "best_for": "RYOBI ONE+ owners who want a bigger tank than the 2- and 2.5-gallon DEWALT and Milwaukee vacs.", "skip_if": "You want a long warranty in writing; this third-party listing shows only a 30-day limited warranty.", "pros": ["3 gal tank", "HEPA filter (listed)", "Two power settings"], "cons": ["Tool only: battery and charger sold separately", "Sold by a third-party store", "No suction or runtime figures listed"]},
     {
       "asin": "B00DD1UQ3Y",
       "name": "DEWALT 20V MAX Shop Vacuum Wet and Dry, 2 Gallon, Cordless and Corded, HEPA Filter, Tool Only (DCV581H)",
@@ -105,7 +106,7 @@
       "price_checked": "2026-12-29",
       "price": 149.00,
       "rating": 4.4,
-      "reviews_count": 8769,
+      "reviews_count": 8787,
       "bought": "2K+/mo",
       "specs": {
         "capacity": "2 gal",
@@ -143,9 +144,9 @@
       "model": "0880-20",
       "image": "https://m.media-amazon.com/images/I/81jZdnaokeL._AC_SL1500_.jpg",
       "price_checked": "2026-12-29",
-      "price": 157.98,
+      "price": 145.74,
       "rating": 4.7,
-      "reviews_count": 3223,
+      "reviews_count": 3238,
       "bought": "2K+/mo",
       "specs": {
         "capacity": "2 gal",
@@ -185,7 +186,7 @@
       "price_checked": "2026-12-29",
       "price": 95.00,
       "rating": 4.6,
-      "reviews_count": 1377,
+      "reviews_count": 1389,
       "bought": "1K+/mo",
       "specs": {
         "capacity": "2 gal",
@@ -289,8 +290,8 @@
       "image": "https://m.media-amazon.com/images/I/619MFiNSR8L._AC_SL1500_.jpg",
       "price_checked": "2026-12-29",
       "price": 329.99,
-      "rating": 4.7,
-      "reviews_count": 321,
+      "rating": 4.8,
+      "reviews_count": 324,
       "bought": "200+/mo",
       "specs": {
         "capacity": "9 gal",
@@ -313,7 +314,7 @@
         "110 CFM and 100 in. of water lift, far beyond the compact vacs",
         "9-gallon tank with a drain plug and a 1-7/8 in. hose",
         "Wireless remote, filter-cleaning function, and on-board storage",
-        "4.7 stars and a 5-year tool warranty"
+        "4.8 stars and a 5-year tool warranty"
       ],
       "cons": [
         "Tool only at $329.99; EGO recommends two 6.0Ah batteries",
@@ -331,7 +332,7 @@
       "price_checked": "2026-12-29",
       "price": 71.96,
       "rating": 4.6,
-      "reviews_count": 668,
+      "reviews_count": 679,
       "bought": "700+/mo",
       "specs": {
         "capacity": "2.6 gal",
@@ -371,8 +372,8 @@
       "price_checked": "2026-12-29",
       "price": 109.99,
       "rating": 4.5,
-      "reviews_count": 471,
-      "bought": "1K+/mo",
+      "reviews_count": 476,
+      "bought": "900+/mo",
       "specs": {
         "capacity": "2.6 gal",
         "battery": "Included (2 x 4.0Ah)",
@@ -408,7 +409,7 @@
       "brand": "Vacmaster", "model": "DVOM202P",
       "image": "https://m.media-amazon.com/images/I/81gctlPPHvL._AC_SL1500_.jpg",
       "price_checked": "2026-12-29",
-      "price": 56.96, "rating": 4.2, "reviews_count": 170, "bought": "400+/mo",
+      "price": 56.96, "rating": 4.2, "reviews_count": 172, "bought": "300+/mo",
       "specs": { "capacity": "2.5 gal", "battery": "20V (inclusion not stated)", "suction": null, "hose": "4 ft", "runtime": "13–15 min", "warranty": null },
       "features": { "hepa": false, "blower": true, "brushless": false, "kit": false },
       "verdict": "A compact 2.5-gallon 20V wet/dry vac with a cloth filter, a 4 ft hose, blower function and on-board storage for the hose and six accessories. Vacmaster rates it for about 13 to 15 minutes per charge.",
@@ -428,8 +429,8 @@
       "price_checked": "2026-12-29",
       "price": 48.97,
       "rating": 4.1,
-      "reviews_count": 425,
-      "bought": "800+/mo",
+      "reviews_count": 433,
+      "bought": "600+/mo",
       "flag": "A 0.7-liter handheld sold as a shop vacuum",
       "verdict": "It turns up in shop vac searches and calls itself a shop vacuum in its bullets, but it's a handheld car vac with a 0.7-liter bin, rated for indoor use on carpet and upholstery.",
       "reasons": [

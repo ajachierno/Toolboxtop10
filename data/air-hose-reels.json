@@ -3,9 +3,10 @@
   "title": "The 10 Best Air Hose Reels",
   "subtitle": "Retractable and manual air hose reels for garage and shop compressors, ranked from live Amazon data.",
   "intro": "An air hose reel keeps your compressor hose off the floor and out from under your feet. We ranked 10 best-sellers from VEVOR, AIRZILLA, Giraffe Tools, Flexzilla, Goodyear, DEWALT, Lincoln and others on rating, review volume and features (a hose included, auto rewind, a steel reel and a guide arm or swivel bracket). Most people want a 50 ft retractable reel with the hose included.",
-  "data_captured": "2026-12-23",
+  "data_captured": "2026-12-29",
   "audited": "2026-11-14",
   "changelog": [
+    {"date": "2026-12-29", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%."},
     {"date": "2026-12-25", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Giraffe Tools TA dropped from $99.99 to $87.99."},
     {"date": "2026-12-23", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-22", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AIRZILLA ZA19-20-20 dropped from $189 to $149.99."},
@@ -97,8 +98,8 @@
       "price_checked": "2026-12-29",
       "price": 73.90,
       "rating": 4.4,
-      "reviews_count": 1447,
-      "bought": "3K+/mo",
+      "reviews_count": 1455,
+      "bought": "2K+/mo",
       "specs": {
         "hose": "3/8 in x 50 ft hybrid",
         "rewind": "Auto, locks at any length",
@@ -133,7 +134,7 @@
       "price_checked": "2026-12-29",
       "price": 149.98,
       "rating": 4.7,
-      "reviews_count": 656,
+      "reviews_count": 659,
       "bought": "600+/mo",
       "specs": {
         "hose": "3/8 in x 65 ft hybrid (+5 ft lead-in)",
@@ -169,7 +170,7 @@
       "price_checked": "2026-12-29",
       "price": 87.99,
       "rating": 4.3,
-      "reviews_count": 3175,
+      "reviews_count": 3179,
       "bought": "500+/mo",
       "specs": {
         "hose": "3/8 in x 50 ft hybrid",
@@ -184,11 +185,11 @@
         "steel_reel": true,
         "guide_arm": true
       },
-      "verdict": "Rated 4.3 stars on 3,175 reviews: an all-steel auto-rewind reel with a 50 ft hybrid hose and swivel bracket.",
+      "verdict": "Rated 4.3 stars on 3,179 reviews: an all-steel auto-rewind reel with a 50 ft hybrid hose and swivel bracket.",
       "best_for": "Anyone who wants a proven reel with lots of owner feedback.",
       "skip_if": "You want the cheapest reel with a hose; VEVOR's is less.",
       "pros": [
-        "3,175 reviews",
+        "3,179 reviews",
         "All-steel",
         "Swivel bracket"
       ],
@@ -205,7 +206,7 @@
       "price_checked": "2026-12-29",
       "price": 97.99,
       "rating": 4.4,
-      "reviews_count": 1655,
+      "reviews_count": 1659,
       "bought": "400+/mo",
       "specs": {
         "hose": "3/8 in x 50 ft Flexzilla hybrid",
@@ -226,7 +227,7 @@
       "pros": [
         "Flexzilla hose",
         "Enclosed, lightweight",
-        "1,655 reviews"
+        "1,659 reviews"
       ],
       "cons": [
         "Plastic body"
@@ -277,7 +278,7 @@
       "price_checked": "2026-12-29",
       "price": 133.99,
       "rating": 4.6,
-      "reviews_count": 1383,
+      "reviews_count": 1385,
       "bought": "300+/mo",
       "specs": {
         "hose": "3/8 in x 50 ft SBR rubber",
@@ -298,7 +299,7 @@
       "pros": [
         "Rubber hose",
         "Steel reel",
-        "4.6 stars, 1,383 reviews"
+        "4.6 stars, 1,385 reviews"
       ],
       "cons": [
         "Lead-in hose not included",
@@ -387,7 +388,7 @@
       "price_checked": "2026-12-29",
       "price": 32.47,
       "rating": 4.3,
-      "reviews_count": 736,
+      "reviews_count": 740,
       "bought": "50+/mo",
       "specs": {
         "hose": "Not included (holds 3/8 in x 100 ft)",
@@ -423,7 +424,7 @@
       "model": "83753",
       "image": "https://m.media-amazon.com/images/I/81gHtAXFNZL._AC_SL1500_.jpg",
       "price_checked": "2026-12-29",
-      "price": 222.49,
+      "price": 222.50,
       "rating": 4.5,
       "reviews_count": 251,
       "bought": "100+/mo",
@@ -463,7 +464,7 @@
       "price_checked": "2026-12-29",
       "price": 69.99,
       "rating": 4.3,
-      "reviews_count": 864,
+      "reviews_count": 865,
       "flag": "Retractable reel with no hose; VEVOR's with hose costs about the same",
       "verdict": "A spring-retract reel sold without a hose, for about the price of reels that include one.",
       "reasons": [

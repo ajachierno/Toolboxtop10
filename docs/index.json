@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "products_json": "https://toolboxtop10.com/products.json",
@@ -48,7 +48,7 @@
    "title": "The 10 Best Adjustable (Crescent) Wrenches",
    "url": "https://toolboxtop10.com/adjustable-wrenches.html",
    "json": "https://toolboxtop10.com/adjustable-wrenches.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-10-16",
    "products": 10,
    "best_overall": {
@@ -97,7 +97,7 @@
    "title": "The 10 Best Air Compressor Hoses",
    "url": "https://toolboxtop10.com/air-compressor-hoses.html",
    "json": "https://toolboxtop10.com/air-compressor-hoses.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -151,7 +151,7 @@
    "title": "The 10 Best Air Die Grinders",
    "url": "https://toolboxtop10.com/air-die-grinders.html",
    "json": "https://toolboxtop10.com/air-die-grinders.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-02",
    "products": 10,
    "best_overall": {
@@ -200,7 +200,7 @@
    "title": "The 10 Best Air Hose Reels",
    "url": "https://toolboxtop10.com/air-hose-reels.html",
    "json": "https://toolboxtop10.com/air-hose-reels.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-11-14",
    "products": 10,
    "best_overall": {
@@ -218,7 +218,7 @@
    "money_no_object": {
     "asin": "B000OCHEOY",
     "name": "Lincoln 83753",
-    "price": 222.49,
+    "price": 222.5,
     "amazon_url": "https://www.amazon.com/dp/B000OCHEOY?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -227,7 +227,7 @@
    "title": "The 10 Best Air Impact Wrenches",
    "url": "https://toolboxtop10.com/air-impact-wrenches.html",
    "json": "https://toolboxtop10.com/air-impact-wrenches.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -249,7 +249,7 @@
    "title": "The 10 Best Air Ratchets",
    "url": "https://toolboxtop10.com/air-ratchets.html",
    "json": "https://toolboxtop10.com/air-ratchets.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -352,7 +352,7 @@
    "title": "The 10 Best Bench Grinders",
    "url": "https://toolboxtop10.com/bench-grinders.html",
    "json": "https://toolboxtop10.com/bench-grinders.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-23",
    "products": 10,
    "best_overall": {
@@ -379,7 +379,7 @@
    "title": "The 10 Best Bench Vises",
    "url": "https://toolboxtop10.com/bench-vises.html",
    "json": "https://toolboxtop10.com/bench-vises.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-11-12",
    "products": 10,
    "best_overall": {
@@ -423,7 +423,7 @@
    "title": "The 10 Best Benchtop Jointers",
    "url": "https://toolboxtop10.com/benchtop-jointers.html",
    "json": "https://toolboxtop10.com/benchtop-jointers.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-17",
    "products": 10,
    "best_overall": {
@@ -548,7 +548,7 @@
    "title": "The 10 Best Car Battery Chargers and Maintainers",
    "url": "https://toolboxtop10.com/battery-chargers.html",
    "json": "https://toolboxtop10.com/battery-chargers.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -566,7 +566,7 @@
    "money_no_object": {
     "asin": "B00CD44RQO",
     "name": "CTEK MXS 5.0",
-    "price": 94.99,
+    "price": 98.0,
     "amazon_url": "https://www.amazon.com/dp/B00CD44RQO?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -999,7 +999,7 @@
    "title": "The 10 Best Corded Jigsaws",
    "url": "https://toolboxtop10.com/corded-jigsaws.html",
    "json": "https://toolboxtop10.com/corded-jigsaws.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-23",
    "products": 10,
    "best_overall": {
@@ -1376,7 +1376,7 @@
    "title": "The 10 Best Cordless Car Polishers",
    "url": "https://toolboxtop10.com/cordless-car-polishers.html",
    "json": "https://toolboxtop10.com/cordless-car-polishers.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-23",
    "products": 10,
    "best_overall": {
@@ -1555,7 +1555,7 @@
    "title": "The 10 Best Cordless Drills",
    "url": "https://toolboxtop10.com/cordless-drills.html",
    "json": "https://toolboxtop10.com/cordless-drills.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-17",
    "products": 10,
    "best_overall": {
@@ -1986,7 +1986,7 @@
    "title": "The 10 Best Cordless Pole Saws",
    "url": "https://toolboxtop10.com/cordless-pole-saws.html",
    "json": "https://toolboxtop10.com/cordless-pole-saws.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-17",
    "products": 10,
    "best_overall": {
@@ -2057,7 +2057,7 @@
    "title": "The 10 Best Cordless Pruning Shears",
    "url": "https://toolboxtop10.com/cordless-pruning-shears.html",
    "json": "https://toolboxtop10.com/cordless-pruning-shears.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-11",
    "products": 10,
    "best_overall": {
@@ -2290,7 +2290,7 @@
    "title": "The 10 Best Cordless Shop Vacuums",
    "url": "https://toolboxtop10.com/cordless-shop-vacuums.html",
    "json": "https://toolboxtop10.com/cordless-shop-vacuums.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-17",
    "products": 10,
    "best_overall": {
@@ -2621,7 +2621,7 @@
    "title": "The 10 Best Engine Hoists",
    "url": "https://toolboxtop10.com/engine-hoists.html",
    "json": "https://toolboxtop10.com/engine-hoists.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-11",
    "products": 10,
    "best_overall": {
@@ -3185,7 +3185,7 @@
    "title": "The 10 Best Mechanic Stools",
    "url": "https://toolboxtop10.com/mechanic-stools.html",
    "json": "https://toolboxtop10.com/mechanic-stools.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-15",
    "products": 10,
    "best_overall": {
@@ -3195,10 +3195,10 @@
     "amazon_url": "https://www.amazon.com/dp/B077VW227N?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
-    "asin": "B0BZTT3M68",
-    "name": "VEVOR creeper seat",
-    "price": 27.9,
-    "amazon_url": "https://www.amazon.com/dp/B0BZTT3M68?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0CSCLMBZQ",
+    "name": "MaxWorks 50875",
+    "price": 26.99,
+    "amazon_url": "https://www.amazon.com/dp/B0CSCLMBZQ?tag=toolboxtop10-20&linkCode=ll1"
    },
    "money_no_object": {
     "asin": "B0D1BHQD2T",
@@ -3239,7 +3239,7 @@
    "title": "The 10 Best Mini Chainsaws",
    "url": "https://toolboxtop10.com/mini-chainsaws.html",
    "json": "https://toolboxtop10.com/mini-chainsaws.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3364,7 +3364,7 @@
    "title": "The 10 Best Needle-Nose Pliers",
    "url": "https://toolboxtop10.com/needle-nose-pliers.html",
    "json": "https://toolboxtop10.com/needle-nose-pliers.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-10-15",
    "products": 10,
    "best_overall": {
@@ -3418,7 +3418,7 @@
    "title": "The 10 Best OBD2 Scanners",
    "url": "https://toolboxtop10.com/obd2-scanners.html",
    "json": "https://toolboxtop10.com/obd2-scanners.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-10",
    "products": 10,
    "best_overall": {
@@ -3440,7 +3440,7 @@
    "title": "The 10 Best Oil Drain Pans",
    "url": "https://toolboxtop10.com/oil-drain-pans.html",
    "json": "https://toolboxtop10.com/oil-drain-pans.json",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-16",
    "products": 10,
    "best_overall": {
@@ -3565,7 +3565,7 @@
    "title": "The 10 Best Pneumatic Brad Nailers",
    "url": "https://toolboxtop10.com/pneumatic-brad-nailers.html",
    "json": "https://toolboxtop10.com/pneumatic-brad-nailers.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-22",
    "products": 10,
    "best_overall": {
@@ -3886,7 +3886,7 @@
    "title": "The 10 Best Scroll Saws",
    "url": "https://toolboxtop10.com/scroll-saws.html",
    "json": "https://toolboxtop10.com/scroll-saws.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-29",
    "audited": "2026-12-15",
    "products": 10,
    "best_overall": {
@@ -4190,7 +4190,7 @@
    "title": "The 10 Best Tire Changers",
    "url": "https://toolboxtop10.com/tire-changers.html",
    "json": "https://toolboxtop10.com/tire-changers.json",
-   "data_captured": "2026-12-22",
+   "data_captured": "2026-12-29",
    "audited": "2026-11-28",
    "products": 10,
    "best_overall": {

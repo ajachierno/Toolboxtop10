@@ -7,7 +7,7 @@
  "title": "The 10 Best OBD2 Scanners",
  "subtitle": "Code readers, Bluetooth adapters and ABS/SRS scan tools for 1996-and-newer vehicles, ranked from live Amazon data.",
  "intro": "An OBD2 scanner plugs into the port under your dash and tells you why the check engine light is on, before you pay a shop to tell you. We ranked 10 best-sellers on rating, review volume and features (live data, ABS and airbag codes, Bluetooth to a phone app, and bidirectional tests). Basic code readers cover the engine and emissions; full scan tools also read brakes, airbags and the transmission. They run from about $24 for MOTOPOWER's code reader to $350 for Innova's bidirectional 5610.",
- "data_captured": "2026-12-23",
+ "data_captured": "2026-12-29",
  "audited": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-29",
-  "lead": "Our top pick is the Innova 5610 at $268.97, rated 4.4 stars from 4,426 Amazon reviews (prices checked Dec 29, 2026).",
+  "lead": "Our top pick is the Innova 5610 at $268.97, rated 4.4 stars from 4,445 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Innova 5610",
     "price": 268.97,
     "rating": 4.4,
-    "reviews_count": 4426,
+    "reviews_count": 4445,
     "reason": "The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.",
     "amazon_url": "https://www.amazon.com/dp/B07Z481NJM?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "Veepeak OBDCheck BLE",
     "price": 27.19,
     "rating": 4.5,
-    "reviews_count": 24714,
+    "reviews_count": 24788,
     "reason": "A small Bluetooth LE adapter that turns your phone into a scanner through third-party apps, including vehicle-specific apps like BimmerCode.",
     "amazon_url": "https://www.amazon.com/dp/B073XKQQQW?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,11 +77,11 @@
    "price": 268.97,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4426,
+   "reviews_count": 4445,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Serious DIYers doing brakes, batteries and component tests.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "The only bidirectional tool here: it sends commands to the car to test parts like the fuel pump or retract an electronic parking brake, reads enhanced data from ABS, SRS and transmission, and does special resets.",
    "pros": [
     "Bidirectional component tests",
@@ -118,16 +118,16 @@
    "price": 139.95,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 63610,
+   "reviews_count": 63695,
    "score": 92,
    "award": null,
    "best_for": "Drivers who want to know what's wrong and what usually fixes it.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "The most complete scanner for most drivers: a Bluetooth adapter and app that read engine, ABS, airbag, TPMS and transmission codes, show live data, and give unlimited repair reports matched to your VIN, with no subscription.",
    "pros": [
     "Engine, ABS, SRS, TPMS and transmission codes",
     "VIN-matched repair reports",
-    "63,610 reviews; no subscription"
+    "63,695 reviews; no subscription"
    ],
    "cons": [
     "$139.95",
@@ -159,7 +159,7 @@
    "price": 139.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 15982,
+   "reviews_count": 16015,
    "score": 92,
    "award": null,
    "best_for": "Ford, GM and BMW owners who code and tune with apps.",
@@ -200,7 +200,7 @@
    "price": 169.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 5329,
+   "reviews_count": 5343,
    "score": 88,
    "award": null,
    "best_for": "ABS and airbag lights without a phone app.",
@@ -241,7 +241,7 @@
    "price": 27.19,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 24714,
+   "reviews_count": 24788,
    "score": 84,
    "award": "Best Budget",
    "best_for": "Phone users who want live data and app flexibility for about $32.",
@@ -250,7 +250,7 @@
    "pros": [
     "Works with many apps",
     "Bluetooth LE for iPhone and Android",
-    "24,714 reviews"
+    "24,788 reviews"
    ],
    "cons": [
     "Needs a third-party app",
@@ -282,7 +282,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 30469,
+   "reviews_count": 30519,
    "score": 82,
    "award": null,
    "best_for": "DIYers who want to watch fuel trims and O2 sensors, not just read codes.",
@@ -291,7 +291,7 @@
    "pros": [
     "Live data graphing and logging",
     "O2 and EVAP tests",
-    "30,469 reviews"
+    "30,519 reviews"
    ],
    "cons": [
     "Engine and emissions only",
@@ -323,7 +323,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 26305,
+   "reviews_count": 26322,
    "score": 82,
    "award": null,
    "best_for": "Checking smog readiness before an emissions test.",
@@ -364,7 +364,7 @@
    "price": 42.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 16119,
+   "reviews_count": 16165,
    "score": 82,
    "award": null,
    "best_for": "Live data on a budget.",
@@ -373,11 +373,11 @@
    "pros": [
     "Live data and freeze frame",
     "I/M readiness",
-    "16,119 reviews"
+    "16,165 reviews"
    ],
    "cons": [
     "Engine and emissions only",
-    "$15 more than the AL319"
+    "$13 more than the AL319"
    ],
    "specs": {
     "type": "Handheld code reader",
@@ -405,14 +405,14 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 68428,
+   "reviews_count": 68634,
    "score": 76,
    "award": null,
    "best_for": "Finding out why the check engine light is on.",
    "bought_last_month": "30K+/mo",
    "verdict": "The best-selling scanner here by a mile (30,000+ a month): a plug-in reader that reads and clears check engine codes on any 1996-or-newer OBD2 car, with a thick 2.5-foot cable.",
    "pros": [
-    "68,428 reviews; 30,000+ sold last month",
+    "68,634 reviews; 30,000+ sold last month",
     "Supports all five OBD2 protocols",
     "No batteries or app needed"
    ],
@@ -446,15 +446,15 @@
    "price": 21.59,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 53074,
+   "reviews_count": 53189,
    "score": 76,
    "award": null,
    "best_for": "A glovebox code reader for under $30.",
-   "bought_last_month": "6K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "Tied for the cheapest scanner here: reads and clears engine codes, looks them up in a built-in library and shows freeze frame data on a 2.8-inch backlit screen, powered by the car.",
    "pros": [
     "$21.59",
-    "53,074 reviews at 4.6 stars",
+    "53,189 reviews at 4.6 stars",
     "Built-in code definitions"
    ],
    "cons": [
@@ -488,7 +488,7 @@
    "price": 9.39,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 209,
+   "reviews_count": 210,
    "flag": "Model number doesn't match; overstated battery testing",
    "verdict": "A $9 reader whose listing can't agree on which model it is. For about $15 more, the MOTOPOWER is a known reader with 52,419 reviews.",
    "reasons": [
@@ -525,6 +525,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-29",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-29",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT301 rose from $55.99 to $69.99; the FOXWELL NT604 Elite rose from $135.99 to $169.99; the ANCEL AD410 dropped from $49.99 to $42.99."

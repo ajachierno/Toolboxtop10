@@ -7,7 +7,7 @@
  "title": "The 10 Best Air Ratchets",
  "subtitle": "1/4, 3/8 and 1/2-inch pneumatic ratchets for engine bays and fast fastener run-down, ranked from live Amazon data.",
  "intro": "An air ratchet spins nuts and bolts on and off far faster than a hand ratchet once they're broken loose, and it fits where an impact gun won't. We ranked 10 best-sellers on rating, review volume and features (70+ ft-lbs of torque, a variable-speed throttle, a 360-degree exhaust and a weight of 2.6 lbs or less). Most are 3/8-inch drive; 1/4-inch palm ratchets get under dashboards, and 1/2-inch drives suit bigger fasteners. They run from about $31 for Dynamic Power's 3/8-inch to $191 for Ingersoll Rand's 109XPA.",
- "data_captured": "2026-12-23",
+ "data_captured": "2026-12-29",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-29",
-  "lead": "Our top pick is the Ingersoll Rand 107XPA at $93.30, rated 4.6 stars from 533 Amazon reviews (prices checked Dec 29, 2026).",
+  "lead": "Our top pick is the Ingersoll Rand 107XPA at $93.30, rated 4.6 stars from 534 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Ingersoll Rand 107XPA",
     "price": 93.3,
     "rating": 4.6,
-    "reviews_count": 533,
+    "reviews_count": 534,
     "reason": "The shop-standard 3/8-inch with a variable-speed lever throttle, a 360° adjustable exhaust and a reinforced head.",
     "amazon_url": "https://www.amazon.com/dp/B0000AXBNT?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "AEROPRO AP17411",
     "price": 42.99,
     "rating": 4.4,
-    "reviews_count": 194,
+    "reviews_count": 196,
     "reason": "A budget set with a 360° adjustable exhaust, orbital trigger and a slim 2.6 lb composite body.",
     "amazon_url": "https://www.amazon.com/dp/B0BZ3NRD2C?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -87,7 +87,7 @@
    "price": 93.3,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 533,
+   "reviews_count": 534,
    "score": 85,
    "award": "Best Overall",
    "best_for": "Daily mechanic use.",
@@ -128,7 +128,7 @@
    "price": 129.86,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 533,
+   "reviews_count": 534,
    "score": 85,
    "award": null,
    "best_for": "Running 1/2-inch sockets without adapters.",
@@ -162,6 +162,47 @@
   },
   {
    "rank": 3,
+   "asin": "B0BZ3NRD2C",
+   "name": "AEROPRO TOOLS 3/8\" Professional Air Ratchet Wrench Set, 50 Ft-Lbs Torque (AP17411)",
+   "brand": "AEROPRO",
+   "model": "AP17411",
+   "price": 42.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 196,
+   "score": 84,
+   "award": "Best Budget",
+   "best_for": "A budget ratchet with a 360° exhaust.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A budget set with a 360° adjustable exhaust, orbital trigger and a slim 2.6 lb composite body.",
+   "pros": [
+    "360° exhaust",
+    "2.6 lbs",
+    "100+ sold last month"
+   ],
+   "cons": [
+    "4.4 stars",
+    "Smaller review base"
+   ],
+   "specs": {
+    "drive": "3/8 in",
+    "torque": "50 ft-lb",
+    "speed": "160 rpm",
+    "weight": "2.6 lb",
+    "extras": "360° exhaust, composite body"
+   },
+   "features": {
+    "high_torque": false,
+    "variable": false,
+    "exhaust_360": true,
+    "light": true
+   },
+   "image": "https://m.media-amazon.com/images/I/41WqdX+3GFL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0BZ3NRD2C?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-ratchets.html#B0BZ3NRD2C"
+  },
+  {
+   "rank": 4,
    "asin": "B00004XOSY",
    "name": "Ingersoll Rand 109XPA 3/8\" Drive Air Ratchet Wrench",
    "brand": "Ingersoll Rand",
@@ -202,53 +243,12 @@
    "page_url": "https://toolboxtop10.com/air-ratchets.html#B00004XOSY"
   },
   {
-   "rank": 4,
-   "asin": "B0BZ3NRD2C",
-   "name": "AEROPRO TOOLS 3/8\" Professional Air Ratchet Wrench Set, 50 Ft-Lbs Torque (AP17411)",
-   "brand": "AEROPRO",
-   "model": "AP17411",
-   "price": 42.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 194,
-   "score": 83,
-   "award": "Best Budget",
-   "best_for": "A budget ratchet with a 360° exhaust.",
-   "bought_last_month": "200+/mo",
-   "verdict": "A budget set with a 360° adjustable exhaust, orbital trigger and a slim 2.6 lb composite body.",
-   "pros": [
-    "360° exhaust",
-    "2.6 lbs",
-    "100+ sold last month"
-   ],
-   "cons": [
-    "4.4 stars",
-    "Smaller review base"
-   ],
-   "specs": {
-    "drive": "3/8 in",
-    "torque": "50 ft-lb",
-    "speed": "160 rpm",
-    "weight": "2.6 lb",
-    "extras": "360° exhaust, composite body"
-   },
-   "features": {
-    "high_torque": false,
-    "variable": false,
-    "exhaust_360": true,
-    "light": true
-   },
-   "image": "https://m.media-amazon.com/images/I/41WqdX+3GFL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0BZ3NRD2C?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/air-ratchets.html#B0BZ3NRD2C"
-  },
-  {
    "rank": 5,
    "asin": "B002ZZPY2W",
    "name": "Ingersoll Rand 105-D2 1/4\" Drive Air Ratchet Wrench",
    "brand": "Ingersoll Rand",
    "model": "105-D2",
-   "price": 124.22,
+   "price": 124.2,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 408,
@@ -263,7 +263,7 @@
     "4.7 stars"
    ],
    "cons": [
-    "$124.22",
+    "$124.20",
     "25 ft-lb"
    ],
    "specs": {
@@ -374,7 +374,7 @@
    "price": 94.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 286,
+   "reviews_count": 287,
    "score": 80,
    "award": null,
    "best_for": "Dashboards, engine bays and other tight spots.",
@@ -456,14 +456,14 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1023,
+   "reviews_count": 1024,
    "score": 76,
    "award": null,
    "best_for": "Engine repair and general garage use.",
    "bought_last_month": "50+/mo",
    "verdict": "The most-reviewed air ratchet here: Ingersoll Rand's general-purpose 3/8-inch with a heat-treated head, 55 ft-lbs and 170 rpm.",
    "pros": [
-    "1,023 reviews at 4.6 stars",
+    "1,024 reviews at 4.6 stars",
     "Heat-treated head",
     "55 ft-lb, 170 rpm"
    ],
@@ -498,7 +498,7 @@
    "price": 31.47,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 433,
+   "reviews_count": 435,
    "flag": "Lowest rating; torque claim above Ingersoll Rand's",
    "verdict": "A $31 ratchet claiming more torque than the brand-name ones and rating worst. For the same money, the Dynamic Power has 919 reviews at 4.5 stars.",
    "reasons": [
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-29",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-23",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

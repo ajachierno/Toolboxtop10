@@ -224,7 +224,7 @@ Milwaukee M18 FUEL D-Handle Jig Saw, Bare Tool (2737-20)
 
 Price $144.00, 4.8 stars from 3349 Amazon reviews, score 84. 1K+/mo.
 
-Milwaukee's brushless M18 FUEL top-handle jigsaw, sold as a bare tool. It has nearly 3,000 reviews at 4.8 stars and sells about 400 a month on Amazon.
+Milwaukee's brushless M18 FUEL top-handle jigsaw, sold as a bare tool. It has more than 3,300 reviews at 4.8 stars and sells about 400 a month on Amazon.
 
 Best for: Milwaukee M18 owners who want a brushless top-handle jigsaw.
 

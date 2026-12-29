@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Pole Saws",
  "subtitle": "Battery-powered pole saws and 2-in-1 pole chainsaws for trimming high branches, ranked from live Amazon data.",
  "intro": "A cordless pole saw cuts branches high in a tree from the ground, no ladder needed. We ranked 10 best-sellers from Greenworks, EGO, DEWALT, CRAFTSMAN, WORX and budget brands on rating, review volume and features (12 ft or more reach, a battery in the box, auto oiling and detaching for handheld use).",
- "data_captured": "2026-12-23",
+ "data_captured": "2026-12-29",
  "audited": "2026-12-17",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-29",
-  "lead": "Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 5,550 Amazon reviews (prices checked Dec 29, 2026).",
+  "lead": "Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 6,076 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Supstable S5 Sky",
     "price": 119.99,
     "rating": 4.4,
-    "reviews_count": 5550,
+    "reviews_count": 6076,
     "reason": "A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.",
     "amazon_url": "https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "SEESII P6 Plus",
     "price": 89.99,
     "rating": 4.4,
-    "reviews_count": 6004,
+    "reviews_count": 6130,
     "reason": "A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.",
     "amazon_url": "https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "EGO PS1001",
     "price": 389.0,
     "rating": 4.5,
-    "reviews_count": 414,
+    "reviews_count": 416,
     "reason": "The premium pick: a telescoping carbon fiber shaft for up to 13 feet of reach, an LED that shows the cut line, and up to 100 cuts per charge.",
     "amazon_url": "https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,16 +87,16 @@
    "price": 119.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 5550,
+   "reviews_count": 6076,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Tall trees on a budget.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.",
    "pros": [
     "Up to 16 ft reach",
     "Two bars, two batteries",
-    "5,550 reviews"
+    "6,076 reviews"
    ],
    "cons": [
     "Unknown brand",
@@ -127,7 +127,7 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 6004,
+   "reviews_count": 6130,
    "score": 89,
    "award": "Best Budget",
    "best_for": "Budget buyers pruning branches within 10 feet of the ground.",
@@ -168,7 +168,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 18089,
+   "reviews_count": 18250,
    "score": 86,
    "award": null,
    "best_for": "Homeowners who want a pole saw and a handheld mini chainsaw in one kit for about $100.",
@@ -207,20 +207,20 @@
    "name": "DEWALT 20V MAX XR Brushless Cordless Pole Saw, 15 ft (DCPS620B)",
    "brand": "DEWALT",
    "model": "DCPS620B",
-   "price": 189.0,
+   "price": 178.44,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 8076,
+   "reviews_count": 8078,
    "score": 86,
    "award": null,
    "best_for": "DEWALT 20V MAX owners who need to reach branches past 12 ft.",
    "bought_last_month": "1K+/mo",
-   "verdict": "DEWALT's 20V MAX brushless pole saw with automatic oiling and a listed 15-foot reach, rated 4.6 stars on 8,076 reviews.",
+   "verdict": "DEWALT's 20V MAX brushless pole saw with automatic oiling and a listed 15-foot reach, rated 4.6 stars on 8,078 reviews.",
    "pros": [
     "15 ft reach (listed)",
     "Brushless motor",
     "Auto oiling",
-    "8,076 reviews"
+    "8,078 reviews"
    ],
    "cons": [
     "Sold by a third-party store when we checked",
@@ -252,16 +252,16 @@
    "price": 169.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4529,
+   "reviews_count": 4536,
    "score": 86,
    "award": null,
    "best_for": "WORX owners who want one saw for the ground and the trees.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A WORX chainsaw that clips onto a pole in minutes without tools, for up to 12 feet of reach, with automatic chain tensioning.",
    "pros": [
     "Chainsaw plus pole saw",
     "Auto chain tension",
-    "4,529 reviews"
+    "4,536 reviews"
    ],
    "cons": [
     "10 lb on the pole"
@@ -291,7 +291,7 @@
    "price": 179.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 3088,
+   "reviews_count": 3093,
    "score": 86,
    "award": null,
    "best_for": "Pruning lots of branches in one session.",
@@ -300,7 +300,7 @@
    "pros": [
     "Up to 325 cuts per charge",
     "14 ft reach",
-    "3,088 reviews"
+    "3,093 reviews"
    ],
    "cons": [
     "4.4 stars"
@@ -330,7 +330,7 @@
    "price": 389.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 414,
+   "reviews_count": 416,
    "score": 86,
    "award": "Money No Object",
    "best_for": "Homeowners with tall trees who want the best pole saw.",
@@ -369,7 +369,7 @@
    "price": 119.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4350,
+   "reviews_count": 4382,
    "score": 85,
    "award": null,
    "best_for": "Mid-height pruning and ground cleanup.",
@@ -378,7 +378,7 @@
    "pros": [
     "8 in bar",
     "Two batteries",
-    "4,350 reviews"
+    "4,382 reviews"
    ],
    "cons": [
     "10 ft pole"
@@ -408,14 +408,14 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2568,
+   "reviews_count": 2571,
    "score": 84,
    "award": null,
    "best_for": "Pruning branches just out of reach.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A popular 40V pole saw with an automatic oiler and a 3-piece aluminum shaft that extends to 9 feet, rated 4.5 stars.",
    "pros": [
-    "4.5 stars, 2,568 reviews",
+    "4.5 stars, 2,571 reviews",
     "Automatic oiler",
     "Battery included"
    ],
@@ -447,16 +447,16 @@
    "price": 159.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3436,
+   "reviews_count": 3441,
    "score": 83,
    "award": null,
    "best_for": "Yards with both tall hedges and trees.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "Two tools on one pole: an 8-inch pole saw and a 20-inch hedge trimmer head that pivots to 7 positions, for tall hedges and branches.",
    "pros": [
     "Pole saw plus pole hedge trimmer",
     "Automatic oiler",
-    "3,436 reviews"
+    "3,441 reviews"
    ],
    "cons": [
     "4.3 stars"
@@ -486,8 +486,8 @@
    "model": "WG311",
    "price": 79.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 188,
+   "rating": 4.2,
+   "reviews_count": 194,
    "flag": "Corded: needs an extension cord",
    "verdict": "A corded 8-amp pole saw that shows up in pole saw searches, but it has to stay plugged into an outdoor extension cord, unlike every battery saw on this page.",
    "reasons": [
@@ -524,6 +524,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-29",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-27",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG311 dropped from $119.99 to $79.99."

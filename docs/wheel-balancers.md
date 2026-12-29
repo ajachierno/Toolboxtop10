@@ -202,7 +202,7 @@ wonofa Portable Bubble Wheel Tire Balancer for Car and Truck Hubs, Heavy Duty Ri
 
 Price $78.50, 4.4 stars from 50 Amazon reviews, score 66.
 
-A steel-bodied bubble balancer with an aluminum head that takes hubs from 1-1/2 to 4 in. It costs about $10 less than the Hkysnoa and carries the same 4.4-star rating on fewer reviews.
+A steel-bodied bubble balancer with an aluminum head that takes hubs from 1-1/2 to 4 in. It costs about $1 less than the Hkysnoa and carries the same 4.4-star rating on fewer reviews.
 
 Best for: The cheapest way to balance car wheels at home on this list.
 

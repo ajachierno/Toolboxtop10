@@ -7,7 +7,7 @@
  "title": "The 10 Best Mini Chainsaws",
  "subtitle": "Cordless 6 and 8-inch mini chainsaws for pruning and small limbs, ranked from live Amazon data.",
  "intro": "A mini chainsaw is a light, one-handed battery saw for pruning and small branches, and one of Amazon's best-selling gift tools. We ranked 10 best-sellers from SEESII, Tietoc, Greenworks, CRAFTSMAN and others on rating, review volume and features (two batteries, auto oiling, a brushless motor and an 8-inch bar option).",
- "data_captured": "2026-12-23",
+ "data_captured": "2026-12-29",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-29",
-  "lead": "Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,350 Amazon reviews (prices checked Dec 29, 2026).",
+  "lead": "Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,382 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "SEESII M8 Max",
     "price": 49.98,
     "rating": 4.4,
-    "reviews_count": 4350,
+    "reviews_count": 4382,
     "reason": "SEESII's step-up mini saw: brushless, an auto oiler, both bar sizes and two batteries at 3.2 lb.",
     "amazon_url": "https://www.amazon.com/dp/B0G7DY678V?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,8 +48,8 @@
     "name": "Tietoc MNCS-118",
     "price": 29.99,
     "rating": 4.4,
-    "reviews_count": 23310,
-    "reason": "The most-reviewed mini saw here, with 23,310 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $29.99.",
+    "reviews_count": 22169,
+    "reason": "The most-reviewed mini saw here, with 22,169 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $29.99.",
     "amazon_url": "https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
@@ -58,7 +58,7 @@
     "name": "Greenworks CS24L210",
     "price": 94.99,
     "rating": 4.4,
-    "reviews_count": 736,
+    "reviews_count": 752,
     "reason": "A name-brand mini saw with a brushless motor, tool-free tensioning and a battery that fits Greenworks' 24V tools.",
     "amazon_url": "https://www.amazon.com/dp/B0BML4QZQJ?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,7 +87,7 @@
    "price": 49.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4350,
+   "reviews_count": 4382,
    "score": 95,
    "award": "Best Overall",
    "best_for": "The best all-round mini saw for the money.",
@@ -127,7 +127,7 @@
    "price": 75.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 18089,
+   "reviews_count": 18250,
    "score": 90,
    "award": null,
    "best_for": "Longer pruning sessions.",
@@ -167,11 +167,11 @@
    "price": 56.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 5550,
+   "reviews_count": 6076,
    "score": 90,
    "award": null,
    "best_for": "Users who want an 8-inch option on a budget.",
-   "bought_last_month": "5K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "A brushless mini saw with both 6 and 8-inch bars and two batteries, for thicker limbs than a 6-inch saw can handle.",
    "pros": [
     "6 and 8 in bars",
@@ -207,11 +207,11 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1019,
+   "reviews_count": 1036,
    "score": 90,
    "award": null,
    "best_for": "DEWALT 20V owners who want a low-cost pruning saw.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A bare brushless saw that runs on DEWALT 20V MAX batteries and ships with both 6- and 8-inch bars' worth of chains, automatic oiling and tool-free tensioning. It's a third-party tool, not a DEWALT.",
    "pros": [
     "Brushless, auto oil",
@@ -248,14 +248,14 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 23310,
+   "reviews_count": 22169,
    "score": 80,
    "award": "Best Budget",
    "best_for": "Light pruning on a budget.",
-   "bought_last_month": "20K+/mo",
-   "verdict": "The most-reviewed mini saw here, with 23,310 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $29.99.",
+   "bought_last_month": "10K+/mo",
+   "verdict": "The most-reviewed mini saw here, with 22,169 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $29.99.",
    "pros": [
-    "23,310 reviews",
+    "22,169 reviews",
     "Auto oiler",
     "Under $32"
    ],
@@ -288,7 +288,7 @@
    "price": 33.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 18089,
+   "reviews_count": 18250,
    "score": 80,
    "award": null,
    "best_for": "Pruning, firewood kindling and cleanup of small limbs.",
@@ -329,15 +329,15 @@
    "price": 74.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 4815,
+   "reviews_count": 4828,
    "score": 80,
    "award": null,
    "best_for": "Small pruning jobs with a spare battery.",
-   "bought_last_month": "200+/mo",
-   "verdict": "Saker's two-battery mini saw, rated 4.5 stars on 4,815 reviews.",
+   "bought_last_month": "100+/mo",
+   "verdict": "Saker's two-battery mini saw, rated 4.5 stars on 4,828 reviews.",
    "pros": [
     "Two batteries",
-    "4,815 reviews",
+    "4,828 reviews",
     "4.5 stars"
    ],
    "cons": [
@@ -369,11 +369,11 @@
    "price": 94.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 736,
+   "reviews_count": 752,
    "score": 80,
    "award": "Money No Object",
    "best_for": "Greenworks 24V owners and buyers who want a real warranty.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A name-brand mini saw with a brushless motor, tool-free tensioning and a battery that fits Greenworks' 24V tools.",
    "pros": [
     "Name brand",
@@ -409,15 +409,15 @@
    "model": "CMCCS320D1",
    "price": 88.97,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 365,
+   "rating": 4.6,
+   "reviews_count": 376,
    "score": 76,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners pruning shrubs and small trees.",
    "bought_last_month": "1K+/mo",
-   "verdict": "A compact CRAFTSMAN pruning saw rated for 4-inch cuts and up to 85 cuts per charge, rated 4.5 stars.",
+   "verdict": "A compact CRAFTSMAN pruning saw rated for 4-inch cuts and up to 85 cuts per charge, rated 4.6 stars.",
    "pros": [
-    "4.5 stars",
+    "4.6 stars",
     "Name brand",
     "Up to 85 cuts"
    ],
@@ -451,16 +451,16 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1708,
+   "reviews_count": 1714,
    "score": 75,
    "award": null,
    "best_for": "One-off pruning jobs.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "A cheap single-battery Saker mini saw with a spare chain and oil in the box.",
    "pros": [
     "Low price",
     "Spare chain included",
-    "1,708 reviews"
+    "1,714 reviews"
    ],
    "cons": [
     "One battery",
@@ -493,13 +493,13 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 133,
+   "reviews_count": 136,
    "flag": "1,000 W and 30 minutes from a 21V 2Ah battery",
    "verdict": "Its power and runtime claims can't both be true on the battery it ships with.",
    "reasons": [
     "A 21V 2,000 mAh battery holds about 42 watt-hours. Running a 1,000 W motor for the claimed 'up to 30 minutes of continuous operation' would take about 500 watt-hours, roughly 12 times what the battery holds.",
     "With the headline numbers inflated, nothing else in the listing can be compared to the SEESII and Tietoc saws, which have thousands of reviews.",
-    "It has 133 reviews; the Tietoc MNCS-133 costs the same, has an auto oiler and 19,340 reviews."
+    "It has 136 reviews; the Tietoc MNCS-136 costs the same, has an auto oiler and 19,340 reviews."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/81msv1BzCNL._AC_SL1500_.jpg",
@@ -530,6 +530,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-29",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-25",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Saker SK1806D-G rose from $59.99 to $74.99."
