@@ -7,8 +7,8 @@
  "title": "The 10 Best Utility Knives",
  "subtitle": "Retractable, folding and flip-open utility knives and box cutters, ranked from live Amazon data.",
  "intro": "A utility knife takes cheap replaceable blades for cutting boxes, carpet, drywall and rope. We ranked 10 best-sellers from WORKPRO, Klein, Milwaukee, STANLEY, REXBETI and others on rating, review volume and features (quick blade changes, blade storage, spare blades and a metal body). They're inexpensive enough that many people keep one in every drawer and toolbox.",
- "data_captured": "2026-12-23",
- "audited": "2026-12-09",
+ "data_captured": "2026-12-30",
+ "audited": "2026-12-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-30",
-  "lead": "Our top pick is the VOTREK UK003 at $9.99, rated 4.8 stars from 556 Amazon reviews (prices checked Dec 30, 2026).",
+  "lead": "Our top pick is the VOTREK UK003 at $9.99, rated 4.8 stars from 582 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "VOTREK UK003",
     "price": 9.99,
     "rating": 4.8,
-    "reviews_count": 556,
+    "reviews_count": 582,
     "reason": "A two-pack of metal retractable box cutters that store spare blades in the handle and swap blades without tools. It's #4 in Amazon's utility knife results.",
     "amazon_url": "https://www.amazon.com/dp/B0GJFSCQHZ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "CRAFTSMAN CMHT10352",
     "price": 7.98,
     "rating": 4.6,
-    "reviews_count": 109,
+    "reviews_count": 112,
     "reason": "An all-metal folding knife with a high-visibility handle, push-button blade change and one spare blade stored in the handle, for under $8.",
     "amazon_url": "https://www.amazon.com/dp/B0DTZT8VNB?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 556,
+   "reviews_count": 582,
    "score": 98,
    "award": "Best Overall",
    "best_for": "Two metal knives with on-board blade storage for under $10.",
@@ -112,6 +112,46 @@
   },
   {
    "rank": 2,
+   "asin": "B0DF3NRMZJ",
+   "name": "BOSCH H11-11100-1 Folding Utility Knife | Compact, Durable, 3 Blades",
+   "brand": "BOSCH",
+   "model": "H11-11100-1",
+   "price": 13.09,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 682,
+   "score": 97,
+   "award": null,
+   "best_for": "Pocket or belt carry when you want spares on hand and a fast blade swap.",
+   "bought_last_month": "1K+/mo",
+   "verdict": "A compact folding knife in an aluminum housing, with a one-button blade release and room for three spare blades in the handle. It sells more than 1,000 a month at $13.09.",
+   "pros": [
+    "One-button blade release",
+    "Three spare blades stored in the handle",
+    "Aluminum housing and belt clip"
+   ],
+   "cons": [
+    "Folding, not retractable",
+    "The listing gives no blade dimensions"
+   ],
+   "specs": {
+    "style": "Folding",
+    "count": "1",
+    "blades": "3",
+    "extras": "Blade storage in handle, belt clip"
+   },
+   "features": {
+    "quick_change": true,
+    "blade_storage": true,
+    "spare_blades": true,
+    "metal_body": true
+   },
+   "image": "https://m.media-amazon.com/images/I/41Lk+69pKnL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DF3NRMZJ?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/utility-knives.html#B0DF3NRMZJ"
+  },
+  {
+   "rank": 3,
    "asin": "B097SXK3FG",
    "name": "WORKPRO Premium Utility Knife, Retractable All-Metal Heavy Duty Box Cutter, Quick Change, with 10 Extra Blades",
    "brand": "WORKPRO",
@@ -119,14 +159,14 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 11920,
+   "reviews_count": 12030,
    "score": 93,
    "award": null,
    "best_for": "Anyone who needs one solid box cutter for packages, carpet and drywall.",
    "bought_last_month": "10K+/mo",
    "verdict": "The best-selling and among the best-rated knives here: an aluminum retractable knife with three blade positions, quick blade changes and 10 spare blades, for under $10.",
    "pros": [
-    "10,000+ sold last month; 11,920 reviews",
+    "10,000+ sold last month; 12,030 reviews",
     "All-metal body",
     "10 spare blades"
    ],
@@ -150,7 +190,7 @@
    "page_url": "https://toolboxtop10.com/utility-knives.html#B097SXK3FG"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "asin": "B0DLFFJ3XY",
    "name": "WORKPRO Premium Retractable Utility Knife, All-Metal Heavy Duty Box Cutter, Quick Change Blade, 3 Pack with 10 Extra Blades",
    "brand": "WORKPRO",
@@ -158,7 +198,7 @@
    "price": 22.61,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 11920,
+   "reviews_count": 12030,
    "score": 93,
    "award": null,
    "best_for": "Stocking a shop, truck and kitchen drawer in one buy.",
@@ -168,7 +208,7 @@
     "Three knives plus 10 spare blades",
     "Quick-release blade change",
     "Aluminum body, 3.2 oz",
-    "4.8 stars on 11,920 reviews"
+    "4.8 stars on 12,030 reviews"
    ],
    "cons": [
     "$22.61 for the set",
@@ -192,7 +232,7 @@
    "page_url": "https://toolboxtop10.com/utility-knives.html#B0DLFFJ3XY"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "asin": "B081GGRYQ3",
    "name": "REXBETI Box Cutter 2-Pack, Utility Knife with Blade Storage, 18 Blades",
    "brand": "REXBETI",
@@ -200,7 +240,7 @@
    "price": 13.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 7781,
+   "reviews_count": 7798,
    "score": 91,
    "award": null,
    "best_for": "Anyone who wants two styles and enough blades for a year.",
@@ -209,7 +249,7 @@
    "pros": [
     "2 knives, 18 blades",
     "Blade storage",
-    "7,781 reviews"
+    "7,798 reviews"
    ],
    "cons": [
     "4.6 stars"
@@ -231,7 +271,7 @@
    "page_url": "https://toolboxtop10.com/utility-knives.html#B081GGRYQ3"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "asin": "B0F1C1LFD9",
    "name": "Klein Tools 44306 FLICKBLADE 2-in-1 Folding Utility Knife and Scraper with Built-In Blade Storage",
    "brand": "Klein Tools",
@@ -239,7 +279,7 @@
    "price": 20.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 947,
+   "reviews_count": 976,
    "score": 91,
    "award": null,
    "best_for": "Electricians and remodelers who want a knife and scraper in one.",
@@ -270,7 +310,7 @@
    "page_url": "https://toolboxtop10.com/utility-knives.html#B0F1C1LFD9"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "asin": "B0DTZT8VNB",
    "name": "CRAFTSMAN High-Visibility Folding Utility Knife with 1 Blade (CMHT10352)",
    "brand": "CRAFTSMAN",
@@ -278,7 +318,7 @@
    "price": 7.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 109,
+   "reviews_count": 112,
    "score": 89,
    "award": "Best Budget",
    "best_for": "Pocket carry on a jobsite where a bright handle is easier to find.",
@@ -292,7 +332,7 @@
    ],
    "cons": [
     "Only one spare blade",
-    "109 reviews so far"
+    "112 reviews so far"
    ],
    "specs": {
     "style": "Folding, one-handed flick open",
@@ -311,7 +351,7 @@
    "page_url": "https://toolboxtop10.com/utility-knives.html#B0DTZT8VNB"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "asin": "B00002X204",
    "name": "STANLEY Classic 99 Retractable Utility Knife, 6 in Box Cutter (10-099)",
    "brand": "STANLEY",
@@ -319,7 +359,7 @@
    "price": 5.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 4063,
+   "reviews_count": 4072,
    "score": 88,
    "award": null,
    "best_for": "A plain, durable knife for the truck or the junk drawer.",
@@ -353,7 +393,7 @@
    "page_url": "https://toolboxtop10.com/utility-knives.html#B00002X204"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "asin": "B00D0YR9A2",
    "name": "Milwaukee Fastback Folding Utility Knife with Blade Storage (48-22-1502)",
    "brand": "Milwaukee",
@@ -361,11 +401,11 @@
    "price": 21.04,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2019,
+   "reviews_count": 2030,
    "score": 88,
    "award": null,
    "best_for": "Trades who want one-handed opening and extras built in.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "Milwaukee's Fastback flips open with one hand and adds a gut hook for cutting string and a 10-gauge wire stripper, plus storage for spare blades and tool-free blade changes.",
    "pros": [
     "One-handed flip open",
@@ -392,46 +432,6 @@
    "page_url": "https://toolboxtop10.com/utility-knives.html#B00D0YR9A2"
   },
   {
-   "rank": 9,
-   "asin": "B0F5ZGCR62",
-   "name": "DEWALT Retractable Utility Knife with Blade Storage DWHT10998",
-   "brand": "DEWALT",
-   "model": "DWHT10998",
-   "price": 9.55,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 264,
-   "score": 81,
-   "award": null,
-   "best_for": "Anyone who wants a name-brand box cutter with spare blades kept in the handle.",
-   "bought_last_month": "2K+/mo",
-   "verdict": "A basic DEWALT retractable knife with blade storage in the handle, selling 3,000+ a month at under $10. The listing gives little beyond that.",
-   "pros": [
-    "3,000+ sold last month",
-    "Blade storage in the handle",
-    "Under $10"
-   ],
-   "cons": [
-    "Thin listing: one line of description",
-    "Spare blades not listed as included"
-   ],
-   "specs": {
-    "style": "Retractable",
-    "count": "1",
-    "blades": null,
-    "extras": "Onboard blade storage"
-   },
-   "features": {
-    "quick_change": false,
-    "blade_storage": true,
-    "spare_blades": false,
-    "metal_body": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61Q3jwb-huL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F5ZGCR62?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/utility-knives.html#B0F5ZGCR62"
-  },
-  {
    "rank": 10,
    "asin": "B09JYJLQXF",
    "name": "M MEEPO 4-Pack Folding Utility Knife Box Cutters with 10 Blades",
@@ -440,7 +440,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5221,
+   "reviews_count": 5260,
    "score": 80,
    "award": null,
    "best_for": "Households and warehouses that lose box cutters.",
@@ -481,7 +481,7 @@
    "price": 27.9,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1471,
+   "reviews_count": 1476,
    "flag": "Sold as a utility knife; bullets describe a pocket knife",
    "verdict": "The title says utility knife, but the listing describes a folding pocket knife with a fixed tanto blade and screwdriver bits, not one that takes replaceable utility blades.",
    "reasons": [
@@ -518,6 +518,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "note": "Replaced the DEWALT DWHT10998, which Amazon no longer has in stock, with the BOSCH H11-11100-1 folding knife ($13.09). The other nine picks are still best-sellers and were re-checked."
+  },
   {
    "date": "2026-12-23",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

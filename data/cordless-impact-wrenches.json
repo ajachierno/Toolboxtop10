@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Impact Wrenches",
   "subtitle": "Battery-powered impact wrenches ranked from live Amazon data — for lug nuts, suspension bolts, and rusted hardware.",
   "intro": "These are the best-selling cordless impact wrenches on Amazon right now, scored on rating, review volume, and a few features that matter on this tool: a complete kit, a hog ring anvil for quick socket changes, and selectable speed modes. The list splits into two camps: DEWALT and Milwaukee tools with up to 1,400 ft-lbs of breakaway torque, and $60-110 kits that include batteries but lock you into their own battery. Torque figures on the budget listings are the maker's own claims, not independent tests.",
-  "data_captured": "2026-12-27",
-  "audited": "2026-12-13",
+  "data_captured": "2026-12-30",
+  "audited": "2026-12-30",
   "changelog": [
+    {"date": "2026-12-30", "note": "All 10 picks kept. Prices and ratings re-checked."},
     {"date": "2026-12-27", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-26", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Robustrue RT800B rose from $66.48 to $89.99."},
     {"date": "2026-12-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Seesii WH9 Pro dropped from $99.99 to $79.99."},
@@ -104,14 +105,14 @@
       "price_checked": "2026-12-30",
       "price": 69.99,
       "rating": 4.5,
-      "reviews_count": 925,
+      "reviews_count": 937,
       "bought": "1K+/mo",
       "specs": {"voltage": "21V", "drive": "1/2 in", "torque": "738 ft-lbs (1,000 N·m) claimed", "battery": "2 x 4.0Ah + charger + 6 sockets + case", "modes": "3 speeds + reverse auto-stop"},
       "features": {"kit": true, "hog_ring": false, "multi_mode": true},
       "verdict": "A brushless 1/2-inch kit with two 4.0Ah batteries, a charger, six metric sockets and a case, rated by the seller at 738 ft-lbs. It has three speeds, a variable trigger, an LED and a reverse auto-stop that halts the anvil once a nut is loose.",
       "best_for": "Lug nuts and mower or trailer work at home, with batteries and sockets in the box for about $60.",
       "skip_if": "You already own a battery platform; it only takes its own 21V packs.",
-      "pros": ["Two 4.0Ah batteries, charger, 6 sockets and a case for $69.99", "3 speeds plus reverse auto-stop", "4.5 stars on 925 reviews, 600+ bought last month"],
+      "pros": ["Two 4.0Ah batteries, charger, 6 sockets and a case for $69.99", "3 speeds plus reverse auto-stop", "4.5 stars on 937 reviews, 600+ bought last month"],
       "cons": ["Proprietary 21V battery", "The listing gives the weight as 10.36 lb", "The 738 ft-lb figure is the seller's claim"]
     },
     {
@@ -122,9 +123,9 @@
       "image": "https://m.media-amazon.com/images/I/81rSIJtrJRL._AC_SX425_.jpg",
       "price_checked": "2026-12-30",
       "price": 253.98,
-      "rating": 4.7,
-      "reviews_count": 2884,
-      "bought": "4K+/mo",
+      "rating": 4.8,
+      "reviews_count": 2903,
+      "bought": "3K+/mo",
       "specs": {
         "voltage": "20V MAX",
         "drive": "1/2 in, hog ring",
@@ -144,7 +145,7 @@
         "1,400 ft-lbs breakaway, 1,030 ft-lbs fastening",
         "Precision Wrench mode helps prevent overtightening and fastener run-off",
         "4 speed modes, LED light, 3-year limited warranty",
-        "2,700+ reviews at 4.7 stars"
+        "2,700+ reviews at 4.8 stars"
       ],
       "cons": [
         "$253.98 is about three times the price of the value kits",
@@ -160,7 +161,7 @@
       "price_checked": "2026-12-30",
       "price": 239.95,
       "rating": 4.7,
-      "reviews_count": 2782,
+      "reviews_count": 2793,
       "bought": "1K+/mo",
       "specs": {
         "voltage": "20V MAX",
@@ -197,7 +198,7 @@
       "price_checked": "2026-12-30",
       "price": 149.99,
       "rating": 4.7,
-      "reviews_count": 1107,
+      "reviews_count": 1116,
       "bought": "1K+/mo",
       "specs": {
         "voltage": "20V MAX",
@@ -234,7 +235,7 @@
       "price_checked": "2026-12-30",
       "price": 269.98,
       "rating": 4.7,
-      "reviews_count": 2031,
+      "reviews_count": 2040,
       "bought": "2K+/mo",
       "specs": {
         "voltage": "18V",
@@ -269,9 +270,9 @@
       "model": "2854-20",
       "image": "https://m.media-amazon.com/images/I/51PCnOV51vL._AC_SX425_.jpg",
       "price_checked": "2026-12-30",
-      "price": 139.00,
+      "price": 148.49,
       "rating": 4.8,
-      "reviews_count": 2085,
+      "reviews_count": 2092,
       "bought": "3K+/mo",
       "specs": {
         "voltage": "18V",
@@ -309,7 +310,7 @@
       "price_checked": "2026-12-30",
       "price": 79.99,
       "rating": 4.5,
-      "reviews_count": 1938,
+      "reviews_count": 1948,
       "bought": "3K+/mo",
       "specs": {
         "voltage": "21V",
@@ -345,8 +346,8 @@
       "price_checked": "2026-12-30",
       "price": 89.99,
       "rating": 4.5,
-      "reviews_count": 1479,
-      "bought": "1K+/mo",
+      "reviews_count": 1483,
+      "bought": "900+/mo",
       "specs": {
         "voltage": "21V",
         "drive": "1/2 in",
@@ -378,7 +379,7 @@
       "brand": "MAGSEN", "model": "21V 1/2\" kit",
       "image": "https://m.media-amazon.com/images/I/81MTd2ZayWL._AC_SL1500_.jpg",
       "price_checked": "2026-12-30",
-      "price": 89.99, "rating": 4.6, "reviews_count": 1186, "bought": "900+/mo",
+      "price": 89.99, "rating": 4.6, "reviews_count": 1201, "bought": "700+/mo",
       "specs": { "voltage": "21V", "drive": "1/2 in", "torque": "900 ft-lbs (1,200 N·m) claimed", "battery": "2 x 4.0Ah + charger", "modes": "3 speeds + reverse auto-stop" },
       "features": { "kit": true, "hog_ring": false, "multi_mode": true },
       "verdict": "A complete car-tire kit: brushless 1/2-inch wrench, two 4Ah batteries, a fast charger, five metric impact sockets, an extension and a hard case. Over 1,000 sold last month. The 900 ft-lb figure is the seller's claim, not an independent test.",
@@ -393,7 +394,7 @@
       "brand": "JESIMAIK", "model": "Z1320",
       "image": "https://m.media-amazon.com/images/I/71AeBzoCVWL._AC_SL1500_.jpg",
       "price_checked": "2026-12-30",
-      "price": 84.99, "rating": 4.6, "reviews_count": 325, "bought": "700+/mo",
+      "price": 84.99, "rating": 4.6, "reviews_count": 330, "bought": "500+/mo",
       "specs": { "voltage": "21V", "drive": "1/2 in", "torque": "900 ft-lbs (1,200 N·m) breakaway", "battery": "2 x 4.0Ah", "modes": "4 impact modes + 3 auto-stop modes" },
       "features": { "kit": true, "hog_ring": false, "multi_mode": true },
       "verdict": "A 2.98 lb, 8.3-inch brushless wrench sold with two 4.0Ah batteries, four impact modes, three auto-stop modes, five sockets and a case for about $86.",

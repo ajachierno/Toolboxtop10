@@ -2,7 +2,7 @@
 
 Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.
 
-Data captured 2026-12-23 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/allen-keys.html  
 Data (JSON): https://toolboxtop10.com/allen-keys.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/allen-keys.csv
 
 ## Quick answer
 
-Our top pick is the Amazon Basics 26-Piece Ball-End at $10.88, rated 4.7 stars from 29,645 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the CRAFTSMAN CMHT26028 at $16.98, rated 4.8 stars from 1,017 Amazon reviews (prices checked Dec 30, 2026).
 
-- Best Overall: [Amazon Basics 26-Piece Ball-End](https://www.amazon.com/dp/B0776C2D6H?tag=toolboxtop10-20&linkCode=ll1), $10.88, 4.7 stars (29,645 reviews). The ball-end pick. Same value and huge review base as the 36-piece, but with long ball-end arms that let you turn a screw from up to 25 degrees off-axis — a real help when you can't get square to the fastener. The set to buy if you work on bikes or machinery.
-- Best Budget: [Amazon Basics 36-Piece](https://www.amazon.com/dp/B07V844YR8?tag=toolboxtop10-20&linkCode=ll1), $10.49, 4.7 stars (29,645 reviews). The best all-rounder, and it's ten bucks. Thirty-six keys in both SAE and metric, in long and short arm lengths, in two hinged cases with labeled slots. Chrome vanadium steel, 29,645 ratings — this is the set to keep in a drawer for everything from furniture to bikes.
-- Money No Object: [Klein Tools 70543](https://www.amazon.com/dp/B0CYQY5QLS?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.8 stars (377 reviews). The pro's pocket set. Three compact folding tools split SAE, metric, and Torx keys so the sizes you need are always to hand and never rattling loose in a drawer. Industrial heat-treated steel — the buy-it-once folding set.
+- Best Overall: [CRAFTSMAN CMHT26028](https://www.amazon.com/dp/B0CDYT8LVV?tag=toolboxtop10-20&linkCode=ll1), $16.98, 4.8 stars (1,017 reviews). The clever one. Twenty ball-end L-keys plus a universal adapter that snaps any of them into a T-handle for real torque on a stubborn bolt. You get the compactness of L-keys and the leverage of a T-handle in one set.
+- Best Budget: [Amazon Basics 26-Piece Ball-End](https://www.amazon.com/dp/B0776C2D6H?tag=toolboxtop10-20&linkCode=ll1), $10.88, 4.7 stars (29,742 reviews). The ball-end pick. Same value and huge review base as the 36-piece, but with long ball-end arms that let you turn a screw from up to 25 degrees off-axis — a real help when you can't get square to the fastener. The set to buy if you work on bikes or machinery.
+- Money No Object: [Klein Tools 70543](https://www.amazon.com/dp/B0CYQY5QLS?tag=toolboxtop10-20&linkCode=ll1), $29.98, 4.8 stars (386 reviews). The pro's pocket set. Three compact folding tools split SAE, metric, and Torx keys so the sizes you need are always to hand and never rattling loose in a drawer. Industrial heat-treated steel — the buy-it-once folding set.
 - Skip: toolant 20-Piece Impact Bits. Not what you want if you're shopping for hand Allen keys. This is a set of 2-inch hex bits for a power drill or impact driver — well-made, but useless in your hand.
 
 We pulled the best-selling Allen key (hex key) sets on Amazon — long-arm L-keys, folding jackknife sets, and T-handles — then scored each on a single 100-point scale built from its star rating, review volume, value, and the features that matter: ball ends for angled reach, both SAE and metric sizes, included Torx keys, and a storage case that keeps the set together. Hex drill bits made for a power driver are a different tool and aren't ranked here.
@@ -23,52 +23,24 @@ We pulled the best-selling Allen key (hex key) sets on Amazon — long-arm L-key
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Amazon Basics 26-Piece Ball-End](https://www.amazon.com/dp/B0776C2D6H?tag=toolboxtop10-20&linkCode=ll1) | $10.88 | 4.7 | 29645 | 93 | Best Overall |
-| 2 | [CRAFTSMAN CMHT26028](https://www.amazon.com/dp/B0CDYT8LVV?tag=toolboxtop10-20&linkCode=ll1) | $16.98 | 4.7 | 936 | 93 |  |
-| 3 | [Klein Tools 70543](https://www.amazon.com/dp/B0CYQY5QLS?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.8 | 377 | 92 | Money No Object |
-| 4 | [ELEAD 41-Piece Hex & Torx](https://www.amazon.com/dp/B0DJNF75BX?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.5 | 855 | 90 |  |
-| 5 | [Amazon Basics 36-Piece](https://www.amazon.com/dp/B07V844YR8?tag=toolboxtop10-20&linkCode=ll1) | $10.49 | 4.7 | 29645 | 87 | Best Budget |
-| 6 | [EFFICERE 30-Piece](https://www.amazon.com/dp/B08GKHLJWR?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.7 | 5811 | 87 |  |
-| 7 | [toolant 14-Piece Folding](https://www.amazon.com/dp/B0DLNNJ6MC?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 1042 | 87 |  |
-| 8 | [MULWARK 17-Piece Folding](https://www.amazon.com/dp/B086XC2BYV?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.6 | 5227 | 86 |  |
-| 9 | [ELEAD 31-Piece](https://www.amazon.com/dp/B0BVHK7GTF?tag=toolboxtop10-20&linkCode=ll1) | $15.99 | 4.5 | 3856 | 86 |  |
-| 10 | [Klein Tools 70550](https://www.amazon.com/dp/B07SR11TC4?tag=toolboxtop10-20&linkCode=ll1) | $19.97 | 4.8 | 7206 | 83 |  |
+| 1 | [CRAFTSMAN CMHT26028](https://www.amazon.com/dp/B0CDYT8LVV?tag=toolboxtop10-20&linkCode=ll1) | $16.98 | 4.8 | 1017 | 94 | Best Overall |
+| 2 | [Amazon Basics 26-Piece Ball-End](https://www.amazon.com/dp/B0776C2D6H?tag=toolboxtop10-20&linkCode=ll1) | $10.88 | 4.7 | 29742 | 93 | Best Budget |
+| 3 | [Klein Tools 70543](https://www.amazon.com/dp/B0CYQY5QLS?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.8 | 386 | 92 | Money No Object |
+| 4 | [Bondhus 20199](https://www.amazon.com/dp/B00012Y38W?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.9 | 4915 | 90 |  |
+| 5 | [ELEAD 41-Piece Hex & Torx](https://www.amazon.com/dp/B0DJNF75BX?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.5 | 871 | 90 |  |
+| 6 | [Amazon Basics 36-Piece](https://www.amazon.com/dp/B07V844YR8?tag=toolboxtop10-20&linkCode=ll1) | $10.49 | 4.7 | 29742 | 87 |  |
+| 7 | [EFFICERE 30-Piece](https://www.amazon.com/dp/B08GKHLJWR?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.7 | 5818 | 87 |  |
+| 8 | [MULWARK 17-Piece Folding](https://www.amazon.com/dp/B086XC2BYV?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.7 | 5238 | 87 |  |
+| 9 | [toolant 14-Piece Folding](https://www.amazon.com/dp/B0DLNNJ6MC?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 1055 | 87 |  |
+| 10 | [ELEAD 31-Piece](https://www.amazon.com/dp/B0BVHK7GTF?tag=toolboxtop10-20&linkCode=ll1) | $15.99 | 4.5 | 3891 | 86 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
-### 1. Amazon Basics 26-Piece Ball-End (Best Overall)
-
-Amazon Basics 26-Piece Long-Arm Ball-End Hex Key Set, SAE & Metric
-
-Price $10.88, 4.7 stars from 29645 Amazon reviews, score 93. 2K+/mo.
-
-The ball-end pick. Same value and huge review base as the 36-piece, but with long ball-end arms that let you turn a screw from up to 25 degrees off-axis — a real help when you can't get square to the fastener. The set to buy if you work on bikes or machinery.
-
-Best for: Reaching fasteners you can't get square to.
-
-Pros:
-
-- Ball ends drive fasteners at an angle
-- Long arms for reach and leverage
-- Both SAE and metric with a storage case
-- 29,000-plus ratings
-
-Cons:
-
-- Ball ends give slightly less torque than a flat end
-- No Torx keys
-- House-brand steel
-
-Specs: pieces: 26; style: Ball-end L-key (long arm); units: SAE & Metric; material: Chrome vanadium steel
-
-Buy on Amazon: https://www.amazon.com/dp/B0776C2D6H?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/allen-keys.html#B0776C2D6H
-
-### 2. CRAFTSMAN CMHT26028
+### 1. CRAFTSMAN CMHT26028 (Best Overall)
 
 CRAFTSMAN Universal L-to-T Allen Wrench Hex Key Set, 20-Piece (CMHT26028)
 
-Price $16.98, 4.7 stars from 936 Amazon reviews, score 93. 800+/mo.
+Price $16.98, 4.8 stars from 1017 Amazon reviews, score 94. 800+/mo.
 
 The clever one. Twenty ball-end L-keys plus a universal adapter that snaps any of them into a T-handle for real torque on a stubborn bolt. You get the compactness of L-keys and the leverage of a T-handle in one set.
 
@@ -92,11 +64,39 @@ Specs: pieces: 20 + T-adapter; style: L-to-T convertible (ball-end); units: SAE 
 Buy on Amazon: https://www.amazon.com/dp/B0CDYT8LVV?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/allen-keys.html#B0CDYT8LVV
 
+### 2. Amazon Basics 26-Piece Ball-End (Best Budget)
+
+Amazon Basics 26-Piece Long-Arm Ball-End Hex Key Set, SAE & Metric
+
+Price $10.88, 4.7 stars from 29742 Amazon reviews, score 93. 3K+/mo.
+
+The ball-end pick. Same value and huge review base as the 36-piece, but with long ball-end arms that let you turn a screw from up to 25 degrees off-axis — a real help when you can't get square to the fastener. The set to buy if you work on bikes or machinery.
+
+Best for: Reaching fasteners you can't get square to.
+
+Pros:
+
+- Ball ends drive fasteners at an angle
+- Long arms for reach and leverage
+- Both SAE and metric with a storage case
+- 29,000-plus ratings
+
+Cons:
+
+- Ball ends give slightly less torque than a flat end
+- No Torx keys
+- House-brand steel
+
+Specs: pieces: 26; style: Ball-end L-key (long arm); units: SAE & Metric; material: Chrome vanadium steel
+
+Buy on Amazon: https://www.amazon.com/dp/B0776C2D6H?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/allen-keys.html#B0776C2D6H
+
 ### 3. Klein Tools 70543 (Money No Object)
 
 Klein Tools 70543 3-Piece Compact Folding Hex Key Set (Metric, SAE, Torx)
 
-Price $29.98, 4.8 stars from 377 Amazon reviews, score 92. 1K+/mo.
+Price $29.98, 4.8 stars from 386 Amazon reviews, score 92. 1K+/mo.
 
 The pro's pocket set. Three compact folding tools split SAE, metric, and Torx keys so the sizes you need are always to hand and never rattling loose in a drawer. Industrial heat-treated steel — the buy-it-once folding set.
 
@@ -120,11 +120,38 @@ Specs: pieces: 25 keys (3 folders); style: Folding (3-pack); units: SAE, Metric 
 Buy on Amazon: https://www.amazon.com/dp/B0CYQY5QLS?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/allen-keys.html#B0CYQY5QLS
 
-### 4. ELEAD 41-Piece Hex & Torx
+### 4. Bondhus 20199
+
+Bondhus 20199 Balldriver L-Wrench Double Pack, 10999 1.5-10mm & 10937 0.050-3/8 in
+
+Price $18.99, 4.9 stars from 4915 Amazon reviews, score 90. 1K+/mo.
+
+Two Bondhus ball-end L-key sets in one pack: 13 SAE keys from 0.050 to 3/8 in and 9 metric keys from 1.5 to 10 mm. The ball ends turn screws at up to 25 degrees off-axis, and Bondhus backs them with a full lifetime warranty.
+
+Best for: A first full hex set in both SAE and metric at under $20.
+
+Pros:
+
+- SAE and metric in one pack
+- Ball ends work up to 25 degrees off-axis
+- Full lifetime warranty
+- Rated 4.9 by about 4,900 buyers
+
+Cons:
+
+- No Torx sizes
+- Loose L-keys, no folding body
+
+Specs: pieces: 22 (13 SAE + 9 metric); style: L-key, ball end; units: SAE + metric
+
+Buy on Amazon: https://www.amazon.com/dp/B00012Y38W?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/allen-keys.html#B00012Y38W
+
+### 5. ELEAD 41-Piece Hex & Torx
 
 ELEAD 41-Piece Hex and Torx Key Set with Torque Handle, SAE, Metric & Torx
 
-Price $25.99, 4.5 stars from 855 Amazon reviews, score 90. 4K+/mo.
+Price $25.99, 4.5 stars from 871 Amazon reviews, score 90. 3K+/mo.
 
 The most complete L-key set on the list. SAE keys from 0.028 to 3/8 inch, metric from 0.7 to 10 mm, and Torx from T9 to T50, all in one labeled case with a torque handle for stuck fasteners. Buy it if you keep running into star-head screws your hex set can't turn.
 
@@ -148,13 +175,13 @@ Specs: pieces: 41; style: L-key + torque handle; units: SAE, Metric & Torx; mate
 Buy on Amazon: https://www.amazon.com/dp/B0DJNF75BX?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/allen-keys.html#B0DJNF75BX
 
-### 5. Amazon Basics 36-Piece (Best Budget)
+### 6. Amazon Basics 36-Piece
 
 Amazon Basics 36-Piece Allen Wrench / Hex Key Set, SAE & Metric
 
-Price $10.49, 4.7 stars from 29645 Amazon reviews, score 87. 7K+/mo.
+Price $10.49, 4.7 stars from 29742 Amazon reviews, score 87. 8K+/mo.
 
-The best all-rounder, and it's ten bucks. Thirty-six keys in both SAE and metric, in long and short arm lengths, in two hinged cases with labeled slots. Chrome vanadium steel, 29,645 ratings — this is the set to keep in a drawer for everything from furniture to bikes.
+The best all-rounder, and it's ten bucks. Thirty-six keys in both SAE and metric, in long and short arm lengths, in two hinged cases with labeled slots. Chrome vanadium steel, 29,742 ratings — this is the set to keep in a drawer for everything from furniture to bikes.
 
 Best for: Most people: SAE and metric keys in labeled cases for about $10.
 
@@ -176,11 +203,11 @@ Specs: pieces: 36; style: L-key (long & short arm); units: SAE & Metric; materia
 Buy on Amazon: https://www.amazon.com/dp/B07V844YR8?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/allen-keys.html#B07V844YR8
 
-### 6. EFFICERE 30-Piece
+### 7. EFFICERE 30-Piece
 
 EFFICERE 30-Piece Hex Key Allen Wrench Set, SAE & Metric
 
-Price $12.99, 4.7 stars from 5811 Amazon reviews, score 87. 900+/mo.
+Price $12.99, 4.7 stars from 5818 Amazon reviews, score 87. 900+/mo.
 
 The best cheap set. Thirty chrome-vanadium keys in both SAE and metric with precise, chamfered tips and an organized case, for thirteen dollars. Chamfered tips slide into the socket easily and the value is hard to beat.
 
@@ -204,39 +231,11 @@ Specs: pieces: 30; style: L-key (long arm); units: SAE & Metric; material: Chrom
 Buy on Amazon: https://www.amazon.com/dp/B08GKHLJWR?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/allen-keys.html#B08GKHLJWR
 
-### 7. toolant 14-Piece Folding
-
-Kraftek by toolant 14-Piece Folding Allen Wrench Set, Metric & SAE
-
-Price $9.99, 4.7 stars from 1042 Amazon reviews, score 87. 5K+/mo.
-
-The cheapest folder worth carrying. A compact CRV folding set with the common metric and SAE sizes for under ten dollars — small enough for a bike bag or a junk drawer, and a fast seller for exactly that reason.
-
-Best for: A pocketable folder with common sizes for about $10.
-
-Pros:
-
-- Cheap and genuinely pocketable
-- Both metric and SAE in one tool
-- CRV steel keys
-- Popular for bike and EDC use
-
-Cons:
-
-- Only the common sizes
-- No ball ends or Torx
-- Fewer reviews than the big sellers
-
-Specs: pieces: 14; style: Folding (compact EDC); units: SAE & Metric; material: CRV steel
-
-Buy on Amazon: https://www.amazon.com/dp/B0DLNNJ6MC?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/allen-keys.html#B0DLNNJ6MC
-
 ### 8. MULWARK 17-Piece Folding
 
 MULWARK 17-Piece Folding Allen Wrench Set (2-Pack), Metric & SAE
 
-Price $16.99, 4.6 stars from 5227 Amazon reviews, score 86. 3K+/mo.
+Price $16.99, 4.7 stars from 5238 Amazon reviews, score 87. 3K+/mo.
 
 The grab-and-go folder. Two folding tools split the metric and SAE keys so each one is compact enough to toss in a bag or a bike pack. Keys stay captive and give you leverage the way a pocketknife handle does.
 
@@ -260,11 +259,39 @@ Specs: pieces: 17 (2-pack); style: Folding; units: SAE & Metric; material: CRV s
 Buy on Amazon: https://www.amazon.com/dp/B086XC2BYV?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/allen-keys.html#B086XC2BYV
 
-### 9. ELEAD 31-Piece
+### 9. toolant 14-Piece Folding
+
+Kraftek by toolant 14-Piece Folding Allen Wrench Set, Metric & SAE
+
+Price $9.99, 4.7 stars from 1055 Amazon reviews, score 87. 5K+/mo.
+
+The cheapest folder worth carrying. A compact CRV folding set with the common metric and SAE sizes for under ten dollars — small enough for a bike bag or a junk drawer, and a fast seller for exactly that reason.
+
+Best for: A pocketable folder with common sizes for about $10.
+
+Pros:
+
+- Cheap and genuinely pocketable
+- Both metric and SAE in one tool
+- CRV steel keys
+- Popular for bike and EDC use
+
+Cons:
+
+- Only the common sizes
+- No ball ends or Torx
+- Fewer reviews than the big sellers
+
+Specs: pieces: 14; style: Folding (compact EDC); units: SAE & Metric; material: CRV steel
+
+Buy on Amazon: https://www.amazon.com/dp/B0DLNNJ6MC?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/allen-keys.html#B0DLNNJ6MC
+
+### 10. ELEAD 31-Piece
 
 ELEAD 31-Piece Hex Key Set with Torque Handle, SAE & Metric
 
-Price $15.99, 4.5 stars from 3856 Amazon reviews, score 86. 7K+/mo.
+Price $15.99, 4.5 stars from 3891 Amazon reviews, score 86. 7K+/mo.
 
 The high-leverage value set. Fifteen long-reach and fifteen short high-leverage keys in both units, plus a torque handle that clips on for extra force on seized fasteners. A lot of set, and a top monthly seller, for fourteen dollars.
 
@@ -287,34 +314,6 @@ Specs: pieces: 31; style: L-key + torque handle; units: SAE & Metric; material: 
 
 Buy on Amazon: https://www.amazon.com/dp/B0BVHK7GTF?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/allen-keys.html#B0BVHK7GTF
-
-### 10. Klein Tools 70550
-
-Klein Tools 70550 Folding Hex Key Set, 11 SAE Sizes
-
-Price $19.97, 4.8 stars from 7206 Amazon reviews, score 83. 1K+/mo.
-
-The SAE folding workhorse. Eleven extended-reach blades that open independently up to 270 degrees for high leverage, with square-cut ends that seat full-depth so they won't strip a socket. If your fasteners are all SAE, this is the folder to get.
-
-Best for: Work where every fastener is SAE.
-
-Pros:
-
-- Extended-reach blades open to 270° for leverage
-- Square-cut ends resist slipping and stripping
-- Keys stay captive in the folding body
-- Klein build quality, 7,000-plus ratings
-
-Cons:
-
-- SAE only — no metric sizes
-- No ball ends or Torx
-- Folding body is bulkier than loose keys
-
-Specs: pieces: 11 (SAE); style: Folding; units: SAE; material: Heat-treated alloy steel
-
-Buy on Amazon: https://www.amazon.com/dp/B07SR11TC4?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/allen-keys.html#B07SR11TC4
 
 ## Listing to avoid
 
@@ -357,6 +356,7 @@ No. Hex or 'impact' bits are short 1/4-inch-shank bits made to go in a power dri
 
 ## What changed
 
+- 2026-12-30: Replaced the Klein Tools 70550 folding SAE set, which has dropped out of the best-sellers, with the Bondhus 20199 SAE and metric ball-end double pack ($18.99). The other picks were re-checked.
 - 2026-12-23: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the ELEAD 41-Piece Hex & Torx rose from $22.98 to $25.99.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.

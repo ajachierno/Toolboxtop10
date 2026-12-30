@@ -3,9 +3,10 @@
   "title": "The 10 Best Allen Key (Hex Key) Sets",
   "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
   "intro": "We pulled the best-selling Allen key (hex key) sets on Amazon — long-arm L-keys, folding jackknife sets, and T-handles — then scored each on a single 100-point scale built from its star rating, review volume, value, and the features that matter: ball ends for angled reach, both SAE and metric sizes, included Torx keys, and a storage case that keeps the set together. Hex drill bits made for a power driver are a different tool and aren't ranked here.",
-  "data_captured": "2026-12-23",
-  "audited": "2026-10-13",
+  "data_captured": "2026-12-30",
+  "audited": "2026-12-30",
   "changelog": [
+    {"date": "2026-12-30", "note": "Replaced the Klein Tools 70550 folding SAE set, which has dropped out of the best-sellers, with the Bondhus 20199 SAE and metric ball-end double pack ($18.99). The other picks were re-checked."},
     {"date": "2026-12-23", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-21", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the ELEAD 41-Piece Hex & Torx rose from $22.98 to $25.99."},
     {"date": "2026-12-17", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -65,8 +66,8 @@
       "price_checked": "2026-12-30",
       "price": 10.49,
       "rating": 4.7,
-      "reviews_count": 29645,
-      "bought": "7K+/mo",
+      "reviews_count": 29742,
+      "bought": "8K+/mo",
       "specs": {
         "pieces": "36",
         "style": "L-key (long & short arm)",
@@ -79,7 +80,7 @@
         "case": true,
         "torx": false
       },
-      "verdict": "The best all-rounder, and it's ten bucks. Thirty-six keys in both SAE and metric, in long and short arm lengths, in two hinged cases with labeled slots. Chrome vanadium steel, 29,645 ratings — this is the set to keep in a drawer for everything from furniture to bikes.",
+      "verdict": "The best all-rounder, and it's ten bucks. Thirty-six keys in both SAE and metric, in long and short arm lengths, in two hinged cases with labeled slots. Chrome vanadium steel, 29,742 ratings — this is the set to keep in a drawer for everything from furniture to bikes.",
       "best_for": "Most people: SAE and metric keys in labeled cases for about $10.",
       "skip_if": "You need to turn screws at an angle; there are no ball ends.",
       "pros": [
@@ -103,8 +104,8 @@
       "price_checked": "2026-12-30",
       "price": 10.88,
       "rating": 4.7,
-      "reviews_count": 29645,
-      "bought": "2K+/mo",
+      "reviews_count": 29742,
+      "bought": "3K+/mo",
       "specs": {
         "pieces": "26",
         "style": "Ball-end L-key (long arm)",
@@ -142,7 +143,7 @@
       "price_checked": "2026-12-30",
       "price": 29.98,
       "rating": 4.8,
-      "reviews_count": 377,
+      "reviews_count": 386,
       "bought": "1K+/mo",
       "specs": {
         "pieces": "25 keys (3 folders)",
@@ -172,41 +173,39 @@
       ]
     },
     {
-      "asin": "B07SR11TC4",
-      "name": "Klein Tools 70550 Folding Hex Key Set, 11 SAE Sizes",
-      "brand": "Klein Tools",
-      "model": "70550",
-      "image": "https://m.media-amazon.com/images/I/71rnhaKOoHL._AC_SX522_.jpg",
-      "price_checked": "2026-12-30",
-      "price": 19.97,
-      "rating": 4.8,
-      "reviews_count": 7206,
+      "asin": "B00012Y38W",
+      "name": "Bondhus 20199 Balldriver L-Wrench Double Pack, 10999 1.5-10mm & 10937 0.050-3/8 in",
+      "brand": "Bondhus",
+      "model": "20199",
+      "image": "https://m.media-amazon.com/images/I/61YrrSn-cVL._AC_SL1500_.jpg",
+      "price": 18.99,
+      "rating": 4.9,
+      "reviews_count": 4915,
       "bought": "1K+/mo",
       "specs": {
-        "pieces": "11 (SAE)",
-        "style": "Folding",
-        "units": "SAE",
-        "material": "Heat-treated alloy steel"
+        "pieces": "22 (13 SAE + 9 metric)",
+        "style": "L-key, ball end",
+        "units": "SAE + metric",
+        "material": null
       },
       "features": {
-        "ball_end": false,
-        "both_units": false,
-        "case": true,
+        "ball_end": true,
+        "both_units": true,
+        "case": false,
         "torx": false
       },
-      "verdict": "The SAE folding workhorse. Eleven extended-reach blades that open independently up to 270 degrees for high leverage, with square-cut ends that seat full-depth so they won't strip a socket. If your fasteners are all SAE, this is the folder to get.",
-      "best_for": "Work where every fastener is SAE.",
-      "skip_if": "You need metric sizes.",
+      "verdict": "Two Bondhus ball-end L-key sets in one pack: 13 SAE keys from 0.050 to 3/8 in and 9 metric keys from 1.5 to 10 mm. The ball ends turn screws at up to 25 degrees off-axis, and Bondhus backs them with a full lifetime warranty.",
+      "best_for": "A first full hex set in both SAE and metric at under $20.",
+      "skip_if": "You need Torx bits or a folding holder.",
       "pros": [
-        "Extended-reach blades open to 270° for leverage",
-        "Square-cut ends resist slipping and stripping",
-        "Keys stay captive in the folding body",
-        "Klein build quality, 7,000-plus ratings"
+        "SAE and metric in one pack",
+        "Ball ends work up to 25 degrees off-axis",
+        "Full lifetime warranty",
+        "Rated 4.9 by about 4,900 buyers"
       ],
       "cons": [
-        "SAE only — no metric sizes",
-        "No ball ends or Torx",
-        "Folding body is bulkier than loose keys"
+        "No Torx sizes",
+        "Loose L-keys, no folding body"
       ]
     },
     {
@@ -217,8 +216,8 @@
       "image": "https://m.media-amazon.com/images/I/71T5-37sELL._AC_SX522_.jpg",
       "price_checked": "2026-12-30",
       "price": 16.98,
-      "rating": 4.7,
-      "reviews_count": 936,
+      "rating": 4.8,
+      "reviews_count": 1017,
       "bought": "800+/mo",
       "specs": {
         "pieces": "20 + T-adapter",
@@ -256,7 +255,7 @@
       "price_checked": "2026-12-30",
       "price": 15.99,
       "rating": 4.5,
-      "reviews_count": 3856,
+      "reviews_count": 3891,
       "bought": "7K+/mo",
       "specs": {
         "pieces": "31",
@@ -294,7 +293,7 @@
       "price_checked": "2026-12-30",
       "price": 12.99,
       "rating": 4.7,
-      "reviews_count": 5811,
+      "reviews_count": 5818,
       "bought": "900+/mo",
       "specs": {
         "pieces": "30",
@@ -331,8 +330,8 @@
       "image": "https://m.media-amazon.com/images/I/61pBwVwoa-L._AC_SX522_.jpg",
       "price_checked": "2026-12-30",
       "price": 16.99,
-      "rating": 4.6,
-      "reviews_count": 5227,
+      "rating": 4.7,
+      "reviews_count": 5238,
       "bought": "3K+/mo",
       "specs": {
         "pieces": "17 (2-pack)",
@@ -370,7 +369,7 @@
       "price_checked": "2026-12-28",
       "price": 9.99,
       "rating": 4.7,
-      "reviews_count": 1042,
+      "reviews_count": 1055,
       "bought": "5K+/mo",
       "specs": {
         "pieces": "14",
@@ -408,8 +407,8 @@
       "price_checked": "2026-12-30",
       "price": 25.99,
       "rating": 4.5,
-      "reviews_count": 855,
-      "bought": "4K+/mo",
+      "reviews_count": 871,
+      "bought": "3K+/mo",
       "specs": {
         "pieces": "41",
         "style": "L-key + torque handle",
@@ -470,7 +469,7 @@
       "price_checked": "2026-12-30",
       "price": 9.99,
       "rating": 4.7,
-      "reviews_count": 8195,
+      "reviews_count": 8239,
       "flag": "Drill bits, not hand wrenches",
       "verdict": "Not what you want if you're shopping for hand Allen keys. This is a set of 2-inch hex bits for a power drill or impact driver — well-made, but useless in your hand.",
       "reasons": [

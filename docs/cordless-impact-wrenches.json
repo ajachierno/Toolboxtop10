@@ -7,8 +7,8 @@
  "title": "The 10 Best Cordless Impact Wrenches",
  "subtitle": "Battery-powered impact wrenches ranked from live Amazon data — for lug nuts, suspension bolts, and rusted hardware.",
  "intro": "These are the best-selling cordless impact wrenches on Amazon right now, scored on rating, review volume, and a few features that matter on this tool: a complete kit, a hog ring anvil for quick socket changes, and selectable speed modes. The list splits into two camps: DEWALT and Milwaukee tools with up to 1,400 ft-lbs of breakaway torque, and $60-110 kits that include batteries but lock you into their own battery. Torque figures on the budget listings are the maker's own claims, not independent tests.",
- "data_captured": "2026-12-27",
- "audited": "2026-12-13",
+ "data_captured": "2026-12-30",
+ "audited": "2026-12-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -29,15 +29,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-30",
-  "lead": "Our top pick is the DEWALT DCF900P1 at $253.98, rated 4.7 stars from 2,884 Amazon reviews (prices checked Dec 30, 2026).",
+  "lead": "Our top pick is the DEWALT DCF900P1 at $253.98, rated 4.8 stars from 2,903 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0B9T821KC",
     "name": "DEWALT DCF900P1",
     "price": 253.98,
-    "rating": 4.7,
-    "reviews_count": 2884,
+    "rating": 4.8,
+    "reviews_count": 2903,
     "reason": "The strongest wrench on this list, sold as a complete kit. 1,400 ft-lbs of breakaway torque breaks loose truck lug nuts and seized hardware that the budget wrenches just hammer on.",
     "amazon_url": "https://www.amazon.com/dp/B0B9T821KC?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -47,7 +47,7 @@
     "name": "SOARFLY BS-7",
     "price": 69.99,
     "rating": 4.5,
-    "reviews_count": 925,
+    "reviews_count": 937,
     "reason": "A brushless 1/2-inch kit with two 4.0Ah batteries, a charger, six metric sockets and a case, rated by the seller at 738 ft-lbs. It has three speeds, a variable trigger, an LED and a reverse auto-stop that halts the anvil once a nut is loose.",
     "amazon_url": "https://www.amazon.com/dp/B0GYZ3K3YP?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -57,7 +57,7 @@
     "name": "Milwaukee 2967-20",
     "price": 269.98,
     "rating": 4.7,
-    "reviews_count": 2031,
+    "reviews_count": 2040,
     "reason": "Milwaukee's full-size high-torque wrench for anyone on the M18 platform. 4-mode drive control, an all-metal drivetrain, and 1,800+ reviews at 4.7 stars.",
     "amazon_url": "https://www.amazon.com/dp/B0CLF1DHHW?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -85,18 +85,18 @@
    "model": "DCF900P1",
    "price": 253.98,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 2884,
-   "score": 97,
+   "rating": 4.8,
+   "reviews_count": 2903,
+   "score": 98,
    "award": "Best Overall",
    "best_for": "Truck lug nuts and seized hardware, in a complete kit.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "The strongest wrench on this list, sold as a complete kit. 1,400 ft-lbs of breakaway torque breaks loose truck lug nuts and seized hardware that the budget wrenches just hammer on.",
    "pros": [
     "1,400 ft-lbs breakaway, 1,030 ft-lbs fastening",
     "Precision Wrench mode helps prevent overtightening and fastener run-off",
     "4 speed modes, LED light, 3-year limited warranty",
-    "2,700+ reviews at 4.7 stars"
+    "2,700+ reviews at 4.8 stars"
    ],
    "cons": [
     "$253.98 is about three times the price of the value kits",
@@ -124,10 +124,10 @@
    "name": "Milwaukee M18 FUEL 3/8\" Compact Impact Wrench with Friction Ring, Tool Only (2854-20)",
    "brand": "Milwaukee",
    "model": "2854-20",
-   "price": 139.0,
+   "price": 148.49,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2085,
+   "reviews_count": 2092,
    "score": 90,
    "award": null,
    "best_for": "Engine bays and under-dash work, with a mode that stops at 20 ft-lbs.",
@@ -169,11 +169,11 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1186,
+   "reviews_count": 1201,
    "score": 90,
    "award": null,
    "best_for": "A car-tire kit with sockets, case and two batteries.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "A complete car-tire kit: brushless 1/2-inch wrench, two 4Ah batteries, a fast charger, five metric impact sockets, an extension and a hard case. Over 1,000 sold last month. The 900 ft-lb figure is the seller's claim, not an independent test.",
    "pros": [
     "Two 4Ah batteries, charger, 5 sockets and a case in the box",
@@ -209,11 +209,11 @@
    "price": 84.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 325,
+   "reviews_count": 330,
    "score": 90,
    "award": null,
    "best_for": "Tire changes and mower blades with a compact two-battery kit.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A 2.98 lb, 8.3-inch brushless wrench sold with two 4.0Ah batteries, four impact modes, three auto-stop modes, five sockets and a case for about $86.",
    "pros": [
     "700+ bought in the past month",
@@ -249,7 +249,7 @@
    "price": 239.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2782,
+   "reviews_count": 2793,
    "score": 89,
    "award": null,
    "best_for": "DEWALT 20V MAX owners who want the strongest wrench here.",
@@ -290,7 +290,7 @@
    "price": 269.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2031,
+   "reviews_count": 2040,
    "score": 89,
    "award": "Money No Object",
    "best_for": "Milwaukee M18 owners who need full-size torque.",
@@ -331,11 +331,11 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1479,
+   "reviews_count": 1483,
    "score": 89,
    "award": null,
    "best_for": "A light, complete kit with reverse auto-stop for about $70.",
-   "bought_last_month": "1K+/mo",
+   "bought_last_month": "900+/mo",
    "verdict": "A light, complete kit at about $70: two batteries, a charger, and three speed settings. The reverse auto-stop slows the tool once a nut breaks free so it doesn't spin off onto the floor.",
    "pros": [
     "3.74 lb with battery",
@@ -371,7 +371,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1107,
+   "reviews_count": 1116,
    "score": 89,
    "award": null,
    "best_for": "Tight engine bays and suspension work on DEWALT 20V MAX.",
@@ -412,7 +412,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 925,
+   "reviews_count": 937,
    "score": 89,
    "award": "Best Budget",
    "best_for": "Lug nuts and mower or trailer work at home, with batteries and sockets in the box for about $60.",
@@ -421,7 +421,7 @@
    "pros": [
     "Two 4.0Ah batteries, charger, 6 sockets and a case for $69.99",
     "3 speeds plus reverse auto-stop",
-    "4.5 stars on 925 reviews, 600+ bought last month"
+    "4.5 stars on 937 reviews, 600+ bought last month"
    ],
    "cons": [
     "Proprietary 21V battery",
@@ -453,7 +453,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1938,
+   "reviews_count": 1948,
    "score": 83,
    "award": null,
    "best_for": "Rotating tires and yard equipment with a two-battery kit.",
@@ -536,6 +536,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "note": "All 10 picks kept. Prices and ratings re-checked."
+  },
   {
    "date": "2026-12-27",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
