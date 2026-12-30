@@ -208,7 +208,7 @@ Pros:
 Cons:
 
 - Bare tool
-- The priciest Milwaukee here, a few dollars over the 2807-20
+- Close to the 2807-20's price, about $19 less
 
 Specs: chuck: 7/16 in QUIK-LOK; platform: Milwaukee M18, not included; extras: Brushless FUEL
 

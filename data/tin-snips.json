@@ -3,9 +3,10 @@
   "title": "The 10 Best Tin Snips",
   "subtitle": "Aviation tin snips and snip sets for sheet metal, flashing and ductwork, ranked from live Amazon data.",
   "intro": "Aviation tin snips use compound leverage to cut sheet metal by hand. We ranked 10 best-sellers from Crescent Wiss, Midwest, STANLEY, CRAFTSMAN, HURRICANE and Amazon Basics on rating, review volume and features (a full left/right/straight set, an 18-gauge rating, a one-hand latch and a lifetime warranty). Start with a yellow straight-cut snip, then add red and green for curves.",
-  "data_captured": "2026-12-23",
+  "data_captured": "2026-12-30",
   "audited": "2026-12-16",
   "changelog": [
+    {"date": "2026-12-30", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Midwest Snips MWT-6510C dropped from $69.99 to $62.57."},
     {"date": "2026-12-26", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the HURRICANE 02-024 dropped from $19.99 to $13.39; the Amazon Basics AMAS01 dropped from $24.19 to $16.97; the Amazon Basics AMAS04 dropped from $9.46 to $7.86."},
     {"date": "2026-12-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the HURRICANE 02-024 rose from $13.39 to $19.99; the Crescent Wiss M3R rose from $12.97 to $16.97."},
     {"date": "2026-12-24", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Midwest Snips MWT-6510C rose from $62.57 to $69.99."},
@@ -100,7 +101,7 @@
       "price_checked": "2026-12-30",
       "price": 16.97,
       "rating": 4.7,
-      "reviews_count": 8260,
+      "reviews_count": 8264,
       "bought": "700+/mo",
       "specs": {
         "cuts": "Straight and slight curves",
@@ -118,7 +119,7 @@
       "best_for": "Anyone who needs one good pair of snips for ductwork, flashing and trim.",
       "skip_if": "You need tight left or right curves; buy the matching set.",
       "pros": [
-        "8,260 reviews; 4.7 stars",
+        "8,264 reviews; 4.7 stars",
         "18-gauge capacity",
         "One-hand latch"
       ],
@@ -135,8 +136,8 @@
       "price_checked": "2026-12-30",
       "price": 13.39,
       "rating": 4.6,
-      "reviews_count": 4804,
-      "bought": "5K+/mo",
+      "reviews_count": 4821,
+      "bought": "4K+/mo",
       "specs": {
         "cuts": "Straight and wide curves",
         "capacity": "20 gauge",
@@ -171,7 +172,7 @@
       "price_checked": "2026-12-30",
       "price": 16.97,
       "rating": 4.6,
-      "reviews_count": 3667,
+      "reviews_count": 3678,
       "bought": "600+/mo",
       "specs": {
         "cuts": "Left, right and straight",
@@ -191,7 +192,7 @@
       "pros": [
         "Full 3-snip set",
         "18-gauge capacity",
-        "3,667 reviews"
+        "3,678 reviews"
       ],
       "cons": [
         "House brand"
@@ -206,8 +207,8 @@
       "price_checked": "2026-12-30",
       "price": 7.86,
       "rating": 4.6,
-      "reviews_count": 5214,
-      "bought": "500+/mo",
+      "reviews_count": 5240,
+      "bought": "700+/mo",
       "specs": {
         "cuts": "Straight",
         "capacity": "18 gauge",
@@ -226,7 +227,7 @@
       "pros": [
         "Lowest price here",
         "18-gauge capacity",
-        "5,214 reviews"
+        "5,240 reviews"
       ],
       "cons": [
         "Straight cut only"
@@ -241,7 +242,7 @@
       "price_checked": "2026-12-30",
       "price": 24.19,
       "rating": 4.5,
-      "reviews_count": 2186,
+      "reviews_count": 2189,
       "bought": "1K+/mo",
       "specs": {
         "cuts": "Left, right and straight",
@@ -261,7 +262,7 @@
       "pros": [
         "Full set",
         "Color-coded handles",
-        "2,186 reviews"
+        "2,189 reviews"
       ],
       "cons": [
         "20-gauge capacity",
@@ -278,7 +279,7 @@
       "price_checked": "2026-12-30",
       "price": 67.99,
       "rating": 4.6,
-      "reviews_count": 1044,
+      "reviews_count": 1052,
       "bought": "1K+/mo",
       "specs": {
         "cuts": "Left and right offset",
@@ -314,7 +315,7 @@
       "price_checked": "2026-12-30",
       "price": 11.19,
       "rating": 4.7,
-      "reviews_count": 1566,
+      "reviews_count": 1571,
       "bought": "2K+/mo",
       "specs": {
         "cuts": "Straight",
@@ -349,7 +350,7 @@
       "price_checked": "2026-12-30",
       "price": 16.99,
       "rating": 4.7,
-      "reviews_count": 2798,
+      "reviews_count": 2802,
       "bought": "50+/mo",
       "specs": {
         "cuts": "Straight",
@@ -369,7 +370,7 @@
       "pros": [
         "Full lifetime warranty",
         "Blade markings",
-        "2,798 reviews"
+        "2,802 reviews"
       ],
       "cons": [
         "Straight cut only"
@@ -384,8 +385,8 @@
       "price_checked": "2026-12-30",
       "price": 41.99,
       "rating": 4.7,
-      "reviews_count": 399,
-      "bought": "300+/mo",
+      "reviews_count": 405,
+      "bought": "200+/mo",
       "specs": {
         "cuts": "Left, right and straight",
         "capacity": "18 gauge",
@@ -417,9 +418,9 @@
       "model": "MWT-6510C",
       "image": "https://m.media-amazon.com/images/I/71GdMeiK3LL._SL1500_.jpg",
       "price_checked": "2026-12-30",
-      "price": 69.99,
+      "price": 62.57,
       "rating": 4.8,
-      "reviews_count": 832,
+      "reviews_count": 836,
       "bought": "100+/mo",
       "specs": {
         "cuts": "Left and right offset",
@@ -457,7 +458,7 @@
       "price_checked": "2026-12-30",
       "price": 4.99,
       "rating": 4.0,
-      "reviews_count": 597,
+      "reviews_count": 598,
       "flag": "Sold as aviation snips; rated only to 26 gauge",
       "verdict": "It's sold as aviation snips, but the listing says it's not suitable for sheet thicker than 0.5 mm (26 gauge). Most aviation snips here cut 18 gauge.",
       "reasons": [

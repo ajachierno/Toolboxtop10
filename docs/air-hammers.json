@@ -7,7 +7,7 @@
  "title": "The 10 Best Air Hammers",
  "subtitle": "Pneumatic air hammers and air chisels for exhaust work, rusted bolts, rivets and panel cutting, ranked from live Amazon data.",
  "intro": "An air hammer drives a chisel 1,800 to 5,000 times a minute off shop air: short-stroke models hit faster, long-stroke models hit harder. We ranked 10 best-sellers from Ingersoll Rand, Chicago Pneumatic, Astro, Performance Tool, DYNAMIC POWER and PROSHI on rating, review volume and features (chisels in the box, a built-in regulator, a quick-change retainer, vibration damping). Prices run from about $22 to $246.",
- "data_captured": "2026-12-24",
+ "data_captured": "2026-12-30",
  "audited": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-30",
-  "lead": "Our top pick is the Ingersoll Rand 114GCQ at $54.99, rated 4.6 stars from 9,065 Amazon reviews (prices checked Dec 30, 2026).",
+  "lead": "Our top pick is the Ingersoll Rand 114GCQ at $54.99, rated 4.6 stars from 9,079 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Ingersoll Rand 114GCQ",
     "price": 54.99,
     "rating": 4.6,
-    "reviews_count": 9065,
+    "reviews_count": 9079,
     "reason": "The best-selling air hammer in the search: a 2-5/8 in stroke at up to 3,500 blows per minute, with a quick-change retainer and three chisels for exhaust, bolt cutting and pin driving.",
     "amazon_url": "https://www.amazon.com/dp/B000VZAENC?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "Performance Tool M550DB",
     "price": 22.47,
     "rating": 4.2,
-    "reviews_count": 439,
+    "reviews_count": 441,
     "reason": "The cheapest hammer on the list, and it still has a built-in regulator, a quick-change spring retainer and four chisels: flat, spot weld breaker, tapered punch and rivet cutter.",
     "amazon_url": "https://www.amazon.com/dp/B000BN77E8?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -56,9 +56,9 @@
     "label": "Money No Object",
     "asin": "B01C2RTJZK",
     "name": "Astro Pneumatic 4980",
-    "price": 250.29,
+    "price": 252.93,
     "rating": 4.6,
-    "reviews_count": 326,
+    "reviews_count": 327,
     "reason": "The heavy hitter: a .498 in shank super-duty hammer and riveter for I-beam suspension rivets, truck bushings, springs and king pins.",
     "amazon_url": "https://www.amazon.com/dp/B01C2RTJZK?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,14 +87,14 @@
    "price": 54.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 9065,
+   "reviews_count": 9079,
    "score": 91,
    "award": "Best Overall",
    "best_for": "Mechanics who want a proven mid-stroke hammer for exhaust and front-end work at a low price.",
    "bought_last_month": "1K+/mo",
    "verdict": "The best-selling air hammer in the search: a 2-5/8 in stroke at up to 3,500 blows per minute, with a quick-change retainer and three chisels for exhaust, bolt cutting and pin driving.",
    "pros": [
-    "4.6 stars on 9,065 reviews",
+    "4.6 stars on 9,079 reviews",
     "1K+ bought last month",
     "Quick-change retainer and anti-vibration system",
     "Sold by Amazon.com"
@@ -131,11 +131,11 @@
    "price": 148.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2172,
+   "reviews_count": 2175,
    "score": 90,
    "award": null,
    "best_for": "Body shops and fleet mechanics who need more force per blow for seized parts and heavy cutting.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A long-barrel Ingersoll Rand with a 3-1/2 in stroke for harder hits per blow, a swivel inlet that keeps the hose from tangling, and five long-barrel chisels.",
    "pros": [
     "Longest stroke from Ingersoll Rand on this list",
@@ -175,7 +175,7 @@
    "price": 22.47,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 439,
+   "reviews_count": 441,
    "score": 89,
    "award": "Best Budget",
    "best_for": "Occasional users who want a regulator and a quick-change retainer for about $22.",
@@ -306,7 +306,7 @@
    "score": 85,
    "award": null,
    "best_for": "Anyone working overhead or in tight spots who wants the lightest hammer here with a regulator.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A light standard-duty Ingersoll Rand: 2.6 lb, up to 5,000 blows per minute, a built-in regulator to scale the hit back for detail work, and five chisels including a tailpipe cutter.",
    "pros": [
     "4.7 stars, the highest rating on this list",
@@ -345,14 +345,14 @@
    "price": 28.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1007,
+   "reviews_count": 1008,
    "score": 84,
    "award": null,
    "best_for": "DIYers with a small compressor who need a hammer for the occasional exhaust or rusted-bolt job.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A $29 short-barrel hammer with a 1-5/8 in stroke, an adjustable air regulator and four chisels (ripper, bolt cutter, flat and tapered punch), rated at 4 CFM so most garage compressors can run it.",
    "pros": [
-    "1,007 reviews",
+    "1,008 reviews",
     "Adjustable air regulator",
     "Lists 4 CFM at 90 PSI",
     "Takes standard .401 in chisels"
@@ -387,12 +387,12 @@
    "model": "401K",
    "price": 109.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 220,
-   "score": 83,
+   "rating": 4.4,
+   "reviews_count": 223,
+   "score": 84,
    "award": null,
    "best_for": "Pros who already own .401 in chisels and want a heavy-hitting long-barrel body.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "Astro's super-duty long-barrel .401 in hammer and riveter, with a tilt valve trigger for feathering power, internal vibration damping and a rotatable front grip. Bits are sold separately.",
    "pros": [
     "100+ bought last month",
@@ -432,14 +432,14 @@
    "price": 25.91,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 265,
+   "reviews_count": 266,
    "score": 80,
    "award": null,
    "best_for": "Budget buyers who want a slightly higher-rated alternative to the other $25 hammers.",
    "bought_last_month": null,
    "verdict": "A budget 150 mm hammer with an aluminum die-cast body and four chisels (flat, taper, spot weld breaker and wide), rated 4.3 stars.",
    "pros": [
-    "4.3 stars on 265 reviews",
+    "4.3 stars on 266 reviews",
     "Four chisels including a wide scraper",
     "About $26"
    ],
@@ -472,22 +472,22 @@
    "name": "Astro Pneumatic Tool 4980 0.498\" Shank Super Duty Air Hammer/Riveter",
    "brand": "Astro Pneumatic",
    "model": "4980",
-   "price": 250.29,
+   "price": 252.93,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 326,
+   "reviews_count": 327,
    "score": 76,
    "award": "Money No Object",
    "best_for": "Truck and equipment mechanics who drive rivets and king pins and already own .498 in tooling.",
    "bought_last_month": null,
    "verdict": "The heavy hitter: a .498 in shank super-duty hammer and riveter for I-beam suspension rivets, truck bushings, springs and king pins.",
    "pros": [
-    "4.6 stars on 326 reviews",
+    "4.6 stars on 327 reviews",
     ".498 in shank for heavy truck work",
     "3/4 in bore, 2-11/16 in stroke"
    ],
    "cons": [
-    "About $250.29, the most expensive here",
+    "About $253, the most expensive here",
     "Bare tool; .498 in chisels sold separately",
     "Sold by a third-party seller",
     "Spec table wrongly lists it as corded electric"
@@ -520,7 +520,7 @@
    "price": 47.49,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 30,
+   "reviews_count": 32,
    "flag": "Claims 3,500 BPM from a 3-5/8 in stroke; no shank size listed",
    "verdict": "Its headline numbers don't add up, and it never says which chisels fit. For about $7.50 more, the Ingersoll Rand 114GCQ has published specs and 9,060 reviews.",
    "reasons": [
@@ -561,6 +561,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-28",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Ingersoll Rand 121-K6 dropped from $169.99 to $144.25; the FICHFOYE FLQ020 dropped from $53.09 to $47.49."

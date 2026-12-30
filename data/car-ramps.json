@@ -3,9 +3,10 @@
   "title": "The 10 Best Car Ramps",
   "subtitle": "Plastic car ramps for oil changes and under-car maintenance, ranked from live Amazon data.",
   "intro": "Car ramps lift the front of your car in seconds so you can change the oil or inspect underneath without a jack. We ranked 10 best-sellers from Ironton, MaxxHaul, ROBLOCK, TOWKING and others on rating, review volume and features (6 inches or more of lift, a gentle incline, rubber feet, stackable storage and a matched pair).",
-  "data_captured": "2026-12-24",
+  "data_captured": "2026-12-30",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-30", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the WINMAX WT04J1290 rose from $71.99 to $79.99."},
     {"date": "2026-12-25", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the ROBLOCK RBTS265 dropped from $31.99 to $28.25."},
     {"date": "2026-12-24", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-18", "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the WINMAX WT04J1290 dropped from $79.99 to $71.99."},
@@ -93,7 +94,7 @@
       "price_checked": "2026-12-30",
       "price": 59.99,
       "rating": 4.7,
-      "reviews_count": 1081,
+      "reviews_count": 1097,
       "bought": "4K+/mo",
       "specs": {
         "lift": null,
@@ -130,8 +131,8 @@
       "price_checked": "2026-12-30",
       "price": 69.99,
       "rating": 4.6,
-      "reviews_count": 1062,
-      "bought": "1K+/mo",
+      "reviews_count": 1068,
+      "bought": "800+/mo",
       "specs": {
         "lift": "6.25 in",
         "capacity": "3,250 lb per ramp, 6,500 lb per pair",
@@ -146,7 +147,7 @@
         "stackable": false,
         "pair": true
       },
-      "verdict": "A 6.25-inch plastic ramp pair with rubber stops on the base and deep grooves for the tires, with 1,062 reviews.",
+      "verdict": "A 6.25-inch plastic ramp pair with rubber stops on the base and deep grooves for the tires, with 1,068 reviews.",
       "best_for": "Oil changes on cars and small SUVs.",
       "skip_if": "Your vehicle is heavy; it's rated 6,500 lb per pair.",
       "pros": [
@@ -167,7 +168,7 @@
       "price_checked": "2026-12-30",
       "price": 72.99,
       "rating": 4.5,
-      "reviews_count": 341,
+      "reviews_count": 343,
       "bought": "100+/mo",
       "specs": {
         "lift": "6.7 in",
@@ -204,7 +205,7 @@
       "price_checked": "2026-12-30",
       "price": 132.99,
       "rating": 4.6,
-      "reviews_count": 315,
+      "reviews_count": 319,
       "bought": "200+/mo",
       "specs": {
         "lift": "6-1/2 in",
@@ -242,7 +243,7 @@
       "price_checked": "2026-12-30",
       "price": 99.99,
       "rating": 4.5,
-      "reviews_count": 64,
+      "reviews_count": 67,
       "bought": "200+/mo",
       "specs": {
         "lift": "7.3 in",
@@ -267,7 +268,7 @@
         "Stackable"
       ],
       "cons": [
-        "Only 64 reviews"
+        "Only 67 reviews"
       ]
     },
     {
@@ -279,8 +280,8 @@
       "price_checked": "2026-12-30",
       "price": 99.99,
       "rating": 4.5,
-      "reviews_count": 98,
-      "bought": "400+/mo",
+      "reviews_count": 99,
+      "bought": "300+/mo",
       "specs": {
         "lift": "7.1 in",
         "capacity": "16,000 lb per pair (stated)",
@@ -304,7 +305,7 @@
         "4.5 stars"
       ],
       "cons": [
-        "Only 98 reviews"
+        "Only 99 reviews"
       ]
     },
     {
@@ -316,7 +317,7 @@
       "price_checked": "2026-12-30",
       "price": 99.99,
       "rating": 4.3,
-      "reviews_count": 1156,
+      "reviews_count": 1163,
       "bought": "50+/mo",
       "specs": {
         "lift": "6.1 in",
@@ -350,7 +351,7 @@
       "brand": "WINMAX",
       "model": "WT04J1290",
       "image": "https://m.media-amazon.com/images/I/71tP8OrqJKL._AC_SL1500_.jpg",
-      "price": 71.99,
+      "price": 79.99,
       "rating": 4.2,
       "reviews_count": 53,
       "bought": "50+/mo",
@@ -390,7 +391,7 @@
       "price_checked": "2026-12-30",
       "price": 28.25,
       "rating": 4.3,
-      "reviews_count": 1156,
+      "reviews_count": 1163,
       "bought": "400+/mo",
       "specs": {
         "lift": "2.6 in",
@@ -427,7 +428,7 @@
       "price_checked": "2026-12-30",
       "price": 34.99,
       "rating": 4.4,
-      "reviews_count": 66,
+      "reviews_count": 68,
       "bought": "50+/mo",
       "specs": {
         "lift": "5.5 in",
@@ -452,7 +453,7 @@
       ],
       "cons": [
         "Sold singly",
-        "Only 66 reviews"
+        "Only 68 reviews"
       ]
     }
   ],
@@ -465,14 +466,14 @@
       "image": "https://m.media-amazon.com/images/I/71EeWojYw4L._AC_SL1500_.jpg",
       "price_checked": "2026-12-30",
       "price": 114.55,
-      "rating": 4.5,
-      "reviews_count": 149,
+      "rating": 4.6,
+      "reviews_count": 156,
       "flag": "Listing contradicts itself on capacity and lift",
       "verdict": "A ramp set whose listing gives two different lift heights and a capacity that doesn't add up, on a product you'll lie under.",
       "reasons": [
         "The title says 6.3-inch lift, but the bullets say 6.7 inches, and the part number field reads 'Car ramps,6.3 in lift', a description rather than a part number.",
         "The title says 13,000 lb GVW, but the bullets say 4,000 lb per ramp and 8,000 lb per pair, which works out to 16,000 lb GVW on other brands' math.",
-        "It's rated 4.5 stars and costs over $100. The Ironton set is about $59, rated 4.7, and states 6,000 lb per ramp plainly."
+        "It's rated 4.6 stars and costs over $100. The Ironton set is about $59, rated 4.7, and states 6,000 lb per ramp plainly."
       ]
     }
   ],

@@ -7,7 +7,7 @@
  "title": "The 10 Best Pocket Hole Jigs",
  "subtitle": "Pocket hole jigs and kits for cabinets, face frames and furniture, ranked from live Amazon data.",
  "intro": "A pocket hole jig guides a stepped bit into the board at about 15 degrees, so a screw can pull two pieces tight with no dowels or biscuits. We ranked 10 best-sellers from Kreg, Trend, VEVOR, Milescraft, Massca and a budget brand on rating, review volume and features (a clamp in the box, thickness settings, screws included and a dust port).",
- "data_captured": "2026-12-23",
+ "data_captured": "2026-12-30",
  "audited": "2026-12-16",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-30",
-  "lead": "Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,965 Amazon reviews (prices checked Dec 30, 2026).",
+  "lead": "Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,972 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Kreg KPHJ720PRO",
     "price": 129.0,
     "rating": 4.8,
-    "reviews_count": 2965,
+    "reviews_count": 2972,
     "reason": "Kreg's 720PRO benchtop jig, with a clamp that sets itself to the board and an anti-slip drill guide, plus the bit, driver and screws to start.",
     "amazon_url": "https://www.amazon.com/dp/B08BQC8TGZ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "TBVHOMM PT-XKGDQM",
     "price": 26.99,
     "rating": 4.2,
-    "reviews_count": 1479,
+    "reviews_count": 1480,
     "reason": "A budget copy of the portable-jig idea that includes the clamp: nine positions, an 11-inch C-clamp held by magnets, a step bit and 20 screws.",
     "amazon_url": "https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,14 +77,14 @@
    "price": 129.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2965,
+   "reviews_count": 2972,
    "score": 94,
    "award": "Best Overall",
    "best_for": "Woodworkers who drill hundreds of pocket holes and want fast clamping.",
    "bought_last_month": "2K+/mo",
    "verdict": "Kreg's 720PRO benchtop jig, with a clamp that sets itself to the board and an anti-slip drill guide, plus the bit, driver and screws to start.",
    "pros": [
-    "4.8 stars on 2,965 reviews",
+    "4.8 stars on 2,972 reviews",
     "Clamp adjusts to the workpiece",
     "Bit, driver and screws included"
    ],
@@ -118,11 +118,11 @@
    "price": 56.9,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1445,
+   "reviews_count": 1464,
    "score": 92,
    "award": null,
    "best_for": "First-time buyers who want everything in one box under $50.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A 34-piece aluminum kit with two fixtures, two step drills, a C-clamp, screws and plugs, adjustable for stock from 1/2 to 1-1/2 in.",
    "pros": [
     "Clamp, screws and plugs included",
@@ -200,11 +200,11 @@
    "price": 49.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2638,
+   "reviews_count": 2648,
    "score": 89,
    "award": null,
    "best_for": "Repairs and small builds where you take the jig to the work.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "Kreg's small portable jig bundled with its 2-inch face clamp, for drilling pocket holes in tight spots and on assembled work.",
    "pros": [
     "Face clamp included",
@@ -241,7 +241,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1479,
+   "reviews_count": 1480,
    "score": 89,
    "award": "Best Budget",
    "best_for": "Occasional projects where a $27 kit with a clamp is enough.",
@@ -282,11 +282,11 @@
    "price": 38.12,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1853,
+   "reviews_count": 1865,
    "score": 88,
    "award": null,
    "best_for": "Buyers who want a clamp and two jig sizes for under $40.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "Two jigs, a double barrel and a single barrel, plus a 2-inch face clamp, with four marked thickness settings and a magnet that keeps the clamp in place.",
    "pros": [
     "Two jigs and a face clamp",
@@ -323,14 +323,14 @@
    "price": 34.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 9311,
+   "reviews_count": 9317,
    "score": 87,
    "award": null,
    "best_for": "DIYers who already own clamps and want a cheap, proven jig.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "The most-reviewed jig here: a pocket-sized guide with nine depth settings, a stepped bit, starter screws and an adapter that lets most clamps hold it.",
    "pros": [
-    "4.7 stars on 9,311 reviews",
+    "4.7 stars on 9,317 reviews",
     "Nine depth settings",
     "Starter screws and plugs included"
    ],
@@ -364,7 +364,7 @@
    "price": 87.24,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1607,
+   "reviews_count": 1608,
    "score": 87,
    "award": null,
    "best_for": "Buyers who want a metal jig with the clamp and screws included.",
@@ -405,14 +405,14 @@
    "price": 69.98,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 7524,
+   "reviews_count": 7533,
    "score": 84,
    "award": null,
    "best_for": "Building cabinets, face frames and furniture at a workbench.",
-   "bought_last_month": "5K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "Kreg's best-selling benchtop jig: a 3-hole drill guide for stock from 1/2 to 1-1/2 in thick that also lifts out of the base for work you can't bring to the bench.",
    "pros": [
-    "4.8 stars on 7,524 reviews",
+    "4.8 stars on 7,533 reviews",
     "6K+ bought in the past month",
     "3 hole spacings to choose from"
    ],
@@ -446,15 +446,15 @@
    "price": 18.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5516,
+   "reviews_count": 5518,
    "score": 77,
    "award": null,
    "best_for": "Repairs, tight spaces and trying pocket holes for $18.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A single steel-lined guide with a stepped bit and stop collar, for the odd pocket hole in a cramped spot.",
    "pros": [
     "$18",
-    "4.7 stars on 5,516 reviews",
+    "4.7 stars on 5,518 reviews",
     "Fits where bigger jigs won't"
    ],
    "cons": [
@@ -488,7 +488,7 @@
    "price": 9.95,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 632,
+   "reviews_count": 634,
    "flag": "No clamp, no fence, single-size bits; 3.7 stars",
    "verdict": "A 2.6-inch aluminum block with threaded guides and plain drill bits. There is no clamp, no fence and no thickness setting, so lining up each hole is up to you.",
    "reasons": [
@@ -526,6 +526,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-23",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

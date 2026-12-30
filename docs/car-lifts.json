@@ -7,7 +7,7 @@
  "title": "The 10 Best Car Lifts for Home Garages",
  "subtitle": "Portable, mid-rise, 2-post, and 4-post car lifts, ranked from live Amazon data.",
  "intro": "A car lift replaces jack stands and lets you work under the car in comfort. Amazon sells four kinds: portable low-rise frames ($860 to $1,600) that lift 23 to 28 inches and store against a wall, mid-rise scissor lifts around 39 inches, and anchored 2-post and drive-on 4-post lifts ($2,099 to $3,358) that raise a car to standing height. We ranked 10 on star rating, review volume, and features (portable, standing-height lift, published load testing, 110V power, and a 3-year warranty).",
- "data_captured": "2026-12-24",
+ "data_captured": "2026-12-30",
  "audited": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -58,8 +58,8 @@
     "asin": "B0FX9CL7NH",
     "name": "KATOOL 4-H95",
     "price": 3358.0,
-    "rating": 4.3,
-    "reviews_count": 8,
+    "rating": 4.4,
+    "reviews_count": 9,
     "reason": "A 9,500 lb drive-on four-post that plugs into 110V and reaches 79 inches in about 50 seconds. Casters, aluminum ramps, a jack tray and drip trays come in the box, so it doubles as parking storage.",
     "amazon_url": "https://www.amazon.com/dp/B0FX9CL7NH?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -174,8 +174,8 @@
    "price": 1599.9,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 132,
-   "score": 71,
+   "reviews_count": 134,
+   "score": 72,
    "award": null,
    "best_for": "A two-frame portable lift with 132 reviews and 11-inch extension plates for long trucks.",
    "bought_last_month": null,
@@ -183,7 +183,7 @@
    "pros": [
     "11 in. extension plates",
     "Folds and hangs on a wall",
-    "132 reviews"
+    "134 reviews"
    ],
    "cons": [
     "3.9 stars",
@@ -215,9 +215,9 @@
    "model": "M110",
    "price": 2099.0,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 41,
-   "score": 71,
+   "rating": 4.3,
+   "reviews_count": 40,
+   "score": 72,
    "award": null,
    "best_for": "The highest lift of any two-post here, at 80 in.",
    "bought_last_month": null,
@@ -293,57 +293,15 @@
   },
   {
    "rank": 6,
-   "asin": "B0F9WTMVL4",
-   "name": "KATOOL 2 Post Lift 4.0HP 12000lbs Single Point Lock Release Car Lift",
-   "brand": "KATOOL",
-   "model": "12000 lb 2-Post",
-   "price": 2198.0,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 14,
-   "score": 63,
-   "award": null,
-   "best_for": "Trucks and heavy SUVs that need more than 10,000 lb of capacity.",
-   "bought_last_month": null,
-   "verdict": "A 12,000 lb two-post with a 4 HP motor, dual hydraulic chain-drive cylinders, and a single-point lock release so one person can lower it from one side.",
-   "pros": [
-    "12,000 lb capacity, highest here",
-    "Single-point lock release",
-    "4.25 in. minimum pad height"
-   ],
-   "cons": [
-    "Needs 220V",
-    "Buyer unloads with a forklift or picks up at a terminal"
-   ],
-   "specs": {
-    "type": "2-post",
-    "capacity": "12,000 lb",
-    "height": "70.86 in. (4.25 in. min.)",
-    "power": "220V, 4 HP",
-    "install": "Anchored to concrete"
-   },
-   "features": {
-    "portable": false,
-    "standing_height": true,
-    "load_tested": false,
-    "runs_110v": false,
-    "long_warranty": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61z5Xi1qaZL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F9WTMVL4?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/car-lifts.html#B0F9WTMVL4"
-  },
-  {
-   "rank": 7,
    "asin": "B0FX9CL7NH",
    "name": "KATOOL 9,500 lb 4-Post Car Lift, 3.0HP 110V, Aluminum Ramps, Caster Kit, Oil and Jack Trays (4-H95)",
    "brand": "KATOOL",
    "model": "4-H95",
    "price": 3358.0,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 8,
-   "score": 63,
+   "rating": 4.4,
+   "reviews_count": 9,
+   "score": 65,
    "award": "Money No Object",
    "best_for": "Storing one car above another, or standing-height work without anchoring posts.",
    "bought_last_month": null,
@@ -377,50 +335,7 @@
    "page_url": "https://toolboxtop10.com/car-lifts.html#B0FX9CL7NH"
   },
   {
-   "rank": 8,
-   "asin": "B0HFMD4BV3",
-   "name": "KATOOL ME 13,000 lb 2 Post Car Lift, 220V 4HP, 3+3 Arms, 166.73 in. Overall Height (M130)",
-   "brand": "KATOOL",
-   "model": "M130",
-   "price": 2588.0,
-   "currency": "USD",
-   "rating": 5.0,
-   "reviews_count": 5,
-   "score": 63,
-   "award": null,
-   "best_for": "Full-size trucks and heavy SUVs in a shop with a tall ceiling.",
-   "bought_last_month": null,
-   "verdict": "The heaviest-rated lift here: a 13,000 lb two-post with 3+3 arms and a 4HP 220V motor, lifting to 70.75 inches. At 166.73 inches tall overall it needs a high ceiling.",
-   "pros": [
-    "13,000 lb capacity, the highest here",
-    "3+3 arms for short and long wheelbases",
-    "CE certified, per the listing"
-   ],
-   "cons": [
-    "166.73 in. overall height",
-    "Needs 220V and a forklift to unload",
-    "1-year warranty"
-   ],
-   "specs": {
-    "type": "2-post",
-    "capacity": "13,000 lb",
-    "height": "70.75 in.",
-    "power": "220V",
-    "install": "Anchored to concrete"
-   },
-   "features": {
-    "portable": false,
-    "standing_height": true,
-    "load_tested": false,
-    "runs_110v": false,
-    "long_warranty": false
-   },
-   "image": "https://m.media-amazon.com/images/I/81CVxatorXL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0HFMD4BV3?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/car-lifts.html#B0HFMD4BV3"
-  },
-  {
-   "rank": 9,
+   "rank": 7,
    "asin": "B0FYDK4CYN",
    "name": "AUTOKATO X78 8,000 lb Mid-Rise Scissor Car Lift, 110V Electric, 39.37 in. Max Height",
    "brand": "AUTOKATO",
@@ -463,16 +378,59 @@
    "page_url": "https://toolboxtop10.com/car-lifts.html#B0FYDK4CYN"
   },
   {
-   "rank": 10,
+   "rank": 8,
+   "asin": "B0HFMD4BV3",
+   "name": "KATOOL ME 13,000 lb 2 Post Car Lift, 220V 4HP, 3+3 Arms, 166.73 in. Overall Height (M130)",
+   "brand": "KATOOL",
+   "model": "M130",
+   "price": 2588.0,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 6,
+   "score": 61,
+   "award": null,
+   "best_for": "Full-size trucks and heavy SUVs in a shop with a tall ceiling.",
+   "bought_last_month": null,
+   "verdict": "The heaviest-rated lift here: a 13,000 lb two-post with 3+3 arms and a 4HP 220V motor, lifting to 70.75 inches. At 166.73 inches tall overall it needs a high ceiling.",
+   "pros": [
+    "13,000 lb capacity, the highest here",
+    "3+3 arms for short and long wheelbases",
+    "CE certified, per the listing"
+   ],
+   "cons": [
+    "166.73 in. overall height",
+    "Needs 220V and a forklift to unload",
+    "1-year warranty"
+   ],
+   "specs": {
+    "type": "2-post",
+    "capacity": "13,000 lb",
+    "height": "70.75 in.",
+    "power": "220V",
+    "install": "Anchored to concrete"
+   },
+   "features": {
+    "portable": false,
+    "standing_height": true,
+    "load_tested": false,
+    "runs_110v": false,
+    "long_warranty": false
+   },
+   "image": "https://m.media-amazon.com/images/I/81CVxatorXL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HFMD4BV3?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/car-lifts.html#B0HFMD4BV3"
+  },
+  {
+   "rank": 9,
    "asin": "B0HFNTZ1Q2",
    "name": "Albott 8000 LBS Portable Car Lift for Home Garage Use (JSJ111)",
    "brand": "Albott",
    "model": "JSJ111",
    "price": 1399.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 15,
-   "score": 58,
+   "rating": 4.1,
+   "reviews_count": 16,
+   "score": 60,
    "award": null,
    "best_for": "Heavier SUVs and trucks that push past a 7,000 lb portable lift.",
    "bought_last_month": null,
@@ -503,6 +461,48 @@
    "image": "https://m.media-amazon.com/images/I/710AO0p60EL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0HFNTZ1Q2?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/car-lifts.html#B0HFNTZ1Q2"
+  },
+  {
+   "rank": 10,
+   "asin": "B0F9WTMVL4",
+   "name": "KATOOL 2 Post Lift 4.0HP 12000lbs Single Point Lock Release Car Lift",
+   "brand": "KATOOL",
+   "model": "12000 lb 2-Post",
+   "price": 2198.0,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 15,
+   "score": 60,
+   "award": null,
+   "best_for": "Trucks and heavy SUVs that need more than 10,000 lb of capacity.",
+   "bought_last_month": null,
+   "verdict": "A 12,000 lb two-post with a 4 HP motor, dual hydraulic chain-drive cylinders, and a single-point lock release so one person can lower it from one side.",
+   "pros": [
+    "12,000 lb capacity, highest here",
+    "Single-point lock release",
+    "4.25 in. minimum pad height"
+   ],
+   "cons": [
+    "Needs 220V",
+    "Buyer unloads with a forklift or picks up at a terminal"
+   ],
+   "specs": {
+    "type": "2-post",
+    "capacity": "12,000 lb",
+    "height": "70.86 in. (4.25 in. min.)",
+    "power": "220V, 4 HP",
+    "install": "Anchored to concrete"
+   },
+   "features": {
+    "portable": false,
+    "standing_height": true,
+    "load_tested": false,
+    "runs_110v": false,
+    "long_warranty": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61z5Xi1qaZL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0F9WTMVL4?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/car-lifts.html#B0F9WTMVL4"
   }
  ],
  "avoid": [
@@ -551,6 +551,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-24",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."

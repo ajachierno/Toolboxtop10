@@ -195,7 +195,7 @@ Pros:
 
 Cons:
 
-- By far the most expensive pick
+- The second most expensive pick here
 - Water-pump pliers only — no cutters or long-nose
 - Overkill for occasional home use
 

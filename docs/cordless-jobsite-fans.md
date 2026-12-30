@@ -2,7 +2,7 @@
 
 Battery and hybrid fans for garages, attics and jobsites, ranked from live Amazon data.
 
-Data captured 2026-12-24 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-jobsite-fans.html  
 Data (JSON): https://toolboxtop10.com/cordless-jobsite-fans.json  
@@ -13,8 +13,8 @@ Data (CSV): https://toolboxtop10.com/cordless-jobsite-fans.csv
 Our top pick is the Fallinep M18 fan at $89.99, rated 4.4 stars from 140 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [Fallinep M18 fan](https://www.amazon.com/dp/B0HBV29CCN?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.4 stars (140 reviews). A Milwaukee M18 fan that also runs on its AC adapter, with four speeds, an IP54 rating and USB ports for charging a phone.
-- Best Budget: [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1), $31.37, 4.7 stars (1,228 reviews). A small RYOBI clamp fan that grips a ladder, shelf or pipe and points wherever you need it.
-- Money No Object: [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1), $159.98, 4.8 stars (174 reviews). Milwaukee's brushless M18 fan that locks into PACKOUT storage, rated 4.8 stars. The listing gives almost no specs.
+- Best Budget: [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1), $34.00, 4.7 stars (1,238 reviews). A small RYOBI clamp fan that grips a ladder, shelf or pipe and points wherever you need it.
+- Money No Object: [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1), $159.98, 4.8 stars (175 reviews). Milwaukee's brushless M18 fan that locks into PACKOUT storage, rated 4.8 stars. The listing gives almost no specs.
 - Skip: T-SUNiceM TS-F6410. A 12-inch DEWALT-battery fan that claims more airflow than FLEX's own brushless jobsite fan.
 
 A cordless jobsite fan runs on the same batteries as your tools, so you can cool an attic, garage or job without an outlet. We ranked 10 best-sellers from FLEX, Klein Tools, CRAFTSMAN, Milwaukee, RYOBI, Kobalt and value brands on rating, review volume and features (600 CFM or more, speed control, AC power and a weather rating).
@@ -24,15 +24,15 @@ A cordless jobsite fan runs on the same batteries as your tools, so you can cool
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Fallinep M18 fan](https://www.amazon.com/dp/B0HBV29CCN?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.4 | 140 | 89 | Best Overall |
-| 2 | [DeForce 6601](https://www.amazon.com/dp/B0F4R7W2L7?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.3 | 662 | 88 |  |
-| 3 | [Paxwrenx 11.5 in hybrid (DEWALT 20V)](https://www.amazon.com/dp/B0H15565HH?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 51 | 87 |  |
-| 4 | [CRAFTSMAN CMCE001B](https://www.amazon.com/dp/B07Y46YNMG?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 1615 | 86 |  |
-| 5 | [Kobalt 24V Max hybrid](https://www.amazon.com/dp/B07SWJQ3MJ?tag=toolboxtop10-20&linkCode=ll1) | $108.99 | 4.7 | 56 | 85 |  |
-| 6 | [FLEX FX5471-Z](https://www.amazon.com/dp/B0CT17X4BF?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.9 | 94 | 80 |  |
-| 7 | [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1) | $31.37 | 4.7 | 1228 | 77 | Best Budget |
-| 8 | [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1) | $159.98 | 4.8 | 174 | 77 | Money No Object |
-| 9 | [Klein Tools PJSFM1](https://www.amazon.com/dp/B088CGFY1S?tag=toolboxtop10-20&linkCode=ll1) | $59.97 | 4.5 | 965 | 76 |  |
-| 10 | [AEROZY DEWALT 20V fan](https://www.amazon.com/dp/B0FQMKBJ72?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.2 | 55 | 76 |  |
+| 2 | [DeForce 6601](https://www.amazon.com/dp/B0F4R7W2L7?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.3 | 665 | 88 |  |
+| 3 | [Paxwrenx 11.5 in hybrid (DEWALT 20V)](https://www.amazon.com/dp/B0H15565HH?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 56 | 88 |  |
+| 4 | [CRAFTSMAN CMCE001B](https://www.amazon.com/dp/B07Y46YNMG?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 1622 | 86 |  |
+| 5 | [Kobalt 24V Max hybrid](https://www.amazon.com/dp/B07SWJQ3MJ?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.7 | 56 | 85 |  |
+| 6 | [FLEX FX5471-Z](https://www.amazon.com/dp/B0CT17X4BF?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.9 | 98 | 80 |  |
+| 7 | [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1) | $34.00 | 4.7 | 1238 | 77 | Best Budget |
+| 8 | [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1) | $159.98 | 4.8 | 175 | 77 | Money No Object |
+| 9 | [Klein Tools PJSFM1](https://www.amazon.com/dp/B088CGFY1S?tag=toolboxtop10-20&linkCode=ll1) | $59.97 | 4.5 | 967 | 76 |  |
+| 10 | [AEROZY DEWALT 20V fan](https://www.amazon.com/dp/B0FQMKBJ72?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.2 | 56 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Fallinep Battery Fan for Milwaukee M18, 4 Speeds, AC Adapter, USB-A/USB-C Output, LED Light, IP54 (No Battery)
 
-Price $89.99, 4.4 stars from 140 Amazon reviews, score 89. 400+/mo.
+Price $89.99, 4.4 stars from 140 Amazon reviews, score 89. 300+/mo.
 
 A Milwaukee M18 fan that also runs on its AC adapter, with four speeds, an IP54 rating and USB ports for charging a phone.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B0HBV29CCN
 
 DeForce Tempest Battery Fan for DEWALT 20V Max, Variable Speed, Optional Corded Use, LED Light, IP54 (6601)
 
-Price $49.99, 4.3 stars from 662 Amazon reviews, score 88.
+Price $49.99, 4.3 stars from 665 Amazon reviews, score 88.
 
 A DEWALT 20V fan that also runs from its included cord, with a 1,300 to 2,200 rpm speed range, IP54 sealing and a work light.
 
@@ -74,7 +74,7 @@ Best for: DEWALT owners who want battery and corded use in one fan.
 
 Pros:
 
-- 662 reviews at 4.3 stars
+- 665 reviews at 4.3 stars
 - Battery or corded
 - IP54 rated
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B0F4R7W2L7
 
 Paxwrenx 11.5" Hybrid Jobsite Fan, 800 CFM, for DEWALT 20V MAX Batteries, AC Adapter Included (Bare Tool)
 
-Price $69.99, 4.5 stars from 51 Amazon reviews, score 87. 200+/mo.
+Price $69.99, 4.5 stars from 56 Amazon reviews, score 88. 200+/mo.
 
 A hybrid 11.5-inch fan that runs on DEWALT 20V packs or the included AC adapter, with a 1,000 to 2,500 rpm speed dial and a built-in work light.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B0H15565HH
 
 CRAFTSMAN 20V MAX Cordless Fan with AC Power (CMCE001B)
 
-Price $59.00, 4.6 stars from 1615 Amazon reviews, score 86. 300+/mo.
+Price $59.00, 4.6 stars from 1622 Amazon reviews, score 86. 300+/mo.
 
 A CRAFTSMAN fan that runs on battery or AC, with three speeds and up to 8 hours on high.
 
@@ -128,7 +128,7 @@ Pros:
 
 - Battery or AC
 - Up to 8 hr on high
-- 1,615 reviews
+- 1,622 reviews
 
 Cons:
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B07Y46YNMG
 
 Kobalt 24V Max Hybrid Jobsite Fan, Up to 600 CFM (Battery Not Included)
 
-Price $108.99, 4.7 stars from 56 Amazon reviews, score 85.
+Price $99.99, 4.7 stars from 56 Amazon reviews, score 85.
 
 Kobalt's 24V hybrid fan moves up to 600 CFM on a battery or plugged in; the listing claims up to 60 hours on low with a 4.0Ah pack.
 
@@ -157,7 +157,7 @@ Pros:
 
 Cons:
 
-- $108.99, sold by a third-party store when we checked
+- $99.99, sold by a third-party store when we checked
 - Battery sold separately
 
 Specs: size: Jobsite fan; airflow: Up to 600 CFM; power: Kobalt 24V Max or AC (hybrid); extras: 240° head rotation, 3 speeds, 5.5 lb
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B07SWJQ3MJ
 
 FLEX 24V Brushless Cordless Jobsite Fan, 1,100 CFM, Tool Only (FX5471-Z)
 
-Price $99.00, 4.9 stars from 94 Amazon reviews, score 80. 50+/mo.
+Price $99.00, 4.9 stars from 98 Amazon reviews, score 80. 50+/mo.
 
 The strongest battery fan here from a tool brand: up to 1,100 CFM from a brushless motor, rated 4.9 stars.
 
@@ -183,7 +183,7 @@ Pros:
 
 Cons:
 
-- Only 94 reviews
+- Only 98 reviews
 - Bare tool
 
 Specs: size: Jobsite fan; airflow: Up to 1,100 CFM, 19 mph; power: FLEX 24V; extras: Brushless, attaches to FLEX Stack Pack storage
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B0CT17X4BF
 
 RYOBI 18V ONE+ Cordless Clamp Fan, Tool Only (RCF18-0)
 
-Price $31.37, 4.7 stars from 1228 Amazon reviews, score 77. 1K+/mo.
+Price $34.00, 4.7 stars from 1238 Amazon reviews, score 77. 900+/mo.
 
 A small RYOBI clamp fan that grips a ladder, shelf or pipe and points wherever you need it.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B09QQLTMHM
 
 Milwaukee M18 Brushless PACKOUT Fan, Tool Only (0818-20)
 
-Price $159.98, 4.8 stars from 174 Amazon reviews, score 77. 400+/mo.
+Price $159.98, 4.8 stars from 175 Amazon reviews, score 77. 400+/mo.
 
 Milwaukee's brushless M18 fan that locks into PACKOUT storage, rated 4.8 stars. The listing gives almost no specs.
 
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B0DR3914W7
 
 Klein Tools PJSFM1 Cordless Rechargeable Personal Jobsite Fan
 
-Price $59.97, 4.5 stars from 965 Amazon reviews, score 76. 50+/mo.
+Price $59.97, 4.5 stars from 967 Amazon reviews, score 76. 50+/mo.
 
 A small fan with its own rechargeable battery that sticks to steel, hangs from a hook or clamps to a stud or conduit. The listing claims 9 hours on low and 5 on high, and it charges over USB-C.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B088CGFY1S
 
 AEROZY Battery Fan for DEWALT 20V Max, Stepless Speed, LED Light, USB Output, IP54 (Bare Tool)
 
-Price $59.99, 4.2 stars from 55 Amazon reviews, score 76.
+Price $59.99, 4.2 stars from 56 Amazon reviews, score 76.
 
 A DEWALT 20V fan with a stepless speed dial, an IP54 rating, an LED light and a USB port for topping up a phone.
 
@@ -337,6 +337,7 @@ Tool-brand ratings are the most reliable. Treat no-name claims that beat DEWALT 
 
 ## What changed
 
+- 2026-12-30: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI RCF18-0 rose from $31.37 to $34; the Kobalt 24V Max hybrid dropped from $108.99 to $99.99.
 - 2026-12-29: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI RCF18-0 dropped from $34.95 to $31.29.
 - 2026-12-28: Prices re-checked on 10 of 11 listings. Biggest price moves: the DeForce 6601 dropped from $74.99 to $49.99; the RYOBI RCF18-0 rose from $32 to $34.95.
 - 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI RCF18-0 dropped from $35.39 to $30.18; the Fallinep M18 fan dropped from $99.99 to $89.99.

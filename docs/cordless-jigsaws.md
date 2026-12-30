@@ -210,7 +210,7 @@ Pros:
 
 Cons:
 
-- At $119, it costs about $51 more than the bare CMCS600B tool
+- At $119, it costs about $58 more than the bare CMCS600B tool
 - Brushed motor, not brushless
 
 Specs: battery: V20; max spm: 0-2,500 SPM (variable); orbital settings: 3-position; bevel: 0-45°; blade type: T & U shank; accessories: Battery, charger

@@ -7,7 +7,7 @@
  "title": "The 10 Best Socket Sets",
  "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
  "intro": "We pulled the best-selling socket sets on Amazon, from $25 starter kits to 262-piece mechanics sets and dedicated impact sets, and scored each on one 100-point scale built from its star rating, review volume and the features that matter: both SAE and metric sizes, more than one drive size, impact-rated sockets, and a lifetime warranty. Hex bit socket sets and nut driver sets are different tools and aren't ranked here.",
- "data_captured": "2026-12-23",
+ "data_captured": "2026-12-30",
  "audited": "2026-12-16",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-30",
-  "lead": "Our top pick is the DEWALT DWMT75049 at $159.98, rated 4.8 stars from 8,094 Amazon reviews (prices checked Dec 30, 2026).",
+  "lead": "Our top pick is the DEWALT DWMT75049 at $159.98, rated 4.8 stars from 8,102 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "DEWALT DWMT75049",
     "price": 159.98,
     "rating": 4.8,
-    "reviews_count": 8094,
+    "reviews_count": 8102,
     "reason": "The set to buy once. Three drive sizes, SAE and metric, 6-point DirectTorque sockets, combination wrenches and hex keys in one hard case, backed by DEWALT's limited lifetime warranty and 8,000 reviews at 4.8 stars.",
     "amazon_url": "https://www.amazon.com/dp/B01BHJE0J4?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "EPAuto ST-03A-1",
     "price": 29.97,
     "rating": 4.6,
-    "reviews_count": 13054,
+    "reviews_count": 13076,
     "reason": "The best cheap socket set. Chrome-vanadium sockets in SAE and metric, a 72-tooth reversible 3/8 in ratchet, and a plastic organizer case, made in Taiwan, for about $30.",
     "amazon_url": "https://www.amazon.com/dp/B01LZEMYOD?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 159.98,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 8094,
+   "reviews_count": 8102,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Buying one set for life: three drive sizes, wrenches and a lifetime warranty.",
@@ -119,7 +119,7 @@
    "price": 149.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1625,
+   "reviews_count": 1684,
    "score": 93,
    "award": null,
    "best_for": "Someone setting up a first garage tool kit who wants storage included.",
@@ -159,11 +159,11 @@
    "price": 62.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 13415,
+   "reviews_count": 13472,
    "score": 90,
    "award": null,
    "best_for": "A big three-drive set for under $70.",
-   "bought_last_month": "6K+/mo",
+   "bought_last_month": "5K+/mo",
    "verdict": "The most-reviewed set on this list and the cheapest way into all three drive sizes with 201 pieces. Chrome-vanadium sockets, hex keys and screwdriver bits in a carry case, for well under half the DEWALT 192-piece's price.",
    "pros": [
     "All three drive sizes for under $70",
@@ -202,7 +202,7 @@
    "price": 29.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 13054,
+   "reviews_count": 13076,
    "score": 89,
    "award": "Best Budget",
    "best_for": "A cheap starter set with a smooth 72-tooth ratchet.",
@@ -244,11 +244,11 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5470,
+   "reviews_count": 5493,
    "score": 89,
    "award": null,
    "best_for": "Small fasteners around the house for under $25.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "The cheapest set here that's still worth owning. Mostly 1/4 in drive sockets from 5/32 in and 4 mm up, a quick-release 3/8 in ratchet, a spinner handle and an extension bar.",
    "pros": [
     "Under $25",
@@ -286,7 +286,7 @@
    "price": 126.94,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 5684,
+   "reviews_count": 5692,
    "score": 88,
    "award": null,
    "best_for": "Lug nuts, suspension and farm equipment with an impact wrench.",
@@ -328,14 +328,14 @@
    "price": 99.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 857,
+   "reviews_count": 871,
    "score": 88,
    "award": null,
    "best_for": "Home mechanics who want one set covering 1/4, 3/8 and 1/2 in drive.",
    "bought_last_month": "2K+/mo",
    "verdict": "A 159-piece mechanics set in all three drive sizes, with 6- and 12-point sockets, 90-tooth ratchets, wrenches and bits in a blow-molded case.",
    "pros": [
-    "4.8 stars on 857 reviews",
+    "4.8 stars on 871 reviews",
     "All three drive sizes",
     "Full lifetime warranty"
    ],
@@ -361,6 +361,48 @@
   },
   {
    "rank": 8,
+   "asin": "B0D5TTKNZD",
+   "name": "CRAFTSMAN Mechanics Tool Set, 256-Piece Hand Tool and Socket Set with 72-tooth Low Profile Ratchet and 2-Drawer Tool Box (CMMT45256)",
+   "brand": "CRAFTSMAN",
+   "model": "CMMT45256",
+   "price": 99.0,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 603,
+   "score": 88,
+   "award": null,
+   "best_for": "A big starter kit with sockets, wrenches, hex keys and bits in one drawer box.",
+   "bought_last_month": "2K+/mo",
+   "verdict": "A 256-piece mechanics set in a 2-drawer box: 87 sockets, 3 ratchets, 8 wrenches, 44 hex keys and 99 bits. The 1/4 and 3/8 in ratchets have 72 teeth and a thinner head for tight spots.",
+   "pros": [
+    "87 sockets, 8 wrenches and 44 hex keys in one box",
+    "72-tooth low-profile ratchets",
+    "Drawer bumps keep the drawers shut in transit",
+    "Full lifetime warranty"
+   ],
+   "cons": [
+    "99 of the 256 pieces are bits",
+    "Only 8 wrenches",
+    "The listing doesn't state the drive size of the third ratchet"
+   ],
+   "specs": {
+    "drive": "1/4 & 3/8 in listed",
+    "pieces": "256",
+    "standards": "SAE listed",
+    "finish": "Polished chrome"
+   },
+   "features": {
+    "sae_metric": false,
+    "multi_drive": true,
+    "impact_rated": false,
+    "lifetime_warranty": true
+   },
+   "image": "https://m.media-amazon.com/images/I/81resLZ8j+L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D5TTKNZD?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/socket-sets.html#B0D5TTKNZD"
+  },
+  {
+   "rank": 9,
    "asin": "B07RGBXTQ2",
    "name": "CASOMAN 3/8 in Drive Impact Socket Set, 49-Piece, SAE 5/16-3/4 in and Metric 8-22 mm, 6-Point Cr-V (CS041)",
    "brand": "CASOMAN",
@@ -368,7 +410,7 @@
    "price": 35.97,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5945,
+   "reviews_count": 5972,
    "score": 87,
    "award": null,
    "best_for": "Owners of a 3/8 in impact wrench who need deep and shallow sockets.",
@@ -402,57 +444,15 @@
    "page_url": "https://toolboxtop10.com/socket-sets.html#B07RGBXTQ2"
   },
   {
-   "rank": 9,
-   "asin": "B0D5TTKNZD",
-   "name": "CRAFTSMAN Mechanics Tool Set, 256-Piece Hand Tool and Socket Set with 72-tooth Low Profile Ratchet and 2-Drawer Tool Box (CMMT45256)",
-   "brand": "CRAFTSMAN",
-   "model": "CMMT45256",
-   "price": 99.0,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 579,
-   "score": 87,
-   "award": null,
-   "best_for": "A big starter kit with sockets, wrenches, hex keys and bits in one drawer box.",
-   "bought_last_month": "4K+/mo",
-   "verdict": "A 256-piece mechanics set in a 2-drawer box: 87 sockets, 3 ratchets, 8 wrenches, 44 hex keys and 99 bits. The 1/4 and 3/8 in ratchets have 72 teeth and a thinner head for tight spots.",
-   "pros": [
-    "87 sockets, 8 wrenches and 44 hex keys in one box",
-    "72-tooth low-profile ratchets",
-    "Drawer bumps keep the drawers shut in transit",
-    "Full lifetime warranty"
-   ],
-   "cons": [
-    "99 of the 256 pieces are bits",
-    "Only 8 wrenches",
-    "The listing doesn't state the drive size of the third ratchet"
-   ],
-   "specs": {
-    "drive": "1/4 & 3/8 in listed",
-    "pieces": "256",
-    "standards": "SAE listed",
-    "finish": "Polished chrome"
-   },
-   "features": {
-    "sae_metric": false,
-    "multi_drive": true,
-    "impact_rated": false,
-    "lifetime_warranty": true
-   },
-   "image": "https://m.media-amazon.com/images/I/81resLZ8j+L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D5TTKNZD?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/socket-sets.html#B0D5TTKNZD"
-  },
-  {
    "rank": 10,
    "asin": "B00U0P0GHM",
    "name": "DEWALT Mechanics Tools Kit and Socket Set, 1/4 & 3/8 in Drive, 108-Piece (DWMT73801)",
    "brand": "DEWALT",
    "model": "DWMT73801",
-   "price": 71.2,
+   "price": 69.08,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 7620,
+   "reviews_count": 7632,
    "score": 84,
    "award": null,
    "best_for": "Household and light car work in a compact case.",
@@ -495,7 +495,7 @@
    "price": 11.97,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 394,
+   "reviews_count": 409,
    "flag": "Carbon steel, 24-tooth ratchet, metric only",
    "verdict": "The one to skip. It sells itself as a professional set, but the listing's own specs describe carbon-steel sockets and a coarse 24-tooth ratchet, and at 3.8 stars it's the lowest-rated socket set in Amazon's top results.",
    "reasons": [
@@ -537,6 +537,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-28",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CASOMAN CS041 dropped from $39.97 to $35.97; the Amazon Basics AMZ1702 dropped from $69.97 to $62.97."

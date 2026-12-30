@@ -3,9 +3,10 @@
   "title": "The 10 Best Claw Hammers",
   "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
   "intro": "We pulled the best-selling claw hammers on Amazon — fiberglass all-rounders, one-piece forged steel, and classic wood-handled models — then scored each one on a single 100-point scale built from its star rating, review volume, value, and the features that matter when you're driving and pulling nails all day: a shock-absorbing handle, a magnetic nail starter, one-piece construction, and a side nail puller. Here is where each lands.",
-  "data_captured": "2026-12-24",
+  "data_captured": "2026-12-30",
   "audited": "2026-10-10",
   "changelog": [
+    {"date": "2026-12-30", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the No-name 32 oz Adjustable rose from $28.34 to $34.99."},
     {"date": "2026-12-24", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-24", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the No-name 32 oz Adjustable dropped from $34.99 to $28.34."},
@@ -62,7 +63,7 @@
       "price_checked": "2026-12-30",
       "price": 24.98,
       "rating": 4.8,
-      "reviews_count": 5037,
+      "reviews_count": 5054,
       "bought": "1K+/mo",
       "specs": {
         "weight": "16 oz",
@@ -101,7 +102,7 @@
       "price_checked": "2026-12-30",
       "price": 31.99,
       "rating": 4.8,
-      "reviews_count": 4695,
+      "reviews_count": 4713,
       "bought": "1K+/mo",
       "specs": {
         "weight": "22 oz",
@@ -141,7 +142,7 @@
       "price_checked": "2026-12-30",
       "price": 31.79,
       "rating": 4.9,
-      "reviews_count": 1839,
+      "reviews_count": 1844,
       "bought": "500+/mo",
       "specs": {
         "weight": "16 oz",
@@ -180,7 +181,7 @@
       "price_checked": "2026-12-30",
       "price": 24.29,
       "rating": 4.7,
-      "reviews_count": 1896,
+      "reviews_count": 1904,
       "bought": "500+/mo",
       "specs": {
         "weight": "16 oz",
@@ -219,8 +220,8 @@
       "price_checked": "2026-12-30",
       "price": 23.99,
       "rating": 4.7,
-      "reviews_count": 521,
-      "bought": "200+/mo",
+      "reviews_count": 526,
+      "bought": "100+/mo",
       "specs": {
         "weight": "20 oz",
         "handle": "Steel (one-piece)",
@@ -258,7 +259,7 @@
       "price_checked": "2026-12-30",
       "price": 11.99,
       "rating": 4.8,
-      "reviews_count": 7425,
+      "reviews_count": 7431,
       "bought": "1K+/mo",
       "specs": {
         "weight": "16 oz",
@@ -297,8 +298,8 @@
       "price_checked": "2026-12-30",
       "price": 8.99,
       "rating": 4.8,
-      "reviews_count": 5431,
-      "bought": "8K+/mo",
+      "reviews_count": 5462,
+      "bought": "7K+/mo",
       "specs": {
         "weight": "16 oz",
         "handle": "Fiberglass",
@@ -336,7 +337,7 @@
       "price_checked": "2026-12-30",
       "price": 25.97,
       "rating": 4.7,
-      "reviews_count": 277,
+      "reviews_count": 280,
       "bought": "100+/mo",
       "specs": {
         "weight": "18 oz",
@@ -375,8 +376,8 @@
       "price_checked": "2026-12-30",
       "price": 6.99,
       "rating": 4.8,
-      "reviews_count": 10329,
-      "bought": "5K+/mo",
+      "reviews_count": 10365,
+      "bought": "4K+/mo",
       "specs": {
         "weight": "8 oz",
         "handle": "Fiberglass",
@@ -414,7 +415,7 @@
       "price_checked": "2026-12-30",
       "price": 13.95,
       "rating": 4.6,
-      "reviews_count": 1134,
+      "reviews_count": 1136,
       "bought": "100+/mo",
       "specs": {
         "weight": "16 oz",
@@ -480,12 +481,12 @@
       "image": "https://m.media-amazon.com/images/I/71h4SQEenwL._AC_SX522_.jpg",
       "price_checked": "2026-12-30",
       "price": 34.99,
-      "rating": 4.5,
-      "reviews_count": 21,
+      "rating": 4.3,
+      "reviews_count": 25,
       "flag": "Wrong weight, gimmick claw",
       "verdict": "The one to skip. A 32 oz head is the wrong tool for driving nails, and the 'adjustable' rotating claw adds a moving joint to a tool that should be one solid piece.",
       "reasons": [
-        "At 32 oz the head is roughly double a standard 21 oz hammer and heavier than even a 22–25 oz framing hammer. That much mass fatigues your wrist and elbow fast and overdrives nails — it's a demolition weight sold as a general claw hammer.",
+        "At 32 oz the head is roughly double a standard 25 oz hammer and heavier than even a 22–25 oz framing hammer. That much mass fatigues your wrist and elbow fast and overdrives nails — it's a demolition weight sold as a general claw hammer.",
         "The 'adjustable' rotating claw is a gimmick. It introduces a pivot and moving parts exactly where a hammer should be a single rigid piece — a built-in failure point under the shock of hard strikes.",
         "It's an unbranded marketplace listing with no trade reputation, service record, or warranty behind it — for less money you can buy a one-piece forged Estwing or a fully featured Jorgensen from our list.",
         "For real nail-pulling leverage a proper cat's-paw or pry bar does the job better and cheaper than a swiveling claw bolted onto an oversized head."

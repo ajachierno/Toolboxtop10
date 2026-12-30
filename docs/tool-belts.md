@@ -2,7 +2,7 @@
 
 Leather, canvas and nylon tool belts and rigs, ranked from live Amazon data.
 
-Data captured 2026-12-23 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/tool-belts.html  
 Data (JSON): https://toolboxtop10.com/tool-belts.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/tool-belts.csv
 
 ## Quick answer
 
-Our top pick is the LEFOR·Z 27-Pocket Rig at $28.99, rated 4.5 stars from 2,592 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the LEFOR·Z 27-Pocket Rig at $28.99, rated 4.5 stars from 2,616 Amazon reviews (prices checked Dec 30, 2026).
 
-- Best Overall: [LEFOR·Z 27-Pocket Rig](https://www.amazon.com/dp/B0DX1LXPYL?tag=toolboxtop10-20&linkCode=ll1), $28.99, 4.5 stars (2,592 reviews). Three detachable nylon pouches with 24 pockets and 3 magnet zones on a widened belt with four D-rings for suspenders. The suspenders themselves are sold separately.
-- Best Budget: [LEFOR·Z 14-Pocket Belt](https://www.amazon.com/dp/B0FGCMZTH7?tag=toolboxtop10-20&linkCode=ll1), $19.99, 4.6 stars (1,486 reviews). A single-pouch nylon belt for electricians and light work: 14 pockets, a steel hammer hole, a tape tether and a magnet, on a widened belt that fits 31 to 48 in waists. It weighs about a pound.
-- Money No Object: [DEWALT DWST540602](https://www.amazon.com/dp/B0BX8GNSMH?tag=toolboxtop10-20&linkCode=ll1), $117.00, 4.7 stars (1,063 reviews). A full rig: 1680-denier pouches with 25 open pockets lined in yellow so tools are easy to see, a 5.5 in padded belt with a double-tongue roller buckle, and padded suspenders with a phone pocket.
+- Best Overall: [LEFOR·Z 27-Pocket Rig](https://www.amazon.com/dp/B0DX1LXPYL?tag=toolboxtop10-20&linkCode=ll1), $28.99, 4.5 stars (2,616 reviews). Three detachable nylon pouches with 24 pockets and 3 magnet zones on a widened belt with four D-rings for suspenders. The suspenders themselves are sold separately.
+- Best Budget: [LEFOR·Z 14-Pocket Belt](https://www.amazon.com/dp/B0FGCMZTH7?tag=toolboxtop10-20&linkCode=ll1), $19.99, 4.5 stars (1,504 reviews). A single-pouch nylon belt for electricians and light work: 14 pockets, a steel hammer hole, a tape tether and a magnet, on a widened belt that fits 31 to 48 in waists. It weighs about a pound.
+- Money No Object: [DEWALT DWST540602](https://www.amazon.com/dp/B0BX8GNSMH?tag=toolboxtop10-20&linkCode=ll1), $118.26, 4.7 stars (1,079 reviews). A full rig: 1680-denier pouches with 25 open pockets lined in yellow so tools are easy to see, a 5.5 in padded belt with a double-tongue roller buckle, and padded suspenders with a phone pocket.
 - Skip: YHW Magnetic Tool Belt. It shows up near the top of Amazon's tool belt results with the same title as the best-selling UUP belt, but the listing doesn't describe the same product, so you can't tell what you'd get.
 
 We pulled the best-selling tool belts on Amazon, from $20 canvas pouches to $150 padded rigs, and scored each on star rating, review volume and the features that matter once a belt is loaded: detachable pouches, magnets for loose fasteners, a padded belt, a hammer loop and a way to add suspenders. Waist range varies a lot, so check it against your own before you buy.
@@ -23,16 +23,16 @@ We pulled the best-selling tool belts on Amazon, from $20 canvas pouches to $150
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [LEFOR·Z 27-Pocket Rig](https://www.amazon.com/dp/B0DX1LXPYL?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.5 | 2592 | 90 | Best Overall |
-| 2 | [LEFOR·Z 14-Pocket Belt](https://www.amazon.com/dp/B0FGCMZTH7?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.6 | 1486 | 88 | Best Budget |
-| 3 | [UUP 26-Pocket Magnetic](https://www.amazon.com/dp/B0BW3G239D?tag=toolboxtop10-20&linkCode=ll1) | $24.17 | 4.5 | 1165 | 88 |  |
-| 4 | [DEWALT DWST540602](https://www.amazon.com/dp/B0BX8GNSMH?tag=toolboxtop10-20&linkCode=ll1) | $117.00 | 4.7 | 1063 | 85 | Money No Object |
-| 5 | [Gatorback B240](https://www.amazon.com/dp/B011VRPBRM?tag=toolboxtop10-20&linkCode=ll1) | $152.95 | 4.6 | 1835 | 81 |  |
-| 6 | [Dickies 57000](https://www.amazon.com/dp/B00GBSCFVC?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.6 | 1726 | 81 |  |
+| 1 | [LEFOR·Z 27-Pocket Rig](https://www.amazon.com/dp/B0DX1LXPYL?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.5 | 2616 | 90 | Best Overall |
+| 2 | [LEFOR·Z 14-Pocket Belt](https://www.amazon.com/dp/B0FGCMZTH7?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.5 | 1504 | 88 | Best Budget |
+| 3 | [UUP 26-Pocket Magnetic](https://www.amazon.com/dp/B0BW3G239D?tag=toolboxtop10-20&linkCode=ll1) | $24.17 | 4.5 | 1177 | 88 |  |
+| 4 | [DEWALT DWST540602](https://www.amazon.com/dp/B0BX8GNSMH?tag=toolboxtop10-20&linkCode=ll1) | $118.26 | 4.7 | 1079 | 85 | Money No Object |
+| 5 | [Gatorback B240](https://www.amazon.com/dp/B011VRPBRM?tag=toolboxtop10-20&linkCode=ll1) | $152.95 | 4.6 | 1837 | 81 |  |
+| 6 | [Dickies 57000](https://www.amazon.com/dp/B00GBSCFVC?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.6 | 1730 | 81 |  |
 | 7 | [Bucket Boss 50200](https://www.amazon.com/dp/B00GK4TZ2E?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.5 | 1111 | 80 |  |
-| 8 | [DEWALT DWST550112](https://www.amazon.com/dp/B0BXMYH4PF?tag=toolboxtop10-20&linkCode=ll1) | $69.41 | 4.6 | 431 | 80 |  |
-| 9 | [Dickies 57026](https://www.amazon.com/dp/B00GBSE83K?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.6 | 7949 | 76 |  |
-| 10 | [STRONGLAD TBL1](https://www.amazon.com/dp/B08KG17VNZ?tag=toolboxtop10-20&linkCode=ll1) | $39.95 | 4.6 | 1055 | 76 |  |
+| 8 | [DEWALT DWST550112](https://www.amazon.com/dp/B0BXMYH4PF?tag=toolboxtop10-20&linkCode=ll1) | $69.41 | 4.6 | 434 | 80 |  |
+| 9 | [Dickies 57026](https://www.amazon.com/dp/B00GBSE83K?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.6 | 7950 | 76 |  |
+| 10 | [STRONGLAD TBL1](https://www.amazon.com/dp/B08KG17VNZ?tag=toolboxtop10-20&linkCode=ll1) | $39.95 | 4.6 | 1060 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 LEFOR·Z Tool Belt with 4 D-Rings, 27 Pockets, Detachable Magnetic Tool Pouches
 
-Price $28.99, 4.5 stars from 2592 Amazon reviews, score 90. 400+/mo.
+Price $28.99, 4.5 stars from 2616 Amazon reviews, score 90. 300+/mo.
 
 Three detachable nylon pouches with 24 pockets and 3 magnet zones on a widened belt with four D-rings for suspenders. The suspenders themselves are sold separately.
 
@@ -50,7 +50,7 @@ Pros:
 
 - 27 pockets across 3 detachable pouches
 - 4 D-rings for suspenders
-- 2,592 reviews
+- 2,616 reviews
 
 Cons:
 
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/tool-belts.html#B0DX1LXPYL
 
 LEFOR·Z Tool Belt, 14 Pockets, Detachable Heavy Duty Tool Belt Pouch
 
-Price $19.99, 4.6 stars from 1486 Amazon reviews, score 88. 1K+/mo.
+Price $19.99, 4.5 stars from 1504 Amazon reviews, score 88. 800+/mo.
 
 A single-pouch nylon belt for electricians and light work: 14 pockets, a steel hammer hole, a tape tether and a magnet, on a widened belt that fits 31 to 48 in waists. It weighs about a pound.
 
@@ -76,7 +76,7 @@ Best for: Electricians and DIYers who carry a small set of tools.
 Pros:
 
 - $19.99
-- 4.6 stars on 1,486 reviews
+- 4.5 stars on 1,504 reviews
 - About 1 lb
 
 Cons:
@@ -94,7 +94,7 @@ Review: https://toolboxtop10.com/tool-belts.html#B0FGCMZTH7
 
 UUP Magnetic Tool Belt, 26 Pockets, Heavy Duty Nail Tool Pouch with Detachable Pouches
 
-Price $24.17, 4.5 stars from 1165 Amazon reviews, score 88. 3K+/mo.
+Price $24.17, 4.5 stars from 1177 Amazon reviews, score 88. 3K+/mo.
 
 The top tool belt in Amazon's search results, with 3,000+ bought in the past month: three removable pouches with 26 pockets, magnets on the hammer holder and both pouch fronts, and a quick-release buckle for 31 to 48 in waists.
 
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/tool-belts.html#B0BW3G239D
 
 DEWALT Professional Tool Belt Organizer with Suspenders and 25 Pockets (DWST540602)
 
-Price $117.00, 4.7 stars from 1063 Amazon reviews, score 85. 600+/mo.
+Price $118.26, 4.7 stars from 1079 Amazon reviews, score 85. 600+/mo.
 
 A full rig: 1680-denier pouches with 25 open pockets lined in yellow so tools are easy to see, a 5.5 in padded belt with a double-tongue roller buckle, and padded suspenders with a phone pocket.
 
@@ -135,7 +135,7 @@ Pros:
 
 Cons:
 
-- $117
+- $118.26
 - Waist range isn't listed
 - 3 lb before tools
 
@@ -148,7 +148,7 @@ Review: https://toolboxtop10.com/tool-belts.html#B0BX8GNSMH
 
 Gatorback B240 Professional Electrician Tool Belt Combo, Medium
 
-Price $152.95, 4.6 stars from 1835 Amazon reviews, score 81. 200+/mo.
+Price $152.95, 4.6 stars from 1837 Amazon reviews, score 81. 200+/mo.
 
 An electrician's combo of an 18-pocket tool pouch with a tape chain and a 9-pocket fastener pouch on a ventilated memory-foam back pad. ABS-lined pouches hold their shape and resist punctures.
 
@@ -175,7 +175,7 @@ Review: https://toolboxtop10.com/tool-belts.html#B011VRPBRM
 
 Dickies 8-Pocket Padded Tool Belt/Utility Pouch, Adjustable 3-Inch Belt, Canvas
 
-Price $34.99, 4.6 stars from 1726 Amazon reviews, score 81. 200+/mo.
+Price $34.99, 4.6 stars from 1730 Amazon reviews, score 81. 200+/mo.
 
 A canvas pouch on a 3 in padded belt that fits waists from 32 to 56 in, the widest range here. The main compartment has 4 inside pockets, plus 3 outside pockets (one zippered), 2 tool loops and a carabiner.
 
@@ -229,7 +229,7 @@ Review: https://toolboxtop10.com/tool-belts.html#B00GK4TZ2E
 
 DEWALT Leather Tool Belt, 11 Pocket Professional Belt (DWST550112)
 
-Price $69.41, 4.6 stars from 431 Amazon reviews, score 80. 1K+/mo.
+Price $69.41, 4.6 stars from 434 Amazon reviews, score 80. 1K+/mo.
 
 A nubuck leather framing-style belt with double stitching, rivets at the stress points, two steel hammer loops and pencil sleeves, sold by Amazon. It fits waists up to 55 in.
 
@@ -256,15 +256,15 @@ Review: https://toolboxtop10.com/tool-belts.html#B0BXMYH4PF
 
 Dickies 5-Pocket Single Side Tool Belt Pouch/Work Apron, Durable Canvas, Adjustable Belt
 
-Price $19.99, 4.6 stars from 7949 Amazon reviews, score 76. 900+/mo.
+Price $19.99, 4.6 stars from 7950 Amazon reviews, score 76. 900+/mo.
 
-The most-reviewed belt here, with 7,949 ratings: a simple canvas pouch with two main pockets, a plier pocket, two slip pockets and a screwdriver loop, on a webbed belt for 32 to 52 in waists.
+The most-reviewed belt here, with 7,950 ratings: a simple canvas pouch with two main pockets, a plier pocket, two slip pockets and a screwdriver loop, on a webbed belt for 32 to 52 in waists.
 
 Best for: Light household jobs where you want a few tools on your hip.
 
 Pros:
 
-- 7,949 reviews at 4.6 stars
+- 7,950 reviews at 4.6 stars
 - 6 oz
 - 1-year limited warranty
 
@@ -283,7 +283,7 @@ Review: https://toolboxtop10.com/tool-belts.html#B00GBSE83K
 
 STRONGLAD Leather Tool Belt, 6-Pocket Oil-Tanned Utility Pouch, 29-46 in Adjustable Waist
 
-Price $39.95, 4.6 stars from 1055 Amazon reviews, score 76. 500+/mo.
+Price $39.95, 4.6 stars from 1060 Amazon reviews, score 76. 500+/mo.
 
 An oil-tanned leather pouch with a nail pocket, a main pocket big enough for a drill, two pencil sleeves and a knife pocket, riveted at the stress points. The belt fits 29 to 46 in waists.
 
@@ -293,7 +293,7 @@ Pros:
 
 - Genuine oil-tanned leather
 - Rivets at the stress points
-- 4.6 stars on 1,055 reviews
+- 4.6 stars on 1,060 reviews
 
 Cons:
 
@@ -347,6 +347,7 @@ Magnets on the pouch front hold screws, nails and bits you're about to use, so f
 
 ## What changed
 
+- 2026-12-30: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the UUP 26-Pocket Magnetic dropped from $26.45 to $24.17.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the UUP 26-Pocket Magnetic rose from $22.90 to $26.45.
 - 2026-12-23: Page published with 10 ranked picks and 1 tool to avoid.

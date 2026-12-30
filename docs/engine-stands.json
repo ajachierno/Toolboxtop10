@@ -7,7 +7,7 @@
  "title": "The 10 Best Engine Stands",
  "subtitle": "Rotating engine stands for rebuilds and swaps, ranked from live Amazon data.",
  "intro": "An engine stand holds a pulled engine at working height and lets you roll it over to get at the bottom end. Amazon's best-sellers run from 750 lb stands around $70 to 2,000 lb folding stands near $170, with geared stands above $300. We ranked 10 on star rating, review volume, and features (1,000 lb or more capacity, a folding frame, locking casters, a tool tray, and self-locking rotation).",
- "data_captured": "2026-12-24",
+ "data_captured": "2026-12-30",
  "audited": "2026-12-24",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-30",
-  "lead": "Our top pick is the VEVOR 1,300 lb Stand at $105.90, rated 4.4 stars from 290 Amazon reviews (prices checked Dec 30, 2026).",
+  "lead": "Our top pick is the VEVOR 1,300 lb Stand at $105.90, rated 4.4 stars from 291 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "VEVOR 1,300 lb Stand",
     "price": 105.9,
     "rating": 4.4,
-    "reviews_count": 290,
+    "reviews_count": 291,
     "reason": "The middle VEVOR: 1,300 lb on a U-shaped base with four swivel casters, two of them locking, for about $98.",
     "amazon_url": "https://www.amazon.com/dp/B0BZTVNRMQ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "VEVOR 750 lb Stand",
     "price": 62.5,
     "rating": 4.5,
-    "reviews_count": 597,
+    "reviews_count": 608,
     "reason": "One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.",
     "amazon_url": "https://www.amazon.com/dp/B0BZTYWZ6F?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -88,16 +88,16 @@
    "price": 105.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 290,
+   "reviews_count": 291,
    "score": 85,
    "award": "Best Overall",
    "best_for": null,
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "The middle VEVOR: 1,300 lb on a U-shaped base with four swivel casters, two of them locking, for about $98.",
    "pros": [
     "1,300 lb capacity for about $98",
     "U-shaped base and four swivel casters (two brake)",
-    "4.4 stars across 290 reviews"
+    "4.4 stars across 291 reviews"
    ],
    "cons": [
     "Doesn't fold",
@@ -128,9 +128,9 @@
    "model": "1,500 lb Folding Stand",
    "price": 105.9,
    "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 341,
-   "score": 82,
+   "rating": 3.7,
+   "reviews_count": 349,
+   "score": 83,
    "award": null,
    "best_for": null,
    "bought_last_month": "200+/mo",
@@ -141,7 +141,7 @@
     "Folds to 14.8 in. wide"
    ],
    "cons": [
-    "3.6 stars, the lowest rating on this list",
+    "3.7 stars, the lowest rating on this list",
     "62 lb; heavier to set up than the 750 lb stands"
    ],
    "specs": {
@@ -211,11 +211,11 @@
    "price": 62.5,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 597,
+   "reviews_count": 608,
    "score": 80,
    "award": "Best Budget",
    "best_for": null,
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "One of the best-selling engine stands on Amazon right now. An H-shaped base instead of the usual T, cast-iron casters, a 20-inch rotation handle, and 750 lb capacity for four-cylinders, V6s, and small-block V8s.",
    "pros": [
     "600+ sold a month; #2 in Engine Hoists & Stands",
@@ -417,8 +417,8 @@
    "price": 129.1,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 11,
-   "score": 63,
+   "reviews_count": 12,
+   "score": 64,
    "award": null,
    "best_for": "Buyers who want BIG RED's tray design for less.",
    "bought_last_month": null,
@@ -430,7 +430,7 @@
    ],
    "cons": [
     "Fixed frame",
-    "11 reviews"
+    "12 reviews"
    ],
    "specs": {
     "capacity": "1,250 lb",
@@ -458,8 +458,8 @@
    "price": 161.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 12,
-   "score": 62,
+   "reviews_count": 13,
+   "score": 63,
    "award": null,
    "best_for": "Big truck engines that need capacity to spare.",
    "bought_last_month": null,
@@ -538,6 +538,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-29",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 750 lb Stand dropped from $71.90 to $62.50."

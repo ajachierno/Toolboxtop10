@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Die Grinders",
  "subtitle": "Plug-in straight die grinders for porting, deburring and weld cleanup, ranked from live Amazon data.",
  "intro": "A corded die grinder spins 1/4 in burrs and stones at 25,000 to 33,000 rpm for as long as you need. We ranked 10 best-sellers from DEWALT, Makita, Metabo HPT and three value brands on rating, review volume and features (variable speed, a paddle switch that stops when released, and a name brand behind it). The main split is switch type: paddle for safety, slide or rocker for comfort on long jobs.",
- "data_captured": "2026-12-24",
+ "data_captured": "2026-12-30",
  "audited": "2026-11-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -29,7 +29,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-30",
-  "lead": "Our top pick is the DEWALT DWE4887 at $159.32, rated 4.7 stars from 963 Amazon reviews (prices checked Dec 30, 2026).",
+  "lead": "Our top pick is the DEWALT DWE4887 at $159.32, rated 4.7 stars from 965 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -37,7 +37,7 @@
     "name": "DEWALT DWE4887",
     "price": 159.32,
     "rating": 4.7,
-    "reviews_count": 963,
+    "reviews_count": 965,
     "reason": "The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.",
     "amazon_url": "https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -46,8 +46,8 @@
     "asin": "B0F842WS8M",
     "name": "SENCAN SC-702517",
     "price": 65.89,
-    "rating": 4.0,
-    "reviews_count": 71,
+    "rating": 3.9,
+    "reviews_count": 73,
     "reason": "The standard-length version of SENCAN's budget grinder: a 5.5 A, 600 W motor and a six-position speed dial from 10,000 to 33,000 rpm, at 3.7 lb.",
     "amazon_url": "https://www.amazon.com/dp/B0F842WS8M?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -86,14 +86,14 @@
    "price": 159.32,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 963,
+   "reviews_count": 965,
    "score": 90,
    "award": "Best Overall",
    "best_for": "Fabricators and mechanics who want a proven straight grinder for weld cleanup and porting.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.",
    "pros": [
-    "4.7 stars; 963 reviews",
+    "4.7 stars; 965 reviews",
     "200+ sold last month",
     "Runs on AC or DC power"
    ],
@@ -126,7 +126,7 @@
    "price": 195.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1009,
+   "reviews_count": 1011,
    "score": 88,
    "award": null,
    "best_for": "Makita fans who want the tool to stop when they let go.",
@@ -134,7 +134,7 @@
    "verdict": "The paddle-switch version of the GD0601, with the same 3.5 A motor, 25,000 rpm, 73 dB(A) rating and AC/DC switch.",
    "pros": [
     "Paddle switch",
-    "1,009 reviews",
+    "1,011 reviews",
     "AC/DC switch"
    ],
    "cons": [
@@ -243,10 +243,10 @@
    "name": "Makita GD0603 1/4\" Compact Die Grinder",
    "brand": "Makita",
    "model": "GD0603",
-   "price": 128.2,
+   "price": 110.61,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 322,
+   "reviews_count": 323,
    "score": 82,
    "award": null,
    "best_for": "Detail work, porting and long sessions where weight matters more than power.",
@@ -254,7 +254,7 @@
    "verdict": "The lightest name-brand grinder here at 2.1 lb, with a 2-1/2 in barrel and a contoured neck grip for a second hand position. The 2.2 A motor suits small burrs and detail work more than heavy stock removal.",
    "pros": [
     "2.1 lb",
-    "4.5 stars; 322 reviews",
+    "4.5 stars; 323 reviews",
     "Cheapest name brand here"
    ],
    "cons": [
@@ -326,9 +326,9 @@
    "model": "SC-702517",
    "price": 65.89,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 71,
-   "score": 73,
+   "rating": 3.9,
+   "reviews_count": 73,
+   "score": 72,
    "award": "Best Budget",
    "best_for": "Variable-speed deburring and polishing on a budget.",
    "bought_last_month": "100+/mo",
@@ -339,9 +339,9 @@
     "Spare carbon brushes in the box"
    ],
    "cons": [
-    "4.0 stars, the lowest rating here",
+    "3.9 stars, the lowest rating here",
     "Slide switch only",
-    "71 reviews"
+    "73 reviews"
    ],
    "specs": {
     "power": "5.5 A / 600 W",
@@ -489,7 +489,7 @@
    "price": 56.9,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 158,
+   "reviews_count": 162,
    "flag": "Title, bullets and spec table give different speeds and power",
    "verdict": "A listing that can't agree with itself on speed or power, sold under a SKU instead of a model number. The SENCAN SC-702517, for about $11 more, publishes one consistent set of figures.",
    "reasons": [
@@ -531,6 +531,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "note": "Prices, ratings and review counts re-checked on 7 of 11 listings. Biggest price moves: the Makita GD0603 dropped from $128.20 to $110.61."
+  },
   {
    "date": "2026-12-24",
    "note": "Prices, ratings and review counts re-checked on 7 of 11 listings. No price changes."

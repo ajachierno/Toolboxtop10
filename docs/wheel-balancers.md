@@ -2,7 +2,7 @@
 
 Bubble and computerized wheel balancers for the home garage, ranked from live Amazon data.
 
-Data captured 2026-12-23 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/wheel-balancers.html  
 Data (JSON): https://toolboxtop10.com/wheel-balancers.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/wheel-balancers.csv
 Our top pick is the XK 580/690 combo at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [XK 580/690 combo](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.5 stars (171 reviews). Two machines in one order: XK's 690 spin balancer (±1 g, dynamic, static, Alu 1-3 and motorcycle modes, 6 to 9 second cycle) and its 580 tire changer.
-- Best Budget: [Hkysnoa 1-002](https://www.amazon.com/dp/B07NCKHTYX?tag=toolboxtop10-20&linkCode=ll1), $79.90, 4.4 stars (828 reviews). The top organic result for wheel balancer on Amazon and the most-reviewed bubble balancer here, with 828 ratings. An enamel-coated base, a machined aluminum head and a bull's-eye level for car and light-truck hubs from 1-1/2 to 4 in.
+- Best Budget: [Hkysnoa 1-002](https://www.amazon.com/dp/B07NCKHTYX?tag=toolboxtop10-20&linkCode=ll1), $79.90, 4.4 stars (832 reviews). The top organic result for wheel balancer on Amazon and the most-reviewed bubble balancer here, with 832 ratings. An enamel-coated base, a machined aluminum head and a bull's-eye level for car and light-truck hubs from 1-1/2 to 4 in.
 - Skip: Goplus Motorcycle Bike Wheel Balancer. It shows up in Amazon's wheel balancer results at a fraction of the price of a car balancer, but it is a motorcycle stand. Car and light-truck wheels don't fit it.
 
 A wheel balancer lets you balance car and light-truck tires at home instead of paying a shop every time you swap wheels. Amazon sells two kinds: bubble balancers around $70 to $80 that find static imbalance with a level, and computerized spin balancers from about $650 to $1,200 (more when bundled with a tire changer) that also catch dynamic (side-to-side) imbalance. We ranked 10 on star rating, review volume, and features (electronic readout, automatic rim measurement, alloy-wheel modes, and a stated warranty).
@@ -23,8 +23,8 @@ A wheel balancer lets you balance car and light-truck tires at home instead of p
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [XK 580/690 combo](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1) | $1,599.00 | 4.5 | 171 | 88 | Best Overall |
-| 2 | [KATOOL KT-T830 + KT-B700](https://www.amazon.com/dp/B0CFF3QVH8?tag=toolboxtop10-20&linkCode=ll1) | $2,198.00 | 4.6 | 54 | 77 |  |
-| 3 | [Hkysnoa 1-002](https://www.amazon.com/dp/B07NCKHTYX?tag=toolboxtop10-20&linkCode=ll1) | $79.90 | 4.4 | 828 | 75 | Best Budget |
+| 2 | [KATOOL KT-T830 + KT-B700](https://www.amazon.com/dp/B0CFF3QVH8?tag=toolboxtop10-20&linkCode=ll1) | $2,198.00 | 4.6 | 57 | 77 |  |
+| 3 | [Hkysnoa 1-002](https://www.amazon.com/dp/B07NCKHTYX?tag=toolboxtop10-20&linkCode=ll1) | $79.90 | 4.4 | 832 | 75 | Best Budget |
 | 4 | [KATOOL KT-T800 + KT-B700](https://www.amazon.com/dp/B0D1Y5QZBR?tag=toolboxtop10-20&linkCode=ll1) | $1,748.00 | 4.3 | 15 | 73 |  |
 | 5 | [KATOOL ME-T500 + ME-B620](https://www.amazon.com/dp/B0D3TDWN5P?tag=toolboxtop10-20&linkCode=ll1) | $1,599.00 | 4.0 | 30 | 68 |  |
 | 6 | [KATOOL KT-B760](https://www.amazon.com/dp/B0GD6ZDN54?tag=toolboxtop10-20&linkCode=ll1) | $1,199.00 | 4.3 | 11 | 68 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/wheel-balancers.html#B076XLNVQB
 
 KATOOL 2.0HP Tire Changer and Wheel Balancer Combo KT-T830 + KT-B700 with Bead Blaster
 
-Price $2,198.00, 4.6 stars from 54 Amazon reviews, score 77.
+Price $2,198.00, 4.6 stars from 57 Amazon reviews, score 77.
 
 KATOOL's KT-B700 balancer bundled with its KT-T830 tire changer and bead blaster, for a shop that mounts and balances its own tires.
 
@@ -75,7 +75,7 @@ Pros:
 
 - Tire changer, bead blaster and balancer together
 - Changer takes 12 to 26 in. rims depending on the clamp
-- 4.6 stars from 54 reviews
+- 4.6 stars from 57 reviews
 
 Cons:
 
@@ -92,15 +92,15 @@ Review: https://toolboxtop10.com/wheel-balancers.html#B0CFF3QVH8
 
 Hkysnoa Portable Bubble Wheel Balancer with Bubble Level, Static Balancing for Cars and Light Trucks
 
-Price $79.90, 4.4 stars from 828 Amazon reviews, score 75. 100+/mo.
+Price $79.90, 4.4 stars from 832 Amazon reviews, score 75. 100+/mo.
 
-The top organic result for wheel balancer on Amazon and the most-reviewed bubble balancer here, with 828 ratings. An enamel-coated base, a machined aluminum head and a bull's-eye level for car and light-truck hubs from 1-1/2 to 4 in.
+The top organic result for wheel balancer on Amazon and the most-reviewed bubble balancer here, with 832 ratings. An enamel-coated base, a machined aluminum head and a bull's-eye level for car and light-truck hubs from 1-1/2 to 4 in.
 
 Best for: Balancing car and light-truck wheels at home without spending hundreds.
 
 Pros:
 
-- 828 reviews at 4.4 stars
+- 832 reviews at 4.4 stars
 - Fits hubs from 1-1/2 to 4 in.
 - 11.3 lb and needs no power
 
@@ -345,6 +345,7 @@ Wheel weights (clip-on for steel rims, adhesive for alloys), a weight hammer or 
 
 ## What changed
 
+- 2026-12-30: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-28: Prices re-checked on 9 of 11 listings. Biggest price moves: the wonofa wf0504 rose from $72.50 to $78.50.
 - 2026-12-23: Replaced four balancers Amazon lists as currently unavailable: the ATPEAM AP-04-2690 and MOTOOS bubble balancers, the Ibextronic I40 PRO and the Motool KT-710G. In their place: the Hkysnoa ($79.90) and wonofa ($69.50) bubble balancers and the KATOOL KT-715S ($649) and KT-710G ($668) digital balancers. Other prices and ratings re-checked.
 - 2026-12-19: Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes.

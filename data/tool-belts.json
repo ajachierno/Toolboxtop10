@@ -3,9 +3,10 @@
   "title": "The 10 Best Tool Belts",
   "subtitle": "Leather, canvas and nylon tool belts and rigs, ranked from live Amazon data.",
   "intro": "We pulled the best-selling tool belts on Amazon, from $20 canvas pouches to $150 padded rigs, and scored each on star rating, review volume and the features that matter once a belt is loaded: detachable pouches, magnets for loose fasteners, a padded belt, a hammer loop and a way to add suspenders. Waist range varies a lot, so check it against your own before you buy.",
-  "data_captured": "2026-12-23",
+  "data_captured": "2026-12-30",
   "audited": "2026-12-23",
   "changelog": [
+    {"date": "2026-12-30", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the UUP 26-Pocket Magnetic dropped from $26.45 to $24.17."},
     {"date": "2026-12-24", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the UUP 26-Pocket Magnetic rose from $22.90 to $26.45."},
     {
@@ -79,7 +80,7 @@
       "price_checked": "2026-12-30",
       "price": 24.17,
       "rating": 4.5,
-      "reviews_count": 1165,
+      "reviews_count": 1177,
       "bought": "3K+/mo",
       "specs": {
         "pockets": "26 (incl. 3 magnet zones)",
@@ -118,7 +119,7 @@
       "price_checked": "2026-12-30",
       "price": 69.41,
       "rating": 4.6,
-      "reviews_count": 431,
+      "reviews_count": 434,
       "bought": "1K+/mo",
       "specs": {
         "pockets": "11",
@@ -156,9 +157,9 @@
       "image": "https://m.media-amazon.com/images/I/818ze2pUaAL._AC_SL1500_.jpg",
       "price_checked": "2026-12-30",
       "price": 19.99,
-      "rating": 4.6,
-      "reviews_count": 1486,
-      "bought": "1K+/mo",
+      "rating": 4.5,
+      "reviews_count": 1504,
+      "bought": "800+/mo",
       "specs": {
         "pockets": "14",
         "waist": "31-48 in",
@@ -178,7 +179,7 @@
       "skip_if": "You need room for framing nails; one pouch fills fast.",
       "pros": [
         "$19.99",
-        "4.6 stars on 1,486 reviews",
+        "4.5 stars on 1,504 reviews",
         "About 1 lb"
       ],
       "cons": [
@@ -196,7 +197,7 @@
       "price_checked": "2026-12-30",
       "price": 19.99,
       "rating": 4.6,
-      "reviews_count": 7949,
+      "reviews_count": 7950,
       "bought": "900+/mo",
       "specs": {
         "pockets": "5",
@@ -212,11 +213,11 @@
         "hammer_loop": false,
         "suspender_ready": false
       },
-      "verdict": "The most-reviewed belt here, with 7,949 ratings: a simple canvas pouch with two main pockets, a plier pocket, two slip pockets and a screwdriver loop, on a webbed belt for 32 to 52 in waists.",
+      "verdict": "The most-reviewed belt here, with 7,950 ratings: a simple canvas pouch with two main pockets, a plier pocket, two slip pockets and a screwdriver loop, on a webbed belt for 32 to 52 in waists.",
       "best_for": "Light household jobs where you want a few tools on your hip.",
       "skip_if": "You carry a hammer; there's no hammer loop.",
       "pros": [
-        "7,949 reviews at 4.6 stars",
+        "7,950 reviews at 4.6 stars",
         "6 oz",
         "1-year limited warranty"
       ],
@@ -235,7 +236,7 @@
       "price_checked": "2026-12-30",
       "price": 39.95,
       "rating": 4.6,
-      "reviews_count": 1055,
+      "reviews_count": 1060,
       "bought": "500+/mo",
       "specs": {
         "pockets": "6",
@@ -257,7 +258,7 @@
       "pros": [
         "Genuine oil-tanned leather",
         "Rivets at the stress points",
-        "4.6 stars on 1,055 reviews"
+        "4.6 stars on 1,060 reviews"
       ],
       "cons": [
         "6 pockets",
@@ -272,9 +273,9 @@
       "model": "DWST540602",
       "image": "https://m.media-amazon.com/images/I/71LJkDyFseL._AC_SL1500_.jpg",
       "price_checked": "2026-12-30",
-      "price": 117.00,
+      "price": 118.26,
       "rating": 4.7,
-      "reviews_count": 1063,
+      "reviews_count": 1079,
       "bought": "600+/mo",
       "specs": {
         "pockets": "25",
@@ -299,7 +300,7 @@
         "5.5 in padded belt"
       ],
       "cons": [
-        "$117",
+        "$118.26",
         "Waist range isn't listed",
         "3 lb before tools"
       ],
@@ -314,8 +315,8 @@
       "price_checked": "2026-12-30",
       "price": 28.99,
       "rating": 4.5,
-      "reviews_count": 2592,
-      "bought": "400+/mo",
+      "reviews_count": 2616,
+      "bought": "300+/mo",
       "specs": {
         "pockets": "27 (incl. 3 magnet zones)",
         "waist": "31-48 in",
@@ -336,7 +337,7 @@
       "pros": [
         "27 pockets across 3 detachable pouches",
         "4 D-rings for suspenders",
-        "2,592 reviews"
+        "2,616 reviews"
       ],
       "cons": [
         "Suspenders not included",
@@ -392,7 +393,7 @@
       "price_checked": "2026-12-30",
       "price": 34.99,
       "rating": 4.6,
-      "reviews_count": 1726,
+      "reviews_count": 1730,
       "bought": "200+/mo",
       "specs": {
         "pockets": "8",
@@ -431,7 +432,7 @@
       "price_checked": "2026-12-30",
       "price": 152.95,
       "rating": 4.6,
-      "reviews_count": 1835,
+      "reviews_count": 1837,
       "bought": "200+/mo",
       "specs": {
         "pockets": "27",

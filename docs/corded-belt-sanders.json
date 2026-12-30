@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Belt Sanders",
  "subtitle": "3x18, 3x21 and 4x24-inch belt sanders for fast stock removal, ranked from live Amazon data.",
  "intro": "A belt sander is the fastest way to flatten boards, strip finishes and level doors and decks. We ranked 10 corded best-sellers on rating, review volume and features (variable speed, auto-tracking belts, a vacuum port, bench mounting and spare belts in the box). Belt size sets the class: 3x18 and 3x21 for general work, 4x24 for flattening big surfaces. They run from about $46 for WEN's HB321V 3x21 to about $410 for Makita's 9404 4x24.",
- "data_captured": "2026-12-24",
+ "data_captured": "2026-12-30",
  "audited": "2026-11-16",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-30",
-  "lead": "Our top pick is the VEVOR 9926 at $56.90, rated 4.6 stars from 216 Amazon reviews (prices checked Dec 30, 2026).",
+  "lead": "Our top pick is the VEVOR 9926 at $56.90, rated 4.6 stars from 219 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "VEVOR 9926",
     "price": 56.9,
     "rating": 4.6,
-    "reviews_count": 216,
+    "reviews_count": 219,
     "reason": "A complete kit: 10 belts from 40 to 180 grit, two dust bags, a vacuum adapter and two clamps that turn it into a bench sander.",
     "amazon_url": "https://www.amazon.com/dp/B0H9DJPGDS?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "WEN HB321V",
     "price": 46.48,
     "rating": 4.5,
-    "reviews_count": 237,
+    "reviews_count": 242,
     "reason": "A variable-speed 3x21 for 50 cents more than the SKIL, with a quick-release tension lever, lock-on switch, dust bag and 2-year warranty.",
     "amazon_url": "https://www.amazon.com/dp/B0CYCSVMC1?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -59,7 +59,7 @@
     "name": "Makita 9404",
     "price": 389.76,
     "rating": 4.6,
-    "reviews_count": 904,
+    "reviews_count": 905,
     "reason": "Makita's variable-speed 4x24: auto-tracking, 84 dB, flush sanding on the nose and side, and a 16.4-foot cord.",
     "amazon_url": "https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -88,11 +88,11 @@
    "price": 56.9,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 216,
+   "reviews_count": 219,
    "score": 92,
    "award": "Best Overall",
    "best_for": "Getting every grit and a bench-sander setup in one box.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A complete kit: 10 belts from 40 to 180 grit, two dust bags, a vacuum adapter and two clamps that turn it into a bench sander.",
    "pros": [
     "10 belts in 5 grits included",
@@ -130,14 +130,14 @@
    "price": 62.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1060,
+   "reviews_count": 1059,
    "score": 91,
    "award": null,
    "best_for": "A belt sander kit with a long cord.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "The most-reviewed of the bench-mount kits: 10 belts, two C-clamps for bench use, a two-size vacuum adapter and a 10-foot cord.",
    "pros": [
-    "1,060 reviews at 4.4 stars",
+    "1,059 reviews at 4.4 stars",
     "10 belts and 2 C-clamps",
     "10-foot cord"
    ],
@@ -172,7 +172,7 @@
    "price": 82.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 234,
+   "reviews_count": 233,
    "score": 91,
    "award": null,
    "best_for": "Flattening tabletops and doors on a budget.",
@@ -211,7 +211,7 @@
    "name": "Makita 9903 3\" x 21\" Belt Sander",
    "brand": "Makita",
    "model": "9903",
-   "price": 311.47,
+   "price": 260.88,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 950,
@@ -226,7 +226,7 @@
     "Sands flush to walls; 85 dB"
    ],
    "cons": [
-    "$311.47",
+    "$260.88",
     "One belt in the box"
    ],
    "specs": {
@@ -256,7 +256,7 @@
    "price": 389.76,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 904,
+   "reviews_count": 905,
    "score": 86,
    "award": "Money No Object",
    "best_for": "Pros who need a 4x24 with variable speed.",
@@ -298,11 +298,11 @@
    "price": 46.48,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 237,
+   "reviews_count": 242,
    "score": 86,
    "award": "Best Budget",
    "best_for": "A cheap 3x21 with variable speed.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A variable-speed 3x21 for 50 cents more than the SKIL, with a quick-release tension lever, lock-on switch, dust bag and 2-year warranty.",
    "pros": [
     "620-1,200 ft/min variable speed",
@@ -340,14 +340,14 @@
    "price": 48.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 4585,
+   "reviews_count": 4594,
    "score": 84,
    "award": null,
    "best_for": "Occasional sanding on a budget, and first-timers who need the pressure warning.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "The best-selling and most-reviewed belt sander here, and one of the cheapest. A light 3x18 with auto-tracking, micro-filter dust collection, a vacuum port and a pressure light that warns you when you're pushing too hard.",
    "pros": [
-    "4,585 reviews; 400+ sold last month",
+    "4,594 reviews; 400+ sold last month",
     "Pressure-control warning light",
     "Auto-tracking belt and 1-1/4-inch vac port"
    ],
@@ -382,11 +382,11 @@
    "price": 149.0,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 990,
+   "reviews_count": 991,
    "score": 78,
    "award": null,
    "best_for": "A strong 3x21 with the longest warranty here.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "The most powerful 3x21 here at 9 amps, with variable speed, a clear front cover so you can see the edge, and a 5-year warranty.",
    "pros": [
     "9A, 1,020-watt motor",
@@ -424,14 +424,14 @@
    "price": 38.79,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 3262,
+   "reviews_count": 3265,
    "score": 75,
    "award": null,
    "best_for": "Occasional stock removal on a tight budget.",
    "bought_last_month": "200+/mo",
    "verdict": "WEN's basic 7-amp 3 x 21 inch belt sander, with a detachable dust bag and a lock-on button for long passes. At 6.2 lb it's easy to handle on doors and trim.",
    "pros": [
-    "4.4 stars across 3,262 reviews; #3 in Amazon's Power Belt Sanders when we checked",
+    "4.4 stars across 3,265 reviews; #3 in Amazon's Power Belt Sanders when we checked",
     "$38.79",
     "Detachable dust bag and a lock-on button",
     "2-year warranty"
@@ -468,14 +468,14 @@
    "price": 99.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1708,
+   "reviews_count": 1715,
    "score": 75,
    "award": null,
    "best_for": "Sanding up close to an adjoining surface.",
    "bought_last_month": "50+/mo",
    "verdict": "A single-speed 3x21 with an angled belt that sands closer to walls, tool-free belt changes and a 3-position handle.",
    "pros": [
-    "1,708 reviews",
+    "1,715 reviews",
     "Angled design sands closer to walls",
     "3-position handle"
    ],
@@ -548,6 +548,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Makita 9903 dropped from $311.47 to $260.88."
+  },
   {
    "date": "2026-12-28",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita 9903 rose from $261.38 to $311.47."

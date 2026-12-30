@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless String Trimmers",
   "subtitle": "Battery-powered string trimmers and trimmer-edgers for lawns and weeds, ranked from live Amazon data.",
   "intro": "A cordless string trimmer handles edges, fences and weeds without gas or a pull cord. We ranked 10 best-sellers from WORX, BLACK+DECKER, EGO, CRAFTSMAN, VIBOGEN and HEYWORK on rating, review volume and features (a 13-inch or wider swath, auto or push-button line feed, an edger mode and a battery in the box).",
-  "data_captured": "2026-12-24",
+  "data_captured": "2026-12-30",
   "audited": "2026-12-24",
   "changelog": [
+    {"date": "2026-12-30", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-29", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG163 dropped from $139.99 to $124.99."},
     {"date": "2026-12-27", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO ST1623T rose from $229 to $259."},
     {"date": "2026-12-26", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG163 rose from $124.99 to $139.99."},
@@ -99,8 +100,8 @@
       "price_checked": "2026-12-30",
       "price": 124.99,
       "rating": 4.3,
-      "reviews_count": 28823,
-      "bought": "2K+/mo",
+      "reviews_count": 28861,
+      "bought": "800+/mo",
       "specs": {
         "swath": "12 in",
         "line": "Push-button command feed",
@@ -113,11 +114,11 @@
         "battery_included": true,
         "wide_swath": false
       },
-      "verdict": "The best seller and most-reviewed trimmer here, with 28,823 reviews: a light 20V trimmer that converts to an edger, with a push-button line feed and a head that tilts for slopes.",
+      "verdict": "The best seller and most-reviewed trimmer here, with 28,861 reviews: a light 20V trimmer that converts to an edger, with a push-button line feed and a head that tilts for slopes.",
       "best_for": "Small and medium yards that need trimming and edging.",
       "skip_if": "You have thick weeds; a 15-16 in EGO cuts faster.",
       "pros": [
-        "28,823 reviews; 6,000+ sold last month",
+        "28,861 reviews; 6,000+ sold last month",
         "Trimmer and edger",
         "Push-button line feed"
       ],
@@ -171,8 +172,8 @@
       "price_checked": "2026-12-30",
       "price": 110.81,
       "rating": 4.4,
-      "reviews_count": 6449,
-      "bought": "300+/mo",
+      "reviews_count": 6453,
+      "bought": "200+/mo",
       "specs": {
         "swath": "12 in",
         "line": "Command feed",
@@ -206,8 +207,8 @@
       "price_checked": "2026-12-30",
       "price": 139.00,
       "rating": 4.6,
-      "reviews_count": 271,
-      "bought": "300+/mo",
+      "reviews_count": 281,
+      "bought": "200+/mo",
       "specs": {
         "swath": "13 in",
         "line": ".065 in",
@@ -229,7 +230,7 @@
         "4.6 stars"
       ],
       "cons": [
-        "Only 271 reviews"
+        "Only 281 reviews"
       ]
     },
     {
@@ -241,7 +242,7 @@
       "price_checked": "2026-12-30",
       "price": 159.00,
       "rating": 4.4,
-      "reviews_count": 8413,
+      "reviews_count": 8419,
       "bought": "200+/mo",
       "specs": {
         "swath": "13 in",
@@ -261,7 +262,7 @@
       "pros": [
         "40V with power/runtime dial",
         "Auto feed",
-        "8,413 reviews"
+        "8,419 reviews"
       ],
       "cons": [
         "Heavier than 20V models"
@@ -276,8 +277,8 @@
       "price_checked": "2026-12-30",
       "price": 199.00,
       "rating": 4.2,
-      "reviews_count": 3357,
-      "bought": "400+/mo",
+      "reviews_count": 3364,
+      "bought": "300+/mo",
       "specs": {
         "swath": "15 in",
         "line": ".095 in, Rapid Reload head",
@@ -296,7 +297,7 @@
       "pros": [
         "15 in swath, .095 in line",
         "56V power",
-        "3,357 reviews"
+        "3,364 reviews"
       ],
       "cons": [
         "4.2 stars",
@@ -313,8 +314,8 @@
       "price_checked": "2026-12-30",
       "price": 259.00,
       "rating": 4.4,
-      "reviews_count": 2351,
-      "bought": "2K+/mo",
+      "reviews_count": 2357,
+      "bought": "1K+/mo",
       "specs": {
         "swath": "16 in",
         "line": "LINE IQ auto-sensing feed, POWERLOAD",
@@ -339,9 +340,9 @@
         "Most expensive here"
       ]
     },
-    {"asin": "B019Z72FM4", "name": "BLACK+DECKER 20V MAX 12\" Cordless String Trimmer and Wheeled Edger, 2-Speed PowerDrive, 2.5Ah Battery (LST522)", "brand": "BLACK+DECKER", "model": "LST522", "image": "https://m.media-amazon.com/images/I/61sAqoDMoqL._AC_SL1500_.jpg", "price_checked": "2026-12-30", "price": 99.00, "rating": 4.5, "reviews_count": 6561, "bought": "300+/mo", "specs": {"swath": "12 in", "line": "Auto feed (AFS)", "battery": "20V 2.5Ah, included", "extras": "2 speeds, wheeled edger, 5.7 lb"}, "features": {"auto_feed": true, "edger": true, "battery_included": true, "wide_swath": false}, "verdict": "BLACK+DECKER's two-speed 20V trimmer with automatic line feed and a wheeled edging mode, sold as a kit with a 2.5Ah battery.", "best_for": "Medium yards where edging along a driveway matters.", "skip_if": "You need more than a 12 in swath.", "pros": ["6,561 reviews at 4.5 stars", "Wheeled edger", "2.5Ah battery included"], "cons": ["$99", "12 in swath"]},
-    {"asin": "B0GVJ5J8KY", "name": "VIBOGEN 21V Cordless String Trimmer and Edger, 12\", 2 x 2.0Ah Batteries and Charger (HG0556-A)", "brand": "VIBOGEN", "model": "HG0556-A", "image": "https://m.media-amazon.com/images/I/814Wxi0onOL._AC_SL1500_.jpg", "price_checked": "2026-12-30", "price": 39.99, "rating": 4.4, "reviews_count": 370, "bought": "1K+/mo", "specs": {"swath": "12 in", "line": "Auto and manual feed", "battery": "21V, 2 x 2.0Ah included", "extras": "Edger mode, 5.3 lb, 15-20 min per battery"}, "features": {"auto_feed": true, "edger": true, "battery_included": true, "wide_swath": false}, "verdict": "A $40 trimmer kit with two batteries, a 12-inch swath and an edging mode, rated at 15 to 20 minutes per battery.", "best_for": "Small yards on a tight budget.", "skip_if": "Your yard takes more than about 40 minutes to trim.", "pros": ["$39.99 with two batteries", "Edger mode", "1K+ bought last month"], "cons": ["15-20 minutes per battery", "Batteries fit no major tool line"]},
-    {"asin": "B0HG9FGW99", "name": "HEYWORK 20V 12\" Cordless String Trimmer and Edger, 2 x 4.0Ah Batteries, 8 Spare Spools (G-DC2505-HY)", "brand": "HEYWORK", "model": "G-DC2505-HY", "image": "https://m.media-amazon.com/images/I/81AI7Sva-jL._AC_SL1500_.jpg", "price_checked": "2026-12-30", "price": 49.99, "rating": 4.8, "reviews_count": 319, "bought": "300+/mo", "specs": {"swath": "12 in", "line": "Auto feed", "battery": "20V, 2 x 4.0Ah included", "extras": "Edger mode, 8 spare spools, 6.3 lb"}, "features": {"auto_feed": true, "edger": true, "battery_included": true, "wide_swath": false}, "verdict": "A budget kit with two 4.0Ah batteries, automatic line feed, an edging mode and eight spare spools.", "best_for": "Budget buyers who want more runtime than a 2.0Ah kit.", "skip_if": "You want batteries that fit a major tool line.", "pros": ["4.8 stars", "Two 4.0Ah batteries", "8 spare spools"], "cons": ["Batteries fit no major tool line", "6.3 lb"]}
+    {"asin": "B019Z72FM4", "name": "BLACK+DECKER 20V MAX 12\" Cordless String Trimmer and Wheeled Edger, 2-Speed PowerDrive, 2.5Ah Battery (LST522)", "brand": "BLACK+DECKER", "model": "LST522", "image": "https://m.media-amazon.com/images/I/61sAqoDMoqL._AC_SL1500_.jpg", "price_checked": "2026-12-30", "price": 99.00, "rating": 4.5, "reviews_count": 6568, "bought": "300+/mo", "specs": {"swath": "12 in", "line": "Auto feed (AFS)", "battery": "20V 2.5Ah, included", "extras": "2 speeds, wheeled edger, 5.7 lb"}, "features": {"auto_feed": true, "edger": true, "battery_included": true, "wide_swath": false}, "verdict": "BLACK+DECKER's two-speed 20V trimmer with automatic line feed and a wheeled edging mode, sold as a kit with a 2.5Ah battery.", "best_for": "Medium yards where edging along a driveway matters.", "skip_if": "You need more than a 12 in swath.", "pros": ["6,568 reviews at 4.5 stars", "Wheeled edger", "2.5Ah battery included"], "cons": ["$99", "12 in swath"]},
+    {"asin": "B0GVJ5J8KY", "name": "VIBOGEN 21V Cordless String Trimmer and Edger, 12\", 2 x 2.0Ah Batteries and Charger (HG0556-A)", "brand": "VIBOGEN", "model": "HG0556-A", "image": "https://m.media-amazon.com/images/I/814Wxi0onOL._AC_SL1500_.jpg", "price_checked": "2026-12-30", "price": 39.99, "rating": 4.4, "reviews_count": 369, "bought": "900+/mo", "specs": {"swath": "12 in", "line": "Auto and manual feed", "battery": "21V, 2 x 2.0Ah included", "extras": "Edger mode, 5.3 lb, 15-20 min per battery"}, "features": {"auto_feed": true, "edger": true, "battery_included": true, "wide_swath": false}, "verdict": "A $40 trimmer kit with two batteries, a 12-inch swath and an edging mode, rated at 15 to 20 minutes per battery.", "best_for": "Small yards on a tight budget.", "skip_if": "Your yard takes more than about 40 minutes to trim.", "pros": ["$39.99 with two batteries", "Edger mode", "1K+ bought last month"], "cons": ["15-20 minutes per battery", "Batteries fit no major tool line"]},
+    {"asin": "B0HG9FGW99", "name": "HEYWORK 20V 12\" Cordless String Trimmer and Edger, 2 x 4.0Ah Batteries, 8 Spare Spools (G-DC2505-HY)", "brand": "HEYWORK", "model": "G-DC2505-HY", "image": "https://m.media-amazon.com/images/I/81AI7Sva-jL._AC_SL1500_.jpg", "price_checked": "2026-12-30", "price": 49.99, "rating": 4.8, "reviews_count": 320, "bought": "200+/mo", "specs": {"swath": "12 in", "line": "Auto feed", "battery": "20V, 2 x 4.0Ah included", "extras": "Edger mode, 8 spare spools, 6.3 lb"}, "features": {"auto_feed": true, "edger": true, "battery_included": true, "wide_swath": false}, "verdict": "A budget kit with two 4.0Ah batteries, automatic line feed, an edging mode and eight spare spools.", "best_for": "Budget buyers who want more runtime than a 2.0Ah kit.", "skip_if": "You want batteries that fit a major tool line.", "pros": ["4.8 stars", "Two 4.0Ah batteries", "8 spare spools"], "cons": ["Batteries fit no major tool line", "6.3 lb"]}
   ],
   "avoid": [
     {
@@ -353,7 +354,7 @@
       "price_checked": "2026-12-30",
       "price": 39.99,
       "rating": 4.3,
-      "reviews_count": 451,
+      "reviews_count": 453,
       "flag": "Thin .055 in line; sold as 'professional-grade'",
       "verdict": "A DEWALT-battery knockoff sold as a 'professional-grade' 3-in-1 that runs thinner line than anything we rank and feeds line every time you start it.",
       "reasons": [

@@ -2,7 +2,7 @@
 
 Portable, mid-rise, 2-post, and 4-post car lifts, ranked from live Amazon data.
 
-Data captured 2026-12-24 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/car-lifts.html  
 Data (JSON): https://toolboxtop10.com/car-lifts.json  
@@ -14,7 +14,7 @@ Our top pick is the Albott 7,000 lb Portable Lift at $1,399.99, rated 4.1 stars 
 
 - Best Overall: [Albott 7,000 lb Portable Lift](https://www.amazon.com/dp/B0DL62S4ZH?tag=toolboxtop10-20&linkCode=ll1), $1,399.99, 4.1 stars (170 reviews). Amazon's #1 seller in Clearfloor Lifts. Two portable frames with height-adjustable posts and extension plates raise most cars and SUVs 28 inches, then fold and roll against a wall.
 - Best Budget: [VEVOR MR8054-4](https://www.amazon.com/dp/B0GK1BYJS8?tag=toolboxtop10-20&linkCode=ll1), $859.99, 3.9 stars (252 reviews). A manual scissor lift for one end or one side of a car: you drive the screw with a power drill or the hand crank, and it lifts 5.9 to 23 inches with three tilt angles. Amazon's #1 seller in Clearfloor Lifts.
-- Money No Object: [KATOOL 4-H95](https://www.amazon.com/dp/B0FX9CL7NH?tag=toolboxtop10-20&linkCode=ll1), $3,358.00, 4.3 stars (8 reviews). A 9,500 lb drive-on four-post that plugs into 110V and reaches 79 inches in about 50 seconds. Casters, aluminum ramps, a jack tray and drip trays come in the box, so it doubles as parking storage.
+- Money No Object: [KATOOL 4-H95](https://www.amazon.com/dp/B0FX9CL7NH?tag=toolboxtop10-20&linkCode=ll1), $3,358.00, 4.4 stars (9 reviews). A 9,500 lb drive-on four-post that plugs into 110V and reaches 79 inches in about 50 seconds. Casters, aluminum ramps, a jack tray and drip trays come in the box, so it doubles as parking storage.
 - Skip: EliteEdge 7,000 lb Portable Lift. It's one of the cheapest two-frame portable lifts here, but the listing contradicts itself on the one number that keeps a car off your chest. The Albott costs about $350 more and gives one consistent rating.
 
 A car lift replaces jack stands and lets you work under the car in comfort. Amazon sells four kinds: portable low-rise frames ($860 to $1,600) that lift 23 to 28 inches and store against a wall, mid-rise scissor lifts around 39 inches, and anchored 2-post and drive-on 4-post lifts ($2,099 to $3,358) that raise a car to standing height. We ranked 10 on star rating, review volume, and features (portable, standing-height lift, published load testing, 110V power, and a 3-year warranty).
@@ -25,14 +25,14 @@ A car lift replaces jack stands and lets you work under the car in comfort. Amaz
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Albott 7,000 lb Portable Lift](https://www.amazon.com/dp/B0DL62S4ZH?tag=toolboxtop10-20&linkCode=ll1) | $1,399.99 | 4.1 | 170 | 75 | Best Overall |
 | 2 | [VEVOR MR8054-4](https://www.amazon.com/dp/B0GK1BYJS8?tag=toolboxtop10-20&linkCode=ll1) | $859.99 | 3.9 | 252 | 74 | Best Budget |
-| 3 | [VEVOR JT-7000](https://www.amazon.com/dp/B0D78XW11Z?tag=toolboxtop10-20&linkCode=ll1) | $1,599.90 | 3.9 | 132 | 71 |  |
-| 4 | [KATOOL M110](https://www.amazon.com/dp/B0B17MLZM3?tag=toolboxtop10-20&linkCode=ll1) | $2,099.00 | 4.2 | 41 | 71 |  |
+| 3 | [VEVOR JT-7000](https://www.amazon.com/dp/B0D78XW11Z?tag=toolboxtop10-20&linkCode=ll1) | $1,599.90 | 3.9 | 134 | 72 |  |
+| 4 | [KATOOL M110](https://www.amazon.com/dp/B0B17MLZM3?tag=toolboxtop10-20&linkCode=ll1) | $2,099.00 | 4.3 | 40 | 72 |  |
 | 5 | [KATOOL Mid-Rise 7,000 lb](https://www.amazon.com/dp/B0GYS1XXQ7?tag=toolboxtop10-20&linkCode=ll1) | $1,898.00 | 4.5 | 11 | 65 |  |
-| 6 | [KATOOL 12000 lb 2-Post](https://www.amazon.com/dp/B0F9WTMVL4?tag=toolboxtop10-20&linkCode=ll1) | $2,198.00 | 4.3 | 14 | 63 |  |
-| 7 | [KATOOL 4-H95](https://www.amazon.com/dp/B0FX9CL7NH?tag=toolboxtop10-20&linkCode=ll1) | $3,358.00 | 4.3 | 8 | 63 | Money No Object |
-| 8 | [KATOOL M130](https://www.amazon.com/dp/B0HFMD4BV3?tag=toolboxtop10-20&linkCode=ll1) | $2,588.00 | 5.0 | 5 | 63 |  |
-| 9 | [AUTOKATO X78 Mid-Rise](https://www.amazon.com/dp/B0FYDK4CYN?tag=toolboxtop10-20&linkCode=ll1) | $1,898.00 | 4.0 | 15 | 62 |  |
-| 10 | [Albott JSJ111](https://www.amazon.com/dp/B0HFNTZ1Q2?tag=toolboxtop10-20&linkCode=ll1) | $1,399.99 | 4.0 | 15 | 58 |  |
+| 6 | [KATOOL 4-H95](https://www.amazon.com/dp/B0FX9CL7NH?tag=toolboxtop10-20&linkCode=ll1) | $3,358.00 | 4.4 | 9 | 65 | Money No Object |
+| 7 | [AUTOKATO X78 Mid-Rise](https://www.amazon.com/dp/B0FYDK4CYN?tag=toolboxtop10-20&linkCode=ll1) | $1,898.00 | 4.0 | 15 | 62 |  |
+| 8 | [KATOOL M130](https://www.amazon.com/dp/B0HFMD4BV3?tag=toolboxtop10-20&linkCode=ll1) | $2,588.00 | 4.7 | 6 | 61 |  |
+| 9 | [Albott JSJ111](https://www.amazon.com/dp/B0HFNTZ1Q2?tag=toolboxtop10-20&linkCode=ll1) | $1,399.99 | 4.1 | 16 | 60 |  |
+| 10 | [KATOOL 12000 lb 2-Post](https://www.amazon.com/dp/B0F9WTMVL4?tag=toolboxtop10-20&linkCode=ll1) | $2,198.00 | 4.0 | 15 | 60 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -94,7 +94,7 @@ Review: https://toolboxtop10.com/car-lifts.html#B0GK1BYJS8
 
 VEVOR 7,000 lb Portable Car Lift, 26.8 in. Max Height, with Extension Plates (JT-7000)
 
-Price $1,599.90, 3.9 stars from 132 Amazon reviews, score 71.
+Price $1,599.90, 3.9 stars from 134 Amazon reviews, score 72.
 
 VEVOR's two-frame portable lift: four adjustable columns, 11-inch extension plates for long-wheelbase trucks and SUVs, mechanical safety locks and handles for hanging it on a wall.
 
@@ -104,7 +104,7 @@ Pros:
 
 - 11 in. extension plates
 - Folds and hangs on a wall
-- 132 reviews
+- 134 reviews
 
 Cons:
 
@@ -120,7 +120,7 @@ Review: https://toolboxtop10.com/car-lifts.html#B0D78XW11Z
 
 KATOOL M110 11,000 lb 2 Post Car Lift, Clear Floor, Manual Safety Releases on Both Sides
 
-Price $2,099.00, 4.2 stars from 41 Amazon reviews, score 71.
+Price $2,099.00, 4.3 stars from 40 Amazon reviews, score 72.
 
 An 11,000 lb clear-floor two-post that lifts to 80 inches, with dual chain-drive cylinders and safety releases on both columns. Amazon's #6 Clearfloor Lift.
 
@@ -168,37 +168,11 @@ Specs: type: Mid-rise scissor; capacity: 7,000 lb; height: 39 in. (4.3 in. min.)
 Buy on Amazon: https://www.amazon.com/dp/B0GYS1XXQ7?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/car-lifts.html#B0GYS1XXQ7
 
-### 6. KATOOL 12000 lb 2-Post
-
-KATOOL 2 Post Lift 4.0HP 12000lbs Single Point Lock Release Car Lift
-
-Price $2,198.00, 4.3 stars from 14 Amazon reviews, score 63.
-
-A 12,000 lb two-post with a 4 HP motor, dual hydraulic chain-drive cylinders, and a single-point lock release so one person can lower it from one side.
-
-Best for: Trucks and heavy SUVs that need more than 10,000 lb of capacity.
-
-Pros:
-
-- 12,000 lb capacity, highest here
-- Single-point lock release
-- 4.25 in. minimum pad height
-
-Cons:
-
-- Needs 220V
-- Buyer unloads with a forklift or picks up at a terminal
-
-Specs: type: 2-post; capacity: 12,000 lb; height: 70.86 in. (4.25 in. min.); power: 220V, 4 HP; install: Anchored to concrete
-
-Buy on Amazon: https://www.amazon.com/dp/B0F9WTMVL4?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/car-lifts.html#B0F9WTMVL4
-
-### 7. KATOOL 4-H95 (Money No Object)
+### 6. KATOOL 4-H95 (Money No Object)
 
 KATOOL 9,500 lb 4-Post Car Lift, 3.0HP 110V, Aluminum Ramps, Caster Kit, Oil and Jack Trays (4-H95)
 
-Price $3,358.00, 4.3 stars from 8 Amazon reviews, score 63.
+Price $3,358.00, 4.4 stars from 9 Amazon reviews, score 65.
 
 A 9,500 lb drive-on four-post that plugs into 110V and reaches 79 inches in about 50 seconds. Casters, aluminum ramps, a jack tray and drip trays come in the box, so it doubles as parking storage.
 
@@ -221,34 +195,7 @@ Specs: type: 4-post drive-on; capacity: 9,500 lb; height: 79 in.; power: 110V; i
 Buy on Amazon: https://www.amazon.com/dp/B0FX9CL7NH?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/car-lifts.html#B0FX9CL7NH
 
-### 8. KATOOL M130
-
-KATOOL ME 13,000 lb 2 Post Car Lift, 220V 4HP, 3+3 Arms, 166.73 in. Overall Height (M130)
-
-Price $2,588.00, 5.0 stars from 5 Amazon reviews, score 63.
-
-The heaviest-rated lift here: a 13,000 lb two-post with 3+3 arms and a 4HP 220V motor, lifting to 70.75 inches. At 166.73 inches tall overall it needs a high ceiling.
-
-Best for: Full-size trucks and heavy SUVs in a shop with a tall ceiling.
-
-Pros:
-
-- 13,000 lb capacity, the highest here
-- 3+3 arms for short and long wheelbases
-- CE certified, per the listing
-
-Cons:
-
-- 166.73 in. overall height
-- Needs 220V and a forklift to unload
-- 1-year warranty
-
-Specs: type: 2-post; capacity: 13,000 lb; height: 70.75 in.; power: 220V; install: Anchored to concrete
-
-Buy on Amazon: https://www.amazon.com/dp/B0HFMD4BV3?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/car-lifts.html#B0HFMD4BV3
-
-### 9. AUTOKATO X78 Mid-Rise
+### 7. AUTOKATO X78 Mid-Rise
 
 AUTOKATO X78 8,000 lb Mid-Rise Scissor Car Lift, 110V Electric, 39.37 in. Max Height
 
@@ -275,11 +222,38 @@ Specs: type: Mid-rise scissor; capacity: 8,000 lb (spec table: 7,000 lb); height
 Buy on Amazon: https://www.amazon.com/dp/B0FYDK4CYN?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/car-lifts.html#B0FYDK4CYN
 
-### 10. Albott JSJ111
+### 8. KATOOL M130
+
+KATOOL ME 13,000 lb 2 Post Car Lift, 220V 4HP, 3+3 Arms, 166.73 in. Overall Height (M130)
+
+Price $2,588.00, 4.7 stars from 6 Amazon reviews, score 61.
+
+The heaviest-rated lift here: a 13,000 lb two-post with 3+3 arms and a 4HP 220V motor, lifting to 70.75 inches. At 166.73 inches tall overall it needs a high ceiling.
+
+Best for: Full-size trucks and heavy SUVs in a shop with a tall ceiling.
+
+Pros:
+
+- 13,000 lb capacity, the highest here
+- 3+3 arms for short and long wheelbases
+- CE certified, per the listing
+
+Cons:
+
+- 166.73 in. overall height
+- Needs 220V and a forklift to unload
+- 1-year warranty
+
+Specs: type: 2-post; capacity: 13,000 lb; height: 70.75 in.; power: 220V; install: Anchored to concrete
+
+Buy on Amazon: https://www.amazon.com/dp/B0HFMD4BV3?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/car-lifts.html#B0HFMD4BV3
+
+### 9. Albott JSJ111
 
 Albott 8000 LBS Portable Car Lift for Home Garage Use (JSJ111)
 
-Price $1,399.99, 4.0 stars from 15 Amazon reviews, score 58.
+Price $1,399.99, 4.1 stars from 16 Amazon reviews, score 60.
 
 Albott's heavier-duty portable lift: 8,000 lb on Q355B steel frames, dual locking pins, and 8.3-inch extension plates for up to 75 inches of overall length.
 
@@ -300,6 +274,32 @@ Specs: type: Portable low-rise; capacity: 8,000 lb; height: 27.4 in.; install: N
 
 Buy on Amazon: https://www.amazon.com/dp/B0HFNTZ1Q2?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/car-lifts.html#B0HFNTZ1Q2
+
+### 10. KATOOL 12000 lb 2-Post
+
+KATOOL 2 Post Lift 4.0HP 12000lbs Single Point Lock Release Car Lift
+
+Price $2,198.00, 4.0 stars from 15 Amazon reviews, score 60.
+
+A 12,000 lb two-post with a 4 HP motor, dual hydraulic chain-drive cylinders, and a single-point lock release so one person can lower it from one side.
+
+Best for: Trucks and heavy SUVs that need more than 10,000 lb of capacity.
+
+Pros:
+
+- 12,000 lb capacity, highest here
+- Single-point lock release
+- 4.25 in. minimum pad height
+
+Cons:
+
+- Needs 220V
+- Buyer unloads with a forklift or picks up at a terminal
+
+Specs: type: 2-post; capacity: 12,000 lb; height: 70.86 in. (4.25 in. min.); power: 220V, 4 HP; install: Anchored to concrete
+
+Buy on Amazon: https://www.amazon.com/dp/B0F9WTMVL4?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/car-lifts.html#B0F9WTMVL4
 
 ## Listing to avoid
 
@@ -341,6 +341,7 @@ Portable lifts ship by parcel or LTL to the curb. Full 2-post and 4-post lifts w
 
 ## What changed
 
+- 2026-12-30: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-24: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-18: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the EliteEdge 7,000 lb Portable Lift dropped from $1,098.99 to $944.
 - 2026-12-18: Four swaps. The Motool LM1100S listing is gone, and the APlusLift 8SXLT, Rueekfil RECL1422 and KATOOL 8,500 lb 4-post have dropped out of Amazon's top car-lift results. In their place: the KATOOL M130 13,000 lb 2-post ($2,588), the KATOOL 4-H95 9,500 lb 4-post ($3,358), the VEVOR MR8054-4 portable lift ($859.99) and the AUTOKATO X78 mid-rise ($1,898).

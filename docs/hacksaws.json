@@ -7,7 +7,7 @@
  "title": "The 10 Best Hacksaws",
  "subtitle": "High-tension, compact and mini hacksaws for cutting metal, PVC and bolts, ranked from live Amazon data.",
  "intro": "A hacksaw holds a thin blade under tension for clean, controlled cuts in metal, pipe and bolts. We ranked 10 best-sellers from LENOX, Milwaukee, CRAFTSMAN, Klein Tools and value brands on rating, review volume and features (high-tension frames, flush-cut blade angles, spare blades and blade storage).",
- "data_captured": "2026-12-24",
+ "data_captured": "2026-12-30",
  "audited": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-30",
-  "lead": "Our top pick is the LENOX HT50 at $34.35, rated 4.8 stars from 1,489 Amazon reviews (prices checked Dec 30, 2026).",
+  "lead": "Our top pick is the LENOX HT50 at $34.35, rated 4.8 stars from 1,491 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "LENOX HT50",
     "price": 34.35,
     "rating": 4.8,
-    "reviews_count": 1489,
+    "reviews_count": 1491,
     "reason": "The best-rated hacksaw here at 4.8 stars: an I-beam frame that tensions blades to 50,000 psi, stores five spares and doubles as a jab saw with reciprocating saw blades.",
     "amazon_url": "https://www.amazon.com/dp/B000LGBZDE?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "CRAFTSMAN CMHT20138",
     "price": 9.99,
     "rating": 4.6,
-    "reviews_count": 4843,
+    "reviews_count": 4847,
     "reason": "The most-reviewed hacksaw here: a solid metal frame that tensions the blade to 225 lb, with 90- and 180-degree blade positions for flush cuts, for about $10.",
     "amazon_url": "https://www.amazon.com/dp/B07R92S9YZ?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,14 +77,14 @@
    "price": 34.35,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1489,
+   "reviews_count": 1491,
    "score": 88,
    "award": "Best Overall",
    "best_for": "Plumbers, electricians and fabricators who cut metal often.",
    "bought_last_month": "200+/mo",
    "verdict": "The best-rated hacksaw here at 4.8 stars: an I-beam frame that tensions blades to 50,000 psi, stores five spares and doubles as a jab saw with reciprocating saw blades.",
    "pros": [
-    "4.8 stars; 1,489 reviews",
+    "4.8 stars; 1,491 reviews",
     "50,000 psi tension",
     "Stores 5 blades"
    ],
@@ -116,14 +116,14 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 4843,
+   "reviews_count": 4847,
    "score": 87,
    "award": "Best Budget",
    "best_for": "Homeowners who want one good hacksaw.",
    "bought_last_month": "1K+/mo",
    "verdict": "The most-reviewed hacksaw here: a solid metal frame that tensions the blade to 225 lb, with 90- and 180-degree blade positions for flush cuts, for about $10.",
    "pros": [
-    "4.6 stars; 4,843 reviews",
+    "4.6 stars; 4,847 reviews",
     "About $10",
     "Flush-cut blade angle"
    ],
@@ -154,9 +154,9 @@
    "model": "48-22-0050",
    "price": 24.97,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 562,
-   "score": 87,
+   "rating": 4.6,
+   "reviews_count": 570,
+   "score": 86,
    "award": null,
    "best_for": "Trades who want a pro saw for less than the LENOX.",
    "bought_last_month": "400+/mo",
@@ -164,7 +164,7 @@
    "pros": [
     "Stores 6 blades",
     "Easy tensioning",
-    "4.7 stars"
+    "4.6 stars"
    ],
    "cons": [
     "Tension rating not listed"
@@ -194,7 +194,7 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 541,
+   "reviews_count": 545,
    "score": 86,
    "award": null,
    "best_for": "Stocking a shop or garage with every size at once.",
@@ -351,7 +351,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2069,
+   "reviews_count": 2077,
    "score": 80,
    "award": null,
    "best_for": "Light jobs and tight spaces.",
@@ -395,7 +395,7 @@
    "score": 79,
    "award": null,
    "best_for": "A cheap spare for the garage.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A basic high-tension steel frame with a top-mounted knob, the cheapest full-size saw here.",
    "pros": [
     "Under $10",
@@ -429,16 +429,16 @@
    "price": 17.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1698,
+   "reviews_count": 1701,
    "score": 76,
    "award": null,
    "best_for": "Cutting in cabinets, crawlspaces and tight runs.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A compact Milwaukee saw for tight spots, with tool-free blade changes Milwaukee says are up to 10 times faster.",
    "pros": [
     "Compact",
     "Tool-free blade change",
-    "1,698 reviews"
+    "1,701 reviews"
    ],
    "cons": [
     "Thin listing",
@@ -470,7 +470,7 @@
    "price": 19.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2557,
+   "reviews_count": 2590,
    "flag": "No frame to tension a hacksaw blade",
    "verdict": "A handle that clamps short blades, sold as a hacksaw, though it has no frame to hold a blade in tension.",
    "reasons": [
@@ -507,6 +507,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-28",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the TOOLAN 8-in-1 rose from $16.98 to $19.98."

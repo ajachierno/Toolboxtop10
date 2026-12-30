@@ -2,7 +2,7 @@
 
 Corded and cordless biscuit (plate) joiners for tabletops, cabinets and frames, ranked from live Amazon data.
 
-Data captured 2026-12-24 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/biscuit-joiners.html  
 Data (JSON): https://toolboxtop10.com/biscuit-joiners.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/biscuit-joiners.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCW682B at $285, rated 4.8 stars from 448 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the DEWALT DCW682B at $292.97, rated 4.8 stars from 453 Amazon reviews (prices checked Dec 30, 2026).
 
-- Best Overall: [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1), $285.00, 4.8 stars (448 reviews). The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.
-- Best Budget: [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1), $57.99, 4.5 stars (2,560 reviews). WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.
+- Best Overall: [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1), $292.97, 4.8 stars (453 reviews). The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.
+- Best Budget: [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1), $57.99, 4.6 stars (2,574 reviews). WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.
 - Money No Object: [Lamello Zeta P2](https://www.amazon.com/dp/B07QWB3N9Q?tag=toolboxtop10-20&linkCode=ll1), $2,175.00, 5.0 stars (16 reviews). Lamello's P-System joiner. It cuts standard biscuit slots and the profiled slots for Lamello's Clamex and Tenso connectors, which pull joints tight or let cabinets knock down and reassemble.
 - Skip: Ecarke FPCAG 001. A Makita-battery joiner whose listing contradicts itself on the fence, and it has the lowest rating of the joiners we looked at.
 
@@ -23,14 +23,14 @@ A biscuit joiner cuts slots for glued wooden biscuits that align and strengthen 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1) | $285.00 | 4.8 | 448 | 91 | Best Overall |
-| 2 | [Makita XJP03Z](https://www.amazon.com/dp/B00Z04WRXY?tag=toolboxtop10-20&linkCode=ll1) | $319.00 | 4.8 | 382 | 91 |  |
-| 3 | [DEWALT DW682K](https://www.amazon.com/dp/B00002232S?tag=toolboxtop10-20&linkCode=ll1) | $225.00 | 4.7 | 2864 | 87 |  |
-| 4 | [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1) | $57.99 | 4.5 | 2560 | 82 | Best Budget |
-| 5 | [AOBEN 3705](https://www.amazon.com/dp/B0D3D13976?tag=toolboxtop10-20&linkCode=ll1) | $76.99 | 4.5 | 1222 | 82 |  |
-| 6 | [Makita PJ7000](https://www.amazon.com/dp/B00608ZTD4?tag=toolboxtop10-20&linkCode=ll1) | $259.00 | 4.7 | 1013 | 81 |  |
+| 1 | [DEWALT DCW682B](https://www.amazon.com/dp/B0B39NZFRX?tag=toolboxtop10-20&linkCode=ll1) | $292.97 | 4.8 | 453 | 91 | Best Overall |
+| 2 | [Makita XJP03Z](https://www.amazon.com/dp/B00Z04WRXY?tag=toolboxtop10-20&linkCode=ll1) | $319.00 | 4.7 | 383 | 90 |  |
+| 3 | [DEWALT DW682K](https://www.amazon.com/dp/B00002232S?tag=toolboxtop10-20&linkCode=ll1) | $229.99 | 4.7 | 2868 | 87 |  |
+| 4 | [WEN JN8504](https://www.amazon.com/dp/B08BZX83N2?tag=toolboxtop10-20&linkCode=ll1) | $57.99 | 4.6 | 2574 | 83 | Best Budget |
+| 5 | [AOBEN 3705](https://www.amazon.com/dp/B0D3D13976?tag=toolboxtop10-20&linkCode=ll1) | $76.99 | 4.5 | 1226 | 82 |  |
+| 6 | [Makita PJ7000](https://www.amazon.com/dp/B00608ZTD4?tag=toolboxtop10-20&linkCode=ll1) | $259.00 | 4.7 | 1015 | 81 |  |
 | 7 | [WEN 20648](https://www.amazon.com/dp/B0C1Q8TVF8?tag=toolboxtop10-20&linkCode=ll1) | $120.50 | 4.2 | 50 | 78 |  |
-| 8 | [WOODSTARTER 458618261](https://www.amazon.com/dp/B0DXK8J5CJ?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 20 | 72 |  |
+| 8 | [WOODSTARTER 458618261](https://www.amazon.com/dp/B0DXK8J5CJ?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 22 | 73 |  |
 | 9 | [Steel Force BJ760](https://www.amazon.com/dp/B0CBY3NJMQ?tag=toolboxtop10-20&linkCode=ll1) | $99.95 | 4.9 | 31 | 71 |  |
 | 10 | [Lamello Zeta P2](https://www.amazon.com/dp/B07QWB3N9Q?tag=toolboxtop10-20&linkCode=ll1) | $2,175.00 | 5.0 | 16 | 68 | Money No Object |
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX XR Brushless Biscuit Joiner, Tool Only (DCW682B)
 
-Price $285.00, 4.8 stars from 448 Amazon reviews, score 91. 200+/mo.
+Price $292.97, 4.8 stars from 453 Amazon reviews, score 91. 100+/mo.
 
 The cordless version of DEWALT's joiner with a brushless motor and tool-free fence adjustments, rated 4.8 stars.
 
@@ -65,9 +65,9 @@ Review: https://toolboxtop10.com/biscuit-joiners.html#B0B39NZFRX
 
 Makita XJP03Z 18V LXT Cordless Plate Joiner, Tool Only
 
-Price $319.00, 4.8 stars from 382 Amazon reviews, score 91. 50+/mo.
+Price $319.00, 4.7 stars from 383 Amazon reviews, score 90. 50+/mo.
 
-Makita's cordless joiner with a rack-and-pinion fence and six depth stops, rated 4.8 stars.
+Makita's cordless joiner with a rack-and-pinion fence and six depth stops, rated 4.7 stars.
 
 Best for: Makita 18V owners.
 
@@ -75,7 +75,7 @@ Pros:
 
 - Cordless
 - Rack-and-pinion fence
-- 4.8 stars
+- 4.7 stars
 
 Cons:
 
@@ -91,15 +91,15 @@ Review: https://toolboxtop10.com/biscuit-joiners.html#B00Z04WRXY
 
 DEWALT 6.5 Amp Biscuit Joiner Kit with Retractable 45° Notch (DW682K)
 
-Price $225.00, 4.7 stars from 2864 Amazon reviews, score 87. 100+/mo.
+Price $229.99, 4.7 stars from 2868 Amazon reviews, score 87. 100+/mo.
 
-The classic biscuit joiner and the most-reviewed here, with 2,864 reviews: a dual rack-and-pinion fence that stays parallel to the blade for accurate slots every time.
+The classic biscuit joiner and the most-reviewed here, with 2,868 reviews: a dual rack-and-pinion fence that stays parallel to the blade for accurate slots every time.
 
 Best for: Furniture and cabinet makers who want the proven standard.
 
 Pros:
 
-- 2,864 reviews; 4.7 stars
+- 2,868 reviews; 4.7 stars
 - Dual rack-and-pinion fence
 - Tilting fence 0-90°
 
@@ -116,7 +116,7 @@ Review: https://toolboxtop10.com/biscuit-joiners.html#B00002232S
 
 WEN JN8504 8.5-Amp Plate and Biscuit Joiner with Case and Biscuits
 
-Price $57.99, 4.5 stars from 2560 Amazon reviews, score 82.
+Price $57.99, 4.6 stars from 2574 Amazon reviews, score 83.
 
 WEN's corded joiner: an 8.5 A motor turning a 4-inch carbide-tipped blade at 10,000 rpm, an adjustable height and angle fence, preset stops for the three common biscuit sizes, and a case with biscuits.
 
@@ -124,7 +124,7 @@ Best for: A first biscuit joiner for under $60.
 
 Pros:
 
-- 4.5 stars on 2,560 reviews
+- 4.6 stars on 2,574 reviews
 - Case and biscuits included
 - Carbide-tipped 4-inch blade
 
@@ -142,16 +142,16 @@ Review: https://toolboxtop10.com/biscuit-joiners.html#B08BZX83N2
 
 AOBEN 8.5 Amp Biscuit Joiner with #0, #10, #20 Biscuits (3705)
 
-Price $76.99, 4.5 stars from 1222 Amazon reviews, score 82. 200+/mo.
+Price $76.99, 4.5 stars from 1226 Amazon reviews, score 82. 100+/mo.
 
-A budget joiner kit with an 8.5-amp motor, a dust bag and 110 biscuits in three sizes, rated 4.5 stars on 1,222 reviews.
+A budget joiner kit with an 8.5-amp motor, a dust bag and 110 biscuits in three sizes, rated 4.5 stars on 1,226 reviews.
 
 Best for: Beginners who want everything in one box.
 
 Pros:
 
 - Biscuits included
-- 1,222 reviews
+- 1,226 reviews
 - Low price
 
 Cons:
@@ -167,15 +167,15 @@ Review: https://toolboxtop10.com/biscuit-joiners.html#B0D3D13976
 
 Makita PJ7000 Plate Joiner
 
-Price $259.00, 4.7 stars from 1013 Amazon reviews, score 81.
+Price $259.00, 4.7 stars from 1015 Amazon reviews, score 81.
 
-Makita's corded plate joiner with a cast aluminum pivot fence and six one-touch depth stops, rated 4.7 stars on 1,013 reviews.
+Makita's corded plate joiner with a cast aluminum pivot fence and six one-touch depth stops, rated 4.7 stars on 1,015 reviews.
 
 Best for: Woodworkers who want a Makita in the shop.
 
 Pros:
 
-- 4.7 stars; 1,013 reviews
+- 4.7 stars; 1,015 reviews
 - Six depth stops
 - Cast aluminum fence
 
@@ -218,7 +218,7 @@ Review: https://toolboxtop10.com/biscuit-joiners.html#B0C1Q8TVF8
 
 WOODSTARTER 8.5 Amp Biscuit Joiner with Dust Bag and 100 Biscuits
 
-Price $69.99, 4.5 stars from 20 Amazon reviews, score 72.
+Price $69.99, 4.6 stars from 22 Amazon reviews, score 73.
 
 A budget kit with an 8.5-amp motor, a 0-90 degree fence, a dust bag and 100 biscuits.
 
@@ -231,7 +231,7 @@ Pros:
 
 Cons:
 
-- Only 20 reviews
+- Only 22 reviews
 - Spec table lists 'Mortiser Body'
 
 Specs: power: Corded, 8.5 A; speed: 12,000 RPM; fence: 0-90°; extras: 100 biscuits, dust bag, 1-year warranty
@@ -330,6 +330,7 @@ Biscuits are quickest and forgiving for alignment. Dowels and Festool Domino ten
 
 ## What changed
 
+- 2026-12-30: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the WOODSTARTER 458618261 rose from $54.99 to $69.99.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. No price changes.

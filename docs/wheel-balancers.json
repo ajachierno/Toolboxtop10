@@ -7,7 +7,7 @@
  "title": "The 10 Best Wheel Balancers",
  "subtitle": "Bubble and computerized wheel balancers for the home garage, ranked from live Amazon data.",
  "intro": "A wheel balancer lets you balance car and light-truck tires at home instead of paying a shop every time you swap wheels. Amazon sells two kinds: bubble balancers around $70 to $80 that find static imbalance with a level, and computerized spin balancers from about $650 to $1,200 (more when bundled with a tire changer) that also catch dynamic (side-to-side) imbalance. We ranked 10 on star rating, review volume, and features (electronic readout, automatic rim measurement, alloy-wheel modes, and a stated warranty).",
- "data_captured": "2026-12-23",
+ "data_captured": "2026-12-30",
  "audited": "2026-12-23",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,8 +48,8 @@
     "name": "Hkysnoa 1-002",
     "price": 79.9,
     "rating": 4.4,
-    "reviews_count": 828,
-    "reason": "The top organic result for wheel balancer on Amazon and the most-reviewed bubble balancer here, with 828 ratings. An enamel-coated base, a machined aluminum head and a bull's-eye level for car and light-truck hubs from 1-1/2 to 4 in.",
+    "reviews_count": 832,
+    "reason": "The top organic result for wheel balancer on Amazon and the most-reviewed bubble balancer here, with 832 ratings. An enamel-coated base, a machined aluminum head and a bull's-eye level for car and light-truck hubs from 1-1/2 to 4 in.",
     "amazon_url": "https://www.amazon.com/dp/B07NCKHTYX?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
@@ -118,7 +118,7 @@
    "price": 2198.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 54,
+   "reviews_count": 57,
    "score": 77,
    "award": null,
    "best_for": "A home or small shop that wants a changer, bead blaster and balancer in one order.",
@@ -127,7 +127,7 @@
    "pros": [
     "Tire changer, bead blaster and balancer together",
     "Changer takes 12 to 26 in. rims depending on the clamp",
-    "4.6 stars from 54 reviews"
+    "4.6 stars from 57 reviews"
    ],
    "cons": [
     "$2,198, the most expensive pick here",
@@ -160,14 +160,14 @@
    "price": 79.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 828,
+   "reviews_count": 832,
    "score": 75,
    "award": "Best Budget",
    "best_for": "Balancing car and light-truck wheels at home without spending hundreds.",
    "bought_last_month": "100+/mo",
-   "verdict": "The top organic result for wheel balancer on Amazon and the most-reviewed bubble balancer here, with 828 ratings. An enamel-coated base, a machined aluminum head and a bull's-eye level for car and light-truck hubs from 1-1/2 to 4 in.",
+   "verdict": "The top organic result for wheel balancer on Amazon and the most-reviewed bubble balancer here, with 832 ratings. An enamel-coated base, a machined aluminum head and a bull's-eye level for car and light-truck hubs from 1-1/2 to 4 in.",
    "pros": [
-    "828 reviews at 4.4 stars",
+    "832 reviews at 4.4 stars",
     "Fits hubs from 1-1/2 to 4 in.",
     "11.3 lb and needs no power"
    ],
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-28",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the wonofa wf0504 rose from $72.50 to $78.50."
