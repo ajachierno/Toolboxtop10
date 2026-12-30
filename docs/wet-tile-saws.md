@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wet-tile-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT D24000S at $999, rated 4.7 stars from 826 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the DEWALT D24000S at $999, rated 4.7 stars from 826 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [DEWALT D24000S](https://www.amazon.com/dp/B000J0BG7W?tag=toolboxtop10-20&linkCode=ll1), $999.00, 4.7 stars (826 reviews). The highest-rated tile saw here and the pro standard: a 10-inch sliding saw on a stand that cuts within 1/32 inch over 18 inches, with a porcelain blade and submersible pump included.
 - Best Budget: [RYOBI TC401](https://www.amazon.com/dp/B00R7NUWZG?tag=toolboxtop10-20&linkCode=ll1), $93.64, 4.3 stars (440 reviews). A small 12-amp RYOBI wet saw with a 4-inch blade, at 9.3 lb the lightest corded saw here. It suits trimming wall tile and small floor jobs.

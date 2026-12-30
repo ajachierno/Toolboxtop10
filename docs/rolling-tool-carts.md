@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rolling-tool-carts.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 2-shelf 550 lb at $69.33, rated 4.7 stars from 633 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the VEVOR 2-shelf 550 lb at $69.33, rated 4.7 stars from 633 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [VEVOR 2-shelf 550 lb](https://www.amazon.com/dp/B0D948DG53?tag=toolboxtop10-20&linkCode=ll1), $69.33, 4.7 stars (633 reviews). A two-tray polypropylene service cart rated for 550 lbs, with a storage well in the push handle, side holes for hooks and 5-inch casters, two of them lockable swivels. Amazon sells it directly.
 - Money No Object: [Rubbermaid Commercial FG452089BLA](https://www.amazon.com/dp/B00FZ318KS?tag=toolboxtop10-20&linkCode=ll1), $174.60, 4.7 stars (1,225 reviews). The commercial-grade cart you see in warehouses and schools: structural-foam shelves, molded-in holsters, hooks and a pipe-cutting V-notch, and replacement casters sold as parts. Made in Virginia.

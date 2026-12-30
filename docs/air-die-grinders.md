@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-die-grinders.csv
 
 ## Quick answer
 
-Our top pick is the Chicago Pneumatic CP875 at $67.98, rated 4.7 stars from 1,029 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the Chicago Pneumatic CP875 at $67.98, rated 4.7 stars from 1,029 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [Chicago Pneumatic CP875](https://www.amazon.com/dp/B0002SRORM?tag=toolboxtop10-20&linkCode=ll1), $67.98, 4.7 stars (1,029 reviews). A short right-angle grinder: 4.88 in long, 0.99 lb, 22,500 rpm from a 0.3 hp motor, with a safety throttle and a built-in air regulator.
 - Best Budget: [Ingersoll Rand 3107G](https://www.amazon.com/dp/B000VZC9PI?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.6 stars (1,773 reviews). The straight version of Ingersoll Rand's best-seller: 27,000 rpm from a 0.33 hp motor in a 1 lb body, with a self-locking throttle.
@@ -24,7 +24,7 @@ An air die grinder runs 18,000 to 27,000 rpm off shop air for as long as your co
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Chicago Pneumatic CP875](https://www.amazon.com/dp/B0002SRORM?tag=toolboxtop10-20&linkCode=ll1) | $67.98 | 4.7 | 1029 | 92 | Best Overall |
 | 2 | [Chicago Pneumatic CP872](https://www.amazon.com/dp/B000HT6L20?tag=toolboxtop10-20&linkCode=ll1) | $90.57 | 4.7 | 329 | 92 |  |
-| 3 | [AIRCAT 6280](https://www.amazon.com/dp/B01N1N64V2?tag=toolboxtop10-20&linkCode=ll1) | $111.19 | 4.8 | 417 | 88 |  |
+| 3 | [AIRCAT 6280](https://www.amazon.com/dp/B01N1N64V2?tag=toolboxtop10-20&linkCode=ll1) | $111.49 | 4.8 | 417 | 88 |  |
 | 4 | [Ingersoll Rand 3101G](https://www.amazon.com/dp/B000VYZ1HW?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 2621 | 86 |  |
 | 5 | [Ingersoll Rand 3107G](https://www.amazon.com/dp/B000VZC9PI?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.6 | 1773 | 86 | Best Budget |
 | 6 | [WORKPRO W182004A](https://www.amazon.com/dp/B08ZH9YBY5?tag=toolboxtop10-20&linkCode=ll1) | $25.73 | 4.5 | 853 | 86 |  |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/air-die-grinders.html#B000HT6L20
 
 AIRCAT 6280 .75 HP Angle Die Grinder with Spindle Lock, 18,000 RPM
 
-Price $111.19, 4.8 stars from 417 Amazon reviews, score 88. 50+/mo.
+Price $111.49, 4.8 stars from 417 Amazon reviews, score 88. 50+/mo.
 
 A 0.75 hp non-stall angle grinder with a spindle lock, a top-mounted speed control and a muffled exhaust rated at 79 dBA. It is the highest-rated grinder here at 4.8 stars.
 

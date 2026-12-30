@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/impact-driver-bit-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWA2FTS100 at $66.85, rated 4.7 stars from 9,314 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the DEWALT DWA2FTS100 at $66.85, rated 4.7 stars from 9,314 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [DEWALT DWA2FTS100](https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1), $66.85, 4.7 stars (9,314 reviews). Three FlexTorq bit sets plus 14 drill bits in one ToughCase: 35 Phillips, 17 square, 15 Torx and 14 slotted bits, with nut drivers and a magnetic holder. The one-box answer for a contractor's truck.
-- Best Budget: [DEWALT DWA2T40IR](https://www.amazon.com/dp/B00GMXFK3G?tag=toolboxtop10-20&linkCode=ll1), $19.98, 4.8 stars (48,452 reviews). The most-reviewed impact bit set on Amazon and the safe default: 25 one-inch bits, 9 longer 2-1/4 inch bits, two nut drivers and a magnetic holder with a screw lock sleeve, all impact rated with DEWALT's FlexTorq zone.
+- Best Budget: [DEWALT DWA2T40IR](https://www.amazon.com/dp/B00GMXFK3G?tag=toolboxtop10-20&linkCode=ll1), $19.89, 4.8 stars (48,452 reviews). The most-reviewed impact bit set on Amazon and the safe default: 25 one-inch bits, 9 longer 2-1/4 inch bits, two nut drivers and a magnetic holder with a screw lock sleeve, all impact rated with DEWALT's FlexTorq zone.
 - Skip: SEDY 84075. The title sells it as an impact driver bit set, but the listing's own spec table lists a round shank, and an impact driver's chuck only takes 1/4 inch hex. It also gives two different model numbers.
 
 An impact driver hits a screw with short bursts of torque that snap ordinary bits at the tip. Impact-rated bits are made to flex instead of break. We ranked 10 best-selling sets from DEWALT, Makita, Milwaukee, CRAFTSMAN and value brands on rating, review volume and features: a named torsion zone, a magnetic bit holder, nut drivers, and drill bits in the same case.
@@ -23,7 +23,7 @@ An impact driver hits a screw with short bursts of torque that snap ordinary bit
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DWA2FTS100](https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1) | $66.85 | 4.7 | 9314 | 97 | Best Overall |
-| 2 | [DEWALT DWA2T40IR](https://www.amazon.com/dp/B00GMXFK3G?tag=toolboxtop10-20&linkCode=ll1) | $19.98 | 4.8 | 48452 | 95 | Best Budget |
+| 2 | [DEWALT DWA2T40IR](https://www.amazon.com/dp/B00GMXFK3G?tag=toolboxtop10-20&linkCode=ll1) | $19.89 | 4.8 | 48452 | 95 | Best Budget |
 | 3 | [DEWALT DWA2T35IR](https://www.amazon.com/dp/B00G9CL83Q?tag=toolboxtop10-20&linkCode=ll1) | $29.49 | 4.8 | 4821 | 95 |  |
 | 4 | [Makita E-01644](https://www.amazon.com/dp/B085DZ9G14?tag=toolboxtop10-20&linkCode=ll1) | $32.79 | 4.8 | 4688 | 95 |  |
 | 5 | [GEINXURN GAIM082-A](https://www.amazon.com/dp/B0FBGBZYXY?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.4 | 1721 | 92 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/impact-driver-bit-sets.html#B00VQCBTXS
 
 DEWALT Screwdriver Bit Set, 40 Pcs. Impact Ready, FlexTorq Impact Driver Bit Set with Storage Case (DWA2T40IR)
 
-Price $19.98, 4.8 stars from 48452 Amazon reviews, score 95. 10K+/mo.
+Price $19.89, 4.8 stars from 48452 Amazon reviews, score 95. 10K+/mo.
 
 The most-reviewed impact bit set on Amazon and the safe default: 25 one-inch bits, 9 longer 2-1/4 inch bits, two nut drivers and a magnetic holder with a screw lock sleeve, all impact rated with DEWALT's FlexTorq zone.
 

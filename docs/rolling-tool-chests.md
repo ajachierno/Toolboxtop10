@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/rolling-tool-chests.csv
 
 ## Quick answer
 
-Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,636 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,636 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1), $118.99, 4.6 stars (1,636 reviews). The budget answer to PACKOUT. A rolling cart, toolbox, and clear-lid parts organizer that latch together, for under $90.
 - Money No Object: [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1), $799.99, 4.3 stars (61 reviews). The whole garage in one unit. A 62 in workbench with a wood top, seven drawers, two locking doors, and a built-in power strip — the money-no-object shop centerpiece.
@@ -28,7 +28,7 @@ We pulled the best-selling rolling tool chests and cabinets on Amazon, then scor
 | 4 | [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1) | $799.99 | 4.3 | 61 | 83 | Money No Object |
 | 5 | [LARBANKE 020507C](https://www.amazon.com/dp/B0H494TL8S?tag=toolboxtop10-20&linkCode=ll1) | $629.99 | 4.1 | 155 | 81 |  |
 | 6 | [Maxority AMAX2207-PRO](https://www.amazon.com/dp/B0FFSJBBR9?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.0 | 122 | 81 |  |
-| 7 | [Goplus 5-Drawer Tool Chest](https://www.amazon.com/dp/B0DLBKHXLS?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 4.0 | 2810 | 80 |  |
+| 7 | [Goplus 5-Drawer Tool Chest](https://www.amazon.com/dp/B0DLBKHXLS?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.0 | 2810 | 80 |  |
 | 8 | [VEVOR TBC112015](https://www.amazon.com/dp/B0FNP7X1P1?tag=toolboxtop10-20&linkCode=ll1) | $131.99 | 4.3 | 206 | 80 |  |
 | 9 | [WEN GG532B](https://www.amazon.com/dp/B0DF37XDBB?tag=toolboxtop10-20&linkCode=ll1) | $660.14 | 4.4 | 43 | 76 |  |
 | 10 | [Eltean YDGZT-01](https://www.amazon.com/dp/B0F93RF25S?tag=toolboxtop10-20&linkCode=ll1) | $299.99 | 3.9 | 105 | 74 |  |
@@ -207,7 +207,7 @@ Review: https://toolboxtop10.com/rolling-tool-chests.html#B0FFSJBBR9
 
 Goplus 5-Drawer Rolling Tool Chest with Detachable Top Toolbox
 
-Price $189.99, 4.0 stars from 2810 Amazon reviews, score 80. 300+/mo.
+Price $169.99, 4.0 stars from 2810 Amazon reviews, score 80. 300+/mo.
 
 A steel five-drawer chest with a top box that lifts off and carries on its own, for about $128. It's the best-selling rolling chest on Amazon right now, with more than 2,600 ratings behind it.
 
@@ -356,6 +356,7 @@ Bigger casters roll better over cracks, cords, and gravel. Look for 5 in casters
 
 ## What changed
 
+- 2026-12-30: Prices re-checked on 9 of 11 listings. Biggest price moves: the Goplus 5-Drawer Tool Chest dropped from $189.99 to $169.99.
 - 2026-12-29: Prices re-checked on 9 of 11 listings. Biggest price moves: the LARBANKE 020507C rose from $215.99 to $629.99.
 - 2026-12-27: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-23: Prices re-checked on 8 of 11 listings. Biggest price moves: the Garvee 5-Drawer rose from $163.99 to $183.99.

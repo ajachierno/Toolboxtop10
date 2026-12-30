@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pin-nailers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWFP2350K at $169, rated 4.5 stars from 457 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the DEWALT DWFP2350K at $169, rated 4.5 stars from 457 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [DEWALT DWFP2350K](https://www.amazon.com/dp/B07K4YTZ4K?tag=toolboxtop10-20&linkCode=ll1), $169.00, 4.5 stars (457 reviews). A 2-inch pinner that DEWALT says sinks 2-inch pins into oak, with tool-free jam release and depth adjustment, oil-free operation and a low-nail lockout.
 - Best Budget: [KEENTECH KT-P635A](https://www.amazon.com/dp/B0D95PXDY4?tag=toolboxtop10-20&linkCode=ll1), $52.99, 4.5 stars (246 reviews). A budget pinner that ships with 2,160 pins in three lengths, takes pins up to 1-3/8 inch, and comes with a 3-year replacement policy from the seller.

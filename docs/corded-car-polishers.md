@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-car-polishers.csv
 
 ## Quick answer
 
-Our top pick is the SPTA DAPSET-US at $129.99, rated 4.7 stars from 1,937 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the SPTA DAPSET-US at $129.99, rated 4.7 stars from 1,937 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.7 stars (1,937 reviews). A complete beginner-friendly correction kit: a 6.5A dual-action polisher with electronic speed control and smooth start, eight pads in two sizes, coarse and fine compound, and a bag.
 - Best Budget: [WEN 10PMC](https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1), $31.50, 4.5 stars (3,452 reviews). A 10-inch waxer that covers big panels quickly, with three bonnets, a wash mitt and a storage case.
@@ -27,10 +27,10 @@ A car polisher spreads wax in minutes and, with the right pads and compound, rem
 | 2 | [DEWALT DWP849X](https://www.amazon.com/dp/B004W1WGIC?tag=toolboxtop10-20&linkCode=ll1) | $249.00 | 4.7 | 6948 | 91 |  |
 | 3 | [Chemical Guys BUF503X](https://www.amazon.com/dp/B01BKT63XM?tag=toolboxtop10-20&linkCode=ll1) | $214.99 | 4.6 | 6437 | 88 | Money No Object |
 | 4 | [AOBEN At-35001](https://www.amazon.com/dp/B0BM5VMBHC?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.5 | 1976 | 88 |  |
-| 5 | [LDHTHOPI 980W DA](https://www.amazon.com/dp/B0B5MMPQWX?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 488 | 86 |  |
+| 5 | [LDHTHOPI 980W DA](https://www.amazon.com/dp/B0B5MMPQWX?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.3 | 488 | 86 |  |
 | 6 | [BLACK+DECKER WP900](https://www.amazon.com/dp/B000077CPT?tag=toolboxtop10-20&linkCode=ll1) | $65.29 | 4.4 | 10617 | 85 |  |
 | 7 | [AVID POWER Rotary 1200W](https://www.amazon.com/dp/B0DKHDHNF5?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 909 | 81 |  |
-| 8 | [LDHTHOPI 1600W rotary](https://www.amazon.com/dp/B0B4V9K7WV?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.2 | 3330 | 79 |  |
+| 8 | [LDHTHOPI 1600W rotary](https://www.amazon.com/dp/B0B4V9K7WV?tag=toolboxtop10-20&linkCode=ll1) | $52.24 | 4.2 | 3330 | 79 |  |
 | 9 | [WEN 10PMC](https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1) | $31.50 | 4.5 | 3452 | 76 | Best Budget |
 | 10 | [WEN 6010](https://www.amazon.com/dp/B0000AXOHT?tag=toolboxtop10-20&linkCode=ll1) | $26.50 | 4.4 | 7553 | 75 |  |
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/corded-car-polishers.html#B0BM5VMBHC
 
 LDHTHOPI Dual Action Polisher, 980W 5/6 Inch, 9mm Random Orbital, 2800-5800 RPM
 
-Price $69.99, 4.3 stars from 488 Amazon reviews, score 86. 100+/mo.
+Price $53.99, 4.3 stars from 488 Amazon reviews, score 86. 100+/mo.
 
 A 9 mm-throw dual-action polisher with six speeds, D and side handles, and eight pads for 5- and 6-inch backing plates.
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/corded-car-polishers.html#B0DKHDHNF5
 
 LDHTHOPI Buffer Polisher, 1600W 7 Inch/6 Inch Rotary, 7 Variable Speed 1000-3500 RPM
 
-Price $64.99, 4.2 stars from 3330 Amazon reviews, score 79. 1K+/mo.
+Price $52.24, 4.2 stars from 3330 Amazon reviews, score 79. 1K+/mo.
 
 A popular budget rotary with seven speeds, three grip options and seven kinds of pads for compounding, polishing and waxing.
 
@@ -336,6 +336,7 @@ Yes. Polishers restore cloudy headlights with the right compound, and rotary buf
 
 ## What changed
 
+- 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the LDHTHOPI 980W DA dropped from $69.99 to $53.99; the LDHTHOPI 1600W rotary dropped from $64.99 to $52.24.
 - 2026-12-29: Prices re-checked on 10 of 11 listings. Biggest price moves: the LDHTHOPI 980W DA rose from $56.84 to $69.99.
 - 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the ZOTA P702 rose from $49.98 to $69.99.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.

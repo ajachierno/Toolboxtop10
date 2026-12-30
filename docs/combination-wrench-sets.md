@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/combination-wrench-sets.csv
 
 ## Quick answer
 
-Our top pick is the EFFICERE MA-24PC-MULTI-COMBO-ES at $29.95, rated 4.6 stars from 7,404 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the EFFICERE MA-24PC-MULTI-COMBO-ES at $29.95, rated 4.6 stars from 7,404 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [EFFICERE MA-24PC-MULTI-COMBO-ES](https://www.amazon.com/dp/B0745LSPRD?tag=toolboxtop10-20&linkCode=ll1), $29.95, 4.6 stars (7,404 reviews). The best-selling and most-reviewed set here: 24 drop-forged chrome vanadium wrenches in SAE and metric, raised-panel bodies, a heavy-duty roll pouch and a lifetime guarantee, for very little money.
 - Best Budget: [EFFICERE WR-009](https://www.amazon.com/dp/B07Y7ZTDMM?tag=toolboxtop10-20&linkCode=ll1), $24.95, 4.7 stars (4,131 reviews). A metric set with long-pattern bodies for more leverage and a V-cut open end that grips four flats of a nut, plus a folding storage rack.

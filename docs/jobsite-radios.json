@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-29",
-  "lead": "Our top pick is the Sangean BB-100 at $131.88, rated 4.6 stars from 637 Amazon reviews (prices checked Dec 29, 2026).",
+  "as_of": "2026-12-30",
+  "lead": "Our top pick is the Sangean BB-100 at $131.91, rated 4.6 stars from 637 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B01N5G8N0U",
     "name": "Sangean BB-100",
-    "price": 131.88,
+    "price": 131.91,
     "rating": 4.6,
     "reviews_count": 637,
     "reason": "A tool-brand-free rugged radio: AM/FM and Bluetooth 4.1 through a 5.25 in speaker, an IPX4 rating and a roll cage. It runs on AC or C-cell batteries and recharges C-cells inside the unit.",
@@ -56,7 +56,7 @@
     "label": "Money No Object",
     "asin": "B01H9BLN3K",
     "name": "DEWALT DCR025",
-    "price": 251.19,
+    "price": 248.09,
     "rating": 4.5,
     "reviews_count": 2530,
     "reason": "A bigger DEWALT radio that doubles as a charger and power strip: plugged in, it charges 20V MAX and FLEXVOLT batteries at 3 amps and gives you two extra AC outlets.",
@@ -84,7 +84,7 @@
    "name": "Sangean BB-100 AM/FM Bluetooth Ultra-Rugged Digital Radio (BlueBox)",
    "brand": "Sangean",
    "model": "BB-100",
-   "price": 131.88,
+   "price": 131.91,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 637,
@@ -124,7 +124,7 @@
    "name": "DEWALT 20V MAX Bluetooth Radio, 100 ft Range, Portable for Jobsites (DCR025)",
    "brand": "DEWALT",
    "model": "DCR025",
-   "price": 251.19,
+   "price": 248.09,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2530,
@@ -140,7 +140,7 @@
    ],
    "cons": [
     "Bulky",
-    "The priciest radio here at $251.19"
+    "The priciest radio here at $248.09"
    ],
    "specs": {
     "power": "DEWALT 20V MAX, FLEXVOLT or AC",
@@ -244,7 +244,7 @@
    "name": "Milwaukee M18 Bluetooth Jobsite Radio, Bare Tool",
    "brand": "Milwaukee",
    "model": "2952-20",
-   "price": 153.97,
+   "price": 129.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 300,
@@ -405,7 +405,7 @@
    "name": "Makita MR052 Cordless Radio, 12V max CXT",
    "brand": "Makita",
    "model": "MR052",
-   "price": 94.43,
+   "price": 94.81,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1292,
@@ -445,7 +445,7 @@
    "name": "Makita GRM02 40V Max XGT Cordless Bluetooth Job Site Radio",
    "brand": "Makita",
    "model": "GRM02",
-   "price": 157.84,
+   "price": 159.45,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 50,
@@ -486,7 +486,7 @@
    "name": "RIDGID 18V Hybrid JOBSITE Radio with Bluetooth Technology Tool ONLY R84089B",
    "brand": "RIDGID",
    "model": "R84089B",
-   "price": 109.98,
+   "price": 135.25,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 53,
@@ -526,6 +526,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RIDGID R84089B rose from $109.98 to $135.25; the Milwaukee 2952-20 dropped from $153.97 to $129."
+  },
   {
    "date": "2026-12-28",
    "note": "Amazon lists the DEWALT DCR028B, Milwaukee 2950-20 and Bosch GPB18V-5CN as currently unavailable, so they're out. In: the Makita GRM02 40V radio ($164.99), the Sangean BB-100 ($131.85) and the Makita MR052 12V radio ($97.63)."

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mig-welders.csv
 
 ## Quick answer
 
-Our top pick is the YESWELDER MIG-205DS PRO at $369.99, rated 4.6 stars from 1,494 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the YESWELDER MIG-205DS PRO at $369.99, rated 4.6 stars from 1,494 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [YESWELDER MIG-205DS PRO](https://www.amazon.com/dp/B07TVCWDGW?tag=toolboxtop10-20&linkCode=ll1), $369.99, 4.6 stars (1,494 reviews). A 200-amp YESWELDER that adds spool-gun aluminum welding to gas MIG, flux core, stick and lift TIG, with 1,494 reviews.
 - Best Budget: [BESTMIG FLUX-135](https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.6 stars (489 reviews). A beginner flux-core welder that ships with a helmet and gloves, so you can start welding with one purchase.
@@ -32,7 +32,7 @@ A MIG welder feeds wire through a gun to join steel quickly, the easiest kind of
 | 7 | [BESTMIG FLUX-135](https://www.amazon.com/dp/B0DQ4D33GD?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 489 | 80 | Best Budget |
 | 8 | [SEESII MIG-135](https://www.amazon.com/dp/B0G48XCZ1R?tag=toolboxtop10-20&linkCode=ll1) | $98.99 | 4.6 | 162 | 80 |  |
 | 9 | [YESWELDER FLUX-135PRO](https://www.amazon.com/dp/B08CBBHFX5?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.4 | 3140 | 79 |  |
-| 10 | [Lincoln Electric K5255-1](https://www.amazon.com/dp/B0BTV38YKM?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.6 | 605 | 76 |  |
+| 10 | [Lincoln Electric K5255-1](https://www.amazon.com/dp/B0BTV38YKM?tag=toolboxtop10-20&linkCode=ll1) | $335.20 | 4.6 | 605 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/mig-welders.html#B08CBBHFX5
 
 Lincoln Electric Weld-PAK 90i FC Flux Core Wire Feed Welder, 120V (K5255-1)
 
-Price $299.00, 4.6 stars from 605 Amazon reviews, score 76. 300+/mo.
+Price $335.20, 4.6 stars from 605 Amazon reviews, score 76. 300+/mo.
 
 The flux-core-only version of Lincoln's 90i, rated 4.6 stars, for outdoor repairs where wind would blow away shielding gas.
 
@@ -335,6 +335,7 @@ An auto-darkening helmet, leather gloves and jacket, a wire brush and grinder, c
 
 ## What changed
 
+- 2026-12-30: Prices re-checked on 9 of 11 listings. Biggest price moves: the Lincoln Electric K5255-1 rose from $299 to $335.20.
 - 2026-12-29: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-29: Prices re-checked on 8 of 11 listings. Biggest price moves: the YESWELDER FLUX-135PRO dropped from $149.99 to $109.99; the YESWELDER MIG-205DS PRO dropped from $479.99 to $369.99; the Lincoln Electric K5255-1 dropped from $328 to $299.
 - 2026-12-29: Amazon lists the FEMEROL MIG 130A as currently unavailable, and the ARCCAPTAIN MIG250 has dropped out of the best-seller results, so both are out. In: the SEESII MIG-135 3-in-1 flux-core welder ($98.99) and the BESTMIG 145A dual-voltage multi-process welder ($149.99).

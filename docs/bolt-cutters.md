@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bolt-cutters.csv
 
 ## Quick answer
 
-Our top pick is the RIDGID 14223 at $143.80, rated 4.7 stars from 163 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the RIDGID 14223 at $143.80, rated 4.7 stars from 163 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [RIDGID 14223](https://www.amazon.com/dp/B00140X8W2?tag=toolboxtop10-20&linkCode=ll1), $143.80, 4.7 stars (163 reviews). A pro-grade 24-inch RIDGID with hardened alloy jaws, an internal cam that keeps blades aligned, and ratings for soft, medium and hard metal.
 - Best Budget: [WORKPRO W017004A](https://www.amazon.com/dp/B015W3BAW6?tag=toolboxtop10-20&linkCode=ll1), $17.69, 4.4 stars (14,707 reviews). The best-selling bolt cutter here: a 14-inch cutter with forged Cr-Mo jaws and rubber grips that handles wire, chain and small bolts for under $20.
@@ -29,9 +29,9 @@ Bolt cutters use compound leverage to cut wire, chain, bolts and rod that would 
 | 5 | [WORKPRO W017004A](https://www.amazon.com/dp/B015W3BAW6?tag=toolboxtop10-20&linkCode=ll1) | $17.69 | 4.4 | 14707 | 86 | Best Budget |
 | 6 | [WORKPRO 18-inch](https://www.amazon.com/dp/B09YH5T9DV?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.5 | 793 | 86 |  |
 | 7 | [STEELMAN 24-inch folding](https://www.amazon.com/dp/B01HJL3N2O?tag=toolboxtop10-20&linkCode=ll1) | $59.50 | 4.5 | 150 | 85 |  |
-| 8 | [KNIPEX 71 01 250](https://www.amazon.com/dp/B01N74RCAA?tag=toolboxtop10-20&linkCode=ll1) | $65.03 | 4.8 | 4336 | 84 |  |
-| 9 | [ValueMax V001304AE](https://www.amazon.com/dp/B0BQVN99DY?tag=toolboxtop10-20&linkCode=ll1) | $18.16 | 4.5 | 522 | 80 |  |
-| 10 | [KNIPEX 71 01 200](https://www.amazon.com/dp/B000SOSC4Y?tag=toolboxtop10-20&linkCode=ll1) | $46.90 | 4.8 | 4336 | 78 |  |
+| 8 | [KNIPEX 71 01 250](https://www.amazon.com/dp/B01N74RCAA?tag=toolboxtop10-20&linkCode=ll1) | $75.94 | 4.8 | 4336 | 84 |  |
+| 9 | [ValueMax V001304AE](https://www.amazon.com/dp/B0BQVN99DY?tag=toolboxtop10-20&linkCode=ll1) | $18.12 | 4.5 | 522 | 80 |  |
+| 10 | [KNIPEX 71 01 200](https://www.amazon.com/dp/B000SOSC4Y?tag=toolboxtop10-20&linkCode=ll1) | $45.90 | 4.8 | 4336 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -218,7 +218,7 @@ Review: https://toolboxtop10.com/bolt-cutters.html#B01HJL3N2O
 
 KNIPEX CoBolt Compact Bolt Cutter, 10-Inch (71 01 250)
 
-Price $65.03, 4.8 stars from 4336 Amazon reviews, score 84. 400+/mo.
+Price $75.94, 4.8 stars from 4336 Amazon reviews, score 84. 400+/mo.
 
 The 10-inch CoBolt, which KNIPEX says needs 60% less hand force, cuts hard wire up to 4 mm and has a notch for gripping and pulling nails.
 
@@ -243,7 +243,7 @@ Review: https://toolboxtop10.com/bolt-cutters.html#B01N74RCAA
 
 ValueMax 3-Piece Bolt Cutter Set: 14-Inch and 8-Inch Bolt Cutters plus 8-Inch Cable Cutter (V001304AE)
 
-Price $18.16, 4.5 stars from 522 Amazon reviews, score 80. 300+/mo.
+Price $18.12, 4.5 stars from 522 Amazon reviews, score 80. 300+/mo.
 
 A 14-inch bolt cutter, an 8-inch mini cutter and an 8-inch cable cutter in a bag, for about $21.
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/bolt-cutters.html#B0BQVN99DY
 
 KNIPEX CoBolt Compact Bolt Cutter, 8-Inch (71 01 200)
 
-Price $46.90, 4.8 stars from 4336 Amazon reviews, score 78. 1K+/mo.
+Price $45.90, 4.8 stars from 4336 Amazon reviews, score 78. 1K+/mo.
 
 KNIPEX's compact CoBolt: an 8-inch plier-size bolt cutter with induction-hardened blades and 4,336 reviews at 4.8 stars.
 
@@ -330,6 +330,7 @@ As blades wear, adjustment bolts or a cam bring them back together so they cut c
 
 ## What changed
 
+- 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the KNIPEX 71 01 250 rose from $65.03 to $75.94.
 - 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the KNIPEX 71 01 250 dropped from $75.94 to $65.99.
 - 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the KNIPEX 71 01 250 rose from $67.88 to $75.94.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

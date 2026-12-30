@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/tire-pressure-gauges.csv
 
 ## Quick answer
 
-Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,344 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,344 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [JACO JSP-045](https://www.amazon.com/dp/B07VV78RZ1?tag=toolboxtop10-20&linkCode=ll1), $29.90, 4.7 stars (7,344 reviews). A pro digital gauge with dual sensors certified to ±0.5% of full scale, a reading that locks until you reset it, a bleed valve, and solid brass and steel parts.
-- Best Budget: [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1), $5.48, 4.7 stars (6,526 reviews). Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.
+- Best Budget: [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1), $5.99, 4.7 stars (6,526 reviews). Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.
 - Skip: Geartronics 150psi. A two-pack of digital gauges whose listing never says how accurate they are, the one spec a gauge exists for.
 
 A good tire gauge takes the guesswork out of tire pressure, which affects grip, mileage and tire wear. We ranked 10 best-sellers from AstroAI, ETENWOLF, JACO and TIRETEK on rating, review volume and features (±1 PSI or ±1% accuracy, ANSI calibration, a bleed valve, a lit display and battery-free operation).
@@ -26,8 +26,8 @@ A good tire gauge takes the guesswork out of tire pressure, which affects grip, 
 | 2 | [ETENWOLF G200](https://www.amazon.com/dp/B0D41ZWR68?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 3039 | 93 |  |
 | 3 | [AstroAI 250PSI-M](https://www.amazon.com/dp/B07D3PVBJ4?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 35006 | 90 |  |
 | 4 | [JACO JSP-014](https://www.amazon.com/dp/B016R9KKCU?tag=toolboxtop10-20&linkCode=ll1) | $22.90 | 4.5 | 9403 | 90 |  |
-| 5 | [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1) | $5.48 | 4.7 | 6526 | 88 | Best Budget |
-| 6 | [ETENWOLF T300](https://www.amazon.com/dp/B0BY2GD9VC?tag=toolboxtop10-20&linkCode=ll1) | $7.98 | 4.6 | 10391 | 86 |  |
+| 5 | [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1) | $5.99 | 4.7 | 6526 | 88 | Best Budget |
+| 6 | [ETENWOLF T300](https://www.amazon.com/dp/B0BY2GD9VC?tag=toolboxtop10-20&linkCode=ll1) | $7.99 | 4.6 | 10391 | 86 |  |
 | 7 | [TIRETEK TT-GS06-QBR2](https://www.amazon.com/dp/B00PT18QAQ?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.5 | 9953 | 86 |  |
 | 8 | [AstroAI GL-0801A](https://www.amazon.com/dp/B01J8DLGU2?tag=toolboxtop10-20&linkCode=ll1) | $6.99 | 4.4 | 83443 | 84 |  |
 | 9 | [AstroAI GL-1203](https://www.amazon.com/dp/B07X8GLGK3?tag=toolboxtop10-20&linkCode=ll1) | $5.49 | 4.6 | 15636 | 83 |  |
@@ -141,7 +141,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B016R9KKCU
 
 ETENWOLF Pencil Tire Pressure Gauge, 2-Pack (10-50 PSI and 20-120 PSI)
 
-Price $5.48, 4.7 stars from 6526 Amazon reviews, score 88. 10K+/mo.
+Price $5.99, 4.7 stars from 6526 Amazon reviews, score 88. 10K+/mo.
 
 Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.
 
@@ -166,7 +166,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B09YYJ58R6
 
 ETENWOLF T300 Digital Tire Pressure Gauge, 200 PSI
 
-Price $7.98, 4.6 stars from 10391 Amazon reviews, score 86. 20K+/mo.
+Price $7.99, 4.6 stars from 10391 Amazon reviews, score 86. 20K+/mo.
 
 A digital gauge calibrated to ANSI Grade 2A (±1 PSI) with temperature compensation and a range to 200 PSI for RV and truck tires.
 
@@ -330,6 +330,7 @@ Check cold tires, before driving or after the car has sat for a few hours. Use t
 
 ## What changed
 
+- 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the ETENWOLF G101 rose from $5.48 to $5.99.
 - 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the TIRETEK TT-GS06-QBR2 dropped from $12.99 to $9.98.
 - 2026-12-25: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the TIRETEK TT-GS06-QBR2 rose from $9.98 to $12.99; the ETENWOLF G200 dropped from $11.99 to $9.99.

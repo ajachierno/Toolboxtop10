@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-29",
-  "lead": "Our top pick is the DEWALT DWE575SB at $143.99, rated 4.8 stars from 5,255 Amazon reviews (prices checked Dec 29, 2026).",
+  "as_of": "2026-12-30",
+  "lead": "Our top pick is the DEWALT DWE575SB at $160.53, rated 4.8 stars from 5,255 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B007QUZ16A",
     "name": "DEWALT DWE575SB",
-    "price": 143.99,
+    "price": 160.53,
     "rating": 4.8,
     "reviews_count": 5255,
     "reason": "The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.",
@@ -84,7 +84,7 @@
    "name": "DEWALT DWE575SB 7-1/4\" Circular Saw (electric brake)",
    "brand": "DEWALT",
    "model": "DWE575SB",
-   "price": 143.99,
+   "price": 160.53,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 5255,
@@ -210,7 +210,7 @@
    "name": "DEWALT DWE575 7-1/4\" Lightweight Circular Saw",
    "brand": "DEWALT",
    "model": "DWE575",
-   "price": 169.0,
+   "price": 158.07,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2239,
@@ -336,7 +336,7 @@
    "name": "Makita 5007F 7-1/4\" Circular Saw",
    "brand": "Makita",
    "model": "5007F",
-   "price": 159.0,
+   "price": 155.11,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1542,
@@ -378,7 +378,7 @@
    "name": "SKIL 5180-01 14 Amp 7-1/4\" Circular Saw",
    "brand": "SKIL",
    "model": "5180-01",
-   "price": 59.26,
+   "price": 57.85,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 886,
@@ -549,6 +549,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWE575SB rose from $143.99 to $160.53."
+  },
   {
    "date": "2026-12-29",
    "note": "All 10 picks kept: each is still among Amazon's best-selling corded circular saws. The Makita 5007F and DEWALT DWE575 are now sold new by TheHardwareSource rather than Amazon."

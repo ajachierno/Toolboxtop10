@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pliers.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,250 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,250 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [WORKPRO 5-Piece Cr-V](https://www.amazon.com/dp/B087CN1ZDJ?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.6 stars (2,250 reviews). The value set that comes rolled up. Five Cr-V pliers covering long-nose, diagonal, groove-joint, slip-joint, and linesman, in a storage pouch that keeps them together in a bag or drawer. A step up in steel from the base WORKPRO set.
 - Best Budget: [CRAFTSMAN CMHT82547](https://www.amazon.com/dp/B07QN1PYYM?tag=toolboxtop10-20&linkCode=ll1), $14.98, 4.7 stars (11,946 reviews). The two you'll grab most. A pair of Craftsman groove-joint (tongue-and-groove) pliers in 8 and 10 inch — the go-to for plumbing, nuts, bolts, and anything round. If you don't need a whole mixed set, these two cover most gripping jobs.
@@ -326,7 +326,7 @@ Why we flag it: No-name at premium-brand price
 
 The one to skip. Ninety dollars for a 21-piece no-name assortment puts you in Gearwrench and Knipex territory, for pliers with no track record and a rating tied for the lowest in this comparison.
 
-- At $89.99 it costs about the same as the Gearwrench Pitbull set on this list ($85.97) and not far off the Knipex Cobra trio ($118.89), but the brand has no trade reputation or proven steel quality behind it. You're paying premium money for an unknown.
+- At $106.99 it costs about as much as the Knipex Cobra trio on this list ($112.96) and not far below the Gearwrench Pitbull set ($136.39), but the brand has no trade reputation or proven steel quality behind it. You're paying premium money for an unknown.
 - Twenty-one pieces sounds impressive, but a plier set is about a few tools that grip and cut well, not a big count. A focused 5- or 6-piece set of good pliers beats a 21-piece grab bag of mediocre ones.
 - Its 4.4-star average ties for the lowest here. On pliers, that usually means jaws that don't align or cutting edges that dull, which is exactly what rounds off a nut or mangles a wire.
 - For about the same money you can buy the Gearwrench Pitbull 6-piece, a proven mixed set from a trade brand. Or spend a little more on the Knipex Cobra trio, which self-locks and lasts a lifetime.
@@ -357,6 +357,7 @@ A slip-joint plier has two jaw positions and is compact and light — great for 
 
 ## What changed
 
+- 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the DISEN 21-Piece rose from $89.99 to $106.99.
 - 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the GEARWRENCH 82204C rose from $85.97 to $136.39.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.
