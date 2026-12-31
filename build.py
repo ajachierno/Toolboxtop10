@@ -258,6 +258,7 @@ def render_hero_card(p, site, cat):
       <span class="hero-tag">{esc(p['badge'])}</span>
       <img src="{esc(thumb(p['image']))}" alt="{esc(p['name'])}" loading="lazy">
       <div class="hero-body">
+        {best_of.ribbons(p['asin'], link=False)}
         <div class="hero-brand">{esc(p['brand'])}</div>
         <div class="hero-name">{esc(p['name'])}</div>
         <div class="hero-meta">{stars(p['rating'])} <b>{p['rating']}</b>
@@ -310,6 +311,7 @@ def render_card(p, site, spec_fields, cat=None):
       <div class="card-head">
         <div class="card-img"><img src="{esc(thumb(p['image']))}" alt="{esc(p['name'])}" loading="lazy"></div>
         <div class="card-title">
+          {best_of.ribbons(p['asin'])}
           {badge}
           <div class="brand">{esc(p['brand'])}</div>
           <h3>{esc(p['name'])}</h3>
@@ -1861,6 +1863,7 @@ def render_pick_card(p, cat, site, label=None, price_note="", tags="", anchor=No
         <div class="card-head">
           <div class="card-img"><img src="{esc(thumb(p['image']))}" alt="{esc(p['name'])}" loading="lazy"></div>
           <div class="card-title">
+            {best_of.ribbons(p['asin'])}
             {tag}
             <div class="brand">{esc(cat_name(cat))} &middot; {esc(p['brand'])}</div>
             <h3>{esc(p['name'])}</h3>
@@ -2067,11 +2070,12 @@ def build_best_of(site, cat_list, today):
         return f"{d:%b} {d.day}"
 
     table_rows = "".join(
-        f'<tr><td>{cat_cell(r)}</td><td>{esc(r["award"])}</td><td>{esc(r["title"])}</td>'
+        f'<tr id="{best_of.row_id(r)}"><td>{cat_cell(r)}</td><td>{best_of.ribbon(r, link=False, category=False)}</td><td>{esc(r["title"])}</td>'
         f'<td>{money(r["price"])}<br><span class="tiny muted">as of {as_of(r["price_date"])}</span></td>'
         f'<td>{r["rating"]}</td><td>{r["reviews_count"]:,}</td>'
         f'<td><a class="btn" href="{amazon_url(r["asin"], site["affiliate_tag"], site["amazon_domain"])}"'
-        f' target="_blank" rel="sponsored nofollow noopener">View on Amazon</a></td></tr>'
+        f' target="_blank" rel="sponsored nofollow noopener">View on Amazon</a></td>'
+        f'<td>{best_of.badge_cell(r, site["brand"], "https://" + site["custom_domain"])}</td></tr>'
         for r in rows)
     locked = best_of.frozen_on()
     lock_note = (f"These picks were locked on {datetime.date.fromisoformat(locked):%B} "
@@ -2087,7 +2091,7 @@ def build_best_of(site, cat_list, today):
   <section class="compare" id="best-of-2026">
     <p class="swipe-hint">Swipe the table sideways for more columns &rarr;</p>
     <div class="tablewrap"><table class="bf-table"><tr><th>Category</th><th>Award</th><th>Product</th>
-      <th>Current price</th><th>Rating</th><th>Reviews</th><th>Link</th></tr>{table_rows}</table></div>
+      <th>Current price</th><th>Rating</th><th>Reviews</th><th>Link</th><th>Badge</th></tr>{table_rows}</table></div>
   </section>"""
     base = f"https://{site['custom_domain']}" if site.get("custom_domain") else ""
     # Page date from captures only: daily price checks never move the sitemap lastmod.
@@ -2606,6 +2610,9 @@ def build_about(site, cats):
       <li><b>Money No Object</b> is the one badge we choose ourselves: the tool to buy if price doesn't
       matter. It only appears when it costs more than Best Overall.</li>
     </ul>
+    <p>The <a href="best-of-2026.html">Best of 2026</a> ribbons are separate and permanent. They were locked on
+    December 31, 2026, and a winner keeps its ribbon whatever its score does later. Each ribbon names the award
+    and the category it was won in.</p>
 
     <h2>Tools to avoid</h2>
     <p>Every page names one listing to skip, and the reason is always something on the listing itself: a
@@ -3355,7 +3362,7 @@ main p a:not([class]),main li a:not([class]),.crumbs a,footer p a:not(.btn){text
 .skip:focus{left:8px}
 a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 """
-CSS_TEXT = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--brand)") + QUICK_ANSWER_CSS + A11Y_CSS
+CSS_TEXT = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--brand)") + QUICK_ANSWER_CSS + A11Y_CSS + best_of.CSS
 CSS_VERSION = __import__("hashlib").md5(CSS_TEXT.encode("utf-8")).hexdigest()[:8]  # stylesheet cache-buster
 
 if __name__ == "__main__":

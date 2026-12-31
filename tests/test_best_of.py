@@ -108,7 +108,8 @@ def test_frozen_asins_dedup():
 
 
 def test_is_public():
-    assert best_of.is_public("2026-12-31") is False
+    assert best_of.is_public("2026-12-30") is False
+    assert best_of.is_public("2026-12-31") is True
     assert best_of.is_public("2027-01-01") is True
 
 
@@ -187,6 +188,23 @@ def test_frozen_on_recorded_and_shown():
             assert "locked on January 3, 2027" in (Path(tmp) / "best-of-2026.html").read_text(encoding="utf-8")
         finally:
             build.OUT = real_out
+
+
+def test_ribbons_permanent_and_distinct():
+    rows = [{"slug": "zigbee-plugs", "category": "Zigbee Plugs", "award": a, "asin": s, "title": "T"}
+            for a, s in (("Best Overall", "A1"), ("Best Budget Kit", "A2"), ("Best Premium", "A3"), ("Money No Object", "A1"))]
+    with tempfile.TemporaryDirectory() as tmp:
+        best_of.FROZEN = Path(tmp) / "best-of-2026.json"
+        assert best_of.ribbons("A1", today="2027-06-01") == ""
+        best_of.FROZEN.write_text(json.dumps({"frozen_on": "2026-12-31", "rows": rows}), encoding="utf-8")
+        assert best_of.ribbons("A1", today="2026-12-30") == ""
+        two = best_of.ribbons("A1", today="2031-06-01")
+        assert "bo26-overall" in two and "bo26-premium" in two and two.count("Zigbee Plugs") == 4
+        assert "bo26-budget" in best_of.ribbons("A2", today="2027-06-01")
+        assert "<a " not in best_of.ribbons("A2", link=False, today="2027-06-01")
+        assert 'href="best-of-2026.html#zigbee-plugs-best-premium"' in best_of.ribbons("A3", today="2027-06-01")
+        assert best_of.ribbons("ZZ", today="2027-06-01") == ""
+    assert [best_of.award_kind(x) for x in ("Best Overall", "Best Budget SDR", "Best High-End")] == ["overall", "budget", "premium"]
 
 
 if __name__ == "__main__":
