@@ -469,3 +469,22 @@ main p a:not([class]),main li a:not([class]),.crumbs a,footer p a:not(.btn){text
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--brand);color:#14100a;padding:10px 14px;border-radius:10px;font-weight:700}
 .skip:focus{left:8px}
 a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* Best of 2026 ribbons (best_of.py): permanent, one color + icon per award type */
+.bo26-row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.bo26{display:inline-flex;flex-wrap:wrap;align-items:stretch;max-width:100%;color:#06101f;font-size:.74rem;font-weight:800;line-height:1.25;
+  text-decoration:none;padding-right:14px;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 50%,100% 100%,0 100%)}
+.bo26 span{padding:5px 8px;display:inline-flex;align-items:center}
+.bo26-y{background:#06101f;color:#fff;letter-spacing:.02em}
+.bo26-a{gap:5px;text-transform:uppercase;letter-spacing:.03em}
+.bo26-a svg{width:13px;height:13px;fill:currentColor;flex:none}
+.bo26-c{font-weight:600}
+.bo26-overall{background:#37c07d} .bo26-budget{background:#5b9bff} .bo26-premium{background:#a78bfa}
+.bo26-overall .bo26-y{box-shadow:inset 0 0 0 1px #37c07d} .bo26-budget .bo26-y{box-shadow:inset 0 0 0 1px #5b9bff}
+.bo26-premium .bo26-y{box-shadow:inset 0 0 0 1px #a78bfa}
+a.bo26:hover,a.bo26:focus-visible{filter:brightness(1.12)}
+@media (max-width:720px){.bo26{font-size:.68rem} .bo26-row .bo26-y{flex-basis:100%} .bo26-row .bo26-c{padding-top:0}}
+.bo26-get summary{cursor:pointer;white-space:nowrap}
+.bo26-get img{display:block;margin:8px 0;max-width:300px;height:auto}
+.bo26-get textarea{width:300px;max-width:100%;font:.75rem/1.4 monospace}
+tr:target td{background:rgba(55,192,125,.16)}
