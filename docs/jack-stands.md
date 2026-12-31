@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/jack-stands.csv
 
 ## Quick answer
 
-Our top pick is the Pro-LifT PL3300 at $47.99, rated 4.7 stars from 7,707 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Pro-LifT PL3300 at $47.99, rated 4.7 stars from 7,707 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Pro-LifT PL3300](https://www.amazon.com/dp/B09TPXRHF8?tag=toolboxtop10-20&linkCode=ll1), $47.99, 4.7 stars (7,707 reviews). Double locking and a stated safety standard for about $40: a handle lock and a mobility pin, a cast ductile iron ratchet bar and testing to meet or exceed ANSI/PALD.
-- Best Budget: [VEVOR HM3141C](https://www.amazon.com/dp/B0C8B2NWKK?tag=toolboxtop10-20&linkCode=ll1), $33.90, 4.6 stars (1,928 reviews). The 3-ton version of VEVOR's double-locking stands, sold by Amazon for about $25 a pair. A ratchet bar plus a metal pin hold the load, on a wide pyramid base with a notched saddle.
+- Best Budget: [BIG RED T43202](https://www.amazon.com/dp/B000CO86BY?tag=toolboxtop10-20&linkCode=ll1), $32.09, 4.7 stars (12,607 reviews). A classic forged-steel 3-ton pair with a wide pyramid base, a large saddle and a double-locking pawl and tooth design, tested to ASME standards.
 - Money No Object: [Sunex 1310](https://www.amazon.com/dp/B0093NBQNA?tag=toolboxtop10-20&linkCode=ll1), $231.18, 4.7 stars (327 reviews). Shop-grade 10-ton pin stands: a four-leg steel base, a schedule-pipe support tube, six pin heights with an attached pin, and a saddle with locating lugs for frames.
 - Skip: Powerbuilt 620471. A jack-and-stand combo whose listing can't agree on how much it holds, sold as one unit for the price of two or three pairs of real stands. Buy a floor jack and a pair of Amazon Basics stands instead.
 
@@ -25,10 +25,10 @@ Jack stands are what actually hold the car while you're under it; the floor jack
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Pro-LifT PL3300](https://www.amazon.com/dp/B09TPXRHF8?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.7 | 7707 | 94 | Best Overall |
 | 2 | [TCE AT43002AU](https://www.amazon.com/dp/B089JKSHDW?tag=toolboxtop10-20&linkCode=ll1) | $49.48 | 4.7 | 1303 | 94 |  |
-| 3 | [BIG RED T43002A](https://www.amazon.com/dp/B00026Z3E0?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.7 | 3099 | 88 |  |
+| 3 | [BIG RED T43002A](https://www.amazon.com/dp/B00026Z3E0?tag=toolboxtop10-20&linkCode=ll1) | $59.27 | 4.7 | 3099 | 88 |  |
 | 4 | [YELLOW JACKET AS43001C](https://www.amazon.com/dp/B0CC51CN9H?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.7 | 662 | 88 |  |
-| 5 | [BIG RED T43202](https://www.amazon.com/dp/B000CO86BY?tag=toolboxtop10-20&linkCode=ll1) | $46.36 | 4.7 | 12607 | 87 |  |
-| 6 | [VEVOR HM3141C](https://www.amazon.com/dp/B0C8B2NWKK?tag=toolboxtop10-20&linkCode=ll1) | $33.90 | 4.6 | 1928 | 87 | Best Budget |
+| 5 | [BIG RED T43202](https://www.amazon.com/dp/B000CO86BY?tag=toolboxtop10-20&linkCode=ll1) | $32.09 | 4.7 | 12607 | 87 | Best Budget |
+| 6 | [VEVOR HM3141C](https://www.amazon.com/dp/B0C8B2NWKK?tag=toolboxtop10-20&linkCode=ll1) | $33.90 | 4.6 | 1928 | 87 |  |
 | 7 | [VEVOR HM6](https://www.amazon.com/dp/B0C8B5QRJS?tag=toolboxtop10-20&linkCode=ll1) | $42.76 | 4.6 | 1928 | 87 |  |
 | 8 | [TONDA T210107](https://www.amazon.com/dp/B0CW2ZWHJG?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 568 | 83 |  |
 | 9 | [Sunex 1310](https://www.amazon.com/dp/B0093NBQNA?tag=toolboxtop10-20&linkCode=ll1) | $231.18 | 4.7 | 327 | 81 | Money No Object |
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/jack-stands.html#B089JKSHDW
 
 BIG RED T43002A Torin Steel Jack Stands: Double Locking, 3 Ton (6,000 lb), 1 Pair
 
-Price $59.99, 4.7 stars from 3099 Amazon reviews, score 88. 400+/mo.
+Price $59.27, 4.7 stars from 3099 Amazon reviews, score 88. 400+/mo.
 
 BIG RED's stand with a removable locking pin through the ratchet bar as a backup, a 7.5 x 6.7-inch base and a 3.35-inch saddle, for less than the T43202.
 
@@ -140,11 +140,11 @@ Specs: capacity: 3 ton (6,600 lb); range: 10-7/8 to 16-9/16 in; lock: Ratchet pl
 Buy on Amazon: https://www.amazon.com/dp/B0CC51CN9H?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/jack-stands.html#B0CC51CN9H
 
-### 5. BIG RED T43202
+### 5. BIG RED T43202 (Best Budget)
 
 BIG RED T43202 Torin Heavy Duty Steel Jack Stands, 3 Ton (6,000 lb), 1 Pair
 
-Price $46.36, 4.7 stars from 12607 Amazon reviews, score 87. 1K+/mo.
+Price $32.09, 4.7 stars from 12607 Amazon reviews, score 87. 1K+/mo.
 
 A classic forged-steel 3-ton pair with a wide pyramid base, a large saddle and a double-locking pawl and tooth design, tested to ASME standards.
 
@@ -166,7 +166,7 @@ Specs: capacity: 3 ton (6,000 lb); range: 11-1/4 to 16-3/4 in; lock: Ratchet wit
 Buy on Amazon: https://www.amazon.com/dp/B000CO86BY?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/jack-stands.html#B000CO86BY
 
-### 6. VEVOR HM3141C (Best Budget)
+### 6. VEVOR HM3141C
 
 VEVOR Jack Stands, 3 Ton (6,000 lb), Double Locking, 10.8-16.3 in. Adjustable Height, 1 Pair (HM3141C)
 
@@ -337,6 +337,7 @@ In the U.S., ASME PASE (and the older ANSI/PALD) covers portable automotive lift
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the BIG RED T43202 dropped from $46.36 to $32.09.
 - 2026-12-30: Prices re-checked on 10 of 11 listings. Biggest price moves: the BIG RED T43002A rose from $49.99 to $59.99.
 - 2026-12-28: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the VEVOR HM6 dropped from $50.90 to $42.76.

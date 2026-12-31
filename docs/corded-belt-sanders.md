@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/corded-belt-sanders.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 9926 at $56.90, rated 4.6 stars from 219 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the VEVOR 9926 at $56.90, rated 4.6 stars from 219 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [VEVOR 9926](https://www.amazon.com/dp/B0H9DJPGDS?tag=toolboxtop10-20&linkCode=ll1), $56.90, 4.6 stars (219 reviews). A complete kit: 10 belts from 40 to 180 grit, two dust bags, a vacuum adapter and two clamps that turn it into a bench sander.
 - Best Budget: [WEN HB321V](https://www.amazon.com/dp/B0CYCSVMC1?tag=toolboxtop10-20&linkCode=ll1), $46.48, 4.5 stars (242 reviews). A variable-speed 3x21 for 50 cents more than the SKIL, with a quick-release tension lever, lock-on switch, dust bag and 2-year warranty.
-- Money No Object: [Makita 9404](https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1), $389.76, 4.6 stars (905 reviews). Makita's variable-speed 4x24: auto-tracking, 84 dB, flush sanding on the nose and side, and a 16.4-foot cord.
+- Money No Object: [Makita 9404](https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1), $382.94, 4.6 stars (905 reviews). Makita's variable-speed 4x24: auto-tracking, 84 dB, flush sanding on the nose and side, and a 16.4-foot cord.
 - Skip: DEKOPRO DKPBDSB101C1. A bench-mount belt sander kit with too little on the listing to judge. The VEVOR 9926 costs 91 cents more, comes with the same 10-belt kit, and states its belt speed and weight.
 
 A belt sander is the fastest way to flatten boards, strip finishes and level doors and decks. We ranked 10 corded best-sellers on rating, review volume and features (variable speed, auto-tracking belts, a vacuum port, bench mounting and spare belts in the box). Belt size sets the class: 3x18 and 3x21 for general work, 4x24 for flattening big surfaces. They run from about $46 for WEN's HB321V 3x21 to about $410 for Makita's 9404 4x24.
@@ -27,9 +27,9 @@ A belt sander is the fastest way to flatten boards, strip finishes and level doo
 | 2 | [Jellas S1T-SW02A-76](https://www.amazon.com/dp/B08FCDS3VR?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.4 | 1059 | 91 |  |
 | 3 | [WEN HB424V](https://www.amazon.com/dp/B0CKDCHNF9?tag=toolboxtop10-20&linkCode=ll1) | $82.00 | 4.4 | 233 | 91 |  |
 | 4 | [Makita 9903](https://www.amazon.com/dp/B000056NOC?tag=toolboxtop10-20&linkCode=ll1) | $260.88 | 4.6 | 950 | 86 |  |
-| 5 | [Makita 9404](https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1) | $389.76 | 4.6 | 905 | 86 | Money No Object |
+| 5 | [Makita 9404](https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1) | $382.94 | 4.6 | 905 | 86 | Money No Object |
 | 6 | [WEN HB321V](https://www.amazon.com/dp/B0CYCSVMC1?tag=toolboxtop10-20&linkCode=ll1) | $46.48 | 4.5 | 242 | 86 | Best Budget |
-| 7 | [SKIL 7510-01](https://www.amazon.com/dp/B007A9TD3E?tag=toolboxtop10-20&linkCode=ll1) | $48.98 | 4.5 | 4594 | 84 |  |
+| 7 | [SKIL 7510-01](https://www.amazon.com/dp/B007A9TD3E?tag=toolboxtop10-20&linkCode=ll1) | $51.78 | 4.5 | 4594 | 84 |  |
 | 8 | [Metabo HPT SB8V2](https://www.amazon.com/dp/B07MG8LDZG?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.1 | 991 | 78 |  |
 | 9 | [WEN 6321](https://www.amazon.com/dp/B012VQCCRY?tag=toolboxtop10-20&linkCode=ll1) | $38.79 | 4.4 | 3265 | 75 |  |
 | 10 | [CRAFTSMAN CMEW213](https://www.amazon.com/dp/B07KKH1LTZ?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.4 | 1715 | 75 |  |
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/corded-belt-sanders.html#B000056NOC
 
 Makita 9404 4" x 24" Belt Sander, with Variable Speed
 
-Price $389.76, 4.6 stars from 905 Amazon reviews, score 86.
+Price $382.94, 4.6 stars from 905 Amazon reviews, score 86.
 
 Makita's variable-speed 4x24: auto-tracking, 84 dB, flush sanding on the nose and side, and a 16.4-foot cord.
 
@@ -158,7 +158,7 @@ Pros:
 
 Cons:
 
-- $389.76
+- $382.94
 - Listing showed only 2 left in stock
 
 Specs: belt: 4 x 24 in; motor: 8.8 A; speed: Variable; weight: 10.3 lb; in box: Sander, manual
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/corded-belt-sanders.html#B0CYCSVMC1
 
 SKIL 6 Amp 3"x18" Belt Sander with Pressure Control (7510-01)
 
-Price $48.98, 4.5 stars from 4594 Amazon reviews, score 84. 700+/mo.
+Price $51.78, 4.5 stars from 4594 Amazon reviews, score 84. 700+/mo.
 
 The best-selling and most-reviewed belt sander here, and one of the cheapest. A light 3x18 with auto-tracking, micro-filter dust collection, a vacuum port and a pressure light that warns you when you're pushing too hard.
 

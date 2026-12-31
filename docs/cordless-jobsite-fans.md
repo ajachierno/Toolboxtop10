@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-jobsite-fans.csv
 
 ## Quick answer
 
-Our top pick is the Fallinep M18 fan at $89.99, rated 4.4 stars from 140 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Fallinep M18 fan at $89.99, rated 4.4 stars from 140 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Fallinep M18 fan](https://www.amazon.com/dp/B0HBV29CCN?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.4 stars (140 reviews). A Milwaukee M18 fan that also runs on its AC adapter, with four speeds, an IP54 rating and USB ports for charging a phone.
-- Best Budget: [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1), $34.00, 4.7 stars (1,238 reviews). A small RYOBI clamp fan that grips a ladder, shelf or pipe and points wherever you need it.
+- Best Budget: [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1), $33.92, 4.7 stars (1,238 reviews). A small RYOBI clamp fan that grips a ladder, shelf or pipe and points wherever you need it.
 - Money No Object: [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1), $159.98, 4.8 stars (175 reviews). Milwaukee's brushless M18 fan that locks into PACKOUT storage, rated 4.8 stars. The listing gives almost no specs.
 - Skip: T-SUNiceM TS-F6410. A 12-inch DEWALT-battery fan that claims more airflow than FLEX's own brushless jobsite fan.
 
@@ -27,9 +27,9 @@ A cordless jobsite fan runs on the same batteries as your tools, so you can cool
 | 2 | [DeForce 6601](https://www.amazon.com/dp/B0F4R7W2L7?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.3 | 665 | 88 |  |
 | 3 | [Paxwrenx 11.5 in hybrid (DEWALT 20V)](https://www.amazon.com/dp/B0H15565HH?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 56 | 88 |  |
 | 4 | [CRAFTSMAN CMCE001B](https://www.amazon.com/dp/B07Y46YNMG?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 1622 | 86 |  |
-| 5 | [Kobalt 24V Max hybrid](https://www.amazon.com/dp/B07SWJQ3MJ?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.7 | 56 | 85 |  |
+| 5 | [Kobalt 24V Max hybrid](https://www.amazon.com/dp/B07SWJQ3MJ?tag=toolboxtop10-20&linkCode=ll1) | $108.99 | 4.7 | 56 | 85 |  |
 | 6 | [FLEX FX5471-Z](https://www.amazon.com/dp/B0CT17X4BF?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.9 | 98 | 80 |  |
-| 7 | [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1) | $34.00 | 4.7 | 1238 | 77 | Best Budget |
+| 7 | [RYOBI RCF18-0](https://www.amazon.com/dp/B09QQLTMHM?tag=toolboxtop10-20&linkCode=ll1) | $33.92 | 4.7 | 1238 | 77 | Best Budget |
 | 8 | [Milwaukee 0818-20](https://www.amazon.com/dp/B0DR3914W7?tag=toolboxtop10-20&linkCode=ll1) | $159.98 | 4.8 | 175 | 77 | Money No Object |
 | 9 | [Klein Tools PJSFM1](https://www.amazon.com/dp/B088CGFY1S?tag=toolboxtop10-20&linkCode=ll1) | $59.97 | 4.5 | 967 | 76 |  |
 | 10 | [AEROZY DEWALT 20V fan](https://www.amazon.com/dp/B0FQMKBJ72?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.2 | 56 | 76 |  |
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B07Y46YNMG
 
 Kobalt 24V Max Hybrid Jobsite Fan, Up to 600 CFM (Battery Not Included)
 
-Price $99.99, 4.7 stars from 56 Amazon reviews, score 85.
+Price $108.99, 4.7 stars from 56 Amazon reviews, score 85.
 
 Kobalt's 24V hybrid fan moves up to 600 CFM on a battery or plugged in; the listing claims up to 60 hours on low with a 4.0Ah pack.
 
@@ -157,7 +157,7 @@ Pros:
 
 Cons:
 
-- $99.99, sold by a third-party store when we checked
+- $108.99, sold by a third-party store when we checked
 - Battery sold separately
 
 Specs: size: Jobsite fan; airflow: Up to 600 CFM; power: Kobalt 24V Max or AC (hybrid); extras: 240° head rotation, 3 speeds, 5.5 lb
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/cordless-jobsite-fans.html#B0CT17X4BF
 
 RYOBI 18V ONE+ Cordless Clamp Fan, Tool Only (RCF18-0)
 
-Price $34.00, 4.7 stars from 1238 Amazon reviews, score 77. 900+/mo.
+Price $33.92, 4.7 stars from 1238 Amazon reviews, score 77. 900+/mo.
 
 A small RYOBI clamp fan that grips a ladder, shelf or pipe and points wherever you need it.
 
@@ -337,6 +337,7 @@ Tool-brand ratings are the most reliable. Treat no-name claims that beat DEWALT 
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the Kobalt 24V Max hybrid rose from $99.99 to $108.99.
 - 2026-12-30: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the RYOBI RCF18-0 rose from $31.37 to $34; the Kobalt 24V Max hybrid dropped from $108.99 to $99.99.
 - 2026-12-29: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI RCF18-0 dropped from $34.95 to $31.29.
 - 2026-12-28: Prices re-checked on 10 of 11 listings. Biggest price moves: the DeForce 6601 dropped from $74.99 to $49.99; the RYOBI RCF18-0 rose from $32 to $34.95.

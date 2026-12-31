@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/pliers.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,250 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,250 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [WORKPRO 5-Piece Cr-V](https://www.amazon.com/dp/B087CN1ZDJ?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.6 stars (2,250 reviews). The value set that comes rolled up. Five Cr-V pliers covering long-nose, diagonal, groove-joint, slip-joint, and linesman, in a storage pouch that keeps them together in a bag or drawer. A step up in steel from the base WORKPRO set.
-- Best Budget: [CRAFTSMAN CMHT82547](https://www.amazon.com/dp/B07QN1PYYM?tag=toolboxtop10-20&linkCode=ll1), $14.98, 4.7 stars (11,946 reviews). The two you'll grab most. A pair of Craftsman groove-joint (tongue-and-groove) pliers in 8 and 10 inch — the go-to for plumbing, nuts, bolts, and anything round. If you don't need a whole mixed set, these two cover most gripping jobs.
+- Best Budget: [Amazon Basics 4-Piece](https://www.amazon.com/dp/B015X2NHOK?tag=toolboxtop10-20&linkCode=ll1), $13.48, 4.6 stars (3,333 reviews). The cheap starter set. Four full-size pliers — slip-joint, long-nose, linesman, and diagonal cutters — with induction-hardened cutting edges that meet ANSI specs, for about $13. Everything a first tool kit needs except a groove-joint.
 - Money No Object: [KNIPEX 00 20 06 US1](https://www.amazon.com/dp/B000X4KNTG?tag=toolboxtop10-20&linkCode=ll1), $112.96, 4.9 stars (4,001 reviews). The gold standard. Knipex Cobras adjust with a push button through dozens of positions, self-lock onto the work so they can't slip, and never mar what they grip. At 4.9 stars they're the pliers pros save up for — expensive, and worth it.
 - Skip: DISEN 21-Piece. The one to skip. Ninety dollars for a 21-piece no-name assortment puts you in Gearwrench and Knipex territory, for pliers with no track record and a rating tied for the lowest in this comparison.
 
@@ -25,13 +25,13 @@ We pulled the best-selling pliers sets on Amazon — mixed sets that cover the e
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [WORKPRO 5-Piece Cr-V](https://www.amazon.com/dp/B087CN1ZDJ?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 2250 | 96 | Best Overall |
 | 2 | [IRWIN 2078707](https://www.amazon.com/dp/B000CFMCTK?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.8 | 2021 | 94 |  |
-| 3 | [GEARWRENCH 82204C](https://www.amazon.com/dp/B08JMCWMN7?tag=toolboxtop10-20&linkCode=ll1) | $136.39 | 4.7 | 1008 | 93 |  |
+| 3 | [GEARWRENCH 82204C](https://www.amazon.com/dp/B08JMCWMN7?tag=toolboxtop10-20&linkCode=ll1) | $106.59 | 4.7 | 1008 | 93 |  |
 | 4 | [WORKPRO 7-Piece (Blue)](https://www.amazon.com/dp/B0105SSMRO?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.5 | 18767 | 92 |  |
 | 5 | [WORKPRO W001329A](https://www.amazon.com/dp/B07G9LKCML?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.6 | 3009 | 92 |  |
 | 6 | [KNIPEX 00 20 06 US1](https://www.amazon.com/dp/B000X4KNTG?tag=toolboxtop10-20&linkCode=ll1) | $112.96 | 4.9 | 4001 | 90 | Money No Object |
 | 7 | [CRAFTSMAN CMHT84103R](https://www.amazon.com/dp/B0BDSV2SJQ?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.8 | 1129 | 89 |  |
-| 8 | [CRAFTSMAN CMHT82547](https://www.amazon.com/dp/B07QN1PYYM?tag=toolboxtop10-20&linkCode=ll1) | $14.98 | 4.7 | 11946 | 88 | Best Budget |
-| 9 | [Amazon Basics 4-Piece](https://www.amazon.com/dp/B015X2NHOK?tag=toolboxtop10-20&linkCode=ll1) | $13.48 | 4.6 | 3333 | 87 |  |
+| 8 | [CRAFTSMAN CMHT82547](https://www.amazon.com/dp/B07QN1PYYM?tag=toolboxtop10-20&linkCode=ll1) | $19.98 | 4.7 | 11946 | 88 |  |
+| 9 | [Amazon Basics 4-Piece](https://www.amazon.com/dp/B015X2NHOK?tag=toolboxtop10-20&linkCode=ll1) | $13.48 | 4.6 | 3333 | 87 | Best Budget |
 | 10 | [Amazon Basics 3-Piece Groove](https://www.amazon.com/dp/B08L6R4MWQ?tag=toolboxtop10-20&linkCode=ll1) | $20.22 | 4.4 | 1596 | 86 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -96,7 +96,7 @@ Review: https://toolboxtop10.com/pliers.html#B000CFMCTK
 
 GEARWRENCH 6-Pc Pitbull Dual-Material Mixed Plier Set (82204C)
 
-Price $136.39, 4.7 stars from 1008 Amazon reviews, score 93. 300+/mo.
+Price $106.59, 4.7 stars from 1008 Amazon reviews, score 93. 300+/mo.
 
 The high-leverage set. Gearwrench's Pitbull joint design delivers up to 35% more cutting power, with aggressive angled teeth that bite and cross-hatched jaws that grip and pull. Six pliers covering the everyday types, built a notch above the value sets.
 
@@ -232,11 +232,11 @@ Specs: pieces: 3; includes: Long-nose, slip-joint, 8" groove-joint; grips: Bi-ma
 Buy on Amazon: https://www.amazon.com/dp/B0BDSV2SJQ?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/pliers.html#B0BDSV2SJQ
 
-### 8. CRAFTSMAN CMHT82547 (Best Budget)
+### 8. CRAFTSMAN CMHT82547
 
 CRAFTSMAN Pliers, 8 & 10 in, 2-Piece Groove Joint Set (CMHT82547)
 
-Price $14.98, 4.7 stars from 11946 Amazon reviews, score 88. 5K+/mo.
+Price $19.98, 4.7 stars from 11946 Amazon reviews, score 88. 5K+/mo.
 
 The two you'll grab most. A pair of Craftsman groove-joint (tongue-and-groove) pliers in 8 and 10 inch — the go-to for plumbing, nuts, bolts, and anything round. If you don't need a whole mixed set, these two cover most gripping jobs.
 
@@ -260,7 +260,7 @@ Specs: pieces: 2; includes: Groove-joint (8 & 10 in); grips: Bi-material; materi
 Buy on Amazon: https://www.amazon.com/dp/B07QN1PYYM?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/pliers.html#B07QN1PYYM
 
-### 9. Amazon Basics 4-Piece
+### 9. Amazon Basics 4-Piece (Best Budget)
 
 Amazon Basics 4-Piece Pliers Set
 
@@ -357,6 +357,7 @@ A slip-joint plier has two jaw positions and is compact and light — great for 
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMHT82547 rose from $14.98 to $19.98; the GEARWRENCH 82204C dropped from $136.39 to $106.59.
 - 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the DISEN 21-Piece rose from $89.99 to $106.99.
 - 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the GEARWRENCH 82204C rose from $85.97 to $136.39.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.

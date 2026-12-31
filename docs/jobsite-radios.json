@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the Sangean BB-100 at $131.91, rated 4.6 stars from 637 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Sangean BB-100 at $131.88, rated 4.6 stars from 637 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B01N5G8N0U",
     "name": "Sangean BB-100",
-    "price": 131.91,
+    "price": 131.88,
     "rating": 4.6,
     "reviews_count": 637,
     "reason": "A tool-brand-free rugged radio: AM/FM and Bluetooth 4.1 through a 5.25 in speaker, an IPX4 rating and a roll cage. It runs on AC or C-cell batteries and recharges C-cells inside the unit.",
@@ -84,7 +84,7 @@
    "name": "Sangean BB-100 AM/FM Bluetooth Ultra-Rugged Digital Radio (BlueBox)",
    "brand": "Sangean",
    "model": "BB-100",
-   "price": 131.91,
+   "price": 131.88,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 637,
@@ -244,7 +244,7 @@
    "name": "Milwaukee M18 Bluetooth Jobsite Radio, Bare Tool",
    "brand": "Milwaukee",
    "model": "2952-20",
-   "price": 129.0,
+   "price": 153.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 300,
@@ -284,7 +284,7 @@
    "name": "Makita XRM06B 18V LXT Lithium-Ion Cordless Bluetooth Job Site Radio",
    "brand": "Makita",
    "model": "XRM06B",
-   "price": 209.0,
+   "price": 208.4,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 902,
@@ -405,7 +405,7 @@
    "name": "Makita MR052 Cordless Radio, 12V max CXT",
    "brand": "Makita",
    "model": "MR052",
-   "price": 94.81,
+   "price": 94.8,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1292,
@@ -445,7 +445,7 @@
    "name": "Makita GRM02 40V Max XGT Cordless Bluetooth Job Site Radio",
    "brand": "Makita",
    "model": "GRM02",
-   "price": 159.45,
+   "price": 160.41,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 50,
@@ -486,7 +486,7 @@
    "name": "RIDGID 18V Hybrid JOBSITE Radio with Bluetooth Technology Tool ONLY R84089B",
    "brand": "RIDGID",
    "model": "R84089B",
-   "price": 135.25,
+   "price": 122.95,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 53,
@@ -526,6 +526,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-31",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2952-20 rose from $129 to $153.99; the RIDGID R84089B dropped from $135.25 to $122.95."
+  },
   {
    "date": "2026-12-30",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RIDGID R84089B rose from $109.98 to $135.25; the Milwaukee 2952-20 dropped from $153.97 to $129."

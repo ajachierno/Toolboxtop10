@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,250 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,250 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B07QN1PYYM",
-    "name": "CRAFTSMAN CMHT82547",
-    "price": 14.98,
-    "rating": 4.7,
-    "reviews_count": 11946,
-    "reason": "The two you'll grab most. A pair of Craftsman groove-joint (tongue-and-groove) pliers in 8 and 10 inch — the go-to for plumbing, nuts, bolts, and anything round. If you don't need a whole mixed set, these two cover most gripping jobs.",
-    "amazon_url": "https://www.amazon.com/dp/B07QN1PYYM?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B015X2NHOK",
+    "name": "Amazon Basics 4-Piece",
+    "price": 13.48,
+    "rating": 4.6,
+    "reviews_count": 3333,
+    "reason": "The cheap starter set. Four full-size pliers — slip-joint, long-nose, linesman, and diagonal cutters — with induction-hardened cutting edges that meet ANSI specs, for about $13. Everything a first tool kit needs except a groove-joint.",
+    "amazon_url": "https://www.amazon.com/dp/B015X2NHOK?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B087CN1ZDJ",
-  "best_budget": "B07QN1PYYM",
+  "best_budget": "B015X2NHOK",
   "money_no_object": "B000X4KNTG"
  },
  "products": [
@@ -168,7 +168,7 @@
    "name": "GEARWRENCH 6-Pc Pitbull Dual-Material Mixed Plier Set (82204C)",
    "brand": "GEARWRENCH",
    "model": "82204C",
-   "price": 136.39,
+   "price": 106.59,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1008,
@@ -378,12 +378,12 @@
    "name": "CRAFTSMAN Pliers, 8 & 10 in, 2-Piece Groove Joint Set (CMHT82547)",
    "brand": "CRAFTSMAN",
    "model": "CMHT82547",
-   "price": 14.98,
+   "price": 19.98,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 11946,
    "score": 88,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Plumbing, nuts and pipe with the two most-used groove-joint sizes.",
    "bought_last_month": "5K+/mo",
    "verdict": "The two you'll grab most. A pair of Craftsman groove-joint (tongue-and-groove) pliers in 8 and 10 inch — the go-to for plumbing, nuts, bolts, and anything round. If you don't need a whole mixed set, these two cover most gripping jobs.",
@@ -425,7 +425,7 @@
    "rating": 4.6,
    "reviews_count": 3333,
    "score": 87,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A first tool kit's core four pliers for about $13.",
    "bought_last_month": "2K+/mo",
    "verdict": "The cheap starter set. Four full-size pliers — slip-joint, long-nose, linesman, and diagonal cutters — with induction-hardened cutting edges that meet ANSI specs, for about $13. Everything a first tool kit needs except a groove-joint.",
@@ -546,6 +546,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-31",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMHT82547 rose from $14.98 to $19.98; the GEARWRENCH 82204C dropped from $136.39 to $106.59."
+  },
   {
    "date": "2026-12-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DISEN 21-Piece rose from $89.99 to $106.99."

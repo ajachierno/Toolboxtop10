@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-work-lights.csv
 
 ## Quick answer
 
-Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.4 stars from 203 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Szwbee 4-head tripod at $69.99, rated 4.4 stars from 203 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Szwbee 4-head tripod](https://www.amazon.com/dp/B0FCF85D97?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.4 stars (203 reviews). A 4-head, 280 W IP66 tripod light with a remote that switches it on and off, dims it and changes color temperature from warm 3000K to daylight 6500K. The heads detach.
 - Best Budget: [Wufoty 2-head tripod](https://www.amazon.com/dp/B0D3HZP3B9?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.6 stars (518 reviews). Tied for the best rating here: a 2-head stand light with heads that rotate 360°.
@@ -27,7 +27,7 @@ A corded LED work light floods a room, garage or job site with daylight-white li
 | 3 | [LUTEC 15000 lm tripod](https://www.amazon.com/dp/B0881GX5KM?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 1002 | 92 |  |
 | 4 | [GUWELL 3-head tripod](https://www.amazon.com/dp/B0C6DCVDND?tag=toolboxtop10-20&linkCode=ll1) | $63.49 | 4.6 | 741 | 86 |  |
 | 5 | [Jefedana 3-head tripod](https://www.amazon.com/dp/B0DNQDQ5RK?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.5 | 412 | 86 |  |
-| 6 | [NS 150W high bay](https://www.amazon.com/dp/B07VL22CZX?tag=toolboxtop10-20&linkCode=ll1) | $107.99 | 4.6 | 79 | 82 |  |
+| 6 | [NS 150W high bay](https://www.amazon.com/dp/B07VL22CZX?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.6 | 79 | 82 |  |
 | 7 | [Wufoty 2-head tripod](https://www.amazon.com/dp/B0D3HZP3B9?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.6 | 518 | 80 | Best Budget |
 | 8 | [SOARFLY 3-head tripod](https://www.amazon.com/dp/B0DHZVRHBV?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.5 | 438 | 80 |  |
 | 9 | [JDZKOMKE 3-head tripod](https://www.amazon.com/dp/B0D3HW56DF?tag=toolboxtop10-20&linkCode=ll1) | $55.99 | 4.6 | 225 | 80 |  |
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/corded-work-lights.html#B0DNQDQ5RK
 
 NS 150W High Bay Temporary LED Work Light 23550Lm 5000K with Hook
 
-Price $107.99, 4.6 stars from 79 Amazon reviews, score 82.
+Price $119.99, 4.6 stars from 79 Amazon reviews, score 82.
 
 A 150 W hanging high-bay light for warehouses, garages and basements, with a 16.4-foot cord and IP64 sealing.
 
@@ -183,7 +183,7 @@ Pros:
 
 Cons:
 
-- $107.99
+- $119.99
 - 79 reviews
 
 Specs: lumens: 23,550; watts: 150 W; style: Hanging high bay; rating: IP64; extras: 16.4-ft cord, steel hook
@@ -335,6 +335,7 @@ Far less than halogen, which is why they replaced them. Aluminum housings still 
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 7 of 11 listings. Biggest price moves: the NS 150W high bay rose from $107.99 to $119.99.
 - 2026-12-26: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Zetunlo 3-head tripod dropped from $64.99 to $59.52.
 - 2026-12-24: Prices re-checked on 7 of 11 listings. Biggest price moves: the Wufoty 2-head tripod dropped from $58.88 to $49.99.
 - 2026-12-23: Prices re-checked on 7 of 11 listings. Biggest price moves: the Wufoty 2-head tripod rose from $49.98 to $58.88; the Jefedana 3-head tripod rose from $56.69 to $62.99.

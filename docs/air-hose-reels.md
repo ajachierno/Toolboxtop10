@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/air-hose-reels.csv
 
 ## Quick answer
 
-Our top pick is the AIRZILLA ZA19-20-20 at $149.98, rated 4.7 stars from 659 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the AIRZILLA ZA19-20-20 at $149.98, rated 4.7 stars from 659 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [AIRZILLA ZA19-20-20](https://www.amazon.com/dp/B0BW5KN9KP?tag=toolboxtop10-20&linkCode=ll1), $149.98, 4.7 stars (659 reviews). A longer 65 ft hose on a heavy steel reel with an adjustable dual-arm roller guide that keeps the hose winding smoothly.
 - Best Budget: [VEVOR NT-A15](https://www.amazon.com/dp/B0C37548K6?tag=toolboxtop10-20&linkCode=ll1), $73.90, 4.4 stars (1,455 reviews). The best seller here: a steel auto-rewind reel with a 50 ft hybrid hose, a 180-degree swivel bracket and a spring guard at the hose exit, for about $75.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-pruning-shears.csv
 
 ## Quick answer
 
-Our top pick is the SEESII CS300 at $45.99, rated 4.7 stars from 920 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the SEESII CS300 at $45.99, rated 4.7 stars from 920 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [SEESII CS300](https://www.amazon.com/dp/B0FJ5VPHFW?tag=toolboxtop10-20&linkCode=ll1), $45.99, 4.7 stars (920 reviews). A 2 lb brushless pruner with two 2,000 mAh batteries, a fast charger, a spare SK5 blade and a glove in the box, and a 1.4-inch jaw opening.
 - Money No Object: [DEWALT DCPR320B](https://www.amazon.com/dp/B09YTM4F26?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.8 stars (4,198 reviews). The most-reviewed pruner here, with 4.8 stars on 4,198 ratings: a bare DEWALT 20V MAX tool that cuts branches up to 1-1/2 inches, with an LED light and a tool for swapping blades.
@@ -23,15 +23,15 @@ A cordless pruning shear does the squeezing for you, so a day of trimming roses,
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SEESII CS300](https://www.amazon.com/dp/B0FJ5VPHFW?tag=toolboxtop10-20&linkCode=ll1) | $45.99 | 4.7 | 920 | 97 | Best Overall |
-| 2 | [MODOFO 1.4 in pruner](https://www.amazon.com/dp/B0D2L8DRJG?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.7 | 1185 | 94 |  |
+| 2 | [MODOFO 1.4 in pruner](https://www.amazon.com/dp/B0D2L8DRJG?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.7 | 1185 | 94 |  |
 | 3 | [WORX WG330](https://www.amazon.com/dp/B0BBSBQ9QV?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.8 | 908 | 90 |  |
 | 4 | [Fanttik Y10 Pro](https://www.amazon.com/dp/B0GD51MWK2?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 140 | 90 |  |
 | 5 | [Kebtek YDN-B007](https://www.amazon.com/dp/B08G1PHVXG?tag=toolboxtop10-20&linkCode=ll1) | $123.49 | 4.7 | 1448 | 89 |  |
-| 6 | [CRAFTSMAN CMCPR320C1](https://www.amazon.com/dp/B09VD26DVJ?tag=toolboxtop10-20&linkCode=ll1) | $104.82 | 4.7 | 933 | 88 |  |
+| 6 | [CRAFTSMAN CMCPR320C1](https://www.amazon.com/dp/B09VD26DVJ?tag=toolboxtop10-20&linkCode=ll1) | $75.75 | 4.7 | 933 | 88 |  |
 | 7 | [DEWALT DCPR320B](https://www.amazon.com/dp/B09YTM4F26?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 4198 | 83 | Money No Object |
 | 8 | [BLACK+DECKER BCPR320C1](https://www.amazon.com/dp/B0BW215BBX?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.6 | 478 | 82 |  |
 | 9 | [YAWV US-YA-PS-1](https://www.amazon.com/dp/B0CNZD684R?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 1133 | 81 |  |
-| 10 | [RYOBI P2505BTL](https://www.amazon.com/dp/B0BVCXFYV3?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.6 | 155 | 81 |  |
+| 10 | [RYOBI P2505BTL](https://www.amazon.com/dp/B0BVCXFYV3?tag=toolboxtop10-20&linkCode=ll1) | $125.99 | 4.6 | 155 | 81 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -65,9 +65,9 @@ Review: https://toolboxtop10.com/cordless-pruning-shears.html#B0FJ5VPHFW
 
 MODOFO Electric Pruning Shears, 1.4" Cutting Diameter Cordless Pruner with LCD Display, Brushless Motor, 2x2.0Ah Batteries
 
-Price $49.99, 4.7 stars from 1185 Amazon reviews, score 94. 1K+/mo.
+Price $59.99, 4.7 stars from 1185 Amazon reviews, score 94. 1K+/mo.
 
-A $49.99 brushless kit with two 2.0Ah batteries, a 1.4-inch cut, a second 0.98-inch setting and an LCD that counts cuts. 4.7 stars on 1,185 ratings.
+A $59.99 brushless kit with two 2.0Ah batteries, a 1.4-inch cut, a second 0.98-inch setting and an LCD that counts cuts. 4.7 stars on 1,185 ratings.
 
 Best for: Occasional pruning on a budget, with two batteries to swap.
 
@@ -170,9 +170,9 @@ Review: https://toolboxtop10.com/cordless-pruning-shears.html#B08G1PHVXG
 
 CRAFTSMAN V20 Cordless Electric Pruner, Pruning Shears for Gardening, Battery and Charger Included (CMCPR320C1)
 
-Price $104.82, 4.7 stars from 933 Amazon reviews, score 88. 1K+/mo.
+Price $75.75, 4.7 stars from 933 Amazon reviews, score 88. 1K+/mo.
 
-A complete V20 kit for $104.82 that cuts wet or dry wood up to 1-1/4 inches, with up to 900 cuts per charge and a tool-free blade change.
+A complete V20 kit for $75.75 that cuts wet or dry wood up to 1-1/4 inches, with up to 900 cuts per charge and a tool-free blade change.
 
 Best for: Gardeners who want a name-brand kit with battery and charger in one box.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/cordless-pruning-shears.html#B0CNZD684R
 
 RYOBI ONE+ HP 18V Brushless Cordless Pruner (Tool Only) P2505BTL
 
-Price $124.99, 4.6 stars from 155 Amazon reviews, score 81. 800+/mo.
+Price $125.99, 4.6 stars from 155 Amazon reviews, score 81. 800+/mo.
 
 A brushless ONE+ HP pruner for RYOBI 18V owners, rated for branches up to 1 inch. Sold as a bare tool.
 
@@ -288,7 +288,7 @@ Pros:
 
 Cons:
 
-- Bare tool at $124.99
+- Bare tool at $125.99
 - Sold by a third-party store when we checked
 - 1 in cut capacity
 
@@ -337,6 +337,7 @@ Wipe sap off after each use, oil the pivot, and swap the blade when cuts start t
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMCPR320C1 dropped from $104.82 to $75.75; the MODOFO 1.4 in pruner rose from $49.99 to $59.99.
 - 2026-12-29: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the Fanttik Y10 Pro dropped from $79.99 to $69.99.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG330 rose from $99.99 to $135.74.

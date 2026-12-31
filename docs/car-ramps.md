@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/car-ramps.csv
 
 ## Quick answer
 
-Our top pick is the TOWKING TK-CR992004 at $99.99, rated 4.5 stars from 67 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the TOWKING TK-CR992004 at $99.99, rated 4.5 stars from 67 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [TOWKING TK-CR992004](https://www.amazon.com/dp/B0GTTWGPLY?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.5 stars (67 reviews). Stackable ramps with the most lift here at 7.3 inches, a 17-degree incline and 18 rubber feet per ramp.
 - Best Budget: [ROBLOCK RBTS265](https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1), $28.25, 4.3 stars (1,163 reviews). Short 2.6-inch ramps that lift a low car just enough to slide a floor jack under it.
@@ -28,7 +28,7 @@ Car ramps lift the front of your car in seconds so you can change the oil or ins
 | 3 | [MaxxHaul 50709](https://www.amazon.com/dp/B0BP5C3749?tag=toolboxtop10-20&linkCode=ll1) | $132.99 | 4.6 | 319 | 89 | Money No Object |
 | 4 | [MaxxHaul 50947](https://www.amazon.com/dp/B0D2K59HHT?tag=toolboxtop10-20&linkCode=ll1) | $72.99 | 4.5 | 343 | 88 |  |
 | 5 | [TOWKING CR992003](https://www.amazon.com/dp/B0FW4VX2MW?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 99 | 87 |  |
-| 6 | [Ironton 3469234](https://www.amazon.com/dp/B07N8GNGBT?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.7 | 1097 | 84 |  |
+| 6 | [Ironton 3469234](https://www.amazon.com/dp/B07N8GNGBT?tag=toolboxtop10-20&linkCode=ll1) | $69.79 | 4.7 | 1097 | 84 |  |
 | 7 | [ROBLOCK RBTS295AU](https://www.amazon.com/dp/B0C5T2XLJK?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.3 | 1163 | 83 |  |
 | 8 | [ROBLOCK RBTS265](https://www.amazon.com/dp/B0BVBQ2BMM?tag=toolboxtop10-20&linkCode=ll1) | $28.25 | 4.3 | 1163 | 81 | Best Budget |
 | 9 | [WINMAX WT04J1290](https://www.amazon.com/dp/B0F8B8GNGQ?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.2 | 53 | 75 |  |
@@ -165,7 +165,7 @@ Review: https://toolboxtop10.com/car-ramps.html#B0FW4VX2MW
 
 Ironton Poly Car Ramp Set, 2-Piece
 
-Price $59.99, 4.7 stars from 1097 Amazon reviews, score 84. 4K+/mo.
+Price $69.79, 4.7 stars from 1097 Amazon reviews, score 84. 4K+/mo.
 
 The best-selling ramp set here: high-impact poly ramps rated 6,000 lb each with rubber feet and a non-skid tread, rated 4.7 stars, and light at 20.6 lb for the pair.
 
@@ -327,6 +327,7 @@ Ramps are faster for oil changes. Jack stands are needed when the wheels must co
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the Ironton 3469234 rose from $59.99 to $69.79.
 - 2026-12-30: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the WINMAX WT04J1290 rose from $71.99 to $79.99.
 - 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the ROBLOCK RBTS265 dropped from $31.99 to $28.25.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hole-saw-kits.csv
 
 ## Quick answer
 
-Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 753 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Bosch HSBIM9 at $47.49, rated 4.4 stars from 753 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Bosch HSBIM9](https://www.amazon.com/dp/B08NTW1613?tag=toolboxtop10-20&linkCode=ll1), $47.49, 4.4 stars (753 reviews). A compact name-brand starter kit: six 8% cobalt bi-metal hole saws, two SpinLOCK universal arbors that fit any brand's saws, a pilot bit and a case.
 - Best Budget: [Amazon Basics 9-piece](https://www.amazon.com/dp/B08YGFGRBX?tag=toolboxtop10-20&linkCode=ll1), $22.75, 4.4 stars (601 reviews). One of the cheapest bi-metal sets here: six HSS-M3 hole saws from 25/32 to 2-11/16 in on a 1/4 in hex arbor, rated for mild steel, aluminum, plastic and drywall, in a case.
@@ -27,9 +27,9 @@ A hole saw kit cuts clean round holes for door locks, recessed lights, pipes and
 | 3 | [HYCHIKA 17-piece](https://www.amazon.com/dp/B086SQWZK5?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.5 | 1580 | 88 |  |
 | 4 | [Amazon Basics 9-piece](https://www.amazon.com/dp/B08YGFGRBX?tag=toolboxtop10-20&linkCode=ll1) | $22.75 | 4.4 | 601 | 87 | Best Budget |
 | 5 | [Milwaukee 49-22-4025](https://www.amazon.com/dp/B0045CSOIY?tag=toolboxtop10-20&linkCode=ll1) | $94.89 | 4.6 | 533 | 87 |  |
-| 6 | [Milwaukee 49-22-4185](https://www.amazon.com/dp/B0017WOBLE?tag=toolboxtop10-20&linkCode=ll1) | $169.51 | 4.5 | 894 | 86 |  |
+| 6 | [Milwaukee 49-22-4185](https://www.amazon.com/dp/B0017WOBLE?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.5 | 894 | 86 |  |
 | 7 | [KATA 25-piece](https://www.amazon.com/dp/B08JCHY2DM?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.3 | 3540 | 83 |  |
-| 8 | [Lenox 1786647](https://www.amazon.com/dp/B004YKD68K?tag=toolboxtop10-20&linkCode=ll1) | $89.98 | 4.6 | 258 | 83 |  |
+| 8 | [Lenox 1786647](https://www.amazon.com/dp/B004YKD68K?tag=toolboxtop10-20&linkCode=ll1) | $84.75 | 4.6 | 258 | 83 |  |
 | 9 | [GSTK 14-piece carbide](https://www.amazon.com/dp/B0B7RQ48JX?tag=toolboxtop10-20&linkCode=ll1) | $51.99 | 4.4 | 607 | 82 |  |
 | 10 | [ANGELSWORD 24-piece](https://www.amazon.com/dp/B0FQ598X65?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.4 | 194 | 79 |  |
 
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/hole-saw-kits.html#B0045CSOIY
 
 Milwaukee 49-22-4185 All Purpose Professional Ice Hardened Hole Saw Kit, 28 Piece
 
-Price $169.51, 4.5 stars from 894 Amazon reviews, score 86. 100+/mo.
+Price $169.99, 4.5 stars from 894 Amazon reviews, score 86. 100+/mo.
 
 The big contractor kit: 22 bi-metal hole saws from 3/4 to 4-3/4 in plus three arbors, with Milwaukee's Ice Hardened teeth. It covers almost every hole a plumber or electrician cuts.
 
@@ -183,7 +183,7 @@ Pros:
 
 Cons:
 
-- $169.51, the most expensive set here
+- $169.99, the most expensive set here
 - Cutting depth not stated on the listing
 
 Specs: pieces: 28; sizes: 3/4 to 4-3/4 in; material: Bi-metal, Ice Hardened; arbor: 3 arbors
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/hole-saw-kits.html#B08JCHY2DM
 
 Lenox Hole Saw Kit, Bi-Metal, T3 Electricians/Plumbers Kit, 13 Piece (1786647)
 
-Price $89.98, 4.6 stars from 258 Amazon reviews, score 83. 50+/mo.
+Price $84.75, 4.6 stars from 258 Amazon reviews, score 83. 50+/mo.
 
 An electrician's and plumber's kit from Lenox: nine T3 bi-metal hole saws, two arbors and two pilot bits, with Speed Slot plug removal.
 

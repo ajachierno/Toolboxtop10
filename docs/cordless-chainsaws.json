@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,238 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,238 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -47,7 +47,7 @@
     "label": "Best Budget",
     "asin": "B0FJF9NVYB",
     "name": "SEESII M12 Studio",
-    "price": 88.99,
+    "price": 107.99,
     "rating": 4.5,
     "reviews_count": 18157,
     "reason": "A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 18,157 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.",
@@ -292,7 +292,7 @@
    "name": "CRAFTSMAN V20 12-Inch Cordless Chainsaw with 4.0Ah Battery and Charger (CMCCS620M1)",
    "brand": "CRAFTSMAN",
    "model": "CMCCS620M1",
-   "price": 204.72,
+   "price": 204.73,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1160,
@@ -333,7 +333,7 @@
    "name": "SEESII 12-Inch Brushless Cordless Chainsaw with Two 4.0Ah Batteries (M12 Studio)",
    "brand": "SEESII",
    "model": "M12 Studio",
-   "price": 88.99,
+   "price": 107.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 18157,
@@ -541,6 +541,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-31",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SEESII M12 Studio rose from $88.99 to $107.99."
+  },
   {
    "date": "2026-12-27",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO CS1611 rose from $254 to $279."

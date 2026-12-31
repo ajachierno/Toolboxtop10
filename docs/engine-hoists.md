@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/engine-hoists.csv
 
 ## Quick answer
 
-Our top pick is the GarveeTech 2-Ton Hoist with Leveler at $232.99, rated 4.0 stars from 84 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the GarveeTech 2-Ton Hoist with Leveler at $232.99, rated 4.0 stars from 84 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [GarveeTech 2-Ton Hoist with Leveler](https://www.amazon.com/dp/B0GWPY7JF9?tag=toolboxtop10-20&linkCode=ll1), $232.99, 4.0 stars (84 reviews). A 2-ton hoist with a 1,500 lb leveler included, and the second-largest review count on the page.
 - Best Budget: [Parts-Diyer SD-G33001972-2307](https://www.amazon.com/dp/B0D25Z84XZ?tag=toolboxtop10-20&linkCode=ll1), $179.99, 4.0 stars (252 reviews). The most-reviewed hoist here, with a 4.0-star average: a 128 lb folding frame with retractable outriggers and locking casters.
@@ -29,7 +29,7 @@ An engine hoist (also called a cherry picker or shop crane) lifts an engine or t
 | 4 | [Garvee 2-Ton Hoist with Leveler (6 casters)](https://www.amazon.com/dp/B0H699LTM3?tag=toolboxtop10-20&linkCode=ll1) | $252.99 | 4.1 | 24 | 67 |  |
 | 5 | [DEXSO 2-Ton Hoist (yellow)](https://www.amazon.com/dp/B0H265WT26?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.9 | 19 | 64 |  |
 | 6 | [Sunex Tools 5222](https://www.amazon.com/dp/B00YTNC7NC?tag=toolboxtop10-20&linkCode=ll1) | $808.99 | 3.9 | 18 | 62 | Money No Object |
-| 7 | [TBVECHI 2-Ton Folding Hoist (6 wheels)](https://www.amazon.com/dp/B0CQ4NYHBB?tag=toolboxtop10-20&linkCode=ll1) | $107.99 | 5.0 | 3 | 58 |  |
+| 7 | [TBVECHI 2-Ton Folding Hoist (6 wheels)](https://www.amazon.com/dp/B0CQ4NYHBB?tag=toolboxtop10-20&linkCode=ll1) | $118.99 | 5.0 | 3 | 58 |  |
 | 8 | [Garvee 2-Ton Hoist + 3/4-Ton Stand Combo](https://www.amazon.com/dp/B0H44XRHF9?tag=toolboxtop10-20&linkCode=ll1) | $249.99 | 4.3 | 9 | 54 |  |
 | 9 | [Maxsa Innovations 2-Ton Folding Hoist](https://www.amazon.com/dp/B0HKC22LXG?tag=toolboxtop10-20&linkCode=ll1) | $209.99 | 3.8 | 17 | 53 |  |
 | 10 | [Maxsa Innovations 1.5-Ton Hoist](https://www.amazon.com/dp/B0HKRYYWDM?tag=toolboxtop10-20&linkCode=ll1) | $179.99 | 4.1 | 7 | 51 |  |
@@ -197,15 +197,15 @@ Review: https://toolboxtop10.com/engine-hoists.html#B00YTNC7NC
 
 TBVECHI 2 Ton/4400LBS Folding Hydraulic Engine Hoist Cherry Picker w/6 Wheels, Red
 
-Price $107.99, 5.0 stars from 3 Amazon reviews, score 58.
+Price $118.99, 5.0 stars from 3 Amazon reviews, score 58.
 
-The cheapest hoist here at $107.99: a folding 2-ton crane with an 8-ton cylinder, six wheels and a published top lift height of about 6.89 ft.
+The cheapest hoist here at $118.99: a folding 2-ton crane with an 8-ton cylinder, six wheels and a published top lift height of about 6.89 ft.
 
 Best for: Occasional engine pulls on a tight budget.
 
 Pros:
 
-- $107.99, the lowest price here
+- $118.99, the lowest price here
 - Published lift height, about 6.89 ft
 - Six swivel wheels
 
@@ -340,6 +340,7 @@ Only slowly, a short distance, on smooth level concrete, with the engine as low 
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the TBVECHI 2-Ton Folding Hoist (6 wheels) rose from $107.99 to $118.99.
 - 2026-12-29: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-29: Prices re-checked on 10 of 11 listings. Biggest price moves: the Garvee 2-Ton Hoist + 3/4-Ton Stand Combo rose from $189.99 to $249.99.
 - 2026-12-26: Prices re-checked on 10 of 11 listings. Biggest price moves: the Maxsa Innovations 1.5-Ton Hoist dropped from $199.99 to $179.99.

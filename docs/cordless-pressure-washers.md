@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-pressure-washers.csv
 
 ## Quick answer
 
-Our top pick is the EGO HPW3204-2 at $879, rated 4.3 stars from 567 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the EGO HPW3204-2 at $879, rated 4.3 stars from 567 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [EGO HPW3204-2](https://www.amazon.com/dp/B0CTJ7V9D5?tag=toolboxtop10-20&linkCode=ll1), $879.00, 4.3 stars (567 reviews). The only battery washer here that matches a full-size plug-in machine: two 56V batteries drive it to 3,200 PSI at 1.2 GPM, with ECO, High and Turbo modes and up to 60 minutes per charge. It's a 65.6 lb cart with a 5-year tool warranty and costs as much as a gas washer.
-- Best Budget: [Sun Joe WA24C-LTE](https://www.amazon.com/dp/B07FV12KP7?tag=toolboxtop10-20&linkCode=ll1), $84.99, 4.0 stars (1,279 reviews). A 5-gallon bucket with a battery pump and spray gun, rated 116 PSI with up to 38 minutes of runtime. It's a rinse station for camping, pets, muddy boots and cars, not a pressure washer in the usual sense, and its spec table is honest about that.
+- Best Budget: [Sun Joe WA24C-LTE](https://www.amazon.com/dp/B07FV12KP7?tag=toolboxtop10-20&linkCode=ll1), $79.97, 4.0 stars (1,279 reviews). A 5-gallon bucket with a battery pump and spray gun, rated 116 PSI with up to 38 minutes of runtime. It's a rinse station for camping, pets, muddy boots and cars, not a pressure washer in the usual sense, and its spec table is honest about that.
 - Skip: Zelonpro CPW. Its own listing can't agree on how strong it is or what battery comes with it. For the same $69.99, the KEEPEAK kit includes two 4.0Ah batteries and a foam cannon.
 
 A cordless pressure washer runs on a battery and can pull water from a bucket, a lake or a garden hose, so it works where a plug-in washer can't. We ranked 10 current best-sellers on rating, review volume and features: whether a battery and charger come in the box, whether it runs on a battery from a real tool lineup, a brushless motor, and a hose of 20 feet or more. The spread is wide. Most handheld units are car and patio cleaners, and the EGO HPW3204 is the only one here with the output of a full-size plug-in washer. Prices run from $49.99 for the AOODIL kit to $879 for the EGO kit.
@@ -25,7 +25,7 @@ A cordless pressure washer runs on a battery and can pull water from a bucket, a
 | 1 | [EGO HPW3204-2](https://www.amazon.com/dp/B0CTJ7V9D5?tag=toolboxtop10-20&linkCode=ll1) | $879.00 | 4.3 | 567 | 90 | Best Overall |
 | 2 | [WORX WG647](https://www.amazon.com/dp/B0FHPRZPQV?tag=toolboxtop10-20&linkCode=ll1) | $188.99 | 4.0 | 123 | 90 |  |
 | 3 | [WORX WG620](https://www.amazon.com/dp/B089F8LZ57?tag=toolboxtop10-20&linkCode=ll1) | $128.03 | 4.0 | 1534 | 87 |  |
-| 4 | [Sun Joe WA24C-LTE](https://www.amazon.com/dp/B07FV12KP7?tag=toolboxtop10-20&linkCode=ll1) | $84.99 | 4.0 | 1279 | 87 | Best Budget |
+| 4 | [Sun Joe WA24C-LTE](https://www.amazon.com/dp/B07FV12KP7?tag=toolboxtop10-20&linkCode=ll1) | $79.97 | 4.0 | 1279 | 87 | Best Budget |
 | 5 | [SEESII S005](https://www.amazon.com/dp/B0GV3YL59M?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.2 | 406 | 87 |  |
 | 6 | [MIMYTH MBBT24015](https://www.amazon.com/dp/B0H7R2S6KS?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.4 | 113 | 85 |  |
 | 7 | [KEEPEAK XCSQ-02-55](https://www.amazon.com/dp/B0GYCKRBN8?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 3.9 | 502 | 80 |  |
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/cordless-pressure-washers.html#B089F8LZ57
 
 Sun Joe 24V Cordless Portable Spray Washer with 5-Gallon Bucket, 2.0Ah Battery and Charger (WA24C-LTE)
 
-Price $84.99, 4.0 stars from 1279 Amazon reviews, score 87. 50+/mo.
+Price $79.97, 4.0 stars from 1279 Amazon reviews, score 87. 50+/mo.
 
 A 5-gallon bucket with a battery pump and spray gun, rated 116 PSI with up to 38 minutes of runtime. It's a rinse station for camping, pets, muddy boots and cars, not a pressure washer in the usual sense, and its spec table is honest about that.
 

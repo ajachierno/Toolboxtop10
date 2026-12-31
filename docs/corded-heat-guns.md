@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-heat-guns.csv
 
 ## Quick answer
 
-Our top pick is the Makita HG6530VK at $140, rated 4.7 stars from 486 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Makita HG6530VK at $140, rated 4.7 stars from 486 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Makita HG6530VK](https://www.amazon.com/dp/B07QJMH2F4?tag=toolboxtop10-20&linkCode=ll1), $140.00, 4.7 stars (486 reviews). Makita's pro kit: push-button temperature control from 122 to 1,202°F in 50°F steps with an LCD readout, a three-position airflow switch (cool, low, high), and a case with four nozzles. Built for vehicle wraps, tinting, and daily trade use.
 - Best Budget: [SEEKONE SDL-2816](https://www.amazon.com/dp/B078S5QMFG?tag=toolboxtop10-20&linkCode=ll1), $28.99, 4.6 stars (38,782 reviews). Amazon's best-selling heat gun by a wide margin, with more than 38,000 ratings. A temperature dial from 122 to 1,202°F, two airflow modes, and four nozzles for about $26. The most gun for the money if you want a dial.
@@ -23,7 +23,7 @@ A heat gun strips paint, softens adhesive, shrinks tubing and wrap, bends PVC, a
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Makita HG6530VK](https://www.amazon.com/dp/B07QJMH2F4?tag=toolboxtop10-20&linkCode=ll1) | $140.00 | 4.7 | 486 | 97 | Best Overall |
-| 2 | [Wagner FURNO 500 (503063)](https://www.amazon.com/dp/B01MED5TK1?tag=toolboxtop10-20&linkCode=ll1) | $54.00 | 4.6 | 1572 | 96 |  |
+| 2 | [Wagner FURNO 500 (503063)](https://www.amazon.com/dp/B01MED5TK1?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.6 | 1572 | 96 |  |
 | 3 | [SEEKONE SDL-2816](https://www.amazon.com/dp/B078S5QMFG?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.6 | 38782 | 92 | Best Budget |
 | 4 | [PORTER-CABLE PC1500HG](https://www.amazon.com/dp/B004Q04X44?tag=toolboxtop10-20&linkCode=ll1) | $35.45 | 4.7 | 5634 | 88 |  |
 | 5 | [CRAFTSMAN CMEE531](https://www.amazon.com/dp/B07Y47MHKB?tag=toolboxtop10-20&linkCode=ll1) | $68.71 | 4.6 | 679 | 87 |  |
@@ -65,9 +65,9 @@ Review: https://toolboxtop10.com/corded-heat-guns.html#B07QJMH2F4
 
 Wagner Spraytech FURNO 500 Heat Gun, 12 Settings, 150°F to 1200°F
 
-Price $54.00, 4.6 stars from 1572 Amazon reviews, score 96. 500+/mo.
+Price $36.99, 4.6 stars from 1572 Amazon reviews, score 96. 500+/mo.
 
-The pick for most people: 12 push-button temperature settings from 150 to 1,200°F on an LED screen, two fan speeds, and a cool-down mode, for about $54. ETL listed, sold by Amazon, and covered by a 3-year warranty.
+The pick for most people: 12 push-button temperature settings from 150 to 1,200°F on an LED screen, two fan speeds, and a cool-down mode, for $36.99. ETL listed, sold by Amazon, and covered by a 3-year warranty.
 
 Best for: Most people: repeatable digital temperature settings and a 3-year warranty.
 
@@ -339,6 +339,7 @@ Corded, for almost everyone. A heat gun turns electricity straight into heat, so
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the Wagner FURNO 500 (503063) dropped from $54 to $36.99.
 - 2026-12-26: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-20: Replaced the DEWALT D26960K, which Amazon lists as unavailable, with the DEWALT D26950. Other prices and ratings re-checked.
 - 2026-12-20: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

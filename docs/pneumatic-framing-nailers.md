@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/pneumatic-framing-nailers.csv
 
 ## Quick answer
 
-Our top pick is the NuMax SFR2190 at $124.73, rated 4.6 stars from 7,394 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the NuMax SFR2190 at $124.73, rated 4.6 stars from 7,394 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [NuMax SFR2190](https://www.amazon.com/dp/B0032JTDPO?tag=toolboxtop10-20&linkCode=ll1), $124.73, 4.6 stars (7,394 reviews). The most-reviewed framing nailer on Amazon: a full-round-head 21° nailer with a dual-mode trigger, tool-free depth, anti-dry-fire mechanism and no-mar tip. Popular for decks, fences and pallets.
 - Best Budget: [3PLUS H2190SP](https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1), $88.14, 4.4 stars (423 reviews). The cheapest framing nailer here, with the full feature list: selectable trigger, tool-free depth, dry-fire lockout and a hardened claw tip for toe-nailing.
-- Money No Object: [Metabo HPT NR83A5](https://www.amazon.com/dp/B07MSW2W1G?tag=toolboxtop10-20&linkCode=ll1), $284.08, 4.5 stars (1,005 reviews). Metabo HPT's long-running pro framer: a cylinder-valve drive for fast, powerful driving, a rafter hook that mounts on either side, a rear-loading magazine and an open nose for jams.
+- Money No Object: [Metabo HPT NR83A5](https://www.amazon.com/dp/B07MSW2W1G?tag=toolboxtop10-20&linkCode=ll1), $284.82, 4.5 stars (1,005 reviews). Metabo HPT's long-running pro framer: a cylinder-valve drive for fast, powerful driving, a rafter hook that mounts on either side, a rear-loading magazine and an open nose for jams.
 - Skip: AEROPRO RHF9021. A 21-degree nailer whose listing disagrees with itself on weight, sold under its own label although it appears to be the same tool as a VEVOR model. The 3PLUS costs less and is rated higher.
 
 A pneumatic framing nailer drives 2- to 3-1/2-inch nails for walls, decks, roof sheathing and fences. Most use 21-degree plastic-collated strips; some take 30-degree paper strips or 15-degree wire coils, and the angle decides which nails you can buy. We ranked 10 best-sellers on rating, review volume and features (selectable trigger, tool-free depth, dry-fire lockout and a rafter hook). They run from about $88 to $280. A framing nailer needs a compressor with around 2 to 4 CFM; see our air compressor list.
@@ -26,9 +26,9 @@ A pneumatic framing nailer drives 2- to 3-1/2-inch nails for walls, decks, roof 
 | 1 | [NuMax SFR2190](https://www.amazon.com/dp/B0032JTDPO?tag=toolboxtop10-20&linkCode=ll1) | $124.73 | 4.6 | 7394 | 91 | Best Overall |
 | 2 | [3PLUS H2190SP](https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1) | $88.14 | 4.4 | 423 | 90 | Best Budget |
 | 3 | [Metabo HPT NR90AES1](https://www.amazon.com/dp/B07LCG6TZ4?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.7 | 2554 | 88 |  |
-| 4 | [BOSTITCH F21PL](https://www.amazon.com/dp/B000A79HWA?tag=toolboxtop10-20&linkCode=ll1) | $259.99 | 4.6 | 1445 | 86 |  |
+| 4 | [BOSTITCH F21PL](https://www.amazon.com/dp/B000A79HWA?tag=toolboxtop10-20&linkCode=ll1) | $266.27 | 4.6 | 1445 | 86 |  |
 | 5 | [Metabo HPT NR90ADS1](https://www.amazon.com/dp/B07MMZBWYR?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.5 | 1382 | 86 |  |
-| 6 | [Metabo HPT NR83A5](https://www.amazon.com/dp/B07MSW2W1G?tag=toolboxtop10-20&linkCode=ll1) | $284.08 | 4.5 | 1005 | 86 | Money No Object |
+| 6 | [Metabo HPT NR83A5](https://www.amazon.com/dp/B07MSW2W1G?tag=toolboxtop10-20&linkCode=ll1) | $284.82 | 4.5 | 1005 | 86 | Money No Object |
 | 7 | [PneuTools SN2283H](https://www.amazon.com/dp/B07H7SNSCK?tag=toolboxtop10-20&linkCode=ll1) | $259.99 | 4.6 | 400 | 81 |  |
 | 8 | [Paslode 501000](https://www.amazon.com/dp/B0000225IB?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.5 | 339 | 80 |  |
 | 9 | [DOTOOL DOTOOL1](https://www.amazon.com/dp/B09TD9WQFM?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.5 | 199 | 80 |  |
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/pneumatic-framing-nailers.html#B07LCG6TZ4
 
 BOSTITCH Framing Nailer, Round Head, 1-1/2-Inch to 3-1/2-Inch, Pneumatic (F21PL)
 
-Price $259.99, 4.6 stars from 1445 Amazon reviews, score 86. 50+/mo.
+Price $266.27, 4.6 stars from 1445 Amazon reviews, score 86. 50+/mo.
 
 A magnesium-bodied round-head framer that ships with two quick-change nosepieces, one for framing and one for 1-1/2 and 2-1/2 inch metal connector nails, so it also does joist hangers and strapping. Push-button depth adjustment and an adjustable rafter hook. It's sold by Amazon.
 
@@ -132,7 +132,7 @@ Pros:
 
 Cons:
 
-- $259.99, among the priciest here
+- $266.27, among the priciest here
 - Listing doesn't state the trigger type or warranty
 
 Specs: collation: 21° plastic, round head; length: 1-1/2 to 3-1/2 in; weight: 8.15 lb
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/pneumatic-framing-nailers.html#B07MMZBWYR
 
 Metabo HPT Framing Nailer, Pneumatic Selectable Trigger, 21° (NR83A5)
 
-Price $284.08, 4.5 stars from 1005 Amazon reviews, score 86. 100+/mo.
+Price $284.82, 4.5 stars from 1005 Amazon reviews, score 86. 100+/mo.
 
 Metabo HPT's long-running pro framer: a cylinder-valve drive for fast, powerful driving, a rafter hook that mounts on either side, a rear-loading magazine and an open nose for jams.
 
@@ -184,7 +184,7 @@ Pros:
 
 Cons:
 
-- $284.08, about $115 more than the NR90AES1
+- $284.82, about $115 more than the NR90AES1
 - The listing doesn't give a nail length range
 
 Specs: collation: 21° plastic; trigger: Selectable sequential / contact; weight: 8.8 lb; warranty: 5 years

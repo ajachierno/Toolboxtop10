@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the Innova 5610 at $268.97, rated 4.4 stars from 4,445 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Innova 5610 at $268.97, rated 4.4 stars from 4,445 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B073XKQQQW",
-    "name": "Veepeak OBDCheck BLE",
-    "price": 27.19,
-    "rating": 4.5,
-    "reviews_count": 24788,
-    "reason": "A small Bluetooth LE adapter that turns your phone into a scanner through third-party apps, including vehicle-specific apps like BimmerCode.",
-    "amazon_url": "https://www.amazon.com/dp/B073XKQQQW?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B01G5EA74I",
+    "name": "ANCEL AD310",
+    "price": 26.99,
+    "rating": 4.6,
+    "reviews_count": 68634,
+    "reason": "The best-selling scanner here by a mile (30,000+ a month): a plug-in reader that reads and clears check engine codes on any 1996-or-newer OBD2 car, with a thick 2.5-foot cable.",
+    "amazon_url": "https://www.amazon.com/dp/B01G5EA74I?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B07Z481NJM",
-  "best_budget": "B073XKQQQW",
+  "best_budget": "B01G5EA74I",
   "money_no_object": null
  },
  "products": [
@@ -238,12 +238,12 @@
    "name": "Veepeak OBDCheck BLE Bluetooth OBD II Scanner for iOS & Android",
    "brand": "Veepeak",
    "model": "OBDCheck BLE",
-   "price": 27.19,
+   "price": 31.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 24788,
    "score": 84,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Phone users who want live data and app flexibility for about $32.",
    "bought_last_month": "5K+/mo",
    "verdict": "A small Bluetooth LE adapter that turns your phone into a scanner through third-party apps, including vehicle-specific apps like BimmerCode.",
@@ -320,7 +320,7 @@
    "name": "Autel AL319 Professional OBD2 Scanner, Enhanced Check Engine Code Reader",
    "brand": "Autel",
    "model": "AL319",
-   "price": 29.99,
+   "price": 35.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 26322,
@@ -407,7 +407,7 @@
    "rating": 4.6,
    "reviews_count": 68634,
    "score": 76,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Finding out why the check engine light is on.",
    "bought_last_month": "30K+/mo",
    "verdict": "The best-selling scanner here by a mile (30,000+ a month): a plug-in reader that reads and clears check engine codes on any 1996-or-newer OBD2 car, with a thick 2.5-foot cable.",
@@ -485,7 +485,7 @@
    "name": "OnRetul V100 OBD2 Diagnostic Tool, Code Reader, Engine Light Diagnostic Tool, Battery Voltage Tester",
    "brand": "OnRetul",
    "model": "V100 / V310",
-   "price": 9.39,
+   "price": 9.59,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 210,
@@ -525,6 +525,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-31",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Autel AL319 rose from $29.99 to $35.99; the Veepeak OBDCheck BLE rose from $27.19 to $31.99."
+  },
   {
    "date": "2026-12-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the FOXWELL NT301 dropped from $69.99 to $55.99; the FOXWELL NT604 Elite dropped from $169.99 to $135.99; the ANCEL AD410 rose from $42.99 to $49.99."

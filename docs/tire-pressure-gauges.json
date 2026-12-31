@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,344 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,344 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -47,7 +47,7 @@
     "label": "Best Budget",
     "asin": "B09YYJ58R6",
     "name": "ETENWOLF G101",
-    "price": 5.99,
+    "price": 5.48,
     "rating": 4.7,
     "reviews_count": 6526,
     "reason": "Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.",
@@ -237,7 +237,7 @@
    "name": "ETENWOLF Pencil Tire Pressure Gauge, 2-Pack (10-50 PSI and 20-120 PSI)",
    "brand": "ETENWOLF",
    "model": "G101",
-   "price": 5.99,
+   "price": 5.48,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 6526,
@@ -521,6 +521,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-31",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the ETENWOLF G101 dropped from $5.99 to $5.48."
+  },
   {
    "date": "2026-12-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the ETENWOLF G101 rose from $5.48 to $5.99."

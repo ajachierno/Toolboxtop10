@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-screwdrivers.csv
 
 ## Quick answer
 
-Our top pick is the SKIL SD5619-02 at $44.99, rated 4.6 stars from 2,061 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the SKIL SD5619-02 at $44.99, rated 4.6 stars from 2,061 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [SKIL SD5619-02](https://www.amazon.com/dp/B0CGLPL4PS?tag=toolboxtop10-20&linkCode=ll1), $44.99, 4.6 stars (2,061 reviews). The screwdriver here with every feature we score: a head that pivots and locks at 0, 22.5 and 45 degrees, three torque settings, an LED, USB-C charging and 28 bits in a case.
 - Best Budget: [HOTO QWLSD011](https://www.amazon.com/dp/B0BLMQ8BXB?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.7 stars (3,057 reviews). The best seller on the page by far, with 40,000+ sold last month: a pen-style driver with three torque settings, a shadowless ring light and 25 hardened bits in a magnetic case. A popular gift.
@@ -27,10 +27,10 @@ A cordless screwdriver is a small, light power driver for the jobs where a drill
 | 2 | [ENERTWIST ET-CS-8](https://www.amazon.com/dp/B0812ZHY5N?tag=toolboxtop10-20&linkCode=ll1) | $39.89 | 4.3 | 5775 | 94 |  |
 | 3 | [HOTO QWLSD011](https://www.amazon.com/dp/B0BLMQ8BXB?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.7 | 3057 | 93 | Best Budget |
 | 4 | [Fanttik S1 Pro](https://www.amazon.com/dp/B0C141QZVL?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.7 | 2699 | 93 |  |
-| 5 | [WORX WX242L](https://www.amazon.com/dp/B0DV3XNC3C?tag=toolboxtop10-20&linkCode=ll1) | $40.97 | 4.5 | 3069 | 92 |  |
+| 5 | [WORX WX242L](https://www.amazon.com/dp/B0DV3XNC3C?tag=toolboxtop10-20&linkCode=ll1) | $41.97 | 4.5 | 3069 | 92 |  |
 | 6 | [Amazon Basics ASD2401-01](https://www.amazon.com/dp/B09PFCX8Q1?tag=toolboxtop10-20&linkCode=ll1) | $24.97 | 4.4 | 4975 | 91 |  |
-| 7 | [DEWALT DWHT66719](https://www.amazon.com/dp/B0DJBQ9ZBF?tag=toolboxtop10-20&linkCode=ll1) | $81.75 | 4.4 | 2611 | 91 |  |
-| 8 | [SKIL SD561201](https://www.amazon.com/dp/B07C4916LS?tag=toolboxtop10-20&linkCode=ll1) | $22.79 | 4.5 | 9142 | 86 |  |
+| 7 | [DEWALT DWHT66719](https://www.amazon.com/dp/B0DJBQ9ZBF?tag=toolboxtop10-20&linkCode=ll1) | $81.49 | 4.4 | 2611 | 91 |  |
+| 8 | [SKIL SD561201](https://www.amazon.com/dp/B07C4916LS?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.5 | 9142 | 86 |  |
 | 9 | [BLACK+DECKER BDCSFL20C](https://www.amazon.com/dp/B0753F9HK9?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 15195 | 84 |  |
 | 10 | [Milwaukee 2101-22](https://www.amazon.com/dp/B00BYFN9FI?tag=toolboxtop10-20&linkCode=ll1) | $148.00 | 4.7 | 714 | 77 | Money No Object |
 
@@ -145,7 +145,7 @@ Review: https://toolboxtop10.com/cordless-screwdrivers.html#B0C141QZVL
 
 WORX Cordless Screwdriver, 4V, 30-Piece Accessory Kit (WX242L)
 
-Price $40.97, 4.5 stars from 3069 Amazon reviews, score 92. 4K+/mo.
+Price $41.97, 4.5 stars from 3069 Amazon reviews, score 92. 4K+/mo.
 
 A 4V driver with the most torque settings among the 4V picks (seven), a magnetic quick-release chuck, a safety switch and a battery gauge, sold with 30 accessories.
 
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/cordless-screwdrivers.html#B09PFCX8Q1
 
 DEWALT Cordless Screwdriver, 4V USB Rechargeable, 12 Bits, LED, FLEXDRIVE Control (DWHT66719)
 
-Price $81.75, 4.4 stars from 2611 Amazon reviews, score 91. 10K+/mo.
+Price $81.49, 4.4 stars from 2611 Amazon reviews, score 91. 10K+/mo.
 
 DEWALT's 4V screwdriver, shaped like a manual screwdriver and driven by sliding a collar instead of pressing a button. Six torque stages, soft start, a 2Ah battery DEWALT rates at 680 screws per charge, and a 3-year warranty.
 
@@ -212,7 +212,7 @@ Pros:
 
 Cons:
 
-- $81.75, more than three times the SKIL SD561201
+- $81.49, more than three times the SKIL SD561201
 - Straight body only
 
 Specs: voltage: 4V; torque: 44 in-lb; 124 in-lb by hand; speed: 360 rpm; torque settings: 6; charging: USB, 60 min; in box: 12 bits, cable
@@ -224,7 +224,7 @@ Review: https://toolboxtop10.com/cordless-screwdrivers.html#B0DJBQ9ZBF
 
 SKIL Rechargeable 4V Cordless Screwdriver with Circuit Sensor, 9pcs Bit, Bit Holder, USB Charging Cable (SD561201)
 
-Price $22.79, 4.5 stars from 9142 Amazon reviews, score 86. 6K+/mo.
+Price $26.99, 4.5 stars from 9142 Amazon reviews, score 86. 6K+/mo.
 
 SKIL's 4V pistol-grip screwdriver with a built-in circuit sensor that warns when an outlet, switch or fixture is live, two LEDs, nine bits and a holder. The cheapest driver here at about $23.
 
@@ -234,7 +234,7 @@ Pros:
 
 - Circuit sensor detects live current at outlets and switches
 - 9,142 reviews at 4.5 stars
-- $22.79, the lowest price here
+- $26.99, the second-lowest price here
 
 Cons:
 
@@ -341,6 +341,7 @@ A pivoting or two-position handle lets you switch between a straight stick grip 
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the SKIL SD561201 rose from $22.79 to $26.99.
 - 2026-12-29: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-29: All 10 picks kept: each is still among Amazon's best-selling cordless screwdrivers. The MQFORU TY002 listing has a shorter title but is the same 3.6V screwdriver, so it stays as the one to avoid.
 - 2026-12-25: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

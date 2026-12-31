@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/screwdrivers.csv
 
 ## Quick answer
 
-Our top pick is the JOREST Precision Set at $9.99, rated 4.7 stars from 29,138 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the JOREST Precision Set at $8.99, rated 4.7 stars from 29,138 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [JOREST Precision Set](https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.7 stars (29,138 reviews). The electronics pick. A magnetic precision driver with the odd bits — Torx, tri-wing, pentalobe — that open phones, laptops, game consoles, and glasses. More than 27,000 ratings and ten dollars for the kit that a full-size set can't replace.
+- Best Overall: [JOREST Precision Set](https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.7 stars (29,138 reviews). The electronics pick. A magnetic precision driver with the odd bits — Torx, tri-wing, pentalobe — that open phones, laptops, game consoles, and glasses. More than 27,000 ratings and ten dollars for the kit that a full-size set can't replace.
 - Money No Object: [Klein Tools 85076](https://www.amazon.com/dp/B0007ZA29C?tag=toolboxtop10-20&linkCode=ll1), $49.97, 4.8 stars (1,489 reviews). The buy-it-for-life set. Seven individual American-made drivers with Klein's Tip-Ident handles so you can spot the size at a glance. Dedicated drivers beat a multi-bit for grip and torque, and these are built to outlast the job.
 - Skip: SEDY 87073. The set we'd skip. It sells two of its drivers as "VDE insulated" and adds a voltage tester, but the listing never says what voltage they're rated for or what standard they meet, and most of the 101 pieces are bits.
 
@@ -22,7 +22,7 @@ We pulled the best-selling manual screwdriver sets on Amazon — fixed-handle se
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [JOREST Precision Set](https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 29138 | 87 | Best Overall |
+| 1 | [JOREST Precision Set](https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.7 | 29138 | 87 | Best Overall |
 | 2 | [Amartisan 43-Piece](https://www.amazon.com/dp/B07RGBWH6H?tag=toolboxtop10-20&linkCode=ll1) | $17.21 | 4.7 | 5145 | 87 |  |
 | 3 | [Klein Tools 32500](https://www.amazon.com/dp/B0015SBILG?tag=toolboxtop10-20&linkCode=ll1) | $15.97 | 4.8 | 28760 | 83 |  |
 | 4 | [Amartisan 10-Piece Magnetic](https://www.amazon.com/dp/B07RFD9JWZ?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 13469 | 82 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 JOREST Precision Screwdriver Set for Electronics
 
-Price $9.99, 4.7 stars from 29138 Amazon reviews, score 87. 20K+/mo.
+Price $8.99, 4.7 stars from 29138 Amazon reviews, score 87. 20K+/mo.
 
 The electronics pick. A magnetic precision driver with the odd bits — Torx, tri-wing, pentalobe — that open phones, laptops, game consoles, and glasses. More than 27,000 ratings and ten dollars for the kit that a full-size set can't replace.
 
@@ -356,6 +356,7 @@ If you ever open a phone, laptop, game console, glasses, or a watch, yes — tho
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the SEDY 87073 rose from $25.99 to $29.73; the JOREST Precision Set dropped from $9.99 to $8.99.
 - 2026-12-30: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMHT65044 dropped from $24.98 to $21.98.
 - 2026-12-23: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

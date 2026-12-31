@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/jump-starters.csv
 
 ## Quick answer
 
-Our top pick is the WOLFBOX MegaVolt24 at $119.99, rated 4.6 stars from 6,531 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the WOLFBOX MegaVolt24 at $119.99, rated 4.6 stars from 6,531 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [WOLFBOX MegaVolt24](https://www.amazon.com/dp/B0CRRKRJ2S?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.6 stars (6,531 reviews). A large pack with an LCD status screen, a 65 W USB-C port that recharges it in 1.3 hours with the included charger, a one-touch boost, IP64 sealing and UL testing, rated for 10-liter engines.
 - Best Budget: [S ZEVZO ET03](https://www.amazon.com/dp/B0C42Y5TPD?tag=toolboxtop10-20&linkCode=ll1), $59.99, 4.6 stars (6,975 reviews). A best-selling budget pack rated for engines as big as the GB70's for well under half the price, with a force-start button for 0-volt batteries, a 74 Wh power bank, a 500-lumen light and a 2-year warranty.

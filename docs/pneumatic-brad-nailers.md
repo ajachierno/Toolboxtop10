@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pneumatic-brad-nailers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH BTFP12233 at $99, rated 4.8 stars from 2,644 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the BOSTITCH BTFP12233 at $99, rated 4.8 stars from 2,644 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.8 stars (2,644 reviews). Tied for the best rating here at 4.8 stars, with every feature we score: a small Smart Point nose that fires without compressing a contact trip, oil-free operation, dial depth, tool-free jam release and a 7-year warranty.
 - Best Budget: [WEN 61723K](https://www.amazon.com/dp/B09JV7977X?tag=toolboxtop10-20&linkCode=ll1), $39.16, 4.7 stars (777 reviews). A brad-only WEN that takes nails as short as 3/8 inch, sold with 2,000 brads in four lengths and a case.
@@ -30,7 +30,7 @@ A pneumatic brad nailer drives thin 18-gauge brads, 5/8 to 2 inches long, for tr
 | 5 | [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1) | $41.79 | 4.6 | 332 | 88 |  |
 | 6 | [Makita AF506](https://www.amazon.com/dp/B07TGKYN2G?tag=toolboxtop10-20&linkCode=ll1) | $134.00 | 4.7 | 3752 | 85 | Money No Object |
 | 7 | [NEU MASTER NPT5040](https://www.amazon.com/dp/B08CRQVXQ3?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 3956 | 84 |  |
-| 8 | [WORKPRO W181004A](https://www.amazon.com/dp/B08TBM7RCS?tag=toolboxtop10-20&linkCode=ll1) | $36.54 | 4.5 | 1773 | 84 |  |
+| 8 | [WORKPRO W181004A](https://www.amazon.com/dp/B08TBM7RCS?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.5 | 1773 | 84 |  |
 | 9 | [meite F50C](https://www.amazon.com/dp/B0DM5FMKKX?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.6 | 85 | 79 |  |
 | 10 | [NuMax SBR50](https://www.amazon.com/dp/B0032JTDPY?tag=toolboxtop10-20&linkCode=ll1) | $29.49 | 4.4 | 870 | 75 |  |
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B08CRQVXQ3
 
 WORKPRO 2-in-1 Pneumatic Brad Nailer / Staple Gun, 18 GA (W181004A)
 
-Price $36.54, 4.5 stars from 1773 Amazon reviews, score 84. 200+/mo.
+Price $42.99, 4.5 stars from 1773 Amazon reviews, score 84. 200+/mo.
 
 A 2-in-1 brad nailer and stapler with a depth wheel, tool-free jam clearing and 700 fasteners. Popular for upholstery as well as trim.
 
@@ -337,6 +337,7 @@ If you'll staple upholstery, drawer bottoms or screen as well as nail trim, yes.
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W181004A rose from $36.54 to $42.99.
 - 2026-12-29: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-22: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-22: Full audit. All 10 picks are still current best-sellers, so all were kept. The DEWALT DWFP12231 is sold by Amazon again.

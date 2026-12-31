@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-die-grinders.csv
 
 ## Quick answer
 
-Our top pick is the Milwaukee 2984-20 at $244.99, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Milwaukee 2984-20 at $244.99, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Milwaukee 2984-20](https://www.amazon.com/dp/B0C2JRG2MZ?tag=toolboxtop10-20&linkCode=ll1), $244.99, 4.5 stars (195 reviews). An 18V FUEL die grinder with a brake that stops the bit fast, a paddle switch and five speeds, for heavy grinding.
 - Best Budget: [VERVEWAVE WT8801-02](https://www.amazon.com/dp/B0GR4HRXTR?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.6 stars (92 reviews). VERVEWAVE's updated DEWALT-battery die grinder, now brushless with six speeds and ten ceramic bits in the box. The earlier WT8801-01 listing is no longer sold.
@@ -27,10 +27,10 @@ A cordless die grinder spins small bits and wheels fast for grinding, porting an
 | 3 | [DEWALT DCG426B](https://www.amazon.com/dp/B076S9YBMH?tag=toolboxtop10-20&linkCode=ll1) | $176.99 | 4.7 | 2708 | 89 |  |
 | 4 | [Milwaukee 2486-20](https://www.amazon.com/dp/B085S346P6?tag=toolboxtop10-20&linkCode=ll1) | $194.65 | 4.5 | 210 | 88 |  |
 | 5 | [VERVEWAVE WT8801-02](https://www.amazon.com/dp/B0GR4HRXTR?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 92 | 88 | Best Budget |
-| 6 | [Milwaukee 3485-22](https://www.amazon.com/dp/B0F6VYKMZS?tag=toolboxtop10-20&linkCode=ll1) | $299.98 | 4.4 | 91 | 87 |  |
+| 6 | [Milwaukee 3485-22](https://www.amazon.com/dp/B0F6VYKMZS?tag=toolboxtop10-20&linkCode=ll1) | $299.48 | 4.4 | 91 | 87 |  |
 | 7 | [Milwaukee 3485-20](https://www.amazon.com/dp/B0FHH943FJ?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.6 | 276 | 82 |  |
 | 8 | [PropeLannt DG460ES](https://www.amazon.com/dp/B0FJ1TFP4Z?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.0 | 105 | 81 |  |
-| 9 | [Makita XDG01Z](https://www.amazon.com/dp/B00LIV0R6W?tag=toolboxtop10-20&linkCode=ll1) | $214.99 | 4.5 | 266 | 76 |  |
+| 9 | [Makita XDG01Z](https://www.amazon.com/dp/B00LIV0R6W?tag=toolboxtop10-20&linkCode=ll1) | $215.01 | 4.5 | 266 | 76 |  |
 | 10 | [VEVOR DGD802](https://www.amazon.com/dp/B0HQMZFNDK?tag=toolboxtop10-20&linkCode=ll1) | $55.90 | 4.0 | 2 | 55 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -169,7 +169,7 @@ Review: https://toolboxtop10.com/cordless-die-grinders.html#B0GR4HRXTR
 
 Milwaukee M12 FUEL 1/4" Right Angle Die Grinder Kit with 2 Batteries (3485-22)
 
-Price $299.98, 4.4 stars from 91 Amazon reviews, score 87. 200+/mo.
+Price $299.48, 4.4 stars from 91 Amazon reviews, score 87. 200+/mo.
 
 The same M12 FUEL right-angle grinder as a kit with two batteries and a charger, rated at 0.4 HP.
 
@@ -245,7 +245,7 @@ Review: https://toolboxtop10.com/cordless-die-grinders.html#B0FJ1TFP4Z
 
 Makita XDG01Z 18V LXT 1/4" Die Grinder, Tool Only
 
-Price $214.99, 4.5 stars from 266 Amazon reviews, score 76.
+Price $215.01, 4.5 stars from 266 Amazon reviews, score 76.
 
 Makita's 18V LXT die grinder with a slim barrel grip and slide switch, for Makita owners.
 

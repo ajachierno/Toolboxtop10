@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-pole-saws.csv
 
 ## Quick answer
 
-Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 6,076 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 6,076 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.4 stars (6,076 reviews). A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
-- Best Budget: [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.4 stars (6,130 reviews). A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
+- Best Budget: [SEESII P6 Ace](https://www.amazon.com/dp/B0HC1KPJPF?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.5 stars (18,250 reviews). SEESII's brushless 2-in-1: a 6-inch mini chainsaw on a pole that extends from 4.6 to 9 feet, with two 4000mAh batteries and a charger in the box.
 - Money No Object: [EGO PS1001](https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1), $389.00, 4.5 stars (416 reviews). The premium pick: a telescoping carbon fiber shaft for up to 13 feet of reach, an LED that shows the cut line, and up to 100 cuts per charge.
 - Skip: WORX WG311. A corded 8-amp pole saw that shows up in pole saw searches, but it has to stay plugged into an outdoor extension cord, unlike every battery saw on this page.
 
@@ -24,8 +24,8 @@ A cordless pole saw cuts branches high in a tree from the ground, no ladder need
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 6076 | 95 | Best Overall |
-| 2 | [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.4 | 6130 | 89 | Best Budget |
-| 3 | [SEESII P6 Ace](https://www.amazon.com/dp/B0HC1KPJPF?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 18250 | 86 |  |
+| 2 | [SEESII P6 Plus](https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.4 | 6130 | 89 |  |
+| 3 | [SEESII P6 Ace](https://www.amazon.com/dp/B0HC1KPJPF?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 18250 | 86 | Best Budget |
 | 4 | [DEWALT DCPS620B](https://www.amazon.com/dp/B07VQHQD2H?tag=toolboxtop10-20&linkCode=ll1) | $189.00 | 4.6 | 8078 | 86 |  |
 | 5 | [WORX WG323](https://www.amazon.com/dp/B075MZ7Y6K?tag=toolboxtop10-20&linkCode=ll1) | $169.99 | 4.4 | 4536 | 86 |  |
 | 6 | [CRAFTSMAN CMCCSP20M1](https://www.amazon.com/dp/B07KMPXLWR?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.4 | 3093 | 86 |  |
@@ -62,11 +62,11 @@ Specs: bar: 8 in and 6 in bars; reach: Up to 16 ft; battery: Two 4.0Ah, included
 Buy on Amazon: https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-pole-saws.html#B0FH4MDXK1
 
-### 2. SEESII P6 Plus (Best Budget)
+### 2. SEESII P6 Plus
 
 SEESII 2-in-1 Cordless Pole Saw and 6-Inch Mini Chainsaw, 10 ft Reach, 2 Batteries (P6 Plus)
 
-Price $89.99, 4.4 stars from 6130 Amazon reviews, score 89. 2K+/mo.
+Price $109.99, 4.4 stars from 6130 Amazon reviews, score 89. 2K+/mo.
 
 A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.
 
@@ -89,7 +89,7 @@ Specs: bar: 6 in; reach: Reaches up to 10 ft; battery: Two 21V 2.0Ah, included; 
 Buy on Amazon: https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-pole-saws.html#B0D91VSS5P
 
-### 3. SEESII P6 Ace
+### 3. SEESII P6 Ace (Best Budget)
 
 SEESII 2-in-1 Cordless Pole Saw and 6-Inch Mini Chainsaw, Brushless, 2 x 4000mAh Batteries (P6 Ace)
 
@@ -335,6 +335,7 @@ Wear eye protection and a hard hat, stand to the side of the branch, and stay at
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the SEESII P6 Plus rose from $89.99 to $109.99.
 - 2026-12-29: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-27: Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG311 dropped from $119.99 to $79.99.
 - 2026-12-24: Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG311 rose from $83.98 to $119.99; the WORX WG323 rose from $123.48 to $169.99.

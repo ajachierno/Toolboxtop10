@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/thickness-planers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DW735X at $724.99, rated 4.7 stars from 7,552 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the DEWALT DW735X at $724.99, rated 4.7 stars from 7,552 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [DEWALT DW735X](https://www.amazon.com/dp/B003OX9KME?tag=toolboxtop10-20&linkCode=ll1), $724.99, 4.7 stars (7,552 reviews). The best-selling and most-reviewed planer here. It has a two-speed gearbox, a three-knife head, fan-assisted chip ejection, an automatic carriage lock against snipe, and the X kit adds infeed and outfeed tables and a spare set of knives.
 - Best Budget: [VEVOR 13-inch with stand](https://www.amazon.com/dp/B09BHY57WH?tag=toolboxtop10-20&linkCode=ll1), $306.99, 4.3 stars (295 reviews). A 15-amp, 13-inch planer that comes with its own iron stand and folding extension tables, so it doesn't need a bench. It cuts boards from 0.2 to 6.3 inches thick with two HSS blades.
@@ -24,7 +24,7 @@ A benchtop thickness planer turns rough or uneven boards into flat, parallel sto
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DW735X](https://www.amazon.com/dp/B003OX9KME?tag=toolboxtop10-20&linkCode=ll1) | $724.99 | 4.7 | 7552 | 90 | Best Overall |
 | 2 | [DEWALT DW735](https://www.amazon.com/dp/B0000CCXU8?tag=toolboxtop10-20&linkCode=ll1) | $769.00 | 4.7 | 2242 | 90 |  |
-| 3 | [RIKON 25-135H](https://www.amazon.com/dp/B08WT6V674?tag=toolboxtop10-20&linkCode=ll1) | $699.00 | 4.6 | 54 | 88 |  |
+| 3 | [RIKON 25-135H](https://www.amazon.com/dp/B08WT6V674?tag=toolboxtop10-20&linkCode=ll1) | $899.00 | 4.6 | 54 | 88 |  |
 | 4 | [WEN PL1337](https://www.amazon.com/dp/B0C1PY7L4L?tag=toolboxtop10-20&linkCode=ll1) | $604.99 | 4.5 | 95 | 87 |  |
 | 5 | [VEVOR 13-inch with stand](https://www.amazon.com/dp/B09BHY57WH?tag=toolboxtop10-20&linkCode=ll1) | $306.99 | 4.3 | 295 | 77 | Best Budget |
 | 6 | [JET JWP-13BTHH](https://www.amazon.com/dp/B0HJ4ZVRGT?tag=toolboxtop10-20&linkCode=ll1) | $699.00 | 4.5 | 28 | 77 |  |
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/thickness-planers.html#B0000CCXU8
 
 RIKON 25-135H 13-Inch Portable Planer with Helical-Style Cutterhead
 
-Price $699.00, 4.6 stars from 54 Amazon reviews, score 88.
+Price $899.00, 4.6 stars from 54 Amazon reviews, score 88.
 
 A helical, two-speed planer with a threaded four-post head, depth gauge and repeat-cut stops, at the same price as the JET JWP-13BTHH.
 
@@ -333,6 +333,7 @@ Planers make a lot of chips. Hook one to a shop vac with a cyclone separator or 
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the RIKON 25-135H rose from $699 to $899.
 - 2026-12-27: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-24: Prices re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DW735X rose from $649 to $724.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.

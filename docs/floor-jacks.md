@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/floor-jacks.csv
 
 ## Quick answer
 
-Our top pick is the AV Steel AV-300102F at $159.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the AV Steel AV-300102F at $159.99, rated 4.6 stars from 262 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [AV Steel AV-300102F](https://www.amazon.com/dp/B0DJMM1Q7S?tag=toolboxtop10-20&linkCode=ll1), $159.99, 4.6 stars (262 reviews). The widest lift range here: a 3-1/8-inch entry that slides under low cars and a 19-7/8-inch top that reaches SUVs, with a dual-piston pump, a 3-ton rating and the ANSI/ASME PASE standard.
-- Best Budget: [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1), $53.67, 4.4 stars (2,054 reviews). The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.
+- Best Budget: [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1), $54.99, 4.4 stars (2,054 reviews). The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.
 - Money No Object: [Jack Boss AS830011L](https://www.amazon.com/dp/B099JPWCPC?tag=toolboxtop10-20&linkCode=ll1), $169.99, 4.4 stars (910 reviews). An aluminum-and-steel racing jack, each one factory tested to 1.5 times its 3-ton rating, with a dual-piston pump, an 18-inch lift and the ANSI/ASME PASE standard.
 - Skip: TONDA TD050114. A small jack with an unclear rating and too little lift for most vehicles. For $6 more, the DNA Motoring 2-ton has a clear rating, lifts higher and rates better.
 
@@ -32,7 +32,7 @@ A floor jack lifts one corner or end of a vehicle so you can set jack stands und
 | 7 | [LARBANKE S460-X](https://www.amazon.com/dp/B0GY3MRZG2?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.5 | 347 | 82 |  |
 | 8 | [BIG RED T83006](https://www.amazon.com/dp/B0028JW4PU?tag=toolboxtop10-20&linkCode=ll1) | $122.62 | 4.3 | 3971 | 81 |  |
 | 9 | [AV Steel AV-250102F](https://www.amazon.com/dp/B0D2J99MFG?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 563 | 80 |  |
-| 10 | [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1) | $53.67 | 4.4 | 2054 | 75 | Best Budget |
+| 10 | [DNA Motoring TOOLS-00234](https://www.amazon.com/dp/B0BCD9JVK4?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.4 | 2054 | 75 | Best Budget |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/floor-jacks.html#B0D2J99MFG
 
 DNA Motoring TOOLS-00234 Low Profile Hydraulic Trolley Service/Floor Jack, 2 Ton (4000 lbs), 5.1"-13"
 
-Price $53.67, 4.4 stars from 2054 Amazon reviews, score 75. 3K+/mo.
+Price $54.99, 4.4 stars from 2054 Amazon reviews, score 75. 3K+/mo.
 
 The best-selling and cheapest floor jack here: a 2-ton steel trolley jack with an overload valve and swivel casters, enough for tire changes and brakes on a car.
 
@@ -283,7 +283,7 @@ Best for: Tire swaps and brake jobs on a sedan.
 Pros:
 
 - 2,000+ sold last month
-- $53.67
+- $54.99
 - Overload safety valve
 
 Cons:

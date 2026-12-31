@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hand-saws.csv
 
 ## Quick answer
 
-Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,063 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,063 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.7 stars (1,063 reviews). A 10-inch double-edge pull saw with induction-hardened SK5 teeth: a coarse 7-12 TPI rip edge and an 18 TPI crosscut edge. The blade swaps out with one screw.
 - Best Budget: [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.6 stars (5,270 reviews). IRWIN's coping saw: a flat-bar frame with a 5-1/2 inch throat and a 6-1/2 inch, 17-point high-speed steel blade for tight curves and coped trim joints.
@@ -31,7 +31,7 @@ A hand saw is still the quickest way to make one cut without dragging out a powe
 | 6 | [SUIZAN Flush Cut 5 in](https://www.amazon.com/dp/B07T9K59D1?tag=toolboxtop10-20&linkCode=ll1) | $19.80 | 4.7 | 7242 | 84 |  |
 | 7 | [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.6 | 5270 | 82 | Best Budget |
 | 8 | [QYQRQF 14 in. Pro Hand Saw](https://www.amazon.com/dp/B093FFK927?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 1531 | 82 |  |
-| 9 | [GARTOL 2-Piece Set](https://www.amazon.com/dp/B0DCVHXT8H?tag=toolboxtop10-20&linkCode=ll1) | $12.29 | 4.4 | 1494 | 82 |  |
+| 9 | [GARTOL 2-Piece Set](https://www.amazon.com/dp/B0DCVHXT8H?tag=toolboxtop10-20&linkCode=ll1) | $12.34 | 4.4 | 1494 | 82 |  |
 | 10 | [HAUTMEC 14 in 11 TPI](https://www.amazon.com/dp/B07Q2WYFCQ?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.4 | 1421 | 82 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -252,7 +252,7 @@ Review: https://toolboxtop10.com/hand-saws.html#B093FFK927
 
 GARTOL Hand Saw for Wood Cutting, 2-Piece Japanese Pull Saw Set with 6-Inch Flush Cut Saw and Double-Edged SK5 Blade
 
-Price $12.29, 4.4 stars from 1494 Amazon reviews, score 82. 200+/mo.
+Price $12.34, 4.4 stars from 1494 Amazon reviews, score 82. 200+/mo.
 
 Two small Japanese pull saws for about $13: a 6-inch flush-cut saw and a double-edge Ryoba, both with flexible SK5 blades and wooden handles.
 

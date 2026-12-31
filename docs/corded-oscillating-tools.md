@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-oscillating-tools.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE315K at $179, rated 4.8 stars from 2,701 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the DEWALT DWE315K at $179, rated 4.8 stars from 2,701 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [DEWALT DWE315K](https://www.amazon.com/dp/B00DQH1K2Q?tag=toolboxtop10-20&linkCode=ll1), $179.00, 4.8 stars (2,701 reviews). The pro's corded pick. A refined DEWALT with a dual-grip body, tool-free blade change, and a big accessory kit — 4.8 stars over 2,600 reviews. Expensive, but the one to buy if price is no object.
 - Best Budget: [WEN 3.5A](https://www.amazon.com/dp/B0BVSKCNLC?tag=toolboxtop10-20&linkCode=ll1), $44.99, 4.4 stars (368 reviews). A value pick. WEN's usual formula of real power for a low price: a 3.5-amp motor with variable speed and an accessory set for about $50, from a brand that specializes in value tools.
@@ -25,13 +25,13 @@ An oscillating multi-tool vibrates a blade side to side thousands of times a min
 | 1 | [DEWALT DWE315K](https://www.amazon.com/dp/B00DQH1K2Q?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.8 | 2701 | 98 | Best Overall |
 | 2 | [WORKPRO 3.0A](https://www.amazon.com/dp/B09GV4M1NC?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.7 | 978 | 97 |  |
 | 3 | [CRAFTSMAN CMEW400](https://www.amazon.com/dp/B092RL71YT?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.6 | 319 | 96 |  |
-| 4 | [GALAX PRO 2.4A](https://www.amazon.com/dp/B07QV6ZYVJ?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.5 | 2653 | 95 |  |
+| 4 | [GALAX PRO 2.4A](https://www.amazon.com/dp/B07QV6ZYVJ?tag=toolboxtop10-20&linkCode=ll1) | $61.99 | 4.5 | 2653 | 95 |  |
 | 5 | [AVID POWER 3.5A](https://www.amazon.com/dp/B07CTDRR4K?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.4 | 4036 | 94 |  |
 | 6 | [ENERTWIST 4.2A](https://www.amazon.com/dp/B082N3411N?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.4 | 2032 | 94 |  |
 | 7 | [Dremel MM35](https://www.amazon.com/dp/B0CZV35YGZ?tag=toolboxtop10-20&linkCode=ll1) | $75.97 | 4.6 | 118 | 93 |  |
-| 8 | [DEWALT DWE315SK](https://www.amazon.com/dp/B09DJ9HN82?tag=toolboxtop10-20&linkCode=ll1) | $158.96 | 4.7 | 89 | 92 |  |
+| 8 | [DEWALT DWE315SK](https://www.amazon.com/dp/B09DJ9HN82?tag=toolboxtop10-20&linkCode=ll1) | $155.85 | 4.7 | 89 | 92 |  |
 | 9 | [WEN 3.5A](https://www.amazon.com/dp/B0BVSKCNLC?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.4 | 368 | 91 | Best Budget |
-| 10 | [Hammerhead 2.2A](https://www.amazon.com/dp/B085WFDHHS?tag=toolboxtop10-20&linkCode=ll1) | $36.94 | 4.5 | 2479 | 89 |  |
+| 10 | [Hammerhead 2.2A](https://www.amazon.com/dp/B085WFDHHS?tag=toolboxtop10-20&linkCode=ll1) | $39.40 | 4.5 | 2479 | 89 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/corded-oscillating-tools.html#B092RL71YT
 
 GALAX PRO 2.4-Amp Corded Oscillating Tool (28 accessories)
 
-Price $59.99, 4.5 stars from 2653 Amazon reviews, score 95. 100+/mo.
+Price $61.99, 4.5 stars from 2653 Amazon reviews, score 95. 100+/mo.
 
 A big-value kit — a corded tool with 28 accessories and 2,600 reviews at 4.5 stars. The 2.4-amp motor is modest, but you get everything to start cutting for under $60.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/corded-oscillating-tools.html#B0CZV35YGZ
 
 DEWALT DWE315SK 3-Amp Oscillating Multi-Tool Kit
 
-Price $158.96, 4.7 stars from 89 Amazon reviews, score 92. 100+/mo.
+Price $155.85, 4.7 stars from 89 Amazon reviews, score 92. 100+/mo.
 
 The more affordable DEWALT corded kit. Same 3-amp DWE315 tool and tool-free blade change with a smaller accessory set and bag — real DEWALT for under $100.
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/corded-oscillating-tools.html#B0BVSKCNLC
 
 Hammerhead 2.2-Amp Oscillating Multi-Tool
 
-Price $36.94, 4.5 stars from 2479 Amazon reviews, score 89. 1K+/mo.
+Price $39.40, 4.5 stars from 2479 Amazon reviews, score 89. 1K+/mo.
 
 A simple 2.2-amp corded tool with variable speed and 2,400 reviews at 4.5 stars. Fine for trim, drywall, and light remodeling, and at about $34 it costs less than the stronger 3.5-amp WEN.
 

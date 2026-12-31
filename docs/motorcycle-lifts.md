@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/motorcycle-lifts.csv
 
 ## Quick answer
 
-Our top pick is the Black Widow Hydraulic Lift Jack at $199.99, rated 4.5 stars from 265 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Black Widow Hydraulic Lift Jack at $199.99, rated 4.5 stars from 265 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Black Widow Hydraulic Lift Jack](https://www.amazon.com/dp/B00NJ3GFPE?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (265 reviews). A hydraulic jack that lifts a little higher than the imports (16 inches), with lock stops at 9.25, 12.5, and 15 inches and a 1-year warranty.
 - Best Budget: [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1), $59.90, 4.7 stars (1,474 reviews). The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.
@@ -31,7 +31,7 @@ A motorcycle lift gets both wheels off the ground for tire, chain, and suspensio
 | 6 | [VEVOR 350 lb Dirt Bike Lift](https://www.amazon.com/dp/B0CQ2DMK86?tag=toolboxtop10-20&linkCode=ll1) | $152.90 | 4.0 | 418 | 87 |  |
 | 7 | [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1) | $59.90 | 4.7 | 1474 | 77 | Best Budget |
 | 8 | [Orion Motor Tech 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0B3X85X4Q?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 4773 | 76 |  |
-| 9 | [VIVOHOME 1,100 lb Scissor Jack](https://www.amazon.com/dp/B06X9CYNJF?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.6 | 2682 | 76 |  |
+| 9 | [VIVOHOME 1,100 lb Scissor Jack](https://www.amazon.com/dp/B06X9CYNJF?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 2682 | 76 |  |
 | 10 | [VEVOR JL-M01101](https://www.amazon.com/dp/B0F4WYQ62Q?tag=toolboxtop10-20&linkCode=ll1) | $71.90 | 4.6 | 219 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -249,7 +249,7 @@ Review: https://toolboxtop10.com/motorcycle-lifts.html#B0B3X85X4Q
 
 VIVOHOME 1,100 lb Motorcycle Lift Scissor Jack, Wide Deck Hoist Stand
 
-Price $79.99, 4.6 stars from 2682 Amazon reviews, score 76. 700+/mo.
+Price $69.99, 4.6 stars from 2682 Amazon reviews, score 76. 700+/mo.
 
 A 4.6-star wide-deck scissor jack for about $80, with adjustable feet for uneven floors and a textured rubber pad.
 
@@ -338,6 +338,7 @@ For nearly every motorcycle, yes. Big touring bikes run around 900 lb wet. The 1
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the VIVOHOME 1,100 lb Scissor Jack dropped from $79.99 to $69.99.
 - 2026-12-30: Prices re-checked on 10 of 11 listings. Biggest price moves: the VIVOHOME 1,100 lb Scissor Jack rose from $69.99 to $79.99.
 - 2026-12-28: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the VEVOR 1,500 lb Hydraulic Jack rose from $101.90 to $118.06.
 - 2026-12-25: Prices re-checked on 10 of 11 listings. Biggest price moves: the Orion Motor Tech 1,100 lb Scissor Jack dropped from $79.99 to $69.99.

@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-drills.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCD777D1 at $89, rated 4.8 stars from 2,670 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the DEWALT DCD777D1 at $99, rated 4.8 stars from 2,670 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [DEWALT DCD777D1](https://www.amazon.com/dp/B0C3TGRLLM?tag=toolboxtop10-20&linkCode=ll1), $89.00, 4.8 stars (2,670 reviews). The upgrade pick. Brushless motor, LED, and a bigger 2.0Ah battery on the same DEWALT platform — worth it if you want longer runtime and tool life.
+- Best Overall: [DEWALT DCD777D1](https://www.amazon.com/dp/B0C3TGRLLM?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.8 stars (2,670 reviews). The upgrade pick. Brushless motor, LED, and a bigger 2.0Ah battery on the same DEWALT platform — worth it if you want longer runtime and tool life.
 - Best Budget: [PULITUO 20V](https://www.amazon.com/dp/B0DFXLWYQ9?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.5 stars (2,095 reviews). Two batteries in the box for under $40, plus two speeds and an LED. Basic build, but a lot of kit for the money.
 - Skip: JH Steady 21V Kit. The lowest-ranked drill we found — and the listing itself is the reason. Skip it.
 
@@ -22,7 +22,7 @@ We pulled the best-selling cordless drills on Amazon, then scored each one on a 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCD777D1](https://www.amazon.com/dp/B0C3TGRLLM?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.8 | 2670 | 95 | Best Overall |
+| 1 | [DEWALT DCD777D1](https://www.amazon.com/dp/B0C3TGRLLM?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 2670 | 95 | Best Overall |
 | 2 | [DEWALT DCD771C2](https://www.amazon.com/dp/B00ET5VMTU?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.8 | 50269 | 88 |  |
 | 3 | [PULITUO 20V](https://www.amazon.com/dp/B0DFXLWYQ9?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 2095 | 88 | Best Budget |
 | 4 | [CRAFTSMAN CMCD700C1](https://www.amazon.com/dp/B07KKGXFF5?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.7 | 6130 | 87 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT DCD777D1 20V MAX Brushless Drill/Driver
 
-Price $89.00, 4.8 stars from 2670 Amazon reviews, score 95. 10K+/mo.
+Price $99.00, 4.8 stars from 2670 Amazon reviews, score 95. 10K+/mo.
 
 The upgrade pick. Brushless motor, LED, and a bigger 2.0Ah battery on the same DEWALT platform — worth it if you want longer runtime and tool life.
 
@@ -54,7 +54,7 @@ Pros:
 Cons:
 
 - One battery in the box, where the DCD771 ships with two
-- The price moves ($99 at every check from early November to Dec 13, $89 now), so check it before you buy
+- The price moves ($99 at every check from early November to Dec 13, then $89, back to $99 now), so check it before you buy
 - Only ~2,400 reviews vs the DCD771's 49K
 - Heavier than a compact 12V drill
 
@@ -351,6 +351,7 @@ The chuck holds the bit. A 3/8 in chuck fits most home bits; a 1/2 in chuck acce
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCD777D1 rose from $89 to $99.
 - 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCD771C2 rose from $99 to $129.
 - 2026-12-29: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the AVID POWER ACD305 dropped from $46.99 to $37.39.

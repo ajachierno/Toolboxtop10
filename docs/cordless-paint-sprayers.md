@@ -26,7 +26,7 @@ We pulled the top cordless paint sprayers from a live Amazon search and ranked 1
 | 2 | [TILSWALL Shark 700](https://www.amazon.com/dp/B0HK3M3YTY?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.0 | 130 | 80 |  |
 | 3 | [DTEZTECH DW SG05-1](https://www.amazon.com/dp/B0G6JRY18D?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 3.9 | 830 | 79 | Best Budget |
 | 4 | [TILSWALL Dreamer400 DC](https://www.amazon.com/dp/B0HFJR1FR7?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.1 | 953 | 77 |  |
-| 5 | [LIVIVISTA PTJ-1](https://www.amazon.com/dp/B0G23TB9HN?tag=toolboxtop10-20&linkCode=ll1) | $56.26 | 4.1 | 134 | 77 |  |
+| 5 | [LIVIVISTA PTJ-1](https://www.amazon.com/dp/B0G23TB9HN?tag=toolboxtop10-20&linkCode=ll1) | $69.89 | 4.1 | 134 | 77 |  |
 | 6 | [onefinsh JH-17Z](https://www.amazon.com/dp/B0DPSP66H9?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.1 | 363 | 76 |  |
 | 7 | [TAIRDA YX-SG05](https://www.amazon.com/dp/B0CFQS24ZJ?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.0 | 619 | 75 |  |
 | 8 | [Titan 2441251](https://www.amazon.com/dp/B0D7DF6J1Y?tag=toolboxtop10-20&linkCode=ll1) | $599.23 | 3.8 | 86 | 75 |  |
@@ -150,7 +150,7 @@ Review: https://toolboxtop10.com/cordless-paint-sprayers.html#B0HFJR1FR7
 
 LIVIVISTA Cordless Paint Sprayer Compatible with DEWALT 20V MAX Battery (No Battery)
 
-Price $56.26, 4.1 stars from 134 Amazon reviews, score 77. 400+/mo.
+Price $69.89, 4.1 stars from 134 Amazon reviews, score 77. 400+/mo.
 
 The best seller in this search at 500+ a month. It has the biggest cup of the handhelds, six brass nozzles, an adjustable pickup tube, an LED light, and a blower attachment for dusting the surface first.
 
@@ -356,6 +356,7 @@ Strain the paint, thin it to the right viscosity, and clean the sprayer right af
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 4 of 11 listings. Biggest price moves: the LIVIVISTA PTJ-1 rose from $56.26 to $69.89.
 - 2026-12-27: Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes.
 - 2026-12-21: Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes.
 - 2026-12-21: Prices re-checked on 4 of 11 listings. Biggest price moves: the NANWEI WMD73 rose from $64.99 to $74.99.

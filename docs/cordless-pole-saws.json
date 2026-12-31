@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 6,076 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 6,076 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0D91VSS5P",
-    "name": "SEESII P6 Plus",
-    "price": 89.99,
-    "rating": 4.4,
-    "reviews_count": 6130,
-    "reason": "A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.",
-    "amazon_url": "https://www.amazon.com/dp/B0D91VSS5P?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0HC1KPJPF",
+    "name": "SEESII P6 Ace",
+    "price": 99.99,
+    "rating": 4.5,
+    "reviews_count": 18250,
+    "reason": "SEESII's brushless 2-in-1: a 6-inch mini chainsaw on a pole that extends from 4.6 to 9 feet, with two 4000mAh batteries and a charger in the box.",
+    "amazon_url": "https://www.amazon.com/dp/B0HC1KPJPF?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B0FH4MDXK1",
-  "best_budget": "B0D91VSS5P",
+  "best_budget": "B0HC1KPJPF",
   "money_no_object": "B0BRXJKRLP"
  },
  "products": [
@@ -124,12 +124,12 @@
    "name": "SEESII 2-in-1 Cordless Pole Saw and 6-Inch Mini Chainsaw, 10 ft Reach, 2 Batteries (P6 Plus)",
    "brand": "SEESII",
    "model": "P6 Plus",
-   "price": 89.99,
+   "price": 109.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 6130,
    "score": 89,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Budget buyers pruning branches within 10 feet of the ground.",
    "bought_last_month": "2K+/mo",
    "verdict": "A budget 2-in-1 that works as a handheld mini chainsaw or a pole saw reaching about 10 feet, with automatic oiling, an adjustable cutting head and two 2.0Ah batteries.",
@@ -170,7 +170,7 @@
    "rating": 4.5,
    "reviews_count": 18250,
    "score": 86,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Homeowners who want a pole saw and a handheld mini chainsaw in one kit for about $100.",
    "bought_last_month": "2K+/mo",
    "verdict": "SEESII's brushless 2-in-1: a 6-inch mini chainsaw on a pole that extends from 4.6 to 9 feet, with two 4000mAh batteries and a charger in the box.",
@@ -524,6 +524,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-31",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SEESII P6 Plus rose from $89.99 to $109.99."
+  },
   {
    "date": "2026-12-29",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

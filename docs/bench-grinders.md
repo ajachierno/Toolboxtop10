@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bench-grinders.csv
 
 ## Quick answer
 
-Our top pick is the BUCKTOOL TDS-200C4HL at $196.46, rated 4.7 stars from 334 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the BUCKTOOL TDS-200C4HL at $196.46, rated 4.7 stars from 334 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [BUCKTOOL TDS-200C4HL](https://www.amazon.com/dp/B086JYS1Y3?tag=toolboxtop10-20&linkCode=ll1), $196.46, 4.7 stars (334 reviews). A low-speed 8-inch grinder built for woodturners: a 1-1/2-inch-wide wheel that also fits CBN wheels, a 3/4 HP motor, LED light, magnifying eye shield and cast iron base.
 - Best Budget: [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1), $63.99, 4.6 stars (220 reviews). A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.
@@ -30,7 +30,7 @@ A bench grinder spins two abrasive wheels for sharpening mower blades, chisels a
 | 5 | [DEWALT DW758](https://www.amazon.com/dp/B0000224J4?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 2674 | 83 |  |
 | 6 | [JET JBG-8W](https://www.amazon.com/dp/B07FP5WKK7?tag=toolboxtop10-20&linkCode=ll1) | $469.99 | 4.6 | 167 | 82 | Money No Object |
 | 7 | [JET JBG-6W](https://www.amazon.com/dp/B07FP5WNG1?tag=toolboxtop10-20&linkCode=ll1) | $299.99 | 4.3 | 111 | 77 |  |
-| 8 | [Woodskil TDS-150CL-A](https://www.amazon.com/dp/B09YQZ4WHR?tag=toolboxtop10-20&linkCode=ll1) | $89.54 | 4.6 | 227 | 76 |  |
+| 8 | [Woodskil TDS-150CL-A](https://www.amazon.com/dp/B09YQZ4WHR?tag=toolboxtop10-20&linkCode=ll1) | $99.49 | 4.6 | 227 | 76 |  |
 | 9 | [WEN BG4260](https://www.amazon.com/dp/B08ZVTFSHK?tag=toolboxtop10-20&linkCode=ll1) | $56.06 | 4.4 | 746 | 75 |  |
 | 10 | [BUCKTOOL TDS-200DS](https://www.amazon.com/dp/B07T3L1T8S?tag=toolboxtop10-20&linkCode=ll1) | $347.65 | 3.8 | 12 | 65 |  |
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/bench-grinders.html#B07FP5WNG1
 
 Woodskil 6" 1/2HP High Speed Bench Grinder, CSA Listed (TDS-150CL-A)
 
-Price $89.54, 4.6 stars from 227 Amazon reviews, score 76. 50+/mo.
+Price $99.49, 4.6 stars from 227 Amazon reviews, score 76. 50+/mo.
 
 A 6-inch grinder with a bigger 1/2 HP, 2.8A motor than the 2.1A WENs, a pre-drilled steel base and CSA certification.
 
@@ -336,6 +336,7 @@ Yes, on most models, as long as the wheel's arbor size and maximum rpm match the
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 8 of 11 listings. Biggest price moves: the Woodskil TDS-150CL-A rose from $89.54 to $99.49.
 - 2026-12-29: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the BUCKTOOL TLG-150S rose from $94.29 to $186.63; the BUCKTOOL TDS-200DS rose from $181.99 to $347.65.
 - 2026-12-23: All 10 picks kept: each is still among Amazon's best-selling bench grinders and in stock. The VEVOR MD150 is sold by Amazon again. Prices, ratings and review counts re-checked.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the JET JBG-8W rose from $399.48 to $469.99.

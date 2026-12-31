@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-brad-nailers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCN680D1 at $419.98, rated 4.7 stars from 3,456 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the DEWALT DCN680D1 at $419.98, rated 4.7 stars from 3,456 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [DEWALT DCN680D1](https://www.amazon.com/dp/B06XF8KV58?tag=toolboxtop10-20&linkCode=ll1), $419.98, 4.7 stars (3,456 reviews). The DCN680 with a battery and charger. Same 4.8-star tool as the bare version, for buyers starting on DEWALT 20V.
 - Best Budget: [WEN 20512](https://www.amazon.com/dp/B0CH3R5G59?tag=toolboxtop10-20&linkCode=ll1), $108.00, 4.2 stars (761 reviews). The cheapest real kit on the list: battery, charger, and 400 brads for $108. Fine for occasional trim work.
@@ -25,11 +25,11 @@ These are the best-selling cordless 18-gauge brad nailers on Amazon right now, s
 | 1 | [DEWALT DCN680D1](https://www.amazon.com/dp/B06XF8KV58?tag=toolboxtop10-20&linkCode=ll1) | $419.98 | 4.7 | 3456 | 97 | Best Overall |
 | 2 | [CRAFTSMAN CMCN618C1](https://www.amazon.com/dp/B07KHBZ2BP?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.6 | 3168 | 92 |  |
 | 3 | [Metabo HPT NT1850DFT](https://www.amazon.com/dp/B0BRTC5VN7?tag=toolboxtop10-20&linkCode=ll1) | $279.80 | 4.4 | 266 | 91 |  |
-| 4 | [DEWALT DCN680B](https://www.amazon.com/dp/B06XF6MZJ5?tag=toolboxtop10-20&linkCode=ll1) | $295.99 | 4.7 | 3796 | 90 |  |
-| 5 | [SKIL NA1800B-10](https://www.amazon.com/dp/B0CRYYLPZC?tag=toolboxtop10-20&linkCode=ll1) | $138.99 | 4.6 | 247 | 89 |  |
+| 4 | [DEWALT DCN680B](https://www.amazon.com/dp/B06XF6MZJ5?tag=toolboxtop10-20&linkCode=ll1) | $296.89 | 4.7 | 3796 | 90 |  |
+| 5 | [SKIL NA1800B-10](https://www.amazon.com/dp/B0CRYYLPZC?tag=toolboxtop10-20&linkCode=ll1) | $159.00 | 4.6 | 247 | 89 |  |
 | 6 | [Milwaukee 2746-20](https://www.amazon.com/dp/B07VYJQ1KP?tag=toolboxtop10-20&linkCode=ll1) | $279.00 | 4.6 | 834 | 86 |  |
 | 7 | [WORX WX842L](https://www.amazon.com/dp/B0C9FV7SJ9?tag=toolboxtop10-20&linkCode=ll1) | $169.79 | 4.6 | 789 | 86 |  |
-| 8 | [Metabo HPT NT1850DG](https://www.amazon.com/dp/B0D19V5RTY?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.7 | 1063 | 84 |  |
+| 8 | [Metabo HPT NT1850DG](https://www.amazon.com/dp/B0D19V5RTY?tag=toolboxtop10-20&linkCode=ll1) | $163.00 | 4.7 | 1063 | 84 |  |
 | 9 | [SKIL NA1810D-11](https://www.amazon.com/dp/B0HN6TV4KS?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.8 | 19 | 81 |  |
 | 10 | [WEN 20512](https://www.amazon.com/dp/B0CH3R5G59?tag=toolboxtop10-20&linkCode=ll1) | $108.00 | 4.2 | 761 | 79 | Best Budget |
 
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/cordless-brad-nailers.html#B0BRTC5VN7
 
 DEWALT DCN680B 20V MAX* XR 18 GA Cordless Brad Nailer (Tool Only)
 
-Price $295.99, 4.7 stars from 3796 Amazon reviews, score 90. 1K+/mo.
+Price $296.89, 4.7 stars from 3796 Amazon reviews, score 90. 1K+/mo.
 
 The best-selling cordless brad nailer on Amazon, with 1K+ sold last month. Buy the bare tool if you already have DEWALT 20V batteries.
 
@@ -149,7 +149,7 @@ Review: https://toolboxtop10.com/cordless-brad-nailers.html#B06XF6MZJ5
 
 SKIL PWR CORE 20 Brushless 20V 18Ga Brad Nailer Kit with 2.0Ah USB-C Battery and Charger (NA1800B-10)
 
-Price $138.99, 4.6 stars from 247 Amazon reviews, score 89. 300+/mo.
+Price $159.00, 4.6 stars from 247 Amazon reviews, score 89. 300+/mo.
 
 A brushless kit at a mid-range price. The battery charges over USB-C, and SKIL claims up to 1,000 nails per charge.
 
@@ -231,7 +231,7 @@ Review: https://toolboxtop10.com/cordless-brad-nailers.html#B0C9FV7SJ9
 
 Metabo HPT 18 Gauge Cordless Brad Nailer, 18V Kit (NT1850DG)
 
-Price $169.00, 4.7 stars from 1063 Amazon reviews, score 84. 800+/mo.
+Price $163.00, 4.7 stars from 1063 Amazon reviews, score 84. 800+/mo.
 
 A $159 kit from a nailer specialist, rated 4.7 stars. The value pick if you want a name brand without paying DEWALT prices.
 
@@ -248,7 +248,7 @@ Cons:
 
 - Listing doesn't claim a brushless motor
 - No selectable firing mode listed
-- The price moves: $239, $169, $119, $99, $151.90, $147.55, $151.35, $141.14, $147.41, $139.90, $143.72, $141.28, $146.38, $148.99, $155.63 and $159 at earlier checks, $169 now
+- The price moves: $239, $169, $119, $99, $151.90, $147.55, $151.35, $141.14, $147.41, $139.90, $143.72, $141.28, $146.38, $148.99, $155.63, $159 and $169 at earlier checks, $163 now
 
 Specs: voltage: 18V (MultiVolt); nails: 5/8 to 2 in; battery: 2.0Ah battery + charger; mechanism: Mechanical spring
 
@@ -352,6 +352,7 @@ They fire short brads, usually 9/16 to 5/8 in, which is fine for picture frames 
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the MyCampix 1.18 in brad nailer rose from $55.99 to $69.99; the SKIL NA1800B-10 rose from $138.99 to $159.
 - 2026-12-30: Replaced the RYOBI P322, which has dropped out of the best-sellers, with the SKIL NA1810D-11 kit ($129). The VEVOR J-120 avoid pick is now sold only used, so the MyCampix 1.18 in nailer takes its place. The Metabo HPT NT1850DG rose from $159 to $169.
 - 2026-12-26: Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%.
 - 2026-12-21: Prices re-checked on 10 of 11 listings. Biggest price moves: the RYOBI P322 dropped from $184.99 to $162.

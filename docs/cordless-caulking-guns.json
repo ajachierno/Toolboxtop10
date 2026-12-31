@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the Uaoaii CZ100 at $63.99, rated 4.4 stars from 571 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Uaoaii CZ100 at $79.98, rated 4.4 stars from 571 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0C4GH9Y2P",
     "name": "Uaoaii CZ100",
-    "price": 63.99,
+    "price": 79.98,
     "rating": 4.4,
     "reviews_count": 571,
     "reason": "A kit with two batteries, four speeds, anti-drip and an LED aimed at the nozzle, at one of the lowest prices for a battery kit here.",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0H2V4ZNTH",
-    "name": "SPRHUIIG Q0V-CX51-20",
-    "price": 62.99,
-    "rating": 4.3,
-    "reviews_count": 62,
-    "reason": "A complete kit with two 2.0Ah batteries and a charger, four speeds, a motor that reverses to stop drips when you let go, and a 450-lumen light. The batteries don't fit any tool platform.",
-    "amazon_url": "https://www.amazon.com/dp/B0H2V4ZNTH?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0FJRJKFDK",
+    "name": "SEESII CG100",
+    "price": 69.99,
+    "rating": 4.4,
+    "reviews_count": 294,
+    "reason": "The best seller here: a complete kit with two batteries, four speeds, a no-drip plunger and a claimed 300 kg of push force, for well under the brand-name bare tools.",
+    "amazon_url": "https://www.amazon.com/dp/B0FJRJKFDK?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B0C4GH9Y2P",
-  "best_budget": "B0H2V4ZNTH",
+  "best_budget": "B0FJRJKFDK",
   "money_no_object": "B008XLM7QI"
  },
  "products": [
@@ -84,7 +84,7 @@
    "name": "Electric Caulking Gun, Cordless Caulk Gun with 2 x 2.0Ah Batteries",
    "brand": "Uaoaii",
    "model": "CZ100",
-   "price": 63.99,
+   "price": 79.98,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 571,
@@ -129,7 +129,7 @@
    "rating": 4.4,
    "reviews_count": 294,
    "score": 91,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Homeowners who don't own tool batteries and want a powered caulk gun ready to go.",
    "bought_last_month": "500+/mo",
    "verdict": "The best seller here: a complete kit with two batteries, four speeds, a no-drip plunger and a claimed 300 kg of push force, for well under the brand-name bare tools.",
@@ -169,7 +169,7 @@
    "rating": 4.3,
    "reviews_count": 62,
    "score": 91,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Someone with no tool batteries who wants a full kit for about $60.",
    "bought_last_month": "100+/mo",
    "verdict": "A complete kit with two 2.0Ah batteries and a charger, four speeds, a motor that reverses to stop drips when you let go, and a 450-lumen light. The batteries don't fit any tool platform.",
@@ -527,6 +527,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-31",
+   "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Uaoaii CZ100 rose from $63.99 to $79.98."
+  },
   {
    "date": "2026-12-27",
    "note": "Full audit. Removed the DEWALT DCE560B and Milwaukee 2441-20 (both currently unavailable on Amazon) and the SEESII CG120 (unavailable). Added the winmitool and Siloon guns for DEWALT 20V packs ($49.99 and $89.99) and the SPRHUIIG two-battery kit ($59.99). The Milwaukee 2641-20 is now the Money No Object pick."

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/oil-drain-pans.csv
 
 ## Quick answer
 
-Our top pick is the MaxWorks 50965 at $27.99, rated 4.3 stars from 407 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the MaxWorks 50965 at $27.99, rated 4.3 stars from 407 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [MaxWorks 50965](https://www.amazon.com/dp/B0D1QMFRMP?tag=toolboxtop10-20&linkCode=ll1), $27.99, 4.3 stars (407 reviews). A low 12 cm container that fits under ATVs, mowers and low cars, with sealed wing plugs for carrying oil away.
 - Best Budget: [Funnel King 32950](https://www.amazon.com/dp/B007RXBU52?tag=toolboxtop10-20&linkCode=ll1), $9.80, 4.4 stars (865 reviews). A small 4.5-inch-tall pan that slides under mowers, snowblowers and cars, made in the USA for about $10.
@@ -24,15 +24,15 @@ A good drain pan catches every drop of an oil change and gets it to the recyclin
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [MaxWorks 50965](https://www.amazon.com/dp/B0D1QMFRMP?tag=toolboxtop10-20&linkCode=ll1) | $27.99 | 4.3 | 407 | 85 | Best Overall |
-| 2 | [CHAPIN 78005](https://www.amazon.com/dp/B09N9R6BT1?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.2 | 2202 | 83 |  |
+| 2 | [CHAPIN 78005](https://www.amazon.com/dp/B09N9R6BT1?tag=toolboxtop10-20&linkCode=ll1) | $35.07 | 4.2 | 2202 | 83 |  |
 | 3 | [Performance Tool W4071](https://www.amazon.com/dp/B075Z6H3XC?tag=toolboxtop10-20&linkCode=ll1) | $22.30 | 4.7 | 674 | 82 |  |
-| 4 | [Performance Tool W4078](https://www.amazon.com/dp/B0D7N4P3T1?tag=toolboxtop10-20&linkCode=ll1) | $47.20 | 3.9 | 257 | 81 |  |
+| 4 | [Performance Tool W4078](https://www.amazon.com/dp/B0D7N4P3T1?tag=toolboxtop10-20&linkCode=ll1) | $44.16 | 3.9 | 257 | 81 |  |
 | 5 | [Performance Tool W4072](https://www.amazon.com/dp/B0793HN57H?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.8 | 145 | 81 | Money No Object |
 | 6 | [Funnel King 32950](https://www.amazon.com/dp/B007RXBU52?tag=toolboxtop10-20&linkCode=ll1) | $9.80 | 4.4 | 865 | 80 | Best Budget |
 | 7 | [Performance Tool W4076](https://www.amazon.com/dp/B0D7N12S29?tag=toolboxtop10-20&linkCode=ll1) | $23.75 | 4.2 | 581 | 79 |  |
 | 8 | [Capri Tools CP21023](https://www.amazon.com/dp/B00JJ63QF2?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.8 | 2619 | 78 |  |
-| 9 | [Scepter AM07029](https://www.amazon.com/dp/B0D54RZCQ9?tag=toolboxtop10-20&linkCode=ll1) | $26.29 | 3.7 | 1337 | 78 |  |
-| 10 | [NEIKO 20762A](https://www.amazon.com/dp/B00JJ63MDS?tag=toolboxtop10-20&linkCode=ll1) | $24.37 | 4.7 | 4431 | 77 |  |
+| 9 | [Scepter AM07029](https://www.amazon.com/dp/B0D54RZCQ9?tag=toolboxtop10-20&linkCode=ll1) | $27.36 | 3.7 | 1337 | 78 |  |
+| 10 | [NEIKO 20762A](https://www.amazon.com/dp/B00JJ63MDS?tag=toolboxtop10-20&linkCode=ll1) | $23.75 | 4.7 | 4431 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -64,7 +64,7 @@ Review: https://toolboxtop10.com/oil-drain-pans.html#B0D1QMFRMP
 
 CHAPIN 78005 12-Quart Low-Profile Oil Drain Pan
 
-Price $29.99, 4.2 stars from 2202 Amazon reviews, score 83. 500+/mo.
+Price $35.07, 4.2 stars from 2202 Amazon reviews, score 83. 500+/mo.
 
 A 12-quart pan under 5 inches tall, so it holds a full oil change and still slides under ATVs and lawn tractors.
 
@@ -114,7 +114,7 @@ Review: https://toolboxtop10.com/oil-drain-pans.html#B075Z6H3XC
 
 Performance Tool W4078 24-Quart Oil Drain Container
 
-Price $47.20, 3.9 stars from 257 Amazon reviews, score 81. 900+/mo.
+Price $44.16, 3.9 stars from 257 Amazon reviews, score 81. 900+/mo.
 
 A 24-quart container that catches oil and then seals with gasketed caps, so you can store several changes and haul them to recycling.
 
@@ -241,7 +241,7 @@ Review: https://toolboxtop10.com/oil-drain-pans.html#B00JJ63QF2
 
 Scepter 7.3 Qt Oil Drain Pan with Lid, Filter Drain Screen and Pour Spout (AM07029)
 
-Price $26.29, 3.7 stars from 1337 Amazon reviews, score 78. 600+/mo.
+Price $27.36, 3.7 stars from 1337 Amazon reviews, score 78. 600+/mo.
 
 A 7.3-quart pan with a screw-on lid, a removable screen that catches the drain plug and holds a filter while it drains, and a gasketed spout cap tethered to the pan.
 
@@ -267,7 +267,7 @@ Review: https://toolboxtop10.com/oil-drain-pans.html#B0D54RZCQ9
 
 NEIKO 20762A Oil Drain Pan, 2 Gallon, Anti-Splash
 
-Price $24.37, 4.7 stars from 4431 Amazon reviews, score 77. 4K+/mo.
+Price $23.75, 4.7 stars from 4431 Amazon reviews, score 77. 4K+/mo.
 
 The best-selling and most-reviewed drain pan here: a 2-gallon open pan with a curled anti-splash lip, handles on both sides and a spout, rated 4.7 stars.
 
@@ -328,6 +328,7 @@ Most auto parts stores and many recycling centers take used oil and filters for 
 
 ## What changed
 
+- 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the CHAPIN 78005 rose from $29.99 to $35.07.
 - 2026-12-29: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-23: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the Performance Tool W4078 rose from $40.81 to $46.93.
