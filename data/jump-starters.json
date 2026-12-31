@@ -3,9 +3,10 @@
   "title": "The 10 Best Jump Starters",
   "subtitle": "Portable lithium and lead-acid jump starters that start a dead battery without a second car, ranked from live Amazon data.",
   "intro": "A jump starter is a battery pack with clamps that starts your car on its own, no second vehicle needed. We ranked 10 best-sellers on rating, review volume and features (weather sealing, a boost or override mode for fully dead batteries, a 2-year warranty, a USB power bank and a status display). One warning: 'peak amps' isn't a standardized rating, so a cheap pack claiming 4000A isn't necessarily stronger than a NOCO rated 1000A. The engine size each maker lists is a better guide. They run from about $35 for Sharmeal's GL987 to $300 for NOCO's GB150.",
-  "data_captured": "2026-12-24",
+  "data_captured": "2026-12-31",
   "audited": "2026-12-24",
   "changelog": [
+    {"date": "2026-12-31", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-29", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the WOLFBOX MegaVolt24 rose from $107.99 to $119.99."},
     {"date": "2026-12-28", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GOOLOO A3 (JS-506) dropped from $89.99 to $74.99."},
     {"date": "2026-12-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GOOLOO A3 (JS-506) rose from $69.99 to $89.99; the AstroAI S8 dropped from $49.48 to $42.18."},
@@ -105,10 +106,10 @@
       "model": "GB40",
       "image": "https://m.media-amazon.com/images/I/71hJgp07X1L._AC_SL1500_.jpg",
       "price_checked": "2026-12-31",
-      "price": 98.00,
+      "price": 99.95,
       "rating": 4.6,
-      "reviews_count": 131976,
-      "bought": "100K+/mo",
+      "reviews_count": 132492,
+      "bought": "60K+/mo",
       "specs": {
         "peak": "1000 A",
         "engines": "6.0L gas / 3.0L diesel",
@@ -127,7 +128,7 @@
       "best_for": "Most cars and small SUVs: the glovebox standard.",
       "skip_if": "You have a V8 or a diesel over 3.0L; step up to the GB70.",
       "pros": [
-        "131,976 reviews; 9,000+ sold last month",
+        "132,492 reviews; 9,000+ sold last month",
         "Spark-proof, reverse-polarity protected; IP65",
         "2.4 lbs with power bank and light"
       ],
@@ -145,8 +146,8 @@
       "price_checked": "2026-12-31",
       "price": 184.99,
       "rating": 4.7,
-      "reviews_count": 31568,
-      "bought": "40K+/mo",
+      "reviews_count": 31690,
+      "bought": "10K+/mo",
       "specs": {
         "peak": "2000 A",
         "engines": "8.0L gas / 6.0L diesel",
@@ -183,7 +184,7 @@
       "price_checked": "2026-12-31",
       "price": 59.99,
       "rating": 4.6,
-      "reviews_count": 6975,
+      "reviews_count": 7040,
       "bought": "10K+/mo",
       "specs": {
         "peak": "4000 A (claimed)",
@@ -221,8 +222,8 @@
       "price_checked": "2026-12-31",
       "price": 42.18,
       "rating": 4.4,
-      "reviews_count": 11592,
-      "bought": "10K+/mo",
+      "reviews_count": 11702,
+      "bought": "7K+/mo",
       "specs": {
         "peak": "1500 A",
         "engines": "6.0L gas / 3.0L diesel",
@@ -259,8 +260,8 @@
       "price_checked": "2026-12-31",
       "price": 74.99,
       "rating": 4.4,
-      "reviews_count": 5841,
-      "bought": "40K+/mo",
+      "reviews_count": 6016,
+      "bought": "30K+/mo",
       "specs": {
         "peak": "3000 A (claimed)",
         "engines": "9.0L gas / 6.5L diesel",
@@ -297,8 +298,8 @@
       "price_checked": "2026-12-31",
       "price": 119.99,
       "rating": 4.6,
-      "reviews_count": 6531,
-      "bought": "9K+/mo",
+      "reviews_count": 6599,
+      "bought": "6K+/mo",
       "specs": {
         "peak": "4000 A (claimed)",
         "engines": "10L gas / 10L diesel",
@@ -335,8 +336,8 @@
       "price_checked": "2026-12-31",
       "price": 149.95,
       "rating": 4.6,
-      "reviews_count": 17231,
-      "bought": "6K+/mo",
+      "reviews_count": 17287,
+      "bought": "5K+/mo",
       "specs": {
         "peak": "1500 A",
         "engines": "7.0L gas / 4.5L diesel",
@@ -373,7 +374,7 @@
       "price_checked": "2026-12-31",
       "price": 122.66,
       "rating": 4.6,
-      "reviews_count": 20090,
+      "reviews_count": 20124,
       "bought": "6K+/mo",
       "specs": {
         "peak": "1700 A",
@@ -395,7 +396,7 @@
       "pros": [
         "22 Ah AGM battery",
         "46-in #2 AWG cables",
-        "20,090 reviews at 4.6 stars"
+        "20,124 reviews at 4.6 stars"
       ],
       "cons": [
         "18 lbs",
@@ -412,8 +413,8 @@
       "price_checked": "2026-12-31",
       "price": 299.95,
       "rating": 4.6,
-      "reviews_count": 13236,
-      "bought": "8K+/mo",
+      "reviews_count": 13281,
+      "bought": "4K+/mo",
       "specs": {
         "peak": "3000 A",
         "engines": "9.0L gas / 7.0L diesel",
@@ -441,7 +442,7 @@
         "7.5 lbs"
       ]
     },
-    {"asin": "B0GSZ7PHCZ", "name": "Sharmeal 7000A Portable Car Jump Starter, 12V Jump Box with Forced Start, LED Light and USB Power Bank (GL987)", "brand": "Sharmeal", "model": "GL987", "image": "https://m.media-amazon.com/images/I/710hag023EL._AC_SL1500_.jpg", "price_checked": "2026-12-31", "price": 34.97, "rating": 4.4, "reviews_count": 2421, "bought": "6K+/mo", "specs": {"peak": "7000 A (claimed)", "engines": "All gas / 12.0L diesel (claimed)", "battery": "Lithium, 8,000 mAh", "weight": "1 to 1.7 lb (listing gives both)", "warranty": "2 years"}, "features": {"weatherproof": false, "boost": true, "warranty_2yr": true, "power_bank": true, "display": false}, "verdict": "A pocket-size jump pack for under $35 with metal clamps, a forced-start button for fully dead batteries, a USB port and a flashlight.", "best_for": "A cheap glove-box pack for occasional jumps.", "skip_if": "You take peak-amp numbers at face value; 7000 A from a pack this small is a marketing figure.", "pros": ["$34.97", "Forced-start button for dead batteries", "2-year warranty"], "cons": ["7000 A is the maker's claim", "No weather sealing listed"]}
+    {"asin": "B0GSZ7PHCZ", "name": "Sharmeal 7000A Portable Car Jump Starter, 12V Jump Box with Forced Start, LED Light and USB Power Bank (GL987)", "brand": "Sharmeal", "model": "GL987", "image": "https://m.media-amazon.com/images/I/710hag023EL._AC_SL1500_.jpg", "price_checked": "2026-12-31", "price": 34.97, "rating": 4.4, "reviews_count": 2477, "bought": "6K+/mo", "specs": {"peak": "7000 A (claimed)", "engines": "All gas / 12.0L diesel (claimed)", "battery": "Lithium, 8,000 mAh", "weight": "1 to 1.7 lb (listing gives both)", "warranty": "2 years"}, "features": {"weatherproof": false, "boost": true, "warranty_2yr": true, "power_bank": true, "display": false}, "verdict": "A pocket-size jump pack for under $35 with metal clamps, a forced-start button for fully dead batteries, a USB port and a flashlight.", "best_for": "A cheap glove-box pack for occasional jumps.", "skip_if": "You take peak-amp numbers at face value; 7000 A from a pack this small is a marketing figure.", "pros": ["$34.97", "Forced-start button for dead batteries", "2-year warranty"], "cons": ["7000 A is the maker's claim", "No weather sealing listed"]}
   ],
   "avoid": [
     {
@@ -453,8 +454,8 @@
       "price_checked": "2026-12-31",
       "price": 49.99,
       "rating": 4.6,
-      "reviews_count": 869,
-      "bought": "1K+/mo",
+      "reviews_count": 919,
+      "bought": "700+/mo",
       "flag": "8000A claim from a 0.9 lb, 7,200 mAh pack",
       "verdict": "A small pack sold on a giant number. For about $13 more, the AstroAI S8 is a similar size and lists modest, believable ratings with a 2-year warranty.",
       "reasons": [

@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Framing Nailers",
   "subtitle": "Battery-powered framing nailers for decks, sheds and remodels, ranked from live Amazon data.",
   "intro": "Cordless framing nailers drive 2 to 3-1/2 inch nails without a compressor, hose or gas cartridge. We ranked 10 best-sellers from Makita, Metabo HPT, CRAFTSMAN, RYOBI and FLEX on rating, review volume and features (a battery in the box, a light tool body and a warranty of three years or more). The first decision is the nail angle: 21° nailers take plastic-strip nails, 30° nailers take paper-tape nails.",
-  "data_captured": "2026-12-25",
+  "data_captured": "2026-12-31",
   "audited": "2026-12-25",
   "changelog": [
+    {"date": "2026-12-31", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-31", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the FLEX FX4351A-1C rose from $389 to $429."},
     {"date": "2026-12-25", "note": "Replaced the RYOBI PBL350B, which Amazon lists as currently unavailable, with the Paslode 906800 fuel-cell nailer ($349). Other prices unchanged."},
     {"date": "2026-12-24", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."},
@@ -168,7 +169,7 @@
       "price_checked": "2026-12-31",
       "price": 329.00,
       "rating": 4.6,
-      "reviews_count": 183,
+      "reviews_count": 187,
       "bought": "50+/mo",
       "specs": {
         "angle": "21°",
@@ -204,8 +205,8 @@
       "price_checked": "2026-12-31",
       "price": 359.00,
       "rating": 4.2,
-      "reviews_count": 105,
-      "bought": "200+/mo",
+      "reviews_count": 107,
+      "bought": "100+/mo",
       "specs": {
         "angle": "21°",
         "nails": "Up to 3-1/2 in",
@@ -349,7 +350,7 @@
       "price_checked": "2026-12-31",
       "price": 429.00,
       "rating": 4.4,
-      "reviews_count": 21,
+      "reviews_count": 22,
       "bought": null,
       "specs": {
         "angle": "21°",
@@ -373,7 +374,7 @@
       ],
       "cons": [
         "Third most expensive nailer here",
-        "21 reviews",
+        "22 reviews",
         "Nail length range not listed"
       ]
     },
@@ -386,7 +387,7 @@
       "price_checked": "2026-12-31",
       "price": 329.00,
       "rating": 4.6,
-      "reviews_count": 66,
+      "reviews_count": 67,
       "specs": {
         "angle": "21°",
         "nails": null,
@@ -422,7 +423,7 @@
       "price_checked": "2026-12-31",
       "price": 388.90,
       "rating": 4.6,
-      "reviews_count": 25,
+      "reviews_count": 26,
       "bought": "50+/mo",
       "specs": {
         "angle": "30°",
@@ -446,7 +447,7 @@
       ],
       "cons": [
         "11.9 lb with a battery",
-        "Only 25 reviews so far"
+        "Only 26 reviews so far"
       ]
     }
   ],

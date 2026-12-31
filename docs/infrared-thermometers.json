@@ -7,7 +7,7 @@
  "title": "The 10 Best Infrared Thermometers",
  "subtitle": "Infrared temperature guns for HVAC, electrical, automotive and cooking, ranked from live Amazon data.",
  "intro": "An infrared thermometer reads surface temperature instantly from a distance, for anything from a breaker panel to a pizza stone. We ranked 10 best-sellers from Fluke, Klein Tools, Etekcity, TempPro and value brands on rating, review volume and features (adjustable emissivity, 12:1 or better distance-to-spot, a range over 1,000°F and max/min readings).",
- "data_captured": "2026-12-24",
+ "data_captured": "2026-12-31",
  "audited": "2026-12-17",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-31",
-  "lead": "Our top pick is the Etekcity Lasergrip 1080 at $22.49, rated 4.6 stars from 48,214 Amazon reviews (prices checked Dec 31, 2026).",
+  "lead": "Our top pick is the Etekcity Lasergrip 1080 at $22.49, rated 4.6 stars from 33,029 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Etekcity Lasergrip 1080",
     "price": 22.49,
     "rating": 4.6,
-    "reviews_count": 48214,
+    "reviews_count": 33029,
     "reason": "Etekcity's step up: adjustable emissivity for accurate readings on different surfaces, a range to 1130°F for pizza ovens, and a max-temperature display.",
     "amazon_url": "https://www.amazon.com/dp/B00DMI632G?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "KNINE OUTDOORS TG-2024-OG",
     "price": 17.97,
     "rating": 4.6,
-    "reviews_count": 2544,
+    "reviews_count": 2569,
     "reason": "A 12:1 thermometer that reads up to 1112°F, high enough for pizza ovens, for under $20.",
     "amazon_url": "https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -58,7 +58,7 @@
     "name": "Fluke 62 Max",
     "price": 122.39,
     "rating": 4.7,
-    "reviews_count": 2007,
+    "reviews_count": 2008,
     "reason": "Fluke's industrial thermometer: IP54 dust and water resistance, a stated ±1.5% accuracy, and a 3-year warranty, rated 4.7 stars.",
     "amazon_url": "https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,7 +87,7 @@
    "price": 22.49,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 48214,
+   "reviews_count": 33029,
    "score": 96,
    "award": "Best Overall",
    "best_for": "Cooks, mechanics and HVAC DIYers who want accurate readings on any surface.",
@@ -96,7 +96,7 @@
    "pros": [
     "Adjustable emissivity",
     "Up to 1130°F",
-    "48,214 reviews"
+    "33,029 reviews"
    ],
    "cons": [
     "Reviews shared with the Lasergrip 800"
@@ -126,12 +126,12 @@
    "price": 21.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 10475,
+   "reviews_count": 10520,
    "score": 96,
    "award": null,
    "best_for": "Pizza oven and griddle cooks who also check HVAC vents.",
    "bought_last_month": "10K+/mo",
-   "verdict": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 10,475 reviews.",
+   "verdict": "Adjustable emissivity, MAX/MIN/AVG readings, a stated ±1.5% accuracy and a range to 1022°F, with 10,520 reviews.",
    "pros": [
     "Adjustable emissivity",
     "MAX/MIN/AVG",
@@ -165,11 +165,11 @@
    "price": 32.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 10475,
+   "reviews_count": 10520,
    "score": 96,
    "award": null,
    "best_for": "Grill and pizza oven cooks who want a tighter spot.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "TempPro's upgraded gun with dual lasers that frame the spot, a tighter 16:1 ratio, adjustable emissivity and MAX/MIN/AVG.",
    "pros": [
     "16:1 ratio",
@@ -203,9 +203,9 @@
    "model": "TP420",
    "price": 35.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 1523,
-   "score": 96,
+   "rating": 4.4,
+   "reviews_count": 1532,
+   "score": 95,
    "award": null,
    "best_for": "Cooks who want an IR gun and a probe thermometer in one.",
    "bought_last_month": "2K+/mo",
@@ -217,7 +217,7 @@
    ],
    "cons": [
     "12:1 ratio",
-    "4.5 stars",
+    "4.4 stars",
     "Kitchen-focused; the probe adds little for HVAC or auto work"
    ],
    "specs": {
@@ -284,11 +284,11 @@
    "price": 17.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2544,
+   "reviews_count": 2569,
    "score": 86,
    "award": "Best Budget",
    "best_for": "Pizza oven cooks on a budget.",
-   "bought_last_month": "7K+/mo",
+   "bought_last_month": "5K+/mo",
    "verdict": "A 12:1 thermometer that reads up to 1112°F, high enough for pizza ovens, for under $20.",
    "pros": [
     "Up to 1112°F",
@@ -322,15 +322,15 @@
    "model": "Lasergrip 774",
    "price": 18.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 48882,
-   "score": 81,
+   "rating": 4.7,
+   "reviews_count": 9607,
+   "score": 82,
    "award": null,
    "best_for": "Checking griddles, ovens, AC vents and engines at home.",
    "bought_last_month": "10K+/mo",
    "verdict": "One of the two best-selling thermometers here: 12:1 distance-to-spot, -58 to 842°F and a backlit screen, for under $20.",
    "pros": [
-    "48,882 reviews; 10,000+ sold last month",
+    "9,607 reviews; 10,000+ sold last month",
     "Under $20",
     "12:1"
    ],
@@ -363,11 +363,11 @@
    "price": 122.39,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2007,
+   "reviews_count": 2008,
    "score": 81,
    "award": "Money No Object",
    "best_for": "Maintenance techs who need a thermometer that survives the job.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "Fluke's industrial thermometer: IP54 dust and water resistance, a stated ±1.5% accuracy, and a 3-year warranty, rated 4.7 stars.",
    "pros": [
     "IP54",
@@ -403,7 +403,7 @@
    "price": 39.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3777,
+   "reviews_count": 3796,
    "score": 77,
    "award": null,
    "best_for": "Electricians checking breakers, connections and motors.",
@@ -443,12 +443,12 @@
    "price": 8.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 6907,
+   "reviews_count": 6969,
    "score": 76,
    "award": null,
    "best_for": "Occasional kitchen or garage checks on a tight budget.",
    "bought_last_month": "8K+/mo",
-   "verdict": "A basic IR thermometer with a backlight and data hold for under $10, with 6,907 reviews.",
+   "verdict": "A basic IR thermometer with a backlight and data hold for under $10, with 6,969 reviews.",
    "pros": [
     "Under $10",
     "7,000+ sold last month",
@@ -483,8 +483,8 @@
    "model": "IR-1796",
    "price": 37.77,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 156,
+   "rating": 4.5,
+   "reviews_count": 158,
    "flag": "Claims 50:1 for $40",
    "verdict": "A $38 thermometer claiming a 50:1 distance-to-spot ratio, five times Fluke's industrial 62 Max and three times the best ratio on this page.",
    "reasons": [
@@ -521,6 +521,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-31",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-31",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the TempPro TP-30 dropped from $24.99 to $21.99."

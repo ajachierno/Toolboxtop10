@@ -7,7 +7,7 @@
  "title": "The 10 Best Pipe Wrenches",
  "subtitle": "Aluminum and cast iron pipe wrenches and sets for plumbing, ranked from live Amazon data.",
  "intro": "A pipe wrench grips round pipe and fittings with teeth that bite harder as you turn. We ranked 10 best-sellers from RIDGID, Klein Tools, DURATECH, HURRICANE and value brands on rating, review volume and features (an aluminum handle, 2-inch or larger capacity, a multi-wrench set and replaceable jaws).",
- "data_captured": "2026-12-24",
+ "data_captured": "2026-12-31",
  "audited": "2026-11-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -48,7 +48,7 @@
     "name": "DURATECH DTAHDPW10",
     "price": 16.99,
     "rating": 4.5,
-    "reviews_count": 2572,
+    "reviews_count": 2577,
     "reason": "A light 10-inch aluminum pipe wrench for under-sink work, for about $17.",
     "amazon_url": "https://www.amazon.com/dp/B08G8TKYJ3?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -116,7 +116,7 @@
    "price": 64.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 850,
+   "reviews_count": 851,
    "score": 93,
    "award": null,
    "best_for": "Household plumbing and tighter spaces.",
@@ -155,11 +155,11 @@
    "price": 37.69,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 193,
+   "reviews_count": 199,
    "score": 92,
    "award": null,
    "best_for": "DIYers who want aluminum wrenches for less than the DURATECH set.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "A three-piece aluminum set that lists each wrench's capacity, up to 2-1/2 inches on the 18-inch.",
    "pros": [
     "Capacities listed",
@@ -167,7 +167,7 @@
     "Under $40"
    ],
    "cons": [
-    "Only 193 reviews"
+    "Only 199 reviews"
    ],
    "specs": {
     "size": "10, 14 and 18 in",
@@ -194,11 +194,11 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2572,
+   "reviews_count": 2577,
    "score": 90,
    "award": null,
    "best_for": "Homeowners who want a full set of light wrenches.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "Three aluminum pipe wrenches in the sizes most people need, built like the RIDGID with replaceable jaws, for about $50.",
    "pros": [
     "3 aluminum wrenches",
@@ -274,11 +274,11 @@
    "price": 16.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2572,
+   "reviews_count": 2577,
    "score": 86,
    "award": "Best Budget",
    "best_for": "Under-sink and small fittings.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A light 10-inch aluminum pipe wrench for under-sink work, for about $17.",
    "pros": [
     "Light",
@@ -314,11 +314,11 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1020,
+   "reviews_count": 1027,
    "score": 81,
    "award": null,
    "best_for": "Stocking a garage on a budget.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "Four cast iron pipe wrenches with plastic-wrapped grips and a storage bag, for under $30.",
    "pros": [
     "4 wrenches under $30",
@@ -354,7 +354,7 @@
    "price": 11.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1862,
+   "reviews_count": 1866,
    "score": 79,
    "award": null,
    "best_for": "Tight spaces and small fittings.",
@@ -363,7 +363,7 @@
    "pros": [
     "About $12",
     "Slim head",
-    "1,862 reviews"
+    "1,866 reviews"
    ],
    "cons": [
     "1 in capacity",
@@ -395,7 +395,7 @@
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 76,
-   "score": 76,
+   "score": 75,
    "award": null,
    "best_for": "Covering every size cheaply.",
    "bought_last_month": "100+/mo",
@@ -472,7 +472,7 @@
    "price": 9.59,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1075,
+   "reviews_count": 1079,
    "flag": "Listing describes a different model",
    "verdict": "A cheap 10-inch pipe wrench whose listing describes a different model and names a different manufacturer.",
    "reasons": [
@@ -509,6 +509,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-31",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-31",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the HORUSDY 97653 rose from $26.59 to $29.99."

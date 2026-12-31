@@ -3,9 +3,10 @@
   "title": "The 10 Best Oscillating Spindle Sanders",
   "subtitle": "Benchtop and portable spindle sanders for smoothing curves, arcs and band-saw cuts, ranked from live Amazon data.",
   "intro": "An oscillating spindle sander smooths curved edges (band-saw cuts, cabriole legs, templates) by spinning a sanding sleeve that also moves up and down, so it doesn't burn or groove the wood. We ranked 10 best-sellers on rating, review volume and features (variable speed, a cast iron table, a belt attachment for straight and convex edges, and a beveling table). Benchtop sanders are the norm; WEN and Triton also make portable ones that clamp upside down. They run from about $56 for WEN's portable HA5932 to $2,049 for JET's floor-standing JOSS-S.",
-  "data_captured": "2026-12-24",
+  "data_captured": "2026-12-31",
   "audited": "2026-12-24",
   "changelog": [
+    {"date": "2026-12-31", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Woodskil OSM-1V dropped from $150 to $135."},
     {"date": "2026-12-24", "note": "Full audit. Removed the VEVOR belt and spindle combo, which Amazon lists as unavailable, and added JET's floor-standing JOSS-S ($2,049). All other picks kept; prices, ratings and review counts re-checked."},
     {"date": "2026-12-22", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
@@ -92,7 +93,7 @@
       "price_checked": "2026-12-31",
       "price": 154.19,
       "rating": 4.7,
-      "reviews_count": 1989,
+      "reviews_count": 1990,
       "bought": "200+/mo",
       "specs": {
         "type": "Benchtop spindle",
@@ -111,7 +112,7 @@
       "best_for": "Most woodworkers adding their first spindle sander.",
       "skip_if": "You need a tilting table for bevels; the AT6535 has one.",
       "pros": [
-        "4.7 stars across 1,989 reviews",
+        "4.7 stars across 1,990 reviews",
         "1/2 HP, 2,000 rpm",
         "Onboard storage, dust port"
       ],
@@ -129,8 +130,8 @@
       "price_checked": "2026-12-31",
       "price": 55.72,
       "rating": 4.5,
-      "reviews_count": 1274,
-      "bought": "1K+/mo",
+      "reviews_count": 1284,
+      "bought": "800+/mo",
       "specs": {
         "type": "Portable / clamp-on benchtop",
         "motor": "5 A",
@@ -166,7 +167,7 @@
       "price_checked": "2026-12-31",
       "price": 188.49,
       "rating": 4.4,
-      "reviews_count": 1455,
+      "reviews_count": 1460,
       "bought": "300+/mo",
       "specs": {
         "type": "Belt and spindle combo",
@@ -187,7 +188,7 @@
       "pros": [
         "Belt and five spindles in one machine",
         "Beveling work table",
-        "4.4 stars across 1,455 reviews"
+        "4.4 stars across 1,460 reviews"
       ],
       "cons": [
         "Single speed",
@@ -276,7 +277,7 @@
       "price_checked": "2026-12-31",
       "price": 218.00,
       "rating": 4.0,
-      "reviews_count": 33,
+      "reviews_count": 34,
       "specs": {
         "type": "Belt and spindle combo",
         "motor": "5 A, 2/3 HP",
@@ -412,7 +413,7 @@
         "Listing showed only 1 left"
       ]
     },
-    {"asin": "B00XRNBYNO", "name": "JET JOSS-S Floor Oscillating Spindle Sander, 1 HP, 1,720 RPM, 115V", "brand": "JET", "model": "JOSS-S", "image": "https://m.media-amazon.com/images/I/61B5-EAKCoL._AC_SL1500_.jpg", "price_checked": "2026-12-31", "price": 2049.00, "rating": 4.5, "reviews_count": 6, "specs": {"type": "Floor-standing spindle sander", "motor": "1 HP, 15 A", "speed": "1,720 rpm, 1-1/2-in stroke", "sleeves": "10 spindles, 1/4 to 4 in", "table": "24.5 x 24.5 in, tilts 45° forward / 15° back"}, "features": {"variable": false, "cast_iron": false, "belt": false, "bevel": true}, "verdict": "JET's floor-standing shop sander: a 1 HP motor, a 1-1/2-inch stroke, ten spindles from 1/4 to 4 inches, and a 24.5-inch table that tilts 45 degrees forward.", "best_for": "Shops that sand curves all day.", "skip_if": "You sand curves now and then; it weighs 216 lb and costs over $2,000.", "pros": ["Ten spindles, 1/4 to 4 in", "Table tilts 45° forward and 15° back", "Worm gear runs in an oil bath"], "cons": ["$2,049", "216 lb", "6 reviews"]}
+    {"asin": "B00XRNBYNO", "name": "JET JOSS-S Floor Oscillating Spindle Sander, 1 HP, 1,720 RPM, 115V", "brand": "JET", "model": "JOSS-S", "image": "https://m.media-amazon.com/images/I/61B5-EAKCoL._AC_SL1500_.jpg", "price_checked": "2026-12-31", "price": 2049.00, "rating": 4.0, "reviews_count": 9, "specs": {"type": "Floor-standing spindle sander", "motor": "1 HP, 15 A", "speed": "1,720 rpm, 1-1/2-in stroke", "sleeves": "10 spindles, 1/4 to 4 in", "table": "24.5 x 24.5 in, tilts 45° forward / 15° back"}, "features": {"variable": false, "cast_iron": false, "belt": false, "bevel": true}, "verdict": "JET's floor-standing shop sander: a 1 HP motor, a 1-1/2-inch stroke, ten spindles from 1/4 to 4 inches, and a 24.5-inch table that tilts 45 degrees forward.", "best_for": "Shops that sand curves all day.", "skip_if": "You sand curves now and then; it weighs 216 lb and costs over $2,000.", "pros": ["Ten spindles, 1/4 to 4 in", "Table tilts 45° forward and 15° back", "Worm gear runs in an oil bath"], "cons": ["$2,049", "216 lb", "9 reviews"]}
   ],
   "avoid": [
     {

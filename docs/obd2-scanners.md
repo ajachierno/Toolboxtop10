@@ -236,7 +236,7 @@ Pros:
 Cons:
 
 - Engine and emissions only
-- $13 more than the AL319
+- $14 more than the AL319
 
 Specs: type: Handheld code reader; systems: Engine / emissions; display: LCD; extras: Code definitions, I/M readiness
 

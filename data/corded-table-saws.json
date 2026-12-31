@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded Table Saws",
   "subtitle": "Portable jobsite and benchtop table saws that plug in, ranked from live Amazon data.",
   "intro": "We ranked 10 corded jobsite and benchtop table saws from Amazon's table saw best-sellers on rating, review volume, and features: an included stand, a rack and pinion fence, dado capability, and soft start. They run from a $170 benchtop saw to $648 for the SKILSAW SPT99-11, with either a 10-inch blade or the more portable 8-1/4-inch size.",
-  "data_captured": "2026-12-25",
+  "data_captured": "2026-12-31",
   "audited": "2026-12-25",
   "changelog": [
+    {"date": "2026-12-31", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-28", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWE7485WS dropped from $424.99 to $340."},
     {"date": "2026-12-25", "note": "Replaced the avoid pick: the VEVOR table saw no longer has a featured seller, so the Towallmark 10-inch saw takes its place for a listing that contradicts itself. All 10 picks kept."},
     {"date": "2026-12-22", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Prostormer ARMPSTS02D dropped from $209.99 to $188.99."},
@@ -103,7 +104,7 @@
       "price_checked": "2026-12-31",
       "price": 699.00,
       "rating": 4.7,
-      "reviews_count": 5824,
+      "reviews_count": 5828,
       "bought": "500+/mo",
       "specs": {
         "type": "Jobsite",
@@ -146,7 +147,7 @@
       "price_checked": "2026-12-31",
       "price": 400.00,
       "rating": 4.5,
-      "reviews_count": 215,
+      "reviews_count": 221,
       "bought": "100+/mo",
       "specs": {
         "type": "Jobsite",
@@ -187,7 +188,7 @@
       "price_checked": "2026-12-31",
       "price": 329.00,
       "rating": 4.8,
-      "reviews_count": 5855,
+      "reviews_count": 5868,
       "bought": "1K+/mo",
       "specs": {
         "type": "Compact jobsite",
@@ -205,7 +206,7 @@
         "dado": false,
         "soft_start": false
       },
-      "verdict": "The highest-rated saw on the list (4.8 stars across 5,855 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.",
+      "verdict": "The highest-rated saw on the list (4.8 stars across 5,868 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.",
       "best_for": "One-person carrying, with the highest rating here.",
       "skip_if": "You need full 10-inch cut depth or a stand included.",
       "pros": [
@@ -229,7 +230,7 @@
       "price_checked": "2026-12-31",
       "price": 342.67,
       "rating": 4.8,
-      "reviews_count": 1109,
+      "reviews_count": 1114,
       "bought": "100+/mo",
       "specs": {
         "type": "Compact jobsite",
@@ -270,7 +271,7 @@
       "price_checked": "2026-12-31",
       "price": 648.00,
       "rating": 4.6,
-      "reviews_count": 1007,
+      "reviews_count": 1012,
       "bought": "100+/mo",
       "specs": {
         "type": "Worm-drive jobsite",
@@ -312,7 +313,7 @@
       "price_checked": "2026-12-31",
       "price": 549.00,
       "rating": 4.8,
-      "reviews_count": 215,
+      "reviews_count": 218,
       "bought": "100+/mo",
       "specs": {
         "type": "Jobsite",
@@ -343,7 +344,7 @@
       "cons": [
         "$549, among the pricier saws here",
         "Listed 3,800 rpm no-load speed is the lowest here",
-        "Only 215 reviews so far",
+        "Only 218 reviews so far",
         "1-year limited warranty per the listing"
       ],
       "premium": true
@@ -357,7 +358,7 @@
       "price_checked": "2026-12-31",
       "price": 475.00,
       "rating": 4.5,
-      "reviews_count": 215,
+      "reviews_count": 221,
       "bought": "200+/mo",
       "specs": {
         "type": "Jobsite",
@@ -400,8 +401,8 @@
       "price_checked": "2026-12-31",
       "price": 229.00,
       "rating": 4.6,
-      "reviews_count": 158,
-      "bought": "200+/mo",
+      "reviews_count": 160,
+      "bought": "100+/mo",
       "specs": {
         "type": "Compact jobsite",
         "power": "15 A",
@@ -443,8 +444,8 @@
       "price_checked": "2026-12-31",
       "price": 188.99,
       "rating": 4.3,
-      "reviews_count": 70,
-      "bought": "100+/mo",
+      "reviews_count": 162,
+      "bought": "50+/mo",
       "specs": {
         "type": "Benchtop with stand",
         "power": "15 A",
@@ -468,7 +469,7 @@
         "10\" blade and a stand for $188.99",
         "Metal rip fence with a locking lever",
         "Dust port and side storage",
-        "4.3 stars from 70 reviews"
+        "4.3 stars from 162 reviews"
       ],
       "cons": [
         "No rip capacity, depth of cut, or weight on the listing",
@@ -484,8 +485,8 @@
       "image": "https://m.media-amazon.com/images/I/61O5HyQ+MYL._AC_SL1500_.jpg",
       "price_checked": "2026-12-31",
       "price": 179.99,
-      "rating": 4.4,
-      "reviews_count": 116,
+      "rating": 4.5,
+      "reviews_count": 117,
       "bought": "100+/mo",
       "specs": {
         "type": "Benchtop",
@@ -509,7 +510,7 @@
       "pros": [
         "$185.99 for a 10\" 15-amp saw",
         "28.3 lb, the lightest saw here",
-        "3.4\" depth at 116 degrees, 2.1\" at 45",
+        "3.4\" depth at 117 degrees, 2.1\" at 45",
         "36-tooth blade included"
       ],
       "cons": [
@@ -528,8 +529,8 @@
       "image": "https://m.media-amazon.com/images/I/61z7ZN3qEUL._AC_SL1500_.jpg",
       "price_checked": "2026-12-31",
       "price": 199.99,
-      "rating": 4.0,
-      "reviews_count": 11,
+      "rating": 3.9,
+      "reviews_count": 12,
       "flag": "Spec table lists a rectangular blade and a random-character model number",
       "verdict": "The listing gets basic facts about its own blade wrong and gives no model number you can look up. For $29 more, the SKIL TS6308-00 has a real model number and a brand with parts support.",
       "reasons": [

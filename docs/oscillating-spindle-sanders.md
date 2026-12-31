@@ -2,7 +2,7 @@
 
 Benchtop and portable spindle sanders for smoothing curves, arcs and band-saw cuts, ranked from live Amazon data.
 
-Data captured 2026-12-24 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/oscillating-spindle-sanders.html  
 Data (JSON): https://toolboxtop10.com/oscillating-spindle-sanders.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/oscillating-spindle-sanders.csv
 
 ## Quick answer
 
-Our top pick is the WEN 6524 at $188.49, rated 4.4 stars from 1,455 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the WEN 6524 at $188.49, rated 4.4 stars from 1,460 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1), $188.49, 4.4 stars (1,455 reviews). A belt and spindle combo with a 4 x 24 in. belt, five spindle sizes from 1/2 to 2 inches and a beveling table, with onboard storage for the drums and throat plates. It has far more reviews than any other combo here.
-- Best Budget: [WEN HA5932](https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1), $55.72, 4.5 stars (1,274 reviews). The cheapest sander here and the most versatile: use it handheld on work too big to lift, or clamp it upside down to the bench, with variable speed, four spindles, clamps and an edge guide.
+- Best Overall: [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1), $188.49, 4.4 stars (1,460 reviews). A belt and spindle combo with a 4 x 24 in. belt, five spindle sizes from 1/2 to 2 inches and a beveling table, with onboard storage for the drums and throat plates. It has far more reviews than any other combo here.
+- Best Budget: [WEN HA5932](https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1), $55.72, 4.5 stars (1,284 reviews). The cheapest sander here and the most versatile: use it handheld on work too big to lift, or clamp it upside down to the bench, with variable speed, four spindles, clamps and an edge guide.
 - Money No Object: [JET JBOS-5](https://www.amazon.com/dp/B00005A3GW?tag=toolboxtop10-20&linkCode=ll1), $654.50, 4.3 stars (186 reviews). A shop-grade benchtop: the spindle runs on precision ball bearings with a worm-gear oscillation in a sealed oil bath, on a 14-1/2-inch cast iron table that tilts to 45°.
 - Skip: RIKON 50-300. A $700 sander with a lower rating and a muddled motor spec. For more money you get JET's sealed gearbox; for far less, the WEN 6510T is rated 4.7.
 
@@ -23,16 +23,16 @@ An oscillating spindle sander smooths curved edges (band-saw cuts, cabriole legs
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1) | $188.49 | 4.4 | 1455 | 85 | Best Overall |
+| 1 | [WEN 6524](https://www.amazon.com/dp/B07MJ7X6D6?tag=toolboxtop10-20&linkCode=ll1) | $188.49 | 4.4 | 1460 | 85 | Best Overall |
 | 2 | [JET JBOS-5](https://www.amazon.com/dp/B00005A3GW?tag=toolboxtop10-20&linkCode=ll1) | $654.50 | 4.3 | 186 | 83 | Money No Object |
-| 3 | [WEN HA5932](https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1) | $55.72 | 4.5 | 1274 | 80 | Best Budget |
+| 3 | [WEN HA5932](https://www.amazon.com/dp/B07VCTPCJQ?tag=toolboxtop10-20&linkCode=ll1) | $55.72 | 4.5 | 1284 | 80 | Best Budget |
 | 4 | [WEN AT6535](https://www.amazon.com/dp/B07M79PN4K?tag=toolboxtop10-20&linkCode=ll1) | $209.66 | 4.3 | 181 | 78 |  |
-| 5 | [WEN 6510T](https://www.amazon.com/dp/B07KKXNWWX?tag=toolboxtop10-20&linkCode=ll1) | $154.19 | 4.7 | 1989 | 77 |  |
+| 5 | [WEN 6510T](https://www.amazon.com/dp/B07KKXNWWX?tag=toolboxtop10-20&linkCode=ll1) | $154.19 | 4.7 | 1990 | 77 |  |
 | 6 | [Triton TSPSP650](https://www.amazon.com/dp/B07TTF589H?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.2 | 64 | 70 |  |
 | 7 | [RIDGID EB4424](https://www.amazon.com/dp/B0015B9G0S?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 3.9 | 78 | 69 |  |
-| 8 | [Woodskil Belt and spindle](https://www.amazon.com/dp/B0D89VP5KP?tag=toolboxtop10-20&linkCode=ll1) | $218.00 | 4.0 | 33 | 69 |  |
+| 8 | [Woodskil Belt and spindle](https://www.amazon.com/dp/B0D89VP5KP?tag=toolboxtop10-20&linkCode=ll1) | $218.00 | 4.0 | 34 | 69 |  |
 | 9 | [Woodskil OSM-1V](https://www.amazon.com/dp/B0D89QNYVM?tag=toolboxtop10-20&linkCode=ll1) | $135.00 | 3.8 | 29 | 62 |  |
-| 10 | [JET JOSS-S](https://www.amazon.com/dp/B00XRNBYNO?tag=toolboxtop10-20&linkCode=ll1) | $2,049.00 | 4.5 | 6 | 58 |  |
+| 10 | [JET JOSS-S](https://www.amazon.com/dp/B00XRNBYNO?tag=toolboxtop10-20&linkCode=ll1) | $2,049.00 | 4.0 | 9 | 56 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 WEN 6524 Oscillating Belt and Spindle Sander
 
-Price $188.49, 4.4 stars from 1455 Amazon reviews, score 85. 300+/mo.
+Price $188.49, 4.4 stars from 1460 Amazon reviews, score 85. 300+/mo.
 
 A belt and spindle combo with a 4 x 24 in. belt, five spindle sizes from 1/2 to 2 inches and a beveling table, with onboard storage for the drums and throat plates. It has far more reviews than any other combo here.
 
@@ -50,7 +50,7 @@ Pros:
 
 - Belt and five spindles in one machine
 - Beveling work table
-- 4.4 stars across 1,455 reviews
+- 4.4 stars across 1,460 reviews
 
 Cons:
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/oscillating-spindle-sanders.html#B00005A3GW
 
 WEN HA5932 5-Amp Variable Speed Portable Oscillating Spindle Sander
 
-Price $55.72, 4.5 stars from 1274 Amazon reviews, score 80. 1K+/mo.
+Price $55.72, 4.5 stars from 1284 Amazon reviews, score 80. 800+/mo.
 
 The cheapest sander here and the most versatile: use it handheld on work too big to lift, or clamp it upside down to the bench, with variable speed, four spindles, clamps and an edge guide.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/oscillating-spindle-sanders.html#B07M79PN4K
 
 WEN 6510T 3.5 Amp Oscillating Spindle Sander
 
-Price $154.19, 4.7 stars from 1989 Amazon reviews, score 77. 200+/mo.
+Price $154.19, 4.7 stars from 1990 Amazon reviews, score 77. 200+/mo.
 
 The highest-rated and most-reviewed spindle sander here: a 1/2 HP benchtop sander with onboard storage for every spindle and a dust port, for about $154.
 
@@ -152,7 +152,7 @@ Best for: Most woodworkers adding their first spindle sander.
 
 Pros:
 
-- 4.7 stars across 1,989 reviews
+- 4.7 stars across 1,990 reviews
 - 1/2 HP, 2,000 rpm
 - Onboard storage, dust port
 
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/oscillating-spindle-sanders.html#B0015B9G0S
 
 Woodskil Variable Speed Oscillating Belt and Spindle Sander, 4x24" Belt
 
-Price $218.00, 4.0 stars from 33 Amazon reviews, score 69.
+Price $218.00, 4.0 stars from 34 Amazon reviews, score 69.
 
 A combo sander with a 4x24-inch belt for convex curves and straight edges plus five spindles, with variable speed and oscillation.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/oscillating-spindle-sanders.html#B0D89QNYVM
 
 JET JOSS-S Floor Oscillating Spindle Sander, 1 HP, 1,720 RPM, 115V
 
-Price $2,049.00, 4.5 stars from 6 Amazon reviews, score 58.
+Price $2,049.00, 4.0 stars from 9 Amazon reviews, score 56.
 
 JET's floor-standing shop sander: a 1 HP motor, a 1-1/2-inch stroke, ten spindles from 1/4 to 4 inches, and a 24.5-inch table that tilts 45 degrees forward.
 
@@ -290,7 +290,7 @@ Cons:
 
 - $2,049
 - 216 lb
-- 6 reviews
+- 9 reviews
 
 Specs: type: Floor-standing spindle sander; motor: 1 HP, 15 A; speed: 1,720 rpm, 1-1/2-in stroke; sleeves: 10 spindles, 1/4 to 4 in; table: 24.5 x 24.5 in, tilts 45° forward / 15° back
 
@@ -337,6 +337,7 @@ Yes. Spindle sanders throw fine dust. Connect a shop vac to the dust port and we
 
 ## What changed
 
+- 2026-12-31: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-25: Prices re-checked on 11 of 11 listings. Biggest price moves: the Woodskil OSM-1V dropped from $150 to $135.
 - 2026-12-24: Full audit. Removed the VEVOR belt and spindle combo, which Amazon lists as unavailable, and added JET's floor-standing JOSS-S ($2,049). All other picks kept; prices, ratings and review counts re-checked.
 - 2026-12-22: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

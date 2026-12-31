@@ -3,9 +3,10 @@
   "title": "The 10 Best Corded Hedge Trimmers",
   "subtitle": "Plug-in electric hedge trimmers and pole trimmers for shrubs and hedges, ranked from live Amazon data.",
   "intro": "A corded hedge trimmer runs as long as you like and costs less than a battery model with the same blade. We ranked 10 best-sellers from BLACK+DECKER, SENIX and GARCARE on rating, review volume and features (a 22-inch or longer blade, 3/4-inch or bigger cut capacity, cord retention and a rotating handle or pivoting head). Two are pole trimmers for tall hedges. All of them need an outdoor extension cord, sold separately. For battery trimmers, see our cordless hedge trimmer page.",
-  "data_captured": "2026-12-25",
+  "data_captured": "2026-12-31",
   "audited": "2026-11-15",
   "changelog": [
+    {"date": "2026-12-31", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-31", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SENIX HTE3.8-L rose from $39.99 to $59.99."},
     {"date": "2026-12-29", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the GRASSTIGON Gt-24c-4.5a rose from $59.95 to $64.99."},
     {"date": "2026-12-25", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -92,8 +93,8 @@
       "price_checked": "2026-12-31",
       "price": 59.00,
       "rating": 4.6,
-      "reviews_count": 4161,
-      "bought": "700+/mo",
+      "reviews_count": 4183,
+      "bought": "500+/mo",
       "specs": {
         "blade": "22 in dual-action",
         "capacity": "3/4 in",
@@ -107,7 +108,7 @@
         "cord_retention": true,
         "adjustable_angle": false
       },
-      "verdict": "The corded hedge trimmer most homeowners should buy: a 22-inch dual-action blade, 3/4-inch branch capacity and a 4.0 A motor for $59, with 4.6 stars on 4,161 reviews.",
+      "verdict": "The corded hedge trimmer most homeowners should buy: a 22-inch dual-action blade, 3/4-inch branch capacity and a 4.0 A motor for $59, with 4.6 stars on 4,183 reviews.",
       "best_for": "Average yards with long hedge runs and branches up to 3/4 inch.",
       "skip_if": "Your hedges are taller than you can reach from the ground.",
       "pros": [
@@ -130,8 +131,8 @@
       "price_checked": "2026-12-31",
       "price": 44.10,
       "rating": 4.6,
-      "reviews_count": 15502,
-      "bought": "1K+/mo",
+      "reviews_count": 15537,
+      "bought": "900+/mo",
       "specs": {
         "blade": "17 in dual-action",
         "capacity": "5/8 in",
@@ -145,7 +146,7 @@
         "cord_retention": true,
         "adjustable_angle": false
       },
-      "verdict": "The best-selling corded hedge trimmer on Amazon: 15,502 reviews at 4.6 stars and 2,000+ sold last month. The 17-inch blade and 3.9 lb weight suit small shrubs and foundation plantings.",
+      "verdict": "The best-selling corded hedge trimmer on Amazon: 15,537 reviews at 4.6 stars and 2,000+ sold last month. The 17-inch blade and 3.9 lb weight suit small shrubs and foundation plantings.",
       "best_for": "Small yards with a few shrubs and a tight budget.",
       "skip_if": "You trim long hedges; the 17 in blade means more passes than a 22 in model.",
       "pros": [
@@ -167,7 +168,7 @@
       "price_checked": "2026-12-31",
       "price": 39.00,
       "rating": 4.6,
-      "reviews_count": 9880,
+      "reviews_count": 9932,
       "bought": "100+/mo",
       "specs": {
         "blade": "16 in dual-action",
@@ -182,12 +183,12 @@
         "cord_retention": true,
         "adjustable_angle": false
       },
-      "verdict": "The cheapest pick here at $39: a 16-inch blade, 3.0 A motor and 5/8-inch capacity for light shaping work, rated 4.6 stars on 9,880 reviews.",
+      "verdict": "The cheapest pick here at $39: a 16-inch blade, 3.0 A motor and 5/8-inch capacity for light shaping work, rated 4.6 stars on 9,932 reviews.",
       "best_for": "Touch-ups on small shrubs and boxwoods.",
       "skip_if": "You need it this week; Amazon lists it as shipping in 1 to 4 weeks.",
       "pros": [
         "Lowest price here",
-        "4.6 stars on 9,880 reviews",
+        "4.6 stars on 9,932 reviews",
         "Compact for tight beds"
       ],
       "cons": [
@@ -204,7 +205,7 @@
       "price_checked": "2026-12-31",
       "price": 59.00,
       "rating": 4.5,
-      "reviews_count": 1579,
+      "reviews_count": 1585,
       "bought": "100+/mo",
       "specs": {
         "blade": "20 in dual-action + saw tip",
@@ -241,7 +242,7 @@
       "price_checked": "2026-12-31",
       "price": 59.99,
       "rating": 4.4,
-      "reviews_count": 84,
+      "reviews_count": 85,
       "bought": "50+/mo",
       "specs": {
         "blade": "21 in dual-action",
@@ -278,7 +279,7 @@
       "price_checked": "2026-12-31",
       "price": 80.99,
       "rating": 4.5,
-      "reviews_count": 459,
+      "reviews_count": 461,
       "bought": null,
       "specs": {
         "blade": "24 in dual-action, laser-cut",
@@ -368,7 +369,7 @@
       "price_checked": "2026-12-31",
       "price": 129.99,
       "rating": 4.1,
-      "reviews_count": 1183,
+      "reviews_count": 1184,
       "bought": null,
       "specs": {
         "blade": "18 in dual-action, pole",
@@ -404,8 +405,8 @@
       "image": "https://m.media-amazon.com/images/I/61ENxBGwDLL._AC_SL1500_.jpg",
       "price_checked": "2026-12-31",
       "price": 139.99,
-      "rating": 3.9,
-      "reviews_count": 138,
+      "rating": 4.0,
+      "reviews_count": 139,
       "bought": null,
       "specs": {
         "blade": "18 in dual-action, pole",
@@ -422,14 +423,14 @@
       },
       "verdict": "The only pole trimmer here with a pivoting head (6 positions) and a 5-position rear handle, which the GPHT07 lacks.",
       "best_for": "Cutting hedge tops at an angle for about $120.",
-      "skip_if": "You want a proven model; 3.9 stars is the lowest on the page.",
+      "skip_if": "You want a proven model; 4.0 stars is the lowest on the page.",
       "pros": [
         "6-position pivoting head",
         "4.8 A motor"
       ],
       "cons": [
         "8.9 lb, heaviest pick",
-        "3.9 stars",
+        "4.0 stars",
         "5/8 in capacity"
       ]
     }
@@ -444,7 +445,7 @@
       "price_checked": "2026-12-31",
       "price": 64.99,
       "rating": 4.3,
-      "reviews_count": 16,
+      "reviews_count": 18,
       "flag": "Listing contradicts itself on motor size and cut width",
       "verdict": "The listing can't agree on its own motor: the title and bullets say 5 A, the part number says 4.5 A, and the spec table gives a 6.38-inch cutting width for a 24-inch blade.",
       "reasons": [

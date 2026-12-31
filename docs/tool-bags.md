@@ -2,7 +2,7 @@
 
 Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.
 
-Data captured 2026-12-24 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/tool-bags.html  
 Data (JSON): https://toolboxtop10.com/tool-bags.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/tool-bags.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWST560104 at $82.96, rated 4.8 stars from 721 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the DEWALT DWST560104 at $82.96, rated 4.8 stars from 729 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [DEWALT DWST560104](https://www.amazon.com/dp/B0BWSPLN9S?tag=toolboxtop10-20&linkCode=ll1), $82.96, 4.8 stars (721 reviews). DEWALT's large jobsite bag: 33 pockets including one sized for a drill and battery, an IP54 water-resistant zippered compartment, a waterproof hard base and a hi-vis yellow lining so tools are easy to spot.
-- Best Budget: [WORKPRO W136007A](https://www.amazon.com/dp/B017SODKZ2?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.7 stars (17,084 reviews). A wide-mouth zippered bag on a molded waterproof base, with a metal frame that holds the opening wide. 16,000+ reviews at 4.7 stars and a 2-year warranty for about $26.
-- Money No Object: [Klein Tools 5541610-14](https://www.amazon.com/dp/B00MS16CU6?tag=toolboxtop10-20&linkCode=ll1), $108.73, 4.8 stars (2,015 reviews). The electrician's bag. Forty pockets, an orange interior so tools stand out, and Klein's build quality — an open-top design for fast grab-and-go access.
+- Best Overall: [DEWALT DWST560104](https://www.amazon.com/dp/B0BWSPLN9S?tag=toolboxtop10-20&linkCode=ll1), $82.96, 4.8 stars (729 reviews). DEWALT's large jobsite bag: 33 pockets including one sized for a drill and battery, an IP54 water-resistant zippered compartment, a waterproof hard base and a hi-vis yellow lining so tools are easy to spot.
+- Best Budget: [WORKPRO W136007A](https://www.amazon.com/dp/B017SODKZ2?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.7 stars (17,105 reviews). A wide-mouth zippered bag on a molded waterproof base, with a metal frame that holds the opening wide. 16,000+ reviews at 4.7 stars and a 2-year warranty for about $26.
+- Money No Object: [Klein Tools 5541610-14](https://www.amazon.com/dp/B00MS16CU6?tag=toolboxtop10-20&linkCode=ll1), $108.73, 4.8 stars (2,020 reviews). The electrician's bag. Forty pockets, an orange interior so tools stand out, and Klein's build quality — an open-top design for fast grab-and-go access.
 - Skip: WELKINLAND 88-Pocket 17 in. The bag we'd skip. Eighty-eight pockets sounds impressive, but at $80 for a no-name brand you're paying Klein or CLC money for an unproven bag.
 
 We pulled the best-selling tool bags on Amazon — open-top totes, zippered technician bags, and rugged jobsite haulers — then scored each one on a single 100-point scale built from its star rating, review volume, value, and the features that matter when tools ride on your shoulder. Here is where each lands.
@@ -23,16 +23,16 @@ We pulled the best-selling tool bags on Amazon — open-top totes, zippered tech
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DWST560104](https://www.amazon.com/dp/B0BWSPLN9S?tag=toolboxtop10-20&linkCode=ll1) | $82.96 | 4.8 | 721 | 96 | Best Overall |
-| 2 | [WORKPRO W136007A](https://www.amazon.com/dp/B017SODKZ2?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.7 | 17084 | 95 | Best Budget |
-| 3 | [Klein Tools 5541610-14](https://www.amazon.com/dp/B00MS16CU6?tag=toolboxtop10-20&linkCode=ll1) | $108.73 | 4.8 | 2015 | 93 | Money No Object |
-| 4 | [WORKPRO 18 in Open Top](https://www.amazon.com/dp/B09P4Y2VK5?tag=toolboxtop10-20&linkCode=ll1) | $25.98 | 4.7 | 4786 | 92 |  |
-| 5 | [UUP TB01-BLGN-01](https://www.amazon.com/dp/B0D2RH3NHK?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.7 | 1730 | 91 |  |
-| 6 | [Amazon Basics 12 in, 16-pocket](https://www.amazon.com/dp/B0788C34VB?tag=toolboxtop10-20&linkCode=ll1) | $15.74 | 4.7 | 11365 | 88 |  |
+| 1 | [DEWALT DWST560104](https://www.amazon.com/dp/B0BWSPLN9S?tag=toolboxtop10-20&linkCode=ll1) | $82.96 | 4.8 | 729 | 96 | Best Overall |
+| 2 | [WORKPRO W136007A](https://www.amazon.com/dp/B017SODKZ2?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.7 | 17105 | 95 | Best Budget |
+| 3 | [Klein Tools 5541610-14](https://www.amazon.com/dp/B00MS16CU6?tag=toolboxtop10-20&linkCode=ll1) | $108.73 | 4.8 | 2020 | 93 | Money No Object |
+| 4 | [WORKPRO 18 in Open Top](https://www.amazon.com/dp/B09P4Y2VK5?tag=toolboxtop10-20&linkCode=ll1) | $25.98 | 4.7 | 4806 | 92 |  |
+| 5 | [UUP TB01-BLGN-01](https://www.amazon.com/dp/B0D2RH3NHK?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.7 | 1756 | 91 |  |
+| 6 | [Amazon Basics 12 in, 16-pocket](https://www.amazon.com/dp/B0788C34VB?tag=toolboxtop10-20&linkCode=ll1) | $15.74 | 4.7 | 11395 | 88 |  |
 | 7 | [CLC 1539](https://www.amazon.com/dp/B000EDTSZG?tag=toolboxtop10-20&linkCode=ll1) | $100.00 | 4.7 | 2682 | 88 |  |
-| 8 | [Veitorld STB-03](https://www.amazon.com/dp/B0HD779YBS?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.4 | 594 | 88 |  |
-| 9 | [Carhartt Utility Medium 14 in](https://www.amazon.com/dp/B0CVSF9NPM?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 4.6 | 283 | 87 |  |
-| 10 | [AWP 1L-20015](https://www.amazon.com/dp/B097CQ7RLY?tag=toolboxtop10-20&linkCode=ll1) | $12.91 | 4.7 | 2264 | 85 |  |
+| 8 | [Carhartt Utility Medium 14 in](https://www.amazon.com/dp/B0CVSF9NPM?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 4.7 | 299 | 88 |  |
+| 9 | [Veitorld STB-03](https://www.amazon.com/dp/B0HD779YBS?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.3 | 633 | 87 |  |
+| 10 | [AWP 1L-20015](https://www.amazon.com/dp/B097CQ7RLY?tag=toolboxtop10-20&linkCode=ll1) | $12.91 | 4.7 | 2293 | 85 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT Tool Bag, Water Resistant, Hard Bottom, 20-inch, Professional Tool Tote (DWST560104)
 
-Price $82.96, 4.8 stars from 721 Amazon reviews, score 96. 1K+/mo.
+Price $82.96, 4.8 stars from 729 Amazon reviews, score 96. 1K+/mo.
 
 DEWALT's large jobsite bag: 33 pockets including one sized for a drill and battery, an IP54 water-resistant zippered compartment, a waterproof hard base and a hi-vis yellow lining so tools are easy to spot.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/tool-bags.html#B0BWSPLN9S
 
 WORKPRO 16-inch Wide Mouth Tool Bag with Water-Proof Molded Base
 
-Price $26.99, 4.7 stars from 17084 Amazon reviews, score 95. 2K+/mo.
+Price $26.99, 4.7 stars from 17105 Amazon reviews, score 95. 2K+/mo.
 
 A wide-mouth zippered bag on a molded waterproof base, with a metal frame that holds the opening wide. 16,000+ reviews at 4.7 stars and a 2-year warranty for about $26.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/tool-bags.html#B017SODKZ2
 
 Klein Tools 5541610-14 Tradesman Pro Tool Bag, 40 Pocket
 
-Price $108.73, 4.8 stars from 2015 Amazon reviews, score 93. 500+/mo.
+Price $108.73, 4.8 stars from 2020 Amazon reviews, score 93. 400+/mo.
 
 The electrician's bag. Forty pockets, an orange interior so tools stand out, and Klein's build quality — an open-top design for fast grab-and-go access.
 
@@ -120,7 +120,7 @@ Review: https://toolboxtop10.com/tool-bags.html#B00MS16CU6
 
 WORKPRO 18 in. Open-Top Tool Bag with Waterproof Molded Base
 
-Price $25.98, 4.7 stars from 4786 Amazon reviews, score 92. 1K+/mo.
+Price $25.98, 4.7 stars from 4806 Amazon reviews, score 92. 900+/mo.
 
 The budget hard-base tote. A wide-mouth 18 in bag with a waterproof molded bottom and 20 pockets — one of the cheapest bags here that stand up and shrug off a wet floor.
 
@@ -148,7 +148,7 @@ Review: https://toolboxtop10.com/tool-bags.html#B09P4Y2VK5
 
 UUP Heavy Duty Tool Bag 15 Inch, 16-Pocket, Water-Resistant, MOLLE Webbing
 
-Price $26.99, 4.7 stars from 1730 Amazon reviews, score 91. 8K+/mo.
+Price $26.99, 4.7 stars from 1756 Amazon reviews, score 91. 5K+/mo.
 
 A 15-inch zippered bag in PVC-coated fabric with MOLLE webbing on the outside for extra pouches or a flashlight. Rubber feet instead of a molded base. Over 1,000 sold last month.
 
@@ -174,16 +174,16 @@ Review: https://toolboxtop10.com/tool-bags.html#B0D2RH3NHK
 
 Amazon Basics Tool Storage Bag with Adjustable Shoulder Strap, 16 Pockets, 12 in
 
-Price $15.74, 4.7 stars from 11365 Amazon reviews, score 88. 1K+/mo.
+Price $15.74, 4.7 stars from 11395 Amazon reviews, score 88. 1K+/mo.
 
-One of the most-reviewed tool bags on Amazon, with 11,365 ratings at 4.7 stars. A small zippered bag with 16 pockets and a shoulder strap for the hand tools you keep at home or in the car.
+One of the most-reviewed tool bags on Amazon, with 11,395 ratings at 4.7 stars. A small zippered bag with 16 pockets and a shoulder strap for the hand tools you keep at home or in the car.
 
 Best for: A small zippered bag for home or car hand tools, about $12.
 
 Pros:
 
 - About $12
-- 11,365 reviews at 4.7 stars
+- 11,395 reviews at 4.7 stars
 - Zippered top and an adjustable shoulder strap
 
 Cons:
@@ -200,7 +200,7 @@ Review: https://toolboxtop10.com/tool-bags.html#B0788C34VB
 
 CLC Custom Leathercraft 1539 Multi-Compartment 50-Pocket Tool Bag
 
-Price $100.00, 4.7 stars from 2682 Amazon reviews, score 88. 400+/mo.
+Price $100.00, 4.7 stars from 2682 Amazon reviews, score 88. 200+/mo.
 
 The tradesperson's default. Fifty pockets around a big zippered center that swallows power tools — the bag most pros reach for first.
 
@@ -224,11 +224,37 @@ Specs: pockets: 50; size: 18 x 7 x 14 in; material: Poly fabric; base: Padded; c
 Buy on Amazon: https://www.amazon.com/dp/B000EDTSZG?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/tool-bags.html#B000EDTSZG
 
-### 8. Veitorld STB-03
+### 8. Carhartt Utility Medium 14 in
+
+Carhartt Utility Medium Tool Bag, 14 Inch, 26 Pockets, Carhartt Brown
+
+Price $74.99, 4.7 stars from 299 Amazon reviews, score 88. 700+/mo.
+
+A compact 14-inch open-top bag in heavy 1200D fabric with Carhartt's water-repellent finish, an abrasion-resistant base and an internal metal frame that keeps it standing open. 26 pockets for its size.
+
+Best for: Tight spaces where a compact, tough 14-inch bag fits.
+
+Pros:
+
+- Heavy 1200D fabric with a water-repellent finish
+- Internal metal frame keeps the mouth open
+- 26 pockets in a bag that fits tight spaces
+
+Cons:
+
+- The listing gives a maximum load of 8 lbs
+- Open top, so nothing is sealed in transit
+
+Specs: pockets: 26 (16 outside, 10 inside); size: 14 x 9 x 10.5 in; material: 1200D polyester, Rain Defender; base: Duravax abrasion-resistant; closure: Open top, metal frame; weight: 2.2 lb
+
+Buy on Amazon: https://www.amazon.com/dp/B0CVSF9NPM?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/tool-bags.html#B0CVSF9NPM
+
+### 9. Veitorld STB-03
 
 Veitorld 12 Inch Small Tool Bag, 10 Pockets Utility Tool Storage Organizer, 600D Water-Resistant Fabric (STB-03)
 
-Price $9.99, 4.4 stars from 594 Amazon reviews, score 88.
+Price $9.99, 4.3 stars from 633 Amazon reviews, score 87.
 
 A small zippered bag for a basic home kit: 12 inches wide, 10 pockets, water-resistant 600D fabric, and an adjustable shoulder strap on metal D-rings.
 
@@ -251,37 +277,11 @@ Specs: pockets: 10 (7 inside, 3 outside); size: 12.2 x 4.8 x 7.9 in; material: 6
 Buy on Amazon: https://www.amazon.com/dp/B0HD779YBS?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/tool-bags.html#B0HD779YBS
 
-### 9. Carhartt Utility Medium 14 in
-
-Carhartt Utility Medium Tool Bag, 14 Inch, 26 Pockets, Carhartt Brown
-
-Price $74.99, 4.6 stars from 283 Amazon reviews, score 87. 800+/mo.
-
-A compact 14-inch open-top bag in heavy 1200D fabric with Carhartt's water-repellent finish, an abrasion-resistant base and an internal metal frame that keeps it standing open. 26 pockets for its size.
-
-Best for: Tight spaces where a compact, tough 14-inch bag fits.
-
-Pros:
-
-- Heavy 1200D fabric with a water-repellent finish
-- Internal metal frame keeps the mouth open
-- 26 pockets in a bag that fits tight spaces
-
-Cons:
-
-- The listing gives a maximum load of 8 lbs
-- Open top, so nothing is sealed in transit
-
-Specs: pockets: 26 (16 outside, 10 inside); size: 14 x 9 x 10.5 in; material: 1200D polyester, Rain Defender; base: Duravax abrasion-resistant; closure: Open top, metal frame; weight: 2.2 lb
-
-Buy on Amazon: https://www.amazon.com/dp/B0CVSF9NPM?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/tool-bags.html#B0CVSF9NPM
-
 ### 10. AWP 1L-20015
 
 AWP Premium Tool Bag, 15 Inch, Black, Durable Tool Tote (1L-20015)
 
-Price $12.91, 4.7 stars from 2264 Amazon reviews, score 85. 2K+/mo.
+Price $12.91, 4.7 stars from 2293 Amazon reviews, score 85. 2K+/mo.
 
 One of the cheapest bags here: a plain 15-inch tote with a spring-loaded mouth that snaps shut, three outside pockets and one big main compartment. Good for hauling a few large tools, not for organizing small ones.
 
@@ -344,6 +344,7 @@ Denier (D) measures fabric thickness. 600D is fine for a light-duty tote; 1200D�
 
 ## What changed
 
+- 2026-12-31: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the UUP TB01-BLGN-01 dropped from $32.99 to $26.99.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the WORKPRO 18 in Open Top rose from $23.49 to $25.98.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the UUP TB01-BLGN-01 rose from $26.99 to $34.99; the WORKPRO 18 in Open Top rose from $20.69 to $23.49.

@@ -43,7 +43,7 @@ Price $419.98, 4.7 stars from 3456 Amazon reviews, score 97. 100+/mo.
 
 The DCN680 with a battery and charger. Same 4.8-star tool as the bare version, for buyers starting on DEWALT 20V.
 
-Best for: Starting on DEWALT 20V with the best-rated nailer.
+Best for: Starting on DEWALT 20V with a 4.7-star nailer.
 
 Pros:
 

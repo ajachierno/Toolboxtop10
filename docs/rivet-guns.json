@@ -7,7 +7,7 @@
  "title": "The 10 Best Rivet Guns",
  "subtitle": "Manual pop rivet guns and hand riveters for sheet metal, gutters, trailers and auto work, ranked from live Amazon data.",
  "intro": "A hand rivet gun sets blind (pop) rivets from one side of the work, so it joins sheet metal, gutters, trailer skins and plastic where you can't reach the back. We ranked 10 best-sellers on rating, review volume and features (1/4-inch capacity, rivets and drill bits in the box, a case and a warranty of a year or more). Most one-hand guns top out at 3/16-inch rivets; for 1/4-inch and stainless rivets, buy a long-handle two-hand riveter. They run from about $14 to $73.",
- "data_captured": "2026-12-24",
+ "data_captured": "2026-12-31",
  "audited": "2026-10-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -49,7 +49,7 @@
     "name": "LIBRATON 900913",
     "price": 16.99,
     "rating": 4.4,
-    "reviews_count": 8394,
+    "reviews_count": 8420,
     "reason": "An all-steel one-hand riveter with four nosepieces stored on the handle, 80 rivets and four drill bits, for about $11 less than the WETOLS kit.",
     "amazon_url": "https://www.amazon.com/dp/B08NWXBCX5?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -59,7 +59,7 @@
     "name": "Marson 39000 HP-2",
     "price": 71.41,
     "rating": 4.6,
-    "reviews_count": 1333,
+    "reviews_count": 1334,
     "reason": "A professional hand riveter with a drop-forged steel handle and a square-shoulder fulcrum pin that keeps the pivot holes from wearing oval, the failure point on cheaper riveters.",
     "amazon_url": "https://www.amazon.com/dp/B00063Y1F6?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -129,7 +129,7 @@
    "price": 31.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 872,
+   "reviews_count": 877,
    "score": 89,
    "award": null,
    "best_for": "Thick sheet metal and 1/4-inch rivets, with rivets in the box.",
@@ -171,7 +171,7 @@
    "price": 24.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2310,
+   "reviews_count": 2316,
    "score": 88,
    "award": null,
    "best_for": "A complete kit at a slightly lower price.",
@@ -254,7 +254,7 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2642,
+   "reviews_count": 2645,
    "score": 86,
    "award": null,
    "best_for": "A full kit with a warranty for a few dollars less than the WETOLS.",
@@ -296,14 +296,14 @@
    "price": 16.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 8394,
+   "reviews_count": 8420,
    "score": 84,
    "award": "Best Budget",
    "best_for": "Occasional riveting on a budget.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "An all-steel one-hand riveter with four nosepieces stored on the handle, 80 rivets and four drill bits, for about $11 less than the WETOLS kit.",
    "pros": [
-    "8,394 reviews",
+    "8,420 reviews",
     "All-steel construction",
     "Nosepieces store on the handle"
    ],
@@ -338,7 +338,7 @@
    "price": 27.69,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2902,
+   "reviews_count": 2903,
    "score": 80,
    "award": null,
    "best_for": "Large and stainless steel rivets on trailers, boats and truck bodies.",
@@ -347,7 +347,7 @@
    "pros": [
     "Sets 1/4-in stainless rivets",
     "Double compound hinges for leverage",
-    "2,902 reviews"
+    "2,903 reviews"
    ],
    "cons": [
     "No rivets or drill bits included",
@@ -380,11 +380,11 @@
    "price": 21.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2139,
+   "reviews_count": 2146,
    "score": 80,
    "award": null,
    "best_for": "Gutters, canvas and furniture work in tight spots.",
-   "bought_last_month": "900+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "Arrow's heavy-duty riveter with an extended nose for hard-to-reach spots, four heads and 120 rivets. It's built for 3/32 to 5/32-inch rivets.",
    "pros": [
     "1,000+ sold last month",
@@ -422,7 +422,7 @@
    "price": 13.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3133,
+   "reviews_count": 3142,
    "score": 79,
    "award": null,
    "best_for": "A spare riveter for the garage or truck.",
@@ -431,7 +431,7 @@
    "pros": [
     "Cheapest pick here",
     "100 rivets included",
-    "3,133 reviews"
+    "3,142 reviews"
    ],
    "cons": [
     "Needs a wrench to change nosepieces",
@@ -464,7 +464,7 @@
    "price": 71.41,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1333,
+   "reviews_count": 1334,
    "score": 76,
    "award": "Money No Object",
    "best_for": "Tradespeople who set rivets every day and want a tool that lasts.",
@@ -507,7 +507,7 @@
    "price": 18.17,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 346,
+   "reviews_count": 347,
    "flag": "Listing says all steel; spec table says plastic",
    "verdict": "A swivel-head riveter whose listing can't agree on what it's made of, with the lowest rating of the riveters we looked at. Arrow's own RH200 kit costs about $4 more and includes 120 rivets.",
    "reasons": [
@@ -544,6 +544,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-31",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."
+  },
   {
    "date": "2026-12-31",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Astro Pneumatic 1423 dropped from $34.85 to $27.69; the NEXTACK NT300 rose from $28.85 to $31.99."

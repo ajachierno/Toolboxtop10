@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Reciprocating Saws",
  "subtitle": "Wired demo saws ranked from live Amazon data — endless power for cutting, pruning, and tear-out.",
  "intro": "A reciprocating saw (a.k.a. Sawzall) rips a long blade back and forth through wood, metal, PVC, nail-embedded lumber, and tree branches — the go-to for demolition and rough cuts. Corded models give you full, sustained power for the least money and never run flat, which matters when you're tearing out a wall or bucking a pile of branches. Amps are the number to watch: 7-8 amps handles most jobs, and 10-13 amps is heavy demolition. Want to cut anywhere with no cord? See the cordless list.",
- "data_captured": "2026-12-25",
+ "data_captured": "2026-12-31",
  "audited": "2026-11-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-31",
-  "lead": "Our top pick is the DEWALT DWE305 at $127.62, rated 4.7 stars from 3,950 Amazon reviews (prices checked Dec 31, 2026).",
+  "lead": "Our top pick is the DEWALT DWE305 at $127.62, rated 4.7 stars from 3,951 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "DEWALT DWE305",
     "price": 127.62,
     "rating": 4.7,
-    "reviews_count": 3950,
+    "reviews_count": 3951,
     "reason": "The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.7 stars. If price is no object and you want a demolition workhorse, this is it.",
     "amazon_url": "https://www.amazon.com/dp/B00N5FLVM8?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "SKIL 9206-02",
     "price": 54.99,
     "rating": 4.6,
-    "reviews_count": 1950,
+    "reviews_count": 1952,
     "reason": "The value pick — a genuine 7.5-amp corded recip with variable speed and a tool-free blade change for around $55, backed by nearly 2,000 reviews. Everything a homeowner needs to demo and prune, nothing they don't.",
     "amazon_url": "https://www.amazon.com/dp/B008J1GNEO?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,11 +77,11 @@
    "price": 127.62,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3950,
+   "reviews_count": 3951,
    "score": 94,
    "award": "Best Overall",
    "best_for": "Demolition work, with a 12-amp motor and a blade clamp for flush cuts.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "The most powerful, best-reviewed corded recip here — a 12-amp DEWALT with a 4-position blade clamp (cut flush or at angles) and 3,900+ reviews at 4.7 stars. If price is no object and you want a demolition workhorse, this is it.",
    "pros": [
     "Big 12-amp motor, 4.7 stars over 3,900+ reviews",
@@ -115,14 +115,14 @@
    "name": "SKIL 13-Amp Reciprocating Saw with Buzzkill Anti-Vibration",
    "brand": "SKIL",
    "model": "RAS900",
-   "price": 97.81,
+   "price": 99.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 981,
+   "reviews_count": 987,
    "score": 94,
    "award": null,
    "best_for": "Long cutting sessions where anti-vibration saves your hands.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The most amps here (13) plus Buzzkill anti-vibration tech that noticeably reduces hand fatigue on long cuts. A smooth, powerful pick if you'll run it for hours.",
    "pros": [
     "Strongest 13-amp motor on the list",
@@ -159,7 +159,7 @@
    "price": 54.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1950,
+   "reviews_count": 1952,
    "score": 93,
    "award": "Best Budget",
    "best_for": "Homeowner demo and pruning for about $55.",
@@ -167,7 +167,7 @@
    "verdict": "The value pick — a genuine 7.5-amp corded recip with variable speed and a tool-free blade change for around $55, backed by nearly 2,000 reviews. Everything a homeowner needs to demo and prune, nothing they don't.",
    "pros": [
     "7.5-amp motor for about $55",
-    "1,950 reviews at 4.6 stars",
+    "1,952 reviews at 4.6 stars",
     "Tool-free blade change, variable speed"
    ],
    "cons": [
@@ -200,11 +200,11 @@
    "price": 69.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 645,
+   "reviews_count": 647,
    "score": 93,
    "award": null,
    "best_for": "More motor than the budget saws for under $75.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "More motor than the budget saws for a small step up in price — a 9-amp SKIL with variable speed and a tool-free blade change. A smart middle ground under $75.",
    "pros": [
     "9-amp motor, more power for the price",
@@ -282,7 +282,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 601,
+   "reviews_count": 606,
    "score": 91,
    "award": null,
    "best_for": "Occasional pruning, PVC and pallet breakdown for under $40.",
@@ -323,7 +323,7 @@
    "price": 52.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 422,
+   "reviews_count": 424,
    "score": 91,
    "award": null,
    "best_for": "Cutting at awkward angles with a rotating handle, for about $53.",
@@ -405,11 +405,11 @@
    "price": 45.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 80,
+   "reviews_count": 82,
    "score": 84,
    "award": null,
    "best_for": "Occasional demolition and pruning on a small budget, blades included.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "A 7 amp saw sold as a kit: six blades (wood, bi-metal and 9.5 in pruning), a carry bag and spare brushes. The handle rotates 90 degrees each way for overhead and corner cuts.",
    "pros": [
     "Six blades, bag and spare brushes in the box",
@@ -419,7 +419,7 @@
    "cons": [
     "7 amp motor",
     "No stated variable speed or orbital action",
-    "Newer listing with 80 reviews"
+    "Newer listing with 82 reviews"
    ],
    "specs": {
     "type": "Corded",
@@ -446,15 +446,15 @@
    "model": "GSA12-30",
    "price": 145.0,
    "currency": "USD",
-   "rating": 4.9,
-   "reviews_count": 12,
-   "score": 78,
+   "rating": 4.8,
+   "reviews_count": 13,
+   "score": 77,
    "award": null,
    "best_for": "Aggressive demo cuts with a long 1-3/16 in stroke and Bosch build.",
    "bought_last_month": "50+/mo",
-   "verdict": "Bosch pro build in a 12-amp corded package, with a long 1-3/16\" stroke for aggressive cutting. Newer to Amazon, but Bosch's reputation and stroke length make it a serious demo saw.",
+   "verdict": "Bosch pro build in a 13-amp corded package, with a long 1-3/16\" stroke for aggressive cutting. Newer to Amazon, but Bosch's reputation and stroke length make it a serious demo saw.",
    "pros": [
-    "12-amp motor, long 1-3/16\" stroke",
+    "13-amp motor, long 1-3/16\" stroke",
     "Bosch pro-grade build",
     "Tool-free blade change"
    ],
@@ -527,6 +527,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-31",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-25",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."

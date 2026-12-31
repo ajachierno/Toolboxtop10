@@ -7,7 +7,7 @@
  "title": "The 10 Best Corded Table Saws",
  "subtitle": "Portable jobsite and benchtop table saws that plug in, ranked from live Amazon data.",
  "intro": "We ranked 10 corded jobsite and benchtop table saws from Amazon's table saw best-sellers on rating, review volume, and features: an included stand, a rack and pinion fence, dado capability, and soft start. They run from a $170 benchtop saw to $648 for the SKILSAW SPT99-11, with either a 10-inch blade or the more portable 8-1/4-inch size.",
- "data_captured": "2026-12-25",
+ "data_captured": "2026-12-31",
  "audited": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,17 +30,17 @@
  },
  "quick_answer": {
   "as_of": "2026-12-31",
-  "lead": "Our top pick is the BOSCH GTS15-10 at $549, rated 4.8 stars from 215 Amazon reviews (prices checked Dec 31, 2026).",
+  "lead": "Our top pick is the EVOLUTION R10TBLX at $475, rated 4.5 stars from 221 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
-    "asin": "B0CKS6G6TC",
-    "name": "BOSCH GTS15-10",
-    "price": 549.0,
-    "rating": 4.8,
-    "reviews_count": 215,
-    "reason": "The most complete feature set here: soft start, electronic speed regulation under load, a blade brake that stops in about three seconds, and Bosch's gravity-rise wheeled stand. It costs the most, and it has far fewer reviews than the DEWALT.",
-    "amazon_url": "https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0FKHGHLZZ",
+    "name": "EVOLUTION R10TBLX",
+    "price": 475.0,
+    "rating": 4.5,
+    "reviews_count": 221,
+    "reason": "The only saw here that ships with a zero-clearance throat plate, a dado plate, and a cross-cut sled, and its blade is rated for mild steel and aluminum as well as wood. It's a newer listing that's already selling 200+ a month.",
+    "amazon_url": "https://www.amazon.com/dp/B0FKHGHLZZ?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
@@ -48,9 +48,19 @@
     "name": "SKIL TS6308-00",
     "price": 229.0,
     "rating": 4.6,
-    "reviews_count": 158,
+    "reviews_count": 160,
     "reason": "The cheapest saw here with a rack and pinion fence, from a brand with a real parts and service network. At 40 lb it's the lightest name-brand saw on the list. You'll need a bench or SKIL's folding stand.",
     "amazon_url": "https://www.amazon.com/dp/B0DHS4RHR8?tag=toolboxtop10-20&linkCode=ll1"
+   },
+   {
+    "label": "Money No Object",
+    "asin": "B0CKS6G6TC",
+    "name": "BOSCH GTS15-10",
+    "price": 549.0,
+    "rating": 4.8,
+    "reviews_count": 218,
+    "reason": "The most complete feature set here: soft start, electronic speed regulation under load, a blade brake that stops in about three seconds, and Bosch's gravity-rise wheeled stand. It costs the most, and it has far fewer reviews than the DEWALT.",
+    "amazon_url": "https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -63,61 +73,13 @@
   ]
  },
  "picks": {
-  "best_overall": "B0CKS6G6TC",
+  "best_overall": "B0FKHGHLZZ",
   "best_budget": "B0DHS4RHR8",
-  "money_no_object": null
+  "money_no_object": "B0CKS6G6TC"
  },
  "products": [
   {
    "rank": 1,
-   "asin": "B0CKS6G6TC",
-   "name": "BOSCH GTS15-10 10 Inch Portable Jobsite Table Saw with Gravity-Rise Wheeled Stand",
-   "brand": "BOSCH",
-   "model": "GTS15-10",
-   "price": 549.0,
-   "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 215,
-   "score": 95,
-   "award": "Best Overall",
-   "best_for": "Shared jobsite circuits and quick setup with the gravity-rise stand.",
-   "bought_last_month": "100+/mo",
-   "verdict": "The most complete feature set here: soft start, electronic speed regulation under load, a blade brake that stops in about three seconds, and Bosch's gravity-rise wheeled stand. It costs the most, and it has far fewer reviews than the DEWALT.",
-   "pros": [
-    "Soft start reduces breaker trips on shared jobsite circuits",
-    "Brake stops the blade in about 3 seconds",
-    "Speed is electronically held under load",
-    "32-1/8\" rip with a rack and pinion fence and color-coded index pins",
-    "Gravity-rise wheeled stand sets up and folds in one motion"
-   ],
-   "cons": [
-    "$549, among the pricier saws here",
-    "Listed 3,800 rpm no-load speed is the lowest here",
-    "Only 215 reviews so far",
-    "1-year limited warranty per the listing"
-   ],
-   "specs": {
-    "type": "Jobsite",
-    "power": "15 A",
-    "blade": "10\"",
-    "rip": "32-1/8\"",
-    "max_rpm": 3800,
-    "fence": "Rack & pinion",
-    "stand": "Gravity-rise wheeled, included",
-    "weight": "103 lb"
-   },
-   "features": {
-    "stand": true,
-    "rack_pinion_fence": true,
-    "dado": false,
-    "soft_start": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51ALSmgupSL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-table-saws.html#B0CKS6G6TC"
-  },
-  {
-   "rank": 2,
    "asin": "B0FKHGHLZZ",
    "name": "Evolution R10TBLX 10\" Jobsite Table Saw with Wheeled Stand, Zero-Clearance Throat Plate, Dado Plate Included",
    "brand": "EVOLUTION",
@@ -125,9 +87,9 @@
    "price": 475.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 215,
+   "reviews_count": 221,
    "score": 95,
-   "award": null,
+   "award": "Best Overall",
    "best_for": "Cutting wood and metal, with dado plate and cross-cut sled included.",
    "bought_last_month": "200+/mo",
    "verdict": "The only saw here that ships with a zero-clearance throat plate, a dado plate, and a cross-cut sled, and its blade is rated for mild steel and aluminum as well as wood. It's a newer listing that's already selling 200+ a month.",
@@ -164,6 +126,54 @@
    "page_url": "https://toolboxtop10.com/corded-table-saws.html#B0FKHGHLZZ"
   },
   {
+   "rank": 2,
+   "asin": "B0CKS6G6TC",
+   "name": "BOSCH GTS15-10 10 Inch Portable Jobsite Table Saw with Gravity-Rise Wheeled Stand",
+   "brand": "BOSCH",
+   "model": "GTS15-10",
+   "price": 549.0,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 218,
+   "score": 95,
+   "award": "Money No Object",
+   "best_for": "Shared jobsite circuits and quick setup with the gravity-rise stand.",
+   "bought_last_month": "100+/mo",
+   "verdict": "The most complete feature set here: soft start, electronic speed regulation under load, a blade brake that stops in about three seconds, and Bosch's gravity-rise wheeled stand. It costs the most, and it has far fewer reviews than the DEWALT.",
+   "pros": [
+    "Soft start reduces breaker trips on shared jobsite circuits",
+    "Brake stops the blade in about 3 seconds",
+    "Speed is electronically held under load",
+    "32-1/8\" rip with a rack and pinion fence and color-coded index pins",
+    "Gravity-rise wheeled stand sets up and folds in one motion"
+   ],
+   "cons": [
+    "$549, among the pricier saws here",
+    "Listed 3,800 rpm no-load speed is the lowest here",
+    "Only 218 reviews so far",
+    "1-year limited warranty per the listing"
+   ],
+   "specs": {
+    "type": "Jobsite",
+    "power": "15 A",
+    "blade": "10\"",
+    "rip": "32-1/8\"",
+    "max_rpm": 3800,
+    "fence": "Rack & pinion",
+    "stand": "Gravity-rise wheeled, included",
+    "weight": "103 lb"
+   },
+   "features": {
+    "stand": true,
+    "rack_pinion_fence": true,
+    "dado": false,
+    "soft_start": true
+   },
+   "image": "https://m.media-amazon.com/images/I/51ALSmgupSL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-table-saws.html#B0CKS6G6TC"
+  },
+  {
    "rank": 3,
    "asin": "B08ZH2HG6G",
    "name": "DEWALT Portable Table Saw with Stand, 8-1/4 inch, up to 48-Degree Angle Cuts (DWE7485WS)",
@@ -172,7 +182,7 @@
    "price": 342.67,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1109,
+   "reviews_count": 1114,
    "score": 92,
    "award": null,
    "best_for": "The compact DEWALT with a stand, if you have no bench for it.",
@@ -217,7 +227,7 @@
    "price": 699.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5824,
+   "reviews_count": 5828,
    "score": 91,
    "award": null,
    "best_for": "Ripping full plywood sheets, with a rolling stand included.",
@@ -264,7 +274,7 @@
    "price": 648.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1007,
+   "reviews_count": 1012,
    "score": 90,
    "award": null,
    "best_for": "Framing crews cutting thick, wet or treated lumber.",
@@ -310,7 +320,7 @@
    "price": 400.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 215,
+   "reviews_count": 221,
    "score": 90,
    "award": null,
    "best_for": "Someone who wants dado capability and a rack and pinion fence without buying a full-size saw.",
@@ -355,12 +365,12 @@
    "price": 329.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 5855,
+   "reviews_count": 5868,
    "score": 88,
    "award": null,
    "best_for": "One-person carrying, with the highest rating here.",
    "bought_last_month": "1K+/mo",
-   "verdict": "The highest-rated saw on the list (4.8 stars across 5,855 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.",
+   "verdict": "The highest-rated saw on the list (4.8 stars across 5,868 reviews). The 8-1/4-inch blade trades cut depth for a 54 lb saw that one person can carry, and it still rips 24-1/2 inches.",
    "pros": [
     "4.8 stars from over 5,800 reviews",
     "Rack and pinion telescoping fence rails",
@@ -401,11 +411,11 @@
    "price": 229.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 158,
+   "reviews_count": 160,
    "score": 84,
    "award": "Best Budget",
    "best_for": "A light saw with a real rack-and-pinion fence for $229.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "The cheapest saw here with a rack and pinion fence, from a brand with a real parts and service network. At 40 lb it's the lightest name-brand saw on the list. You'll need a bench or SKIL's folding stand.",
    "pros": [
     "Rack and pinion fence rails at $229",
@@ -441,15 +451,61 @@
   },
   {
    "rank": 9,
+   "asin": "B0D9B6CNQC",
+   "name": "Prostormer 10 Inch Table Saw with Stand, 15A 5000RPM Portable Benchtop Saw",
+   "brand": "Prostormer",
+   "model": "ARMPSTS02D",
+   "price": 188.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 162,
+   "score": 81,
+   "award": null,
+   "best_for": "A 10-inch saw on a stand for about $210.",
+   "bought_last_month": "50+/mo",
+   "verdict": "A 10-inch saw on a four-leg metal stand for about $210. Its fence is a metal lever-lock design, not rack and pinion, and the listing doesn't state a rip capacity.",
+   "pros": [
+    "10\" blade and a stand for $188.99",
+    "Metal rip fence with a locking lever",
+    "Dust port and side storage",
+    "4.3 stars from 162 reviews"
+   ],
+   "cons": [
+    "No rip capacity, depth of cut, or weight on the listing",
+    "Fence isn't rack and pinion, so check it for square before each rip",
+    "Sold and shipped by a third-party seller (ArmPro)"
+   ],
+   "specs": {
+    "type": "Benchtop with stand",
+    "power": "15 A",
+    "blade": "10\"",
+    "rip": null,
+    "max_rpm": 5000,
+    "fence": "Metal, lever lock",
+    "stand": "Included",
+    "weight": null
+   },
+   "features": {
+    "stand": true,
+    "rack_pinion_fence": false,
+    "dado": false,
+    "soft_start": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61gJA2EhnuL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D9B6CNQC?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/corded-table-saws.html#B0D9B6CNQC"
+  },
+  {
+   "rank": 10,
    "asin": "B0DZBH2HJ5",
    "name": "MarvTool 15Amp Portable Table Saw 10 inch, 4600RPM Compact Tablesaw with 36T Blade",
    "brand": "MarvTool",
    "model": "MJT255VC1",
    "price": 179.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 116,
-   "score": 76,
+   "rating": 4.5,
+   "reviews_count": 117,
+   "score": 77,
    "award": null,
    "best_for": "Occasional crosscuts and small rips on a light benchtop saw.",
    "bought_last_month": "100+/mo",
@@ -457,7 +513,7 @@
    "pros": [
     "$185.99 for a 10\" 15-amp saw",
     "28.3 lb, the lightest saw here",
-    "3.4\" depth at 116 degrees, 2.1\" at 45",
+    "3.4\" depth at 117 degrees, 2.1\" at 45",
     "36-tooth blade included"
    ],
    "cons": [
@@ -484,52 +540,6 @@
    "image": "https://m.media-amazon.com/images/I/61O5HyQ+MYL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DZBH2HJ5?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/corded-table-saws.html#B0DZBH2HJ5"
-  },
-  {
-   "rank": 10,
-   "asin": "B0D9B6CNQC",
-   "name": "Prostormer 10 Inch Table Saw with Stand, 15A 5000RPM Portable Benchtop Saw",
-   "brand": "Prostormer",
-   "model": "ARMPSTS02D",
-   "price": 188.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 70,
-   "score": 76,
-   "award": null,
-   "best_for": "A 10-inch saw on a stand for about $210.",
-   "bought_last_month": "100+/mo",
-   "verdict": "A 10-inch saw on a four-leg metal stand for about $210. Its fence is a metal lever-lock design, not rack and pinion, and the listing doesn't state a rip capacity.",
-   "pros": [
-    "10\" blade and a stand for $188.99",
-    "Metal rip fence with a locking lever",
-    "Dust port and side storage",
-    "4.3 stars from 70 reviews"
-   ],
-   "cons": [
-    "No rip capacity, depth of cut, or weight on the listing",
-    "Fence isn't rack and pinion, so check it for square before each rip",
-    "Sold and shipped by a third-party seller (ArmPro)"
-   ],
-   "specs": {
-    "type": "Benchtop with stand",
-    "power": "15 A",
-    "blade": "10\"",
-    "rip": null,
-    "max_rpm": 5000,
-    "fence": "Metal, lever lock",
-    "stand": "Included",
-    "weight": null
-   },
-   "features": {
-    "stand": true,
-    "rack_pinion_fence": false,
-    "dado": false,
-    "soft_start": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61gJA2EhnuL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D9B6CNQC?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/corded-table-saws.html#B0D9B6CNQC"
   }
  ],
  "avoid": [
@@ -540,8 +550,8 @@
    "model": "Table Saw 10 Inch",
    "price": 199.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 11,
+   "rating": 3.9,
+   "reviews_count": 12,
    "flag": "Spec table lists a rectangular blade and a random-character model number",
    "verdict": "The listing gets basic facts about its own blade wrong and gives no model number you can look up. For $29 more, the SKIL TS6308-00 has a real model number and a brand with parts support.",
    "reasons": [
@@ -583,6 +593,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-31",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-28",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWE7485WS dropped from $424.99 to $340."

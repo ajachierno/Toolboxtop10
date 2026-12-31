@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "products_json": "https://toolboxtop10.com/products.json",
@@ -889,7 +889,7 @@
    "title": "The 10 Best Corded Drills",
    "url": "https://toolboxtop10.com/corded-drills.html",
    "json": "https://toolboxtop10.com/corded-drills.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-11-07",
    "products": 10,
    "best_overall": {
@@ -911,7 +911,7 @@
    "title": "The 10 Best Corded Hammer Drills",
    "url": "https://toolboxtop10.com/corded-hammer-drills.html",
    "json": "https://toolboxtop10.com/corded-hammer-drills.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-11-08",
    "products": 10,
    "best_overall": {
@@ -955,7 +955,7 @@
    "title": "The 10 Best Corded Hedge Trimmers",
    "url": "https://toolboxtop10.com/corded-hedge-trimmers.html",
    "json": "https://toolboxtop10.com/corded-hedge-trimmers.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-11-15",
    "products": 10,
    "best_overall": {
@@ -982,7 +982,7 @@
    "title": "The 10 Best Corded Impact Wrenches",
    "url": "https://toolboxtop10.com/corded-impact-wrenches.html",
    "json": "https://toolboxtop10.com/corded-impact-wrenches.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-12-25",
    "products": 10,
    "best_overall": {
@@ -1031,7 +1031,7 @@
    "title": "The 10 Best Corded Leaf Blowers",
    "url": "https://toolboxtop10.com/corded-leaf-blowers.html",
    "json": "https://toolboxtop10.com/corded-leaf-blowers.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-11-15",
    "products": 10,
    "best_overall": {
@@ -1043,7 +1043,7 @@
    "best_budget": {
     "asin": "B01M3UK0VY",
     "name": "Sun Joe SBJ597E",
-    "price": 32.35,
+    "price": 32.97,
     "amazon_url": "https://www.amazon.com/dp/B01M3UK0VY?tag=toolboxtop10-20&linkCode=ll1"
    },
    "money_no_object": null
@@ -1097,7 +1097,7 @@
    "title": "The 10 Best Corded Oscillating Tools",
    "url": "https://toolboxtop10.com/corded-oscillating-tools.html",
    "json": "https://toolboxtop10.com/corded-oscillating-tools.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-11-28",
    "products": 10,
    "best_overall": {
@@ -1119,7 +1119,7 @@
    "title": "The 10 Best Corded Random Orbital Sanders",
    "url": "https://toolboxtop10.com/corded-random-orbital-sanders.html",
    "json": "https://toolboxtop10.com/corded-random-orbital-sanders.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-12-03",
    "products": 10,
    "best_overall": {
@@ -1137,7 +1137,7 @@
    "money_no_object": {
     "asin": "B0076I69H2",
     "name": "Makita BO5041",
-    "price": 81.71,
+    "price": 77.99,
     "amazon_url": "https://www.amazon.com/dp/B0076I69H2?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -1146,7 +1146,7 @@
    "title": "The 10 Best Corded Reciprocating Saws",
    "url": "https://toolboxtop10.com/corded-reciprocating-saws.html",
    "json": "https://toolboxtop10.com/corded-reciprocating-saws.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-11-27",
    "products": 10,
    "best_overall": {
@@ -1168,7 +1168,7 @@
    "title": "The 10 Best Corded Rotary Hammers",
    "url": "https://toolboxtop10.com/corded-rotary-hammers.html",
    "json": "https://toolboxtop10.com/corded-rotary-hammers.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-11-08",
    "products": 10,
    "best_overall": {
@@ -1190,7 +1190,7 @@
    "title": "The 10 Best Corded Rotary Tools",
    "url": "https://toolboxtop10.com/corded-rotary-tools.html",
    "json": "https://toolboxtop10.com/corded-rotary-tools.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-12-04",
    "products": 10,
    "best_overall": {
@@ -1261,7 +1261,7 @@
    "title": "The 10 Best Corded Snow Blowers",
    "url": "https://toolboxtop10.com/corded-snow-blowers.html",
    "json": "https://toolboxtop10.com/corded-snow-blowers.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-11-15",
    "products": 10,
    "best_overall": {
@@ -1310,14 +1310,14 @@
    "title": "The 10 Best Corded Table Saws",
    "url": "https://toolboxtop10.com/corded-table-saws.html",
    "json": "https://toolboxtop10.com/corded-table-saws.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-12-25",
    "products": 10,
    "best_overall": {
-    "asin": "B0CKS6G6TC",
-    "name": "BOSCH GTS15-10",
-    "price": 549.0,
-    "amazon_url": "https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0FKHGHLZZ",
+    "name": "EVOLUTION R10TBLX",
+    "price": 475.0,
+    "amazon_url": "https://www.amazon.com/dp/B0FKHGHLZZ?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
     "asin": "B0DHS4RHR8",
@@ -1325,7 +1325,12 @@
     "price": 229.0,
     "amazon_url": "https://www.amazon.com/dp/B0DHS4RHR8?tag=toolboxtop10-20&linkCode=ll1"
    },
-   "money_no_object": null
+   "money_no_object": {
+    "asin": "B0CKS6G6TC",
+    "name": "BOSCH GTS15-10",
+    "price": 549.0,
+    "amazon_url": "https://www.amazon.com/dp/B0CKS6G6TC?tag=toolboxtop10-20&linkCode=ll1"
+   }
   },
   {
    "slug": "cordless-angle-grinders",
@@ -1511,13 +1516,13 @@
    "title": "The 10 Best Cordless Die Grinders",
    "url": "https://toolboxtop10.com/cordless-die-grinders.html",
    "json": "https://toolboxtop10.com/cordless-die-grinders.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-12-25",
    "products": 10,
    "best_overall": {
     "asin": "B0C2JRG2MZ",
     "name": "Milwaukee 2984-20",
-    "price": 244.99,
+    "price": 247.0,
     "amazon_url": "https://www.amazon.com/dp/B0C2JRG2MZ?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -1604,7 +1609,7 @@
    "title": "The 10 Best Cordless Framing Nailers",
    "url": "https://toolboxtop10.com/cordless-framing-nailers.html",
    "json": "https://toolboxtop10.com/cordless-framing-nailers.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-12-25",
    "products": 10,
    "best_overall": {
@@ -1621,7 +1626,7 @@
    "title": "The 10 Best Cordless Grease Guns",
    "url": "https://toolboxtop10.com/cordless-grease-guns.html",
    "json": "https://toolboxtop10.com/cordless-grease-guns.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-12-18",
    "products": 10,
    "best_overall": {
@@ -1871,7 +1876,7 @@
    "title": "The 10 Best Cordless Lawn Mowers",
    "url": "https://toolboxtop10.com/cordless-lawn-mowers.html",
    "json": "https://toolboxtop10.com/cordless-lawn-mowers.json",
-   "data_captured": "2026-12-25",
+   "data_captured": "2026-12-31",
    "audited": "2026-12-25",
    "products": 10,
    "best_overall": {
@@ -2947,7 +2952,7 @@
    "title": "The 10 Best Infrared Thermometers",
    "url": "https://toolboxtop10.com/infrared-thermometers.html",
    "json": "https://toolboxtop10.com/infrared-thermometers.json",
-   "data_captured": "2026-12-24",
+   "data_captured": "2026-12-31",
    "audited": "2026-12-17",
    "products": 10,
    "best_overall": {
@@ -3028,7 +3033,7 @@
    "title": "The 10 Best Jump Starters",
    "url": "https://toolboxtop10.com/jump-starters.html",
    "json": "https://toolboxtop10.com/jump-starters.json",
-   "data_captured": "2026-12-24",
+   "data_captured": "2026-12-31",
    "audited": "2026-12-24",
    "products": 10,
    "best_overall": {
@@ -3396,7 +3401,7 @@
    "title": "The 10 Best Non-Contact Voltage Testers",
    "url": "https://toolboxtop10.com/voltage-testers.html",
    "json": "https://toolboxtop10.com/voltage-testers.json",
-   "data_captured": "2026-12-24",
+   "data_captured": "2026-12-31",
    "audited": "2026-11-30",
    "products": 10,
    "best_overall": {
@@ -3472,7 +3477,7 @@
    "title": "The 10 Best Oscillating Spindle Sanders",
    "url": "https://toolboxtop10.com/oscillating-spindle-sanders.html",
    "json": "https://toolboxtop10.com/oscillating-spindle-sanders.json",
-   "data_captured": "2026-12-24",
+   "data_captured": "2026-12-31",
    "audited": "2026-12-24",
    "products": 10,
    "best_overall": {
@@ -3521,7 +3526,7 @@
    "title": "The 10 Best Pipe Wrenches",
    "url": "https://toolboxtop10.com/pipe-wrenches.html",
    "json": "https://toolboxtop10.com/pipe-wrenches.json",
-   "data_captured": "2026-12-24",
+   "data_captured": "2026-12-31",
    "audited": "2026-11-14",
    "products": 10,
    "best_overall": {
@@ -3543,7 +3548,7 @@
    "title": "The 10 Best Pliers Sets",
    "url": "https://toolboxtop10.com/pliers.html",
    "json": "https://toolboxtop10.com/pliers.json",
-   "data_captured": "2026-12-24",
+   "data_captured": "2026-12-31",
    "audited": "2026-10-14",
    "products": 10,
    "best_overall": {
@@ -3700,7 +3705,7 @@
    "title": "The 10 Best Pry Bars",
    "url": "https://toolboxtop10.com/pry-bars.html",
    "json": "https://toolboxtop10.com/pry-bars.json",
-   "data_captured": "2026-12-24",
+   "data_captured": "2026-12-31",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -3722,7 +3727,7 @@
    "title": "The 10 Best Ratcheting Wrench Sets",
    "url": "https://toolboxtop10.com/ratcheting-wrench-sets.html",
    "json": "https://toolboxtop10.com/ratcheting-wrench-sets.json",
-   "data_captured": "2026-12-24",
+   "data_captured": "2026-12-31",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3749,7 +3754,7 @@
    "title": "The 10 Best Rechargeable Work Lights",
    "url": "https://toolboxtop10.com/rechargeable-work-lights.html",
    "json": "https://toolboxtop10.com/rechargeable-work-lights.json",
-   "data_captured": "2026-12-24",
+   "data_captured": "2026-12-31",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {
@@ -3771,7 +3776,7 @@
    "title": "The 10 Best Rivet Guns",
    "url": "https://toolboxtop10.com/rivet-guns.html",
    "json": "https://toolboxtop10.com/rivet-guns.json",
-   "data_captured": "2026-12-24",
+   "data_captured": "2026-12-31",
    "audited": "2026-10-30",
    "products": 10,
    "best_overall": {
@@ -4266,7 +4271,7 @@
    "title": "The 10 Best Tool Bags",
    "url": "https://toolboxtop10.com/tool-bags.html",
    "json": "https://toolboxtop10.com/tool-bags.json",
-   "data_captured": "2026-12-24",
+   "data_captured": "2026-12-31",
    "audited": "2026-12-10",
    "products": 10,
    "best_overall": {
