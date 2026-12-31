@@ -2,7 +2,7 @@
 
 Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.
 
-Data captured 2026-12-30 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/screwdrivers.html  
 Data (JSON): https://toolboxtop10.com/screwdrivers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/screwdrivers.csv
 
 ## Quick answer
 
-Our top pick is the JOREST Precision Set at $8.99, rated 4.7 stars from 29,138 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the JOREST Precision Set at $8.99, rated 4.7 stars from 29,187 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [JOREST Precision Set](https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.7 stars (29,138 reviews). The electronics pick. A magnetic precision driver with the odd bits — Torx, tri-wing, pentalobe — that open phones, laptops, game consoles, and glasses. More than 27,000 ratings and ten dollars for the kit that a full-size set can't replace.
-- Money No Object: [Klein Tools 85076](https://www.amazon.com/dp/B0007ZA29C?tag=toolboxtop10-20&linkCode=ll1), $49.97, 4.8 stars (1,489 reviews). The buy-it-for-life set. Seven individual American-made drivers with Klein's Tip-Ident handles so you can spot the size at a glance. Dedicated drivers beat a multi-bit for grip and torque, and these are built to outlast the job.
+- Best Overall: [JOREST Precision Set](https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.7 stars (29,187 reviews). The electronics pick. A magnetic precision driver with the odd bits — Torx, tri-wing, pentalobe — that open phones, laptops, game consoles, and glasses. More than 27,000 ratings and ten dollars for the kit that a full-size set can't replace.
+- Money No Object: [Klein Tools 85076](https://www.amazon.com/dp/B0007ZA29C?tag=toolboxtop10-20&linkCode=ll1), $49.97, 4.8 stars (1,490 reviews). The buy-it-for-life set. Seven individual American-made drivers with Klein's Tip-Ident handles so you can spot the size at a glance. Dedicated drivers beat a multi-bit for grip and torque, and these are built to outlast the job.
 - Skip: SEDY 87073. The set we'd skip. It sells two of its drivers as "VDE insulated" and adds a voltage tester, but the listing never says what voltage they're rated for or what standard they meet, and most of the 101 pieces are bits.
 
 We pulled the best-selling manual screwdriver sets on Amazon — fixed-handle sets, multi-bit and ratcheting drivers, magnetic-tip budget kits, and a precision set for electronics — then scored each on a single 100-point scale built from its star rating, review volume, value, and the features that matter: magnetic tips, a ratcheting mechanism, a nut driver, and a storage case. Cordless power screwdrivers are a separate tool and aren't on this list.
@@ -22,16 +22,16 @@ We pulled the best-selling manual screwdriver sets on Amazon — fixed-handle se
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [JOREST Precision Set](https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.7 | 29138 | 87 | Best Overall |
-| 2 | [Amartisan 43-Piece](https://www.amazon.com/dp/B07RGBWH6H?tag=toolboxtop10-20&linkCode=ll1) | $17.21 | 4.7 | 5145 | 87 |  |
-| 3 | [Klein Tools 32500](https://www.amazon.com/dp/B0015SBILG?tag=toolboxtop10-20&linkCode=ll1) | $15.97 | 4.8 | 28760 | 83 |  |
-| 4 | [Amartisan 10-Piece Magnetic](https://www.amazon.com/dp/B07RFD9JWZ?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 13469 | 82 |  |
-| 5 | [ROTATION 6-Piece Magnetic](https://www.amazon.com/dp/B08XY5C41N?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 7004 | 82 |  |
-| 6 | [CRAFTSMAN CMHT68001](https://www.amazon.com/dp/B07SGVXKZ9?tag=toolboxtop10-20&linkCode=ll1) | $16.98 | 4.6 | 7888 | 81 |  |
-| 7 | [CRAFTSMAN CMHT65044](https://www.amazon.com/dp/B07QK2PFKY?tag=toolboxtop10-20&linkCode=ll1) | $21.98 | 4.8 | 7510 | 78 |  |
-| 8 | [CRAFTSMAN CMHT65046](https://www.amazon.com/dp/B07QRCNT6L?tag=toolboxtop10-20&linkCode=ll1) | $42.71 | 4.8 | 3744 | 78 |  |
-| 9 | [CRAFTSMAN CMHT65075N](https://www.amazon.com/dp/B0B39PHCVZ?tag=toolboxtop10-20&linkCode=ll1) | $23.59 | 4.8 | 2152 | 78 |  |
-| 10 | [Klein Tools 85076](https://www.amazon.com/dp/B0007ZA29C?tag=toolboxtop10-20&linkCode=ll1) | $49.97 | 4.8 | 1489 | 78 | Money No Object |
+| 1 | [JOREST Precision Set](https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.7 | 29187 | 87 | Best Overall |
+| 2 | [Amartisan 43-Piece](https://www.amazon.com/dp/B07RGBWH6H?tag=toolboxtop10-20&linkCode=ll1) | $17.21 | 4.7 | 5147 | 87 |  |
+| 3 | [Klein Tools 32500](https://www.amazon.com/dp/B0015SBILG?tag=toolboxtop10-20&linkCode=ll1) | $15.97 | 4.8 | 28767 | 83 |  |
+| 4 | [Amartisan 10-Piece Magnetic](https://www.amazon.com/dp/B07RFD9JWZ?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 13476 | 82 |  |
+| 5 | [ROTATION 6-Piece Magnetic](https://www.amazon.com/dp/B08XY5C41N?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.6 | 7009 | 82 |  |
+| 6 | [CRAFTSMAN CMHT68001](https://www.amazon.com/dp/B07SGVXKZ9?tag=toolboxtop10-20&linkCode=ll1) | $16.98 | 4.6 | 7890 | 81 |  |
+| 7 | [CRAFTSMAN CMHT65044](https://www.amazon.com/dp/B07QK2PFKY?tag=toolboxtop10-20&linkCode=ll1) | $21.98 | 4.8 | 7511 | 78 |  |
+| 8 | [CRAFTSMAN CMHT65046](https://www.amazon.com/dp/B07QRCNT6L?tag=toolboxtop10-20&linkCode=ll1) | $42.71 | 4.8 | 3745 | 78 |  |
+| 9 | [CRAFTSMAN CMHT65075N](https://www.amazon.com/dp/B0B39PHCVZ?tag=toolboxtop10-20&linkCode=ll1) | $23.59 | 4.8 | 2153 | 78 |  |
+| 10 | [Klein Tools 85076](https://www.amazon.com/dp/B0007ZA29C?tag=toolboxtop10-20&linkCode=ll1) | $49.97 | 4.8 | 1490 | 78 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 JOREST Precision Screwdriver Set for Electronics
 
-Price $8.99, 4.7 stars from 29138 Amazon reviews, score 87. 20K+/mo.
+Price $8.99, 4.7 stars from 29187 Amazon reviews, score 87. 20K+/mo.
 
 The electronics pick. A magnetic precision driver with the odd bits — Torx, tri-wing, pentalobe — that open phones, laptops, game consoles, and glasses. More than 27,000 ratings and ten dollars for the kit that a full-size set can't replace.
 
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/screwdrivers.html#B09FFCGLHK
 
 Amartisan 43-Piece Magnetic Screwdriver Set with Case
 
-Price $17.21, 4.7 stars from 5145 Amazon reviews, score 87. 700+/mo.
+Price $17.21, 4.7 stars from 5147 Amazon reviews, score 87. 700+/mo.
 
 The do-it-all kit. Full-size drivers plus a precision set covering slotted, Phillips, hex, Pozidriv, and Torx, with a magnetizer/demagnetizer tool and a storage case. One box that handles both household jobs and electronics.
 
@@ -95,7 +95,7 @@ Review: https://toolboxtop10.com/screwdrivers.html#B07RGBWH6H
 
 Klein Tools 32500 11-in-1 Screwdriver / Nut Driver Set
 
-Price $15.97, 4.8 stars from 28760 Amazon reviews, score 83. 9K+/mo.
+Price $15.97, 4.8 stars from 28767 Amazon reviews, score 83. 9K+/mo.
 
 The one screwdriver to keep in your pocket. Eight bits and three nut driver sizes live in one cushion-grip handle, so it replaces a whole drawer of drivers. With 28,000-plus ratings it's the most-trusted driver on the list — and it's sixteen dollars.
 
@@ -123,7 +123,7 @@ Review: https://toolboxtop10.com/screwdrivers.html#B0015SBILG
 
 Amartisan 10-Piece Magnetic Screwdriver Set
 
-Price $9.99, 4.6 stars from 13469 Amazon reviews, score 82. 3K+/mo.
+Price $9.99, 4.6 stars from 13476 Amazon reviews, score 82. 3K+/mo.
 
 The best cheap set. Ten magnetic-tip Phillips and slotted drivers in a range of sizes for ten dollars, with more than 13,000 ratings. Magnetic tips hold the screw so you're not fishing it into place. Perfect starter or drawer set.
 
@@ -151,7 +151,7 @@ Review: https://toolboxtop10.com/screwdrivers.html#B07RFD9JWZ
 
 ROTATION 6-Piece Magnetic Tip Screwdriver Set (3 Phillips, 3 Flat)
 
-Price $9.99, 4.6 stars from 7004 Amazon reviews, score 82. 7K+/mo.
+Price $9.99, 4.6 stars from 7009 Amazon reviews, score 82. 7K+/mo.
 
 The simplest cheap set. Three Phillips and three flat-head drivers with magnetic tips and comfortable handles — the essentials, nothing more, for ten dollars. Good for a car, a kitchen drawer, or a first tool kit.
 
@@ -179,7 +179,7 @@ Review: https://toolboxtop10.com/screwdrivers.html#B08XY5C41N
 
 CRAFTSMAN Ratcheting Screwdriver, Multibit Set, 26-Piece (CMHT68001)
 
-Price $16.98, 4.6 stars from 7888 Amazon reviews, score 81. 8K+/mo.
+Price $16.98, 4.6 stars from 7890 Amazon reviews, score 81. 7K+/mo.
 
 The value ratcheting driver. A ratcheting handle with 25 stored bits covering Phillips, slotted, Torx, and square — a lot of driving versatility for sixteen dollars from a name-brand tool.
 
@@ -207,7 +207,7 @@ Review: https://toolboxtop10.com/screwdrivers.html#B07SGVXKZ9
 
 CRAFTSMAN Screwdriver Set, Assorted, 12-Piece (CMHT65044)
 
-Price $21.98, 4.8 stars from 7510 Amazon reviews, score 78. 1K+/mo.
+Price $21.98, 4.8 stars from 7511 Amazon reviews, score 78. 1K+/mo.
 
 The trusted-name fixed set. Twelve individual Phillips and slotted drivers with Craftsman's bi-material handles — a full range of sizes for everyday household and shop work from a brand most people already own.
 
@@ -235,7 +235,7 @@ Review: https://toolboxtop10.com/screwdrivers.html#B07QK2PFKY
 
 CRAFTSMAN Screwdriver Set, Assorted, 25-Piece (CMHT65046)
 
-Price $42.71, 4.8 stars from 3744 Amazon reviews, score 78. 600+/mo.
+Price $42.71, 4.8 stars from 3745 Amazon reviews, score 78. 600+/mo.
 
 The big fixed set. Twenty-five individual drivers spanning Phillips, slotted, and Torx in a wide size range — the pick if you'd rather grab a dedicated, full-torque driver than swap bits, and you want one set to cover almost everything.
 
@@ -263,7 +263,7 @@ Review: https://toolboxtop10.com/screwdrivers.html#B07QRCNT6L
 
 CRAFTSMAN Screwdriver Set, Bi-Material, 8 Piece Set (CMHT65075N)
 
-Price $23.59, 4.8 stars from 2152 Amazon reviews, score 78. 4K+/mo.
+Price $23.59, 4.8 stars from 2153 Amazon reviews, score 78. 4K+/mo.
 
 A plain eight-driver set of four Phillips and four slotted screwdrivers, including stubby 1-1/2 inch sizes for tight spots and a 6-inch #3 for big screws. Black oxide tips and a handle with a textured torque zone. It's one of the best-selling screwdriver sets on Amazon right now.
 
@@ -271,7 +271,7 @@ Best for: Stocking a first toolbox with the common Phillips and slotted sizes.
 
 Pros:
 
-- 4.8 stars on 2,152 reviews
+- 4.8 stars on 2,153 reviews
 - Two stubby drivers for cramped spaces
 - Black oxide tips grip screw heads
 - $23.59 for eight full-size drivers
@@ -291,7 +291,7 @@ Review: https://toolboxtop10.com/screwdrivers.html#B0B39PHCVZ
 
 Klein Tools 85076 Screwdriver Set, Made in USA, 7-Piece
 
-Price $49.97, 4.8 stars from 1489 Amazon reviews, score 78. 1K+/mo.
+Price $49.97, 4.8 stars from 1490 Amazon reviews, score 78. 1K+/mo.
 
 The buy-it-for-life set. Seven individual American-made drivers with Klein's Tip-Ident handles so you can spot the size at a glance. Dedicated drivers beat a multi-bit for grip and torque, and these are built to outlast the job.
 
@@ -356,7 +356,9 @@ If you ever open a phone, laptop, game console, glasses, or a watch, yes — tho
 
 ## What changed
 
+- 2026-12-31: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the SEDY 87073 rose from $25.99 to $29.73; the JOREST Precision Set dropped from $9.99 to $8.99.
+- 2026-12-31: Full audit. All 10 picks and the avoid pick kept; prices and ratings re-checked.
 - 2026-12-30: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMHT65044 dropped from $24.98 to $21.98.
 - 2026-12-23: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.

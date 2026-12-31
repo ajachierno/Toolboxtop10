@@ -3,9 +3,11 @@
   "title": "The 10 Best Benchtop Drill Presses",
   "subtitle": "8-inch to 12-inch benchtop drill presses for straight, repeatable holes in wood and metal, ranked from live Amazon data.",
   "intro": "A drill press drills dead-square holes to a set depth, every time, which a handheld drill can't. We ranked 10 benchtop best-sellers on rating, review volume and features (variable speed without moving belts, a laser crosshair, a work light and a digital speed readout). The big split is size: 8-inch machines with 1/2-inch chucks for small parts and hobby work, and 12-inch machines with 5/8-inch chucks and over 3 inches of spindle travel for furniture and metal. They run from about $125 for WOODSKIL's 8-inch to $600 for JET's 12-inch.",
-  "data_captured": "2026-12-28",
-  "audited": "2026-12-01",
+  "data_captured": "2026-12-31",
+  "audited": "2026-12-31",
   "changelog": [
+    {"date": "2026-12-31", "note": "Full audit. Replaced the JET JWDP-10, which Amazon lists as currently unavailable, and the RYOBI DP103L-A, which fell out of Amazon's top drill press results, with the VEVOR 1216BVS ($319.90) and BUCKTOOL DP12VL ($312.29), both 12-inch variable-speed presses."},
+    {"date": "2026-12-31", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-31", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR DP103L rose from $179.54 to $199.90."},
     {"date": "2026-12-28", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."},
     {"date": "2026-12-22", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
@@ -55,57 +57,78 @@
   ],
   "products": [
     {
-      "asin": "B0HHKYBDXR",
-      "name": "JET JWDP-10 10-Inch Benchtop Drill Press, 5 Speeds 630-3,300 RPM, ±45° Tilting Table, 120V (JT1-3162)",
-      "brand": "JET", "model": "JWDP-10",
-      "image": "https://m.media-amazon.com/images/I/71whMyOOg2L._AC_SL1500_.jpg",
-      "price_checked": "2026-12-26",
-      "price": 249.00, "rating": 4.2, "reviews_count": 28, "bought": "300+/mo",
-      "specs": { "swing": "10 in", "speed": "5 speeds, 630-3,300 rpm", "chuck": null, "travel": null, "motor": "6.2 A, 1/3 HP", "weight": "48.5 lb" },
-      "features": { "variable_speed": false, "laser": false, "light": false, "digital_readout": false },
-      "verdict": "JET's 10-inch benchtop press: five belt speeds from 630 to 3,300 rpm, a table that tilts 45 degrees each way, and a 48.5 lb frame you can move around the shop.",
-      "best_for": "A name-brand 10-inch press for a third of the JWDP-12's price.",
-      "skip_if": "You want variable speed, a laser or a light; the bullets list none of them.",
-      "pros": ["JET build, 4.2 stars", "630-3,300 rpm across 5 speeds", "Table tilts ±45°"],
-      "cons": ["Belt changes to switch speed", "Spec table is unreliable: it lists a band saw model number and a 1.5-in chuck"]
-    },
-    {
-      "asin": "B0C5G9D49P",
-      "name": "RYOBI 10 in. 5 Speed Drill Press with EXACTLINE Alignment System",
-      "brand": "RYOBI",
-      "model": "DP103L-A",
-      "image": "https://m.media-amazon.com/images/I/51CsvJz9zsL._AC_SL1000_.jpg",
-      "price_checked": "2026-12-31",
-      "price": 214.99,
-      "rating": 4.3,
-      "reviews_count": 12,
+      "asin": "B0GGHJWRH9",
+      "name": "VEVOR 12-Inch Benchtop Drill Press, 6.2 Amp 1 HP, 530-3140 RPM Variable Speed, Digital Readout, X-Laser (1216BVS)",
+      "brand": "VEVOR",
+      "model": "1216BVS",
+      "image": "https://m.media-amazon.com/images/I/61ng7lgHw8L._AC_SL1500_.jpg",
+      "price": 319.9,
+      "rating": 4.4,
+      "reviews_count": 81,
       "bought": null,
       "specs": {
-        "swing": "10 in",
-        "speed": "5 speeds, up to 3,100 rpm",
-        "chuck": "1/2 in",
+        "swing": "12 in",
+        "speed": "530-3,140 rpm, variable",
+        "chuck": "0.6 in",
         "travel": null,
-        "motor": "1/4 HP",
+        "motor": "6.2 A, 1 HP",
+        "weight": "84.3 lb"
+      },
+      "features": {
+        "variable_speed": true,
+        "laser": true,
+        "light": false,
+        "digital_readout": true
+      },
+      "verdict": "VEVOR's 12-inch press with a 6.2 A, 1 HP motor, variable speed from 530 to 3,140 rpm on a digital readout, an X-laser and a table that tilts 45 degrees each way.",
+      "best_for": "Wood and light metal work where you want to change speed without moving belts.",
+      "skip_if": "You want a work light; the listing doesn't mention one.",
+      "pros": [
+        "530-3,140 rpm variable speed with digital readout",
+        "6.2 A, 1 HP motor",
+        "X-laser; table tilts 45° each way"
+      ],
+      "cons": [
+        "$319.90",
+        "Sold by a third-party store",
+        "84.3 lb"
+      ]
+    },
+    {
+      "asin": "B0B76NLKNH",
+      "name": "BUCKTOOL 12-Inch Benchtop Drill Press, 580-3200 RPM Variable Speed, 6.2A 3/4 HP Motor, Laser, Work Light (DP12VL)",
+      "brand": "BUCKTOOL",
+      "model": "DP12VL",
+      "image": "https://m.media-amazon.com/images/I/61upjP-xCrL._AC_SL1500_.jpg",
+      "price": 312.29,
+      "rating": 4.6,
+      "reviews_count": 203,
+      "bought": null,
+      "specs": {
+        "swing": "12 in",
+        "speed": "580-3,200 rpm, variable",
+        "chuck": "5/8 in keyed",
+        "travel": "2 in",
+        "motor": "6.2 A induction, 3/4 HP",
         "weight": null
       },
       "features": {
-        "variable_speed": false,
-        "laser": false,
-        "light": false,
-        "digital_readout": false
+        "variable_speed": true,
+        "laser": true,
+        "light": true,
+        "digital_readout": true
       },
-      "verdict": "RYOBI's 10-inch benchtop press with five speeds up to 3,100 rpm, a 1/2-inch chuck and RYOBI's EXACTLINE alignment system. The listing is thin: no description, motor amps or spindle travel.",
-      "best_for": "Buyers who want a name-brand 10-inch press.",
-      "skip_if": "You want full specs before buying; the listing gives few.",
+      "verdict": "A 12-inch press with a 6.2 A induction motor, variable speed from 580 to 3,200 rpm with a digital readout, a laser, a work light and a table that rotates 360 degrees and bevels 45.",
+      "best_for": "A 12-inch press with variable speed, a laser and a light in one machine.",
+      "skip_if": "You only drill small parts; a 10-inch press costs less.",
       "pros": [
-        "10-inch swing",
-        "1/2 in chuck",
-        "EXACTLINE alignment system"
+        "Variable speed, digital readout, laser and work light",
+        "6.2 A induction motor",
+        "5/8 in keyed chuck, 2 in spindle travel"
       ],
       "cons": [
-        "$214.99, one of the pricier 10-inch presses here",
-        "Sold by a third-party seller",
-        "No spindle travel or motor amps listed"
+        "$312.29",
+        "The listing doesn't give the weight"
       ]
     },
     {
@@ -114,13 +137,13 @@
       "brand": "VEVOR", "model": "1016BVS",
       "image": "https://m.media-amazon.com/images/I/61SfUss4uML._AC_SL1500_.jpg",
       "price_checked": "2026-12-31",
-      "price": 247.90, "rating": 4.3, "reviews_count": 173,
+      "price": 247.90, "rating": 4.2, "reviews_count": 174,
       "specs": { "swing": "10 in", "speed": "530-3,140 rpm, variable", "chuck": "1/2 in", "travel": null, "motor": "5 A, 0.8 HP", "weight": null },
       "features": { "variable_speed": true, "laser": true, "light": true, "digital_readout": true },
       "verdict": "The 10-inch sibling of VEVOR's 1216BVS: variable speed from 530 to 3,140 rpm with a digital readout, an X-laser, an LED light and a table that tilts 45 degrees either way.",
       "best_for": "Variable speed, a laser and a light on a 10-inch press.",
       "skip_if": "You need a stated spindle travel; the listing doesn't give one.",
-      "pros": ["Variable speed with digital readout", "X-laser and LED light", "4.3 stars"],
+      "pros": ["Variable speed with digital readout", "X-laser and LED light", "4.2 stars"],
       "cons": ["Spindle travel not listed", "1/2-in chuck"]
     },
     {
@@ -129,7 +152,7 @@
       "brand": "SKIL", "model": "DP9505-00",
       "image": "https://m.media-amazon.com/images/I/51fnsGqVyBL._AC_SL1000_.jpg",
       "price_checked": "2026-12-31",
-      "price": 219.00, "rating": 4.3, "reviews_count": 552, "bought": "300+/mo",
+      "price": 219.00, "rating": 4.3, "reviews_count": 555, "bought": "200+/mo",
       "specs": { "swing": "10 in", "speed": "5 speeds, 610-2,800 rpm", "chuck": "1/2 in", "travel": null, "motor": "6.2 A induction", "weight": null },
       "features": { "variable_speed": false, "laser": true, "light": true, "digital_readout": false },
       "verdict": "A 10-inch press from a major brand with a laser, LED light, depth stop bump-off switch and a 3-year warranty.",
@@ -146,9 +169,9 @@
       "image": "https://m.media-amazon.com/images/I/710RNq2myxL._AC_SL1500_.jpg",
       "price_checked": "2026-12-31",
       "price": 129.65,
-      "rating": 4.6,
-      "reviews_count": 827,
-      "bought": "1K+/mo",
+      "rating": 4.5,
+      "reviews_count": 836,
+      "bought": "500+/mo",
       "specs": {
         "swing": "8 in",
         "speed": "5 speeds, 750-3,200 rpm",
@@ -186,7 +209,7 @@
       "price_checked": "2026-12-31",
       "price": 199.90,
       "rating": 4.4,
-      "reviews_count": 80,
+      "reviews_count": 81,
       "bought": "50+/mo",
       "specs": {
         "swing": "10 in",
@@ -221,7 +244,7 @@
       "brand": "VEVOR", "model": "12 in 5 A variable",
       "image": "https://m.media-amazon.com/images/I/61gFb+wO51L._AC_SL1500_.jpg",
       "price_checked": "2026-12-31",
-      "price": 305.90, "rating": 4.3, "reviews_count": 173,
+      "price": 305.90, "rating": 4.2, "reviews_count": 174,
       "specs": { "swing": "12 in", "speed": "580-3,200 rpm, variable", "chuck": null, "travel": null, "motor": "5 A induction", "weight": null },
       "features": { "variable_speed": true, "laser": true, "light": true, "digital_readout": true },
       "verdict": "A 12-inch cast iron press with continuously variable speed from 580 to 3,200 rpm, an LED speed readout, a class IIIA laser and a work light, for drilling up to 16 mm holes.",
@@ -251,7 +274,7 @@
       "brand": "VEVOR", "model": "DP1006L",
       "image": "https://m.media-amazon.com/images/I/61G98AIl-QL._AC_SL1500_.jpg",
       "price_checked": "2026-12-31",
-      "price": 141.90, "rating": 4.3, "reviews_count": 102, "bought": "200+/mo",
+      "price": 141.90, "rating": 4.3, "reviews_count": 103, "bought": "100+/mo",
       "specs": { "swing": "10 in", "speed": "5 speeds, 650-3,100 rpm", "chuck": "1/2 in", "travel": null, "motor": "3.2 A induction", "weight": "41.9 lb" },
       "features": { "variable_speed": false, "laser": false, "light": false, "digital_readout": false },
       "verdict": "The cheapest 10-inch press here: five belt speeds, a cast iron frame and a table that tilts 45 degrees. No light, laser or listed spindle travel.",

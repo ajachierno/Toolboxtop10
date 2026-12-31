@@ -2,7 +2,7 @@
 
 8-inch to 12-inch benchtop drill presses for straight, repeatable holes in wood and metal, ranked from live Amazon data.
 
-Data captured 2026-12-28 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/drill-presses.html  
 Data (JSON): https://toolboxtop10.com/drill-presses.json  
@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/drill-presses.csv
 Our top pick is the JET JWDP-12 at $736.99, rated 4.5 stars from 252 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [JET JWDP-12](https://www.amazon.com/dp/B01C9TW7LO?tag=toolboxtop10-20&linkCode=ll1), $736.99, 4.5 stars (252 reviews). JET's 12-inch press: change speed with a lever while it runs, read the actual spindle rpm, and work on a cast iron table that tilts 45 degrees under two crosshair lasers. MT2 spindle taper and a 5-year warranty.
-- Best Budget: [WEN 4206T](https://www.amazon.com/dp/B08ZVWRZR9?tag=toolboxtop10-20&linkCode=ll1), $129.65, 4.6 stars (827 reviews). WEN's 8-inch cast iron press: a 2.3 A induction motor, five belt speeds from 750 to 3,200 rpm, 2 inches of spindle travel and a 6.5-inch table that bevels 45 degrees each way.
+- Best Budget: [WEN 4206T](https://www.amazon.com/dp/B08ZVWRZR9?tag=toolboxtop10-20&linkCode=ll1), $129.65, 4.5 stars (836 reviews). WEN's 8-inch cast iron press: a 2.3 A induction motor, five belt speeds from 750 to 3,200 rpm, 2 inches of spindle travel and a 6.5-inch table that bevels 45 degrees each way.
 - Skip: BACHIN Mini bench drill 710W. A mini drill on a stand whose own numbers don't add up. For about $35 more, the WOODSKIL DP-8 is a real 8-inch cast iron press with a stated swing and spindle travel.
 
 A drill press drills dead-square holes to a set depth, every time, which a handheld drill can't. We ranked 10 benchtop best-sellers on rating, review volume and features (variable speed without moving belts, a laser crosshair, a work light and a digital speed readout). The big split is size: 8-inch machines with 1/2-inch chucks for small parts and hobby work, and 12-inch machines with 5/8-inch chucks and over 3 inches of spindle travel for furniture and metal. They run from about $125 for WOODSKIL's 8-inch to $600 for JET's 12-inch.
@@ -23,15 +23,15 @@ A drill press drills dead-square holes to a set depth, every time, which a handh
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [JET JWDP-12](https://www.amazon.com/dp/B01C9TW7LO?tag=toolboxtop10-20&linkCode=ll1) | $736.99 | 4.5 | 252 | 96 | Best Overall |
-| 2 | [VEVOR 1016BVS](https://www.amazon.com/dp/B0GGGTFPYF?tag=toolboxtop10-20&linkCode=ll1) | $247.90 | 4.3 | 173 | 94 |  |
-| 3 | [VEVOR 12 in 5 A variable](https://www.amazon.com/dp/B0C6XW4JY2?tag=toolboxtop10-20&linkCode=ll1) | $305.90 | 4.3 | 173 | 93 |  |
-| 4 | [SKIL DP9505-00](https://www.amazon.com/dp/B0BFQYZPQK?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.3 | 552 | 84 |  |
-| 5 | [WEN 4206T](https://www.amazon.com/dp/B08ZVWRZR9?tag=toolboxtop10-20&linkCode=ll1) | $129.65 | 4.6 | 827 | 76 | Best Budget |
-| 6 | [WOODSKIL DP-8](https://www.amazon.com/dp/B0B81338B1?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.2 | 108 | 74 |  |
-| 7 | [VEVOR DP103L](https://www.amazon.com/dp/B0DGG33HZP?tag=toolboxtop10-20&linkCode=ll1) | $199.90 | 4.4 | 80 | 74 |  |
-| 8 | [VEVOR DP1006L](https://www.amazon.com/dp/B0DY7DR3XV?tag=toolboxtop10-20&linkCode=ll1) | $141.90 | 4.3 | 102 | 70 |  |
-| 9 | [JET JWDP-10](https://www.amazon.com/dp/B0HHKYBDXR?tag=toolboxtop10-20&linkCode=ll1) | $249.00 | 4.2 | 28 | 60 |  |
-| 10 | [RYOBI DP103L-A](https://www.amazon.com/dp/B0C5G9D49P?tag=toolboxtop10-20&linkCode=ll1) | $214.99 | 4.3 | 12 | 56 |  |
+| 2 | [BUCKTOOL DP12VL](https://www.amazon.com/dp/B0B76NLKNH?tag=toolboxtop10-20&linkCode=ll1) | $312.29 | 4.6 | 203 | 96 |  |
+| 3 | [VEVOR 1016BVS](https://www.amazon.com/dp/B0GGGTFPYF?tag=toolboxtop10-20&linkCode=ll1) | $247.90 | 4.2 | 174 | 93 |  |
+| 4 | [VEVOR 12 in 5 A variable](https://www.amazon.com/dp/B0C6XW4JY2?tag=toolboxtop10-20&linkCode=ll1) | $305.90 | 4.2 | 174 | 92 |  |
+| 5 | [VEVOR 1216BVS](https://www.amazon.com/dp/B0GGHJWRH9?tag=toolboxtop10-20&linkCode=ll1) | $319.90 | 4.4 | 81 | 88 |  |
+| 6 | [SKIL DP9505-00](https://www.amazon.com/dp/B0BFQYZPQK?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.3 | 555 | 84 |  |
+| 7 | [WEN 4206T](https://www.amazon.com/dp/B08ZVWRZR9?tag=toolboxtop10-20&linkCode=ll1) | $129.65 | 4.5 | 836 | 76 | Best Budget |
+| 8 | [WOODSKIL DP-8](https://www.amazon.com/dp/B0B81338B1?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.2 | 108 | 74 |  |
+| 9 | [VEVOR DP103L](https://www.amazon.com/dp/B0DGG33HZP?tag=toolboxtop10-20&linkCode=ll1) | $199.90 | 4.4 | 81 | 74 |  |
+| 10 | [VEVOR DP1006L](https://www.amazon.com/dp/B0DY7DR3XV?tag=toolboxtop10-20&linkCode=ll1) | $141.90 | 4.3 | 103 | 70 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -61,11 +61,37 @@ Specs: swing: 12 in; speed: 530-3,100 rpm, variable; chuck: 5/8 in keyed, MT2; t
 Buy on Amazon: https://www.amazon.com/dp/B01C9TW7LO?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/drill-presses.html#B01C9TW7LO
 
-### 2. VEVOR 1016BVS
+### 2. BUCKTOOL DP12VL
+
+BUCKTOOL 12-Inch Benchtop Drill Press, 580-3200 RPM Variable Speed, 6.2A 3/4 HP Motor, Laser, Work Light (DP12VL)
+
+Price $312.29, 4.6 stars from 203 Amazon reviews, score 96.
+
+A 12-inch press with a 6.2 A induction motor, variable speed from 580 to 3,200 rpm with a digital readout, a laser, a work light and a table that rotates 360 degrees and bevels 45.
+
+Best for: A 12-inch press with variable speed, a laser and a light in one machine.
+
+Pros:
+
+- Variable speed, digital readout, laser and work light
+- 6.2 A induction motor
+- 5/8 in keyed chuck, 2 in spindle travel
+
+Cons:
+
+- $312.29
+- The listing doesn't give the weight
+
+Specs: swing: 12 in; speed: 580-3,200 rpm, variable; chuck: 5/8 in keyed; travel: 2 in; motor: 6.2 A induction, 3/4 HP
+
+Buy on Amazon: https://www.amazon.com/dp/B0B76NLKNH?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/drill-presses.html#B0B76NLKNH
+
+### 3. VEVOR 1016BVS
 
 VEVOR 10-Inch Benchtop Drill Press, 5 Amp 0.8 HP, 530-3,140 RPM Variable Speed, Laser, LED Light, Digital Readout (1016BVS)
 
-Price $247.90, 4.3 stars from 173 Amazon reviews, score 94.
+Price $247.90, 4.2 stars from 174 Amazon reviews, score 93.
 
 The 10-inch sibling of VEVOR's 1216BVS: variable speed from 530 to 3,140 rpm with a digital readout, an X-laser, an LED light and a table that tilts 45 degrees either way.
 
@@ -75,7 +101,7 @@ Pros:
 
 - Variable speed with digital readout
 - X-laser and LED light
-- 4.3 stars
+- 4.2 stars
 
 Cons:
 
@@ -87,11 +113,11 @@ Specs: swing: 10 in; speed: 530-3,140 rpm, variable; chuck: 1/2 in; motor: 5 A, 
 Buy on Amazon: https://www.amazon.com/dp/B0GGGTFPYF?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/drill-presses.html#B0GGGTFPYF
 
-### 3. VEVOR 12 in 5 A variable
+### 4. VEVOR 12 in 5 A variable
 
 VEVOR 12-Inch Benchtop Drill Press, 5 Amp, 580-3,200 RPM Variable Speed, Digital Readout, Laser, Work Light, Cast Iron
 
-Price $305.90, 4.3 stars from 173 Amazon reviews, score 93.
+Price $305.90, 4.2 stars from 174 Amazon reviews, score 92.
 
 A 12-inch cast iron press with continuously variable speed from 580 to 3,200 rpm, an LED speed readout, a class IIIA laser and a work light, for drilling up to 16 mm holes.
 
@@ -113,11 +139,38 @@ Specs: swing: 12 in; speed: 580-3,200 rpm, variable; motor: 5 A induction
 Buy on Amazon: https://www.amazon.com/dp/B0C6XW4JY2?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/drill-presses.html#B0C6XW4JY2
 
-### 4. SKIL DP9505-00
+### 5. VEVOR 1216BVS
+
+VEVOR 12-Inch Benchtop Drill Press, 6.2 Amp 1 HP, 530-3140 RPM Variable Speed, Digital Readout, X-Laser (1216BVS)
+
+Price $319.90, 4.4 stars from 81 Amazon reviews, score 88.
+
+VEVOR's 12-inch press with a 6.2 A, 1 HP motor, variable speed from 530 to 3,140 rpm on a digital readout, an X-laser and a table that tilts 45 degrees each way.
+
+Best for: Wood and light metal work where you want to change speed without moving belts.
+
+Pros:
+
+- 530-3,140 rpm variable speed with digital readout
+- 6.2 A, 1 HP motor
+- X-laser; table tilts 45° each way
+
+Cons:
+
+- $319.90
+- Sold by a third-party store
+- 84.3 lb
+
+Specs: swing: 12 in; speed: 530-3,140 rpm, variable; chuck: 0.6 in; motor: 6.2 A, 1 HP; weight: 84.3 lb
+
+Buy on Amazon: https://www.amazon.com/dp/B0GGHJWRH9?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/drill-presses.html#B0GGHJWRH9
+
+### 6. SKIL DP9505-00
 
 SKIL 6.2 Amp 10 In. 5-Speed Benchtop Drill Press with Laser Alignment & Work Light (DP9505-00)
 
-Price $219.00, 4.3 stars from 552 Amazon reviews, score 84. 300+/mo.
+Price $219.00, 4.3 stars from 555 Amazon reviews, score 84. 200+/mo.
 
 A 10-inch press from a major brand with a laser, LED light, depth stop bump-off switch and a 3-year warranty.
 
@@ -140,11 +193,11 @@ Specs: swing: 10 in; speed: 5 speeds, 610-2,800 rpm; chuck: 1/2 in; motor: 6.2 A
 Buy on Amazon: https://www.amazon.com/dp/B0BFQYZPQK?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/drill-presses.html#B0BFQYZPQK
 
-### 5. WEN 4206T (Best Budget)
+### 7. WEN 4206T (Best Budget)
 
 WEN 2.3-Amp 8-Inch 5-Speed Cast Iron Benchtop Drill Press (4206T)
 
-Price $129.65, 4.6 stars from 827 Amazon reviews, score 76. 1K+/mo.
+Price $129.65, 4.5 stars from 836 Amazon reviews, score 76. 500+/mo.
 
 WEN's 8-inch cast iron press: a 2.3 A induction motor, five belt speeds from 750 to 3,200 rpm, 2 inches of spindle travel and a 6.5-inch table that bevels 45 degrees each way.
 
@@ -167,7 +220,7 @@ Specs: swing: 8 in; speed: 5 speeds, 750-3,200 rpm; chuck: 1/2 in keyed; travel:
 Buy on Amazon: https://www.amazon.com/dp/B08ZVWRZR9?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/drill-presses.html#B08ZVWRZR9
 
-### 6. WOODSKIL DP-8
+### 8. WOODSKIL DP-8
 
 WOODSKIL 8-Inch Benchtop Drill Press, 2.3 Amp 5-Speed with Laser Guide (DP-8)
 
@@ -193,11 +246,11 @@ Specs: swing: 8 in; speed: 5 speeds, 750-3,200 rpm; chuck: 1/2 in keyed; travel:
 Buy on Amazon: https://www.amazon.com/dp/B0B81338B1?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/drill-presses.html#B0B81338B1
 
-### 7. VEVOR DP103L
+### 9. VEVOR DP103L
 
 VEVOR 10 in Benchtop Drill Press, 6.2A Induction Motor, 610-2800 RPM 5-Speed, 0-45° Tilting Worktable, LED Work Light
 
-Price $199.90, 4.4 stars from 80 Amazon reviews, score 74. 50+/mo.
+Price $199.90, 4.4 stars from 81 Amazon reviews, score 74. 50+/mo.
 
 A 10-inch VEVOR press with a 6.2 A induction motor, five belt speeds from 610 to 2,800 rpm, an LED work light, 2 inches of spindle travel and a table that tilts to 45 degrees.
 
@@ -219,11 +272,11 @@ Specs: swing: 10 in; speed: 5 speeds, 610-2,800 rpm; chuck: 1/2 in; travel: 2 in
 Buy on Amazon: https://www.amazon.com/dp/B0DGG33HZP?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/drill-presses.html#B0DGG33HZP
 
-### 8. VEVOR DP1006L
+### 10. VEVOR DP1006L
 
 VEVOR Benchtop Drill Press, 3.2 Amp, 5-Speed, 10 in Swing, Cast Iron Frame (DP1006L)
 
-Price $141.90, 4.3 stars from 102 Amazon reviews, score 70. 200+/mo.
+Price $141.90, 4.3 stars from 103 Amazon reviews, score 70. 100+/mo.
 
 The cheapest 10-inch press here: five belt speeds, a cast iron frame and a table that tilts 45 degrees. No light, laser or listed spindle travel.
 
@@ -245,59 +298,6 @@ Specs: swing: 10 in; speed: 5 speeds, 650-3,100 rpm; chuck: 1/2 in; motor: 3.2 A
 
 Buy on Amazon: https://www.amazon.com/dp/B0DY7DR3XV?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/drill-presses.html#B0DY7DR3XV
-
-### 9. JET JWDP-10
-
-JET JWDP-10 10-Inch Benchtop Drill Press, 5 Speeds 630-3,300 RPM, ±45° Tilting Table, 120V (JT1-3162)
-
-Price $249.00, 4.2 stars from 28 Amazon reviews, score 60. 300+/mo.
-
-JET's 10-inch benchtop press: five belt speeds from 630 to 3,300 rpm, a table that tilts 45 degrees each way, and a 48.5 lb frame you can move around the shop.
-
-Best for: A name-brand 10-inch press for a third of the JWDP-12's price.
-
-Pros:
-
-- JET build, 4.2 stars
-- 630-3,300 rpm across 5 speeds
-- Table tilts ±45°
-
-Cons:
-
-- Belt changes to switch speed
-- Spec table is unreliable: it lists a band saw model number and a 1.5-in chuck
-
-Specs: swing: 10 in; speed: 5 speeds, 630-3,300 rpm; motor: 6.2 A, 1/3 HP; weight: 48.5 lb
-
-Buy on Amazon: https://www.amazon.com/dp/B0HHKYBDXR?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/drill-presses.html#B0HHKYBDXR
-
-### 10. RYOBI DP103L-A
-
-RYOBI 10 in. 5 Speed Drill Press with EXACTLINE Alignment System
-
-Price $214.99, 4.3 stars from 12 Amazon reviews, score 56.
-
-RYOBI's 10-inch benchtop press with five speeds up to 3,100 rpm, a 1/2-inch chuck and RYOBI's EXACTLINE alignment system. The listing is thin: no description, motor amps or spindle travel.
-
-Best for: Buyers who want a name-brand 10-inch press.
-
-Pros:
-
-- 10-inch swing
-- 1/2 in chuck
-- EXACTLINE alignment system
-
-Cons:
-
-- $214.99, one of the pricier 10-inch presses here
-- Sold by a third-party seller
-- No spindle travel or motor amps listed
-
-Specs: swing: 10 in; speed: 5 speeds, up to 3,100 rpm; chuck: 1/2 in; motor: 1/4 HP
-
-Buy on Amazon: https://www.amazon.com/dp/B0C5G9D49P?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/drill-presses.html#B0C5G9D49P
 
 ## Listing to avoid
 
@@ -339,7 +339,9 @@ Yes. They're top-heavy, and JET's listing says its press must be bolted down. Bo
 
 ## What changed
 
+- 2026-12-31: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR DP103L rose from $179.54 to $199.90.
+- 2026-12-31: Full audit. Replaced the JET JWDP-10, which Amazon lists as currently unavailable, and the RYOBI DP103L-A, which fell out of Amazon's top drill press results, with the VEVOR 1216BVS ($319.90) and BUCKTOOL DP12VL ($312.29), both 12-inch variable-speed presses.
 - 2026-12-28: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-22: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the WEN 4206T rose from $79.76 to $132.30.

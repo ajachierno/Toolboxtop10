@@ -3,9 +3,11 @@
   "title": "The 10 Best Benchtop Thickness Planers",
   "subtitle": "Benchtop planers for milling rough lumber to thickness, ranked from live Amazon data.",
   "intro": "A benchtop thickness planer turns rough or uneven boards into flat, parallel stock at the exact thickness you want. We ranked 10 best-sellers from DEWALT, WEN, CRAFTSMAN, JET, RIKON, Cutech and VEVOR on rating, review volume and features (a helical cutterhead, two feed speeds, snipe control and 13-inch capacity). The DEWALT DW735X is the long-running favorite; helical heads cost more but cut quieter and smoother.",
-  "data_captured": "2026-12-27",
-  "audited": "2026-12-13",
+  "data_captured": "2026-12-31",
+  "audited": "2026-12-31",
   "changelog": [
+    {"date": "2026-12-31", "note": "Full audit. Replaced the VEVOR M1B-LS-3301, which Amazon lists as currently unavailable, with the FindBuyTool FB132H ($1,099), a 13-inch planer with a helical carbide head and two feed speeds."},
+    {"date": "2026-12-31", "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes."},
     {"date": "2026-12-31", "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the RIKON 25-135H rose from $699 to $899."},
     {"date": "2026-12-27", "note": "Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes."},
     {"date": "2026-12-24", "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DW735X rose from $649 to $724.99."},
@@ -87,8 +89,8 @@
       "price_checked": "2026-12-31",
       "price": 724.99,
       "rating": 4.7,
-      "reviews_count": 7552,
-      "bought": "700+/mo",
+      "reviews_count": 7556,
+      "bought": "600+/mo",
       "specs": {
         "width": "13 in",
         "cutterhead": "3 knives",
@@ -105,7 +107,7 @@
       "best_for": "Serious hobby shops that mill rough lumber regularly.",
       "skip_if": "You want a helical head; this uses straight knives.",
       "pros": [
-        "7,552 reviews; 500+ sold last month",
+        "7,556 reviews; 500+ sold last month",
         "Tables and spare knives included",
         "Automatic carriage lock, 3-year warranty"
       ],
@@ -115,21 +117,38 @@
       ]
     },
     {
-      "asin": "B0FNX6WRLD",
-      "name": "VEVOR 13-Inch Benchtop Thickness Planer, Two-Blade HSS Cutterhead, 1800W Motor, Dual Rollers (M1B-LS-3301)",
-      "brand": "VEVOR",
-      "model": "M1B-LS-3301",
-      "image": "https://m.media-amazon.com/images/I/71ngs53xqdL._AC_SL1500_.jpg",
-      "price": 260.1,
-      "rating": 4.5,
-      "reviews_count": 40,
-      "specs": {"width": "13 in", "cutterhead": "2 HSS blades", "feed": "Listing conflicts (title says two-speed, specs say single speed)", "extras": "Dual feed rollers, 2 in and 4 in dust port"},
-      "features": {"helical": false, "two_speed": false, "snipe_control": false, "width_13": true},
-      "verdict": "The cheapest 13-inch planer here: an 1,800 W benchtop machine with two HSS blades, dual feed rollers and a dust port that takes 2-inch or 4-inch hoses.",
-      "best_for": "Occasional milling of softwood and hardwood boards on a tight budget.",
-      "skip_if": "You want a proven machine; it has 40 reviews and a listing that contradicts itself on feed speeds.",
-      "pros": ["$260.10 for 13 in capacity", "4.5 stars", "Dust port fits 2 in and 4 in hoses"],
-      "cons": ["The title says two-speed, the spec table says single speed", "Two straight blades, no helical head", "Only 40 reviews so far"]
+      "asin": "B0G62DGDWH",
+      "name": "FindBuyTool 13 in Benchtop Thickness Planer, Helical Cutterhead, 40 Carbide Inserts, 2 Feed Speeds, 15A (FB132H)",
+      "brand": "FindBuyTool",
+      "model": "FB132H",
+      "image": "https://m.media-amazon.com/images/I/71muiId9XWL._AC_SL1500_.jpg",
+      "price": 1099.0,
+      "rating": 4.9,
+      "reviews_count": 21,
+      "specs": {
+        "width": "13 in",
+        "cutterhead": "Helical, 40 carbide inserts (4 rows)",
+        "feed": "2 speeds (21 / 12 ft/min)",
+        "extras": "Anti-snipe device, ball-screw height adjustment, 6 thickness presets, 4 in dust port, LED light"
+      },
+      "features": {
+        "helical": true,
+        "two_speed": true,
+        "snipe_control": true,
+        "width_13": true
+      },
+      "verdict": "A 13-inch benchtop planer with a four-row helical head of 40 carbide inserts, two feed speeds (21 and 12 ft/min) and an anti-snipe device, at $1,099.",
+      "best_for": "Shops that want a helical head and two feed speeds in a benchtop planer.",
+      "skip_if": "Price comes first; at $1,099 it is the most expensive planer here.",
+      "pros": [
+        "Helical head with 40 carbide inserts",
+        "Two feed speeds",
+        "Anti-snipe device and ball-screw height adjustment"
+      ],
+      "cons": [
+        "$1,099, the most expensive planer here",
+        "70 lb to lift onto a bench"
+      ]
     },
     {
       "asin": "B07Y47LFH5",
@@ -140,7 +159,7 @@
       "price_checked": "2026-12-31",
       "price": 384.00,
       "rating": 4.6,
-      "reviews_count": 1526,
+      "reviews_count": 1527,
       "bought": "100+/mo",
       "specs": {
         "width": "12.25 in",
@@ -159,7 +178,7 @@
       "skip_if": "You need it now; Amazon listed it as shipping in 1 to 2 months when we checked.",
       "pros": [
         "One of the lowest-priced brand-name planers here",
-        "1,526 reviews; 4.6 stars"
+        "1,527 reviews; 4.6 stars"
       ],
       "cons": [
         "Two knives",
@@ -175,7 +194,7 @@
       "price_checked": "2026-12-31",
       "price": 306.99,
       "rating": 4.3,
-      "reviews_count": 295,
+      "reviews_count": 297,
       "bought": "100+/mo",
       "specs": {"width": "13 in", "cutterhead": "2 HSS blades", "feed": "1 speed (236 in/min)", "extras": "Detachable stand, folding extension tables, overload protection"},
       "features": {"helical": false, "two_speed": false, "snipe_control": false, "width_13": true},
@@ -194,7 +213,7 @@
       "price_checked": "2026-12-31",
       "price": 296.12,
       "rating": 4.6,
-      "reviews_count": 530,
+      "reviews_count": 531,
       "specs": {
         "width": "12.5 in",
         "cutterhead": "2 knives",
@@ -212,7 +231,7 @@
       "skip_if": "You want a smoother finish; spiral or three-knife planers do better.",
       "pros": [
         "Low price",
-        "4.6 stars, 530 reviews"
+        "4.6 stars, 531 reviews"
       ],
       "cons": [
         "Two knives",
@@ -228,7 +247,7 @@
       "price_checked": "2026-12-31",
       "price": 769.00,
       "rating": 4.7,
-      "reviews_count": 2242,
+      "reviews_count": 2245,
       "specs": {
         "width": "13 in",
         "cutterhead": "3 knives",
@@ -246,7 +265,7 @@
       "skip_if": "At this capture the DW735X costs $44 less and includes more.",
       "pros": [
         "Same planer as the DW735X",
-        "2,242 reviews"
+        "2,245 reviews"
       ],
       "cons": [
         "No tables or spare knives",
@@ -297,15 +316,15 @@
       "price_checked": "2026-12-31",
       "price": 699.00,
       "rating": 4.5,
-      "reviews_count": 28,
-      "bought": "300+/mo",
+      "reviews_count": 29,
+      "bought": "200+/mo",
       "specs": {"width": "13 in", "cutterhead": "Helical, 30 carbide inserts", "feed": "1 speed (24.6 ft/min)", "extras": "Four-post head, depth stop, folding tables, 5 spare inserts, 5-year warranty"},
       "features": {"helical": true, "two_speed": false, "snipe_control": true, "width_13": true},
       "verdict": "JET's helical benchtop planer: 30 four-sided carbide inserts, a 2 HP motor, a four-post head support, a depth stop and folding infeed and outfeed tables. Turn a dull insert 90 degrees instead of replacing a knife set.",
       "best_for": "Small shops that plane hardwood often and want carbide inserts and a 5-year warranty.",
       "skip_if": "You want two feed speeds; this has one.",
       "pros": ["30 four-sided carbide inserts, 5 spares included", "Four-post head support and depth stop", "5-year limited warranty, 4.5 stars"],
-      "cons": ["$699", "Single feed speed", "Only 28 reviews so far"]
+      "cons": ["$699", "Single feed speed", "Only 29 reviews so far"]
     },
     {
       "asin": "B08WT6V674",
@@ -315,8 +334,8 @@
       "image": "https://m.media-amazon.com/images/I/71z42Pd3osL._AC_SL1500_.jpg",
       "price_checked": "2026-12-31",
       "price": 899.00,
-      "rating": 4.6,
-      "reviews_count": 54,
+      "rating": 4.5,
+      "reviews_count": 56,
       "specs": {
         "width": "13 in",
         "cutterhead": "Helical, 26 HSS inserts",
@@ -335,10 +354,10 @@
       "pros": [
         "Helical head, two speeds",
         "Four-post head support",
-        "4.6 stars"
+        "4.5 stars"
       ],
       "cons": [
-        "Only 54 reviews"
+        "Only 56 reviews"
       ]
     },
     {
@@ -350,7 +369,7 @@
       "price_checked": "2026-12-31",
       "price": 424.99,
       "rating": 4.6,
-      "reviews_count": 30,
+      "reviews_count": 31,
       "specs": {
         "width": "12-1/2 in",
         "cutterhead": "Spiral, carbide inserts",
@@ -372,7 +391,7 @@
         "4.6 stars"
       ],
       "cons": [
-        "Only 30 reviews",
+        "Only 31 reviews",
         "Single speed, 12-1/2 in"
       ]
     }

@@ -2,7 +2,7 @@
 
 Battery-powered compact and plunge routers for edges, hinges and laminate, ranked from live Amazon data.
 
-Data captured 2026-12-28 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-routers.html  
 Data (JSON): https://toolboxtop10.com/cordless-routers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-routers.csv
 
 ## Quick answer
 
-Our top pick is the SEESII X1 at $99.99, rated 4.4 stars from 64 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the SEESII X1 at $99.99, rated 4.4 stars from 65 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [SEESII X1](https://www.amazon.com/dp/B0GR4HLXV8?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.4 stars (64 reviews). A brushless kit with two 4Ah batteries, eight bits, an aluminum base, an LED speed display and a vacuum hose.
-- Best Budget: [JEXUGK JCWR-G1](https://www.amazon.com/dp/B0F32P9L82?tag=toolboxtop10-20&linkCode=ll1), $79.99, 4.5 stars (86 reviews). A complete brushless kit with two 4Ah batteries, a charger and 10 bits on an aluminum base, for about $80.
-- Money No Object: [DEWALT DCW620B](https://www.amazon.com/dp/B0D484Q8QN?tag=toolboxtop10-20&linkCode=ll1), $271.65, 4.6 stars (193 reviews). A full-size cordless plunge router: 2-1/4 peak HP, a 3-position turret stop, micro-fine depth adjustment, an anti-rotation system that shuts it down if it twists, and AIRLOCK dust collection. DEWALT rates it at 256 feet of 5/8-inch roundover per DCBP520 charge.
+- Best Overall: [SEESII X1](https://www.amazon.com/dp/B0GR4HLXV8?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.4 stars (65 reviews). A brushless kit with two 4Ah batteries, eight bits, an aluminum base, an LED speed display and a vacuum hose.
+- Best Budget: [CRAFTSMAN CMCW400B](https://www.amazon.com/dp/B0BZQZ2NS9?tag=toolboxtop10-20&linkCode=ll1), $84.55, 4.7 stars (461 reviews). A brushless V20 router with variable speed, an LED and an edge guide and dust port in the box, for about $34 less than the DEWALT.
+- Money No Object: [DEWALT DCW620B](https://www.amazon.com/dp/B0D484Q8QN?tag=toolboxtop10-20&linkCode=ll1), $271.65, 4.6 stars (195 reviews). A full-size cordless plunge router: 2-1/4 peak HP, a 3-position turret stop, micro-fine depth adjustment, an anti-rotation system that shuts it down if it twists, and AIRLOCK dust collection. DEWALT rates it at 256 feet of 5/8-inch roundover per DCBP520 charge.
 - Skip: NANWEI NW-E8212. A $70 kit sold on its 6.0Ah battery and 15 bits, with a listing that leaves out the specs a router buyer needs. If you want a cheap compact router, the RYOBI PCL424B runs on a battery platform you can build on.
 
 A cordless router is usually a compact (trim) router on a tool battery: perfect for edge profiles, hinge mortises, laminate and quick jobs away from an outlet. Most of the best sellers are bare tools for people already on a platform. We ranked 10 on rating, review volume and features (brushless motor, variable speed, soft start, LED and a battery in the box). They run from about $68 for RYOBI's ONE+ compact to $274 for DEWALT's 2-1/4 HP plunge router.
@@ -23,16 +23,16 @@ A cordless router is usually a compact (trim) router on a tool battery: perfect 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCW600B](https://www.amazon.com/dp/B07KSRTDML?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.8 | 10952 | 93 |  |
-| 2 | [CRAFTSMAN CMCW400B](https://www.amazon.com/dp/B0BZQZ2NS9?tag=toolboxtop10-20&linkCode=ll1) | $84.55 | 4.7 | 458 | 89 |  |
-| 3 | [SEESII X1](https://www.amazon.com/dp/B0GR4HLXV8?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 64 | 89 | Best Overall |
-| 4 | [Makita XTR01Z](https://www.amazon.com/dp/B074BYS49M?tag=toolboxtop10-20&linkCode=ll1) | $150.38 | 4.8 | 2210 | 87 |  |
-| 5 | [JEXUGK JCWR-G1](https://www.amazon.com/dp/B0F32P9L82?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 86 | 85 | Best Budget |
-| 6 | [RYOBI PCL424B](https://www.amazon.com/dp/B0BNFBL5PR?tag=toolboxtop10-20&linkCode=ll1) | $60.48 | 4.7 | 657 | 84 |  |
-| 7 | [DEWALT DCW620B](https://www.amazon.com/dp/B0D484Q8QN?tag=toolboxtop10-20&linkCode=ll1) | $271.65 | 4.6 | 193 | 83 | Money No Object |
-| 8 | [DIYtoolifz Brushless-A](https://www.amazon.com/dp/B0FQJCCGWR?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 64 | 82 |  |
-| 9 | [Milwaukee 2723-20](https://www.amazon.com/dp/B07XM9876N?tag=toolboxtop10-20&linkCode=ll1) | $194.99 | 4.8 | 4336 | 78 |  |
-| 10 | [SXGSXG RT01](https://www.amazon.com/dp/B0HCBHNYH6?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 3.5 | 10 | 59 |  |
+| 1 | [DEWALT DCW600B](https://www.amazon.com/dp/B07KSRTDML?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.8 | 10965 | 93 |  |
+| 2 | [CRAFTSMAN CMCW400B](https://www.amazon.com/dp/B0BZQZ2NS9?tag=toolboxtop10-20&linkCode=ll1) | $84.55 | 4.7 | 461 | 89 | Best Budget |
+| 3 | [SEESII X1](https://www.amazon.com/dp/B0GR4HLXV8?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 65 | 89 | Best Overall |
+| 4 | [Makita XTR01Z](https://www.amazon.com/dp/B074BYS49M?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.8 | 2212 | 87 |  |
+| 5 | [RYOBI PCL424B](https://www.amazon.com/dp/B0BNFBL5PR?tag=toolboxtop10-20&linkCode=ll1) | $58.95 | 4.7 | 660 | 84 |  |
+| 6 | [DEWALT DCW620B](https://www.amazon.com/dp/B0D484Q8QN?tag=toolboxtop10-20&linkCode=ll1) | $271.65 | 4.6 | 195 | 83 | Money No Object |
+| 7 | [DIYtoolifz Brushless-A](https://www.amazon.com/dp/B0FQJCCGWR?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 64 | 82 |  |
+| 8 | [ZEXAPE DMM-RT-01-DE](https://www.amazon.com/dp/B0GZ3JRYZH?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.3 | 67 | 80 |  |
+| 9 | [Milwaukee 2723-20](https://www.amazon.com/dp/B07XM9876N?tag=toolboxtop10-20&linkCode=ll1) | $195.00 | 4.8 | 4339 | 78 |  |
+| 10 | [SXGSXG RT01](https://www.amazon.com/dp/B0HCBHNYH6?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 3.4 | 11 | 59 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V Max XR Cordless Router, Brushless, Tool Only (DCW600B)
 
-Price $119.00, 4.8 stars from 10952 Amazon reviews, score 93. 6K+/mo.
+Price $119.00, 4.8 stars from 10965 Amazon reviews, score 93. 6K+/mo.
 
 The best-selling cordless router by a wide margin: brushless, with variable speed, soft start, electronic feedback that holds speed in the cut, an electric brake and dual LEDs. Bare tool for DEWALT 20V owners.
 
@@ -48,7 +48,7 @@ Best for: DEWALT 20V MAX owners: the cordless compact router to own.
 
 Pros:
 
-- 10,952 reviews at 4.8 stars; 3,000+ sold last month
+- 10,965 reviews at 4.8 stars; 3,000+ sold last month
 - Brushless with soft start and constant-speed feedback
 - Electric brake and dual LEDs
 
@@ -62,11 +62,11 @@ Specs: battery: DEWALT 20V MAX; speed: Variable dial; weight: 4.15 lb; in box: T
 Buy on Amazon: https://www.amazon.com/dp/B07KSRTDML?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-routers.html#B07KSRTDML
 
-### 2. CRAFTSMAN CMCW400B
+### 2. CRAFTSMAN CMCW400B (Best Budget)
 
 CRAFTSMAN V20 Cordless Router, Variable Speed, Fixed Base, Bare Tool (CMCW400B)
 
-Price $84.55, 4.7 stars from 458 Amazon reviews, score 89. 700+/mo.
+Price $84.55, 4.7 stars from 461 Amazon reviews, score 89. 600+/mo.
 
 A brushless V20 router with variable speed, an LED and an edge guide and dust port in the box, for about $34 less than the DEWALT.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/cordless-routers.html#B0BZQZ2NS9
 
 SEESII Cordless Wood Router, 21V Brushless Compact Palm Router, 2x 4.0Ah Batteries (X1)
 
-Price $99.99, 4.4 stars from 64 Amazon reviews, score 89. 100+/mo.
+Price $99.99, 4.4 stars from 65 Amazon reviews, score 89. 100+/mo.
 
 A brushless kit with two 4Ah batteries, eight bits, an aluminum base, an LED speed display and a vacuum hose.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/cordless-routers.html#B0GR4HLXV8
 
 Makita XTR01Z 18V LXT Brushless Cordless Compact Router, Tool Only
 
-Price $150.38, 4.8 stars from 2210 Amazon reviews, score 87. 700+/mo.
+Price $124.99, 4.8 stars from 2212 Amazon reviews, score 87. 600+/mo.
 
 Makita's brushless compact router with a wide 10,000-30,000 rpm range, electronic speed control under load, a lock-off button and a straight guide in the box. 3-year warranty.
 
@@ -140,37 +140,11 @@ Specs: battery: Makita 18V LXT; speed: 10,000-30,000 rpm; collets: 1/4 in; weigh
 Buy on Amazon: https://www.amazon.com/dp/B074BYS49M?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-routers.html#B074BYS49M
 
-### 5. JEXUGK JCWR-G1 (Best Budget)
-
-JEXUGK Brushless Cordless Wood Router, 21V, 2x 4.0Ah Batteries, 10 Bits (JCWR-G1)
-
-Price $79.99, 4.5 stars from 86 Amazon reviews, score 85.
-
-A complete brushless kit with two 4Ah batteries, a charger and 10 bits on an aluminum base, for about $80.
-
-Best for: Starting from nothing: a brushless router with batteries and bits.
-
-Pros:
-
-- Two 4Ah batteries and 10 bits included
-- Brushless, 6 speeds
-- Aluminum base
-
-Cons:
-
-- JEXUGK batteries only fit JEXUGK tools
-- No warranty term on the listing
-
-Specs: battery: JEXUGK 21V; speed: 6 speeds, to 35,000 rpm; collets: 1/4 in; in box: 2 x 4.0Ah batteries, charger, 10 bits
-
-Buy on Amazon: https://www.amazon.com/dp/B0F32P9L82?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-routers.html#B0F32P9L82
-
-### 6. RYOBI PCL424B
+### 5. RYOBI PCL424B
 
 RYOBI ONE+ 18V Cordless Compact Fixed Base Router, Tool Only (PCL424B)
 
-Price $60.48, 4.7 stars from 657 Amazon reviews, score 84. 1K+/mo.
+Price $58.95, 4.7 stars from 660 Amazon reviews, score 84. 900+/mo.
 
 The cheapest brand-name cordless router: a 3.2 lb ONE+ compact with a speed dial, micro depth dial, LED and dust port.
 
@@ -193,11 +167,11 @@ Specs: battery: RYOBI 18V ONE+; speed: 20,000-30,000 rpm; weight: 3.2 lb; in box
 Buy on Amazon: https://www.amazon.com/dp/B0BNFBL5PR?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-routers.html#B0BNFBL5PR
 
-### 7. DEWALT DCW620B (Money No Object)
+### 6. DEWALT DCW620B (Money No Object)
 
 DEWALT 20V MAX XR 2-1/4 Peak HP Plunge Router, Tool Only (DCW620B)
 
-Price $271.65, 4.6 stars from 193 Amazon reviews, score 83. 300+/mo.
+Price $271.65, 4.6 stars from 195 Amazon reviews, score 83. 300+/mo.
 
 A full-size cordless plunge router: 2-1/4 peak HP, a 3-position turret stop, micro-fine depth adjustment, an anti-rotation system that shuts it down if it twists, and AIRLOCK dust collection. DEWALT rates it at 256 feet of 5/8-inch roundover per DCBP520 charge.
 
@@ -219,7 +193,7 @@ Specs: battery: DEWALT 20V MAX; speed: 11,000-23,000 rpm; weight: 8 lb (tool); i
 Buy on Amazon: https://www.amazon.com/dp/B0D484Q8QN?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-routers.html#B0D484Q8QN
 
-### 8. DIYtoolifz Brushless-A
+### 7. DIYtoolifz Brushless-A
 
 DIYtoolifz Cordless Router for Milwaukee 18V Batteries, 800W Brushless, 6-Speed, LED, Edge and Roller Guide, Tool Only
 
@@ -247,11 +221,37 @@ Specs: battery: Milwaukee M18 (third-party body); speed: 12,000-30,000 rpm, 6 se
 Buy on Amazon: https://www.amazon.com/dp/B0FQJCCGWR?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-routers.html#B0FQJCCGWR
 
+### 8. ZEXAPE DMM-RT-01-DE
+
+ZEXAPE Cordless Compact Router for DEWALT 20V Batteries, 800W Brushless, 6 Speeds, 6 Bits, Bare Tool (DMM-RT-01-DE)
+
+Price $64.99, 4.3 stars from 67 Amazon reviews, score 80. 200+/mo.
+
+A brushless palm router that runs on DEWALT 20V batteries, with six speeds from 12,000 to 30,000 rpm, an aluminum base and six bits, sold as a bare tool for $64.99.
+
+Best for: DEWALT 20V owners who want an inexpensive trim router for edge work.
+
+Pros:
+
+- Takes DEWALT 20V batteries
+- 800 W brushless motor, 6 speeds
+- Edge guide, roller guide and 6 bits included
+
+Cons:
+
+- Battery and charger not included
+- No warranty term on the listing
+
+Specs: battery: Takes DEWALT 20V packs; speed: 12,000-30,000 rpm (6 speeds); collets: 1/4 in; weight: 4.2 lb; in box: Tool only; edge guide, roller guide, guard, dust port, 6 bits
+
+Buy on Amazon: https://www.amazon.com/dp/B0GZ3JRYZH?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-routers.html#B0GZ3JRYZH
+
 ### 9. Milwaukee 2723-20
 
 Milwaukee M18 FUEL Cordless Compact Router, Tool Only (2723-20)
 
-Price $194.99, 4.8 stars from 4336 Amazon reviews, score 78. 800+/mo.
+Price $195.00, 4.8 stars from 4339 Amazon reviews, score 78. 700+/mo.
 
 Milwaukee's M18 compact router, tied for the best rating among the established routers here and tied for second on sales. The Amazon listing is nearly empty: it gives 1.25 HP and nothing about speed control, so check Milwaukee's site for features.
 
@@ -259,7 +259,7 @@ Best for: Milwaukee M18 owners who want a top-rated compact router.
 
 Pros:
 
-- 4.8 stars across 4,336 reviews
+- 4.8 stars across 4,339 reviews
 - 1.25 HP listed
 - Runs on any M18 battery
 
@@ -277,7 +277,7 @@ Review: https://toolboxtop10.com/cordless-routers.html#B07XM9876N
 
 SXGSXG Cordless Compact Router for DEWALT 20V Battery, 800W Brushless, 5 Speeds, 15 Bits (RT01, Tool Only)
 
-Price $39.99, 3.5 stars from 10 Amazon reviews, score 59. 50+/mo.
+Price $39.99, 3.4 stars from 11 Amazon reviews, score 59. 50+/mo.
 
 A bare-tool trim router built to run on DEWALT 20V batteries, with an 800 W brushless motor and 15 quarter-inch bits in the box. It's new on Amazon, ranked #6 in cordless router results.
 
@@ -294,7 +294,7 @@ Cons:
 
 - No battery or charger
 - Listing gives both 28,000 and 30,000 rpm as the top speed
-- Only 10 reviews so far; weight not listed
+- Only 11 reviews so far; weight not listed
 
 Specs: battery: Takes DEWALT 20V packs; speed: 10,000-28,000 rpm (5 speeds); collets: 1/4 in; in box: Edge guide, roller guide, guard, dust port, 15 bits
 
@@ -341,6 +341,8 @@ Compact routers can go in small trim-router tables, but battery runtime makes th
 
 ## What changed
 
+- 2026-12-31: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Makita XTR01Z dropped from $150.38 to $124.99.
+- 2026-12-31: Full audit. Replaced the JEXUGK JCWR-G1 kit, which fell out of Amazon's top cordless router results, with the ZEXAPE DMM-RT-01-DE ($64.99), a brushless router for DEWALT 20V batteries. Best Budget moved to the CRAFTSMAN CMCW400B ($84.55).
 - 2026-12-30: Prices re-checked on 10 of 11 listings. Biggest price moves: the SXGSXG RT01 dropped from $49.99 to $39.99.
 - 2026-12-29: Prices re-checked on 10 of 11 listings. Biggest price moves: the NANWEI NW-E8212 rose from $69.99 to $89.99.
 - 2026-12-28: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.

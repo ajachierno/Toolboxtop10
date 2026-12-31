@@ -2,7 +2,7 @@
 
 Benchtop planers for milling rough lumber to thickness, ranked from live Amazon data.
 
-Data captured 2026-12-27 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/thickness-planers.html  
 Data (JSON): https://toolboxtop10.com/thickness-planers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/thickness-planers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DW735X at $724.99, rated 4.7 stars from 7,552 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the DEWALT DW735X at $724.99, rated 4.7 stars from 7,556 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [DEWALT DW735X](https://www.amazon.com/dp/B003OX9KME?tag=toolboxtop10-20&linkCode=ll1), $724.99, 4.7 stars (7,552 reviews). The best-selling and most-reviewed planer here. It has a two-speed gearbox, a three-knife head, fan-assisted chip ejection, an automatic carriage lock against snipe, and the X kit adds infeed and outfeed tables and a spare set of knives.
-- Best Budget: [VEVOR 13-inch with stand](https://www.amazon.com/dp/B09BHY57WH?tag=toolboxtop10-20&linkCode=ll1), $306.99, 4.3 stars (295 reviews). A 15-amp, 13-inch planer that comes with its own iron stand and folding extension tables, so it doesn't need a bench. It cuts boards from 0.2 to 6.3 inches thick with two HSS blades.
+- Best Overall: [DEWALT DW735X](https://www.amazon.com/dp/B003OX9KME?tag=toolboxtop10-20&linkCode=ll1), $724.99, 4.7 stars (7,556 reviews). The best-selling and most-reviewed planer here. It has a two-speed gearbox, a three-knife head, fan-assisted chip ejection, an automatic carriage lock against snipe, and the X kit adds infeed and outfeed tables and a spare set of knives.
+- Best Budget: [VEVOR 13-inch with stand](https://www.amazon.com/dp/B09BHY57WH?tag=toolboxtop10-20&linkCode=ll1), $306.99, 4.3 stars (297 reviews). A 15-amp, 13-inch planer that comes with its own iron stand and folding extension tables, so it doesn't need a bench. It cuts boards from 0.2 to 6.3 inches thick with two HSS blades.
 - Skip: WOODERS PL13-15AB. The listing's power and blade claims don't add up, and it rates 4.2 stars on 75 reviews. The WEN PL1252 and CRAFTSMAN CMEW320 cost about the same with hundreds more reviews.
 
 A benchtop thickness planer turns rough or uneven boards into flat, parallel stock at the exact thickness you want. We ranked 10 best-sellers from DEWALT, WEN, CRAFTSMAN, JET, RIKON, Cutech and VEVOR on rating, review volume and features (a helical cutterhead, two feed speeds, snipe control and 13-inch capacity). The DEWALT DW735X is the long-running favorite; helical heads cost more but cut quieter and smoother.
@@ -22,16 +22,16 @@ A benchtop thickness planer turns rough or uneven boards into flat, parallel sto
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DW735X](https://www.amazon.com/dp/B003OX9KME?tag=toolboxtop10-20&linkCode=ll1) | $724.99 | 4.7 | 7552 | 90 | Best Overall |
-| 2 | [DEWALT DW735](https://www.amazon.com/dp/B0000CCXU8?tag=toolboxtop10-20&linkCode=ll1) | $769.00 | 4.7 | 2242 | 90 |  |
-| 3 | [RIKON 25-135H](https://www.amazon.com/dp/B08WT6V674?tag=toolboxtop10-20&linkCode=ll1) | $899.00 | 4.6 | 54 | 88 |  |
-| 4 | [WEN PL1337](https://www.amazon.com/dp/B0C1PY7L4L?tag=toolboxtop10-20&linkCode=ll1) | $604.99 | 4.5 | 95 | 87 |  |
-| 5 | [VEVOR 13-inch with stand](https://www.amazon.com/dp/B09BHY57WH?tag=toolboxtop10-20&linkCode=ll1) | $306.99 | 4.3 | 295 | 77 | Best Budget |
-| 6 | [JET JWP-13BTHH](https://www.amazon.com/dp/B0HJ4ZVRGT?tag=toolboxtop10-20&linkCode=ll1) | $699.00 | 4.5 | 28 | 77 |  |
-| 7 | [CRAFTSMAN CMEW320](https://www.amazon.com/dp/B07Y47LFH5?tag=toolboxtop10-20&linkCode=ll1) | $384.00 | 4.6 | 1526 | 76 |  |
-| 8 | [WEN PL1252](https://www.amazon.com/dp/B09486BBLJ?tag=toolboxtop10-20&linkCode=ll1) | $296.12 | 4.6 | 530 | 76 |  |
-| 9 | [Cutech 40700H](https://www.amazon.com/dp/B0BRTGYZB7?tag=toolboxtop10-20&linkCode=ll1) | $424.99 | 4.6 | 30 | 75 |  |
-| 10 | [VEVOR M1B-LS-3301](https://www.amazon.com/dp/B0FNX6WRLD?tag=toolboxtop10-20&linkCode=ll1) | $260.10 | 4.5 | 40 | 71 |  |
+| 1 | [DEWALT DW735X](https://www.amazon.com/dp/B003OX9KME?tag=toolboxtop10-20&linkCode=ll1) | $724.99 | 4.7 | 7556 | 90 | Best Overall |
+| 2 | [DEWALT DW735](https://www.amazon.com/dp/B0000CCXU8?tag=toolboxtop10-20&linkCode=ll1) | $769.00 | 4.7 | 2245 | 90 |  |
+| 3 | [WEN PL1337](https://www.amazon.com/dp/B0C1PY7L4L?tag=toolboxtop10-20&linkCode=ll1) | $604.99 | 4.5 | 95 | 87 |  |
+| 4 | [RIKON 25-135H](https://www.amazon.com/dp/B08WT6V674?tag=toolboxtop10-20&linkCode=ll1) | $899.00 | 4.5 | 56 | 87 |  |
+| 5 | [FindBuyTool FB132H](https://www.amazon.com/dp/B0G62DGDWH?tag=toolboxtop10-20&linkCode=ll1) | $1,099.00 | 4.9 | 21 | 85 |  |
+| 6 | [VEVOR 13-inch with stand](https://www.amazon.com/dp/B09BHY57WH?tag=toolboxtop10-20&linkCode=ll1) | $306.99 | 4.3 | 297 | 77 | Best Budget |
+| 7 | [JET JWP-13BTHH](https://www.amazon.com/dp/B0HJ4ZVRGT?tag=toolboxtop10-20&linkCode=ll1) | $699.00 | 4.5 | 29 | 77 |  |
+| 8 | [CRAFTSMAN CMEW320](https://www.amazon.com/dp/B07Y47LFH5?tag=toolboxtop10-20&linkCode=ll1) | $384.00 | 4.6 | 1527 | 76 |  |
+| 9 | [WEN PL1252](https://www.amazon.com/dp/B09486BBLJ?tag=toolboxtop10-20&linkCode=ll1) | $296.12 | 4.6 | 531 | 76 |  |
+| 10 | [Cutech 40700H](https://www.amazon.com/dp/B0BRTGYZB7?tag=toolboxtop10-20&linkCode=ll1) | $424.99 | 4.6 | 31 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 13-Inch Two-Speed Thickness Planer with Tables and Extra Knives (DW735X)
 
-Price $724.99, 4.7 stars from 7552 Amazon reviews, score 90. 700+/mo.
+Price $724.99, 4.7 stars from 7556 Amazon reviews, score 90. 600+/mo.
 
 The best-selling and most-reviewed planer here. It has a two-speed gearbox, a three-knife head, fan-assisted chip ejection, an automatic carriage lock against snipe, and the X kit adds infeed and outfeed tables and a spare set of knives.
 
@@ -47,7 +47,7 @@ Best for: Serious hobby shops that mill rough lumber regularly.
 
 Pros:
 
-- 7,552 reviews; 500+ sold last month
+- 7,556 reviews; 500+ sold last month
 - Tables and spare knives included
 - Automatic carriage lock, 3-year warranty
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/thickness-planers.html#B003OX9KME
 
 DEWALT 13-Inch Two-Speed Thickness Planer, 3 Knife (DW735)
 
-Price $769.00, 4.7 stars from 2242 Amazon reviews, score 90.
+Price $769.00, 4.7 stars from 2245 Amazon reviews, score 90.
 
 The same DW735 planer without the tables and spare knives of the X kit. At this capture it costs $44 more than the DW735X, so the X kit is the better buy.
 
@@ -74,7 +74,7 @@ Best for: Buyers who find the DW735 cheaper than the DW735X at the time they sho
 Pros:
 
 - Same planer as the DW735X
-- 2,242 reviews
+- 2,245 reviews
 
 Cons:
 
@@ -86,32 +86,7 @@ Specs: width: 13 in; cutterhead: 3 knives; feed: 2 speeds (96 or 179 CPI); extra
 Buy on Amazon: https://www.amazon.com/dp/B0000CCXU8?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/thickness-planers.html#B0000CCXU8
 
-### 3. RIKON 25-135H
-
-RIKON 25-135H 13-Inch Portable Planer with Helical-Style Cutterhead
-
-Price $899.00, 4.6 stars from 54 Amazon reviews, score 88.
-
-A helical, two-speed planer with a threaded four-post head, depth gauge and repeat-cut stops, at the same price as the JET JWP-13BTHH.
-
-Best for: Woodworkers who want a helical head and two feed speeds.
-
-Pros:
-
-- Helical head, two speeds
-- Four-post head support
-- 4.6 stars
-
-Cons:
-
-- Only 54 reviews
-
-Specs: width: 13 in; cutterhead: Helical, 26 HSS inserts; feed: 2 speeds (16 / 26 ft/min); extras: Four-post head, depth gauge, repeat-cut control
-
-Buy on Amazon: https://www.amazon.com/dp/B08WT6V674?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/thickness-planers.html#B08WT6V674
-
-### 4. WEN PL1337
+### 3. WEN PL1337
 
 WEN PL1337 Two-Speed 13-Inch Spiral Benchtop Thickness Planer
 
@@ -136,11 +111,62 @@ Specs: width: 13 in; cutterhead: Spiral, 26 HSS inserts; feed: 2 speeds (26 / 16
 Buy on Amazon: https://www.amazon.com/dp/B0C1PY7L4L?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/thickness-planers.html#B0C1PY7L4L
 
-### 5. VEVOR 13-inch with stand (Best Budget)
+### 4. RIKON 25-135H
+
+RIKON 25-135H 13-Inch Portable Planer with Helical-Style Cutterhead
+
+Price $899.00, 4.5 stars from 56 Amazon reviews, score 87.
+
+A helical, two-speed planer with a threaded four-post head, depth gauge and repeat-cut stops, at the same price as the JET JWP-13BTHH.
+
+Best for: Woodworkers who want a helical head and two feed speeds.
+
+Pros:
+
+- Helical head, two speeds
+- Four-post head support
+- 4.5 stars
+
+Cons:
+
+- Only 56 reviews
+
+Specs: width: 13 in; cutterhead: Helical, 26 HSS inserts; feed: 2 speeds (16 / 26 ft/min); extras: Four-post head, depth gauge, repeat-cut control
+
+Buy on Amazon: https://www.amazon.com/dp/B08WT6V674?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/thickness-planers.html#B08WT6V674
+
+### 5. FindBuyTool FB132H
+
+FindBuyTool 13 in Benchtop Thickness Planer, Helical Cutterhead, 40 Carbide Inserts, 2 Feed Speeds, 15A (FB132H)
+
+Price $1,099.00, 4.9 stars from 21 Amazon reviews, score 85.
+
+A 13-inch benchtop planer with a four-row helical head of 40 carbide inserts, two feed speeds (21 and 12 ft/min) and an anti-snipe device, at $1,099.
+
+Best for: Shops that want a helical head and two feed speeds in a benchtop planer.
+
+Pros:
+
+- Helical head with 40 carbide inserts
+- Two feed speeds
+- Anti-snipe device and ball-screw height adjustment
+
+Cons:
+
+- $1,099, the most expensive planer here
+- 70 lb to lift onto a bench
+
+Specs: width: 13 in; cutterhead: Helical, 40 carbide inserts (4 rows); feed: 2 speeds (21 / 12 ft/min); extras: Anti-snipe device, ball-screw height adjustment, 6 thickness presets, 4 in dust port, LED light
+
+Buy on Amazon: https://www.amazon.com/dp/B0G62DGDWH?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/thickness-planers.html#B0G62DGDWH
+
+### 6. VEVOR 13-inch with stand (Best Budget)
 
 VEVOR 13-Inch Thickness Planer with Foldable Iron Stand, 15 Amp 1800W, Two HSS Blades, Dust Exhaust
 
-Price $306.99, 4.3 stars from 295 Amazon reviews, score 77. 100+/mo.
+Price $306.99, 4.3 stars from 297 Amazon reviews, score 77. 100+/mo.
 
 A 15-amp, 13-inch planer that comes with its own iron stand and folding extension tables, so it doesn't need a bench. It cuts boards from 0.2 to 6.3 inches thick with two HSS blades.
 
@@ -163,11 +189,11 @@ Specs: width: 13 in; cutterhead: 2 HSS blades; feed: 1 speed (236 in/min); extra
 Buy on Amazon: https://www.amazon.com/dp/B09BHY57WH?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/thickness-planers.html#B09BHY57WH
 
-### 6. JET JWP-13BTHH
+### 7. JET JWP-13BTHH
 
 JET 13" Benchtop Thickness Planer, Helical Cutterhead, 30 Carbide Inserts, 2 HP (JWP-13BTHH)
 
-Price $699.00, 4.5 stars from 28 Amazon reviews, score 77. 300+/mo.
+Price $699.00, 4.5 stars from 29 Amazon reviews, score 77. 200+/mo.
 
 JET's helical benchtop planer: 30 four-sided carbide inserts, a 2 HP motor, a four-post head support, a depth stop and folding infeed and outfeed tables. Turn a dull insert 90 degrees instead of replacing a knife set.
 
@@ -183,18 +209,18 @@ Cons:
 
 - $699
 - Single feed speed
-- Only 28 reviews so far
+- Only 29 reviews so far
 
 Specs: width: 13 in; cutterhead: Helical, 30 carbide inserts; feed: 1 speed (24.6 ft/min); extras: Four-post head, depth stop, folding tables, 5 spare inserts, 5-year warranty
 
 Buy on Amazon: https://www.amazon.com/dp/B0HJ4ZVRGT?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/thickness-planers.html#B0HJ4ZVRGT
 
-### 7. CRAFTSMAN CMEW320
+### 8. CRAFTSMAN CMEW320
 
 CRAFTSMAN 12.25 In. Benchtop Thickness Planer, 15 Amp, Two Knife (CMEW320)
 
-Price $384.00, 4.6 stars from 1526 Amazon reviews, score 76. 100+/mo.
+Price $384.00, 4.6 stars from 1527 Amazon reviews, score 76. 100+/mo.
 
 A budget brand-name planer with a two-knife head on ball bearings and reversible high-carbon steel knives.
 
@@ -203,7 +229,7 @@ Best for: First-time planer buyers milling pine and poplar.
 Pros:
 
 - One of the lowest-priced brand-name planers here
-- 1,526 reviews; 4.6 stars
+- 1,527 reviews; 4.6 stars
 
 Cons:
 
@@ -215,11 +241,11 @@ Specs: width: 12.25 in; cutterhead: 2 knives; feed: 1 speed; extras: Poly-V driv
 Buy on Amazon: https://www.amazon.com/dp/B07Y47LFH5?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/thickness-planers.html#B07Y47LFH5
 
-### 8. WEN PL1252
+### 9. WEN PL1252
 
 WEN PL1252 15-Amp 12.5-Inch Two-Blade Benchtop Thickness Planer
 
-Price $296.12, 4.6 stars from 530 Amazon reviews, score 76.
+Price $296.12, 4.6 stars from 531 Amazon reviews, score 76.
 
 A basic WEN planer with two reversible blades and a 12.5-inch width for boards up to 6 inches thick.
 
@@ -228,7 +254,7 @@ Best for: Occasional planing on a budget.
 Pros:
 
 - Low price
-- 4.6 stars, 530 reviews
+- 4.6 stars, 531 reviews
 
 Cons:
 
@@ -240,11 +266,11 @@ Specs: width: 12.5 in; cutterhead: 2 knives; feed: 1 speed (26 ft/min); extras: 
 Buy on Amazon: https://www.amazon.com/dp/B09486BBLJ?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/thickness-planers.html#B09486BBLJ
 
-### 9. Cutech 40700H
+### 10. Cutech 40700H
 
 Cutech 40700H 12-1/2-Inch Spiral Cutterhead Benchtop Planer with Carbide Inserts
 
-Price $424.99, 4.6 stars from 30 Amazon reviews, score 75.
+Price $424.99, 4.6 stars from 31 Amazon reviews, score 75.
 
 One of two planers here with tungsten carbide inserts (the JET JWP-13BTHH is the other), which stay sharp far longer than HSS. Four lead screws minimize snipe, and rollers on top return boards to the front.
 
@@ -258,40 +284,13 @@ Pros:
 
 Cons:
 
-- Only 30 reviews
+- Only 31 reviews
 - Single speed, 12-1/2 in
 
 Specs: width: 12-1/2 in; cutterhead: Spiral, carbide inserts; feed: 1 speed; extras: Snipe minimizer, board return rollers
 
 Buy on Amazon: https://www.amazon.com/dp/B0BRTGYZB7?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/thickness-planers.html#B0BRTGYZB7
-
-### 10. VEVOR M1B-LS-3301
-
-VEVOR 13-Inch Benchtop Thickness Planer, Two-Blade HSS Cutterhead, 1800W Motor, Dual Rollers (M1B-LS-3301)
-
-Price $260.10, 4.5 stars from 40 Amazon reviews, score 71.
-
-The cheapest 13-inch planer here: an 1,800 W benchtop machine with two HSS blades, dual feed rollers and a dust port that takes 2-inch or 4-inch hoses.
-
-Best for: Occasional milling of softwood and hardwood boards on a tight budget.
-
-Pros:
-
-- $260.10 for 13 in capacity
-- 4.5 stars
-- Dust port fits 2 in and 4 in hoses
-
-Cons:
-
-- The title says two-speed, the spec table says single speed
-- Two straight blades, no helical head
-- Only 40 reviews so far
-
-Specs: width: 13 in; cutterhead: 2 HSS blades; feed: Listing conflicts (title says two-speed, specs say single speed); extras: Dual feed rollers, 2 in and 4 in dust port
-
-Buy on Amazon: https://www.amazon.com/dp/B0FNX6WRLD?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/thickness-planers.html#B0FNX6WRLD
 
 ## Listing to avoid
 
@@ -333,7 +332,9 @@ Planers make a lot of chips. Hook one to a shop vac with a cyclone separator or 
 
 ## What changed
 
+- 2026-12-31: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the RIKON 25-135H rose from $699 to $899.
+- 2026-12-31: Full audit. Replaced the VEVOR M1B-LS-3301, which Amazon lists as currently unavailable, with the FindBuyTool FB132H ($1,099), a 13-inch planer with a helical carbide head and two feed speeds.
 - 2026-12-27: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-24: Prices re-checked on 9 of 11 listings. Biggest price moves: the DEWALT DW735X rose from $649 to $724.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.

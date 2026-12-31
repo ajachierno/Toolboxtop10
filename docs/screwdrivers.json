@@ -7,8 +7,8 @@
  "title": "The 10 Best Screwdriver Sets",
  "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
  "intro": "We pulled the best-selling manual screwdriver sets on Amazon — fixed-handle sets, multi-bit and ratcheting drivers, magnetic-tip budget kits, and a precision set for electronics — then scored each on a single 100-point scale built from its star rating, review volume, value, and the features that matter: magnetic tips, a ratcheting mechanism, a nut driver, and a storage case. Cordless power screwdrivers are a separate tool and aren't on this list.",
- "data_captured": "2026-12-30",
- "audited": "2026-12-09",
+ "data_captured": "2026-12-31",
+ "audited": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-31",
-  "lead": "Our top pick is the JOREST Precision Set at $8.99, rated 4.7 stars from 29,138 Amazon reviews (prices checked Dec 31, 2026).",
+  "lead": "Our top pick is the JOREST Precision Set at $8.99, rated 4.7 stars from 29,187 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "JOREST Precision Set",
     "price": 8.99,
     "rating": 4.7,
-    "reviews_count": 29138,
+    "reviews_count": 29187,
     "reason": "The electronics pick. A magnetic precision driver with the odd bits — Torx, tri-wing, pentalobe — that open phones, laptops, game consoles, and glasses. More than 27,000 ratings and ten dollars for the kit that a full-size set can't replace.",
     "amazon_url": "https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "Klein Tools 85076",
     "price": 49.97,
     "rating": 4.8,
-    "reviews_count": 1489,
+    "reviews_count": 1490,
     "reason": "The buy-it-for-life set. Seven individual American-made drivers with Klein's Tip-Ident handles so you can spot the size at a glance. Dedicated drivers beat a multi-bit for grip and torque, and these are built to outlast the job.",
     "amazon_url": "https://www.amazon.com/dp/B0007ZA29C?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 8.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 29138,
+   "reviews_count": 29187,
    "score": 87,
    "award": "Best Overall",
    "best_for": "Opening phones, laptops, consoles and glasses.",
@@ -119,7 +119,7 @@
    "price": 17.21,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5145,
+   "reviews_count": 5147,
    "score": 87,
    "award": null,
    "best_for": "One box for household jobs and electronics, with a case.",
@@ -161,7 +161,7 @@
    "price": 15.97,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 28760,
+   "reviews_count": 28767,
    "score": 83,
    "award": null,
    "best_for": "Most people: one pocket driver that replaces a drawer of screwdrivers.",
@@ -203,7 +203,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 13469,
+   "reviews_count": 13476,
    "score": 82,
    "award": null,
    "best_for": "A cheap magnetic starter set for the drawer.",
@@ -245,7 +245,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 7004,
+   "reviews_count": 7009,
    "score": 82,
    "award": null,
    "best_for": "The six sizes you use most, for a car or first tool kit.",
@@ -287,11 +287,11 @@
    "price": 16.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 7888,
+   "reviews_count": 7890,
    "score": 81,
    "award": null,
    "best_for": "Four fastener types and a ratchet for about $16.98.",
-   "bought_last_month": "8K+/mo",
+   "bought_last_month": "7K+/mo",
    "verdict": "The value ratcheting driver. A ratcheting handle with 25 stored bits covering Phillips, slotted, Torx, and square — a lot of driving versatility for sixteen dollars from a name-brand tool.",
    "pros": [
     "Ratchet speeds up repetitive driving",
@@ -329,7 +329,7 @@
    "price": 21.98,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 7510,
+   "reviews_count": 7511,
    "score": 78,
    "award": null,
    "best_for": "Household and shop work with a full range of fixed drivers.",
@@ -371,7 +371,7 @@
    "price": 42.71,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 3744,
+   "reviews_count": 3745,
    "score": 78,
    "award": null,
    "best_for": "One set of 25 fixed drivers that covers almost every screw.",
@@ -413,14 +413,14 @@
    "price": 23.59,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2152,
+   "reviews_count": 2153,
    "score": 78,
    "award": null,
    "best_for": "Stocking a first toolbox with the common Phillips and slotted sizes.",
    "bought_last_month": "4K+/mo",
    "verdict": "A plain eight-driver set of four Phillips and four slotted screwdrivers, including stubby 1-1/2 inch sizes for tight spots and a 6-inch #3 for big screws. Black oxide tips and a handle with a textured torque zone. It's one of the best-selling screwdriver sets on Amazon right now.",
    "pros": [
-    "4.8 stars on 2,152 reviews",
+    "4.8 stars on 2,153 reviews",
     "Two stubby drivers for cramped spaces",
     "Black oxide tips grip screw heads",
     "$23.59 for eight full-size drivers"
@@ -455,7 +455,7 @@
    "price": 49.97,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1489,
+   "reviews_count": 1490,
    "score": 78,
    "award": "Money No Object",
    "best_for": "A buy-it-for-life set of dedicated drivers made in the USA.",
@@ -498,7 +498,7 @@
    "price": 29.73,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 79,
+   "reviews_count": 80,
    "flag": "Unrated 'VDE insulated' claim",
    "verdict": "The set we'd skip. It sells two of its drivers as \"VDE insulated\" and adds a voltage tester, but the listing never says what voltage they're rated for or what standard they meet, and most of the 101 pieces are bits.",
    "reasons": [
@@ -536,6 +536,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-31",
+   "note": "Full audit. All 10 picks and the avoid pick kept; prices and ratings re-checked."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-31",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SEDY 87073 rose from $25.99 to $29.73; the JOREST Precision Set dropped from $9.99 to $8.99."

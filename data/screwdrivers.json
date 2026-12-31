@@ -3,9 +3,11 @@
   "title": "The 10 Best Screwdriver Sets",
   "subtitle": "Ranked from live Amazon data — best-sellers, real ratings, honest trade-offs.",
   "intro": "We pulled the best-selling manual screwdriver sets on Amazon — fixed-handle sets, multi-bit and ratcheting drivers, magnetic-tip budget kits, and a precision set for electronics — then scored each on a single 100-point scale built from its star rating, review volume, value, and the features that matter: magnetic tips, a ratcheting mechanism, a nut driver, and a storage case. Cordless power screwdrivers are a separate tool and aren't on this list.",
-  "data_captured": "2026-12-30",
-  "audited": "2026-12-09",
+  "data_captured": "2026-12-31",
+  "audited": "2026-12-31",
   "changelog": [
+    {"date": "2026-12-31", "note": "Full audit. All 10 picks and the avoid pick kept; prices and ratings re-checked."},
+    {"date": "2026-12-31", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-31", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SEDY 87073 rose from $25.99 to $29.73; the JOREST Precision Set dropped from $9.99 to $8.99."},
     {"date": "2026-12-30", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-29", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMHT65044 dropped from $24.98 to $21.98."},
@@ -64,7 +66,7 @@
       "price_checked": "2026-12-31",
       "price": 15.97,
       "rating": 4.8,
-      "reviews_count": 28760,
+      "reviews_count": 28767,
       "bought": "9K+/mo",
       "specs": {
         "pieces": "11-in-1",
@@ -102,7 +104,7 @@
       "price_checked": "2026-12-31",
       "price": 23.59,
       "rating": 4.8,
-      "reviews_count": 2152,
+      "reviews_count": 2153,
       "bought": "4K+/mo",
       "specs": {
         "pieces": "8",
@@ -120,7 +122,7 @@
       "best_for": "Stocking a first toolbox with the common Phillips and slotted sizes.",
       "skip_if": "You need Torx or square bits; it's Phillips and slotted only.",
       "pros": [
-        "4.8 stars on 2,152 reviews",
+        "4.8 stars on 2,153 reviews",
         "Two stubby drivers for cramped spaces",
         "Black oxide tips grip screw heads",
         "$23.59 for eight full-size drivers"
@@ -141,7 +143,7 @@
       "price_checked": "2026-12-31",
       "price": 49.97,
       "rating": 4.8,
-      "reviews_count": 1489,
+      "reviews_count": 1490,
       "bought": "1K+/mo",
       "specs": {
         "pieces": "7",
@@ -179,7 +181,7 @@
       "price_checked": "2026-12-31",
       "price": 21.98,
       "rating": 4.8,
-      "reviews_count": 7510,
+      "reviews_count": 7511,
       "bought": "1K+/mo",
       "specs": {
         "pieces": "12",
@@ -217,8 +219,8 @@
       "price_checked": "2026-12-31",
       "price": 16.98,
       "rating": 4.6,
-      "reviews_count": 7888,
-      "bought": "8K+/mo",
+      "reviews_count": 7890,
+      "bought": "7K+/mo",
       "specs": {
         "pieces": "26",
         "types": "Phillips, Slotted, Torx, Square + bits",
@@ -255,7 +257,7 @@
       "price_checked": "2026-12-31",
       "price": 9.99,
       "rating": 4.6,
-      "reviews_count": 13469,
+      "reviews_count": 13476,
       "bought": "3K+/mo",
       "specs": {
         "pieces": "10",
@@ -293,7 +295,7 @@
       "price_checked": "2026-12-31",
       "price": 9.99,
       "rating": 4.6,
-      "reviews_count": 7004,
+      "reviews_count": 7009,
       "bought": "7K+/mo",
       "specs": {
         "pieces": "6",
@@ -331,7 +333,7 @@
       "price_checked": "2026-12-31",
       "price": 17.21,
       "rating": 4.7,
-      "reviews_count": 5145,
+      "reviews_count": 5147,
       "bought": "700+/mo",
       "specs": {
         "pieces": "43",
@@ -369,7 +371,7 @@
       "price_checked": "2026-12-31",
       "price": 8.99,
       "rating": 4.7,
-      "reviews_count": 29138,
+      "reviews_count": 29187,
       "bought": "20K+/mo",
       "specs": {
         "pieces": "Precision kit",
@@ -407,7 +409,7 @@
       "price_checked": "2026-12-31",
       "price": 42.71,
       "rating": 4.8,
-      "reviews_count": 3744,
+      "reviews_count": 3745,
       "bought": "600+/mo",
       "specs": {
         "pieces": "25",
@@ -469,7 +471,7 @@
       "price_checked": "2026-12-31",
       "price": 29.73,
       "rating": 4.4,
-      "reviews_count": 79,
+      "reviews_count": 80,
       "flag": "Unrated 'VDE insulated' claim",
       "verdict": "The set we'd skip. It sells two of its drivers as \"VDE insulated\" and adds a voltage tester, but the listing never says what voltage they're rated for or what standard they meet, and most of the 101 pieces are bits.",
       "reasons": [

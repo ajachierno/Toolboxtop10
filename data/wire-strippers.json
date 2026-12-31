@@ -3,9 +3,11 @@
   "title": "The 10 Best Wire Strippers",
   "subtitle": "Manual and self-adjusting wire strippers for house wiring, car wiring and electronics, ranked from live Amazon data.",
   "intro": "A wire stripper removes insulation without nicking the copper, which a knife can't do reliably. We ranked 10 best-sellers from Klein, KNIPEX, IRWIN and value brands on rating, review volume and features (self-adjusting jaws, a crimper, screw or bolt cutters and separate solid and stranded markings). Klein makes three of the ten picks.",
-  "data_captured": "2026-12-26",
-  "audited": "2026-10-10",
+  "data_captured": "2026-12-31",
+  "audited": "2026-12-31",
   "changelog": [
+    {"date": "2026-12-31", "note": "Full audit. All 10 picks and the avoid pick kept; prices and ratings re-checked."},
+    {"date": "2026-12-31", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-26", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2026-12-25", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics DS-SWP rose from $13.11 to $14.69."},
     {"date": "2026-12-23", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the haisstronica HX1519 rose from $12.49 to $13.99."},
@@ -91,7 +93,7 @@
       "price_checked": "2026-12-31",
       "price": 22.96,
       "rating": 4.6,
-      "reviews_count": 10705,
+      "reviews_count": 10730,
       "bought": "2K+/mo",
       "specs": {
         "type": "Self-adjusting",
@@ -111,7 +113,7 @@
       "pros": [
         "Self-adjusting",
         "Strips Romex sheathing",
-        "10,705 reviews"
+        "10,730 reviews"
       ],
       "cons": [
         "No crimper",
@@ -127,7 +129,7 @@
       "price_checked": "2026-12-31",
       "price": 7.99,
       "rating": 4.6,
-      "reviews_count": 17457,
+      "reviews_count": 17519,
       "bought": "10K+/mo",
       "specs": {
         "type": "Manual, gauge holes",
@@ -145,7 +147,7 @@
       "best_for": "Occasional household and car wiring on a budget.",
       "skip_if": "You strip all day; a self-adjusting tool is faster.",
       "pros": [
-        "10,000+ sold last month; 17,457 reviews",
+        "10,000+ sold last month; 17,519 reviews",
         "Crimper built in",
         "Under $10"
       ],
@@ -163,8 +165,8 @@
       "price_checked": "2026-12-31",
       "price": 20.99,
       "rating": 4.8,
-      "reviews_count": 8480,
-      "bought": "4K+/mo",
+      "reviews_count": 8484,
+      "bought": "3K+/mo",
       "specs": {
         "type": "Manual, gauge holes",
         "range": "10-18 AWG solid, 12-20 AWG stranded",
@@ -181,7 +183,7 @@
       "best_for": "Electricians doing outlets, switches and fixtures.",
       "skip_if": "You want automatic stripping.",
       "pros": [
-        "4.8 stars; 8,480 reviews",
+        "4.8 stars; 8,484 reviews",
         "Solid and stranded markings",
         "Shears 6-32 and 8-32 screws"
       ],
@@ -198,8 +200,8 @@
       "price_checked": "2026-12-31",
       "price": 30.97,
       "rating": 4.8,
-      "reviews_count": 11312,
-      "bought": "3K+/mo",
+      "reviews_count": 11327,
+      "bought": "2K+/mo",
       "specs": {
         "type": "Automatic",
         "range": "8-20 AWG solid, 10-22 AWG stranded",
@@ -216,7 +218,7 @@
       "best_for": "Fast, repetitive stripping of individual conductors.",
       "skip_if": "You need it for Romex sheathing; the 11061 does that.",
       "pros": [
-        "4.8 stars; 11,312 reviews",
+        "4.8 stars; 11,327 reviews",
         "Strips down to 8 AWG",
         "Cast alloy body"
       ],
@@ -233,8 +235,8 @@
       "price_checked": "2026-12-31",
       "price": 12.99,
       "rating": 4.7,
-      "reviews_count": 21365,
-      "bought": "2K+/mo",
+      "reviews_count": 21373,
+      "bought": "3K+/mo",
       "specs": {
         "type": "Manual, gauge holes",
         "range": "10-22 AWG",
@@ -247,11 +249,11 @@
         "screw_or_bolt_cutter": true,
         "stranded_marked": false
       },
-      "verdict": "The most-reviewed stripper here, with 21,365 reviews: a VISE-GRIP manual stripper with an induction-hardened cutter, a bolt cutter that leaves clean threads, and a crimper.",
+      "verdict": "The most-reviewed stripper here, with 21,373 reviews: a VISE-GRIP manual stripper with an induction-hardened cutter, a bolt cutter that leaves clean threads, and a crimper.",
       "best_for": "One affordable tool that strips, cuts, crimps and trims bolts.",
       "skip_if": "You want automatic stripping.",
       "pros": [
-        "21,365 reviews; 4.7 stars",
+        "21,373 reviews; 4.7 stars",
         "Bolt cutter and crimper",
         "Hardened cutting edge"
       ],
@@ -268,7 +270,7 @@
       "price_checked": "2026-12-31",
       "price": 13.99,
       "rating": 4.6,
-      "reviews_count": 4198,
+      "reviews_count": 4218,
       "bought": "4K+/mo",
       "specs": {
         "type": "Self-adjusting",
@@ -304,8 +306,8 @@
       "price_checked": "2026-12-31",
       "price": 14.69,
       "rating": 4.2,
-      "reviews_count": 5222,
-      "bought": "2K+/mo",
+      "reviews_count": 5251,
+      "bought": "1K+/mo",
       "specs": {
         "type": "Self-adjusting",
         "range": "10-24 AWG",
@@ -339,7 +341,7 @@
       "price_checked": "2026-12-31",
       "price": 9.99,
       "rating": 4.5,
-      "reviews_count": 4548,
+      "reviews_count": 4575,
       "bought": "1K+/mo",
       "specs": {
         "type": "Automatic, spring-loaded",
@@ -375,8 +377,8 @@
       "price_checked": "2026-12-31",
       "price": 59.51,
       "rating": 4.8,
-      "reviews_count": 3900,
-      "bought": "5K+/mo",
+      "reviews_count": 3912,
+      "bought": "4K+/mo",
       "specs": {
         "type": "Manual, gauge holes",
         "range": "10-20 AWG solid and stranded",
@@ -408,9 +410,9 @@
       "model": "12 62 180",
       "image": "https://m.media-amazon.com/images/I/51RUxvj2DtL._AC_SL1500_.jpg",
       "price_checked": "2026-12-31",
-      "price": 49.99,
+      "price": 52.06,
       "rating": 4.4,
-      "reviews_count": 1922,
+      "reviews_count": 1926,
       "bought": "1K+/mo",
       "specs": {
         "type": "Automatic",
@@ -447,7 +449,7 @@
       "price_checked": "2026-12-31",
       "price": 4.69,
       "rating": 4.7,
-      "reviews_count": 708,
+      "reviews_count": 716,
       "flag": "Wire range listed two ways; brand spelled two ways",
       "verdict": "A $4 stripper whose listing disagrees with itself on the wire sizes it handles and doesn't even spell its own brand consistently.",
       "reasons": [
