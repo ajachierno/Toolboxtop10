@@ -1,0 +1,52 @@
+{
+ "slug": "pyramid",
+ "title": "Pip Builds the Great Pyramid",
+ "checked": "2027-01-01",
+ "hook": "Pip is a penguin and he is tired of being cold, so he spent $156.75 on four tools and built the Great Pyramid out of boards. It is still twenty below.",
+ "extra": "Not included: a pyramid's worth of boards, jack stands, nuts and bolts, a warmer climate.",
+ "total": 156.75,
+ "tools": [
+  {
+   "label": "CRAFTSMAN CMMT98347 Pry Bar",
+   "model": "CMMT98347 utility pry bar set, 12, 18 and 24 in.",
+   "role": "pries boards off a crate",
+   "price": 21.98,
+   "asin": "B09KP2SKSG",
+   "review": "pry-bars"
+  },
+  {
+   "label": "General Tools MMD4E Moisture Meter",
+   "model": "MMD4E pin moisture meter",
+   "role": "checks how wet the boards are",
+   "price": 39.98,
+   "asin": "B00275F5O2",
+   "review": "moisture-meters"
+  },
+  {
+   "label": "WORKPRO Adjustable Wrench Set",
+   "model": "2-piece adjustable wrench set, 6 and 10 in.",
+   "role": "tightens the nuts on the bolts",
+   "price": 15.99,
+   "asin": "B08RJ55NPF",
+   "review": "adjustable-wrenches"
+  },
+  {
+   "label": "BIG RED T92003B Bottle Jack",
+   "model": "T92003B 20 ton hydraulic bottle jack",
+   "role": "lifts the heavy beam",
+   "price": 78.8,
+   "asin": "B000234IT4",
+   "review": "bottle-jacks"
+  }
+ ],
+ "notes": [
+  "The CRAFTSMAN CMMT98347 set has three bars (12, 18 and 24 in.) with a strike cap on each handle. CRAFTSMAN sells them for prying and moving objects.",
+  "The General Tools MMD4E has two pins that go into the wood and reads 5 to 50% for wood. Under 12% it shows LOW with a blue light. It comes with a 9V battery. It's rated for 32 to 122 F, which is why Pip uses it indoors.",
+  "The WORKPRO set is a 6 in. and a 10 in. adjustable wrench. They open to 15/16 in. and 1-5/16 in.",
+  "The BIG RED T92003B lifts 20 tons, from 9-7/16 to 17-5/8 in. Its manual says to use it on a hard, level surface between 40 and 105 F, and to put jack stands under the load right after lifting. The stands are sold separately.",
+  "Nothing here needs an outlet or a tool battery.",
+  "Wear eye protection with every tool here. Pip does.",
+  "Twelve minutes is a lie. The usual estimate for the real one is about 20 years."
+ ],
+ "video": ""
+}
