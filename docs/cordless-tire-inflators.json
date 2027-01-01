@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Tire Inflators",
  "subtitle": "Battery-powered tire inflators with auto shut-off for cars, trucks, bikes and balls, ranked from live Amazon data.",
  "intro": "A cordless tire inflator tops off a low tire in a minute or two with no gas station and no cord. Set the pressure, clamp it on, and it stops itself. We ranked 10 best-sellers on rating, review volume and features (dual battery and 12V power, ±1 PSI accuracy, a tool battery platform and high airflow). Small built-in-battery units fit a glovebox; tool-battery inflators from DEWALT, Milwaukee and CRAFTSMAN suit the garage. They run from about $23 for AstroAI's L7 to $126 for DEWALT's 3-way inflator.",
- "data_captured": "2026-12-25",
+ "data_captured": "2027-01-01",
  "audited": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2027-01-01",
-  "lead": "Our top pick is the DEWALT DCC020IB at $122.67, rated 4.6 stars from 18,983 Amazon reviews (prices checked Jan 1, 2027).",
+  "lead": "Our top pick is the DEWALT DCC020IB at $122.67, rated 4.6 stars from 19,041 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "DEWALT DCC020IB",
     "price": 122.67,
     "rating": 4.6,
-    "reviews_count": 18983,
+    "reviews_count": 19041,
     "reason": "Three power sources (20V battery, car 12V and wall 110V), a high-pressure mode for tires and a high-volume mode for air mattresses, a threaded chuck and a 3-year warranty.",
     "amazon_url": "https://www.amazon.com/dp/B07H39S9JQ?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "AstroAI L7",
     "price": 25.99,
     "rating": 4.3,
-    "reviews_count": 22767,
+    "reviews_count": 23403,
     "reason": "By far the best-selling inflator here (40,000+ a month): a sub-1-lb pump with presets, auto-off and a 4,000 mAh battery that tops up about 8 tires per charge.",
     "amazon_url": "https://www.amazon.com/dp/B0CS3B7MD8?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -77,7 +77,7 @@
    "price": 122.67,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 18983,
+   "reviews_count": 19041,
    "score": 91,
    "award": "Best Overall",
    "best_for": "DEWALT owners who want one inflator for the garage, car and camping gear.",
@@ -86,7 +86,7 @@
    "pros": [
     "Battery, 12V or 110V power",
     "High-volume mode for inflatables",
-    "18,983 reviews; 3-year warranty"
+    "19,041 reviews; 3-year warranty"
    ],
    "cons": [
     "6.4 lbs",
@@ -111,100 +111,18 @@
   },
   {
    "rank": 2,
-   "asin": "B07CTGM2LD",
-   "name": "AVID POWER Cordless Tire Inflator Portable Air Compressor 20V Battery Pump",
-   "brand": "AVID POWER",
-   "model": "20V inflator",
-   "price": 54.98,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 28997,
-   "score": 86,
-   "award": null,
-   "best_for": "Car and SUV tires with a backup 12V cord.",
-   "bought_last_month": "5K+/mo",
-   "verdict": "One of the two most-reviewed inflators here: a 20V pump with a 9.8-foot 12V cord, an all-metal cylinder and metal gears, and a 4-unit anti-glare display.",
-   "pros": [
-    "28,997 reviews",
-    "Battery or 12V with 9.8-ft cord",
-    "Metal cylinder and gears"
-   ],
-   "cons": [
-    "100 psi max",
-    "±2 PSI"
-   ],
-   "specs": {
-    "power": "20V battery or 12V car plug",
-    "max_psi": "100 psi",
-    "airflow": "30 L/min",
-    "weight": null,
-    "extras": "All-metal cylinder, metal gears, ±2 PSI"
-   },
-   "features": {
-    "dual_power": true,
-    "accurate": false,
-    "platform": false,
-    "high_flow": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71x1PasqOpL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B07CTGM2LD?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-tire-inflators.html#B07CTGM2LD"
-  },
-  {
-   "rank": 3,
-   "asin": "B09YD2D96V",
-   "name": "Fanttik X8 APEX Tire Inflator Portable Air Compressor, 1 Min Fast Inflation",
-   "brand": "Fanttik",
-   "model": "X8 APEX",
-   "price": 69.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 6785,
-   "score": 86,
-   "award": null,
-   "best_for": "Precise top-offs in a pocket-size pump.",
-   "bought_last_month": "7K+/mo",
-   "verdict": "A quick, accurate handheld: it fills a 215/55 R17 tire from 28 to 33 PSI in about a minute, adjusts its gauge for altitude to stay within ±1 PSI, and runs about 40 minutes per charge.",
-   "pros": [
-    "±1 PSI, altitude adjusted",
-    "32 L/min",
-    "1.7 lbs"
-   ],
-   "cons": [
-    "Battery only",
-    "4-hour charge time"
-   ],
-   "specs": {
-    "power": "Built-in 11.1V battery",
-    "max_psi": "150 psi",
-    "airflow": "32 L/min",
-    "weight": "1.7 lb",
-    "extras": "Altitude-adjusted ±1 PSI gauge"
-   },
-   "features": {
-    "dual_power": false,
-    "accurate": true,
-    "platform": false,
-    "high_flow": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61iKKq+XPXL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B09YD2D96V?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-tire-inflators.html#B09YD2D96V"
-  },
-  {
-   "rank": 4,
    "asin": "B0CGLTPKBZ",
    "name": "ETENWOLF VORTEX S6 Tire Inflator Portable Air Compressor, Cordless Air Pump",
    "brand": "ETENWOLF",
    "model": "Vortex S6",
    "price": 129.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 3357,
-   "score": 86,
+   "rating": 4.7,
+   "reviews_count": 3446,
+   "score": 87,
    "award": null,
    "best_for": "Pickups, off-road tires and airing up after the trail.",
-   "bought_last_month": "6K+/mo",
+   "bought_last_month": "5K+/mo",
    "verdict": "The truck owner's inflator: dual cylinders and 1.5 CFM fill a 31-inch tire from 30 to 35 PSI in about a minute, a 19,200 mAh battery handles 18 F-150 tires per charge, and it runs continuously without overheating.",
    "pros": [
     "1.5 CFM, the most airflow here",
@@ -233,6 +151,88 @@
    "page_url": "https://toolboxtop10.com/cordless-tire-inflators.html#B0CGLTPKBZ"
   },
   {
+   "rank": 3,
+   "asin": "B07CTGM2LD",
+   "name": "AVID POWER Cordless Tire Inflator Portable Air Compressor 20V Battery Pump",
+   "brand": "AVID POWER",
+   "model": "20V inflator",
+   "price": 54.98,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 29049,
+   "score": 86,
+   "award": null,
+   "best_for": "Car and SUV tires with a backup 12V cord.",
+   "bought_last_month": "4K+/mo",
+   "verdict": "One of the two most-reviewed inflators here: a 20V pump with a 9.8-foot 12V cord, an all-metal cylinder and metal gears, and a 4-unit anti-glare display.",
+   "pros": [
+    "29,049 reviews",
+    "Battery or 12V with 9.8-ft cord",
+    "Metal cylinder and gears"
+   ],
+   "cons": [
+    "100 psi max",
+    "±2 PSI"
+   ],
+   "specs": {
+    "power": "20V battery or 12V car plug",
+    "max_psi": "100 psi",
+    "airflow": "30 L/min",
+    "weight": null,
+    "extras": "All-metal cylinder, metal gears, ±2 PSI"
+   },
+   "features": {
+    "dual_power": true,
+    "accurate": false,
+    "platform": false,
+    "high_flow": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71x1PasqOpL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B07CTGM2LD?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-tire-inflators.html#B07CTGM2LD"
+  },
+  {
+   "rank": 4,
+   "asin": "B09YD2D96V",
+   "name": "Fanttik X8 APEX Tire Inflator Portable Air Compressor, 1 Min Fast Inflation",
+   "brand": "Fanttik",
+   "model": "X8 APEX",
+   "price": 69.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 6816,
+   "score": 86,
+   "award": null,
+   "best_for": "Precise top-offs in a pocket-size pump.",
+   "bought_last_month": "5K+/mo",
+   "verdict": "A quick, accurate handheld: it fills a 215/55 R17 tire from 28 to 33 PSI in about a minute, adjusts its gauge for altitude to stay within ±1 PSI, and runs about 40 minutes per charge.",
+   "pros": [
+    "±1 PSI, altitude adjusted",
+    "32 L/min",
+    "1.7 lbs"
+   ],
+   "cons": [
+    "Battery only",
+    "4-hour charge time"
+   ],
+   "specs": {
+    "power": "Built-in 11.1V battery",
+    "max_psi": "150 psi",
+    "airflow": "32 L/min",
+    "weight": "1.7 lb",
+    "extras": "Altitude-adjusted ±1 PSI gauge"
+   },
+   "features": {
+    "dual_power": false,
+    "accurate": true,
+    "platform": false,
+    "high_flow": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61iKKq+XPXL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B09YD2D96V?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-tire-inflators.html#B09YD2D96V"
+  },
+  {
    "rank": 5,
    "asin": "B0948WY5YX",
    "name": "AstroAI Cordless Tire Inflator Portable Air Compressor 160PSI, 20V Battery and 12VDC",
@@ -241,15 +241,15 @@
    "price": 65.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 17164,
+   "reviews_count": 17221,
    "score": 82,
    "award": null,
    "best_for": "A trunk inflator that never runs out of battery.",
-   "bought_last_month": "5K+/mo",
-   "verdict": "A metal-bodied inflator that runs on its 20V battery or the car's 12V socket, with auto shut-off, a digital gauge, a storage bag and nozzles, rated 4.6 across 17,164 reviews.",
+   "bought_last_month": "4K+/mo",
+   "verdict": "A metal-bodied inflator that runs on its 20V battery or the car's 12V socket, with auto shut-off, a digital gauge, a storage bag and nozzles, rated 4.6 across 17,221 reviews.",
    "pros": [
     "Battery or 12V power",
-    "17,164 reviews at 4.5 stars",
+    "17,221 reviews at 4.5 stars",
     "160 psi, metal build"
    ],
    "cons": [
@@ -282,11 +282,11 @@
    "price": 41.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 3793,
+   "reviews_count": 3862,
    "score": 81,
    "award": null,
    "best_for": "A dual-power inflator under $65.",
-   "bought_last_month": "10K+/mo",
+   "bought_last_month": "8K+/mo",
    "verdict": "The cordless upgrade of AstroAI's 100,000-review AIRUN H, with battery and 12V power, auto shut-off and built-in storage for the cord and nozzles.",
    "pros": [
     "Battery or 12V",
@@ -323,11 +323,11 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 4333,
+   "reviews_count": 4387,
    "score": 80,
    "award": null,
    "best_for": "Drivers without a tool battery platform who want a complete kit.",
-   "bought_last_month": "8K+/mo",
+   "bought_last_month": "7K+/mo",
    "verdict": "A handheld inflator with its own 21V battery and charger, plus a 12V car cord for when the pack runs down. It shuts off at the set pressure and has a flashlight with SOS and strobe modes.",
    "pros": [
     "Battery and charger included",
@@ -364,7 +364,7 @@
    "price": 39.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1891,
+   "reviews_count": 1910,
    "score": 80,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners.",
@@ -405,11 +405,11 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 22767,
+   "reviews_count": 23403,
    "score": 74,
    "award": "Best Budget",
    "best_for": "Glovebox top-offs and bikes for under $30.",
-   "bought_last_month": "100K+/mo",
+   "bought_last_month": "70K+/mo",
    "verdict": "By far the best-selling inflator here (40,000+ a month): a sub-1-lb pump with presets, auto-off and a 4,000 mAh battery that tops up about 8 tires per charge.",
    "pros": [
     "$25.99",
@@ -446,14 +446,14 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 30065,
+   "reviews_count": 30327,
    "score": 73,
    "award": null,
    "best_for": "A compact gift for a car owner.",
-   "bought_last_month": "50K+/mo",
+   "bought_last_month": "30K+/mo",
    "verdict": "The most-reviewed inflator here and a gift favorite: a compact pump with an LCD, auto shut-off, Schrader and Presta attachments and an LED light.",
    "pros": [
-    "30,065 reviews",
+    "30,327 reviews",
     "7,000+ sold last month",
     "Presta and Schrader adapters"
    ],
@@ -488,14 +488,14 @@
    "price": 30.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 4239,
+   "reviews_count": 4571,
    "flag": "Spec table says 160 psi; listing limits it to 51 PSI tires",
    "verdict": "A best-selling $30 pump whose listing contradicts itself on pressure and weight. The AstroAI L7 costs less and lists its battery capacity and weight.",
    "reasons": [
     "The spec table rates it at 160 psi, but the listing's own description says it can only inflate tires up to 51 PSI and isn't for heavy-duty pickups or RVs.",
     "The spec table gives 1.86 lb while the description says 1.2 lb, so you can't trust either number."
    ],
-   "bought_last_month": "60K+/mo",
+   "bought_last_month": "50K+/mo",
    "image": "https://m.media-amazon.com/images/I/81qS8GRkcvL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FDWMP57L?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/cordless-tire-inflators.html#avoid-B0FDWMP57L"
@@ -524,6 +524,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-31",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AstroAI Cordless 160 PSI rose from $54.99 to $65.99."

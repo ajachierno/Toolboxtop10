@@ -13,7 +13,7 @@ Data (CSV): https://toolboxtop10.com/bench-grinders.csv
 Our top pick is the BUCKTOOL TDS-200C4HL at $196.46, rated 4.7 stars from 334 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [BUCKTOOL TDS-200C4HL](https://www.amazon.com/dp/B086JYS1Y3?tag=toolboxtop10-20&linkCode=ll1), $196.46, 4.7 stars (334 reviews). A low-speed 8-inch grinder built for woodturners: a 1-1/2-inch-wide wheel that also fits CBN wheels, a 3/4 HP motor, LED light, magnifying eye shield and cast iron base.
-- Best Budget: [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1), $61.11, 4.6 stars (220 reviews). A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.
+- Best Budget: [VEVOR MD150](https://www.amazon.com/dp/B0FM87ZKTT?tag=toolboxtop10-20&linkCode=ll1), $61.11, 4.6 stars (220 reviews). A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $5 more than the WEN BG4260.
 - Money No Object: [JET JBG-8W](https://www.amazon.com/dp/B07FP5WKK7?tag=toolboxtop10-20&linkCode=ll1), $469.99, 4.6 stars (167 reviews). A 1 HP, 54 lb shop grinder with cast iron wheel guards and dust chutes, sealed ball bearings and a wire wheel in place of a second stone. UL listed, 2-year warranty.
 - Skip: Ecarke MDQW011D. A 3-inch hobby grinder sold for jobs it isn't built for. For about $16 more, the WEN BG4260 has 6-inch wheels, eye guards, tool rests and a 2-year warranty.
 
@@ -68,7 +68,7 @@ VEVOR 6-inch Single Speed Bench Grinder, 3450RPM, 250W 2.1A 1/3Hp Induction Moto
 
 Price $61.11, 4.6 stars from 220 Amazon reviews, score 89. 100+/mo.
 
-A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $12 more than the WEN BG4260.
+A 6-inch grinder with a cast iron body, an LED work light and tool-free rests, for about $5 more than the WEN BG4260.
 
 Best for: A heavier 6-inch grinder with a light.
 
@@ -237,7 +237,7 @@ Pros:
 Cons:
 
 - No work light
-- About $33 more than the WEN BG4260
+- About $43 more than the WEN BG4260
 
 Specs: wheels: 6 in, 36 and 60 grit; speed: 3,450 rpm; motor: 1/2 HP, 2.8 A; weight: 17 lb; in box: 2 wheels, eye shield, spark arrestor
 

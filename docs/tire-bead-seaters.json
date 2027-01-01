@@ -7,7 +7,7 @@
  "title": "The 10 Best Tire Bead Seaters",
  "subtitle": "Tank and handheld bead blasters for seating stubborn tubeless tires, ranked from live Amazon data.",
  "intro": "A bead seater stores a tank of compressed air and dumps it into the gap between a tubeless tire and the rim in one blast, snapping the bead into place when an air chuck can't. Amazon's best-sellers are 5-gallon tanks and handheld blasters from about $55 to $110, with pro tools from TSI and LAUCO above $200. We ranked 10 on star rating, review volume, and features (pressure gauge, safety valve, a CE or ASME-certified tank, and a push-button trigger).",
- "data_captured": "2026-12-25",
+ "data_captured": "2027-01-01",
  "audited": "2026-11-15",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0CB8M75GC",
-    "name": "VEVOR XJC-019",
+    "asin": "B0CB8NGFCR",
+    "name": "VEVOR XJC-026",
     "price": 65.9,
     "rating": 4.5,
-    "reviews_count": 853,
-    "reason": "The best-selling bead seater we found. A 5-gallon aluminum tank with a liquid-damped gauge, a safety valve that vents above 135 to 145 psi, and a long duck-bill barrel.",
-    "amazon_url": "https://www.amazon.com/dp/B0CB8M75GC?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 869,
+    "reason": "A handheld bead blaster with a push-button trigger: you hold it like a rifle and aim the duck-bill barrel between bead and rim. Good for car and light-truck tires.",
+    "amazon_url": "https://www.amazon.com/dp/B0CB8NGFCR?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -58,7 +58,7 @@
     "name": "LAUCO Handheld 12L",
     "price": 259.99,
     "rating": 4.2,
-    "reviews_count": 33,
+    "reviews_count": 34,
     "reason": "A shop-grade handheld bead seater with a fast-release valve, a 12-liter tank with a corrosion-resistant lining, and two handles. 11.7 lb.",
     "amazon_url": "https://www.amazon.com/dp/B0CRX2K5NR?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B007SWZ7EC",
-  "best_budget": "B0CB8M75GC",
+  "best_budget": "B0CB8NGFCR",
   "money_no_object": "B0CRX2K5NR"
  },
  "products": [
@@ -124,14 +124,14 @@
    "name": "VEVOR Tire Seater, 2.1 Gal / 8L Air Tire Blaster, 120 PSI Handheld, Push Button",
    "brand": "VEVOR",
    "model": "XJC-026",
-   "price": 122.09,
+   "price": 65.9,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 853,
+   "reviews_count": 869,
    "score": 90,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Car and light-truck tires, aimed one-handed with a push button.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "A handheld bead blaster with a push-button trigger: you hold it like a rifle and aim the duck-bill barrel between bead and rim. Good for car and light-truck tires.",
    "pros": [
     "Push-button trigger and non-slip grip, easier to aim one-handed",
@@ -167,11 +167,11 @@
    "price": 65.9,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 853,
+   "reviews_count": 869,
    "score": 86,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Tires up to 24.5 in., with a lighter aluminum tank.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "600+/mo",
    "verdict": "The best-selling bead seater we found. A 5-gallon aluminum tank with a liquid-damped gauge, a safety valve that vents above 135 to 145 psi, and a long duck-bill barrel.",
    "pros": [
     "600+ sold a month; #2 in Tire Bead Breakers",
@@ -207,7 +207,7 @@
    "price": 67.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 559,
+   "reviews_count": 561,
    "score": 86,
    "award": null,
    "best_for": "Anyone who wants a valve that stops overfilling at 116 psi.",
@@ -215,7 +215,7 @@
    "verdict": "A 5-gallon steel seater whose safety valve vents at 116 psi, the top of the normal operating range, so you can't overfill it.",
    "pros": [
     "Safety valve vents at 0.8 MPa (116 psi)",
-    "4.5 stars across 559 reviews",
+    "4.5 stars across 561 reviews",
     "Pressure gauge and carry handle"
    ],
    "cons": [
@@ -247,7 +247,7 @@
    "price": 219.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 346,
+   "reviews_count": 347,
    "score": 82,
    "award": null,
    "best_for": "Shops that want the long-running ASME-certified pro design.",
@@ -255,7 +255,7 @@
    "verdict": "The Cheetah is the bead seater tire shops have used for years. A 5-gallon ASME-certified steel tank, and nothing else to go wrong.",
    "pros": [
     "ASME-certified pressure tank",
-    "Long-running pro design; 4.6 stars across 346 reviews",
+    "Long-running pro design; 4.6 stars across 347 reviews",
     "15 lb"
    ],
    "cons": [
@@ -287,11 +287,11 @@
    "price": 109.95,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 735,
+   "reviews_count": 744,
    "score": 80,
    "award": null,
    "best_for": "A push-button handheld with more air than the 2.1 gal models.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "A larger handheld blaster: 12 liters with a push-button trigger and a long neck that keeps your hands away from the rim.",
    "pros": [
     "More air than the 2.1 gal handhelds",
@@ -327,7 +327,7 @@
    "price": 77.96,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1163,
+   "reviews_count": 1166,
    "score": 79,
    "award": null,
    "best_for": "A plain 5-gallon steel seater with a long review history.",
@@ -367,7 +367,7 @@
    "price": 65.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 72,
+   "reviews_count": 73,
    "score": 77,
    "award": null,
    "best_for": "Seating car, truck and tractor tires up to 24.5 in.",
@@ -379,7 +379,7 @@
     "2.5 mm carbon steel, powder-coated"
    ],
    "cons": [
-    "72 reviews",
+    "73 reviews",
     "Amazon shows low stock"
    ],
    "specs": {
@@ -448,7 +448,7 @@
    "price": 259.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 33,
+   "reviews_count": 34,
    "score": 65,
    "award": "Money No Object",
    "best_for": "Mobile tire service and shops that seat beads every day.",
@@ -462,7 +462,7 @@
    "cons": [
     "$259.99",
     "Listing doesn't publish pressure ratings",
-    "33 reviews"
+    "34 reviews"
    ],
    "specs": {
     "tank": "12 L (2.6 gal) handheld",
@@ -527,6 +527,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "note": "Prices, ratings and review counts re-checked on every listing. Biggest price moves: the VEVOR XJC-026 dropped from $122.09 to $65.90."
+  },
   {
    "date": "2026-12-27",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the TOOLUXE 30007L dropped from $91.13 to $80.94."

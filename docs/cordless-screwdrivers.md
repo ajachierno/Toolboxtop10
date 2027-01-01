@@ -226,7 +226,7 @@ SKIL Rechargeable 4V Cordless Screwdriver with Circuit Sensor, 9pcs Bit, Bit Hol
 
 Price $29.79, 4.5 stars from 9142 Amazon reviews, score 86. 6K+/mo.
 
-SKIL's 4V pistol-grip screwdriver with a built-in circuit sensor that warns when an outlet, switch or fixture is live, two LEDs, nine bits and a holder. The cheapest driver here at about $23.
+SKIL's 4V pistol-grip screwdriver with a built-in circuit sensor that warns when an outlet, switch or fixture is live, two LEDs, nine bits and a holder, for about $30.
 
 Best for: Switch plates, outlets and light fixtures on a small budget.
 

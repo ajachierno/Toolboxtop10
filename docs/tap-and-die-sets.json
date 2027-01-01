@@ -7,7 +7,7 @@
  "title": "The 10 Best Tap and Die Sets",
  "subtitle": "SAE and metric tap and die sets for cutting and repairing threads, ranked from live Amazon data.",
  "intro": "A tap and die set cuts new threads and cleans up damaged ones on bolts and holes. We ranked 10 best-sellers from GEARWRENCH, OMT, EFFICERE and value brands on rating, review volume and features (metric and SAE sizes, ratcheting handles, a thread pitch gauge and sizes past 1/2 inch).",
- "data_captured": "2026-12-25",
+ "data_captured": "2027-01-01",
  "audited": "2026-10-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2027-01-01",
-  "lead": "Our top pick is the GEARWRENCH 3887 at $148.49, rated 4.7 stars from 4,668 Amazon reviews (prices checked Jan 1, 2027).",
+  "lead": "Our top pick is the GEARWRENCH 3887 at $148.49, rated 4.7 stars from 4,675 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,19 +38,19 @@
     "name": "GEARWRENCH 3887",
     "price": 148.49,
     "rating": 4.7,
-    "reviews_count": 4668,
+    "reviews_count": 4675,
     "reason": "The best-rated set here at 4.7 stars: ratcheting T-handles that wind taps and dies with a 5-degree swing, and a Twist Lock guide that keeps dies centered so threads start straight.",
     "amazon_url": "https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B00NY5K9P4",
-    "name": "Hi-Spec 39-piece",
-    "price": 29.99,
+    "asin": "B082S89P7S",
+    "name": "OMT 66-piece",
+    "price": 44.99,
     "rating": 4.4,
-    "reviews_count": 1142,
-    "reason": "A compact SAE and metric set with plug and taper taps and a 16-blade pitch gauge, for about $30.",
-    "amazon_url": "https://www.amazon.com/dp/B00NY5K9P4?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 508,
+    "reason": "A tap and die set that also includes five screw extractors and a center punch for removing broken bolts.",
+    "amazon_url": "https://www.amazon.com/dp/B082S89P7S?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -58,7 +58,7 @@
     "name": "toolant 127-piece",
     "price": 180.49,
     "rating": 4.5,
-    "reviews_count": 848,
+    "reviews_count": 851,
     "reason": "A big ratcheting set that includes the correct drill bit for each tap, in a drawer case, so you don't hunt for tap drill sizes.",
     "amazon_url": "https://www.amazon.com/dp/B0C338LLFC?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B000HBDW48",
-  "best_budget": "B00NY5K9P4",
+  "best_budget": "B082S89P7S",
   "money_no_object": "B0C338LLFC"
  },
  "products": [
@@ -87,14 +87,14 @@
    "price": 148.49,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 4668,
+   "reviews_count": 4675,
    "score": 88,
    "award": "Best Overall",
    "best_for": "Mechanics who cut and chase threads often.",
    "bought_last_month": "300+/mo",
    "verdict": "The best-rated set here at 4.7 stars: ratcheting T-handles that wind taps and dies with a 5-degree swing, and a Twist Lock guide that keeps dies centered so threads start straight.",
    "pros": [
-    "4.7 stars; 4,668 reviews",
+    "4.7 stars; 4,675 reviews",
     "Ratcheting handles",
     "Die guide keeps threads straight"
    ],
@@ -128,11 +128,11 @@
    "price": 53.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2242,
+   "reviews_count": 2248,
    "score": 86,
    "award": null,
    "best_for": "Home mechanics who want everything in one box.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "The best-selling set here: 68 taps and dies in 34 common SAE and metric sizes with long and T-handle wrenches and thread pitch gauges.",
    "pros": [
     "1,000+ sold last month",
@@ -161,16 +161,177 @@
   },
   {
    "rank": 3,
+   "asin": "B098KFYB47",
+   "name": "Anfrere 80-Piece Tap and Die Set, SAE and Metric M3-M12",
+   "brand": "Anfrere",
+   "model": "80-piece",
+   "price": 53.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 1096,
+   "score": 86,
+   "award": null,
+   "best_for": "Mechanics who want spare handles.",
+   "bought_last_month": "400+/mo",
+   "verdict": "An 80-piece SAE and metric set with separate SAE and metric pitch gauges and two of each wrench.",
+   "pros": [
+    "Two pitch gauges",
+    "Two of each wrench",
+    "1,096 reviews"
+   ],
+   "cons": [
+    "4.4 stars"
+   ],
+   "specs": {
+    "pieces": "80",
+    "sizes": "M3 to M12 and SAE",
+    "steel": "GCr15 bearing steel, 60 HRC",
+    "handles": "2 die wrenches, 2 tap wrenches, 2 T-handles",
+    "extras": "SAE and metric pitch gauges, 2 screwdrivers"
+   },
+   "features": {
+    "metric_sae": true,
+    "ratcheting": false,
+    "pitch_gauge": true,
+    "wide_range": false
+   },
+   "image": "https://m.media-amazon.com/images/I/816OOgpgFjL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B098KFYB47?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/tap-and-die-sets.html#B098KFYB47"
+  },
+  {
+   "rank": 4,
+   "asin": "B0C338LLFC",
+   "name": "toolant 127-Piece Metric and SAE Ratcheting Tap and Die Set with Drill Bits",
+   "brand": "toolant",
+   "model": "127-piece",
+   "price": 180.49,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 851,
+   "score": 86,
+   "award": "Money No Object",
+   "best_for": "Shops that drill and tap new holes regularly.",
+   "bought_last_month": "400+/mo",
+   "verdict": "A big ratcheting set that includes the correct drill bit for each tap, in a drawer case, so you don't hunt for tap drill sizes.",
+   "pros": [
+    "Tap drill bits included",
+    "Ratcheting handles",
+    "Drawer case"
+   ],
+   "cons": [
+    "Most expensive here",
+    "Sizes not listed"
+   ],
+   "specs": {
+    "pieces": "127",
+    "sizes": "SAE and metric",
+    "steel": null,
+    "handles": "Reversible ratcheting T-handles",
+    "extras": "Matching tap drill bits, drawer case"
+   },
+   "features": {
+    "metric_sae": true,
+    "ratcheting": true,
+    "pitch_gauge": false,
+    "wide_range": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71B50Cld-wL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0C338LLFC?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/tap-and-die-sets.html#B0C338LLFC"
+  },
+  {
+   "rank": 5,
+   "asin": "B082S89P7S",
+   "name": "OMT 66-Piece SAE and Metric Tap and Die Set with Screw Extractors",
+   "brand": "OMT",
+   "model": "66-piece",
+   "price": 44.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 508,
+   "score": 86,
+   "award": "Best Budget",
+   "best_for": "Mechanics dealing with broken studs as well as damaged threads.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A tap and die set that also includes five screw extractors and a center punch for removing broken bolts.",
+   "pros": [
+    "Screw extractors included",
+    "Center punch",
+    "Pitch gauge"
+   ],
+   "cons": [
+    "4.4 stars"
+   ],
+   "specs": {
+    "pieces": "66 (54 taps and dies)",
+    "sizes": "SAE and metric",
+    "steel": "Heat-treated GCr15",
+    "handles": "3 tap wrenches, die wrench",
+    "extras": "5 screw extractors, center punch, pitch gauge"
+   },
+   "features": {
+    "metric_sae": true,
+    "ratcheting": false,
+    "pitch_gauge": true,
+    "wide_range": false
+   },
+   "image": "https://m.media-amazon.com/images/I/810CJpADofL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B082S89P7S?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/tap-and-die-sets.html#B082S89P7S"
+  },
+  {
+   "rank": 6,
+   "asin": "B0BDM6N7VZ",
+   "name": "Wakuka 110-Piece SAE and Metric Tap and Die Set with Storage Case",
+   "brand": "Wakuka",
+   "model": "110-piece",
+   "price": 119.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 317,
+   "score": 86,
+   "award": null,
+   "best_for": "Mechanics who need both starting and bottoming threads.",
+   "bought_last_month": "100+/mo",
+   "verdict": "Taper and plug taps in every size plus dies, up to 3/4 inch and M18, more range than most sets here.",
+   "pros": [
+    "Taper and plug taps",
+    "Up to 3/4 in",
+    "4.6 stars"
+   ],
+   "cons": [
+    "Only 317 reviews"
+   ],
+   "specs": {
+    "pieces": "110 (35 taper taps, 35 plug taps, 35 dies)",
+    "sizes": "#4 to 3/4 in, metric to M18, plus NPT",
+    "steel": "Alloy steel, 60 HRC",
+    "handles": "2 tap holders, T-bar, 2 die holders",
+    "extras": "Storage case"
+   },
+   "features": {
+    "metric_sae": true,
+    "ratcheting": false,
+    "pitch_gauge": false,
+    "wide_range": true
+   },
+   "image": "https://m.media-amazon.com/images/I/513AXaJCaxL._AC_SX522_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0BDM6N7VZ?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/tap-and-die-sets.html#B0BDM6N7VZ"
+  },
+  {
+   "rank": 7,
    "asin": "B00NY5K9P4",
    "name": "Hi-Spec 39-Piece SAE and Metric Tap and Die Set, M3-M12 and #4-1/2 in",
    "brand": "Hi-Spec",
    "model": "39-piece",
    "price": 29.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 1142,
-   "score": 86,
-   "award": "Best Budget",
+   "rating": 4.3,
+   "reviews_count": 1146,
+   "score": 85,
+   "award": null,
    "best_for": "Occasional thread repair on a budget.",
    "bought_last_month": "50+/mo",
    "verdict": "A compact SAE and metric set with plug and taper taps and a 16-blade pitch gauge, for about $30.",
@@ -200,128 +361,7 @@
    "page_url": "https://toolboxtop10.com/tap-and-die-sets.html#B00NY5K9P4"
   },
   {
-   "rank": 4,
-   "asin": "B098KFYB47",
-   "name": "Anfrere 80-Piece Tap and Die Set, SAE and Metric M3-M12",
-   "brand": "Anfrere",
-   "model": "80-piece",
-   "price": 53.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 1093,
-   "score": 86,
-   "award": null,
-   "best_for": "Mechanics who want spare handles.",
-   "bought_last_month": "600+/mo",
-   "verdict": "An 80-piece SAE and metric set with separate SAE and metric pitch gauges and two of each wrench.",
-   "pros": [
-    "Two pitch gauges",
-    "Two of each wrench",
-    "1,093 reviews"
-   ],
-   "cons": [
-    "4.4 stars"
-   ],
-   "specs": {
-    "pieces": "80",
-    "sizes": "M3 to M12 and SAE",
-    "steel": "GCr15 bearing steel, 60 HRC",
-    "handles": "2 die wrenches, 2 tap wrenches, 2 T-handles",
-    "extras": "SAE and metric pitch gauges, 2 screwdrivers"
-   },
-   "features": {
-    "metric_sae": true,
-    "ratcheting": false,
-    "pitch_gauge": true,
-    "wide_range": false
-   },
-   "image": "https://m.media-amazon.com/images/I/816OOgpgFjL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B098KFYB47?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/tap-and-die-sets.html#B098KFYB47"
-  },
-  {
-   "rank": 5,
-   "asin": "B0C338LLFC",
-   "name": "toolant 127-Piece Metric and SAE Ratcheting Tap and Die Set with Drill Bits",
-   "brand": "toolant",
-   "model": "127-piece",
-   "price": 180.49,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 848,
-   "score": 86,
-   "award": "Money No Object",
-   "best_for": "Shops that drill and tap new holes regularly.",
-   "bought_last_month": "700+/mo",
-   "verdict": "A big ratcheting set that includes the correct drill bit for each tap, in a drawer case, so you don't hunt for tap drill sizes.",
-   "pros": [
-    "Tap drill bits included",
-    "Ratcheting handles",
-    "Drawer case"
-   ],
-   "cons": [
-    "Most expensive here",
-    "Sizes not listed"
-   ],
-   "specs": {
-    "pieces": "127",
-    "sizes": "SAE and metric",
-    "steel": null,
-    "handles": "Reversible ratcheting T-handles",
-    "extras": "Matching tap drill bits, drawer case"
-   },
-   "features": {
-    "metric_sae": true,
-    "ratcheting": true,
-    "pitch_gauge": false,
-    "wide_range": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71B50Cld-wL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0C338LLFC?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/tap-and-die-sets.html#B0C338LLFC"
-  },
-  {
-   "rank": 6,
-   "asin": "B0BDM6N7VZ",
-   "name": "Wakuka 110-Piece SAE and Metric Tap and Die Set with Storage Case",
-   "brand": "Wakuka",
-   "model": "110-piece",
-   "price": 119.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 316,
-   "score": 86,
-   "award": null,
-   "best_for": "Mechanics who need both starting and bottoming threads.",
-   "bought_last_month": "100+/mo",
-   "verdict": "Taper and plug taps in every size plus dies, up to 3/4 inch and M18, more range than most sets here.",
-   "pros": [
-    "Taper and plug taps",
-    "Up to 3/4 in",
-    "4.6 stars"
-   ],
-   "cons": [
-    "Only 316 reviews"
-   ],
-   "specs": {
-    "pieces": "110 (35 taper taps, 35 plug taps, 35 dies)",
-    "sizes": "#4 to 3/4 in, metric to M18, plus NPT",
-    "steel": "Alloy steel, 60 HRC",
-    "handles": "2 tap holders, T-bar, 2 die holders",
-    "extras": "Storage case"
-   },
-   "features": {
-    "metric_sae": true,
-    "ratcheting": false,
-    "pitch_gauge": false,
-    "wide_range": true
-   },
-   "image": "https://m.media-amazon.com/images/I/513AXaJCaxL._AC_SX522_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0BDM6N7VZ?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/tap-and-die-sets.html#B0BDM6N7VZ"
-  },
-  {
-   "rank": 7,
+   "rank": 8,
    "asin": "B0CJFPFMGJ",
    "name": "VEVOR 116-Piece Metric and SAE Tap and Die Set, Bearing Steel",
    "brand": "VEVOR",
@@ -329,11 +369,11 @@
    "price": 88.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 586,
+   "reviews_count": 594,
    "score": 85,
    "award": null,
    "best_for": "Budget shops that want lots of sizes.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "A large 102-tap-and-die VEVOR set with tap wrenches up to M20 and a case.",
    "pros": [
     "102 taps and dies",
@@ -361,46 +401,6 @@
    "page_url": "https://toolboxtop10.com/tap-and-die-sets.html#B0CJFPFMGJ"
   },
   {
-   "rank": 8,
-   "asin": "B082S89P7S",
-   "name": "OMT 66-Piece SAE and Metric Tap and Die Set with Screw Extractors",
-   "brand": "OMT",
-   "model": "66-piece",
-   "price": 44.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 507,
-   "score": 85,
-   "award": null,
-   "best_for": "Mechanics dealing with broken studs as well as damaged threads.",
-   "bought_last_month": "200+/mo",
-   "verdict": "A tap and die set that also includes five screw extractors and a center punch for removing broken bolts.",
-   "pros": [
-    "Screw extractors included",
-    "Center punch",
-    "Pitch gauge"
-   ],
-   "cons": [
-    "4.3 stars"
-   ],
-   "specs": {
-    "pieces": "66 (54 taps and dies)",
-    "sizes": "SAE and metric",
-    "steel": "Heat-treated GCr15",
-    "handles": "3 tap wrenches, die wrench",
-    "extras": "5 screw extractors, center punch, pitch gauge"
-   },
-   "features": {
-    "metric_sae": true,
-    "ratcheting": false,
-    "pitch_gauge": true,
-    "wide_range": false
-   },
-   "image": "https://m.media-amazon.com/images/I/810CJpADofL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B082S89P7S?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/tap-and-die-sets.html#B082S89P7S"
-  },
-  {
    "rank": 9,
    "asin": "B07TYXR42R",
    "name": "EFFICERE 60-Piece Master Tap and Die Set, SAE #4 to 1/2 in and Metric M3 to M12",
@@ -409,14 +409,14 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 4098,
+   "reviews_count": 4100,
    "score": 82,
    "award": null,
    "best_for": "DIYers and mechanics who want both systems for a fair price.",
    "bought_last_month": "900+/mo",
-   "verdict": "A 60-piece SAE and metric set in GCr15 bearing steel hardened to 60 HRC, rated 4.5 stars on 4,098 reviews.",
+   "verdict": "A 60-piece SAE and metric set in GCr15 bearing steel hardened to 60 HRC, rated 4.5 stars on 4,100 reviews.",
    "pros": [
-    "4,098 reviews",
+    "4,100 reviews",
     "Coarse and fine threads",
     "60 HRC"
    ],
@@ -449,14 +449,14 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 4792,
+   "reviews_count": 4794,
    "score": 80,
    "award": null,
    "best_for": "Anyone working on American-made equipment.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "An SAE-only set with coarse, fine and a 1/8-inch NPT pipe thread, and the most reviews here at 4,791.",
    "pros": [
-    "4,792 reviews",
+    "4,794 reviews",
     "Includes NPT",
     "Meets ANSI/ASME B1.1"
    ],
@@ -527,6 +527,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "note": "Prices, ratings and review counts re-checked on every listing. No price changes."
+  },
   {
    "date": "2026-12-31",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Anfrere 80-piece dropped from $62.99 to $53.99; the EFFICERE 60-piece rose from $39.85 to $44.99."

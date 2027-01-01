@@ -2,7 +2,7 @@
 
 Battery-powered saws ranked from live Amazon data — cut anywhere, no cord.
 
-Data captured 2026-12-26 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-circular-saws.html  
 Data (JSON): https://toolboxtop10.com/cordless-circular-saws.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-circular-saws.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO Mini 20V at $109.99, rated 4.6 stars from 687 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the WORKPRO Mini 20V at $109.99, rated 4.6 stars from 696 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [WORKPRO Mini 20V](https://www.amazon.com/dp/B0C27CF6JC?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.6 stars (687 reviews). A one-handed mini saw that ships with a big 4.0Ah battery. Great for plywood, laminate, and paneling in tight spots — just not deep enough for framing lumber.
-- Best Budget: [GALAX PRO Mini 20V](https://www.amazon.com/dp/B07V2919RV?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.2 stars (2,532 reviews). A cheap mini saw that comes with a battery and two blades. Handy one-handed for plywood, PVC, and flooring — know the limit: a 4-1/2" blade won't cut through a 2x4 in one pass.
-- Money No Object: [DEWALT DCS590B](https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1), $204.99, 4.4 stars (519 reviews). The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)
+- Best Overall: [WORKPRO Mini 20V](https://www.amazon.com/dp/B0C27CF6JC?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.6 stars (696 reviews). A one-handed mini saw that ships with a big 4.0Ah battery. Great for plywood, laminate, and paneling in tight spots — just not deep enough for framing lumber.
+- Best Budget: [WORX WX526L](https://www.amazon.com/dp/B0DLB75JLR?tag=toolboxtop10-20&linkCode=ll1), $89.99, 4.6 stars (126 reviews). A capable 6-1/2" cordless saw on the WORX Power Share 20V platform, spinning up to 4,700 rpm. Now sells as a full kit — a 2.0Ah battery and charger included — so it's ready to cut out of the box.
+- Money No Object: [DEWALT DCS590B](https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1), $211.79, 4.4 stars (529 reviews). The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)
 - Skip: Bigheimer 4" 2-in-1. This isn't a circular saw — it's a 4-inch angle grinder with a saw guard bolted on. It cuts 5/8 of an inch deep and spins at grinder speed. Wrong, and genuinely unsafe, for the work a circular saw does.
 
 A cordless circular saw trades a little sustained power for the freedom to cut anywhere — up a ladder, out in the yard, on a job site with no outlet. The catch is the battery: most of the best cordless saws sell as a bare tool (no battery or charger), which is a bargain if you already own that brand's packs and a trap if you don't. Each pick below says whether it's a bare tool or a ready-to-use kit, and which battery platform it rides. Want the most power for the least money? See the corded list.
@@ -23,16 +23,16 @@ A cordless circular saw trades a little sustained power for the freedom to cut a
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [WORKPRO Mini 20V](https://www.amazon.com/dp/B0C27CF6JC?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 687 | 89 | Best Overall |
-| 2 | [DEWALT DCS590B](https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1) | $204.99 | 4.4 | 519 | 86 | Money No Object |
+| 1 | [WORKPRO Mini 20V](https://www.amazon.com/dp/B0C27CF6JC?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 696 | 89 | Best Overall |
+| 2 | [DEWALT DCS590B](https://www.amazon.com/dp/B0DDDW9GWK?tag=toolboxtop10-20&linkCode=ll1) | $211.79 | 4.4 | 529 | 86 | Money No Object |
 | 3 | [DEKOPRO 20V](https://www.amazon.com/dp/B0DLG2C7SG?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.6 | 334 | 86 |  |
-| 4 | [GALAX PRO Mini 20V](https://www.amazon.com/dp/B07V2919RV?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.2 | 2532 | 85 | Best Budget |
-| 5 | [Extbtfor 97630L](https://www.amazon.com/dp/B0FT7MHLV3?tag=toolboxtop10-20&linkCode=ll1) | $56.22 | 4.2 | 244 | 85 |  |
-| 6 | [WORX WX526L](https://www.amazon.com/dp/B0DLB75JLR?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.5 | 123 | 85 |  |
-| 7 | [DEWALT DCS391B](https://www.amazon.com/dp/B007NVSTO8?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.6 | 11395 | 84 |  |
-| 8 | [RYOBI P505](https://www.amazon.com/dp/B01GUM6YQU?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.6 | 3576 | 84 |  |
+| 4 | [WORX WX526L](https://www.amazon.com/dp/B0DLB75JLR?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.6 | 126 | 86 | Best Budget |
+| 5 | [GALAX PRO Mini 20V](https://www.amazon.com/dp/B07V2919RV?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.2 | 2535 | 85 |  |
+| 6 | [Extbtfor 97630L](https://www.amazon.com/dp/B0FT7MHLV3?tag=toolboxtop10-20&linkCode=ll1) | $56.22 | 4.2 | 248 | 85 |  |
+| 7 | [DEWALT DCS391B](https://www.amazon.com/dp/B007NVSTO8?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.6 | 11440 | 84 |  |
+| 8 | [RYOBI P505](https://www.amazon.com/dp/B01GUM6YQU?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.6 | 3582 | 84 |  |
 | 9 | [Milwaukee 2630-20](https://www.amazon.com/dp/B005UQNS3U?tag=toolboxtop10-20&linkCode=ll1) | $132.00 | 4.6 | 1739 | 84 |  |
-| 10 | [CRAFTSMAN CMCS551B](https://www.amazon.com/dp/B0B9HPSB27?tag=toolboxtop10-20&linkCode=ll1) | $123.92 | 4.5 | 433 | 83 |  |
+| 10 | [CRAFTSMAN CMCS551B](https://www.amazon.com/dp/B0B9HPSB27?tag=toolboxtop10-20&linkCode=ll1) | $123.92 | 4.5 | 438 | 83 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 WORKPRO 20V 4-1/2" Cordless Mini Circular Saw Kit
 
-Price $109.99, 4.6 stars from 687 Amazon reviews, score 89. 700+/mo.
+Price $109.99, 4.6 stars from 696 Amazon reviews, score 89. 400+/mo.
 
 A one-handed mini saw that ships with a big 4.0Ah battery. Great for plywood, laminate, and paneling in tight spots — just not deep enough for framing lumber.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-circular-saws.html#B0C27CF6JC
 
 DEWALT DCS590B 20V MAX XR Brushless 7-1/4" Saw (tool only)
 
-Price $204.99, 4.4 stars from 519 Amazon reviews, score 86. 2K+/mo.
+Price $211.79, 4.4 stars from 529 Amazon reviews, score 86. 1K+/mo.
 
 The best cordless saw money can buy short of a FLEXVOLT. A brushless motor spins a full 7-1/4" blade at 5,500 rpm with an electric brake and a 57° bevel — near-corded performance with no cord. (DEWALT's part number for this listing is DCS590B, the tool-only successor to the older DCS570B.)
 
@@ -114,11 +114,37 @@ Specs: type: Cordless; power: 20V; blade: 6-1/2 in; max rpm: 4500
 Buy on Amazon: https://www.amazon.com/dp/B0DLG2C7SG?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-circular-saws.html#B0DLG2C7SG
 
-### 4. GALAX PRO Mini 20V (Best Budget)
+### 4. WORX WX526L (Best Budget)
+
+WORX 20V 6-1/2" Cordless Circular Saw Kit (WX526L)
+
+Price $89.99, 4.6 stars from 126 Amazon reviews, score 86. 100+/mo.
+
+A capable 6-1/2" cordless saw on the WORX Power Share 20V platform, spinning up to 4,700 rpm. Now sells as a full kit — a 2.0Ah battery and charger included — so it's ready to cut out of the box.
+
+Best for: A full-size 6-1/2 in kit with battery included, on WORX PowerShare.
+
+Pros:
+
+- Battery and charger included, ready to cut out of the box
+- Full 6-1/2" blade, up to 4,700 rpm, 0-50° bevel
+- WORX Power Share 20V platform, 4.6 stars
+
+Cons:
+
+- Small review base so far
+- PowerShare batteries only cross-compatible with other WORX tools
+
+Specs: type: Cordless; power: 20V; blade: 6-1/2 in; max rpm: 4700; bevel: 0-50°; weight: 6.4 lbs
+
+Buy on Amazon: https://www.amazon.com/dp/B0DLB75JLR?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-circular-saws.html#B0DLB75JLR
+
+### 5. GALAX PRO Mini 20V
 
 GALAX PRO 20V 4-1/2" Cordless Mini Circular Saw Kit
 
-Price $69.99, 4.2 stars from 2532 Amazon reviews, score 85. 50+/mo.
+Price $69.99, 4.2 stars from 2535 Amazon reviews, score 85. 50+/mo.
 
 A cheap mini saw that comes with a battery and two blades. Handy one-handed for plywood, PVC, and flooring — know the limit: a 4-1/2" blade won't cut through a 2x4 in one pass.
 
@@ -140,11 +166,11 @@ Specs: type: Cordless; power: 20V; blade: 4-1/2 in; max rpm: 3400; bevel: 0-45°
 Buy on Amazon: https://www.amazon.com/dp/B07V2919RV?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-circular-saws.html#B07V2919RV
 
-### 5. Extbtfor 97630L
+### 6. Extbtfor 97630L
 
 Extbtfor 20V Cordless Mini Circular Saw with 2.0Ah Battery, Charger, Laser Guide, 3 Blades, 45° Bevel (97630L)
 
-Price $56.22, 4.2 stars from 244 Amazon reviews, score 85. 400+/mo.
+Price $56.22, 4.2 stars from 248 Amazon reviews, score 85. 300+/mo.
 
 A 4-pound mini saw kit with a 2.0Ah battery, charger, laser guide, rip guide and three blades. It cuts 1-11/16 in deep at 90°, enough for plywood, paneling and trim.
 
@@ -167,37 +193,11 @@ Specs: type: Cordless mini; power: 20V, 2.0Ah included; blade: 4-1/2 in; max rpm
 Buy on Amazon: https://www.amazon.com/dp/B0FT7MHLV3?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-circular-saws.html#B0FT7MHLV3
 
-### 6. WORX WX526L
-
-WORX 20V 6-1/2" Cordless Circular Saw Kit (WX526L)
-
-Price $89.99, 4.5 stars from 123 Amazon reviews, score 85. 100+/mo.
-
-A capable 6-1/2" cordless saw on the WORX Power Share 20V platform, spinning up to 4,700 rpm. Now sells as a full kit — a 2.0Ah battery and charger included — so it's ready to cut out of the box.
-
-Best for: A full-size 6-1/2 in kit with battery included, on WORX PowerShare.
-
-Pros:
-
-- Battery and charger included, ready to cut out of the box
-- Full 6-1/2" blade, up to 4,700 rpm, 0-50° bevel
-- WORX Power Share 20V platform, 4.5 stars
-
-Cons:
-
-- Small review base so far
-- PowerShare batteries only cross-compatible with other WORX tools
-
-Specs: type: Cordless; power: 20V; blade: 6-1/2 in; max rpm: 4700; bevel: 0-50°; weight: 6.4 lbs
-
-Buy on Amazon: https://www.amazon.com/dp/B0DLB75JLR?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-circular-saws.html#B0DLB75JLR
-
 ### 7. DEWALT DCS391B
 
 DEWALT DCS391B 20V MAX 6-1/2" Circular Saw (tool only)
 
-Price $129.00, 4.6 stars from 11395 Amazon reviews, score 84. 6K+/mo.
+Price $129.00, 4.6 stars from 11440 Amazon reviews, score 84. 3K+/mo.
 
 The best-selling cordless saw here by a mile — 11,000+ reviews at 4.6 stars. Fast, well-balanced, and it rides the huge DEWALT 20V MAX platform. It's a bare tool, so you'll need a battery.
 
@@ -205,7 +205,7 @@ Best for: DEWALT 20V MAX owners: the proven, best-selling cordless saw.
 
 Pros:
 
-- 11,395 reviews at 4.6 stars — the proven pick
+- 11,440 reviews at 4.6 stars — the proven pick
 - 5,150 rpm, 0-50° bevel
 - Runs on the massive DEWALT 20V MAX lineup
 
@@ -223,7 +223,7 @@ Review: https://toolboxtop10.com/cordless-circular-saws.html#B007NVSTO8
 
 RYOBI ONE+ P505 18V 5-1/2" Circular Saw (tool only)
 
-Price $42.99, 4.6 stars from 3576 Amazon reviews, score 84. 300+/mo.
+Price $42.99, 4.6 stars from 3582 Amazon reviews, score 84. 200+/mo.
 
 The cheapest way into a cordless saw — if you're on RYOBI ONE+. The 5-1/2" blade is light and handy for plywood, trim, and breaking down sheet goods. A bare tool, so grab a ONE+ battery.
 
@@ -275,7 +275,7 @@ Review: https://toolboxtop10.com/cordless-circular-saws.html#B005UQNS3U
 
 CRAFTSMAN V20 RP 7-1/4" Brushless Circular Saw (tool only)
 
-Price $123.92, 4.5 stars from 433 Amazon reviews, score 83. 100+/mo.
+Price $123.92, 4.5 stars from 438 Amazon reviews, score 83. 100+/mo.
 
 A full 7-1/4" brushless cordless saw with an LED worklight and a 56° bevel, on the CRAFTSMAN V20 platform. Priced up from where it sat a year ago, so it's no longer the budget play — buy it for the platform, not the discount.
 
@@ -338,6 +338,7 @@ Plenty of cheap 'mini' cordless saws in the search results have 4-1/2" or smalle
 
 ## What changed
 
+- 2027-01-01: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMCS551B dropped from $129 to $118.03.
 - 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMCS551B dropped from $146.30 to $129.
 - 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCS391B rose from $113 to $129; the Milwaukee 2630-20 dropped from $149 to $132; the CRAFTSMAN CMCS551B rose from $135 to $146.30.

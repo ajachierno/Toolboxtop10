@@ -210,7 +210,7 @@ Pros:
 
 Cons:
 
-- $259.99, tied for second most expensive here
+- $259.99, third most expensive here
 - Single-mode trigger; 10.5 lbs
 
 Specs: collation: 21° plastic, full round head; trigger: Single mode; weight: 10.5 lb

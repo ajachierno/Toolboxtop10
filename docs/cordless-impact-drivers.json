@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Impact Drivers",
  "subtitle": "Ranked from live Amazon data — the tool that drives long screws and lag bolts a drill can't.",
  "intro": "An impact driver is the tool you reach for when a drill starts to stall: it adds rotational hammer blows to power long screws, deck fasteners, and lag bolts with almost no arm strain, all through a quick-change 1/4-inch hex. DEWALT dominates this category on Amazon, so the list leans that way, but there are strong value picks too. One thing to watch, and the biggest gotcha here: many impact drivers sell as a bare tool (no battery), which is great if you already own a battery platform and a trap if you don't. Each pick below says which it is.",
- "data_captured": "2026-12-26",
+ "data_captured": "2027-01-01",
  "audited": "2026-12-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2027-01-01",
-  "lead": "Our top pick is the DEWALT DCF787D1 at $99, rated 4.8 stars from 1,987 Amazon reviews (prices checked Jan 1, 2027).",
+  "lead": "Our top pick is the DEWALT DCF787D1 at $99, rated 4.8 stars from 2,033 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,7 +39,7 @@
     "name": "DEWALT DCF787D1",
     "price": 99.0,
     "rating": 4.8,
-    "reviews_count": 1987,
+    "reviews_count": 2033,
     "reason": "The one to buy if you're starting fresh. Brushless DEWALT power, 4.8 stars, and it comes with a battery and charger so you can work the day it arrives.",
     "amazon_url": "https://www.amazon.com/dp/B0BV17VLYG?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -49,7 +49,7 @@
     "name": "AVID POWER Impact Kit",
     "price": 39.99,
     "rating": 4.4,
-    "reviews_count": 1895,
+    "reviews_count": 1900,
     "reason": "The value champ. A brushless, two-speed impact driver with the highest torque rating of the budget kits, a battery, charger, and sockets — all for around $40.",
     "amazon_url": "https://www.amazon.com/dp/B0FQNW74FL?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -59,7 +59,7 @@
     "name": "DEWALT DCF870B",
     "price": 165.0,
     "rating": 4.6,
-    "reviews_count": 964,
+    "reviews_count": 970,
     "reason": "The quiet one. A hydraulic impact driver trades the machine-gun rattle for a low hum — worth it if you drive fasteners indoors or near sleeping kids. Premium price, bare tool.",
     "amazon_url": "https://www.amazon.com/dp/B0DQYPZLMR?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -85,10 +85,10 @@
    "name": "Milwaukee 3453-20 M12 FUEL 1/4\" Hex Impact Driver (tool only)",
    "brand": "Milwaukee",
    "model": "3453-20",
-   "price": 94.9,
+   "price": 94.99,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1913,
+   "reviews_count": 1934,
    "score": 95,
    "award": null,
    "best_for": "M12 owners who want a small, light driver for cabinets and overhead work.",
@@ -102,7 +102,7 @@
    "cons": [
     "Tool only — no battery or charger",
     "M12 batteries don't fit Milwaukee's M18 tools",
-    "$94.90 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)"
+    "$94.99 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)"
    ],
    "specs": {
     "voltage": "12V",
@@ -131,14 +131,14 @@
    "name": "DEWALT DCF845B 20V MAX XR 3-Speed Impact Driver (tool only)",
    "brand": "DEWALT",
    "model": "DCF845B",
-   "price": 114.0,
+   "price": 116.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3375,
+   "reviews_count": 3406,
    "score": 94,
    "award": null,
    "best_for": "DEWALT 20V MAX owners who want 1,825 in-lbs and 3 speed settings for less than the DCF860B.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "The one pros pick: XR brushless, 1,825 in-lbs, and a 3-speed selector. Just remember it's bare — you'll need a 20V battery.",
    "pros": [
     "1,825 in-lbs with a 3-speed selector for control",
@@ -180,11 +180,11 @@
    "price": 99.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1987,
+   "reviews_count": 2033,
    "score": 94,
    "award": "Best Overall",
    "best_for": "Starting fresh: a brushless DEWALT driver with battery and charger.",
-   "bought_last_month": "7K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "The one to buy if you're starting fresh. Brushless DEWALT power, 4.8 stars, and it comes with a battery and charger so you can work the day it arrives.",
    "pros": [
     "4.8 stars over 1,700+ reviews, tied for the top rating here",
@@ -219,62 +219,15 @@
   },
   {
    "rank": 4,
-   "asin": "B0FT2SDD5F",
-   "name": "GoYwato 21V Brushless 1/4 in Cordless Impact Driver Set, 2655 in-lbs, 2 x 4.0Ah Batteries, Charger, Sockets and Bits (CID-300-Y)",
-   "brand": "GoYwato",
-   "model": "CID-300-Y",
-   "price": 68.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 389,
-   "score": 94,
-   "award": null,
-   "best_for": "A cheap kit with two big batteries for occasional driving and light bolt work.",
-   "bought_last_month": "700+/mo",
-   "verdict": "A brushless 21V kit with two 4.0Ah batteries, a charger, 14 sockets and 10 bits for under $70. The listing claims 2,655 in-lbs but gives only 1,400 rpm, so treat the torque figure as a sales number.",
-   "pros": [
-    "Two 4.0Ah batteries and a charger for $68.99",
-    "Brushless motor, two speed modes",
-    "14 sockets and 10 bits included",
-    "300+ bought last month"
-   ],
-   "cons": [
-    "Off-brand 21V battery fits no major tool line",
-    "Listed top speed of 1,400 rpm is low for an impact driver",
-    "2,655 in-lbs torque claim is unverified"
-   ],
-   "specs": {
-    "voltage": "21V",
-    "chuck": "1/4 in hex",
-    "max_rpm": 1400,
-    "speeds": "2-speed",
-    "torque": "2,655 in-lbs (claimed)",
-    "clutch": null,
-    "battery": "2 x 4.0Ah + charger",
-    "weight": "3.6 lb"
-   },
-   "features": {
-    "brushless": true,
-    "two_speed": true,
-    "led": true,
-    "dual_battery": true,
-    "kit": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71A5CUUDnXL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FT2SDD5F?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-impact-drivers.html#B0FT2SDD5F"
-  },
-  {
-   "rank": 5,
    "asin": "B0D45VX1FG",
    "name": "DEWALT 20V MAX XR 1/4 Inch Cordless Impact Driver, Bare Tool Only (DCF860B)",
    "brand": "DEWALT",
    "model": "DCF860B",
    "price": 109.97,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 1171,
-   "score": 93,
+   "rating": 4.7,
+   "reviews_count": 1185,
+   "score": 94,
    "award": null,
    "best_for": "DEWALT 20V MAX owners who want the most torque in the line.",
    "bought_last_month": "1K+/mo",
@@ -310,6 +263,53 @@
    "page_url": "https://toolboxtop10.com/cordless-impact-drivers.html#B0D45VX1FG"
   },
   {
+   "rank": 5,
+   "asin": "B0FT2SDD5F",
+   "name": "GoYwato 21V Brushless 1/4 in Cordless Impact Driver Set, 2655 in-lbs, 2 x 4.0Ah Batteries, Charger, Sockets and Bits (CID-300-Y)",
+   "brand": "GoYwato",
+   "model": "CID-300-Y",
+   "price": 68.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 396,
+   "score": 94,
+   "award": null,
+   "best_for": "A cheap kit with two big batteries for occasional driving and light bolt work.",
+   "bought_last_month": "500+/mo",
+   "verdict": "A brushless 21V kit with two 4.0Ah batteries, a charger, 14 sockets and 10 bits for under $70. The listing claims 2,655 in-lbs but gives only 1,400 rpm, so treat the torque figure as a sales number.",
+   "pros": [
+    "Two 4.0Ah batteries and a charger for $68.99",
+    "Brushless motor, two speed modes",
+    "14 sockets and 10 bits included",
+    "300+ bought last month"
+   ],
+   "cons": [
+    "Off-brand 21V battery fits no major tool line",
+    "Listed top speed of 1,400 rpm is low for an impact driver",
+    "2,655 in-lbs torque claim is unverified"
+   ],
+   "specs": {
+    "voltage": "21V",
+    "chuck": "1/4 in hex",
+    "max_rpm": 1400,
+    "speeds": "2-speed",
+    "torque": "2,655 in-lbs (claimed)",
+    "clutch": null,
+    "battery": "2 x 4.0Ah + charger",
+    "weight": "3.6 lb"
+   },
+   "features": {
+    "brushless": true,
+    "two_speed": true,
+    "led": true,
+    "dual_battery": true,
+    "kit": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71A5CUUDnXL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FT2SDD5F?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-impact-drivers.html#B0FT2SDD5F"
+  },
+  {
    "rank": 6,
    "asin": "B0FQNW74FL",
    "name": "AVID POWER 20V Brushless Impact Driver Kit",
@@ -318,7 +318,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1895,
+   "reviews_count": 1900,
    "score": 92,
    "award": "Best Budget",
    "best_for": "A brushless, two-speed kit for about $40 with sockets included.",
@@ -364,7 +364,7 @@
    "price": 165.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 964,
+   "reviews_count": 970,
    "score": 91,
    "award": "Money No Object",
    "best_for": "Indoor or late-night driving where noise matters.",
@@ -410,11 +410,11 @@
    "price": 59.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2445,
+   "reviews_count": 2467,
    "score": 90,
    "award": null,
    "best_for": "Weekend DIY on CRAFTSMAN V20 with the battery included.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "A name-brand kit with a battery and charger in the box, for the weekend DIYer who doesn't already own a battery platform. The trade-off is a brushed motor and the lowest torque of the name-brand picks.",
    "pros": [
     "Battery and charger included at a mid-range price",
@@ -456,11 +456,11 @@
    "price": 59.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 284,
+   "reviews_count": 288,
    "score": 90,
    "award": null,
    "best_for": "A first impact driver with a battery and charger in the box for about $60.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "CRAFTSMAN's newer V20 impact driver kit, now ranked #3 in Amazon's impact driver results. It ships with a 2Ah battery and charger and is rated to 1,800 in-lbs, more than the CMCF800C1 also on this list.",
    "pros": [
     "$59 with a 2Ah battery and charger",
@@ -503,11 +503,11 @@
    "price": 54.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5459,
+   "reviews_count": 5463,
    "score": 88,
    "award": null,
    "best_for": "Driving deck and lag screws around the house without buying into a pro platform.",
-   "bought_last_month": "700+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A homeowner impact driver kit: 1,375 in-lbs, 3,000 rpm and 3,900 ipm, sold with a 1.5Ah POWERCONNECT battery, a charger and one bit. The battery fits the rest of BLACK+DECKER's 20V MAX tools.",
    "pros": [
     "Battery and charger included at $54.99",
@@ -549,7 +549,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 320,
+   "reviews_count": 321,
    "flag": "A screwdriver listed as an impact driver",
    "verdict": "The title says impact driver, but the listing's own item type is \"17V Brushless Screwdriver\" and nothing on the page describes an impact mechanism. If you're shopping for an impact driver, this isn't one.",
    "reasons": [
@@ -587,6 +587,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2027-01-01",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the GoYwato CID-300-Y rose from $62.09 to $68.99."

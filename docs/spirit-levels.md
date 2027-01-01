@@ -2,7 +2,7 @@
 
 Torpedo, 24-inch and long spirit levels and level sets, ranked from live Amazon data.
 
-Data captured 2026-12-25 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/spirit-levels.html  
 Data (JSON): https://toolboxtop10.com/spirit-levels.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/spirit-levels.csv
 
 ## Quick answer
 
-Our top pick is the ARROW AHT06007 at $69.99, rated 4.8 stars from 255 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the ARROW AHT06007 at $69.99, rated 4.8 stars from 260 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [ARROW AHT06007](https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.8 stars (255 reviews). Three aluminum levels, a 9-inch torpedo, a 16-inch and a 48-inch, with magnets on the two short ones and a carrying bag.
-- Best Budget: [WORKPRO W062071AE](https://www.amazon.com/dp/B09ZPB3FC7?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.7 stars (2,266 reviews). A 12-inch aluminum torpedo level with a fourth vial that reads drain-pipe slope in 1/8-inch-per-foot steps.
+- Best Overall: [ARROW AHT06007](https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.8 stars (260 reviews). Three aluminum levels, a 9-inch torpedo, a 16-inch and a 48-inch, with magnets on the two short ones and a carrying bag.
+- Best Budget: [WORKPRO W062071AE](https://www.amazon.com/dp/B09ZPB3FC7?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.7 stars (2,280 reviews). A 12-inch aluminum torpedo level with a fourth vial that reads drain-pipe slope in 1/8-inch-per-foot steps.
 - Skip: URASISTO YST040919. A five-level set that claims an accuracy no ordinary bubble level reaches.
 
 A level tells you when something is truly flat or plumb, from a picture frame to a deck ledger. We ranked 10 best-sellers from STABILA, CRAFTSMAN, ARROW, Franklin Sensors, Amazon Basics and value brands on rating, review volume and features (a magnetic edge, an aluminum frame, a 45-degree vial, 24 inches or longer and a stated accuracy).
@@ -22,16 +22,16 @@ A level tells you when something is truly flat or plumb, from a picture frame to
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [ARROW AHT06007](https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.8 | 255 | 95 | Best Overall |
-| 2 | [WORKPRO W062071AE](https://www.amazon.com/dp/B09ZPB3FC7?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 2266 | 93 | Best Budget |
-| 3 | [Amazon Basics DS-SLAMZ003](https://www.amazon.com/dp/B081DDHP3Z?tag=toolboxtop10-20&linkCode=ll1) | $6.29 | 4.7 | 8041 | 89 |  |
-| 4 | [DOWELL HY030660](https://www.amazon.com/dp/B0BFVT4VYC?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.4 | 1481 | 88 |  |
-| 5 | [Firecore FSL230PC](https://www.amazon.com/dp/B08GJ9XB5C?tag=toolboxtop10-20&linkCode=ll1) | $5.99 | 4.7 | 2839 | 86 |  |
-| 6 | [CRAFTSMAN CMHT43191](https://www.amazon.com/dp/B08DJDWHQ9?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.7 | 1900 | 86 |  |
-| 7 | [PREXISO P1P20](https://www.amazon.com/dp/B0962ZGBZP?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 2774 | 85 |  |
-| 8 | [STABILA 02282](https://www.amazon.com/dp/B000C74WCI?tag=toolboxtop10-20&linkCode=ll1) | $27.40 | 4.7 | 842 | 84 |  |
-| 9 | [Franklin Sensors FSLiA12X02AZ](https://www.amazon.com/dp/B0D6WZZ418?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.8 | 2666 | 83 |  |
-| 10 | [MAYES 10101](https://www.amazon.com/dp/B000CFL9VM?tag=toolboxtop10-20&linkCode=ll1) | $17.39 | 4.6 | 135 | 78 |  |
+| 1 | [ARROW AHT06007](https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.8 | 260 | 95 | Best Overall |
+| 2 | [WORKPRO W062071AE](https://www.amazon.com/dp/B09ZPB3FC7?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 2280 | 93 | Best Budget |
+| 3 | [Amazon Basics DS-SLAMZ003](https://www.amazon.com/dp/B081DDHP3Z?tag=toolboxtop10-20&linkCode=ll1) | $6.29 | 4.7 | 8064 | 89 |  |
+| 4 | [DOWELL HY030660](https://www.amazon.com/dp/B0BFVT4VYC?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.4 | 1491 | 88 |  |
+| 5 | [Firecore FSL230PC](https://www.amazon.com/dp/B08GJ9XB5C?tag=toolboxtop10-20&linkCode=ll1) | $5.99 | 4.7 | 2875 | 86 |  |
+| 6 | [CRAFTSMAN CMHT43191](https://www.amazon.com/dp/B08DJDWHQ9?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.7 | 1905 | 86 |  |
+| 7 | [PREXISO P1P20](https://www.amazon.com/dp/B0962ZGBZP?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 2783 | 85 |  |
+| 8 | [STABILA 02282](https://www.amazon.com/dp/B000C74WCI?tag=toolboxtop10-20&linkCode=ll1) | $27.40 | 4.7 | 844 | 84 |  |
+| 9 | [Franklin Sensors FSLiA12X02AZ](https://www.amazon.com/dp/B0D6WZZ418?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.8 | 2711 | 83 |  |
+| 10 | [MAYES 10101](https://www.amazon.com/dp/B000CFL9VM?tag=toolboxtop10-20&linkCode=ll1) | $17.39 | 4.6 | 136 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 ARROW 3-Piece Spirit Level Set, 9, 16 and 48-Inch, with Carrying Bag (AHT06007)
 
-Price $69.99, 4.8 stars from 255 Amazon reviews, score 95. 500+/mo.
+Price $69.99, 4.8 stars from 260 Amazon reviews, score 95. 400+/mo.
 
 Three aluminum levels, a 9-inch torpedo, a 16-inch and a 48-inch, with magnets on the two short ones and a carrying bag.
 
@@ -54,7 +54,7 @@ Pros:
 Cons:
 
 - Most expensive here
-- Only 255 reviews
+- Only 260 reviews
 
 Specs: length: 9, 16 and 48 in; vials: 3 per level; frame: Aluminum; extras: Magnets on the 9 and 16 in, V-groove base, carrying bag
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/spirit-levels.html#B0DF2KGF7K
 
 WORKPRO 12-Inch Magnetic Torpedo Level with Multi-Pitch Vial (W062071AE)
 
-Price $9.99, 4.7 stars from 2266 Amazon reviews, score 93. 4K+/mo.
+Price $9.99, 4.7 stars from 2280 Amazon reviews, score 93. 4K+/mo.
 
 A 12-inch aluminum torpedo level with a fourth vial that reads drain-pipe slope in 1/8-inch-per-foot steps.
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/spirit-levels.html#B09ZPB3FC7
 
 Amazon Basics 9-Inch Magnetic Torpedo Level and Ruler, 180/90/45 Degree Bubbles
 
-Price $6.29, 4.7 stars from 8041 Amazon reviews, score 89. 4K+/mo.
+Price $6.29, 4.7 stars from 8064 Amazon reviews, score 89. 4K+/mo.
 
 The most-reviewed level here: a 9-inch magnetic torpedo level with three vials, a stated 1 mm/m accuracy and a built-in ruler, for under $10.
 
@@ -98,7 +98,7 @@ Best for: Everyday jobs: hanging pictures and shelves, setting appliances, check
 
 Pros:
 
-- 8,041 reviews; 4.7 stars
+- 8,064 reviews; 4.7 stars
 - Accuracy stated
 - Built-in ruler
 
@@ -115,7 +115,7 @@ Review: https://toolboxtop10.com/spirit-levels.html#B081DDHP3Z
 
 DOWELL 12-Inch Magnetic Torpedo Level (HY030660)
 
-Price $9.99, 4.4 stars from 1481 Amazon reviews, score 88. 300+/mo.
+Price $9.99, 4.4 stars from 1491 Amazon reviews, score 88. 200+/mo.
 
 A 12-inch aluminum magnetic torpedo level with top-view vials and rubber ends, for under $10.
 
@@ -140,7 +140,7 @@ Review: https://toolboxtop10.com/spirit-levels.html#B0BFVT4VYC
 
 Firecore 9-Inch Magnetic Torpedo Level with 3 Bubbles (FSL230PC)
 
-Price $5.99, 4.7 stars from 2839 Amazon reviews, score 86. 6K+/mo.
+Price $5.99, 4.7 stars from 2875 Amazon reviews, score 86. 5K+/mo.
 
 The best-selling level here: a 9-inch magnetic torpedo level with rubber end caps, for about $6.
 
@@ -166,9 +166,9 @@ Review: https://toolboxtop10.com/spirit-levels.html#B08GJ9XB5C
 
 CRAFTSMAN 9-Inch Magnetic Torpedo Level (CMHT43191)
 
-Price $9.98, 4.7 stars from 1900 Amazon reviews, score 86. 1K+/mo.
+Price $9.98, 4.7 stars from 1905 Amazon reviews, score 86. 1K+/mo.
 
-A brand-name 9-inch aluminum torpedo level rated 4.7 stars on 1,900 reviews. The listing gives almost no detail.
+A brand-name 9-inch aluminum torpedo level rated 4.7 stars on 1,905 reviews. The listing gives almost no detail.
 
 Best for: Anyone who wants a CRAFTSMAN in the toolbox.
 
@@ -191,7 +191,7 @@ Review: https://toolboxtop10.com/spirit-levels.html#B08DJDWHQ9
 
 PREXISO 2-in-1 Laser Level, 100 ft Point and 30 ft Line, with 12-Inch Magnetic Spirit Level (P1P20)
 
-Price $39.99, 4.6 stars from 2774 Amazon reviews, score 85. 2K+/mo.
+Price $39.99, 4.6 stars from 2783 Amazon reviews, score 85. 2K+/mo.
 
 A 12-inch aluminum level with a built-in laser that throws a point 100 feet or a line 30 feet, and lit vials for dark spaces.
 
@@ -201,7 +201,7 @@ Pros:
 
 - Laser point and line
 - Lit vials
-- 2,774 reviews
+- 2,783 reviews
 
 Cons:
 
@@ -216,7 +216,7 @@ Review: https://toolboxtop10.com/spirit-levels.html#B0962ZGBZP
 
 STABILA Type 70 Spirit Level, 40 cm (02282)
 
-Price $27.40, 4.7 stars from 842 Amazon reviews, score 84.
+Price $27.40, 4.7 stars from 844 Amazon reviews, score 84.
 
 A 16-inch STABILA with an aluminum frame, a coated base that won't mark finishes, and a stated ±0.5 mm/m accuracy, the tightest here.
 
@@ -241,7 +241,7 @@ Review: https://toolboxtop10.com/spirit-levels.html#B000C74WCI
 
 Franklin Sensors Light Level, 12-Inch, Turns Green When Level, Magnetic
 
-Price $24.99, 4.8 stars from 2666 Amazon reviews, score 83. 9K+/mo.
+Price $24.99, 4.8 stars from 2711 Amazon reviews, score 83. 8K+/mo.
 
 A 12-inch level with lights that turn green at level or plumb, readable from any angle and in the dark, plus two backup bubble vials. Rated 4.8 stars.
 
@@ -251,7 +251,7 @@ Pros:
 
 - Turns green at level
 - Readable in the dark
-- 4.8 stars; 2,666 reviews
+- 4.8 stars; 2,711 reviews
 
 Cons:
 
@@ -266,7 +266,7 @@ Review: https://toolboxtop10.com/spirit-levels.html#B0D6WZZ418
 
 MAYES 10101 24-Inch Level, Made in USA
 
-Price $17.39, 4.6 stars from 135 Amazon reviews, score 78. 50+/mo.
+Price $17.39, 4.6 stars from 136 Amazon reviews, score 78. 50+/mo.
 
 A 2-foot plastic level made in the USA with a ruled edge, light and gentle on finished surfaces, for under $20.
 
@@ -281,7 +281,7 @@ Pros:
 Cons:
 
 - Plastic frame
-- Only 135 reviews
+- Only 136 reviews
 
 Specs: length: 24 in; vials: 3; frame: High-impact polystyrene; extras: Ruled edge with 1/8 and 1/16 in marks
 
@@ -328,6 +328,7 @@ Digital and light-up levels are easier to read at odd angles and in the dark. Bu
 
 ## What changed
 
+- 2027-01-01: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics DS-SLAMZ003 dropped from $8.98 to $6.29.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the MAYES 10101 dropped from $24.66 to $17.39.
 - 2026-12-25: Prices, ratings and review counts re-checked on every listing. No price changes.

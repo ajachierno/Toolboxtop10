@@ -2,7 +2,7 @@
 
 Plug-in electric string trimmers and trimmer-edgers for lawns and weeds, ranked from live Amazon data.
 
-Data captured 2026-12-26 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-string-trimmers.html  
 Data (JSON): https://toolboxtop10.com/corded-string-trimmers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/corded-string-trimmers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BESTA510 at $59, rated 4.4 stars from 16,413 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the BLACK+DECKER BESTA510 at $59, rated 4.4 stars from 16,450 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [BLACK+DECKER BESTA510](https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.4 stars (16,413 reviews). The best seller and the most-reviewed corded trimmer on Amazon, with 16,413 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $59.
-- Best Budget: [BLACK+DECKER BEST935](https://www.amazon.com/dp/B08W2BKMX6?tag=toolboxtop10-20&linkCode=ll1), $39.00, 4.3 stars (755 reviews). The cheapest BLACK+DECKER corded trimmer here at $39.00, with a 4-amp motor, a 13-inch swath and automatic line feed. It rates 4.3 stars on 755 reviews.
-- Money No Object: [BLACK+DECKER BESTA512CM](https://www.amazon.com/dp/B078YYPWLY?tag=toolboxtop10-20&linkCode=ll1), $89.00, 4.1 stars (9,775 reviews). A 6.5-amp trimmer that clips into a 12-inch mower deck, so one tool trims, edges and mows a very small lawn. It has 9,775 reviews at 4.1 stars and costs $89.00.
+- Best Overall: [BLACK+DECKER BESTA510](https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.4 stars (16,450 reviews). The best seller and the most-reviewed corded trimmer on Amazon, with 16,450 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $59.
+- Best Budget: [BLACK+DECKER BEST935](https://www.amazon.com/dp/B08W2BKMX6?tag=toolboxtop10-20&linkCode=ll1), $39.00, 4.3 stars (758 reviews). The cheapest BLACK+DECKER corded trimmer here at $39.00, with a 4-amp motor, a 13-inch swath and automatic line feed. It rates 4.3 stars on 758 reviews.
+- Money No Object: [BLACK+DECKER BESTA512CM](https://www.amazon.com/dp/B078YYPWLY?tag=toolboxtop10-20&linkCode=ll1), $89.00, 4.1 stars (9,788 reviews). A 6.5-amp trimmer that clips into a 12-inch mower deck, so one tool trims, edges and mows a very small lawn. It has 9,788 reviews at 4.1 stars and costs $89.00.
 - Skip: DEKOPRO DKPGGTB025C1-K1UL-GGAZ. The weakest motor and narrowest swath in the search, sold as "powerful" for $69.99, $17 more than a 6.5-amp, 14-inch BLACK+DECKER.
 
 A corded string trimmer never needs a charge or a gas mix, and it costs less than a battery model of the same size. We ranked 10 best-sellers from BLACK+DECKER, WORX, CRAFTSMAN, Sun Joe and WEN on rating, review volume and features (a 5-amp or bigger motor, a 14-inch or wider swath, automatic or push-button line feed and an edger mode). All of them need an outdoor extension cord, sold separately. For battery trimmers, see our cordless string trimmer page.
@@ -23,16 +23,16 @@ A corded string trimmer never needs a charge or a gas mix, and it costs less tha
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [BLACK+DECKER BESTA510](https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.4 | 16413 | 95 | Best Overall |
-| 2 | [BLACK+DECKER BESTE620](https://www.amazon.com/dp/B08BHMM8V3?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.2 | 1187 | 93 |  |
+| 1 | [BLACK+DECKER BESTA510](https://www.amazon.com/dp/B077Z78YQX?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.4 | 16450 | 95 | Best Overall |
+| 2 | [BLACK+DECKER BESTE620](https://www.amazon.com/dp/B08BHMM8V3?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.2 | 1201 | 93 |  |
 | 3 | [WORX WG119](https://www.amazon.com/dp/B00GRL9UTS?tag=toolboxtop10-20&linkCode=ll1) | $48.99 | 4.0 | 992 | 91 |  |
-| 4 | [CRAFTSMAN CMEST913](https://www.amazon.com/dp/B083WPHY59?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.0 | 533 | 91 |  |
-| 5 | [BLACK+DECKER ST8600](https://www.amazon.com/dp/B01MUDO55B?tag=toolboxtop10-20&linkCode=ll1) | $45.62 | 4.4 | 5132 | 90 |  |
-| 6 | [BLACK+DECKER BESTA512CM](https://www.amazon.com/dp/B078YYPWLY?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.1 | 9775 | 87 | Money No Object |
+| 4 | [CRAFTSMAN CMEST913](https://www.amazon.com/dp/B083WPHY59?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.0 | 542 | 91 |  |
+| 5 | [BLACK+DECKER ST8600](https://www.amazon.com/dp/B01MUDO55B?tag=toolboxtop10-20&linkCode=ll1) | $45.62 | 4.4 | 5134 | 90 |  |
+| 6 | [BLACK+DECKER BESTA512CM](https://www.amazon.com/dp/B078YYPWLY?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.1 | 9788 | 87 | Money No Object |
 | 7 | [Sun Joe TRJ13STE](https://www.amazon.com/dp/B017D4TNOY?tag=toolboxtop10-20&linkCode=ll1) | $53.97 | 4.0 | 2133 | 80 |  |
-| 8 | [BLACK+DECKER ST4500](https://www.amazon.com/dp/B000YJ9LFC?tag=toolboxtop10-20&linkCode=ll1) | $54.48 | 4.4 | 1282 | 79 |  |
-| 9 | [BLACK+DECKER BEST935](https://www.amazon.com/dp/B08W2BKMX6?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.3 | 755 | 79 | Best Budget |
-| 10 | [WEN ET1003](https://www.amazon.com/dp/B0FCZ4VWHN?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.1 | 128 | 76 |  |
+| 8 | [BLACK+DECKER ST4500](https://www.amazon.com/dp/B000YJ9LFC?tag=toolboxtop10-20&linkCode=ll1) | $54.48 | 4.4 | 1283 | 79 |  |
+| 9 | [BLACK+DECKER BEST935](https://www.amazon.com/dp/B08W2BKMX6?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.3 | 758 | 79 | Best Budget |
+| 10 | [WEN ET1003](https://www.amazon.com/dp/B0FCZ4VWHN?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.1 | 129 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,15 +40,15 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 BLACK+DECKER 14-Inch 2-in-1 Corded String Trimmer and Edger with Auto Feed, 6.5 Amp (BESTA510)
 
-Price $59.00, 4.4 stars from 16413 Amazon reviews, score 95. 1K+/mo.
+Price $59.00, 4.4 stars from 16450 Amazon reviews, score 95. 1K+/mo.
 
-The best seller and the most-reviewed corded trimmer on Amazon, with 16,413 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $59.
+The best seller and the most-reviewed corded trimmer on Amazon, with 16,450 reviews at 4.4 stars. A 6.5-amp motor, a 14-inch swath, automatic line feed and a wheeled edge guide cost $59.
 
 Best for: Most yards within reach of an outlet that need trimming and edging.
 
 Pros:
 
-- 16,413 reviews at 4.4 stars; 1,000+ sold last month
+- 16,450 reviews at 4.4 stars; 1,000+ sold last month
 - 6.5-amp motor and 14-inch swath
 - Automatic line feed, no bumping
 - Rotates into a wheeled edger
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/corded-string-trimmers.html#B077Z78YQX
 
 BLACK+DECKER 14-Inch Corded String Trimmer with EASYFEED, 6.5 Amp (BESTE620)
 
-Price $59.00, 4.2 stars from 1187 Amazon reviews, score 93. 50+/mo.
+Price $59.00, 4.2 stars from 1201 Amazon reviews, score 93. 50+/mo.
 
 The push-button version of the BESTA510: the same 6.5-amp motor and 14-inch swath, but you press a button to advance line instead of relying on an automatic spool. It is a pound lighter at 5.3 lb and costs $59.00.
 
@@ -83,7 +83,7 @@ Pros:
 Cons:
 
 - Same price as the BESTA510
-- 4.2 stars on 1,187 reviews
+- 4.2 stars on 1,201 reviews
 
 Specs: swath: 14 in; motor: 6.5 A; line: Push-button EASYFEED; weight: 5.3 lb; extras: Rotates to a wheeled edger
 
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/corded-string-trimmers.html#B00GRL9UTS
 
 CRAFTSMAN WEEDWACKER 14-Inch Corded String Trimmer/Edger, 6.5 Amp (CMEST913)
 
-Price $79.99, 4.0 stars from 533 Amazon reviews, score 91. 50+/mo.
+Price $79.99, 4.0 stars from 542 Amazon reviews, score 91. 50+/mo.
 
 CRAFTSMAN's 6.5-amp, 14-inch trimmer with push-button feed, an edging mode and an adjustable-length pole. At $79.99 it costs $21 more than the BESTA510, which has the same motor rating and swath.
 
@@ -137,7 +137,7 @@ Pros:
 Cons:
 
 - $79.99
-- 4.0 stars on 533 reviews
+- 4.0 stars on 542 reviews
 
 Specs: swath: 14 in; motor: 6.5 A; line: Push-button feed, .065 in line; weight: 5.7 lb; extras: Adjustable-length pole, edging, VERSATRACK hook
 
@@ -148,15 +148,15 @@ Review: https://toolboxtop10.com/corded-string-trimmers.html#B083WPHY59
 
 BLACK+DECKER 13-Inch Corded String Trimmer/Edger, 5 Amp (ST8600)
 
-Price $45.62, 4.4 stars from 5132 Amazon reviews, score 90. 50+/mo.
+Price $45.62, 4.4 stars from 5134 Amazon reviews, score 90. 50+/mo.
 
-A 5-amp trimmer-edger with 5,132 reviews at 4.4 stars, the same rating as the BESTA510. It is about a pound lighter but has a smaller motor and a 13-inch swath, and at $45.62 it costs about $9 less.
+A 5-amp trimmer-edger with 5,134 reviews at 4.4 stars, the same rating as the BESTA510. It is about a pound lighter but has a smaller motor and a 13-inch swath, and at $45.62 it costs about $9 less.
 
 Best for: Buyers who want a lighter BLACK+DECKER trimmer-edger.
 
 Pros:
 
-- 5,132 reviews at 4.4 stars
+- 5,134 reviews at 4.4 stars
 - Automatic line feed
 - Converts to a wheeled edger
 - 5.4 lb
@@ -175,16 +175,16 @@ Review: https://toolboxtop10.com/corded-string-trimmers.html#B01MUDO55B
 
 BLACK+DECKER 3-in-1 Corded String Trimmer, Edger and Mower Combo, 12-Inch, 6.5 Amp (BESTA512CM)
 
-Price $89.00, 4.1 stars from 9775 Amazon reviews, score 87. 200+/mo.
+Price $89.00, 4.1 stars from 9788 Amazon reviews, score 87. 100+/mo.
 
-A 6.5-amp trimmer that clips into a 12-inch mower deck, so one tool trims, edges and mows a very small lawn. It has 9,775 reviews at 4.1 stars and costs $89.00.
+A 6.5-amp trimmer that clips into a 12-inch mower deck, so one tool trims, edges and mows a very small lawn. It has 9,788 reviews at 4.1 stars and costs $89.00.
 
 Best for: Small lawns, patios and townhouse yards where a full mower is overkill.
 
 Pros:
 
 - Trims, edges and mows
-- 9,775 reviews; 400+ sold last month
+- 9,788 reviews; 400+ sold last month
 - Automatic line feed
 - 6.5-amp motor
 
@@ -229,16 +229,16 @@ Review: https://toolboxtop10.com/corded-string-trimmers.html#B017D4TNOY
 
 BLACK+DECKER 12-Inch Corded String Trimmer/Edger, 3.5 Amp (ST4500)
 
-Price $54.48, 4.4 stars from 1282 Amazon reviews, score 79.
+Price $54.48, 4.4 stars from 1283 Amazon reviews, score 79.
 
-A light 4 lb trimmer with a 3.5-amp motor and a 12-inch swath, rated 4.4 stars on 1,282 reviews. It uses bump feed, and at $54.48 it costs about $5 less than the bigger BESTA510.
+A light 4 lb trimmer with a 3.5-amp motor and a 12-inch swath, rated 4.4 stars on 1,283 reviews. It uses bump feed, and at $54.48 it costs about $5 less than the bigger BESTA510.
 
 Best for: Post-mow touch-ups where light weight matters most.
 
 Pros:
 
 - 4 lb
-- 4.4 stars on 1,282 reviews
+- 4.4 stars on 1,283 reviews
 - Head spins for edging
 
 Cons:
@@ -256,9 +256,9 @@ Review: https://toolboxtop10.com/corded-string-trimmers.html#B000YJ9LFC
 
 BLACK+DECKER 13-Inch Corded String Trimmer, 4 Amp (BEST935)
 
-Price $39.00, 4.3 stars from 755 Amazon reviews, score 79. 50+/mo.
+Price $39.00, 4.3 stars from 758 Amazon reviews, score 79. 50+/mo.
 
-The cheapest BLACK+DECKER corded trimmer here at $39.00, with a 4-amp motor, a 13-inch swath and automatic line feed. It rates 4.3 stars on 755 reviews.
+The cheapest BLACK+DECKER corded trimmer here at $39.00, with a 4-amp motor, a 13-inch swath and automatic line feed. It rates 4.3 stars on 758 reviews.
 
 Best for: Light trimming around a small lawn on a tight budget.
 
@@ -284,7 +284,7 @@ Review: https://toolboxtop10.com/corded-string-trimmers.html#B08W2BKMX6
 
 WEN Compact Corded String Trimmer, 10-Inch, 3 Amp (ET1003)
 
-Price $28.99, 4.1 stars from 128 Amazon reviews, score 76. 50+/mo.
+Price $28.99, 4.1 stars from 129 Amazon reviews, score 76. 50+/mo.
 
 The cheapest trimmer here at $28.99: a 4 lb, 37.5-inch compact model with automatic feed and a 10-inch swath. WEN sizes it for shorter users and small jobs.
 
@@ -300,7 +300,7 @@ Pros:
 Cons:
 
 - 10-inch swath
-- 4.1 stars on 128 reviews
+- 4.1 stars on 129 reviews
 
 Specs: swath: 10 in; motor: 3 A; line: Automatic feed; weight: 4 lb; extras: 37.5 in long; uses WEN ET-400 spool
 
@@ -352,6 +352,7 @@ On a trimmer-edger the head rotates 90 degrees so the line cuts vertically along
 
 ## What changed
 
+- 2027-01-01: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG119 dropped from $65.46 to $48.99.
 - 2026-12-28: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORX WG119 rose from $48.99 to $65.46.
 - 2026-12-26: Prices, ratings and review counts re-checked on 8 of 11 listings. No price changes.
