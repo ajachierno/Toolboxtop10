@@ -7,8 +7,8 @@
  "title": "The 10 Best Air Compressor Hoses",
  "subtitle": "Hybrid, rubber and polyurethane air compressor hoses, 1/4 and 3/8 inch, ranked from live Amazon data.",
  "intro": "The right air hose stays flexible, doesn't kink and delivers enough air to your tools. We ranked 10 best-sellers from Flexzilla, YOTOO, Estwing and others on rating, review volume and features (3/8-inch ID, a 300 PSI rating, a coupler in the box, bend restrictors and cold-weather flexibility).",
- "data_captured": "2026-12-29",
- "audited": "2026-10-10",
+ "data_captured": "2027-01-01",
+ "audited": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -31,7 +31,7 @@
  },
  "quick_answer": {
   "as_of": "2027-01-01",
-  "lead": "Our top pick is the YOTOO 3/8 x 50 coupler at $29.99, rated 4.7 stars from 2,481 Amazon reviews (prices checked Jan 1, 2027).",
+  "lead": "Our top pick is the YOTOO 3/8 x 50 coupler at $29.99, rated 4.7 stars from 2,484 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -39,19 +39,19 @@
     "name": "YOTOO 3/8 x 50 coupler",
     "price": 29.99,
     "rating": 4.7,
-    "reviews_count": 2481,
-    "reason": "A 3/8-inch hybrid hose with an industrial quick coupler already installed, rated 300 PSI with a 1,200 PSI burst, and 4.7 stars on 2,481 reviews.",
+    "reviews_count": 2484,
+    "reason": "A 3/8-inch hybrid hose with an industrial quick coupler already installed, rated 300 PSI with a 1,200 PSI burst, and 4.7 stars on 2,484 reviews.",
     "amazon_url": "https://www.amazon.com/dp/B07TV2F4YC?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B08TZV5FWC",
-    "name": "Hromee 1/4 x 50",
-    "price": 25.99,
-    "rating": 4.7,
-    "reviews_count": 973,
-    "reason": "A 1/4-inch hybrid hose with a coupler and plug already on, rated to -40°F.",
-    "amazon_url": "https://www.amazon.com/dp/B08TZV5FWC?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0GX5WVS42",
+    "name": "RainBello 3/8 x 25 braided",
+    "price": 21.99,
+    "rating": 4.8,
+    "reviews_count": 64,
+    "reason": "A short 3/8-inch braided hybrid hose with swivel ends and a quick coupler and plug installed, for about $22. RainBello rates it flexible from -40 to 160°F.",
+    "amazon_url": "https://www.amazon.com/dp/B0GX5WVS42?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -59,7 +59,7 @@
     "name": "Flexzilla 3/8 x 50",
     "price": 38.89,
     "rating": 4.6,
-    "reviews_count": 6001,
+    "reviews_count": 6009,
     "reason": "The best-known hybrid hose and the most-reviewed here: stays flexible down to -40°F, won't kink under pressure and lays flat, with crush-resistant aluminum fittings.",
     "amazon_url": "https://www.amazon.com/dp/B001C6NC7O?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -75,7 +75,7 @@
  },
  "picks": {
   "best_overall": "B07TV2F4YC",
-  "best_budget": "B08TZV5FWC",
+  "best_budget": "B0GX5WVS42",
   "money_no_object": "B001C6NC7O"
  },
  "products": [
@@ -88,12 +88,12 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2481,
+   "reviews_count": 2484,
    "score": 94,
    "award": "Best Overall",
    "best_for": "Most home shops running nailers, impact wrenches and inflators.",
-   "bought_last_month": "600+/mo",
-   "verdict": "A 3/8-inch hybrid hose with an industrial quick coupler already installed, rated 300 PSI with a 1,200 PSI burst, and 4.7 stars on 2,481 reviews.",
+   "bought_last_month": "500+/mo",
+   "verdict": "A 3/8-inch hybrid hose with an industrial quick coupler already installed, rated 300 PSI with a 1,200 PSI burst, and 4.7 stars on 2,484 reviews.",
    "pros": [
     "Coupler installed",
     "300 PSI, 1,200 burst",
@@ -129,7 +129,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1782,
+   "reviews_count": 1788,
    "score": 94,
    "award": null,
    "best_for": "General air tool use.",
@@ -170,7 +170,7 @@
    "price": 31.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 363,
+   "reviews_count": 364,
    "score": 94,
    "award": null,
    "best_for": "Cold garages on a budget.",
@@ -211,14 +211,14 @@
    "price": 38.89,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 6001,
+   "reviews_count": 6009,
    "score": 92,
    "award": "Money No Object",
    "best_for": "Shops and cold garages where hoses stiffen.",
    "bought_last_month": "1K+/mo",
    "verdict": "The best-known hybrid hose and the most-reviewed here: stays flexible down to -40°F, won't kink under pressure and lays flat, with crush-resistant aluminum fittings.",
    "pros": [
-    "6,001 reviews",
+    "6,009 reviews",
     "Flexible to -40°F",
     "No-kink, lays flat"
    ],
@@ -253,16 +253,16 @@
    "price": 26.18,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1169,
+   "reviews_count": 1176,
    "score": 92,
    "award": null,
    "best_for": "Budget buyers who want a ready-to-use 3/8-inch hose.",
    "bought_last_month": "1K+/mo",
-   "verdict": "A 3/8-inch three-layer hybrid hose with a coupler and plug installed, for about $25.",
+   "verdict": "A 3/8-inch three-layer hybrid hose with a coupler and plug installed, for about $26.",
    "pros": [
     "Coupler and plug installed",
-    "About $25",
-    "1,169 reviews"
+    "About $26",
+    "1,176 reviews"
    ],
    "cons": [
     "4.5 stars"
@@ -287,6 +287,49 @@
   },
   {
    "rank": 6,
+   "asin": "B0GX5WVS42",
+   "name": "RainBello Hybrid Air Hose, 3/8 in x 25 ft, Braided, with Quick Connect Coupler and Plug, 300 PSI",
+   "brand": "RainBello",
+   "model": "3/8 x 25 braided",
+   "price": 21.99,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 64,
+   "score": 92,
+   "award": "Best Budget",
+   "best_for": "A short run from the compressor to an impact wrench or tire inflator.",
+   "bought_last_month": "400+/mo",
+   "verdict": "A short 3/8-inch braided hybrid hose with swivel ends and a quick coupler and plug installed, for about $22. RainBello rates it flexible from -40 to 160°F.",
+   "pros": [
+    "3/8 in bore and 300 PSI rating",
+    "Swivel ends cut down on twisting",
+    "400+ bought last month"
+   ],
+   "cons": [
+    "25 ft",
+    "No bend restrictors listed",
+    "The spec table's 0.38 in outside diameter doesn't fit a 3/8 in bore"
+   ],
+   "specs": {
+    "size": "3/8 in x 25 ft",
+    "material": "Rubber/PVC hybrid with braided reinforcement",
+    "pressure": "300 PSI",
+    "fittings": "1/4 in NPT swivel ends, quick coupler and plug installed",
+    "extras": "Flexible -40 to 160°F"
+   },
+   "features": {
+    "id_3_8": true,
+    "psi_300": true,
+    "coupler_included": true,
+    "bend_restrictors": false,
+    "cold_flex": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71yt71cqJHL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GX5WVS42?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/air-compressor-hoses.html#B0GX5WVS42"
+  },
+  {
+   "rank": 7,
    "asin": "B082YSB9CK",
    "name": "Estwing E3850PVCR 3/8 in x 50 ft PVC/Rubber Hybrid Air Hose with Brass Fittings",
    "brand": "Estwing",
@@ -327,7 +370,7 @@
    "page_url": "https://toolboxtop10.com/air-compressor-hoses.html#B082YSB9CK"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "asin": "B08TZV5FWC",
    "name": "Hromee Air Compressor Hose, 1/4 in x 50 ft, Hybrid, with Industrial Coupler and Plug",
    "brand": "Hromee",
@@ -335,9 +378,9 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 973,
+   "reviews_count": 977,
    "score": 91,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Nailers and inflators.",
    "bought_last_month": "100+/mo",
    "verdict": "A 1/4-inch hybrid hose with a coupler and plug already on, rated to -40°F.",
@@ -368,7 +411,7 @@
    "page_url": "https://toolboxtop10.com/air-compressor-hoses.html#B08TZV5FWC"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "asin": "B07G2VF9CZ",
    "name": "YOTOO Polyurethane Recoil Air Hose, 1/4 in x 25 ft, with Bend Restrictor, Industrial Quick Coupler and Plug",
    "brand": "YOTOO",
@@ -376,7 +419,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5653,
+   "reviews_count": 5661,
    "score": 87,
    "award": null,
    "best_for": "Blow guns, inflators and brad nailers at a workbench.",
@@ -385,7 +428,7 @@
    "pros": [
     "Coils itself back up",
     "Coupler and plug installed",
-    "4.7 stars across 5,653 reviews"
+    "4.7 stars across 5,661 reviews"
    ],
    "cons": [
     "1/4 in ID",
@@ -411,7 +454,7 @@
    "page_url": "https://toolboxtop10.com/air-compressor-hoses.html#B07G2VF9CZ"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "asin": "B000R8LH3E",
    "name": "Flexzilla Air Compressor Hose, 1/4 in x 50 ft, 1/4 in MNPT Fittings, 300 PSI",
    "brand": "Flexzilla",
@@ -419,16 +462,16 @@
    "price": 29.62,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3286,
+   "reviews_count": 3288,
    "score": 86,
    "award": null,
    "best_for": "Brad and finish nailers, tire inflators.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "The 1/4-inch Flexzilla, lighter for nailers and inflators that don't need full flow.",
    "pros": [
     "Lighter than 3/8 in",
     "Flexible to -40°F",
-    "3,286 reviews"
+    "3,288 reviews"
    ],
    "cons": [
     "1/4 in limits flow",
@@ -451,48 +494,6 @@
    "image": "https://m.media-amazon.com/images/I/61hnf6ytfwL._AC_SL1200_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B000R8LH3E?tag=toolboxtop10-20&linkCode=ll1",
    "page_url": "https://toolboxtop10.com/air-compressor-hoses.html#B000R8LH3E"
-  },
-  {
-   "rank": 10,
-   "asin": "B0828QRKXR",
-   "name": "YOTOO Polyurethane Recoil Air Hose, 1/4 in x 50 ft, with Industrial Coupler and Plug",
-   "brand": "YOTOO",
-   "model": "1/4 x 50 recoil",
-   "price": 29.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 877,
-   "score": 86,
-   "award": null,
-   "best_for": "Workbenches and short-range tool use.",
-   "bought_last_month": null,
-   "verdict": "A self-coiling polyurethane hose that snaps back out of the way, with fittings installed.",
-   "pros": [
-    "Self-coiling",
-    "-40°F rating",
-    "Fittings installed"
-   ],
-   "cons": [
-    "Pressure not listed",
-    "Recoil pulls back"
-   ],
-   "specs": {
-    "size": "1/4 in x 50 ft, self-coiling",
-    "material": "Polyurethane",
-    "pressure": null,
-    "fittings": "1/4 in industrial quick coupler and plug",
-    "extras": "Flexible -40 to 150°F, bend restrictors"
-   },
-   "features": {
-    "id_3_8": false,
-    "psi_300": false,
-    "coupler_included": true,
-    "bend_restrictors": true,
-    "cold_flex": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71SddFnJ76L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0828QRKXR?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/air-compressor-hoses.html#B0828QRKXR"
   }
  ],
  "avoid": [
@@ -504,13 +505,13 @@
    "price": 30.79,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 537,
+   "reviews_count": 543,
    "flag": "Title says 300 PSI, listing says 250 PSI; 3.7 stars",
    "verdict": "A Goodyear-branded hose whose listing gives two different pressure ratings, with the lowest rating of the hoses we looked at.",
    "reasons": [
     "The title and spec table say 300 PSI, but the bullets give a 'Maximum operating pressure: 250 PSI'.",
-    "It's rated 3.7 stars on 537 reviews, well below every other hose here.",
-    "The Flexzilla 3/8-inch hose costs about $8 more, is rated 4.6 on 5,960 reviews and lists one rating, 300 PSI."
+    "It's rated 3.7 stars on 543 reviews, well below every other hose here.",
+    "The Flexzilla 3/8-inch hose costs about $8 more, is rated 4.6 on 6,009 reviews and lists one rating, 300 PSI."
    ],
    "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/616o2ET7eyL._AC_SL1200_.jpg",
@@ -541,6 +542,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "note": "Full audit. Replaced the YOTOO 1/4 in x 50 ft recoil hose, which has dropped out of Amazon's air hose best-sellers, with the RainBello 3/8 in x 25 ft braided hybrid hose ($21.99). The other 9 picks were kept."
+  },
   {
    "date": "2026-12-29",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

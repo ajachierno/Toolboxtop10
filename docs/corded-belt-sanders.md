@@ -2,7 +2,7 @@
 
 3x18, 3x21 and 4x24-inch belt sanders for fast stock removal, ranked from live Amazon data.
 
-Data captured 2026-12-30 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/corded-belt-sanders.html  
 Data (JSON): https://toolboxtop10.com/corded-belt-sanders.json  
@@ -25,14 +25,14 @@ A belt sander is the fastest way to flatten boards, strip finishes and level doo
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [VEVOR 9926](https://www.amazon.com/dp/B0H9DJPGDS?tag=toolboxtop10-20&linkCode=ll1) | $51.21 | 4.6 | 219 | 92 | Best Overall |
 | 2 | [Jellas S1T-SW02A-76](https://www.amazon.com/dp/B08FCDS3VR?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.4 | 1059 | 91 |  |
-| 3 | [WEN HB424V](https://www.amazon.com/dp/B0CKDCHNF9?tag=toolboxtop10-20&linkCode=ll1) | $82.00 | 4.4 | 233 | 91 |  |
-| 4 | [Makita 9903](https://www.amazon.com/dp/B000056NOC?tag=toolboxtop10-20&linkCode=ll1) | $260.88 | 4.6 | 950 | 86 |  |
+| 3 | [WEN HB424V](https://www.amazon.com/dp/B0CKDCHNF9?tag=toolboxtop10-20&linkCode=ll1) | $82.00 | 4.4 | 234 | 91 |  |
+| 4 | [Makita 9903](https://www.amazon.com/dp/B000056NOC?tag=toolboxtop10-20&linkCode=ll1) | $264.09 | 4.6 | 952 | 86 |  |
 | 5 | [Makita 9404](https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1) | $391.73 | 4.6 | 905 | 86 | Money No Object |
 | 6 | [WEN HB321V](https://www.amazon.com/dp/B0CYCSVMC1?tag=toolboxtop10-20&linkCode=ll1) | $46.48 | 4.5 | 242 | 86 | Best Budget |
-| 7 | [SKIL 7510-01](https://www.amazon.com/dp/B007A9TD3E?tag=toolboxtop10-20&linkCode=ll1) | $51.78 | 4.5 | 4594 | 84 |  |
+| 7 | [SKIL 7510-01](https://www.amazon.com/dp/B007A9TD3E?tag=toolboxtop10-20&linkCode=ll1) | $51.78 | 4.5 | 4597 | 84 |  |
 | 8 | [Metabo HPT SB8V2](https://www.amazon.com/dp/B07MG8LDZG?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.1 | 991 | 78 |  |
 | 9 | [WEN 6321](https://www.amazon.com/dp/B012VQCCRY?tag=toolboxtop10-20&linkCode=ll1) | $38.79 | 4.4 | 3265 | 75 |  |
-| 10 | [CRAFTSMAN CMEW213](https://www.amazon.com/dp/B07KKH1LTZ?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.4 | 1715 | 75 |  |
+| 10 | [CRAFTSMAN CMEW213](https://www.amazon.com/dp/B07KKH1LTZ?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.4 | 1716 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/corded-belt-sanders.html#B08FCDS3VR
 
 WEN 10-Amp 4-by-24-Inch Variable Speed Handheld and Benchtop Belt Sander (HB424V)
 
-Price $82.00, 4.4 stars from 233 Amazon reviews, score 91. 100+/mo.
+Price $82.00, 4.4 stars from 234 Amazon reviews, score 91. 100+/mo.
 
 A 4x24 for less than a third of Makita's: 10 amps, variable speed, and a rubber pad and clamps to mount it on the bench.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/corded-belt-sanders.html#B0CKDCHNF9
 
 Makita 9903 3" x 21" Belt Sander
 
-Price $260.88, 4.6 stars from 950 Amazon reviews, score 86. 100+/mo.
+Price $264.09, 4.6 stars from 952 Amazon reviews, score 86. 100+/mo.
 
 The pro's 3x21: an 8.8A motor with a variable speed dial, an auto-tracking belt you never adjust, and a body that sands flush to a wall on the nose and side. Rated at only 85 dB.
 
@@ -132,7 +132,7 @@ Pros:
 
 Cons:
 
-- $260.88
+- $264.09
 - One belt in the box
 
 Specs: belt: 3 x 21 in; motor: 8.8 A; speed: 690-1,440 ft/min, variable; weight: 9.5 lb; in box: 1 belt, dust bag
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/corded-belt-sanders.html#B0CYCSVMC1
 
 SKIL 6 Amp 3"x18" Belt Sander with Pressure Control (7510-01)
 
-Price $51.78, 4.5 stars from 4594 Amazon reviews, score 84. 700+/mo.
+Price $51.78, 4.5 stars from 4597 Amazon reviews, score 84. 700+/mo.
 
 The best-selling and most-reviewed belt sander here, and one of the cheapest. A light 3x18 with auto-tracking, micro-filter dust collection, a vacuum port and a pressure light that warns you when you're pushing too hard.
 
@@ -204,7 +204,7 @@ Best for: Occasional sanding on a budget, and first-timers who need the pressure
 
 Pros:
 
-- 4,594 reviews; 400+ sold last month
+- 4,597 reviews; 400+ sold last month
 - Pressure-control warning light
 - Auto-tracking belt and 1-1/4-inch vac port
 
@@ -276,7 +276,7 @@ Review: https://toolboxtop10.com/corded-belt-sanders.html#B012VQCCRY
 
 CRAFTSMAN Electric 7 Amp Belt Sander, 3-in. x 21-in., Corded (CMEW213)
 
-Price $99.00, 4.4 stars from 1715 Amazon reviews, score 75. 50+/mo.
+Price $99.00, 4.4 stars from 1716 Amazon reviews, score 75. 50+/mo.
 
 A single-speed 3x21 with an angled belt that sands closer to walls, tool-free belt changes and a 3-position handle.
 
@@ -284,7 +284,7 @@ Best for: Sanding up close to an adjoining surface.
 
 Pros:
 
-- 1,715 reviews
+- 1,716 reviews
 - Angled design sands closer to walls
 - 3-position handle
 
@@ -339,6 +339,7 @@ Some can be clamped upside down to a bench for shaping small parts. The VEVOR, J
 ## What changed
 
 - 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEKOPRO DKPBDSB101C1 rose from $47.87 to $59.99; the VEVOR 9926 dropped from $56.90 to $51.21.
+- 2027-01-01: Full audit. All 10 picks are still Amazon best-sellers and in stock, so all were kept. Prices, ratings and review counts re-checked.
 - 2026-12-30: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Makita 9903 dropped from $311.47 to $260.88.
 - 2026-12-28: Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita 9903 rose from $261.38 to $311.47.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
