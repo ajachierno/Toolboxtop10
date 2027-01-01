@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/soldering-irons.csv
 
 ## Quick answer
 
-Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,616 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Liouhoum 936H at $9.98, rated 4.5 stars from 5,616 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Liouhoum 936H](https://www.amazon.com/dp/B08PZBPXLZ?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.5 stars (5,616 reviews). The best-selling iron in the search: an 80 W plug-in pencil iron with an LCD temperature readout, a 5-minute auto sleep on the stand and temperature memory, sold as a kit for about $10.
-- Money No Object: [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1), $124.99, 4.8 stars (423 reviews). Hakko's updated FX-888D with a rotary encoder for setting the temperature and a 50-480°C range. It's the best-rated station on this list at 4.8 stars.
+- Money No Object: [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1), $124.84, 4.8 stars (423 reviews). Hakko's updated FX-888D with a rotary encoder for setting the temperature and a 50-480°C range. It's the best-rated station on this list at 4.8 stars.
 - Skip: GoGoPanda 300WWT. A 300 W iron with no temperature control, sold for circuit repair, with a spec table that rates it to only 480°F.
 
 We ranked 10 corded best-sellers, from $10 pencil-iron kits to Hakko and Weller stations, on rating, review volume and features (temperature control, a display, auto sleep, spare tips and a ready-to-use kit). Most picks are aimed at electronics; the Weller gun is for heavy wire and stained glass.
@@ -27,10 +27,10 @@ We ranked 10 corded best-sellers, from $10 pencil-iron kits to Hakko and Weller 
 | 3 | [YIHUA 926 III](https://www.amazon.com/dp/B082F1WKP9?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.4 | 7393 | 95 |  |
 | 4 | [Weller WE1010NA](https://www.amazon.com/dp/B077JDGY1J?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 4741 | 93 |  |
 | 5 | [Q-MING 80W-BLUE](https://www.amazon.com/dp/B08R3515SF?tag=toolboxtop10-20&linkCode=ll1) | $11.68 | 4.5 | 7910 | 92 |  |
-| 6 | [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1) | $124.99 | 4.8 | 423 | 91 | Money No Object |
+| 6 | [Hakko FX888DX-010](https://www.amazon.com/dp/B0D4DJW54S?tag=toolboxtop10-20&linkCode=ll1) | $124.84 | 4.8 | 423 | 91 | Money No Object |
 | 7 | [PINE64 PINECIL-BB2](https://www.amazon.com/dp/B096X6SG13?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 2642 | 90 |  |
 | 8 | [Q-MING 60W kit](https://www.amazon.com/dp/B087767KNW?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.5 | 9717 | 88 |  |
-| 9 | [MEAKEST 12-in-1 60W kit](https://www.amazon.com/dp/B0B3D96MN6?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 3415 | 87 |  |
+| 9 | [MEAKEST 12-in-1 60W kit](https://www.amazon.com/dp/B0B3D96MN6?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.4 | 3415 | 87 |  |
 | 10 | [Hakko FX601-02](https://www.amazon.com/dp/B00FZPSX3G?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.6 | 1799 | 82 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/soldering-irons.html#B08R3515SF
 
 Hakko FX888DX-010 Digital Soldering Station with Rotary Encoder
 
-Price $124.99, 4.8 stars from 423 Amazon reviews, score 91. 1K+/mo.
+Price $124.84, 4.8 stars from 423 Amazon reviews, score 91. 1K+/mo.
 
 Hakko's updated FX-888D with a rotary encoder for setting the temperature and a 50-480°C range. It's the best-rated station on this list at 4.8 stars.
 
@@ -249,7 +249,7 @@ Review: https://toolboxtop10.com/soldering-irons.html#B087767KNW
 
 MEAKEST Soldering Iron Premium Kit, 60W, Ceramic Heater, 12-in-1, Adjustable Temperature 200 to 450°C
 
-Price $29.99, 4.4 stars from 3415 Amazon reviews, score 87. 5K+/mo.
+Price $35.99, 4.4 stars from 3415 Amazon reviews, score 87. 5K+/mo.
 
 A 60 W ceramic-heater iron with an on/off switch and a temperature dial from 392 to 842°F, packed with tips, a stand, a desoldering pump, solder wire, paste and tweezers.
 
@@ -341,6 +341,7 @@ Spare tips fit only their own series (900M, T18, T19 and so on). Check what's in
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the MEAKEST 12-in-1 60W kit rose from $29.99 to $35.99.
 - 2026-12-28: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-24: Prices re-checked on 9 of 11 listings. Biggest price moves: the Q-MING 80W-BLUE rose from $9.99 to $11.68; the YIHUA 939D+ rose from $50.99 to $58.99.
 - 2026-12-21: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.

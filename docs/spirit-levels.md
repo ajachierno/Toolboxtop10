@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/spirit-levels.csv
 
 ## Quick answer
 
-Our top pick is the ARROW AHT06007 at $69.99, rated 4.8 stars from 255 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the ARROW AHT06007 at $69.99, rated 4.8 stars from 255 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [ARROW AHT06007](https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.8 stars (255 reviews). Three aluminum levels, a 9-inch torpedo, a 16-inch and a 48-inch, with magnets on the two short ones and a carrying bag.
 - Best Budget: [WORKPRO W062071AE](https://www.amazon.com/dp/B09ZPB3FC7?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.7 stars (2,266 reviews). A 12-inch aluminum torpedo level with a fourth vial that reads drain-pipe slope in 1/8-inch-per-foot steps.
@@ -24,7 +24,7 @@ A level tells you when something is truly flat or plumb, from a picture frame to
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [ARROW AHT06007](https://www.amazon.com/dp/B0DF2KGF7K?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.8 | 255 | 95 | Best Overall |
 | 2 | [WORKPRO W062071AE](https://www.amazon.com/dp/B09ZPB3FC7?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 2266 | 93 | Best Budget |
-| 3 | [Amazon Basics DS-SLAMZ003](https://www.amazon.com/dp/B081DDHP3Z?tag=toolboxtop10-20&linkCode=ll1) | $8.98 | 4.7 | 8041 | 89 |  |
+| 3 | [Amazon Basics DS-SLAMZ003](https://www.amazon.com/dp/B081DDHP3Z?tag=toolboxtop10-20&linkCode=ll1) | $6.29 | 4.7 | 8041 | 89 |  |
 | 4 | [DOWELL HY030660](https://www.amazon.com/dp/B0BFVT4VYC?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.4 | 1481 | 88 |  |
 | 5 | [Firecore FSL230PC](https://www.amazon.com/dp/B08GJ9XB5C?tag=toolboxtop10-20&linkCode=ll1) | $5.99 | 4.7 | 2839 | 86 |  |
 | 6 | [CRAFTSMAN CMHT43191](https://www.amazon.com/dp/B08DJDWHQ9?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.7 | 1900 | 86 |  |
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/spirit-levels.html#B09ZPB3FC7
 
 Amazon Basics 9-Inch Magnetic Torpedo Level and Ruler, 180/90/45 Degree Bubbles
 
-Price $8.98, 4.7 stars from 8041 Amazon reviews, score 89. 4K+/mo.
+Price $6.29, 4.7 stars from 8041 Amazon reviews, score 89. 4K+/mo.
 
 The most-reviewed level here: a 9-inch magnetic torpedo level with three vials, a stated 1 mm/m accuracy and a built-in ruler, for under $10.
 
@@ -328,6 +328,7 @@ Digital and light-up levels are easier to read at odd angles and in the dark. Bu
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics DS-SLAMZ003 dropped from $8.98 to $6.29.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the MAYES 10101 dropped from $24.66 to $17.39.
 - 2026-12-25: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the ARROW AHT06007 rose from $55.99 to $69.99.

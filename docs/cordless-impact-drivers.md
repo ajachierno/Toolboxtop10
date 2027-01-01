@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-impact-drivers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCF787D1 at $99, rated 4.8 stars from 1,987 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the DEWALT DCF787D1 at $99, rated 4.8 stars from 1,987 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [DEWALT DCF787D1](https://www.amazon.com/dp/B0BV17VLYG?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.8 stars (1,987 reviews). The one to buy if you're starting fresh. Brushless DEWALT power, 4.8 stars, and it comes with a battery and charger so you can work the day it arrives.
 - Best Budget: [AVID POWER Impact Kit](https://www.amazon.com/dp/B0FQNW74FL?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.4 stars (1,895 reviews). The value champ. A brushless, two-speed impact driver with the highest torque rating of the budget kits, a battery, charger, and sockets — all for around $40.
-- Money No Object: [DEWALT DCF870B](https://www.amazon.com/dp/B0DQYPZLMR?tag=toolboxtop10-20&linkCode=ll1), $167.00, 4.6 stars (964 reviews). The quiet one. A hydraulic impact driver trades the machine-gun rattle for a low hum — worth it if you drive fasteners indoors or near sleeping kids. Premium price, bare tool.
+- Money No Object: [DEWALT DCF870B](https://www.amazon.com/dp/B0DQYPZLMR?tag=toolboxtop10-20&linkCode=ll1), $165.00, 4.6 stars (964 reviews). The quiet one. A hydraulic impact driver trades the machine-gun rattle for a low hum — worth it if you drive fasteners indoors or near sleeping kids. Premium price, bare tool.
 - Skip: LAZYLAND 17V Brushless Screwdriver. The title says impact driver, but the listing's own item type is "17V Brushless Screwdriver" and nothing on the page describes an impact mechanism. If you're shopping for an impact driver, this isn't one.
 
 An impact driver is the tool you reach for when a drill starts to stall: it adds rotational hammer blows to power long screws, deck fasteners, and lag bolts with almost no arm strain, all through a quick-change 1/4-inch hex. DEWALT dominates this category on Amazon, so the list leans that way, but there are strong value picks too. One thing to watch, and the biggest gotcha here: many impact drivers sell as a bare tool (no battery), which is great if you already own a battery platform and a trap if you don't. Each pick below says which it is.
@@ -23,13 +23,13 @@ An impact driver is the tool you reach for when a drill starts to stall: it adds
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Milwaukee 3453-20](https://www.amazon.com/dp/B0BPD1C7S2?tag=toolboxtop10-20&linkCode=ll1) | $94.99 | 4.8 | 1913 | 95 |  |
+| 1 | [Milwaukee 3453-20](https://www.amazon.com/dp/B0BPD1C7S2?tag=toolboxtop10-20&linkCode=ll1) | $94.90 | 4.8 | 1913 | 95 |  |
 | 2 | [DEWALT DCF845B](https://www.amazon.com/dp/B0BQCWH5KF?tag=toolboxtop10-20&linkCode=ll1) | $114.00 | 4.7 | 3375 | 94 |  |
 | 3 | [DEWALT DCF787D1](https://www.amazon.com/dp/B0BV17VLYG?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 1987 | 94 | Best Overall |
-| 4 | [GoYwato CID-300-Y](https://www.amazon.com/dp/B0FT2SDD5F?tag=toolboxtop10-20&linkCode=ll1) | $62.09 | 4.5 | 389 | 94 |  |
-| 5 | [DEWALT DCF860B](https://www.amazon.com/dp/B0D45VX1FG?tag=toolboxtop10-20&linkCode=ll1) | $114.00 | 4.6 | 1171 | 93 |  |
+| 4 | [GoYwato CID-300-Y](https://www.amazon.com/dp/B0FT2SDD5F?tag=toolboxtop10-20&linkCode=ll1) | $68.99 | 4.5 | 389 | 94 |  |
+| 5 | [DEWALT DCF860B](https://www.amazon.com/dp/B0D45VX1FG?tag=toolboxtop10-20&linkCode=ll1) | $109.97 | 4.6 | 1171 | 93 |  |
 | 6 | [AVID POWER Impact Kit](https://www.amazon.com/dp/B0FQNW74FL?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 1895 | 92 | Best Budget |
-| 7 | [DEWALT DCF870B](https://www.amazon.com/dp/B0DQYPZLMR?tag=toolboxtop10-20&linkCode=ll1) | $167.00 | 4.6 | 964 | 91 | Money No Object |
+| 7 | [DEWALT DCF870B](https://www.amazon.com/dp/B0DQYPZLMR?tag=toolboxtop10-20&linkCode=ll1) | $165.00 | 4.6 | 964 | 91 | Money No Object |
 | 8 | [CRAFTSMAN CMCF800C1](https://www.amazon.com/dp/B07ZK6PM4N?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.7 | 2445 | 90 |  |
 | 9 | [CRAFTSMAN CMCF801D1](https://www.amazon.com/dp/B0GNBFKYBD?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.7 | 284 | 90 |  |
 | 10 | [BLACK+DECKER BDCI20C](https://www.amazon.com/dp/B00JJ3QY9A?tag=toolboxtop10-20&linkCode=ll1) | $54.99 | 4.7 | 5459 | 88 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Milwaukee 3453-20 M12 FUEL 1/4" Hex Impact Driver (tool only)
 
-Price $94.99, 4.8 stars from 1913 Amazon reviews, score 95. 2K+/mo.
+Price $94.90, 4.8 stars from 1913 Amazon reviews, score 95. 2K+/mo.
 
 The compact pick for Milwaukee M12 owners. A brushless 12V driver that still makes 1,500 in-lbs, with four drive modes including a dedicated self-tapping screw mode. Bare tool.
 
@@ -56,7 +56,7 @@ Cons:
 
 - Tool only — no battery or charger
 - M12 batteries don't fit Milwaukee's M18 tools
-- $94.99 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)
+- $94.90 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)
 
 Specs: voltage: 12V; chuck: 1/4 in hex; max rpm: 3600; speeds: 4-mode; torque: 1,500 in-lbs; battery: Tool only — battery sold separately
 
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/cordless-impact-drivers.html#B0BV17VLYG
 
 GoYwato 21V Brushless 1/4 in Cordless Impact Driver Set, 2655 in-lbs, 2 x 4.0Ah Batteries, Charger, Sockets and Bits (CID-300-Y)
 
-Price $62.09, 4.5 stars from 389 Amazon reviews, score 94. 700+/mo.
+Price $68.99, 4.5 stars from 389 Amazon reviews, score 94. 700+/mo.
 
 A brushless 21V kit with two 4.0Ah batteries, a charger, 14 sockets and 10 bits for under $70. The listing claims 2,655 in-lbs but gives only 1,400 rpm, so treat the torque figure as a sales number.
 
@@ -129,7 +129,7 @@ Best for: A cheap kit with two big batteries for occasional driving and light bo
 
 Pros:
 
-- Two 4.0Ah batteries and a charger for $62.09
+- Two 4.0Ah batteries and a charger for $68.99
 - Brushless motor, two speed modes
 - 14 sockets and 10 bits included
 - 300+ bought last month
@@ -149,7 +149,7 @@ Review: https://toolboxtop10.com/cordless-impact-drivers.html#B0FT2SDD5F
 
 DEWALT 20V MAX XR 1/4 Inch Cordless Impact Driver, Bare Tool Only (DCF860B)
 
-Price $114.00, 4.6 stars from 1171 Amazon reviews, score 93. 1K+/mo.
+Price $109.97, 4.6 stars from 1171 Amazon reviews, score 93. 1K+/mo.
 
 DEWALT's highest-torque impact driver: a brushless XR motor rated to 2,500 in-lbs and 3,800 rpm, with a 3-speed selector whose two lower speeds are set for self-drilling and self-tapping screws. Bare tool.
 
@@ -202,7 +202,7 @@ Review: https://toolboxtop10.com/cordless-impact-drivers.html#B0FQNW74FL
 
 DEWALT DCF870B 20V MAX Hydraulic Impact Driver (tool only)
 
-Price $167.00, 4.6 stars from 964 Amazon reviews, score 91. 1K+/mo.
+Price $165.00, 4.6 stars from 964 Amazon reviews, score 91. 1K+/mo.
 
 The quiet one. A hydraulic impact driver trades the machine-gun rattle for a low hum — worth it if you drive fasteners indoors or near sleeping kids. Premium price, bare tool.
 
@@ -347,6 +347,7 @@ Only within the same brand and platform. A DEWALT 20V MAX battery fits DEWALT 20
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the GoYwato CID-300-Y rose from $62.09 to $68.99.
 - 2026-12-27: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 3453-20 dropped from $106.99 to $97.98.
 - 2026-12-26: Full audit: replaced the Milwaukee 2953-20, which dropped out of Amazon's best-seller results for impact drivers, with the DEWALT DCF860B ($113.98, 2,500 in-lbs). The Milwaukee M12 FUEL 3453-20 rose from $95.99 to $106.99.
 - 2026-12-25: Prices re-checked on 9 of 11 listings. Biggest price moves: the GoYwato CID-300-Y dropped from $68.99 to $62.09.

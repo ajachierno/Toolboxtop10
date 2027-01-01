@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-routers.csv
 
 ## Quick answer
 
-Our top pick is the Bosch 1617EVSPK at $221.99, rated 4.7 stars from 5,036 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Bosch 1617EVSPK at $221.99, rated 4.7 stars from 5,036 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1), $221.99, 4.7 stars (5,036 reviews). The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.
 - Best Budget: [AVID POWER Compact router kit](https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1), $68.99, 4.4 stars (4,283 reviews). A complete compact-router starter kit for under $70: 1.25 HP, six speeds, rack-and-pinion depth, twin LEDs, five bits, edge and roller guides and a dust hood.
@@ -25,13 +25,13 @@ A router spins a shaped bit at high speed to round over edges, cut grooves and d
 | 1 | [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1) | $221.99 | 4.7 | 5036 | 97 | Best Overall |
 | 2 | [Makita RT0701C](https://www.amazon.com/dp/B00E7D3V4S?tag=toolboxtop10-20&linkCode=ll1) | $108.96 | 4.7 | 3949 | 90 |  |
 | 3 | [Bosch 1617EVS](https://www.amazon.com/dp/B00004TKHV?tag=toolboxtop10-20&linkCode=ll1) | $206.63 | 4.7 | 3590 | 90 |  |
-| 4 | [SKIL RT1322-00](https://www.amazon.com/dp/B082CKWGXK?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.7 | 2043 | 90 |  |
+| 4 | [SKIL RT1322-00](https://www.amazon.com/dp/B082CKWGXK?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.7 | 2043 | 90 |  |
 | 5 | [SKIL RT1323-00](https://www.amazon.com/dp/B082CLN8H5?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.8 | 1352 | 90 |  |
 | 6 | [DEWALT DW618](https://www.amazon.com/dp/B00006JKXB?tag=toolboxtop10-20&linkCode=ll1) | $203.12 | 4.4 | 1395 | 88 |  |
 | 7 | [AVID POWER Compact router kit](https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1) | $68.99 | 4.4 | 4283 | 87 | Best Budget |
 | 8 | [WEN RT1460](https://www.amazon.com/dp/B0BK2Z9D69?tag=toolboxtop10-20&linkCode=ll1) | $49.67 | 4.3 | 365 | 86 |  |
 | 9 | [Bosch PR20EVS](https://www.amazon.com/dp/B01M0J08MF?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.6 | 3567 | 85 |  |
-| 10 | [DEWALT DW616](https://www.amazon.com/dp/B00006JKX9?tag=toolboxtop10-20&linkCode=ll1) | $145.23 | 4.5 | 2759 | 80 |  |
+| 10 | [DEWALT DW616](https://www.amazon.com/dp/B00006JKX9?tag=toolboxtop10-20&linkCode=ll1) | $146.99 | 4.5 | 2759 | 80 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B00004TKHV
 
 SKIL 14 Amp Plunge and Fixed Base Router Combo (RT1322-00)
 
-Price $139.00, 4.7 stars from 2043 Amazon reviews, score 90. 900+/mo.
+Price $169.00, 4.7 stars from 2043 Amazon reviews, score 90. 900+/mo.
 
 The most powerful router here at 14 amps, with both bases and an LCD that suggests a speed for your bit and material. Electronic feedback holds speed under load.
 
@@ -273,7 +273,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B01M0J08MF
 
 DEWALT Router, Fixed Base, 1-3/4-HP, 11.0 Amp Motor (DW616)
 
-Price $145.23, 4.5 stars from 2759 Amazon reviews, score 80. 200+/mo.
+Price $146.99, 4.5 stars from 2759 Amazon reviews, score 80. 200+/mo.
 
 A single-speed DEWALT with micro-fine depth adjustment in 1/64-inch steps, a tool-free steel cam lock and a sub-base concentricity gauge for accurate bit centering.
 
@@ -335,6 +335,7 @@ A big router twists in your hands when it starts. Soft start ramps the motor up 
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the SKIL RT1322-00 rose from $139 to $169.
 - 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the AVID POWER Compact router kit dropped from $79.99 to $68.99.
 - 2026-12-30: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Makita RT0701C dropped from $119.99 to $108.96.
 - 2026-12-30: Prices re-checked on 9 of 11 listings. Biggest price moves: the AVID POWER Compact router kit rose from $69.99 to $79.99.

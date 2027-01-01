@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-angle-grinders.csv
 
 ## Quick answer
 
-Our top pick is the Makita 9557PBX1 at $124, rated 4.8 stars from 3,980 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Makita 9557PBX1 at $124, rated 4.8 stars from 3,980 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Makita 9557PBX1](https://www.amazon.com/dp/B0010DHFTK?tag=toolboxtop10-20&linkCode=ll1), $124.00, 4.8 stars (3,980 reviews). The one to buy if you want the whole package. It's the highest-rated grinder on the list at 4.8 stars, and it ships as a real kit: the tool, a diamond blade, five grinding wheels, both a grinding and a cut-off guard, and a case. Labyrinth-sealed motor and a metal gear housing back up the price.
 - Best Budget: [AVID POWER AG589](https://www.amazon.com/dp/B07P5D6M4V?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.5 stars (6,353 reviews). The value pick, and the best-selling grinder on the list at 800+ a month. About $46 gets you a 7.5-amp tool plus two cutting wheels, two grinding wheels, and a flap disc, so you can cut and grind the day it arrives. It's a DIY-grade tool, not a jobsite one, and reviewers say to keep the spare carbon brushes handy.
@@ -23,13 +23,13 @@ A corded angle grinder trades the freedom of a battery for a motor that never fa
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Makita 9557PBX1](https://www.amazon.com/dp/B0010DHFTK?tag=toolboxtop10-20&linkCode=ll1) | $124.00 | 4.8 | 3980 | 93 | Best Overall |
-| 2 | [DEWALT DWE402](https://www.amazon.com/dp/B00RVZ7DNO?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.7 | 5512 | 87 |  |
+| 2 | [DEWALT DWE402](https://www.amazon.com/dp/B00RVZ7DNO?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.7 | 5512 | 87 |  |
 | 3 | [AVID POWER AG589](https://www.amazon.com/dp/B07P5D6M4V?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 6353 | 86 | Best Budget |
 | 4 | [SKIL 9295-01](https://www.amazon.com/dp/B0036WBGI4?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.6 | 1971 | 86 |  |
 | 5 | [Metabo HPT G12SR4](https://www.amazon.com/dp/B07L21GNHL?tag=toolboxtop10-20&linkCode=ll1) | $49.00 | 4.6 | 5009 | 81 |  |
 | 6 | [CRAFTSMAN CMEG100](https://www.amazon.com/dp/B07KKB4C78?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 3035 | 81 |  |
 | 7 | [PORTER-CABLE PC750AG](https://www.amazon.com/dp/B001EYU8TO?tag=toolboxtop10-20&linkCode=ll1) | $67.31 | 4.6 | 2813 | 81 |  |
-| 8 | [DEWALT DWE4011](https://www.amazon.com/dp/B009ELXH1K?tag=toolboxtop10-20&linkCode=ll1) | $76.00 | 4.6 | 2532 | 81 |  |
+| 8 | [DEWALT DWE4011](https://www.amazon.com/dp/B009ELXH1K?tag=toolboxtop10-20&linkCode=ll1) | $78.11 | 4.6 | 2532 | 81 |  |
 | 9 | [Bosch GWS8-45](https://www.amazon.com/dp/B01HD4EH4A?tag=toolboxtop10-20&linkCode=ll1) | $66.00 | 4.6 | 2238 | 81 |  |
 | 10 | [WEN 944](https://www.amazon.com/dp/B01FJLKS1K?tag=toolboxtop10-20&linkCode=ll1) | $25.88 | 4.5 | 935 | 76 |  |
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/corded-angle-grinders.html#B0010DHFTK
 
 DEWALT Angle Grinder, 4.5 Inch, 11 Amp, 11,000 rpm, With Paddle Switch, Ergonomic Compact Design Grinder Tool (DWE402)
 
-Price $99.99, 4.7 stars from 5512 Amazon reviews, score 87. 1K+/mo.
+Price $89.00, 4.7 stars from 5512 Amazon reviews, score 87. 1K+/mo.
 
 DEWALT's 11-amp paddle-switch grinder, the biggest motor on this list and a top seller at 1,000+ a month. The One-Touch guard rotates 360 degrees in one move, the Quick-Change release takes wheels off without a wrench, and a Dust Ejection System clears grit from the motor.
 
@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- $99.99, among the priciest picks
+- $89, among the priciest picks
 - Sold bare, no wheels in the box
 
 Specs: amps: 11 A; wheel size: 4-1/2"; max rpm: 11000; switch: Paddle; weight: 6.2 lb (listing); accessories: 2-position side handle, One-Touch guard, wrench
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/corded-angle-grinders.html#B001EYU8TO
 
 DEWALT Angle Grinder, One-Touch Guard, 4-1/2-Inch (DWE4011)
 
-Price $76.00, 4.6 stars from 2532 Amazon reviews, score 81. 900+/mo.
+Price $78.11, 4.6 stars from 2532 Amazon reviews, score 81. 900+/mo.
 
 The default pick for most people: a light 3.9-pound DEWALT with a One-Touch guard you rotate by hand, at 1,000+ sold a month. The 7-amp motor is smaller than the 11-amp tools here, but for cutting bolts, grinding welds, and stripping rust it has the power you'll actually use.
 
@@ -341,6 +341,7 @@ No. The guard and the tool's rated speed are matched to the 4-1/2" wheel size. A
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWE402 dropped from $99.99 to $89; the VEVOR M3120-120-2 dropped from $70.90 to $63.81.
 - 2026-12-29: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-29: Amazon lists the DEWALT DWE43116 as currently unavailable, so it's out. In: the DEWALT DWE402 11-amp paddle-switch grinder ($99.99), one of the best-selling corded grinders on Amazon.
 - 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the AVID POWER AG589 dropped from $45.99 to $39.99.

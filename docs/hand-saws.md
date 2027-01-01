@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/hand-saws.csv
 
 ## Quick answer
 
-Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,063 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the JORGENSEN 10 in Double Edge at $24.99, rated 4.7 stars from 1,063 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [JORGENSEN 10 in Double Edge](https://www.amazon.com/dp/B0CQSZGF35?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.7 stars (1,063 reviews). A 10-inch double-edge pull saw with induction-hardened SK5 teeth: a coarse 7-12 TPI rip edge and an 18 TPI crosscut edge. The blade swaps out with one screw.
 - Best Budget: [IRWIN 2014400](https://www.amazon.com/dp/B000B3AR04?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.6 stars (5,270 reviews). IRWIN's coping saw: a flat-bar frame with a 5-1/2 inch throat and a 6-1/2 inch, 17-point high-speed steel blade for tight curves and coped trim joints.
@@ -344,6 +344,7 @@ Only if you cut curves or cope trim joints. Its thin, tensioned blade turns corn
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the TOLCHENO 20 in 7 TPI rose from $14.99 to $16.69.
 - 2026-12-28: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-28: Prices re-checked on 11 of 11 listings. Biggest price moves: the RUITOOL 6 in Ryoba dropped from $19.99 to $10.58; the JORGENSEN 15-Inch 8 TPI rose from $22.49 to $24.99.
 - 2026-12-22: Prices, ratings and review counts re-checked on every listing. No price changes.

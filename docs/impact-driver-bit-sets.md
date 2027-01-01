@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/impact-driver-bit-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWA2FTS100 at $64, rated 4.7 stars from 9,314 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the DEWALT DWA2FTS100 at $64, rated 4.7 stars from 9,314 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [DEWALT DWA2FTS100](https://www.amazon.com/dp/B00VQCBTXS?tag=toolboxtop10-20&linkCode=ll1), $64.00, 4.7 stars (9,314 reviews). Three FlexTorq bit sets plus 14 drill bits in one ToughCase: 35 Phillips, 17 square, 15 Torx and 14 slotted bits, with nut drivers and a magnetic holder. The one-box answer for a contractor's truck.
 - Best Budget: [DEWALT DWA2T40IR](https://www.amazon.com/dp/B00GMXFK3G?tag=toolboxtop10-20&linkCode=ll1), $19.89, 4.8 stars (48,452 reviews). The most-reviewed impact bit set on Amazon and the safe default: 25 one-inch bits, 9 longer 2-1/4 inch bits, two nut drivers and a magnetic holder with a screw lock sleeve, all impact rated with DEWALT's FlexTorq zone.
@@ -30,7 +30,7 @@ An impact driver hits a screw with short bursts of torque that snap ordinary bit
 | 6 | [CRAFTSMAN CMAF140SET](https://www.amazon.com/dp/B0CQWV8YZK?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.7 | 229 | 89 |  |
 | 7 | [Milwaukee 48-32-4083](https://www.amazon.com/dp/B08BJD6FR9?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.8 | 479 | 82 |  |
 | 8 | [RLVKEAZ 88-PCS Impact Screwdriver Bits Set](https://www.amazon.com/dp/B0DN8ZX733?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.5 | 128 | 82 |  |
-| 9 | [Amazon Basics DS-AMZ023](https://www.amazon.com/dp/B07V91S5XC?tag=toolboxtop10-20&linkCode=ll1) | $14.99 | 4.6 | 6437 | 81 |  |
+| 9 | [Amazon Basics DS-AMZ023](https://www.amazon.com/dp/B07V91S5XC?tag=toolboxtop10-20&linkCode=ll1) | $14.77 | 4.6 | 6437 | 81 |  |
 | 10 | [toolant 40-piece](https://www.amazon.com/dp/B0FP1ZBDK1?tag=toolboxtop10-20&linkCode=ll1) | $11.99 | 4.6 | 466 | 81 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/impact-driver-bit-sets.html#B0DN8ZX733
 
 Amazon Basics 42-Piece Impact Screwdriver Bit Set with Phillips, Slotted and Torx Bits, Portable Storage Case
 
-Price $14.99, 4.6 stars from 6437 Amazon reviews, score 81. 1K+/mo.
+Price $14.77, 4.6 stars from 6437 Amazon reviews, score 81. 1K+/mo.
 
 A cheap, well-reviewed S2 steel set: 32 short and 8 long bits in Phillips, square, slotted and Torx, a magnetic holder and a 3/8 inch socket adapter. The listing says impact resistant but names no torsion zone.
 

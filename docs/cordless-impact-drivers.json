@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the DEWALT DCF787D1 at $99, rated 4.8 stars from 1,987 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the DEWALT DCF787D1 at $99, rated 4.8 stars from 1,987 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -57,7 +57,7 @@
     "label": "Money No Object",
     "asin": "B0DQYPZLMR",
     "name": "DEWALT DCF870B",
-    "price": 167.0,
+    "price": 165.0,
     "rating": 4.6,
     "reviews_count": 964,
     "reason": "The quiet one. A hydraulic impact driver trades the machine-gun rattle for a low hum — worth it if you drive fasteners indoors or near sleeping kids. Premium price, bare tool.",
@@ -85,7 +85,7 @@
    "name": "Milwaukee 3453-20 M12 FUEL 1/4\" Hex Impact Driver (tool only)",
    "brand": "Milwaukee",
    "model": "3453-20",
-   "price": 94.99,
+   "price": 94.9,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 1913,
@@ -102,7 +102,7 @@
    "cons": [
     "Tool only — no battery or charger",
     "M12 batteries don't fit Milwaukee's M18 tools",
-    "$94.99 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)"
+    "$94.90 for the bare tool, more than the CRAFTSMAN CMCF801D1 kit with a battery ($59)"
    ],
    "specs": {
     "voltage": "12V",
@@ -223,7 +223,7 @@
    "name": "GoYwato 21V Brushless 1/4 in Cordless Impact Driver Set, 2655 in-lbs, 2 x 4.0Ah Batteries, Charger, Sockets and Bits (CID-300-Y)",
    "brand": "GoYwato",
    "model": "CID-300-Y",
-   "price": 62.09,
+   "price": 68.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 389,
@@ -233,7 +233,7 @@
    "bought_last_month": "700+/mo",
    "verdict": "A brushless 21V kit with two 4.0Ah batteries, a charger, 14 sockets and 10 bits for under $70. The listing claims 2,655 in-lbs but gives only 1,400 rpm, so treat the torque figure as a sales number.",
    "pros": [
-    "Two 4.0Ah batteries and a charger for $62.09",
+    "Two 4.0Ah batteries and a charger for $68.99",
     "Brushless motor, two speed modes",
     "14 sockets and 10 bits included",
     "300+ bought last month"
@@ -270,7 +270,7 @@
    "name": "DEWALT 20V MAX XR 1/4 Inch Cordless Impact Driver, Bare Tool Only (DCF860B)",
    "brand": "DEWALT",
    "model": "DCF860B",
-   "price": 114.0,
+   "price": 109.97,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1171,
@@ -361,7 +361,7 @@
    "name": "DEWALT DCF870B 20V MAX Hydraulic Impact Driver (tool only)",
    "brand": "DEWALT",
    "model": "DCF870B",
-   "price": 167.0,
+   "price": 165.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 964,
@@ -587,6 +587,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the GoYwato CID-300-Y rose from $62.09 to $68.99."
+  },
   {
    "date": "2026-12-27",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 3453-20 dropped from $106.99 to $97.98."

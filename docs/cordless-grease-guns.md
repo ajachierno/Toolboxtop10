@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-grease-guns.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,682 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the DEWALT DCGG571M1 at $249, rated 4.8 stars from 6,682 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [DEWALT DCGG571M1](https://www.amazon.com/dp/B00FL2SOXW?tag=toolboxtop10-20&linkCode=ll1), $249.00, 4.8 stars (6,682 reviews). The same DEWALT grease gun with a 4.0Ah battery and charger in the box, for anyone starting from scratch.
-- Best Budget: [TaskStar HNNEW-SL-LD-B001](https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.5 stars (487 reviews). A complete kit with two 2.0Ah batteries, a charger, a case and a shoulder strap. It matches DEWALT's 10,000 PSI and 5 oz per minute, adds a lock-on trigger, and weighs 5.6 lb.
+- Best Budget: [TaskStar HNNEW-SL-LD-B001](https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1), $75.99, 4.5 stars (487 reviews). A complete kit with two 2.0Ah batteries, a charger, a case and a shoulder strap. It matches DEWALT's 10,000 PSI and 5 oz per minute, adds a lock-on trigger, and weighs 5.6 lb.
 - Money No Object: [Milwaukee 2646-22CT](https://www.amazon.com/dp/B00D5YL9EE?tag=toolboxtop10-20&linkCode=ll1), $345.00, 4.4 stars (837 reviews). The Milwaukee 2646 as a kit with two compact M18 batteries. The listing itself is thin, with filler bullets, but it's the same 2-speed gun as the bare 2646-20.
 - Skip: SXBSXB HYQ-002H. A bare tool priced above kits that include batteries. The title calls it a 'Grease Gun Kit' and then says '(No Battery)'.
 
@@ -26,12 +26,12 @@ A cordless grease gun pumps grease with a motor instead of your hand, which save
 | 1 | [DEWALT DCGG571M1](https://www.amazon.com/dp/B00FL2SOXW?tag=toolboxtop10-20&linkCode=ll1) | $249.00 | 4.8 | 6682 | 98 | Best Overall |
 | 2 | [DEWALT DCGG571B](https://www.amazon.com/dp/B00G1X2HPG?tag=toolboxtop10-20&linkCode=ll1) | $194.99 | 4.8 | 6459 | 92 |  |
 | 3 | [Milwaukee 2646-22CT](https://www.amazon.com/dp/B00D5YL9EE?tag=toolboxtop10-20&linkCode=ll1) | $345.00 | 4.4 | 837 | 91 | Money No Object |
-| 4 | [TaskStar HNNEW-SL-LD-B001](https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 487 | 90 | Best Budget |
+| 4 | [TaskStar HNNEW-SL-LD-B001](https://www.amazon.com/dp/B0F9PKQBJ2?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.5 | 487 | 90 | Best Budget |
 | 5 | [Seesii SE-SL-LD-B003](https://www.amazon.com/dp/B0D3FW4VMY?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 198 | 90 |  |
 | 6 | [CRAFTSMAN CMCGG001B](https://www.amazon.com/dp/B0BWHHL7WR?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.7 | 141 | 89 |  |
 | 7 | [Milwaukee 2646-20](https://www.amazon.com/dp/B00CMV6DT2?tag=toolboxtop10-20&linkCode=ll1) | $189.95 | 4.6 | 3685 | 86 |  |
 | 8 | [Alloyman HYQ-03](https://www.amazon.com/dp/B0FNQPWDQW?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.4 | 139 | 85 |  |
-| 9 | [RYOBI P3410](https://www.amazon.com/dp/B07VV78V43?tag=toolboxtop10-20&linkCode=ll1) | $132.99 | 4.7 | 1301 | 81 |  |
+| 9 | [RYOBI P3410](https://www.amazon.com/dp/B07VV78V43?tag=toolboxtop10-20&linkCode=ll1) | $132.00 | 4.7 | 1301 | 81 |  |
 | 10 | [Ecarke 20V for DeWalt](https://www.amazon.com/dp/B0FJ8GLMQD?tag=toolboxtop10-20&linkCode=ll1) | $88.99 | 4.4 | 507 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/cordless-grease-guns.html#B00D5YL9EE
 
 TaskStar Cordless Electric Grease Gun Kit with 2 Batteries, Lock-On Trigger, 40" Hose & LED Light
 
-Price $69.99, 4.5 stars from 487 Amazon reviews, score 90. 100+/mo.
+Price $75.99, 4.5 stars from 487 Amazon reviews, score 90. 100+/mo.
 
 A complete kit with two 2.0Ah batteries, a charger, a case and a shoulder strap. It matches DEWALT's 10,000 PSI and 5 oz per minute, adds a lock-on trigger, and weighs 5.6 lb.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/cordless-grease-guns.html#B0FNQPWDQW
 
 RYOBI 18V ONE+ Cordless Grease Gun P3410 (Tool Only)
 
-Price $132.99, 4.7 stars from 1301 Amazon reviews, score 81. 400+/mo.
+Price $132.00, 4.7 stars from 1301 Amazon reviews, score 81. 400+/mo.
 
 RYOBI's ONE+ grease gun claims a fast 7.5 oz per minute at 10,000 PSI, with a steel grease tube and an LED light. The 30-inch hose is the shortest here.
 
@@ -307,7 +307,7 @@ Why we flag it: Sold as a 'kit' with no battery, for more than complete kits
 
 A bare tool priced above kits that include batteries. The title calls it a 'Grease Gun Kit' and then says '(No Battery)'.
 
-- At $79.99 with no battery or charger, it costs only $20 less than the Alloyman HYQ-03 on this page, which has a near-identical model number and comes with two 4.0Ah batteries and a charger.
+- At $129.99 with no battery or charger, it costs $30 more than the Alloyman HYQ-03 on this page, which has a near-identical model number and comes with two 4.0Ah batteries and a charger.
 - The title says 'Electric Grease Gun Kit', but the first bullet says it is sold as a bare tool only.
 - It lists a 6 oz/min flow; the Ecarke bare tool for the same DEWALT batteries lists 8 oz/min and costs $97.72.
 
@@ -337,6 +337,7 @@ Forty inches or more lets you reach fittings under a mower deck or up on a loade
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the SXBSXB HYQ-002H rose from $79.99 to $129.99; the TaskStar HNNEW-SL-LD-B001 rose from $69.99 to $75.99.
 - 2026-12-31: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the TaskStar HNNEW-SL-LD-B001 rose from $69.99 to $75.99.
 - 2026-12-25: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

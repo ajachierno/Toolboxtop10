@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-hot-glue-guns.csv
 
 ## Quick answer
 
-Our top pick is the AOZOY 4000mAh Mini at $20.99, rated 4.7 stars from 575 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the AOZOY 4000mAh Mini at $20.99, rated 4.7 stars from 575 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [AOZOY 4000mAh Mini](https://www.amazon.com/dp/B0HVZ9QXZG?tag=toolboxtop10-20&linkCode=ll1), $20.99, 4.7 stars (575 reviews). A mini gun with a built-in 4000mAh battery, twice the capacity of the usual 2000mAh minis. It heats in about 30 seconds, shuts itself off after 3 minutes idle and comes with 25 sticks.
 - Best Budget: [Surebonder CL-195F](https://www.amazon.com/dp/B07T5FGFVQ?tag=toolboxtop10-20&linkCode=ll1), $15.29, 4.4 stars (3,953 reviews). A high-temperature mini gun that heats on a plug-in stand and runs cordless for up to 2 minutes when you lift it off. Plug the cord into the gun itself and it works as a normal corded gun. It's the cheapest gun here and Amazon's #1 seller in heavy-duty glue guns.
@@ -22,12 +22,12 @@ A cordless glue gun goes where an extension cord won't: up a ladder, out to the 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [MONVICT SD-840](https://www.amazon.com/dp/B0D7TDPH6Y?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.5 | 699 | 90 |  |
+| 1 | [MONVICT SD-840](https://www.amazon.com/dp/B0D7TDPH6Y?tag=toolboxtop10-20&linkCode=ll1) | $33.99 | 4.5 | 699 | 90 |  |
 | 2 | [AOZOY 4000mAh Mini](https://www.amazon.com/dp/B0HVZ9QXZG?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.7 | 575 | 86 | Best Overall |
 | 3 | [Mellif Glue Gun-DW](https://www.amazon.com/dp/B09KXGV2JX?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 3761 | 85 |  |
 | 4 | [CLEVAST HG01](https://www.amazon.com/dp/B0HJT93RV3?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.6 | 174 | 85 |  |
 | 5 | [MONVICT SD-830](https://www.amazon.com/dp/B0FD3C1JHH?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.4 | 2756 | 84 |  |
-| 6 | [RYOBI P307](https://www.amazon.com/dp/B09MDLTYFX?tag=toolboxtop10-20&linkCode=ll1) | $63.95 | 4.7 | 267 | 83 |  |
+| 6 | [RYOBI P307](https://www.amazon.com/dp/B09MDLTYFX?tag=toolboxtop10-20&linkCode=ll1) | $64.00 | 4.7 | 267 | 83 |  |
 | 7 | [GoGonova GGU4-Li](https://www.amazon.com/dp/B0CF5HMR69?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.2 | 5745 | 82 |  |
 | 8 | [Surebonder CL-800F](https://www.amazon.com/dp/B001AH5EXK?tag=toolboxtop10-20&linkCode=ll1) | $15.75 | 4.4 | 15183 | 80 |  |
 | 9 | [Surebonder CL-195F](https://www.amazon.com/dp/B07T5FGFVQ?tag=toolboxtop10-20&linkCode=ll1) | $15.29 | 4.4 | 3953 | 80 | Best Budget |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 MONVICT 100W Cordless Glue Gun for DeWalt 20V Battery, Digital Temperature Control, 10 Full-Size Sticks (Tool Only)
 
-Price $35.99, 4.5 stars from 699 Amazon reviews, score 90. 1K+/mo.
+Price $33.99, 4.5 stars from 699 Amazon reviews, score 90. 1K+/mo.
 
 Another 100 W DeWalt-battery gun with a digital display and adjustable temperature, plus a replaceable copper nozzle and a guard against accidental switching. MONVICT says it reaches temperature in about 3 minutes. The same gun is sold for Milwaukee 18V packs.
 
@@ -172,9 +172,9 @@ Review: https://toolboxtop10.com/cordless-hot-glue-guns.html#B0FD3C1JHH
 
 RYOBI ONE+ 18V Cordless Dual Temperature Glue Gun (Tool Only) with Tips
 
-Price $63.95, 4.7 stars from 267 Amazon reviews, score 83. 700+/mo.
+Price $64.00, 4.7 stars from 267 Amazon reviews, score 83. 700+/mo.
 
-RYOBI's own glue gun for its ONE+ 18V platform, with high and low temperature settings and interchangeable tips. It ties for the top rating here at 4.7 stars. The Amazon listing is thin on specs, and at $63.95 it is the most expensive gun here.
+RYOBI's own glue gun for its ONE+ 18V platform, with high and low temperature settings and interchangeable tips. It ties for the top rating here at 4.7 stars. The Amazon listing is thin on specs, and at $64 it is the most expensive gun here.
 
 Best for: RYOBI ONE+ owners who want the brand's own dual-temp gun.
 

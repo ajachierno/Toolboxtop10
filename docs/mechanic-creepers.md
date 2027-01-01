@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/mechanic-creepers.csv
 
 ## Quick answer
 
-Our top pick is the DNA MOTORING TOOLS-00005 at $43.99, rated 4.4 stars from 1,467 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the DNA MOTORING TOOLS-00005 at $43.99, rated 4.4 stars from 1,467 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [DNA MOTORING TOOLS-00005](https://www.amazon.com/dp/B0856T9M1M?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.4 stars (1,467 reviews). A one-piece plastic creeper with a shoulder recess, padded headrest, two tool trays and big 3-inch casters that roll over cracks and cords.
 - Best Budget: [Auto Dynasty ADTOOLS00005](https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1), $42.88, 4.5 stars (336 reviews). A cheaper take on the one-piece plastic creeper with 3-inch casters and a 350 lb capacity.
-- Money No Object: [Lisle 99102](https://www.amazon.com/dp/B01HZ6BRF8?tag=toolboxtop10-20&linkCode=ll1), $105.55, 4.8 stars (257 reviews). A pro creeper that sits just 7/8 inch off the floor, with a body shaped on many body types and pop-in replaceable rollers. It's the best-rated creeper here.
+- Money No Object: [Lisle 99102](https://www.amazon.com/dp/B01HZ6BRF8?tag=toolboxtop10-20&linkCode=ll1), $105.54, 4.8 stars (257 reviews). A pro creeper that sits just 7/8 inch off the floor, with a body shaped on many body types and pop-in replaceable rollers. It's the best-rated creeper here.
 - Skip: YQCQWL Rolling Creeper Mechanic Mat 2026. It's titled a 'Rolling Creeper', but the listing itself says it has no wheels: you push yourself along on a mat.
 
 A mechanic creeper lets you roll under a car on your back instead of dragging yourself across the floor. We ranked 10 best-sellers from Pro-LifT, M-AUTO, DNA MOTORING, Lisle, Traxion and others on rating, review volume and features (converting to a seat, a 330 lb or higher capacity, 3-inch casters and tool trays).
@@ -28,8 +28,8 @@ A mechanic creeper lets you roll under a car on your back instead of dragging yo
 | 3 | [Auto Dynasty ADTOOLS00005](https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1) | $42.88 | 4.5 | 336 | 86 | Best Budget |
 | 4 | [M-AUTO A03-CP-003-36](https://www.amazon.com/dp/B0BPSPKNMX?tag=toolboxtop10-20&linkCode=ll1) | $40.46 | 4.2 | 2153 | 83 |  |
 | 5 | [MAXWORKS 50874](https://www.amazon.com/dp/B0CNY5D9KJ?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.6 | 309 | 81 |  |
-| 6 | [Pro-LifT C-2036DG](https://www.amazon.com/dp/B07YBS1GJ9?tag=toolboxtop10-20&linkCode=ll1) | $62.30 | 4.4 | 28537 | 80 |  |
-| 7 | [Lisle 99102](https://www.amazon.com/dp/B01HZ6BRF8?tag=toolboxtop10-20&linkCode=ll1) | $105.55 | 4.8 | 257 | 78 | Money No Object |
+| 6 | [Pro-LifT C-2036DG](https://www.amazon.com/dp/B07YBS1GJ9?tag=toolboxtop10-20&linkCode=ll1) | $60.95 | 4.4 | 28537 | 80 |  |
+| 7 | [Lisle 99102](https://www.amazon.com/dp/B01HZ6BRF8?tag=toolboxtop10-20&linkCode=ll1) | $105.54 | 4.8 | 257 | 78 | Money No Object |
 | 8 | [BIG RED TR6452](https://www.amazon.com/dp/B0028JQZ5U?tag=toolboxtop10-20&linkCode=ll1) | $67.26 | 4.6 | 1647 | 76 |  |
 | 9 | [Traxion 3-100](https://www.amazon.com/dp/B002Y090BY?tag=toolboxtop10-20&linkCode=ll1) | $260.99 | 4.6 | 1518 | 76 |  |
 | 10 | [VEVOR 36 in Z Creeper](https://www.amazon.com/dp/B0BZTW3XZK?tag=toolboxtop10-20&linkCode=ll1) | $36.47 | 3.8 | 59 | 66 |  |
@@ -166,7 +166,7 @@ Review: https://toolboxtop10.com/mechanic-creepers.html#B0CNY5D9KJ
 
 Pro-LifT Convertible Mechanic Creeper and Seat
 
-Price $62.30, 4.4 stars from 28537 Amazon reviews, score 80. 3K+/mo.
+Price $60.95, 4.4 stars from 28537 Amazon reviews, score 80. 3K+/mo.
 
 The most-reviewed creeper here by far, with 28,537 reviews: a padded steel creeper that folds into a rolling seat for brake and wheel work.
 
@@ -192,7 +192,7 @@ Review: https://toolboxtop10.com/mechanic-creepers.html#B07YBS1GJ9
 
 Lisle 99102 Green Neon Low Profile Plastic Creeper
 
-Price $105.55, 4.8 stars from 257 Amazon reviews, score 78.
+Price $105.54, 4.8 stars from 257 Amazon reviews, score 78.
 
 A pro creeper that sits just 7/8 inch off the floor, with a body shaped on many body types and pop-in replaceable rollers. It's the best-rated creeper here.
 

@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/pneumatic-framing-nailers.csv
 
 ## Quick answer
 
-Our top pick is the NuMax SFR2190 at $124.73, rated 4.6 stars from 7,394 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the NuMax SFR2190 at $124.73, rated 4.6 stars from 7,394 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [NuMax SFR2190](https://www.amazon.com/dp/B0032JTDPO?tag=toolboxtop10-20&linkCode=ll1), $124.73, 4.6 stars (7,394 reviews). The most-reviewed framing nailer on Amazon: a full-round-head 21° nailer with a dual-mode trigger, tool-free depth, anti-dry-fire mechanism and no-mar tip. Popular for decks, fences and pallets.
-- Best Budget: [3PLUS H2190SP](https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1), $88.14, 4.4 stars (423 reviews). The cheapest framing nailer here, with the full feature list: selectable trigger, tool-free depth, dry-fire lockout and a hardened claw tip for toe-nailing.
+- Best Budget: [3PLUS H2190SP](https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1), $95.80, 4.4 stars (423 reviews). The cheapest framing nailer here, with the full feature list: selectable trigger, tool-free depth, dry-fire lockout and a hardened claw tip for toe-nailing.
 - Money No Object: [Metabo HPT NR83A5](https://www.amazon.com/dp/B07MSW2W1G?tag=toolboxtop10-20&linkCode=ll1), $284.82, 4.5 stars (1,005 reviews). Metabo HPT's long-running pro framer: a cylinder-valve drive for fast, powerful driving, a rafter hook that mounts on either side, a rear-loading magazine and an open nose for jams.
 - Skip: AEROPRO RHF9021. A 21-degree nailer whose listing disagrees with itself on weight, sold under its own label although it appears to be the same tool as a VEVOR model. The 3PLUS costs less and is rated higher.
 
@@ -24,7 +24,7 @@ A pneumatic framing nailer drives 2- to 3-1/2-inch nails for walls, decks, roof 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [NuMax SFR2190](https://www.amazon.com/dp/B0032JTDPO?tag=toolboxtop10-20&linkCode=ll1) | $124.73 | 4.6 | 7394 | 91 | Best Overall |
-| 2 | [3PLUS H2190SP](https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1) | $88.14 | 4.4 | 423 | 90 | Best Budget |
+| 2 | [3PLUS H2190SP](https://www.amazon.com/dp/B015W4OQUS?tag=toolboxtop10-20&linkCode=ll1) | $95.80 | 4.4 | 423 | 90 | Best Budget |
 | 3 | [Metabo HPT NR90AES1](https://www.amazon.com/dp/B07LCG6TZ4?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.7 | 2554 | 88 |  |
 | 4 | [BOSTITCH F21PL](https://www.amazon.com/dp/B000A79HWA?tag=toolboxtop10-20&linkCode=ll1) | $266.27 | 4.6 | 1445 | 86 |  |
 | 5 | [Metabo HPT NR90ADS1](https://www.amazon.com/dp/B07MMZBWYR?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.5 | 1382 | 86 |  |
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/pneumatic-framing-nailers.html#B0032JTDPO
 
 3PLUS H2190SP 21 Degree Full Round Head Framing Nailer
 
-Price $88.14, 4.4 stars from 423 Amazon reviews, score 90. 50+/mo.
+Price $95.80, 4.4 stars from 423 Amazon reviews, score 90. 50+/mo.
 
 The cheapest framing nailer here, with the full feature list: selectable trigger, tool-free depth, dry-fire lockout and a hardened claw tip for toe-nailing.
 
@@ -335,6 +335,7 @@ Pneumatic nailers are lighter, cheaper and drive nails all day, but you drag a h
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the 3PLUS H2190SP rose from $88.14 to $95.80.
 - 2026-12-26: Full audit: replaced the Freeman PFR2190 and the Metabo HPT NV90AGS coil nailer, both of which dropped out of Amazon's best-seller results, with the BOSTITCH F21PL ($259.99) and the Paslode 501000 PowerMaster ($199).
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

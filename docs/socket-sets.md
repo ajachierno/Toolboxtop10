@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/socket-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWMT75049 at $159.98, rated 4.8 stars from 8,102 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the DEWALT DWMT75049 at $159.98, rated 4.8 stars from 8,102 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [DEWALT DWMT75049](https://www.amazon.com/dp/B01BHJE0J4?tag=toolboxtop10-20&linkCode=ll1), $159.98, 4.8 stars (8,102 reviews). The set to buy once. Three drive sizes, SAE and metric, 6-point DirectTorque sockets, combination wrenches and hex keys in one hard case, backed by DEWALT's limited lifetime warranty and 8,000 reviews at 4.8 stars.
 - Best Budget: [EPAuto ST-03A-1](https://www.amazon.com/dp/B01LZEMYOD?tag=toolboxtop10-20&linkCode=ll1), $29.97, 4.6 stars (13,076 reviews). The best cheap socket set. Chrome-vanadium sockets in SAE and metric, a 72-tooth reversible 3/8 in ratchet, and a plastic organizer case, made in Taiwan, for about $30.
@@ -23,15 +23,15 @@ We pulled the best-selling socket sets on Amazon, from $25 starter kits to 262-p
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DWMT75049](https://www.amazon.com/dp/B01BHJE0J4?tag=toolboxtop10-20&linkCode=ll1) | $159.98 | 4.8 | 8102 | 95 | Best Overall |
-| 2 | [CRAFTSMAN CMMT45309](https://www.amazon.com/dp/B0CNKXHGZT?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.6 | 1684 | 93 |  |
+| 2 | [CRAFTSMAN CMMT45309](https://www.amazon.com/dp/B0CNKXHGZT?tag=toolboxtop10-20&linkCode=ll1) | $208.99 | 4.6 | 1684 | 93 |  |
 | 3 | [Amazon Basics AMZ1702](https://www.amazon.com/dp/B074MFYGSF?tag=toolboxtop10-20&linkCode=ll1) | $62.97 | 4.7 | 13472 | 90 |  |
 | 4 | [EPAuto ST-03A-1](https://www.amazon.com/dp/B01LZEMYOD?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.6 | 13076 | 89 | Best Budget |
 | 5 | [WORKPRO W003067](https://www.amazon.com/dp/B07RBV3LZT?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.6 | 5493 | 89 |  |
 | 6 | [NEIKO 02448A](https://www.amazon.com/dp/B07MXB85S3?tag=toolboxtop10-20&linkCode=ll1) | $126.94 | 4.8 | 5692 | 88 |  |
-| 7 | [CRAFTSMAN CMMT12125](https://www.amazon.com/dp/B0D8SDFVJY?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 871 | 88 |  |
+| 7 | [CRAFTSMAN CMMT12125](https://www.amazon.com/dp/B0D8SDFVJY?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.8 | 871 | 88 |  |
 | 8 | [CRAFTSMAN CMMT45256](https://www.amazon.com/dp/B0D5TTKNZD?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.8 | 603 | 88 |  |
 | 9 | [CASOMAN CS041](https://www.amazon.com/dp/B07RGBXTQ2?tag=toolboxtop10-20&linkCode=ll1) | $35.97 | 4.7 | 5972 | 87 |  |
-| 10 | [DEWALT DWMT73801](https://www.amazon.com/dp/B00U0P0GHM?tag=toolboxtop10-20&linkCode=ll1) | $70.81 | 4.8 | 7632 | 84 |  |
+| 10 | [DEWALT DWMT73801](https://www.amazon.com/dp/B00U0P0GHM?tag=toolboxtop10-20&linkCode=ll1) | $70.80 | 4.8 | 7632 | 84 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -67,7 +67,7 @@ Review: https://toolboxtop10.com/socket-sets.html#B01BHJE0J4
 
 CRAFTSMAN 262-Piece Mechanic Tool Set with 3-Drawer VERSASTACK Box, SAE and Metric, 90-Tooth (CMMT45309)
 
-Price $149.00, 4.6 stars from 1684 Amazon reviews, score 93. 10K+/mo.
+Price $208.99, 4.6 stars from 1684 Amazon reviews, score 93. 10K+/mo.
 
 A 262-piece set that comes in a 3-drawer VERSASTACK box: 118 sockets, 3 ratchets, 24 wrenches, 44 hex keys and 66 bits, with a thinner-head 90-tooth ratchet.
 
@@ -206,7 +206,7 @@ Review: https://toolboxtop10.com/socket-sets.html#B07MXB85S3
 
 CRAFTSMAN Socket Set, 159 Piece Mechanics Tools, 1/4, 3/8 and 1/2 in Drive, 6 and 12 Point, 90-Tooth (CMMT12125)
 
-Price $99.00, 4.8 stars from 871 Amazon reviews, score 88. 2K+/mo.
+Price $149.00, 4.8 stars from 871 Amazon reviews, score 88. 2K+/mo.
 
 A 159-piece mechanics set in all three drive sizes, with 6- and 12-point sockets, 90-tooth ratchets, wrenches and bits in a blow-molded case.
 
@@ -288,7 +288,7 @@ Review: https://toolboxtop10.com/socket-sets.html#B07RGBXTQ2
 
 DEWALT Mechanics Tools Kit and Socket Set, 1/4 & 3/8 in Drive, 108-Piece (DWMT73801)
 
-Price $70.81, 4.8 stars from 7632 Amazon reviews, score 84. 2K+/mo.
+Price $70.80, 4.8 stars from 7632 Amazon reviews, score 84. 2K+/mo.
 
 A mid-size DEWALT set for household and light car work. Two pear-head ratchets, DirectTorque sockets, extensions and adapters in a compact case, rated 4.8 across 7,500 reviews.
 
@@ -357,6 +357,7 @@ Only partly. Piece counts include every bit, hex key and adapter, so a 200-piece
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMMT12125 rose from $99 to $149; the CRAFTSMAN CMMT45309 rose from $149 to $208.99.
 - 2026-12-30: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-28: Prices re-checked on 11 of 11 listings. Biggest price moves: the CASOMAN CS041 dropped from $39.97 to $35.97; the Amazon Basics AMZ1702 dropped from $69.97 to $62.97.
 - 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the CASOMAN CS041 rose from $35.97 to $39.97.

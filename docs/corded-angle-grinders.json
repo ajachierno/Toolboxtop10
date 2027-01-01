@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Makita 9557PBX1 at $124, rated 4.8 stars from 3,980 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Makita 9557PBX1 at $124, rated 4.8 stars from 3,980 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -116,7 +116,7 @@
    "name": "DEWALT Angle Grinder, 4.5 Inch, 11 Amp, 11,000 rpm, With Paddle Switch, Ergonomic Compact Design Grinder Tool (DWE402)",
    "brand": "DEWALT",
    "model": "DWE402",
-   "price": 99.99,
+   "price": 89.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 5512,
@@ -132,7 +132,7 @@
     "3-year limited warranty"
    ],
    "cons": [
-    "$99.99, among the priciest picks",
+    "$89, among the priciest picks",
     "Sold bare, no wheels in the box"
    ],
    "specs": {
@@ -369,7 +369,7 @@
    "name": "DEWALT Angle Grinder, One-Touch Guard, 4-1/2-Inch (DWE4011)",
    "brand": "DEWALT",
    "model": "DWE4011",
-   "price": 76.0,
+   "price": 78.11,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2532,
@@ -496,7 +496,7 @@
    "name": "VEVOR Angle Grinder, 6\" Electric Grinder, 1400W 13Amps 10000RPM",
    "brand": "VEVOR",
    "model": "M3120-120-2",
-   "price": 70.9,
+   "price": 63.81,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 77,
@@ -541,6 +541,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWE402 dropped from $99.99 to $89; the VEVOR M3120-120-2 dropped from $70.90 to $63.81."
+  },
   {
    "date": "2026-12-29",
    "note": "Amazon lists the DEWALT DWE43116 as currently unavailable, so it's out. In: the DEWALT DWE402 11-amp paddle-switch grinder ($99.99), one of the best-selling corded grinders on Amazon."

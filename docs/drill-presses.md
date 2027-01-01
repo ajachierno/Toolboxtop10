@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/drill-presses.csv
 
 ## Quick answer
 
-Our top pick is the JET JWDP-12 at $736.99, rated 4.5 stars from 252 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the JET JWDP-12 at $736.99, rated 4.5 stars from 252 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [JET JWDP-12](https://www.amazon.com/dp/B01C9TW7LO?tag=toolboxtop10-20&linkCode=ll1), $736.99, 4.5 stars (252 reviews). JET's 12-inch press: change speed with a lever while it runs, read the actual spindle rpm, and work on a cast iron table that tilts 45 degrees under two crosshair lasers. MT2 spindle taper and a 5-year warranty.
 - Best Budget: [WEN 4206T](https://www.amazon.com/dp/B08ZVWRZR9?tag=toolboxtop10-20&linkCode=ll1), $129.65, 4.5 stars (836 reviews). WEN's 8-inch cast iron press: a 2.3 A induction motor, five belt speeds from 750 to 3,200 rpm, 2 inches of spindle travel and a 6.5-inch table that bevels 45 degrees each way.
@@ -23,7 +23,7 @@ A drill press drills dead-square holes to a set depth, every time, which a handh
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [JET JWDP-12](https://www.amazon.com/dp/B01C9TW7LO?tag=toolboxtop10-20&linkCode=ll1) | $736.99 | 4.5 | 252 | 96 | Best Overall |
-| 2 | [BUCKTOOL DP12VL](https://www.amazon.com/dp/B0B76NLKNH?tag=toolboxtop10-20&linkCode=ll1) | $312.29 | 4.6 | 203 | 96 |  |
+| 2 | [BUCKTOOL DP12VL](https://www.amazon.com/dp/B0B76NLKNH?tag=toolboxtop10-20&linkCode=ll1) | $286.22 | 4.6 | 203 | 96 |  |
 | 3 | [VEVOR 1016BVS](https://www.amazon.com/dp/B0GGGTFPYF?tag=toolboxtop10-20&linkCode=ll1) | $247.90 | 4.2 | 174 | 93 |  |
 | 4 | [VEVOR 12 in 5 A variable](https://www.amazon.com/dp/B0C6XW4JY2?tag=toolboxtop10-20&linkCode=ll1) | $305.90 | 4.2 | 174 | 92 |  |
 | 5 | [VEVOR 1216BVS](https://www.amazon.com/dp/B0GGHJWRH9?tag=toolboxtop10-20&linkCode=ll1) | $319.90 | 4.4 | 81 | 88 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/drill-presses.html#B01C9TW7LO
 
 BUCKTOOL 12-Inch Benchtop Drill Press, 580-3200 RPM Variable Speed, 6.2A 3/4 HP Motor, Laser, Work Light (DP12VL)
 
-Price $312.29, 4.6 stars from 203 Amazon reviews, score 96.
+Price $286.22, 4.6 stars from 203 Amazon reviews, score 96.
 
 A 12-inch press with a 6.2 A induction motor, variable speed from 580 to 3,200 rpm with a digital readout, a laser, a work light and a table that rotates 360 degrees and bevels 45.
 
@@ -79,7 +79,7 @@ Pros:
 
 Cons:
 
-- $312.29
+- $286.22
 - The listing doesn't give the weight
 
 Specs: swing: 12 in; speed: 580-3,200 rpm, variable; chuck: 5/8 in keyed; travel: 2 in; motor: 6.2 A induction, 3/4 HP
@@ -339,6 +339,7 @@ Yes. They're top-heavy, and JET's listing says its press must be bolted down. Bo
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the BUCKTOOL DP12VL dropped from $312.29 to $286.22.
 - 2026-12-31: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR DP103L rose from $179.54 to $199.90.
 - 2026-12-31: Full audit. Replaced the JET JWDP-10, which Amazon lists as currently unavailable, and the RYOBI DP103L-A, which fell out of Amazon's top drill press results, with the VEVOR 1216BVS ($319.90) and BUCKTOOL DP12VL ($312.29), both 12-inch variable-speed presses.

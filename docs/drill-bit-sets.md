@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/drill-bit-sets.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DW1361 at $30.55, rated 4.8 stars from 29,227 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the DEWALT DW1361 at $30.55, rated 4.8 stars from 29,227 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [DEWALT DW1361](https://www.amazon.com/dp/B004GIO0F8?tag=toolboxtop10-20&linkCode=ll1), $30.55, 4.8 stars (29,227 reviews). The most-reviewed drill bit set on Amazon and the safe default: 21 titanium nitride coated bits from 1/16 to 1/2 inch, with doubles of the five smallest sizes that break most often. Pilot Point tips start on contact, and the shanks have flats so they don't spin in the chuck.
 - Best Budget: [CRAFTSMAN CMAM2214](https://www.amazon.com/dp/B07KHG79Z8?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.7 stars (3,088 reviews). The cheapest set here and still a full 1/16 to 1/2 inch run: 13 sizes with a spare 1/8 inch bit, split points and a gold oxide finish, all for $9.98. The bits are high-carbon steel, which is softer than HSS.
@@ -30,7 +30,7 @@ A good drill bit set matters more than most people think: a dull or wandering bi
 | 6 | [COMOWARE TGHEXSHANK](https://www.amazon.com/dp/B07D9J6JLD?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.3 | 20156 | 89 |  |
 | 7 | [DEWALT DWA1184](https://www.amazon.com/dp/B07DH55YRX?tag=toolboxtop10-20&linkCode=ll1) | $14.96 | 4.8 | 20924 | 88 |  |
 | 8 | [MACXCOIP 115-piece M35](https://www.amazon.com/dp/B0B3HVCC1D?tag=toolboxtop10-20&linkCode=ll1) | $129.98 | 4.1 | 196 | 88 |  |
-| 9 | [Amazon Basics DS-DB100](https://www.amazon.com/dp/B07S96B1LJ?tag=toolboxtop10-20&linkCode=ll1) | $25.17 | 4.6 | 4394 | 81 |  |
+| 9 | [Amazon Basics DS-DB100](https://www.amazon.com/dp/B07S96B1LJ?tag=toolboxtop10-20&linkCode=ll1) | $23.73 | 4.6 | 4394 | 81 |  |
 | 10 | [COMOWARE 246-piece](https://www.amazon.com/dp/B0964MR7KB?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.4 | 2096 | 80 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/drill-bit-sets.html#B0B3HVCC1D
 
 Amazon Basics Drill & Driver Multi Bit Set, Alloy Steel, with Storage Case, 100-Piece
 
-Price $25.17, 4.6 stars from 4394 Amazon reviews, score 81. 6K+/mo.
+Price $23.73, 4.6 stars from 4394 Amazon reviews, score 81. 6K+/mo.
 
 A starter kit more than a drill bit set: 52 bits for metal, wood, plastic and masonry plus screwdriver bits, 8 nut sockets, a magnetic holder and 4 hole saws in one case. The bits are alloy steel, not high-speed steel.
 
@@ -256,7 +256,7 @@ Best for: A first toolbox that needs a bit of everything in one case.
 
 Pros:
 
-- 100 pieces for $25.17
+- 100 pieces for $23.73
 - Includes masonry bits and hole saws
 - Fitted case
 

@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/locking-pliers.csv
 
 ## Quick answer
 
-Our top pick is the Crescent CLP5SETN-08 at $26.97, rated 4.6 stars from 883 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Crescent CLP5SETN-08 at $26.97, rated 4.6 stars from 883 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Crescent CLP5SETN-08](https://www.amazon.com/dp/B095THVMZV?tag=toolboxtop10-20&linkCode=ll1), $26.97, 4.6 stars (883 reviews). A brand-name five-piece set with curved and long-nose jaws, a wire cutter, padded handles and a limited lifetime warranty, for under $30.
 - Best Budget: [WORKPRO W001316A](https://www.amazon.com/dp/B019MDK0GE?tag=toolboxtop10-20&linkCode=ll1), $25.99, 4.7 stars (3,371 reviews). Five drop-forged chrome vanadium locking pliers: three curved jaws (5, 7 and 10 in) and two long noses (6-1/2 and 9 in), with a wire cutter in the curved jaws. It has as many pieces as IRWIN's 5-piece set for well under half the price.
-- Money No Object: [IRWIN 2077704](https://www.amazon.com/dp/B00004SBCG?tag=toolboxtop10-20&linkCode=ll1), $65.99, 4.8 stars (691 reviews). The full Vise-Grip set with straight, curved and long-nose jaws, rated 4.8 stars.
+- Money No Object: [IRWIN 2077704](https://www.amazon.com/dp/B00004SBCG?tag=toolboxtop10-20&linkCode=ll1), $80.65, 4.8 stars (691 reviews). The full Vise-Grip set with straight, curved and long-nose jaws, rated 4.8 stars.
 - Skip: SHALL Numéro du modèle. A six-piece set whose listing uses a French placeholder for its model number and lists specs that can't fit the tools.
 
 Locking pliers clamp down and stay put, so they hold work for welding, grip stripped bolts and act as a third hand. We ranked 10 best-sellers from IRWIN, Crescent, Klein Tools, SK, Amazon Basics and value brands on rating, review volume and features (4 or more pieces, a long-nose plier, a wire cutter and cushioned grips).
@@ -24,14 +24,14 @@ Locking pliers clamp down and stay put, so they hold work for welding, grip stri
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Crescent CLP5SETN-08](https://www.amazon.com/dp/B095THVMZV?tag=toolboxtop10-20&linkCode=ll1) | $26.97 | 4.6 | 883 | 96 | Best Overall |
-| 2 | [IRWIN 2077704](https://www.amazon.com/dp/B00004SBCG?tag=toolboxtop10-20&linkCode=ll1) | $65.99 | 4.8 | 691 | 94 | Money No Object |
+| 2 | [IRWIN 2077704](https://www.amazon.com/dp/B00004SBCG?tag=toolboxtop10-20&linkCode=ll1) | $80.65 | 4.8 | 691 | 94 | Money No Object |
 | 3 | [WORKPRO W001316A](https://www.amazon.com/dp/B019MDK0GE?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.7 | 3371 | 93 | Best Budget |
-| 4 | [Evertools HDR10010](https://www.amazon.com/dp/B0DKF7B8VK?tag=toolboxtop10-20&linkCode=ll1) | $20.69 | 4.6 | 300 | 91 |  |
-| 5 | [Amazon Basics DS--LOPAMZ005](https://www.amazon.com/dp/B08L6S1V1Z?tag=toolboxtop10-20&linkCode=ll1) | $19.94 | 4.6 | 1241 | 87 |  |
+| 4 | [Evertools HDR10010](https://www.amazon.com/dp/B0DKF7B8VK?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.6 | 300 | 91 |  |
+| 5 | [Amazon Basics DS--LOPAMZ005](https://www.amazon.com/dp/B08L6S1V1Z?tag=toolboxtop10-20&linkCode=ll1) | $17.45 | 4.6 | 1241 | 87 |  |
 | 6 | [Klein Tools 38665](https://www.amazon.com/dp/B0F16M933X?tag=toolboxtop10-20&linkCode=ll1) | $40.95 | 4.8 | 185 | 87 |  |
 | 7 | [SK 5-piece](https://www.amazon.com/dp/B0DP645X7T?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.8 | 121 | 86 |  |
 | 8 | [WORKPRO W001308A](https://www.amazon.com/dp/B0109PTUYM?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.6 | 4190 | 85 |  |
-| 9 | [IRWIN 36](https://www.amazon.com/dp/B0015YJDNK?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.8 | 2789 | 83 |  |
+| 9 | [IRWIN 36](https://www.amazon.com/dp/B0015YJDNK?tag=toolboxtop10-20&linkCode=ll1) | $29.59 | 4.8 | 2789 | 83 |  |
 | 10 | [WORKPRO W031417AR](https://www.amazon.com/dp/B0C3LR6PB7?tag=toolboxtop10-20&linkCode=ll1) | $11.99 | 4.3 | 2206 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/locking-pliers.html#B095THVMZV
 
 IRWIN VISE-GRIP Original Locking Pliers Set, 5-Piece (68)
 
-Price $65.99, 4.8 stars from 691 Amazon reviews, score 94. 400+/mo.
+Price $80.65, 4.8 stars from 691 Amazon reviews, score 94. 400+/mo.
 
 The full Vise-Grip set with straight, curved and long-nose jaws, rated 4.8 stars.
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/locking-pliers.html#B019MDK0GE
 
 Evertools 6-Piece Locking Pliers Set: 5, 7, 10-Inch Curved Jaw, 6-1/2 and 9-1/2-Inch Needle Nose, 6-Inch C-Clamp
 
-Price $20.69, 4.6 stars from 300 Amazon reviews, score 91. 600+/mo.
+Price $22.99, 4.6 stars from 300 Amazon reviews, score 91. 600+/mo.
 
 Six pieces including two needle-nose sizes and a locking C-clamp, for about $23.
 
@@ -142,7 +142,7 @@ Review: https://toolboxtop10.com/locking-pliers.html#B0DKF7B8VK
 
 Amazon Basics 5-Piece CR-V Locking Pliers Set with Wire Cutters, Carrying Case
 
-Price $19.94, 4.6 stars from 1241 Amazon reviews, score 87. 200+/mo.
+Price $17.45, 4.6 stars from 1241 Amazon reviews, score 87. 200+/mo.
 
 Five locking pliers from 5 to 10 inches with wire cutters and a carrying case, for about $20.
 
@@ -245,7 +245,7 @@ Review: https://toolboxtop10.com/locking-pliers.html#B0109PTUYM
 
 IRWIN VISE-GRIP Original Locking Pliers with Wire Cutter Set, 2-Piece (36)
 
-Price $25.99, 4.8 stars from 2789 Amazon reviews, score 83. 2K+/mo.
+Price $29.59, 4.8 stars from 2789 Amazon reviews, score 83. 2K+/mo.
 
 The original Vise-Grip in a two-piece set, tied for the best rating here at 4.8 stars on 2,789 reviews.
 
@@ -334,6 +334,7 @@ A cutter in the curved jaw handles soft wire in a pinch. It's handy, not a repla
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2077704 rose from $65.99 to $80.65; the IRWIN 36 rose from $25.99 to $29.59; the Amazon Basics DS--LOPAMZ005 dropped from $19.94 to $17.45.
 - 2026-12-27: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-20: Replaced the IRWIN 323S and FASTPRO F00158-A, which have dropped out of Amazon's top locking-plier results, with the WORKPRO 10-inch curved-jaw plier and the WORKPRO 5-piece set. Other prices and ratings re-checked.
 - 2026-12-19: Prices re-checked on 11 of 11 listings. Biggest price moves: the IRWIN 2077704 dropped from $80.65 to $65.99; the IRWIN 323S dropped from $46.89 to $39.99; the IRWIN 36 dropped from $29.59 to $25.99.

@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/pliers.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO 5-Piece Cr-V at $23.99, rated 4.6 stars from 2,254 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the WORKPRO 5-Piece Cr-V at $29.99, rated 4.6 stars from 2,254 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [WORKPRO 5-Piece Cr-V](https://www.amazon.com/dp/B087CN1ZDJ?tag=toolboxtop10-20&linkCode=ll1), $23.99, 4.6 stars (2,254 reviews). The value set that comes rolled up. Five Cr-V pliers covering long-nose, diagonal, groove-joint, slip-joint, and linesman, in a storage pouch that keeps them together in a bag or drawer. A step up in steel from the base WORKPRO set.
-- Best Budget: [Amazon Basics 4-Piece](https://www.amazon.com/dp/B015X2NHOK?tag=toolboxtop10-20&linkCode=ll1), $13.48, 4.6 stars (3,345 reviews). The cheap starter set. Four full-size pliers — slip-joint, long-nose, linesman, and diagonal cutters — with induction-hardened cutting edges that meet ANSI specs, for about $13. Everything a first tool kit needs except a groove-joint.
+- Best Overall: [WORKPRO 5-Piece Cr-V](https://www.amazon.com/dp/B087CN1ZDJ?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.6 stars (2,254 reviews). The value set that comes rolled up. Five Cr-V pliers covering long-nose, diagonal, groove-joint, slip-joint, and linesman, in a storage pouch that keeps them together in a bag or drawer. A step up in steel from the base WORKPRO set.
+- Best Budget: [Amazon Basics 4-Piece](https://www.amazon.com/dp/B015X2NHOK?tag=toolboxtop10-20&linkCode=ll1), $10.70, 4.6 stars (3,345 reviews). The cheap starter set. Four full-size pliers — slip-joint, long-nose, linesman, and diagonal cutters — with induction-hardened cutting edges that meet ANSI specs, for about $13. Everything a first tool kit needs except a groove-joint.
 - Money No Object: [KNIPEX 00 20 06 US1](https://www.amazon.com/dp/B000X4KNTG?tag=toolboxtop10-20&linkCode=ll1), $112.96, 4.9 stars (4,008 reviews). The gold standard. Knipex Cobras adjust with a push button through dozens of positions, self-lock onto the work so they can't slip, and never mar what they grip. At 4.9 stars they're the pliers pros save up for — expensive, and worth it.
 - Skip: DISEN 21-Piece. The one to skip. Ninety dollars for a 21-piece no-name assortment puts you in Gearwrench and Knipex territory, for pliers with no track record and a rating tied for the lowest in this comparison.
 
@@ -23,16 +23,16 @@ We pulled the best-selling pliers sets on Amazon — mixed sets that cover the e
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [WORKPRO 5-Piece Cr-V](https://www.amazon.com/dp/B087CN1ZDJ?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 2254 | 96 | Best Overall |
+| 1 | [WORKPRO 5-Piece Cr-V](https://www.amazon.com/dp/B087CN1ZDJ?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.6 | 2254 | 96 | Best Overall |
 | 2 | [IRWIN 2078707](https://www.amazon.com/dp/B000CFMCTK?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.8 | 2024 | 94 |  |
 | 3 | [GEARWRENCH 82204C](https://www.amazon.com/dp/B08JMCWMN7?tag=toolboxtop10-20&linkCode=ll1) | $106.59 | 4.7 | 1010 | 93 |  |
 | 4 | [WORKPRO 7-Piece (Blue)](https://www.amazon.com/dp/B0105SSMRO?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.5 | 18817 | 92 |  |
 | 5 | [WORKPRO W001329A](https://www.amazon.com/dp/B07G9LKCML?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.6 | 3017 | 92 |  |
 | 6 | [KNIPEX 00 20 06 US1](https://www.amazon.com/dp/B000X4KNTG?tag=toolboxtop10-20&linkCode=ll1) | $112.96 | 4.9 | 4008 | 90 | Money No Object |
-| 7 | [CRAFTSMAN CMHT84103R](https://www.amazon.com/dp/B0BDSV2SJQ?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.8 | 1132 | 89 |  |
+| 7 | [CRAFTSMAN CMHT84103R](https://www.amazon.com/dp/B0BDSV2SJQ?tag=toolboxtop10-20&linkCode=ll1) | $23.09 | 4.8 | 1132 | 89 |  |
 | 8 | [CRAFTSMAN CMHT82547](https://www.amazon.com/dp/B07QN1PYYM?tag=toolboxtop10-20&linkCode=ll1) | $19.98 | 4.7 | 11986 | 88 |  |
-| 9 | [Amazon Basics 4-Piece](https://www.amazon.com/dp/B015X2NHOK?tag=toolboxtop10-20&linkCode=ll1) | $13.48 | 4.6 | 3345 | 87 | Best Budget |
-| 10 | [Amazon Basics 3-Piece Groove](https://www.amazon.com/dp/B08L6R4MWQ?tag=toolboxtop10-20&linkCode=ll1) | $20.22 | 4.5 | 1609 | 86 |  |
+| 9 | [Amazon Basics 4-Piece](https://www.amazon.com/dp/B015X2NHOK?tag=toolboxtop10-20&linkCode=ll1) | $10.70 | 4.6 | 3345 | 87 | Best Budget |
+| 10 | [Amazon Basics 3-Piece Groove](https://www.amazon.com/dp/B08L6R4MWQ?tag=toolboxtop10-20&linkCode=ll1) | $18.75 | 4.5 | 1609 | 86 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 WORKPRO 5-Piece Premium Cr-V Pliers Kit with Storage Pouch
 
-Price $23.99, 4.6 stars from 2254 Amazon reviews, score 96. 1K+/mo.
+Price $29.99, 4.6 stars from 2254 Amazon reviews, score 96. 1K+/mo.
 
 The value set that comes rolled up. Five Cr-V pliers covering long-nose, diagonal, groove-joint, slip-joint, and linesman, in a storage pouch that keeps them together in a bag or drawer. A step up in steel from the base WORKPRO set.
 
@@ -208,7 +208,7 @@ Review: https://toolboxtop10.com/pliers.html#B000X4KNTG
 
 CRAFTSMAN Pliers Set, 3-Piece (Long Nose, Slip Joint, 8 in Groove) CMHT84103R
 
-Price $22.99, 4.8 stars from 1132 Amazon reviews, score 89. 2K+/mo.
+Price $23.09, 4.8 stars from 1132 Amazon reviews, score 89. 2K+/mo.
 
 The brand-name basics. Three Craftsman pliers — long-nose, slip-joint, and an 8-inch groove-joint — covering the essentials for a household drawer, with bi-material grips and Craftsman's warranty behind them.
 
@@ -264,7 +264,7 @@ Review: https://toolboxtop10.com/pliers.html#B07QN1PYYM
 
 Amazon Basics 4-Piece Pliers Set
 
-Price $13.48, 4.6 stars from 3345 Amazon reviews, score 87. 1K+/mo.
+Price $10.70, 4.6 stars from 3345 Amazon reviews, score 87. 1K+/mo.
 
 The cheap starter set. Four full-size pliers — slip-joint, long-nose, linesman, and diagonal cutters — with induction-hardened cutting edges that meet ANSI specs, for about $13. Everything a first tool kit needs except a groove-joint.
 
@@ -292,7 +292,7 @@ Review: https://toolboxtop10.com/pliers.html#B015X2NHOK
 
 Amazon Basics 3-Piece Quick-Release Groove Joint Pliers Set (7, 10, 12 in)
 
-Price $20.22, 4.5 stars from 1609 Amazon reviews, score 86. 1K+/mo.
+Price $18.75, 4.5 stars from 1609 Amazon reviews, score 86. 1K+/mo.
 
 The budget groove-joint trio. Three drop-forged chrome-vanadium water-pump pliers with a quick-release adjustment, in 7, 10, and 12 inch. A cheap way to cover small, medium, and large gripping and turning jobs.
 
@@ -357,6 +357,7 @@ A slip-joint plier has two jaw positions and is compact and light — great for 
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 5-Piece Cr-V rose from $23.99 to $29.99; the Amazon Basics 4-Piece dropped from $13.48 to $10.70.
 - 2026-12-31: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMHT82547 rose from $14.98 to $19.98; the GEARWRENCH 82204C dropped from $136.39 to $106.59.
 - 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the DISEN 21-Piece rose from $89.99 to $106.99.

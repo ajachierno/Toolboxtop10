@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/roofing-nailers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH RN46-1 at $202.82, rated 4.6 stars from 2,477 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the BOSTITCH RN46-1 at $199, rated 4.6 stars from 2,477 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [BOSTITCH RN46-1](https://www.amazon.com/dp/B0000AMK5F?tag=toolboxtop10-20&linkCode=ll1), $202.82, 4.6 stars (2,477 reviews). The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,477 reviews.
-- Best Budget: [HBT HBCN45P](https://www.amazon.com/dp/B07BHRCX9M?tag=toolboxtop10-20&linkCode=ll1), $95.20, 4.5 stars (233 reviews). A magnesium-bodied budget nailer with a selectable trigger, tool-free depth and a shingle guide, rated 4.5 stars.
+- Best Overall: [BOSTITCH RN46-1](https://www.amazon.com/dp/B0000AMK5F?tag=toolboxtop10-20&linkCode=ll1), $199.00, 4.6 stars (2,477 reviews). The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,477 reviews.
+- Best Budget: [HBT HBCN45P](https://www.amazon.com/dp/B07BHRCX9M?tag=toolboxtop10-20&linkCode=ll1), $103.48, 4.5 stars (233 reviews). A magnesium-bodied budget nailer with a selectable trigger, tool-free depth and a shingle guide, rated 4.5 stars.
 - Money No Object: [DEWALT DCN45RND1](https://www.amazon.com/dp/B088Y413MP?tag=toolboxtop10-20&linkCode=ll1), $373.47, 4.4 stars (221 reviews). DEWALT's cordless roofing nailer kit, with no compressor or hose to drag across the roof. The listing gives almost no detail.
 - Skip: UPWOOD CN55. A coil nailer built for pallets and fencing that shows up in roofing searches, with an exaggerated speed claim.
 
@@ -23,9 +23,9 @@ A coil roofing nailer drives shingle nails fast and to a consistent depth, which
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [BOSTITCH RN46-1](https://www.amazon.com/dp/B0000AMK5F?tag=toolboxtop10-20&linkCode=ll1) | $202.82 | 4.6 | 2477 | 92 | Best Overall |
-| 2 | [HBT HBCN45P](https://www.amazon.com/dp/B07BHRCX9M?tag=toolboxtop10-20&linkCode=ll1) | $95.20 | 4.5 | 233 | 92 | Best Budget |
-| 3 | [3PLUS HCN45SP](https://www.amazon.com/dp/B015O3W47E?tag=toolboxtop10-20&linkCode=ll1) | $90.97 | 4.4 | 1268 | 89 |  |
+| 1 | [BOSTITCH RN46-1](https://www.amazon.com/dp/B0000AMK5F?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.6 | 2477 | 92 | Best Overall |
+| 2 | [HBT HBCN45P](https://www.amazon.com/dp/B07BHRCX9M?tag=toolboxtop10-20&linkCode=ll1) | $103.48 | 4.5 | 233 | 92 | Best Budget |
+| 3 | [3PLUS HCN45SP](https://www.amazon.com/dp/B015O3W47E?tag=toolboxtop10-20&linkCode=ll1) | $98.88 | 4.4 | 1268 | 89 |  |
 | 4 | [WEN 61783](https://www.amazon.com/dp/B07M79PN4H?tag=toolboxtop10-20&linkCode=ll1) | $126.66 | 4.4 | 1039 | 85 |  |
 | 5 | [BOSTITCH BRN175A](https://www.amazon.com/dp/B07C4G5TCR?tag=toolboxtop10-20&linkCode=ll1) | $256.68 | 4.3 | 477 | 83 |  |
 | 6 | [Metabo HPT NV45AB2](https://www.amazon.com/dp/B07MLFZYZN?tag=toolboxtop10-20&linkCode=ll1) | $259.00 | 4.6 | 2021 | 82 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 BOSTITCH RN46 Coil Roofing Nailer, 3/4 to 1-3/4 Inch
 
-Price $202.82, 4.6 stars from 2477 Amazon reviews, score 92. 300+/mo.
+Price $199.00, 4.6 stars from 2477 Amazon reviews, score 92. 300+/mo.
 
 The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,477 reviews.
 
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/roofing-nailers.html#B0000AMK5F
 
 HBT HBCN45P Coil Roofing Nailer with Magnesium Housing, 7/8 to 1-3/4 Inch
 
-Price $95.20, 4.5 stars from 233 Amazon reviews, score 92. 50+/mo.
+Price $103.48, 4.5 stars from 233 Amazon reviews, score 92. 50+/mo.
 
 A magnesium-bodied budget nailer with a selectable trigger, tool-free depth and a shingle guide, rated 4.5 stars.
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/roofing-nailers.html#B07BHRCX9M
 
 3PLUS HCN45SP 15 Degree Coil Roofing Nailer, 3/4 to 1-3/4 Inch
 
-Price $90.97, 4.4 stars from 1268 Amazon reviews, score 89. 100+/mo.
+Price $98.88, 4.4 stars from 1268 Amazon reviews, score 89. 100+/mo.
 
 A budget roofing nailer with a sequential or bump trigger, a shingle guide and skid pads that stop it sliding off the roof, for about $109.
 
@@ -325,6 +325,7 @@ Pneumatic roofers are lighter and faster for whole roofs. Cordless suits repairs
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the HBT HBCN45P rose from $95.20 to $103.48; the 3PLUS HCN45SP rose from $90.97 to $98.88.
 - 2026-12-29: Prices re-checked on 10 of 11 listings. Biggest price moves: the toolant TA01105 rose from $206.99 to $229.99.
 - 2026-12-25: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-22: Prices re-checked on 11 of 11 listings. Biggest price moves: the BOSTITCH RN46-1 rose from $199 to $219.96; the HBT HBCN45P dropped from $103.48 to $95.20.

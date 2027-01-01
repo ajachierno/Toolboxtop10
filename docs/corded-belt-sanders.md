@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/corded-belt-sanders.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 9926 at $56.90, rated 4.6 stars from 219 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the VEVOR 9926 at $51.21, rated 4.6 stars from 219 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [VEVOR 9926](https://www.amazon.com/dp/B0H9DJPGDS?tag=toolboxtop10-20&linkCode=ll1), $56.90, 4.6 stars (219 reviews). A complete kit: 10 belts from 40 to 180 grit, two dust bags, a vacuum adapter and two clamps that turn it into a bench sander.
+- Best Overall: [VEVOR 9926](https://www.amazon.com/dp/B0H9DJPGDS?tag=toolboxtop10-20&linkCode=ll1), $51.21, 4.6 stars (219 reviews). A complete kit: 10 belts from 40 to 180 grit, two dust bags, a vacuum adapter and two clamps that turn it into a bench sander.
 - Best Budget: [WEN HB321V](https://www.amazon.com/dp/B0CYCSVMC1?tag=toolboxtop10-20&linkCode=ll1), $46.48, 4.5 stars (242 reviews). A variable-speed 3x21 for 50 cents more than the SKIL, with a quick-release tension lever, lock-on switch, dust bag and 2-year warranty.
-- Money No Object: [Makita 9404](https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1), $382.94, 4.6 stars (905 reviews). Makita's variable-speed 4x24: auto-tracking, 84 dB, flush sanding on the nose and side, and a 16.4-foot cord.
+- Money No Object: [Makita 9404](https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1), $391.73, 4.6 stars (905 reviews). Makita's variable-speed 4x24: auto-tracking, 84 dB, flush sanding on the nose and side, and a 16.4-foot cord.
 - Skip: DEKOPRO DKPBDSB101C1. A bench-mount belt sander kit with too little on the listing to judge. The VEVOR 9926 costs 91 cents more, comes with the same 10-belt kit, and states its belt speed and weight.
 
 A belt sander is the fastest way to flatten boards, strip finishes and level doors and decks. We ranked 10 corded best-sellers on rating, review volume and features (variable speed, auto-tracking belts, a vacuum port, bench mounting and spare belts in the box). Belt size sets the class: 3x18 and 3x21 for general work, 4x24 for flattening big surfaces. They run from about $46 for WEN's HB321V 3x21 to about $410 for Makita's 9404 4x24.
@@ -23,11 +23,11 @@ A belt sander is the fastest way to flatten boards, strip finishes and level doo
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [VEVOR 9926](https://www.amazon.com/dp/B0H9DJPGDS?tag=toolboxtop10-20&linkCode=ll1) | $56.90 | 4.6 | 219 | 92 | Best Overall |
+| 1 | [VEVOR 9926](https://www.amazon.com/dp/B0H9DJPGDS?tag=toolboxtop10-20&linkCode=ll1) | $51.21 | 4.6 | 219 | 92 | Best Overall |
 | 2 | [Jellas S1T-SW02A-76](https://www.amazon.com/dp/B08FCDS3VR?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.4 | 1059 | 91 |  |
 | 3 | [WEN HB424V](https://www.amazon.com/dp/B0CKDCHNF9?tag=toolboxtop10-20&linkCode=ll1) | $82.00 | 4.4 | 233 | 91 |  |
 | 4 | [Makita 9903](https://www.amazon.com/dp/B000056NOC?tag=toolboxtop10-20&linkCode=ll1) | $260.88 | 4.6 | 950 | 86 |  |
-| 5 | [Makita 9404](https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1) | $382.94 | 4.6 | 905 | 86 | Money No Object |
+| 5 | [Makita 9404](https://www.amazon.com/dp/B000056NOA?tag=toolboxtop10-20&linkCode=ll1) | $391.73 | 4.6 | 905 | 86 | Money No Object |
 | 6 | [WEN HB321V](https://www.amazon.com/dp/B0CYCSVMC1?tag=toolboxtop10-20&linkCode=ll1) | $46.48 | 4.5 | 242 | 86 | Best Budget |
 | 7 | [SKIL 7510-01](https://www.amazon.com/dp/B007A9TD3E?tag=toolboxtop10-20&linkCode=ll1) | $51.78 | 4.5 | 4594 | 84 |  |
 | 8 | [Metabo HPT SB8V2](https://www.amazon.com/dp/B07MG8LDZG?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.1 | 991 | 78 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 VEVOR 7A Belt Sander 3" x 21", 6 Speeds 630-1200 FPM, 2-in-1 Handheld & Benchtop (9926)
 
-Price $56.90, 4.6 stars from 219 Amazon reviews, score 92. 50+/mo.
+Price $51.21, 4.6 stars from 219 Amazon reviews, score 92. 50+/mo.
 
 A complete kit: 10 belts from 40 to 180 grit, two dust bags, a vacuum adapter and two clamps that turn it into a bench sander.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/corded-belt-sanders.html#B000056NOC
 
 Makita 9404 4" x 24" Belt Sander, with Variable Speed
 
-Price $382.94, 4.6 stars from 905 Amazon reviews, score 86.
+Price $391.73, 4.6 stars from 905 Amazon reviews, score 86.
 
 Makita's variable-speed 4x24: auto-tracking, 84 dB, flush sanding on the nose and side, and a 16.4-foot cord.
 
@@ -158,7 +158,7 @@ Pros:
 
 Cons:
 
-- $382.94
+- $391.73
 - Listing showed only 2 left in stock
 
 Specs: belt: 4 x 24 in; motor: 8.8 A; speed: Variable; weight: 10.3 lb; in box: Sander, manual
@@ -338,6 +338,7 @@ Some can be clamped upside down to a bench for shaping small parts. The VEVOR, J
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the DEKOPRO DKPBDSB101C1 rose from $47.87 to $59.99; the VEVOR 9926 dropped from $56.90 to $51.21.
 - 2026-12-30: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Makita 9903 dropped from $311.47 to $260.88.
 - 2026-12-28: Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita 9903 rose from $261.38 to $311.47.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

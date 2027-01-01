@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/battery-chargers.csv
 
 ## Quick answer
 
-Our top pick is the NOCO GENIUS5 at $69.95, rated 4.6 stars from 21,727 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the NOCO GENIUS5 at $69.95, rated 4.6 stars from 21,727 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [NOCO GENIUS5](https://www.amazon.com/dp/B07W8KJH44?tag=toolboxtop10-20&linkCode=ll1), $69.95, 4.6 stars (21,727 reviews). The all-rounder: 5 amps is enough to charge a flat car battery overnight and gentle enough to maintain one all winter. It handles lead-acid and lithium, 6V and 12V, and adjusts for temperature.
 - Best Budget: [NOCO GENIUS1](https://www.amazon.com/dp/B07W46BX31?tag=toolboxtop10-20&linkCode=ll1), $29.95, 4.4 stars (64,914 reviews). The best-selling and most-reviewed charger here: a small 1-amp maintainer for keeping a stored car, motorcycle, mower or boat battery topped up, lithium included.
@@ -31,7 +31,7 @@ A smart battery charger refills a flat battery and then holds it at full charge 
 | 6 | [Battery Tender 021-0123](https://www.amazon.com/dp/B000CITK8S?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.8 | 50292 | 83 |  |
 | 7 | [CTEK MXS 5.0](https://www.amazon.com/dp/B00CD44RQO?tag=toolboxtop10-20&linkCode=ll1) | $94.99 | 4.7 | 6948 | 83 | Money No Object |
 | 8 | [Battery Tender 021-0128](https://www.amazon.com/dp/B00068XCQU?tag=toolboxtop10-20&linkCode=ll1) | $47.99 | 4.7 | 21836 | 82 |  |
-| 9 | [Schumacher SC1355](https://www.amazon.com/dp/B078962VRM?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.5 | 3203 | 80 |  |
+| 9 | [Schumacher SC1355](https://www.amazon.com/dp/B078962VRM?tag=toolboxtop10-20&linkCode=ll1) | $37.98 | 4.5 | 3203 | 80 |  |
 | 10 | [MOTOPOWER MP00205A](https://www.amazon.com/dp/B06XWDZ2KQ?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.5 | 17213 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/battery-chargers.html#B00068XCQU
 
 Schumacher Electric 1.5A Car Battery Charger and Maintainer, 6V/12V (SC1355)
 
-Price $34.99, 4.5 stars from 3203 Amazon reviews, score 80. 2K+/mo.
+Price $37.98, 4.5 stars from 3203 Amazon reviews, score 80. 2K+/mo.
 
 A cheap 1.5-amp maintainer from Schumacher with desulfation and automatic 6V/12V detection.
 
@@ -336,6 +336,7 @@ It pulses the battery to break down sulfate crystals that build up when a lead-a
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the Schumacher SC1355 rose from $34.99 to $37.98.
 - 2026-12-29: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-28: Prices re-checked on 11 of 11 listings. Biggest price moves: the MOTOPOWER MP00205A dropped from $19.99 to $17.99.
 - 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the Schumacher SC1355 rose from $34.99 to $37.98.

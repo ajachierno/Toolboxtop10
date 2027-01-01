@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/voltage-testers.csv
 
 ## Quick answer
 
-Our top pick is the AstroAI VTS1000H at $9.99, rated 4.7 stars from 1,092 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the AstroAI VTS1000H at $9.99, rated 4.7 stars from 1,092 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [AstroAI VTS1000H](https://www.amazon.com/dp/B0DCNWJKZX?tag=toolboxtop10-20&linkCode=ll1), $9.99, 4.7 stars (1,092 reviews). A tester with a steel screwdriver in its tail, dual ranges, a backlit screen, a flashlight and a CAT IV 600V rating.
 - Best Budget: [KAIWEETS HT100s](https://www.amazon.com/dp/B0C2CNC624?tag=toolboxtop10-20&linkCode=ll1), $9.98, 4.6 stars (6,187 reviews). A budget tester with dual ranges, a screen that shows signal strength as a percentage, a flashlight and a CAT IV 600V rating.
@@ -32,7 +32,7 @@ A non-contact voltage tester beeps when it's near a live AC wire, the first safe
 | 7 | [Klein Tools NCVT6](https://www.amazon.com/dp/B07SLFX6B2?tag=toolboxtop10-20&linkCode=ll1) | $54.97 | 4.6 | 2051 | 87 | Money No Object |
 | 8 | [Neoteck PM8908C](https://www.amazon.com/dp/B01JYCVU2Q?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 10411 | 84 |  |
 | 9 | [VENLAB VD-200](https://www.amazon.com/dp/B09ZXY4HVK?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 2136 | 84 |  |
-| 10 | [Fluke 2AC](https://www.amazon.com/dp/B004I9J4DI?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.6 | 3150 | 81 |  |
+| 10 | [Fluke 2AC](https://www.amazon.com/dp/B004I9J4DI?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.6 | 3150 | 81 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -267,7 +267,7 @@ Review: https://toolboxtop10.com/voltage-testers.html#B09ZXY4HVK
 
 Fluke 2AC Alert Voltage Tester, 90-1000V AC
 
-Price $35.99, 4.6 stars from 3150 Amazon reviews, score 81. 1K+/mo.
+Price $39.99, 4.6 stars from 3150 Amazon reviews, score 81. 1K+/mo.
 
 Fluke's slimmer tester with VoltBeat continuous self-test and a tip that glows when it finds voltage.
 
@@ -329,6 +329,7 @@ These testers only detect AC. Car batteries, solar panels and DC circuits won't 
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the Fluke 2AC rose from $35.99 to $39.99.
 - 2026-12-31: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-17: Prices, ratings and review counts re-checked on every listing. No price changes.

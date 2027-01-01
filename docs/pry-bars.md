@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/pry-bars.csv
 
 ## Quick answer
 
-Our top pick is the Mayhew 61366 at $122.61, rated 4.8 stars from 1,427 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Mayhew 61366 at $119.58, rated 4.8 stars from 1,427 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1), $122.61, 4.8 stars (1,427 reviews). Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.
+- Best Overall: [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1), $119.58, 4.8 stars (1,427 reviews). Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.
 - Best Budget: [Spec Ops Tools SPEC-D15BAR](https://www.amazon.com/dp/B089SQSXVW?tag=toolboxtop10-20&linkCode=ll1), $14.65, 4.8 stars (3,248 reviews). A 15-inch flat bar that the maker says is 20% thicker than standard, with honed beveled ends, a curved rocker end and several nail pullers.
 - Skip: GIRIAITUS X9. A pocket gadget with a pen, bottle opener and ratchet screwdriver that its listing calls a heavy-duty pry bar. At 5.7 inches it can't do a pry bar's job.
 
@@ -22,7 +22,7 @@ We pulled the best-selling pry bars on Amazon: flat bars for trim and nails, han
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1) | $122.61 | 4.8 | 1427 | 93 | Best Overall |
+| 1 | [Mayhew 61366](https://www.amazon.com/dp/B006WZOJFE?tag=toolboxtop10-20&linkCode=ll1) | $119.58 | 4.8 | 1427 | 93 | Best Overall |
 | 2 | [Titan 17121](https://www.amazon.com/dp/B0GTRV9FTK?tag=toolboxtop10-20&linkCode=ll1) | $17.99 | 4.8 | 6564 | 88 |  |
 | 3 | [TEKTON LSQ42036](https://www.amazon.com/dp/B075M948HV?tag=toolboxtop10-20&linkCode=ll1) | $39.00 | 4.8 | 666 | 88 |  |
 | 4 | [CRAFTSMAN CMMT98347](https://www.amazon.com/dp/B09KP2SKSG?tag=toolboxtop10-20&linkCode=ll1) | $21.98 | 4.7 | 1775 | 87 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Mayhew Tools 61366 Dominator Pry Bar Set, 5-Piece Curved, Black Oxide Finish
 
-Price $122.61, 4.8 stars from 1427 Amazon reviews, score 93. 100+/mo.
+Price $119.58, 4.8 stars from 1427 Amazon reviews, score 93. 100+/mo.
 
 Five curved, handled bars made in the USA, with the striking cap in direct contact with the steel shaft so hammer blows go into the bar, not the handle.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $122.61
+- $119.58
 - The listing doesn't give each bar's length
 
 Specs: pieces: 5; type: Curved handled bars, strike caps; material: Tool steel
@@ -335,6 +335,7 @@ You can, but you'll likely bend the shaft or chip the tip, and a slipping screwd
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the GIRIAITUS X9 rose from $35.28 to $38.99.
 - 2026-12-31: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the Titan 17121 rose from $16.29 to $17.99.
 - 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the Titan 17121 dropped from $17.99 to $16.29.

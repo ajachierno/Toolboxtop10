@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/digital-calipers.csv
 
 ## Quick answer
 
-Our top pick is the VINCA DCLA-0605 at $21.45, rated 4.6 stars from 8,906 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the VINCA DCLA-0605 at $21.45, rated 4.6 stars from 8,906 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [VINCA DCLA-0605](https://www.amazon.com/dp/B017KUC6XQ?tag=toolboxtop10-20&linkCode=ll1), $21.45, 4.6 stars (8,906 reviews). The best value here: stainless steel with a glass scale, IP54 sealing, fraction readout and an RS232 data port, for about $21.
-- Best Budget: [Adoric 0-6 in](https://www.amazon.com/dp/B07DFFYCXS?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.5 stars (38,443 reviews). The most-reviewed caliper here, for under $10, and fine for rough household measuring. It's plastic and reads only to ±0.01 inch, ten times coarser than a steel caliper.
+- Best Budget: [Adoric 0-6 in](https://www.amazon.com/dp/B07DFFYCXS?tag=toolboxtop10-20&linkCode=ll1), $9.49, 4.5 stars (38,443 reviews). The most-reviewed caliper here, for under $10, and fine for rough household measuring. It's plastic and reads only to ±0.01 inch, ten times coarser than a steel caliper.
 - Money No Object: [Starrett Electronic slide caliper 0-6 in](https://www.amazon.com/dp/B00WSOU772?tag=toolboxtop10-20&linkCode=ll1), $139.99, 4.6 stars (416 reviews). Starrett's electronic caliper: hardened stainless measuring surfaces, a fine-adjustment thumbwheel and 0.0005-inch resolution from the best-known name in American precision tools.
 - Skip: Viecam VC6.0. A $6 caliper sold as carbon fiber with plastic-caliper accuracy. If you want a cheap one, the Adoric is $3 more with 60 times the reviews; if you need precision, buy steel.
 
@@ -32,7 +32,7 @@ A digital caliper measures outside, inside, depth and step dimensions to a thous
 | 7 | [Jiavarry 6 in](https://www.amazon.com/dp/B08Y8M54M9?tag=toolboxtop10-20&linkCode=ll1) | $19.98 | 4.5 | 10056 | 86 |  |
 | 8 | [Fowler 54-101-150-2](https://www.amazon.com/dp/B0015S6GMM?tag=toolboxtop10-20&linkCode=ll1) | $78.05 | 4.6 | 857 | 83 |  |
 | 9 | [Starrett Electronic slide caliper 0-6 in](https://www.amazon.com/dp/B00WSOU772?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.6 | 416 | 83 | Money No Object |
-| 10 | [Adoric 0-6 in](https://www.amazon.com/dp/B07DFFYCXS?tag=toolboxtop10-20&linkCode=ll1) | $8.99 | 4.5 | 38443 | 76 | Best Budget |
+| 10 | [Adoric 0-6 in](https://www.amazon.com/dp/B07DFFYCXS?tag=toolboxtop10-20&linkCode=ll1) | $9.49 | 4.5 | 38443 | 76 | Best Budget |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/digital-calipers.html#B00WSOU772
 
 Adoric Digital Caliper 0-6 Inch, Inch/mm Conversion, Large LCD
 
-Price $8.99, 4.5 stars from 38443 Amazon reviews, score 76. 10K+/mo.
+Price $9.49, 4.5 stars from 38443 Amazon reviews, score 76. 10K+/mo.
 
 The most-reviewed caliper here, for under $10, and fine for rough household measuring. It's plastic and reads only to ±0.01 inch, ten times coarser than a steel caliper.
 
@@ -282,7 +282,7 @@ Best for: Household measuring, crafts and a junk drawer.
 
 Pros:
 
-- $8.99
+- $9.49
 - 38,443 reviews; 8,000+ sold last month
 - Measures inside, outside, depth and step
 

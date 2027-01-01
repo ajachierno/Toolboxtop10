@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-hand-planers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCP580B at $147.20, rated 4.6 stars from 4,698 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the DEWALT DCP580B at $147.01, rated 4.6 stars from 4,698 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [DEWALT DCP580B](https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1), $147.20, 4.6 stars (4,698 reviews). The best-seller of this group: 1,000+ sold last month, ten times any other planer here. A brushless motor drives 30,000 cuts per minute, the depth knob is calibrated in steps of about 0.01 mm, and a kickstand keeps the blades off the work between passes.
+- Best Overall: [DEWALT DCP580B](https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1), $147.01, 4.6 stars (4,698 reviews). The best-seller of this group: 1,000+ sold last month, ten times any other planer here. A brushless motor drives 30,000 cuts per minute, the depth knob is calibrated in steps of about 0.01 mm, and a kickstand keeps the blades off the work between passes.
 - Best Budget: [MtiolHig 20V Brushless Planer](https://www.amazon.com/dp/B0F2N4YGTM?tag=toolboxtop10-20&linkCode=ll1), $66.49, 4.3 stars (310 reviews). The most-reviewed third-party planer here: a brushless 3-1/4 in planer that runs on DEWALT 20V batteries, for under half the DCP580B's price. It has a dual-switch safety start and a 0 to 2 mm depth knob.
 - Money No Object: [Makita XPK01Z](https://www.amazon.com/dp/B00NOVNV76?tag=toolboxtop10-20&linkCode=ll1), $186.36, 4.8 stars (1,346 reviews). Makita's long-running 18V planer and, at 4.8 stars, the best rated of the well-reviewed planers here. A two-blade head with double-edge carbide blades gives a clean finish, and the click depth knob reads from 0 to 5/64 in.
 - Skip: JEXUGK JEX-DB01. A kit on an unbranded battery that nothing else you own will use, and a listing that reads like it was pasted together from other products. The WEN 20653 kit costs about $28 more and comes from a brand with parts and a warranty.
@@ -23,7 +23,7 @@ A cordless hand planer trims doors, scribes cabinets and cleans up edges with no
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCP580B](https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1) | $147.20 | 4.6 | 4698 | 93 | Best Overall |
+| 1 | [DEWALT DCP580B](https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1) | $147.01 | 4.6 | 4698 | 93 | Best Overall |
 | 2 | [Bosch GHO18V-26N](https://www.amazon.com/dp/B0D2YYCYB2?tag=toolboxtop10-20&linkCode=ll1) | $154.99 | 4.7 | 84 | 89 |  |
 | 3 | [Makita XPK01Z](https://www.amazon.com/dp/B00NOVNV76?tag=toolboxtop10-20&linkCode=ll1) | $186.36 | 4.8 | 1346 | 88 | Money No Object |
 | 4 | [Milwaukee 2524-20](https://www.amazon.com/dp/B0CR5WW1MF?tag=toolboxtop10-20&linkCode=ll1) | $199.00 | 4.7 | 135 | 87 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX Brushless Planer, 30,000 Cuts Per Minute, 2 mm Cut Depth, Bare Tool (DCP580B)
 
-Price $147.20, 4.6 stars from 4698 Amazon reviews, score 93. 2K+/mo.
+Price $147.01, 4.6 stars from 4698 Amazon reviews, score 93. 2K+/mo.
 
 The best-seller of this group: 1,000+ sold last month, ten times any other planer here. A brushless motor drives 30,000 cuts per minute, the depth knob is calibrated in steps of about 0.01 mm, and a kickstand keeps the blades off the work between passes.
 

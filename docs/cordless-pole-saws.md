@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-pole-saws.csv
 
 ## Quick answer
 
-Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 6,076 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 6,076 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.4 stars (6,076 reviews). A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
 - Best Budget: [SEESII P6 Ace](https://www.amazon.com/dp/B0HC1KPJPF?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.5 stars (18,250 reviews). SEESII's brushless 2-in-1: a 6-inch mini chainsaw on a pole that extends from 4.6 to 9 feet, with two 4000mAh batteries and a charger in the box.

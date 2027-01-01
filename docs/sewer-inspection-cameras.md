@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/sewer-inspection-cameras.csv
 
 ## Quick answer
 
-Our top pick is the ChoosePRO HD1080P 100 ft at $254.99, rated 4.3 stars from 136 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the ChoosePRO HD1080P 100 ft at $254.99, rated 4.3 stars from 136 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [ChoosePRO HD1080P 100 ft](https://www.amazon.com/dp/B0FFGFV5J8?tag=toolboxtop10-20&linkCode=ll1), $254.99, 4.3 stars (136 reviews). The most-reviewed dedicated sewer camera we found, with a 4.3-star average. A 1080p head, a 7-inch screen that clamps to the reel, and a twist-lock reel brake that's easier to use than the usual thumb screws.
 - Best Budget: [VEVOR 98 ft Sewer Camera](https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1), $219.90, 4.0 stars (137 reviews). The cheapest real sewer camera with a solid review count. It records to a 16GB card and has distance markings on a 98-foot fiberglass cable.
@@ -28,7 +28,7 @@ A sewer camera shows you what's inside a drain or main line, whether that's root
 | 4 | [Powerwill 165 ft Self-Leveling](https://www.amazon.com/dp/B0G5PDSZPV?tag=toolboxtop10-20&linkCode=ll1) | $379.99 | 4.6 | 24 | 78 |  |
 | 5 | [VEVOR 98 ft Sewer Camera](https://www.amazon.com/dp/B0FPBZ2R5N?tag=toolboxtop10-20&linkCode=ll1) | $219.90 | 4.0 | 137 | 77 | Best Budget |
 | 6 | [VISIOPROBE F2529PDOC23-30M-K](https://www.amazon.com/dp/B0FVLGW7XL?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.1 | 78 | 75 |  |
-| 7 | [KCapyn 100 ft Toolbox Camera](https://www.amazon.com/dp/B0G15X3PZ2?tag=toolboxtop10-20&linkCode=ll1) | $249.99 | 4.3 | 72 | 74 |  |
+| 7 | [KCapyn 100 ft Toolbox Camera](https://www.amazon.com/dp/B0G15X3PZ2?tag=toolboxtop10-20&linkCode=ll1) | $233.09 | 4.3 | 72 | 74 |  |
 | 8 | [ESANHAO F964DBC23-30M-K](https://www.amazon.com/dp/B0FJL8WJG5?tag=toolboxtop10-20&linkCode=ll1) | $219.99 | 4.6 | 36 | 73 |  |
 | 9 | [HLPIPE WP9640-30M](https://www.amazon.com/dp/B0HFM6C885?tag=toolboxtop10-20&linkCode=ll1) | $259.99 | 4.8 | 22 | 71 |  |
 | 10 | [Holdwells 30 m with Locator](https://www.amazon.com/dp/B0GK78HJ9C?tag=toolboxtop10-20&linkCode=ll1) | $557.99 | 3.4 | 8 | 60 |  |
@@ -198,7 +198,7 @@ Review: https://toolboxtop10.com/sewer-inspection-cameras.html#B0FVLGW7XL
 
 KCapyn Sewer Camera 100 ft, 5 in. IPS Screen, 17mm Head, 1080P, Toolbox Case
 
-Price $249.99, 4.3 stars from 72 Amazon reviews, score 74. 50+/mo.
+Price $233.09, 4.3 stars from 72 Amazon reviews, score 74. 50+/mo.
 
 A 1080p camera built into an orange toolbox: the monitor and reel live in the case, with storage for the head guards and hooks.
 

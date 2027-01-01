@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/motorcycle-lifts.csv
 
 ## Quick answer
 
-Our top pick is the Black Widow Hydraulic Lift Jack at $199.99, rated 4.5 stars from 265 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Black Widow Hydraulic Lift Jack at $199.99, rated 4.5 stars from 265 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Black Widow Hydraulic Lift Jack](https://www.amazon.com/dp/B00NJ3GFPE?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (265 reviews). A hydraulic jack that lifts a little higher than the imports (16 inches), with lock stops at 9.25, 12.5, and 15 inches and a 1-year warranty.
-- Best Budget: [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1), $59.90, 4.7 stars (1,474 reviews). The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.
+- Best Budget: [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1), $53.91, 4.7 stars (1,474 reviews). The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.
 - Money No Object: [APlusLift MT1500X](https://www.amazon.com/dp/B075HTDCJQ?tag=toolboxtop10-20&linkCode=ll1), $1,589.00, 4.6 stars (417 reviews). A full 48-inch-wide lift table that puts the bike at standing work height. It includes a service jack, traction tape, and residential liftgate delivery.
 - Skip: SEKAM SK-MOLPF-ORANGE-1. A crank scissor jack whose own listing can't agree on how much it lifts. The VEVOR 1,200 lb scissor jack costs about $2 more, states one rating, and rates far better with its buyers.
 
@@ -29,7 +29,7 @@ A motorcycle lift gets both wheels off the ground for tire, chain, and suspensio
 | 4 | [VEVOR 1,500 lb Hydraulic Jack](https://www.amazon.com/dp/B0C4KQH4SC?tag=toolboxtop10-20&linkCode=ll1) | $118.06 | 4.2 | 2245 | 88 |  |
 | 5 | [APlusLift MT1500X](https://www.amazon.com/dp/B075HTDCJQ?tag=toolboxtop10-20&linkCode=ll1) | $1,589.00 | 4.6 | 417 | 88 | Money No Object |
 | 6 | [VEVOR 350 lb Dirt Bike Lift](https://www.amazon.com/dp/B0CQ2DMK86?tag=toolboxtop10-20&linkCode=ll1) | $152.90 | 4.0 | 418 | 87 |  |
-| 7 | [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1) | $59.90 | 4.7 | 1474 | 77 | Best Budget |
+| 7 | [VEVOR 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0C4KQGQ92?tag=toolboxtop10-20&linkCode=ll1) | $53.91 | 4.7 | 1474 | 77 | Best Budget |
 | 8 | [Orion Motor Tech 1,100 lb Scissor Jack](https://www.amazon.com/dp/B0B3X85X4Q?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 4773 | 76 |  |
 | 9 | [VIVOHOME 1,100 lb Scissor Jack](https://www.amazon.com/dp/B06X9CYNJF?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.6 | 2682 | 76 |  |
 | 10 | [VEVOR JL-M01101](https://www.amazon.com/dp/B0F4WYQ62Q?tag=toolboxtop10-20&linkCode=ll1) | $71.90 | 4.6 | 219 | 76 |  |
@@ -197,7 +197,7 @@ Review: https://toolboxtop10.com/motorcycle-lifts.html#B0CQ2DMK86
 
 VEVOR Motorcycle Lift, 1,100 lb Scissor Lift Jack with Wide Deck and Safety Pin
 
-Price $59.90, 4.7 stars from 1474 Amazon reviews, score 77. 1K+/mo.
+Price $53.91, 4.7 stars from 1474 Amazon reviews, score 77. 1K+/mo.
 
 The fastest seller of the lifts we checked and the highest rated at 4.7 stars. A wide-deck scissor jack with a six-position safety pin for under $60.
 
@@ -338,6 +338,7 @@ For nearly every motorcycle, yes. Big touring bikes run around 900 lb wet. The 1
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 1,100 lb Scissor Jack dropped from $59.90 to $53.91.
 - 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the VIVOHOME 1,100 lb Scissor Jack dropped from $79.99 to $69.99.
 - 2026-12-30: Prices re-checked on 10 of 11 listings. Biggest price moves: the VIVOHOME 1,100 lb Scissor Jack rose from $69.99 to $79.99.
 - 2026-12-28: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the VEVOR 1,500 lb Hydraulic Jack rose from $101.90 to $118.06.

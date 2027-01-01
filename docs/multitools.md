@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/multitools.csv
 
 ## Quick answer
 
-Our top pick is the Leatherman Wave+ (832533) at $103.95, rated 4.7 stars from 4,725 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Leatherman Wave+ (832533) at $129.95, rated 4.7 stars from 4,725 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1), $103.95, 4.7 stars (4,725 reviews). Leatherman's best-selling all-rounder: 18 tools with blades you can open one-handed from the outside, replaceable wire cutters, spring scissors, locking tools and a 25-year warranty.
+- Best Overall: [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1), $129.95, 4.7 stars (4,725 reviews). Leatherman's best-selling all-rounder: 18 tools with blades you can open one-handed from the outside, replaceable wire cutters, spring scissors, locking tools and a 25-year warranty.
 - Best Budget: [PERWIN TR-01](https://www.amazon.com/dp/B09YLPWXTX?tag=toolboxtop10-20&linkCode=ll1), $23.74, 4.7 stars (2,750 reviews). A 17-tool budget multi-tool in 440A stainless with side locks on every tool and a nylon sheath. The listing says it opens with one hand.
 - Skip: fangfo A-00123. A basic pliers multi-tool whose '14-in-1' count is padded and whose listing data is placeholder text. For about $20 more, the Gerber Suspension NXT has a known brand and 23,830 reviews behind it.
 
@@ -22,11 +22,11 @@ A multi-tool folds pliers, a knife, screwdrivers and more into one pocket-size t
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1) | $103.95 | 4.7 | 4725 | 93 | Best Overall |
+| 1 | [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1) | $129.95 | 4.7 | 4725 | 93 | Best Overall |
 | 2 | [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1) | $38.99 | 4.6 | 5891 | 91 |  |
-| 3 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $69.94 | 4.7 | 3565 | 91 |  |
+| 3 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $78.47 | 4.7 | 3565 | 91 |  |
 | 4 | [PERWIN TR-01](https://www.amazon.com/dp/B09YLPWXTX?tag=toolboxtop10-20&linkCode=ll1) | $23.74 | 4.7 | 2750 | 91 | Best Budget |
-| 5 | [Mossy Oak MO19012](https://www.amazon.com/dp/B084VJFX9M?tag=toolboxtop10-20&linkCode=ll1) | $20.70 | 4.7 | 8341 | 86 |  |
+| 5 | [Mossy Oak MO19012](https://www.amazon.com/dp/B084VJFX9M?tag=toolboxtop10-20&linkCode=ll1) | $27.97 | 4.7 | 8341 | 86 |  |
 | 6 | [Gerber 31-003884](https://www.amazon.com/dp/B089WFYM1Z?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.7 | 1972 | 86 |  |
 | 7 | [SOG PP1001-CP](https://www.amazon.com/dp/B077LYXB6B?tag=toolboxtop10-20&linkCode=ll1) | $39.01 | 4.6 | 2107 | 82 |  |
 | 8 | [Gerber 30-001364N](https://www.amazon.com/dp/B07DD69QN3?tag=toolboxtop10-20&linkCode=ll1) | $40.76 | 4.6 | 23987 | 81 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 LEATHERMAN Wave Plus 18-in-1 Multi-Tool, Black
 
-Price $103.95, 4.7 stars from 4725 Amazon reviews, score 93. 9K+/mo.
+Price $129.95, 4.7 stars from 4725 Amazon reviews, score 93. 9K+/mo.
 
 Leatherman's best-selling all-rounder: 18 tools with blades you can open one-handed from the outside, replaceable wire cutters, spring scissors, locking tools and a 25-year warranty.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/multitools.html#B082VBWGTZ
 
 Gerber Multi-Plier 600 14-in-1 Multitool with Sheath
 
-Price $69.94, 4.7 stars from 3565 Amazon reviews, score 91. 1K+/mo.
+Price $78.47, 4.7 stars from 3565 Amazon reviews, score 91. 1K+/mo.
 
 A classic Gerber whose pliers slide out with one hand, with Saf.T.Plus locking tools and a sheath, popular with tradespeople and hunters.
 
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/multitools.html#B09YLPWXTX
 
 MOSSY OAK 21-in-1 Multitool, Stainless Steel Pliers with Pocket Knife and Pouch
 
-Price $20.70, 4.7 stars from 8341 Amazon reviews, score 86. 10K+/mo.
+Price $27.97, 4.7 stars from 8341 Amazon reviews, score 86. 10K+/mo.
 
 A budget multi-tool with 21 functions, including a saw, leather punch and an 8-piece bit set, self-locking tools and a pouch with a pocket for bits.
 
@@ -336,6 +336,7 @@ Not in carry-on luggage in the US if it has a knife blade. Pack it in checked lu
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the Mossy Oak MO19012 rose from $20.70 to $27.97; the Leatherman Wave+ (832533) rose from $103.95 to $129.95; the Gerber 47550N rose from $69.94 to $78.47.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the WETOLS WE-182 rose from $23.97 to $38.99; the Gerber 47550N dropped from $79.01 to $69.94.
 - 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the Mossy Oak MO19012 dropped from $27.97 to $20.70; the Gerber 47550N dropped from $84.99 to $76.21.
 - 2026-12-26: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

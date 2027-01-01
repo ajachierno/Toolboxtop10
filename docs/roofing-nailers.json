@@ -30,14 +30,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the BOSTITCH RN46-1 at $202.82, rated 4.6 stars from 2,477 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the BOSTITCH RN46-1 at $199, rated 4.6 stars from 2,477 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0000AMK5F",
     "name": "BOSTITCH RN46-1",
-    "price": 202.82,
+    "price": 199.0,
     "rating": 4.6,
     "reviews_count": 2477,
     "reason": "The most-reviewed roofing nailer here: BOSTITCH's RN46 with an aluminum housing, carbide inserts in the nose, and a lockout that stops dry firing, rated 4.6 stars on 2,477 reviews.",
@@ -47,7 +47,7 @@
     "label": "Best Budget",
     "asin": "B07BHRCX9M",
     "name": "HBT HBCN45P",
-    "price": 95.2,
+    "price": 103.48,
     "rating": 4.5,
     "reviews_count": 233,
     "reason": "A magnesium-bodied budget nailer with a selectable trigger, tool-free depth and a shingle guide, rated 4.5 stars.",
@@ -85,7 +85,7 @@
    "name": "BOSTITCH RN46 Coil Roofing Nailer, 3/4 to 1-3/4 Inch",
    "brand": "BOSTITCH",
    "model": "RN46-1",
-   "price": 202.82,
+   "price": 199.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 2477,
@@ -125,7 +125,7 @@
    "name": "HBT HBCN45P Coil Roofing Nailer with Magnesium Housing, 7/8 to 1-3/4 Inch",
    "brand": "HBT",
    "model": "HBCN45P",
-   "price": 95.2,
+   "price": 103.48,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 233,
@@ -165,7 +165,7 @@
    "name": "3PLUS HCN45SP 15 Degree Coil Roofing Nailer, 3/4 to 1-3/4 Inch",
    "brand": "3PLUS",
    "model": "HCN45SP",
-   "price": 90.97,
+   "price": 98.88,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1268,
@@ -525,6 +525,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the HBT HBCN45P rose from $95.20 to $103.48; the 3PLUS HCN45SP rose from $90.97 to $98.88."
+  },
   {
    "date": "2026-12-29",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the toolant TA01105 rose from $206.99 to $229.99."

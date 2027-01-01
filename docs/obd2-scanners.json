@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Innova 5610 at $268.97, rated 4.4 stars from 4,445 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Innova 5610 at $268.97, rated 4.4 stars from 4,445 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B01G5EA74I",
-    "name": "ANCEL AD310",
-    "price": 26.99,
+    "asin": "B007XE8C74",
+    "name": "Autel AL319",
+    "price": 29.99,
     "rating": 4.6,
-    "reviews_count": 68634,
-    "reason": "The best-selling scanner here by a mile (30,000+ a month): a plug-in reader that reads and clears check engine codes on any 1996-or-newer OBD2 car, with a thick 2.5-foot cable.",
-    "amazon_url": "https://www.amazon.com/dp/B01G5EA74I?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 26322,
+    "reason": "A $30 reader from a pro-tool brand that adds live data, a color screen and a one-click smog readiness check with LED and speaker, plus a 12-month warranty.",
+    "amazon_url": "https://www.amazon.com/dp/B007XE8C74?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B07Z481NJM",
-  "best_budget": "B01G5EA74I",
+  "best_budget": "B007XE8C74",
   "money_no_object": null
  },
  "products": [
@@ -320,12 +320,12 @@
    "name": "Autel AL319 Professional OBD2 Scanner, Enhanced Check Engine Code Reader",
    "brand": "Autel",
    "model": "AL319",
-   "price": 35.99,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 26322,
    "score": 82,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Checking smog readiness before an emissions test.",
    "bought_last_month": "2K+/mo",
    "verdict": "A $30 reader from a pro-tool brand that adds live data, a color screen and a one-click smog readiness check with LED and speaker, plus a 12-month warranty.",
@@ -361,7 +361,7 @@
    "name": "ANCEL AD410 Enhanced OBD2 Scanner, Vehicle Code Reader for Check Engine Light",
    "brand": "ANCEL",
    "model": "AD410",
-   "price": 49.99,
+   "price": 44.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 16165,
@@ -407,7 +407,7 @@
    "rating": 4.6,
    "reviews_count": 68634,
    "score": 76,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Finding out why the check engine light is on.",
    "bought_last_month": "30K+/mo",
    "verdict": "The best-selling scanner here by a mile (30,000+ a month): a plug-in reader that reads and clears check engine codes on any 1996-or-newer OBD2 car, with a thick 2.5-foot cable.",
@@ -525,6 +525,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Autel AL319 dropped from $35.99 to $29.99; the ANCEL AD410 dropped from $49.99 to $44.99."
+  },
   {
    "date": "2026-12-31",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Autel AL319 rose from $29.99 to $35.99; the Veepeak OBDCheck BLE rose from $27.19 to $31.99."

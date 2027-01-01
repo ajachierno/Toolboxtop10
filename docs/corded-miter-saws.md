@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-miter-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,574 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,574 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [DEWALT DWS780](https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1), $449.00, 4.7 stars (2,574 reviews). The contractor's standard: a 12-inch double-bevel slider that crosscuts a 2x14 and marks the cut with a shadow line that never needs calibrating.
 - Best Budget: [Metabo HPT C10FCG2](https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.6 stars (819 reviews). Amazon's #1 power miter saw right now: a light 10-inch chop saw with a 5-year warranty for $139.
@@ -30,7 +30,7 @@ We ranked 10 corded miter saws from Amazon's power miter saw best-sellers on rat
 | 6 | [DEWALT DWS713](https://www.amazon.com/dp/B07P7LX9DF?tag=toolboxtop10-20&linkCode=ll1) | $289.00 | 4.8 | 1398 | 83 |  |
 | 7 | [Makita LS1040](https://www.amazon.com/dp/B0000223I4?tag=toolboxtop10-20&linkCode=ll1) | $369.00 | 4.7 | 663 | 82 |  |
 | 8 | [Metabo HPT C10FCG2](https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.6 | 819 | 81 | Best Budget |
-| 9 | [SEESII MS02](https://www.amazon.com/dp/B0HJ4XMBLQ?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.4 | 52 | 79 |  |
+| 9 | [SEESII MS02](https://www.amazon.com/dp/B0HJ4XMBLQ?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 52 | 79 |  |
 | 10 | [Evolution R210CMS](https://www.amazon.com/dp/B0CPF54P1T?tag=toolboxtop10-20&linkCode=ll1) | $119.00 | 4.1 | 128 | 73 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -265,7 +265,7 @@ Review: https://toolboxtop10.com/corded-miter-saws.html#B0FBPB1MJ8
 
 SEESII 8-1/4" Compound Miter Saw with 4900RPM Laser, Single Bevel 0-45° (MS02)
 
-Price $139.99, 4.4 stars from 52 Amazon reviews, score 79. 200+/mo.
+Price $119.99, 4.4 stars from 52 Amazon reviews, score 79. 200+/mo.
 
 A compact 8-1/4-inch chop saw with a laser line, a dust bag and clamps, for trim, crown and picture frames. It crosscuts about 4.5 inches, so it's a trim saw, not a framing saw.
 
@@ -363,6 +363,7 @@ The blade. Most saws ship with a 24- to 40-tooth general-purpose blade. A 60- to
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the SEESII MS02 dropped from $139.99 to $119.99.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the SEESII MS02 rose from $99.99 to $139.99.
 - 2026-12-27: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-27: Full audit. The Makita LS1019L and the VEVOR 10-inch compound saw dropped out of Amazon's best-seller window; the SEESII MS02 ($99.99) and the Evolution R210CMS multi-material saw ($119) replace them. The DEWALT DWS716XPS is now the Money No Object pick.

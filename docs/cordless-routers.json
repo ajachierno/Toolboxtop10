@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the SEESII X1 at $99.99, rated 4.4 stars from 65 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the SEESII X1 at $99.99, rated 4.4 stars from 65 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -45,13 +45,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0BZQZ2NS9",
-    "name": "CRAFTSMAN CMCW400B",
-    "price": 84.55,
+    "asin": "B0BNFBL5PR",
+    "name": "RYOBI PCL424B",
+    "price": 62.49,
     "rating": 4.7,
-    "reviews_count": 461,
-    "reason": "A brushless V20 router with variable speed, an LED and an edge guide and dust port in the box, for about $34 less than the DEWALT.",
-    "amazon_url": "https://www.amazon.com/dp/B0BZQZ2NS9?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 660,
+    "reason": "The cheapest brand-name cordless router: a 3.2 lb ONE+ compact with a speed dial, micro depth dial, LED and dust port.",
+    "amazon_url": "https://www.amazon.com/dp/B0BNFBL5PR?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -75,7 +75,7 @@
  },
  "picks": {
   "best_overall": "B0GR4HLXV8",
-  "best_budget": "B0BZQZ2NS9",
+  "best_budget": "B0BNFBL5PR",
   "money_no_object": "B0D484Q8QN"
  },
  "products": [
@@ -127,12 +127,12 @@
    "name": "CRAFTSMAN V20 Cordless Router, Variable Speed, Fixed Base, Bare Tool (CMCW400B)",
    "brand": "CRAFTSMAN",
    "model": "CMCW400B",
-   "price": 84.55,
+   "price": 89.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 461,
    "score": 89,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "CRAFTSMAN V20 owners who want a brushless router under $100.",
    "bought_last_month": "600+/mo",
    "verdict": "A brushless V20 router with variable speed, an LED and an edge guide and dust port in the box, for about $34 less than the DEWALT.",
@@ -253,12 +253,12 @@
    "name": "RYOBI ONE+ 18V Cordless Compact Fixed Base Router, Tool Only (PCL424B)",
    "brand": "RYOBI",
    "model": "PCL424B",
-   "price": 58.95,
+   "price": 62.49,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 660,
    "score": 84,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "RYOBI ONE+ owners doing occasional edge work.",
    "bought_last_month": "900+/mo",
    "verdict": "The cheapest brand-name cordless router: a 3.2 lb ONE+ compact with a speed dial, micro depth dial, LED and dust port.",

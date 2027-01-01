@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pocket-hole-jigs.csv
 
 ## Quick answer
 
-Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,972 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Kreg KPHJ720PRO at $129, rated 4.8 stars from 2,972 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Kreg KPHJ720PRO](https://www.amazon.com/dp/B08BQC8TGZ?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.8 stars (2,972 reviews). Kreg's 720PRO benchtop jig, with a clamp that sets itself to the board and an anti-slip drill guide, plus the bit, driver and screws to start.
 - Best Budget: [TBVHOMM PT-XKGDQM](https://www.amazon.com/dp/B09HK73PMZ?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.2 stars (1,480 reviews). A budget copy of the portable-jig idea that includes the clamp: nine positions, an 11-inch C-clamp held by magnets, a step bit and 20 screws.
@@ -30,7 +30,7 @@ A pocket hole jig guides a stepped bit into the board at about 15 degrees, so a 
 | 6 | [Milescraft 7336](https://www.amazon.com/dp/B084SW48T6?tag=toolboxtop10-20&linkCode=ll1) | $38.12 | 4.6 | 1865 | 88 |  |
 | 7 | [Kreg R3](https://www.amazon.com/dp/B000J43A7W?tag=toolboxtop10-20&linkCode=ll1) | $34.00 | 4.7 | 9317 | 87 |  |
 | 8 | [Trend PH/JIG](https://www.amazon.com/dp/B003G2Z626?tag=toolboxtop10-20&linkCode=ll1) | $87.24 | 4.7 | 1608 | 87 |  |
-| 9 | [Kreg K4](https://www.amazon.com/dp/B001DYFISG?tag=toolboxtop10-20&linkCode=ll1) | $69.98 | 4.8 | 7533 | 84 |  |
+| 9 | [Kreg K4](https://www.amazon.com/dp/B001DYFISG?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.8 | 7533 | 84 |  |
 | 10 | [Kreg MKJKIT](https://www.amazon.com/dp/B00065WPP2?tag=toolboxtop10-20&linkCode=ll1) | $18.00 | 4.7 | 5518 | 77 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/pocket-hole-jigs.html#B003G2Z626
 
 Kreg Pocket Hole Jig K4, 3-Hole Drill Guide for 1/2 to 1-1/2 in Stock
 
-Price $69.98, 4.8 stars from 7533 Amazon reviews, score 84. 3K+/mo.
+Price $99.99, 4.8 stars from 7533 Amazon reviews, score 84. 3K+/mo.
 
 Kreg's best-selling benchtop jig: a 3-hole drill guide for stock from 1/2 to 1-1/2 in thick that also lifts out of the base for work you can't bring to the bench.
 
@@ -336,6 +336,7 @@ A benchtop jig like the Kreg K4 or 720PRO is faster for batches of parts. A port
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the Kreg K4 rose from $69.98 to $99.99.
 - 2026-12-30: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-23: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-17: Prices re-checked on 10 of 11 listings. Biggest price moves: the VEVOR XRS040 rose from $46.71 to $56.90.

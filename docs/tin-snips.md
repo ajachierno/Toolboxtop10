@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/tin-snips.csv
 
 ## Quick answer
 
-Our top pick is the Amazon Basics AMAS01 at $16.97, rated 4.6 stars from 3,678 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Amazon Basics AMAS01 at $14.85, rated 4.6 stars from 3,678 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [Amazon Basics AMAS01](https://www.amazon.com/dp/B07RWV2N8C?tag=toolboxtop10-20&linkCode=ll1), $16.97, 4.6 stars (3,678 reviews). A complete left, right and straight set rated for 18-gauge cold-rolled steel, for about the price of one name-brand snip.
+- Best Overall: [Amazon Basics AMAS01](https://www.amazon.com/dp/B07RWV2N8C?tag=toolboxtop10-20&linkCode=ll1), $14.85, 4.6 stars (3,678 reviews). A complete left, right and straight set rated for 18-gauge cold-rolled steel, for about the price of one name-brand snip.
 - Best Budget: [STANLEY 14-563](https://www.amazon.com/dp/B00009OYFY?tag=toolboxtop10-20&linkCode=ll1), $11.19, 4.7 stars (1,571 reviews). A cheap name-brand straight snip rated for 18-gauge cold-rolled steel with serrated jaws and a quick release.
 - Money No Object: [MIDWEST MWT-6510CO-NP](https://www.amazon.com/dp/B07YVRTM7L?tag=toolboxtop10-20&linkCode=ll1), $67.99, 4.6 stars (1,052 reviews). A pro offset set with hot drop-forged blades that cut 18-gauge steel all the way to the tip, so each stroke goes further. Offset handles keep your hand above the sheet.
 - Skip: XUDYVCO Aviation Tin Snips-00. It's sold as aviation snips, but the listing says it's not suitable for sheet thicker than 0.5 mm (26 gauge). Most aviation snips here cut 18 gauge.
@@ -23,7 +23,7 @@ Aviation tin snips use compound leverage to cut sheet metal by hand. We ranked 1
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Amazon Basics AMAS01](https://www.amazon.com/dp/B07RWV2N8C?tag=toolboxtop10-20&linkCode=ll1) | $16.97 | 4.6 | 3678 | 92 | Best Overall |
+| 1 | [Amazon Basics AMAS01](https://www.amazon.com/dp/B07RWV2N8C?tag=toolboxtop10-20&linkCode=ll1) | $14.85 | 4.6 | 3678 | 92 | Best Overall |
 | 2 | [CRAFTSMAN CMHT73756](https://www.amazon.com/dp/B07R69YBJB?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.7 | 2802 | 91 |  |
 | 3 | [Crescent Wiss M123R](https://www.amazon.com/dp/B01N0QGAN0?tag=toolboxtop10-20&linkCode=ll1) | $41.99 | 4.7 | 405 | 89 |  |
 | 4 | [MIDWEST MWT-6510CO-NP](https://www.amazon.com/dp/B07YVRTM7L?tag=toolboxtop10-20&linkCode=ll1) | $67.99 | 4.6 | 1052 | 88 | Money No Object |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Amazon Basics 3-Piece Aviation Snip Set, Left, Right and Straight Cut
 
-Price $16.97, 4.6 stars from 3678 Amazon reviews, score 92. 600+/mo.
+Price $14.85, 4.6 stars from 3678 Amazon reviews, score 92. 600+/mo.
 
 A complete left, right and straight set rated for 18-gauge cold-rolled steel, for about the price of one name-brand snip.
 
@@ -330,6 +330,7 @@ Wear cut-resistant gloves. Sheet metal edges are razor sharp, and the waste stri
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics AMAS01 dropped from $16.97 to $14.85.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the Midwest Snips MWT-6510C rose from $62.57 to $69.99.
 - 2026-12-30: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the Midwest Snips MWT-6510C dropped from $69.99 to $62.57.
 - 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the HURRICANE 02-024 dropped from $19.99 to $13.39; the Amazon Basics AMAS01 dropped from $24.19 to $16.97; the Amazon Basics AMAS04 dropped from $9.46 to $7.86.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/demolition-hammers.csv
 
 ## Quick answer
 
-Our top pick is the VEVOR 1400W 2900 BPM at $82.90, rated 4.3 stars from 427 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the VEVOR 1400W 2900 BPM at $82.90, rated 4.3 stars from 427 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [VEVOR 1400W 2900 BPM](https://www.amazon.com/dp/B0BS96YLCS?tag=toolboxtop10-20&linkCode=ll1), $82.90, 4.3 stars (427 reviews). The cheapest jack hammer here, with two chisels, gloves, a case and a shock-absorbing handle. It's rated 19 J, enough for tile and light chipping.
 - Money No Object: [Makita HM0870C](https://www.amazon.com/dp/B003ANBKXA?tag=toolboxtop10-20&linkCode=ll1), $444.30, 4.7 stars (165 reviews). One of two big-brand demolition hammers here: Makita's 11 lb SDS-Max hammer with constant speed control that holds speed under load, soft start, and a tool case.
@@ -25,7 +25,7 @@ An electric demolition hammer chisels without drilling: light ones strip tile an
 | 1 | [VEVOR 1400W 2900 BPM](https://www.amazon.com/dp/B0BS96YLCS?tag=toolboxtop10-20&linkCode=ll1) | $82.90 | 4.3 | 427 | 94 | Best Overall |
 | 2 | [Berserker 45HMC](https://www.amazon.com/dp/B0FQNS7GSP?tag=toolboxtop10-20&linkCode=ll1) | $119.79 | 4.5 | 73 | 92 |  |
 | 3 | [XtremepowerUS 61102](https://www.amazon.com/dp/B08231X1DN?tag=toolboxtop10-20&linkCode=ll1) | $89.95 | 4.5 | 406 | 90 |  |
-| 4 | [VEVOR 2200W 1350 BPM](https://www.amazon.com/dp/B0BTSLPBQ4?tag=toolboxtop10-20&linkCode=ll1) | $210.99 | 4.4 | 394 | 90 |  |
+| 4 | [VEVOR 2200W 1350 BPM](https://www.amazon.com/dp/B0BTSLPBQ4?tag=toolboxtop10-20&linkCode=ll1) | $173.69 | 4.4 | 394 | 90 |  |
 | 5 | [Bosch 11316EVS](https://www.amazon.com/dp/B00004SUPW?tag=toolboxtop10-20&linkCode=ll1) | $779.00 | 4.8 | 263 | 89 |  |
 | 6 | [Berserker 65F](https://www.amazon.com/dp/B08QR5W1FZ?tag=toolboxtop10-20&linkCode=ll1) | $249.79 | 4.6 | 279 | 87 |  |
 | 7 | [Berserker 45HM](https://www.amazon.com/dp/B08QRT91YK?tag=toolboxtop10-20&linkCode=ll1) | $109.79 | 4.6 | 526 | 86 |  |
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/demolition-hammers.html#B08231X1DN
 
 VEVOR Demolition Jack Hammer, MAX 2200W, 1350 BPM, 6 Chisels, with Case
 
-Price $210.99, 4.4 stars from 394 Amazon reviews, score 90. 200+/mo.
+Price $173.69, 4.4 stars from 394 Amazon reviews, score 90. 200+/mo.
 
 A large VEVOR breaker sold with six chisels (point, flat, two spades and two scrapers), a 360-degree side handle and a carrying case.
 
@@ -335,6 +335,7 @@ Eye protection, hearing protection, gloves and a dust mask or respirator: breaki
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 9 of 11 listings. Biggest price moves: the VEVOR 2200W 1350 BPM dropped from $210.99 to $173.69.
 - 2026-12-27: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the VEVOR 1400W 2900 BPM rose from $70.46 to $82.90.
 - 2026-12-21: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-15: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-hammer-drills.csv
 
 ## Quick answer
 
-Our top pick is the Bosch HD18-2 at $169, rated 4.5 stars from 454 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Bosch HD18-2 at $169, rated 4.5 stars from 454 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Bosch HD18-2](https://www.amazon.com/dp/B01AX4AEGM?tag=toolboxtop10-20&linkCode=ll1), $169.00, 4.5 stars (454 reviews). A pro-grade 8.5-amp Bosch with a two-speed gearbox, a metal gear housing and a slip clutch that lets go if the bit binds. The listing's spec table gives only 1,200 rpm, so check the speed before buying for fast wood drilling.
 - Best Budget: [GALAX PRO 5A kit](https://www.amazon.com/dp/B07Z1BTGK8?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.4 stars (1,007 reviews). A 5-amp drill with a speed-setting dial, 105 accessories (bits, anchors and screws) and a case for about $43.
@@ -28,10 +28,10 @@ A hammer drill is a regular drill with a hammer mode that rattles the bit forwar
 | 4 | [DOVAMAN PHD03B](https://www.amazon.com/dp/B0DL5N42M9?tag=toolboxtop10-20&linkCode=ll1) | $56.97 | 4.4 | 263 | 83 |  |
 | 5 | [DEKOPRO DKPDIDE071C1](https://www.amazon.com/dp/B0GSZNKPFW?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.0 | 117 | 79 |  |
 | 6 | [Hammerhead HAHD075](https://www.amazon.com/dp/B08433C5J4?tag=toolboxtop10-20&linkCode=ll1) | $33.42 | 4.2 | 2394 | 78 |  |
-| 7 | [DEWALT DW511](https://www.amazon.com/dp/B0008ELQ0G?tag=toolboxtop10-20&linkCode=ll1) | $116.98 | 4.5 | 728 | 78 |  |
+| 7 | [DEWALT DW511](https://www.amazon.com/dp/B0008ELQ0G?tag=toolboxtop10-20&linkCode=ll1) | $117.36 | 4.5 | 728 | 78 |  |
 | 8 | [SKIL HD182001](https://www.amazon.com/dp/B086D1MDPD?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.3 | 924 | 77 |  |
 | 9 | [CRAFTSMAN CMED741](https://www.amazon.com/dp/B07KKHNPWZ?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.4 | 761 | 75 |  |
-| 10 | [BLACK+DECKER BEHD201](https://www.amazon.com/dp/B07GKWQJV2?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.3 | 2334 | 74 |  |
+| 10 | [BLACK+DECKER BEHD201](https://www.amazon.com/dp/B07GKWQJV2?tag=toolboxtop10-20&linkCode=ll1) | $54.00 | 4.3 | 2334 | 74 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -198,7 +198,7 @@ Review: https://toolboxtop10.com/corded-hammer-drills.html#B08433C5J4
 
 DEWALT Hammer Drill, 1/2-Inch, 7.8-Amp (DW511)
 
-Price $116.98, 4.5 stars from 728 Amazon reviews, score 78. 200+/mo.
+Price $117.36, 4.5 stars from 728 Amazon reviews, score 78. 200+/mo.
 
 A light 4.3 lb DEWALT with a 7.8-amp motor, overload protection and a 360-degree side handle with a depth rod. A good pick for overhead anchor holes where weight matters.
 
@@ -278,11 +278,11 @@ Review: https://toolboxtop10.com/corded-hammer-drills.html#B07KKHNPWZ
 
 BLACK+DECKER Hammer Drill, 6.5-Amp, 1/2-Inch (BEHD201)
 
-Price $39.99, 4.3 stars from 2334 Amazon reviews, score 74. 100+/mo.
+Price $54.00, 4.3 stars from 2334 Amazon reviews, score 74. 100+/mo.
 
 One of the two most-reviewed hammer drills on the page and the cheapest name brand. A 6.5-amp motor at 48,000 blows per minute and a single-sleeve chuck that changes bits by hand.
 
-Best for: A few masonry holes a year from a name brand, for about $39.99.
+Best for: A few masonry holes a year from a name brand, for about $54.
 
 Pros:
 
@@ -342,6 +342,7 @@ When a bit jams in rebar or a knot, the drill body tries to spin instead of the 
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the BLACK+DECKER BEHD201 rose from $39.99 to $54.
 - 2026-12-31: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-25: Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEKOPRO DKPDIDE071C1 rose from $28.30 to $32.99.

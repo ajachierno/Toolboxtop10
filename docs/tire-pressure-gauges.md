@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tire-pressure-gauges.csv
 
 ## Quick answer
 
-Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,344 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,344 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [JACO JSP-045](https://www.amazon.com/dp/B07VV78RZ1?tag=toolboxtop10-20&linkCode=ll1), $29.90, 4.7 stars (7,344 reviews). A pro digital gauge with dual sensors certified to ±0.5% of full scale, a reading that locks until you reset it, a bleed valve, and solid brass and steel parts.
 - Best Budget: [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1), $5.48, 4.7 stars (6,526 reviews). Two all-metal pencil gauges, one for cars and one up to 120 PSI, for about $6.
@@ -24,14 +24,14 @@ A good tire gauge takes the guesswork out of tire pressure, which affects grip, 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [JACO JSP-045](https://www.amazon.com/dp/B07VV78RZ1?tag=toolboxtop10-20&linkCode=ll1) | $29.90 | 4.7 | 7344 | 94 | Best Overall |
 | 2 | [ETENWOLF G200](https://www.amazon.com/dp/B0D41ZWR68?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.7 | 3039 | 93 |  |
-| 3 | [AstroAI 250PSI-M](https://www.amazon.com/dp/B07D3PVBJ4?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 35006 | 90 |  |
+| 3 | [AstroAI 250PSI-M](https://www.amazon.com/dp/B07D3PVBJ4?tag=toolboxtop10-20&linkCode=ll1) | $32.29 | 4.6 | 35006 | 90 |  |
 | 4 | [JACO JSP-014](https://www.amazon.com/dp/B016R9KKCU?tag=toolboxtop10-20&linkCode=ll1) | $22.90 | 4.5 | 9403 | 90 |  |
 | 5 | [ETENWOLF G101](https://www.amazon.com/dp/B09YYJ58R6?tag=toolboxtop10-20&linkCode=ll1) | $5.48 | 4.7 | 6526 | 88 | Best Budget |
 | 6 | [ETENWOLF T300](https://www.amazon.com/dp/B0BY2GD9VC?tag=toolboxtop10-20&linkCode=ll1) | $7.99 | 4.6 | 10391 | 86 |  |
 | 7 | [TIRETEK TT-GS06-QBR2](https://www.amazon.com/dp/B00PT18QAQ?tag=toolboxtop10-20&linkCode=ll1) | $9.98 | 4.5 | 9953 | 86 |  |
 | 8 | [AstroAI GL-0801A](https://www.amazon.com/dp/B01J8DLGU2?tag=toolboxtop10-20&linkCode=ll1) | $6.99 | 4.4 | 83443 | 84 |  |
 | 9 | [AstroAI GL-1203](https://www.amazon.com/dp/B07X8GLGK3?tag=toolboxtop10-20&linkCode=ll1) | $5.49 | 4.6 | 15636 | 83 |  |
-| 10 | [AstroAI ATG180](https://www.amazon.com/dp/B01NCX3H1G?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.6 | 16235 | 79 |  |
+| 10 | [AstroAI ATG180](https://www.amazon.com/dp/B01NCX3H1G?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 16235 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B0D41ZWR68
 
 AstroAI Digital Tire Pressure Gauge with Inflator, 3-250 PSI (250PSI-M)
 
-Price $23.99, 4.6 stars from 35006 Amazon reviews, score 90. 10K+/mo.
+Price $32.29, 4.6 stars from 35006 Amazon reviews, score 90. 10K+/mo.
 
 An inflator gauge for your air compressor: squeeze to inflate, press to deflate, and read to ±0.5% on the digital display.
 
@@ -268,7 +268,7 @@ Review: https://toolboxtop10.com/tire-pressure-gauges.html#B07X8GLGK3
 
 AstroAI Heavy Duty Digital Tire Pressure Gauge, 0-230 PSI (ATG180)
 
-Price $22.99, 4.6 stars from 16235 Amazon reviews, score 79. 4K+/mo.
+Price $23.99, 4.6 stars from 16235 Amazon reviews, score 79. 4K+/mo.
 
 A stainless steel digital gauge reading to 230 PSI with a backlight and a flashlight, built for RVs and trucks.
 
@@ -330,6 +330,7 @@ Check cold tires, before driving or after the car has sat for a few hours. Use t
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the AstroAI 250PSI-M rose from $23.99 to $32.29.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the ETENWOLF G101 dropped from $5.99 to $5.48.
 - 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the ETENWOLF G101 rose from $5.48 to $5.99.
 - 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the TIRETEK TT-GS06-QBR2 dropped from $12.99 to $9.98.

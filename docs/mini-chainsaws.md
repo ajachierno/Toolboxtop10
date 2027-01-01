@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/mini-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,382 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,382 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [SEESII M8 Max](https://www.amazon.com/dp/B0G7DY678V?tag=toolboxtop10-20&linkCode=ll1), $49.98, 4.4 stars (4,382 reviews). SEESII's step-up mini saw: brushless, an auto oiler, both bar sizes and two batteries at 3.2 lb.
-- Best Budget: [Tietoc MNCS-118](https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.4 stars (22,169 reviews). The most-reviewed mini saw here, with 22,169 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $29.99.
+- Best Budget: [Saker SK1806K-01](https://www.amazon.com/dp/B0D4DVK9GS?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.4 stars (1,714 reviews). A cheap single-battery Saker mini saw with a spare chain and oil in the box.
 - Money No Object: [Greenworks CS24L210](https://www.amazon.com/dp/B0BML4QZQJ?tag=toolboxtop10-20&linkCode=ll1), $94.99, 4.4 stars (752 reviews). A name-brand mini saw with a brushless motor, tool-free tensioning and a battery that fits Greenworks' 24V tools.
 - Skip: VOTLEMI VT2602. Its power and runtime claims can't both be true on the battery it ships with.
 
@@ -27,12 +27,12 @@ A mini chainsaw is a light, one-handed battery saw for pruning and small branche
 | 2 | [SEESII M8 Boost](https://www.amazon.com/dp/B0FJS7GG29?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.5 | 18250 | 90 |  |
 | 3 | [Supstable BL-168](https://www.amazon.com/dp/B0FLDGFDB6?tag=toolboxtop10-20&linkCode=ll1) | $56.99 | 4.4 | 6076 | 90 |  |
 | 4 | [DEJUNPIOOL JY-CH0701](https://www.amazon.com/dp/B0DSJ7KL9L?tag=toolboxtop10-20&linkCode=ll1) | $65.99 | 4.4 | 1036 | 90 |  |
-| 5 | [Tietoc MNCS-118](https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 22169 | 80 | Best Budget |
+| 5 | [Tietoc MNCS-118](https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 22169 | 80 |  |
 | 6 | [SEESII M6 Lite](https://www.amazon.com/dp/B0B3LVT3CD?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.5 | 18250 | 80 |  |
 | 7 | [Saker SK1806D-G](https://www.amazon.com/dp/B0DGY3NHJV?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 4.5 | 4828 | 80 |  |
 | 8 | [Greenworks CS24L210](https://www.amazon.com/dp/B0BML4QZQJ?tag=toolboxtop10-20&linkCode=ll1) | $94.99 | 4.4 | 752 | 80 | Money No Object |
 | 9 | [CRAFTSMAN CMCCS320D1](https://www.amazon.com/dp/B0C7HNSJ4R?tag=toolboxtop10-20&linkCode=ll1) | $88.97 | 4.6 | 376 | 76 |  |
-| 10 | [Saker SK1806K-01](https://www.amazon.com/dp/B0D4DVK9GS?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 1714 | 75 |  |
+| 10 | [Saker SK1806K-01](https://www.amazon.com/dp/B0D4DVK9GS?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.4 | 1714 | 75 | Best Budget |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -137,13 +137,13 @@ Specs: bar: 8 in and 6 in; battery: Not included (DEWALT 20V MAX); motor: Brushl
 Buy on Amazon: https://www.amazon.com/dp/B0DSJ7KL9L?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/mini-chainsaws.html#B0DSJ7KL9L
 
-### 5. Tietoc MNCS-118 (Best Budget)
+### 5. Tietoc MNCS-118
 
 Tietoc 6 Inch Mini Electric Chainsaw Cordless with Auto Oiler (MNCS-118)
 
-Price $29.99, 4.4 stars from 22169 Amazon reviews, score 80. 10K+/mo.
+Price $49.99, 4.4 stars from 22169 Amazon reviews, score 80. 10K+/mo.
 
-The most-reviewed mini saw here, with 22,169 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $29.99.
+The most-reviewed mini saw here, with 22,169 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $49.99.
 
 Best for: Light pruning on a budget.
 
@@ -265,7 +265,7 @@ Specs: bar: 6 in (4 in cut capacity); battery: V20 2.0Ah, included; extras: Up t
 Buy on Amazon: https://www.amazon.com/dp/B0C7HNSJ4R?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/mini-chainsaws.html#B0C7HNSJ4R
 
-### 10. Saker SK1806K-01
+### 10. Saker SK1806K-01 (Best Budget)
 
 Saker 6 Inch Mini Chainsaw Cordless, Battery Powered (SK1806K-01)
 
@@ -331,6 +331,7 @@ They're easier to control than a full saw, but they still cut flesh. Use both ha
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the Tietoc MNCS-118 rose from $29.99 to $49.99.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the SEESII M6 Lite rose from $33.99 to $49.99; the SEESII M8 Boost rose from $75.99 to $99.99.
 - 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the VOTLEMI VT2602 dropped from $29.99 to $26.99.
 - 2026-12-29: Prices, ratings and review counts re-checked on every listing. No price changes.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-car-polishers.csv
 
 ## Quick answer
 
-Our top pick is the SPTA DAPSET-US at $129.99, rated 4.7 stars from 1,952 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the SPTA DAPSET-US at $129.99, rated 4.7 stars from 1,952 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [SPTA DAPSET-US](https://www.amazon.com/dp/B089N83CWF?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.7 stars (1,952 reviews). A complete beginner-friendly correction kit: a 6.5A dual-action polisher with electronic speed control and smooth start, eight pads in two sizes, coarse and fine compound, and a bag.
 - Best Budget: [WEN 10PMC](https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1), $31.50, 4.5 stars (3,452 reviews). A 10-inch waxer that covers big panels quickly, with three bonnets, a wash mitt and a storage case.
@@ -29,7 +29,7 @@ A car polisher spreads wax in minutes and, with the right pads and compound, rem
 | 4 | [AOBEN At-35001](https://www.amazon.com/dp/B0BM5VMBHC?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.5 | 1991 | 88 |  |
 | 5 | [LDHTHOPI 980W DA](https://www.amazon.com/dp/B0B5MMPQWX?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 492 | 86 |  |
 | 6 | [BLACK+DECKER WP900](https://www.amazon.com/dp/B000077CPT?tag=toolboxtop10-20&linkCode=ll1) | $65.29 | 4.4 | 10615 | 85 |  |
-| 7 | [AVID POWER Rotary 1200W](https://www.amazon.com/dp/B0DKHDHNF5?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.4 | 910 | 81 |  |
+| 7 | [AVID POWER Rotary 1200W](https://www.amazon.com/dp/B0DKHDHNF5?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 910 | 81 |  |
 | 8 | [LDHTHOPI 1600W rotary](https://www.amazon.com/dp/B0B4V9K7WV?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.2 | 3346 | 79 |  |
 | 9 | [WEN 10PMC](https://www.amazon.com/dp/B0092K1F2Q?tag=toolboxtop10-20&linkCode=ll1) | $31.50 | 4.5 | 3452 | 76 | Best Budget |
 | 10 | [WEN 6010](https://www.amazon.com/dp/B0000AXOHT?tag=toolboxtop10-20&linkCode=ll1) | $26.50 | 4.4 | 7572 | 75 |  |
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/corded-car-polishers.html#B000077CPT
 
 AVID POWER Car Rotary Buffer Polisher Waxer 1200W 6 Speeds, 4 x 6" Polish Pads
 
-Price $59.99, 4.4 stars from 910 Amazon reviews, score 81. 50+/mo.
+Price $49.99, 4.4 stars from 910 Amazon reviews, score 81. 50+/mo.
 
 A budget rotary with a 10A copper motor, six speeds, three grip positions and pads plus sanding papers.
 
@@ -336,6 +336,7 @@ Yes. Polishers restore cloudy headlights with the right compound, and rotary buf
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the ZOTA P702 dropped from $69.99 to $49.99; the AVID POWER Rotary 1200W dropped from $59.99 to $49.99.
 - 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the LDHTHOPI 980W DA rose from $53.99 to $69.99; the LDHTHOPI 1600W rotary rose from $52.24 to $64.99.
 - 2026-12-30: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the LDHTHOPI 980W DA dropped from $69.99 to $53.99; the LDHTHOPI 1600W rotary dropped from $64.99 to $52.24.

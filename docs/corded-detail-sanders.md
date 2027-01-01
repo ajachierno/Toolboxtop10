@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-detail-sanders.csv
 
 ## Quick answer
 
-Our top pick is the SKIL SR232301 at $34, rated 4.5 stars from 7,212 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the SKIL SR232301 at $34, rated 4.5 stars from 7,212 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [SKIL SR232301](https://www.amazon.com/dp/B07FDL1TW5?tag=toolboxtop10-20&linkCode=ll1), $34.00, 4.5 stars (7,212 reviews). By far the best-selling detail sander: a 4-in-1 with three tool-free attachments for corners, edges and contours, a micro-filter dust box, a 1-1/4-inch vacuum port and 12 sheets in the box.
 - Best Budget: [WEN 6301](https://www.amazon.com/dp/B000EUH4TG?tag=toolboxtop10-20&linkCode=ll1), $18.11, 4.6 stars (5,797 reviews). One of the cheapest detail sanders here and one of the best rated: a 2 lb sander with a 3.75 x 5.5-inch hook-and-loop pad, an angled tip and a dust port.
@@ -30,7 +30,7 @@ A detail sander (often called a mouse sander) has an iron-shaped pad that reache
 | 6 | [HYCHIKA TX104](https://www.amazon.com/dp/B0CZ3GP76F?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.4 | 325 | 82 |  |
 | 7 | [WORKPRO W125171AE](https://www.amazon.com/dp/B0B3J2N53F?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.4 | 303 | 82 |  |
 | 8 | [CRAFTSMAN CMEW210](https://www.amazon.com/dp/B0C6V4C641?tag=toolboxtop10-20&linkCode=ll1) | $69.39 | 4.6 | 169 | 82 |  |
-| 9 | [THINKLEARN Detail Sander 1.2A](https://www.amazon.com/dp/B0FV7SLXGV?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.3 | 136 | 81 |  |
+| 9 | [THINKLEARN Detail Sander 1.2A](https://www.amazon.com/dp/B0FV7SLXGV?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.3 | 136 | 81 |  |
 | 10 | [GALAX PRO 119](https://www.amazon.com/dp/B0D4DS1RLB?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.5 | 291 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/corded-detail-sanders.html#B0C6V4C641
 
 THINKLEARN Detail Sander, 13000 OPM Compact Electric Sander Tool, 1.2A, 15 Sandpapers (Pink)
 
-Price $29.99, 4.3 stars from 136 Amazon reviews, score 81. 200+/mo.
+Price $35.99, 4.3 stars from 136 Amazon reviews, score 81. 200+/mo.
 
 A 2 lb corded mouse sander with a 1.2A motor at 13,000 opm, a 6-hole pad that feeds a dust box, a 5.9-foot cord and 15 hook-and-loop sheets in four grits. It comes in pink.
 
@@ -336,6 +336,7 @@ It will for small areas like window frames and trim, with 60 or 80 grit. For lar
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the THINKLEARN Detail Sander 1.2A rose from $29.99 to $35.99.
 - 2026-12-26: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-21: Prices re-checked on 11 of 11 listings. Biggest price moves: the HYCHIKA MS200W dropped from $28.78 to $25.99.
 - 2026-12-20: Prices, ratings and review counts re-checked on every listing. No price changes.

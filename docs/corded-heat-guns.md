@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-heat-guns.csv
 
 ## Quick answer
 
-Our top pick is the Makita HG6530VK at $140, rated 4.7 stars from 486 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Makita HG6530VK at $140, rated 4.7 stars from 486 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Makita HG6530VK](https://www.amazon.com/dp/B07QJMH2F4?tag=toolboxtop10-20&linkCode=ll1), $140.00, 4.7 stars (486 reviews). Makita's pro kit: push-button temperature control from 122 to 1,202°F in 50°F steps with an LCD readout, a three-position airflow switch (cool, low, high), and a case with four nozzles. Built for vehicle wraps, tinting, and daily trade use.
 - Best Budget: [SEEKONE SDL-2816](https://www.amazon.com/dp/B078S5QMFG?tag=toolboxtop10-20&linkCode=ll1), $28.99, 4.6 stars (38,782 reviews). Amazon's best-selling heat gun by a wide margin, with more than 38,000 ratings. A temperature dial from 122 to 1,202°F, two airflow modes, and four nozzles for about $26. The most gun for the money if you want a dial.
@@ -25,11 +25,11 @@ A heat gun strips paint, softens adhesive, shrinks tubing and wrap, bends PVC, a
 | 1 | [Makita HG6530VK](https://www.amazon.com/dp/B07QJMH2F4?tag=toolboxtop10-20&linkCode=ll1) | $140.00 | 4.7 | 486 | 97 | Best Overall |
 | 2 | [Wagner FURNO 500 (503063)](https://www.amazon.com/dp/B01MED5TK1?tag=toolboxtop10-20&linkCode=ll1) | $36.99 | 4.6 | 1572 | 96 |  |
 | 3 | [SEEKONE SDL-2816](https://www.amazon.com/dp/B078S5QMFG?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.6 | 38782 | 92 | Best Budget |
-| 4 | [PORTER-CABLE PC1500HG](https://www.amazon.com/dp/B004Q04X44?tag=toolboxtop10-20&linkCode=ll1) | $35.45 | 4.7 | 5634 | 88 |  |
+| 4 | [PORTER-CABLE PC1500HG](https://www.amazon.com/dp/B004Q04X44?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.7 | 5634 | 88 |  |
 | 5 | [CRAFTSMAN CMEE531](https://www.amazon.com/dp/B07Y47MHKB?tag=toolboxtop10-20&linkCode=ll1) | $68.71 | 4.6 | 679 | 87 |  |
 | 6 | [DEWALT D26950](https://www.amazon.com/dp/B00307B4P0?tag=toolboxtop10-20&linkCode=ll1) | $82.67 | 4.5 | 1051 | 82 |  |
 | 7 | [Genesis GHG1500A](https://www.amazon.com/dp/B00EU2T8GG?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.6 | 17577 | 81 |  |
-| 8 | [AcmyslaT R003](https://www.amazon.com/dp/B0BRK5TFNB?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.6 | 4574 | 81 |  |
+| 8 | [AcmyslaT R003](https://www.amazon.com/dp/B0BRK5TFNB?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.6 | 4574 | 81 |  |
 | 9 | [Wagner HT1000 Kit (2417344)](https://www.amazon.com/dp/B08RHDWTW1?tag=toolboxtop10-20&linkCode=ll1) | $27.50 | 4.6 | 2895 | 81 |  |
 | 10 | [BLACK+DECKER HG1300](https://www.amazon.com/dp/B004NDX7O6?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.7 | 10981 | 77 |  |
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/corded-heat-guns.html#B078S5QMFG
 
 PORTER-CABLE Heat Gun, 1500 Watt, Variable Temperature, Corded (PC1500HG)
 
-Price $35.45, 4.7 stars from 5634 Amazon reviews, score 88. 900+/mo.
+Price $44.99, 4.7 stars from 5634 Amazon reviews, score 88. 900+/mo.
 
 A 1,500-watt gun with a variable temperature dial and a separate high/low fan switch, so you can set heat and airflow independently. Stands upright for hands-free use.
 
@@ -220,7 +220,7 @@ Review: https://toolboxtop10.com/corded-heat-guns.html#B00EU2T8GG
 
 AcmyslaT Heat Gun, Dual Temperature 572°F~932°F, 4 Nozzles
 
-Price $16.99, 4.6 stars from 4574 Amazon reviews, score 81. 300+/mo.
+Price $22.99, 4.6 stars from 4574 Amazon reviews, score 81. 300+/mo.
 
 A cheap two-mode gun with four nozzles, suited to shrink tubing, resin, and crafts. It tops out at 932°F, lower than the rest of the list, which slows paint stripping.
 
@@ -339,6 +339,7 @@ Corded, for almost everyone. A heat gun turns electricity straight into heat, so
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the AcmyslaT R003 rose from $16.99 to $22.99; the PORTER-CABLE PC1500HG rose from $35.45 to $44.99.
 - 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the Wagner FURNO 500 (503063) dropped from $54 to $36.99.
 - 2026-12-26: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-20: Replaced the DEWALT D26960K, which Amazon lists as unavailable, with the DEWALT D26950. Other prices and ratings re-checked.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tool-bags.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWST560104 at $82.96, rated 4.8 stars from 729 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the DEWALT DWST560104 at $82.96, rated 4.8 stars from 729 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [DEWALT DWST560104](https://www.amazon.com/dp/B0BWSPLN9S?tag=toolboxtop10-20&linkCode=ll1), $82.96, 4.8 stars (729 reviews). DEWALT's large jobsite bag: 33 pockets including one sized for a drill and battery, an IP54 water-resistant zippered compartment, a waterproof hard base and a hi-vis yellow lining so tools are easy to spot.
 - Best Budget: [WORKPRO W136007A](https://www.amazon.com/dp/B017SODKZ2?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.7 stars (17,105 reviews). A wide-mouth zippered bag on a molded waterproof base, with a metal frame that holds the opening wide. 16,000+ reviews at 4.7 stars and a 2-year warranty for about $26.
@@ -28,7 +28,7 @@ We pulled the best-selling tool bags on Amazon â€” open-top totes, zippered tech
 | 3 | [Klein Tools 5541610-14](https://www.amazon.com/dp/B00MS16CU6?tag=toolboxtop10-20&linkCode=ll1) | $108.73 | 4.8 | 2020 | 93 | Money No Object |
 | 4 | [WORKPRO 18 in Open Top](https://www.amazon.com/dp/B09P4Y2VK5?tag=toolboxtop10-20&linkCode=ll1) | $25.98 | 4.7 | 4806 | 92 |  |
 | 5 | [UUP TB01-BLGN-01](https://www.amazon.com/dp/B0D2RH3NHK?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.7 | 1756 | 91 |  |
-| 6 | [Amazon Basics 12 in, 16-pocket](https://www.amazon.com/dp/B0788C34VB?tag=toolboxtop10-20&linkCode=ll1) | $15.74 | 4.7 | 11395 | 88 |  |
+| 6 | [Amazon Basics 12 in, 16-pocket](https://www.amazon.com/dp/B0788C34VB?tag=toolboxtop10-20&linkCode=ll1) | $11.92 | 4.7 | 11395 | 88 |  |
 | 7 | [CLC 1539](https://www.amazon.com/dp/B000EDTSZG?tag=toolboxtop10-20&linkCode=ll1) | $100.00 | 4.7 | 2682 | 88 |  |
 | 8 | [Carhartt Utility Medium 14 in](https://www.amazon.com/dp/B0CVSF9NPM?tag=toolboxtop10-20&linkCode=ll1) | $74.99 | 4.7 | 299 | 88 |  |
 | 9 | [Veitorld STB-03](https://www.amazon.com/dp/B0HD779YBS?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.3 | 633 | 87 |  |
@@ -174,7 +174,7 @@ Review: https://toolboxtop10.com/tool-bags.html#B0D2RH3NHK
 
 Amazon Basics Tool Storage Bag with Adjustable Shoulder Strap, 16 Pockets, 12 in
 
-Price $15.74, 4.7 stars from 11395 Amazon reviews, score 88. 1K+/mo.
+Price $11.92, 4.7 stars from 11395 Amazon reviews, score 88. 1K+/mo.
 
 One of the most-reviewed tool bags on Amazon, with 11,395 ratings at 4.7 stars. A small zippered bag with 16 pockets and a shoulder strap for the hand tools you keep at home or in the car.
 
@@ -344,6 +344,7 @@ Denier (D) measures fabric thickness. 600D is fine for a light-duty tote; 1200Dâ
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics 12 in, 16-pocket dropped from $15.74 to $11.92.
 - 2026-12-31: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the UUP TB01-BLGN-01 dropped from $32.99 to $26.99.
 - 2026-12-24: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the WORKPRO 18 in Open Top rose from $23.49 to $25.98.

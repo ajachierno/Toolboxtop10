@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/crimping-tools.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,552 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Klein Tools 80013 at $47.99, rated 4.8 stars from 2,552 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Klein Tools 80013](https://www.amazon.com/dp/B08VVX6PWJ?tag=toolboxtop10-20&linkCode=ll1), $47.99, 4.8 stars (2,552 reviews). The Klein 3005CR ratcheting crimper paired with Klein's automatic wire stripper and cutter, so one purchase covers stripping, cutting and crimping.
 - Best Budget: [Plustool Heat shrink ratcheting crimper](https://www.amazon.com/dp/B0BGXDD5Z8?tag=toolboxtop10-20&linkCode=ll1), $16.99, 4.6 stars (1,958 reviews). A low-cost ratcheting crimper for heat-shrink connectors, with a star wheel that adjusts crimp height and cushioned handles.
@@ -29,9 +29,9 @@ A crimper squeezes a terminal or butt connector onto stripped wire so it holds w
 | 4 | [Klein Tools 3005CR](https://www.amazon.com/dp/B07WMB61J5?tag=toolboxtop10-20&linkCode=ll1) | $34.97 | 4.7 | 6686 | 87 |  |
 | 5 | [Plustool Heat shrink ratcheting crimper](https://www.amazon.com/dp/B0BGXDD5Z8?tag=toolboxtop10-20&linkCode=ll1) | $16.99 | 4.6 | 1958 | 87 | Best Budget |
 | 6 | [haisstronica HS-9327](https://www.amazon.com/dp/B08F3JKDD3?tag=toolboxtop10-20&linkCode=ll1) | $23.99 | 4.6 | 1224 | 86 |  |
-| 7 | [Channellock 909](https://www.amazon.com/dp/B00004SBDI?tag=toolboxtop10-20&linkCode=ll1) | $30.48 | 4.8 | 4860 | 81 |  |
+| 7 | [Channellock 909](https://www.amazon.com/dp/B00004SBDI?tag=toolboxtop10-20&linkCode=ll1) | $30.70 | 4.8 | 4860 | 81 |  |
 | 8 | [Klein Tools 1005](https://www.amazon.com/dp/B0006M6Y5M?tag=toolboxtop10-20&linkCode=ll1) | $29.97 | 4.8 | 4539 | 81 |  |
-| 9 | [WORKPRO 9.5 in crimper](https://www.amazon.com/dp/B0CBJK1GVC?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.8 | 637 | 81 |  |
+| 9 | [WORKPRO 9.5 in crimper](https://www.amazon.com/dp/B0CBJK1GVC?tag=toolboxtop10-20&linkCode=ll1) | $16.19 | 4.8 | 637 | 81 |  |
 | 10 | [WGGE WG-015](https://www.amazon.com/dp/B073YG65N2?tag=toolboxtop10-20&linkCode=ll1) | $7.99 | 4.6 | 17475 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/crimping-tools.html#B08F3JKDD3
 
 Channellock 909 9.5-Inch Wire Crimping Tool, Terminal Crimp Pliers with Cutter for Insulated and Non-Insulated Connections
 
-Price $30.48, 4.8 stars from 4860 Amazon reviews, score 81. 200+/mo.
+Price $30.70, 4.8 stars from 4860 Amazon reviews, score 81. 200+/mo.
 
 Channellock's 9.5-inch crimper puts the cutter in the middle of the jaw for more leverage, with laser heat-treated cutting edges and forged high carbon steel.
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/crimping-tools.html#B0006M6Y5M
 
 WORKPRO 9.5" Wire Cutter/Crimper, Cr-V Steel Wire Crimping/Cutting Tool
 
-Price $19.99, 4.8 stars from 637 Amazon reviews, score 81. 1K+/mo.
+Price $16.19, 4.8 stars from 637 Amazon reviews, score 81. 1K+/mo.
 
 A 9.5-inch plier crimper and cutter in 63-65 HRC steel, with gripping jaws for pulling and bending wire and a tapered nose.
 
@@ -336,6 +336,7 @@ Usually. Plier crimpers often strip small wire badly or not at all. The Klein 80
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 9.5 in crimper dropped from $19.99 to $16.19; the smseace 11475 dropped from $7.99 to $6.99.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO 9.5 in crimper rose from $16.19 to $19.99; the smseace 11475 rose from $6.99 to $7.99.
 - 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the smseace 11475 dropped from $7.99 to $6.99.
 - 2026-12-28: Amazon lists the IRWIN 2078310 as currently unavailable, and the TITAN 11477 has dropped out of the best-seller results. In: the WGGE WG-015 stripper and crimper ($7.99) and the haisstronica HS-9327 ratcheting crimper ($23.99).

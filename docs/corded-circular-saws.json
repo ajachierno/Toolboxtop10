@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the DEWALT DWE575SB at $160.53, rated 4.8 stars from 5,255 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the DEWALT DWE575SB at $168.81, rated 4.8 stars from 5,255 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B007QUZ16A",
     "name": "DEWALT DWE575SB",
-    "price": 160.53,
+    "price": 168.81,
     "rating": 4.8,
     "reviews_count": 5255,
     "reason": "The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.",
@@ -56,7 +56,7 @@
     "label": "Money No Object",
     "asin": "B00B7EUS46",
     "name": "SKILSAW SPT77WML-01",
-    "price": 169.0,
+    "price": 219.0,
     "rating": 4.8,
     "reviews_count": 2551,
     "reason": "The pro's saw. A worm-drive gearbox puts more torque to the blade for wet lumber and long rips, and the magnesium body keeps it to a light-for-a-worm-drive 11.5 lb. Overkill for a bookshelf; perfect if you frame houses.",
@@ -84,7 +84,7 @@
    "name": "DEWALT DWE575SB 7-1/4\" Circular Saw (electric brake)",
    "brand": "DEWALT",
    "model": "DWE575SB",
-   "price": 160.53,
+   "price": 168.81,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 5255,
@@ -168,7 +168,7 @@
    "name": "SKILSAW SPT77WML-01 15 Amp 7-1/4\" Worm Drive Saw",
    "brand": "SKILSAW",
    "model": "SPT77WML-01",
-   "price": 169.0,
+   "price": 219.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 2551,
@@ -294,7 +294,7 @@
    "name": "Skil 5080-01 13 Amp 7-1/4\" Circular Saw",
    "brand": "SKIL",
    "model": "5080-01",
-   "price": 39.0,
+   "price": 44.0,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 5590,
@@ -549,6 +549,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SKILSAW SPT77WML-01 rose from $169 to $219; the SKIL 5080-01 rose from $39 to $44."
+  },
   {
    "date": "2026-12-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DWE575SB rose from $143.99 to $160.53."

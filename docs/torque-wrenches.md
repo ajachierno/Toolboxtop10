@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/torque-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the Hairich 6CVB at $23.39, rated 4.6 stars from 1,719 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Hairich 6CVB at $23.39, rated 4.6 stars from 1,719 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Hairich 6CVB](https://www.amazon.com/dp/B0C9BLJYMH?tag=toolboxtop10-20&linkCode=ll1), $23.39, 4.6 stars (1,719 reviews). The cheapest wrench here, and on paper one of the best equipped: ±3%, measures in both directions, a 72-tooth ratchet, a calibration certificate and a storage box.
 - Money No Object: [TEKTON TRQ51402](https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.7 stars (122 reviews). Calibrated across the full range to the ISO standard, ±3% in both directions, with a serialized certificate listing the actual test results and a 90-tooth head that keeps 9 teeth engaged so it won't skip.
@@ -26,7 +26,7 @@ A torque wrench tightens a bolt to a set spec and tells you when to stop, so whe
 | 2 | [TEKTON TRQ51402](https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 122 | 93 | Money No Object |
 | 3 | [DISEN NLJL-9PCS](https://www.amazon.com/dp/B0F8VRQXRV?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.7 | 749 | 92 |  |
 | 4 | [SUZUME SM3106](https://www.amazon.com/dp/B0D83LBS6Q?tag=toolboxtop10-20&linkCode=ll1) | $67.58 | 4.6 | 776 | 88 |  |
-| 5 | [coobeast 3-135NM](https://www.amazon.com/dp/B0DJSW28XT?tag=toolboxtop10-20&linkCode=ll1) | $81.69 | 4.5 | 204 | 82 |  |
+| 5 | [coobeast 3-135NM](https://www.amazon.com/dp/B0DJSW28XT?tag=toolboxtop10-20&linkCode=ll1) | $85.99 | 4.5 | 204 | 82 |  |
 | 6 | [LEXIVON LX-183](https://www.amazon.com/dp/B07MP1Q3W8?tag=toolboxtop10-20&linkCode=ll1) | $44.97 | 4.7 | 12359 | 81 |  |
 | 7 | [LEXIVON LX-184](https://www.amazon.com/dp/B07MKSJ4SG?tag=toolboxtop10-20&linkCode=ll1) | $69.97 | 4.7 | 9025 | 81 |  |
 | 8 | [EPAuto ST-010-1](https://www.amazon.com/dp/B01M1D17AW?tag=toolboxtop10-20&linkCode=ll1) | $36.87 | 4.6 | 23893 | 80 |  |
@@ -143,7 +143,7 @@ Review: https://toolboxtop10.com/torque-wrenches.html#B0D83LBS6Q
 
 coobeast 3/8 Drive Digital Torque Wrench (1.5-99.5 Ft-lbs./2-135Nm)
 
-Price $81.69, 4.5 stars from 204 Amazon reviews, score 82. 700+/mo.
+Price $85.99, 4.5 stars from 204 Amazon reviews, score 82. 700+/mo.
 
 A digital wrench with the tightest accuracy here (±2% clockwise), a backlit color screen, 9 presets, peak and track modes, 5 units, and a buzzer, vibration and lights that warn you as you approach the setting.
 

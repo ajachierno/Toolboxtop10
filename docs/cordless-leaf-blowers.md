@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-leaf-blowers.csv
 
 ## Quick answer
 
-Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,751 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the EGO LB5302 at $199.99, rated 4.5 stars from 6,751 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [EGO LB5302](https://www.amazon.com/dp/B06Y52TZB2?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.5 stars (6,751 reviews). EGO's long-running blower, with 6,751 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.
 - Best Budget: [MZK ET1613](https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1), $39.98, 4.3 stars (5,878 reviews). A budget 20V blower that claims 600 CFM and 200 mph with a battery in the box, for about $40.
@@ -29,8 +29,8 @@ A cordless leaf blower clears leaves, clippings and debris without gas, oil or a
 | 4 | [EGO LB7654](https://www.amazon.com/dp/B09RNDQCV3?tag=toolboxtop10-20&linkCode=ll1) | $334.00 | 4.4 | 3649 | 95 |  |
 | 5 | [YOOVL LB-8184](https://www.amazon.com/dp/B0FLX45THX?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.3 | 1847 | 90 |  |
 | 6 | [MZK ET1613](https://www.amazon.com/dp/B0HL861DDW?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.3 | 5878 | 85 | Best Budget |
-| 7 | [Greenworks 40V Sweeper](https://www.amazon.com/dp/B00AW72V4O?tag=toolboxtop10-20&linkCode=ll1) | $89.99 | 4.2 | 13246 | 83 |  |
-| 8 | [DEWALT DCE100B](https://www.amazon.com/dp/B016NZGL9O?tag=toolboxtop10-20&linkCode=ll1) | $102.95 | 4.3 | 15914 | 79 |  |
+| 7 | [Greenworks 40V Sweeper](https://www.amazon.com/dp/B00AW72V4O?tag=toolboxtop10-20&linkCode=ll1) | $149.99 | 4.2 | 13246 | 83 |  |
+| 8 | [DEWALT DCE100B](https://www.amazon.com/dp/B016NZGL9O?tag=toolboxtop10-20&linkCode=ll1) | $97.80 | 4.3 | 15914 | 79 |  |
 | 9 | [BLACK+DECKER LSW221](https://www.amazon.com/dp/B01BNMP6CU?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.1 | 18558 | 77 |  |
 | 10 | [WOLFMEN LB-8197](https://www.amazon.com/dp/B0HKN2STZZ?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.2 | 20 | 74 |  |
 
@@ -194,7 +194,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B0HL861DDW
 
 Greenworks 40V Cordless Leaf Blower, 135 CFM, 2.0Ah Battery and Charger
 
-Price $89.99, 4.2 stars from 13246 Amazon reviews, score 83. 1K+/mo.
+Price $149.99, 4.2 stars from 13246 Amazon reviews, score 83. 1K+/mo.
 
 A light 40V sweeper for patios, decks, porches and garage floors, with a variable speed dial and a 3-year warranty, for about $101.
 
@@ -220,7 +220,7 @@ Review: https://toolboxtop10.com/cordless-leaf-blowers.html#B00AW72V4O
 
 DEWALT 20V MAX Compact Blower, 100 CFM, Variable Speed, Tool Only (DCE100B)
 
-Price $102.95, 4.3 stars from 15914 Amazon reviews, score 79. 6K+/mo.
+Price $97.80, 4.3 stars from 15914 Amazon reviews, score 79. 6K+/mo.
 
 Not a leaf blower so much as a jobsite and shop blower: 100 CFM for blowing out joints, benches, cars and garages on a DEWALT battery. It's the best seller here.
 
@@ -334,6 +334,7 @@ On turbo, minutes, not hours. EGO lists up to 75 to 90 minutes at low speed. Use
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the Greenworks 40V Sweeper rose from $89.99 to $149.99.
 - 2026-12-27: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO LB6151 dropped from $219 to $194.
 - 2026-12-23: Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO LB6151 rose from $194 to $219.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tire-changers.csv
 
 ## Quick answer
 
-Our top pick is the XK 580-690 at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the XK 580-690 at $1,599, rated 4.5 stars from 171 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [XK 580-690](https://www.amazon.com/dp/B076XLNVQB?tag=toolboxtop10-20&linkCode=ll1), $1,599.00, 4.5 stars (171 reviews). A shop tire changer and a computer wheel balancer sold together for $1,599, with a 5,600 lb bead breaker, rims up to 20 inches and tires up to 37 inches.
 - Best Budget: [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1), $60.13, 4.4 stars (528 reviews). The best-rated manual tire changer with a big review count. It breaks the bead, holds the wheel with a locking collar, and handles car, trailer, and mower tires up to 16 inches.
@@ -29,7 +29,7 @@ A tire changer pays for itself fast if you swap your own tires, run a trailer, o
 | 5 | [TUFFIOM TFmtc0304](https://www.amazon.com/dp/B085FTHNT6?tag=toolboxtop10-20&linkCode=ll1) | $60.13 | 4.4 | 528 | 80 | Best Budget |
 | 6 | [BILT HARD Changer and balancer combo](https://www.amazon.com/dp/B0GC353LJ5?tag=toolboxtop10-20&linkCode=ll1) | $2,249.99 | 4.5 | 14 | 78 |  |
 | 7 | [EASYBERG FY0781](https://www.amazon.com/dp/B08BC2JKLW?tag=toolboxtop10-20&linkCode=ll1) | $90.99 | 4.1 | 233 | 77 |  |
-| 8 | [VEVOR Manual Tire Changer](https://www.amazon.com/dp/B0CNRMWHRG?tag=toolboxtop10-20&linkCode=ll1) | $69.90 | 4.0 | 870 | 76 |  |
+| 8 | [VEVOR Manual Tire Changer](https://www.amazon.com/dp/B0CNRMWHRG?tag=toolboxtop10-20&linkCode=ll1) | $59.41 | 4.0 | 870 | 76 |  |
 | 9 | [KATOOL KT-T810](https://www.amazon.com/dp/B0FYFGBHC4?tag=toolboxtop10-20&linkCode=ll1) | $1,199.00 | 4.7 | 9 | 70 |  |
 | 10 | [LCTX JYM009](https://www.amazon.com/dp/B0FQC1882K?tag=toolboxtop10-20&linkCode=ll1) | $439.99 | 4.3 | 15 | 69 |  |
 
@@ -226,7 +226,7 @@ Review: https://toolboxtop10.com/tire-changers.html#B08BC2JKLW
 
 VEVOR Manual Tire Changer, Portable Hand Bead Breaker Mounting Tool for 8 to 16 in. Tires
 
-Price $69.90, 4.0 stars from 870 Amazon reviews, score 76. 600+/mo.
+Price $59.41, 4.0 stars from 870 Amazon reviews, score 76. 600+/mo.
 
 The best-selling tire changer on Amazon by volume. It's the same classic stand-and-bar design as the TUFFIOM, with rounded contact points and an X-shaped base you can bolt to the floor.
 
@@ -342,6 +342,7 @@ No. A changer only mounts and dismounts tires. You'll still need to balance the 
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 9 of 11 listings. Biggest price moves: the VEVOR Manual Tire Changer dropped from $69.90 to $59.41.
 - 2026-12-29: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-22: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-15: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.

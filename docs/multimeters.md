@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/multimeters.csv
 
 ## Quick answer
 
-Our top pick is the ZMIWNIED FS899L at $39.99, rated 4.4 stars from 316 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the ZMIWNIED FS899L at $39.99, rated 4.4 stars from 316 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [ZMIWNIED FS899L](https://www.amazon.com/dp/B0GRZ9ZJV8?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.4 stars (316 reviews). A 6000-count True RMS auto-ranging meter with non-contact voltage detection, a 4.8 in backlit color screen and a USB-C rechargeable battery, sold with a 20-piece lead and clip kit. It lists CAT III 1000V / CAT IV 600V ratings.
 - Best Budget: [KAIWEETS Basic DMM](https://www.amazon.com/dp/B08CX9W7G3?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.5 stars (25,781 reviews). The cheapest meter here with a CAT III 600V rating: AC/DC voltage, DC current, resistance, continuity and diodes, with double fuses, a backlight and a case.
-- Money No Object: [Fluke 17B+](https://www.amazon.com/dp/B0779621KZ?tag=toolboxtop10-20&linkCode=ll1), $138.39, 4.8 stars (1,131 reviews). The 15B+ plus temperature measurement to 400°C with an included type K thermocouple, for HVAC work as well as electrical.
+- Money No Object: [Fluke 17B+](https://www.amazon.com/dp/B0779621KZ?tag=toolboxtop10-20&linkCode=ll1), $155.69, 4.8 stars (1,131 reviews). The 15B+ plus temperature measurement to 400°C with an included type K thermocouple, for HVAC work as well as electrical.
 - Skip: ANENG SZ301. A $10 meter whose listing describes multimeters in general rather than this one. The KAIWEETS is $4 more with a CAT III 600V rating and 25,214 reviews.
 
 A digital multimeter measures voltage, current, resistance and continuity, the basics of finding a dead outlet, a bad fuse, a drained car battery or a broken wire. We ranked 10 best-sellers on rating, review volume and features (a stated CAT III or higher safety rating, True RMS, auto-ranging and non-contact voltage detection). If you'll test household wiring or panels, the CAT rating matters most: it tells you the meter is built to survive voltage spikes on mains circuits. They run from about $14 for KAIWEETS' basic meter to $144 for Fluke's 17B+.
@@ -28,7 +28,7 @@ A digital multimeter measures voltage, current, resistance and continuity, the b
 | 3 | [Crenova MS8233D](https://www.amazon.com/dp/B00KXX2OYY?tag=toolboxtop10-20&linkCode=ll1) | $21.84 | 4.6 | 9163 | 91 |  |
 | 4 | [AstroAI TRMS 6000](https://www.amazon.com/dp/B071JL6LLL?tag=toolboxtop10-20&linkCode=ll1) | $33.99 | 4.6 | 20508 | 85 |  |
 | 5 | [Klein Tools MM325](https://www.amazon.com/dp/B0B57L9FNL?tag=toolboxtop10-20&linkCode=ll1) | $34.97 | 4.8 | 3201 | 85 |  |
-| 6 | [Fluke 17B+](https://www.amazon.com/dp/B0779621KZ?tag=toolboxtop10-20&linkCode=ll1) | $138.39 | 4.8 | 1131 | 85 | Money No Object |
+| 6 | [Fluke 17B+](https://www.amazon.com/dp/B0779621KZ?tag=toolboxtop10-20&linkCode=ll1) | $155.69 | 4.8 | 1131 | 85 | Money No Object |
 | 7 | [Fluke 15B+](https://www.amazon.com/dp/B01IH41CUW?tag=toolboxtop10-20&linkCode=ll1) | $122.39 | 4.8 | 1075 | 85 |  |
 | 8 | [KAIWEETS Basic DMM](https://www.amazon.com/dp/B08CX9W7G3?tag=toolboxtop10-20&linkCode=ll1) | $13.99 | 4.5 | 25781 | 82 | Best Budget |
 | 9 | [Klein Tools 69149P](https://www.amazon.com/dp/B09C6MGD7J?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.6 | 4109 | 80 |  |
@@ -172,7 +172,7 @@ Review: https://toolboxtop10.com/multimeters.html#B0B57L9FNL
 
 Fluke 17B+ Digital Multimeter, AC/DC Voltage 1000V, Current to 10A, Temperature
 
-Price $138.39, 4.8 stars from 1131 Amazon reviews, score 85. 3K+/mo.
+Price $155.69, 4.8 stars from 1131 Amazon reviews, score 85. 3K+/mo.
 
 The 15B+ plus temperature measurement to 400°C with an included type K thermocouple, for HVAC work as well as electrical.
 
@@ -186,7 +186,7 @@ Pros:
 
 Cons:
 
-- $138.39
+- $155.69
 - Not True RMS
 
 Specs: safety: CAT III 600V; voltage: 1000 V; current: 10 A AC/DC; extras: Temperature to 400°C with type K thermocouple, capacitance, diode
@@ -340,6 +340,7 @@ Set DC volts, red lead to positive, black to negative. About 12.6 V is fully cha
 
 ## What changed
 
+- 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the Fluke 17B+ rose from $138.39 to $155.69.
 - 2026-12-28: Full audit: all 10 picks kept. The Klein MM420 is now sold by a third-party store at $67.51 instead of Amazon. Prices, ratings and review counts re-checked.
 - 2026-12-27: Prices re-checked on 11 of 11 listings. Biggest price moves: the Crenova MS8233D dropped from $26.99 to $21.84.
 - 2026-12-26: Prices re-checked on 11 of 11 listings. Biggest price moves: the ANENG SZ301 rose from $9.99 to $13.99; the Crenova MS8233D rose from $21.84 to $26.99.

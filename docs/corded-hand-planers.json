@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the WEN 6530 at $42.44, rated 4.5 stars from 8,026 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the WEN 6530 at $42.44, rated 4.5 stars from 8,026 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -56,7 +56,7 @@
     "label": "Money No Object",
     "asin": "B0033WSK5O",
     "name": "Makita KP0800K",
-    "price": 209.0,
+    "price": 203.73,
     "rating": 4.7,
     "reviews_count": 828,
     "reason": "The highest-rated planer here: a 17,000 rpm two-blade cutter head, a spring-loaded stand, an easy blade-setting system, a guide rule and a tool case.",
@@ -166,7 +166,7 @@
    "name": "SKIL 6.5 AMP Electric 3-1/4 Inch Corded Planer (PL201201)",
    "brand": "SKIL",
    "model": "PL2012-00",
-   "price": 89.0,
+   "price": 76.71,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 678,
@@ -248,7 +248,7 @@
    "name": "Makita KP0800K 3-1/4\" Planer, with Tool Case",
    "brand": "Makita",
    "model": "KP0800K",
-   "price": 209.0,
+   "price": 203.73,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 828,
@@ -263,7 +263,7 @@
     "Tool case and guide"
    ],
    "cons": [
-    "$209",
+    "$203.73",
     "1-year warranty"
    ],
    "specs": {
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SKIL PL2012-00 dropped from $89 to $76.71."
+  },
   {
    "date": "2026-12-26",
    "note": "Full audit: all 10 picks kept; every one is still in Amazon's best-seller results for electric hand planers. Prices and ratings re-checked."

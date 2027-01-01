@@ -28,28 +28,28 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the SKIL JS314901 at $39, rated 4.7 stars from 2,465 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the SKIL JS314901 at $54, rated 4.7 stars from 2,465 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B07FD341YS",
     "name": "SKIL JS314901",
-    "price": 39.0,
+    "price": 54.0,
     "rating": 4.7,
     "reviews_count": 2465,
-    "reason": "The value pick, and the #5 best-seller in the category. About $39 gets you a 6-amp motor, tool-free blade change, 4-stage orbital, a tool-free bevel, and a bright halo LED that lights the cut line. Comes with a wood blade and a metal blade to start.",
+    "reason": "The value pick, and the #5 best-seller in the category. About $54 gets you a 6-amp motor, tool-free blade change, 4-stage orbital, a tool-free bevel, and a bright halo LED that lights the cut line. Comes with a wood blade and a metal blade to start.",
     "amazon_url": "https://www.amazon.com/dp/B07FD341YS?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B00OJ72L84",
-    "name": "BLACK+DECKER BDEJS300C",
-    "price": 32.99,
-    "rating": 4.6,
-    "reviews_count": 9198,
-    "reason": "BLACK+DECKER's entry-level jigsaw and the #4 best-seller in the category, with 9,198 ratings at 4.6 stars. A 4.5-amp variable-speed motor, a tool-free quick-clamp, a 45-degree bevel base and a built-in dust blower for $32.99. Fine for trim, plywood and occasional cuts.",
-    "amazon_url": "https://www.amazon.com/dp/B00OJ72L84?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B09PD3ZFW5",
+    "name": "WORKPRO W124748A",
+    "price": 49.99,
+    "rating": 4.4,
+    "reviews_count": 409,
+    "reason": "Another feature-loaded budget kit, this one bundling seven T-shank blades. A 6.5-amp motor, six speeds, four orbital settings, tool-less blade change via a button, an LED light, and a dust blower with a vacuum pipe. Bevels both ways to 45 degrees.",
+    "amazon_url": "https://www.amazon.com/dp/B09PD3ZFW5?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -73,7 +73,7 @@
  },
  "picks": {
   "best_overall": "B07FD341YS",
-  "best_budget": "B00OJ72L84",
+  "best_budget": "B09PD3ZFW5",
   "money_no_object": "B004323NPK"
  },
  "products": [
@@ -83,15 +83,15 @@
    "name": "SKIL 6 Amp Corded Jig Saw with Tool-Free Blade Change (JS314901)",
    "brand": "SKIL",
    "model": "JS314901",
-   "price": 39.0,
+   "price": 54.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2465,
    "score": 97,
    "award": "Best Overall",
-   "best_for": "Home projects with tool-free changes, an LED and two blades, around $39.",
+   "best_for": "Home projects with tool-free changes, an LED and two blades, around $54.",
    "bought_last_month": "2K+/mo",
-   "verdict": "The value pick, and the #5 best-seller in the category. About $39 gets you a 6-amp motor, tool-free blade change, 4-stage orbital, a tool-free bevel, and a bright halo LED that lights the cut line. Comes with a wood blade and a metal blade to start.",
+   "verdict": "The value pick, and the #5 best-seller in the category. About $54 gets you a 6-amp motor, tool-free blade change, 4-stage orbital, a tool-free bevel, and a bright halo LED that lights the cut line. Comes with a wood blade and a metal blade to start.",
    "pros": [
     "2,465 reviews at 4.7 stars, ranked #5 in power jig saws",
     "Tool-free blade change and tool-free bevel adjustment",
@@ -128,7 +128,7 @@
    "rating": 4.4,
    "reviews_count": 409,
    "score": 95,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "A budget kit with 7 blades, an LED and a dust pipe.",
    "bought_last_month": "50+/mo",
    "verdict": "Another feature-loaded budget kit, this one bundling seven T-shank blades. A 6.5-amp motor, six speeds, four orbital settings, tool-less blade change via a button, an LED light, and a dust blower with a vacuum pipe. Bevels both ways to 45 degrees.",
@@ -203,7 +203,7 @@
    "name": "BOSCH JS260 Top-Handle Jig Saw, 6.0 Amp, Variable Speed, Toolless Blade Change",
    "brand": "Bosch",
    "model": "JS260",
-   "price": 98.98,
+   "price": 99.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1648,
@@ -323,15 +323,15 @@
    "name": "BLACK+DECKER Jig Saw, 4.5-Amp, Corded (BDEJS300C)",
    "brand": "BLACK+DECKER",
    "model": "BDEJS300C",
-   "price": 32.99,
+   "price": 38.38,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 9198,
    "score": 84,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Light household cutting from a known brand for about $38.",
    "bought_last_month": "500+/mo",
-   "verdict": "BLACK+DECKER's entry-level jigsaw and the #4 best-seller in the category, with 9,198 ratings at 4.6 stars. A 4.5-amp variable-speed motor, a tool-free quick-clamp, a 45-degree bevel base and a built-in dust blower for $32.99. Fine for trim, plywood and occasional cuts.",
+   "verdict": "BLACK+DECKER's entry-level jigsaw and the #4 best-seller in the category, with 9,198 ratings at 4.6 stars. A 4.5-amp variable-speed motor, a tool-free quick-clamp, a 45-degree bevel base and a built-in dust blower for $38.38. Fine for trim, plywood and occasional cuts.",
    "pros": [
     "9,198 reviews at 4.6 stars",
     "Tool-free quick-clamp blade change",
@@ -533,6 +533,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SKIL JS314901 rose from $39 to $54; the BLACK+DECKER BDEJS300C rose from $32.99 to $38.38."
+  },
   {
    "date": "2026-12-30",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DW317K dropped from $121.74 to $109.99."
