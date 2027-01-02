@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/screwdrivers.csv
 
 ## Quick answer
 
-Our top pick is the JOREST Precision Set at $8.99, rated 4.7 stars from 29,187 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the JOREST Precision Set at $8.99, rated 4.7 stars from 29,187 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [JOREST Precision Set](https://www.amazon.com/dp/B09FFCGLHK?tag=toolboxtop10-20&linkCode=ll1), $8.99, 4.7 stars (29,187 reviews). The electronics pick. A magnetic precision driver with the odd bits — Torx, tri-wing, pentalobe — that open phones, laptops, game consoles, and glasses. More than 27,000 ratings and ten dollars for the kit that a full-size set can't replace.
 - Money No Object: [Klein Tools 85076](https://www.amazon.com/dp/B0007ZA29C?tag=toolboxtop10-20&linkCode=ll1), $49.97, 4.8 stars (1,490 reviews). The buy-it-for-life set. Seven individual American-made drivers with Klein's Tip-Ident handles so you can spot the size at a glance. Dedicated drivers beat a multi-bit for grip and torque, and these are built to outlast the job.

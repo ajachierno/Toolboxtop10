@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2027-01-01",
-  "lead": "Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,381 Amazon reviews (prices checked Jan 1, 2027).",
+  "as_of": "2027-01-02",
+  "lead": "Our top pick is the JACO JSP-045 at $29.90, rated 4.7 stars from 7,381 Amazon reviews (prices checked Jan 2, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -156,7 +156,7 @@
    "name": "AstroAI Digital Tire Pressure Gauge with Inflator, 3-250 PSI (250PSI-M)",
    "brand": "AstroAI",
    "model": "250PSI-M",
-   "price": 32.29,
+   "price": 23.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 35069,
@@ -439,7 +439,7 @@
    "name": "AstroAI Heavy Duty Digital Tire Pressure Gauge, 0-230 PSI (ATG180)",
    "brand": "AstroAI",
    "model": "ATG180",
-   "price": 23.99,
+   "price": 22.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 16284,
@@ -521,6 +521,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-02",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the AstroAI 250PSI-M dropped from $32.29 to $23.99."
+  },
   {
    "date": "2027-01-01",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

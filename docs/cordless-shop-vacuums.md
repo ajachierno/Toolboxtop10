@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-shop-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the Seesii K-903 at $109.99, rated 4.5 stars from 476 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Seesii K-903 at $109.99, rated 4.5 stars from 476 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [Seesii K-903](https://www.amazon.com/dp/B0F18SDY67?tag=toolboxtop10-20&linkCode=ll1), $109.99, 4.5 stars (476 reviews). A complete kit: 2.6-gallon wet/dry vac, two 4.0Ah batteries, and a charger for $109.99. It's the pick if you don't own a battery platform and don't want to start one.
 - Best Budget: [CRAFTSMAN CMCV002B](https://www.amazon.com/dp/B07MHZJVM4?tag=toolboxtop10-20&linkCode=ll1), $95.00, 4.6 stars (1,389 reviews). A 2-gallon V20 wet/dry vac with the longest hose of the 2-gallon group. At $95 it costs less than the DEWALT and Milwaukee bare vacs on the list.
@@ -32,7 +32,7 @@ A cordless shop vac handles spills, car interiors, and jobsite dust without hunt
 | 7 | [DEWALT DCV581H](https://www.amazon.com/dp/B00DD1UQ3Y?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.4 | 8787 | 82 |  |
 | 8 | [EGO WDV0900](https://www.amazon.com/dp/B0CMT9ML47?tag=toolboxtop10-20&linkCode=ll1) | $329.99 | 4.8 | 324 | 82 | Money No Object |
 | 9 | [RYOBI PCL734B](https://www.amazon.com/dp/B0D23RX8NH?tag=toolboxtop10-20&linkCode=ll1) | $129.90 | 4.5 | 288 | 82 |  |
-| 10 | [Vacmaster DVOM202P](https://www.amazon.com/dp/B0FVFKJWC5?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.2 | 172 | 78 |  |
+| 10 | [Vacmaster DVOM202P](https://www.amazon.com/dp/B0FVFKJWC5?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.2 | 172 | 78 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -289,7 +289,7 @@ Review: https://toolboxtop10.com/cordless-shop-vacuums.html#B0D23RX8NH
 
 Vacmaster DVOM202P 1101 2.5-Gal 20V Cordless Portable Wet/Dry Vac
 
-Price $69.99, 4.2 stars from 172 Amazon reviews, score 78. 300+/mo.
+Price $59.99, 4.2 stars from 172 Amazon reviews, score 78. 300+/mo.
 
 A compact 2.5-gallon 20V wet/dry vac with a cloth filter, a 4 ft hose, blower function and on-board storage for the hose and six accessories. Vacmaster rates it for about 13 to 15 minutes per charge.
 
@@ -298,7 +298,7 @@ Best for: Quick wet or dry cleanups in a car or small shop.
 Pros:
 
 - 300+ bought last month
-- $69.99
+- $59.99
 - Blower function and six accessories, including a crevice tool
 - On-board hose and accessory storage
 
@@ -357,6 +357,7 @@ None of the vacs here is sold as a dedicated dust extractor. They can connect to
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 9 of 11 listings. Biggest price moves: the Vacmaster DVOM202P dropped from $69.99 to $59.99.
 - 2027-01-01: Prices re-checked on 9 of 11 listings. Biggest price moves: the Vacmaster DVOM202P rose from $56.96 to $69.99.
 - 2026-12-29: Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%.
 - 2026-12-24: Prices re-checked on 9 of 11 listings. Biggest price moves: the Milwaukee 0880-20 rose from $145 to $157.98.

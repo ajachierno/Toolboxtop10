@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2027-01-01",
-  "lead": "Our top pick is the SEESII CS300 at $45.99, rated 4.7 stars from 920 Amazon reviews (prices checked Jan 1, 2027).",
+  "as_of": "2027-01-02",
+  "lead": "Our top pick is the SEESII CS300 at $45.99, rated 4.7 stars from 920 Amazon reviews (prices checked Jan 2, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -46,7 +46,7 @@
     "label": "Money No Object",
     "asin": "B09YTM4F26",
     "name": "DEWALT DCPR320B",
-    "price": 90.0,
+    "price": 99.0,
     "rating": 4.8,
     "reviews_count": 4198,
     "reason": "The most-reviewed pruner here, with 4.8 stars on 4,198 ratings: a bare DEWALT 20V MAX tool that cuts branches up to 1-1/2 inches, with an LED light and a tool for swapping blades.",
@@ -275,7 +275,7 @@
    "name": "CRAFTSMAN V20 Cordless Electric Pruner, Pruning Shears for Gardening, Battery and Charger Included (CMCPR320C1)",
    "brand": "CRAFTSMAN",
    "model": "CMCPR320C1",
-   "price": 124.99,
+   "price": 122.38,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 933,
@@ -283,7 +283,7 @@
    "award": null,
    "best_for": "Gardeners who want a name-brand kit with battery and charger in one box.",
    "bought_last_month": "1K+/mo",
-   "verdict": "A complete V20 kit for $124.99 that cuts wet or dry wood up to 1-1/4 inches, with up to 900 cuts per charge and a tool-free blade change.",
+   "verdict": "A complete V20 kit for $122.38 that cuts wet or dry wood up to 1-1/4 inches, with up to 900 cuts per charge and a tool-free blade change.",
    "pros": [
     "Battery and charger included",
     "1-1/4 in cut capacity",
@@ -315,7 +315,7 @@
    "name": "DEWALT 20V MAX Pruning Shears Garden Tool, Cordless, Bare Tool Only (DCPR320B)",
    "brand": "DEWALT",
    "model": "DCPR320B",
-   "price": 90.0,
+   "price": 99.0,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 4198,
@@ -517,6 +517,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-02",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DCPR320B rose from $90 to $99."
+  },
   {
    "date": "2027-01-01",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the CRAFTSMAN CMCPR320C1 rose from $75.75 to $124.99; the DEWALT DCPR320B dropped from $99 to $90."

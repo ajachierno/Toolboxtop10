@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/torque-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the Hairich 6CVB at $23.39, rated 4.6 stars from 1,719 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Hairich 6CVB at $26.16, rated 4.6 stars from 1,719 Amazon reviews (prices checked Jan 2, 2027).
 
-- Best Overall: [Hairich 6CVB](https://www.amazon.com/dp/B0C9BLJYMH?tag=toolboxtop10-20&linkCode=ll1), $23.39, 4.6 stars (1,719 reviews). The cheapest wrench here, and on paper one of the best equipped: ±3%, measures in both directions, a 72-tooth ratchet, a calibration certificate and a storage box.
+- Best Overall: [Hairich 6CVB](https://www.amazon.com/dp/B0C9BLJYMH?tag=toolboxtop10-20&linkCode=ll1), $26.16, 4.6 stars (1,719 reviews). The cheapest wrench here, and on paper one of the best equipped: ±3%, measures in both directions, a 72-tooth ratchet, a calibration certificate and a storage box.
 - Money No Object: [TEKTON TRQ51402](https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.7 stars (122 reviews). Calibrated across the full range to the ISO standard, ±3% in both directions, with a serialized certificate listing the actual test results and a 90-tooth head that keeps 9 teeth engaged so it won't skip.
 - Skip: INGJER Mini 1/4 in. A $17 inch-pound wrench whose listing can't keep its own specs straight. If you need inch-pounds, the LEXIVON LX-181 is $21 more and comes with a calibration certificate from a brand with 7,760 reviews on it.
 
@@ -22,7 +22,7 @@ A torque wrench tightens a bolt to a set spec and tells you when to stop, so whe
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Hairich 6CVB](https://www.amazon.com/dp/B0C9BLJYMH?tag=toolboxtop10-20&linkCode=ll1) | $23.39 | 4.6 | 1719 | 96 | Best Overall |
+| 1 | [Hairich 6CVB](https://www.amazon.com/dp/B0C9BLJYMH?tag=toolboxtop10-20&linkCode=ll1) | $26.16 | 4.6 | 1719 | 96 | Best Overall |
 | 2 | [TEKTON TRQ51402](https://www.amazon.com/dp/B0FYHB7XBQ?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 122 | 93 | Money No Object |
 | 3 | [DISEN NLJL-9PCS](https://www.amazon.com/dp/B0F8VRQXRV?tag=toolboxtop10-20&linkCode=ll1) | $62.99 | 4.7 | 749 | 92 |  |
 | 4 | [SUZUME SM3106](https://www.amazon.com/dp/B0D83LBS6Q?tag=toolboxtop10-20&linkCode=ll1) | $67.58 | 4.6 | 776 | 88 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Hairich Torque Wrench 1/2, 10-170ft.lb/13.6-230Nm, ±3% High Precision (6CVB)
 
-Price $23.39, 4.6 stars from 1719 Amazon reviews, score 96. 2K+/mo.
+Price $26.16, 4.6 stars from 1719 Amazon reviews, score 96. 2K+/mo.
 
 The cheapest wrench here, and on paper one of the best equipped: ±3%, measures in both directions, a 72-tooth ratchet, a calibration certificate and a storage box.
 
@@ -47,7 +47,7 @@ Best for: A 1/2-inch wrench on a tight budget, including left-hand threads.
 
 Pros:
 
-- $23.39
+- $26.16
 - ±3%, clicks in both directions
 - 72-tooth ratchet, certificate and box
 
@@ -335,6 +335,7 @@ Wind it back to the lowest setting after use, never use it to break bolts loose,
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 10 of 11 listings. Biggest price moves: the Hairich 6CVB rose from $23.39 to $26.16.
 - 2026-12-28: Prices re-checked on 10 of 11 listings. Biggest price moves: the DISEN NLJL-9PCS rose from $56.69 to $62.99.
 - 2026-12-27: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-27: Full audit. The CRAFTSMAN CMMT99433 dropped out of Amazon's best-seller window; the SUZUME SM3106 three-wrench set ($67.58) replaces it. Every other pick kept.

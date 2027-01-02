@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-table-saws.csv
 
 ## Quick answer
 
-Our top pick is the EVOLUTION R10TBLX at $475, rated 4.5 stars from 221 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the EVOLUTION R10TBLX at $475, rated 4.5 stars from 221 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [EVOLUTION R10TBLX](https://www.amazon.com/dp/B0FKHGHLZZ?tag=toolboxtop10-20&linkCode=ll1), $475.00, 4.5 stars (221 reviews). The only saw here that ships with a zero-clearance throat plate, a dado plate, and a cross-cut sled, and its blade is rated for mild steel and aluminum as well as wood. It's a newer listing that's already selling 200+ a month.
 - Best Budget: [SKIL TS6308-00](https://www.amazon.com/dp/B0DHS4RHR8?tag=toolboxtop10-20&linkCode=ll1), $219.00, 4.6 stars (160 reviews). The cheapest saw here with a rack and pinion fence, from a brand with a real parts and service network. At 40 lb it's the lightest name-brand saw on the list. You'll need a bench or SKIL's folding stand.

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-chainsaws.csv
 
 ## Quick answer
 
-Our top pick is the Oregon CS1500 at $133, rated 4.4 stars from 9,447 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Oregon CS1500 at $133, rated 4.4 stars from 9,447 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [Oregon CS1500](https://www.amazon.com/dp/B00OIZ1XHW?tag=toolboxtop10-20&linkCode=ll1), $133.00, 4.4 stars (9,447 reviews). The most-reviewed saw on this page and the only one that sharpens its own chain. Pull the PowerSharp lever for 3 to 5 seconds and the chain is back in shape without a file.
 - Best Budget: [WEN CP1518](https://www.amazon.com/dp/B0FCZRMWYF?tag=toolboxtop10-20&linkCode=ll1), $72.00, 4.2 stars (146 reviews). The WEN CP1216's bigger sibling: an 18-inch bar and a 15 A motor with the same tensioning, oiling and kickback brake, for about $2 more.
@@ -32,7 +32,7 @@ A corded chainsaw starts with a trigger, never needs a charge or a gas mix, and 
 | 7 | [BLACK+DECKER CS1216](https://www.amazon.com/dp/B00TJ3FBOY?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.4 | 659 | 85 |  |
 | 8 | [WEN CP1216](https://www.amazon.com/dp/B01ENBNVNE?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.3 | 4388 | 84 |  |
 | 9 | [Makita UC4051A](https://www.amazon.com/dp/B00YFTA84U?tag=toolboxtop10-20&linkCode=ll1) | $337.58 | 4.6 | 862 | 81 | Money No Object |
-| 10 | [SENIX CSE12-M](https://www.amazon.com/dp/B07H9RWHKG?tag=toolboxtop10-20&linkCode=ll1) | $48.00 | 4.0 | 146 | 79 |  |
+| 10 | [SENIX CSE12-M](https://www.amazon.com/dp/B07H9RWHKG?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.0 | 146 | 79 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -275,15 +275,15 @@ Review: https://toolboxtop10.com/corded-chainsaws.html#B00YFTA84U
 
 SENIX Electric Chainsaw, 16" Corded Chain Saw, 12 Amp (CSE12-M)
 
-Price $48.00, 4.0 stars from 146 Amazon reviews, score 79. 100+/mo.
+Price $59.00, 4.0 stars from 146 Amazon reviews, score 79. 100+/mo.
 
-The cheapest saw on the page at $48: a 12 A, 16-inch saw with a kickback brake, trigger lockout and a 3-year warranty.
+The second-cheapest saw on the page at $59: a 12 A, 16-inch saw with a kickback brake, trigger lockout and a 3-year warranty.
 
 Best for: Occasional cleanup when price matters most.
 
 Pros:
 
-- $48
+- $59
 - 3-year warranty
 - Kickback brake and trigger lockout
 
@@ -343,6 +343,7 @@ Several listings print horsepower or 'peak watts' figures that a household outle
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 7 of 11 listings. Biggest price moves: the SENIX CSE12-M rose from $48 to $59.
 - 2026-12-30: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.
 - 2026-12-24: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2026-12-18: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the KAKEI KR-405AZ dropped from $59.99 to $49.99.

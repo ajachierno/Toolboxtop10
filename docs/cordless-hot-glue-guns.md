@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-hot-glue-guns.csv
 
 ## Quick answer
 
-Our top pick is the CLEVAST HG01 at $24.99, rated 4.7 stars from 184 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the CLEVAST HG01 at $24.99, rated 4.7 stars from 184 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [CLEVAST HG01](https://www.amazon.com/dp/B0HJT93RV3?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.7 stars (184 reviews). A mini gun with a built-in 5000mAh battery that CLEVAST rates at 120+ minutes, a 40-second heat-up and a suction-cup charging base. It keeps working while plugged into USB-C, and 30 sticks come in the box.
 - Best Budget: [AOZOY 4000mAh Mini](https://www.amazon.com/dp/B0HVZ9QXZG?tag=toolboxtop10-20&linkCode=ll1), $20.99, 4.6 stars (577 reviews). A mini gun with a built-in 4000mAh battery, twice the capacity of the usual 2000mAh minis. It heats in about 30 seconds, shuts itself off after 3 minutes idle and comes with 25 sticks.

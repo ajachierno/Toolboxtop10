@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-miter-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,574 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the DEWALT DWS780 at $449, rated 4.7 stars from 2,574 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [DEWALT DWS780](https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1), $449.00, 4.7 stars (2,574 reviews). The contractor's standard: a 12-inch double-bevel slider that crosscuts a 2x14 and marks the cut with a shadow line that never needs calibrating.
 - Best Budget: [Metabo HPT C10FCG2](https://www.amazon.com/dp/B0FBPB1MJ8?tag=toolboxtop10-20&linkCode=ll1), $139.00, 4.6 stars (819 reviews). Amazon's #1 power miter saw right now: a light 10-inch chop saw with a 5-year warranty for $139.
@@ -23,7 +23,7 @@ We ranked 10 corded miter saws from Amazon's power miter saw best-sellers on rat
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DWS780](https://www.amazon.com/dp/B00540JS7C?tag=toolboxtop10-20&linkCode=ll1) | $449.00 | 4.7 | 2574 | 97 | Best Overall |
-| 2 | [SKIL MS6305-00](https://www.amazon.com/dp/B08J7N3VYW?tag=toolboxtop10-20&linkCode=ll1) | $229.00 | 4.6 | 2320 | 96 |  |
+| 2 | [SKIL MS6305-00](https://www.amazon.com/dp/B08J7N3VYW?tag=toolboxtop10-20&linkCode=ll1) | $251.80 | 4.6 | 2320 | 96 |  |
 | 3 | [DEWALT DWS716XPS](https://www.amazon.com/dp/B07SHJTPMY?tag=toolboxtop10-20&linkCode=ll1) | $422.74 | 4.8 | 1115 | 93 |  |
 | 4 | [DOVAMAN DMS01A](https://www.amazon.com/dp/B0D98B1P3T?tag=toolboxtop10-20&linkCode=ll1) | $229.97 | 4.5 | 838 | 90 |  |
 | 5 | [DEWALT DWS715](https://www.amazon.com/dp/B07P8QTFRC?tag=toolboxtop10-20&linkCode=ll1) | $294.55 | 4.8 | 6961 | 83 |  |
@@ -68,11 +68,11 @@ Review: https://toolboxtop10.com/corded-miter-saws.html#B00540JS7C
 
 SKIL 10" Dual Bevel Sliding Compound Miter Saw (MS6305-00)
 
-Price $229.00, 4.6 stars from 2320 Amazon reviews, score 96. 1K+/mo.
+Price $251.80, 4.6 stars from 2320 Amazon reviews, score 96. 1K+/mo.
 
-Amazon's #2 power miter saw and the cheapest saw here with all three upgrades: sliding rails, dual bevel, and an LED shadow line. It crosscuts a 2x12 for $229.
+Amazon's #2 power miter saw and the cheapest saw here with all three upgrades: sliding rails, dual bevel, and an LED shadow line. It crosscuts a 2x12 for $251.80.
 
-Best for: Sliding, dual-bevel and a shadow line for $229.
+Best for: Sliding, dual-bevel and a shadow line for $251.80.
 
 Pros:
 
@@ -363,6 +363,7 @@ The blade. Most saws ship with a 24- to 40-tooth general-purpose blade. A 60- to
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 11 of 11 listings. Biggest price moves: the SKIL MS6305-00 rose from $229 to $251.80.
 - 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the SEESII MS02 dropped from $139.99 to $119.99.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the SEESII MS02 rose from $99.99 to $139.99.
 - 2026-12-27: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.

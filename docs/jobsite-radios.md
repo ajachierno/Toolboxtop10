@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/jobsite-radios.csv
 
 ## Quick answer
 
-Our top pick is the Sangean BB-100 at $131.91, rated 4.6 stars from 637 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Sangean BB-100 at $131.88, rated 4.6 stars from 637 Amazon reviews (prices checked Jan 2, 2027).
 
-- Best Overall: [Sangean BB-100](https://www.amazon.com/dp/B01N5G8N0U?tag=toolboxtop10-20&linkCode=ll1), $131.91, 4.6 stars (637 reviews). A tool-brand-free rugged radio: AM/FM and Bluetooth 4.1 through a 5.25 in speaker, an IPX4 rating and a roll cage. It runs on AC or C-cell batteries and recharges C-cells inside the unit.
+- Best Overall: [Sangean BB-100](https://www.amazon.com/dp/B01N5G8N0U?tag=toolboxtop10-20&linkCode=ll1), $131.88, 4.6 stars (637 reviews). A tool-brand-free rugged radio: AM/FM and Bluetooth 4.1 through a 5.25 in speaker, an IPX4 rating and a roll cage. It runs on AC or C-cell batteries and recharges C-cells inside the unit.
 - Best Budget: [Sangean LB-100](https://www.amazon.com/dp/B0033WSDY2?tag=toolboxtop10-20&linkCode=ll1), $96.08, 4.6 stars (2,361 reviews). A plain, rugged AM/FM radio that plugs into the wall. It's rain, dust and shock resistant with a 5-inch speaker and 10 presets, but no Bluetooth and no battery option on this listing.
 - Money No Object: [DEWALT DCR025](https://www.amazon.com/dp/B01H9BLN3K?tag=toolboxtop10-20&linkCode=ll1), $248.09, 4.5 stars (2,530 reviews). A bigger DEWALT radio that doubles as a charger and power strip: plugged in, it charges 20V MAX and FLEXVOLT batteries at 3 amps and gives you two extra AC outlets.
 - Skip: RIDGID R84089B. The radio may be fine, but this listing can't tell you anything about it: its only bullet is about Stens lawn and landscape replacement parts.
@@ -23,12 +23,12 @@ A jobsite radio is built to take drops and dust and to run on the same batteries
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Sangean BB-100](https://www.amazon.com/dp/B01N5G8N0U?tag=toolboxtop10-20&linkCode=ll1) | $131.91 | 4.6 | 637 | 96 | Best Overall |
+| 1 | [Sangean BB-100](https://www.amazon.com/dp/B01N5G8N0U?tag=toolboxtop10-20&linkCode=ll1) | $131.88 | 4.6 | 637 | 96 | Best Overall |
 | 2 | [DEWALT DCR025](https://www.amazon.com/dp/B01H9BLN3K?tag=toolboxtop10-20&linkCode=ll1) | $248.09 | 4.5 | 2530 | 92 | Money No Object |
 | 3 | [Milwaukee 2951-20](https://www.amazon.com/dp/B08CL27W51?tag=toolboxtop10-20&linkCode=ll1) | $147.94 | 4.7 | 1390 | 92 |  |
 | 4 | [Bosch GPB18V-2CN](https://www.amazon.com/dp/B091MXJGZ5?tag=toolboxtop10-20&linkCode=ll1) | $167.21 | 4.3 | 304 | 89 |  |
 | 5 | [Milwaukee 2952-20](https://www.amazon.com/dp/B0F2GPCFDR?tag=toolboxtop10-20&linkCode=ll1) | $156.99 | 4.6 | 300 | 87 |  |
-| 6 | [Makita XRM06B](https://www.amazon.com/dp/B01J40QHFS?tag=toolboxtop10-20&linkCode=ll1) | $210.25 | 4.5 | 902 | 86 |  |
+| 6 | [Makita XRM06B](https://www.amazon.com/dp/B01J40QHFS?tag=toolboxtop10-20&linkCode=ll1) | $209.00 | 4.5 | 902 | 86 |  |
 | 7 | [Sangean LB-100](https://www.amazon.com/dp/B0033WSDY2?tag=toolboxtop10-20&linkCode=ll1) | $96.08 | 4.6 | 2361 | 85 | Best Budget |
 | 8 | [RYOBI PCL600B](https://www.amazon.com/dp/B0CMB5DQN2?tag=toolboxtop10-20&linkCode=ll1) | $53.79 | 4.1 | 156 | 76 |  |
 | 9 | [Makita MR052](https://www.amazon.com/dp/B01I4RHJ40?tag=toolboxtop10-20&linkCode=ll1) | $94.81 | 4.3 | 1292 | 74 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Sangean BB-100 AM/FM Bluetooth Ultra-Rugged Digital Radio (BlueBox)
 
-Price $131.91, 4.6 stars from 637 Amazon reviews, score 96. 50+/mo.
+Price $131.88, 4.6 stars from 637 Amazon reviews, score 96. 50+/mo.
 
 A tool-brand-free rugged radio: AM/FM and Bluetooth 4.1 through a 5.25 in speaker, an IPX4 rating and a roll cage. It runs on AC or C-cell batteries and recharges C-cells inside the unit.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/jobsite-radios.html#B0F2GPCFDR
 
 Makita XRM06B 18V LXT Lithium-Ion Cordless Bluetooth Job Site Radio
 
-Price $210.25, 4.5 stars from 902 Amazon reviews, score 86. 50+/mo.
+Price $209.00, 4.5 stars from 902 Amazon reviews, score 86. 50+/mo.
 
 A Makita radio that runs on almost any Makita battery from 7.2V to 18V LXT. The listing claims up to 35 hours on an 18V 5.0Ah pack, with dust- and water-resistant construction.
 

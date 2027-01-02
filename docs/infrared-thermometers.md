@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/infrared-thermometers.csv
 
 ## Quick answer
 
-Our top pick is the Etekcity Lasergrip 1080 at $22.49, rated 4.6 stars from 33,029 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Etekcity Lasergrip 1080 at $22.49, rated 4.6 stars from 33,029 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [Etekcity Lasergrip 1080](https://www.amazon.com/dp/B00DMI632G?tag=toolboxtop10-20&linkCode=ll1), $22.49, 4.6 stars (33,029 reviews). Etekcity's step up: adjustable emissivity for accurate readings on different surfaces, a range to 1130°F for pizza ovens, and a max-temperature display.
 - Best Budget: [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1), $17.97, 4.6 stars (2,569 reviews). A 12:1 thermometer that reads up to 1112°F, high enough for pizza ovens, for under $20.
-- Money No Object: [Fluke 62 Max](https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1), $122.39, 4.7 stars (2,008 reviews). Fluke's industrial thermometer: IP54 dust and water resistance, a stated ±1.5% accuracy, and a 3-year warranty, rated 4.7 stars.
+- Money No Object: [Fluke 62 Max](https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1), $140.97, 4.7 stars (2,008 reviews). Fluke's industrial thermometer: IP54 dust and water resistance, a stated ±1.5% accuracy, and a 3-year warranty, rated 4.7 stars.
 - Skip: SURPEER IR-1796. A $38 thermometer claiming a 50:1 distance-to-spot ratio, five times Fluke's industrial 62 Max and three times the best ratio on this page.
 
 An infrared thermometer reads surface temperature instantly from a distance, for anything from a breaker panel to a pizza stone. We ranked 10 best-sellers from Fluke, Klein Tools, Etekcity, TempPro and value brands on rating, review volume and features (adjustable emissivity, 12:1 or better distance-to-spot, a range over 1,000°F and max/min readings).
@@ -27,10 +27,10 @@ An infrared thermometer reads surface temperature instantly from a distance, for
 | 2 | [TempPro TP-30](https://www.amazon.com/dp/B07VTPJXH9?tag=toolboxtop10-20&linkCode=ll1) | $21.99 | 4.6 | 10520 | 96 |  |
 | 3 | [TempPro TP450](https://www.amazon.com/dp/B099WXX9DL?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.6 | 10520 | 96 |  |
 | 4 | [TempPro TP420](https://www.amazon.com/dp/B09Q8MPNWG?tag=toolboxtop10-20&linkCode=ll1) | $35.99 | 4.4 | 1532 | 95 |  |
-| 5 | [Klein Tools IR5](https://www.amazon.com/dp/B01DR066WU?tag=toolboxtop10-20&linkCode=ll1) | $61.19 | 4.6 | 1320 | 91 |  |
+| 5 | [Klein Tools IR5](https://www.amazon.com/dp/B01DR066WU?tag=toolboxtop10-20&linkCode=ll1) | $61.00 | 4.6 | 1320 | 91 |  |
 | 6 | [KNINE OUTDOORS TG-2024-OG](https://www.amazon.com/dp/B0DK51CTZX?tag=toolboxtop10-20&linkCode=ll1) | $17.97 | 4.6 | 2569 | 86 | Best Budget |
 | 7 | [Etekcity Lasergrip 774](https://www.amazon.com/dp/B0B71HFH9K?tag=toolboxtop10-20&linkCode=ll1) | $18.99 | 4.7 | 9607 | 82 |  |
-| 8 | [Fluke 62 Max](https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1) | $122.39 | 4.7 | 2008 | 81 | Money No Object |
+| 8 | [Fluke 62 Max](https://www.amazon.com/dp/B008EW837S?tag=toolboxtop10-20&linkCode=ll1) | $140.97 | 4.7 | 2008 | 81 | Money No Object |
 | 9 | [Klein Tools IR1](https://www.amazon.com/dp/B0873T6SGR?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.7 | 3796 | 77 |  |
 | 10 | [Soonkoda GM50](https://www.amazon.com/dp/B0BN317X6Z?tag=toolboxtop10-20&linkCode=ll1) | $8.98 | 4.6 | 6969 | 76 |  |
 
@@ -142,7 +142,7 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B09Q8MPNWG
 
 Klein Tools IR5 Infrared Thermometer with Dual Targeting Laser, 12:1
 
-Price $61.19, 4.6 stars from 1320 Amazon reviews, score 91. 700+/mo.
+Price $61.00, 4.6 stars from 1320 Amazon reviews, score 91. 700+/mo.
 
 A pro Klein with dual lasers, adjustable emissivity, max/min/avg/difference readings and high and low alarms.
 
@@ -218,7 +218,7 @@ Review: https://toolboxtop10.com/infrared-thermometers.html#B0B71HFH9K
 
 Fluke 62 Max Industrial Infrared Thermometer, -22 to 932°F, IP54
 
-Price $122.39, 4.7 stars from 2008 Amazon reviews, score 81. 600+/mo.
+Price $140.97, 4.7 stars from 2008 Amazon reviews, score 81. 600+/mo.
 
 Fluke's industrial thermometer: IP54 dust and water resistance, a stated ±1.5% accuracy, and a 3-year warranty, rated 4.7 stars.
 
@@ -332,6 +332,7 @@ These are surface thermometers for objects. They aren't calibrated for body temp
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 11 of 11 listings. Biggest price moves: the Fluke 62 Max rose from $122.39 to $140.97.
 - 2026-12-31: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the TempPro TP-30 dropped from $24.99 to $21.99.
 - 2026-12-28: Prices re-checked on 11 of 11 listings. Biggest price moves: the TempPro TP-30 rose from $21.99 to $24.99.

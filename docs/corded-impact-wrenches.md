@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-impact-wrenches.csv
 
 ## Quick answer
 
-Our top pick is the CRAFTSMAN CMEF901 at $129, rated 4.6 stars from 726 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the CRAFTSMAN CMEF901 at $129, rated 4.6 stars from 726 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [CRAFTSMAN CMEF901](https://www.amazon.com/dp/B07QH3MBQ2?tag=toolboxtop10-20&linkCode=ll1), $129.00, 4.6 stars (726 reviews). The best corded impact wrench you can buy new right now. 450 ft-lbs from a wall outlet, a hog-ring anvil, a variable-speed trigger, and 726 reviews at 4.6 stars. It costs more than the off-brand 7.5-amp wrenches, and the brand and track record are what you're paying for.
 - Best Budget: [Eastvolt 800W](https://www.amazon.com/dp/B08K9MRX8Q?tag=toolboxtop10-20&linkCode=ll1), $42.99, 4.2 stars (1,236 reviews). The value pick: a genuine 7.5-amp corded impact wrench for about $43, rated for 450 ft-lbs, with 1,200 reviews behind it. It plugs into the wall and breaks loose lug nuts for a third of the CRAFTSMAN's price.
@@ -338,6 +338,7 @@ It's a socket retainer that lets you push sockets on and pull them off by hand â
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 8 of 11 listings. Biggest price moves: the Ingersoll Rand 231C dropped from $152.69 to $139.28.
 - 2027-01-01: Prices re-checked on 8 of 11 listings. Biggest price moves: the Ingersoll Rand 231C rose from $140.16 to $152.69.
 - 2026-12-31: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-27: Prices re-checked on 8 of 11 listings. Biggest price moves: the Ingersoll Rand 231C rose from $129.99 to $144.07.

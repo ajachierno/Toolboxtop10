@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-reciprocating-saws.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER BDCR20C at $69.99, rated 4.6 stars from 10,110 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the BLACK+DECKER BDCR20C at $69.99, rated 4.6 stars from 10,110 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [BLACK+DECKER BDCR20C](https://www.amazon.com/dp/B076HPKK19?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.6 stars (10,110 reviews). BLACK+DECKER's 20V MAX saw sold as a kit with a battery and charger, so it cuts out of the box. Tool-free blade changes, a pivoting shoe and a variable-speed trigger.
 - Best Budget: [FULLYEA FSS103-004A](https://www.amazon.com/dp/B0FSS9PWPV?tag=toolboxtop10-20&linkCode=ll1), $39.99, 4.4 stars (166 reviews). A $39.99 kit with two 2.0Ah batteries, a charger, four blades and a case. FULLYEA rates it to cut 50 mm in wood and 20 mm in metal, so it suits pruning, PVC and light demolition.
@@ -30,9 +30,9 @@ A reciprocating saw (the tool everyone calls a Sawzall) pushes a long blade back
 | 5 | [FULLYEA FSS103-004A](https://www.amazon.com/dp/B0FSS9PWPV?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 166 | 88 | Best Budget |
 | 6 | [DEWALT DCS380B](https://www.amazon.com/dp/B007NVSTCK?tag=toolboxtop10-20&linkCode=ll1) | $129.00 | 4.7 | 8660 | 87 |  |
 | 7 | [Milwaukee 2719-20](https://www.amazon.com/dp/B076JHJKR8?tag=toolboxtop10-20&linkCode=ll1) | $143.99 | 4.8 | 7057 | 87 |  |
-| 8 | [CRAFTSMAN CMCS300B](https://www.amazon.com/dp/B07KKHC784?tag=toolboxtop10-20&linkCode=ll1) | $69.98 | 4.7 | 1623 | 87 |  |
+| 8 | [CRAFTSMAN CMCS300B](https://www.amazon.com/dp/B07KKHC784?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.7 | 1623 | 87 |  |
 | 9 | [BLACK+DECKER BLRS78E1](https://www.amazon.com/dp/B0GXGB1PYP?tag=toolboxtop10-20&linkCode=ll1) | $99.99 | 4.3 | 57 | 87 |  |
-| 10 | [RYOBI PCL515B](https://www.amazon.com/dp/B0B88R7HWB?tag=toolboxtop10-20&linkCode=ll1) | $58.47 | 4.6 | 1747 | 86 |  |
+| 10 | [RYOBI PCL515B](https://www.amazon.com/dp/B0B88R7HWB?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.6 | 1747 | 86 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -226,7 +226,7 @@ Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B076JHJKR8
 
 CRAFTSMAN V20 Cordless Reciprocating Saw (tool only)
 
-Price $69.98, 4.7 stars from 1623 Amazon reviews, score 87. 1K+/mo.
+Price $69.99, 4.7 stars from 1623 Amazon reviews, score 87. 1K+/mo.
 
 A full 1-1/8" stroke on the CRAFTSMAN V20 platform, with a variable-speed trigger and tool-free blade change. Solid 4.7-star name-brand pick if you're already in V20.
 
@@ -278,7 +278,7 @@ Review: https://toolboxtop10.com/cordless-reciprocating-saws.html#B0GXGB1PYP
 
 RYOBI ONE+ 18V Cordless Reciprocating Saw (tool only)
 
-Price $58.47, 4.6 stars from 1747 Amazon reviews, score 86. 1K+/mo.
+Price $59.99, 4.6 stars from 1747 Amazon reviews, score 86. 1K+/mo.
 
 The pick if you're already on RYOBI ONE+. A 3,400-SPM saw with a 1-inch stroke and tool-free blade change, sold as a bare tool. Add a ONE+ battery and go.
 

@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/tap-and-die-sets.csv
 
 ## Quick answer
 
-Our top pick is the GEARWRENCH 3887 at $148.49, rated 4.7 stars from 4,675 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the GEARWRENCH 3887 at $141.49, rated 4.7 stars from 4,675 Amazon reviews (prices checked Jan 2, 2027).
 
-- Best Overall: [GEARWRENCH 3887](https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1), $148.49, 4.7 stars (4,675 reviews). The best-rated set here at 4.7 stars: ratcheting T-handles that wind taps and dies with a 5-degree swing, and a Twist Lock guide that keeps dies centered so threads start straight.
+- Best Overall: [GEARWRENCH 3887](https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1), $141.49, 4.7 stars (4,675 reviews). The best-rated set here at 4.7 stars: ratcheting T-handles that wind taps and dies with a 5-degree swing, and a Twist Lock guide that keeps dies centered so threads start straight.
 - Best Budget: [OMT 66-piece](https://www.amazon.com/dp/B082S89P7S?tag=toolboxtop10-20&linkCode=ll1), $44.99, 4.4 stars (508 reviews). A tap and die set that also includes five screw extractors and a center punch for removing broken bolts.
 - Money No Object: [toolant 127-piece](https://www.amazon.com/dp/B0C338LLFC?tag=toolboxtop10-20&linkCode=ll1), $180.49, 4.5 stars (851 reviews). A big ratcheting set that includes the correct drill bit for each tap, in a drawer case, so you don't hunt for tap drill sizes.
 - Skip: KJE 86-piece. A titanium-coated set that claims high-speed steel in its bullets while its spec table also lists bearing steel, with the lowest rating of the sets we looked at.
@@ -23,7 +23,7 @@ A tap and die set cuts new threads and cleans up damaged ones on bolts and holes
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [GEARWRENCH 3887](https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1) | $148.49 | 4.7 | 4675 | 88 | Best Overall |
+| 1 | [GEARWRENCH 3887](https://www.amazon.com/dp/B000HBDW48?tag=toolboxtop10-20&linkCode=ll1) | $141.49 | 4.7 | 4675 | 88 | Best Overall |
 | 2 | [OMT 80-piece](https://www.amazon.com/dp/B07SQQZFDC?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.4 | 2248 | 86 |  |
 | 3 | [Anfrere 80-piece](https://www.amazon.com/dp/B098KFYB47?tag=toolboxtop10-20&linkCode=ll1) | $53.99 | 4.4 | 1096 | 86 |  |
 | 4 | [toolant 127-piece](https://www.amazon.com/dp/B0C338LLFC?tag=toolboxtop10-20&linkCode=ll1) | $180.49 | 4.5 | 851 | 86 | Money No Object |
@@ -31,8 +31,8 @@ A tap and die set cuts new threads and cleans up damaged ones on bolts and holes
 | 6 | [Wakuka 110-piece](https://www.amazon.com/dp/B0BDM6N7VZ?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.6 | 317 | 86 |  |
 | 7 | [Hi-Spec 39-piece](https://www.amazon.com/dp/B00NY5K9P4?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.3 | 1146 | 85 |  |
 | 8 | [VEVOR 116-piece](https://www.amazon.com/dp/B0CJFPFMGJ?tag=toolboxtop10-20&linkCode=ll1) | $88.90 | 4.3 | 594 | 85 |  |
-| 9 | [EFFICERE 60-piece](https://www.amazon.com/dp/B07TYXR42R?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.5 | 4100 | 82 |  |
-| 10 | [EFFICERE 40-piece](https://www.amazon.com/dp/B073YC3S8F?tag=toolboxtop10-20&linkCode=ll1) | $29.99 | 4.5 | 4794 | 80 |  |
+| 9 | [EFFICERE 60-piece](https://www.amazon.com/dp/B07TYXR42R?tag=toolboxtop10-20&linkCode=ll1) | $39.85 | 4.5 | 4100 | 82 |  |
+| 10 | [EFFICERE 40-piece](https://www.amazon.com/dp/B073YC3S8F?tag=toolboxtop10-20&linkCode=ll1) | $26.95 | 4.5 | 4794 | 80 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 GEARWRENCH 77-Piece SAE/Metric Ratcheting Tap and Die Set (3887)
 
-Price $148.49, 4.7 stars from 4675 Amazon reviews, score 88. 300+/mo.
+Price $141.49, 4.7 stars from 4675 Amazon reviews, score 88. 300+/mo.
 
 The best-rated set here at 4.7 stars: ratcheting T-handles that wind taps and dies with a 5-degree swing, and a Twist Lock guide that keeps dies centered so threads start straight.
 
@@ -242,7 +242,7 @@ Review: https://toolboxtop10.com/tap-and-die-sets.html#B0CJFPFMGJ
 
 EFFICERE 60-Piece Master Tap and Die Set, SAE #4 to 1/2 in and Metric M3 to M12
 
-Price $44.99, 4.5 stars from 4100 Amazon reviews, score 82. 900+/mo.
+Price $39.85, 4.5 stars from 4100 Amazon reviews, score 82. 900+/mo.
 
 A 60-piece SAE and metric set in GCr15 bearing steel hardened to 60 HRC, rated 4.5 stars on 4,100 reviews.
 
@@ -267,7 +267,7 @@ Review: https://toolboxtop10.com/tap-and-die-sets.html#B07TYXR42R
 
 EFFICERE 40-Piece SAE Tap and Die Set, #4 to 1/2 in, UNC, UNF and NPT
 
-Price $29.99, 4.5 stars from 4794 Amazon reviews, score 80. 50+/mo.
+Price $26.95, 4.5 stars from 4794 Amazon reviews, score 80. 50+/mo.
 
 An SAE-only set with coarse, fine and a 1/8-inch NPT pipe thread, and the most reviews here at 4,791.
 
@@ -328,6 +328,7 @@ Drill the correct tap-drill size, use cutting oil, and back the tap off a half t
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE 60-piece dropped from $44.99 to $39.85; the EFFICERE 40-piece dropped from $29.99 to $26.95.
 - 2027-01-01: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the Anfrere 80-piece dropped from $62.99 to $53.99; the EFFICERE 60-piece rose from $39.85 to $44.99.
 - 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the GEARWRENCH 3887 dropped from $159.99 to $141.49; the toolant 127-piece dropped from $199.99 to $180.49.

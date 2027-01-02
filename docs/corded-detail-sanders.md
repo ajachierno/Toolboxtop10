@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/corded-detail-sanders.csv
 
 ## Quick answer
 
-Our top pick is the SKIL SR232301 at $34, rated 4.5 stars from 7,232 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the SKIL SR232301 at $44, rated 4.5 stars from 7,232 Amazon reviews (prices checked Jan 2, 2027).
 
-- Best Overall: [SKIL SR232301](https://www.amazon.com/dp/B07FDL1TW5?tag=toolboxtop10-20&linkCode=ll1), $34.00, 4.5 stars (7,232 reviews). By far the best-selling detail sander: a 4-in-1 with three tool-free attachments for corners, edges and contours, a micro-filter dust box, a 1-1/4-inch vacuum port and 12 sheets in the box.
+- Best Overall: [SKIL SR232301](https://www.amazon.com/dp/B07FDL1TW5?tag=toolboxtop10-20&linkCode=ll1), $44.00, 4.5 stars (7,232 reviews). By far the best-selling detail sander: a 4-in-1 with three tool-free attachments for corners, edges and contours, a micro-filter dust box, a 1-1/4-inch vacuum port and 12 sheets in the box.
 - Best Budget: [WEN 6301](https://www.amazon.com/dp/B000EUH4TG?tag=toolboxtop10-20&linkCode=ll1), $18.11, 4.6 stars (5,802 reviews). One of the cheapest detail sanders here and one of the best rated: a 2 lb sander with a 3.75 x 5.5-inch hook-and-loop pad, an angled tip and a dust port.
 - Skip: DEKOPRO DKPDDSA018C2. A budget mouse sander that sells well but rates worst. For 93 cents less, the GALAX has 4.5 stars and 20 sheets.
 
@@ -22,7 +22,7 @@ A detail sander (often called a mouse sander) has an iron-shaped pad that reache
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SKIL SR232301](https://www.amazon.com/dp/B07FDL1TW5?tag=toolboxtop10-20&linkCode=ll1) | $34.00 | 4.5 | 7232 | 96 | Best Overall |
+| 1 | [SKIL SR232301](https://www.amazon.com/dp/B07FDL1TW5?tag=toolboxtop10-20&linkCode=ll1) | $44.00 | 4.5 | 7232 | 96 | Best Overall |
 | 2 | [WEN 6301](https://www.amazon.com/dp/B000EUH4TG?tag=toolboxtop10-20&linkCode=ll1) | $18.11 | 4.6 | 5802 | 89 | Best Budget |
 | 3 | [SKIL SR250801](https://www.amazon.com/dp/B07FCS4HVW?tag=toolboxtop10-20&linkCode=ll1) | $27.99 | 4.6 | 3270 | 89 |  |
 | 4 | [BLACK+DECKER BDEMS600](https://www.amazon.com/dp/B00OJWLNMO?tag=toolboxtop10-20&linkCode=ll1) | $50.51 | 4.5 | 19149 | 82 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 SKIL Corded Multi-Function Detail Sander with Micro-Filter Dust Box, 3 Attachments & 12pc Sanding Sheets (SR232301)
 
-Price $34.00, 4.5 stars from 7232 Amazon reviews, score 96. 2K+/mo.
+Price $44.00, 4.5 stars from 7232 Amazon reviews, score 96. 2K+/mo.
 
 By far the best-selling detail sander: a 4-in-1 with three tool-free attachments for corners, edges and contours, a micro-filter dust box, a 1-1/4-inch vacuum port and 12 sheets in the box.
 
@@ -336,6 +336,7 @@ It will for small areas like window frames and trim, with 60 or 80 grit. For lar
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 11 of 11 listings. Biggest price moves: the SKIL SR232301 rose from $34 to $44.
 - 2027-01-01: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the THINKLEARN Detail Sander 1.2A rose from $29.99 to $35.99.
 - 2026-12-26: Prices, ratings and review counts re-checked on every listing. No price changes.

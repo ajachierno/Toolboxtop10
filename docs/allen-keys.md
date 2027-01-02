@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/allen-keys.csv
 
 ## Quick answer
 
-Our top pick is the CRAFTSMAN CMHT26028 at $22.95, rated 4.8 stars from 1,017 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the CRAFTSMAN CMHT26028 at $22.95, rated 4.8 stars from 1,017 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [CRAFTSMAN CMHT26028](https://www.amazon.com/dp/B0CDYT8LVV?tag=toolboxtop10-20&linkCode=ll1), $22.95, 4.8 stars (1,017 reviews). The clever one. Twenty ball-end L-keys plus a universal adapter that snaps any of them into a T-handle for real torque on a stubborn bolt. You get the compactness of L-keys and the leverage of a T-handle in one set.
 - Best Budget: [Amazon Basics 26-Piece Ball-End](https://www.amazon.com/dp/B0776C2D6H?tag=toolboxtop10-20&linkCode=ll1), $10.86, 4.7 stars (29,742 reviews). The ball-end pick. Same value and huge review base as the 36-piece, but with long ball-end arms that let you turn a screw from up to 25 degrees off-axis — a real help when you can't get square to the fastener. The set to buy if you work on bikes or machinery.

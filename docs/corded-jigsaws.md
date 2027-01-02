@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-jigsaws.csv
 
 ## Quick answer
 
-Our top pick is the SKIL JS314901 at $54, rated 4.7 stars from 2,465 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the SKIL JS314901 at $54, rated 4.7 stars from 2,465 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [SKIL JS314901](https://www.amazon.com/dp/B07FD341YS?tag=toolboxtop10-20&linkCode=ll1), $54.00, 4.7 stars (2,465 reviews). The value pick, and the #5 best-seller in the category. About $54 gets you a 6-amp motor, tool-free blade change, 4-stage orbital, a tool-free bevel, and a bright halo LED that lights the cut line. Comes with a wood blade and a metal blade to start.
 - Best Budget: [WORKPRO W124748A](https://www.amazon.com/dp/B09PD3ZFW5?tag=toolboxtop10-20&linkCode=ll1), $49.99, 4.4 stars (409 reviews). Another feature-loaded budget kit, this one bundling seven T-shank blades. A 6.5-amp motor, six speeds, four orbital settings, tool-less blade change via a button, an LED light, and a dust blower with a vacuum pipe. Bevels both ways to 45 degrees.
@@ -27,8 +27,8 @@ A jigsaw is the tool for curves, circles, and cutouts that a straight-cutting sa
 | 2 | [WORKPRO W124748A](https://www.amazon.com/dp/B09PD3ZFW5?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 409 | 95 | Best Budget |
 | 3 | [Bosch JS470E](https://www.amazon.com/dp/B004323NPK?tag=toolboxtop10-20&linkCode=ll1) | $173.00 | 4.8 | 1436 | 92 | Money No Object |
 | 4 | [Bosch JS260](https://www.amazon.com/dp/B004323NQY?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 1648 | 91 |  |
-| 5 | [Makita JV0600K](https://www.amazon.com/dp/B00608ZSI0?tag=toolboxtop10-20&linkCode=ll1) | $126.96 | 4.7 | 1210 | 91 |  |
-| 6 | [DEWALT DW317K](https://www.amazon.com/dp/B0006FIOE8?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.7 | 1081 | 85 |  |
+| 5 | [Makita JV0600K](https://www.amazon.com/dp/B00608ZSI0?tag=toolboxtop10-20&linkCode=ll1) | $126.84 | 4.7 | 1210 | 91 |  |
+| 6 | [DEWALT DW317K](https://www.amazon.com/dp/B0006FIOE8?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.7 | 1081 | 85 |  |
 | 7 | [BLACK+DECKER BDEJS300C](https://www.amazon.com/dp/B00OJ72L84?tag=toolboxtop10-20&linkCode=ll1) | $38.38 | 4.6 | 9198 | 84 |  |
 | 8 | [DEKOPRO Corded Jigsaw](https://www.amazon.com/dp/B0DRF78461?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.5 | 1162 | 84 |  |
 | 9 | [BLACK+DECKER BDEJS600C](https://www.amazon.com/dp/B00OJ72LHK?tag=toolboxtop10-20&linkCode=ll1) | $59.99 | 4.7 | 11163 | 77 |  |
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/corded-jigsaws.html#B004323NQY
 
 Makita JV0600K Top Handle Jig Saw, with Tool Case
 
-Price $126.96, 4.7 stars from 1210 Amazon reviews, score 91. 50+/mo.
+Price $126.84, 4.7 stars from 1210 Amazon reviews, score 91. 50+/mo.
 
 The pro's pick if dust matters. A 6.5-amp Makita with a through-the-body dust port that hooks to a vacuum, a counterbalance system that keeps vibration low, and tool-less blade changes. Three orbital settings plus a straight-cut mode, and it comes in a tool case.
 
@@ -170,9 +170,9 @@ Review: https://toolboxtop10.com/corded-jigsaws.html#B00608ZSI0
 
 DEWALT Jig Saw, Top Handle, 5.5-Amp, Corded (DW317K)
 
-Price $109.99, 4.7 stars from 1081 Amazon reviews, score 85.
+Price $129.99, 4.7 stars from 1081 Amazon reviews, score 85.
 
-DEWALT's top-handle jigsaw with a 5.5-amp motor, a keyless lever blade clamp, 4-position orbital action and an all-metal gear case. A solid pro-grade saw, but at $109.99 it costs more than the Bosch JS260, which has a stronger 6-amp motor and comes with a carrying bag.
+DEWALT's top-handle jigsaw with a 5.5-amp motor, a keyless lever blade clamp, 4-position orbital action and an all-metal gear case. A solid pro-grade saw, but at $129.99 it costs more than the Bosch JS260, which has a stronger 6-amp motor and comes with a carrying bag.
 
 Best for: DEWALT fans who want a keyless top-handle saw with a metal gear case.
 
@@ -345,6 +345,7 @@ A corded jigsaw gives constant power for long or heavy cuts and costs far less, 
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DW317K rose from $109.99 to $129.99.
 - 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the SKIL JS314901 rose from $39 to $54; the BLACK+DECKER BDEJS300C rose from $32.99 to $38.38.
 - 2026-12-30: Prices re-checked on 11 of 11 listings. Biggest price moves: the DEWALT DW317K dropped from $121.74 to $109.99.
 - 2026-12-29: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the DEWALT DW317K rose from $109.99 to $121.74.

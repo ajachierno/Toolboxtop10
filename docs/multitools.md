@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/multitools.csv
 
 ## Quick answer
 
-Our top pick is the Leatherman Wave+ (832533) at $129.95, rated 4.7 stars from 4,738 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Leatherman Wave+ (832533) at $129.95, rated 4.7 stars from 4,738 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1), $129.95, 4.7 stars (4,738 reviews). Leatherman's best-selling all-rounder: 18 tools with blades you can open one-handed from the outside, replaceable wire cutters, spring scissors, locking tools and a 25-year warranty.
-- Best Budget: [PERWIN TR-01](https://www.amazon.com/dp/B09YLPWXTX?tag=toolboxtop10-20&linkCode=ll1), $23.74, 4.7 stars (2,780 reviews). A 17-tool budget multi-tool in 440A stainless with side locks on every tool and a nylon sheath. The listing says it opens with one hand.
+- Best Budget: [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1), $25.97, 4.6 stars (5,891 reviews). A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.
 - Skip: fangfo A-00123. A basic pliers multi-tool whose '14-in-1' count is padded and whose listing data is placeholder text. For about $20 more, the Gerber Suspension NXT has a known brand and 23,830 reviews behind it.
 
 A multi-tool folds pliers, a knife, screwdrivers and more into one pocket-size tool. We ranked 10 best-sellers from Leatherman, Gerber, SOG and value brands on rating, review volume and features (a long warranty, locking tools, one-hand opening and a sheath). Many make good gifts under $50 for anyone who fixes things.
@@ -23,13 +23,13 @@ A multi-tool folds pliers, a knife, screwdrivers and more into one pocket-size t
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Leatherman Wave+ (832533)](https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1) | $129.95 | 4.7 | 4738 | 93 | Best Overall |
-| 2 | [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1) | $38.99 | 4.6 | 5891 | 91 |  |
-| 3 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $79.40 | 4.7 | 3568 | 91 |  |
-| 4 | [PERWIN TR-01](https://www.amazon.com/dp/B09YLPWXTX?tag=toolboxtop10-20&linkCode=ll1) | $23.74 | 4.7 | 2780 | 91 | Best Budget |
+| 2 | [WETOLS WE-182](https://www.amazon.com/dp/B082VBWGTZ?tag=toolboxtop10-20&linkCode=ll1) | $25.97 | 4.6 | 5891 | 91 | Best Budget |
+| 3 | [Gerber 47550N](https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1) | $79.26 | 4.7 | 3568 | 91 |  |
+| 4 | [PERWIN TR-01](https://www.amazon.com/dp/B09YLPWXTX?tag=toolboxtop10-20&linkCode=ll1) | $23.74 | 4.7 | 2780 | 91 |  |
 | 5 | [Mossy Oak MO19012](https://www.amazon.com/dp/B084VJFX9M?tag=toolboxtop10-20&linkCode=ll1) | $27.97 | 4.7 | 8366 | 86 |  |
 | 6 | [Gerber 31-003884](https://www.amazon.com/dp/B089WFYM1Z?tag=toolboxtop10-20&linkCode=ll1) | $64.99 | 4.7 | 2000 | 86 |  |
-| 7 | [SOG PP1001-CP](https://www.amazon.com/dp/B077LYXB6B?tag=toolboxtop10-20&linkCode=ll1) | $39.01 | 4.6 | 2121 | 82 |  |
-| 8 | [Gerber 30-001364N](https://www.amazon.com/dp/B07DD69QN3?tag=toolboxtop10-20&linkCode=ll1) | $40.76 | 4.6 | 24013 | 81 |  |
+| 7 | [SOG PP1001-CP](https://www.amazon.com/dp/B077LYXB6B?tag=toolboxtop10-20&linkCode=ll1) | $38.99 | 4.6 | 2121 | 82 |  |
+| 8 | [Gerber 30-001364N](https://www.amazon.com/dp/B07DD69QN3?tag=toolboxtop10-20&linkCode=ll1) | $37.96 | 4.6 | 24013 | 81 |  |
 | 9 | [Gerber 30-000469N](https://www.amazon.com/dp/B006M9NIDO?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.4 | 22434 | 81 |  |
 | 10 | [Grand Way 2238](https://www.amazon.com/dp/B0881TVT9Y?tag=toolboxtop10-20&linkCode=ll1) | $14.99 | 4.4 | 1498 | 79 |  |
 
@@ -61,11 +61,11 @@ Specs: tools: 18; warranty: 25 years; extras: Outside-accessible blades, replace
 Buy on Amazon: https://www.amazon.com/dp/B079MJ6MLV?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/multitools.html#B079MJ6MLV
 
-### 2. WETOLS WE-182
+### 2. WETOLS WE-182 (Best Budget)
 
 WETOLS 21-in-1 Multitool with Pocket Knife, Pliers and Pouch
 
-Price $38.99, 4.6 stars from 5891 Amazon reviews, score 91. 5K+/mo.
+Price $25.97, 4.6 stars from 5891 Amazon reviews, score 91. 5K+/mo.
 
 A gift-oriented budget multi-tool with 21 functions, self-locking tools, a pouch and a limited lifetime warranty from the seller.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/multitools.html#B082VBWGTZ
 
 Gerber Multi-Plier 600 14-in-1 Multitool with Sheath
 
-Price $79.40, 4.7 stars from 3568 Amazon reviews, score 91. 1K+/mo.
+Price $79.26, 4.7 stars from 3568 Amazon reviews, score 91. 1K+/mo.
 
 A classic Gerber whose pliers slide out with one hand, with Saf.T.Plus locking tools and a sheath, popular with tradespeople and hunters.
 
@@ -113,7 +113,7 @@ Specs: tools: 14; size: 8 oz; extras: One-hand slide-out pliers, Saf.T.Plus lock
 Buy on Amazon: https://www.amazon.com/dp/B000VORS1E?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/multitools.html#B000VORS1E
 
-### 4. PERWIN TR-01 (Best Budget)
+### 4. PERWIN TR-01
 
 PERWIN 17-in-1 Stainless Steel Multitool Pliers with Self-Locking, Pocket Knife, Nylon Sheath
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/multitools.html#B089WFYM1Z
 
 SOG PowerPint Mini Compact Stainless Steel Multi-Tool, 18 Tools, Stone Wash
 
-Price $39.01, 4.6 stars from 2121 Amazon reviews, score 82. 2K+/mo.
+Price $38.99, 4.6 stars from 2121 Amazon reviews, score 82. 2K+/mo.
 
 A compact 4.2 oz tool with 18 functions and SOG's compound-leverage pliers, which the listing says double your grip force.
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/multitools.html#B077LYXB6B
 
 Gerber Suspension NXT 15-in-1 Multitool Pliers, Stainless Steel
 
-Price $40.76, 4.6 stars from 24013 Amazon reviews, score 81. 5K+/mo.
+Price $37.96, 4.6 stars from 24013 Amazon reviews, score 81. 5K+/mo.
 
 The most-reviewed multi-tool here, with 24,013 reviews: 15 tools including pliers, a wire stripper, scissors and a partially serrated blade, with a tool lock and pocket clip.
 
@@ -336,6 +336,7 @@ Not in carry-on luggage in the US if it has a knife blade. Pack it in checked lu
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 11 of 11 listings. Biggest price moves: the WETOLS WE-182 dropped from $38.99 to $25.97.
 - 2027-01-01: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the Mossy Oak MO19012 rose from $20.70 to $27.97; the Leatherman Wave+ (832533) rose from $103.95 to $129.95; the Gerber 47550N rose from $69.94 to $78.47.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the WETOLS WE-182 rose from $23.97 to $38.99; the Gerber 47550N dropped from $79.01 to $69.94.

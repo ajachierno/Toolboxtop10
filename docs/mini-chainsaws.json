@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2027-01-01",
-  "lead": "Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,382 Amazon reviews (prices checked Jan 1, 2027).",
+  "as_of": "2027-01-02",
+  "lead": "Our top pick is the SEESII M8 Max at $49.98, rated 4.4 stars from 4,382 Amazon reviews (prices checked Jan 2, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0D4DVK9GS",
-    "name": "Saker SK1806K-01",
+    "asin": "B0C1Z9V6N1",
+    "name": "Tietoc MNCS-118",
     "price": 29.99,
     "rating": 4.4,
-    "reviews_count": 1714,
-    "reason": "A cheap single-battery Saker mini saw with a spare chain and oil in the box.",
-    "amazon_url": "https://www.amazon.com/dp/B0D4DVK9GS?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 22169,
+    "reason": "The most-reviewed mini saw here, with 22,169 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $29.99.",
+    "amazon_url": "https://www.amazon.com/dp/B0C1Z9V6N1?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -74,7 +74,7 @@
  },
  "picks": {
   "best_overall": "B0G7DY678V",
-  "best_budget": "B0D4DVK9GS",
+  "best_budget": "B0C1Z9V6N1",
   "money_no_object": "B0BML4QZQJ"
  },
  "products": [
@@ -124,7 +124,7 @@
    "name": "SEESII Flagship 8-Inch Brushless Mini Chainsaw, 2 x 4000mAh Batteries (M8 Boost)",
    "brand": "SEESII",
    "model": "M8 Boost",
-   "price": 99.99,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 18250,
@@ -245,15 +245,15 @@
    "name": "Tietoc 6 Inch Mini Electric Chainsaw Cordless with Auto Oiler (MNCS-118)",
    "brand": "Tietoc",
    "model": "MNCS-118",
-   "price": 49.99,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 22169,
    "score": 80,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Light pruning on a budget.",
    "bought_last_month": "10K+/mo",
-   "verdict": "The most-reviewed mini saw here, with 22,169 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $49.99.",
+   "verdict": "The most-reviewed mini saw here, with 22,169 reviews: a 3.3 lb 6-inch saw with an automatic oiler, for $29.99.",
    "pros": [
     "22,169 reviews",
     "Auto oiler",
@@ -285,7 +285,7 @@
    "name": "SEESII 6-inch Mini Chainsaw Cordless with 2 Batteries (M6 Lite)",
    "brand": "SEESII",
    "model": "M6 Lite",
-   "price": 49.99,
+   "price": 33.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 18250,
@@ -453,7 +453,7 @@
    "rating": 4.4,
    "reviews_count": 1714,
    "score": 75,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "One-off pruning jobs.",
    "bought_last_month": "900+/mo",
    "verdict": "A cheap single-battery Saker mini saw with a spare chain and oil in the box.",
@@ -530,6 +530,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-02",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Tietoc MNCS-118 dropped from $49.99 to $29.99; the SEESII M6 Lite dropped from $49.99 to $33.99; the SEESII M8 Boost dropped from $99.99 to $79.99."
+  },
   {
    "date": "2027-01-01",
    "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Tietoc MNCS-118 rose from $29.99 to $49.99."

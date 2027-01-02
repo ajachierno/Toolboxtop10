@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/corded-circular-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE575SB at $168.81, rated 4.8 stars from 5,255 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the DEWALT DWE575SB at $160.53, rated 4.8 stars from 5,255 Amazon reviews (prices checked Jan 2, 2027).
 
-- Best Overall: [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1), $168.81, 4.8 stars (5,255 reviews). The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.
+- Best Overall: [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1), $160.53, 4.8 stars (5,255 reviews). The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.
 - Best Budget: [SKIL 5280-01](https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1), $59.00, 4.6 stars (14,357 reviews). The value legend: 14,000 reviews at 4.6 stars, full 15-amp power, and a laser guide for around $59. The most saw per dollar you can buy.
 - Money No Object: [SKILSAW SPT77WML-01](https://www.amazon.com/dp/B00B7EUS46?tag=toolboxtop10-20&linkCode=ll1), $219.00, 4.8 stars (2,551 reviews). The pro's saw. A worm-drive gearbox puts more torque to the blade for wet lumber and long rips, and the magnesium body keeps it to a light-for-a-worm-drive 11.5 lb. Overkill for a bookshelf; perfect if you frame houses.
 - Skip: Bigheimer 4" 2-in-1. This isn't a circular saw — it's a 4-inch angle grinder with a saw guard bolted on. It cuts 5/8 of an inch deep and spins at grinder speed. Wrong, and genuinely unsafe, for the work a circular saw does.
@@ -23,7 +23,7 @@ A corded circular saw plugs in and gives you full, unlimited power for as long a
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1) | $168.81 | 4.8 | 5255 | 95 | Best Overall |
+| 1 | [DEWALT DWE575SB](https://www.amazon.com/dp/B007QUZ16A?tag=toolboxtop10-20&linkCode=ll1) | $160.53 | 4.8 | 5255 | 95 | Best Overall |
 | 2 | [SKIL 5280-01](https://www.amazon.com/dp/B01BD81BLO?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 14357 | 92 | Best Budget |
 | 3 | [SKILSAW SPT77WML-01](https://www.amazon.com/dp/B00B7EUS46?tag=toolboxtop10-20&linkCode=ll1) | $219.00 | 4.8 | 2551 | 91 | Money No Object |
 | 4 | [DEWALT DWE575](https://www.amazon.com/dp/B007QUZ106?tag=toolboxtop10-20&linkCode=ll1) | $158.07 | 4.7 | 2239 | 90 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT DWE575SB 7-1/4" Circular Saw (electric brake)
 
-Price $168.81, 4.8 stars from 5255 Amazon reviews, score 95. 900+/mo.
+Price $160.53, 4.8 stars from 5255 Amazon reviews, score 95. 900+/mo.
 
 The best all-around corded saw. Highest rated here at 4.8 stars, with an electric brake that stops the blade fast, a 57° bevel, and a light 8.8 lb body. The SKIL below is cheaper, but this is the better tool.
 

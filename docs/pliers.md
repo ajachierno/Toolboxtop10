@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/pliers.csv
 
 ## Quick answer
 
-Our top pick is the WORKPRO 5-Piece Cr-V at $29.99, rated 4.6 stars from 2,254 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the WORKPRO 5-Piece Cr-V at $29.99, rated 4.6 stars from 2,254 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [WORKPRO 5-Piece Cr-V](https://www.amazon.com/dp/B087CN1ZDJ?tag=toolboxtop10-20&linkCode=ll1), $29.99, 4.6 stars (2,254 reviews). The value set that comes rolled up. Five Cr-V pliers covering long-nose, diagonal, groove-joint, slip-joint, and linesman, in a storage pouch that keeps them together in a bag or drawer. A step up in steel from the base WORKPRO set.
 - Best Budget: [Amazon Basics 4-Piece](https://www.amazon.com/dp/B015X2NHOK?tag=toolboxtop10-20&linkCode=ll1), $10.70, 4.6 stars (3,345 reviews). The cheap starter set. Four full-size pliers — slip-joint, long-nose, linesman, and diagonal cutters — with induction-hardened cutting edges that meet ANSI specs, for about $13. Everything a first tool kit needs except a groove-joint.

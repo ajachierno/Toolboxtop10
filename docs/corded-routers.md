@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/corded-routers.csv
 
 ## Quick answer
 
-Our top pick is the Bosch 1617EVSPK at $221.99, rated 4.7 stars from 5,036 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Bosch 1617EVSPK at $221.99, rated 4.7 stars from 5,036 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1), $221.99, 4.7 stars (5,036 reviews). The 1617EVS motor with both a fixed and a plunge base and a carrying case: the most-reviewed router here and the one to buy if you want a single router for everything.
 - Best Budget: [AVID POWER Compact router kit](https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1), $68.99, 4.4 stars (4,283 reviews). A complete compact-router starter kit for under $70: 1.25 HP, six speeds, rack-and-pinion depth, twin LEDs, five bits, edge and roller guides and a dust hood.
@@ -24,9 +24,9 @@ A router spins a shaped bit at high speed to round over edges, cut grooves and d
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Bosch 1617EVSPK](https://www.amazon.com/dp/B00005RHPD?tag=toolboxtop10-20&linkCode=ll1) | $221.99 | 4.7 | 5036 | 97 | Best Overall |
 | 2 | [Makita RT0701C](https://www.amazon.com/dp/B00E7D3V4S?tag=toolboxtop10-20&linkCode=ll1) | $108.96 | 4.7 | 3949 | 90 |  |
-| 3 | [Bosch 1617EVS](https://www.amazon.com/dp/B00004TKHV?tag=toolboxtop10-20&linkCode=ll1) | $206.63 | 4.7 | 3590 | 90 |  |
+| 3 | [Bosch 1617EVS](https://www.amazon.com/dp/B00004TKHV?tag=toolboxtop10-20&linkCode=ll1) | $194.00 | 4.7 | 3590 | 90 |  |
 | 4 | [SKIL RT1322-00](https://www.amazon.com/dp/B082CKWGXK?tag=toolboxtop10-20&linkCode=ll1) | $169.00 | 4.7 | 2043 | 90 |  |
-| 5 | [SKIL RT1323-00](https://www.amazon.com/dp/B082CLN8H5?tag=toolboxtop10-20&linkCode=ll1) | $89.00 | 4.8 | 1352 | 90 |  |
+| 5 | [SKIL RT1323-00](https://www.amazon.com/dp/B082CLN8H5?tag=toolboxtop10-20&linkCode=ll1) | $109.00 | 4.8 | 1352 | 90 |  |
 | 6 | [DEWALT DW618](https://www.amazon.com/dp/B00006JKXB?tag=toolboxtop10-20&linkCode=ll1) | $203.12 | 4.4 | 1395 | 88 |  |
 | 7 | [AVID POWER Compact router kit](https://www.amazon.com/dp/B07CQK4ZL4?tag=toolboxtop10-20&linkCode=ll1) | $68.99 | 4.4 | 4283 | 87 | Best Budget |
 | 8 | [WEN RT1460](https://www.amazon.com/dp/B0BK2Z9D69?tag=toolboxtop10-20&linkCode=ll1) | $49.67 | 4.3 | 365 | 86 |  |
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/corded-routers.html#B00E7D3V4S
 
 Bosch 1617EVS 2.25 HP Electronic Fixed-Base Router
 
-Price $206.63, 4.7 stars from 3590 Amazon reviews, score 90. 300+/mo.
+Price $194.00, 4.7 stars from 3590 Amazon reviews, score 90. 300+/mo.
 
 The full-size router woodworkers have bought for decades: 2.25 HP with constant-response speed control, microfine depth adjustment, hardwood handles and a three-hole base pattern for router tables. One of the best-rated routers here, with 900+ sold last month.
 
@@ -143,9 +143,9 @@ Review: https://toolboxtop10.com/corded-routers.html#B082CKWGXK
 
 SKIL 10 Amp Fixed Base Corded Router (RT1323-00)
 
-Price $89.00, 4.8 stars from 1352 Amazon reviews, score 90. 700+/mo.
+Price $109.00, 4.8 stars from 1352 Amazon reviews, score 90. 700+/mo.
 
-A 2 HP full-size router for about $89, tied for the best rating here, with soft start, speed control, a live-tool light and a parallel guide and dust adaptor in the box.
+A 2 HP full-size router for about $109, tied for the best rating here, with soft start, speed control, a live-tool light and a parallel guide and dust adaptor in the box.
 
 Best for: A full-size router with 1/2 in bits for around $100.
 
@@ -335,6 +335,7 @@ A big router twists in your hands when it starts. Soft start ramps the motor up 
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 10 of 11 listings. Biggest price moves: the SKIL RT1323-00 rose from $89 to $109.
 - 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the SKIL RT1322-00 rose from $139 to $169.
 - 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the AVID POWER Compact router kit dropped from $79.99 to $68.99.
 - 2026-12-30: Prices, ratings and review counts re-checked on 10 of 11 listings. Biggest price moves: the Makita RT0701C dropped from $119.99 to $108.96.

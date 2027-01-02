@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/tool-belts.csv
 
 ## Quick answer
 
-Our top pick is the LEFOR·Z 27-Pocket Rig at $28.99, rated 4.5 stars from 2,616 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the LEFOR·Z 27-Pocket Rig at $28.99, rated 4.5 stars from 2,616 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [LEFOR·Z 27-Pocket Rig](https://www.amazon.com/dp/B0DX1LXPYL?tag=toolboxtop10-20&linkCode=ll1), $28.99, 4.5 stars (2,616 reviews). Three detachable nylon pouches with 24 pockets and 3 magnet zones on a widened belt with four D-rings for suspenders. The suspenders themselves are sold separately.
 - Best Budget: [LEFOR·Z 14-Pocket Belt](https://www.amazon.com/dp/B0FGCMZTH7?tag=toolboxtop10-20&linkCode=ll1), $19.99, 4.5 stars (1,504 reviews). A single-pouch nylon belt for electricians and light work: 14 pockets, a steel hammer hole, a tape tether and a magnet, on a widened belt that fits 31 to 48 in waists. It weighs about a pound.
-- Money No Object: [DEWALT DWST540602](https://www.amazon.com/dp/B0BX8GNSMH?tag=toolboxtop10-20&linkCode=ll1), $115.62, 4.7 stars (1,079 reviews). A full rig: 1680-denier pouches with 25 open pockets lined in yellow so tools are easy to see, a 5.5 in padded belt with a double-tongue roller buckle, and padded suspenders with a phone pocket.
+- Money No Object: [DEWALT DWST540602](https://www.amazon.com/dp/B0BX8GNSMH?tag=toolboxtop10-20&linkCode=ll1), $112.07, 4.7 stars (1,079 reviews). A full rig: 1680-denier pouches with 25 open pockets lined in yellow so tools are easy to see, a 5.5 in padded belt with a double-tongue roller buckle, and padded suspenders with a phone pocket.
 - Skip: YHW Magnetic Tool Belt. It shows up near the top of Amazon's tool belt results with the same title as the best-selling UUP belt, but the listing doesn't describe the same product, so you can't tell what you'd get.
 
 We pulled the best-selling tool belts on Amazon, from $20 canvas pouches to $150 padded rigs, and scored each on star rating, review volume and the features that matter once a belt is loaded: detachable pouches, magnets for loose fasteners, a padded belt, a hammer loop and a way to add suspenders. Waist range varies a lot, so check it against your own before you buy.
@@ -25,8 +25,8 @@ We pulled the best-selling tool belts on Amazon, from $20 canvas pouches to $150
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [LEFOR·Z 27-Pocket Rig](https://www.amazon.com/dp/B0DX1LXPYL?tag=toolboxtop10-20&linkCode=ll1) | $28.99 | 4.5 | 2616 | 90 | Best Overall |
 | 2 | [LEFOR·Z 14-Pocket Belt](https://www.amazon.com/dp/B0FGCMZTH7?tag=toolboxtop10-20&linkCode=ll1) | $19.99 | 4.5 | 1504 | 88 | Best Budget |
-| 3 | [UUP 26-Pocket Magnetic](https://www.amazon.com/dp/B0BW3G239D?tag=toolboxtop10-20&linkCode=ll1) | $26.45 | 4.5 | 1177 | 88 |  |
-| 4 | [DEWALT DWST540602](https://www.amazon.com/dp/B0BX8GNSMH?tag=toolboxtop10-20&linkCode=ll1) | $115.62 | 4.7 | 1079 | 85 | Money No Object |
+| 3 | [UUP 26-Pocket Magnetic](https://www.amazon.com/dp/B0BW3G239D?tag=toolboxtop10-20&linkCode=ll1) | $25.99 | 4.5 | 1177 | 88 |  |
+| 4 | [DEWALT DWST540602](https://www.amazon.com/dp/B0BX8GNSMH?tag=toolboxtop10-20&linkCode=ll1) | $112.07 | 4.7 | 1079 | 85 | Money No Object |
 | 5 | [Gatorback B240](https://www.amazon.com/dp/B011VRPBRM?tag=toolboxtop10-20&linkCode=ll1) | $152.95 | 4.6 | 1837 | 81 |  |
 | 6 | [Dickies 57000](https://www.amazon.com/dp/B00GBSCFVC?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.6 | 1730 | 81 |  |
 | 7 | [Bucket Boss 50200](https://www.amazon.com/dp/B00GK4TZ2E?tag=toolboxtop10-20&linkCode=ll1) | $44.99 | 4.5 | 1111 | 80 |  |
@@ -94,7 +94,7 @@ Review: https://toolboxtop10.com/tool-belts.html#B0FGCMZTH7
 
 UUP Magnetic Tool Belt, 26 Pockets, Heavy Duty Nail Tool Pouch with Detachable Pouches
 
-Price $26.45, 4.5 stars from 1177 Amazon reviews, score 88. 3K+/mo.
+Price $25.99, 4.5 stars from 1177 Amazon reviews, score 88. 3K+/mo.
 
 The top tool belt in Amazon's search results, with 3,000+ bought in the past month: three removable pouches with 26 pockets, magnets on the hammer holder and both pouch fronts, and a quick-release buckle for 31 to 48 in waists.
 
@@ -121,7 +121,7 @@ Review: https://toolboxtop10.com/tool-belts.html#B0BW3G239D
 
 DEWALT Professional Tool Belt Organizer with Suspenders and 25 Pockets (DWST540602)
 
-Price $115.62, 4.7 stars from 1079 Amazon reviews, score 85. 600+/mo.
+Price $112.07, 4.7 stars from 1079 Amazon reviews, score 85. 600+/mo.
 
 A full rig: 1680-denier pouches with 25 open pockets lined in yellow so tools are easy to see, a 5.5 in padded belt with a double-tongue roller buckle, and padded suspenders with a phone pocket.
 
@@ -135,7 +135,7 @@ Pros:
 
 Cons:
 
-- $115.62
+- $112.07
 - Waist range isn't listed
 - 3 lb before tools
 

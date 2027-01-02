@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/bar-clamps.csv
 
 ## Quick answer
 
-Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 490 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Bora 571550 at $165.98, rated 4.7 stars from 490 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [Bora 571550](https://www.amazon.com/dp/B07HNRQF2Z?tag=toolboxtop10-20&linkCode=ll1), $165.98, 4.7 stars (490 reviews). A four-clamp parallel set with 3.5-inch wide padded jaws that spread pressure evenly, a passive lock that holds the jaw while you tighten, and reversible jaws for spreading.
 - Best Budget: [IRWIN 1964758](https://www.amazon.com/dp/B001DSY4QO?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.8 stars (18,987 reviews). The original Quick-Grip and the most-reviewed clamp here: one-handed trigger clamps with hardened steel bars that resist flexing and non-marring pads, for small glue-ups and holding work in tight spots.
@@ -28,7 +28,7 @@ Clamps are the tool you never have enough of. We ranked 10 best-selling bar clam
 | 4 | [Jorgensen 93424A](https://www.amazon.com/dp/B07K9ZV8MZ?tag=toolboxtop10-20&linkCode=ll1) | $61.74 | 4.8 | 2733 | 87 |  |
 | 5 | [VEVOR 36 in F clamp 8-pack](https://www.amazon.com/dp/B0H5DWCXXW?tag=toolboxtop10-20&linkCode=ll1) | $65.90 | 4.6 | 1394 | 87 |  |
 | 6 | [JORGENSEN 370612KITAM](https://www.amazon.com/dp/B07W61GJ87?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.8 | 1161 | 84 |  |
-| 7 | [HORUSDY 88008](https://www.amazon.com/dp/B0B8285C5P?tag=toolboxtop10-20&linkCode=ll1) | $34.99 | 4.7 | 1277 | 81 |  |
+| 7 | [HORUSDY 88008](https://www.amazon.com/dp/B0B8285C5P?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.7 | 1277 | 81 |  |
 | 8 | [IRWIN 1964749](https://www.amazon.com/dp/B00M9IHYIC?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.6 | 1641 | 80 |  |
 | 9 | [SEDY 88087](https://www.amazon.com/dp/B0FRLWBS25?tag=toolboxtop10-20&linkCode=ll1) | $32.99 | 4.4 | 169 | 79 |  |
 | 10 | [IRWIN 1964758](https://www.amazon.com/dp/B001DSY4QO?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.8 | 18987 | 78 | Best Budget |
@@ -195,7 +195,7 @@ Review: https://toolboxtop10.com/bar-clamps.html#B07W61GJ87
 
 HORUSDY 8-Pack Bar Clamps for Woodworking, 12" and 6" Bar Clamps, 150 LBS (88008)
 
-Price $34.99, 4.7 stars from 1277 Amazon reviews, score 81. 2K+/mo.
+Price $32.99, 4.7 stars from 1277 Amazon reviews, score 81. 2K+/mo.
 
 The best-selling set here: six trigger clamps in two sizes plus two spring clamps, all converting to spreaders with a button, for about $4 a clamp.
 
@@ -204,7 +204,7 @@ Best for: Filling a clamp rack cheaply for light work.
 Pros:
 
 - 2,000+ sold last month
-- 8 clamps for $34.99
+- 8 clamps for $32.99
 - Converts to spreaders
 
 Cons:

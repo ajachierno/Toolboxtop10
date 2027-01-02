@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/corded-die-grinders.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DWE4887 at $159.32, rated 4.7 stars from 965 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the DEWALT DWE4887 at $155, rated 4.7 stars from 965 Amazon reviews (prices checked Jan 2, 2027).
 
-- Best Overall: [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1), $159.32, 4.7 stars (965 reviews). The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.
+- Best Overall: [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1), $155.00, 4.7 stars (965 reviews). The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.
 - Best Budget: [SENCAN SC-702517](https://www.amazon.com/dp/B0F842WS8M?tag=toolboxtop10-20&linkCode=ll1), $65.89, 3.9 stars (73 reviews). The standard-length version of SENCAN's budget grinder: a 5.5 A, 600 W motor and a six-position speed dial from 10,000 to 33,000 rpm, at 3.7 lb.
 - Money No Object: [DEWALT DWE4997VS](https://www.amazon.com/dp/B086XLM6BP?tag=toolboxtop10-20&linkCode=ll1), $339.99, 4.5 stars (24 reviews). DEWALT's top corded die grinder: a brushless motor, a variable-speed paddle from 7,500 to 25,000 rpm, a spindle lock for one-wrench accessory changes, and a 1/8 in reducing sleeve in the box.
 - Skip: VEVOR Die Grinder, 1/4". A listing that can't agree with itself on speed or power, sold under a SKU instead of a model number. The SENCAN SC-702517, for about $11 more, publishes one consistent set of figures.
@@ -23,7 +23,7 @@ A corded die grinder spins 1/4 in burrs and stones at 25,000 to 33,000 rpm for a
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1) | $159.32 | 4.7 | 965 | 90 | Best Overall |
+| 1 | [DEWALT DWE4887](https://www.amazon.com/dp/B00P888CCM?tag=toolboxtop10-20&linkCode=ll1) | $155.00 | 4.7 | 965 | 90 | Best Overall |
 | 2 | [Makita GD0600](https://www.amazon.com/dp/B000I6PIQ2?tag=toolboxtop10-20&linkCode=ll1) | $195.00 | 4.4 | 1011 | 88 |  |
 | 3 | [DEWALT DWE4887N](https://www.amazon.com/dp/B00SHAW3VY?tag=toolboxtop10-20&linkCode=ll1) | $162.99 | 4.7 | 82 | 84 |  |
 | 4 | [Makita GD0601](https://www.amazon.com/dp/B001ASC73E?tag=toolboxtop10-20&linkCode=ll1) | $154.43 | 4.6 | 1155 | 82 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT Die Grinder, Corded, 1-1/2-Inch, 4.2-Amp, 25,000 RPM, AC/DC Capacity (DWE4887)
 
-Price $159.32, 4.7 stars from 965 Amazon reviews, score 90. 100+/mo.
+Price $155.00, 4.7 stars from 965 Amazon reviews, score 90. 100+/mo.
 
 The best-selling corded die grinder here. A 4.2 A motor turns 25,000 rpm, the paddle switch has a lock-on button, and AC/DC capability lets it run off a welder or generator.
 

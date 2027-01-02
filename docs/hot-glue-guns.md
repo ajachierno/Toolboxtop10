@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/hot-glue-guns.csv
 
 ## Quick answer
 
-Our top pick is the ROMECH 60/100W at $26.99, rated 4.8 stars from 5,003 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the ROMECH 60/100W at $24.99, rated 4.8 stars from 5,003 Amazon reviews (prices checked Jan 2, 2027).
 
-- Best Overall: [ROMECH 60/100W](https://www.amazon.com/dp/B09MRNT9WY?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.8 stars (5,003 reviews). The highest-rated glue gun here: a full-size 60/100 W dual-temp gun with a no-drip copper nozzle, 21 high-viscosity sticks and a carrying case.
+- Best Overall: [ROMECH 60/100W](https://www.amazon.com/dp/B09MRNT9WY?tag=toolboxtop10-20&linkCode=ll1), $24.99, 4.8 stars (5,003 reviews). The highest-rated glue gun here: a full-size 60/100 W dual-temp gun with a no-drip copper nozzle, 21 high-viscosity sticks and a carrying case.
 - Best Budget: [SHJADE LFT-A601](https://www.amazon.com/dp/B0DSK5PHZ7?tag=toolboxtop10-20&linkCode=ll1), $12.99, 4.6 stars (6,644 reviews). A $10 mini gun and 30 sticks that sells over 10,000 a month, with a fold-up stand and a 1-3 minute warm-up.
 - Money No Object: [AdTech Pro200 (0189)](https://www.amazon.com/dp/B002KVB0EM?tag=toolboxtop10-20&linkCode=ll1), $44.97, 4.5 stars (1,236 reviews). A professional high-output gun with a 200 W PTC heater at 410°F and a light-pull trigger, for carpentry, remodeling and long production runs.
 - Skip: Assark HL-E 20W. A mini gun sold on a wattage its own model number contradicts. The SHJADE is a dollar cheaper, rated higher and honest about being 20 W.
@@ -23,7 +23,7 @@ A hot glue gun bonds wood, fabric, foam, plastic and paper in under a minute. We
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [ROMECH 60/100W](https://www.amazon.com/dp/B09MRNT9WY?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.8 | 5003 | 94 | Best Overall |
+| 1 | [ROMECH 60/100W](https://www.amazon.com/dp/B09MRNT9WY?tag=toolboxtop10-20&linkCode=ll1) | $24.99 | 4.8 | 5003 | 94 | Best Overall |
 | 2 | [MAXDONE NL-237US](https://www.amazon.com/dp/B0CBPJK2VZ?tag=toolboxtop10-20&linkCode=ll1) | $27.99 | 4.4 | 6254 | 89 |  |
 | 3 | [Gorilla Mini Dual Temp](https://www.amazon.com/dp/B07K791YRP?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.7 | 27549 | 88 |  |
 | 4 | [Gorilla Full Size Dual Temp](https://www.amazon.com/dp/B087418ZDN?tag=toolboxtop10-20&linkCode=ll1) | $19.82 | 4.6 | 6030 | 87 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 ROMECH 60/100W Dual Temp Hot Glue Gun and Sticks Set, Full Size with Case
 
-Price $26.99, 4.8 stars from 5003 Amazon reviews, score 94. 4K+/mo.
+Price $24.99, 4.8 stars from 5003 Amazon reviews, score 94. 4K+/mo.
 
 The highest-rated glue gun here: a full-size 60/100 W dual-temp gun with a no-drip copper nozzle, 21 high-viscosity sticks and a carrying case.
 

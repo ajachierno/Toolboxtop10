@@ -29,14 +29,14 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2027-01-01",
-  "lead": "Our top pick is the GEARWRENCH 3887 at $148.49, rated 4.7 stars from 4,675 Amazon reviews (prices checked Jan 1, 2027).",
+  "as_of": "2027-01-02",
+  "lead": "Our top pick is the GEARWRENCH 3887 at $141.49, rated 4.7 stars from 4,675 Amazon reviews (prices checked Jan 2, 2027).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B000HBDW48",
     "name": "GEARWRENCH 3887",
-    "price": 148.49,
+    "price": 141.49,
     "rating": 4.7,
     "reviews_count": 4675,
     "reason": "The best-rated set here at 4.7 stars: ratcheting T-handles that wind taps and dies with a 5-degree swing, and a Twist Lock guide that keeps dies centered so threads start straight.",
@@ -84,7 +84,7 @@
    "name": "GEARWRENCH 77-Piece SAE/Metric Ratcheting Tap and Die Set (3887)",
    "brand": "GEARWRENCH",
    "model": "3887",
-   "price": 148.49,
+   "price": 141.49,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 4675,
@@ -406,7 +406,7 @@
    "name": "EFFICERE 60-Piece Master Tap and Die Set, SAE #4 to 1/2 in and Metric M3 to M12",
    "brand": "EFFICERE",
    "model": "60-piece",
-   "price": 44.99,
+   "price": 39.85,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 4100,
@@ -446,7 +446,7 @@
    "name": "EFFICERE 40-Piece SAE Tap and Die Set, #4 to 1/2 in, UNC, UNF and NPT",
    "brand": "EFFICERE",
    "model": "40-piece",
-   "price": 29.99,
+   "price": 26.95,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 4794,
@@ -527,6 +527,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-02",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the EFFICERE 60-piece dropped from $44.99 to $39.85; the EFFICERE 40-piece dropped from $29.99 to $26.95."
+  },
   {
    "date": "2027-01-01",
    "note": "Prices, ratings and review counts re-checked on every listing. No price changes."

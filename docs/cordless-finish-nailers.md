@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-finish-nailers.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCN660D1 at $429.95, rated 4.7 stars from 845 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the DEWALT DCN660D1 at $429.95, rated 4.7 stars from 845 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1), $429.95, 4.7 stars (845 reviews). The DCN660 as a kit with a 2.0Ah battery, charger and box: the highest-rated cordless finish nailer here.
 - Best Budget: [CRAFTSMAN CMCN616B](https://www.amazon.com/dp/B09NC27Q8B?tag=toolboxtop10-20&linkCode=ll1), $149.00, 4.4 stars (243 reviews). A V20 16-gauge for about $150 less than DEWALT's, with tool-free jam and stall settings and a 3-year warranty, rated for up to 375 nails per charge.
@@ -23,12 +23,12 @@ A cordless finish nailer drives 15 or 16-gauge trim nails with no compressor, ho
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWALT DCN660D1](https://www.amazon.com/dp/B016ERLYE8?tag=toolboxtop10-20&linkCode=ll1) | $429.95 | 4.7 | 845 | 93 | Best Overall |
-| 2 | [DEWALT DCN660B](https://www.amazon.com/dp/B0195KBAVI?tag=toolboxtop10-20&linkCode=ll1) | $352.00 | 4.6 | 1924 | 88 |  |
-| 3 | [DEWALT DCN650B](https://www.amazon.com/dp/B073GVKSM3?tag=toolboxtop10-20&linkCode=ll1) | $324.67 | 4.5 | 865 | 88 |  |
+| 2 | [DEWALT DCN660B](https://www.amazon.com/dp/B0195KBAVI?tag=toolboxtop10-20&linkCode=ll1) | $364.92 | 4.6 | 1924 | 88 |  |
+| 3 | [DEWALT DCN650B](https://www.amazon.com/dp/B073GVKSM3?tag=toolboxtop10-20&linkCode=ll1) | $327.00 | 4.5 | 865 | 88 |  |
 | 4 | [Metabo HPT NT1865DAA](https://www.amazon.com/dp/B0DWZ5WT5W?tag=toolboxtop10-20&linkCode=ll1) | $399.00 | 4.4 | 60 | 87 |  |
 | 5 | [Metabo HPT NT1865DSA](https://www.amazon.com/dp/B0DWZ8CPWZ?tag=toolboxtop10-20&linkCode=ll1) | $299.00 | 4.6 | 40 | 86 |  |
 | 6 | [CRAFTSMAN CMCN616B](https://www.amazon.com/dp/B09NC27Q8B?tag=toolboxtop10-20&linkCode=ll1) | $149.00 | 4.4 | 243 | 79 | Best Budget |
-| 7 | [Makita XNB02Z](https://www.amazon.com/dp/B01JOX9EJG?tag=toolboxtop10-20&linkCode=ll1) | $262.28 | 4.3 | 987 | 78 |  |
+| 7 | [Makita XNB02Z](https://www.amazon.com/dp/B01JOX9EJG?tag=toolboxtop10-20&linkCode=ll1) | $261.99 | 4.3 | 987 | 78 |  |
 | 8 | [Milwaukee 3020-20](https://www.amazon.com/dp/B0DDJ57P8B?tag=toolboxtop10-20&linkCode=ll1) | $379.00 | 4.5 | 46 | 78 |  |
 | 9 | [Ecarke AFNZ](https://www.amazon.com/dp/B0HGY324VB?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.7 | 35 | 76 |  |
 | 10 | [Makita XNB08Z](https://www.amazon.com/dp/B0GQJVL5N2?tag=toolboxtop10-20&linkCode=ll1) | $399.00 | 4.4 | 16 | 64 |  |
@@ -65,7 +65,7 @@ Review: https://toolboxtop10.com/cordless-finish-nailers.html#B016ERLYE8
 
 DEWALT 20V MAX Finish Nailer, Angled, 16GA, Tool Only (DCN660B)
 
-Price $352.00, 4.6 stars from 1924 Amazon reviews, score 88. 300+/mo.
+Price $364.92, 4.6 stars from 1924 Amazon reviews, score 88. 300+/mo.
 
 The most-reviewed cordless finish nailer here: a brushless 16-gauge angled nailer with a tool-free sequential/contact switch, depth adjustment and jam release.
 
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/cordless-finish-nailers.html#B0195KBAVI
 
 DEWALT 20V MAX XR Cordless 15-Gauge Angled Finish Nailer, Tool Only (DCN650B)
 
-Price $324.67, 4.5 stars from 865 Amazon reviews, score 88. 300+/mo.
+Price $327.00, 4.5 stars from 865 Amazon reviews, score 88. 300+/mo.
 
 DEWALT's 15-gauge for crown, casing and hardwood flooring, with a micro nose for seeing where the nail goes.
 
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/cordless-finish-nailers.html#B09NC27Q8B
 
 Makita XNB02Z 18V LXT Straight Finish Nailer, 16 Gauge, 2-1/2"
 
-Price $262.28, 4.3 stars from 987 Amazon reviews, score 78.
+Price $261.99, 4.3 stars from 987 Amazon reviews, score 78.
 
 Makita's LXT 16-gauge straight nailer drives 1 to 2-1/2 inch nails, up to 1,000 per 5.0Ah charge, with dry-fire lockout and a compact nose for tight spots.
 

@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/tire-bead-seaters.csv
 
 ## Quick answer
 
-Our top pick is the TOOLUXE 30007L at $80.94, rated 4.6 stars from 892 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the TOOLUXE 30007L at $80.94, rated 4.6 stars from 892 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [TOOLUXE 30007L](https://www.amazon.com/dp/B007SWZ7EC?tag=toolboxtop10-20&linkCode=ll1), $80.94, 4.6 stars (892 reviews). A CE-approved steel tank with an automatic safety valve and a lipped metal barrel, rated 4.6 stars across nearly 900 reviews.
 - Best Budget: [VEVOR XJC-026](https://www.amazon.com/dp/B0CB8NGFCR?tag=toolboxtop10-20&linkCode=ll1), $65.90, 4.5 stars (869 reviews). A handheld bead blaster with a push-button trigger: you hold it like a rifle and aim the duck-bill barrel between bead and rim. Good for car and light-truck tires.

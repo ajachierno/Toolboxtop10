@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/mechanic-creepers.csv
 
 ## Quick answer
 
-Our top pick is the DNA MOTORING TOOLS-00005 at $43.99, rated 4.4 stars from 1,467 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the DNA MOTORING TOOLS-00005 at $43.99, rated 4.4 stars from 1,467 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [DNA MOTORING TOOLS-00005](https://www.amazon.com/dp/B0856T9M1M?tag=toolboxtop10-20&linkCode=ll1), $43.99, 4.4 stars (1,467 reviews). A one-piece plastic creeper with a shoulder recess, padded headrest, two tool trays and big 3-inch casters that roll over cracks and cords.
 - Best Budget: [Auto Dynasty ADTOOLS00005](https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1), $42.88, 4.5 stars (336 reviews). A cheaper take on the one-piece plastic creeper with 3-inch casters and a 350 lb capacity.
@@ -26,13 +26,13 @@ A mechanic creeper lets you roll under a car on your back instead of dragging yo
 | 1 | [DNA MOTORING TOOLS-00005](https://www.amazon.com/dp/B0856T9M1M?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.4 | 1467 | 90 | Best Overall |
 | 2 | [Pro-LifT PL9400](https://www.amazon.com/dp/B09SRJPWT1?tag=toolboxtop10-20&linkCode=ll1) | $113.21 | 4.7 | 3477 | 87 |  |
 | 3 | [Auto Dynasty ADTOOLS00005](https://www.amazon.com/dp/B0D886C5LJ?tag=toolboxtop10-20&linkCode=ll1) | $42.88 | 4.5 | 336 | 86 | Best Budget |
-| 4 | [M-AUTO A03-CP-003-36](https://www.amazon.com/dp/B0BPSPKNMX?tag=toolboxtop10-20&linkCode=ll1) | $40.46 | 4.2 | 2153 | 83 |  |
+| 4 | [M-AUTO A03-CP-003-36](https://www.amazon.com/dp/B0BPSPKNMX?tag=toolboxtop10-20&linkCode=ll1) | $38.43 | 4.2 | 2153 | 83 |  |
 | 5 | [MAXWORKS 50874](https://www.amazon.com/dp/B0CNY5D9KJ?tag=toolboxtop10-20&linkCode=ll1) | $43.99 | 4.6 | 309 | 81 |  |
 | 6 | [Pro-LifT C-2036DG](https://www.amazon.com/dp/B07YBS1GJ9?tag=toolboxtop10-20&linkCode=ll1) | $60.95 | 4.4 | 28537 | 80 |  |
 | 7 | [Lisle 99102](https://www.amazon.com/dp/B01HZ6BRF8?tag=toolboxtop10-20&linkCode=ll1) | $105.54 | 4.8 | 257 | 78 | Money No Object |
 | 8 | [BIG RED TR6452](https://www.amazon.com/dp/B0028JQZ5U?tag=toolboxtop10-20&linkCode=ll1) | $67.26 | 4.6 | 1647 | 76 |  |
-| 9 | [Traxion 3-100](https://www.amazon.com/dp/B002Y090BY?tag=toolboxtop10-20&linkCode=ll1) | $260.99 | 4.6 | 1518 | 76 |  |
-| 10 | [VEVOR 36 in Z Creeper](https://www.amazon.com/dp/B0BZTW3XZK?tag=toolboxtop10-20&linkCode=ll1) | $36.47 | 3.8 | 59 | 66 |  |
+| 9 | [Traxion 3-100](https://www.amazon.com/dp/B002Y090BY?tag=toolboxtop10-20&linkCode=ll1) | $289.99 | 4.6 | 1518 | 76 |  |
+| 10 | [VEVOR 36 in Z Creeper](https://www.amazon.com/dp/B0BZTW3XZK?tag=toolboxtop10-20&linkCode=ll1) | $42.90 | 3.8 | 59 | 66 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -114,7 +114,7 @@ Review: https://toolboxtop10.com/mechanic-creepers.html#B0D886C5LJ
 
 M-AUTO Foldable Z Creeper 2-in-1 Rolling Creeper and Seat, 36", 330 lb
 
-Price $40.46, 4.2 stars from 2153 Amazon reviews, score 83. 2K+/mo.
+Price $38.43, 4.2 stars from 2153 Amazon reviews, score 83. 2K+/mo.
 
 The best seller here: a Z-folding creeper that turns into a seat, with a 330 lb capacity and non-marring polyurethane casters.
 
@@ -243,7 +243,7 @@ Review: https://toolboxtop10.com/mechanic-creepers.html#B0028JQZ5U
 
 Traxion 3-100 Foldable Topside Automotive Engine Creeper
 
-Price $260.99, 4.6 stars from 1518 Amazon reviews, score 76. 400+/mo.
+Price $289.99, 4.6 stars from 1518 Amazon reviews, score 76. 400+/mo.
 
 A different kind of creeper: a padded deck on a ladder frame that lets you lie over the engine bay of a truck or SUV instead of leaning on the fender.
 
@@ -269,7 +269,7 @@ Review: https://toolboxtop10.com/mechanic-creepers.html#B002Y090BY
 
 VEVOR 36" Z Creeper Seat, 2-in-1 Mechanic Creeper, 300 lb
 
-Price $36.47, 3.8 stars from 59 Amazon reviews, score 66. 300+/mo.
+Price $42.90, 3.8 stars from 59 Amazon reviews, score 66. 300+/mo.
 
 VEVOR's folding Z creeper converts to a stool and has a thick vinyl cushion, for a little more than the M-AUTO.
 
@@ -331,6 +331,7 @@ Never work under a car held only by a jack. Use jack stands on solid ground and 
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 9 of 11 listings. Biggest price moves: the VEVOR 36 in Z Creeper rose from $36.47 to $42.90; the Traxion 3-100 rose from $260.99 to $289.99.
 - 2026-12-30: Prices re-checked on 9 of 11 listings. Biggest price moves: the Pro-LifT C-2036DG rose from $49.99 to $60.95.
 - 2026-12-29: Prices re-checked on 9 of 11 listings. Biggest price moves: the M-AUTO A03-CP-003-36 dropped from $47.99 to $40.46.
 - 2026-12-28: Prices, ratings and review counts re-checked on 9 of 11 listings. No price changes.

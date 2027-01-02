@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/chalk-lines.csv
 
 ## Quick answer
 
-Our top pick is the Tajima CR201C-CP at $48.64, rated 4.7 stars from 2,328 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Tajima CR201C-CP at $48.64, rated 4.7 stars from 2,328 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [Tajima CR201C-CP](https://www.amazon.com/dp/B0BR8GJH2H?tag=toolboxtop10-20&linkCode=ll1), $48.64, 4.7 stars (2,328 reviews). A die-cast aluminum chalk box with a 1.0 mm braided nylon line, a 5-gear fast wind and a line lock that releases when you start winding. It has the most reviews and the highest rating on this page.
-- Best Budget: [IRWIN IWHT48440BC](https://www.amazon.com/dp/B0C5G7FNHW?tag=toolboxtop10-20&linkCode=ll1), $9.71, 4.4 stars (741 reviews). A pocket-size 30 ft reel with a 3:1 rewind and blue chalk included. It suits drywall, tile and cabinet layout, where long snaps are rare.
+- Best Budget: [IRWIN IWHT48440BC](https://www.amazon.com/dp/B0C5G7FNHW?tag=toolboxtop10-20&linkCode=ll1), $9.66, 4.4 stars (741 reviews). A pocket-size 30 ft reel with a 3:1 rewind and blue chalk included. It suits drywall, tile and cabinet layout, where long snaps are rare.
 - Skip: Edward Tools ET-CLTS3. A cheap set whose feature bullets repeat IRWIN's STRAIT-LINE listing nearly word for word, so the listing doesn't tell you what this reel does. It also states a 1:1 gear, the slowest rewind there is.
 
 A chalk line snaps a long, straight mark that a tape and pencil can't. We ranked 10 best-sellers from IRWIN, Tajima, OX, Klein Tools, Milwaukee, Lufkin and Keson on rating, review volume and features (rewind gear ratio, line length, chalk in the box and a metal case). Prices run from $9.47 to $48.64.
@@ -25,12 +25,12 @@ A chalk line snaps a long, straight mark that a tape and pencil can't. We ranked
 | 1 | [Tajima CR201C-CP](https://www.amazon.com/dp/B0BR8GJH2H?tag=toolboxtop10-20&linkCode=ll1) | $48.64 | 4.7 | 2328 | 92 | Best Overall |
 | 2 | [OX OX-P503502](https://www.amazon.com/dp/B08PZD2L48?tag=toolboxtop10-20&linkCode=ll1) | $23.94 | 4.4 | 1378 | 91 |  |
 | 3 | [OX OX-P027731](https://www.amazon.com/dp/B07DGH4SM2?tag=toolboxtop10-20&linkCode=ll1) | $21.07 | 4.4 | 1378 | 87 |  |
-| 4 | [IRWIN IWHT48440BC](https://www.amazon.com/dp/B0C5G7FNHW?tag=toolboxtop10-20&linkCode=ll1) | $9.71 | 4.4 | 741 | 86 | Best Budget |
+| 4 | [IRWIN IWHT48440BC](https://www.amazon.com/dp/B0C5G7FNHW?tag=toolboxtop10-20&linkCode=ll1) | $9.66 | 4.4 | 741 | 86 | Best Budget |
 | 5 | [Klein Tools CHLK150](https://www.amazon.com/dp/B0GKJBPYBH?tag=toolboxtop10-20&linkCode=ll1) | $29.98 | 4.3 | 112 | 86 |  |
 | 6 | [IRWIN IWHT48443BC](https://www.amazon.com/dp/B0BWL3BMJ2?tag=toolboxtop10-20&linkCode=ll1) | $10.98 | 4.3 | 389 | 83 |  |
 | 7 | [Keson P100](https://www.amazon.com/dp/B0001VNY4M?tag=toolboxtop10-20&linkCode=ll1) | $17.65 | 4.6 | 884 | 81 |  |
-| 8 | [IRWIN IWHT48441BC](https://www.amazon.com/dp/B0BWL62GNJ?tag=toolboxtop10-20&linkCode=ll1) | $7.99 | 4.5 | 703 | 80 |  |
-| 9 | [Crescent Lufkin CL50](https://www.amazon.com/dp/B085SQ2GD7?tag=toolboxtop10-20&linkCode=ll1) | $9.49 | 4.4 | 712 | 79 |  |
+| 8 | [IRWIN IWHT48441BC](https://www.amazon.com/dp/B0BWL62GNJ?tag=toolboxtop10-20&linkCode=ll1) | $9.59 | 4.5 | 703 | 80 |  |
+| 9 | [Crescent Lufkin CL50](https://www.amazon.com/dp/B085SQ2GD7?tag=toolboxtop10-20&linkCode=ll1) | $10.75 | 4.4 | 712 | 79 |  |
 | 10 | [Milwaukee 48-22-3986](https://www.amazon.com/dp/B07RNKWL2P?tag=toolboxtop10-20&linkCode=ll1) | $19.90 | 4.1 | 155 | 70 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -122,7 +122,7 @@ Review: https://toolboxtop10.com/chalk-lines.html#B07DGH4SM2
 
 IRWIN Tools STRAIT-LINE COMPACT Chalk Reel, with Blue Chalk, 30 ft. (IWHT48440BC)
 
-Price $9.71, 4.4 stars from 741 Amazon reviews, score 86. 800+/mo.
+Price $9.66, 4.4 stars from 741 Amazon reviews, score 86. 800+/mo.
 
 A pocket-size 30 ft reel with a 3:1 rewind and blue chalk included. It suits drywall, tile and cabinet layout, where long snaps are rare.
 
@@ -233,7 +233,7 @@ Review: https://toolboxtop10.com/chalk-lines.html#B0001VNY4M
 
 IRWIN Tools STRAIT-LINE Chalk Line, Classic Reel, Blue, 100ft (IWHT48441BC)
 
-Price $7.99, 4.5 stars from 703 Amazon reviews, score 80. 1K+/mo.
+Price $9.59, 4.5 stars from 703 Amazon reviews, score 80. 1K+/mo.
 
 IRWIN's basic 100 ft reel and the best seller on this page by monthly sales. IRWIN says one pull of chalk gives 5 to 6 snaps, and the center line doubles as a plumb bob.
 
@@ -241,7 +241,7 @@ Best for: A cheap, full-length reel for framing and general layout.
 
 Pros:
 
-- $7.99 for 100 ft of line
+- $9.59 for 100 ft of line
 - 5 to 6 strikes per chalk pull, per IRWIN
 - Nested hook dock cuts down on snags
 - 2K+ bought in the past month
@@ -261,7 +261,7 @@ Review: https://toolboxtop10.com/chalk-lines.html#B0BWL62GNJ
 
 Crescent Lufkin 50' Compact Chalk Reel with Blue Chalk, CL50
 
-Price $9.49, 4.4 stars from 712 Amazon reviews, score 79. 200+/mo.
+Price $10.75, 4.4 stars from 712 Amazon reviews, score 79. 200+/mo.
 
 One of the cheapest reels here: 50 ft of braided line with blue chalk included. A release button frees the crank so the line pays out fast, and the handle folds and locks.
 
@@ -269,7 +269,7 @@ Best for: Homeowners who snap the odd line and want chalk in the box.
 
 Pros:
 
-- $9.49, one of the lowest prices here
+- $10.75, one of the lowest prices here
 - Blue chalk included
 - Crank release for fast pay-out
 - Fold-away locking handle
@@ -352,6 +352,7 @@ Many do. Several reels here, including the IRWIN Classic, are shaped so the line
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 10 of 11 listings. Biggest price moves: the IRWIN IWHT48441BC rose from $7.99 to $9.59; the Crescent Lufkin CL50 rose from $9.49 to $10.75.
 - 2027-01-01: Prices re-checked on 9 of 11 listings. Biggest price moves: the IRWIN IWHT48441BC dropped from $9.99 to $7.99.
 - 2026-12-31: Prices re-checked on 9 of 11 listings. Biggest price moves: the IRWIN IWHT48441BC rose from $7.99 to $9.99; the Milwaukee 48-22-3986 dropped from $23.15 to $19.90.
 - 2026-12-30: Prices, ratings and review counts re-checked on 9 of 11 listings. Biggest price moves: the Milwaukee 48-22-3986 rose from $19.90 to $23.15.

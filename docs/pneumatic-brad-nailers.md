@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/pneumatic-brad-nailers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH BTFP12233 at $99, rated 4.8 stars from 2,644 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the BOSTITCH BTFP12233 at $99, rated 4.8 stars from 2,644 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [BOSTITCH BTFP12233](https://www.amazon.com/dp/B00JTYO248?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.8 stars (2,644 reviews). Tied for the best rating here at 4.8 stars, with every feature we score: a small Smart Point nose that fires without compressing a contact trip, oil-free operation, dial depth, tool-free jam release and a 7-year warranty.
 - Best Budget: [WEN 61723K](https://www.amazon.com/dp/B09JV7977X?tag=toolboxtop10-20&linkCode=ll1), $39.16, 4.7 stars (777 reviews). A brad-only WEN that takes nails as short as 3/8 inch, sold with 2,000 brads in four lengths and a case.
-- Money No Object: [Makita AF506](https://www.amazon.com/dp/B07TGKYN2G?tag=toolboxtop10-20&linkCode=ll1), $134.00, 4.7 stars (3,752 reviews). An aluminum-body Makita (body, magazine and cylinder) with a narrow nose for tight spots and a built-in air duster to blow sawdust off the line before you nail.
+- Money No Object: [Makita AF506](https://www.amazon.com/dp/B07TGKYN2G?tag=toolboxtop10-20&linkCode=ll1), $118.95, 4.7 stars (3,752 reviews). An aluminum-body Makita (body, magazine and cylinder) with a narrow nose for tight spots and a built-in air duster to blow sawdust off the line before you nail.
 - Skip: NuMax SL31. A 3-in-1 gun that tries to drive two nail gauges and staples through one nose. Buy a dedicated 18-gauge nailer here, or a separate 16-gauge finish nailer if you need one.
 
 A pneumatic brad nailer drives thin 18-gauge brads, 5/8 to 2 inches long, for trim, baseboard, casing and furniture. It needs an air compressor, but even a small pancake runs one, and it's lighter and much cheaper than a cordless model. We ranked 10 best-sellers on rating, review volume and features (tool-free depth adjustment, tool-free jam release, oil-free motor, selectable trigger and a case). They run from about $29 for a bare NuMax to $134 for Makita's aluminum AF506. See our air compressor list if you need one.
@@ -28,7 +28,7 @@ A pneumatic brad nailer drives thin 18-gauge brads, 5/8 to 2 inches long, for tr
 | 3 | [Metabo HPT NT50AE2](https://www.amazon.com/dp/B07MK88Q33?tag=toolboxtop10-20&linkCode=ll1) | $59.00 | 4.6 | 3740 | 92 |  |
 | 4 | [WEN 61723K](https://www.amazon.com/dp/B09JV7977X?tag=toolboxtop10-20&linkCode=ll1) | $39.16 | 4.7 | 777 | 89 | Best Budget |
 | 5 | [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1) | $41.79 | 4.6 | 332 | 88 |  |
-| 6 | [Makita AF506](https://www.amazon.com/dp/B07TGKYN2G?tag=toolboxtop10-20&linkCode=ll1) | $134.00 | 4.7 | 3752 | 85 | Money No Object |
+| 6 | [Makita AF506](https://www.amazon.com/dp/B07TGKYN2G?tag=toolboxtop10-20&linkCode=ll1) | $118.95 | 4.7 | 3752 | 85 | Money No Object |
 | 7 | [NEU MASTER NPT5040](https://www.amazon.com/dp/B08CRQVXQ3?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.5 | 3956 | 84 |  |
 | 8 | [WORKPRO W181004A](https://www.amazon.com/dp/B08TBM7RCS?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.5 | 1773 | 84 |  |
 | 9 | [meite F50C](https://www.amazon.com/dp/B0DM5FMKKX?tag=toolboxtop10-20&linkCode=ll1) | $39.98 | 4.6 | 85 | 79 |  |
@@ -171,7 +171,7 @@ Review: https://toolboxtop10.com/pneumatic-brad-nailers.html#B0BFC2KGDR
 
 Makita AF506 2" Brad Nailer, 18 Gauge
 
-Price $134.00, 4.7 stars from 3752 Amazon reviews, score 85. 50+/mo.
+Price $118.95, 4.7 stars from 3752 Amazon reviews, score 85. 50+/mo.
 
 An aluminum-body Makita (body, magazine and cylinder) with a narrow nose for tight spots and a built-in air duster to blow sawdust off the line before you nail.
 
@@ -185,7 +185,7 @@ Pros:
 
 Cons:
 
-- $134, the most expensive here
+- $118.95, the most expensive here
 - Needs oil; trigger type not listed
 
 Specs: nails: 18 ga brads, 5/8 to 2 in; weight: 2.9 lb; in box: Case, oil, 2 no-mar tips, fitting, glasses; warranty: 3 years
@@ -337,6 +337,7 @@ If you'll staple upholstery, drawer bottoms or screen as well as nail trim, yes.
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 11 of 11 listings. Biggest price moves: the Makita AF506 dropped from $134 to $118.95.
 - 2026-12-31: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W181004A rose from $36.54 to $42.99.
 - 2026-12-29: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-22: Prices, ratings and review counts re-checked on every listing. No price changes.

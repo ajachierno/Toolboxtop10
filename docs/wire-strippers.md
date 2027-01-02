@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/wire-strippers.csv
 
 ## Quick answer
 
-Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,327 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Klein Tools 11063W at $30.97, rated 4.8 stars from 11,327 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [Klein Tools 11063W](https://www.amazon.com/dp/B00BC39YFQ?tag=toolboxtop10-20&linkCode=ll1), $30.97, 4.8 stars (11,327 reviews). A heavy-duty automatic stripper with a cast alloy body that strips 8-20 AWG solid wire in one squeeze and rates 4.8 stars.
 - Best Budget: [haisstronica HX1519](https://www.amazon.com/dp/B0B2NWK1QX?tag=toolboxtop10-20&linkCode=ll1), $13.99, 4.6 stars (4,218 reviews). A self-adjusting stripper with a built-in crimper and cutter for 24-10 AWG, for about $9 less than the Klein 11061.
@@ -29,7 +29,7 @@ A wire stripper removes insulation without nicking the copper, which a knife can
 | 4 | [IRWIN 2078309](https://www.amazon.com/dp/B000JNNWQ2?tag=toolboxtop10-20&linkCode=ll1) | $12.99 | 4.7 | 21373 | 86 |  |
 | 5 | [Klein Tools 11055](https://www.amazon.com/dp/B00080DPNQ?tag=toolboxtop10-20&linkCode=ll1) | $20.99 | 4.8 | 8484 | 86 |  |
 | 6 | [KNIPEX 13 72 8](https://www.amazon.com/dp/B08L8D54FB?tag=toolboxtop10-20&linkCode=ll1) | $59.51 | 4.8 | 3912 | 86 | Money No Object |
-| 7 | [Amazon Basics DS-SWP](https://www.amazon.com/dp/B07TS6KCXD?tag=toolboxtop10-20&linkCode=ll1) | $6.78 | 4.2 | 5251 | 85 |  |
+| 7 | [Amazon Basics DS-SWP](https://www.amazon.com/dp/B07TS6KCXD?tag=toolboxtop10-20&linkCode=ll1) | $8.39 | 4.2 | 5251 | 85 |  |
 | 8 | [VCELINK GJ702BL-1P](https://www.amazon.com/dp/B08G48R47N?tag=toolboxtop10-20&linkCode=ll1) | $9.99 | 4.5 | 4575 | 82 |  |
 | 9 | [KNIPEX 12 62 180](https://www.amazon.com/dp/B003B8WB5U?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 1926 | 82 |  |
 | 10 | [WGGE WG-015](https://www.amazon.com/dp/B073YG65N2?tag=toolboxtop10-20&linkCode=ll1) | $7.99 | 4.6 | 17519 | 81 |  |
@@ -192,7 +192,7 @@ Review: https://toolboxtop10.com/wire-strippers.html#B08L8D54FB
 
 Amazon Basics Self-Adjusting Wire Stripper and Crimping Tool, 10-24 AWG
 
-Price $6.78, 4.2 stars from 5251 Amazon reviews, score 85. 1K+/mo.
+Price $8.39, 4.2 stars from 5251 Amazon reviews, score 85. 1K+/mo.
 
 A cheap self-adjusting stripper that also crimps insulated and non-insulated terminals and 7-9 mm ignition terminals.
 
@@ -329,6 +329,7 @@ Holes for 6-32 and 8-32 screws let you cut outlet and switch screws to length wi
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics DS-SWP rose from $6.78 to $8.39.
 - 2027-01-01: Prices re-checked on 11 of 11 listings. Biggest price moves: the Amazon Basics DS-SWP dropped from $14.69 to $6.78.
 - 2026-12-31: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-31: Full audit. All 10 picks and the avoid pick kept; prices and ratings re-checked.

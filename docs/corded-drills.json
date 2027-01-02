@@ -29,8 +29,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2027-01-01",
-  "lead": "Our top pick is the BLACK+DECKER DR260C at $51.19, rated 4.6 stars from 7,771 Amazon reviews (prices checked Jan 1, 2027).",
+  "as_of": "2027-01-02",
+  "lead": "Our top pick is the BLACK+DECKER DR260C at $51.19, rated 4.6 stars from 7,771 Amazon reviews (prices checked Jan 2, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -44,13 +44,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B08WCN3KGR",
-    "name": "SKIL DL181901",
-    "price": 44.0,
-    "rating": 4.5,
-    "reviews_count": 492,
-    "reason": "A 7.5-amp, 1/2-inch corded drill that takes bigger bits than the 3/8\" models — good for spade bits and hole saws. Solid SKIL value at about $44.",
-    "amazon_url": "https://www.amazon.com/dp/B08WCN3KGR?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B07Z1BTGK8",
+    "name": "GALAX PRO 5A kit",
+    "price": 49.99,
+    "rating": 4.4,
+    "reviews_count": 1008,
+    "reason": "A 5-amp hammer drill sold as a kit: 105 accessories (drill bits, screwdriver bits, wall anchors with screws), a depth gauge, an auxiliary handle and a carrying case. It suits light home jobs where you want everything in one box.",
+    "amazon_url": "https://www.amazon.com/dp/B07Z1BTGK8?tag=toolboxtop10-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -64,7 +64,7 @@
  },
  "picks": {
   "best_overall": "B00T2VJ93C",
-  "best_budget": "B08WCN3KGR",
+  "best_budget": "B07Z1BTGK8",
   "money_no_object": null
  },
  "products": [
@@ -158,15 +158,15 @@
    "name": "SKIL DL181901 7.5-Amp 1/2\" Corded Drill",
    "brand": "SKIL",
    "model": "DL181901",
-   "price": 44.0,
+   "price": 54.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 492,
    "score": 92,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Spade bits and hole saws on a budget, thanks to the 1/2 in chuck.",
    "bought_last_month": "300+/mo",
-   "verdict": "A 7.5-amp, 1/2-inch corded drill that takes bigger bits than the 3/8\" models — good for spade bits and hole saws. Solid SKIL value at about $44.",
+   "verdict": "A 7.5-amp, 1/2-inch corded drill that takes bigger bits than the 3/8\" models — good for spade bits and hole saws. Solid SKIL value at about $54.",
    "pros": [
     "7.5-amp motor, larger 1/2\" chuck",
     "Handles bigger bits and hole saws",
@@ -205,7 +205,7 @@
    "rating": 4.4,
    "reviews_count": 1008,
    "score": 90,
-   "award": null,
+   "award": "Best Budget",
    "best_for": "Hanging shelves and setting wall anchors, with bits, anchors and a case in the box.",
    "bought_last_month": "50+/mo",
    "verdict": "A 5-amp hammer drill sold as a kit: 105 accessories (drill bits, screwdriver bits, wall anchors with screws), a depth gauge, an auxiliary handle and a carrying case. It suits light home jobs where you want everything in one box.",
@@ -539,6 +539,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-02",
+   "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the SKIL DL181901 rose from $44 to $54."
+  },
   {
    "date": "2027-01-01",
    "note": "Full audit. All 10 picks are still Amazon best-sellers and in stock, so all were kept. Prices, ratings and review counts re-checked."

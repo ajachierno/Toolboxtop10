@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-pole-saws.csv
 
 ## Quick answer
 
-Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 6,076 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Supstable S5 Sky at $119.99, rated 4.4 stars from 6,076 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [Supstable S5 Sky](https://www.amazon.com/dp/B0FH4MDXK1?tag=toolboxtop10-20&linkCode=ll1), $119.99, 4.4 stars (6,076 reviews). A budget 2-in-1 with both bar sizes, auto oiling and the longest reach here at up to 16 feet.
 - Best Budget: [SEESII P6 Ace](https://www.amazon.com/dp/B0HC1KPJPF?tag=toolboxtop10-20&linkCode=ll1), $99.99, 4.5 stars (18,250 reviews). SEESII's brushless 2-in-1: a 6-inch mini chainsaw on a pole that extends from 4.6 to 9 feet, with two 4000mAh batteries and a charger in the box.
@@ -31,7 +31,7 @@ A cordless pole saw cuts branches high in a tree from the ground, no ladder need
 | 6 | [CRAFTSMAN CMCCSP20M1](https://www.amazon.com/dp/B07KMPXLWR?tag=toolboxtop10-20&linkCode=ll1) | $179.00 | 4.4 | 3093 | 86 |  |
 | 7 | [EGO PS1001](https://www.amazon.com/dp/B0BRXJKRLP?tag=toolboxtop10-20&linkCode=ll1) | $389.00 | 4.5 | 416 | 86 | Money No Object |
 | 8 | [SEESII P8 Ace](https://www.amazon.com/dp/B0C5L18PKM?tag=toolboxtop10-20&linkCode=ll1) | $119.99 | 4.4 | 4382 | 85 |  |
-| 9 | [Greenworks PS40B210](https://www.amazon.com/dp/B07M9YC1CZ?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.5 | 2571 | 84 |  |
+| 9 | [Greenworks PS40B210](https://www.amazon.com/dp/B07M9YC1CZ?tag=toolboxtop10-20&linkCode=ll1) | $179.99 | 4.5 | 2571 | 84 |  |
 | 10 | [Greenworks PSPH40B210](https://www.amazon.com/dp/B01ID88KUW?tag=toolboxtop10-20&linkCode=ll1) | $159.99 | 4.3 | 3441 | 83 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
@@ -249,7 +249,7 @@ Review: https://toolboxtop10.com/cordless-pole-saws.html#B0C5L18PKM
 
 Greenworks 40V 8-Inch Cordless Pole Saw, 2.0Ah Battery and Charger (PS40B210)
 
-Price $139.99, 4.5 stars from 2571 Amazon reviews, score 84. 700+/mo.
+Price $179.99, 4.5 stars from 2571 Amazon reviews, score 84. 700+/mo.
 
 A popular 40V pole saw with an automatic oiler and a 3-piece aluminum shaft that extends to 9 feet, rated 4.5 stars.
 
@@ -335,6 +335,7 @@ Wear eye protection and a hard hat, stand to the side of the branch, and stay at
 
 ## What changed
 
+- 2027-01-02: Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG311 rose from $79.99 to $119.99; the Greenworks PS40B210 rose from $139.99 to $179.99.
 - 2026-12-31: Prices re-checked on 10 of 11 listings. Biggest price moves: the SEESII P6 Plus rose from $89.99 to $109.99.
 - 2026-12-29: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2026-12-27: Prices re-checked on 10 of 11 listings. Biggest price moves: the WORX WG311 dropped from $119.99 to $79.99.

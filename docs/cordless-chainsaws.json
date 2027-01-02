@@ -30,8 +30,8 @@
   "method_url": "https://toolboxtop10.com/about.html"
  },
  "quick_answer": {
-  "as_of": "2027-01-01",
-  "lead": "Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,243 Amazon reviews (prices checked Jan 1, 2027).",
+  "as_of": "2027-01-02",
+  "lead": "Our top pick is the Greenworks 20312 at $179.99, rated 4.4 stars from 6,243 Amazon reviews (prices checked Jan 2, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -47,7 +47,7 @@
     "label": "Best Budget",
     "asin": "B0FJF9NVYB",
     "name": "SEESII M12 Studio",
-    "price": 107.99,
+    "price": 88.82,
     "rating": 4.5,
     "reviews_count": 18363,
     "reason": "A budget 12-inch brushless saw with two 4.0Ah batteries, the cheapest full-size kit here. Its 18,363 reviews are shared across SEESII's chainsaw listings, mostly its mini saws.",
@@ -210,7 +210,7 @@
    "name": "EGO POWER+ 16\" Brushless Cordless Chainsaw with 56V 4.0Ah Battery (CS1613)",
    "brand": "EGO",
    "model": "CS1613",
-   "price": 329.0,
+   "price": 329.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1029,
@@ -292,7 +292,7 @@
    "name": "CRAFTSMAN V20 12-Inch Cordless Chainsaw with 4.0Ah Battery and Charger (CMCCS620M1)",
    "brand": "CRAFTSMAN",
    "model": "CMCCS620M1",
-   "price": 220.53,
+   "price": 220.56,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1163,
@@ -333,7 +333,7 @@
    "name": "SEESII 12-Inch Brushless Cordless Chainsaw with Two 4.0Ah Batteries (M12 Studio)",
    "brand": "SEESII",
    "model": "M12 Studio",
-   "price": 107.99,
+   "price": 88.82,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 18363,
@@ -417,7 +417,7 @@
    "name": "WORX 20V 10\" Cordless Chainsaw with Auto-Tension (WG322)",
    "brand": "WORX",
    "model": "WG322",
-   "price": 109.99,
+   "price": 111.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 3948,
@@ -458,7 +458,7 @@
    "name": "DEWALT 20V MAX 12 in. Cordless Chainsaw, Tool Only (DCCS621B)",
    "brand": "DEWALT",
    "model": "DCCS621B",
-   "price": 175.0,
+   "price": 167.9,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 606,
@@ -541,6 +541,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-02",
+   "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the SEESII M12 Studio dropped from $107.99 to $88.82."
+  },
   {
    "date": "2027-01-01",
    "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."

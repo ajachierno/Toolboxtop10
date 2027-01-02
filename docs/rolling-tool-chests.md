@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/rolling-tool-chests.csv
 
 ## Quick answer
 
-Our top pick is the Keter 259676 at $118.09, rated 4.6 stars from 1,636 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Keter 259676 at $118.99, rated 4.6 stars from 1,636 Amazon reviews (prices checked Jan 2, 2027).
 
-- Best Overall: [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1), $118.09, 4.6 stars (1,636 reviews). The budget answer to PACKOUT. A rolling cart, toolbox, and clear-lid parts organizer that latch together, for under $90.
+- Best Overall: [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1), $118.99, 4.6 stars (1,636 reviews). The budget answer to PACKOUT. A rolling cart, toolbox, and clear-lid parts organizer that latch together, for under $90.
 - Money No Object: [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1), $799.99, 4.3 stars (61 reviews). The whole garage in one unit. A 62 in workbench with a wood top, seven drawers, two locking doors, and a built-in power strip — the money-no-object shop centerpiece.
 - Skip: Garvee 5-Drawer. The rolling chest we'd skip. Its own listing can't agree on how many drawers it has, it gives no real model number or load rating, and it costs more than better-rated five-drawer chests on this page.
 
@@ -22,7 +22,7 @@ We pulled the best-selling rolling tool chests and cabinets on Amazon, then scor
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1) | $118.09 | 4.6 | 1636 | 83 | Best Overall |
+| 1 | [Keter 259676](https://www.amazon.com/dp/B0CSQYFQ5C?tag=toolboxtop10-20&linkCode=ll1) | $118.99 | 4.6 | 1636 | 83 | Best Overall |
 | 2 | [INTERGREAT 8-Drawer](https://www.amazon.com/dp/B0FJLDXC87?tag=toolboxtop10-20&linkCode=ll1) | $179.99 | 4.3 | 450 | 83 |  |
 | 3 | [LARBANKE 7-Drawer](https://www.amazon.com/dp/B0FPFRW31P?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.5 | 140 | 83 |  |
 | 4 | [WORKPRO W009068A](https://www.amazon.com/dp/B0CX16FF1D?tag=toolboxtop10-20&linkCode=ll1) | $799.99 | 4.3 | 61 | 83 | Money No Object |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 Keter Stack N Rolling Tool Box Modular Storage System, 3 Piece
 
-Price $118.09, 4.6 stars from 1636 Amazon reviews, score 83. 2K+/mo.
+Price $118.99, 4.6 stars from 1636 Amazon reviews, score 83. 2K+/mo.
 
 The budget answer to PACKOUT. A rolling cart, toolbox, and clear-lid parts organizer that latch together, for under $90.
 

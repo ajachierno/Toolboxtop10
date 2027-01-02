@@ -10,7 +10,7 @@ Data (CSV): https://toolboxtop10.com/cordless-caulking-guns.csv
 
 ## Quick answer
 
-Our top pick is the Uaoaii CZ100 at $79.98, rated 4.4 stars from 571 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Uaoaii CZ100 at $79.98, rated 4.4 stars from 571 Amazon reviews (prices checked Jan 2, 2027).
 
 - Best Overall: [Uaoaii CZ100](https://www.amazon.com/dp/B0C4GH9Y2P?tag=toolboxtop10-20&linkCode=ll1), $79.98, 4.4 stars (571 reviews). A kit with two batteries, four speeds, anti-drip and an LED aimed at the nozzle, at one of the lowest prices for a battery kit here.
 - Best Budget: [SEESII CG100](https://www.amazon.com/dp/B0FJRJKFDK?tag=toolboxtop10-20&linkCode=ll1), $69.99, 4.4 stars (294 reviews). The best seller here: a complete kit with two batteries, four speeds, a no-drip plunger and a claimed 300 kg of push force, for well under the brand-name bare tools.
