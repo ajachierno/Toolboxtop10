@@ -7,7 +7,7 @@
  "title": "The 10 Best Electric Demolition Hammers",
  "subtitle": "Electric demolition and jack hammers for tile removal, chipping and breaking concrete, ranked from live Amazon data.",
  "intro": "An electric demolition hammer chisels without drilling: light ones strip tile and mortar, heavy ones break slabs. We ranked 10 best-sellers from Berserker, VEVOR, XtremepowerUS, ENEACRO, Makita and Bosch on rating, review volume and features (a listed impact energy, vibration control, chisels and a case in the box). Wattage claims on this category run high, so compare amps and joules instead.",
- "data_captured": "2026-12-27",
+ "data_captured": "2027-01-02",
  "audited": "2026-11-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,14 +30,14 @@
  },
  "quick_answer": {
   "as_of": "2027-01-02",
-  "lead": "Our top pick is the VEVOR 1400W 2900 BPM at $82.90, rated 4.3 stars from 427 Amazon reviews (prices checked Jan 2, 2027).",
+  "lead": "Our top pick is the VEVOR 1400W 2900 BPM at $82.90, rated 4.4 stars from 427 Amazon reviews (prices checked Jan 2, 2027).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0BS96YLCS",
     "name": "VEVOR 1400W 2900 BPM",
     "price": 82.9,
-    "rating": 4.3,
+    "rating": 4.4,
     "reviews_count": 427,
     "reason": "The cheapest jack hammer here, with two chisels, gloves, a case and a shock-absorbing handle. It's rated 19 J, enough for tile and light chipping.",
     "amazon_url": "https://www.amazon.com/dp/B0BS96YLCS?tag=toolboxtop10-20&linkCode=ll1"
@@ -76,9 +76,9 @@
    "model": "1400W 2900 BPM",
    "price": 82.9,
    "currency": "USD",
-   "rating": 4.3,
+   "rating": 4.4,
    "reviews_count": 427,
-   "score": 94,
+   "score": 95,
    "award": "Best Overall",
    "best_for": "Occasional tile, mortar and thin concrete jobs.",
    "bought_last_month": "100+/mo",
@@ -90,7 +90,7 @@
    ],
    "cons": [
     "19 J",
-    "4.3 stars"
+    "4.4 stars"
    ],
    "specs": {
     "impact": "19 J",
@@ -118,7 +118,7 @@
    "price": 119.79,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 73,
+   "reviews_count": 74,
    "score": 92,
    "award": null,
    "best_for": "Tile, thinset and mortar removal where a light tool matters.",
@@ -130,7 +130,7 @@
     "Spare carbon brush included"
    ],
    "cons": [
-    "73 reviews",
+    "74 reviews",
     "Hammer only, no drill mode"
    ],
    "specs": {
@@ -200,11 +200,11 @@
    "price": 173.69,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 394,
+   "reviews_count": 399,
    "score": 90,
    "award": null,
    "best_for": "Breaking slabs and digging hard ground with one kit.",
-   "bought_last_month": "200+/mo",
+   "bought_last_month": "100+/mo",
    "verdict": "A large VEVOR breaker sold with six chisels (point, flat, two spades and two scrapers), a 360-degree side handle and a carrying case.",
    "pros": [
     "Six chisels including clay spades",
@@ -241,7 +241,7 @@
    "price": 779.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 263,
+   "reviews_count": 264,
    "score": 89,
    "award": null,
    "best_for": "Contractors who run a demo hammer for hours at a time.",
@@ -250,7 +250,7 @@
    "pros": [
     "Soft start and constant-speed electronics",
     "Variable speed dial",
-    "4.8 stars across 263 reviews"
+    "4.8 stars across 264 reviews"
    ],
    "cons": [
     "$779, no chisels or case listed",
@@ -281,17 +281,17 @@
    "model": "65F",
    "price": 249.79,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 279,
-   "score": 87,
+   "rating": 4.7,
+   "reviews_count": 282,
+   "score": 88,
    "award": null,
    "best_for": "Breaking concrete slabs, driveways and footings.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A heavy 31 lb breaker that turns its weight into 55 J of impact energy for slabs and footings, with anti-vibration tech and a longer air cushion. It takes 1-3/16 inch hex bits only.",
    "pros": [
     "55 J impact energy",
     "Anti-vibration design",
-    "4.6 stars"
+    "4.7 stars"
    ],
    "cons": [
     "31 lb",
@@ -404,15 +404,15 @@
    "model": "61108-XP",
    "price": 159.95,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 4725,
-   "score": 84,
+   "rating": 4.6,
+   "reviews_count": 4729,
+   "score": 85,
    "award": null,
    "best_for": "Breaking up a patio, sidewalk or footing on a budget.",
    "bought_last_month": "100+/mo",
    "verdict": "The best-selling and most-reviewed jack hammer here, sold with 16-inch point and flat chisels, gloves, goggles and a carrying case. It lists a 20-amp draw, more than a standard 15-amp household circuit is meant to supply.",
    "pros": [
-    "4,725 reviews",
+    "4,729 reviews",
     "Chisels, gloves, goggles and case included",
     "1,900 BPM"
    ],
@@ -443,10 +443,10 @@
    "name": "ENEACRO ENDH45 SDS-Max Demolition Jack Hammer, 11 Amp",
    "brand": "ENEACRO",
    "model": "ENDH45",
-   "price": 119.93,
+   "price": 119.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 381,
+   "reviews_count": 384,
    "score": 83,
    "award": null,
    "best_for": "Tile, mortar and light chipping.",
@@ -488,7 +488,7 @@
    "price": 149.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 830,
+   "reviews_count": 837,
    "flag": "Claims 3,500 W; its own spec table says 13 A",
    "verdict": "The listing advertises a 3,500 W motor and 60 J, but its own spec table lists 13 amps at 110 V, about 1,430 W.",
    "reasons": [
@@ -525,6 +525,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-02",
+   "note": "Prices, ratings and review counts re-checked on 10 of 11 listings. Price changes were all under 8%."
+  },
   {
    "date": "2027-01-01",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the VEVOR 2200W 1350 BPM dropped from $210.99 to $173.69."

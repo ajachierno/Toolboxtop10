@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Caulking Guns",
  "subtitle": "Battery-powered caulk and adhesive guns for trim, windows, tubs and construction adhesive, ranked from live Amazon data.",
  "intro": "A cordless caulking gun drives the plunger with a motor, so you get a steady bead without squeezing a trigger hundreds of times. We ranked 10 best-sellers from Milwaukee, CRAFTSMAN, RYOBI and budget brands on rating, review volume and features (batteries in the box, anti-drip, speed control and a work light). Brand-name guns are bare tools. Some budget guns run on DEWALT 20V packs; the budget kits include batteries that fit nothing else.",
- "data_captured": "2026-12-27",
+ "data_captured": "2027-01-02",
  "audited": "2026-12-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2027-01-02",
-  "lead": "Our top pick is the Uaoaii CZ100 at $79.98, rated 4.4 stars from 571 Amazon reviews (prices checked Jan 2, 2027).",
+  "lead": "Our top pick is the Uaoaii CZ100 at $79.98, rated 4.4 stars from 641 Amazon reviews (prices checked Jan 2, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,19 +38,19 @@
     "name": "Uaoaii CZ100",
     "price": 79.98,
     "rating": 4.4,
-    "reviews_count": 571,
+    "reviews_count": 641,
     "reason": "A kit with two batteries, four speeds, anti-drip and an LED aimed at the nozzle, at one of the lowest prices for a battery kit here.",
     "amazon_url": "https://www.amazon.com/dp/B0C4GH9Y2P?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B0FJRJKFDK",
-    "name": "SEESII CG100",
-    "price": 69.99,
+    "asin": "B0H2V4ZNTH",
+    "name": "SPRHUIIG Q0V-CX51-20",
+    "price": 62.99,
     "rating": 4.4,
-    "reviews_count": 294,
-    "reason": "The best seller here: a complete kit with two batteries, four speeds, a no-drip plunger and a claimed 300 kg of push force, for well under the brand-name bare tools.",
-    "amazon_url": "https://www.amazon.com/dp/B0FJRJKFDK?tag=toolboxtop10-20&linkCode=ll1"
+    "reviews_count": 64,
+    "reason": "A complete kit with two 2.0Ah batteries and a charger, four speeds, a motor that reverses to stop drips when you let go, and a 450-lumen light. The batteries don't fit any tool platform.",
+    "amazon_url": "https://www.amazon.com/dp/B0H2V4ZNTH?tag=toolboxtop10-20&linkCode=ll1"
    },
    {
     "label": "Money No Object",
@@ -58,7 +58,7 @@
     "name": "Milwaukee 2641-20",
     "price": 189.0,
     "rating": 4.6,
-    "reviews_count": 402,
+    "reviews_count": 403,
     "reason": "Milwaukee's M18 caulk gun is rated 4.6 stars and carries a 5-year tool warranty, but the listing gives no feature details beyond the 10 oz capacity.",
     "amazon_url": "https://www.amazon.com/dp/B008XLM7QI?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -67,14 +67,14 @@
    {
     "asin": "B0FY31P9KN",
     "name": "byczone Ccg-2000",
-    "reason": "A DEWALT-battery caulk gun that claims 800 kg of thrust and has the lowest rating of the guns we looked at, 3.7 stars.",
+    "reason": "A DEWALT-battery caulk gun that claims 800 kg of thrust and has the lowest rating of the guns we looked at, 3.6 stars.",
     "amazon_url": "https://www.amazon.com/dp/B0FY31P9KN?tag=toolboxtop10-20&linkCode=ll1"
    }
   ]
  },
  "picks": {
   "best_overall": "B0C4GH9Y2P",
-  "best_budget": "B0FJRJKFDK",
+  "best_budget": "B0H2V4ZNTH",
   "money_no_object": "B008XLM7QI"
  },
  "products": [
@@ -87,7 +87,7 @@
    "price": 79.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 571,
+   "reviews_count": 641,
    "score": 95,
    "award": "Best Overall",
    "best_for": "Occasional caulking on a budget with everything included.",
@@ -96,7 +96,7 @@
    "pros": [
     "Two batteries included",
     "4 speeds, anti-drip, LED",
-    "571 reviews"
+    "641 reviews"
    ],
    "cons": [
     "Unknown brand",
@@ -120,6 +120,46 @@
   },
   {
    "rank": 2,
+   "asin": "B0H2V4ZNTH",
+   "name": "SPRHUIIG Cordless Electric Caulking Gun with 21V 2 x 2000mAh Batteries, 4 Speeds, Auto-Retract Anti-Drip, LED, 10 oz",
+   "brand": "SPRHUIIG",
+   "model": "Q0V-CX51-20",
+   "price": 62.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 64,
+   "score": 92,
+   "award": "Best Budget",
+   "best_for": "Someone with no tool batteries who wants a full kit for about $60.",
+   "bought_last_month": "100+/mo",
+   "verdict": "A complete kit with two 2.0Ah batteries and a charger, four speeds, a motor that reverses to stop drips when you let go, and a 450-lumen light. The batteries don't fit any tool platform.",
+   "pros": [
+    "Two batteries and charger for $62.99",
+    "Auto-retract anti-drip",
+    "450-lumen LED"
+   ],
+   "cons": [
+    "Batteries fit nothing else",
+    "4.4 stars on 64 reviews"
+   ],
+   "specs": {
+    "power": "21V, 2 x 2.0Ah batteries + charger included",
+    "capacity": "10 oz",
+    "speeds": "4 speeds",
+    "extras": "450-lumen LED, auto-retract anti-drip"
+   },
+   "features": {
+    "kit": true,
+    "anti_drip": true,
+    "speed_control": true,
+    "led": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71AOozp2jvL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0H2V4ZNTH?tag=toolboxtop10-20&linkCode=ll1",
+   "page_url": "https://toolboxtop10.com/cordless-caulking-guns.html#B0H2V4ZNTH"
+  },
+  {
+   "rank": 3,
    "asin": "B0FJRJKFDK",
    "name": "SEESII Cordless Caulking Gun with 2 x 2.0Ah Batteries",
    "brand": "SEESII",
@@ -127,11 +167,11 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 294,
+   "reviews_count": 298,
    "score": 91,
-   "award": "Best Budget",
+   "award": null,
    "best_for": "Homeowners who don't own tool batteries and want a powered caulk gun ready to go.",
-   "bought_last_month": "500+/mo",
+   "bought_last_month": "400+/mo",
    "verdict": "The best seller here: a complete kit with two batteries, four speeds, a no-drip plunger and a claimed 300 kg of push force, for well under the brand-name bare tools.",
    "pros": [
     "500+ sold last month, the most here",
@@ -159,46 +199,6 @@
    "page_url": "https://toolboxtop10.com/cordless-caulking-guns.html#B0FJRJKFDK"
   },
   {
-   "rank": 3,
-   "asin": "B0H2V4ZNTH",
-   "name": "SPRHUIIG Cordless Electric Caulking Gun with 21V 2 x 2000mAh Batteries, 4 Speeds, Auto-Retract Anti-Drip, LED, 10 oz",
-   "brand": "SPRHUIIG",
-   "model": "Q0V-CX51-20",
-   "price": 62.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 62,
-   "score": 91,
-   "award": null,
-   "best_for": "Someone with no tool batteries who wants a full kit for about $60.",
-   "bought_last_month": "100+/mo",
-   "verdict": "A complete kit with two 2.0Ah batteries and a charger, four speeds, a motor that reverses to stop drips when you let go, and a 450-lumen light. The batteries don't fit any tool platform.",
-   "pros": [
-    "Two batteries and charger for $62.99",
-    "Auto-retract anti-drip",
-    "450-lumen LED"
-   ],
-   "cons": [
-    "Batteries fit nothing else",
-    "4.3 stars on 62 reviews"
-   ],
-   "specs": {
-    "power": "21V, 2 x 2.0Ah batteries + charger included",
-    "capacity": "10 oz",
-    "speeds": "4 speeds",
-    "extras": "450-lumen LED, auto-retract anti-drip"
-   },
-   "features": {
-    "kit": true,
-    "anti_drip": true,
-    "speed_control": true,
-    "led": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71AOozp2jvL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H2V4ZNTH?tag=toolboxtop10-20&linkCode=ll1",
-   "page_url": "https://toolboxtop10.com/cordless-caulking-guns.html#B0H2V4ZNTH"
-  },
-  {
    "rank": 4,
    "asin": "B0D3CYBR39",
    "name": "Cordless Caulking Gun for Milwaukee 18V Battery, 450lm LED, 4 Speeds, Drip-Free, 10oz (Tool Only)",
@@ -207,7 +207,7 @@
    "price": 69.29,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 397,
+   "reviews_count": 399,
    "score": 89,
    "award": null,
    "best_for": "M18 owners who want a cheap powered caulk gun.",
@@ -247,7 +247,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 75,
+   "reviews_count": 79,
    "score": 88,
    "award": null,
    "best_for": "DEWALT battery owners who want a powered caulk gun for about $50.",
@@ -287,16 +287,16 @@
    "price": 49.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 580,
+   "reviews_count": 586,
    "score": 87,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners caulking windows, trim and baths.",
-   "bought_last_month": "600+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A CRAFTSMAN V20 caulk gun with a speed dial, anti-drip and a cartridge holder that rotates 360 degrees so the nozzle points where you need it.",
    "pros": [
     "Anti-drip plus speed dial",
     "Rotating cartridge holder",
-    "4.6 stars, 580 reviews"
+    "4.6 stars, 586 reviews"
    ],
    "cons": [
     "Bare tool",
@@ -327,7 +327,7 @@
    "price": 36.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 623,
+   "reviews_count": 630,
    "score": 82,
    "award": null,
    "best_for": "Light caulking around the house with no tool batteries at all.",
@@ -368,7 +368,7 @@
    "price": 189.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 402,
+   "reviews_count": 403,
    "score": 76,
    "award": "Money No Object",
    "best_for": "Milwaukee M18 owners who want a pro caulk gun.",
@@ -405,10 +405,10 @@
    "name": "RYOBI 18V ONE+ 10 Oz. Caulk and Adhesive Gun, Tool Only (PCL901B)",
    "brand": "RYOBI",
    "model": "PCL901B",
-   "price": 84.0,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 321,
+   "reviews_count": 322,
    "score": 76,
    "award": null,
    "best_for": "RYOBI ONE+ owners who want a cheap powered caulk gun.",
@@ -447,21 +447,21 @@
    "model": "CCG-DW-DX",
    "price": 89.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 17,
-   "score": 75,
+   "rating": 4.4,
+   "reviews_count": 15,
+   "score": 73,
    "award": null,
    "best_for": "DEWALT battery owners who switch between thin sealant and thick adhesive and want fine speed steps.",
-   "bought_last_month": null,
+   "bought_last_month": "200+/mo",
    "verdict": "Another DEWALT-pack caulk gun, with six flow settings up to 200 mm per minute, an anti-drip pullback, an LED and a small display for battery voltage and run time. Five profiling tools come in the box.",
    "pros": [
     "Six speeds",
     "Voltage and run-time display",
-    "4.5 stars"
+    "4.4 stars"
    ],
    "cons": [
     "$89.99 bare tool, more than the winmitool",
-    "17 reviews so far",
+    "15 reviews so far",
     "Battery sold separately"
    ],
    "specs": {
@@ -489,13 +489,13 @@
    "model": "Ccg-2000",
    "price": 59.99,
    "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 142,
+   "rating": 3.6,
+   "reviews_count": 148,
    "flag": "Claims 800 kg of thrust, nearly 3 times other battery guns",
-   "verdict": "A DEWALT-battery caulk gun that claims 800 kg of thrust and has the lowest rating of the guns we looked at, 3.7 stars.",
+   "verdict": "A DEWALT-battery caulk gun that claims 800 kg of thrust and has the lowest rating of the guns we looked at, 3.6 stars.",
    "reasons": [
     "It claims '800kg(±50kg) of thrust'. The other battery caulk guns here that list a figure claim about 300 kg; a 10 oz caulk tube doesn't need anything close to 800.",
-    "At 3.7 stars it's rated well below every gun on our list, including the cheaper SEESII and Uaoaii kits that include batteries.",
+    "At 3.6 stars it's rated well below every gun on our list, including the cheaper SEESII and Uaoaii kits that include batteries.",
     "If you're on DEWALT batteries, the winmitool (4.4 stars) and Siloon (4.5 stars) guns here take the same pack."
    ],
    "bought_last_month": null,
@@ -527,6 +527,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-02",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-31",
    "note": "Prices re-checked on 9 of 11 listings. Biggest price moves: the Uaoaii CZ100 rose from $63.99 to $79.98."

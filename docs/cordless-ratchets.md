@@ -2,7 +2,7 @@
 
 12V and 20V electric ratchets that spin nuts on and off in tight engine bays, ranked from live Amazon data.
 
-Data captured 2026-12-27 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-02 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-ratchets.html  
 Data (JSON): https://toolboxtop10.com/cordless-ratchets.json  
@@ -10,11 +10,11 @@ Data (CSV): https://toolboxtop10.com/cordless-ratchets.csv
 
 ## Quick answer
 
-Our top pick is the ALLOY POWER JLBS-12V-DM03 at $84.99, rated 4.5 stars from 742 Amazon reviews (prices checked Jan 2, 2027).
+Our top pick is the ALLOY POWER JLBS-12V-DM03 at $84.99, rated 4.5 stars from 751 Amazon reviews (prices checked Jan 2, 2027).
 
-- Best Overall: [ALLOY POWER JLBS-12V-DM03](https://www.amazon.com/dp/B0DLVSJ9KY?tag=toolboxtop10-20&linkCode=ll1), $84.99, 4.5 stars (742 reviews). An extended-reach kit: a 5.5-inch neck and slim head for bolts deep in an engine bay, 60 ft-lb, two batteries and a socket set in a case.
-- Best Budget: [Seesii 21V ratchet](https://www.amazon.com/dp/B0DHVZ3PN8?tag=toolboxtop10-20&linkCode=ll1), $58.99, 4.4 stars (458 reviews). The cheapest kit here, and tied for the most torque among the kits: 60 ft-lb, two batteries, a charger, metric sockets, both drive adapters and a hard case, backed by a 3-year warranty.
-- Money No Object: [DEWALT DCF510B](https://www.amazon.com/dp/B00EQ53HG4?tag=toolboxtop10-20&linkCode=ll1), $196.99, 4.7 stars (1,577 reviews). The most torque here at 75 ft-lb, a brushless motor, and an anvil that swaps between 3/8 and 1/2-inch drive, so one ratchet covers small bolts and suspension work.
+- Best Overall: [ALLOY POWER JLBS-12V-DM03](https://www.amazon.com/dp/B0DLVSJ9KY?tag=toolboxtop10-20&linkCode=ll1), $84.99, 4.5 stars (751 reviews). An extended-reach kit: a 5.5-inch neck and slim head for bolts deep in an engine bay, 60 ft-lb, two batteries and a socket set in a case.
+- Best Budget: [Seesii 21V ratchet](https://www.amazon.com/dp/B0DHVZ3PN8?tag=toolboxtop10-20&linkCode=ll1), $58.99, 4.4 stars (460 reviews). The cheapest kit here, and tied for the most torque among the kits: 60 ft-lb, two batteries, a charger, metric sockets, both drive adapters and a hard case, backed by a 3-year warranty.
+- Money No Object: [DEWALT DCF510B](https://www.amazon.com/dp/B00EQ53HG4?tag=toolboxtop10-20&linkCode=ll1), $199.99, 4.7 stars (1,600 reviews). The most torque here at 75 ft-lb, a brushless motor, and an anvil that swaps between 3/8 and 1/2-inch drive, so one ratchet covers small bolts and suspension work.
 - Skip: VERVEWAVE VVW-DC5129-AS. A $53 DEWALT-battery ratchet that claims to beat DEWALT's $194 flagship on both torque and speed. If you're on DEWALT batteries, the ACROPOW is about $7 more with more modest claims, and the DCF510B is the real thing.
 
 A cordless ratchet does the spinning for you: break a bolt loose by hand, then let the motor run it out in seconds. We ranked 10 best-sellers on rating, review volume and features (batteries in the box, a brushless motor, 60 ft-lb or more of torque and an extended head for reach). Bare tools from Milwaukee and DEWALT suit people already on those batteries; the 12V kits include two batteries, a charger and sockets. They run from about $60 to $193 for DEWALT's 3/8- and 1/2-inch ratchet.
@@ -23,16 +23,16 @@ A cordless ratchet does the spinning for you: break a bolt loose by hand, then l
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [ALLOY POWER JLBS-12V-DM03](https://www.amazon.com/dp/B0DLVSJ9KY?tag=toolboxtop10-20&linkCode=ll1) | $84.99 | 4.5 | 742 | 90 | Best Overall |
-| 2 | [DEWALT DCF510B](https://www.amazon.com/dp/B00EQ53HG4?tag=toolboxtop10-20&linkCode=ll1) | $196.99 | 4.7 | 1577 | 88 | Money No Object |
-| 3 | [Seesii 21V ratchet](https://www.amazon.com/dp/B0DHVZ3PN8?tag=toolboxtop10-20&linkCode=ll1) | $58.99 | 4.4 | 458 | 87 | Best Budget |
-| 4 | [ACROPOW AC-RW01-DW](https://www.amazon.com/dp/B0CWPJ7115?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.4 | 1008 | 86 |  |
-| 5 | [WORKPRO W125221AE](https://www.amazon.com/dp/B0BNTDD4YX?tag=toolboxtop10-20&linkCode=ll1) | $75.99 | 4.5 | 373 | 84 |  |
-| 6 | [ACDelco ARW1209P](https://www.amazon.com/dp/B07NBR63QY?tag=toolboxtop10-20&linkCode=ll1) | $77.06 | 4.6 | 5056 | 82 |  |
-| 7 | [Milwaukee 2457-21](https://www.amazon.com/dp/B006GKFWSS?tag=toolboxtop10-20&linkCode=ll1) | $134.99 | 4.5 | 1548 | 82 |  |
-| 8 | [AOBEN 5808](https://www.amazon.com/dp/B07CZWBYBK?tag=toolboxtop10-20&linkCode=ll1) | $62.97 | 4.4 | 11246 | 81 |  |
-| 9 | [CRAFTSMAN CMCF935B](https://www.amazon.com/dp/B0GX7P68PK?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.7 | 116 | 77 |  |
-| 10 | [Milwaukee 2457-20](https://www.amazon.com/dp/B006CSRBTC?tag=toolboxtop10-20&linkCode=ll1) | $87.18 | 4.6 | 12219 | 76 |  |
+| 1 | [ALLOY POWER JLBS-12V-DM03](https://www.amazon.com/dp/B0DLVSJ9KY?tag=toolboxtop10-20&linkCode=ll1) | $84.99 | 4.5 | 751 | 90 | Best Overall |
+| 2 | [DEWALT DCF510B](https://www.amazon.com/dp/B00EQ53HG4?tag=toolboxtop10-20&linkCode=ll1) | $199.99 | 4.7 | 1600 | 88 | Money No Object |
+| 3 | [Seesii 21V ratchet](https://www.amazon.com/dp/B0DHVZ3PN8?tag=toolboxtop10-20&linkCode=ll1) | $58.99 | 4.4 | 460 | 87 | Best Budget |
+| 4 | [ACROPOW AC-RW01-DW](https://www.amazon.com/dp/B0CWPJ7115?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.4 | 1016 | 86 |  |
+| 5 | [WORKPRO W125221AE](https://www.amazon.com/dp/B0BNTDD4YX?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.5 | 375 | 84 |  |
+| 6 | [ACDelco ARW1209P](https://www.amazon.com/dp/B07NBR63QY?tag=toolboxtop10-20&linkCode=ll1) | $77.06 | 4.6 | 5064 | 82 |  |
+| 7 | [Milwaukee 2457-21](https://www.amazon.com/dp/B006GKFWSS?tag=toolboxtop10-20&linkCode=ll1) | $139.00 | 4.5 | 1582 | 82 |  |
+| 8 | [AOBEN 5808](https://www.amazon.com/dp/B07CZWBYBK?tag=toolboxtop10-20&linkCode=ll1) | $62.97 | 4.4 | 11279 | 81 |  |
+| 9 | [CRAFTSMAN CMCF935B](https://www.amazon.com/dp/B0GX7P68PK?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.7 | 129 | 77 |  |
+| 10 | [Milwaukee 2457-20](https://www.amazon.com/dp/B006CSRBTC?tag=toolboxtop10-20&linkCode=ll1) | $84.00 | 4.6 | 12242 | 76 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 ALLOY POWER 3/8" Cordless Ratchet Wrench, 60 FT-LBS, 12V Extended
 
-Price $84.99, 4.5 stars from 742 Amazon reviews, score 90. 400+/mo.
+Price $84.99, 4.5 stars from 751 Amazon reviews, score 90. 300+/mo.
 
 An extended-reach kit: a 5.5-inch neck and slim head for bolts deep in an engine bay, 60 ft-lb, two batteries and a socket set in a case.
 
@@ -66,7 +66,7 @@ Review: https://toolboxtop10.com/cordless-ratchets.html#B0DLVSJ9KY
 
 DEWALT 20V MAX XR Cordless Ratchet, 3/8" and 1/2" Sealed Head, Bare Tool Only (DCF510B)
 
-Price $196.99, 4.7 stars from 1577 Amazon reviews, score 88. 5K+/mo.
+Price $199.99, 4.7 stars from 1600 Amazon reviews, score 88. 4K+/mo.
 
 The most torque here at 75 ft-lb, a brushless motor, and an anvil that swaps between 3/8 and 1/2-inch drive, so one ratchet covers small bolts and suspension work.
 
@@ -92,7 +92,7 @@ Review: https://toolboxtop10.com/cordless-ratchets.html#B00EQ53HG4
 
 Seesii 3/8" Cordless Electric Ratchet Wrench, 21V, 60 ft-lbs, 2 Batteries
 
-Price $58.99, 4.4 stars from 458 Amazon reviews, score 87. 700+/mo.
+Price $58.99, 4.4 stars from 460 Amazon reviews, score 87. 700+/mo.
 
 The cheapest kit here, and tied for the most torque among the kits: 60 ft-lb, two batteries, a charger, metric sockets, both drive adapters and a hard case, backed by a 3-year warranty.
 
@@ -118,7 +118,7 @@ Review: https://toolboxtop10.com/cordless-ratchets.html#B0DHVZ3PN8
 
 ACROPOW 3/8" Cordless Ratchet Wrench for Dewalt 20V Battery, Brushless Motor (AC-RW01-DW)
 
-Price $59.98, 4.4 stars from 1008 Amazon reviews, score 86. 800+/mo.
+Price $59.98, 4.4 stars from 1016 Amazon reviews, score 86. 500+/mo.
 
 A third-party brushless ratchet that runs on DEWALT 20V batteries, for about a third of the DEWALT DCF510B's price. DEWALT doesn't make or warrant it, and the listing says so.
 
@@ -144,7 +144,7 @@ Review: https://toolboxtop10.com/cordless-ratchets.html#B0CWPJ7115
 
 WORKPRO 12V 40 Ft-lbs Power Ratchet Wrench Kit with 10-Piece Socket Set, 2.0Ah Batteries
 
-Price $75.99, 4.5 stars from 373 Amazon reviews, score 84. 50+/mo.
+Price $69.99, 4.5 stars from 375 Amazon reviews, score 84. 50+/mo.
 
 An extended-head 12V kit with SAE sockets from 11/32 to 11/16 inch, two batteries and a 1-hour charger.
 
@@ -170,7 +170,7 @@ Review: https://toolboxtop10.com/cordless-ratchets.html#B0BNTDD4YX
 
 ACDelco ARW1209P G12 Series 12V Li-ion Cordless 3/8 in. 45 ft-lbs. Ratchet Wrench Tool Kit
 
-Price $77.06, 4.6 stars from 5056 Amazon reviews, score 82. 400+/mo.
+Price $77.06, 4.6 stars from 5064 Amazon reviews, score 82. 400+/mo.
 
 A complete 12V kit: the ratchet, a battery, a fast charger and 8 sockets, with 45 ft-lb of torque, a 3/8-inch alloy steel head and a built-in LED.
 
@@ -179,7 +179,7 @@ Best for: Anyone without a battery platform who wants a ratchet that works out o
 Pros:
 
 - Battery, charger and 8 sockets included
-- 5,056 reviews at 4.6 stars
+- 5,064 reviews at 4.6 stars
 - 45 ft-lb
 
 Cons:
@@ -196,7 +196,7 @@ Review: https://toolboxtop10.com/cordless-ratchets.html#B07NBR63QY
 
 Milwaukee 2457-21 3/8-in Cordless M12 Lithium-Ion Ratchet Kit
 
-Price $134.99, 4.5 stars from 1548 Amazon reviews, score 82. 6K+/mo.
+Price $139.00, 4.5 stars from 1582 Amazon reviews, score 82. 4K+/mo.
 
 The M12 ratchet as a kit with a battery, 30-minute charger and case, for getting onto the M12 platform.
 
@@ -210,7 +210,7 @@ Pros:
 
 Cons:
 
-- $134.99 for a 35 ft-lb ratchet
+- $139 for a 35 ft-lb ratchet
 - One battery
 
 Specs: battery: Milwaukee M12 (1 included); torque: 35 ft-lb; speed: 250 rpm; drive: 3/8 in; in box: M12 battery, 30-minute charger, case
@@ -222,7 +222,7 @@ Review: https://toolboxtop10.com/cordless-ratchets.html#B006GKFWSS
 
 AOBEN Cordless Electric Ratchet Wrench Set, 3/8" 12V, 2 x 2000mAh Batteries and Charger
 
-Price $62.97, 4.4 stars from 11246 Amazon reviews, score 81. 4K+/mo.
+Price $62.97, 4.4 stars from 11279 Amazon reviews, score 81. 3K+/mo.
 
 The best-selling complete kit: ratchet, two batteries, charger, sockets, an adapter and extension in a case, with a fuel gauge, LED and recessed switch like the Milwaukee.
 
@@ -230,7 +230,7 @@ Best for: Starting from nothing: everything needed to work in one case.
 
 Pros:
 
-- 11,246 reviews; 2,000+ sold last month
+- 11,279 reviews; 2,000+ sold last month
 - Two batteries and charger
 - Sockets, adapter and extension in a case
 
@@ -248,7 +248,7 @@ Review: https://toolboxtop10.com/cordless-ratchets.html#B07CZWBYBK
 
 CRAFTSMAN V20 Cordless Ratchet Wrench, Multi-Size 3/8 in. with 1/4 and 1/2 in. Anvils, 40 ft-lbs, 300 RPM, Tool Only (CMCF935B)
 
-Price $79.00, 4.7 stars from 116 Amazon reviews, score 77. 2K+/mo.
+Price $79.00, 4.7 stars from 129 Amazon reviews, score 77. 1K+/mo.
 
 A 3/8-inch ratchet that also takes 1/4- and 1/2-inch anvils, with 40 ft-lb of torque, up to 300 rpm on a variable-speed trigger, an LED and an in-line battery that keeps it slim in tight spots.
 
@@ -274,7 +274,7 @@ Review: https://toolboxtop10.com/cordless-ratchets.html#B0GX7P68PK
 
 Milwaukee 2457-20 M12 Cordless 3/8" Sub-Compact Ratchet, 35 ft-lbs, 250 RPM
 
-Price $87.18, 4.6 stars from 12219 Amazon reviews, score 76. 3K+/mo.
+Price $84.00, 4.6 stars from 12242 Amazon reviews, score 76. 2K+/mo.
 
 The best-selling cordless ratchet by a wide margin: a 1-pound M12 ratchet with a low-profile head for engine bays, a recessed direction switch you won't bump, a fuel gauge and LED.
 
@@ -282,7 +282,7 @@ Best for: Anyone on Milwaukee M12, and most people starting a cordless ratchet c
 
 Pros:
 
-- 3,000+ sold last month; 12,219 reviews
+- 3,000+ sold last month; 12,242 reviews
 - 16 oz with a low-profile head
 - Recessed forward/reverse switch
 
@@ -336,6 +336,7 @@ No. Run the bolt down with the ratchet, then finish with a torque wrench.
 
 ## What changed
 
+- 2027-01-02: Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%.
 - 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2457-20 dropped from $98.99 to $87.18.
 - 2026-12-29: Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2457-20 rose from $80 to $95.
 - 2026-12-28: Prices re-checked on 10 of 11 listings. Biggest price moves: the AOBEN 5808 dropped from $74.99 to $62.97; the Milwaukee 2457-20 dropped from $92 to $80.

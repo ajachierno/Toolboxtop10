@@ -2,7 +2,7 @@
 
 Battery-powered hedge trimmers for shrubs and hedges, ranked from live Amazon data.
 
-Data captured 2026-12-27 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-02 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-hedge-trimmers.html  
 Data (JSON): https://toolboxtop10.com/cordless-hedge-trimmers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-hedge-trimmers.csv
 
 ## Quick answer
 
-Our top pick is the BLACK+DECKER LHT2220 at $99, rated 4.7 stars from 7,449 Amazon reviews (prices checked Jan 2, 2027).
+Our top pick is the BLACK+DECKER LHT2220 at $99, rated 4.7 stars from 7,472 Amazon reviews (prices checked Jan 2, 2027).
 
-- Best Overall: [BLACK+DECKER LHT2220](https://www.amazon.com/dp/B00602J27E?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.7 stars (7,449 reviews). The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,449 reviews.
-- Money No Object: [EGO HT2601](https://www.amazon.com/dp/B0BRXK7NT2?tag=toolboxtop10-20&linkCode=ll1), $254.00, 4.6 stars (2,050 reviews). The most capable trimmer here: 26-inch dual-action blades that cut up to 1.2-inch branches, a carbon fiber rail with a lifetime warranty and up to 60 minutes per charge.
+- Best Overall: [BLACK+DECKER LHT2220](https://www.amazon.com/dp/B00602J27E?tag=toolboxtop10-20&linkCode=ll1), $99.00, 4.7 stars (7,472 reviews). The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,472 reviews.
+- Money No Object: [EGO HT2601](https://www.amazon.com/dp/B0BRXK7NT2?tag=toolboxtop10-20&linkCode=ll1), $254.00, 4.6 stars (2,056 reviews). The most capable trimmer here: 26-inch dual-action blades that cut up to 1.2-inch branches, a carbon fiber rail with a lifetime warranty and up to 60 minutes per charge.
 - Skip: Supleap LLJFXIN260602. A $20 handheld shear sold as a hedge trimmer, with no blade length or cutting capacity anywhere in the listing.
 
 A cordless hedge trimmer shapes shrubs and hedges with no cord to cut and no engine to start. We ranked 10 best-sellers from BLACK+DECKER, WORX, EGO, Greenworks, CRAFTSMAN and budget brands on rating, review volume and features (a 22-inch or longer blade, a battery in the box, 3/4-inch or bigger cut capacity and dual-action blades).
@@ -22,16 +22,16 @@ A cordless hedge trimmer shapes shrubs and hedges with no cord to cut and no eng
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [BLACK+DECKER LHT2220](https://www.amazon.com/dp/B00602J27E?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 7449 | 97 | Best Overall |
-| 2 | [KOMASTY kom-GYHT](https://www.amazon.com/dp/B0G64CMJJQ?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.7 | 595 | 97 |  |
-| 3 | [EGO HT2601](https://www.amazon.com/dp/B0BRXK7NT2?tag=toolboxtop10-20&linkCode=ll1) | $254.00 | 4.6 | 2050 | 96 | Money No Object |
+| 1 | [BLACK+DECKER LHT2220](https://www.amazon.com/dp/B00602J27E?tag=toolboxtop10-20&linkCode=ll1) | $99.00 | 4.7 | 7472 | 97 | Best Overall |
+| 2 | [KOMASTY kom-GYHT](https://www.amazon.com/dp/B0G64CMJJQ?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.7 | 601 | 97 |  |
+| 3 | [EGO HT2601](https://www.amazon.com/dp/B0BRXK7NT2?tag=toolboxtop10-20&linkCode=ll1) | $254.00 | 4.6 | 2056 | 96 | Money No Object |
 | 4 | [CRAFTSMAN CMCHT810C1](https://www.amazon.com/dp/B08T6BJ2HS?tag=toolboxtop10-20&linkCode=ll1) | $104.00 | 4.7 | 798 | 92 |  |
-| 5 | [Greenworks HT2002](https://www.amazon.com/dp/B0GKNRSYHW?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.7 | 118 | 92 |  |
-| 6 | [WORX WG261](https://www.amazon.com/dp/B07MVLYF7L?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 6639 | 91 |  |
-| 7 | [Greenworks HT40L210-00](https://www.amazon.com/dp/B0FBRBVQF4?tag=toolboxtop10-20&linkCode=ll1) | $209.99 | 4.6 | 997 | 91 |  |
-| 8 | [Greenworks 2216802](https://www.amazon.com/dp/B0CLSF59XP?tag=toolboxtop10-20&linkCode=ll1) | $167.99 | 4.6 | 380 | 91 |  |
-| 9 | [DocSmart HT02-B](https://www.amazon.com/dp/B0DQPB23MB?tag=toolboxtop10-20&linkCode=ll1) | $69.59 | 4.5 | 1397 | 86 |  |
-| 10 | [BLACK+DECKER LHT218C1](https://www.amazon.com/dp/B07JQ3TLZ4?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.6 | 1122 | 86 |  |
+| 5 | [Greenworks HT2002](https://www.amazon.com/dp/B0GKNRSYHW?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.7 | 122 | 92 |  |
+| 6 | [WORX WG261](https://www.amazon.com/dp/B07MVLYF7L?tag=toolboxtop10-20&linkCode=ll1) | $109.99 | 4.6 | 6646 | 91 |  |
+| 7 | [Greenworks HT40L210-00](https://www.amazon.com/dp/B0FBRBVQF4?tag=toolboxtop10-20&linkCode=ll1) | $209.99 | 4.6 | 1004 | 91 |  |
+| 8 | [Greenworks 2216802](https://www.amazon.com/dp/B0CLSF59XP?tag=toolboxtop10-20&linkCode=ll1) | $167.99 | 4.6 | 385 | 91 |  |
+| 9 | [DocSmart HT02-B](https://www.amazon.com/dp/B0DQPB23MB?tag=toolboxtop10-20&linkCode=ll1) | $69.59 | 4.5 | 1389 | 86 |  |
+| 10 | [BLACK+DECKER LHT218C1](https://www.amazon.com/dp/B07JQ3TLZ4?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.6 | 1126 | 86 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,9 +39,9 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 BLACK+DECKER 20V MAX 22" Cordless Hedge Trimmer with Battery and Charger (LHT2220)
 
-Price $99.00, 4.7 stars from 7449 Amazon reviews, score 97. 1K+/mo.
+Price $99.00, 4.7 stars from 7472 Amazon reviews, score 97. 1K+/mo.
 
-The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,449 reviews.
+The best-selling hedge trimmer here: a 22-inch dual-action blade that cuts branches up to 3/4 inch, up to 3,000 sq ft of hedge per charge, and 4.7 stars on 7,472 reviews.
 
 Best for: Most homeowners with hedges and shrubs.
 
@@ -64,7 +64,7 @@ Review: https://toolboxtop10.com/cordless-hedge-trimmers.html#B00602J27E
 
 KOMASTY 22" Cordless Hedge Trimmer with 2 Batteries and Charger
 
-Price $69.99, 4.7 stars from 595 Amazon reviews, score 97. 300+/mo.
+Price $69.99, 4.7 stars from 601 Amazon reviews, score 97. 100+/mo.
 
 A budget 22-inch trimmer that cuts 3/4-inch branches with two batteries, rated 4.7 stars.
 
@@ -79,7 +79,7 @@ Pros:
 Cons:
 
 - Small 1.5Ah batteries
-- 595 reviews
+- 601 reviews
 
 Specs: blade: 22 in dual-action; capacity: 3/4 in; battery: Two 1.5Ah, included; weight: 5.25 lb; extras: 2,800 SPM
 
@@ -90,7 +90,7 @@ Review: https://toolboxtop10.com/cordless-hedge-trimmers.html#B0G64CMJJQ
 
 EGO POWER+ 26" Cordless Hedge Trimmer with 56V 2.5Ah Battery (HT2601)
 
-Price $254.00, 4.6 stars from 2050 Amazon reviews, score 96. 200+/mo.
+Price $254.00, 4.6 stars from 2056 Amazon reviews, score 96. 100+/mo.
 
 The most capable trimmer here: 26-inch dual-action blades that cut up to 1.2-inch branches, a carbon fiber rail with a lifetime warranty and up to 60 minutes per charge.
 
@@ -141,7 +141,7 @@ Review: https://toolboxtop10.com/cordless-hedge-trimmers.html#B08T6BJ2HS
 
 Greenworks 24V 20" Brushless Hedge Trimmer, 2.0Ah Battery (HT2002)
 
-Price $129.99, 4.7 stars from 118 Amazon reviews, score 92. 200+/mo.
+Price $129.99, 4.7 stars from 122 Amazon reviews, score 92. 50+/mo.
 
 A compact brushless 24V trimmer that still cuts 1.1-inch branches at 4,000 strokes per minute.
 
@@ -155,7 +155,7 @@ Pros:
 
 Cons:
 
-- Only 118 reviews
+- Only 122 reviews
 
 Specs: blade: 20 in dual-action; capacity: 1.1 in; battery: 24V 2.0Ah, included; extras: Brushless, 4,000 SPM
 
@@ -166,7 +166,7 @@ Review: https://toolboxtop10.com/cordless-hedge-trimmers.html#B0GKNRSYHW
 
 WORX 20V 22" Cordless Hedge Trimmer (WG261)
 
-Price $109.99, 4.6 stars from 6639 Amazon reviews, score 91. 900+/mo.
+Price $109.99, 4.6 stars from 6646 Amazon reviews, score 91. 600+/mo.
 
 A light 5.5 lb WORX with a 22-inch dual-action blade and a 2.0Ah battery that fits WORX's 75+ Power Share tools.
 
@@ -176,7 +176,7 @@ Pros:
 
 - 5.5 lb
 - 22 in blade
-- 6,639 reviews
+- 6,646 reviews
 
 Cons:
 
@@ -192,7 +192,7 @@ Review: https://toolboxtop10.com/cordless-hedge-trimmers.html#B07MVLYF7L
 
 Greenworks 40V 26-Inch Cordless Hedge Trimmer with 2.0Ah Battery and Charger (HT40L210-00)
 
-Price $209.99, 4.6 stars from 997 Amazon reviews, score 91. 200+/mo.
+Price $209.99, 4.6 stars from 1004 Amazon reviews, score 91. 200+/mo.
 
 A 40V Greenworks kit with 26-inch blades, a 1-inch cut capacity and a rear handle that rotates for vertical cuts. The listing claims up to 60 minutes per charge on the included 2.0Ah battery.
 
@@ -218,7 +218,7 @@ Review: https://toolboxtop10.com/cordless-hedge-trimmers.html#B0FBRBVQF4
 
 Greenworks 80V 26-Inch Brushless Cordless Hedge Trimmer Kit with 2Ah Battery and Charger (2216802)
 
-Price $167.99, 4.6 stars from 380 Amazon reviews, score 91. 600+/mo.
+Price $167.99, 4.6 stars from 385 Amazon reviews, score 91. 300+/mo.
 
 Greenworks' 80V trimmer with 26-inch dual-action blades, a brushless motor and a 2.0Ah battery and charger in the box. Amazon ranks it #7 in power hedge trimmers.
 
@@ -244,7 +244,7 @@ Review: https://toolboxtop10.com/cordless-hedge-trimmers.html#B0CLSF59XP
 
 DocSmart Brushless Cordless Hedge Trimmer with Two Batteries (HT02-B)
 
-Price $69.59, 4.5 stars from 1397 Amazon reviews, score 86. 100+/mo.
+Price $69.59, 4.5 stars from 1389 Amazon reviews, score 86. 100+/mo.
 
 A brushless budget trimmer with two batteries the seller says give 120 minutes combined.
 
@@ -254,7 +254,7 @@ Pros:
 
 - Brushless
 - Two batteries
-- 1,397 reviews
+- 1,389 reviews
 
 Cons:
 
@@ -270,7 +270,7 @@ Review: https://toolboxtop10.com/cordless-hedge-trimmers.html#B0DQPB23MB
 
 BLACK+DECKER 20V MAX 18" Cordless Hedge Trimmer with Battery (LHT218C1)
 
-Price $79.00, 4.6 stars from 1122 Amazon reviews, score 86. 300+/mo.
+Price $79.00, 4.6 stars from 1126 Amazon reviews, score 86. 200+/mo.
 
 A shorter 18-inch version for small shrubs and tight spots, with 2,400 cuts per minute.
 
@@ -332,6 +332,7 @@ Wipe off sap and spray a lubricant after each use. Sharp, clean blades cut clean
 
 ## What changed
 
+- 2027-01-02: Prices, ratings and review counts re-checked on 10 of 11 listings. No price changes.
 - 2027-01-02: Prices re-checked on 10 of 11 listings. Biggest price moves: the DocSmart HT02-B dropped from $79.99 to $69.59.
 - 2027-01-01: Prices re-checked on 10 of 11 listings. Biggest price moves: the DocSmart HT02-B rose from $69.59 to $79.99.
 - 2026-12-30: Prices re-checked on 10 of 11 listings. Biggest price moves: the EGO HT2601 dropped from $279 to $254.

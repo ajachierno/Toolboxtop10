@@ -226,7 +226,7 @@ DEKOPRO Corded Jig Saw, 6 Variable Speeds, 4 Orbital Settings, ±45° Bevel, Too
 
 Price $34.99, 4.5 stars from 1162 Amazon reviews, score 84. 1K+/mo.
 
-The second-cheapest pick here at $34.99, two dollars over the BDEJS300C, and one of Amazon's top-selling corded jigsaws, at about 1,000 a month. Six speeds, four orbital settings, a tool-less blade clamp and a metal base that bevels to 45 degrees.
+The cheapest pick here at $34.99, about $3 under the BDEJS300C, and one of Amazon's top-selling corded jigsaws, at about 1,000 a month. Six speeds, four orbital settings, a tool-less blade clamp and a metal base that bevels to 45 degrees.
 
 Best for: Occasional DIY cuts in wood on the smallest budget.
 

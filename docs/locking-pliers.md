@@ -79,7 +79,7 @@ Pros:
 
 Cons:
 
-- Second most expensive here, after the SK 5-piece
+- Most expensive here, about $11 more than the SK 5-piece
 - Bare steel handles
 
 Specs: pieces: 5; includes: 10 in straight and curved jaw, 7 in curved jaw with wire cutter, 6 in long nose; handles: Bare steel, trigger release

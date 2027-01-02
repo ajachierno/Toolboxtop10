@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of tools and DIY gear. We pull live specs, prices, and review counts from Amazon, score every product on one transparent scale, and name a Best Overall and Best Budget pick you can actually trust.",
  "llms_txt": "https://toolboxtop10.com/llms.txt",
  "sitemap": "https://toolboxtop10.com/sitemap.xml",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every ranking page has a JSON twin at the same path with .json in place of .html.",
  "products_json": "https://toolboxtop10.com/products.json",
@@ -21,7 +21,7 @@
    "title": "The 10 Best 23-Gauge Pin Nailers",
    "url": "https://toolboxtop10.com/pin-nailers.html",
    "json": "https://toolboxtop10.com/pin-nailers.json",
-   "data_captured": "2026-12-26",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-19",
    "products": 10,
    "best_overall": {
@@ -1070,7 +1070,7 @@
    "title": "The 10 Best Corded Miter Saws",
    "url": "https://toolboxtop10.com/corded-miter-saws.html",
    "json": "https://toolboxtop10.com/corded-miter-saws.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-27",
    "products": 10,
    "best_overall": {
@@ -1408,7 +1408,7 @@
    "title": "The 10 Best Cordless Caulking Guns",
    "url": "https://toolboxtop10.com/cordless-caulking-guns.html",
    "json": "https://toolboxtop10.com/cordless-caulking-guns.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-27",
    "products": 10,
    "best_overall": {
@@ -1418,10 +1418,10 @@
     "amazon_url": "https://www.amazon.com/dp/B0C4GH9Y2P?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
-    "asin": "B0FJRJKFDK",
-    "name": "SEESII CG100",
-    "price": 69.99,
-    "amazon_url": "https://www.amazon.com/dp/B0FJRJKFDK?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B0H2V4ZNTH",
+    "name": "SPRHUIIG Q0V-CX51-20",
+    "price": 62.99,
+    "amazon_url": "https://www.amazon.com/dp/B0H2V4ZNTH?tag=toolboxtop10-20&linkCode=ll1"
    },
    "money_no_object": {
     "asin": "B008XLM7QI",
@@ -1489,7 +1489,7 @@
    "title": "The 10 Best Cordless Detail Sanders",
    "url": "https://toolboxtop10.com/cordless-detail-sanders.html",
    "json": "https://toolboxtop10.com/cordless-detail-sanders.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-09",
    "products": 10,
    "best_overall": {
@@ -1675,13 +1675,13 @@
    "title": "The 10 Best Cordless Hand Planers",
    "url": "https://toolboxtop10.com/cordless-hand-planers.html",
    "json": "https://toolboxtop10.com/cordless-hand-planers.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-20",
    "products": 10,
    "best_overall": {
     "asin": "B01FHOWQQO",
     "name": "DEWALT DCP580B",
-    "price": 147.2,
+    "price": 154.9,
     "amazon_url": "https://www.amazon.com/dp/B01FHOWQQO?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -1693,7 +1693,7 @@
    "money_no_object": {
     "asin": "B00NOVNV76",
     "name": "Makita XPK01Z",
-    "price": 178.51,
+    "price": 180.67,
     "amazon_url": "https://www.amazon.com/dp/B00NOVNV76?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -1702,7 +1702,7 @@
    "title": "The 10 Best Cordless Heat Guns",
    "url": "https://toolboxtop10.com/cordless-heat-guns.html",
    "json": "https://toolboxtop10.com/cordless-heat-guns.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-21",
    "products": 10,
    "best_overall": {
@@ -1715,7 +1715,7 @@
    "money_no_object": {
     "asin": "B07BKZGLCP",
     "name": "Milwaukee M18 BHG-0",
-    "price": 148.99,
+    "price": 144.0,
     "amazon_url": "https://www.amazon.com/dp/B07BKZGLCP?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -1724,7 +1724,7 @@
    "title": "The 10 Best Cordless Hedge Trimmers",
    "url": "https://toolboxtop10.com/cordless-hedge-trimmers.html",
    "json": "https://toolboxtop10.com/cordless-hedge-trimmers.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-03",
    "products": 10,
    "best_overall": {
@@ -1898,7 +1898,7 @@
    "title": "The 10 Best Cordless Leaf Blowers",
    "url": "https://toolboxtop10.com/cordless-leaf-blowers.html",
    "json": "https://toolboxtop10.com/cordless-leaf-blowers.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-15",
    "products": 10,
    "best_overall": {
@@ -1925,7 +1925,7 @@
    "title": "The 10 Best Cordless Miter Saws",
    "url": "https://toolboxtop10.com/cordless-miter-saws.html",
    "json": "https://toolboxtop10.com/cordless-miter-saws.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-15",
    "products": 10,
    "best_overall": {
@@ -1937,7 +1937,7 @@
    "best_budget": {
     "asin": "B09SNK2SBL",
     "name": "RYOBI PBT01B",
-    "price": 235.0,
+    "price": 238.99,
     "amazon_url": "https://www.amazon.com/dp/B09SNK2SBL?tag=toolboxtop10-20&linkCode=ll1"
    },
    "money_no_object": null
@@ -1947,13 +1947,13 @@
    "title": "The 10 Best Cordless Oscillating Tools",
    "url": "https://toolboxtop10.com/cordless-oscillating-tools.html",
    "json": "https://toolboxtop10.com/cordless-oscillating-tools.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-11-29",
    "products": 10,
    "best_overall": {
     "asin": "B085B253MD",
     "name": "DEWALT DCS356C1",
-    "price": 157.99,
+    "price": 162.0,
     "amazon_url": "https://www.amazon.com/dp/B085B253MD?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -2018,13 +2018,13 @@
    "title": "The 10 Best Cordless Portable Band Saws",
    "url": "https://toolboxtop10.com/cordless-portable-band-saws.html",
    "json": "https://toolboxtop10.com/cordless-portable-band-saws.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-05",
    "products": 10,
    "best_overall": {
     "asin": "B019CP6WCS",
     "name": "DEWALT DCS374P2",
-    "price": 539.99,
+    "price": 520.0,
     "amazon_url": "https://www.amazon.com/dp/B019CP6WCS?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -2040,7 +2040,7 @@
    "title": "The 10 Best Cordless Pressure Washers",
    "url": "https://toolboxtop10.com/cordless-pressure-washers.html",
    "json": "https://toolboxtop10.com/cordless-pressure-washers.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-10-21",
    "products": 10,
    "best_overall": {
@@ -2106,7 +2106,7 @@
    "title": "The 10 Best Cordless Ratchets",
    "url": "https://toolboxtop10.com/cordless-ratchets.html",
    "json": "https://toolboxtop10.com/cordless-ratchets.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-11-12",
    "products": 10,
    "best_overall": {
@@ -2124,7 +2124,7 @@
    "money_no_object": {
     "asin": "B00EQ53HG4",
     "name": "DEWALT DCF510B",
-    "price": 196.99,
+    "price": 199.99,
     "amazon_url": "https://www.amazon.com/dp/B00EQ53HG4?tag=toolboxtop10-20&linkCode=ll1"
    }
   },
@@ -2133,7 +2133,7 @@
    "title": "The 10 Best Cordless Reciprocating Saws",
    "url": "https://toolboxtop10.com/cordless-reciprocating-saws.html",
    "json": "https://toolboxtop10.com/cordless-reciprocating-saws.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-21",
    "products": 10,
    "best_overall": {
@@ -2187,7 +2187,7 @@
    "title": "The 10 Best Cordless Rotary Hammers",
    "url": "https://toolboxtop10.com/cordless-rotary-hammers.html",
    "json": "https://toolboxtop10.com/cordless-rotary-hammers.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-11-27",
    "products": 10,
    "best_overall": {
@@ -2214,14 +2214,14 @@
    "title": "The 10 Best Cordless Rotary Tools",
    "url": "https://toolboxtop10.com/cordless-rotary-tools.html",
    "json": "https://toolboxtop10.com/cordless-rotary-tools.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-13",
    "products": 10,
    "best_overall": {
-    "asin": "B0FHX128X8",
-    "name": "Dremel 8150",
-    "price": 59.98,
-    "amazon_url": "https://www.amazon.com/dp/B0FHX128X8?tag=toolboxtop10-20&linkCode=ll1"
+    "asin": "B09SKFVSMZ",
+    "name": "Dremel 8240-5",
+    "price": 79.0,
+    "amazon_url": "https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
     "asin": "B08VHYX96W",
@@ -2229,12 +2229,7 @@
     "price": 26.99,
     "amazon_url": "https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1"
    },
-   "money_no_object": {
-    "asin": "B09SKFVSMZ",
-    "name": "Dremel 8240-5",
-    "price": 79.0,
-    "amazon_url": "https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1"
-   }
+   "money_no_object": null
   },
   {
    "slug": "cordless-routers",
@@ -2322,7 +2317,7 @@
    "title": "The 10 Best Cordless Snow Blowers",
    "url": "https://toolboxtop10.com/cordless-snow-blowers.html",
    "json": "https://toolboxtop10.com/cordless-snow-blowers.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-10-22",
    "products": 10,
    "best_overall": {
@@ -2550,7 +2545,7 @@
    "title": "The 10 Best Electric Demolition Hammers",
    "url": "https://toolboxtop10.com/demolition-hammers.html",
    "json": "https://toolboxtop10.com/demolition-hammers.json",
-   "data_captured": "2026-12-27",
+   "data_captured": "2027-01-02",
    "audited": "2026-11-13",
    "products": 10,
    "best_overall": {
@@ -3347,7 +3342,7 @@
    "title": "The 10 Best Narrow Crown Staplers",
    "url": "https://toolboxtop10.com/narrow-crown-staplers.html",
    "json": "https://toolboxtop10.com/narrow-crown-staplers.json",
-   "data_captured": "2026-12-26",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-12",
    "products": 10,
    "best_overall": {
@@ -3362,7 +3357,12 @@
     "price": 41.79,
     "amazon_url": "https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1"
    },
-   "money_no_object": null
+   "money_no_object": {
+    "asin": "B09NC1KX2R",
+    "name": "CRAFTSMAN CMCN618NB",
+    "price": 139.99,
+    "amazon_url": "https://www.amazon.com/dp/B09NC1KX2R?tag=toolboxtop10-20&linkCode=ll1"
+   }
   },
   {
    "slug": "needle-nose-pliers",
@@ -3597,7 +3597,7 @@
    "title": "The 10 Best Pneumatic Finish Nailers",
    "url": "https://toolboxtop10.com/pneumatic-finish-nailers.html",
    "json": "https://toolboxtop10.com/pneumatic-finish-nailers.json",
-   "data_captured": "2026-12-26",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-12",
    "products": 10,
    "best_overall": {
@@ -3624,7 +3624,7 @@
    "title": "The 10 Best Pneumatic Framing Nailers",
    "url": "https://toolboxtop10.com/pneumatic-framing-nailers.html",
    "json": "https://toolboxtop10.com/pneumatic-framing-nailers.json",
-   "data_captured": "2026-12-26",
+   "data_captured": "2027-01-02",
    "audited": "2026-12-26",
    "products": 10,
    "best_overall": {
@@ -4239,7 +4239,7 @@
    "title": "The 10 Best Tool Backpacks",
    "url": "https://toolboxtop10.com/tool-backpacks.html",
    "json": "https://toolboxtop10.com/tool-backpacks.json",
-   "data_captured": "2026-12-26",
+   "data_captured": "2027-01-02",
    "audited": "2026-11-09",
    "products": 10,
    "best_overall": {
@@ -4391,13 +4391,13 @@
    "title": "The 10 Best Transmission Jacks",
    "url": "https://toolboxtop10.com/transmission-jacks.html",
    "json": "https://toolboxtop10.com/transmission-jacks.json",
-   "data_captured": "2026-12-26",
+   "data_captured": "2027-01-02",
    "audited": "2026-11-08",
    "products": 10,
    "best_overall": {
     "asin": "B0082LTO10",
     "name": "Sunex Tools 7796",
-    "price": 1264.71,
+    "price": 1264.69,
     "amazon_url": "https://www.amazon.com/dp/B0082LTO10?tag=toolboxtop10-20&linkCode=ll1"
    },
    "best_budget": {
@@ -4435,7 +4435,7 @@
    "title": "The 10 Best Wet Tile Saws",
    "url": "https://toolboxtop10.com/wet-tile-saws.html",
    "json": "https://toolboxtop10.com/wet-tile-saws.json",
-   "data_captured": "2026-12-26",
+   "data_captured": "2027-01-02",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -4444,12 +4444,7 @@
     "price": 999.0,
     "amazon_url": "https://www.amazon.com/dp/B000J0BG7W?tag=toolboxtop10-20&linkCode=ll1"
    },
-   "best_budget": {
-    "asin": "B00R7NUWZG",
-    "name": "RYOBI TC401",
-    "price": 93.64,
-    "amazon_url": "https://www.amazon.com/dp/B00R7NUWZG?tag=toolboxtop10-20&linkCode=ll1"
-   },
+   "best_budget": null,
    "money_no_object": {
     "asin": "B08526D2PK",
     "name": "DEWALT D36000S",
@@ -4538,7 +4533,7 @@
    "title": "The 10 Best Wood Chisel Sets",
    "url": "https://toolboxtop10.com/wood-chisel-sets.html",
    "json": "https://toolboxtop10.com/wood-chisel-sets.json",
-   "data_captured": "2026-12-26",
+   "data_captured": "2027-01-02",
    "audited": "2026-11-25",
    "products": 10,
    "best_overall": {
@@ -4565,7 +4560,7 @@
    "title": "The 10 Best Wood Lathes",
    "url": "https://toolboxtop10.com/wood-lathes.html",
    "json": "https://toolboxtop10.com/wood-lathes.json",
-   "data_captured": "2026-12-26",
+   "data_captured": "2027-01-02",
    "audited": "2026-10-10",
    "products": 10,
    "best_overall": {

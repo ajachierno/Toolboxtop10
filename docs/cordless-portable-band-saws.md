@@ -2,7 +2,7 @@
 
 Battery-powered deep-cut and compact band saws for conduit, pipe and strut, ranked from live Amazon data.
 
-Data captured 2026-12-27 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-02 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-portable-band-saws.html  
 Data (JSON): https://toolboxtop10.com/cordless-portable-band-saws.json  
@@ -10,9 +10,9 @@ Data (CSV): https://toolboxtop10.com/cordless-portable-band-saws.csv
 
 ## Quick answer
 
-Our top pick is the DEWALT DCS374P2 at $539.99, rated 4.8 stars from 241 Amazon reviews (prices checked Jan 2, 2027).
+Our top pick is the DEWALT DCS374P2 at $520, rated 4.8 stars from 240 Amazon reviews (prices checked Jan 2, 2027).
 
-- Best Overall: [DEWALT DCS374P2](https://www.amazon.com/dp/B019CP6WCS?tag=toolboxtop10-20&linkCode=ll1), $539.99, 4.8 stars (241 reviews). DEWALT's 5-inch deep-cut band saw as a full kit, with two 5.0Ah batteries, a charger and a kit box. It cuts 4-inch Schedule 40 pipe and double strut.
+- Best Overall: [DEWALT DCS374P2](https://www.amazon.com/dp/B019CP6WCS?tag=toolboxtop10-20&linkCode=ll1), $520.00, 4.8 stars (240 reviews). DEWALT's 5-inch deep-cut band saw as a full kit, with two 5.0Ah batteries, a charger and a kit box. It cuts 4-inch Schedule 40 pipe and double strut.
 - Best Budget: [Ecarke BW2110 (M18 fit)](https://www.amazon.com/dp/B0GSQGB69R?tag=toolboxtop10-20&linkCode=ll1), $139.99, 4.4 stars (54 reviews). A brushless compact band saw that runs on Milwaukee M18 batteries, with six speeds up to 630 SFPM, a tool-free blade change and an LED.
 - Skip: RYOBI P590. A RYOBI band saw listing whose only description is a line about Stens lawn and landscape parts, under a garbled 'ONEAND' title.
 
@@ -22,16 +22,16 @@ A portable band saw cuts metal cleanly and quietly with almost no sparks, which 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DEWALT DCS374P2](https://www.amazon.com/dp/B019CP6WCS?tag=toolboxtop10-20&linkCode=ll1) | $539.99 | 4.8 | 241 | 93 | Best Overall |
+| 1 | [DEWALT DCS374P2](https://www.amazon.com/dp/B019CP6WCS?tag=toolboxtop10-20&linkCode=ll1) | $520.00 | 4.8 | 240 | 93 | Best Overall |
 | 2 | [Makita XBP02Z](https://www.amazon.com/dp/B00LIV0QOU?tag=toolboxtop10-20&linkCode=ll1) | $428.07 | 4.8 | 372 | 89 |  |
-| 3 | [DEWALT DCS378B](https://www.amazon.com/dp/B0CYNVGBFH?tag=toolboxtop10-20&linkCode=ll1) | $349.00 | 4.8 | 302 | 89 |  |
-| 4 | [Milwaukee 2929-20](https://www.amazon.com/dp/B0F3VWZZT8?tag=toolboxtop10-20&linkCode=ll1) | $324.63 | 4.6 | 118 | 85 |  |
+| 3 | [DEWALT DCS378B](https://www.amazon.com/dp/B0CYNVGBFH?tag=toolboxtop10-20&linkCode=ll1) | $349.00 | 4.8 | 306 | 89 |  |
+| 4 | [Milwaukee 2929-20](https://www.amazon.com/dp/B0F3VWZZT8?tag=toolboxtop10-20&linkCode=ll1) | $310.00 | 4.6 | 121 | 85 |  |
 | 5 | [Ecarke BW2110 (M18 fit)](https://www.amazon.com/dp/B0GSQGB69R?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.4 | 54 | 85 | Best Budget |
 | 6 | [ONEMANA bw2110 (Makita fit)](https://www.amazon.com/dp/B0CR7JR231?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.6 | 37 | 79 |  |
 | 7 | [VEVOR BW2111 bare](https://www.amazon.com/dp/B0FF211QCT?tag=toolboxtop10-20&linkCode=ll1) | $169.90 | 4.3 | 17 | 78 |  |
-| 8 | [VEVOR BW2110 kit](https://www.amazon.com/dp/B0FCBP3YN4?tag=toolboxtop10-20&linkCode=ll1) | $159.90 | 4.6 | 14 | 73 |  |
-| 9 | [Ecarke BDJZ021D0A01](https://www.amazon.com/dp/B0G6CRNHH5?tag=toolboxtop10-20&linkCode=ll1) | $132.99 | 4.4 | 55 | 70 |  |
-| 10 | [FLEX FX2331-Z](https://www.amazon.com/dp/B0CT1QX7HW?tag=toolboxtop10-20&linkCode=ll1) | $195.00 | 5.0 | 18 | 69 |  |
+| 8 | [VEVOR BW2110 kit](https://www.amazon.com/dp/B0FCBP3YN4?tag=toolboxtop10-20&linkCode=ll1) | $159.90 | 4.7 | 15 | 75 |  |
+| 9 | [Ecarke BDJZ021D0A01](https://www.amazon.com/dp/B0G6CRNHH5?tag=toolboxtop10-20&linkCode=ll1) | $132.99 | 4.4 | 58 | 71 |  |
+| 10 | [FLEX FX2331-Z](https://www.amazon.com/dp/B0CT1QX7HW?tag=toolboxtop10-20&linkCode=ll1) | $189.99 | 5.0 | 18 | 69 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 DEWALT 20V MAX Deep Cut Band Saw Kit with Two 5.0Ah Batteries (DCS374P2)
 
-Price $539.99, 4.8 stars from 241 Amazon reviews, score 93.
+Price $520.00, 4.8 stars from 240 Amazon reviews, score 93.
 
 DEWALT's 5-inch deep-cut band saw as a full kit, with two 5.0Ah batteries, a charger and a kit box. It cuts 4-inch Schedule 40 pipe and double strut.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $539.99, the most expensive saw here
+- $520, the most expensive saw here
 - 25 lb shipping weight with the kit
 
 Specs: capacity: 5 in; speed: Variable; platform: DEWALT 20V MAX, two 5.0Ah batteries included; extras: LED with 20-second delay, hang hook, kit box
@@ -91,7 +91,7 @@ Review: https://toolboxtop10.com/cordless-portable-band-saws.html#B00LIV0QOU
 
 DEWALT 20V MAX XR Brushless Band Saw, 3-3/8" Capacity, Tool Only (DCS378B)
 
-Price $349.00, 4.8 stars from 302 Amazon reviews, score 89. 300+/mo.
+Price $349.00, 4.8 stars from 306 Amazon reviews, score 89. 300+/mo.
 
 DEWALT's newer brushless XR band saw, smaller than the DCS374P2 with a 3-3/8-inch capacity and 535 watts out at 570 SFPM.
 
@@ -117,7 +117,7 @@ Review: https://toolboxtop10.com/cordless-portable-band-saws.html#B0CYNVGBFH
 
 Milwaukee M18 FUEL Deep Cut Band Saw with Cut-Brake, Tool Only (2929-20)
 
-Price $324.63, 4.6 stars from 118 Amazon reviews, score 85. 400+/mo.
+Price $310.00, 4.6 stars from 121 Amazon reviews, score 85. 400+/mo.
 
 Milwaukee's M18 FUEL deep-cut saw: 5 x 5-inch capacity, 550 SFPM and a Cut-Brake that stops the blade fast after a cut.
 
@@ -132,7 +132,7 @@ Pros:
 Cons:
 
 - Bare tool
-- Only 118 reviews
+- Only 121 reviews
 
 Specs: capacity: 5 x 5 in; speed: 550 SFPM; platform: Milwaukee M18, not included; extras: Cut-Brake, up to 78 cuts in 1-5/8 in strut per charge
 
@@ -221,7 +221,7 @@ Review: https://toolboxtop10.com/cordless-portable-band-saws.html#B0FF211QCT
 
 VEVOR 20V Portable Band Saw, 2.56" Cordless Compact Bandsaw, Brushless, with 4Ah Battery (BW2110)
 
-Price $159.90, 4.6 stars from 14 Amazon reviews, score 73.
+Price $159.90, 4.7 stars from 15 Amazon reviews, score 75.
 
 A brushless compact saw sold with a 4.0Ah battery and charger, so it cuts out of the box, with stepless speed and an LED.
 
@@ -231,11 +231,11 @@ Pros:
 
 - Battery and charger included
 - Brushless, variable speed
-- 4.6 stars
+- 4.7 stars
 
 Cons:
 
-- 14 reviews
+- 15 reviews
 - 2.56 in capacity
 
 Specs: capacity: 2.56 in; speed: Variable, 0-192 m/min; platform: 20V, Makita-style 4.0Ah battery and charger included; extras: LED, hang hook, quick-change blade lever
@@ -247,7 +247,7 @@ Review: https://toolboxtop10.com/cordless-portable-band-saws.html#B0FCBP3YN4
 
 Ecarke 2-1/2" Cordless Band Saw for DEWALT 20V Battery, Tool Only
 
-Price $132.99, 4.4 stars from 55 Amazon reviews, score 70. 100+/mo.
+Price $132.99, 4.4 stars from 58 Amazon reviews, score 71. 100+/mo.
 
 A DEWALT-battery compact band saw with tool-free blade changes, for much less than DEWALT's own saws.
 
@@ -261,7 +261,7 @@ Pros:
 Cons:
 
 - Third-party tool
-- 55 reviews
+- 58 reviews
 
 Specs: capacity: 2.5 in; platform: DEWALT 20V, not included; extras: Tool-free blade change, dual-bearing guide
 
@@ -272,7 +272,7 @@ Review: https://toolboxtop10.com/cordless-portable-band-saws.html#B0G6CRNHH5
 
 FLEX 24V Brushless 2-1/2" Compact Band Saw, Tool Only (FX2331-Z)
 
-Price $195.00, 5.0 stars from 18 Amazon reviews, score 69.
+Price $189.99, 5.0 stars from 18 Amazon reviews, score 69.
 
 A compact brushless band saw for FLEX 24V owners.
 
@@ -333,6 +333,7 @@ Yes, but these saws are designed for metal. For wood curves, use a jigsaw or a s
 
 ## What changed
 
+- 2027-01-02: Prices, ratings and review counts re-checked on 9 of 11 listings. Price changes were all under 8%.
 - 2026-12-31: Prices re-checked on 9 of 11 listings. Biggest price moves: the VEVOR BW2110 kit rose from $121.01 to $159.90.
 - 2026-12-27: Prices, ratings and review counts re-checked on 8 of 11 listings. Price changes were all under 8%.
 - 2026-12-25: Prices re-checked on 8 of 11 listings. Biggest price moves: the Ecarke BDJZ021D0A01 rose from $125.99 to $139.99.

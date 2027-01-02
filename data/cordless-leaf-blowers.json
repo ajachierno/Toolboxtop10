@@ -3,9 +3,10 @@
   "title": "The 10 Best Cordless Leaf Blowers",
   "subtitle": "Battery-powered leaf blowers and sweepers for yards, driveways and decks, ranked from live Amazon data.",
   "intro": "A cordless leaf blower clears leaves, clippings and debris without gas, oil or a pull cord. We ranked 10 best-sellers from EGO, DEWALT, Greenworks, BLACK+DECKER and budget brands on rating, review volume and features (450 CFM or more, a battery in the box, variable speed and a turbo boost). Compare CFM and MPH, not motor RPM.",
-  "data_captured": "2026-12-27",
+  "data_captured": "2027-01-02",
   "audited": "2026-12-15",
   "changelog": [
+    {"date": "2027-01-02", "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."},
     {"date": "2027-01-01", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the Greenworks 40V Sweeper rose from $89.99 to $149.99."},
     {"date": "2026-12-27", "note": "Prices, ratings and review counts re-checked on every listing. No price changes."},
     {"date": "2026-12-24", "note": "Prices re-checked on 11 of 11 listings. Biggest price moves: the EGO LB6151 dropped from $219 to $194."},
@@ -101,8 +102,8 @@
       "price_checked": "2027-01-02",
       "price": 194.00,
       "rating": 4.5,
-      "reviews_count": 1614,
-      "bought": "4K+/mo",
+      "reviews_count": 1664,
+      "bought": "2K+/mo",
       "specs": {
         "cfm": "Up to 615 (turbo)",
         "mph": "Up to 170",
@@ -137,8 +138,8 @@
       "price_checked": "2027-01-02",
       "price": 199.99,
       "rating": 4.5,
-      "reviews_count": 6751,
-      "bought": "2K+/mo",
+      "reviews_count": 6766,
+      "bought": "500+/mo",
       "specs": {
         "cfm": "Up to 530 (turbo)",
         "mph": "Up to 110",
@@ -152,11 +153,11 @@
         "variable_speed": true,
         "turbo": true
       },
-      "verdict": "EGO's long-running blower, with 6,751 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.",
+      "verdict": "EGO's long-running blower, with 6,766 reviews: 530 CFM on turbo, a variable speed dial and the same 2.5Ah battery as the LB6151.",
       "best_for": "Homeowners who want a proven EGO for a typical lot.",
       "skip_if": "The LB6151 is the same price or less with more airflow; check both.",
       "pros": [
-        "6,751 reviews",
+        "6,766 reviews",
         "Battery included",
         "Variable speed"
       ],
@@ -173,9 +174,9 @@
       "image": "https://m.media-amazon.com/images/I/61gSsK-WOXL._AC_SL1500_.jpg",
       "price_checked": "2027-01-02",
       "price": 414.00,
-      "rating": 4.5,
-      "reviews_count": 700,
-      "bought": "1K+/mo",
+      "rating": 4.6,
+      "reviews_count": 716,
+      "bought": "900+/mo",
       "specs": {
         "cfm": "Up to 880 (turbo)",
         "mph": "Up to 200",
@@ -211,8 +212,8 @@
       "price_checked": "2027-01-02",
       "price": 334.00,
       "rating": 4.4,
-      "reviews_count": 3649,
-      "bought": "2K+/mo",
+      "reviews_count": 3666,
+      "bought": "1K+/mo",
       "specs": {
         "cfm": "Up to 765 (turbo)",
         "mph": "Up to 200",
@@ -232,7 +233,7 @@
       "pros": [
         "765 CFM",
         "5.0Ah battery",
-        "3,649 reviews"
+        "3,666 reviews"
       ],
       "cons": [
         "4.4 stars",
@@ -246,10 +247,10 @@
       "model": "DCE100B",
       "image": "https://m.media-amazon.com/images/I/51vRkTpbgRL._AC_SL1200_.jpg",
       "price_checked": "2027-01-02",
-      "price": 98.22,
+      "price": 101.00,
       "rating": 4.3,
-      "reviews_count": 15914,
-      "bought": "6K+/mo",
+      "reviews_count": 15943,
+      "bought": "5K+/mo",
       "specs": {
         "cfm": "100",
         "mph": null,
@@ -267,7 +268,7 @@
       "best_for": "DEWALT owners clearing sawdust, workbenches and car interiors.",
       "skip_if": "You need to clear a yard of leaves; 100 CFM is too little.",
       "pros": [
-        "5,000+ sold last month; 15,914 reviews",
+        "5,000+ sold last month; 15,943 reviews",
         "Compact",
         "Variable speed"
       ],
@@ -285,8 +286,8 @@
       "price_checked": "2027-01-02",
       "price": 149.99,
       "rating": 4.2,
-      "reviews_count": 13246,
-      "bought": "1K+/mo",
+      "reviews_count": 13262,
+      "bought": "300+/mo",
       "specs": {
         "cfm": "135",
         "mph": "150",
@@ -305,7 +306,7 @@
       "skip_if": "You have a full yard of leaves.",
       "pros": [
         "Battery included, low price",
-        "13,246 reviews",
+        "13,262 reviews",
         "3-year warranty"
       ],
       "cons": [
@@ -322,8 +323,8 @@
       "price_checked": "2027-01-02",
       "price": 99.00,
       "rating": 4.1,
-      "reviews_count": 18558,
-      "bought": "1K+/mo",
+      "reviews_count": 18567,
+      "bought": "700+/mo",
       "specs": {
         "cfm": "100",
         "mph": "Up to 130",
@@ -341,7 +342,7 @@
       "best_for": "Quick cleanups of hard surfaces.",
       "skip_if": "You need real leaf-moving power.",
       "pros": [
-        "18,558 reviews",
+        "18,567 reviews",
         "Just 3.7 lb",
         "Battery included"
       ],
@@ -359,7 +360,7 @@
       "price_checked": "2027-01-02",
       "price": 39.98,
       "rating": 4.3,
-      "reviews_count": 5878,
+      "reviews_count": 5885,
       "specs": {
         "cfm": "Up to 600 (claimed)",
         "mph": "Up to 200 (claimed)",
@@ -379,7 +380,7 @@
       "pros": [
         "Very low price",
         "Battery included",
-        "5,878 reviews"
+        "5,885 reviews"
       ],
       "cons": [
         "CFM claim not independently verified",
@@ -395,7 +396,7 @@
       "price_checked": "2027-01-02",
       "price": 99.99,
       "rating": 4.2,
-      "reviews_count": 20,
+      "reviews_count": 21,
       "specs": {
         "cfm": "Up to 450",
         "mph": "Up to 150",
@@ -415,7 +416,7 @@
       "pros": [
         "Two batteries",
         "450 CFM",
-        "20 reviews"
+        "21 reviews"
       ],
       "cons": [
         "4.2 stars",
@@ -431,8 +432,8 @@
       "price_checked": "2027-01-02",
       "price": 89.99,
       "rating": 4.3,
-      "reviews_count": 1847,
-      "bought": "7K+/mo",
+      "reviews_count": 1934,
+      "bought": "4K+/mo",
       "specs": {
         "cfm": "650 (claimed)",
         "mph": null,
@@ -461,7 +462,7 @@
     }
   ],
   "avoid": [
-    {"asin": "B0GLF6YGB5", "name": "YUQUESEN Cordless Leaf Blower, 980,000 RPM Handheld Leaf Blower with 2 Batteries and Charger (RL-008)", "brand": "YUQUESEN", "model": "RL-008", "image": "https://m.media-amazon.com/images/I/71baikKdrCL._AC_SL1500_.jpg", "price_checked": "2027-01-02", "price": 69.99, "rating": 4.3, "reviews_count": 1836, "flag": "Sells a 980,000 RPM claim; no CFM, weight claims disagree", "verdict": "A small handheld blower sold on a '980,000 RPM' motor claim. It gives an air speed but no airflow figure, and its weight claims contradict each other.", "reasons": ["980,000 RPM says nothing about clearing leaves; airflow (CFM) does, and the listing doesn't give one. The MZK and WOLFMEN blowers state theirs, and EGO's LB6151 is rated at 615 CFM.", "The bullets call it 2.8 lb, while the listing's own spec table says 4.93 lb.", "Runtime is about 13 minutes per battery; the '26+ minutes' figure counts both batteries together."]}
+    {"asin": "B0GLF6YGB5", "name": "YUQUESEN Cordless Leaf Blower, 980,000 RPM Handheld Leaf Blower with 2 Batteries and Charger (RL-008)", "brand": "YUQUESEN", "model": "RL-008", "image": "https://m.media-amazon.com/images/I/71baikKdrCL._AC_SL1500_.jpg", "price_checked": "2027-01-02", "price": 69.99, "rating": 4.2, "reviews_count": 1862, "flag": "Sells a 980,000 RPM claim; no CFM, weight claims disagree", "verdict": "A small handheld blower sold on a '980,000 RPM' motor claim. It gives an air speed but no airflow figure, and its weight claims contradict each other.", "reasons": ["980,000 RPM says nothing about clearing leaves; airflow (CFM) does, and the listing doesn't give one. The MZK and WOLFMEN blowers state theirs, and EGO's LB6151 is rated at 615 CFM.", "The bullets call it 2.8 lb, while the listing's own spec table says 4.93 lb.", "Runtime is about 13 minutes per battery; the '26+ minutes' figure counts both batteries together."]}
   ],
   "buyers_guide": [
     {

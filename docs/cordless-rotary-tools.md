@@ -2,7 +2,7 @@
 
 12V Dremel and Milwaukee rotary tools plus pen-size USB rechargeables for carving, sanding and 3D-print cleanup, ranked from live Amazon data.
 
-Data captured 2026-12-27 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-02 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/cordless-rotary-tools.html  
 Data (JSON): https://toolboxtop10.com/cordless-rotary-tools.json  
@@ -10,11 +10,10 @@ Data (CSV): https://toolboxtop10.com/cordless-rotary-tools.csv
 
 ## Quick answer
 
-Our top pick is the Dremel 8150 at $59.98, rated 4.7 stars from 427 Amazon reviews (prices checked Jan 2, 2027).
+Our top pick is the Dremel 8240-5 at $79, rated 4.6 stars from 2,515 Amazon reviews (prices checked Jan 2, 2027).
 
-- Best Overall: [Dremel 8150](https://www.amazon.com/dp/B0FHX128X8?tag=toolboxtop10-20&linkCode=ll1), $59.98, 4.7 stars (427 reviews). Dremel's new 8V brushless rotary tool, #2 in Amazon's cordless rotary tool results. It charges over USB-C, has an LED at the nose and takes standard Dremel accessories.
-- Best Budget: [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.3 stars (13,489 reviews). The best-selling rotary tool here: a pen-size 3.7V tool with five speeds, an LED and 69 accessories for resin, 3D prints and crafts.
-- Money No Object: [Dremel 8240-5](https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1), $79.00, 4.5 stars (2,501 reviews). A real Dremel without the cord: 5,000 to 35,000 rpm on a 12V 2Ah battery, a wrench-free EZ Twist nose cap, a battery gauge and full compatibility with Dremel accessories and attachments.
+- Best Overall: [Dremel 8240-5](https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1), $79.00, 4.6 stars (2,515 reviews). A real Dremel without the cord: 5,000 to 35,000 rpm on a 12V 2Ah battery, a wrench-free EZ Twist nose cap, a battery gauge and full compatibility with Dremel accessories and attachments.
+- Best Budget: [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1), $26.99, 4.3 stars (13,529 reviews). The best-selling rotary tool here: a pen-size 3.7V tool with five speeds, an LED and 69 accessories for resin, 3D prints and crafts.
 - Skip: Esakoya 3.7V rotary. A pen-size clone with a listing that can't agree on its own speed. The HARDELL mini is about $8 more, with more reviews and its limits stated honestly.
 
 A cordless rotary tool does the same cutting, sanding, engraving and polishing as a corded one, without a cord to drag over the work. We ranked 10 best-sellers on rating, review volume and features (30,000 rpm or more, a brand battery platform, a brushless motor and a big accessory kit). There are two classes: 12V tools from Dremel, Milwaukee and others that can cut metal, and 4V pen-size tools for crafts, engraving and 3D-print cleanup that their makers say aren't for heavy work. They run from about $17 for GINELSON's mini to $135 for Dremel's brushless 8250.
@@ -23,24 +22,50 @@ A cordless rotary tool does the same cutting, sanding, engraving and polishing a
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Dremel 8150](https://www.amazon.com/dp/B0FHX128X8?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.7 | 427 | 87 | Best Overall |
-| 2 | [WORKPRO W123015](https://www.amazon.com/dp/B0911ZJQSK?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 2926 | 86 |  |
-| 3 | [Dremel 8240-5](https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.5 | 2501 | 86 | Money No Object |
-| 4 | [HARDELL 12V](https://www.amazon.com/dp/B0CP1RLY7F?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.3 | 1278 | 85 |  |
-| 5 | [Fanttik F2 Master](https://www.amazon.com/dp/B0DN1GBTDG?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 3587 | 84 |  |
-| 6 | [Fanttik F2 Pro](https://www.amazon.com/dp/B0DRXRH9DQ?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 1335 | 80 |  |
-| 7 | [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.3 | 13489 | 79 | Best Budget |
-| 8 | [GINELSON YJ007](https://www.amazon.com/dp/B0BBWKKQWV?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.3 | 1123 | 79 |  |
-| 9 | [Dremel 7760-N/10](https://www.amazon.com/dp/B07R9PNRBD?tag=toolboxtop10-20&linkCode=ll1) | $64.97 | 4.6 | 10940 | 76 |  |
-| 10 | [Dremel 7350-5](https://www.amazon.com/dp/B08YKH9JRH?tag=toolboxtop10-20&linkCode=ll1) | $36.97 | 4.4 | 4180 | 75 |  |
+| 1 | [Dremel 8240-5](https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.6 | 2515 | 87 | Best Overall |
+| 2 | [Dremel 8150](https://www.amazon.com/dp/B0FHX128X8?tag=toolboxtop10-20&linkCode=ll1) | $59.98 | 4.7 | 442 | 87 |  |
+| 3 | [WORKPRO W123015](https://www.amazon.com/dp/B0911ZJQSK?tag=toolboxtop10-20&linkCode=ll1) | $49.99 | 4.4 | 2934 | 86 |  |
+| 4 | [HARDELL 12V](https://www.amazon.com/dp/B0CP1RLY7F?tag=toolboxtop10-20&linkCode=ll1) | $39.99 | 4.4 | 1117 | 86 |  |
+| 5 | [Fanttik F2 Master](https://www.amazon.com/dp/B0DN1GBTDG?tag=toolboxtop10-20&linkCode=ll1) | $69.99 | 4.4 | 3633 | 84 |  |
+| 6 | [Fanttik F2 Pro](https://www.amazon.com/dp/B0DRXRH9DQ?tag=toolboxtop10-20&linkCode=ll1) | $79.99 | 4.5 | 1398 | 80 |  |
+| 7 | [HARDELL Mini 3.7V](https://www.amazon.com/dp/B08VHYX96W?tag=toolboxtop10-20&linkCode=ll1) | $26.99 | 4.3 | 13529 | 79 | Best Budget |
+| 8 | [GINELSON YJ007](https://www.amazon.com/dp/B0BBWKKQWV?tag=toolboxtop10-20&linkCode=ll1) | $22.99 | 4.3 | 1130 | 79 |  |
+| 9 | [Dremel 7760-N/10](https://www.amazon.com/dp/B07R9PNRBD?tag=toolboxtop10-20&linkCode=ll1) | $64.97 | 4.6 | 10943 | 76 |  |
+| 10 | [Dremel 7350-5](https://www.amazon.com/dp/B08YKH9JRH?tag=toolboxtop10-20&linkCode=ll1) | $36.97 | 4.4 | 4200 | 75 |  |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
-### 1. Dremel 8150 (Best Overall)
+### 1. Dremel 8240-5 (Best Overall)
+
+Dremel 8240-5 12V Cordless Rotary Tool Kit with Tool Fabric Carry Bag
+
+Price $79.00, 4.6 stars from 2515 Amazon reviews, score 87. 3K+/mo.
+
+A real Dremel without the cord: 5,000 to 35,000 rpm on a 12V 2Ah battery, a wrench-free EZ Twist nose cap, a battery gauge and full compatibility with Dremel accessories and attachments.
+
+Best for: Cutting, sanding and grinding anywhere, with the whole Dremel accessory range.
+
+Pros:
+
+- 5,000-35,000 rpm
+- Works with all Dremel accessories
+- Battery included, wrench-free bit changes
+
+Cons:
+
+- Only 5 accessories
+- 1.5 lbs
+
+Specs: battery: 12V 2.0Ah (included); speed: 5,000-35,000 rpm, variable; collet: EZ Twist nose cap, no wrench; kit: 5 accessories, battery, bag; weight: 1.5 lb
+
+Buy on Amazon: https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/cordless-rotary-tools.html#B09SKFVSMZ
+
+### 2. Dremel 8150
 
 Dremel 8150 8V Cordless Rotary Tool Kit, Brushless Motor, USB-C, 20 Accessories
 
-Price $59.98, 4.7 stars from 427 Amazon reviews, score 87. 3K+/mo.
+Price $59.98, 4.7 stars from 442 Amazon reviews, score 87. 3K+/mo.
 
 Dremel's new 8V brushless rotary tool, #2 in Amazon's cordless rotary tool results. It charges over USB-C, has an LED at the nose and takes standard Dremel accessories.
 
@@ -64,11 +89,11 @@ Specs: battery: 8V built-in, USB-C charging; speed: 5,000-30,000 rpm, variable; 
 Buy on Amazon: https://www.amazon.com/dp/B0FHX128X8?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-rotary-tools.html#B0FHX128X8
 
-### 2. WORKPRO W123015
+### 3. WORKPRO W123015
 
 WORKPRO 12V Cordless Rotary Tool Kit for DIY Crafts (W123015)
 
-Price $49.99, 4.4 stars from 2926 Amazon reviews, score 86. 600+/mo.
+Price $49.99, 4.4 stars from 2934 Amazon reviews, score 86. 500+/mo.
 
 A 12V tool with 114 accessories and a universal chuck that takes both shank sizes, reaching 32,000 rpm, for well under the Dremel 8240's price.
 
@@ -90,37 +115,11 @@ Specs: battery: 12V 2.0Ah (included); speed: 7,500-32,000 rpm, 5 speeds; collet:
 Buy on Amazon: https://www.amazon.com/dp/B0911ZJQSK?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/cordless-rotary-tools.html#B0911ZJQSK
 
-### 3. Dremel 8240-5 (Money No Object)
-
-Dremel 8240-5 12V Cordless Rotary Tool Kit with Tool Fabric Carry Bag
-
-Price $79.00, 4.5 stars from 2501 Amazon reviews, score 86. 3K+/mo.
-
-A real Dremel without the cord: 5,000 to 35,000 rpm on a 12V 2Ah battery, a wrench-free EZ Twist nose cap, a battery gauge and full compatibility with Dremel accessories and attachments.
-
-Best for: Cutting, sanding and grinding anywhere, with the whole Dremel accessory range.
-
-Pros:
-
-- 5,000-35,000 rpm
-- Works with all Dremel accessories
-- Battery included, wrench-free bit changes
-
-Cons:
-
-- Only 5 accessories
-- 1.5 lbs
-
-Specs: battery: 12V 2.0Ah (included); speed: 5,000-35,000 rpm, variable; collet: EZ Twist nose cap, no wrench; kit: 5 accessories, battery, bag; weight: 1.5 lb
-
-Buy on Amazon: https://www.amazon.com/dp/B09SKFVSMZ?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/cordless-rotary-tools.html#B09SKFVSMZ
-
 ### 4. HARDELL 12V
 
 HARDELL 12V Cordless Rotary Tool Kit 6-Speed 30000RPM, 94 Accessories
 
-Price $39.99, 4.3 stars from 1278 Amazon reviews, score 85. 1K+/mo.
+Price $39.99, 4.4 stars from 1117 Amazon reviews, score 86. 1K+/mo.
 
 HARDELL's 12V tool: six speeds from 5,000 to 30,000 rpm, 1.1 lbs, two collets and 94 accessories in a case and bag.
 
@@ -134,7 +133,7 @@ Pros:
 
 Cons:
 
-- 4.3 stars
+- 4.4 stars
 - HARDELL-only battery
 
 Specs: battery: 12V (included); speed: 5,000-30,000 rpm, 6 speeds; collet: 2 collets; kit: 94 accessories, case, bag; weight: 1.1 lb
@@ -146,7 +145,7 @@ Review: https://toolboxtop10.com/cordless-rotary-tools.html#B0CP1RLY7F
 
 Fanttik F2 Master Mini Cordless Rotary Tool Kit for 3D Printer Sanding
 
-Price $69.99, 4.4 stars from 3587 Amazon reviews, score 84. 10K+/mo.
+Price $69.99, 4.4 stars from 3633 Amazon reviews, score 84. 10K+/mo.
 
 A 3.6V pen-size rotary tool with a brushless motor, five speeds from 12,000 to 25,000 rpm and 35 accessories on a rotating magnetic stand. The battery is sealed in and charges over USB-C in about an hour.
 
@@ -173,7 +172,7 @@ Review: https://toolboxtop10.com/cordless-rotary-tools.html#B0DN1GBTDG
 
 Fanttik F2 PRO Cordless Rotary Tool Kit with Strong Magnetic Motor, 5 Speed
 
-Price $79.99, 4.5 stars from 1335 Amazon reviews, score 80. 20K+/mo.
+Price $79.99, 4.5 stars from 1398 Amazon reviews, score 80. 10K+/mo.
 
 Fanttik's stronger pen tool: a magnetic motor, a 3,000 mAh battery, a 5,000 rpm floor, 55 accessories and LED speed and battery indicators.
 
@@ -199,7 +198,7 @@ Review: https://toolboxtop10.com/cordless-rotary-tools.html#B0DRXRH9DQ
 
 HARDELL Mini Cordless Rotary Tool, 5-Speed 69pcs Kit for 3D Printer Sanding
 
-Price $26.99, 4.3 stars from 13489 Amazon reviews, score 79. 10K+/mo.
+Price $26.99, 4.3 stars from 13529 Amazon reviews, score 79. 10K+/mo.
 
 The best-selling rotary tool here: a pen-size 3.7V tool with five speeds, an LED and 69 accessories for resin, 3D prints and crafts.
 
@@ -207,7 +206,7 @@ Best for: Crafts, resin and 3D-print cleanup for under $30.
 
 Pros:
 
-- 8,000+ sold last month; 13,489 reviews
+- 8,000+ sold last month; 13,529 reviews
 - 69 accessories
 - $26.99
 
@@ -225,7 +224,7 @@ Review: https://toolboxtop10.com/cordless-rotary-tools.html#B08VHYX96W
 
 GINELSON Cordless Mini Rotary Tool Kit, 3.7V USB-C, 5 Speeds, 70 Accessories (YJ007)
 
-Price $22.99, 4.3 stars from 1123 Amazon reviews, score 79. 300+/mo.
+Price $22.99, 4.3 stars from 1130 Amazon reviews, score 79. 300+/mo.
 
 A pen-sized 3.7V rotary tool with 70 accessories for $22.99. It tops out at 18,000 rpm, so it suits engraving, nail and craft work rather than cutting metal.
 
@@ -253,7 +252,7 @@ Review: https://toolboxtop10.com/cordless-rotary-tools.html#B0BBWKKQWV
 
 Dremel Lite 7760-N/10 4V Cordless Rotary Tool Kit with Variable Speed
 
-Price $64.97, 4.6 stars from 10940 Amazon reviews, score 76. 1K+/mo.
+Price $64.97, 4.6 stars from 10943 Amazon reviews, score 76. 1K+/mo.
 
 A light 4V Dremel with variable speed, USB charging and a 2-year warranty. Dremel says plainly it's not for cutting, drilling or routing.
 
@@ -261,7 +260,7 @@ Best for: Sanding, polishing, engraving and crafts.
 
 Pros:
 
-- 10,940 reviews at 4.6 stars
+- 10,943 reviews at 4.6 stars
 - Variable speed, 9.6 oz
 - 2-year warranty
 
@@ -279,7 +278,7 @@ Review: https://toolboxtop10.com/cordless-rotary-tools.html#B07R9PNRBD
 
 Dremel 7350-5 4V Cordless Rotary Tool Kit with USB Rechargeable Battery
 
-Price $36.97, 4.4 stars from 4180 Amazon reviews, score 75. 1K+/mo.
+Price $36.97, 4.4 stars from 4200 Amazon reviews, score 75. 900+/mo.
 
 Dremel's cheapest cordless tool: one 12,000 rpm speed, low noise and vibration, and 30% more runtime than the 7300, for light sanding and grinding.
 
@@ -289,7 +288,7 @@ Pros:
 
 - Dremel build for $36.97
 - Quiet, low vibration
-- 4,180 reviews
+- 4,200 reviews
 
 Cons:
 
@@ -341,6 +340,7 @@ Eye protection every time; cut-off wheels can shatter. Wear a dust mask when san
 
 ## What changed
 
+- 2027-01-02: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-29: Prices re-checked on 11 of 11 listings. Biggest price moves: the GINELSON YJ007 rose from $19.99 to $22.99.
 - 2026-12-27: Prices, ratings and review counts re-checked on every listing. No price changes.
 - 2026-12-24: Prices re-checked on 11 of 11 listings. Biggest price moves: the WORKPRO W123015 rose from $39.99 to $49.99.

@@ -7,7 +7,7 @@
  "title": "The 10 Best Cordless Ratchets",
  "subtitle": "12V and 20V electric ratchets that spin nuts on and off in tight engine bays, ranked from live Amazon data.",
  "intro": "A cordless ratchet does the spinning for you: break a bolt loose by hand, then let the motor run it out in seconds. We ranked 10 best-sellers on rating, review volume and features (batteries in the box, a brushless motor, 60 ft-lb or more of torque and an extended head for reach). Bare tools from Milwaukee and DEWALT suit people already on those batteries; the 12V kits include two batteries, a charger and sockets. They run from about $60 to $193 for DEWALT's 3/8- and 1/2-inch ratchet.",
- "data_captured": "2026-12-27",
+ "data_captured": "2027-01-02",
  "audited": "2026-11-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2027-01-02",
-  "lead": "Our top pick is the ALLOY POWER JLBS-12V-DM03 at $84.99, rated 4.5 stars from 742 Amazon reviews (prices checked Jan 2, 2027).",
+  "lead": "Our top pick is the ALLOY POWER JLBS-12V-DM03 at $84.99, rated 4.5 stars from 751 Amazon reviews (prices checked Jan 2, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "ALLOY POWER JLBS-12V-DM03",
     "price": 84.99,
     "rating": 4.5,
-    "reviews_count": 742,
+    "reviews_count": 751,
     "reason": "An extended-reach kit: a 5.5-inch neck and slim head for bolts deep in an engine bay, 60 ft-lb, two batteries and a socket set in a case.",
     "amazon_url": "https://www.amazon.com/dp/B0DLVSJ9KY?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "Seesii 21V ratchet",
     "price": 58.99,
     "rating": 4.4,
-    "reviews_count": 458,
+    "reviews_count": 460,
     "reason": "The cheapest kit here, and tied for the most torque among the kits: 60 ft-lb, two batteries, a charger, metric sockets, both drive adapters and a hard case, backed by a 3-year warranty.",
     "amazon_url": "https://www.amazon.com/dp/B0DHVZ3PN8?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -56,9 +56,9 @@
     "label": "Money No Object",
     "asin": "B00EQ53HG4",
     "name": "DEWALT DCF510B",
-    "price": 196.99,
+    "price": 199.99,
     "rating": 4.7,
-    "reviews_count": 1577,
+    "reviews_count": 1600,
     "reason": "The most torque here at 75 ft-lb, a brushless motor, and an anvil that swaps between 3/8 and 1/2-inch drive, so one ratchet covers small bolts and suspension work.",
     "amazon_url": "https://www.amazon.com/dp/B00EQ53HG4?tag=toolboxtop10-20&linkCode=ll1"
    }
@@ -87,11 +87,11 @@
    "price": 84.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 742,
+   "reviews_count": 751,
    "score": 90,
    "award": "Best Overall",
    "best_for": "Reaching bolts behind other parts.",
-   "bought_last_month": "400+/mo",
+   "bought_last_month": "300+/mo",
    "verdict": "An extended-reach kit: a 5.5-inch neck and slim head for bolts deep in an engine bay, 60 ft-lb, two batteries and a socket set in a case.",
    "pros": [
     "5.5-inch extended neck",
@@ -125,14 +125,14 @@
    "name": "DEWALT 20V MAX XR Cordless Ratchet, 3/8\" and 1/2\" Sealed Head, Bare Tool Only (DCF510B)",
    "brand": "DEWALT",
    "model": "DCF510B",
-   "price": 196.99,
+   "price": 199.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1577,
+   "reviews_count": 1600,
    "score": 88,
    "award": "Money No Object",
    "best_for": "DEWALT 20V owners who want one ratchet for 3/8 and 1/2-inch sockets.",
-   "bought_last_month": "5K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "The most torque here at 75 ft-lb, a brushless motor, and an anvil that swaps between 3/8 and 1/2-inch drive, so one ratchet covers small bolts and suspension work.",
    "pros": [
     "75 ft-lb, brushless",
@@ -169,7 +169,7 @@
    "price": 58.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 458,
+   "reviews_count": 460,
    "score": 87,
    "award": "Best Budget",
    "best_for": "A complete kit with more torque than the 12V sets.",
@@ -210,11 +210,11 @@
    "price": 59.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1008,
+   "reviews_count": 1016,
    "score": 86,
    "award": null,
    "best_for": "DEWALT battery owners on a budget.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "500+/mo",
    "verdict": "A third-party brushless ratchet that runs on DEWALT 20V batteries, for about a third of the DEWALT DCF510B's price. DEWALT doesn't make or warrant it, and the listing says so.",
    "pros": [
     "Brushless, 74 ft-lb claimed",
@@ -248,10 +248,10 @@
    "name": "WORKPRO 12V 40 Ft-lbs Power Ratchet Wrench Kit with 10-Piece Socket Set, 2.0Ah Batteries",
    "brand": "WORKPRO",
    "model": "W125221AE",
-   "price": 75.99,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 373,
+   "reviews_count": 375,
    "score": 84,
    "award": null,
    "best_for": "Extended reach on SAE fasteners.",
@@ -292,7 +292,7 @@
    "price": 77.06,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5056,
+   "reviews_count": 5064,
    "score": 82,
    "award": null,
    "best_for": "Anyone without a battery platform who wants a ratchet that works out of the box.",
@@ -300,7 +300,7 @@
    "verdict": "A complete 12V kit: the ratchet, a battery, a fast charger and 8 sockets, with 45 ft-lb of torque, a 3/8-inch alloy steel head and a built-in LED.",
    "pros": [
     "Battery, charger and 8 sockets included",
-    "5,056 reviews at 4.6 stars",
+    "5,064 reviews at 4.6 stars",
     "45 ft-lb"
    ],
    "cons": [
@@ -330,14 +330,14 @@
    "name": "Milwaukee 2457-21 3/8-in Cordless M12 Lithium-Ion Ratchet Kit",
    "brand": "Milwaukee",
    "model": "2457-21",
-   "price": 134.99,
+   "price": 139.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1548,
+   "reviews_count": 1582,
    "score": 82,
    "award": null,
    "best_for": "Starting on Milwaukee M12.",
-   "bought_last_month": "6K+/mo",
+   "bought_last_month": "4K+/mo",
    "verdict": "The M12 ratchet as a kit with a battery, 30-minute charger and case, for getting onto the M12 platform.",
    "pros": [
     "M12 battery and charger included",
@@ -345,7 +345,7 @@
     "Fuel gauge and LED"
    ],
    "cons": [
-    "$134.99 for a 35 ft-lb ratchet",
+    "$139 for a 35 ft-lb ratchet",
     "One battery"
    ],
    "specs": {
@@ -374,14 +374,14 @@
    "price": 62.97,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 11246,
+   "reviews_count": 11279,
    "score": 81,
    "award": null,
    "best_for": "Starting from nothing: everything needed to work in one case.",
-   "bought_last_month": "4K+/mo",
+   "bought_last_month": "3K+/mo",
    "verdict": "The best-selling complete kit: ratchet, two batteries, charger, sockets, an adapter and extension in a case, with a fuel gauge, LED and recessed switch like the Milwaukee.",
    "pros": [
-    "11,246 reviews; 2,000+ sold last month",
+    "11,279 reviews; 2,000+ sold last month",
     "Two batteries and charger",
     "Sockets, adapter and extension in a case"
    ],
@@ -415,11 +415,11 @@
    "price": 79.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 116,
+   "reviews_count": 129,
    "score": 77,
    "award": null,
    "best_for": "CRAFTSMAN V20 owners who want one ratchet for three drive sizes.",
-   "bought_last_month": "2K+/mo",
+   "bought_last_month": "1K+/mo",
    "verdict": "A 3/8-inch ratchet that also takes 1/4- and 1/2-inch anvils, with 40 ft-lb of torque, up to 300 rpm on a variable-speed trigger, an LED and an in-line battery that keeps it slim in tight spots.",
    "pros": [
     "Swappable 1/4, 3/8 and 1/2 in anvils",
@@ -453,17 +453,17 @@
    "name": "Milwaukee 2457-20 M12 Cordless 3/8\" Sub-Compact Ratchet, 35 ft-lbs, 250 RPM",
    "brand": "Milwaukee",
    "model": "2457-20",
-   "price": 87.18,
+   "price": 84.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 12219,
+   "reviews_count": 12242,
    "score": 76,
    "award": null,
    "best_for": "Anyone on Milwaukee M12, and most people starting a cordless ratchet collection.",
-   "bought_last_month": "3K+/mo",
+   "bought_last_month": "2K+/mo",
    "verdict": "The best-selling cordless ratchet by a wide margin: a 1-pound M12 ratchet with a low-profile head for engine bays, a recessed direction switch you won't bump, a fuel gauge and LED.",
    "pros": [
-    "3,000+ sold last month; 12,219 reviews",
+    "3,000+ sold last month; 12,242 reviews",
     "16 oz with a low-profile head",
     "Recessed forward/reverse switch"
    ],
@@ -497,8 +497,8 @@
    "model": "VVW-DC5129-AS",
    "price": 59.49,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 135,
+   "rating": 4.3,
+   "reviews_count": 138,
    "flag": "Claims more torque and speed than DEWALT's own flagship",
    "verdict": "A $53 DEWALT-battery ratchet that claims to beat DEWALT's $194 flagship on both torque and speed. If you're on DEWALT batteries, the ACROPOW is about $7 more with more modest claims, and the DCF510B is the real thing.",
    "reasons": [
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-02",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2027-01-01",
    "note": "Prices re-checked on 10 of 11 listings. Biggest price moves: the Milwaukee 2457-20 dropped from $98.99 to $87.18."

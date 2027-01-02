@@ -2,7 +2,7 @@
 
 18-gauge pneumatic and cordless narrow crown staplers, ranked from live Amazon data.
 
-Data captured 2026-12-26 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-02 from Amazon listings. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://toolboxtop10.com/narrow-crown-staplers.html  
 Data (JSON): https://toolboxtop10.com/narrow-crown-staplers.json  
@@ -10,10 +10,11 @@ Data (CSV): https://toolboxtop10.com/narrow-crown-staplers.csv
 
 ## Quick answer
 
-Our top pick is the BOSTITCH SX1838K at $129.99, rated 4.7 stars from 837 Amazon reviews (prices checked Jan 2, 2027).
+Our top pick is the BOSTITCH SX1838K at $129.99, rated 4.7 stars from 838 Amazon reviews (prices checked Jan 2, 2027).
 
-- Best Overall: [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.7 stars (837 reviews). An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.
-- Best Budget: [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1), $41.79, 4.7 stars (328 reviews). WEN's 2-in-1 brad nailer and stapler with a depth wheel and a fastener gauge, in a case.
+- Best Overall: [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1), $129.99, 4.7 stars (838 reviews). An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.
+- Best Budget: [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1), $41.79, 4.6 stars (332 reviews). WEN's 2-in-1 brad nailer and stapler with a depth wheel and a fastener gauge, in a case.
+- Money No Object: [CRAFTSMAN CMCN618NB](https://www.amazon.com/dp/B09NC1KX2R?tag=toolboxtop10-20&linkCode=ll1), $139.99, 4.4 stars (98 reviews). A cordless narrow crown stapler with no hose or compressor, up to 425 staples per charge and LED work lights.
 - Skip: POPULO ABN-5040. A 2-in-1 brad nailer and stapler that markets itself as a finish nailer for crown molding and door casing, jobs an 18-gauge brad isn't meant to hold.
 
 A narrow crown stapler drives 1/4-inch crown staples that hold thin panels and trim backing better than brads. We ranked 10 best-sellers from Metabo HPT, BOSTITCH, Makita, Senco, CRAFTSMAN, RYOBI and value brands on rating, review volume and features (depth adjustment, a selectable trigger, a case, dry-fire lockout and a no-mar tip).
@@ -22,16 +23,16 @@ A narrow crown stapler drives 1/4-inch crown staples that hold thin panels and t
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.7 | 837 | 94 | Best Overall |
-| 2 | [Metabo HPT N3804AB3](https://www.amazon.com/dp/B07MBHLV95?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.6 | 1491 | 86 |  |
-| 3 | [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1) | $41.79 | 4.7 | 328 | 86 | Best Budget |
-| 4 | [Makita AT638A](https://www.amazon.com/dp/B01M10EO3Q?tag=toolboxtop10-20&linkCode=ll1) | $147.00 | 4.5 | 290 | 86 |  |
+| 1 | [BOSTITCH SX1838K](https://www.amazon.com/dp/B001QFYD2E?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.7 | 838 | 94 | Best Overall |
+| 2 | [Metabo HPT N3804AB3](https://www.amazon.com/dp/B07MBHLV95?tag=toolboxtop10-20&linkCode=ll1) | $79.00 | 4.6 | 1496 | 86 |  |
+| 3 | [Makita AT638A](https://www.amazon.com/dp/B01M10EO3Q?tag=toolboxtop10-20&linkCode=ll1) | $147.00 | 4.5 | 290 | 86 |  |
+| 4 | [WEN 61722K](https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1) | $41.79 | 4.6 | 332 | 85 | Best Budget |
 | 5 | [3PLUS H9040SP](https://www.amazon.com/dp/B015W10UAG?tag=toolboxtop10-20&linkCode=ll1) | $38.88 | 4.6 | 364 | 84 |  |
-| 6 | [WORKPRO W181004A](https://www.amazon.com/dp/B08TBM7RCS?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.5 | 1772 | 80 |  |
+| 6 | [WORKPRO W181004A](https://www.amazon.com/dp/B08TBM7RCS?tag=toolboxtop10-20&linkCode=ll1) | $42.99 | 4.5 | 1776 | 80 |  |
 | 7 | [Freeman PST9040Q](https://www.amazon.com/dp/B00VVFD99W?tag=toolboxtop10-20&linkCode=ll1) | $71.59 | 4.7 | 135 | 80 |  |
-| 8 | [RYOBI P361](https://www.amazon.com/dp/B0BHX4WVGX?tag=toolboxtop10-20&linkCode=ll1) | $134.99 | 4.5 | 365 | 76 |  |
+| 8 | [RYOBI P361](https://www.amazon.com/dp/B0BHX4WVGX?tag=toolboxtop10-20&linkCode=ll1) | $129.99 | 4.5 | 367 | 76 |  |
 | 9 | [Senco LS61H1P](https://www.amazon.com/dp/B0CZVCLB1T?tag=toolboxtop10-20&linkCode=ll1) | $120.15 | 4.8 | 17 | 76 |  |
-| 10 | [CRAFTSMAN CMCN618NB](https://www.amazon.com/dp/B09NC1KX2R?tag=toolboxtop10-20&linkCode=ll1) | $105.00 | 4.4 | 98 | 75 |  |
+| 10 | [CRAFTSMAN CMCN618NB](https://www.amazon.com/dp/B09NC1KX2R?tag=toolboxtop10-20&linkCode=ll1) | $139.99 | 4.4 | 98 | 75 | Money No Object |
 
 Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
@@ -39,7 +40,7 @@ Scores are 0-100 on published weights: https://toolboxtop10.com/about.html
 
 BOSTITCH 18 Gauge Narrow Crown Stapler Kit (SX1838K)
 
-Price $129.99, 4.7 stars from 837 Amazon reviews, score 94. 100+/mo.
+Price $129.99, 4.7 stars from 838 Amazon reviews, score 94. 50+/mo.
 
 An oil-free BOSTITCH kit with a selectable trigger and a lockout that stops it from dry-firing when the magazine runs low, in a case.
 
@@ -64,15 +65,15 @@ Review: https://toolboxtop10.com/narrow-crown-staplers.html#B001QFYD2E
 
 Metabo HPT 18 Gauge Narrow Crown Stapler, Pneumatic (N3804AB3)
 
-Price $79.00, 4.6 stars from 1491 Amazon reviews, score 86. 500+/mo.
+Price $79.00, 4.6 stars from 1496 Amazon reviews, score 86. 400+/mo.
 
-The best-selling narrow crown stapler here: a 2.3 lb Metabo HPT for trim, furniture and cabinet work, rated 4.6 stars on 1,491 reviews.
+The best-selling narrow crown stapler here: a 2.3 lb Metabo HPT for trim, furniture and cabinet work, rated 4.6 stars on 1,496 reviews.
 
 Best for: Trim carpenters and cabinet makers.
 
 Pros:
 
-- 1,491 reviews; 4.6 stars
+- 1,496 reviews; 4.6 stars
 - 2.3 lb
 - Contact or sequential
 
@@ -85,32 +86,7 @@ Specs: fasteners: 18 ga, 1/4 in crown, 1/2 to 1-1/2 in; power: Pneumatic; trigge
 Buy on Amazon: https://www.amazon.com/dp/B07MBHLV95?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/narrow-crown-staplers.html#B07MBHLV95
 
-### 3. WEN 61722K (Best Budget)
-
-WEN 61722K 18-Gauge 2-in-1 Pneumatic Brad Nailer and 1/4-Inch Crown Stapler
-
-Price $41.79, 4.7 stars from 328 Amazon reviews, score 86. 100+/mo.
-
-WEN's 2-in-1 brad nailer and stapler with a depth wheel and a fastener gauge, in a case.
-
-Best for: DIYers who want a combo tool in a case.
-
-Pros:
-
-- Brads and staples
-- Case
-- Under $45
-
-Cons:
-
-- Only 328 reviews
-
-Specs: fasteners: 18 ga brads 5/8 to 2 in; 1/4 in crown staples 5/8 to 1-5/8 in; power: Pneumatic; extras: Depth wheel, fastener gauge, rotating exhaust, case
-
-Buy on Amazon: https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1  
-Review: https://toolboxtop10.com/narrow-crown-staplers.html#B0BFC2KGDR
-
-### 4. Makita AT638A
+### 3. Makita AT638A
 
 Makita AT638A 1/4-Inch Narrow Crown Stapler, 18 Ga
 
@@ -135,6 +111,31 @@ Specs: fasteners: 18 ga, 1/4 in crown; power: Pneumatic; trigger: Contact and se
 
 Buy on Amazon: https://www.amazon.com/dp/B01M10EO3Q?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/narrow-crown-staplers.html#B01M10EO3Q
+
+### 4. WEN 61722K (Best Budget)
+
+WEN 61722K 18-Gauge 2-in-1 Pneumatic Brad Nailer and 1/4-Inch Crown Stapler
+
+Price $41.79, 4.6 stars from 332 Amazon reviews, score 85. 100+/mo.
+
+WEN's 2-in-1 brad nailer and stapler with a depth wheel and a fastener gauge, in a case.
+
+Best for: DIYers who want a combo tool in a case.
+
+Pros:
+
+- Brads and staples
+- Case
+- Under $45
+
+Cons:
+
+- Only 332 reviews
+
+Specs: fasteners: 18 ga brads 5/8 to 2 in; 1/4 in crown staples 5/8 to 1-5/8 in; power: Pneumatic; extras: Depth wheel, fastener gauge, rotating exhaust, case
+
+Buy on Amazon: https://www.amazon.com/dp/B0BFC2KGDR?tag=toolboxtop10-20&linkCode=ll1  
+Review: https://toolboxtop10.com/narrow-crown-staplers.html#B0BFC2KGDR
 
 ### 5. 3PLUS H9040SP
 
@@ -165,16 +166,16 @@ Review: https://toolboxtop10.com/narrow-crown-staplers.html#B015W10UAG
 
 WORKPRO 2-in-1 18 GA Pneumatic Brad Nailer and Stapler (W181004A)
 
-Price $42.99, 4.5 stars from 1772 Amazon reviews, score 80. 300+/mo.
+Price $42.99, 4.5 stars from 1776 Amazon reviews, score 80. 200+/mo.
 
-A 2-in-1 that fires both 18-gauge brads and narrow crown staples, with fasteners in the box, and 1,772 reviews.
+A 2-in-1 that fires both 18-gauge brads and narrow crown staples, with fasteners in the box, and 1,776 reviews.
 
 Best for: DIYers who want one tool for brads and staples.
 
 Pros:
 
 - Brads and staples
-- 1,772 reviews
+- 1,776 reviews
 - Fasteners included
 
 Cons:
@@ -214,7 +215,7 @@ Review: https://toolboxtop10.com/narrow-crown-staplers.html#B00VVFD99W
 
 RYOBI ONE+ 18V Cordless AirStrike 18-Gauge Narrow Crown Stapler (P361)
 
-Price $134.99, 4.5 stars from 365 Amazon reviews, score 76. 100+/mo.
+Price $129.99, 4.5 stars from 367 Amazon reviews, score 76. 100+/mo.
 
 RYOBI's cordless AirStrike stapler for ONE+ owners. This is an international listing with almost no detail.
 
@@ -261,11 +262,11 @@ Specs: fasteners: 18 ga, 1/4 in crown, up to 1-1/2 in; power: Pneumatic; trigger
 Buy on Amazon: https://www.amazon.com/dp/B0CZVCLB1T?tag=toolboxtop10-20&linkCode=ll1  
 Review: https://toolboxtop10.com/narrow-crown-staplers.html#B0CZVCLB1T
 
-### 10. CRAFTSMAN CMCN618NB
+### 10. CRAFTSMAN CMCN618NB (Money No Object)
 
 CRAFTSMAN V20 Cordless 18 Gauge Narrow Crown Stapler, Tool Only (CMCN618NB)
 
-Price $105.00, 4.4 stars from 98 Amazon reviews, score 75.
+Price $139.99, 4.4 stars from 98 Amazon reviews, score 75.
 
 A cordless narrow crown stapler with no hose or compressor, up to 425 staples per charge and LED work lights.
 
@@ -327,6 +328,7 @@ Pneumatic staplers are lighter and cheaper but need a compressor. Cordless ones 
 
 ## What changed
 
+- 2027-01-02: Prices, ratings and review counts re-checked on every listing. Biggest price moves: the CRAFTSMAN CMCN618NB rose from $105 to $139.99.
 - 2026-12-31: Prices re-checked on 9 of 11 listings. Biggest price moves: the WORKPRO W181004A rose from $36.54 to $42.99.
 - 2026-12-30: Prices re-checked on 9 of 11 listings. Biggest price moves: the Senco LS61H1P rose from $109 to $119.55.
 - 2026-12-27: Prices re-checked on 9 of 11 listings. Biggest price moves: the CRAFTSMAN CMCN618NB dropped from $138.89 to $105; the Senco LS61H1P dropped from $122.62 to $109.

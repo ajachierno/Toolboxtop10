@@ -7,7 +7,7 @@
  "title": "The 10 Best Pneumatic Finish Nailers",
  "subtitle": "15- and 16-gauge air finish nailers for baseboard, casing, crown and cabinets, ranked from live Amazon data.",
  "intro": "A finish nailer drives 15- or 16-gauge nails up to 2-1/2 inches, long enough to hold door casing, baseboard and crown into framing, where an 18-gauge brad nailer is too light. We ranked 10 best-sellers on rating, review volume and features (switchable sequential and bump fire, a 5-year-plus warranty, a weight under 4.5 lbs and a carrying case). 16-gauge nailers use straight strips; 15-gauge angled nailers hold heavier nails and reach into corners. They run from about $48 for 3PLUS's 16-gauge to $204 for BOSTITCH's 15-gauge kit. Each needs an air compressor.",
- "data_captured": "2026-12-26",
+ "data_captured": "2027-01-02",
  "audited": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -30,7 +30,7 @@
  },
  "quick_answer": {
   "as_of": "2027-01-02",
-  "lead": "Our top pick is the Metabo HPT NT65MA4 at $129, rated 4.7 stars from 2,303 Amazon reviews (prices checked Jan 2, 2027).",
+  "lead": "Our top pick is the Metabo HPT NT65MA4 at $129, rated 4.7 stars from 2,304 Amazon reviews (prices checked Jan 2, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -38,7 +38,7 @@
     "name": "Metabo HPT NT65MA4",
     "price": 129.0,
     "rating": 4.7,
-    "reviews_count": 2303,
+    "reviews_count": 2304,
     "reason": "The most-reviewed finish nailer here: a 15-gauge angled nailer for crown, door and window casing and chair rail, with an angled magazine that reaches into corners, a 360° exhaust and a 5-year warranty.",
     "amazon_url": "https://www.amazon.com/dp/B07M62L77L?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -48,7 +48,7 @@
     "name": "HBT HBT64P",
     "price": 54.41,
     "rating": 4.5,
-    "reviews_count": 341,
+    "reviews_count": 342,
     "reason": "A magnesium-housed 16-gauge with a flip switch between bump and sequential fire, tool-free depth and jam release, a spare no-mar tip and a case, for under $60.",
     "amazon_url": "https://www.amazon.com/dp/B07ZWXHN38?tag=toolboxtop10-20&linkCode=ll1"
    },
@@ -87,14 +87,14 @@
    "price": 129.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2303,
+   "reviews_count": 2304,
    "score": 97,
    "award": "Best Overall",
    "best_for": "Crown molding, door jambs and heavier trim.",
-   "bought_last_month": "300+/mo",
+   "bought_last_month": "200+/mo",
    "verdict": "The most-reviewed finish nailer here: a 15-gauge angled nailer for crown, door and window casing and chair rail, with an angled magazine that reaches into corners, a 360° exhaust and a 5-year warranty.",
    "pros": [
-    "2,303 reviews at 4.7 stars",
+    "2,304 reviews at 4.7 stars",
     "Angled magazine reaches corners",
     "5-year warranty, case included"
    ],
@@ -128,11 +128,11 @@
    "price": 109.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1975,
+   "reviews_count": 1979,
    "score": 97,
    "award": null,
    "best_for": "Baseboard, casing and most trim work.",
-   "bought_last_month": "800+/mo",
+   "bought_last_month": "700+/mo",
    "verdict": "The best-selling finish nailer here: a 3.7 lb 16-gauge with a sequential/bump switch, tool-free depth, a no-mar tip and case, and a 5-year warranty. Builder and Developer magazine has named it its Pro Preferred nailer 12 years running.",
    "pros": [
     "1,000+ sold last month; 4.7 stars",
@@ -251,7 +251,7 @@
    "price": 54.41,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 341,
+   "reviews_count": 342,
    "score": 86,
    "award": "Best Budget",
    "best_for": "A budget 16-gauge with a real mode switch.",
@@ -337,7 +337,7 @@
    "score": 82,
    "award": null,
    "best_for": "Crown and casing on a budget.",
-   "bought_last_month": "100+/mo",
+   "bought_last_month": "50+/mo",
    "verdict": "A budget 15-gauge angled nailer for about half the Metabo's price, with tool-free depth, a no-mar tip and a 360° exhaust.",
    "pros": [
     "About half the Metabo NT65MA4's price",
@@ -374,7 +374,7 @@
    "price": 45.01,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 332,
+   "reviews_count": 333,
    "score": 81,
    "award": null,
    "best_for": "A one-room trim job on a budget.",
@@ -455,9 +455,9 @@
    "model": "T64A",
    "price": 72.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 26,
-   "score": 62,
+   "rating": 4.1,
+   "reviews_count": 27,
+   "score": 63,
    "award": null,
    "best_for": "A light budget 16-gauge.",
    "bought_last_month": "50+/mo",
@@ -468,7 +468,7 @@
     "Tool-free depth"
    ],
    "cons": [
-    "26 reviews",
+    "27 reviews",
     "Firing modes and warranty not listed"
    ],
    "specs": {
@@ -495,7 +495,7 @@
    "name": "NuMax Pneumatic 3-in-1 Nail Gun, 16 GA & 18 GA Finish Nailer, Brad Nailer, Stapler (SL31)",
    "brand": "NuMax",
    "model": "SL31",
-   "price": 47.69,
+   "price": 50.0,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 1272,
@@ -535,6 +535,10 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-02",
+   "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
+  },
   {
    "date": "2026-12-26",
    "note": "Prices, ratings and review counts re-checked on every listing. Price changes were all under 8%."
